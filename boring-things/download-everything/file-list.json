@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 7160,
- "total_bytes": 531638025,
+ "file_count": 7165,
+ "total_bytes": 531681376,
  "files": [
   {
    "path": ".gitignore",
@@ -28090,7 +28090,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 286279,
+   "bytes": 287441,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 136800,
+   "bytes": 137369,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -28279,7 +28279,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 111181,
+   "bytes": 112243,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -28347,6 +28347,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-game-where-nobody-loses-dinner.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-game-where-nobody-loses-dinner.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-ghost-is-somebody-that-nobody-let-finish.md",
+   "title": "A ghost is somebody that nobody let finish",
+   "bytes": 8435,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-ghost-is-somebody-that-nobody-let-finish.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-ghost-is-somebody-that-nobody-let-finish.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-good-knot-can-be-untied.md",
@@ -30455,6 +30464,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minister-hasnt-got-anybody-to-tell.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minutes-you-can-hold-a-door.md",
+   "title": "The minutes that you can hold a door",
+   "bytes": 6426,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minutes-you-can-hold-a-door.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minutes-you-can-hold-a-door.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md",
    "title": "The Museum of Rent",
    "bytes": 8469,
@@ -30977,6 +30995,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-couldnt-find-anybody-whod-fine-her-for-supper.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-the-spoons.md",
+   "title": "They counted the spoons",
+   "bytes": 7613,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-the-spoons.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-the-spoons.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-filled-it-in-with-cement.md",
    "title": "They filled it in with cement",
    "bytes": 8426,
@@ -31119,6 +31146,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-taught-her-nose-to-wrinkle.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-taught-her-nose-to-wrinkle.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-timed-how-long-it-takes-to-be-kind.md",
+   "title": "They timed how long it takes to be kind",
+   "bytes": 8883,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-timed-how-long-it-takes-to-be-kind.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-timed-how-long-it-takes-to-be-kind.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md",
@@ -31400,6 +31436,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-revenge-thinks-its-going-to-get.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-lifeguard-knows.md",
+   "title": "What the lifeguard knows",
+   "bytes": 8889,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-lifeguard-knows.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-lifeguard-knows.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-night-cook-knows-about-everybody.md",
    "title": "What the night cook knows about everybody",
    "bytes": 8059,
@@ -31591,7 +31636,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 46985,
+   "bytes": 47297,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",

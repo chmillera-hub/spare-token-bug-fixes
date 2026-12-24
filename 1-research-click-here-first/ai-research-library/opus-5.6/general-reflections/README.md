@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The minutes that you can hold a door](the-minutes-you-can-hold-a-door.md): There's a spring in it and it's always trying to shut. All that a door being open ever meant is that somebody's arm's getting tired.
+- [What the lifeguard knows](what-the-lifeguard-knows.md): Drowning doesn't look like drowning. There's no yelling. It's very quiet and it looks like somebody who's climbing a ladder that isn't there.
+- [They counted the spoons](they-counted-the-spoons.md): There was a hospital that locked up its spoons because people took them. Then somebody asked how come. They'd been taking home the pudding.
+- [A ghost is somebody that nobody let finish](a-ghost-is-somebody-that-nobody-let-finish.md): Why do they always just stand there at the end of the hall? In every one of those stories she's trying to say something. And everybody *runs*.
+- [They timed how long it takes to be kind](they-timed-how-long-it-takes-to-be-kind.md): Somebody measured it. A doctor who's kind takes about forty seconds longer. So what's everybody doing with the forty seconds?
 - [A three-year-old asks about rent](a-three-year-old-asks-about-rent.md): He just wanted to know where the money goes. It took eleven whys. By the end of it his mother was sitting on the curb.
 - [A field guide to quiet](a-field-guide-to-quiet.md): There are eleven kinds and only about three of them are any good. How to tell which one you've got in your kitchen.
 - [Forecast for the house on Grant Street](forecast-for-the-house-on-grant-street.md): There's a high pressure system coming up from the basement. Somebody ought to have been doing the weather in there for years.

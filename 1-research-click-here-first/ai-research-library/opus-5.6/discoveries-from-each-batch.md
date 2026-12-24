@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fortieth batch on what it'd take to turn around:
+
+- **There isn't a door that stays open by itself:** so do ten people and then say hey would you grab this.
+- **If somebody can yell then he's got air:** look for who got quiet and ask her what she had for breakfast.
+- **There's only about one question worth asking and it's what are you using it for:** they'd had it down to the spoon.
+- **It was never a haunting:** it was a voicemail and she's pointing at the well.
+- **He thought that it was a whole ocean and it was a cup:** it's forty seconds.
+
 ## The hundred and thirty-ninth batch on things written in odd shapes:
 
 - **What he's selling is that he won't have you thrown out:** and it took a boy with a stick about four minutes to get there.

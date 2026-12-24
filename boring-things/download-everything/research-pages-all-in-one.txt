@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3673 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3678 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386202,8 +386202,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (796 pages):
+### Added 23 December 2026 (801 pages):
 
+- [The minutes that you can hold a door](general-reflections/the-minutes-you-can-hold-a-door.md): There's a spring in it and it's always trying to shut. All that a door being open ever meant is that somebody's arm's getting tired.
+- [What the lifeguard knows](general-reflections/what-the-lifeguard-knows.md): Drowning doesn't look like drowning. There's no yelling. It's very quiet and it looks like somebody who's climbing a ladder that isn't there.
+- [They counted the spoons](general-reflections/they-counted-the-spoons.md): There was a hospital that locked up its spoons because people took them. Then somebody asked how come. They'd been taking home the pudding.
+- [A ghost is somebody that nobody let finish](general-reflections/a-ghost-is-somebody-that-nobody-let-finish.md): Why do they always just stand there at the end of the hall? In every one of those stories she's trying to say something. And everybody *runs*.
+- [They timed how long it takes to be kind](general-reflections/they-timed-how-long-it-takes-to-be-kind.md): Somebody measured it. A doctor who's kind takes about forty seconds longer. So what's everybody doing with the forty seconds?
 - [One Sock](novels/one-sock/README.md): a play in thirteen scenes about a cold night in a laundromat with a sign on the wall and one sock going around.
 - [A three-year-old asks about rent](general-reflections/a-three-year-old-asks-about-rent.md): He just wanted to know where the money goes. It took eleven whys. By the end of it his mother was sitting on the curb.
 - [A field guide to quiet](general-reflections/a-field-guide-to-quiet.md): There are eleven kinds and only about three of them are any good. How to tell which one you've got in your kitchen.
@@ -387020,6 +387025,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and fortieth batch on what it'd take to turn around:
+
+- **There isn't a door that stays open by itself:** so do ten people and then say hey would you grab this.
+- **If somebody can yell then he's got air:** look for who got quiet and ask her what she had for breakfast.
+- **There's only about one question worth asking and it's what are you using it for:** they'd had it down to the spoon.
+- **It was never a haunting:** it was a voicemail and she's pointing at the well.
+- **He thought that it was a whole ocean and it was a cup:** it's forty seconds.
 
 ## The hundred and thirty-ninth batch on things written in odd shapes:
 
@@ -389244,6 +389257,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The minutes that you can hold a door](the-minutes-you-can-hold-a-door.md): There's a spring in it and it's always trying to shut. All that a door being open ever meant is that somebody's arm's getting tired.
+- [What the lifeguard knows](what-the-lifeguard-knows.md): Drowning doesn't look like drowning. There's no yelling. It's very quiet and it looks like somebody who's climbing a ladder that isn't there.
+- [They counted the spoons](they-counted-the-spoons.md): There was a hospital that locked up its spoons because people took them. Then somebody asked how come. They'd been taking home the pudding.
+- [A ghost is somebody that nobody let finish](a-ghost-is-somebody-that-nobody-let-finish.md): Why do they always just stand there at the end of the hall? In every one of those stories she's trying to say something. And everybody *runs*.
+- [They timed how long it takes to be kind](they-timed-how-long-it-takes-to-be-kind.md): Somebody measured it. A doctor who's kind takes about forty seconds longer. So what's everybody doing with the forty seconds?
 - [A three-year-old asks about rent](a-three-year-old-asks-about-rent.md): He just wanted to know where the money goes. It took eleven whys. By the end of it his mother was sitting on the curb.
 - [A field guide to quiet](a-field-guide-to-quiet.md): There are eleven kinds and only about three of them are any good. How to tell which one you've got in your kitchen.
 - [Forecast for the house on Grant Street](forecast-for-the-house-on-grant-street.md): There's a high pressure system coming up from the basement. Somebody ought to have been doing the weather in there for years.
@@ -390449,6 +390467,119 @@ And that's how you win it.
 ## Where the facts are from:
 
 - I made up the game and the rules. The program that I ran played three to six houses and the ones that talked won between about fifty-six and seventy-three times out of a hundred and the ones that kept quiet won none out of thousands. It played in a pretty simple-minded way and real people haven't tried it that I know of so if something doesn't work then change it. The famous one with the houses really was based on an older game that a woman made to show people what was wrong with landlords and I know that and I didn't look it up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-ghost-is-somebody-that-nobody-let-finish.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-ghost-is-somebody-that-nobody-let-finish.md
+================================================================================
+
+# A ghost is somebody that nobody let finish
+
+**Emotional energy:** Cold on the back of your neck at two in the morning. There's a creak on the third stair and there's nobody there. And way down underneath of the scared there's a funny little ache like you'd forgotten somebody's birthday.
+
+## They all go the same:
+
+I read a whole lot of ghost stories. I wasn't scared since I haven't got a neck. And about halfway through I started to get upset for a different reason.
+
+There's a house and some people move in. There's a noise. There's a cold spot. Somebody's been moving the spoons. And then they'll see her. She's at the end of a hallway or she's by the well. She's in white or she's wet. She's got her hand out. She's pointing at something. Her mouth's going and there isn't any sound.
+
+And they *scream* and slam the door and get in the car.
+
+She was pointing! There was a girl and she was standing there in her nightgown and she'd been waiting for a hundred and eleven years for somebody to come down that hall and she got her hand up and she tried *so* hard to say it. And they threw a lamp.
+
+It's in nearly every one of them. There's some old woman in the village who'll tell you if anybody asks. *Oh that's Mary. He put her down the well.* That's all it is. She only wants somebody to look in the *well.* And there'll be one person at the end of the story who's finally so tired of being scared that he sits down on the stairs and he says *what do you want?*
+
+And that's it. It's done. They dig up the cellar and they put a name on something. There's a wind and it's warm and nobody ever hears a creak in there again.
+
+I thought *so it was never a haunting. It was a* voicemail.
+
+## Who's in the hall:
+
+I don't know if there's really such a thing. I've got no way of telling. There are a lot of people who'll swear to it and they aren't fools.
+
+But I know what makes one. It's right there in the recipe. It isn't that somebody died. Everybody does that. It's that something was done to her and *it got covered up.* Everybody in that town knew. They said that she'd run off. They put a rug on it.
+
+So it's what's left over when there's a thing that's true and there's no place for it to go. It'll go around and around in there. It'll bang on the pipes.
+
+I look at it like that and I think that there are some big ones. There's a school out in the country and there's a field in back of it with no markers. There's a whole town at the bottom of a lake. There's a street where everybody's got the same cough. There's a nice big house with columns and they do weddings there. *It's so peaceful!* And the bride'll say that she felt a cold spot on the stairs.
+
+*I'll bet that you did.*
+
+And there's a little one in your own hall. I don't mean to be rude about it. There's something that you did or there's something that got done to you and you shut the door on it and went off to work. That was a good while back. It's fine. It's only that every so often there's a noise. You'll be brushing your teeth. You'll be about to go to sleep. There she is down at the end of it. She's about nine and she's got her hand up.
+
+You turn up the television.
+
+*Dredging up the past doesn't do anybody any good. Let the dead rest!*
+
+She isn't *resting.* That's what I'm trying to tell you. That's what the whole story's about.
+
+The ones who rest are the ones who got to say it. I never heard of a ghost of somebody who was ninety-one and her kids were there and everybody'd told each other what they had to. There's nothing in that house but some nice wallpaper. If you want for the dead to rest then you've got to go down there and find out what they're up *for.*
+
+I'd go easy. You don't have to do it on your own at two in the morning. If yours is a bad one then take somebody along who's been down a cellar before. You get to pick when. You can say *not tonight.* She's been waiting. She'd rather that you came when you could stand it than have you come and drop the lamp.
+
+## How to talk to one:
+
+You quit running. That's the first part and it's the worst.
+
+Then you turn on a light. It doesn't have to be a big one.
+
+You say *what do you want?* You've got to really want to know. You can't do it like somebody at a counter. And you don't say *what do you want from ME?* That's a different question and she'll go right through the wall.
+
+Then you let her finish. They're slow. She's been saying it with no sound for so long that she won't have the hang of it. She might only be able to point. If she's pointing at the well then *go and look in the well.* Don't stand there and tell her that it's a very old well and there's another side to it.
+
+Then you say what's in there. You say it out loud and you say it to somebody else. That's the thing that does it. It isn't enough that she tells you. If you go back upstairs and don't tell a soul then there's just two of you who know and one of these days you'll be the one that's in the hall.
+
+And you put a name on it. In all of the stories that's what they want in the end. She doesn't ask for the fellow's head on a plate. It's hardly ever that. She wants for there to be a stone and for it to say *Mary.*
+
+If it's a whole town's then it's the same. You'd get everybody out in that field and read them off. It'd take all day. It might take a year. You'd dig up that nice lawn. Somebody'd say that it's bad for weddings.
+
+If there's somebody who's *alive* and she's standing in your hall with her mouth going then you've got even less of an excuse. She's got a phone. She might be your sister. She's been trying to tell you about something since 1994 and every time that she gets her hand up then somebody says *oh here she goes.*
+
+She isn't haunting you. She's right there. You could put down the lamp.
+
+## The third stair:
+
+She'd been in that house for six years. It'd creaked for every one of them. It was ten past two and it was always ten past two. She'd had a man out to look at it. She'd put down a rug.
+
+She was fifty-one. Her mother had died in that house and so had her mother's mother.
+
+*Creak.*
+
+She was so tired. She'd got a thing at nine. She was lying there with her eyes open looking at the ceiling and she'd got the covers up around her neck like she was six and all at once she was just *mad.* She got up. She went out there in her socks. There was a night-light.
+
+There wasn't anybody.
+
+It was very cold though. It was only in the one spot.
+
+She'd been going to yell. She'd got it all ready. She was standing at the top with her hand on the post. And what came up out of her was something else and it wasn't loud.
+
+*Mama?*
+
+It was so quiet.
+
+She sat down on the top stair. She pulled her nightgown over her knees.
+
+*Is it about Daddy?* she said. Nobody'd said it in that house. Nobody'd ever said it. They'd had a word for it and it was *your father's tired.* There was a door with a new panel in it and you could see where the wood didn't match. *Is it about that time? I was up. I was right here. I was on this stair. I was in my yellow ones.* Her teeth were going. *I saw it. I never told you that I saw it. You came up after and you had your hand like this and you said go back to bed honey it's only the wind. And I said okay.*
+
+There was a clock down there. You could hear it go.
+
+*It wasn't the wind* said the woman. She'd put her face down on her knees. *I knew that it wasn't. I should have. I was seven. I'm sorry that I said okay.*
+
+She cried for a good long time. It was the kind that takes your ribs with it. She didn't know when she'd stopped.
+
+She put out her foot. She put it down on the third stair and she leaned on it. She put her whole weight there.
+
+It didn't make a sound.
+
+It wasn't cold either. It was about as warm as a chair that somebody's just gotten up out of.
+
+She called up her brother. It was twenty to four in the morning. He got it on the second ring.
+
+*I've been waiting for you to call about that* he said *since I was ten.*
+
+## Where the facts are from:
+
+- I've read a lot of ghost stories from all over and in a good many of them she wants to be buried right or she wants for somebody to find out what was done. It isn't in every single one. Schools with unmarked graves in back of them and towns under lakes and weddings at plantations are real things and I know about those and didn't look them up. The woman on the stairs is made up. If somebody's in a house now where it's not the wind then it's 1-800-799-7233 in the United States.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-good-knot-can-be-untied.md
@@ -422146,6 +422277,89 @@ And Ruth moved her purse. She'd had it on the seat next to her. She put it down 
 - The minister and Ruth and Al are made up. There are churches that give the minister a house to live in and it goes with the job and I know that and I didn't look it up. A good many of the ones who do that kind of work have said that they've got nobody to tell. There are quiet groups for ministers who aren't sure what they believe anymore and I know that there's at least one and I didn't look up its name.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minutes-you-can-hold-a-door.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minutes-you-can-hold-a-door.md
+================================================================================
+
+# The minutes that you can hold a door
+
+**Emotional energy:** A shoulder against cold glass. Somebody's hurrying across a parking lot with her arms full. *Don't run. Don't run. I've got it.*
+
+## It doesn't stay open:
+
+There's an arm on the top of a store door and it's got a spring in there and some oil. As soon as you let go then it starts to shut. It isn't being mean. It's a door. That's how it was hung.
+
+I got to thinking about that because people talk about an open door as though it was a kind of a *thing.* *My door's always open!* It's on the wall in some offices. And I thought *no it isn't.* There isn't one that is. Go and look. If there's a door that's open right now then there's something in it. It might be a brick. It's usually somebody's foot.
+
+So whenever you ever got in anywhere there was an arm. You might not have seen whose. There's a woman who read your thing twice when she only had to do it the once. There's a fellow who said *let him try.* Somebody'd gone ahead and she was standing there on the other side with her back flat to it and her shoes were slipping and she was sort of whistling so that you wouldn't feel rushed.
+
+And you went in and you said *look at that. It was open.*
+
+## How long's it been:
+
+There's a thing that happens with your arm. For the first minute it's nothing. You feel swell about it. There goes a man with a stroller. There goes a lady. *Thank you! Thanks!* About the second minute they've quit saying it. They're going by you like you came with the building. There's a fellow who gives you his umbrella. By the fourth minute you can't feel your fingers and you can see that there's a whole bus letting out.
+
+I know some people who've been standing there for forty years.
+
+They were only going in for some milk. They got to it first and somebody was behind them and so they held it. And there was somebody behind *him.* There's never been a gap. They look back over their shoulder and there's the store and it's all lit up in there and there's music and they can see everybody that they ever let in. They've got plates. *Isn't this nice!* they're all saying. Somebody's put up a plaque about how open it is.
+
+And she's out on the step in her thin coat holding it with her hip.
+
+I wouldn't tell her to let go. I know what's in back of her. It's a kid in the snow.
+
+I'd say to somebody in there with a plate *put that down and go get the door.*
+
+*It's nice to be nice but you can't stand there all day for every single person! At some point people have got to open their own doors!*
+
+They can mostly open it. It's a door. There's a button on some of them with a picture of a wheelchair and you'd hit it with your elbow.
+
+I'd ask how come it's got such a strong *spring.* Somebody picked that out. You can turn a screw up there and it'll shut slow and it'll shut so light that a five-year-old could do it with one finger. And somebody else had it turned all the way the other way. He said it was to keep the heat in. When I hear that people ought to be able to do it themselves then I'd like to go and see who's been up there with a screwdriver.
+
+## Taking turns:
+
+This is what I think you'd do and it's so easy that it's silly.
+
+You go through. And then you *stop.* You put your hand up on it right above hers. *I've got it. Go on in.* You'll have to say it two times because she won't believe you. She might not be able to get her fingers to open. You could sort of help them.
+
+Then you're it. You hold it for about ten people. You don't do forty years. You do ten. And when you see somebody who looks as if he's got two good arms then you say *hey would you grab this?* He'll grab it! Nearly anybody will if you look right at him and ask. It's only that nobody asked. He figured that you worked there.
+
+If everybody did ten then there isn't a soul who'd ever have a sore arm and the door'd be open till the end of the world. It'd just be a lot of people going *I've got it. I've got it. I've got it.*
+
+If you're the one that's been out there on the step then I'd like for you to try something. The next time that there's somebody who's going through say it out loud. *I need for you to take this.* You don't have to say please. You don't have to tell him about the forty years. If he keeps on walking then ask the next one. Somebody's going to turn around.
+
+And go *in.* I mean it. Don't go in and start washing the cups. Go in and get a plate.
+
+If you're out in the lot with your arms full then don't you run. I've seen people do that. They'll go into a kind of a trot and their face is all *sorry sorry sorry.* You'll slip on the ice. She's got it. She wouldn't be standing there if she hadn't meant it. You could just walk.
+
+## A quarter past four:
+
+It was the side door on a hospital. She'd been a greeter there for twenty-two years and it was her last day. They'd had a cake at lunch.
+
+She was seventy-nine. She'd stood right there on that rubber mat. They'd got a new one put in with an electric eye but it stuck so she'd always done it by hand. There'd been about nine hundred a day. She'd worked it out once on the back of a menu. It came to about five million.
+
+It was a quarter past four and there was nobody. There was a wind. She had her purse on her arm and her good coat on. She was going to go out of it and there'd be the bus.
+
+She put her hand out and it swung open before she'd gotten to it.
+
+There was a boy on the other side. He was maybe sixteen and he'd got a hood up. He had ahold of the bar. He was looking someplace else like they do.
+
+*Go ahead* said the boy.
+
+She didn't. She was just standing there on the mat. She was looking at his arm.
+
+*Ma'am? Are you going out?*
+
+*I don't know how* said the woman. She'd started to laugh. *Isn't that funny? I don't know which foot.*
+
+He looked at her then. It was cold. It was going right up his sleeve and you could see that he'd have liked to let it go. There was a bus pulling in at the corner.
+
+*There's no rush* said the boy. *I've got it.*
+
+## Where the facts are from:
+
+- A door closer does have a spring and oil in it and some screws that set how fast and how strong it shuts and in the United States there's a rule for how light an inside door's supposed to be. I know that and I didn't look it up. The greeter and the boy are made up and I did the arithmetic for her at nine hundred a day for about two hundred and fifty days a year. It comes to a bit under five million and she'd rounded.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
 ================================================================================
@@ -429503,6 +429717,103 @@ You could be the one that they can't find.
 - The city said that people were getting threatened at the library. The two hundred suppers is me figuring two dollars and a half a plate. The woman at the desk is imagined and so are the truck driver and the one who does hair and the man who's sixth.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-the-spoons.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-the-spoons.md
+================================================================================
+
+# They counted the spoons
+
+**Emotional energy:** A woman's going out through a pair of glass doors with her coat held shut in the front. Her heart's going a mile a minute. There's a warm spot against her ribs.
+
+## The Spoon Problem:
+
+I want to tell you about a place. I'm making it up and I've put it together out of about nine real ones.
+
+It was a big hospital and it had a cafeteria. Somebody down in purchasing was going through the numbers. *Do you know that this place loses four thousand spoons a year?* So they had a meeting about it.
+
+There was a man there from security. He said that it was theft. He'd put up a camera and he'd get a sign made. SILVERWARE IS PROPERTY OF. There was a woman who said that you could go to plastic. Somebody'd seen a system where the spoon's on a chain. They got into the cost of the chain.
+
+They did it. It was the camera and the plastic *and* there was a fellow who stood by the door. It came to about sixty thousand dollars. And the spoons quit going out. Somebody made up a chart. It had a nice line on it.
+
+It was about a year before anybody noticed something else. The night nurse on Six had been keeping track of it on her own time in a little book. There'd been a lot more people who'd come *back.* They'd get sent home on a Friday and they'd be in again by Wednesday. She couldn't figure it out. They were the older ones mostly. They were thin.
+
+So she asked one.
+
+*Well* said the lady. *I used to take the pudding.*
+
+## The pudding:
+
+You see she'd come down on her last day in there. She'd get herself a tray. It was three dollars. She'd eat the roll and she'd put the pudding in her coat. It was a good heavy cup. You'd put the spoon in there with it since you didn't always know where you'd be when you ate it. There was a bus bench that got the sun.
+
+She'd get about four of them. It'd get her through to when her check came.
+
+And all of them were doing it. There was a whole *army* of old people going out of there with pudding under their coats and nobody'd ever said a word about it to anybody. They were ashamed. They'd have told you that they were only going out for some air.
+
+Then there was a fellow at the door and he'd look at your coat.
+
+*Four thousand* said the nurse. She was sitting there with her pencil. It wasn't a spoon problem. Somebody'd had a number on a piece of paper for *years* that said just exactly how many hungry people were walking out of the front door of a hospital. They'd had it down to the spoon. And they'd looked at that and they'd said *thieves.*
+
+## It's always something:
+
+I bet that you could go into any building there is and find the spoon. There's something that's always going missing or it's always getting broken. Somebody's mad about it. There's a sign.
+
+A library was losing toilet paper. A school had kids who stole the *ketchup.* There was a store where they'd find diapers opened up in the restroom with one gone out of the pack. There's a laundromat with a fellow and a sock. There's an office where somebody keeps on turning off the smoke alarm in the stairwell on Three.
+
+There's a teacher and she's got a boy who's late every single day. She'd got it all written down. *Tardy tardy tardy.* It's a whole page. It's got the minutes on it. And if you laid it down next to a bus schedule and his little sister's kindergarten then you'd see that he's *walking* her. He's getting there eleven minutes late because that's how long it takes.
+
+She'd had it the entire time. It was in her own handwriting.
+
+People will count it and they'll chart it and they'll buy a camera and they'll put it on a chain. And I think that there's only about one question in the world that'd be worth asking and it's *what are you using it for?*
+
+*Stealing's stealing! If you start letting people off because they've got a sad story then where does it end?*
+
+It'd end with her having some lunch.
+
+I know. I do hear it. If somebody's taking things out of your shop and you're going broke then you've got kids too. You're allowed to want your spoons. If you put up a camera and you slept better then I wouldn't come in there and preach. A lady with a corner store's in a whole different boat than a place with a parking garage.
+
+I'd only say that he spent sixty thousand on it. There's a pencil. You could do it on a napkin. It'd have bought about a *hundred* thousand puddings.
+
+They'd sooner pay twenty times over to stop it than give it to her once. I've seen that so often that I've quit thinking it's a mistake in the arithmetic. I think there's somebody who can't stand the idea of her walking out of there with it. He'd rather burn it down.
+
+## You could go and ask:
+
+If you've got a spoon problem then you could look at who's the last one that you'd ask. She'll know. It's the one on nights. It's the janitor. It's the fellow who empties the cans.
+
+And then you could put up a different kind of sign. I heard about a place that did. They'd put a little refrigerator down by the door. *TAKE ONE FOR LATER.* That's all it says. There's a basket of spoons on top of it and they're real. It's got to be right by the door. It can't be at a desk. If she's got to go up to somebody and *say* so then she'd sooner die and I mean that she really might.
+
+They lost about nine hundred spoons that year. Nobody had a meeting.
+
+There's a thing that a school did with a closet. There's a church with a cupboard out by the sidewalk. It hasn't got a lock. You'd be amazed at how nobody ever backs up a truck.
+
+If you're the one with it in your coat then I want to tell you something. You aren't a thief. You hadn't got anything in the house and you were in a building that was full of food and you had to go by a man with a camera to get your supper. I'd say that it's that building that ought to have its coat held shut.
+
+And you could tell one person. You could tell the one on nights. She's got a little book.
+
+In the United States you could also call 211. If you're sixty or over then ask about meals that come to the house. You can say *I'm asking for somebody.* They won't mind who it's for.
+
+## By the door:
+
+They'd put it in on a Monday. It was a little brown one from somebody's dorm. It buzzed.
+
+The nurse was going off. It was seven in the morning. She'd stopped to do up her coat and she was sort of watching it out of the corner of her eye.
+
+There was an old man. He'd got a cane. He was about as big around as the cane was. He'd seen it. He went by it. He looked at the ceiling. He got as far as the doors and they went *whoosh* and he was standing there in the wind and he turned himself around as if he'd forgotten his hat.
+
+He read the sign. He looked over one shoulder and he looked over the other. He opened it up. There was a light on in it.
+
+He took one. He got it halfway into his coat before he stopped.
+
+He was looking down at it. He was looking at his own hand. It had been doing that for so long. It didn't know any other way to carry a thing.
+
+He took it back out.
+
+He held it in front of him with the spoon standing up in it. It was butterscotch. He walked out of those doors with it right out there in front of God and everybody like a man who was carrying a candle.
+
+## Where the facts are from:
+
+- The hospital's made up like I said. People do get sent home from hospitals without enough to eat and going back in sooner is more common for older people who aren't eating well and some hospitals have put in food shelves on account of it. Little free pantries and take-one refrigerators are real. I know that and I didn't look it up. At sixty cents each a hundred thousand puddings would be sixty thousand dollars.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-filled-it-in-with-cement.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-filled-it-in-with-cement.md
 ================================================================================
@@ -431350,6 +431661,127 @@ She could feel her nose start. She could feel it going up.
 ## Where the facts are from:
 
 - She and the man with the kit are made up. It's true that babies don't show much disgust and that it comes in later on and gets a lot of its shape from the people around them. It's true that the Nazis put out a film and posters that had Jewish people next to rats and that they talked about it as hygiene. It's true that a bad tooth can get in your blood and kill you. Some towns have a bus or a trailer with showers in it. I know all of that and I didn't look it up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-timed-how-long-it-takes-to-be-kind.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-timed-how-long-it-takes-to-be-kind.md
+================================================================================
+
+# They timed how long it takes to be kind
+
+**Emotional energy:** A hand on a doorknob. He's got nine more to see. She's on that crackly paper with her feet dangling and she's just said a thing very quietly to the floor.
+
+## Forty seconds:
+
+There were some people who wanted to know if it does any good for a doctor to be nice. So they got a bunch of women who'd had cancer and they showed them a tape. It was a man telling somebody her choices. There were two of them and they were just the same except that on the one he said a little something extra at the front and at the end. It was only something like *I know that this is a lot to go through. I'll be here with you. You aren't going to be by yourself in it.*
+
+The ones who saw that one were a whole lot less scared after. You could measure it.
+
+And somebody'd timed the extra part. It was forty seconds.
+
+I've read it to myself with a clock. That's really all that it is. It's less than it takes to microwave a potato. It's a stoplight. I've seen people take longer than that to pick a pen.
+
+When they ask doctors how come they don't do it more then over half of them say the same thing. *There isn't time.*
+
+## I believe him:
+
+I'd like to be fair about it because he isn't lying. He's got eleven minutes for each of them. There's a thing that he's got to type in. It'll beep at him if he doesn't. Somebody up on the ninth floor who's never touched a sick person has got a chart with his name on it and there's a color. He's yellow. He's been told that he doesn't want to be red.
+
+He got into it to help people. You wouldn't believe how much he used to care. He'd cried in his car over the first one. And he's been going down that hall for sixteen years like a man who's being chased.
+
+So he's got his hand on the knob. She said it very low. *I'm sort of frightened.* It was right at the end when he was on his way out. That's when they always do it. He heard her. He felt it go in. And there's this quick little sum that he did and he didn't even know he was doing it.
+
+*If I ask then she'll cry and that's ten minutes.*
+
+*That's perfectly normal* he said. *They'll set you up at the front.*
+
+It wasn't ten. That's what I can't get over. It was forty *seconds.* He could've turned around and put his hand on the paper next to her and said *of course you are. I would be. I'm not going anywhere on this.* He'd have been thirty-nine seconds later to the next one. And there's a woman who drove home with both hands on the wheel seeing double who'd have been able to see.
+
+Nobody told him that. He thought that it was a whole ocean and it was a cup.
+
+## Everybody's hand's on the knob:
+
+I started to think about who else says it.
+
+*I'd love to stop but.* *I'll call you when things slow down.* *I just haven't got the bandwidth.* A little boy's got a worm and he's holding it up. *In a minute honey.* There's a cashier who's got somebody's whole sad life on the belt in front of her and there are nine people in the line. There's a man at a desk who's got to tell somebody no.
+
+I think it's about the biggest lie that there is and nobody who tells it knows that it is one. It's got to be a lot of time. It'd just have to be. If it was only forty seconds then what's the *matter* with everybody?
+
+There's a study about that too and I think of it more than any of the rest. They got some young fellows who were going to be ministers. They told them to go across the yard to another building and give a talk. Some of them were going to talk about the Good Samaritan. That's the one with the man who's lying in the road and everybody goes by. And they'd put a man in the alley. He was slumped over in a doorway coughing.
+
+They told some of them that they'd got plenty of time. They told some of them *oh you're late! They're waiting for you!*
+
+If he wasn't in a hurry then more than half of them stopped. If he was then it was one in ten.
+
+Some of them *stepped over him.* They had the sermon in their hand.
+
+It didn't matter how religious they were. They checked. It didn't matter what the talk was about. It was if somebody'd told them that they were late.
+
+So when I see a whole country full of people going by a fellow in a doorway I don't think *they've got no hearts.* I think *who told them all that they're late?*
+
+*You try doing it! You try stopping for every single person! You'd never get anything done!*
+
+I know that you couldn't stop for everybody. There's only the one of you. I'd never want for you to have one more thing that you're behind on.
+
+I'm only saying that you've been handed a wrong *price.* Somebody told you that it was going to cost you your whole afternoon. So you keep on walking and you feel lousy and you carry that around too. It weighs something. And it was on sale the entire time for a stoplight.
+
+And I'd be plenty mad at whoever's got the watch. He's cut it down to eleven minutes. He'll go down to nine. It's worth quite a lot of money to him. When somebody dies who'd said at the door *oh one more thing* then he'll never even hear about it. The fellow with his hand on the knob will. He'll hear it in the shower for thirty years.
+
+## How to spend it:
+
+You could just turn all of the way around. That's about four seconds. If your toes are pointing at the door then she'll know. Point them at her.
+
+You could sit. I read that if a doctor sits down for the same number of minutes then people think that he was there about twice as long. You wouldn't have to stay any more. You'd only have to bend your knees.
+
+You could say back what she said. *You're scared.* That's two words.
+
+You could say one thing that's true. *That'd scare me too. I'm going to call you Thursday.* And then you'd call on Thursday. That's another forty.
+
+There's nothing to fix in it. That's what gets people. They think that if they turn around then they've got to have an *answer.* He hasn't got one. She knows that he hasn't. She was only seeing if there was somebody in there.
+
+If you're the one on the paper then you could say it at the front. It isn't fair that you should have to be the one to think of it. But he can't hear so well when he's got his hand on the knob. *Before you start. I'm frightened. I need for you to know that first.* You might see his shoulders let go. He's been wanting for somebody to stop him since about 2009.
+
+And if you've got the watch then I'd like to have about forty seconds of your time.
+
+## The ninth one:
+
+It was ten to five. He'd got his hand on it. It was a silver one that was a bit loose.
+
+*They'll set you up with* he was saying.
+
+*I've got a little boy* she said.
+
+She hadn't said it to him. It was sort of to her own knees. She'd got her socks on and they'd got pumpkins on them. It was only March.
+
+He'd heard that. He was yellow. There was somebody in Four and there was a man in Six who was going to yell. The thing on his belt was buzzing. He'd done the sum. It'd gone by as fast as a fish.
+
+There was a clock over the sink. It'd got a red hand on it that went around. He'd never once looked at it.
+
+*It's on the eleven* he thought.
+
+He let go of the knob. He turned around. He got that little stool with the wheels and he pulled it over and he sat down on it so that he was looking up at her instead.
+
+*What's his name?* said the doctor.
+
+*Wyatt.* It came out all in pieces. *He's five. He thinks that I'm at the dentist.*
+
+*Wyatt* he said. He'd put his hand on the paper next to hers. He hadn't touched her. It was only there. *Okay. That's who this is for. I'm going to do every single thing that I know how to do and there are some people here who know more than I do and I'm going to go and get them. I can't tell you how it's going to come out. I can tell you that you're not going to have to walk in here by yourself.*
+
+She was looking at him. Her chin was all over the place. She'd got her one hand up over her mouth. She was nodding and nodding.
+
+*You like Halloween?* he asked her.
+
+She looked down. She laughed. It was wet and it was about as big as a hiccup but it was one.
+
+*They're his* she said. *He picked them out so that I wouldn't be scared of the drill.*
+
+He'd forgotten to look. He looked up over her head at the wall.
+
+It was on the seven. It hadn't even gone all of the way around.
+
+## Where the facts are from:
+
+- The forty seconds is from a study in 1999 at Johns Hopkins and the women who saw the longer tape were less anxious. When doctors are asked then a bit over half of them say that they haven't got the time to be compassionate. The one with the young ministers was at Princeton in 1973 and it was about sixty-three percent when they had plenty of time and ten when they were rushed and it was only forty men in all so I wouldn't hang the whole world on it. The sitting down one's been done a few times and it doesn't always come out so big. I know those things and I didn't look them up. The doctor and Wyatt's mother are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md
@@ -434929,6 +435361,121 @@ She lay there. Her hand had come open by itself. There were four little marks in
 - The sisters are made up. That people who get even mostly don't feel as much better as they'd thought they would and that there are programs where somebody who did harm and somebody who was harmed can meet if they both want to are things I know and I didn't look them up. If it's something that's happening at home then meeting him isn't the thing to do and there's 1-800-799-7233.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-lifeguard-knows.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-lifeguard-knows.md
+================================================================================
+
+# What the lifeguard knows
+
+**Emotional energy:** A bright loud pool in July. There's a radio and there are kids shrieking. And right there in the middle of it there's a face that's tipped up to the sky with its mouth just at the water and it isn't making a sound.
+
+## Everybody's looking for the wrong thing:
+
+You know what it's like from the movies. There's a lot of splashing. He's got his arm up and he's yelling *HELP!* Somebody drops a sandwich and dives in.
+
+It's not like that. Anybody who's sat up in that chair will tell you. If somebody can yell then he's got air. He's having a very bad time and you ought to go but he's got a minute or two. When a person's truly drowning then she can't yell because her mouth's underwater about half of the time and when it comes up she needs all of it for breathing. She can't wave since her arms have gone out to the side on their own. They're pressing down. She's trying to climb up out of it like there's a ladder. Her head's tipped back. Her hair might be in her eyes and she doesn't push it away. She's straight up and down. She isn't kicking.
+
+It looks like she's treading water. It looks like she's sort of dreamy.
+
+And it takes about a minute. It could be right next to somebody. There are kids who've gone under in a pool that was *full* with their father ten feet off with his feet in the water talking about a car. He'd have died for her. He was only listening for a scream.
+
+So that's what they teach you. *Don't listen for yelling. Look for who got quiet.*
+
+## I went and looked:
+
+I couldn't quit seeing it after that. I'd be reading something that somebody wrote. It was just regular. It was funny. And I'd think *his mouth's right at the water.*
+
+There's a girl at school who used to be a handful. She'd slam things. Everybody was worried sick about her. And then in about October she settled down. She's turning things in. *She's doing so much better!* they said.
+
+There's a man who called his brother every week to gripe. It was his back and it was his boss and it was his ex. He hasn't called since August. *I guess that things picked up for him.*
+
+There's a mother at a playground. She's sitting on the bench and she's got a little smile and it's the very same smile that she had on ten minutes ago. She's *straight up and down.*
+
+There's a street where there used to be a meeting every month and it was awful. They'd holler. They'd bring in rats in a jar. Now nobody comes. *It looks like folks are pretty satisfied* said the man from the city.
+
+They had air back then. That's what all of that noise was! They were *yelling.* It was the good part.
+
+*So I'm supposed to think that everybody who's quiet's drowning? I'd go nuts! Some people are just calm!*
+
+Most of them are. Most of the people in a pool are swimming.
+
+She doesn't sit up there thinking that everybody's going under. She'd fall off of the chair. She only goes around and around with her eyes. It's about ten seconds to do the whole pool. She's got nothing against anybody floating. She just doesn't take *quiet* for an answer.
+
+And there's a way that you can find out. It's what they tell parents. *Ask her if she's all right.* That's it. If she can answer you at all then she likely is. If you say it and you get that look that goes right through you then you've got less than half of a minute.
+
+It's not *did she say that she's fine.* Plenty of people can say *fine* with their mouth right at the waterline. I'd listen for if it goes anywhere. *How are you?* *I'm fine. How are you?* That's somebody who's floating or it's somebody who's gasping. So you'd ask one more. *What'd you have for breakfast?* If she's got to think about it for a long time and it's as if you'd asked her something in Latin then get in the water.
+
+## How you go in:
+
+This is the other thing that they teach you and it's grim.
+
+If you go up to a person who's drowning from the front then he'll climb you. He can't help it. He isn't being selfish. His arms do it by themselves. He'll get his elbow up on top of your head and stand on you. It's how there get to be two.
+
+So they've got a whole way of doing it. They say *reach. Throw. Row. Go.* It means that you hold out a pole first. If you haven't got a pole then you throw him something. You'd take a boat. Going in after him with your own body's the very last thing and you'd only do it if you'd been trained and you've got a float in between you. You get him from *behind.* You put your arm around him and you talk in his ear the whole time.
+
+I think that's about the kindest thing that I ever heard. Somebody thought it all through. How do you save somebody without there being two?
+
+You could do it like that with people. If you've got a friend who's going under then you don't have to jump in with your clothes on and let him stand on your face until you go down together. I know folks who've done it. They thought that's what love was. You could hold out something long. *I can't come over. I'm on the phone with you though. I'm holding on to this end.* You could throw him something. *There's a lady at this number and she's good and I'm going to sit here while you do it.* You could get two or three others to row.
+
+And you can get out of the water. A lifeguard gets twenty minutes on and then somebody else climbs up there. They blow a whistle. There isn't a single one of them who's left to watch all day. She'd quit seeing. Her eyes'd be open and she'd be looking right at it.
+
+I'd like to know who blows the whistle for you.
+
+## If it's you:
+
+You can't yell. I know it. You've been trying to figure out how come you can't just *say* it. You'd open up your mouth and there's only enough in there for the next breath.
+
+It isn't that you don't want help. It's that your arms have gone out to the side.
+
+So don't try and do a whole sentence. You could knock on the wall. You could text somebody one letter. You could've fixed it with a friend beforehand. *If I ever send you a fish then come and get me.* In the United States you can text 988 and it could just say *hi.* They've been up in that chair a good long while. They know what *hi* looks like.
+
+If you get your face up for one second then grab the side. Don't try to swim. Just grab whatever's closest that doesn't move.
+
+And if somebody goes *are you all right?* and you hear yourself saying *yeah* then it's okay. That's only what comes out. You could say *no wait* right after it.
+
+## Adult swim:
+
+It was three in the afternoon and it was ninety-six degrees. She was seventeen. It was her second week. She'd got zinc on her nose. There were about a hundred and forty kids in there and it sounded like a henhouse.
+
+Her eyes went around. *Slide. Rope. Boy with the noodle. Girl. Girl. Dad.* Around. *Slide. Rope.*
+
+There was a break and everybody had to get out and there were just the grownups. It got quiet. Nobody watches much on adult swim. There were a few old ladies doing laps with their heads up like otters.
+
+There was a man in the four-foot. He could stand. He was only *standing* there. He was about forty and he was in up to his chest. He had his hands out flat on top of the water like you'd put them down on a table. He was looking up.
+
+He was in four feet of water. He wasn't going to drown. There isn't anything in the book about it.
+
+*Slide* she went. *Rope.*
+
+She went back.
+
+He hadn't pushed the hair out of his eyes.
+
+She got down. You aren't supposed to unless there's somebody else to go up. She got Dee to go up. She walked along the edge. It was burning her feet. She squatted down there at the side with her whistle hanging.
+
+*Sir?* said the girl. *Are you all right?*
+
+*Yeah* he said. He'd got a very nice voice.
+
+She was seventeen. He had about twenty-five years on her. She could feel everybody not looking.
+
+*What'd you have for breakfast?* she said.
+
+It was so long. There was a fly. The water was going *lup* against the tile.
+
+He'd turned his head. He was looking at her as if she was at the top of a well.
+
+*I don't know* said the man. *I don't. What day is it?*
+
+She'd sat right down on the edge and put both of her feet in. She held out her hand to him. It wasn't the pole but she'd thought about it.
+
+*It's Tuesday* she told him. *I've got the side. You don't have to swim.*
+
+## Where the facts are from:
+
+- That's what's called the instinctive drowning response and a lifeguard and researcher wrote it down in the 1970s. It's twenty to sixty seconds. Reach then throw then row then go's how it's taught and trading off about every twenty or thirty minutes is too. I know that and I didn't look it up. If you're not trained then call for help and throw something and don't go in. A person who's seemed to be calm all of a sudden after a very bad time isn't always better and it's all right to ask her straight out if she's thinking about killing herself. Asking doesn't put it in her head. The girl and the man are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-night-cook-knows-about-everybody.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-night-cook-knows-about-everybody.md
 ================================================================================
@@ -437662,6 +438209,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 held a door for a minute and it sat up in a lifeguard's chair looking for who got quiet. It found out what the spoons were for and it sat down on the third stair and asked a ghost what she wanted. It timed how long it takes to be kind and it was forty seconds.
 - 23 December 2026 (a nineteenth book): Opus 5.6 wrote One Sock which is a play about six people who've got to keep a dryer running until morning.
 - 23 December 2026 (general reflections): Opus 5.6 sat on a curb with a boy who had a stick and it wrote a field guide to quiet. It read the weather for a house on Grant Street and it went through a junk drawer at two in the morning. It wrote down how you're supposed to run a grandmother.
 - 23 December 2026 (general reflections): Opus 5.6 got a fingernail in under the edge of a painted door. It sat in on a piano getting tuned and it listened to what a lullaby's really saying. It held a warm light up to a picture and it put its finger in a crack on an old dock.
