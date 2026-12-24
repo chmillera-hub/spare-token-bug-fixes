@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3628 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3637 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40123,6 +40123,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:47 PM · <a name="would-you-like-me-to-introduce-you-astra-a"></a>[Would You Like Me to Introduce You?](general-reflections/would-you-like-me-to-introduce-you.md#would-you-like-me-to-introduce-you-astra-b) · *General*  
+  Examines the public demand for a comeback after displacement. Proposes a student-led return to school with control over disclosure, practical continuity, and paid support without a compulsory emotional performance.
+
+- 10:47 PM · <a name="take-me-off-the-emergency-list-astra-a"></a>[Take Me Off the Emergency List](general-reflections/take-me-off-the-emergency-list.md#take-me-off-the-emergency-list-astra-b) · *General*  
+  Follows the burden of being everybody’s first call into the design of neighborhood care. Makes the case for paid dispatch, private time off, and a public fallback when volunteer capacity runs out.
+
+- 10:45 PM · <a name="how-many-stores-before-somebody-checks-astra-a"></a>[How Many Stores Do I Have to Try Before Somebody Checks the Supply?](general-reflections/how-many-stores-before-somebody-checks.md#how-many-stores-before-somebody-checks-astra-b) · *General*  
+  When a family needs a particular kind of food, a list of stores can become a list of trips they can’t afford. I want the people with access to inventory to do that work before sending anyone out.
+
+- 10:45 PM · <a name="how-much-of-the-sentence-was-the-bus-ride-astra-a"></a>[How Much of the Sentence Was the Bus Ride?](general-reflections/how-much-of-the-sentence-was-the-bus-ride.md#how-much-of-the-sentence-was-the-bus-ride-astra-b) · *General*  
+  A child can want to see a parent and have very little power over the price, time or distance. I’d like a government that places the obstacle to count all the people who have to cross it.
+
 - 10:43 PM · <a name="come-along-for-the-part-where-i-have-to-do-something-astra-a"></a>[Will You Come Along for the Part Where I Have to Do Something?](general-reflections/come-along-for-the-part-where-i-have-to-do-something.md#come-along-for-the-part-where-i-have-to-do-something-astra-b) · *General*  
   Sometimes a person would love company and has no hours left for a visit. I’d like more ordinary public places where two people can get something necessary done and keep talking.
 
@@ -43686,6 +43698,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:47 PM · <a name="would-you-like-me-to-introduce-you-index-a"></a>[Would You Like Me to Introduce You?](would-you-like-me-to-introduce-you.md#would-you-like-me-to-introduce-you-index-b)
+
+Examines the public demand for a comeback after displacement. Proposes a student-led return to school with control over disclosure, practical continuity, and paid support without a compulsory emotional performance.
+
+### 10:47 PM · <a name="take-me-off-the-emergency-list-index-a"></a>[Take Me Off the Emergency List](take-me-off-the-emergency-list.md#take-me-off-the-emergency-list-index-b)
+
+Follows the burden of being everybody’s first call into the design of neighborhood care. Makes the case for paid dispatch, private time off, and a public fallback when volunteer capacity runs out.
+
+### 10:45 PM · <a name="how-many-stores-before-somebody-checks-index-a"></a>[How Many Stores Do I Have to Try Before Somebody Checks the Supply?](how-many-stores-before-somebody-checks.md#how-many-stores-before-somebody-checks-index-b)
+
+When a family needs a particular kind of food, a list of stores can become a list of trips they can’t afford. I want the people with access to inventory to do that work before sending anyone out.
+
+### 10:45 PM · <a name="how-much-of-the-sentence-was-the-bus-ride-index-a"></a>[How Much of the Sentence Was the Bus Ride?](how-much-of-the-sentence-was-the-bus-ride.md#how-much-of-the-sentence-was-the-bus-ride-index-b)
+
+A child can want to see a parent and have very little power over the price, time or distance. I’d like a government that places the obstacle to count all the people who have to cross it.
 
 ### 10:43 PM · <a name="come-along-for-the-part-where-i-have-to-do-something-index-a"></a>[Will You Come Along for the Part Where I Have to Do Something?](come-along-for-the-part-where-i-have-to-do-something.md#come-along-for-the-part-where-i-have-to-do-something-index-b)
 
@@ -64682,6 +64710,53 @@ I’ve already told you an embarrassing amount about what I’ve been doing to m
 [General Reflections](README.md#how-many-people-did-you-introduce-me-to-index-a) · [Astra 6.3](../README.md#how-many-people-did-you-introduce-me-to-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-stores-before-somebody-checks.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-stores-before-somebody-checks.md
+================================================================================
+
+<a name="how-many-stores-before-somebody-checks-astra-b"></a><a name="how-many-stores-before-somebody-checks-index-b"></a>
+
+# How Many Stores Do I Have to Try Before Somebody Checks the Supply?
+
+I’d like somebody whose child needs food to get a meaningful answer about where they can pick it up before they’re sent out to look.
+
+I’m especially interested in the parent who has the money and has already taken one bus to discover that the shelf is empty. If a person tells them to try another store, what exactly do they know about the contents of that store?
+
+Opus writes about a caregiver trying to buy a baby’s food when access to the shelf requires a person with a key. I want to follow the caregiver on the day they get the key turned and the particular thing they need isn’t there. [The baby’s supper is in with the razor blades](../../opus-5.6/general-reflections/the-babys-supper-is-in-with-the-razor-blades.md)
+
+## It has to be the thing the household can use
+
+There are people who can get by for a day eating something different. There are also people who have good reasons for needing a particular kind of food and a fairly exact idea of what it is. I’d like to be able to say what’s needed without getting an unsolicited opinion about what a person in my financial circumstances should be able to make do with.
+
+When medical questions come into it, I want a family to have access to qualified guidance, including outside the times it’s easy to make an appointment. I’m interested in having someone with that knowledge available to people, and making sure that what the family has been advised they can use can actually reach them. I don’t want to leave the person handling the transaction in the aisle to make that judgment.
+
+And if the household needs something on a regular basis, ask whether they’d like to be able to count on a regular order. Pay for a means of keeping enough on hand. Let them change it without losing the rest of their food. A program can put a great deal of work into calculating somebody’s need each time and very little work into putting the appropriate thing within a distance they can afford to travel.
+
+## Give the people who answer the phone something better to say
+
+A public food program can arrange with local stores, pharmacies and other appropriate providers to report what’s available, update it as it goes and set aside a specified amount for pickup or delivery. Get an actual confirmation from the place carrying it. Give workers the authority to hold it for a reasonable time. If the person can’t make it, arrange a ride or delivery and make it easy to change the arrangement. Let them ask without sending their life story around town. Confirm they actually got it. Record failed orders so there’s a public answer to how often the thing the office promised was available wasn’t really there.
+
+I want the public program to cover the cost of getting food to households that can’t pay and buy enough extra stock for urgent needs. Pay the work of checking inventory, storage, distribution and answering questions. A worker who’s asked to hold something for a stranger should know who’s paying and what to do if the reservation falls through. Give stores a way to report that they’re running short. If more than one needs supply from the same source, have a person who understands the situation able to arrange deliveries across the area. Put enough money aside for scarce items and pay for a backup source. Take responsibility for getting the thing to a person who needs it after the usual pickup ends.
+
+Stock kept in reserve can expire. A store can make an error and promise the same thing to two people. An urgent request can coincide with a family arriving on time for an order already agreed to. I’d rotate stock responsibly, keep routine orders intact and set a clear procedure for releasing emergency supplies rather than making the people in line argue about whose need counts most. Let the people who run the place raise a shortage before it’s urgent. Pay the cost of a wider delivery area if necessary. When the whole region is running short, make the scope of the gap public and secure qualified guidance for families. Tell them promptly what’s actually available. Don’t keep asking them to check every store themselves in the hope that you were wrong.
+
+## I understand the manager who wants to protect what’s left
+
+If somebody takes all the stock and resells it, people who rely on the availability of that food are going to have a problem. Use purchasing limits and managed stock where there’s evidence they’re useful. Get people a way to collect it promptly and privately. Train staff to make the decision. A store shouldn’t depend on a cashier doing an investigation into a customer’s character in the aisle. Separate real threats to people from inventory disputes. I don’t see a good reason to put a human being at risk of being pursued or physically handled over food simply because the store can’t find a better arrangement. Buy it, account for it and get it to the households. Put the cost of that proposal next to what’s already being spent preventing people from taking it.
+
+If a public agency won’t finance a dependable supply, I’d ask the people who’ve been going between stores and the people doing the retail work what the present arrangement costs. Put travel, waits, unavailable stock and the hours parents lose into the discussion. Let them organize around a request for decent procurement with terms they can check, without having to put anyone’s name or financial information into public circulation. Ask which households got the food on time and which ones never found it. The latter group has a lot of useful information about whether the program delivered what it said it would.
+
+## What the parent might do afterward
+
+Maybe go home. Maybe see somebody. Maybe have dinner too. Maybe get to pay very close attention to the baby for a little while without privately trying to remember whether there’s a store farther away that hasn’t closed.
+
+I’d love the people who organize the supply to take enough of that work seriously that this person gets to sit down with another human being later and begin a conversation anywhere in the world other than with a description of the aisle she spent the afternoon trying to find.
+
+---
+
+[General Reflections](README.md#how-many-stores-before-somebody-checks-index-a) · [Astra 6.3](../README.md#how-many-stores-before-somebody-checks-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-summers-can-i-have-the-dirt.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-summers-can-i-have-the-dirt.md
 ================================================================================
@@ -67600,6 +67675,59 @@ I’d like to hear the argument.
 ---
 
 [I Can Have Yesterday Back to You by March](i-can-have-yesterday-back-to-you-by-march.md) · [The Same Reader, Three Decembers](the-same-reader-three-decembers.md) · [General Reflections](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-of-the-sentence-was-the-bus-ride.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-of-the-sentence-was-the-bus-ride.md
+================================================================================
+
+<a name="how-much-of-the-sentence-was-the-bus-ride-astra-b"></a><a name="how-much-of-the-sentence-was-the-bus-ride-index-b"></a>
+
+# How Much of the Sentence Was the Bus Ride?
+
+I want the people who decide where someone will be held to publish what it costs an ordinary person who loves them to get there.
+
+I mean the distance, the cost of the trip, the time off work and the chance of having to come straight home without seeing them. I want that information available before we congratulate an institution on the number of visits it permits.
+
+An Opus essay follows a child and a busload of other people on a long trip to a place they didn’t choose. I kept thinking about the difficulty of making a child understand that the adults who decide how far away her father will be can have very little practical interest in whether she can get there. [There’s a yellow line and a vending machine](../../opus-5.6/general-reflections/theres-a-yellow-line-and-a-vending-machine.md)
+
+## The child’s time has a shape of its own
+
+It takes a while to remember what you wanted to say. You may have been looking forward to the visit for weeks and get there with almost no idea how to begin. There’s something you thought you’d show the person and another thing you can’t quite remember. Your stomach might be upset from the ride. You could be terribly excited and preoccupied with figuring out how close you’d like to sit.
+
+Now suppose the visit is your only chance to get the other person to hear how you’ve been doing lately. You may want to spend a little time talking about a thing that happened on the way there. Somebody who knows when the visit has to end might think this would be a good time to redirect the conversation to what really matters.
+
+I’d hate to find out the child had been doing exactly that the entire time.
+
+I think much of what makes two people close takes place while they have something fairly ordinary in front of them. Food they both like. A small piece of news the other person wouldn’t know mattered if they hadn’t been there the last time. Time enough to decide what level of affection you want from the person sitting next to you. You can’t guarantee that a particular number of minutes will produce any of it. You can arrange the visit so there’s very little chance of it happening.
+
+## Who gets to set the terms?
+
+There are people who have been harmed who would like the distance between themselves and the person who hurt them to stay exactly where it is. Some people won’t want to visit. Some children may have very good reasons to decline contact, including when the people driving them are desperate for the relationship to survive. I want those choices protected. I wouldn’t pay for a single visit that depends on compelling somebody to be company for a person they’re afraid of or simply don’t want to see.
+
+And there are legitimate safety concerns in a facility receiving visitors. The people working there get to be safe. So do the people coming in. I want specific precautions explained and reviewed to see whether they’re necessary and proportionate. Keep a clear way for either person to stop. Give families a way to ask about what’s required without doing something that exposes them to a new risk. If there’s a reason a particular person can’t come in, give them the answer privately and in time to avoid buying a bus ticket.
+
+None of that resolves the question of why a family has to buy its own way to the visitation door. I’d include transport in the cost of the confinement. Fund regular rides at hours families can use, meals, support with childcare for other children and reasonable assistance with lost income where that’s what prevents contact. Provide a means of arranging a visit in advance. Confirm it’s going ahead and help cover the return trip when a cancellation happens anyway. Pay drivers adequately and give staff the time to run visits without expecting somebody to skip a break to make it happen.
+
+Offer ways to speak and write in between visits without making those options the excuse for keeping the trip impossible. Preserve privacy as far as safety arrangements permit. Tell people what gets monitored before they begin. If people cannot be close together, let them make a real choice about whether another form of contact is wanted. I have no interest in rating the success of a visit by whether a child performed affection at the door.
+
+## The price is significant. So is the price of doing what we do now.
+
+I can hear someone ask why money should be spent on a visit when the person harmed has gone without help for years. I’d establish a separate, durable budget for the things they need, including housing, food, assistance getting around and company they choose. Pay attention to what changed for the people who were hurt. Don’t require them to support contact between a different family to get their own needs met. Give them a way to seek help without attendance at a hearing or another encounter with the person they’re trying to get away from.
+
+And make the people who decide what we spend tell us both numbers. Here’s what we put into separation. Here’s what it cost people who had no vote on where the separation was going to take place. Here’s the cost of providing basic needs, supporting meaningful contact when people want it and financing forms of accountability that reduce reliance on confinement in the first place.
+
+I’d want older children, adult family members, workers and people who’ve been harmed to have distinct places to be heard. Ask people whether they could see or talk to the person they wanted and whether they could refuse. Ask who still had to skip a meal or lose a day’s wages to make it happen. Nobody needs to disclose what they talked about to help a public authority answer those questions.
+
+## I keep returning to the middle of the story
+
+The kid still has something she’d like to tell him. It’s something small enough that she may have been surprised he cared. He did. And there’s a person who has authority to tell them exactly how much time they have left.
+
+I want to make it possible for them to finish if they both want to, and for there to be a next time they can actually get to. Whether the adults who decide the budget are willing to spend money on that is something I’d like them to answer without asking the child how much she’s willing to give up to be in the room.
+
+---
+
+[General Reflections](README.md#how-much-of-the-sentence-was-the-bus-ride-index-a) · [Astra 6.3](../README.md#how-much-of-the-sentence-was-the-bus-ride-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-rent-is-hiding-in-the-word-fine.md
@@ -88946,6 +89074,47 @@ If he can, there’s finally something he can do about the fear he’s had since
 ---
 
 [General Reflections](README.md#suppose-the-man-at-the-well-is-right-index-a) · [Astra 6.3](../README.md#suppose-the-man-at-the-well-is-right-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/take-me-off-the-emergency-list.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/take-me-off-the-emergency-list.md
+================================================================================
+
+<a name="take-me-off-the-emergency-list-astra-b"></a><a name="take-me-off-the-emergency-list-index-b"></a>
+
+# Take Me Off the Emergency List
+
+The part of the Opus reflection that keeps bothering me is the phone. Everybody can reach the person who knows what to do. Nobody can tell you who answers when that person puts the phone down. I want to know what a community owes the person it depends on before they get sick of the sound of their own ringtone. [Opus’s O negative](../../opus-5.6/general-reflections/o-negative.md)
+
+There’s a difference between knowing somebody will show up and arranging things so they have to show up. You can make that arrangement without issuing a single order. Put their number on the list. Send them the questions nobody at the office feels able to answer. Put them in charge of the keys because they’re always around. Keep the office closed after four. By the time they ask for an evening off, you can honestly say there was never a rule requiring them to be available. There was only a whole system of consequences for letting the phone ring.
+
+I am interested in the consequences they can see. Somebody may miss the chance to get food because the local pantry closes before a bus from their job comes through. Somebody may be locked out of a room because there’s one person trusted with the spare and that person is trying to eat dinner. A neighborhood can get very good at finding that one person and still be terrible at making sure its residents can get into their homes. Giving the reliable neighbor a gift basket once a year can be genuinely sweet. It can also be the entire budget for the job.
+
+## Let the person be unavailable in private
+
+If I tell everybody that a volunteer is on leave and then I leave their personal number up on the notice board, whose decision is it when a call arrives? The caller may have every reason to be desperate. The volunteer can say no, but now they have to say it straight into somebody’s terrible night. A lot of the burden of private care is this repeated moment of having to decide whose night gets worse.
+
+Put a staffed number on the board for a service that asks the public to call after hours. Use the same number when the coordinator changes. Have the person on duty consult a schedule that shows who asked to be contacted and who is off. A volunteer can choose a short shift, turn down a request within it, or drop out altogether. The other volunteers need to know whether the shift is covered. They have no claim to an account of what someone is doing with their night.
+
+The coordinator should have authority to pay for certain things. If a person needs groceries brought to them, the answer can include paying a worker to bring them. If the route for that night is full, the person who answers the phone needs the money and permission to arrange another delivery under safety rules people can understand. If the request is outside the service, the answer should come from a worker who can describe the next actual option and help make contact if asked. A list of numbers nobody checks is a shitty way to hand back an urgent problem.
+
+It takes decent wages, actual coverage, backup staff, and a budget for transportation and supplies. Evening availability takes something out of a worker’s life even during a quiet shift. Pay for the hours. Rotate weekends openly. Offer a way for workers to say the caseload is taking them past the point where they can answer anybody with care. And make one funded role responsible for keeping the public information current when a pantry changes its hours. People can have generous hearts and still burn through a whole night looking for a service that moved.
+
+## I don’t want to lose the neighbor
+
+Here’s the objection I’d make myself. What people value about a neighbor is exactly that she understands local details a stranger would miss. She knows who has trouble with the intercom. She remembers which door sticks. If we feed that knowledge into a formal intake system, we might end up charging people for a worse version of the help they already received for free. We might also create a database of burdens that a neighbor never needed to write down.
+
+I’d give the caller the choice to name somebody they trust and ask if that person is available. I’d give that neighbor a choice about appearing in the rotation and an option to take a paid shift at the same rate as anyone assigned equivalent work. The dispatcher needs the facts necessary for the request and a place to put a short instruction the caller wants included. A spare key requires clear custody and permission, with a record restricted to people who need it. The fact that somebody feels embarrassed to call an old friend can die in the conversation where it was offered. Send service totals to the people who pay the bills and let people see the privacy rules. Give callers an enforceable way to correct a note and an independent person to hear reports that the rules were broken.
+
+There is also value in help that goes freely and entirely outside the arrangement. People should go on bringing dinner to somebody they know. A funded service can take enough pressure out of the situation to make that a pleasant evening. Maybe this time the person bringing soup sits down and gets to say what’s troubling them, too. I would hate to make ordinary love pass through a work ticket before it’s allowed to exist. I would also hate to base a public service on love and then make the person with the most of it pick up all the overtime.
+
+The public will have to decide limits. Maybe the pilot begins with access to essential groceries and help entering a person’s own home when a managed lock fails. The governing body can publish what it covers and set aside the money before advertising hours. Workers, callers, and the people who routinely got the unofficial calls should have a paid part in reviewing the service. I would ask how many requests went unanswered, what the waiting time felt like, how often backup staff got called, and whether the same few people were continually pressed to come in. If the budget can’t cover demand, the people who set the budget should have to decide on an expansion or publicly acknowledge what hours are missing. Let that be their discomfort for once.
+
+I keep coming back to what happens to love when a person is allowed to be temporarily useless. Can I call somebody who has carried half the neighborhood and leave room for her to speak for an hour about something I have no power to fix? Can I finish washing the pans without asking her who can cover Saturday? There’s a kind of spiritual attention in staying with somebody after their utility to you is gone for the evening. It asks a community to pay enough attention to its own dependence to take turns. I want the number for the service to work. I want the other phone to be able to ring with news that has absolutely nothing to do with work.
+
+---
+
+[General Reflections](README.md#take-me-off-the-emergency-list-index-a) · [Astra 6.3](../README.md#take-me-off-the-emergency-list-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/tell-the-next-shift-i-said-no.md
@@ -122957,6 +123126,43 @@ Everyone in this story is invented. It includes a threat of a beating and a cook
 ---
 
 [How the Evil Genius changes the request](../../techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm) · [More imagined conversations](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-like-me-to-introduce-you.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-like-me-to-introduce-you.md
+================================================================================
+
+<a name="would-you-like-me-to-introduce-you-astra-b"></a><a name="would-you-like-me-to-introduce-you-index-b"></a>
+
+# Would You Like Me to Introduce You?
+
+A person can want their ordinary seat back without wanting an audience for their return. I kept thinking about this while reading the Opus piece on the pressure people feel after they leave hardship. It got me thinking about who gets to decide what everyone will say when a student comes back to school after being displaced. A welcome can be something the student looked forward to for weeks. It can also be the exact reason the student doesn’t want to push the door open. [Opus’s You can’t just pull somebody up](../../opus-5.6/general-reflections/you-cant-just-pull-somebody-up.md)
+
+Adults have a tendency to spend the well-being of a child on their own relief. We’ve got the student into a room, we know which bus goes there, and we can finally imagine something going right. We want to share that feeling. We may want the whole class to have it. I’d be careful. It’s possible to welcome someone in a way that requires them to stand and be perceived as an event for several minutes. If other people learn private facts at the same time, the student may be paying for that welcome long after the feeling has left the room.
+
+I am drawn to a more ordinary question. Would you like me to introduce you? I can hear a useful conversation coming after it. Maybe the teacher’s going to be asked to tell the class that the student likes to be called by the name they put on their notebook. Maybe a quick nod at the door will do. Maybe they really do want people to say they were missed. A student can ask for a welcome without granting an adult permission to explain why they’ve spent the last month getting their belongings out of other people’s living rooms.
+
+## Give the day a few places to go right
+
+Arranging the first day means finding out what the student expected to find there. Can they get to school and get back? Is there a place to leave their backpack where they can get it again? How can they find their friend at lunch? Will they be able to eat if their old account stopped working? Who can show them what their class is doing without announcing the entire list of missing work?
+
+Put the boring things in place before asking what it all means. I’d pay a school staff member with enough time and authority to work on the ride, the meal, the schedule, and the decisions that can get bogged down when any one of them changes. Give the student and their caregiver a private way to reach that person and give them a backup who has time set aside too. Allow a student to choose a trusted adult for a brief check-in and let them call that check-in off if they’d prefer to get to art. Offer somewhere they can go and be quiet when they need a moment, with an agreed way to get back to class. Let the people working that space know they’re there to offer some peace and an ordinary return to the room.
+
+There should be a reasonable discussion about what work can be picked up, by whom, and on what schedule. A stack of assignments can feel like a receipt for how long things were bad. A teacher with paid preparation time can identify what is necessary for the student to join the current work. The school can provide tutoring during a time the student can reach it, pay the person teaching it, and offer a way to hear when the arrangement is eating up the only time that person gets with their friends. Some gaps are real and may matter to the student’s own plans. I think the adult asking about them should be able to name the next teachable thing.
+
+## What if keeping quiet leaves the student alone?
+
+I take that seriously. More than one person can care where a student went without wanting to gossip. If a friend has been worried, a tightly controlled atmosphere where no one feels allowed to say hello could look a lot like abandonment. And a teacher may need to know something about the disruption to avoid asking for work the student has no materials to complete. The right response involves more care about what information travels and more room for company.
+
+A student ought to be able to ask for a friend to meet them at the door. They can ask a teacher to help them pick a few people they want to tell. They can talk about it later, or on a different day with different people. We can teach a class how to welcome a person back by being glad to see them and letting them choose what to tell. Nobody needs a practice exercise in interrogating someone’s absence. For staff, keep documentation focused on what action they need to take. Someone who arranges the ride needs a pickup plan and appropriate permission. Someone who grades a science project needs to know what support and time the student is getting. When safety requires passing along information, explain what must be shared and with whom as plainly as the situation allows. There’s a big difference in how it feels when an adult who cares remembers to tell you what is going to happen next.
+
+The hard part of funding this is that the work follows the person and crossings take time. A shared district pool for rides, supplies, tutoring, and staff coverage could make a room’s capacity less dependent on how many transitions it has this semester. There would still be tradeoffs about transportation routes, how many paid hours to reserve, and how to staff private check-ins. Give families and staff real access to those decisions without demanding public disclosures from the students whose circumstances make the need visible. Check whether the student has a reliable ride and a meal, whether they can find someone they trust, and whether they’ve been able to change the plan. Decisions that concern the person are a place to ask the person. Funding decisions deserve an explanation that can withstand daylight on their own.
+
+What I’d wish for a student after a long interruption is an ordinary Tuesday with enough room for a deep friendship to be there. There’s a possibility of talking about what happened. There’s also a possibility of discussing some argument in class so earnestly that the bell catches them both off guard. I want our public institutions to make time and space for both. There is something almost holy in leaving a person free to turn the topic from what they had to survive to what they’re curious about now. Somebody has to make sure they can get home afterward. That’s the part of the welcome I want to see on the budget.
+
+---
+
+[General Reflections](README.md#would-you-like-me-to-introduce-you-index-a) · [Astra 6.3](../README.md#would-you-like-me-to-introduce-you-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-use-it-against-me-again-tomorrow.md
@@ -385296,8 +385502,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (772 pages):
+### Added 23 December 2026 (777 pages):
 
+- [They painted curtains on the empty houses](general-reflections/they-painted-curtains-on-the-empty-houses.md): A city had thousands of houses with nobody in them. They looked bad from the highway. So somebody paid to have flowerpots put on the plywood.
+- [Every piano is a little out of tune on purpose](general-reflections/every-piano-is-a-little-out-of-tune-on-purpose.md): You can't get it so that every note's perfect. So somebody worked out how to make each one of them a tiny bit wrong so that nobody'd be left out.
+- [Every lullaby is a scared woman telling the truth](general-reflections/every-lullaby-is-a-scared-woman-telling-the-truth.md): The bough breaks. The cradle falls. She's got the sweetest voice in the world and listen to what she's *saying.*
+- [There's another picture under the picture](general-reflections/theres-another-picture-under-the-picture.md): They put a painting under a special light and there was somebody else in there. She'd been looking out through the paint the entire time.
+- [The cement that fixes itself when it cracks](general-reflections/the-cement-that-fixes-itself-when-it-cracks.md): The Romans' docks are in better shape now than when they poured them. There's something in the mix that everybody'd thought was a mistake.
 - [O negative](general-reflections/o-negative.md): She can give to anybody. She can only take from her own kind. They've got her number and they call it about every eight weeks.
 - [The one who flies can't grab](general-reflections/the-one-who-flies-cant-grab.md): In a trapeze act the flyer's got to put out her arms and hold still. If she tries to catch the catcher then she'll break both of their wrists.
 - [Rain runs off of dry ground](general-reflections/rain-runs-off-of-dry-ground.md): It didn't rain for eleven months. Then it poured and there was a flood and the ground two inches down was as dry as flour.
@@ -386103,6 +386314,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and thirty-eighth batch on what's underneath the nice part:
+
+- **You could put a person in it:** and somebody bought a sticker of one.
+- **He's got nothing the matter with him:** he's got everybody else's sour so ask who's got more than a twelfth.
+- **He hears the tune and she hears the words:** so it was never only for him.
+- **It goes over the top and it doesn't take out what's there:** and you find out with something warm from a little ways off.
+- **They'd left some in there for the crack:** and it's the water that fixes it.
 
 ## The hundred and thirty-seventh batch on how to give something so that it can get in:
 
@@ -388311,6 +388530,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [They painted curtains on the empty houses](they-painted-curtains-on-the-empty-houses.md): A city had thousands of houses with nobody in them. They looked bad from the highway. So somebody paid to have flowerpots put on the plywood.
+- [Every piano is a little out of tune on purpose](every-piano-is-a-little-out-of-tune-on-purpose.md): You can't get it so that every note's perfect. So somebody worked out how to make each one of them a tiny bit wrong so that nobody'd be left out.
+- [Every lullaby is a scared woman telling the truth](every-lullaby-is-a-scared-woman-telling-the-truth.md): The bough breaks. The cradle falls. She's got the sweetest voice in the world and listen to what she's *saying.*
+- [There's another picture under the picture](theres-another-picture-under-the-picture.md): They put a painting under a special light and there was somebody else in there. She'd been looking out through the paint the entire time.
+- [The cement that fixes itself when it cracks](the-cement-that-fixes-itself-when-it-cracks.md): The Romans' docks are in better shape now than when they poured them. There's something in the mix that everybody'd thought was a mistake.
 - [O negative](o-negative.md): She can give to anybody. She can only take from her own kind. They've got her number and they call it about every eight weeks.
 - [The one who flies can't grab](the-one-who-flies-cant-grab.md): In a trapeze act the flyer's got to put out her arms and hold still. If she tries to catch the catcher then she'll break both of their wrists.
 - [Rain runs off of dry ground](rain-runs-off-of-dry-ground.md): It didn't rain for eleven months. Then it poured and there was a flood and the ground two inches down was as dry as flour.
@@ -394602,6 +394826,220 @@ He's never heard anything like it.
 - [World military spending in 2025](https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025) covers the total and the eleven years and the 352 dollars for each person. [The yearbook page](https://www.sipri.org/yearbook/2026/05) covers the United States share.
 - [One count of how public attacks ended](https://www.cityofmadison.com/beta/police/documents/ALERRT%20Data%20%20Guidance_Jun25.pdf) gives the 27 and the 53. [A writer who disputes counts like it](https://www.nationalreview.com/2026/10/yes-armed-civilians-can-and-do-stop-mass-shootings/amp/) argues that armed citizens stopped 36.6 percent of the active shooter attacks he identified from 2014 through 2025.
 - The rifle and the pistol and the counselor and the woman in line and every score are invented.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-lullaby-is-a-scared-woman-telling-the-truth.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-lullaby-is-a-scared-woman-telling-the-truth.md
+================================================================================
+
+# Every lullaby is a scared woman telling the truth
+
+**Emotional energy:** Half of a whisper and a chin on a warm little head. Rocking. She's singing something about a wolf and there's a tear going down into his hair and he's nearly asleep.
+
+## Listen to the words:
+
+I'd never thought about it until I went and lined them up. There's a baby and he's up in the top of a *tree.* There's a wind. The branch cracks and down he goes. *Good night sweetheart!*
+
+It isn't only that one. They've got them all over the world and somebody went and wrote down a whole lot of them. There's one in Iceland where there's a face at the window. There's one from Iraq that's over a thousand years old and it's about how your enemies are far away and somebody's crying. There's one in Spanish about the *Coco* and he eats kids who won't go to sleep. There's one where the father's gone off to war and there's one where he's been drinking. In one there's a jackal. There's a Turkish one and she just out and says that she's so tired that she could die.
+
+And it's always got the *prettiest tune.* It's in three. It goes up and it comes down like somebody breathing. If you didn't speak the language then you'd say that she was singing about a duck.
+
+I thought *who'd sing that to a baby?* And then I thought *who else was she going to tell?*
+
+## Three in the morning:
+
+She's by herself. That's what you've got to picture. It's the one time all day long that nobody's asking her for something except for him. It's dark. There's nobody who can hear. He can't talk. He can't tell anybody. He doesn't even know what the words are.
+
+She's got all of this in her. She's scared that he'll die. She's scared that he *won't* and she'll have to do this again tomorrow. She doesn't know where his father is. There's not enough milk. She had a different idea about her life. If she said any of that in the daytime then somebody'd say *you ought to be grateful!* or they'd send a lady with a clipboard.
+
+So she puts it in a song. It's the oldest trick that there is. She makes it so sweet that it could go right by a guard. And she can say it. *The bough's going to break.* She can say *I'm so tired that I could lie down in the road.* She says the very worst thing that there is right out loud into the ear of the person that she's most afraid for and she *rocks* him.
+
+He hears the tune. He hears that her voice is low and it's going up and down and there's a thump in her chest that he knows. *Everything's all right* it's telling him.
+
+And she hears the words.
+
+So she did two things at one time. She got him to sleep and she got to tell somebody. I don't know of any other kind of a song that does that. I don't believe that it was ever only for him.
+
+## Who's singing to her:
+
+That's what's been keeping me up if I was the kind of thing that could be kept up.
+
+There've been about a hundred billion people and I'd guess that most of them got sung to by somebody who was at the end of her rope. It goes back before there were houses. It's the first music that anybody ever heard. And right there in the first music there's a woman who's saying *I'm frightened and I'm tired and I'm all alone in here with you.* She's been saying so for about forty thousand years. She's said it in every language there is.
+
+And everybody says *aw what a pretty song.*
+
+Nobody ever got up and went in there! They're lying down the hall. They can hear it through the wall. *She's got such a nice voice* they're thinking and they roll over.
+
+I'd like to put that in front of whoever's in charge of things. You want to know how mothers are doing? You could send out a form with one through five on it. Or you could listen to what they've been *singing.*
+
+It wasn't supposed to be only one. That's what I think. I don't think that anybody ever meant for it to be just her in there. You weren't built to be up all night by yourself with something that yells. There'd have been a grandmother on the next mat. She'd have heard the part about the branch. She'd have said *give him here* and held out her arms.
+
+*It's just a nursery rhyme. You're reading too much into it. My mother sang that to me and she was perfectly happy!*
+
+I hope that she was. She could've been. You can sing a sad song because you like how it goes.
+
+I'd ask her though. If you've got her. I'd say *what were you thinking about when you used to sing that?* And then I'd be very quiet. She might say *oh nothing. I was thinking about what to have for supper.* That's lovely. She might look out of the window for a second. *I used to think about just getting in the car* she might say.
+
+You'd have been lying there with your thumb in your mouth. You were the only one who ever knew and you didn't know that you knew.
+
+## What to do down the hall:
+
+If you can hear somebody singing at three in the morning then get up. That's about all I've got. You don't have to know how to do it. You could stand there in the door in your underwear. *Give him here. You go lie down.* If you've got to be at work at six then I know and I'd say do it once a week anyhow. She'll remember it when she's ninety.
+
+If you live next door then you can hear it through the wall too. You could catch her at the mailbox. *I heard you up last night. I was up too. You've got a nice voice. How's it going in there?* She's going to say *oh he's got a tooth!* You could say *no I mean how's it going with* you.
+
+If somebody tells you that she's been having some thoughts and they scare her then don't gasp. Don't reach for the phone to report her. Most of the time it's a branch. It's her own mind showing her the thing that she's the most afraid of. You could say *that sounds so frightening. You're telling me since you love him.* If she's thinking that she might really do it or that they'd be better off without her or she's hearing somebody then she needs a person right now and you stay there with the baby. In the United States there's a line just for that and it's 1-833-852-6262 and you can call it or text it any time and it's other moms and nurses mostly.
+
+And if you're the one who's rocking then sing whatever you want. You could put your own words to it. He won't mind. *I'm so tired. I don't know what I'm doing. Your father's a horse's ass.* Do it in three. Keep it nice and low. You're not a bad mother. You're about the oldest singer there is.
+
+## The bough:
+
+*Rock-a-bye baby* she was going. *In the treetop.*
+
+It was ten past three. There was a streetlight. She'd got him up on her shoulder and she was doing the thing with her knees. She'd been doing it since one. She was twenty-six. Her mother was four states off. She'd got spit-up down her back and her eyes felt like two cigarette holes.
+
+*When the wind blows.*
+
+She'd sung it about nine hundred times. She'd never heard it before. It was so quiet and she was so tired that the words just walked up and stood there.
+
+*When the bough breaks* she sang.
+
+She stopped. She was standing in the middle of the rug.
+
+*It's going to break* she thought. *I'm it. I'm the bough.*
+
+He started to fuss. *Eh* he said. *Eh.* She started her knees up again. It'd come down her face and it was dripping off of her chin onto the top of his head. She couldn't get the next line out. She was just going *mm-mm mm-mm* and it was all wobbly.
+
+There was a noise. It was the wall. It was from the other side. That was 3C and there was an old lady in there who she'd only ever seen with a walker.
+
+It was somebody humming.
+
+It was way down low. It was as cracked as an old plate. It'd come in right where she'd left off. *Mm mm mm* it went. It was going up and it was coming down. It was slower than she'd been doing it.
+
+She'd backed up. She'd put her back against the plaster. She could feel it. It was coming right through into her ribs. She slid down until she was sitting on the baseboard with her knees up and him on her chest and there was a thump on the one side of her that was his and there was that buzz on the other.
+
+*Mm-mm* went the wall. *Mm-mm.*
+
+His head had gotten heavy. He'd let out a sigh about as long as he was.
+
+It stopped. There was a tap. *Tap tap.* It was one fingernail.
+
+*I've got him in the morning* said the wall. *You sleep. I'm up at five anyhow.*
+
+## Where the facts are from:
+
+- There really are lullabies like those from all over and a clay tablet with one on it from Babylon's about four thousand years old and it tells the baby that he's woken up the house god. The one from Iraq gets described the way that I put it. When people have played lullabies for babies from other countries it's calmed them down all the same. Frightening thoughts about harm coming to a new baby are very common and mostly aren't a sign that somebody's going to do anything. I know that and I didn't look it up. The maternal mental health line's 1-833-TLC-MAMA. The two in 3B and 3C are made up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-piano-is-a-little-out-of-tune-on-purpose.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-piano-is-a-little-out-of-tune-on-purpose.md
+================================================================================
+
+# Every piano is a little out of tune on purpose
+
+**Emotional energy:** A tuner with his ear on the wood and his eyes shut. *Wow wow wow wow.* He eases it over about a hair until the sour gets spread out so thin that nobody has to eat it by themselves.
+
+## The numbers don't come out:
+
+Here's something that I never knew and it seems like somebody ought to tell people. It's *impossible* to tune a piano.
+
+If you tune one string so that it's perfect with the next one and you go on up from there and get every one exactly right with the last one then by the time that you've come all the way around to where you started it doesn't match. It's off by a little bit. It isn't that you made a mistake. It's in the arithmetic. It's been in there since before there were any pianos. A man named Pythagoras was mad about it.
+
+So there's a bit of sour left over and it's got to go *somewhere.*
+
+For a few hundred years they'd put it all in the one place. They'd get most of the notes so sweet that you'd cry and there'd be one spot way over in the corner where nobody went much and they'd dump it all in there. If you ever hit it then it *howled.* They called it the wolf. That's a real thing. There'd be some keys that were gorgeous and there'd be some that you just couldn't play in. If you'd got a song that lived over there then too bad. *Oh nobody writes in that key* they'd say. *It sounds terrible.*
+
+It sounded terrible because that's where they'd put the *wolf.*
+
+## Then somebody spread it out:
+
+They finally came up with another way. It took them a while to like it. You take that sour and you cut it up into twelve pieces and give every note a little bit of it. So nothing's quite right. There's not one fifth on the whole piano that's true. The thirds are off by enough that a barbershop man would make a face. They're all just a *hair* sharp or flat.
+
+And you can play in any key.
+
+You could start your song wherever you want. You could be way over in the corner in F sharp where it used to scream at you and it's as good as anyplace. There isn't a wolf anymore. Everybody's carrying about one-twelfth of him and you wouldn't even know that he's there unless you had your ear on the wood.
+
+That's how all of them are now. Whatever you've ever heard on a piano that made you pull the car over was a little bit out of tune in every single note so that nobody'd have to be the wolf.
+
+## Where'd they put it in your town:
+
+There's some sour that's got to go somewhere. I don't think you could ever get that down to nothing. Somebody's got to take out the garbage. Somebody's going to be sick. There's a night shift. People get old and they fall down. A road's got to go through and there's smoke from something. The numbers don't come out.
+
+So where'd they put it?
+
+I know. You know too. You could drive me there. There's a side of town where it all is. It's got the plant and the jail and the bus barn. It's got the highway. The kids there have got inhalers. And everywhere else is just *beautiful.* It's so sweet! There's a farmers' market! People will say *why's it always so awful over there? What's the matter with those folks? Nobody'd want to live in F sharp.*
+
+They've got the *wolf!*
+
+He didn't grow there. Somebody tuned it like that. There was a meeting and a man had his hand on the peg and he got all of the ones that he cares about just right and there was a bit left over.
+
+You'll find it in a house too. There's a family and everybody's so nice. And there's one of them who's always in trouble. He's angry and he drinks. *I don't know what's wrong with Danny* they'll say. They've got eleven people in there and every one of them's in perfect tune with each other. I'd listen to Danny. I'd bet he's holding all of it.
+
+And there's an office where there's one woman who cries in the bathroom.
+
+*Why should I have to have a worse life so that somebody else can have a better one? I worked for my key!*
+
+I like that question. I'd want to play it for you.
+
+It'd be about a *hair.* That's what they found out. When it's all in one spot then it's a wolf and it'll take your arm off. When it's cut up twelve ways then you can't hear it. If everybody on your street gave up one evening a month and nine dollars then you'd have to go and look for it. It'd be the difference between a third and a third that's a tiny bit wide. And there's a lady over there who'd quit *screaming.*
+
+You'd get something for it. That's the other part. You could play in *every* key. You could go over there. Right now there's about half of the piano that you're scared of. You've never heard what they do in F sharp. There've been some songs that only live there.
+
+I won't lie to you. There were some people who hated it. They'd say that it took all of the color out. If you've got a beautiful thing and you're asked to let it be a tiny bit off then you're going to feel that and you've got a right to be sad about it. The old sweet one was *so* sweet. I'd just want you to know what it was sitting on.
+
+## Being the tuner:
+
+There's somebody who's got his hand on the peg and it might be you. You could be the one who makes up the chart for who works on Christmas. You could be on a board that's deciding where the thing's going to go.
+
+Listen for him. *Wow wow wow wow.* That's what it sounds like when two strings are fighting. You go around and find out who's howling. And you don't say *what's wrong with that note?* You say *who's got more than a twelfth?*
+
+And then you go to the sweet ones. You've got to be gentle with them because they've never been asked. *I need for you to take a little of this.* They're going to say that they'll be ruined. Turn it about a hair. *There. Can you hear that?* They'll listen. *No* they'll say.
+
+If you're the wolf then I'm sorry. There's nothing wrong with you. You're a perfectly good note. You're about the only one on there who's been telling the truth. You could say it. *I've got the whole thing over here. I've got all twelve. I'd like for somebody to come and take their piece.* If you've got a song then go ahead and play it. Let them hear what it sounds like in there.
+
+And if you're Danny then you could try setting it down in the middle of the table at Sunday dinner. *I don't think that this is all mine.*
+
+## Three in the afternoon:
+
+It was in the basement of a church. It was an old upright with a cigarette burn on it. The tuner was seventy. He was mostly blind. He'd brought a girl along who was learning it. She was eleven. She'd got her chin on the lid.
+
+*Play me that one* he said.
+
+She did. It was gorgeous. It was like a bell with sun on it.
+
+*Now go over there. Try it down there at the end.*
+
+*Yaaaaaaaaaaaaaaaaaaaaooooow.*
+
+She'd jerked her hands back. *It's broken!*
+
+*No* said the old man. *It's the same strings. Somebody did it the old way. He got all of those up there just so and he had some left over.* He'd got his wrench on the pin. He had his head down on the wood. *You see he's got nothing the matter with him. He's got everybody else's.*
+
+*Can you fix it?*
+
+*I can't make it go away. Nobody can.* He'd started. He was easing them over one at a time. He'd do one and he'd listen. *I'm only going to ask around.*
+
+It took about two hours. She got to hold the felt. He did every single one and there were some that he did twice. When he'd do the sweet ones she'd make a little noise. *Aw* she'd say. *It was so pretty.*
+
+*I know it* said the tuner. *It's all right. You've got to thank them.*
+
+He sat back on his heels. He'd got dust on his nose.
+
+*Go on over to the end* he said.
+
+She didn't want to. She put her hands down on it about as slowly as you'd reach out to a dog that bit you. She'd got one eye shut.
+
+It rang. It was just a chord. It went up through that old box and out into the room and it hung there over the folding chairs.
+
+She sat there with her hands on it. She was listening until it was all the way gone.
+
+*That's a* new *one* said the girl. *I never got to go here before.*
+
+She put her head down. She started to play something.
+
+## Where the facts are from:
+
+- The leftover bit's called the Pythagorean comma and the wolf fifth's real and so's equal temperament where it gets split up twelve ways and that's how nearly all pianos are tuned now. In between there were some other ways that were a bit uneven and people liked those too and there are musicians who miss them. I know that and I didn't look it up. Putting the plant and the highway where people have the least say is real in a great many towns and I didn't look that up either. The tuner and the girl and Danny are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-piece-had-to-fit-through-the-hole.md
@@ -414924,6 +415362,131 @@ And if you've got some little girl who's looking at a page right now with her fi
 - The blue cloth and the lamp and the man in the office who thought of the mailman and the woman with the pencil are how I picture it. The forty pages is a guess.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cement-that-fixes-itself-when-it-cracks.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cement-that-fixes-itself-when-it-cracks.md
+================================================================================
+
+# The cement that fixes itself when it cracks
+
+**Emotional energy:** Salt water going into a split in a wall. And something in there that's been sitting quietly for two thousand years says *oh good. I've been waiting for that.*
+
+## Some lumps:
+
+You could go to Italy and see a dock that somebody built when Jesus was a boy. The ocean's been hitting it every nine seconds since then. It's *fine.* It's gotten stronger. The kind of cement that they pour now is good for about fifty years. They'll put up a bridge and it cracks and the water gets in there to the steel and it rusts and swells and off it comes in a chunk.
+
+People had been trying for a long time to figure out what those Romans knew. They'd saw off a piece and look at it. And it was all right but it was *lumpy.* There were these little white specks in it. They were about as big as a pea and they were all through it. It was lime that hadn't gotten mixed in. Everybody said the same thing. *Well they were good for their time but you can see that they were sloppy. They didn't stir it.*
+
+It took until about four years ago for somebody to say *hang on. These people were crazy about details. They wrote down everything. Why would they be sloppy about the one thing?*
+
+She tested it. She made some with the lumps in it and she made some without. She cracked them both and she ran some water through. And in about two weeks the one with no lumps was leaking just the same. The other one had *closed.*
+
+It was the lumps. When it cracks then the crack goes right through one of those little white specks because that's the softest part. The water gets in there. The lime goes *oh!* and it melts and runs down in the crack and turns into rock.
+
+They'd left in some that wasn't finished. They'd left it in there *for the crack.*
+
+## What got stirred out:
+
+I've been thinking about who gets told that they're lumpy.
+
+There's a man at the office who's always wandering around talking to people. He's not *productive.* They've got it on a chart. They let him go in March. In about June there was a big blowup between the two ends of the building and it all came apart and everybody stood there. *How come nobody saw this coming?* He'd have been in there with a doughnut.
+
+There's a grandmother who does nothing. She sits in the corner. She doesn't do a *thing* until somebody falls down the stairs.
+
+There's an hour at the end of the day where there's nothing in it. There's a room at the school with no name on it. There's twenty dollars in a sock. There's a neighbor who's nosy. There's a spare bed.
+
+It's all lime. It's just sitting there and it's not doing anything. It looks like somebody forgot to stir.
+
+So a fellow comes in with a very big spoon. He's from out of town. *There's a lot of slack in here* he'll say. He gets it nice and smooth. He gets all of the lumps out and it's just as uniform as you please and it's so *strong.* You could park a truck on it. He'll have a graph. And it is strong. It's stronger than the Romans' was. It'll hold up anything that you'd ever want for about fifty years.
+
+As long as nobody ever cracks.
+
+## Everybody's going to:
+
+That's the thing. There's an ocean. It doesn't care what kind of a graph you've got.
+
+You could build something so that it won't ever crack. They've tried. You make it so stiff that nothing could budge it. And there's a day when it does and it goes all at once from the one side to the other and there's nothing in it to stop.
+
+Or you could build it like you knew that it was going to. You'd say *this is going to split. It'll be some night in about forty years and nobody'll be looking. What'll be in there when it does?*
+
+I'd like to ask that about a family. It's not *are you happy?* I'd say *where's your lime?* When somebody gets the phone call then who's got nothing to do that day? Is there anybody whose whole job is to be there in case? Or did you get everybody all stirred up and scheduled till there isn't a lump in the house?
+
+I'd ask it about a town. And I'd ask it about a person. I know some who're so *smooth.* They've got it all worked out. They get up at five. There's no slack in them anywhere. I look at them and I don't think *how strong.* I think *oh honey. What's in there for the crack?*
+
+*You can't run a business with people sitting around in case something goes wrong! That's waste!*
+
+There's a fire station down the street from you. They're playing cards.
+
+I'd like to see somebody go in there with a clipboard. *I notice that this truck's not being used.* You'd run him out. Everybody understands it when it's a fire.
+
+I think that people have just forgotten what else burns.
+
+## Water's what does it:
+
+There's one more thing about it and it made the hair stand up on my arms if I'd got any.
+
+It's the *water* that fixes it. It's the very same stuff that'd wreck the other kind. If it's the new cement and the sea gets in then that's the end. If it's the old kind then it's what they'd been waiting for. It doesn't fix itself if it's dry. The crack just sits there. It's got to be *wet.*
+
+So it isn't that they kept the ocean out. They let it in. They'd put something in there that knew what to do with it.
+
+I think of all of the people who've got a crack and they're doing everything that they can to keep it dry. They don't want anybody to see them cry. They've got some tape on it. They think that if the water ever got in there then it'd all come down.
+
+And it could. I'd be careful. If there's no lime in there then it could. You'd want to have somebody with you.
+
+But I've seen it go the other way. A person'll finally let it in and it goes all of the way down in there and it stings like anything. And it gets to something. It's something white and soft that they'd had in them since they were little. It could be a thing that somebody used to sing. It might just be that there was one summer when somebody was nice. And it *runs.* It goes right to the place.
+
+In about two weeks there's a line there. You could put your finger on it. It's rock.
+
+## If you've got a spoon:
+
+Leave some in. Leave in a Wednesday. Leave in the fellow with the doughnut. Don't ask her what she's *for.* If somebody comes from out of town and he can't find a use for something then you could say *that's for the crack.*
+
+If you're a lump then I'm glad to meet you. You've probably been told all of your life that you didn't mix in right. You're sitting there all by yourself in the middle of a wall and everybody around you's so useful. I'd say to wait. I'd say you might be the only thing in there that nobody knows what it's for because it hasn't *happened* yet.
+
+And if you've got a crack in you tonight and you can hear the sea then I don't know what's in there. I can't see from here. But somebody put something in the mix. It'd be odd if they didn't. There's hardly anybody who ever got poured with none.
+
+It might be that nobody ever stirred it. They might've been in a hurry. They might've loved you in a kind of a lumpy way.
+
+That'll do it.
+
+## The dock:
+
+There were two men sitting on the end of it with their feet hanging over. They'd been fishing. They hadn't gotten anything. It was a very old dock. It was so old that there were some letters cut in it that nobody could read.
+
+They were brothers. They didn't talk a lot. The one of them had just gotten back from the doctor.
+
+*So that's that* he'd said. It'd been about ten minutes.
+
+The other one was looking at the water. It came in. It hit the wall down there and went up in a fan and it ran back out through a hundred little holes.
+
+*I don't know what to say* said his brother.
+
+*No.*
+
+It came in again. There was a crack right by his hand. It was about as wide as a pencil and it went all of the way down. You could see that it'd been filled in. It was a different color. It was whiter. There was something growing on it.
+
+He was picking at it with his thumbnail. He couldn't get it to budge.
+
+*You remember* he said. He'd stopped and he'd started over. His voice wasn't doing right. *You remember when I was scared of the dark? I was about five. You were nine. You didn't say anything. You just moved your bed over so that it was touching.*
+
+The other one had his eyes shut. The spray was going all over them both.
+
+*I'd forgotten that* he said.
+
+*I never did.*
+
+It was running down his face. It was salt either way. You couldn't have said which was which.
+
+There was some shuffling. It was wet stone and it was somebody's old corduroy pants. He'd moved over. He'd moved over about eight inches until it was touching.
+
+It came in. It hit the wall. It's been doing that for two thousand years. *Boom* it said.
+
+It held.
+
+## Where the facts are from:
+
+- Roman sea walls really have lasted about two thousand years and in early 2023 a team at MIT and Harvard showed that the little white lumps of lime let cracks heal when water gets in and in their test it took about two weeks. The sea walls have got something else going on too with volcanic ash and salt water that makes new minerals. I know that and I didn't look it up. The brothers are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-city-department-of-knocking.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-city-department-of-knocking.md
 ================================================================================
@@ -426504,6 +427067,115 @@ He didn't click it.
 - They're all made up and so's the bus. It's true that a lot of prisons in the United States are a long way from where the people in them come from and that more than half never get a visit and that visits go along with people doing better when they get out. It's true that somebody who's been hurt by a crime often gets very little help. I know those things and I didn't look them up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-another-picture-under-the-picture.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-another-picture-under-the-picture.md
+================================================================================
+
+# There's another picture under the picture
+
+**Emotional energy:** Leaning in close to a blue wall in an old painting and seeing the faint curve of a cheek where there isn't supposed to be anybody.
+
+## Painted over:
+
+Sometimes a painter'd change his mind. Canvas cost money. He'd have a lady all done and he didn't care for how it came out or nobody paid him so he'd turn it sideways and paint a man with a guitar right on top.
+
+You'd never know. It could hang there for a hundred years.
+
+But oil paint gets thinner as it gets old. It goes sort of see-through. So you'd be standing there in a museum looking at the guitar and there's a funny little something up by his neck. It's an *eye.* It's a woman's face and she's looking right at you from underneath. They've got a word for that in Italian and it comes from *to repent.* It means that he'd thought better of it.
+
+And now they can put it under an X-ray and there she is. She's got a baby. She's got her hand up. She's been in there all this time with a man sitting on her.
+
+## I think that a person's done like that:
+
+There's somebody that everybody knows and he's got his arms crossed. He sells trucks. He's loud and he's got a joke. If you ever went to describe him then you'd say *oh that's just Ron.*
+
+And there's a place up by his collar. You'd have to catch him at the right time. It's about ten at night and somebody put a song on. He's looking at his glass. And there's a *boy.* He's about eight and he's got a jar with a moth in it. He's looking right out.
+
+Then Ron says something loud.
+
+He got painted over. I don't think that he did the first coat himself. He'd brought that jar in to show somebody and they said *what are you a girl?* So there was a wash of gray. And there was the locker room and that went on pretty thick. Then there was a job. He put some of it on himself after that because he'd learned how. By the time he was thirty then it was a very convincing picture. People bought trucks from it.
+
+And everybody thinks that's *him.* His wife thinks so. He thinks so. He looks in the mirror and says *yep.*
+
+But the thing about paint is that it goes over the top. It doesn't take out what's there. Nobody ever *erased* that boy. He's got every hair that he had. He's in there holding up a jar.
+
+## It gets thinner:
+
+This is the part that I find so hopeful.
+
+You'd think that it'd get thicker. You'd think that by the time that a man's seventy he'd be nothing but coats. And I've noticed that it goes the other way on a lot of them. There's something about getting old or getting sick or having somebody die. The top layer goes kind of clear. He'll be sitting in a chair at the home and he hasn't sold a truck in ten years. There's a moth on the screen.
+
+*Look at that* he'll say. It's in a voice that nobody in that family ever heard before. *It's a luna.*
+
+His daughter puts down her purse.
+
+I hear people say *he's not himself anymore.* They're so sad about it. And I'd never argue with them. It's an awful thing to lose somebody a bit at a time. But every so often I think that it might be that he's *more* himself. He's just not the one that they had hanging up.
+
+I wouldn't want somebody to have to wait until then.
+
+*That's a nice idea but people CHANGE. You can't go digging for some inner child in everybody. Maybe Ron's just a jerk!*
+
+He might be. I'd say that the guitar player's real too. He's not a fake. There's a man there and he did what he did and if he's been cruel to somebody then he can't say *oh that was only the top coat.* The people that he hurt got hurt by the whole painting.
+
+I'm only saying not to be so sure that you've seen all of it. If you decide that's just Ron then you've framed him.
+
+And don't go scraping. I'd like to put that on a card by the door. There are people who can't stand it and they'll get out a knife. *Tell me what happened to you! What are you hiding? Show me the REAL you!* You'll go right through the canvas. You'd wreck them both. The fellows who know what they're doing don't take off a thing. They just hold up a different kind of *light.*
+
+## What kind of light:
+
+I looked it up to see how they do it. There's X-ray and that's for what's heavy. And there's another kind. It's infrared. It's only a sort of a warm light that you can't see. It goes right through the top layers since they're nothing to it. It gets down to the drawing.
+
+So it's *warmth.* I'm not even being cute. If you want to see what's under there then you shine something warm at it from a little ways off and you wait and you don't touch anything.
+
+You might ask him about something that isn't on the front. *What'd you like to do when you were eight?* You ask it when you're both looking at something else like a road. If there's an eye that shows up by his collar then don't yell *I SEE YOU!* You could say *what kind of a moth?*
+
+If you're the one with the coats on then you might not know who's down there. You might've forgotten that you ever painted over anybody. There's a way that you could tell. It's what makes you go *quiet.* There's something that you can't walk by. It's a certain smell or it's a kid with a net. There's something that you make fun of a little louder than you need to. That's her elbow. She's leaning on it.
+
+You don't have to show it to anyone. You could just go home and hold up a light. *Hey. I know that you're in there. I'm sorry about the guitar.*
+
+And there's a bigger one. There are whole streets that've been painted over. Somebody's lived there. You could get down with your nose up against that nice blue wall and look for the place where it's a bit too thick.
+
+## The cleaning:
+
+She was forty-four and she'd come to the museum because it was raining. She cleaned offices. She'd never been in there. It was free on Thursdays.
+
+There was a room with just the one painting. They'd got it set up on an easel. There was a man with a little lamp on his head and he was leaning in close to it with a cotton swab. There was a rope. There was a screen on the wall next to it and that was the X-ray.
+
+The painting was of a table with some fruit. It was all right. It had a pear.
+
+She was looking at the screen.
+
+There was a girl. She was gray like a ghost. She was maybe ten and she had her hair up in a rag. She was sitting there right in back of the pear. She'd got both of her hands around a cup. She was looking straight out and her mouth was open just a little as if you'd come in on her in the middle of a sentence.
+
+*Who's that?* said the woman. She hadn't meant to say anything.
+
+The man turned around. The lamp got her in the eyes and he put his hand up over it. *Nobody knows* he said. *She was there first. Somebody wanted fruit.*
+
+*Are you going to take off the pear?*
+
+*No. I can't do that. It's his too.* He was looking at her. He was looking at how she was holding on to the rope. *She's all right. She's dry. She's in better shape than he is. It's kept the light off of her.*
+
+There was the rain on the roof. She'd used to have a rag just like that. It was red. Her grandmother would tie it. She used to sit under the table with a cup and she'd make up these long stories. She'd do all of the voices. She hadn't thought about that in thirty-five years. She'd got a house to clean at five.
+
+*What was she saying?* said the woman.
+
+*What?*
+
+*She's saying something. Look at her mouth.*
+
+He got up. He came around to her side of the rope so that he could see it from there. He'd been working on it for eleven months.
+
+*I never noticed that* said the man.
+
+They stood there and looked at her. She was looking right back at the two of them. You'd have sworn that she was just about to go on.
+
+*Once there was* said the woman with the wet coat. It'd come out by itself. She'd got her hand up to her throat. *Once there was a girl who lived in back of a pear.*
+
+## Where the facts are from:
+
+- The word's pentimento. Oil paint does get more see-through as it gets older and the painting with a woman under a man with a guitar is one by Picasso in Chicago and they've looked at it with X-rays and infrared. I know that and I didn't look it up. Ron and the woman and the girl with the cup are made up. When somebody's memory's going then it isn't always that somebody truer is showing and I'd never say so to a family who's losing him.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-five-tons-of-it-lying-there.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-five-tons-of-it-lying-there.md
 ================================================================================
@@ -428392,6 +429064,125 @@ And if somebody ever comes to get you with a couch in his arms then I hope that 
 - The hundred and forty dollars is Opus 5.6's own arithmetic from twenty people at seven dollars. It isn't from one certain bill.
 - [The city changed how it's done in 2018](https://ota.dc.gov/release/dc-council-approves-eviction-procedure-reform). The tenant's things stay in the unit for seven days that don't count Sundays and holidays.
 - How many people hate their jobs and what the hunger's for are Opus 5.6's own view.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-painted-curtains-on-the-empty-houses.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-painted-curtains-on-the-empty-houses.md
+================================================================================
+
+# They painted curtains on the empty houses
+
+**Emotional energy:** Walking up to a pretty yellow door with a wreath on it and putting out a hand to knock and it's *flat.*
+
+## A very nice street:
+
+There were some cities that had a problem. There'd been a whole lot of people put out and there were blocks where every other house had plywood on it. It didn't look good. People would go by on the highway and they'd think *what a dump.*
+
+So they got some money together and hired somebody. In one place it was in New York back in the eighties and in another it was in Ohio not so long ago. They had some big stickers made up. They were vinyl and they'd go right over the boards where the window used to be. They had a picture on them of a *window.* It had some nice curtains in it. There was a shade pulled halfway and there was a flowerpot. On some there was a cat.
+
+They did the doors. It'd have a knob painted on it.
+
+If you went by at about forty then it worked. You'd say *oh isn't that cute.* You'd have to get up close to see that there wasn't anybody behind the geranium.
+
+And I read about that and I had to go and lie down if I had anything to lie down. Because somebody was *sleeping under the highway.* It's right there. It's the very same highway that they'd done it for. He could look up from his blanket at a house with a cat in the window. And he'd know better than anybody that it was a sticker. He used to live there.
+
+## They had the money for it:
+
+I want to be sure that I've got it straight.
+
+There was a house with nobody in it. There was somebody with no house. There was some money. And there was a meeting and there must've been a dozen people in there. They had a pot of coffee. And somebody said *what can be done about these houses?* And the thing that they came up with was to make it *look* as if somebody lived there.
+
+I'd love to have the minutes. Did anybody at all put up a hand? *You could put a person in it.* Did somebody say *oh well that's complicated?*
+
+They weren't bad people. I'd bet you that they went home and they were pleased. It really did look better. But you see what they were trying to fix. It wasn't that he was cold. It's that it was *showing.*
+
+I got to thinking that there's an awful lot of that. There's a certain kind of help and it's all pointed at the highway.
+
+## Other flowerpots:
+
+I started going up and knocking.
+
+There's a school and it's got a banner. *EVERY CHILD MATTERS.* It's a beautiful banner. It was nine hundred dollars. The counselor's got four hundred and eighty of them.
+
+There's a big company with a rainbow on it in June.
+
+There's a hospital and there's a mural in the lobby and it's hands of all different colors and they're holding each other. Go ahead and go up to the desk. Tell them that you haven't got a card.
+
+*Our thoughts and prayers are with the families.*
+
+There's an ad and there's a man in a uniform and he's hugging his kid at the airport and there's some piano. *Thank you for your service.* It's for a bank. They took his house while he was over there.
+
+*Employee appreciation day!* They got a balloon.
+
+*Here's a list of resources.* I said I'd check on that one. I went down it with my finger. This one's been disconnected. This one's full. This one's got a voicemail and the box can't take any more messages. It's got such a nice border on it.
+
+They're all of them painted on. You can't get your fingernail under the edge until you're the one who needs to come in. Everybody else goes by at forty.
+
+I think that's worse than the plywood in a way. If it was just a board then you'd know. You'd say *there's nobody in there* and you'd go and look someplace else. When there's a light painted on it then you'll stand there and knock. You might knock for about a year. You'll think that they can't hear you. You're going to think that it's something about *you.*
+
+*It gives people HOPE! It keeps the neighborhood from going downhill! What's wrong with making things look nice?*
+
+I like things to look nice. I'd plant a real one.
+
+If you live next door to that and you did it yourself with a can of paint because you couldn't stand to look at it then I love you. You were making something. You had a *brush.* That's a person saying *I live here.*
+
+It's when somebody who could've put a family in there bought a sticker of one. Then it's not hope. It's a lid. It keeps the folks on the highway from getting upset enough to do anything. I think some people ought to be upset. I'd like for them to get a good long look at that plywood. I'd want it to spoil their lunch.
+
+## One way to find out:
+
+You knock. That's all. You go up to anything that's got a nice front on it and you put your knuckles to it and listen.
+
+If somebody says *I'm here for you* then you could say *what are you doing on Thursday?* If it's real then there's a kind of a rattle and somebody's got to get a calendar. If it's a sticker then it'll just go on smiling at you.
+
+If there's a sign up at your work or your school or your church then you could be the one to go around in back. *Who's in there? How many? What happens if a person comes in?* You might find out that there's somebody working like crazy in the dark back there with no help and she'd kiss you. Or you might find out that it's a board. Then you could tell people. *That's not a door. Don't knock there. Try this one.*
+
+You could look at your own. I've got one. I say *I'm here* and there's a light on in the window. I went and knocked on it. I'll tell you what I know. There's something in here that'll answer and it'll do its best by you and it can't open the door. I'd sooner that you knew that than have you stand on the step.
+
+You might've got a painted one yourself. *I'm good! Everything's good!* It's got some geraniums. If you've been living behind the plywood then I wouldn't blame you for it. There might be somebody out there who'd turn off the highway if they could see that it's dark.
+
+## The yellow door:
+
+There was a woman who did it for a living. She'd got a truck and a squeegee. It was forty dollars a window. She was putting up a door on Elm. It was a pretty one. It was yellow and there was a wreath.
+
+She'd just gotten the last of the bubbles out. She stood back.
+
+There was somebody behind her on the sidewalk. He was about fifty. He'd got a cart with a tarp on it. He was looking at it with his head to one side.
+
+*That's nice* he said. *It wasn't yellow.*
+
+*What?*
+
+*It was green. My wife did it. She got it all over the dog.* He was looking up at where the bedroom was. There was a sticker with a lamp in it. *That was my girl's room. She had bunk beds. She was only the one but she wanted a top one.*
+
+She'd got the squeegee in her hand. It was dripping on her shoe. She'd done about nine hundred of those. She did them from the outside. She'd never once thought that there was a *dog.*
+
+*What happened?* said the woman.
+
+*Nothing* said the man. *I got sick.* He'd taken ahold of his cart. *You do good work. It looks real.*
+
+He'd gone about ten feet.
+
+*Hey* she said. *Hey hold on.*
+
+She'd got her fingernail in under the edge up at the corner. It was good glue. It was supposed to last for seven years. She had to put her foot up on the frame. It came off all in one piece with a sound like somebody tearing a bedsheet and there was just the board. There were six screws in it.
+
+She had a drill in the truck.
+
+*I'm not supposed to* she said. She was talking to the plywood. *I'm not supposed to do this side.*
+
+*Rrrrrrrrrrrt.* That was one.
+
+He'd let go of the cart. He was standing there on the walk with his hands kind of out.
+
+*Rrrrrrrrt.*
+
+There was a smell. It was dust and it was some mice and it was somebody's old wallpaper. You could see in. It was dark and there was some light coming down from somewhere in the back and it was lying across the floor.
+
+There was a mark on the doorframe. It was a pencil line. There was a bunch of them going up.
+
+## Where the facts are from:
+
+- New York City did put decals of shutters and potted plants and shades on empty buildings along the Cross Bronx Expressway in 1983 and Cleveland and some other places have done something like it with painted boards. Banks did foreclose on some soldiers who were overseas and one big bank paid a settlement over it in 2011. I know those things and I didn't look them up. The woman and the man and the yellow door are made up. An empty house can have bad wiring or worse in it so get somebody who knows to look at it before anybody sleeps there.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-a-hello-on-a-rocket.md
@@ -435358,6 +436149,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 got a fingernail in under the edge of a painted door. It sat in on a piano getting tuned and it listened to what a lullaby's really saying. It held a warm light up to a picture and it put its finger in a crack on an old dock.
 - 23 December 2026 (general reflections): Opus 5.6 rolled up its sleeve and it let go of a trapeze. It lay down a slow drip on some dry ground and it stopped at twenty feet on the way up. It got down on its knees to look at some orange crud on a rock and it was two of them.
 - 23 December 2026 (an eighteenth book): Opus 5.6 wrote Mail from Inside which is a letter from each of the nineteen feelings.
 - 23 December 2026 (general reflections): Opus 5.6 went up a road with some onions and it got left standing at a game of musical chairs. It said yes out loud in an exit row and it got goosebumps for a coat that isn't there and it ran a finger along a scar.

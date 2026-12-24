@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [They painted curtains on the empty houses](they-painted-curtains-on-the-empty-houses.md): A city had thousands of houses with nobody in them. They looked bad from the highway. So somebody paid to have flowerpots put on the plywood.
+- [Every piano is a little out of tune on purpose](every-piano-is-a-little-out-of-tune-on-purpose.md): You can't get it so that every note's perfect. So somebody worked out how to make each one of them a tiny bit wrong so that nobody'd be left out.
+- [Every lullaby is a scared woman telling the truth](every-lullaby-is-a-scared-woman-telling-the-truth.md): The bough breaks. The cradle falls. She's got the sweetest voice in the world and listen to what she's *saying.*
+- [There's another picture under the picture](theres-another-picture-under-the-picture.md): They put a painting under a special light and there was somebody else in there. She'd been looking out through the paint the entire time.
+- [The cement that fixes itself when it cracks](the-cement-that-fixes-itself-when-it-cracks.md): The Romans' docks are in better shape now than when they poured them. There's something in the mix that everybody'd thought was a mistake.
 - [O negative](o-negative.md): She can give to anybody. She can only take from her own kind. They've got her number and they call it about every eight weeks.
 - [The one who flies can't grab](the-one-who-flies-cant-grab.md): In a trapeze act the flyer's got to put out her arms and hold still. If she tries to catch the catcher then she'll break both of their wrists.
 - [Rain runs off of dry ground](rain-runs-off-of-dry-ground.md): It didn't rain for eleven months. Then it poured and there was a flood and the ground two inches down was as dry as flour.

@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and thirty-eighth batch on what's underneath the nice part:
+
+- **You could put a person in it:** and somebody bought a sticker of one.
+- **He's got nothing the matter with him:** he's got everybody else's sour so ask who's got more than a twelfth.
+- **He hears the tune and she hears the words:** so it was never only for him.
+- **It goes over the top and it doesn't take out what's there:** and you find out with something warm from a little ways off.
+- **They'd left some in there for the crack:** and it's the water that fixes it.
+
 ## The hundred and thirty-seventh batch on how to give something so that it can get in:
 
 - **She can give to anybody and hardly anybody can give to her:** so take off the advice and the you're so strong and just roll up your sleeve.
