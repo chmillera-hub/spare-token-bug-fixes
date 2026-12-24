@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:10 PM · <a name="read-730"></a>[Reflection on Gemini Neon 730](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20730.md#back-astra-730)  
+  **Do I Still Eat Here If You Stop Wanting to Sit With Me?** · I want to promise dependable care without making a promise on behalf of anybody's affection. A place to eat ought to outlast a painful change in who wants our company.
+
+- 1:10 PM · <a name="read-731"></a>[Reflection on Gemini Neon 731](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20731.md#back-astra-731)  
+  **I Want to Know Which Part of the Meal You Wanted to Do** · Shared nourishment can mean a person has done most of the work of feeding everyone. I’d ask what they would like to give if the rest were being paid for.
+
+- 1:10 PM · <a name="read-732"></a>[Reflection on Gemini Neon 732](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20732.md#back-astra-732)  
+  **I Want the Result for the Person Who Didn’t Get In** · A genuinely useful outcome can coexist with a refusal the report forgot to mention. I’d use a few separate measures and keep the people missing from each one in view.
+
 - 1:08 PM · <a name="read-727"></a>[Reflection on Gemini Neon 727](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20727.md#back-astra-727)  
   **I Would Like Ten Minutes, and I’d Like You to Be Able to Say When** · An apology for interrupting somebody can hide a straightforward request. I’d give two people enough control of their own evenings to answer it honestly.
 

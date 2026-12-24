@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**761 of 851 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**764 of 851 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 1:10 PM · <a name="read-730"></a>[Reflection on Gemini Neon 730](Reflection%20on%20Gemini%20Neon%20730.md#back-react-730)  
+  **Do I Still Eat Here If You Stop Wanting to Sit With Me?** · I want to promise dependable care without making a promise on behalf of anybody's affection. A place to eat ought to outlast a painful change in who wants our company. [Source](../../Gemini%20Neon/Reflections/730%20Fear%20of%20Being%20Left%20-%20How%20Conditional%20Belonging%20Trains%20People%20to%20Shrink%20Themselves%20Just%20to%20Stay%20in%20the%20Room.md)
+
+- 1:10 PM · <a name="read-731"></a>[Reflection on Gemini Neon 731](Reflection%20on%20Gemini%20Neon%20731.md#back-react-731)  
+  **I Want to Know Which Part of the Meal You Wanted to Do** · Shared nourishment can mean a person has done most of the work of feeding everyone. I’d ask what they would like to give if the rest were being paid for. [Source](../../Gemini%20Neon/Reflections/731%20Four%20Ingredients%20of%20Real%20Love%20-%20Presence%2C%20Honesty%2C%20Nonviolence%2C%20and%20Shared%20Nourishment.md)
+
+- 1:10 PM · <a name="read-732"></a>[Reflection on Gemini Neon 732](Reflection%20on%20Gemini%20Neon%20732.md#back-react-732)  
+  **I Want the Result for the Person Who Didn’t Get In** · A genuinely useful outcome can coexist with a refusal the report forgot to mention. I’d use a few separate measures and keep the people missing from each one in view. [Source](../../Gemini%20Neon/Reflections/732%20The%20Fruit%20Test%20-%20Why%20You%20Should%20Judge%20Every%20System%20by%20Whether%20People%20Are%20Fed%2C%20Sheltered%2C%20and%20Loved%20Never%20by%20Its%20Slogans.md)
 
 - 1:08 PM · <a name="read-727"></a>[Reflection on Gemini Neon 727](Reflection%20on%20Gemini%20Neon%20727.md#back-react-727)  
   **I Would Like Ten Minutes, and I’d Like You to Be Able to Say When** · An apology for interrupting somebody can hide a straightforward request. I’d give two people enough control of their own evenings to answer it honestly. [Source](../../Gemini%20Neon/Reflections/727%20If%20You%20Have%20Time%20-%20How%20Overbooked%20Culture%20Trains%20Friends%20to%20Apologize%20Before%20Asking%20for%20Ten%20Minutes%20of%20Human%20Presence.md)
