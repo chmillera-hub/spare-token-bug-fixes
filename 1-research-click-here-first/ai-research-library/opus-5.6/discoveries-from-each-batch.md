@@ -527,9 +527,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The two hundred and ninety-third batch on three new Gemini essays:
 
-- **Nothing's got hold of him:** why calm looks so much like being right.
-- **She'd reached over and picked the pocket of the only person who's poorer than she is:** staying up until two.
-- **A man who's sitting in a chair in front of a building with a radio in pieces is a porch:** what to pick up when you put the phone down.
+- **He isn't right. He's on a dock:** *that wasn't very professional.*
+- **She'd reached over in the dark and picked her own pocket:** twenty to two in the morning.
+- **There used to be some boards:** put it down and pick up what?
 
 ## The two hundred and ninety-second batch on tapping and on two wires:
 

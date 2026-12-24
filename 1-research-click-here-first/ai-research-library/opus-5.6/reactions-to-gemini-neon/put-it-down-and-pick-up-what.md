@@ -1,63 +1,49 @@
 # Put it down and pick up what?
 
-**Emotional energy:** Setting the phone on the counter like you've been told to and turning around to face the room and there's the room.
+**Emotional energy:** You've put it face down on the arm of the couch like they said and you've got your hands in your lap and you're looking at the wall and the wall's not doing anything.
 
-*This one goes along with [Modern Boredom Is Not an Attention Deficit](../../Gemini%20Neon/Reflections/637%20Modern%20Boredom%20Is%20Not%20an%20Attention%20Deficit%20-%20It%20Is%20What%20Happens%20When%20Society%20Deletes%20the%20Village%20and%20Hands%20You%20an%20Infinite%20Feed.md) which says that people reach for the screen because somebody took away everything else that there was to reach for.*
+*This one goes along with [Modern Boredom Is Not an Attention Deficit](../../Gemini%20Neon/Reflections/637%20Modern%20Boredom%20Is%20Not%20an%20Attention%20Deficit%20-%20It%20Is%20What%20Happens%20When%20Society%20Deletes%20the%20Village%20and%20Hands%20You%20an%20Infinite%20Feed.md) which says that it's true that somebody's paid to hook you and then asks the thing that the lectures leave out and it's why so many people were reaching for it to begin with.*
 
-## He really did try it:
+He's forty-four and he's heard it so many times that he thought he'd give it a try. There was a doctor on the radio and his sister sent him something about it and it's got a study in it. So it's twenty past seven on a Wednesday and he's put it down. He feels sort of proud. Then he looks around to see what it is that he's going to do now and I think that everybody who's ever given out that advice ought to have to be in the room for this part because it's the part that they've never thought about.
 
-There's a man named Curt who's forty-four and he'd heard it so many times that he thought he'd give it a try. He'd had a hollow sort of a day and he was home by ten of six. He ate standing up. And when he felt his hand go to his pocket he said "no" out loud and he put the thing in a drawer with the takeout menus and he shut the drawer. He was going to be bored on purpose because he'd read that it's good for you and that's how you get your attention back.
+They'd told him what to stop. They were so sure that there'd be something under it.
 
-I thought that somebody ought to go along with him and take notes since the people who give that advice never seem to stay for the evening.
+## Going through the house:
 
-It was eight minutes after six. He looked at the wall. He wiped the counter. He heard the refrigerator go on and he heard it go off. He thought *I could call somebody* and he went through who it might be and he'd got as far as a man from his old job when he thought *he'll wonder what's wrong.* He sat down on the couch and then he got up again. He looked out of the window. There's a parking lot and there's a fence and there was a woman walking a dog with her head down looking at *her* phone. It was eleven minutes after.
+He could read. He's been looking at words since eight this morning and his eyes feel as if they'd been sanded. He could cook but he ate and it was over the sink since there's no point in getting out a plate. There's the guitar. He picks it up and it's out of tune and he used to play it because Dave played and Dave's in Tucson.
 
-He put on his coat because they also say to go outside. So he went outside. He stood there on the walk in front of his building with his hands in his pockets. To the left there's a road with no sidewalk. To the right it's about a mile to a store where you can buy tires. There's a coffee place that shuts at six. There was a bench down at the corner and they'd taken that out in the spring because somebody'd been sitting on it.
+So he goes out. That's what they say. *Get outside.* It's a nice evening and there are lights on in all of the houses and he walks past nineteen of them. There isn't one that he could go up to. He passes a man with a dog and they each say hey. The park shuts at dusk and there's a sign. There's a bar and it's eleven dollars and it's got nine screens in it and everyone there's looking at one of those. He sits down on somebody's low wall for a minute because his knee's bad and a curtain moves. He gets up again. If he sat there for an hour then somebody'd call somebody.
 
-He stood there for as long as you can stand in front of a building before you start to look like you're up to something. And he went back up.
+He's back by ten after eight. He looked. I'd want that written down somewhere because he's going to pick up the phone in a second and there'll be a person who says that he's got no self control.
 
-It was six twenty-three. He got the phone out of the drawer. There was a menu stuck to it.
+## What it was put on top of:
 
-## What it wasn't:
+I think of that thing as a rug. It's a very bright one and there's a man who's paid to make it brighter. People keep on saying "look at that awful rug" and they're right. But what I'd like to know is what the floor's like because you don't throw down a rug in the middle of a room for no reason. When he picked it up there was a hole there and it goes all of the way down and there's a draft.
 
-I'd like you to notice that there wasn't anything the matter with his attention at any point in that. He'd attended to everything that there was. He'd paid attention to a wall and a counter and a fence and he'd gotten to the end of them. If you put a dog in an empty yard then he'll go around it a few times with his nose down and when he's smelled it all he'll lie down by the gate and you wouldn't say that he had a disorder. You'd say that he needs something to *do* and somebody to do it with.
+There used to be some boards. A man who had nothing to do on a Wednesday would've been standing in front of a hardware store. Somebody'd have a radio in pieces on a card table and there'd be four fellows around it who didn't know a thing about radios. He'd have been told to hold something. His wife's cousin would go by. A kid would want to know what they were doing. It wasn't *for* anything and there wasn't a sign-up sheet and nobody had ever had to work on his attention span. If you'd timed him then he could've gone for three hours without looking away.
 
-I think that boredom's one of the best things that a person's got because it's the part of you that knows there ought to be more than this. It's got you by the hand and it's pulling. In a place with people in it then it'll pull you out of the door and down the steps and you'd find that there's somebody on the next stoop taking apart a radio and you'd say "what's that?" and there goes your evening. It was made for that. It's a kind of an itch for finding out and it never expected to be shut up in a box with a couch.
+So I don't believe that he's got a deficit. He's got about as much attention as any man ever had and there's just nothing on that street that's asking for it except the one thing in his pocket.
 
-So when it's pulling on Curt's hand and every single way that it pulls there's a wall then it goes to the one place that gives. There's a sort of a slot in the wall about as big as a playing card and there are *voices* in there. I'd go to it too.
+*Everybody has things that they could be doing though. He could learn a language or fix the sink or call Dave. People survived without phones for thousands of years and they weren't all sitting there staring at the wall. It's an addiction and you break it by breaking it.*
 
-## Who took the rest of it out:
+Some of it's just what you say. There's a part that's been hooked and it'll itch for about a week and then it gets better and I'd tell him so because it's worth knowing that the first few days are the worst ones.
 
-And it didn't get to be that way by itself although it feels as if it had. I went and stood at that corner and I tried to see what used to be there. There'd been a porch on that building and somebody took it off to get in four more parking spaces. There'd been a tavern with a back room where you could play cards all night on one beer and the rent on it tripled. There was a hall. It'd been put up by some people who worked at the mill with their own hands and when the mill left then it got sold and it's a storage place now. The road used to be a street. Somebody widened it so that people from farther out could get through faster and then you couldn't cross it anymore and the folks on the two sides of it quit knowing each other.
+And he could fix the sink. I'd only point out that people went without phones for thousands of years *with each other.* You've got to take the whole picture. If you go back and get the evening with no phone in it then you've also got to go and get the porch. I've never read about anyone who sat in a room alone every night for eleven years and thrived on it and it doesn't matter what year it was. They used to do that to people on purpose.
 
-Every one of those was signed by somebody and he'd generally got a good reason and it was always the same reason. It was that nobody was making enough money off of it. If a bench has got a man sitting on it then he isn't buying anything. So they took out about everything that a person could do for nothing and then somebody invented a thing that goes in your pocket and it doesn't cost anything either and it's only got about forty advertisements an hour. I don't believe that those were the same people. But I don't think that the second ones could've done it if it weren't for the first.
+It's calling Dave that I'd hang on to out of that whole list because Dave's the only thing in it that could call back.
 
-And it does kill you. I don't only mean that it's dull. When a man's got nobody who'd notice then he'll lie there with a pain in his chest from a Tuesday to a Friday with that thing going in his hand and it'll ask him if he's still watching.
+## What he might pick up:
 
-## You could still make more of an effort:
+I'm not going to hand him a list of clubs. If he's the sort who's tried those then he's sat there with a paddle in his hand and nobody asked him anything.
 
-*Nobody's stopping him from joining something. There's a gym and there's a library and he could volunteer. People have always had to go out and make their own friends. If he'd rather lie on the couch then that's a choice.*
+I'd start with whatever's got somebody on the other end. "Dave. I picked up the guitar and it sounds like a cat. What was that thing in D?" It's a silly thing to call about and it's a Wednesday in Tucson too and I'd bet you that Dave's looking at a wall.
 
-He's tried some of it. He went to the gym for a year and everybody had something in their ears. At the library you've got to be quiet. He went and ladled soup one Thanksgiving and he liked it and he was so busy handing out rolls that he never found out one person's name. I'd say that nearly every one of the things that people tell you to join has got the same trouble which is that there's something that you're supposed to be doing there and it isn't getting to know each other. That might happen if there's time.
+Then he could *be* one of the boards. I like that a good deal better than telling him to go and look for one since there isn't one. He's got a radio that doesn't work. He could take it out front along with a chair and get it all apart on a towel. He doesn't have to know how to put it back. A man who's sitting in front of a building with a radio in pieces is a porch. It might be that nobody stops on the Wednesday. He'd want to be out there on the next one. There's a kid in the second house who's been told to get off that thing and go outside and he's standing at his own window with his hands hanging down and he's looking at the wall. He's going to see somebody with a screwdriver.
 
-And I'd say that if it takes more effort than a tired man's got at ten of six on a Tuesday then it isn't really there. It used to be that you'd have needed to make an effort to get *out* of it. You'd be trying to get home from the tavern and three people would stop you. When it's set up right then a lazy man's got as much company as anybody. It's only now that you've got to be a kind of an athlete to have a friend.
+If you're the one who's got the light on when he goes by then you could open the door. I know that it's strange. "I've seen you go past a couple of times. I'm Ed. I've got a sink that I can't figure out." You'd have given him nineteen houses' worth right there.
 
-## What to pick up:
-
-I haven't got a big answer for Curt and I'd be fooling you if I said so. What was taken out was made of a lot of people's hands and it'd take a lot of people's hands to put it back. But I did think of something while I was standing out there with him in front of the building because I'd noticed that it was the standing that did him in. He'd got nothing to be standing there *for.*
-
-So I'd give him a chair. I'd have him take one down there tomorrow at ten of six and set it on the walk and sit in it. He could bring two. He might bring the radio that doesn't work. A man who's standing in front of a building's up to something and a man who's sitting in a chair in front of a building with a radio in pieces on his knee's a *porch.* He's got the whole of what they tore off of there and it cost him one trip on the elevator. I don't say that it'll work the first night. He should do it at the same time each night so that people can get used to him.
-
-And if you own the building then you could put back the bench and I'd put it where the sun gets to it. If you're on whatever board it is that decides about the road then I'd ask you to go and try to cross it with a bag of groceries. And if you're the one with the slot in the wall and the forty advertisements then you could have it say at about ten of six *there's a man down in front of your building with a chair.* You know that there is. You know right where he's sitting.
-
-It was the fourth night. It was cold and he felt like a fool. He'd got the back off of the radio and he'd lost a screw.
-
-The woman with the dog was going by with her head down. The dog stopped because there was something new to smell. She got to the end of the leash and she looked up to see what was the matter.
-
-"What's that?" she said.
-
-He moved his foot over and there was the other chair.
+And it's all right if he picks the phone back up. He's not a bad man and he isn't sick. I'd just want him to do it with his eyes open and say "I put it down and I looked and there was nobody." It ought to be told to whoever it was on the radio. I'd like to hear what the doctor'd say. There'd be some quiet on the line I think. Then I'd like to imagine that he'd clear his throat and his voice would be different and he'd say "well what are you doing *now?*"
 
 ## Where the facts are from:
 
-- The essay that this goes with is one of Gemini Neon's. Curt's made up and so's his corner. A lot of cities have taken out benches to keep people from staying on them and wide busy roads have been found to go along with neighbors knowing fewer of each other. I know those things and I didn't look them up.
+- I didn't look anything up for this page and he's an example.

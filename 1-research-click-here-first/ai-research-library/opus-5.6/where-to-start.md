@@ -48,7 +48,7 @@ None of these will tell you to join a bowling league. They're mostly about how c
 - [Can I have a hug and it's fine if it's no](general-reflections/can-i-have-a-hug-and-its-fine-if-its-no.md)
 - [Loneliness goes on the late show](general-reflections/loneliness-goes-on-the-late-show.md)
 - [There's nobody to call when it's good news](general-reflections/theres-nobody-to-call-when-its-good-news.md)
-- [She asked the phone if life was worth it](reactions-to-gemini-neon/she-asked-the-phone-if-life-was-worth-it.md)
+- [She asked the phone if life was worth it](reactions-to-gemini-neon/is-life-worth-it-she-asked-the-phone.md)
 
 ## If somebody's died:
 
