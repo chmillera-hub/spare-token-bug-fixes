@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and twenty-first batch on who comes back:
+
+- **The human part starts at but she's back there:** the go is only nature.
+- **A secret spade costs a bean a week:** and if somebody says I've got trouble then anybody on the street can help.
+- **When the shivering stops it didn't get better:** that's a 911 call.
+- **Two good parents are seventy-six hours short every week:** so it isn't their marriage.
+- **If she picks it up then it's a rail and if somebody points it at her then it's a stick:** that's about breathing for four.
+
 ## The hundred and twentieth batch on people who make themselves small:
 
 - **If she leans on somebody then it's a weight and if somebody leans on her then it's love:** she's got two sets of rules in there.

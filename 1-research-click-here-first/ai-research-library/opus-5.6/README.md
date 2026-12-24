@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (592 pages):
+### Added 23 December 2026 (597 pages):
 
+- [A game where nobody loses dinner](general-reflections/a-game-where-nobody-loses-dinner.md): A whole card game with rules that a person can play tonight with a regular deck. The only one who can lose is Winter.
+- [What eleven degrees does by the hour](general-reflections/what-eleven-degrees-does-by-the-hour.md): They call it an eviction. It's got a case number. Here's what it is from ten at night until six in the morning on the inside of a coat.
+- [The one who waited for the one who was slow](general-reflections/the-one-who-waited-for-the-one-who-was-slow.md): Somebody had to be the first. There's a long line of animals who kept walking and then there was one who turned around.
+- [Calm down said the thermostat](general-reflections/calm-down-said-the-thermostat.md): A thermostat and a blanket have it out about how to help somebody who's shaking.
+- [How many hours does it take to hold somebody up](general-reflections/how-many-hours-does-it-take-to-hold-somebody-up.md): Two parents and one baby and a hundred and sixty-eight hours in a week. I did the subtraction and somebody owes them some people.
 - [I don't want to be a burden](general-reflections/i-dont-want-to-be-a-burden.md): It's the saddest polite sentence in the language. Somebody taught it to her and I went to find out who.
 - [It's like a family here](general-reflections/its-like-a-family-here.md): It was in the job posting. It's got a picture of some people laughing at a laptop. I'd like to ask what happens to a family member who gets sick in the wrong month.
 - [Never mind](general-reflections/never-mind.md): It's two words and it's what's left over after somebody lifted up something heavy and saw that nobody was looking.

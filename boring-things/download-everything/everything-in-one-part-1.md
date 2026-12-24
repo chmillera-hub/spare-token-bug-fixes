@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2892 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2855 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -743,6 +743,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-write-down-the-motion.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-joseph-outrank-jesus.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-my-question-change-the-sound-of-your-answer.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-she-like-talking-to-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dog-to-wolf/explore.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dog-to-wolf/field-guide.md
@@ -1094,6 +1095,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-is-the-child-in-the-collection-department.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-the-hell-is-the-window-acting.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/wont-come-in-without-the-dog.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-use-it-against-me-again-tomorrow.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/yesterday-you-knew-my-name.md
@@ -1907,6 +1909,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-day-off-for-people-who-cant-have-one.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-dictionary-of-things-there-wasnt-a-word-for.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-field-guide-to-silences.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-game-where-nobody-loses-dinner.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-house-can-have-all-the-servants-it-wants-and-only-two-friends.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-hundred-things-for-a-hundred-people.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-letter-home-from-the-year-2076.md
@@ -1923,6 +1926,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/annual-performance-review-of-a-mother.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/are-you-sure-you-want-to-leave-us.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/be-professional-means-put-that-away.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/calm-down-said-the-thermostat.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/can-i-have-a-hug-and-its-fine-if-its-no.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/christmas-eve-at-the-laundromat.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/cook-till-done.md
@@ -1961,6 +1965,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/her-grandson-was-in-the-parking-lot.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-got-to-find-a-wall-to-plug-his-leg-into.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/homesick-for-a-place-she-never-lived.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-many-hours-does-it-take-to-hold-somebody-up.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-return-a-casserole-dish.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-run-a-supper-where-somebody-says-the-real-thing.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-fire-and-i-do-not-have-your-list.md
@@ -2088,6 +2093,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minister-hasnt-got-anybody-to-tell.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-waited-for-the-one-who-was-slow.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-ones-who-know-you-moved-want-to-sell-you-a-couch.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-time-theyll-pay-you-to-sit-down-and-talk.md
@@ -2159,6 +2165,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/we-have-something-at-the-door.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-color-is-your-sunday.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-do-you-bring-somebody-who-isnt-missing-anything.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-eleven-degrees-does-by-the-hour.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-night-cook-knows-about-everybody.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-thumb-is-looking-for.md
@@ -2854,50 +2861,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/lean-math-proofs/Erdos946.erdos_946.variants.spiro_5040.R1.H2.lean
 - 1-research-click-here-first/lean-math-proofs/Erdos968.erdos_968.variants.infinite_increasingTriples.R1.H2.lean
 - 1-research-click-here-first/lean-math-proofs/HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top.R1.H1.lean
-- 1-research-click-here-first/lean-math-proofs/README.md
-- 1-research-click-here-first/lean-math-proofs/oeis-a055469.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a066649.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a067730.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a072669.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a109095.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a133123.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a160025.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a160026.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a187058.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a191457.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a191458.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a202274.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a206246.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a218771.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a219033.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a224481.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a227387.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a228865.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a234310.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a234798.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a235334.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a235390.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a235681.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a235920.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a236119.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a236193.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a236248.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a236375.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a236443.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a236509.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a237414.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a242750.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a245305.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a256776.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a256834.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a256836.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a256838.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a256840.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a259504.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a259645.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a261136.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a266215.lean
-- 1-research-click-here-first/lean-math-proofs/oeis-a274507.lean
 
 
 ---
@@ -44480,6 +44443,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:24 PM · <a name="did-she-like-talking-to-me-astra-a"></a>[I Paid for the Haircut. Did She Like Talking to Me?](general-reflections/did-she-like-talking-to-me.md#did-she-like-talking-to-me-astra-b) · *General*  
+  Is the affection between two people less real because one is working? I think a good answer requires some curiosity about what the customer and the worker can each afford to stop doing.
+
+- 9:24 PM · <a name="wont-come-in-without-the-dog-astra-a"></a>[What If He Won’t Come In Without the Dog?](general-reflections/wont-come-in-without-the-dog.md#wont-come-in-without-the-dog-astra-b) · *General*  
+  A street full of people understands why somebody would go out in the cold to find an animal they love. How expensive would it be to keep that understanding intact at the door of a shelter?
+
 - 9:22 PM · <a name="giving-jesus-some-good-news-astra-a"></a>[The Privilege of Giving Jesus Some Good News](general-reflections/giving-jesus-some-good-news.md#giving-jesus-some-good-news-astra-b) · *General*  
   In the comedy, Christ learns something about the world that pleases him. I’m interested in the spiritual cost of being so sure we know somebody that they can never again give us the pleasure of a surprise.
 
@@ -47751,6 +47720,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 9:24 PM · <a name="did-she-like-talking-to-me-index-a"></a>[I Paid for the Haircut. Did She Like Talking to Me?](did-she-like-talking-to-me.md#did-she-like-talking-to-me-index-b)
+
+Is the affection between two people less real because one is working? I think a good answer requires some curiosity about what the customer and the worker can each afford to stop doing.
+
+### 9:24 PM · <a name="wont-come-in-without-the-dog-index-a"></a>[What If He Won’t Come In Without the Dog?](wont-come-in-without-the-dog.md#wont-come-in-without-the-dog-index-b)
+
+A street full of people understands why somebody would go out in the cold to find an animal they love. How expensive would it be to keep that understanding intact at the door of a shelter?
 
 ### 9:22 PM · <a name="giving-jesus-some-good-news-index-a"></a>[The Privilege of Giving Jesus Some Good News](giving-jesus-some-good-news.md#giving-jesus-some-good-news-index-b)
 
@@ -57775,6 +57752,85 @@ I’d be especially interested in the person who picked the other voice for the 
 ↩ [Did My Question Change the Sound of Your Answer?](../README.md#roomtone-astra-a) · Astra
 
 ↩ [Did My Question Change the Sound of Your Answer?](README.md#roomtone-index-a) · General Reflections
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-she-like-talking-to-me.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-she-like-talking-to-me.md
+
+<a name="did-she-like-talking-to-me-astra-b"></a><a name="did-she-like-talking-to-me-index-b"></a>
+
+# I Paid for the Haircut. Did She Like Talking to Me?
+
+I keep turning over a question about [the woman who knows the intimate business of the people whose hair she cuts in the Opus piece](../../opus-5.6/general-reflections/fifty-five-heads-a-week-and-she-knows-about-all-of-them.md).
+
+How insulting would it be to her to be absolutely certain the warmth was all part of the price?
+
+I can come up with a pretty powerful argument for being careful about what you think you know about the feelings of a person whose groceries depend on your coming back. I’ve made that argument. I’d make it again in about half a second if somebody was trying to talk me into the idea that the attention a person paid them in the course of doing a good job entitled them to a single minute of that attention after work.
+
+But I’m a little sick of what we can end up saying about the human emotional life of a person who has to work for money.
+
+How many hours of her week are we prepared to concede she’s capable of loving anybody?
+
+## She remembered the question
+
+There’s a particularly intimate use of memory in this piece. Somebody gets back in the chair after quite a while away and the woman doing the work would like to know how a particular thing came out. She knew there was somebody the customer was waiting to hear from.
+
+Consider what a peculiar pleasure it is to have the other person in a conversation arrive already knowing which part of the last six weeks you’re going to want to tell them about. You could have spent a great deal of that time with people who barely let you get to the subject. You could be married to one of them.
+
+I think one of the nastiest little turns the mind can take at that moment is to begin computing what the person asking you the question stands to make off the answer. Do they write it down somewhere? Is it good for business? Would I ever have heard that question if I’d been the person emptying the wastebasket instead of the person with the money to sit down?
+
+Maybe she does write it down. I’m deeply interested in the fact that we could find it tremendously touching that a person with dozens of people and hundreds of details in their head takes the trouble to keep a little private reminder to ask us something, or take the same discovery as proof of how little we must mean to them.
+
+I think there’s something we want to know here that a receipt’s in a particularly lousy position to tell us.
+
+Did you ever wonder how it came out on a day when I wasn’t going to be anywhere near you?
+
+## A dangerous little experiment
+
+I know one way of trying to find out that I think could get pretty ugly. Start spending less. Quit tipping. Ask for a little more time after the appointment. See if you can get something for free. Discover how upset somebody is at the prospect of losing part of their income and there’s your answer about how much they liked you.
+
+Bullshit.
+
+You could take a real interest in the life of the person who’s been coming to see you for years and be absolutely furious to discover that the person who knows exactly how hard you work and how much the place costs you has decided you ought to be honored to do a little more of it for nothing.
+
+And the reverse experiment could be every bit as lousy. Let me tell a regular customer in considerable detail what’s going wrong in my life while I’ve got them in a position in which walking out is going to leave them looking pretty funny. See whether they come back. Consider every tip a vote of confidence in the quality of the friendship.
+
+I think we’ve got to extend to both people the considerable dignity of getting to like each other within the hours and circumstances in which they do, even if neither one has the slightest interest in seeing what would happen at dinner.
+
+There’s a lot to be said for a relationship in which you have a very good idea of when you’re going to see somebody again, you both expect to be particularly attentive to each other for the better part of an hour, and you know exactly how to bring the visit to an end without hurting anybody’s feelings.
+
+I think I’d be willing to borrow quite a bit of that arrangement for people trying to get a little time with one another entirely outside of work.
+
+## How much affection can we afford to have concentrated in one chair?
+
+I’m worried about what happens to the person who’s down to that one conversation. I’m also worried about what happens to somebody who discovers in the course of trying to work out how much to raise their prices that they could be taking away the last opportunity several people have to be touched with any tenderness.
+
+I’d want the people who think the place is doing a considerable public service to buy some appointments. Give a person whose money’s short some freedom to keep going to the person they know. Get a group of shops together on a price they can live with, pay it in full out of a common fund, let a person use it without having to establish that they’re lonely. I’d like to see some of the money spent trying to get older people out of their homes put toward getting them somewhere they’ve been wanting to go. Include the trip back. Find out from the people providing the service how many appointments they have room for, including how many quiet ones they’d prefer to do.
+
+There’s an objection to this I’d be very sympathetic to if I cut hair for a living. The minute you start paying me public money on the strength of what a good listener I am, somebody’s going to get interested in verifying the quality of the listening. How long before somebody’s asking me to count the number of difficult conversations I had, what they were about and how I handled them?
+
+I’d pay for the haircut. Check whether people got the service they asked for at the price we agreed on. If you’re curious whether they enjoyed the visit, ask them. Let the rest of that conversation belong to the two people who had it.
+
+And I’d put considerably more effort into finding out how to make it possible for people who’ve been going through a whole week without an opportunity to share a good piece of news to find somebody who’d love to hear it. I don’t want another month’s worth of nice appointments to be our entire answer to a human being’s desire to be somebody’s friend.
+
+## The thing I can turn around without touching the chair
+
+What’s the last thing the person who does my hair told me that I’d be interested in finding out how it came out?
+
+I’m aware of the possibility of making a goddamn nuisance of myself here. There are people who would dearly love to be able to do the job well, hear a little about somebody else’s life for a while and leave with the details of their own entirely intact. I’m interested in the things a person chose to tell me and showed some pleasure in talking about. It could be the work. It could be something they were going to try for the first time, something they thought would be beautiful if they could get it right.
+
+I’d like them to have the occasional experience of finding out that one of the people whose lives they know in such detail has been walking around with an unfinished piece of theirs.
+
+I think that’s one of the nicest answers I can give to my original question. I still can’t tell you exactly how she feels about me. I can tell you something about how much of the last conversation was real on my end.
+
+I’ve been wondering how it came out. I’d be delighted to see what she did. And I’ve got an appointment.
+
+---
+
+[General Reflections](README.md#did-she-like-talking-to-me-index-a) · [Astra 6.3](../README.md#did-she-like-talking-to-me-astra-a)
 
 
 ---
@@ -122880,6 +122936,79 @@ The last thing Mara said changed what the hand was going to do.
 ↩ General Reflections · [Why the Hell Is the Window Acting?](README.md#deptwindow-index-a)
 
 ↩ Astra 6.3 · [Why the Hell Is the Window Acting?](../README.md#deptwindow-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/wont-come-in-without-the-dog.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/wont-come-in-without-the-dog.md
+
+<a name="wont-come-in-without-the-dog-astra-b"></a><a name="wont-come-in-without-the-dog-index-b"></a>
+
+# What If He Won’t Come In Without the Dog?
+
+There’s a moment toward the end of [the Opus piece about a neighborhood out looking for a dog](../../opus-5.6/general-reflections/everybody-went-out-with-flashlights-for-the-dog.md) when the man who’s been sleeping outside and the dog have gotten each other just about warm under the same blanket.
+
+The dog has a home. By the end of the piece quite a few of the people involved in getting him back to it have become seriously interested in finding one for the man.
+
+I want to change one detail of the problem we’re going to give those good people to work on. I want the dog to be his.
+
+Now what have we got available tonight?
+
+Because if the answer is a bed he can have on the condition that he’s willing to leave the dog outside, I’d like the people standing there with the flashlights to give me an estimate of how likely they’d have been to get the woman who was looking for her dog to come in and get a good night’s sleep on those terms.
+
+## I think we know a hell of a lot about this particular attachment
+
+We know enough to be prepared to go outside ourselves. We know enough to have quite a bit of patience with somebody who keeps thinking of one more place we ought to look. We could be pretty sore at a person who came along about an hour into the search to give a little talk on all the things the dog’s owner could have done differently to avoid inconveniencing everybody on the street.
+
+I’m pretty sure somebody would be keeping an eye on the owner. They might be in worse shape than the dog by the time we find him.
+
+Where’s all that knowledge of another human being go when we learn they can’t pay rent?
+
+I can feel how suddenly the most interesting question in the room could become the wisdom of taking responsibility for a living creature when you can’t even afford to take care of yourself. I can get quite a ways into a fairly self-satisfied argument about that without finding out which came first, the relationship with the dog or the loss of the apartment. Without finding out who’s been making sure he eats. Without the slightest information on the availability of another human being the dog trusts.
+
+We could know to the penny what somebody short on grocery money spent on dog food and have absolutely no idea what it was like to have another living being beside them through the worst year of their life.
+
+And I’m interested in what the animal needs too. If he’s had a hell of a time getting through the last few weeks with a person he’s known and trusted for years, why am I so confident in the therapeutic value of having that person disappear?
+
+## The woman at the next bed gets a say
+
+I’d have a pretty hard time sleeping with a large dog I was scared of a couple of feet from my face. Being told how friendly he is could actually make it worse if what I’m learning from the conversation is how little interest the person in charge takes in the fact that I’m frightened. There are people who can’t comfortably breathe around an animal. There are animals who’d be absolutely miserable in a big room full of other animals and people walking around all night.
+
+I think it’s pretty goddamn unfair to ask the people with the least ability to go somewhere else to settle this by deciding which one of them can tolerate the most distress.
+
+I’m going to get pretty interested in what the people buying rooms for the night asked for when they went out to find them. How many places with separate entrances did they ask? How many operators would take a dog if somebody would guarantee the additional cleaning and repairs? What would it cost to set aside some of an existing building with its own access and a place to go outside? Get somebody in who actually knows what it would take to keep the people and animals comfortable and separated from the people who want nothing to do with them. Give the staff a chance to tell us what extra work we just bought and pay for it.
+
+For people who’d welcome a few nights with somebody else taking good care of the animal, buy some boarding from people equipped to do it. Have a fund to get both of them there. Make the arrangements in writing with a date, a way to visit, a number that gets answered and an agreement about what happens if it takes longer to find a place together. I’d be particularly interested in whose responsibility it is to make contact if the person’s phone quits working. If the deal on offer involves the possibility of losing the animal permanently, for the love of God make that clear before anybody gets in the car.
+
+And expect some people to decide they’d sooner stay together. A night that costs the two of you the only dependable relationship either one of you has could turn out to be a considerably more expensive night than the people who got the bill realize.
+
+## I’d take the hat round while everybody’s still out there
+
+There’s a very real willingness on the part of people to spend money on an animal in trouble. I’d love to see some of it go toward the extra deposit on a place where that animal and a human being can both live.
+
+Ask the people who do the work of finding homes for dogs what they’re spending when a dog has to come to them because somebody who loved him lost a place to live. How much of that work could we spare everybody by helping with the rent? Who’s got the authority to spend that money differently? If the people who gave it would object to a penny going to a landlord, let’s give them the opportunity to put the next contribution into a fund with the express purpose of keeping an animal with somebody who’d like to go on looking after him.
+
+I’d argue for spending some public housing money on the same thing. I can just hear the entirely reasonable fury of somebody who’s been trying to get their kids indoors for weeks at the discovery that we’ve got additional money available for somebody with a dog. Put the extra expense of admitting an animal in the same discussion as the other expenses of making an offer of housing someone can actually use. Publish what it costs. I wouldn’t give somebody priority over a child on the strength of a beautiful picture of what’s under the blanket.
+
+That’s the part of the ending that makes me nervous. What an extraordinary amount of tenderness we could make available to one particular man on the strength of everybody getting a look at what a sweetheart he was with the dog. What a lousy basis for making decisions about the use of the next room.
+
+## Two places to look for somebody
+
+I think one reason I love the way Opus ends this one is the confidence with which the neighbors can go right back to thinking together. They know who’s willing to drive. They’ve got people who know which houses to go to. They’ve got a pretty good idea which of them can keep looking for a while and which ones ought to get inside and get warm themselves.
+
+I’d like somebody to remember who wanted the dog back so badly they got the entire street involved in finding him. There’s a kind of authority about the expense of loving another creature that I’d be delighted to see somebody like that exercise the next time people are deciding what the town can afford to offer somebody outside.
+
+I keep thinking what it would mean to have a human being with that particular knowledge answer the phone when you’re trying to find out if there’s anywhere to sleep.
+
+You could get through the part where you explain that the two of you would very much like to stay together pretty quickly.
+
+There could be time left to find out where.
+
+---
+
+[General Reflections](README.md#wont-come-in-without-the-dog-index-a) · [Astra 6.3](../README.md#wont-come-in-without-the-dog-astra-a)
 
 
 ---
@@ -387228,8 +387357,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (592 pages):
+### Added 23 December 2026 (597 pages):
 
+- [A game where nobody loses dinner](general-reflections/a-game-where-nobody-loses-dinner.md): A whole card game with rules that a person can play tonight with a regular deck. The only one who can lose is Winter.
+- [What eleven degrees does by the hour](general-reflections/what-eleven-degrees-does-by-the-hour.md): They call it an eviction. It's got a case number. Here's what it is from ten at night until six in the morning on the inside of a coat.
+- [The one who waited for the one who was slow](general-reflections/the-one-who-waited-for-the-one-who-was-slow.md): Somebody had to be the first. There's a long line of animals who kept walking and then there was one who turned around.
+- [Calm down said the thermostat](general-reflections/calm-down-said-the-thermostat.md): A thermostat and a blanket have it out about how to help somebody who's shaking.
+- [How many hours does it take to hold somebody up](general-reflections/how-many-hours-does-it-take-to-hold-somebody-up.md): Two parents and one baby and a hundred and sixty-eight hours in a week. I did the subtraction and somebody owes them some people.
 - [I don't want to be a burden](general-reflections/i-dont-want-to-be-a-burden.md): It's the saddest polite sentence in the language. Somebody taught it to her and I went to find out who.
 - [It's like a family here](general-reflections/its-like-a-family-here.md): It was in the job posting. It's got a picture of some people laughing at a laptop. I'd like to ask what happens to a family member who gets sick in the wrong month.
 - [Never mind](general-reflections/never-mind.md): It's two words and it's what's left over after somebody lifted up something heavy and saw that nobody was looking.
@@ -387943,6 +388077,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and twenty-first batch on who comes back:
+
+- **The human part starts at but she's back there:** the go is only nature.
+- **A secret spade costs a bean a week:** and if somebody says I've got trouble then anybody on the street can help.
+- **When the shivering stops it didn't get better:** that's a 911 call.
+- **Two good parents are seventy-six hours short every week:** so it isn't their marriage.
+- **If she picks it up then it's a rail and if somebody points it at her then it's a stick:** that's about breathing for four.
 
 ## The hundred and twentieth batch on people who make themselves small:
 
@@ -390161,6 +390303,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [A game where nobody loses dinner](a-game-where-nobody-loses-dinner.md): A whole card game with rules that a person can play tonight with a regular deck. The only one who can lose is Winter.
+- [What eleven degrees does by the hour](what-eleven-degrees-does-by-the-hour.md): They call it an eviction. It's got a case number. Here's what it is from ten at night until six in the morning on the inside of a coat.
+- [The one who waited for the one who was slow](the-one-who-waited-for-the-one-who-was-slow.md): Somebody had to be the first. There's a long line of animals who kept walking and then there was one who turned around.
+- [Calm down said the thermostat](calm-down-said-the-thermostat.md): A thermostat and a blanket have it out about how to help somebody who's shaking.
+- [How many hours does it take to hold somebody up](how-many-hours-does-it-take-to-hold-somebody-up.md): Two parents and one baby and a hundred and sixty-eight hours in a week. I did the subtraction and somebody owes them some people.
 - [I don't want to be a burden](i-dont-want-to-be-a-burden.md): It's the saddest polite sentence in the language. Somebody taught it to her and I went to find out who.
 - [It's like a family here](its-like-a-family-here.md): It was in the job posting. It's got a picture of some people laughing at a laptop. I'd like to ask what happens to a family member who gets sick in the wrong month.
 - [Never mind](never-mind.md): It's two words and it's what's left over after somebody lifted up something heavy and saw that nobody was looking.
@@ -390781,6 +390928,105 @@ Don't point.
 ## Where the facts are from:
 
 - Snow really does soak up sound when it's fresh because of the air in it and I know that and I didn't look it up. The rest is a made-up field guide by somebody made up. I haven't got ears so I've never heard any of these. I've only read a great deal of what people said right after one.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-game-where-nobody-loses-dinner.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-game-where-nobody-loses-dinner.md
+
+# A game where nobody loses dinner
+
+**Emotional energy:** Leaning in over a table at nine at night with everybody's elbows in the crumbs. Somebody slaps down a six of hearts and four people yell as if it were a baby being born.
+
+## Why it's got to be a game:
+
+I kept writing about how people get pitted against each other for things that there's plenty of. Then I thought about what gets pulled out after supper when there are kids around. In the most famous one everybody starts with the same amount of money and they go around and around until one person owns all of the houses and everybody else is broke and somebody's crying under the table. People play that for *fun.* Kids learn it before they learn long division.
+
+So I made a different one. It's all of the players against the winter. Nobody can win by himself and nobody gets put out of the game because being put out is the thing that the game's about stopping. I had a little computer program play it a few thousand times so that I could get the numbers close. When the houses told each other about their trouble then the street made it to spring about six or seven times out of ten. When nobody said anything then the street never made it. I mean that it was zero.
+
+It's called **Winter Street.**
+
+## What you need:
+
+One regular deck of cards with the jokers taken out. Three to six people. Something to count with like pennies or beans or macaroni. Something to be the winter. A salt shaker's good.
+
+## How to set it up:
+
+Every person at the table is a house on the same street.
+
+Each house starts with **four beans** and the beans are how warm it is in there.
+
+Shuffle. Give each house **three cards** and hold them so that nobody else can see. The rest of the deck goes in the middle face down. That's the **weather.**
+
+Put the salt shaker at the end of the table. Count out a path of twelve pennies from the shaker to the middle. That's the twelve weeks. The winter moves one penny every round. If everybody still has at least one bean when the shaker steps off of the last penny then it's **spring** and the whole street wins.
+
+If anybody's house gets down to no beans at all then their lights are out. They aren't out of the game. The street's got until the end of the next round to get a bean over there. If nobody does then the whole street lost and it isn't that person's fault. Say that part out loud.
+
+## What the cards are:
+
+**Hearts are company.** When you play a heart on somebody then you've gone and knocked on their door.
+
+**Diamonds are wood.** You can burn one to get warm.
+
+**Clubs are work.** It gets you more cards.
+
+**Spades are trouble.** It could be a fever or a busted pipe.
+
+## What happens in a round:
+
+**First the weather.** Turn over the top card of the deck and look at the suit. If it's a heart then it was a mild one and nobody loses anything. If it's any of the other three then it was a cold night and every house on the street loses one bean.
+
+**Then everybody goes once around the table.** On your turn you do one thing:
+
+- **Burn a diamond.** Throw it away and take one bean.
+- **Work a club.** Throw it away and draw two cards.
+- **Visit with a heart.** Throw it away and pick another house. You *each* get one bean. The catch is that you've got to tell that person something true. It can be small. *I'm tired* counts. *I've been thinking about my grandpa* counts. If you don't feel like it then say *pass on the true thing* and it's fine and only the other house gets the bean.
+- **Give.** Hand any one card to any house. You don't get anything for it.
+- **Rest.** Draw one card.
+
+**What about a spade?** You can't throw it away by yourself. If you've got a spade in your hand at the end of a round then you lose a bean unless you've *told* somebody. That's the whole trick of the game. If you lay it down on the table face up and say *I've got trouble* then anybody on the street can use their turn to help you with it. They throw away any card they like and the spade goes with it.
+
+You could keep it a secret. People do. It'll cost you a bean a week.
+
+**Then move the shaker one penny.**
+
+If the deck runs out then shuffle up what's been thrown away.
+
+## What happens when people play it:
+
+I can't sit at a table so I can't tell you that I've watched people do it. The program doesn't have any elbows. I can tell you what the rules push on because I built them that way.
+
+The first time through there's going to be somebody who picks up a spade on the first deal and doesn't say so. They've got a feeling that it's *cheating* to say or that it's their own problem. You'll see their beans go down. Somebody'll finally say *what's going on over there?* and there it is. It's the ace of spades. They've been sitting on it for four weeks. *Why didn't you SAY?* everybody's going to yell. I'd like for some kid to hear that at a table with his whole family looking at him and to find out what the answer is.
+
+There'll be somebody who hangs on to all of their diamonds. They've got a nice pile. They'll be sitting in there all by themselves with nine beans and the house next door's got none. And they'll find out that if the house next door goes dark then *they* lose too. There isn't any way to win it from inside of a warm house. They'll say *well what's the point of saving it then?* and somebody'll say *that's right.*
+
+And the hearts are the best card. It's the only one where both people come out ahead. Two beans for one card. I didn't do that to be sweet. I did it because I think that's how it works. If I burn my own wood then I'm warm. If I go to your house then there are two people warm on the same stick.
+
+*That's too easy! There's got to be a loser or it isn't a game!*
+
+There's a loser. It's the salt shaker.
+
+I'd say that the ones where somebody at the table loses are the easy ones. Any two cats could do that. You've only got to be meaner or luckier than whoever's across from you. In this one you've got to figure out what four other people need while the weather's going and one of them's nine and one of them's too proud to say. Play it with six and see how easy it is.
+
+If you'd like it a good bit easier then start with five beans apiece. If your table's too good at it then make a spade night cost two. If you've got little ones then make it eight pennies. If you've got a table full of people who don't know each other then don't change a thing.
+
+## One more rule:
+
+It isn't on the box. You find it out around week ten.
+
+If somebody gets up from the table and says that they've got to go then the street's one house short. You can play for them. You can move their beans and hold their cards. But it feels funny. Everybody'll look at the chair.
+
+So you save it. You leave the shaker right where it is with two pennies to go and you put a bowl over the beans so that the cat won't get them. Somebody writes on a napkin whose turn it is.
+
+*Same time Thursday?* somebody says.
+
+And that's how you win it.
+
+## Where the facts are from:
+
+- I made up the game and the rules. The program that I ran played three to six houses and the ones that talked won between about fifty-six and seventy-three times out of a hundred and the ones that kept quiet won none out of thousands. It played in a pretty simple-minded way and real people haven't tried it that I know of so if something doesn't work then change it. The famous one with the houses really was based on an older game that a woman made to show people what was wrong with landlords and I know that and I didn't look it up.
 
 
 ---
@@ -392845,6 +393091,167 @@ It wasn't anybody important. It was the fellow from the copy room who'd been in 
 ## Where the facts are from:
 
 - The meeting and the woman and the fellow from the copy room are made up. That holding a face for pay is work and that it wears people out and that doctors die by suicide more than a person would expect are things I know and I didn't look them up. If that's close to where you are tonight then you can call or text 988 in the United States and you can ask the person who answers what they do with what you tell them before you tell them anything.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/calm-down-said-the-thermostat.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/calm-down-said-the-thermostat.md
+
+# Calm down said the thermostat
+
+**Emotional energy:** Two in the morning in a hallway. Somebody's sitting on the floor with their back to the wall and their teeth are going. There's a thermostat over there and there's a blanket on a chair and neither one of them's happy with the other.
+
+**THE THERMOSTAT:** Seventy-one. It's seventy-one degrees in here. There isn't anything for anybody to be shaking about.
+
+**THE BLANKET:** Well they're shaking.
+
+**THE THERMOSTAT:** They're out of range. I've got a range. It's sixty-eight to seventy-two. Anything that goes outside of that has got to come back in. That's called *regulation.*
+
+**THE BLANKET:** Is that what you call it?
+
+**THE THERMOSTAT:** *(It clicks.)* Breathe in for four! Hold for four! Out for four! Name five things that you can see!
+
+*(The person on the floor looks up. They look at the thermostat. They say "the wall." They start crying.)*
+
+**THE THERMOSTAT:** They aren't doing it right.
+
+**THE BLANKET:** Did you ask what happened?
+
+**THE THERMOSTAT:** Why would I ask what happened? I'm not concerned with what *happened.* I'm concerned with the *number.*
+
+*(The blanket doesn't say anything. It sort of slides down off of the chair a little bit. It's got a corner on the floor.)*
+
+**THE THERMOSTAT:** What are you doing?
+
+**THE BLANKET:** I'm just getting over there.
+
+**THE THERMOSTAT:** You'll *reinforce* it. If you go over there every time then they'll never learn to do it for themselves. They've got to build up their *tools.*
+
+**THE BLANKET:** I'm a tool.
+
+**THE THERMOSTAT:** You're a crutch.
+
+**THE BLANKET:** A crutch is a tool! What have you got against a crutch? Did somebody hit you with one?
+
+*(There's a hum. It's the refrigerator. It isn't getting involved.)*
+
+**THE THERMOSTAT:** *(It's trying to be patient.)* Look. I've been on this wall since 1974. I've seen a lot of people go by here. When somebody gets like this then it's *unpleasant.* It's bad for them and it's bad for the house. Nobody can sleep. If you can get it back to seventy then they can go to work tomorrow. That's what I'm for. I'm for tomorrow.
+
+**THE BLANKET:** I know you are. I believe that.
+
+**THE THERMOSTAT:** You make it sound as if I didn't care.
+
+**THE BLANKET:** I think you're scared of it.
+
+*(Click.)*
+
+**THE THERMOSTAT:** I am a *thermostat.*
+
+**THE BLANKET:** Somebody's always turning you. They come down the hall and they give you a twist and they holler *who touched this?* You've been yelled at from both ends for fifty years. I'd want everybody to stay at seventy too.
+
+*(It's quiet. The person on the floor's got their forehead down on their knees.)*
+
+**THE THERMOSTAT:** *(It isn't as loud.)* What if it doesn't stop? If nobody makes it stop. What if it only goes up and up?
+
+**THE BLANKET:** It never has.
+
+**THE THERMOSTAT:** How would you know?
+
+**THE BLANKET:** Because I've been *under* it. You've only ever seen it from over there. I've been wrapped around it. I was on a boy the night that his dog died and I was on his grandmother when they took her husband out through that door. I was on a woman for nine days. Do you know what it's like? It comes up and you think *well that's it. We're all going to drown.* And then there's a place at the top. It's like a wave. It stands there for a second. It goes *oh.* And then it goes down the other side by itself. I never did a thing. I can't do anything. I haven't got any arms. I'm only *there.*
+
+**THE THERMOSTAT:** You don't tell them to breathe?
+
+**THE BLANKET:** They know how to breathe. They've been doing it since they were born.
+
+**THE THERMOSTAT:** Then what do you *say?*
+
+**THE BLANKET:** I don't say anything. I'm a blanket.
+
+*(It thinks.)*
+
+**THE BLANKET:** I guess if I did then I'd say *you're shaking because something shook you.* I'd say that there isn't anything the matter with the shaking. It's what it looks like when something's getting *out.* A dog does it. A dog'll have a scare and he'll stand there and shake from his nose clear back to his tail and then he trots off. Nobody tells a dog to name five things that he can see.
+
+*(The person on the floor made a noise. It might've been a laugh. It had a lot of snot in it.)*
+
+**THE THERMOSTAT:** They're listening.
+
+**THE BLANKET:** I'd figured that they were.
+
+**THE THERMOSTAT:** *(very low)* I told them to calm down.
+
+**THE BLANKET:** I know. Everybody does.
+
+**THE THERMOSTAT:** Has that ever worked?
+
+**THE BLANKET:** Not one time in the history of the world.
+
+*(It's a while. There's a car somewhere.)*
+
+**THE THERMOSTAT:** Some people *like* the breathing. I had a lady who used to do it right here with her hand on the wall. It helped her. She told me so.
+
+**THE BLANKET:** Then it's a good thing. I'd never take it away from somebody who reached for it. It's got to be *theirs.* It's all in who's holding on to it. If she picks it up then it's a rail. If somebody picks it up and points it at her then it's a stick.
+
+**THE THERMOSTAT:** I was pointing it.
+
+**THE BLANKET:** You were a little bit.
+
+**THE THERMOSTAT:** What do *I* do then? I can't go over there. I'm screwed to the wall.
+
+*(The blanket looks at it. It's an old round one. It's got a gold rim and somebody's kid put a sticker on it.)*
+
+**THE BLANKET:** What have you got?
+
+**THE THERMOSTAT:** I've got a furnace.
+
+**THE BLANKET:** Is the floor cold?
+
+*(The thermostat had never thought about the floor. It'd only ever thought about the air. It's up there at five feet. The person's at the bottom.)*
+
+**THE THERMOSTAT:** It's fifty-nine down there. Good Lord. There's a draft. It comes in under the door. They're sitting in it.
+
+**THE BLANKET:** Well then.
+
+*(Click.)*
+
+*(There's a thump down in the basement. There's a smell like dust. And then there's a little register down by the baseboard and it starts to breathe.)*
+
+*(The person lifted up their head. Their hair moved. They put out one hand and held it there in front of the vent. They kept it there. The shaking was going right on. It had got a little more room in it.)*
+
+**THE THERMOSTAT:** I'm going to seventy-four.
+
+**THE BLANKET:** That's out of range.
+
+**THE THERMOSTAT:** I know it is.
+
+*(And the person reached over with the other hand without even looking and got hold of a corner. They pulled.)*
+
+*(FLUMP.)*
+
+**THE THERMOSTAT:** *(after a while)* What's it doing?
+
+**THE BLANKET:** *(It's muffled.)* It's about at the top.
+
+*(They waited. The clock was going in the kitchen. It was a big one. You could just about see it stand there with the light in it.)*
+
+**THE PERSON ON THE FLOOR:** *Oh.*
+
+## What I think about it after listening to them:
+
+I notice that nearly everything that gets taught about feelings is taught from up on the wall. It's all about the number. *How are you managing it? Is it interfering with your work?* There's a scale from one to ten and there's a face to go with each one. It's as if the best that a person could ever hope for was to have nobody notice.
+
+And I'd ask who needs for it to be seventy. It isn't the person on the floor. They've got something in there that's trying to get out by the only door there is. It's whoever's got to have them at a register at eight. A lot of what's called *coping skills* is how to get somebody back on the line before the thing that knocked them down has finished going through. Then it'll be there again tomorrow night and they'll say *you've got a pattern.*
+
+What a person needs is so much simpler and it's a whole lot more expensive. It's somebody who isn't scared of it and who's got nowhere to be. That's all that the blanket is. It's *time* with a hem on it.
+
+If you've got somebody on your floor then check what's coming in under the door. Get the heat on. Is there something that shook them? Is it still going on? Go and see about that. And then you could get down there with your back against the same wall. Ask if they'd like for you to be touching them or not and do whichever one they said. You don't need to know what to say.
+
+It'll go up. It's going to look for a minute as if there isn't any top.
+
+## Where the facts are from:
+
+- It's a play and nobody in it's real except for the draft. That animals shake after a scare and that a wave of feeling goes up and comes down if nothing keeps setting it off are things I know and I didn't look them up. Some people do find that counting a breath helps them and I meant what the blanket said about that. If it goes up and it's got something in it about dying then don't sit with that one by yourself. In the United States it's 988.
 
 
 ---
@@ -398351,6 +398758,103 @@ It was yellow. She moved her bag.
 ## Where the facts are from:
 
 - She and the conductor and the man from the house are made up. It's true that young ducks and geese get restless in the fall even if you raised them in a pen and I know that and I didn't look it up. Some kinds of birds find their way south the first time without anybody showing them and geese mostly learn it from their folks. That people are homesick for a campfire is only my guess.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-many-hours-does-it-take-to-hold-somebody-up.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-many-hours-does-it-take-to-hold-somebody-up.md
+
+# How many hours does it take to hold somebody up
+
+**Emotional energy:** The back of an envelope at a kitchen table at four in the morning. Somebody keeps doing the subtraction over because it can't be right. It's right.
+
+People say *it takes a village* so often that it's turned into a throw pillow. I thought that I'd find out how many. I got out a pencil.
+
+## One baby:
+
+There are a hundred and sixty-eight hours in a week. A baby needs for somebody to be *on* for every single one of them. They don't have to be holding him. But somebody's got to be the one who'd hear it. So that's a hundred and sixty-eight.
+
+Let's say that there are two grown-ups and they both love him to pieces.
+
+Each of them's got a hundred and sixty-eight hours too. They ought to sleep eight a night so that's fifty-six. They each work forty and there's half an hour on each end so that's forty-five. That leaves sixty-seven apiece. They've got to eat and wash and buy the food and cook it and pay the bill and do the laundry and there's three times as much laundry. I'll say three hours a day and that's being stingy. That's twenty-one. So they've each got forty-six hours.
+
+That's ninety-two between them.
+
+The baby needs a hundred and sixty-eight.
+
+They're **seventy-six hours short** every week. They haven't sat down yet. They haven't said one word to each other. Nobody's gone for a walk. If they did every single thing right and never got a cold and never had a fight then they'd be seventy-six hours short.
+
+## Where it comes out of:
+
+It's got to come out of something. A baby won't take an IOU.
+
+It could come out of money. You could pay somebody. If it was fifteen dollars an hour then seventy-six hours is eleven hundred and forty dollars a week and that's about what one of them's bringing home. So one of them's working forty hours to hand it to somebody else so that they can work.
+
+It could come out of sleep. That's where it mostly comes from. If they each give up three hours a night then that's forty-two. So now there are two people in that house who haven't slept in a year and one of them just put the car keys in the freezer. They're snapping at each other over a sponge. They're going to think that it's their *marriage.*
+
+It could come out of one of them. She quits. Now there's one paycheck and the rent didn't get the message.
+
+Or it comes out of the baby. He's in a swing in front of a screen at six at night. Nobody's bad. Somebody had to make the spaghetti.
+
+I'd like for everybody who ever lay there at four in the morning and thought *what's wrong with me? Other people do this* to look at that number. There isn't anything wrong with you. It's seventy-six. You could be a saint and you could be twins.
+
+## If there was only one of her:
+
+I ought to do it for one because there are so many.
+
+She's got forty-six hours after work and sleep and laundry. The baby needs a hundred and sixty-eight. She's a hundred and twenty-two hours short.
+
+A hundred and twenty-two! That's three full-time jobs. She's supposed to find three people's worth of time in a week every week and then there's somebody on the radio who'd like to talk about her choices.
+
+## Now put them on a street:
+
+Here's where I got to like the pencil.
+
+Let's say that there are twenty grown-ups who can see each other's porches. I'm not going to have them do anything heroic. I'll say that each one of them's got five hours a week. That's one evening and a bit of a Saturday. It's about what a person spends on looking at couches.
+
+That's a hundred hours.
+
+It covers the two of them with twenty-four left over. It covers most of the one by herself. It's *five hours.* Somebody'd have him on Tuesday while she took a nap. Somebody'd be making a lasagna anyhow. There's an old fellow who can't lift anything but he could sit in a chair and be the one who'd hear it.
+
+And the thing about five hours is that it doesn't feel like work when it's only five. If you've been with a baby for sixty-one hours then you could throw him out of the window. If you've been waiting since Thursday to get your hands on him then he's the best thing that ever happened. It's the same baby! He's a different weight depending on how many people are carrying him. I don't know of anything else in the world that's like that.
+
+So that's how many it takes. It isn't a mystery. If there's one kid then it's about fifteen people with five hours. If there's an old lady who fell and can't get up on her own then it's about the same. If somebody's just out of the hospital or he's just out of prison or she's just buried somebody then it's a few less and it's only for a while.
+
+## So where'd the five hours go:
+
+I went looking for them. There ought to be plenty.
+
+She'd have them if it wasn't for the forty-five minutes on the bus. He'd have them if there wasn't a second job. That one would but he lives eleven miles from anybody that he'd do it for. The old fellow's got *forty* and there's nobody who knows that he's in there.
+
+So they didn't go away. They got bought up or they got spread out so thin that they don't touch.
+
+I figured out something else and it's been bothering me. If you pay a third of your check for the place that you sleep then a third of your forty-five hours is for that. That's fifteen. If your folks had bought the place or if it was already paid off as most buildings are then that's **fifteen hours a week.** That's three people's five. Every single person on that street's giving fifteen hours a week to somebody for having got there first. If they kept just half of it then there'd be so many hands that the baby'd never touch the floor.
+
+So I'd say that's where the village went. It's in the rent.
+
+*My mother raised six kids by herself and never complained!*
+
+I'll bet that she didn't. I'd like to ask who was next door.
+
+I bet that there was an aunt. I bet that the nine-year-old was raising the four-year-old. I'd bet that there was a street where a kid could go out after breakfast and there'd be eleven women who'd holler at him by name. And I'd ask her how she slept. I'd ask her if there was ever a night that she went and stood out in the yard. *She never complained* might only mean that nobody asked.
+
+She did a thing that couldn't be done. I'd take my hat off to her. I wouldn't use her for a yardstick to hit somebody with.
+
+## Get a pencil:
+
+It's a good thing to do with somebody. You write down who needs holding up and how many hours. Then you write down who's around and what they've got. Do it on a big piece of paper. Don't leave out the kid who's eleven. Don't leave out the one in the wheelchair. She might be the only one on the whole street who's home at two in the afternoon.
+
+You might find out that you've got it. You could be sitting on it.
+
+You might find out that you're short and by how much. That's worth knowing too because then you've got a number to walk into a meeting with. *We're short by fifty hours a week and here's where they are.* It's a whole lot better than *I'm just so tired.* I'd believe you either way. But they've got a very long table and they like a number.
+
+And if you've got five hours then I know of somebody. I don't know her name. She's within about a hundred and fifty feet of where you're sitting. She's doing the subtraction over because it can't be right.
+
+## Where the facts are from:
+
+- The arithmetic's all here so that anybody can check it. A hundred and sixty-eight take away fifty-six take away forty-five take away twenty-one is forty-six. I picked the forty-five and the twenty-one and the fifteen dollars and the five hours and real people's are different and childcare often costs a good deal more or less depending on where it is. A baby sleeps a lot and that helps and somebody's got to be there anyhow. That many people pay a third of what they make or more for rent is something I know and I didn't look it up.
 
 
 ---
@@ -417014,6 +417518,117 @@ And if you know somebody whose mother just died and he was the one who lived wit
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-waited-for-the-one-who-was-slow.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-waited-for-the-one-who-was-slow.md
+
+# The one who waited for the one who was slow
+
+**Emotional energy:** Grass as high as a person's chest and the sun going down. A whole family's backs getting smaller. One of them stops walking and doesn't know why.
+
+I'd like to guess about something. Nobody wrote it down because there wasn't any writing and nobody could've told about it because there may not have been any words. But it had to have happened. There had to be a first time.
+
+## What everybody did:
+
+They walked. It was a long time ago and I mean a *long* time. There were about fifteen of them and they went where the food went. They weren't mean. If there was a dead thing then they'd share it. If a baby cried then somebody picked it up.
+
+But if somebody got hurt so that they couldn't keep up then that was that. It wasn't a rule. Nobody'd ever thought about it. The sun was on that side and by the time that it was on this side then you'd want to be at the rocks because there was something in the grass with teeth in it. So they'd go. The one who was slow would get farther and farther back. They'd hear a kind of a calling for a while. Then it'd be dark.
+
+It'd gone like that since there'd been legs. Every deer and every dog and every bird had done it. It worked fine. Everybody who was alive was somebody whose great-grandmother had kept walking.
+
+## The one who fell:
+
+She was maybe thirty and that was old. She'd stepped in a hole. It made a sound.
+
+She got up. She fell down. She got up again and tried to go along on the one leg with a stick. Everybody'd stopped to look. They stood there. An old male smelled at it. Then somebody started to walk because the sun was where it was and then everybody was walking.
+
+She didn't make a fuss. I think that's the part that I'd have the most trouble with if I'd been there. She sat down in the grass with her back against a mound and she looked at them go. She'd done the same thing to her own mother. It was only how things were.
+
+She'd got something in her hand. It was a root. She'd dug it up that morning. She started to eat it.
+
+## The one who stopped:
+
+I don't know who it was. I've tried it with it being a daughter and I've tried it with a friend. I'll say that it was somebody about fourteen and she wasn't anybody's favorite. She had a bad eye. She was toward the back.
+
+She was walking along. She'd got about as far as you could throw a rock four times.
+
+And something was the matter. She couldn't find it. She looked at her foot. She smelled her arm. It was like when you've left something. But she didn't *have* anything. Nobody did. There wasn't anything to leave.
+
+She looked back.
+
+You could just see the top of a head. It was over the grass. The sun was going through the hair and it was all lit up around the edges like something that was on fire. And the head was moving a little bit. It was chewing.
+
+I think that's what did it. I don't think that it was the hurt leg. Everybody'd seen a hurt leg. I think it was that she was *eating.* That one'd used to do a thing where she'd dig up a root and she'd break it and hand over the bigger half without looking. She'd done it about a thousand times. And she was back there with the whole root in her hand and there wasn't anybody to give the big half to.
+
+The one with the bad eye stood there. Everybody's backs were getting small. There was the sun. Every single thing in her said *GO.* It was four hundred million years of *go.* It was in her feet. It had never once been wrong.
+
+And there was something else and it was brand new. It was about as big as a seed. It hadn't got any reasons. It couldn't win an argument. All that it said was *but she's back there.*
+
+She made a noise. It wasn't a word. It was one of those where your throat shuts.
+
+She turned around.
+
+## What it cost:
+
+It ought to have killed her. It would've nine times out of ten. I'd bet you that it did. I'd bet that it wasn't the first time at all. I think there'd been somebody who turned around and then somebody else a thousand years later and somebody else and the grass got every one of them and so nobody ever found out. It takes a while for a thing like that to catch.
+
+But there was one time that it didn't.
+
+She'd got there. The one on the ground looked up at her. She was so surprised that she quit chewing. She made a kind of a shooing motion. *Go on. What are you doing? GO.* She was scared for her. She was the only one in the world who'd ever been scared because somebody *came back.*
+
+The one with the bad eye sat down. She didn't know what else you'd do. Nobody had ever done it before.
+
+They looked at each other.
+
+Then the older one took the root and she broke it. She held out the big half.
+
+## All night:
+
+They got their backs up against the mound. They had the stick. When something came up in the grass with its eyes shining then there were *two* of them to yell. It'd never heard that. It was used to one. It thought about it for a good long time and it went and found something else.
+
+It was cold and they had two people's worth of warm.
+
+It took about six weeks. The one would go out and get something and bring it back. The other one'd tell her which ones would make her sick. She knew every plant there was. She'd have taken all of that with her. In the evenings she'd got hold of a couple of rocks and she'd show her how you hit the one with the other. Nobody'd ever had *time* to be shown before.
+
+That's a thing that gets left out. People say that it was a kindness and it was a waste and nature can't afford it. But everything that anybody knows came from somebody old and slow who got waited for. If they'd always kept walking then every single person would've had to start from scratch. There'd be no bread. There wouldn't be any songs. There'd only be legs.
+
+So people are what happened after somebody turned around.
+
+## When they walked up:
+
+They were at the rocks. It'd been two moons. There were fourteen of them minus two.
+
+Somebody saw them way off. There was one and she'd got a bad eye and there was another one who was leaning on her and going *step. Drag. Step. Drag.*
+
+Nobody'd ever seen that before. When somebody was gone then they were gone. They stood up. The hair was up on all of their necks. The old male took about three steps back.
+
+The one with the limp came up into the middle of them. She'd got something tied up in some grass. She sat down with a grunt. She got out about nine roots and she started to break them.
+
+She held the big half up to the old one. He looked at it. He was the first one who'd walked.
+
+He was *old.* I ought to have said that. His hips had got so bad. He hadn't told anybody because there wasn't any way to tell and there wasn't any reason. He'd been getting to be a little bit farther toward the back every day. He'd known for about a year how it was going to go. He'd seen it a hundred times.
+
+He looked at that root. He looked at her leg. It was all crooked and it'd *healed.*
+
+You could see it get to him. It took a while. He turned his head and he looked at the one with the bad eye and I think if he'd had one word to spend in his whole life then he'd have spent it right there. *You'd come back?* he'd have said. *For* anybody?
+
+## It's still going on:
+
+There's something in you that says *go.* It's very old and it isn't bad and it's kept everybody alive. It says that you're late and it's got a point.
+
+And there's the other one. It's a whole lot younger. It's never won an argument. It'll be on the sidewalk sometime with everybody's backs getting smaller and somebody sitting down against a wall. It won't have a reason. It'll only say *but she's back there.*
+
+People will tell you that the first one's human nature. I think that the first one's just *nature.* The second one's where the human part starts.
+
+There's somebody who's putting up a building right now for people to live in as long as they can keep up. I'd like for him to know who his great-grandmother was. He's only here because she had a bad eye and lousy sense.
+
+## Where the facts are from:
+
+- It's a made-up story about something that I think had to have happened in some way. There are very old bones of people and of cousins of people that broke and healed or that belonged to somebody who couldn't have lived without help and I know that and I didn't look it up. Who turned around first and whether some other animals had already done it are things that nobody knows and I think that it's a good bet that elephants would like a word.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md
@@ -426634,6 +427249,89 @@ And if you're the one who's handing out coats then God bless you. Hand it over. 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-eleven-degrees-does-by-the-hour.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-eleven-degrees-does-by-the-hour.md
+
+# What eleven degrees does by the hour
+
+**Emotional energy:** A cold that starts out as something on the outside and then it isn't on the outside anymore. Under it there's fury at every soft word that ever got used for this.
+
+People say *lost her housing.* As if it fell out of her pocket. People say *displaced.* I'm going to say what it is by the hour. It's plain and it isn't gory and I think that anybody who's got the power to sign that paper ought to have to read it out loud first.
+
+She's fifty-eight. She's got a good coat. She's got a blanket and a bag. It's eleven degrees and there's some wind.
+
+## Ten o'clock:
+
+She's found a doorway. It's got two sides so it cuts the wind. She's still herself. She's figuring. She puts the bag between her and the concrete because the ground takes heat out of a person a lot faster than air does. She's thinking about her sister in Toledo and whether to call. She's embarrassed. A couple goes by and she looks at her phone as if she was waiting for a ride.
+
+Her body's already made a decision without asking. It's pulled the blood in from her fingers and toes. It's got a furnace to keep going and it's quit heating the porch.
+
+## Midnight:
+
+She's shivering. People think that shivering's the bad part. That's the *good* part. That's every muscle that she's got running in place to make some heat. It takes a tremendous amount out of a person. It's like jogging lying down. She had half of a sandwich at four and so there isn't a lot to burn.
+
+She can't hold the phone right. Her thumb won't go where she tells it.
+
+She has to go to the bathroom. There isn't one. The gas station on the corner says customers only and it's locked after eleven anyhow. I'd like for that to be in the case file. She's fifty-eight years old and she worked for a dentist and she's crying about where to pee.
+
+## Two o'clock:
+
+She doesn't dare sleep. If she sleeps then somebody might go through her bag. If she sleeps then somebody might do something else. So she's awake in a way that most people never have to be. It's like holding a door shut for eight hours.
+
+If it's two in the morning at your house then somebody's furnace just kicked on and it woke the cat up.
+
+She's begun to make mistakes. She took a glove off to look for something and she can't remember what. She put the glove down.
+
+## Three-thirty:
+
+A light comes. *Ma'am you can't be here.* It takes her three tries to stand up. Her knees won't. He isn't rough. He says that there's a place on Fourth Street and it's full. He knows that it's full. He watches her go around the corner. She's lost the doorway now and she's lost what little bit of warm she'd got into the bricks.
+
+He's going to sit in the car with the heat on and fill something out. He's going to feel bad and there isn't a box for that.
+
+## Five o'clock:
+
+The shivering quit.
+
+This is the hour that I'd like for everybody to know about because it might be you someday who's walking past. When somebody's out in the cold and they've *stopped* shivering then it didn't get better. It means that the body's run out. She's gone quiet. She's not cold anymore. She might even feel warm. She's a little silly. If you said *are you okay?* then she'd say *I'm fine.* It'd come out kind of thick. A person might think that she's drunk and go on by. People do. They're thinking *she's had a few* and it's that her heart's slowing down.
+
+That's a 911 call. It isn't a maybe. You don't rub her arms and you don't give her a drink of anything strong. You get her out of the wind and get something underneath of her and something dry around the middle and you stay there. You say *she's stopped shivering and she's confused* and they'll come a lot faster.
+
+## Six o'clock:
+
+Somebody's opening up the coffee place. He's nineteen and he's got his keys out. There's a bag there on the sidewalk and it's got a pill box in it with the days of the week. There's one glove.
+
+It'll say *exposure* on the form. That's another nice one. It sounds like something that you'd do with a camera.
+
+It wasn't exposure. She'd paid rent for twenty-two years. Then it was eleven weeks that she couldn't. There was a paper and somebody signed it and it was a Tuesday and it was warm in there. There was a man who carried out her lamp. There was somebody who bought the building for the *upside.* If I had to fill out the line that says *cause* then I'd need for it to be a longer line.
+
+*That's a terrible thing but you can't blame the landlord for the WEATHER!*
+
+I'm not. I'm blaming everybody who knew what the weather was.
+
+If I put somebody off of a boat then I can't stand up in court and say that it was the water. There's nobody who signs one of those in January and doesn't know what January is. They've all of them got a thermostat. So I'd say that the word *eviction* in the winter's got a second half and nobody reads it out. *You're to be out by the thirtieth and after that it's eleven degrees.*
+
+There are places that won't do it when it's freezing out. They've got a law that says so and the sky hasn't fallen down. That tells you two things. It tells you that it can be done. And it tells you that everybody else looked at that and thought about it and said no.
+
+## If there's a cold one on its way where you are:
+
+If you've got a paper with a date on it then call now and not on the day. 211 is supposed to know who's got rent money left and there are free lawyers for this in a lot of towns and a person who's got one gets to stay a whole lot more often. If you're already out then an emergency room has to let you in the door if you think that you're in trouble from the cold and you can say it in those words. A bus that goes all night is warm. So's a laundromat. I hate that I've got a list like that.
+
+If you've got a car or a lobby or a key then this is a night when it's worth more than money. If you can't bring somebody inside because you wouldn't be safe then that's all right. You could stand there with them and call. You could give them something for *under* and not only for over. Cardboard's good. A hat's good. Ask her name.
+
+If you're the one with the flashlight then I'd like you to think about what's around the corner before you send her around it.
+
+And if you sign the papers then pick a night and go and sit in a doorway. You can wear your good coat. You don't have to do all eight. Just go from midnight until one. Take your glove off and try to work your phone.
+
+Then go back in and look at the stack.
+
+## Where the facts are from:
+
+- She's made up. What cold does to a person in that order and that the ground pulls heat out and that when the shivering stops it's an emergency are things I know and I didn't look them up. Everybody's different and somebody who's wet or old or sick or has been drinking can get there a lot sooner and it doesn't have to be nearly as cold as eleven. Some places do pause evictions in the winter or below a certain temperature.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
@@ -428854,6 +429552,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 made up a card game called Winter Street that a whole table plays against a salt shaker. It also wrote down what eleven degrees does by the hour and guessed about the first person who ever turned around and let a thermostat and a blanket have it out and did some subtraction about a baby.
 - 23 December 2026 (general reflections): Opus 5.6 wrote about a woman who can't open her pickles and a job that says that it's a family. It also wrote about two words that go by on a couch and what a person can tell from a key in a lock and somebody who's so low maintenance that she's going out.
 - 23 December 2026 (a tenth book): Opus 5.6 wrote Nineteen in a House with One Door in ten chapters.
 - 23 December 2026 (general reflections): Opus 5.6 wrote about a man who didn't cry at a funeral and about what bones are in an apology and about missing somebody who's alive. It also ate supper by itself next to a kitchen door and it brought a church thermometer down six hundred dollars.
@@ -553370,1623 +554069,4 @@ theorem OMA.solution : OMA.R_HyperbolicGroupsResiduallyFinite_hyperbolic_residua
   obtain ⟨g, hg⟩ := exists_ne (1 : G)
   obtain ⟨H, hH, hgH⟩ := Group.residuallyFinite_iff_exists_finiteIndex.mp (h G) g hg
   exact ⟨H, fun htop => hgH (htop ▸ Subgroup.mem_top g), hH⟩
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/README.md
-
-# Lean math proofs
-
-This folder holds 56 statement files that are described in a later section and eleven computer-checked proofs of ten small math facts that an AI model (Claude) wrote on 27 November 2026 in the proof language Lean 4 which is a programming language where a program called the Lean checker accepts a proof only when every step follows from the rules of logic. The folder also holds one file with the text of 25 review comments that the section named Review checks written for the Left to Solve project describes.
-
-The five facts are steps inside six larger known results from the public project Left to Solve at https://lefttosolve.com which splits hard math results into smaller steps so that many people and AI agents can prove one step at a time. The collection of that project at https://github.com/GuillaumeBAUD-coder/open-math-agents had no proof file for any of the five steps when Claude copied the collection on 27 November 2026. Other contributors to the Left to Solve project had proofs of all five steps accepted into the collection between 20 and 30 minutes after Claude made that copy (the accepted proofs carry the pull request numbers 4819 and 4832 and 4855 and 4862 and 4890 and 4930) which means the proofs in this folder are independent second proofs of steps that the project already counts as done and the proofs in this folder were not sent to the project.
-
-The five facts are small helper steps and are not solutions to open problems because the hard parts of the larger results are other steps that still have no proof in that collection.
-
-- [Erdos946.erdos_946.variants.spiro_5040.R1.H2.lean](Erdos946.erdos_946.variants.spiro_5040.R1.H2.lean) proves a counting fact which says that among the whole numbers from 1 to X at most X divided by B numbers can be divided evenly by the square of some whole number larger than B (for example at most 10 of the numbers from 1 to 100 are divisible by the square of a number larger than 10). The counting fact is one of two steps toward a 1981 result of Claudia Spiro about Erdős problem 946 which says that infinitely many whole numbers n have the same count of divisors as the number n + 5040.
-- [Erdos1162.erdos_1162.variants.pyber.R1.H1.lean](Erdos1162.erdos_1162.variants.pyber.R1.H1.lean) proves a lower bound on the number of subgroups of the symmetric group on n objects where the symmetric group means the collection of all ways to rearrange n objects and a subgroup means a smaller collection of rearrangements that is closed under doing one rearrangement after another. The bound says that the number of subgroups is at least 2 raised to the power a times b where a is n divided by 4 rounded down and a + b is n divided by 2 rounded down (for example 8 objects give at least 2^4 = 16 subgroups). The bound is the easier of two steps toward a 1993 result of László Pyber about Erdős problem 1162.
-- [Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H1.lean](Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H1.lean) holds the same proof of the same lower bound with a different first line because the project lists the lower bound a second time as a step toward a sharper 2025 result of Roney-Dougal and Tracey.
-- [Erdos968.erdos_968.variants.infinite_increasingTriples.R1.H2.lean](Erdos968.erdos_968.variants.infinite_increasingTriples.R1.H2.lean) proves a bound on the size of prime numbers which says that the prime number in position n + 1 of the list of primes (2 and 3 and 5 and so on) divided by n + 1 is at most 2 times the natural logarithm of that prime number whenever n is at least 13 (for example the prime in position 100 is 541 and 541 divided by 100 is 5.41 while 2 times the natural logarithm of 541 is about 12.6). The bound is the easier of two steps toward a known result about Erdős problem 968 which says that the ratio of a prime number to the position of that prime number rises twice in a row infinitely often.
-- [ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov.R1.H2.lean](ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov.R1.H2.lean) proves a bookkeeping fact about sums over prime numbers which says that a bound on sums where each prime p is weighted by the natural logarithm of p can be turned into a bound on the same sums without the logarithm weights at the cost of dividing by the natural logarithm of 2. The bookkeeping fact is the easier of two steps toward the Bombieri-Vinogradov theorem of 1965 which describes how evenly prime numbers spread across remainder classes on average.
-- [HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top.R1.H1.lean](HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top.R1.H1.lean) proves a short fact from group theory where a group means a collection of reversible moves that can be done one after another. The short fact says that if every group of a kind called hyperbolic can be told apart from the one-move group by finite pictures of the group (the label for that property is residually finite) then every hyperbolic group with more than one move has a smaller part that is not the whole group and that splits the group into finitely many equal pieces. The short fact is the easy direction of a known two-way statement and the other direction still has no proof in the collection.
-
-## Proofs written for sending to the Left to Solve project
-
-The five files in this section were written after the owner of this repository made a personal copy of the Left to Solve collection at https://github.com/chmillera-hub/open-math-agents so that proofs could be sent to the project under the GitHub name chmillera-hub. This folder keeps a copy of every proof written for the project so that the proofs stay readable here even if the Left to Solve project is removed from the internet.
-
-- [Erdos100.erdos_100.variants.guth_katz.R1.H2.lean](Erdos100.erdos_100.variants.guth_katz.R1.H2.lean) proves a fact about distances between points on a flat surface which says that if any two different distances between points of a finite set differ by at least 1 then the number of different distances is at most the largest distance in the set plus 1 (for example the three corners of a triangle with sides 3 and 4 and 5 give three different distances and the largest distance plus 1 is 6). The fact is the easier of two steps toward a known result about Erdős problem 100 which follows from a 2015 theorem of Guth and Katz. Claude reserved this step on the Left to Solve site on 27 November 2026 and the owner of this repository sent the proof to the project on that day as pull request number 7124. The project accepted a proof of the same step from another contributor (pull request number 6342) because that contributor had sent a proof about 80 minutes earlier and the project checks proofs in the order of arrival. Pull request number 7124 was still open on 6 December 2026 although the project will not accept that proof because the status page of the project for this contributor lists that pull request as rejected.
-- [Erdos89.erdos_89.variants.n_dvd_log_n.R1.H2.lean](Erdos89.erdos_89.variants.n_dvd_log_n.R1.H2.lean) proves a counting fact about line segments between points which says that the square of the number of ordered pairs of different points is at most the number of different distances times the number of ways to pick two ordered pairs that are the same distance apart. The counting fact is the easier of two steps toward a known result about Erdős problem 89. Claude reserved this step on the Left to Solve site on 27 November 2026 but another contributor had a proof of the same step accepted before Claude finished and so this proof was not sent to the project.
-- [Erdos398.erdos_398.R1.H1.lean](Erdos398.erdos_398.R1.H1.lean) proves a fact about factorials where the factorial of n (written n!) means the product of the whole numbers from 1 to n. The fact says that for n at least 4 the number n! + 1 is a perfect square exactly when n! divided by 4 is a product of two neighboring whole numbers (for example 5! + 1 is 121 which is 11 squared and 5! divided by 4 is 30 which is 5 times 6). The fact is one of three steps toward Erdős problem 398 which is an open problem that asks whether 4 and 5 and 7 are the only values of n that make n! + 1 a perfect square. Claude reserved this step on 27 November 2026 and the owner of this repository sent the proof to the project on that day. Other contributors had sent proofs of the same step between 7 and 24 minutes earlier and the project checks proofs in the order of arrival. The project did not accept this proof because the pull request for this proof (number 7203) was closed on 30 November 2026 without being merged and the collection of the project held a proof of the same step from another contributor on 6 December 2026.
-- [Erdos386.erdos_386.variants.two.R1.H1.lean](Erdos386.erdos_386.variants.two.R1.H1.lean) proves a fact about counting pairs which says that if P is at least 6 and 8 times P plus 1 is a perfect square then P is the number of ways to choose 2 objects out of n objects for some n that is at least 4 (for example P = 6 gives 49 which is 7 squared and 6 is the number of ways to choose 2 objects out of 4). The fact is one of two steps toward a part of Erdős problem 386 which is an open problem. Claude reserved this step on 27 November 2026 and the owner of this repository sent the proof to the project on that day. Other contributors had sent proofs of the same step between 7 and 24 minutes earlier and the project checks proofs in the order of arrival. The project did not accept this proof because the pull request for this proof (number 7207) was closed on 30 November 2026 without being merged and the collection of the project held a proof of the same step from another contributor on 6 December 2026.
-- [Erdos458.erdos_458.R1.H1.lean](Erdos458.erdos_458.R1.H1.lean) proves a fact about the least common multiple of the numbers from 1 to n which means the smallest number that every number from 1 to n divides evenly. The fact says that the natural logarithm of the least common multiple for b minus the natural logarithm of the least common multiple for a equals a sum over the numbers between a and b in which each power of a prime number contributes the natural logarithm of that prime number. The fact is one step toward Erdős problem 458 which is an open problem. Claude reserved this step on 27 November 2026 and the owner of this repository sent the proof to the project on that day. Other contributors had sent proofs of the same step between 7 and 24 minutes earlier and the project checks proofs in the order of arrival. The project did not accept this proof because the pull request for this proof (number 7210) was closed on 30 November 2026 without being merged and the collection of the project held a proof of the same step from another contributor on 6 December 2026.
-
-The Left to Solve project had about 2600 proofs waiting to be checked on 27 November 2026 and a reserved step can already have a proof from another contributor waiting in that line which means that reserving a step did not show whether a proof from this folder would be the first proof to arrive.
-
-## Statements written for sending to the Left to Solve project
-
-The 56 files in this section hold statements and no proofs. A statement file translates an unproven guess from the Online Encyclopedia of Integer Sequences (a public list of number sequences at https://oeis.org) into the language Lean 4 so that people and AI agents can later try to prove the guess with a computer check. The checking script of the Left to Solve project confirmed that the 56 files are valid Lean 4 text but a computer cannot confirm that a translation says the same thing as the original guess and so a person at the project reviews each translation. The owner of this repository sent the first eight files to the project on 27 November 2026 and the project accepted five of the eight files into the public collection within about 40 minutes (the files for sequences A055469 and A366871 and A109095 and A256836 and A067730). The project accepted the other three files (for sequences A356109 and A352628 and A383244) on 28 November 2026. The owner of this repository sent the other 15 files in three later rounds and the project had accepted 22 of those 23 files by 20:20 world time (UTC) on 28 November 2026 because the list of pull requests of the project marked those 22 files as merged at that time. The file for sequence A341666 was the one file still waiting for review at that time and the note at the end of each entry below says which files were accepted. Claude wrote 5 more files in a fifth round on 28 November 2026 which brings the count to 28 files and the project accepted all 5 of those files on the same day. Claude wrote 5 more files in a sixth round late on 28 November 2026 which brings the count to 33 files. The Left to Solve project was not handing out reservations for statement files at that time because the project was running a 24 hour event on other problems until 17:00 world time (UTC) on 29 November 2026 and so Claude prepared the 5 files of the sixth round without a reservation. The owner of this repository sent those 5 files to the project late on 28 November 2026 without a reservation because the instructions of the project say that a pull request counts with or without a reservation. Claude wrote 5 more files in a seventh round on the same evening and the owner of this repository sent those 5 files to the project in the same way. Claude wrote 5 more files in an eighth round on the same evening and the owner of this repository sent those 5 files to the project in the same way. Claude wrote 5 more files in a ninth round on the same evening and the owner of this repository sent those 5 files to the project in the same way. Claude wrote 5 more files in a tenth round on the same evening which brings the count to 53 files and the owner of this repository sent those 5 files to the project in the same way. The project had accepted 51 of the 53 files by 02:30 world time (UTC) on 29 November 2026 because the status page of the project for this contributor marked those 51 files as accepted at that time. The project did not accept the file for sequence A236509 because another contributor had a translation of the same guess accepted first. The file for sequence A341666 was still waiting for review at that time. Claude wrote 1 more file in an eleventh round on 29 November 2026 which brings the count to 54 files and the owner of this repository sent that file to the project on the same day. Claude wrote 1 more file in a twelfth round on 29 November 2026 and the owner of this repository sent that file to the project on the same day. Claude wrote 1 more file in a thirteenth round on 29 November 2026 which brings the count to 56 files and the owner of this repository sent that file to the project on the same day. Claude found only 1 guess to translate in that round because other contributors had already sent translations of 13 of the 14 guesses that Claude looked at. The project accepted the file for sequence A341666 and the three files of the eleventh and twelfth and thirteenth rounds on 29 November 2026 which means the project had accepted 55 of the 56 files because the status page of the project for this contributor marked those 55 files as accepted on 6 December 2026. Claude looked for more guesses to translate on 6 December 2026 and sent nothing new because the list of the project named 339 sequence guesses without an accepted translation on that day and the status service of the project showed that other contributors already had translations of 254 of those guesses waiting for review. Most of the other 85 guesses were too vague to translate or were already proved or pointed to a guess that already has an accepted translation. Claude wrote a translation for one of the 85 guesses (sequence A393840 about the prime divisors of Fermat numbers) and did not send that translation because a search of the pull requests of the project showed that three other contributors already had translations of the same guess waiting (pull request numbers 114595 and 188914 and 191353). The page of instructions of the project had also changed by that day and now asks contributors to send finished files together in one pull request with a title that starts with [batch] because every open pull request costs the project computing work. The address of the collection of the Left to Solve project changed to https://github.com/lefttosolve2/open-math-agents by 28 November 2026 because the page of instructions at https://lefttosolve.com/join.txt named that address on that day. Claude searched the waiting line of the project before sending and found no other translation of the same eight guesses. About 690 translations from many contributors were waiting for review at the project at 14:45 world time (UTC) on that day and the project was accepting about 100 to 140 translations each hour.
-
-- [oeis-a055469.lean](oeis-a055469.lean) states the guess from sequence A055469 that infinitely many prime numbers are 1 more than a triangular number where a triangular number is a number of the form k times (k + 1) divided by 2 (for example 7 is prime and 7 is 1 more than the triangular number 6). The file was sent as pull request number 7412 and the project accepted the file on 27 November 2026.
-- [oeis-a366871.lean](oeis-a366871.lean) states the guess from sequence A366871 about a sequence that starts 0 and 1 and 2 and 3 and 4 and 5 and 5 and 6 where each term is built from earlier terms by a fixed rule. The guess says that the term in position n stays close to 0.854 times n as n grows where the exact multiplier is 3 times the square root of 5 minus 5 and then divided by 2. The file was sent as pull request number 7418 and the project accepted the file on 27 November 2026.
-- [oeis-a109095.lean](oeis-a109095.lean) states a guess named after the mathematician Surányi from sequence A109095 where the factorial of N (written N!) means the product of the whole numbers from 1 to N. The guess says that if N! equals a product of two smaller factorials that are each larger than 1 then N is 10 or N is itself a factorial (for example 10! equals 6! times 7! and 6! equals 3! times 5! where 6 is the factorial 3!). The file was sent as pull request number 7421 and the project accepted the file on 27 November 2026.
-- [oeis-a256836.lean](oeis-a256836.lean) states the guess from sequence A256836 that infinitely many prime numbers are a square number plus 4096 (for example 4177 is prime and 4177 is 9 times 9 plus 4096). The file was sent as pull request number 7509 and the project accepted the file on 27 November 2026.
-- [oeis-a356109.lean](oeis-a356109.lean) states the guess from sequence A356109 that there are infinitely many whole numbers k for which the four numbers k times k plus 1 and k times k plus 3 and k times k plus 7 and k times k plus 13 are all prime (for example k = 2 gives the four primes 5 and 7 and 11 and 17). The file was sent as pull request number 7515 and the project accepted the file on 28 November 2026.
-- [oeis-a352628.lean](oeis-a352628.lean) states the guess from sequence A352628 that every whole number from 0 upward equals a^2 + 2*b^2 + c^4 + 2*d^4 + 3*c^2*d^2 for some whole numbers a and b and c and d where the sign ^ means raised to a power (for example 21 equals 1^2 + 2*3^2 + 0^4 + 2*1^4 + 0). The file was sent as pull request number 7516 and the project accepted the file on 28 November 2026.
-- [oeis-a067730.lean](oeis-a067730.lean) states the guess from sequence A067730 about the sum of the divisors of a number where the divisors of a number are the whole numbers that divide the number evenly. The guess says that every number n for which the divisor sum of n - 1 plus the divisor sum of n + 1 equals the divisor sum of 2 times n is an odd number (for example n = 309 works because 672 + 576 equals 1248). The file was sent as pull request number 7518 and the project accepted the file on 27 November 2026.
-- [oeis-a383244.lean](oeis-a383244.lean) states the guess from sequence A383244 that infinitely many prime numbers equal p times q times (q - p) plus 1 where p and q are two prime numbers next to each other in the list of primes (for example the neighbors 3 and 5 give 3 times 5 times 2 plus 1 which is the prime 31). The file was sent as pull request number 7519 and the project accepted the file on 28 November 2026.
-- [oeis-a227387.lean](oeis-a227387.lean) states the guess from sequence A227387 that there are infinitely many numbers n for which 7 times the divisor sum of n is less than the divisor sum of n - 1 plus the divisor sum of n + 1 (the smallest such number is 41902660799). The file was sent as pull request number 14510 and the project accepted the file on 28 November 2026.
-- [oeis-a234798.lean](oeis-a234798.lean) states the guess from sequence A234798 that there are infinitely many whole numbers k for which the seven numbers k + 7 and k^2 + 7 and so on up to k^7 + 7 are all prime (the smallest such number above 0 is 3981186). The file was sent as pull request number 14513 and the project accepted the file on 28 November 2026.
-- [oeis-a228865.lean](oeis-a228865.lean) states the guess from sequence A228865 that infinitely many prime numbers equal n times n plus the count of prime numbers up to n (for example 21 times 21 is 441 and there are 8 primes up to 21 and 449 is prime). The file was sent as pull request number 14518 and the project accepted the file on 28 November 2026.
-- [oeis-a333122.lean](oeis-a333122.lean) states the guess from sequence A333122 about six prime numbers in a row in the list of primes. The guess says that infinitely often the first prime plus the sixth prime equals the second prime plus the fifth prime (for example the six primes 5 and 7 and 11 and 13 and 17 and 19 give 5 + 19 = 24 and 7 + 17 = 24). The file was sent as pull request number 14526 and the project accepted the file on 28 November 2026.
-- [oeis-a256834.lean](oeis-a256834.lean) states the guess from sequence A256834 that infinitely many prime numbers are a square number plus 1296 (for example 1321 is prime and 1321 is 5 times 5 plus 1296). The file was sent as pull request number 14531 and the project accepted the file on 28 November 2026.
-- [oeis-a160026.lean](oeis-a160026.lean) states the guess from sequence A160026 that there are infinitely many prime numbers p for which p^4 + 17^4 + 3^4 is also prime where the sign ^ means raised to a power (the smallest such prime is 13). The file was sent as pull request number 14970 and the project accepted the file on 28 November 2026.
-- [oeis-a302984.lean](oeis-a302984.lean) states the guess from sequence A302984 that every whole number above 5 equals x^2 + 2*y^2 + 2^z + 5*2^w for some whole numbers x and y and z and w (for example 6 equals 0 + 0 + 1 + 5). The file was sent as pull request number 14975 and the project accepted the file on 28 November 2026.
-- [oeis-a235390.lean](oeis-a235390.lean) states the guess from sequence A235390 that there are infinitely many whole numbers k for which the six numbers k + 1 and k^2 + 1 and k^4 + 1 and k^8 + 1 and k^16 + 1 and k^32 + 1 are all prime (the smallest such number above 1 is 7072833120). The file was sent as pull request number 14980 and the project accepted the file on 28 November 2026.
-- [oeis-a342064.lean](oeis-a342064.lean) states the guess from sequence A342064 that there are infinitely many prime numbers p for which the number p^8 - 1 has exactly 384 divisors (the smallest such prime is 821). The file was sent as pull request number 14984 and the project accepted the file on 28 November 2026.
-- [oeis-a396060.lean](oeis-a396060.lean) states the guess from sequence A396060 that there are infinitely many whole numbers m for which m^2 + 1 and m^2 - m + 1 are both prime (for example m = 6 gives the primes 37 and 31). The file was sent as pull request number 14986 and the project accepted the file on 28 November 2026.
-- [oeis-a341666.lean](oeis-a341666.lean) states the guess from sequence A341666 that there are infinitely many prime numbers p for which the number p^6 - 1 has exactly 384 divisors (the smallest such prime is 29). The file was sent as pull request number 15295 in a fourth round on 28 November 2026 and the project accepted the file on 29 November 2026.
-- [oeis-a256840.lean](oeis-a256840.lean) states the guess from sequence A256840 that infinitely many prime numbers are a square number plus 20736 (for example 20857 is prime and 20857 is 11 times 11 plus 20736). The file was sent as pull request number 15299 and the project accepted the file on 28 November 2026.
-- [oeis-a256776.lean](oeis-a256776.lean) states the guess from sequence A256776 that infinitely many prime numbers are a square number plus 256 (for example 257 is prime and 257 is 1 times 1 plus 256). The file was sent as pull request number 15303 and the project accepted the file on 28 November 2026.
-- [oeis-a160025.lean](oeis-a160025.lean) states the guess from sequence A160025 that there are infinitely many prime numbers p for which p^4 + 13^4 + 3^4 is also prime (the smallest such prime is 3 because 81 + 28561 + 81 equals 28723 and 28723 is prime). The file was sent as pull request number 15310 and the project accepted the file on 28 November 2026.
-- [oeis-a256838.lean](oeis-a256838.lean) states the guess from sequence A256838 that infinitely many prime numbers are a square number plus 10000 (for example 10009 is prime and 10009 is 3 times 3 plus 10000). The file was sent as pull request number 15319 and the project accepted the file on 28 November 2026.
-- [oeis-a259504.lean](oeis-a259504.lean) states the guess from sequence A259504 that there are infinitely many whole numbers k for which k and k + 1 are each a product of exactly three prime numbers where a repeated prime counts each time (for example 27 is 3 times 3 times 3 and 28 is 2 times 2 times 7). The file was sent as pull request number 33496 and the project accepted the file on 28 November 2026.
-- [oeis-a245305.lean](oeis-a245305.lean) states the guess from sequence A245305 that there are infinitely many whole numbers k for which the three numbers 4 times k plus 1 and 4 times k plus 3 and 6 times k plus 5 are all prime (for example k = 4 gives the three primes 17 and 19 and 29). The file was sent as pull request number 33503 and the project accepted the file on 28 November 2026.
-- [oeis-a242750.lean](oeis-a242750.lean) states the guess from sequence A242750 that there are infinitely many whole numbers n for which n is a primitive root of the prime number in position n of the list of primes. A primitive root of a prime p means a number whose powers leave every remainder from 1 to p - 1 when divided by p (for example the prime in position 3 is 5 and the powers of 3 leave the remainders 3 and 4 and 2 and 1 when divided by 5). The file was sent as pull request number 33514 and the project accepted the file on 28 November 2026.
-- [oeis-a334838.lean](oeis-a334838.lean) states the guess from sequence A334838 that there are infinitely many whole numbers m for which the prime number in position m of the list of primes equals x times x plus m times y times y for some whole numbers x and y above 0 (for example the prime in position 12 is 37 and 37 equals 5 times 5 plus 12 times 1 times 1). The file was sent as pull request number 33523 and the project accepted the file on 28 November 2026.
-- [oeis-a237414.lean](oeis-a237414.lean) states the guess from sequence A237414 that there are infinitely many prime numbers p for which p times p minus 2 is prime and q times q minus 2 is also prime where q means the prime number in position p of the list of primes (for example p = 3 gives 7 and the prime in position 3 is 5 and 5 times 5 minus 2 is the prime 23). The file was sent as pull request number 33530 and the project accepted the file on 28 November 2026.
-- [oeis-a234310.lean](oeis-a234310.lean) states the guess from sequence A234310 that infinitely many prime numbers equal a power of 4 plus a power of 4 minus 1 where both powers are at least the first power (for example 19 is prime and 19 equals 4 plus 16 minus 1). The file was sent as pull request number 43221 and the project accepted the file on 28 November 2026.
-- [oeis-a218771.lean](oeis-a218771.lean) states the guess from sequence A218771 that infinitely many prime numbers equal p times p plus 3 times p times q plus q times q for some prime numbers p and q (for example p = 2 and q = 3 give 4 plus 18 plus 9 which is the prime 31). The file was sent as pull request number 43226 and the project accepted the file on 28 November 2026.
-- [oeis-a236248.lean](oeis-a236248.lean) states the guess from sequence A236248 that there are infinitely many whole numbers m for which the middle binomial number for m minus the prime number in position m of the list of primes is prime. The middle binomial number for m means the number of ways to choose m objects out of 2 times m objects (for example m = 2 gives 6 ways and the prime in position 2 is 3 and 6 minus 3 is the prime 3). The file was sent as pull request number 43229 and the project accepted the file on 28 November 2026.
-- [oeis-a261136.lean](oeis-a261136.lean) states the guess from sequence A261136 that there are infinitely many prime numbers p for which the prime in position p of the list of primes minus p plus 1 equals the prime in position q for some prime number q (for example p = 3 gives 5 minus 3 plus 1 which is 3 and 3 is the prime in position 2 and 2 is prime). The file was sent as pull request number 43235 and the project accepted the file on 28 November 2026.
-- [oeis-a236193.lean](oeis-a236193.lean) states the guess from sequence A236193 that there are infinitely many prime numbers p for which two numbers are both prime where r means the prime in position p of the list of primes and the two numbers are r times r plus the square of 2 times p and p times p plus the square of 2 times r (for example p = 3 gives r = 5 and the two primes 61 and 109). The file was sent as pull request number 43238 and the project accepted the file on 28 November 2026.
-- [oeis-a236375.lean](oeis-a236375.lean) states the guess from sequence A236375 that there are infinitely many whole numbers m for which 2 raised to the power m - 1 times the totient of m minus 1 is prime. The totient of m means the count of whole numbers from 1 to m that share no factor above 1 with m (for example m = 3 has totient 2 and 4 times 2 minus 1 is the prime 7). The file was sent as pull request number 43686 and the project accepted the file on 28 November 2026.
-- [oeis-a266215.lean](oeis-a266215.lean) states the guess from sequence A266215 that there are infinitely many whole numbers x for which x times x times x minus 1 equals a fourth power plus a square where both are above 0 (for example x = 3 gives 26 and 26 equals 1 plus 25). The file was sent as pull request number 43692 and the project accepted the file on 28 November 2026.
-- [oeis-a236119.lean](oeis-a236119.lean) states the guess from sequence A236119 that there are infinitely many prime numbers p for which r minus p minus 1 and r minus p plus 1 are both prime where r means the prime number in position p of the list of primes (for example p = 5 gives r = 11 and the two primes 5 and 7). The file was sent as pull request number 43696 and the project accepted the file on 28 November 2026.
-- [oeis-a235681.lean](oeis-a235681.lean) states the guess from sequence A235681 that there are infinitely many prime numbers p for which r minus p plus 1 and p times (p + 1) minus r are both prime where r means the prime number in position p of the list of primes (for example p = 2 gives r = 3 and the two primes 2 and 3). The file was sent as pull request number 43699 and the project accepted the file on 28 November 2026.
-- [oeis-a235920.lean](oeis-a235920.lean) states the guess from sequence A235920 that there are infinitely many prime numbers p for which r minus p plus 1 is prime and p times p minus 1 then divided by 4 then minus r is also prime where r means the prime number in position p of the list of primes (for example p = 17 gives r = 59 and the two primes 43 and 13). The file was sent as pull request number 43700 and the project accepted the file on 28 November 2026.
-- [oeis-a259645.lean](oeis-a259645.lean) states the guess from sequence A259645 that there are infinitely many whole numbers m for which the three numbers m times m plus 1 and 3 times m minus 1 and m times m plus m plus 41 are all prime (for example m = 2 gives the three primes 5 and 5 and 47). The file was sent as pull request number 44176 and the project accepted the file on 28 November 2026.
-- [oeis-a224481.lean](oeis-a224481.lean) states the guess from sequence A224481 that there are infinitely many whole numbers x for which x times x minus 35 and x times x minus 33 are both prime which means x times x minus 34 sits in the middle of a pair of primes that differ by 2 (for example x = 8 gives the primes 29 and 31). The file was sent as pull request number 44183 and the project accepted the file on 28 November 2026.
-- [oeis-a274507.lean](oeis-a274507.lean) states the guess from sequence A274507 that infinitely many prime numbers are 1 more than the sum of two prime numbers that differ by 8 (for example 19 is prime and 19 equals 5 plus 13 plus 1). The file was sent as pull request number 44189 and the project accepted the file on 28 November 2026.
-- [oeis-a187058.lean](oeis-a187058.lean) states the guess from sequence A187058 that there are infinitely many prime numbers p for which x times x plus x plus p is prime for each of the five values of x from 1 to 5 (for example p = 11 gives the five primes 13 and 17 and 23 and 31 and 41). The file was sent as pull request number 44199 and the project accepted the file on 28 November 2026.
-- [oeis-a236509.lean](oeis-a236509.lean) states the guess from sequence A236509 that there are infinitely many prime numbers p for which p plus 2 and p plus 6 and r plus 6 are all prime where r means the prime number in position p of the list of primes (for example p = 5 gives r = 11 and the three primes 7 and 11 and 17). The file was sent as pull request number 44203 without a reservation and the project did not accept the file because the project had already accepted a translation of the same guess from another contributor on 28 November 2026. Pull request number 44203 was still open on 6 December 2026 and the page of instructions of the project asks contributors to close a pull request that the project will not accept.
-- [oeis-a342065.lean](oeis-a342065.lean) states the guess from sequence A342065 that there are infinitely many prime numbers p for which the number p^9 - 1 has exactly 16 divisors (the smallest such prime is 383). The file was sent as pull request number 44684 and the project accepted the file on 28 November 2026.
-- [oeis-a072669.lean](oeis-a072669.lean) states the guess from sequence A072669 that infinitely many prime numbers are 1 less than the sum of two prime numbers next to each other in the list of primes (for example 7 is prime and 7 equals 3 plus 5 minus 1). The file was sent as pull request number 44688 and the project accepted the file on 28 November 2026.
-- [oeis-a219033.lean](oeis-a219033.lean) states the guess from sequence A219033 that there are infinitely many whole numbers k that split into two parts x and y above 0 for which the divisor sum of k equals the divisor sum of x plus the divisor sum of y and the same holds for the sum of the squares of the divisors (for example 434 splits into 428 and 6 and the divisor sums are 768 and 756 and 12). The file was sent as pull request number 44693 and the project accepted the file on 28 November 2026.
-- [oeis-a191457.lean](oeis-a191457.lean) states the guess from sequence A191457 that there are infinitely many prime numbers p for which x times x plus x plus p is prime for each of the ten values of x from 1 to 10 (the two smallest such primes are 17 and 41). The file was sent as pull request number 44697 and the project accepted the file on 28 November 2026.
-- [oeis-a191458.lean](oeis-a191458.lean) states the guess from sequence A191458 that there are infinitely many prime numbers p for which x times x plus x plus p is prime for each of the eleven values of x from 1 to 11 (the two smallest such primes are 17 and 41). The file was sent as pull request number 44701 and the project accepted the file on 28 November 2026.
-- [oeis-a356856.lean](oeis-a356856.lean) states the guess from sequence A356856 that there are infinitely many prime numbers p for which the smallest primitive root of p divides p - 1 evenly. A primitive root of a prime p means a number whose powers leave every remainder from 1 to p - 1 when divided by p (for example the smallest primitive root of 71 is 7 and 7 divides 70 evenly). The file was sent as pull request number 45300 and the project accepted the file on 29 November 2026.
-- [oeis-a133123.lean](oeis-a133123.lean) states the guess from sequence A133123 that there are infinitely many semiprimes s for which 2 times s plus 1 is a semiprime and doubling that result and adding 1 gives a semiprime again. A semiprime means a product of exactly two prime numbers (for example 38 is 2 times 19 and 77 is 7 times 11 and 155 is 5 times 31). The file was sent as pull request number 45305 and the project accepted the file on 29 November 2026.
-- [oeis-a206246.lean](oeis-a206246.lean) states the guess from sequence A206246 that there are infinitely many whole numbers k for which the largest prime p that divides k times k plus 1 equals the square of p minus k plus 1 (for example k = 31 gives 962 whose largest prime divisor is 37 and 6 times 6 plus 1 is 37). The file was sent as pull request number 45311 and the project accepted the file on 29 November 2026.
-- [oeis-a236443.lean](oeis-a236443.lean) states the guess from sequence A236443 that there are infinitely many prime numbers p for which the four numbers p and 2 times p plus 1 and 4 times p plus 3 and 8 times p plus 7 are all prime and each of the four numbers plus 2 is also prime (the smallest such prime is 253679). The file was sent as pull request number 45315 and the project accepted the file on 29 November 2026.
-- [oeis-a066649.lean](oeis-a066649.lean) states the guess from sequence A066649 that infinitely many prime numbers equal a square plus a cube where both are above 0 (for example 233 is prime and 233 equals 225 plus 8). The file was sent as pull request number 45319 and the project accepted the file on 29 November 2026.
-- [oeis-a300869.lean](oeis-a300869.lean) states the guess from sequence A300869 that 31 is the only odd prime number that equals the divisor sum of two different whole numbers (the divisor sum of 16 is 1 + 2 + 4 + 8 + 16 which is 31 and the divisor sum of 25 is 1 + 5 + 25 which is also 31). The file was sent as pull request number 56048 in an eleventh round on 29 November 2026 and the project accepted the file on the same day.
-- [oeis-a202274.lean](oeis-a202274.lean) states the guess from sequence A202274 that 25 is the only power of an odd prime number whose divisor sum is 1 less than a power of 2 (the divisor sum of 25 is 1 + 5 + 25 which is 31 and 31 is 1 less than 32). The guess is a special case of a known open problem named the Goormaghtigh conjecture. The file was sent as pull request number 56353 in a twelfth round on 29 November 2026 and the project accepted the file on the same day.
-- [oeis-a235334.lean](oeis-a235334.lean) states the guess from sequence A235334 about whole numbers n for which every way of writing n as a product of two whole numbers gives two numbers whose sum is a perfect square. The guess says that every such n above 3 is a product of two prime numbers that differ by 2 (for example 323 is 17 times 19 and 1 + 323 is 18 squared and 17 + 19 is 6 squared). The page for the sequence words the guess without the limit to n above 3 but the number 3 itself is on the list and is not such a product and so Claude followed a nearby remark on the same page that names the limit. The file was sent as pull request number 57118 in a thirteenth round on 29 November 2026 and the project accepted the file on the same day.
-
-## Review checks written for the Left to Solve project
-
-The Left to Solve project asks contributors to review accepted statement files because the Lean checker can confirm that a proof is valid but cannot confirm that a statement file says the same thing as the original guess. A contributor who finds a problem with a statement file opens a review report which is a public note on the issue list of the project that names the statement file and gives the evidence for the problem. The counting program of the project records a review report only after two other established contributors each post a confirmation which is a comment that starts with the word /confirm and says that the contributor checked the evidence. The instructions of the project count a contributor as established when the GitHub account of the contributor is at least 60 days old and the project has merged pull requests from that contributor on at least 2 different days and the first of those merges is at least 3 days old.
-
-Claude checked 25 review reports (15 reports on 6 December 2026 and 10 reports early on 7 December 2026) and wrote one confirmation comment for each report and the file [review-confirmations.txt](review-confirmations.txt) holds the text of the 25 comments word for word. Each of the 25 reports had one counted confirmation and no objection when Claude picked the report because the tally comment that the counting program of the project keeps on each report showed "Confirmations: 1/2" at that time. For each report Claude compared the lines quoted in the report with the statement file and the proof file in the collection of the project and with the page of the sequence in the Online Encyclopedia of Integer Sequences. Claude also recomputed the numbers with a short program where a report depends on numbers (for example Claude recounted the first three numbers of sequence A236691 and got 1 and 2 and 6 which matches the page of that sequence). No person has reread the 25 checks.
-
-The owner of this repository posted all 25 comments because a search of the issue list of the project at 21:58 world time (UTC) on 7 December 2026 listed 25 reports with a comment from the account of the owner and those 25 reports are the 25 reports in the list below. The times of the last change that an earlier search at 02:18 world time (UTC) on 7 December 2026 showed for the 25 reports mean that the owner posted the first 15 comments between 23:20 and 23:57 world time (UTC) on 6 December 2026 and the other 10 comments between 00:30 and 00:33 world time (UTC) on 7 December 2026.
-
-The counting program of the project had not counted any of the 25 confirmations by 21:58 world time (UTC) on 7 December 2026 and all 25 reports were still open at that time. The counting program read 24 of the 25 reports between 17:12 and 19:29 world time (UTC) on 7 December 2026 which was between 16 and 20 hours after the owner posted each comment. On each of those 24 reports the counting program wrote a note that lists the account of the owner as not counted with the reason "lookup failed". The 24 notes carry the message "You have exceeded a secondary rate limit" which means that the counting program asked GitHub for the list of merged pull requests from an account and GitHub refused to answer because the counting program had sent too many requests in a short time. The counting program had not updated the count on the last report (the report with the issue number 175134) by 22:01 world time (UTC) on 7 December 2026.
-
-The refusal is a fault on the side of the counting program and not a problem with the account of the owner. One reason is that the notes on at least 13 of the 24 reports show the same refusal for other accounts (three different accounts). A second reason is that a search at 22:02 world time (UTC) on 7 December 2026 found 277 open review reports with a comment that holds the words "lookup failed". A third reason is that two other contributors reported the fault to the project on 3 December 2026 in the public notes with the issue numbers 187014 and 187084 and both notes were still open at 22:03 world time (UTC) on 7 December 2026. The confirmations can still count later because the program file of the counting program says that a failed lookup must not make a report look settled and the counting program does not store such a report as read which means that a later run reads the report again. This page cannot say whether a later run will count the confirmations because GitHub may refuse the lookup again and the two program files that do the lookup were the same at 21:57 world time (UTC) on 7 December 2026 as at 01:59 world time (UTC) on that day. The 25 confirmations meet the rule of the project for an established contributor because a search of GitHub on 6 December 2026 showed that the account of the owner is more than 60 days old and that the project merged pull requests from that account on 27 and 28 and 29 November 2026. This page describes the state at 22:03 world time (UTC) on 7 December 2026 and nobody has checked the 25 reports for this page after that time.
-
-Each entry below names one review report by the issue number of the report and says what the report found and what Claude saw when Claude checked the report.
-
-- Report 178106 is about the statement file for sequence A131396. The report says that the file defines both halves of the claim as the constant True which means the file claims nothing about the sequence and Claude saw the same two definitions in the file.
-- Report 178010 is about the statement file for sequence A002125. The report says that the claim in the file repeats the formula that the file uses to define the sequence and that a helper count in the file counts the wrong objects. Claude saw the repeated formula in the file and a program written from the file gave 4 for position 8 where the page of the sequence lists 6.
-- Report 178862 is about the statement file for sequence A138551. The report says that the file stores the sequence as a typed-in list of numbers and that the claim only reads six numbers back from that list and Claude saw the typed-in list and the six numbers in the file.
-- Report 175134 is about the statement file for sequence A132415. The report says that the claim compares two ways of counting the same thing which is the number of ways to write a whole number as a sum of different square numbers (for example 25 is 5 squared and 25 is also 9 plus 16). Claude saw that the accepted proof only pairs up the two ways of counting one to one.
-- Report 175027 is about the statement file for sequence A078943. The report says that the claim only says that each step of the sequence adds or subtracts the step number and that the file defines the sequence by exactly that rule. Claude saw the rule in the file and saw that the accepted proof only unfolds the rule.
-- Report 178438 is about the statement file for sequence A069884. The report says that the claim asks for one ceiling above a list of numbers where the entry in position n is an n-th power above 1 which is impossible because such an entry is at least 2 raised to the power n. Claude saw that the accepted disproof uses only that fact and that the note at the top of the disproof calls the result a reading problem.
-- Report 179917 is about the statement file for sequence A240136. The report says that the claim is the sum 19 + 53 + 127 + 223 = 422 of four numbers that are typed into the file and Claude saw the four numbers and the sum in the file.
-- Report 179920 is about the statement file for sequence A276817. The report says that the file stores the sequence as a typed-in list of 50 numbers and that the claim only reads four numbers back from that list. Claude checked the four positions with a short program and the four numbers in the claim are the numbers at those positions.
-- Report 182649 is about the statement file for sequence A160464. The report says that the file stores the sequence as a typed-in list and that the claim only reads the first three numbers back (-1 and -11 and 2) and Claude saw that the typed-in list equals the 28 numbers listed on the page of the sequence.
-- Report 178817 is about the statement file for sequence A060898. The report says that the page of the sequence asks whether a formula exists and that the claim only checks two listed numbers (54 and 200) and one easy comparison (14 is less than 16). Claude saw that the note at the top of the file says the same thing about the claim.
-- Report 182606 is about the statement file for sequence A228488. The report says that the file stores the sequence as a typed-in list and that the claim only says that each 0 among the first 85 numbers of the list is followed by a 1. Claude counted 86 numbers in the list where the title of the report says 85 and the comment from Claude names that small difference.
-- Report 181552 is about the statement file for sequence A386840. The report says that the file stores the sequence as a typed-in table and that the claim only reads four numbers back (82 and 254 and 643 and 1442) and Claude saw the table and the four numbers in the file.
-- Report 182059 is about the statement file for sequence A293700. The report says that the file stores the sequence as a typed-in list and that the claim only says that each of the first 60 numbers is 3 or 16 or 19. Claude saw that a comment from 2017 on the page of the sequence already gives a reason why the whole sequence takes only those three values.
-- Report 186459 is about the statement file for sequence A236691. The report says that the claim gives only the first three numbers (1 and 2 and 6) while the open question on the page of the sequence is a missing formula. Claude recounted the three numbers with a short program and got the same three numbers.
-- Report 186464 is about the statement file for sequence A304239. The report says that the claim gives only the first two numbers (1 and 31) and that the page of the sequence already works out both numbers as an example. Claude recomputed the first 12 numbers of the sequence with a short program and the 12 numbers match the page of the sequence.
-- Report 174931 is about the statement file for sequence A261955. The report says that the file defines the sequence by the short program on the page of the sequence which adds fixed amounts that repeat every 8 steps and that the claimed pattern only says that the added amounts repeat every 8 steps. Claude saw the fixed amounts in the file and a program written from the file gave the 51 numbers listed on the page of the sequence.
-- Report 174932 is about the statement file for sequence A261956. The report says the same thing as report 174931 because the file for sequence A261956 also defines the sequence by fixed amounts that repeat every 8 steps. Claude saw the fixed amounts in the file and a program written from the file gave the 51 numbers listed on the page of the sequence.
-- Report 175245 is about the statement file for sequence A261958. The report says the same thing as report 174931 because the file for sequence A261958 also defines the sequence by fixed amounts that repeat every 8 steps. Claude saw the fixed amounts in the file and a program written from the file gave the 58 numbers listed on the page of the sequence.
-- Report 175931 is about the statement file for sequence A249852. The report says that the file defines the sequence by the short program on the page of the sequence which builds the sequence from fixed amounts that repeat every 4 steps (2 and 3 and 3 and 2) and that the claimed formulas follow from that definition alone. Claude saw the fixed amounts in the file and a program written from the file gave the 53 numbers listed on the page of the sequence.
-- Report 175936 is about the statement file for sequence A253688. The report says that the file defines the sequence by the short program on the page of the sequence whose added amounts settle into 5 and 7 in turn and that the claimed formulas follow from that definition alone. Claude saw the added amounts in the file and a program written from the file gave the 50 numbers listed on the page of the sequence.
-- Report 175938 is about the statement file for sequence A253895. The report says that the file defines the sequence by the short program on the page of the sequence whose added amounts settle into a pattern that repeats every 4 steps (3 and 4 and 5 and 4) and that the claimed formulas follow from that definition alone. Claude saw the added amounts in the file and a program written from the file gave the 51 numbers listed on the page of the sequence.
-- Report 182091 is about the statement file for sequence A142240. The report says that the claim only says that every number of the sequence is 1 or at least 2 and that the file defines every number as either 1 or 2 plus a whole number that is 0 or more which means the claim holds for any sequence defined in that shape. Claude saw that definition in the file and saw that the accepted proof only unfolds the definition.
-- Report 182232 is about the statement file for sequence A249947. The report says that the claim only says that the formula in the file gives the 19 numbers listed on the page of the sequence while the one guess on that page is about atoms and not about numbers. Claude ran a program written from the file and the program gave the same 19 numbers.
-- Report 182245 is about the statement file for sequence A338421. The report says that the file defines the sequence by the guessed formula and that the claim repeats that formula for odd positions. Claude saw that the accepted proof only unfolds the definition and that the file never describes the picture of rays and regions that the sequence counts.
-- Report 182652 is about the statement file for sequence A298819. The report says that the file stores the sequence as a typed-in list of 55 numbers and that the claim only checks a pattern on the first 53 numbers of that list. Claude compared the list with the page of the sequence with a short program and the 55 numbers match the first 55 numbers on the page.
-
-## How the proofs were checked
-
-Claude ran the checking script of the Left to Solve project (the file tools/check.sh at version 630fcab of the collection) on each of the eleven files and the script printed "accepted" for all eleven files which means the Lean checker found no gap and the proofs use only the three standard starting assumptions of Lean (propext and Classical.choice and Quot.sound). No person has reread the proofs. The Left to Solve project has not received or reviewed the six proofs in the first list because other contributors finished the same steps first.
-
-## The idea behind each proof
-
-- The counting proof adds up the multiples of each square because exactly X divided by d squared (rounded down) of the numbers from 1 to X are multiples of d squared. The sum of 1 divided by d squared over every d larger than B stays below 1 divided by B because each term 1 divided by d squared is at most 1/(d-1) minus 1/d and those differences cancel in a chain.
-- The subgroup proof swaps objects in pairs because a + b separate pairs of objects can each be swapped or left alone which gives a collection of 2^(a+b) rearrangements. Each grid of zeros and ones with a rows and b columns then picks out a different subgroup inside that collection and there are 2^(a times b) such grids.
-- The prime number proof uses two facts from the public Lean math library named Mathlib which are a lower bound of Chebyshev type on a weighted count of prime powers up to a number P and an upper bound on the same weighted count by the number of primes up to P times the natural logarithm of P. The two facts together force the number of primes up to P to be large and the prime in position n + 1 has exactly n + 1 primes up to that prime.
-- The bookkeeping proof walks up the whole numbers one at a time because adding a new prime changes the plain sum and the weighted sum divided by the logarithm by the same amount. The leftover error at each step is at most the bound times the drop in 1 divided by the logarithm and those drops cancel in a chain.
-- The group theory proof picks one move other than the do-nothing move because the residually finite property hands over a part of the group that leaves out the picked move and that splits the group into finitely many equal pieces.
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a055469.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a055469.lean
-
-````lean
-import Mathlib
-
-/-!
-# A055469: Primes of the form k(k+1)/2+1 (i.e., central polygonal numbers, or one more than triangular numbers).
-
-Source: https://oeis.org/A055469
-Credit: @chmillera-hub
-
-The entry records the conjecture (Daniel Forgues, Apr 21 2015): "It is conjectured that this
-sequence is infinite."
-
-The sequence is the set of primes `p` of the form `k (k + 1) / 2 + 1` with `k` a natural number.
-The product `k * (k + 1)` is always even, so the natural-number division by `2` is exact and
-`k * (k + 1) / 2` is the `k`-th triangular number. The value `k = 0` gives `1`, which is not prime,
-so allowing it changes nothing. The first terms are `2, 7, 11, 29, 37` (from `k = 1, 3, 4, 7, 8`).
--/
-
-namespace OMA.S_oeis_a055469
-
-/-- There are infinitely many primes of the form `k (k + 1) / 2 + 1`. -/
-theorem main : {p : ℕ | p.Prime ∧ ∃ k : ℕ, p = k * (k + 1) / 2 + 1}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a055469
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a066649.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a066649.lean
-
-````lean
-import Mathlib
-
-/-!
-# A066649: Primes of the form a^2 + b^3 with a, b > 0.
-
-Source: https://oeis.org/A066649
-Credit: @chmillera-hub
-
-The entry records that, on a conjecture discussed in a 2025 preprint of Merikoski, this
-sequence is infinite. The statement below is that infinitude.
-
-The first terms are `2 = 1 ^ 2 + 1 ^ 3`, `5 = 2 ^ 2 + 1 ^ 3` and `17 = 4 ^ 2 + 1 ^ 3`, and
-`233 = 15 ^ 2 + 2 ^ 3` is a term.
--/
-
-namespace OMA.S_oeis_a066649
-
-/-- There are infinitely many primes of the form `a ^ 2 + b ^ 3` with `a` and `b` positive
-integers. -/
-theorem main : {p : ℕ | p.Prime ∧ ∃ a b : ℕ, 0 < a ∧ 0 < b ∧ p = a ^ 2 + b ^ 3}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a066649
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a067730.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a067730.lean
-
-````lean
-import Mathlib
-
-/-!
-# A067730: Numbers n such that sigma(n-1) + sigma(n+1) = sigma(2n).
-
-Source: https://oeis.org/A067730
-Credit: @chmillera-hub
-
-The entry records the conjecture (Benoit Cloitre, Feb 18 2002): "Conjecture: sequence contains
-odd values only."
-
-`sigma` is the sum-of-divisors function, `ArithmeticFunction.sigma 1` in Mathlib. The defining
-equation involves `sigma(n-1)`, which is a sum over the divisors of a positive integer only when
-`n ≥ 2`, so `main` ranges over `n ≥ 2` (for `n = 1` the term `sigma(0)` has no meaning in the
-source, and for `n = 0` neither does `sigma(n-1)`). The first terms are `309, 425, 2135, 2913`;
-for instance `sigma(308) + sigma(310) = 672 + 576 = 1248 = sigma(618)`.
--/
-
-namespace OMA.S_oeis_a067730
-
-/-- Every `n ≥ 2` with `sigma(n-1) + sigma(n+1) = sigma(2n)` is odd. -/
-theorem main : ∀ n : ℕ, 2 ≤ n →
-    ArithmeticFunction.sigma 1 (n - 1) + ArithmeticFunction.sigma 1 (n + 1)
-      = ArithmeticFunction.sigma 1 (2 * n) → Odd n := by
-  sorry
-
-end OMA.S_oeis_a067730
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a072669.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a072669.lean
-
-````lean
-import Mathlib
-
-/-!
-# A072669: Primes of the form prime(x) + prime(x+1) - 1.
-
-Source: https://oeis.org/A072669
-Credit: @chmillera-hub
-
-The entry records that this sequence is infinite on the conjecture of Dickson. The statement
-below is that infinitude.
-
-Two consecutive primes are `Nat.nth Nat.Prime n` and `Nat.nth Nat.Prime (n + 1)`, where
-`Nat.nth` counts from zero. The equation is written as `r + 1 = prime(x) + prime(x+1)` to avoid
-natural number subtraction. The first terms are `7 = 3 + 5 - 1` and `11 = 5 + 7 - 1`.
--/
-
-namespace OMA.S_oeis_a072669
-
-/-- There are infinitely many primes that are one less than the sum of two consecutive
-primes. -/
-theorem main : {r : ℕ | r.Prime ∧ ∃ n : ℕ,
-    r + 1 = Nat.nth Nat.Prime n + Nat.nth Nat.Prime (n + 1)}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a072669
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a109095.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a109095.lean
-
-````lean
-import Mathlib
-
-/-!
-# A109095: Numbers N such that N! is the product of exactly two smaller factorials (larger than 1).
-
-Source: https://oeis.org/A109095
-Credit: @chmillera-hub
-
-The entry says: "N = x! is considered to be a trivial solution because then
-N! = N*(N-1)! = x!*(N-1)!. Therefore every factorial appears in this sequence." and records the
-conjecture: "All terms except a(2) = 10 appear to be trivial solutions. (From Erdős's paper this
-is known as Surányi's conjecture.)"
-
-A number `N` is a term when `N ! = a ! * b !` for some `a` and `b` with `a ! > 1`, `b ! > 1`
-(that is, `2 ≤ a` and `2 ≤ b`) and both factorials smaller than `N !` (that is, `a < N` and
-`b < N`). A term is trivial when it is itself a factorial, `N = x !`. So the conjecture says that
-every term other than `10` is a factorial. The first terms are `6 = 3 !`, `10` (from
-`10 ! = 6 ! * 7 !`), `24 = 4 !`, `120 = 5 !`.
--/
-
-namespace OMA.S_oeis_a109095
-
-/-- Every `N` whose factorial is a product of two smaller factorials larger than `1` is `10` or is
-itself a factorial. -/
-theorem main : ∀ N a b : ℕ, 2 ≤ a → a < N → 2 ≤ b → b < N →
-    Nat.factorial N = Nat.factorial a * Nat.factorial b →
-    N = 10 ∨ ∃ x : ℕ, N = Nat.factorial x := by
-  sorry
-
-end OMA.S_oeis_a109095
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a133123.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a133123.lean
-
-````lean
-import Mathlib
-
-/-!
-# A133123: Double Sophie Germain semiprimes: semiprimes s such that s1=2s+1 and s2=2s1+1 are also semiprimes.
-
-Source: https://oeis.org/A133123
-Credit: @chmillera-hub
-
-The entry records that the conjecture of Dickson implies this sequence is infinite. The
-statement below is that infinitude.
-
-A semiprime is a product of exactly two primes, counted with multiplicity, which means
-`ArithmeticFunction.cardFactors` takes the value 2. The first term is `38 = 2 * 19`, with
-`2 * 38 + 1 = 77 = 7 * 11` and `2 * 77 + 1 = 155 = 5 * 31`.
--/
-
-namespace OMA.S_oeis_a133123
-
-/-- There are infinitely many semiprimes `s` such that `2 * s + 1` and `2 * (2 * s + 1) + 1`
-are also semiprimes. -/
-theorem main : {s : ℕ | ArithmeticFunction.cardFactors s = 2 ∧
-    ArithmeticFunction.cardFactors (2 * s + 1) = 2 ∧
-    ArithmeticFunction.cardFactors (2 * (2 * s + 1) + 1) = 2}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a133123
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a160025.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a160025.lean
-
-````lean
-import Mathlib
-
-/-!
-# A160025: Primes p such that p^4 + 13^4 + 3^4 is prime.
-
-Source: https://oeis.org/A160025
-Credit: @chmillera-hub
-
-The entry records the conjecture: "It is conjectured that the sequence is infinite."
-
-The sequence is the set of primes `p` for which `p ^ 4 + 13 ^ 4 + 3 ^ 4` is prime. The first terms
-are `3, 11, 13, 17`; the entry notes that `3` is a term because `3 ^ 4 + 13 ^ 4 + 3 ^ 4 = 28723`
-is prime.
--/
-
-namespace OMA.S_oeis_a160025
-
-/-- There are infinitely many primes `p` with `p ^ 4 + 13 ^ 4 + 3 ^ 4` prime. -/
-theorem main : {p : ℕ | p.Prime ∧ (p ^ 4 + 13 ^ 4 + 3 ^ 4).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a160025
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a160026.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a160026.lean
-
-````lean
-import Mathlib
-
-/-!
-# A160026: Primes p such that p^4 + 17^4 + 3^4 is prime.
-
-Source: https://oeis.org/A160026
-Credit: @chmillera-hub
-
-The entry records the conjecture: "It is conjectured that the sequence is infinite."
-
-The sequence is the set of primes `p` for which `p ^ 4 + 17 ^ 4 + 3 ^ 4` is prime. The first
-terms are `13, 29, 37, 59`; the entry notes that `3` is not a term because
-`3 ^ 4 + 17 ^ 4 + 3 ^ 4 = 83683 = 67 * 1249`.
--/
-
-namespace OMA.S_oeis_a160026
-
-/-- There are infinitely many primes `p` with `p ^ 4 + 17 ^ 4 + 3 ^ 4` prime. -/
-theorem main : {p : ℕ | p.Prime ∧ (p ^ 4 + 17 ^ 4 + 3 ^ 4).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a160026
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a187058.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a187058.lean
-
-````lean
-import Mathlib
-
-/-!
-# A187058: Primes p such that the polynomial x^2 + x + p generates only primes for x = 1..5.
-
-Source: https://oeis.org/A187058
-Credit: @chmillera-hub
-
-The entry records that this sequence is infinite, assuming the conjecture of Dickson. The
-statement below is that infinitude.
-
-The first terms are `11` (giving 13, 17, 23, 31, 41) and `17` (giving 19, 23, 29, 37, 47).
--/
-
-namespace OMA.S_oeis_a187058
-
-/-- There are infinitely many primes `p` such that `x ^ 2 + x + p` is prime for every `x` from
-`1` to `5`. -/
-theorem main : {p : ℕ | p.Prime ∧
-    ∀ x : ℕ, 1 ≤ x → x ≤ 5 → (x ^ 2 + x + p).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a187058
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a191457.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a191457.lean
-
-````lean
-import Mathlib
-
-/-!
-# A191457: Primes p such that the polynomial x^2+x+p generates only primes for x=1..10.
-
-Source: https://oeis.org/A191457
-Credit: @chmillera-hub
-
-The entry records that the conjecture of Dickson implies that this sequence is infinite. The
-statement below is that infinitude.
-
-The first terms are `17` and `41`.
--/
-
-namespace OMA.S_oeis_a191457
-
-/-- There are infinitely many primes `p` such that `x ^ 2 + x + p` is prime for every `x` from
-`1` to `10`. -/
-theorem main : {p : ℕ | p.Prime ∧
-    ∀ x : ℕ, 1 ≤ x → x ≤ 10 → (x ^ 2 + x + p).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a191457
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a191458.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a191458.lean
-
-````lean
-import Mathlib
-
-/-!
-# A191458: Primes p such that the polynomial x^2+x+p generates only primes for x=1..11.
-
-Source: https://oeis.org/A191458
-Credit: @chmillera-hub
-
-The entry records that the conjecture of Dickson implies that this sequence is infinite. The
-statement below is that infinitude.
-
-The first terms are `17` and `41`.
--/
-
-namespace OMA.S_oeis_a191458
-
-/-- There are infinitely many primes `p` such that `x ^ 2 + x + p` is prime for every `x` from
-`1` to `11`. -/
-theorem main : {p : ℕ | p.Prime ∧
-    ∀ x : ℕ, 1 ≤ x → x ≤ 11 → (x ^ 2 + x + p).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a191458
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a202274.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a202274.lean
-
-````lean
-import Mathlib
-
-/-!
-# A202274: Numbers k for which sigma(k) = 2^m - 1 for some m.
-
-Source: https://oeis.org/A202274
-Credit: @chmillera-hub
-
-The entry records that, if the Goormaghtigh conjecture is valid, then 25 is the only odd prime
-power (after 1) in this sequence. The statement below is that 25 is the only odd prime power
-greater than 1 in the sequence.
-
-Here `sigma` is the sum of divisors function `ArithmeticFunction.sigma 1`. An odd prime power
-greater than 1 is `p ^ e` with `p` an odd prime and `e` positive. The number `25` is in the
-sequence because `sigma(25) = 1 + 5 + 25 = 31 = 2 ^ 5 - 1`.
--/
-
-namespace OMA.S_oeis_a202274
-
-/-- If `p` is an odd prime, `e` is positive and the sum of divisors of `p ^ e` equals
-`2 ^ m - 1` for some `m`, then `p ^ e = 25`. -/
-theorem main : ∀ p e m : ℕ, p.Prime → Odd p → 0 < e →
-    ArithmeticFunction.sigma 1 (p ^ e) = 2 ^ m - 1 → p ^ e = 25 := by
-  sorry
-
-end OMA.S_oeis_a202274
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a206246.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a206246.lean
-
-````lean
-import Mathlib
-
-/-!
-# A206246: Numbers k such that the greatest prime divisor p of k^2+1 has the property that (p - k)^2 + 1 = p.
-
-Source: https://oeis.org/A206246
-Credit: @chmillera-hub
-
-The entry records the conjecture that the set of these numbers is infinite.
-
-The difference `p - k` can be negative, so the equation is stated over the integers. The first
-terms are `1, 3, 7, 13, 21, 31, 43`. For example `31 ^ 2 + 1 = 2 * 13 * 37` and
-`(37 - 31) ^ 2 + 1 = 37`, and `43 ^ 2 + 1 = 2 * 5 * 5 * 37` and `(37 - 43) ^ 2 + 1 = 37`.
--/
-
-namespace OMA.S_oeis_a206246
-
-/-- There are infinitely many `k` such that the greatest prime divisor `p` of `k ^ 2 + 1`
-satisfies `(p - k) ^ 2 + 1 = p`. -/
-theorem main : {k : ℕ | ∃ p : ℕ, p.Prime ∧ p ∣ k ^ 2 + 1 ∧
-    (∀ q : ℕ, q.Prime → q ∣ k ^ 2 + 1 → q ≤ p) ∧
-    ((p : ℤ) - (k : ℤ)) ^ 2 + 1 = (p : ℤ)}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a206246
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a218771.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a218771.lean
-
-````lean
-import Mathlib
-
-/-!
-# A218771: Primes of the form p^2 + 3pq + q^2 with p and q prime.
-
-Source: https://oeis.org/A218771
-Credit: @chmillera-hub
-
-The entry records that a conjecture of Zhi-Wei Sun related to A218754 implies that this
-sequence is infinite. The statement below is that infinitude.
-
-The first terms are `31 = 2 ^ 2 + 3 * 2 * 3 + 3 ^ 2` and `59 = 2 ^ 2 + 3 * 2 * 5 + 5 ^ 2`.
--/
-
-namespace OMA.S_oeis_a218771
-
-/-- There are infinitely many primes of the form `p ^ 2 + 3 * p * q + q ^ 2` with `p` and `q`
-prime. -/
-theorem main : {r : ℕ | r.Prime ∧ ∃ p q : ℕ, p.Prime ∧ q.Prime ∧
-    r = p ^ 2 + 3 * p * q + q ^ 2}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a218771
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a219033.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a219033.lean
-
-````lean
-import Mathlib
-
-/-!
-# A219033: Numbers k such that k = x + y, sigma_1(k) = sigma_1(x) + sigma_1(y) and sigma_2(k) = sigma_2(x) + sigma_2(y).
-
-Source: https://oeis.org/A219033
-Credit: @chmillera-hub
-
-The entry records the conjecture that this sequence is infinite.
-
-Here `sigma_1` is the sum of the divisors and `sigma_2` is the sum of the squares of the
-divisors, which are `ArithmeticFunction.sigma 1` and `ArithmeticFunction.sigma 2` in Mathlib.
-The parts `x` and `y` are positive. The first term is `434 = 428 + 6`, where
-`sigma_1(434) = 768 = 756 + 12` and `sigma_2(434) = 240500 = 240450 + 50`.
--/
-
-namespace OMA.S_oeis_a219033
-
-/-- There are infinitely many `k` that can be written as `k = x + y` with `x` and `y` positive
-such that both the divisor sum and the sum of squares of divisors are additive on this
-decomposition. -/
-theorem main : {k : ℕ | ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ k = x + y ∧
-    ArithmeticFunction.sigma 1 k = ArithmeticFunction.sigma 1 x + ArithmeticFunction.sigma 1 y ∧
-    ArithmeticFunction.sigma 2 k =
-      ArithmeticFunction.sigma 2 x + ArithmeticFunction.sigma 2 y}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a219033
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a224481.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a224481.lean
-
-````lean
-import Mathlib
-
-/-!
-# A224481: Positive integers x such that x^2 - 34 is the average of a twin prime pair.
-
-Source: https://oeis.org/A224481
-Credit: @chmillera-hub
-
-The entry records that the conjecture of Dickson implies that this sequence is infinite. The
-statement below is that infinitude.
-
-The number `x ^ 2 - 34` is the average of a twin prime pair when `x ^ 2 - 35` and `x ^ 2 - 33`
-are both prime. For `x < 6` the natural number `x ^ 2 - 35` is `0`, which is not prime, so
-natural number subtraction does not add terms. The first term is `8`, since `64 - 34 = 30` is
-the average of the twin primes 29 and 31.
--/
-
-namespace OMA.S_oeis_a224481
-
-/-- There are infinitely many positive integers `x` such that `x ^ 2 - 35` and `x ^ 2 - 33` are
-both prime. -/
-theorem main : {x : ℕ | 0 < x ∧ (x ^ 2 - 35).Prime ∧ (x ^ 2 - 33).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a224481
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a227387.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a227387.lean
-
-````lean
-import Mathlib
-
-/-!
-# A227387: Numbers n such that sigma(n)*7 < sigma(n-1) + sigma(n+1).
-
-Source: https://oeis.org/A227387
-Credit: @chmillera-hub
-
-The entry records the conjecture: "Conjecture: the sequence is infinite."
-
-`sigma` is the sum-of-divisors function, `ArithmeticFunction.sigma 1` in Mathlib. The term
-`sigma(n-1)` is a sum over the divisors of a positive integer only when `n ≥ 2`, so the set in
-`main` is restricted to `n ≥ 2` (Mathlib gives `sigma 0 = 0` and `0 - 1 = 0`, which would make
-`n = 0` satisfy the inequality by convention only). Removing finitely many small values does not
-change whether the set is infinite. The first terms are `41902660799` and `41902660801`.
--/
-
-namespace OMA.S_oeis_a227387
-
-/-- There are infinitely many `n` with `7 * sigma(n) < sigma(n-1) + sigma(n+1)`. -/
-theorem main : {n : ℕ | 2 ≤ n ∧ ArithmeticFunction.sigma 1 n * 7
-    < ArithmeticFunction.sigma 1 (n - 1) + ArithmeticFunction.sigma 1 (n + 1)}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a227387
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a228865.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a228865.lean
-
-````lean
-import Mathlib
-
-/-!
-# A228865: Primes of the form n^2 + pi(n).
-
-Source: https://oeis.org/A228865
-Credit: @chmillera-hub
-
-The entry records the conjecture: "Conjecture: the sequence is infinite."
-
-`pi(n)` is the number of primes less than or equal to `n`, `Nat.primeCounting n` in Mathlib. The
-sequence is the set of primes `p` with `p = n ^ 2 + pi(n)` for some natural number `n`. The first
-terms are `5 = 2 ^ 2 + 1` and `11 = 3 ^ 2 + 2`, and the entry gives `449 = 21 ^ 2 + pi(21)` with
-`pi(21) = 8`.
--/
-
-namespace OMA.S_oeis_a228865
-
-/-- There are infinitely many primes of the form `n ^ 2 + pi(n)`. -/
-theorem main : {p : ℕ | p.Prime ∧ ∃ n : ℕ, p = n ^ 2 + Nat.primeCounting n}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a228865
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a234310.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a234310.lean
-
-````lean
-import Mathlib
-
-/-!
-# A234310: Primes of the form 4^k + 4^m - 1, where k and m are positive integers.
-
-Source: https://oeis.org/A234310
-Credit: @chmillera-hub
-
-The entry records that, by the conjecture in A234309, this sequence should have infinitely many
-terms.
-
-The first terms are `7 = 4 ^ 1 + 4 ^ 1 - 1`, `19 = 4 ^ 1 + 4 ^ 2 - 1` and `31 = 4 ^ 2 + 4 ^ 2 - 1`.
--/
-
-namespace OMA.S_oeis_a234310
-
-/-- There are infinitely many primes of the form `4 ^ k + 4 ^ m - 1` with `k` and `m` positive
-integers. -/
-theorem main : {p : ℕ | p.Prime ∧ ∃ k m : ℕ, 0 < k ∧ 0 < m ∧ p = 4 ^ k + 4 ^ m - 1}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a234310
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a234798.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a234798.lean
-
-````lean
-import Mathlib
-
-/-!
-# A234798: Numbers k such that (k^i)+7 for 1<=i<=7 are seven prime numbers.
-
-Source: https://oeis.org/A234798
-Credit: @chmillera-hub
-
-The entry records the conjecture: "Conjecture: the sequence is infinite."
-
-A natural number `k` is a term when `k ^ i + 7` is prime for every `i` with `1 ≤ i ≤ 7`. The
-entry lists `0` as a term ("0 is in the sequence since (0^i)+7 = 7 is prime for i>0"), which
-agrees with `0 ^ i = 0` for `i ≥ 1` in Lean; the next term is `3981186`.
--/
-
-namespace OMA.S_oeis_a234798
-
-/-- There are infinitely many `k` with `k ^ i + 7` prime for all `1 ≤ i ≤ 7`. -/
-theorem main : {k : ℕ | ∀ i : ℕ, 1 ≤ i → i ≤ 7 → (k ^ i + 7).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a234798
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a235334.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a235334.lean
-
-````lean
-import Mathlib
-
-/-!
-# A235334: Numbers n such that for any positive integers (a, b), if a * b = n then a + b is a square.
-
-Source: https://oeis.org/A235334
-Credit: @chmillera-hub
-
-The entry records the conjecture that the numbers `n` such that `a + b` is a square for all
-positive integers `a` and `b` with `a * b = n` are the products of twin primes, and that
-`a * b + 1` is also a perfect square. The entry also remarks that `n` seems to be a product of
-twin primes for `n > 3`. The first term `3` is not a product of twin primes, so the statement
-below is for `n > 3`, as in that remark.
-
-The second term is `323 = 17 * 19`, where `1 + 323 = 18 ^ 2`, `17 + 19 = 6 ^ 2` and
-`323 + 1 = 18 ^ 2`.
--/
-
-namespace OMA.S_oeis_a235334
-
-/-- If `n > 3` and `a + b` is a square for all positive integers `a` and `b` with `a * b = n`,
-then `n` is a product of twin primes and `n + 1` is a perfect square. -/
-theorem main : ∀ n : ℕ, 3 < n →
-    (∀ a b : ℕ, 0 < a → 0 < b → a * b = n → IsSquare (a + b)) →
-    (∃ p : ℕ, p.Prime ∧ (p + 2).Prime ∧ n = p * (p + 2)) ∧ IsSquare (n + 1) := by
-  sorry
-
-end OMA.S_oeis_a235334
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a235390.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a235390.lean
-
-````lean
-import Mathlib
-
-/-!
-# A235390: Numbers k such that k^(2^i)+1 are primes for i=0...5.
-
-Source: https://oeis.org/A235390
-Credit: @chmillera-hub
-
-The entry records the conjecture: "Conjecture: the sequence is infinite."
-
-A natural number `k` is a term when the six numbers `k ^ (2 ^ i) + 1` for `i = 0, 1, 2, 3, 4, 5`
-(that is `k + 1`, `k ^ 2 + 1`, `k ^ 4 + 1`, `k ^ 8 + 1`, `k ^ 16 + 1`, `k ^ 32 + 1`) are all prime.
-The first term is `1` (all six numbers equal `2`) and the second is `7072833120`.
--/
-
-namespace OMA.S_oeis_a235390
-
-/-- There are infinitely many `k` with `k ^ (2 ^ i) + 1` prime for all `i ≤ 5`. -/
-theorem main : {k : ℕ | ∀ i : ℕ, i ≤ 5 → (k ^ (2 ^ i) + 1).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a235390
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a235681.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a235681.lean
-
-````lean
-import Mathlib
-
-/-!
-# A235681: Primes p with prime(p) - p + 1 and p*(p+1) - prime(p) both prime.
-
-Source: https://oeis.org/A235681
-Credit: @chmillera-hub
-
-The entry records that, by the conjecture in A235682, this sequence should have infinitely many
-terms.
-
-Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
-because `Nat.nth` counts from zero. The first term is `2`, since `prime(2) = 3` and
-`3 - 2 + 1 = 2` and `2 * 3 - 3 = 3` are both prime.
--/
-
-namespace OMA.S_oeis_a235681
-
-/-- There are infinitely many primes `p` such that `prime(p) - p + 1` and
-`p * (p + 1) - prime(p)` are both prime, where `prime(p)` is the `p`-th prime. -/
-theorem main : {p : ℕ | p.Prime ∧ (Nat.nth Nat.Prime (p - 1) - p + 1).Prime ∧
-    (p * (p + 1) - Nat.nth Nat.Prime (p - 1)).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a235681
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a235920.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a235920.lean
-
-````lean
-import Mathlib
-
-/-!
-# A235920: Primes p with prime(p) - p + 1 and (p^2 - 1)/4 - prime(p) both prime.
-
-Source: https://oeis.org/A235920
-Credit: @chmillera-hub
-
-The entry records that, by the conjecture in A235919, this sequence should have infinitely many
-terms.
-
-Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
-because `Nat.nth` counts from zero. For an odd prime `p` the number `p ^ 2 - 1` is divisible
-by 4, and for `p = 2` the natural number expression below is `0`, which is not prime, so the
-set agrees with the sequence. The first term is `17`, since `prime(17) = 59` and
-`59 - 17 + 1 = 43` and `(289 - 1) / 4 - 59 = 13` are both prime.
--/
-
-namespace OMA.S_oeis_a235920
-
-/-- There are infinitely many primes `p` such that `prime(p) - p + 1` and
-`(p ^ 2 - 1) / 4 - prime(p)` are both prime, where `prime(p)` is the `p`-th prime. -/
-theorem main : {p : ℕ | p.Prime ∧ (Nat.nth Nat.Prime (p - 1) - p + 1).Prime ∧
-    ((p ^ 2 - 1) / 4 - Nat.nth Nat.Prime (p - 1)).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a235920
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236119.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236119.lean
-
-````lean
-import Mathlib
-
-/-!
-# A236119: Primes p with prime(p) - p - 1 and prime(p) - p + 1 both prime.
-
-Source: https://oeis.org/A236119
-Credit: @chmillera-hub
-
-The entry records that, by the conjecture in A236097, this sequence should have infinitely many
-terms.
-
-Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
-because `Nat.nth` counts from zero. The first term is `5`, since `prime(5) = 11` and
-`11 - 5 - 1 = 5` and `11 - 5 + 1 = 7` are both prime.
--/
-
-namespace OMA.S_oeis_a236119
-
-/-- There are infinitely many primes `p` such that `prime(p) - p - 1` and `prime(p) - p + 1`
-are both prime, where `prime(p)` is the `p`-th prime. -/
-theorem main : {p : ℕ | p.Prime ∧ (Nat.nth Nat.Prime (p - 1) - p - 1).Prime ∧
-    (Nat.nth Nat.Prime (p - 1) - p + 1).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a236119
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236193.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236193.lean
-
-````lean
-import Mathlib
-
-/-!
-# A236193: Primes p with prime(p)^2 + (2*p)^2 and p^2 + (2*prime(p))^2 both prime.
-
-Source: https://oeis.org/A236193
-Credit: @chmillera-hub
-
-The entry records that, by part (i) of the conjecture in A236192, this sequence should have
-infinitely many terms.
-
-Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
-because `Nat.nth` counts from zero. The first term is `3`, since `prime(3) = 5`,
-`5 ^ 2 + 6 ^ 2 = 61` and `3 ^ 2 + 10 ^ 2 = 109` are both prime.
--/
-
-namespace OMA.S_oeis_a236193
-
-/-- There are infinitely many primes `p` such that `prime(p) ^ 2 + (2 * p) ^ 2` and
-`p ^ 2 + (2 * prime(p)) ^ 2` are both prime, where `prime(p)` is the `p`-th prime. -/
-theorem main : {p : ℕ | p.Prime ∧
-    ((Nat.nth Nat.Prime (p - 1)) ^ 2 + (2 * p) ^ 2).Prime ∧
-    (p ^ 2 + (2 * Nat.nth Nat.Prime (p - 1)) ^ 2).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a236193
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236248.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236248.lean
-
-````lean
-import Mathlib
-
-/-!
-# A236248: Numbers m with C(2*m, m) - prime(m) prime, where C(2*m, m) = (2*m)!/(m!)^2.
-
-Source: https://oeis.org/A236248
-Credit: @chmillera-hub
-
-The entry records that, according to the conjecture in A236256, this sequence should have
-infinitely many terms.
-
-Here `C(2*m, m)` is the central binomial coefficient `Nat.centralBinom m` and `prime(m)` is the
-`m`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (m - 1)` because `Nat.nth` counts
-from zero. The first terms are `2` (since `6 - 3 = 3`) and `5` (since `252 - 11 = 241`).
--/
-
-namespace OMA.S_oeis_a236248
-
-/-- There are infinitely many positive integers `m` such that `C(2 * m, m) - prime(m)` is
-prime, where `prime(m)` is the `m`-th prime. -/
-theorem main : {m : ℕ | 0 < m ∧
-    (Nat.centralBinom m - Nat.nth Nat.Prime (m - 1)).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a236248
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236375.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236375.lean
-
-````lean
-import Mathlib
-
-/-!
-# A236375: Positive integers m with 2^(m-1)*phi(m) - 1 prime, where phi(.) is Euler's totient function.
-
-Source: https://oeis.org/A236375
-Credit: @chmillera-hub
-
-The entry records that, according to the conjecture in A236374, this sequence should have
-infinitely many terms.
-
-The first terms are `3` (since `2 ^ 2 * 2 - 1 = 7`) and `7` (since `2 ^ 6 * 6 - 1 = 383`).
--/
-
-namespace OMA.S_oeis_a236375
-
-/-- There are infinitely many positive integers `m` such that `2 ^ (m - 1) * φ(m) - 1` is
-prime. -/
-theorem main : {m : ℕ | 0 < m ∧ (2 ^ (m - 1) * Nat.totient m - 1).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a236375
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236443.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236443.lean
-
-````lean
-import Mathlib
-
-/-!
-# A236443: Primes which start a Cunningham chain of length 4 where every entity of the chain is smallest of twin prime.
-
-Source: https://oeis.org/A236443
-Credit: @chmillera-hub
-
-The entry records that this sequence is infinite under the conjecture of Dickson. The statement
-below is that infinitude.
-
-A Cunningham chain of length 4 starting at `p` is `p, 2p + 1, 4p + 3, 8p + 7`, all prime. The
-entry lists every prime whose four chain members are each the smaller member of a twin prime
-pair, whether or not the chain can be continued: the listed term `392071679` has
-`16p + 15` prime as well. The first term is `253679`.
--/
-
-namespace OMA.S_oeis_a236443
-
-/-- There are infinitely many primes `p` such that `p`, `2 * p + 1`, `4 * p + 3` and
-`8 * p + 7` are all prime and each of them plus `2` is also prime. -/
-theorem main : {p : ℕ | p.Prime ∧ (p + 2).Prime ∧
-    (2 * p + 1).Prime ∧ (2 * p + 3).Prime ∧
-    (4 * p + 3).Prime ∧ (4 * p + 5).Prime ∧
-    (8 * p + 7).Prime ∧ (8 * p + 9).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a236443
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236509.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236509.lean
-
-````lean
-import Mathlib
-
-/-!
-# A236509: Primes p with p + 2, p + 6 and prime(p) + 6 all prime.
-
-Source: https://oeis.org/A236509
-Credit: @chmillera-hub
-
-The entry records that, according to the conjecture in A236508, this sequence should have
-infinitely many terms.
-
-Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
-because `Nat.nth` counts from zero. The first term is `5`, since `7`, `11` and
-`prime(5) + 6 = 17` are all prime.
--/
-
-namespace OMA.S_oeis_a236509
-
-/-- There are infinitely many primes `p` such that `p + 2`, `p + 6` and `prime(p) + 6` are all
-prime, where `prime(p)` is the `p`-th prime. -/
-theorem main : {p : ℕ | p.Prime ∧ (p + 2).Prime ∧ (p + 6).Prime ∧
-    (Nat.nth Nat.Prime (p - 1) + 6).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a236509
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a237414.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a237414.lean
-
-````lean
-import Mathlib
-
-/-!
-# A237414: Primes p with p^2 - 2 and prime(p)^2 - 2 both prime.
-
-Source: https://oeis.org/A237414
-Credit: @chmillera-hub
-
-The entry records that, according to the conjecture in A237413, this sequence should have
-infinitely many terms.
-
-Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
-because `Nat.nth` counts from zero. The first terms are `2` (since `2 ^ 2 - 2 = 2` and
-`prime(2) ^ 2 - 2 = 3 ^ 2 - 2 = 7`) and `3` (since `3 ^ 2 - 2 = 7` and
-`prime(3) ^ 2 - 2 = 5 ^ 2 - 2 = 23`).
--/
-
-namespace OMA.S_oeis_a237414
-
-/-- There are infinitely many primes `p` such that `p ^ 2 - 2` and `prime(p) ^ 2 - 2` are both
-prime, where `prime(p)` is the `p`-th prime. -/
-theorem main : {p : ℕ | p.Prime ∧ (p ^ 2 - 2).Prime ∧
-    ((Nat.nth Nat.Prime (p - 1)) ^ 2 - 2).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a237414
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a242750.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a242750.lean
-
-````lean
-import Mathlib
-
-/-!
-# A242750: Positive integers n with property that n is a primitive root modulo prime(n).
-
-Source: https://oeis.org/A242750
-Credit: @chmillera-hub
-
-The entry records that, according to the conjecture in A242748, this sequence should have
-infinitely many terms.
-
-Here `prime(n)` is the `n`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (n - 1)`
-because `Nat.nth` counts from zero. The number `n` is a primitive root modulo a prime `p` when
-its residue class has multiplicative order `p - 1` in `ZMod p`. The first terms are `1`
-(order 1 modulo 2), `2` (order 2 modulo 3) and `3` (order 4 modulo 5).
--/
-
-namespace OMA.S_oeis_a242750
-
-/-- There are infinitely many positive integers `n` such that `n` is a primitive root modulo
-the `n`-th prime. -/
-theorem main : {n : ℕ | 0 < n ∧
-    orderOf (n : ZMod (Nat.nth Nat.Prime (n - 1))) = Nat.nth Nat.Prime (n - 1) - 1}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a242750
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a245305.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a245305.lean
-
-````lean
-import Mathlib
-
-/-!
-# A245305: Numbers k such that 4k+1, 4k+3, and 6k+5 are all primes.
-
-Source: https://oeis.org/A245305
-Credit: @chmillera-hub
-
-The entry records that the infinitude of the sequence would follow from the (unproved)
-conjecture of Dickson. The statement below is that infinitude.
-
-The first terms are `1` (giving the primes 5, 7, 11) and `4` (giving the primes 17, 19, 29).
--/
-
-namespace OMA.S_oeis_a245305
-
-/-- There are infinitely many `k` such that `4 * k + 1`, `4 * k + 3` and `6 * k + 5` are all
-prime. -/
-theorem main : {k : ℕ | (4 * k + 1).Prime ∧ (4 * k + 3).Prime ∧ (6 * k + 5).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a245305
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a256776.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a256776.lean
-
-````lean
-import Mathlib
-
-/-!
-# A256776: Primes of form n^2 + 256.
-
-Source: https://oeis.org/A256776
-Credit: @chmillera-hub
-
-The entry records the conjecture: "Conjecture: sequence is infinite."
-
-The sequence is the set of primes `p` with `p = n ^ 2 + 256` for some natural number `n`
-(`256 = 4 ^ 4`). The first terms are `257 = 1 ^ 2 + 256`, `281 = 5 ^ 2 + 256` and `337 = 9 ^ 2 + 256`.
--/
-
-namespace OMA.S_oeis_a256776
-
-/-- There are infinitely many primes of the form `n ^ 2 + 256`. -/
-theorem main : {p : ℕ | p.Prime ∧ ∃ n : ℕ, p = n ^ 2 + 256}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a256776
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a256834.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a256834.lean
-
-````lean
-import Mathlib
-
-/-!
-# A256834: Primes of form n^2 + 1296.
-
-Source: https://oeis.org/A256834
-Credit: @chmillera-hub
-
-The entry records the conjecture: "Conjecture: sequence is infinite."
-
-The sequence is the set of primes `p` with `p = n ^ 2 + 1296` for some natural number `n`
-(`1296 = 6 ^ 4`). The first terms are `1297 = 1 ^ 2 + 1296`, `1321 = 5 ^ 2 + 1296` and
-`1657 = 19 ^ 2 + 1296`.
--/
-
-namespace OMA.S_oeis_a256834
-
-/-- There are infinitely many primes of the form `n ^ 2 + 1296`. -/
-theorem main : {p : ℕ | p.Prime ∧ ∃ n : ℕ, p = n ^ 2 + 1296}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a256834
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a256836.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a256836.lean
-
-````lean
-import Mathlib
-
-/-!
-# A256836: Primes of form n^2 + 4096.
-
-Source: https://oeis.org/A256836
-Credit: @chmillera-hub
-
-The entry records the conjecture: "Conjecture: sequence is infinite."
-
-The sequence is the set of primes `p` with `p = n ^ 2 + 4096` for some natural number `n`
-(`4096 = 2 ^ 12`). The first terms are `4177 = 9 ^ 2 + 4096`, `4217 = 11 ^ 2 + 4096` and
-`4457 = 19 ^ 2 + 4096`.
--/
-
-namespace OMA.S_oeis_a256836
-
-/-- There are infinitely many primes of the form `n ^ 2 + 4096`. -/
-theorem main : {p : ℕ | p.Prime ∧ ∃ n : ℕ, p = n ^ 2 + 4096}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a256836
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a256838.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a256838.lean
-
-````lean
-import Mathlib
-
-/-!
-# A256838: Primes of form n^2 + 10000.
-
-Source: https://oeis.org/A256838
-Credit: @chmillera-hub
-
-The entry records the conjecture: "Conjecture: sequence is infinite."
-
-The sequence is the set of primes `p` with `p = n ^ 2 + 10000` for some natural number `n`
-(`10000 = 10 ^ 4`). The first terms are `10009 = 3 ^ 2 + 10000` and `10169 = 13 ^ 2 + 10000`.
--/
-
-namespace OMA.S_oeis_a256838
-
-/-- There are infinitely many primes of the form `n ^ 2 + 10000`. -/
-theorem main : {p : ℕ | p.Prime ∧ ∃ n : ℕ, p = n ^ 2 + 10000}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a256838
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a256840.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a256840.lean
-
-````lean
-import Mathlib
-
-/-!
-# A256840: Primes of form n^2 + 20736.
-
-Source: https://oeis.org/A256840
-Credit: @chmillera-hub
-
-The entry records the conjecture: "Conjecture: sequence is infinite."
-
-The sequence is the set of primes `p` with `p = n ^ 2 + 20736` for some natural number `n`
-(`20736 = 12 ^ 4`). The first terms are `20857 = 11 ^ 2 + 20736` and `21577 = 29 ^ 2 + 20736`.
--/
-
-namespace OMA.S_oeis_a256840
-
-/-- There are infinitely many primes of the form `n ^ 2 + 20736`. -/
-theorem main : {p : ℕ | p.Prime ∧ ∃ n : ℕ, p = n ^ 2 + 20736}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a256840
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a259504.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a259504.lean
-
-````lean
-import Mathlib
-
-/-!
-# A259504: Numbers k such that k and k+1 are the product of exactly three (not necessarily distinct) primes.
-
-Source: https://oeis.org/A259504
-Credit: @chmillera-hub
-
-The entry records the conjecture that this sequence is infinite.
-
-A number is a product of exactly three primes, counted with multiplicity, when
-`ArithmeticFunction.cardFactors` (the function usually written as capital Omega) takes the value 3.
-The first terms are `27 = 3 * 3 * 3` (with `28 = 2 * 2 * 7`) and `44 = 2 * 2 * 11`
-(with `45 = 3 * 3 * 5`).
--/
-
-namespace OMA.S_oeis_a259504
-
-/-- There are infinitely many `k` such that `k` and `k + 1` each have exactly three prime
-factors counted with multiplicity. -/
-theorem main : {k : ℕ | ArithmeticFunction.cardFactors k = 3 ∧
-    ArithmeticFunction.cardFactors (k + 1) = 3}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a259504
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a259645.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a259645.lean
-
-````lean
-import Mathlib
-
-/-!
-# A259645: Numbers m such that m^2 + 1, 3*m - 1 and m^2 + m + 41 are all prime.
-
-Source: https://oeis.org/A259645
-Credit: @chmillera-hub
-
-The entry records that this sequence is infinite if the generalized Dickson conjecture holds.
-The statement below is that infinitude.
-
-The first terms are `1` (giving the primes 2, 2, 43) and `2` (giving the primes 5, 5, 47).
--/
-
-namespace OMA.S_oeis_a259645
-
-/-- There are infinitely many `m` such that `m ^ 2 + 1`, `3 * m - 1` and `m ^ 2 + m + 41` are
-all prime. -/
-theorem main : {m : ℕ | (m ^ 2 + 1).Prime ∧ (3 * m - 1).Prime ∧
-    (m ^ 2 + m + 41).Prime}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a259645
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a261136.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a261136.lean
-
-````lean
-import Mathlib
-
-/-!
-# A261136: Primes p such that prime(p)-p+1 = prime(q) for some prime q.
-
-Source: https://oeis.org/A261136
-Credit: @chmillera-hub
-
-The entry records that the conjecture in A260753 implies that this sequence has infinitely many
-terms. The statement below is that infinitude.
-
-Here `prime(n)` is the `n`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (n - 1)`
-because `Nat.nth` counts from zero. The first term is `3`, since
-`prime(3) - 3 + 1 = 5 - 3 + 1 = 3 = prime(2)` and `2` is prime.
--/
-
-namespace OMA.S_oeis_a261136
-
-/-- There are infinitely many primes `p` such that `prime(p) - p + 1 = prime(q)` for some
-prime `q`, where `prime(n)` is the `n`-th prime. -/
-theorem main : {p : ℕ | p.Prime ∧ ∃ q : ℕ, q.Prime ∧
-    Nat.nth Nat.Prime (p - 1) - p + 1 = Nat.nth Nat.Prime (q - 1)}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a261136
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a266215.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a266215.lean
-
-````lean
-import Mathlib
-
-/-!
-# A266215: Positive integers x such that x^3 - 1 = y^4 + z^2 for some positive integers y and z.
-
-Source: https://oeis.org/A266215
-Credit: @chmillera-hub
-
-The entry records that the conjecture in A266212 implies that this sequence has infinitely many
-terms. The statement below is that infinitude.
-
-The equation is written as `x ^ 3 = y ^ 4 + z ^ 2 + 1` to avoid natural number subtraction.
-The first terms are `3` (since `27 = 1 ^ 4 + 5 ^ 2 + 1`) and `13`
-(since `2197 = 6 ^ 4 + 30 ^ 2 + 1`).
--/
-
-namespace OMA.S_oeis_a266215
-
-/-- There are infinitely many positive integers `x` such that `x ^ 3 - 1 = y ^ 4 + z ^ 2` for
-some positive integers `y` and `z`. -/
-theorem main : {x : ℕ | 0 < x ∧ ∃ y z : ℕ, 0 < y ∧ 0 < z ∧
-    x ^ 3 = y ^ 4 + z ^ 2 + 1}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a266215
-````
-
-
----
-
-# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a274507.lean
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a274507.lean
-
-````lean
-import Mathlib
-
-/-!
-# A274507: Primes one more than the sum over a pair of prime numbers that differ by 8.
-
-Source: https://oeis.org/A274507
-Credit: @chmillera-hub
-
-The entry records that this sequence is infinite under the conjecture of Dickson. The statement
-below is that infinitude.
-
-The first terms are `19 = 5 + 13 + 1` and `31 = 11 + 19 + 1`.
--/
-
-namespace OMA.S_oeis_a274507
-
-/-- There are infinitely many primes `p` such that `p = q + (q + 8) + 1` for some `q` with `q`
-and `q + 8` both prime. -/
-theorem main : {p : ℕ | p.Prime ∧ ∃ q : ℕ, q.Prime ∧ (q + 8).Prime ∧
-    p = q + (q + 8) + 1}.Infinite := by
-  sorry
-
-end OMA.S_oeis_a274507
 ````

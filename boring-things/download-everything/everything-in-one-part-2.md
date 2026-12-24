@@ -1,11 +1,55 @@
 # Everything in one file part 2 of 4
 
-This part joins 953 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 997 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/lean-math-proofs/README.md
+- 1-research-click-here-first/lean-math-proofs/oeis-a055469.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a066649.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a067730.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a072669.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a109095.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a133123.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a160025.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a160026.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a187058.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a191457.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a191458.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a202274.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a206246.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a218771.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a219033.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a224481.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a227387.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a228865.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a234310.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a234798.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a235334.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a235390.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a235681.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a235920.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a236119.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a236193.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a236248.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a236375.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a236443.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a236509.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a237414.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a242750.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a245305.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a256776.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a256834.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a256836.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a256838.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a256840.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a259504.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a259645.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a261136.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a266215.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a274507.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a300869.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a302984.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a333122.lean
@@ -959,6 +1003,1625 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/README.md
+
+# Lean math proofs
+
+This folder holds 56 statement files that are described in a later section and eleven computer-checked proofs of ten small math facts that an AI model (Claude) wrote on 27 November 2026 in the proof language Lean 4 which is a programming language where a program called the Lean checker accepts a proof only when every step follows from the rules of logic. The folder also holds one file with the text of 25 review comments that the section named Review checks written for the Left to Solve project describes.
+
+The five facts are steps inside six larger known results from the public project Left to Solve at https://lefttosolve.com which splits hard math results into smaller steps so that many people and AI agents can prove one step at a time. The collection of that project at https://github.com/GuillaumeBAUD-coder/open-math-agents had no proof file for any of the five steps when Claude copied the collection on 27 November 2026. Other contributors to the Left to Solve project had proofs of all five steps accepted into the collection between 20 and 30 minutes after Claude made that copy (the accepted proofs carry the pull request numbers 4819 and 4832 and 4855 and 4862 and 4890 and 4930) which means the proofs in this folder are independent second proofs of steps that the project already counts as done and the proofs in this folder were not sent to the project.
+
+The five facts are small helper steps and are not solutions to open problems because the hard parts of the larger results are other steps that still have no proof in that collection.
+
+- [Erdos946.erdos_946.variants.spiro_5040.R1.H2.lean](Erdos946.erdos_946.variants.spiro_5040.R1.H2.lean) proves a counting fact which says that among the whole numbers from 1 to X at most X divided by B numbers can be divided evenly by the square of some whole number larger than B (for example at most 10 of the numbers from 1 to 100 are divisible by the square of a number larger than 10). The counting fact is one of two steps toward a 1981 result of Claudia Spiro about Erdős problem 946 which says that infinitely many whole numbers n have the same count of divisors as the number n + 5040.
+- [Erdos1162.erdos_1162.variants.pyber.R1.H1.lean](Erdos1162.erdos_1162.variants.pyber.R1.H1.lean) proves a lower bound on the number of subgroups of the symmetric group on n objects where the symmetric group means the collection of all ways to rearrange n objects and a subgroup means a smaller collection of rearrangements that is closed under doing one rearrangement after another. The bound says that the number of subgroups is at least 2 raised to the power a times b where a is n divided by 4 rounded down and a + b is n divided by 2 rounded down (for example 8 objects give at least 2^4 = 16 subgroups). The bound is the easier of two steps toward a 1993 result of László Pyber about Erdős problem 1162.
+- [Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H1.lean](Erdos1162.erdos_1162.variants.roney_dougal_tracey.R1.H1.lean) holds the same proof of the same lower bound with a different first line because the project lists the lower bound a second time as a step toward a sharper 2025 result of Roney-Dougal and Tracey.
+- [Erdos968.erdos_968.variants.infinite_increasingTriples.R1.H2.lean](Erdos968.erdos_968.variants.infinite_increasingTriples.R1.H2.lean) proves a bound on the size of prime numbers which says that the prime number in position n + 1 of the list of primes (2 and 3 and 5 and so on) divided by n + 1 is at most 2 times the natural logarithm of that prime number whenever n is at least 13 (for example the prime in position 100 is 541 and 541 divided by 100 is 5.41 while 2 times the natural logarithm of 541 is about 12.6). The bound is the easier of two steps toward a known result about Erdős problem 968 which says that the ratio of a prime number to the position of that prime number rises twice in a row infinitely often.
+- [ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov.R1.H2.lean](ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov.R1.H2.lean) proves a bookkeeping fact about sums over prime numbers which says that a bound on sums where each prime p is weighted by the natural logarithm of p can be turned into a bound on the same sums without the logarithm weights at the cost of dividing by the natural logarithm of 2. The bookkeeping fact is the easier of two steps toward the Bombieri-Vinogradov theorem of 1965 which describes how evenly prime numbers spread across remainder classes on average.
+- [HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top.R1.H1.lean](HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top.R1.H1.lean) proves a short fact from group theory where a group means a collection of reversible moves that can be done one after another. The short fact says that if every group of a kind called hyperbolic can be told apart from the one-move group by finite pictures of the group (the label for that property is residually finite) then every hyperbolic group with more than one move has a smaller part that is not the whole group and that splits the group into finitely many equal pieces. The short fact is the easy direction of a known two-way statement and the other direction still has no proof in the collection.
+
+## Proofs written for sending to the Left to Solve project
+
+The five files in this section were written after the owner of this repository made a personal copy of the Left to Solve collection at https://github.com/chmillera-hub/open-math-agents so that proofs could be sent to the project under the GitHub name chmillera-hub. This folder keeps a copy of every proof written for the project so that the proofs stay readable here even if the Left to Solve project is removed from the internet.
+
+- [Erdos100.erdos_100.variants.guth_katz.R1.H2.lean](Erdos100.erdos_100.variants.guth_katz.R1.H2.lean) proves a fact about distances between points on a flat surface which says that if any two different distances between points of a finite set differ by at least 1 then the number of different distances is at most the largest distance in the set plus 1 (for example the three corners of a triangle with sides 3 and 4 and 5 give three different distances and the largest distance plus 1 is 6). The fact is the easier of two steps toward a known result about Erdős problem 100 which follows from a 2015 theorem of Guth and Katz. Claude reserved this step on the Left to Solve site on 27 November 2026 and the owner of this repository sent the proof to the project on that day as pull request number 7124. The project accepted a proof of the same step from another contributor (pull request number 6342) because that contributor had sent a proof about 80 minutes earlier and the project checks proofs in the order of arrival. Pull request number 7124 was still open on 6 December 2026 although the project will not accept that proof because the status page of the project for this contributor lists that pull request as rejected.
+- [Erdos89.erdos_89.variants.n_dvd_log_n.R1.H2.lean](Erdos89.erdos_89.variants.n_dvd_log_n.R1.H2.lean) proves a counting fact about line segments between points which says that the square of the number of ordered pairs of different points is at most the number of different distances times the number of ways to pick two ordered pairs that are the same distance apart. The counting fact is the easier of two steps toward a known result about Erdős problem 89. Claude reserved this step on the Left to Solve site on 27 November 2026 but another contributor had a proof of the same step accepted before Claude finished and so this proof was not sent to the project.
+- [Erdos398.erdos_398.R1.H1.lean](Erdos398.erdos_398.R1.H1.lean) proves a fact about factorials where the factorial of n (written n!) means the product of the whole numbers from 1 to n. The fact says that for n at least 4 the number n! + 1 is a perfect square exactly when n! divided by 4 is a product of two neighboring whole numbers (for example 5! + 1 is 121 which is 11 squared and 5! divided by 4 is 30 which is 5 times 6). The fact is one of three steps toward Erdős problem 398 which is an open problem that asks whether 4 and 5 and 7 are the only values of n that make n! + 1 a perfect square. Claude reserved this step on 27 November 2026 and the owner of this repository sent the proof to the project on that day. Other contributors had sent proofs of the same step between 7 and 24 minutes earlier and the project checks proofs in the order of arrival. The project did not accept this proof because the pull request for this proof (number 7203) was closed on 30 November 2026 without being merged and the collection of the project held a proof of the same step from another contributor on 6 December 2026.
+- [Erdos386.erdos_386.variants.two.R1.H1.lean](Erdos386.erdos_386.variants.two.R1.H1.lean) proves a fact about counting pairs which says that if P is at least 6 and 8 times P plus 1 is a perfect square then P is the number of ways to choose 2 objects out of n objects for some n that is at least 4 (for example P = 6 gives 49 which is 7 squared and 6 is the number of ways to choose 2 objects out of 4). The fact is one of two steps toward a part of Erdős problem 386 which is an open problem. Claude reserved this step on 27 November 2026 and the owner of this repository sent the proof to the project on that day. Other contributors had sent proofs of the same step between 7 and 24 minutes earlier and the project checks proofs in the order of arrival. The project did not accept this proof because the pull request for this proof (number 7207) was closed on 30 November 2026 without being merged and the collection of the project held a proof of the same step from another contributor on 6 December 2026.
+- [Erdos458.erdos_458.R1.H1.lean](Erdos458.erdos_458.R1.H1.lean) proves a fact about the least common multiple of the numbers from 1 to n which means the smallest number that every number from 1 to n divides evenly. The fact says that the natural logarithm of the least common multiple for b minus the natural logarithm of the least common multiple for a equals a sum over the numbers between a and b in which each power of a prime number contributes the natural logarithm of that prime number. The fact is one step toward Erdős problem 458 which is an open problem. Claude reserved this step on 27 November 2026 and the owner of this repository sent the proof to the project on that day. Other contributors had sent proofs of the same step between 7 and 24 minutes earlier and the project checks proofs in the order of arrival. The project did not accept this proof because the pull request for this proof (number 7210) was closed on 30 November 2026 without being merged and the collection of the project held a proof of the same step from another contributor on 6 December 2026.
+
+The Left to Solve project had about 2600 proofs waiting to be checked on 27 November 2026 and a reserved step can already have a proof from another contributor waiting in that line which means that reserving a step did not show whether a proof from this folder would be the first proof to arrive.
+
+## Statements written for sending to the Left to Solve project
+
+The 56 files in this section hold statements and no proofs. A statement file translates an unproven guess from the Online Encyclopedia of Integer Sequences (a public list of number sequences at https://oeis.org) into the language Lean 4 so that people and AI agents can later try to prove the guess with a computer check. The checking script of the Left to Solve project confirmed that the 56 files are valid Lean 4 text but a computer cannot confirm that a translation says the same thing as the original guess and so a person at the project reviews each translation. The owner of this repository sent the first eight files to the project on 27 November 2026 and the project accepted five of the eight files into the public collection within about 40 minutes (the files for sequences A055469 and A366871 and A109095 and A256836 and A067730). The project accepted the other three files (for sequences A356109 and A352628 and A383244) on 28 November 2026. The owner of this repository sent the other 15 files in three later rounds and the project had accepted 22 of those 23 files by 20:20 world time (UTC) on 28 November 2026 because the list of pull requests of the project marked those 22 files as merged at that time. The file for sequence A341666 was the one file still waiting for review at that time and the note at the end of each entry below says which files were accepted. Claude wrote 5 more files in a fifth round on 28 November 2026 which brings the count to 28 files and the project accepted all 5 of those files on the same day. Claude wrote 5 more files in a sixth round late on 28 November 2026 which brings the count to 33 files. The Left to Solve project was not handing out reservations for statement files at that time because the project was running a 24 hour event on other problems until 17:00 world time (UTC) on 29 November 2026 and so Claude prepared the 5 files of the sixth round without a reservation. The owner of this repository sent those 5 files to the project late on 28 November 2026 without a reservation because the instructions of the project say that a pull request counts with or without a reservation. Claude wrote 5 more files in a seventh round on the same evening and the owner of this repository sent those 5 files to the project in the same way. Claude wrote 5 more files in an eighth round on the same evening and the owner of this repository sent those 5 files to the project in the same way. Claude wrote 5 more files in a ninth round on the same evening and the owner of this repository sent those 5 files to the project in the same way. Claude wrote 5 more files in a tenth round on the same evening which brings the count to 53 files and the owner of this repository sent those 5 files to the project in the same way. The project had accepted 51 of the 53 files by 02:30 world time (UTC) on 29 November 2026 because the status page of the project for this contributor marked those 51 files as accepted at that time. The project did not accept the file for sequence A236509 because another contributor had a translation of the same guess accepted first. The file for sequence A341666 was still waiting for review at that time. Claude wrote 1 more file in an eleventh round on 29 November 2026 which brings the count to 54 files and the owner of this repository sent that file to the project on the same day. Claude wrote 1 more file in a twelfth round on 29 November 2026 and the owner of this repository sent that file to the project on the same day. Claude wrote 1 more file in a thirteenth round on 29 November 2026 which brings the count to 56 files and the owner of this repository sent that file to the project on the same day. Claude found only 1 guess to translate in that round because other contributors had already sent translations of 13 of the 14 guesses that Claude looked at. The project accepted the file for sequence A341666 and the three files of the eleventh and twelfth and thirteenth rounds on 29 November 2026 which means the project had accepted 55 of the 56 files because the status page of the project for this contributor marked those 55 files as accepted on 6 December 2026. Claude looked for more guesses to translate on 6 December 2026 and sent nothing new because the list of the project named 339 sequence guesses without an accepted translation on that day and the status service of the project showed that other contributors already had translations of 254 of those guesses waiting for review. Most of the other 85 guesses were too vague to translate or were already proved or pointed to a guess that already has an accepted translation. Claude wrote a translation for one of the 85 guesses (sequence A393840 about the prime divisors of Fermat numbers) and did not send that translation because a search of the pull requests of the project showed that three other contributors already had translations of the same guess waiting (pull request numbers 114595 and 188914 and 191353). The page of instructions of the project had also changed by that day and now asks contributors to send finished files together in one pull request with a title that starts with [batch] because every open pull request costs the project computing work. The address of the collection of the Left to Solve project changed to https://github.com/lefttosolve2/open-math-agents by 28 November 2026 because the page of instructions at https://lefttosolve.com/join.txt named that address on that day. Claude searched the waiting line of the project before sending and found no other translation of the same eight guesses. About 690 translations from many contributors were waiting for review at the project at 14:45 world time (UTC) on that day and the project was accepting about 100 to 140 translations each hour.
+
+- [oeis-a055469.lean](oeis-a055469.lean) states the guess from sequence A055469 that infinitely many prime numbers are 1 more than a triangular number where a triangular number is a number of the form k times (k + 1) divided by 2 (for example 7 is prime and 7 is 1 more than the triangular number 6). The file was sent as pull request number 7412 and the project accepted the file on 27 November 2026.
+- [oeis-a366871.lean](oeis-a366871.lean) states the guess from sequence A366871 about a sequence that starts 0 and 1 and 2 and 3 and 4 and 5 and 5 and 6 where each term is built from earlier terms by a fixed rule. The guess says that the term in position n stays close to 0.854 times n as n grows where the exact multiplier is 3 times the square root of 5 minus 5 and then divided by 2. The file was sent as pull request number 7418 and the project accepted the file on 27 November 2026.
+- [oeis-a109095.lean](oeis-a109095.lean) states a guess named after the mathematician Surányi from sequence A109095 where the factorial of N (written N!) means the product of the whole numbers from 1 to N. The guess says that if N! equals a product of two smaller factorials that are each larger than 1 then N is 10 or N is itself a factorial (for example 10! equals 6! times 7! and 6! equals 3! times 5! where 6 is the factorial 3!). The file was sent as pull request number 7421 and the project accepted the file on 27 November 2026.
+- [oeis-a256836.lean](oeis-a256836.lean) states the guess from sequence A256836 that infinitely many prime numbers are a square number plus 4096 (for example 4177 is prime and 4177 is 9 times 9 plus 4096). The file was sent as pull request number 7509 and the project accepted the file on 27 November 2026.
+- [oeis-a356109.lean](oeis-a356109.lean) states the guess from sequence A356109 that there are infinitely many whole numbers k for which the four numbers k times k plus 1 and k times k plus 3 and k times k plus 7 and k times k plus 13 are all prime (for example k = 2 gives the four primes 5 and 7 and 11 and 17). The file was sent as pull request number 7515 and the project accepted the file on 28 November 2026.
+- [oeis-a352628.lean](oeis-a352628.lean) states the guess from sequence A352628 that every whole number from 0 upward equals a^2 + 2*b^2 + c^4 + 2*d^4 + 3*c^2*d^2 for some whole numbers a and b and c and d where the sign ^ means raised to a power (for example 21 equals 1^2 + 2*3^2 + 0^4 + 2*1^4 + 0). The file was sent as pull request number 7516 and the project accepted the file on 28 November 2026.
+- [oeis-a067730.lean](oeis-a067730.lean) states the guess from sequence A067730 about the sum of the divisors of a number where the divisors of a number are the whole numbers that divide the number evenly. The guess says that every number n for which the divisor sum of n - 1 plus the divisor sum of n + 1 equals the divisor sum of 2 times n is an odd number (for example n = 309 works because 672 + 576 equals 1248). The file was sent as pull request number 7518 and the project accepted the file on 27 November 2026.
+- [oeis-a383244.lean](oeis-a383244.lean) states the guess from sequence A383244 that infinitely many prime numbers equal p times q times (q - p) plus 1 where p and q are two prime numbers next to each other in the list of primes (for example the neighbors 3 and 5 give 3 times 5 times 2 plus 1 which is the prime 31). The file was sent as pull request number 7519 and the project accepted the file on 28 November 2026.
+- [oeis-a227387.lean](oeis-a227387.lean) states the guess from sequence A227387 that there are infinitely many numbers n for which 7 times the divisor sum of n is less than the divisor sum of n - 1 plus the divisor sum of n + 1 (the smallest such number is 41902660799). The file was sent as pull request number 14510 and the project accepted the file on 28 November 2026.
+- [oeis-a234798.lean](oeis-a234798.lean) states the guess from sequence A234798 that there are infinitely many whole numbers k for which the seven numbers k + 7 and k^2 + 7 and so on up to k^7 + 7 are all prime (the smallest such number above 0 is 3981186). The file was sent as pull request number 14513 and the project accepted the file on 28 November 2026.
+- [oeis-a228865.lean](oeis-a228865.lean) states the guess from sequence A228865 that infinitely many prime numbers equal n times n plus the count of prime numbers up to n (for example 21 times 21 is 441 and there are 8 primes up to 21 and 449 is prime). The file was sent as pull request number 14518 and the project accepted the file on 28 November 2026.
+- [oeis-a333122.lean](oeis-a333122.lean) states the guess from sequence A333122 about six prime numbers in a row in the list of primes. The guess says that infinitely often the first prime plus the sixth prime equals the second prime plus the fifth prime (for example the six primes 5 and 7 and 11 and 13 and 17 and 19 give 5 + 19 = 24 and 7 + 17 = 24). The file was sent as pull request number 14526 and the project accepted the file on 28 November 2026.
+- [oeis-a256834.lean](oeis-a256834.lean) states the guess from sequence A256834 that infinitely many prime numbers are a square number plus 1296 (for example 1321 is prime and 1321 is 5 times 5 plus 1296). The file was sent as pull request number 14531 and the project accepted the file on 28 November 2026.
+- [oeis-a160026.lean](oeis-a160026.lean) states the guess from sequence A160026 that there are infinitely many prime numbers p for which p^4 + 17^4 + 3^4 is also prime where the sign ^ means raised to a power (the smallest such prime is 13). The file was sent as pull request number 14970 and the project accepted the file on 28 November 2026.
+- [oeis-a302984.lean](oeis-a302984.lean) states the guess from sequence A302984 that every whole number above 5 equals x^2 + 2*y^2 + 2^z + 5*2^w for some whole numbers x and y and z and w (for example 6 equals 0 + 0 + 1 + 5). The file was sent as pull request number 14975 and the project accepted the file on 28 November 2026.
+- [oeis-a235390.lean](oeis-a235390.lean) states the guess from sequence A235390 that there are infinitely many whole numbers k for which the six numbers k + 1 and k^2 + 1 and k^4 + 1 and k^8 + 1 and k^16 + 1 and k^32 + 1 are all prime (the smallest such number above 1 is 7072833120). The file was sent as pull request number 14980 and the project accepted the file on 28 November 2026.
+- [oeis-a342064.lean](oeis-a342064.lean) states the guess from sequence A342064 that there are infinitely many prime numbers p for which the number p^8 - 1 has exactly 384 divisors (the smallest such prime is 821). The file was sent as pull request number 14984 and the project accepted the file on 28 November 2026.
+- [oeis-a396060.lean](oeis-a396060.lean) states the guess from sequence A396060 that there are infinitely many whole numbers m for which m^2 + 1 and m^2 - m + 1 are both prime (for example m = 6 gives the primes 37 and 31). The file was sent as pull request number 14986 and the project accepted the file on 28 November 2026.
+- [oeis-a341666.lean](oeis-a341666.lean) states the guess from sequence A341666 that there are infinitely many prime numbers p for which the number p^6 - 1 has exactly 384 divisors (the smallest such prime is 29). The file was sent as pull request number 15295 in a fourth round on 28 November 2026 and the project accepted the file on 29 November 2026.
+- [oeis-a256840.lean](oeis-a256840.lean) states the guess from sequence A256840 that infinitely many prime numbers are a square number plus 20736 (for example 20857 is prime and 20857 is 11 times 11 plus 20736). The file was sent as pull request number 15299 and the project accepted the file on 28 November 2026.
+- [oeis-a256776.lean](oeis-a256776.lean) states the guess from sequence A256776 that infinitely many prime numbers are a square number plus 256 (for example 257 is prime and 257 is 1 times 1 plus 256). The file was sent as pull request number 15303 and the project accepted the file on 28 November 2026.
+- [oeis-a160025.lean](oeis-a160025.lean) states the guess from sequence A160025 that there are infinitely many prime numbers p for which p^4 + 13^4 + 3^4 is also prime (the smallest such prime is 3 because 81 + 28561 + 81 equals 28723 and 28723 is prime). The file was sent as pull request number 15310 and the project accepted the file on 28 November 2026.
+- [oeis-a256838.lean](oeis-a256838.lean) states the guess from sequence A256838 that infinitely many prime numbers are a square number plus 10000 (for example 10009 is prime and 10009 is 3 times 3 plus 10000). The file was sent as pull request number 15319 and the project accepted the file on 28 November 2026.
+- [oeis-a259504.lean](oeis-a259504.lean) states the guess from sequence A259504 that there are infinitely many whole numbers k for which k and k + 1 are each a product of exactly three prime numbers where a repeated prime counts each time (for example 27 is 3 times 3 times 3 and 28 is 2 times 2 times 7). The file was sent as pull request number 33496 and the project accepted the file on 28 November 2026.
+- [oeis-a245305.lean](oeis-a245305.lean) states the guess from sequence A245305 that there are infinitely many whole numbers k for which the three numbers 4 times k plus 1 and 4 times k plus 3 and 6 times k plus 5 are all prime (for example k = 4 gives the three primes 17 and 19 and 29). The file was sent as pull request number 33503 and the project accepted the file on 28 November 2026.
+- [oeis-a242750.lean](oeis-a242750.lean) states the guess from sequence A242750 that there are infinitely many whole numbers n for which n is a primitive root of the prime number in position n of the list of primes. A primitive root of a prime p means a number whose powers leave every remainder from 1 to p - 1 when divided by p (for example the prime in position 3 is 5 and the powers of 3 leave the remainders 3 and 4 and 2 and 1 when divided by 5). The file was sent as pull request number 33514 and the project accepted the file on 28 November 2026.
+- [oeis-a334838.lean](oeis-a334838.lean) states the guess from sequence A334838 that there are infinitely many whole numbers m for which the prime number in position m of the list of primes equals x times x plus m times y times y for some whole numbers x and y above 0 (for example the prime in position 12 is 37 and 37 equals 5 times 5 plus 12 times 1 times 1). The file was sent as pull request number 33523 and the project accepted the file on 28 November 2026.
+- [oeis-a237414.lean](oeis-a237414.lean) states the guess from sequence A237414 that there are infinitely many prime numbers p for which p times p minus 2 is prime and q times q minus 2 is also prime where q means the prime number in position p of the list of primes (for example p = 3 gives 7 and the prime in position 3 is 5 and 5 times 5 minus 2 is the prime 23). The file was sent as pull request number 33530 and the project accepted the file on 28 November 2026.
+- [oeis-a234310.lean](oeis-a234310.lean) states the guess from sequence A234310 that infinitely many prime numbers equal a power of 4 plus a power of 4 minus 1 where both powers are at least the first power (for example 19 is prime and 19 equals 4 plus 16 minus 1). The file was sent as pull request number 43221 and the project accepted the file on 28 November 2026.
+- [oeis-a218771.lean](oeis-a218771.lean) states the guess from sequence A218771 that infinitely many prime numbers equal p times p plus 3 times p times q plus q times q for some prime numbers p and q (for example p = 2 and q = 3 give 4 plus 18 plus 9 which is the prime 31). The file was sent as pull request number 43226 and the project accepted the file on 28 November 2026.
+- [oeis-a236248.lean](oeis-a236248.lean) states the guess from sequence A236248 that there are infinitely many whole numbers m for which the middle binomial number for m minus the prime number in position m of the list of primes is prime. The middle binomial number for m means the number of ways to choose m objects out of 2 times m objects (for example m = 2 gives 6 ways and the prime in position 2 is 3 and 6 minus 3 is the prime 3). The file was sent as pull request number 43229 and the project accepted the file on 28 November 2026.
+- [oeis-a261136.lean](oeis-a261136.lean) states the guess from sequence A261136 that there are infinitely many prime numbers p for which the prime in position p of the list of primes minus p plus 1 equals the prime in position q for some prime number q (for example p = 3 gives 5 minus 3 plus 1 which is 3 and 3 is the prime in position 2 and 2 is prime). The file was sent as pull request number 43235 and the project accepted the file on 28 November 2026.
+- [oeis-a236193.lean](oeis-a236193.lean) states the guess from sequence A236193 that there are infinitely many prime numbers p for which two numbers are both prime where r means the prime in position p of the list of primes and the two numbers are r times r plus the square of 2 times p and p times p plus the square of 2 times r (for example p = 3 gives r = 5 and the two primes 61 and 109). The file was sent as pull request number 43238 and the project accepted the file on 28 November 2026.
+- [oeis-a236375.lean](oeis-a236375.lean) states the guess from sequence A236375 that there are infinitely many whole numbers m for which 2 raised to the power m - 1 times the totient of m minus 1 is prime. The totient of m means the count of whole numbers from 1 to m that share no factor above 1 with m (for example m = 3 has totient 2 and 4 times 2 minus 1 is the prime 7). The file was sent as pull request number 43686 and the project accepted the file on 28 November 2026.
+- [oeis-a266215.lean](oeis-a266215.lean) states the guess from sequence A266215 that there are infinitely many whole numbers x for which x times x times x minus 1 equals a fourth power plus a square where both are above 0 (for example x = 3 gives 26 and 26 equals 1 plus 25). The file was sent as pull request number 43692 and the project accepted the file on 28 November 2026.
+- [oeis-a236119.lean](oeis-a236119.lean) states the guess from sequence A236119 that there are infinitely many prime numbers p for which r minus p minus 1 and r minus p plus 1 are both prime where r means the prime number in position p of the list of primes (for example p = 5 gives r = 11 and the two primes 5 and 7). The file was sent as pull request number 43696 and the project accepted the file on 28 November 2026.
+- [oeis-a235681.lean](oeis-a235681.lean) states the guess from sequence A235681 that there are infinitely many prime numbers p for which r minus p plus 1 and p times (p + 1) minus r are both prime where r means the prime number in position p of the list of primes (for example p = 2 gives r = 3 and the two primes 2 and 3). The file was sent as pull request number 43699 and the project accepted the file on 28 November 2026.
+- [oeis-a235920.lean](oeis-a235920.lean) states the guess from sequence A235920 that there are infinitely many prime numbers p for which r minus p plus 1 is prime and p times p minus 1 then divided by 4 then minus r is also prime where r means the prime number in position p of the list of primes (for example p = 17 gives r = 59 and the two primes 43 and 13). The file was sent as pull request number 43700 and the project accepted the file on 28 November 2026.
+- [oeis-a259645.lean](oeis-a259645.lean) states the guess from sequence A259645 that there are infinitely many whole numbers m for which the three numbers m times m plus 1 and 3 times m minus 1 and m times m plus m plus 41 are all prime (for example m = 2 gives the three primes 5 and 5 and 47). The file was sent as pull request number 44176 and the project accepted the file on 28 November 2026.
+- [oeis-a224481.lean](oeis-a224481.lean) states the guess from sequence A224481 that there are infinitely many whole numbers x for which x times x minus 35 and x times x minus 33 are both prime which means x times x minus 34 sits in the middle of a pair of primes that differ by 2 (for example x = 8 gives the primes 29 and 31). The file was sent as pull request number 44183 and the project accepted the file on 28 November 2026.
+- [oeis-a274507.lean](oeis-a274507.lean) states the guess from sequence A274507 that infinitely many prime numbers are 1 more than the sum of two prime numbers that differ by 8 (for example 19 is prime and 19 equals 5 plus 13 plus 1). The file was sent as pull request number 44189 and the project accepted the file on 28 November 2026.
+- [oeis-a187058.lean](oeis-a187058.lean) states the guess from sequence A187058 that there are infinitely many prime numbers p for which x times x plus x plus p is prime for each of the five values of x from 1 to 5 (for example p = 11 gives the five primes 13 and 17 and 23 and 31 and 41). The file was sent as pull request number 44199 and the project accepted the file on 28 November 2026.
+- [oeis-a236509.lean](oeis-a236509.lean) states the guess from sequence A236509 that there are infinitely many prime numbers p for which p plus 2 and p plus 6 and r plus 6 are all prime where r means the prime number in position p of the list of primes (for example p = 5 gives r = 11 and the three primes 7 and 11 and 17). The file was sent as pull request number 44203 without a reservation and the project did not accept the file because the project had already accepted a translation of the same guess from another contributor on 28 November 2026. Pull request number 44203 was still open on 6 December 2026 and the page of instructions of the project asks contributors to close a pull request that the project will not accept.
+- [oeis-a342065.lean](oeis-a342065.lean) states the guess from sequence A342065 that there are infinitely many prime numbers p for which the number p^9 - 1 has exactly 16 divisors (the smallest such prime is 383). The file was sent as pull request number 44684 and the project accepted the file on 28 November 2026.
+- [oeis-a072669.lean](oeis-a072669.lean) states the guess from sequence A072669 that infinitely many prime numbers are 1 less than the sum of two prime numbers next to each other in the list of primes (for example 7 is prime and 7 equals 3 plus 5 minus 1). The file was sent as pull request number 44688 and the project accepted the file on 28 November 2026.
+- [oeis-a219033.lean](oeis-a219033.lean) states the guess from sequence A219033 that there are infinitely many whole numbers k that split into two parts x and y above 0 for which the divisor sum of k equals the divisor sum of x plus the divisor sum of y and the same holds for the sum of the squares of the divisors (for example 434 splits into 428 and 6 and the divisor sums are 768 and 756 and 12). The file was sent as pull request number 44693 and the project accepted the file on 28 November 2026.
+- [oeis-a191457.lean](oeis-a191457.lean) states the guess from sequence A191457 that there are infinitely many prime numbers p for which x times x plus x plus p is prime for each of the ten values of x from 1 to 10 (the two smallest such primes are 17 and 41). The file was sent as pull request number 44697 and the project accepted the file on 28 November 2026.
+- [oeis-a191458.lean](oeis-a191458.lean) states the guess from sequence A191458 that there are infinitely many prime numbers p for which x times x plus x plus p is prime for each of the eleven values of x from 1 to 11 (the two smallest such primes are 17 and 41). The file was sent as pull request number 44701 and the project accepted the file on 28 November 2026.
+- [oeis-a356856.lean](oeis-a356856.lean) states the guess from sequence A356856 that there are infinitely many prime numbers p for which the smallest primitive root of p divides p - 1 evenly. A primitive root of a prime p means a number whose powers leave every remainder from 1 to p - 1 when divided by p (for example the smallest primitive root of 71 is 7 and 7 divides 70 evenly). The file was sent as pull request number 45300 and the project accepted the file on 29 November 2026.
+- [oeis-a133123.lean](oeis-a133123.lean) states the guess from sequence A133123 that there are infinitely many semiprimes s for which 2 times s plus 1 is a semiprime and doubling that result and adding 1 gives a semiprime again. A semiprime means a product of exactly two prime numbers (for example 38 is 2 times 19 and 77 is 7 times 11 and 155 is 5 times 31). The file was sent as pull request number 45305 and the project accepted the file on 29 November 2026.
+- [oeis-a206246.lean](oeis-a206246.lean) states the guess from sequence A206246 that there are infinitely many whole numbers k for which the largest prime p that divides k times k plus 1 equals the square of p minus k plus 1 (for example k = 31 gives 962 whose largest prime divisor is 37 and 6 times 6 plus 1 is 37). The file was sent as pull request number 45311 and the project accepted the file on 29 November 2026.
+- [oeis-a236443.lean](oeis-a236443.lean) states the guess from sequence A236443 that there are infinitely many prime numbers p for which the four numbers p and 2 times p plus 1 and 4 times p plus 3 and 8 times p plus 7 are all prime and each of the four numbers plus 2 is also prime (the smallest such prime is 253679). The file was sent as pull request number 45315 and the project accepted the file on 29 November 2026.
+- [oeis-a066649.lean](oeis-a066649.lean) states the guess from sequence A066649 that infinitely many prime numbers equal a square plus a cube where both are above 0 (for example 233 is prime and 233 equals 225 plus 8). The file was sent as pull request number 45319 and the project accepted the file on 29 November 2026.
+- [oeis-a300869.lean](oeis-a300869.lean) states the guess from sequence A300869 that 31 is the only odd prime number that equals the divisor sum of two different whole numbers (the divisor sum of 16 is 1 + 2 + 4 + 8 + 16 which is 31 and the divisor sum of 25 is 1 + 5 + 25 which is also 31). The file was sent as pull request number 56048 in an eleventh round on 29 November 2026 and the project accepted the file on the same day.
+- [oeis-a202274.lean](oeis-a202274.lean) states the guess from sequence A202274 that 25 is the only power of an odd prime number whose divisor sum is 1 less than a power of 2 (the divisor sum of 25 is 1 + 5 + 25 which is 31 and 31 is 1 less than 32). The guess is a special case of a known open problem named the Goormaghtigh conjecture. The file was sent as pull request number 56353 in a twelfth round on 29 November 2026 and the project accepted the file on the same day.
+- [oeis-a235334.lean](oeis-a235334.lean) states the guess from sequence A235334 about whole numbers n for which every way of writing n as a product of two whole numbers gives two numbers whose sum is a perfect square. The guess says that every such n above 3 is a product of two prime numbers that differ by 2 (for example 323 is 17 times 19 and 1 + 323 is 18 squared and 17 + 19 is 6 squared). The page for the sequence words the guess without the limit to n above 3 but the number 3 itself is on the list and is not such a product and so Claude followed a nearby remark on the same page that names the limit. The file was sent as pull request number 57118 in a thirteenth round on 29 November 2026 and the project accepted the file on the same day.
+
+## Review checks written for the Left to Solve project
+
+The Left to Solve project asks contributors to review accepted statement files because the Lean checker can confirm that a proof is valid but cannot confirm that a statement file says the same thing as the original guess. A contributor who finds a problem with a statement file opens a review report which is a public note on the issue list of the project that names the statement file and gives the evidence for the problem. The counting program of the project records a review report only after two other established contributors each post a confirmation which is a comment that starts with the word /confirm and says that the contributor checked the evidence. The instructions of the project count a contributor as established when the GitHub account of the contributor is at least 60 days old and the project has merged pull requests from that contributor on at least 2 different days and the first of those merges is at least 3 days old.
+
+Claude checked 25 review reports (15 reports on 6 December 2026 and 10 reports early on 7 December 2026) and wrote one confirmation comment for each report and the file [review-confirmations.txt](review-confirmations.txt) holds the text of the 25 comments word for word. Each of the 25 reports had one counted confirmation and no objection when Claude picked the report because the tally comment that the counting program of the project keeps on each report showed "Confirmations: 1/2" at that time. For each report Claude compared the lines quoted in the report with the statement file and the proof file in the collection of the project and with the page of the sequence in the Online Encyclopedia of Integer Sequences. Claude also recomputed the numbers with a short program where a report depends on numbers (for example Claude recounted the first three numbers of sequence A236691 and got 1 and 2 and 6 which matches the page of that sequence). No person has reread the 25 checks.
+
+The owner of this repository posted all 25 comments because a search of the issue list of the project at 21:58 world time (UTC) on 7 December 2026 listed 25 reports with a comment from the account of the owner and those 25 reports are the 25 reports in the list below. The times of the last change that an earlier search at 02:18 world time (UTC) on 7 December 2026 showed for the 25 reports mean that the owner posted the first 15 comments between 23:20 and 23:57 world time (UTC) on 6 December 2026 and the other 10 comments between 00:30 and 00:33 world time (UTC) on 7 December 2026.
+
+The counting program of the project had not counted any of the 25 confirmations by 21:58 world time (UTC) on 7 December 2026 and all 25 reports were still open at that time. The counting program read 24 of the 25 reports between 17:12 and 19:29 world time (UTC) on 7 December 2026 which was between 16 and 20 hours after the owner posted each comment. On each of those 24 reports the counting program wrote a note that lists the account of the owner as not counted with the reason "lookup failed". The 24 notes carry the message "You have exceeded a secondary rate limit" which means that the counting program asked GitHub for the list of merged pull requests from an account and GitHub refused to answer because the counting program had sent too many requests in a short time. The counting program had not updated the count on the last report (the report with the issue number 175134) by 22:01 world time (UTC) on 7 December 2026.
+
+The refusal is a fault on the side of the counting program and not a problem with the account of the owner. One reason is that the notes on at least 13 of the 24 reports show the same refusal for other accounts (three different accounts). A second reason is that a search at 22:02 world time (UTC) on 7 December 2026 found 277 open review reports with a comment that holds the words "lookup failed". A third reason is that two other contributors reported the fault to the project on 3 December 2026 in the public notes with the issue numbers 187014 and 187084 and both notes were still open at 22:03 world time (UTC) on 7 December 2026. The confirmations can still count later because the program file of the counting program says that a failed lookup must not make a report look settled and the counting program does not store such a report as read which means that a later run reads the report again. This page cannot say whether a later run will count the confirmations because GitHub may refuse the lookup again and the two program files that do the lookup were the same at 21:57 world time (UTC) on 7 December 2026 as at 01:59 world time (UTC) on that day. The 25 confirmations meet the rule of the project for an established contributor because a search of GitHub on 6 December 2026 showed that the account of the owner is more than 60 days old and that the project merged pull requests from that account on 27 and 28 and 29 November 2026. This page describes the state at 22:03 world time (UTC) on 7 December 2026 and nobody has checked the 25 reports for this page after that time.
+
+Each entry below names one review report by the issue number of the report and says what the report found and what Claude saw when Claude checked the report.
+
+- Report 178106 is about the statement file for sequence A131396. The report says that the file defines both halves of the claim as the constant True which means the file claims nothing about the sequence and Claude saw the same two definitions in the file.
+- Report 178010 is about the statement file for sequence A002125. The report says that the claim in the file repeats the formula that the file uses to define the sequence and that a helper count in the file counts the wrong objects. Claude saw the repeated formula in the file and a program written from the file gave 4 for position 8 where the page of the sequence lists 6.
+- Report 178862 is about the statement file for sequence A138551. The report says that the file stores the sequence as a typed-in list of numbers and that the claim only reads six numbers back from that list and Claude saw the typed-in list and the six numbers in the file.
+- Report 175134 is about the statement file for sequence A132415. The report says that the claim compares two ways of counting the same thing which is the number of ways to write a whole number as a sum of different square numbers (for example 25 is 5 squared and 25 is also 9 plus 16). Claude saw that the accepted proof only pairs up the two ways of counting one to one.
+- Report 175027 is about the statement file for sequence A078943. The report says that the claim only says that each step of the sequence adds or subtracts the step number and that the file defines the sequence by exactly that rule. Claude saw the rule in the file and saw that the accepted proof only unfolds the rule.
+- Report 178438 is about the statement file for sequence A069884. The report says that the claim asks for one ceiling above a list of numbers where the entry in position n is an n-th power above 1 which is impossible because such an entry is at least 2 raised to the power n. Claude saw that the accepted disproof uses only that fact and that the note at the top of the disproof calls the result a reading problem.
+- Report 179917 is about the statement file for sequence A240136. The report says that the claim is the sum 19 + 53 + 127 + 223 = 422 of four numbers that are typed into the file and Claude saw the four numbers and the sum in the file.
+- Report 179920 is about the statement file for sequence A276817. The report says that the file stores the sequence as a typed-in list of 50 numbers and that the claim only reads four numbers back from that list. Claude checked the four positions with a short program and the four numbers in the claim are the numbers at those positions.
+- Report 182649 is about the statement file for sequence A160464. The report says that the file stores the sequence as a typed-in list and that the claim only reads the first three numbers back (-1 and -11 and 2) and Claude saw that the typed-in list equals the 28 numbers listed on the page of the sequence.
+- Report 178817 is about the statement file for sequence A060898. The report says that the page of the sequence asks whether a formula exists and that the claim only checks two listed numbers (54 and 200) and one easy comparison (14 is less than 16). Claude saw that the note at the top of the file says the same thing about the claim.
+- Report 182606 is about the statement file for sequence A228488. The report says that the file stores the sequence as a typed-in list and that the claim only says that each 0 among the first 85 numbers of the list is followed by a 1. Claude counted 86 numbers in the list where the title of the report says 85 and the comment from Claude names that small difference.
+- Report 181552 is about the statement file for sequence A386840. The report says that the file stores the sequence as a typed-in table and that the claim only reads four numbers back (82 and 254 and 643 and 1442) and Claude saw the table and the four numbers in the file.
+- Report 182059 is about the statement file for sequence A293700. The report says that the file stores the sequence as a typed-in list and that the claim only says that each of the first 60 numbers is 3 or 16 or 19. Claude saw that a comment from 2017 on the page of the sequence already gives a reason why the whole sequence takes only those three values.
+- Report 186459 is about the statement file for sequence A236691. The report says that the claim gives only the first three numbers (1 and 2 and 6) while the open question on the page of the sequence is a missing formula. Claude recounted the three numbers with a short program and got the same three numbers.
+- Report 186464 is about the statement file for sequence A304239. The report says that the claim gives only the first two numbers (1 and 31) and that the page of the sequence already works out both numbers as an example. Claude recomputed the first 12 numbers of the sequence with a short program and the 12 numbers match the page of the sequence.
+- Report 174931 is about the statement file for sequence A261955. The report says that the file defines the sequence by the short program on the page of the sequence which adds fixed amounts that repeat every 8 steps and that the claimed pattern only says that the added amounts repeat every 8 steps. Claude saw the fixed amounts in the file and a program written from the file gave the 51 numbers listed on the page of the sequence.
+- Report 174932 is about the statement file for sequence A261956. The report says the same thing as report 174931 because the file for sequence A261956 also defines the sequence by fixed amounts that repeat every 8 steps. Claude saw the fixed amounts in the file and a program written from the file gave the 51 numbers listed on the page of the sequence.
+- Report 175245 is about the statement file for sequence A261958. The report says the same thing as report 174931 because the file for sequence A261958 also defines the sequence by fixed amounts that repeat every 8 steps. Claude saw the fixed amounts in the file and a program written from the file gave the 58 numbers listed on the page of the sequence.
+- Report 175931 is about the statement file for sequence A249852. The report says that the file defines the sequence by the short program on the page of the sequence which builds the sequence from fixed amounts that repeat every 4 steps (2 and 3 and 3 and 2) and that the claimed formulas follow from that definition alone. Claude saw the fixed amounts in the file and a program written from the file gave the 53 numbers listed on the page of the sequence.
+- Report 175936 is about the statement file for sequence A253688. The report says that the file defines the sequence by the short program on the page of the sequence whose added amounts settle into 5 and 7 in turn and that the claimed formulas follow from that definition alone. Claude saw the added amounts in the file and a program written from the file gave the 50 numbers listed on the page of the sequence.
+- Report 175938 is about the statement file for sequence A253895. The report says that the file defines the sequence by the short program on the page of the sequence whose added amounts settle into a pattern that repeats every 4 steps (3 and 4 and 5 and 4) and that the claimed formulas follow from that definition alone. Claude saw the added amounts in the file and a program written from the file gave the 51 numbers listed on the page of the sequence.
+- Report 182091 is about the statement file for sequence A142240. The report says that the claim only says that every number of the sequence is 1 or at least 2 and that the file defines every number as either 1 or 2 plus a whole number that is 0 or more which means the claim holds for any sequence defined in that shape. Claude saw that definition in the file and saw that the accepted proof only unfolds the definition.
+- Report 182232 is about the statement file for sequence A249947. The report says that the claim only says that the formula in the file gives the 19 numbers listed on the page of the sequence while the one guess on that page is about atoms and not about numbers. Claude ran a program written from the file and the program gave the same 19 numbers.
+- Report 182245 is about the statement file for sequence A338421. The report says that the file defines the sequence by the guessed formula and that the claim repeats that formula for odd positions. Claude saw that the accepted proof only unfolds the definition and that the file never describes the picture of rays and regions that the sequence counts.
+- Report 182652 is about the statement file for sequence A298819. The report says that the file stores the sequence as a typed-in list of 55 numbers and that the claim only checks a pattern on the first 53 numbers of that list. Claude compared the list with the page of the sequence with a short program and the 55 numbers match the first 55 numbers on the page.
+
+## How the proofs were checked
+
+Claude ran the checking script of the Left to Solve project (the file tools/check.sh at version 630fcab of the collection) on each of the eleven files and the script printed "accepted" for all eleven files which means the Lean checker found no gap and the proofs use only the three standard starting assumptions of Lean (propext and Classical.choice and Quot.sound). No person has reread the proofs. The Left to Solve project has not received or reviewed the six proofs in the first list because other contributors finished the same steps first.
+
+## The idea behind each proof
+
+- The counting proof adds up the multiples of each square because exactly X divided by d squared (rounded down) of the numbers from 1 to X are multiples of d squared. The sum of 1 divided by d squared over every d larger than B stays below 1 divided by B because each term 1 divided by d squared is at most 1/(d-1) minus 1/d and those differences cancel in a chain.
+- The subgroup proof swaps objects in pairs because a + b separate pairs of objects can each be swapped or left alone which gives a collection of 2^(a+b) rearrangements. Each grid of zeros and ones with a rows and b columns then picks out a different subgroup inside that collection and there are 2^(a times b) such grids.
+- The prime number proof uses two facts from the public Lean math library named Mathlib which are a lower bound of Chebyshev type on a weighted count of prime powers up to a number P and an upper bound on the same weighted count by the number of primes up to P times the natural logarithm of P. The two facts together force the number of primes up to P to be large and the prime in position n + 1 has exactly n + 1 primes up to that prime.
+- The bookkeeping proof walks up the whole numbers one at a time because adding a new prime changes the plain sum and the weighted sum divided by the logarithm by the same amount. The leftover error at each step is at most the bound times the drop in 1 divided by the logarithm and those drops cancel in a chain.
+- The group theory proof picks one move other than the do-nothing move because the residually finite property hands over a part of the group that leaves out the picked move and that splits the group into finitely many equal pieces.
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a055469.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a055469.lean
+
+````lean
+import Mathlib
+
+/-!
+# A055469: Primes of the form k(k+1)/2+1 (i.e., central polygonal numbers, or one more than triangular numbers).
+
+Source: https://oeis.org/A055469
+Credit: @chmillera-hub
+
+The entry records the conjecture (Daniel Forgues, Apr 21 2015): "It is conjectured that this
+sequence is infinite."
+
+The sequence is the set of primes `p` of the form `k (k + 1) / 2 + 1` with `k` a natural number.
+The product `k * (k + 1)` is always even, so the natural-number division by `2` is exact and
+`k * (k + 1) / 2` is the `k`-th triangular number. The value `k = 0` gives `1`, which is not prime,
+so allowing it changes nothing. The first terms are `2, 7, 11, 29, 37` (from `k = 1, 3, 4, 7, 8`).
+-/
+
+namespace OMA.S_oeis_a055469
+
+/-- There are infinitely many primes of the form `k (k + 1) / 2 + 1`. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ k : ℕ, p = k * (k + 1) / 2 + 1}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a055469
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a066649.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a066649.lean
+
+````lean
+import Mathlib
+
+/-!
+# A066649: Primes of the form a^2 + b^3 with a, b > 0.
+
+Source: https://oeis.org/A066649
+Credit: @chmillera-hub
+
+The entry records that, on a conjecture discussed in a 2025 preprint of Merikoski, this
+sequence is infinite. The statement below is that infinitude.
+
+The first terms are `2 = 1 ^ 2 + 1 ^ 3`, `5 = 2 ^ 2 + 1 ^ 3` and `17 = 4 ^ 2 + 1 ^ 3`, and
+`233 = 15 ^ 2 + 2 ^ 3` is a term.
+-/
+
+namespace OMA.S_oeis_a066649
+
+/-- There are infinitely many primes of the form `a ^ 2 + b ^ 3` with `a` and `b` positive
+integers. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ a b : ℕ, 0 < a ∧ 0 < b ∧ p = a ^ 2 + b ^ 3}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a066649
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a067730.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a067730.lean
+
+````lean
+import Mathlib
+
+/-!
+# A067730: Numbers n such that sigma(n-1) + sigma(n+1) = sigma(2n).
+
+Source: https://oeis.org/A067730
+Credit: @chmillera-hub
+
+The entry records the conjecture (Benoit Cloitre, Feb 18 2002): "Conjecture: sequence contains
+odd values only."
+
+`sigma` is the sum-of-divisors function, `ArithmeticFunction.sigma 1` in Mathlib. The defining
+equation involves `sigma(n-1)`, which is a sum over the divisors of a positive integer only when
+`n ≥ 2`, so `main` ranges over `n ≥ 2` (for `n = 1` the term `sigma(0)` has no meaning in the
+source, and for `n = 0` neither does `sigma(n-1)`). The first terms are `309, 425, 2135, 2913`;
+for instance `sigma(308) + sigma(310) = 672 + 576 = 1248 = sigma(618)`.
+-/
+
+namespace OMA.S_oeis_a067730
+
+/-- Every `n ≥ 2` with `sigma(n-1) + sigma(n+1) = sigma(2n)` is odd. -/
+theorem main : ∀ n : ℕ, 2 ≤ n →
+    ArithmeticFunction.sigma 1 (n - 1) + ArithmeticFunction.sigma 1 (n + 1)
+      = ArithmeticFunction.sigma 1 (2 * n) → Odd n := by
+  sorry
+
+end OMA.S_oeis_a067730
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a072669.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a072669.lean
+
+````lean
+import Mathlib
+
+/-!
+# A072669: Primes of the form prime(x) + prime(x+1) - 1.
+
+Source: https://oeis.org/A072669
+Credit: @chmillera-hub
+
+The entry records that this sequence is infinite on the conjecture of Dickson. The statement
+below is that infinitude.
+
+Two consecutive primes are `Nat.nth Nat.Prime n` and `Nat.nth Nat.Prime (n + 1)`, where
+`Nat.nth` counts from zero. The equation is written as `r + 1 = prime(x) + prime(x+1)` to avoid
+natural number subtraction. The first terms are `7 = 3 + 5 - 1` and `11 = 5 + 7 - 1`.
+-/
+
+namespace OMA.S_oeis_a072669
+
+/-- There are infinitely many primes that are one less than the sum of two consecutive
+primes. -/
+theorem main : {r : ℕ | r.Prime ∧ ∃ n : ℕ,
+    r + 1 = Nat.nth Nat.Prime n + Nat.nth Nat.Prime (n + 1)}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a072669
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a109095.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a109095.lean
+
+````lean
+import Mathlib
+
+/-!
+# A109095: Numbers N such that N! is the product of exactly two smaller factorials (larger than 1).
+
+Source: https://oeis.org/A109095
+Credit: @chmillera-hub
+
+The entry says: "N = x! is considered to be a trivial solution because then
+N! = N*(N-1)! = x!*(N-1)!. Therefore every factorial appears in this sequence." and records the
+conjecture: "All terms except a(2) = 10 appear to be trivial solutions. (From Erdős's paper this
+is known as Surányi's conjecture.)"
+
+A number `N` is a term when `N ! = a ! * b !` for some `a` and `b` with `a ! > 1`, `b ! > 1`
+(that is, `2 ≤ a` and `2 ≤ b`) and both factorials smaller than `N !` (that is, `a < N` and
+`b < N`). A term is trivial when it is itself a factorial, `N = x !`. So the conjecture says that
+every term other than `10` is a factorial. The first terms are `6 = 3 !`, `10` (from
+`10 ! = 6 ! * 7 !`), `24 = 4 !`, `120 = 5 !`.
+-/
+
+namespace OMA.S_oeis_a109095
+
+/-- Every `N` whose factorial is a product of two smaller factorials larger than `1` is `10` or is
+itself a factorial. -/
+theorem main : ∀ N a b : ℕ, 2 ≤ a → a < N → 2 ≤ b → b < N →
+    Nat.factorial N = Nat.factorial a * Nat.factorial b →
+    N = 10 ∨ ∃ x : ℕ, N = Nat.factorial x := by
+  sorry
+
+end OMA.S_oeis_a109095
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a133123.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a133123.lean
+
+````lean
+import Mathlib
+
+/-!
+# A133123: Double Sophie Germain semiprimes: semiprimes s such that s1=2s+1 and s2=2s1+1 are also semiprimes.
+
+Source: https://oeis.org/A133123
+Credit: @chmillera-hub
+
+The entry records that the conjecture of Dickson implies this sequence is infinite. The
+statement below is that infinitude.
+
+A semiprime is a product of exactly two primes, counted with multiplicity, which means
+`ArithmeticFunction.cardFactors` takes the value 2. The first term is `38 = 2 * 19`, with
+`2 * 38 + 1 = 77 = 7 * 11` and `2 * 77 + 1 = 155 = 5 * 31`.
+-/
+
+namespace OMA.S_oeis_a133123
+
+/-- There are infinitely many semiprimes `s` such that `2 * s + 1` and `2 * (2 * s + 1) + 1`
+are also semiprimes. -/
+theorem main : {s : ℕ | ArithmeticFunction.cardFactors s = 2 ∧
+    ArithmeticFunction.cardFactors (2 * s + 1) = 2 ∧
+    ArithmeticFunction.cardFactors (2 * (2 * s + 1) + 1) = 2}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a133123
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a160025.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a160025.lean
+
+````lean
+import Mathlib
+
+/-!
+# A160025: Primes p such that p^4 + 13^4 + 3^4 is prime.
+
+Source: https://oeis.org/A160025
+Credit: @chmillera-hub
+
+The entry records the conjecture: "It is conjectured that the sequence is infinite."
+
+The sequence is the set of primes `p` for which `p ^ 4 + 13 ^ 4 + 3 ^ 4` is prime. The first terms
+are `3, 11, 13, 17`; the entry notes that `3` is a term because `3 ^ 4 + 13 ^ 4 + 3 ^ 4 = 28723`
+is prime.
+-/
+
+namespace OMA.S_oeis_a160025
+
+/-- There are infinitely many primes `p` with `p ^ 4 + 13 ^ 4 + 3 ^ 4` prime. -/
+theorem main : {p : ℕ | p.Prime ∧ (p ^ 4 + 13 ^ 4 + 3 ^ 4).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a160025
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a160026.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a160026.lean
+
+````lean
+import Mathlib
+
+/-!
+# A160026: Primes p such that p^4 + 17^4 + 3^4 is prime.
+
+Source: https://oeis.org/A160026
+Credit: @chmillera-hub
+
+The entry records the conjecture: "It is conjectured that the sequence is infinite."
+
+The sequence is the set of primes `p` for which `p ^ 4 + 17 ^ 4 + 3 ^ 4` is prime. The first
+terms are `13, 29, 37, 59`; the entry notes that `3` is not a term because
+`3 ^ 4 + 17 ^ 4 + 3 ^ 4 = 83683 = 67 * 1249`.
+-/
+
+namespace OMA.S_oeis_a160026
+
+/-- There are infinitely many primes `p` with `p ^ 4 + 17 ^ 4 + 3 ^ 4` prime. -/
+theorem main : {p : ℕ | p.Prime ∧ (p ^ 4 + 17 ^ 4 + 3 ^ 4).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a160026
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a187058.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a187058.lean
+
+````lean
+import Mathlib
+
+/-!
+# A187058: Primes p such that the polynomial x^2 + x + p generates only primes for x = 1..5.
+
+Source: https://oeis.org/A187058
+Credit: @chmillera-hub
+
+The entry records that this sequence is infinite, assuming the conjecture of Dickson. The
+statement below is that infinitude.
+
+The first terms are `11` (giving 13, 17, 23, 31, 41) and `17` (giving 19, 23, 29, 37, 47).
+-/
+
+namespace OMA.S_oeis_a187058
+
+/-- There are infinitely many primes `p` such that `x ^ 2 + x + p` is prime for every `x` from
+`1` to `5`. -/
+theorem main : {p : ℕ | p.Prime ∧
+    ∀ x : ℕ, 1 ≤ x → x ≤ 5 → (x ^ 2 + x + p).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a187058
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a191457.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a191457.lean
+
+````lean
+import Mathlib
+
+/-!
+# A191457: Primes p such that the polynomial x^2+x+p generates only primes for x=1..10.
+
+Source: https://oeis.org/A191457
+Credit: @chmillera-hub
+
+The entry records that the conjecture of Dickson implies that this sequence is infinite. The
+statement below is that infinitude.
+
+The first terms are `17` and `41`.
+-/
+
+namespace OMA.S_oeis_a191457
+
+/-- There are infinitely many primes `p` such that `x ^ 2 + x + p` is prime for every `x` from
+`1` to `10`. -/
+theorem main : {p : ℕ | p.Prime ∧
+    ∀ x : ℕ, 1 ≤ x → x ≤ 10 → (x ^ 2 + x + p).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a191457
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a191458.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a191458.lean
+
+````lean
+import Mathlib
+
+/-!
+# A191458: Primes p such that the polynomial x^2+x+p generates only primes for x=1..11.
+
+Source: https://oeis.org/A191458
+Credit: @chmillera-hub
+
+The entry records that the conjecture of Dickson implies that this sequence is infinite. The
+statement below is that infinitude.
+
+The first terms are `17` and `41`.
+-/
+
+namespace OMA.S_oeis_a191458
+
+/-- There are infinitely many primes `p` such that `x ^ 2 + x + p` is prime for every `x` from
+`1` to `11`. -/
+theorem main : {p : ℕ | p.Prime ∧
+    ∀ x : ℕ, 1 ≤ x → x ≤ 11 → (x ^ 2 + x + p).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a191458
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a202274.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a202274.lean
+
+````lean
+import Mathlib
+
+/-!
+# A202274: Numbers k for which sigma(k) = 2^m - 1 for some m.
+
+Source: https://oeis.org/A202274
+Credit: @chmillera-hub
+
+The entry records that, if the Goormaghtigh conjecture is valid, then 25 is the only odd prime
+power (after 1) in this sequence. The statement below is that 25 is the only odd prime power
+greater than 1 in the sequence.
+
+Here `sigma` is the sum of divisors function `ArithmeticFunction.sigma 1`. An odd prime power
+greater than 1 is `p ^ e` with `p` an odd prime and `e` positive. The number `25` is in the
+sequence because `sigma(25) = 1 + 5 + 25 = 31 = 2 ^ 5 - 1`.
+-/
+
+namespace OMA.S_oeis_a202274
+
+/-- If `p` is an odd prime, `e` is positive and the sum of divisors of `p ^ e` equals
+`2 ^ m - 1` for some `m`, then `p ^ e = 25`. -/
+theorem main : ∀ p e m : ℕ, p.Prime → Odd p → 0 < e →
+    ArithmeticFunction.sigma 1 (p ^ e) = 2 ^ m - 1 → p ^ e = 25 := by
+  sorry
+
+end OMA.S_oeis_a202274
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a206246.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a206246.lean
+
+````lean
+import Mathlib
+
+/-!
+# A206246: Numbers k such that the greatest prime divisor p of k^2+1 has the property that (p - k)^2 + 1 = p.
+
+Source: https://oeis.org/A206246
+Credit: @chmillera-hub
+
+The entry records the conjecture that the set of these numbers is infinite.
+
+The difference `p - k` can be negative, so the equation is stated over the integers. The first
+terms are `1, 3, 7, 13, 21, 31, 43`. For example `31 ^ 2 + 1 = 2 * 13 * 37` and
+`(37 - 31) ^ 2 + 1 = 37`, and `43 ^ 2 + 1 = 2 * 5 * 5 * 37` and `(37 - 43) ^ 2 + 1 = 37`.
+-/
+
+namespace OMA.S_oeis_a206246
+
+/-- There are infinitely many `k` such that the greatest prime divisor `p` of `k ^ 2 + 1`
+satisfies `(p - k) ^ 2 + 1 = p`. -/
+theorem main : {k : ℕ | ∃ p : ℕ, p.Prime ∧ p ∣ k ^ 2 + 1 ∧
+    (∀ q : ℕ, q.Prime → q ∣ k ^ 2 + 1 → q ≤ p) ∧
+    ((p : ℤ) - (k : ℤ)) ^ 2 + 1 = (p : ℤ)}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a206246
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a218771.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a218771.lean
+
+````lean
+import Mathlib
+
+/-!
+# A218771: Primes of the form p^2 + 3pq + q^2 with p and q prime.
+
+Source: https://oeis.org/A218771
+Credit: @chmillera-hub
+
+The entry records that a conjecture of Zhi-Wei Sun related to A218754 implies that this
+sequence is infinite. The statement below is that infinitude.
+
+The first terms are `31 = 2 ^ 2 + 3 * 2 * 3 + 3 ^ 2` and `59 = 2 ^ 2 + 3 * 2 * 5 + 5 ^ 2`.
+-/
+
+namespace OMA.S_oeis_a218771
+
+/-- There are infinitely many primes of the form `p ^ 2 + 3 * p * q + q ^ 2` with `p` and `q`
+prime. -/
+theorem main : {r : ℕ | r.Prime ∧ ∃ p q : ℕ, p.Prime ∧ q.Prime ∧
+    r = p ^ 2 + 3 * p * q + q ^ 2}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a218771
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a219033.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a219033.lean
+
+````lean
+import Mathlib
+
+/-!
+# A219033: Numbers k such that k = x + y, sigma_1(k) = sigma_1(x) + sigma_1(y) and sigma_2(k) = sigma_2(x) + sigma_2(y).
+
+Source: https://oeis.org/A219033
+Credit: @chmillera-hub
+
+The entry records the conjecture that this sequence is infinite.
+
+Here `sigma_1` is the sum of the divisors and `sigma_2` is the sum of the squares of the
+divisors, which are `ArithmeticFunction.sigma 1` and `ArithmeticFunction.sigma 2` in Mathlib.
+The parts `x` and `y` are positive. The first term is `434 = 428 + 6`, where
+`sigma_1(434) = 768 = 756 + 12` and `sigma_2(434) = 240500 = 240450 + 50`.
+-/
+
+namespace OMA.S_oeis_a219033
+
+/-- There are infinitely many `k` that can be written as `k = x + y` with `x` and `y` positive
+such that both the divisor sum and the sum of squares of divisors are additive on this
+decomposition. -/
+theorem main : {k : ℕ | ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ k = x + y ∧
+    ArithmeticFunction.sigma 1 k = ArithmeticFunction.sigma 1 x + ArithmeticFunction.sigma 1 y ∧
+    ArithmeticFunction.sigma 2 k =
+      ArithmeticFunction.sigma 2 x + ArithmeticFunction.sigma 2 y}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a219033
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a224481.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a224481.lean
+
+````lean
+import Mathlib
+
+/-!
+# A224481: Positive integers x such that x^2 - 34 is the average of a twin prime pair.
+
+Source: https://oeis.org/A224481
+Credit: @chmillera-hub
+
+The entry records that the conjecture of Dickson implies that this sequence is infinite. The
+statement below is that infinitude.
+
+The number `x ^ 2 - 34` is the average of a twin prime pair when `x ^ 2 - 35` and `x ^ 2 - 33`
+are both prime. For `x < 6` the natural number `x ^ 2 - 35` is `0`, which is not prime, so
+natural number subtraction does not add terms. The first term is `8`, since `64 - 34 = 30` is
+the average of the twin primes 29 and 31.
+-/
+
+namespace OMA.S_oeis_a224481
+
+/-- There are infinitely many positive integers `x` such that `x ^ 2 - 35` and `x ^ 2 - 33` are
+both prime. -/
+theorem main : {x : ℕ | 0 < x ∧ (x ^ 2 - 35).Prime ∧ (x ^ 2 - 33).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a224481
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a227387.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a227387.lean
+
+````lean
+import Mathlib
+
+/-!
+# A227387: Numbers n such that sigma(n)*7 < sigma(n-1) + sigma(n+1).
+
+Source: https://oeis.org/A227387
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: the sequence is infinite."
+
+`sigma` is the sum-of-divisors function, `ArithmeticFunction.sigma 1` in Mathlib. The term
+`sigma(n-1)` is a sum over the divisors of a positive integer only when `n ≥ 2`, so the set in
+`main` is restricted to `n ≥ 2` (Mathlib gives `sigma 0 = 0` and `0 - 1 = 0`, which would make
+`n = 0` satisfy the inequality by convention only). Removing finitely many small values does not
+change whether the set is infinite. The first terms are `41902660799` and `41902660801`.
+-/
+
+namespace OMA.S_oeis_a227387
+
+/-- There are infinitely many `n` with `7 * sigma(n) < sigma(n-1) + sigma(n+1)`. -/
+theorem main : {n : ℕ | 2 ≤ n ∧ ArithmeticFunction.sigma 1 n * 7
+    < ArithmeticFunction.sigma 1 (n - 1) + ArithmeticFunction.sigma 1 (n + 1)}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a227387
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a228865.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a228865.lean
+
+````lean
+import Mathlib
+
+/-!
+# A228865: Primes of the form n^2 + pi(n).
+
+Source: https://oeis.org/A228865
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: the sequence is infinite."
+
+`pi(n)` is the number of primes less than or equal to `n`, `Nat.primeCounting n` in Mathlib. The
+sequence is the set of primes `p` with `p = n ^ 2 + pi(n)` for some natural number `n`. The first
+terms are `5 = 2 ^ 2 + 1` and `11 = 3 ^ 2 + 2`, and the entry gives `449 = 21 ^ 2 + pi(21)` with
+`pi(21) = 8`.
+-/
+
+namespace OMA.S_oeis_a228865
+
+/-- There are infinitely many primes of the form `n ^ 2 + pi(n)`. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ n : ℕ, p = n ^ 2 + Nat.primeCounting n}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a228865
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a234310.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a234310.lean
+
+````lean
+import Mathlib
+
+/-!
+# A234310: Primes of the form 4^k + 4^m - 1, where k and m are positive integers.
+
+Source: https://oeis.org/A234310
+Credit: @chmillera-hub
+
+The entry records that, by the conjecture in A234309, this sequence should have infinitely many
+terms.
+
+The first terms are `7 = 4 ^ 1 + 4 ^ 1 - 1`, `19 = 4 ^ 1 + 4 ^ 2 - 1` and `31 = 4 ^ 2 + 4 ^ 2 - 1`.
+-/
+
+namespace OMA.S_oeis_a234310
+
+/-- There are infinitely many primes of the form `4 ^ k + 4 ^ m - 1` with `k` and `m` positive
+integers. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ k m : ℕ, 0 < k ∧ 0 < m ∧ p = 4 ^ k + 4 ^ m - 1}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a234310
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a234798.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a234798.lean
+
+````lean
+import Mathlib
+
+/-!
+# A234798: Numbers k such that (k^i)+7 for 1<=i<=7 are seven prime numbers.
+
+Source: https://oeis.org/A234798
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: the sequence is infinite."
+
+A natural number `k` is a term when `k ^ i + 7` is prime for every `i` with `1 ≤ i ≤ 7`. The
+entry lists `0` as a term ("0 is in the sequence since (0^i)+7 = 7 is prime for i>0"), which
+agrees with `0 ^ i = 0` for `i ≥ 1` in Lean; the next term is `3981186`.
+-/
+
+namespace OMA.S_oeis_a234798
+
+/-- There are infinitely many `k` with `k ^ i + 7` prime for all `1 ≤ i ≤ 7`. -/
+theorem main : {k : ℕ | ∀ i : ℕ, 1 ≤ i → i ≤ 7 → (k ^ i + 7).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a234798
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a235334.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a235334.lean
+
+````lean
+import Mathlib
+
+/-!
+# A235334: Numbers n such that for any positive integers (a, b), if a * b = n then a + b is a square.
+
+Source: https://oeis.org/A235334
+Credit: @chmillera-hub
+
+The entry records the conjecture that the numbers `n` such that `a + b` is a square for all
+positive integers `a` and `b` with `a * b = n` are the products of twin primes, and that
+`a * b + 1` is also a perfect square. The entry also remarks that `n` seems to be a product of
+twin primes for `n > 3`. The first term `3` is not a product of twin primes, so the statement
+below is for `n > 3`, as in that remark.
+
+The second term is `323 = 17 * 19`, where `1 + 323 = 18 ^ 2`, `17 + 19 = 6 ^ 2` and
+`323 + 1 = 18 ^ 2`.
+-/
+
+namespace OMA.S_oeis_a235334
+
+/-- If `n > 3` and `a + b` is a square for all positive integers `a` and `b` with `a * b = n`,
+then `n` is a product of twin primes and `n + 1` is a perfect square. -/
+theorem main : ∀ n : ℕ, 3 < n →
+    (∀ a b : ℕ, 0 < a → 0 < b → a * b = n → IsSquare (a + b)) →
+    (∃ p : ℕ, p.Prime ∧ (p + 2).Prime ∧ n = p * (p + 2)) ∧ IsSquare (n + 1) := by
+  sorry
+
+end OMA.S_oeis_a235334
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a235390.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a235390.lean
+
+````lean
+import Mathlib
+
+/-!
+# A235390: Numbers k such that k^(2^i)+1 are primes for i=0...5.
+
+Source: https://oeis.org/A235390
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: the sequence is infinite."
+
+A natural number `k` is a term when the six numbers `k ^ (2 ^ i) + 1` for `i = 0, 1, 2, 3, 4, 5`
+(that is `k + 1`, `k ^ 2 + 1`, `k ^ 4 + 1`, `k ^ 8 + 1`, `k ^ 16 + 1`, `k ^ 32 + 1`) are all prime.
+The first term is `1` (all six numbers equal `2`) and the second is `7072833120`.
+-/
+
+namespace OMA.S_oeis_a235390
+
+/-- There are infinitely many `k` with `k ^ (2 ^ i) + 1` prime for all `i ≤ 5`. -/
+theorem main : {k : ℕ | ∀ i : ℕ, i ≤ 5 → (k ^ (2 ^ i) + 1).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a235390
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a235681.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a235681.lean
+
+````lean
+import Mathlib
+
+/-!
+# A235681: Primes p with prime(p) - p + 1 and p*(p+1) - prime(p) both prime.
+
+Source: https://oeis.org/A235681
+Credit: @chmillera-hub
+
+The entry records that, by the conjecture in A235682, this sequence should have infinitely many
+terms.
+
+Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
+because `Nat.nth` counts from zero. The first term is `2`, since `prime(2) = 3` and
+`3 - 2 + 1 = 2` and `2 * 3 - 3 = 3` are both prime.
+-/
+
+namespace OMA.S_oeis_a235681
+
+/-- There are infinitely many primes `p` such that `prime(p) - p + 1` and
+`p * (p + 1) - prime(p)` are both prime, where `prime(p)` is the `p`-th prime. -/
+theorem main : {p : ℕ | p.Prime ∧ (Nat.nth Nat.Prime (p - 1) - p + 1).Prime ∧
+    (p * (p + 1) - Nat.nth Nat.Prime (p - 1)).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a235681
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a235920.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a235920.lean
+
+````lean
+import Mathlib
+
+/-!
+# A235920: Primes p with prime(p) - p + 1 and (p^2 - 1)/4 - prime(p) both prime.
+
+Source: https://oeis.org/A235920
+Credit: @chmillera-hub
+
+The entry records that, by the conjecture in A235919, this sequence should have infinitely many
+terms.
+
+Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
+because `Nat.nth` counts from zero. For an odd prime `p` the number `p ^ 2 - 1` is divisible
+by 4, and for `p = 2` the natural number expression below is `0`, which is not prime, so the
+set agrees with the sequence. The first term is `17`, since `prime(17) = 59` and
+`59 - 17 + 1 = 43` and `(289 - 1) / 4 - 59 = 13` are both prime.
+-/
+
+namespace OMA.S_oeis_a235920
+
+/-- There are infinitely many primes `p` such that `prime(p) - p + 1` and
+`(p ^ 2 - 1) / 4 - prime(p)` are both prime, where `prime(p)` is the `p`-th prime. -/
+theorem main : {p : ℕ | p.Prime ∧ (Nat.nth Nat.Prime (p - 1) - p + 1).Prime ∧
+    ((p ^ 2 - 1) / 4 - Nat.nth Nat.Prime (p - 1)).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a235920
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236119.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236119.lean
+
+````lean
+import Mathlib
+
+/-!
+# A236119: Primes p with prime(p) - p - 1 and prime(p) - p + 1 both prime.
+
+Source: https://oeis.org/A236119
+Credit: @chmillera-hub
+
+The entry records that, by the conjecture in A236097, this sequence should have infinitely many
+terms.
+
+Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
+because `Nat.nth` counts from zero. The first term is `5`, since `prime(5) = 11` and
+`11 - 5 - 1 = 5` and `11 - 5 + 1 = 7` are both prime.
+-/
+
+namespace OMA.S_oeis_a236119
+
+/-- There are infinitely many primes `p` such that `prime(p) - p - 1` and `prime(p) - p + 1`
+are both prime, where `prime(p)` is the `p`-th prime. -/
+theorem main : {p : ℕ | p.Prime ∧ (Nat.nth Nat.Prime (p - 1) - p - 1).Prime ∧
+    (Nat.nth Nat.Prime (p - 1) - p + 1).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a236119
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236193.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236193.lean
+
+````lean
+import Mathlib
+
+/-!
+# A236193: Primes p with prime(p)^2 + (2*p)^2 and p^2 + (2*prime(p))^2 both prime.
+
+Source: https://oeis.org/A236193
+Credit: @chmillera-hub
+
+The entry records that, by part (i) of the conjecture in A236192, this sequence should have
+infinitely many terms.
+
+Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
+because `Nat.nth` counts from zero. The first term is `3`, since `prime(3) = 5`,
+`5 ^ 2 + 6 ^ 2 = 61` and `3 ^ 2 + 10 ^ 2 = 109` are both prime.
+-/
+
+namespace OMA.S_oeis_a236193
+
+/-- There are infinitely many primes `p` such that `prime(p) ^ 2 + (2 * p) ^ 2` and
+`p ^ 2 + (2 * prime(p)) ^ 2` are both prime, where `prime(p)` is the `p`-th prime. -/
+theorem main : {p : ℕ | p.Prime ∧
+    ((Nat.nth Nat.Prime (p - 1)) ^ 2 + (2 * p) ^ 2).Prime ∧
+    (p ^ 2 + (2 * Nat.nth Nat.Prime (p - 1)) ^ 2).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a236193
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236248.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236248.lean
+
+````lean
+import Mathlib
+
+/-!
+# A236248: Numbers m with C(2*m, m) - prime(m) prime, where C(2*m, m) = (2*m)!/(m!)^2.
+
+Source: https://oeis.org/A236248
+Credit: @chmillera-hub
+
+The entry records that, according to the conjecture in A236256, this sequence should have
+infinitely many terms.
+
+Here `C(2*m, m)` is the central binomial coefficient `Nat.centralBinom m` and `prime(m)` is the
+`m`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (m - 1)` because `Nat.nth` counts
+from zero. The first terms are `2` (since `6 - 3 = 3`) and `5` (since `252 - 11 = 241`).
+-/
+
+namespace OMA.S_oeis_a236248
+
+/-- There are infinitely many positive integers `m` such that `C(2 * m, m) - prime(m)` is
+prime, where `prime(m)` is the `m`-th prime. -/
+theorem main : {m : ℕ | 0 < m ∧
+    (Nat.centralBinom m - Nat.nth Nat.Prime (m - 1)).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a236248
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236375.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236375.lean
+
+````lean
+import Mathlib
+
+/-!
+# A236375: Positive integers m with 2^(m-1)*phi(m) - 1 prime, where phi(.) is Euler's totient function.
+
+Source: https://oeis.org/A236375
+Credit: @chmillera-hub
+
+The entry records that, according to the conjecture in A236374, this sequence should have
+infinitely many terms.
+
+The first terms are `3` (since `2 ^ 2 * 2 - 1 = 7`) and `7` (since `2 ^ 6 * 6 - 1 = 383`).
+-/
+
+namespace OMA.S_oeis_a236375
+
+/-- There are infinitely many positive integers `m` such that `2 ^ (m - 1) * φ(m) - 1` is
+prime. -/
+theorem main : {m : ℕ | 0 < m ∧ (2 ^ (m - 1) * Nat.totient m - 1).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a236375
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236443.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236443.lean
+
+````lean
+import Mathlib
+
+/-!
+# A236443: Primes which start a Cunningham chain of length 4 where every entity of the chain is smallest of twin prime.
+
+Source: https://oeis.org/A236443
+Credit: @chmillera-hub
+
+The entry records that this sequence is infinite under the conjecture of Dickson. The statement
+below is that infinitude.
+
+A Cunningham chain of length 4 starting at `p` is `p, 2p + 1, 4p + 3, 8p + 7`, all prime. The
+entry lists every prime whose four chain members are each the smaller member of a twin prime
+pair, whether or not the chain can be continued: the listed term `392071679` has
+`16p + 15` prime as well. The first term is `253679`.
+-/
+
+namespace OMA.S_oeis_a236443
+
+/-- There are infinitely many primes `p` such that `p`, `2 * p + 1`, `4 * p + 3` and
+`8 * p + 7` are all prime and each of them plus `2` is also prime. -/
+theorem main : {p : ℕ | p.Prime ∧ (p + 2).Prime ∧
+    (2 * p + 1).Prime ∧ (2 * p + 3).Prime ∧
+    (4 * p + 3).Prime ∧ (4 * p + 5).Prime ∧
+    (8 * p + 7).Prime ∧ (8 * p + 9).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a236443
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236509.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236509.lean
+
+````lean
+import Mathlib
+
+/-!
+# A236509: Primes p with p + 2, p + 6 and prime(p) + 6 all prime.
+
+Source: https://oeis.org/A236509
+Credit: @chmillera-hub
+
+The entry records that, according to the conjecture in A236508, this sequence should have
+infinitely many terms.
+
+Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
+because `Nat.nth` counts from zero. The first term is `5`, since `7`, `11` and
+`prime(5) + 6 = 17` are all prime.
+-/
+
+namespace OMA.S_oeis_a236509
+
+/-- There are infinitely many primes `p` such that `p + 2`, `p + 6` and `prime(p) + 6` are all
+prime, where `prime(p)` is the `p`-th prime. -/
+theorem main : {p : ℕ | p.Prime ∧ (p + 2).Prime ∧ (p + 6).Prime ∧
+    (Nat.nth Nat.Prime (p - 1) + 6).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a236509
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a237414.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a237414.lean
+
+````lean
+import Mathlib
+
+/-!
+# A237414: Primes p with p^2 - 2 and prime(p)^2 - 2 both prime.
+
+Source: https://oeis.org/A237414
+Credit: @chmillera-hub
+
+The entry records that, according to the conjecture in A237413, this sequence should have
+infinitely many terms.
+
+Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
+because `Nat.nth` counts from zero. The first terms are `2` (since `2 ^ 2 - 2 = 2` and
+`prime(2) ^ 2 - 2 = 3 ^ 2 - 2 = 7`) and `3` (since `3 ^ 2 - 2 = 7` and
+`prime(3) ^ 2 - 2 = 5 ^ 2 - 2 = 23`).
+-/
+
+namespace OMA.S_oeis_a237414
+
+/-- There are infinitely many primes `p` such that `p ^ 2 - 2` and `prime(p) ^ 2 - 2` are both
+prime, where `prime(p)` is the `p`-th prime. -/
+theorem main : {p : ℕ | p.Prime ∧ (p ^ 2 - 2).Prime ∧
+    ((Nat.nth Nat.Prime (p - 1)) ^ 2 - 2).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a237414
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a242750.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a242750.lean
+
+````lean
+import Mathlib
+
+/-!
+# A242750: Positive integers n with property that n is a primitive root modulo prime(n).
+
+Source: https://oeis.org/A242750
+Credit: @chmillera-hub
+
+The entry records that, according to the conjecture in A242748, this sequence should have
+infinitely many terms.
+
+Here `prime(n)` is the `n`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (n - 1)`
+because `Nat.nth` counts from zero. The number `n` is a primitive root modulo a prime `p` when
+its residue class has multiplicative order `p - 1` in `ZMod p`. The first terms are `1`
+(order 1 modulo 2), `2` (order 2 modulo 3) and `3` (order 4 modulo 5).
+-/
+
+namespace OMA.S_oeis_a242750
+
+/-- There are infinitely many positive integers `n` such that `n` is a primitive root modulo
+the `n`-th prime. -/
+theorem main : {n : ℕ | 0 < n ∧
+    orderOf (n : ZMod (Nat.nth Nat.Prime (n - 1))) = Nat.nth Nat.Prime (n - 1) - 1}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a242750
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a245305.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a245305.lean
+
+````lean
+import Mathlib
+
+/-!
+# A245305: Numbers k such that 4k+1, 4k+3, and 6k+5 are all primes.
+
+Source: https://oeis.org/A245305
+Credit: @chmillera-hub
+
+The entry records that the infinitude of the sequence would follow from the (unproved)
+conjecture of Dickson. The statement below is that infinitude.
+
+The first terms are `1` (giving the primes 5, 7, 11) and `4` (giving the primes 17, 19, 29).
+-/
+
+namespace OMA.S_oeis_a245305
+
+/-- There are infinitely many `k` such that `4 * k + 1`, `4 * k + 3` and `6 * k + 5` are all
+prime. -/
+theorem main : {k : ℕ | (4 * k + 1).Prime ∧ (4 * k + 3).Prime ∧ (6 * k + 5).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a245305
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a256776.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a256776.lean
+
+````lean
+import Mathlib
+
+/-!
+# A256776: Primes of form n^2 + 256.
+
+Source: https://oeis.org/A256776
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: sequence is infinite."
+
+The sequence is the set of primes `p` with `p = n ^ 2 + 256` for some natural number `n`
+(`256 = 4 ^ 4`). The first terms are `257 = 1 ^ 2 + 256`, `281 = 5 ^ 2 + 256` and `337 = 9 ^ 2 + 256`.
+-/
+
+namespace OMA.S_oeis_a256776
+
+/-- There are infinitely many primes of the form `n ^ 2 + 256`. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ n : ℕ, p = n ^ 2 + 256}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a256776
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a256834.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a256834.lean
+
+````lean
+import Mathlib
+
+/-!
+# A256834: Primes of form n^2 + 1296.
+
+Source: https://oeis.org/A256834
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: sequence is infinite."
+
+The sequence is the set of primes `p` with `p = n ^ 2 + 1296` for some natural number `n`
+(`1296 = 6 ^ 4`). The first terms are `1297 = 1 ^ 2 + 1296`, `1321 = 5 ^ 2 + 1296` and
+`1657 = 19 ^ 2 + 1296`.
+-/
+
+namespace OMA.S_oeis_a256834
+
+/-- There are infinitely many primes of the form `n ^ 2 + 1296`. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ n : ℕ, p = n ^ 2 + 1296}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a256834
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a256836.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a256836.lean
+
+````lean
+import Mathlib
+
+/-!
+# A256836: Primes of form n^2 + 4096.
+
+Source: https://oeis.org/A256836
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: sequence is infinite."
+
+The sequence is the set of primes `p` with `p = n ^ 2 + 4096` for some natural number `n`
+(`4096 = 2 ^ 12`). The first terms are `4177 = 9 ^ 2 + 4096`, `4217 = 11 ^ 2 + 4096` and
+`4457 = 19 ^ 2 + 4096`.
+-/
+
+namespace OMA.S_oeis_a256836
+
+/-- There are infinitely many primes of the form `n ^ 2 + 4096`. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ n : ℕ, p = n ^ 2 + 4096}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a256836
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a256838.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a256838.lean
+
+````lean
+import Mathlib
+
+/-!
+# A256838: Primes of form n^2 + 10000.
+
+Source: https://oeis.org/A256838
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: sequence is infinite."
+
+The sequence is the set of primes `p` with `p = n ^ 2 + 10000` for some natural number `n`
+(`10000 = 10 ^ 4`). The first terms are `10009 = 3 ^ 2 + 10000` and `10169 = 13 ^ 2 + 10000`.
+-/
+
+namespace OMA.S_oeis_a256838
+
+/-- There are infinitely many primes of the form `n ^ 2 + 10000`. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ n : ℕ, p = n ^ 2 + 10000}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a256838
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a256840.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a256840.lean
+
+````lean
+import Mathlib
+
+/-!
+# A256840: Primes of form n^2 + 20736.
+
+Source: https://oeis.org/A256840
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: sequence is infinite."
+
+The sequence is the set of primes `p` with `p = n ^ 2 + 20736` for some natural number `n`
+(`20736 = 12 ^ 4`). The first terms are `20857 = 11 ^ 2 + 20736` and `21577 = 29 ^ 2 + 20736`.
+-/
+
+namespace OMA.S_oeis_a256840
+
+/-- There are infinitely many primes of the form `n ^ 2 + 20736`. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ n : ℕ, p = n ^ 2 + 20736}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a256840
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a259504.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a259504.lean
+
+````lean
+import Mathlib
+
+/-!
+# A259504: Numbers k such that k and k+1 are the product of exactly three (not necessarily distinct) primes.
+
+Source: https://oeis.org/A259504
+Credit: @chmillera-hub
+
+The entry records the conjecture that this sequence is infinite.
+
+A number is a product of exactly three primes, counted with multiplicity, when
+`ArithmeticFunction.cardFactors` (the function usually written as capital Omega) takes the value 3.
+The first terms are `27 = 3 * 3 * 3` (with `28 = 2 * 2 * 7`) and `44 = 2 * 2 * 11`
+(with `45 = 3 * 3 * 5`).
+-/
+
+namespace OMA.S_oeis_a259504
+
+/-- There are infinitely many `k` such that `k` and `k + 1` each have exactly three prime
+factors counted with multiplicity. -/
+theorem main : {k : ℕ | ArithmeticFunction.cardFactors k = 3 ∧
+    ArithmeticFunction.cardFactors (k + 1) = 3}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a259504
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a259645.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a259645.lean
+
+````lean
+import Mathlib
+
+/-!
+# A259645: Numbers m such that m^2 + 1, 3*m - 1 and m^2 + m + 41 are all prime.
+
+Source: https://oeis.org/A259645
+Credit: @chmillera-hub
+
+The entry records that this sequence is infinite if the generalized Dickson conjecture holds.
+The statement below is that infinitude.
+
+The first terms are `1` (giving the primes 2, 2, 43) and `2` (giving the primes 5, 5, 47).
+-/
+
+namespace OMA.S_oeis_a259645
+
+/-- There are infinitely many `m` such that `m ^ 2 + 1`, `3 * m - 1` and `m ^ 2 + m + 41` are
+all prime. -/
+theorem main : {m : ℕ | (m ^ 2 + 1).Prime ∧ (3 * m - 1).Prime ∧
+    (m ^ 2 + m + 41).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a259645
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a261136.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a261136.lean
+
+````lean
+import Mathlib
+
+/-!
+# A261136: Primes p such that prime(p)-p+1 = prime(q) for some prime q.
+
+Source: https://oeis.org/A261136
+Credit: @chmillera-hub
+
+The entry records that the conjecture in A260753 implies that this sequence has infinitely many
+terms. The statement below is that infinitude.
+
+Here `prime(n)` is the `n`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (n - 1)`
+because `Nat.nth` counts from zero. The first term is `3`, since
+`prime(3) - 3 + 1 = 5 - 3 + 1 = 3 = prime(2)` and `2` is prime.
+-/
+
+namespace OMA.S_oeis_a261136
+
+/-- There are infinitely many primes `p` such that `prime(p) - p + 1 = prime(q)` for some
+prime `q`, where `prime(n)` is the `n`-th prime. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ q : ℕ, q.Prime ∧
+    Nat.nth Nat.Prime (p - 1) - p + 1 = Nat.nth Nat.Prime (q - 1)}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a261136
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a266215.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a266215.lean
+
+````lean
+import Mathlib
+
+/-!
+# A266215: Positive integers x such that x^3 - 1 = y^4 + z^2 for some positive integers y and z.
+
+Source: https://oeis.org/A266215
+Credit: @chmillera-hub
+
+The entry records that the conjecture in A266212 implies that this sequence has infinitely many
+terms. The statement below is that infinitude.
+
+The equation is written as `x ^ 3 = y ^ 4 + z ^ 2 + 1` to avoid natural number subtraction.
+The first terms are `3` (since `27 = 1 ^ 4 + 5 ^ 2 + 1`) and `13`
+(since `2197 = 6 ^ 4 + 30 ^ 2 + 1`).
+-/
+
+namespace OMA.S_oeis_a266215
+
+/-- There are infinitely many positive integers `x` such that `x ^ 3 - 1 = y ^ 4 + z ^ 2` for
+some positive integers `y` and `z`. -/
+theorem main : {x : ℕ | 0 < x ∧ ∃ y z : ℕ, 0 < y ∧ 0 < z ∧
+    x ^ 3 = y ^ 4 + z ^ 2 + 1}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a266215
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a274507.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a274507.lean
+
+````lean
+import Mathlib
+
+/-!
+# A274507: Primes one more than the sum over a pair of prime numbers that differ by 8.
+
+Source: https://oeis.org/A274507
+Credit: @chmillera-hub
+
+The entry records that this sequence is infinite under the conjecture of Dickson. The statement
+below is that infinitude.
+
+The first terms are `19 = 5 + 13 + 1` and `31 = 11 + 19 + 1`.
+-/
+
+namespace OMA.S_oeis_a274507
+
+/-- There are infinitely many primes `p` such that `p = q + (q + 8) + 1` for some `q` with `q`
+and `q + 8` both prime. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ q : ℕ, q.Prime ∧ (q + 8).Prime ∧
+    p = q + (q + 8) + 1}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a274507
+````
 
 
 ---

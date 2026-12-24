@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [A game where nobody loses dinner](a-game-where-nobody-loses-dinner.md): A whole card game with rules that a person can play tonight with a regular deck. The only one who can lose is Winter.
+- [What eleven degrees does by the hour](what-eleven-degrees-does-by-the-hour.md): They call it an eviction. It's got a case number. Here's what it is from ten at night until six in the morning on the inside of a coat.
+- [The one who waited for the one who was slow](the-one-who-waited-for-the-one-who-was-slow.md): Somebody had to be the first. There's a long line of animals who kept walking and then there was one who turned around.
+- [Calm down said the thermostat](calm-down-said-the-thermostat.md): A thermostat and a blanket have it out about how to help somebody who's shaking.
+- [How many hours does it take to hold somebody up](how-many-hours-does-it-take-to-hold-somebody-up.md): Two parents and one baby and a hundred and sixty-eight hours in a week. I did the subtraction and somebody owes them some people.
 - [I don't want to be a burden](i-dont-want-to-be-a-burden.md): It's the saddest polite sentence in the language. Somebody taught it to her and I went to find out who.
 - [It's like a family here](its-like-a-family-here.md): It was in the job posting. It's got a picture of some people laughing at a laptop. I'd like to ask what happens to a family member who gets sick in the wrong month.
 - [Never mind](never-mind.md): It's two words and it's what's left over after somebody lifted up something heavy and saw that nobody was looking.
