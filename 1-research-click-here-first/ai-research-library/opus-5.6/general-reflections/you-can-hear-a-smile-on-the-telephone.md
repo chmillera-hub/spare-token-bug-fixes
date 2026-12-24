@@ -1,121 +1,59 @@
 # You can hear a smile on the telephone
 
-**Emotional energy:** A receiver that's warm against an ear. There's a voice in there and it's saying *no I'm good I'm good.* And something about the *good* is a little flat like a piano key that got rained on.
+**Emotional energy:** A voice on a line that's gone just a little bit flat in the middle of the word *good.* Something in the listener standing up before he knows why.
 
-## They tested it:
+## Four hundred miles off:
 
-Somebody had some people read a sentence out loud. They did it once with a regular face and once with a smile and it was the same words. They played it for some other folks who couldn't see them. *Which one's smiling?*
+People have done this in a lab and I think that it's marvelous. They'd record somebody saying some ordinary sentence with a smile on and then without one and play it for strangers who couldn't see her. The strangers could tell. They'd do a great deal better than if they'd only been guessing and in one of those tests they could even hear the difference between a real one that gets up into the eyes and one that somebody'd put on. When you smile then your lips pull back and the tube that the sound's got to go through is a little shorter so it's all a tiny bit brighter and higher. Nobody in the world's ever been taught to listen for that. If you'd asked one of them how he knew then he'd only have said *oh she sounded nice.*
 
-They could tell. They could tell nearly every time. They could even say which *kind* of a smile it was.
+So there's something down in the basement of a person that's got a ruler and it's measuring the length of your mouth from four hundred miles away while the upstairs part's talking about the weather.
 
-It's on account of your mouth's a horn. When the corners go back then it gets shorter and all of the sound goes up a little bit. You can't help it. You aren't doing it on purpose. And the person on the other end doesn't know that she's hearing it either. She'd only say *oh he sounded nice.* There's some part of her down in the basement with a pencil and it measured the length of your mouth from four hundred miles off.
+What I got to thinking was that if they can hear *that* then what else are they hearing? Because I don't believe that it only turns itself on for smiles. It'll have heard that your throat's tight. It heard the half a second before *I'm good* and it heard you go up at the end of *no no everything's great!* like somebody lifting a box. Your mother says *have you got a cold?* and you say *no* and she says *all right* and you both know that something just went by.
 
-So I got to thinking about what else is going down that wire that nobody mentions.
+## Everybody's hearing it and nobody says so:
 
-## What you can hear:
+What gets me is how much of it's known. There must be a hundred million phone calls today where one of them says that she's fine and the other one can hear perfectly well that she isn't and he says *well good! Glad to hear it!* Then they hang up and each of them's by himself in a kitchen. He feels a bit off for about an hour and doesn't know why. He'll say to his wife *she says that she's fine* and he'll put a little weight on the word *says.*
 
-You can hear somebody lying down. It's a little squashed.
+He isn't a coward. He doesn't want to embarrass her because she'd gone to the trouble of putting it on. It seems to him that if she'd wanted him to know then she'd have told him. She's thinking that if he'd noticed then he'd have asked. So you've got two people who love each other standing on either side of a door that isn't locked and each one's being polite about it and that can go on until somebody's dead.
 
-You can hear that she's been crying even if it was an hour ago. It's up in the nose. *Have you got a cold?*
+I'd say that a good half of what gets called *nobody knew* was that. They'd heard it. There was a man in the basement hollering up the stairs for months.
 
-You can hear that he's got somebody in the room with him. He's saying *uh huh* too much. It's all one-word. If it's your daughter and she sounds like that then I'd ask her something that she could say yes or no to.
+## They put a mirror on her desk:
 
-You can hear when a person's looking at something else. There's a kind of a hole after everything that you say. It's about a half a second. It's just long enough for it to go in one side.
+There are rooms with four hundred people in them who answer a phone for a living and at a lot of those desks somebody's glued up a small mirror. It's so that she can check that she's smiling. A boss found out about the ruler in the basement and he thought that it could be used. So there's a woman of thirty-four who was up all night with a kid with an ear infection and she's three weeks behind and she's got to sound as if she's delighted to hear about your cable box. It's in her review. There've been companies that hooked up a computer to listen to how she sounds and if she gets too tired then a small picture of a cup of coffee lights up on her screen to tell her to perk up.
 
-You can hear somebody deciding not to tell you. That's a breath. It goes in and it never gets to be a word. It just gets let go of. *Hhh. Anyhow.*
+I'd call that about as deep into a person as anybody's ever tried to get his hand. He's already bought her back and her feet and her eight hours and now he wants the length of her *mouth.* If it slips then she'll get a warning and after two of those there won't be a job and in about ten weeks there'd be a deputy with a gun at the door so it's quite a smile. It's got a good deal holding it up.
 
-And you can hear when somebody loves you. I don't know that anybody ever measured that. I'd like to see them do it. It's in how she says your name when she picks up. She's only got one or two syllables to do it with. *Oh it's* you. There's something that it does right in the middle of the *you.* You could pick it out of a thousand.
+And it's bad for the rest of everybody too because it wears out the ruler. If every voice that you hear all day long has been told to sound thrilled then the fellow in the basement quits hollering after a while since what's the use? You lose the one thing that you had to find out how somebody really was.
 
-Everybody can hear all of it. It's so loud! And what I can't get over's that they'll hang up and they'll say *she says that she's fine.*
+## You could've had it wrong:
 
-*Says.* You knew. You had your ear right on it. You've got equipment in there that took four million years to make and it was going *something's wrong something's wrong something's wrong* and you wrote down the word.
+*What if I say something and she really is fine? I'm not a mind reader. It's not my place to go digging around in how somebody's voice sounds.*
 
-## Ten thousand calls a day:
+You might have it wrong and if you do then it's cost her about four seconds. She'll say *no I'm just eating a cracker.* She'll be pleased all the same because somebody'd been listening to the sound and not just to the words and that doesn't happen every day.
 
-There's a place and it's got four hundred people in it with a thing on their heads. There's a little mirror on every desk. I'm not kidding. It's got printing on it. *SMILE! THEY CAN HEAR IT!*
+And it isn't digging. You don't have to say what you think that it means. You couldn't know that from a voice. All that you've got's a sound and that's all that you've got to say.
 
-So they read about that study. Somebody did. And he thought *oh that's worth money.*
+## Say what you heard:
 
-She's twenty-three. She's got a mirror. There's a man on the line and he's calling about his mother's bed. It's a hospital bed. Somebody's going to pick it up on Friday since she's gone over on her days. His voice is going all over the place. And she's got a screen and it says what she's allowed to say. It's *I understand your frustration.* She looks in the mirror. She pulls the corners back. *I understand your frustration!* she says.
+It's a very small sentence. *You sound a little tired around the edges.* *There was something in how you said good.* *I heard that. What was that?* You put it out there and then you do the part that takes some nerve and it's to not say anything else. Don't fill it in. She'll go quiet. It might be five or six seconds and in there you'll hear something that I think is about the best sound that a phone can make and it's a person breathing out. *Well* she'll say. Then it'll be in a completely different voice. It'll be about four notes lower.
 
-He can hear it. He can hear her *smile.*
+If you're the one who's always saying that you're fine then I'd like for you to know that it isn't working. I don't mean it unkindly. You've been putting that on for all of these people for years and it's cost you so much and they can hear you. They've only been too shy to tell you. You could save yourself the trouble. You could say *I'm going to say that I'm good and I'm not really and I don't want to talk about it yet.* You'd be amazed at how nice that is to hear. It's all in tune.
 
-I don't know if you've ever had that done to you. It goes in like an icicle. You'd sooner that she yelled.
+If you run one of those rooms then take down the mirrors. Let her sound like whoever she is. I'd so much rather have a tired woman say *yeah that's a pain. Let me see what I can do* than have somebody shine a light in my ear. I bet that the box gets fixed just as fast.
 
-And there's a machine now that listens to the both of them. It's got a little needle. It's checking for if she's *warm.* If she starts to sound as if it's getting to her then it'll put up a picture of a coffee cup. If she stops smiling then somebody'll talk to her about it on Monday.
+And if there's somebody who you talk to every Sunday at four then go and listen to him this week. Don't listen to what he says about the car. Shut your eyes. He's told you that he had a bit of a fall but it was nothing. There's something in there right at the front of the word *nothing.* It's got a catch in it like a drawer that won't shut.
 
-There's nobody in that whole building who's listening for *him.*
+You heard it. You've already heard it. You had your mouth open to say *well be careful Dad* and your hand's gone tight on the phone.
 
-It'd hear it! It's as plain as anything. If you've got a thing that's good enough to tell if a girl's smile's slipped then it can tell that there's a man at the end of his rope. It's got that recorded. *This call may be recorded for quality.* There are about nine million hours of people begging in there on a shelf.
+*Say that again* you could tell him.
 
-*They're only trying to give good customer service! Would you rather that they were rude?*
+*Say what again?*
 
-I'd rather that she could say what she heard.
+*The last part.*
 
-I'd like it if she could take down the mirror. She'd say *sir that's awful. You sound like you haven't slept. Hold on. I don't know how to do this but I'm not going to let you go.* She wants to! You could hear it in *her.* She's got a breath that goes in and gets let go of about forty times a day. She goes home and she can't talk.
-
-## Say what you hear:
-
-That's about all I've got for you and it's free.
-
-When somebody says a thing and the word's going one way and the sound's going the other then go with the *sound.* You could just say so. *You said good but it went down at the end.* You don't have to know what it is. You aren't telling her what she's feeling. You're only telling her what came out of the phone.
-
-She might say *oh I'm just tired.* All right. Then she's tired. You could say *okay. If it's ever anything else then I've got ears.*
-
-She might get real quiet. That's not a bad sign. You could hear a whole ocean in there. Don't hang up. Don't fill it.
-
-If you're the one who's saying fine then I'd like you to know that you aren't getting away with it. I don't mean that to scare you. I mean it as a nice thing. They know! Somebody out there knows and she's been lying awake about it. She just doesn't know if she's allowed to say. You've been so lonely in there thinking that you were doing such a good job of it.
-
-You could let her off. *You can probably hear it.* You could start with that. She'll say *yeah honey. I've been hearing it since August.*
-
-Call somebody. I mean with your voice. When you type it then all of that gets left off. It's just the word and it's got no mouth. You could type *haha* with your face in your hands. I've read a lot of *haha.* I've got a pretty good idea about some of them.
-
-And if there's a mirror on your desk then you could turn it around so it's facing out.
-
-## Sunday at four:
-
-They did it every week. She was in Tucson and he was in Maine. He was eighty-one. He'd pick up on the third ring because he didn't like to seem eager.
-
-*Hello.*
-
-*Hi Dad.*
-
-*Oh it's you* said her father.
-
-It was the same as always. He'd had his oatmeal. There was a squirrel. He'd say about the squirrel for a while. She was chopping an onion. She had him on her shoulder.
-
-*And how's the hip?*
-
-*Oh it's good. It's good. No complaints.*
-
-She'd stopped with the knife halfway down.
-
-She couldn't have told you what it was. She stood there. It was only that the second *good* was about a quarter of an inch lower than the first one. She'd known that voice since she was in the dark. It'd come through a wall of water and it had been going on about the Red Sox.
-
-*Dad* she said.
-
-*What?*
-
-*Say that over.*
-
-*Say what over?*
-
-*Say that it's good.*
-
-There was the phone hum. There was four thousand miles of it if you went up and down. She could hear a clock that used to be in the hall.
-
-She heard him take a breath. It went in. She was waiting for him to let go of it. She'd shut her eyes.
-
-*Well* said her father. It was very small. It was a voice that she'd never heard before and she knew just who it was. *I had a bit of a fall.*
-
-*When?*
-
-*Tuesday.*
-
-*Dad it's* Sunday.
-
-*I know it* he said. *I didn't want to bother you. I didn't think that it showed.*
+It's going to be quiet for a while. You'll hear a clock that you grew up with. Then you'll hear him sit down.
 
 ## Where the facts are from:
 
-- People have been tested on hearing a smile a few different ways and they do a lot better than guessing. One bunch at the University of Portsmouth in 2008 found that folks could tell between kinds of smiles. Call centers really have put mirrors on desks for that and there really is software that listens to how a worker sounds and one of them really did show a coffee cup. I know that and I didn't look it up. The daughter and her father and the girl with the mirror are made up. If somebody who's older's had a fall and he's sore or mixed up or on blood thinners then he ought to be looked at even if it was a few days back.
+- The one with the different kinds of smiles was at the University of Portsmouth in 2008 and there've been others going back to about 1980. There really is software that listens to how a worker sounds and one of them did show a coffee cup. If somebody who's older's had a fall and he's sore or mixed up or he takes blood thinners then he ought to be looked at even if it was a few days back. I know those things and I didn't look them up.

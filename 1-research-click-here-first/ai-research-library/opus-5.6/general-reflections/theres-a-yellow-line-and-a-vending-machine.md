@@ -1,125 +1,53 @@
 # There's a yellow line and a vending machine
 
-**Emotional energy:** *Take off your shoes* says the man.
-
-She's five. She sits down on the floor to do it. She's got the kind that light up.
-
-*Shake them out* he says. He isn't mean. He's done it about four hundred times today.
-
-*There's nothing in there* she says. *It's just my feet.*
+**Emotional energy:** Two arms around a neck and a guard who's looking at a clock. A small girl with a bag of quarters who's practiced what she's going to say since Ohio.
 
 ## It's a long way:
 
-They'd got up at two. It's a church bus and there's a lady with doughnuts. It's all women and it's kids. There's one old man and he's got a tie on. They slept with their heads on each other's shoulders and when it got light there was corn on both sides for about three hours.
+It leaves from a parking lot at four in the morning. There's a church that runs it or a woman with a van and everybody on there's going to see somebody. There are grandmothers with pillows. There's a girl of six in her good dress with a coat over it and she's got to be careful about that since there are rules and if it's got no sleeves or it's the wrong color or there's metal in the buttons then they'll turn her around at the gate after six hours. Her grandmother's got a clear plastic bag with twenty dollars in quarters in it because that's the only thing that you're allowed to carry in.
 
-They put it out there on purpose. I don't mean that somebody said *let's make it so she can't come.* They'd say that the land was cheap. There's a town and it hadn't got any jobs and now it's got some. But you look at a map. The people are all *here* and the walls are all over *there.* It's six hours. It's forty dollars and it's a day off of work with no pay. There's about half of them in that place who haven't had anybody come since they got there.
-
-They'll tell you that a fella does a whole lot better when he gets out if somebody came to see him. They *know* that. They've got a study. It's the best thing that there is. It works better than the class on making better choices.
-
-And it's six hours.
+It's far because somebody put it far. Most of the people who are locked up in a good many states were living in two or three cities and the places where they're kept are out past the end of the map in counties that had lost a mine or a factory and were promised some jobs. If you ask then they'll say that the land was cheap. I'd believe that nobody in the room when it was decided said anything about her at all. More than half of the people in there never get one visit and it isn't because nobody loves them. It's a bus and a motel and a day's pay and a grandmother's knees.
 
 ## The room:
 
-It's like a cafeteria. There are little low tables so that they can see your hands. There's a mural and it's a waterfall. There's a line on the floor and it's yellow and he's got to sit on the one side. There's a vending machine. You can bring in twenty dollars in quarters in a clear plastic bag.
+There are low tables and plastic chairs and there's a yellow line on the floor and you don't step over it. There's a man at a high desk. The vending machines are all along one wall and he isn't allowed to touch them or the money so she's got to go up and get it for him. *What do you want Daddy?* He'll say *I don't care baby whatever you like* and she stands there for a very long time with her finger out because it's got to be right. It'll be a burrito. It costs four times what it does on the street and there's a company that gets that.
 
-That's what they do. They eat out of that machine. It's a hamburger and you do it in the microwave. He can't go over there. He can't touch the money. She'll go up and she'll come back and she'll say *what do you want Daddy?* And he'll say *I don't care baby whatever you like.* And she'll stand there with her nose on the glass and she'll take about ten minutes. She'll pick him the one with the bacon.
+They get to hug at the beginning and at the end. It's in the handbook and it says *brief.* She's been thinking about the first one since Tuesday and he's been thinking about the second one since the last time and he's worked something out about it. He's made up his mind that he isn't ever going to be the one who lets go first. He'll wait until he feels her arms get loose. So there's a man with a number on his shirt who's standing on a yellow line with his eyes shut and he's counting. He's gotten to nineteen. The guard's looked up. He's got a gun out in his truck and a radio on his shoulder and a girl of his own about that size and he looks down again at his papers and finds something to read there.
 
-It's the only time all year that anybody's going to bring him something and it's from *her.*
+Two hours. She told him about a hamster. He asked her what the hamster thought of the other hamster. When it was time she did fine until the door.
 
-He'll say that it's the best hamburger that he ever had in his life. It's four-fifty and it's gray. I've read a lot of those. They all say it.
+## What was she sentenced to?
 
-## You get two:
+I'd like to ask that since nobody ever says it out loud. A judge stood up and said a number and it was for *him.* There's no line on the form for how many years she got. About five million children in the United States have had a parent locked up at some time and there wasn't one of them who'd done anything. She's lost whoever did the bear voice. She's lost what he earned and so they moved in with her grandmother and there's a person fewer between her and an eviction. She tells kids at school that he's in the Army because she saw what somebody's face did the one time that she told the truth.
 
-It's one at the start and it's one at the end. It's on the wall. *BRIEF EMBRACE.* They had to pick a word for how long.
+And I'd like to follow the money because it goes the same way that it always does. A call from there used to cost up to a dollar a minute in some places before people fought about it and it isn't free now. If he'd like some soap that doesn't take his skin off then it's from the store in there and he makes about twenty-five cents an hour. Her grandmother sends him thirty dollars a month and somebody takes a fee off of the top of that. So there's a company with a very nice lobby someplace that's got an old woman on a fixed income and a girl with a bag of quarters down as *revenue.*
 
-He's thought about it. He's in a bunk and it's three-thirty in the morning and he's lying there with his arms around his own self and he's *practicing.* You can't just grab her. She doesn't know him that well. She was two. You've got to get down low and let her come to you. You've got to be there but you can't squeeze.
+If you wanted to make it so that she'd have a worse time of it than he did and so that somebody'd get to do all of this again in twenty years then I can't think how you'd do it any better.
 
-And he's got one rule. He's not going to be the one who lets go.
+## I don't care if he ever sees her:
 
-That's what he thinks about. It's about four seconds. There's a man over there by the door and he's got a clicker. *All right* he'll say. And he's going to feel those little arms start to come loose and he's going to let *her* do it. He wants for her to have that. If she ever thinks about it when she's grown then he'd like it if she remembered that he was still holding on.
+*He should've thought of her before he did it. Somebody got hurt. That person's family doesn't get to have a burrito with him.*
 
-## What did he do?
+It may be that somebody did and I don't want to go by it. If there's a mother whose son isn't ever going to walk in the door then nobody ought to say one word to her about hugs. It's a strange thing though that she mostly hasn't gotten anything out of it. A lot of people who've been hurt will tell you that nobody ever asked what they needed and that they got a letter with a case number on it. There wasn't money for the funeral. There was forty thousand dollars a year for the cell. So it's two families now with a hole in them and I can't find where anybody's been helped except for the fellow with the vending machines.
 
-You're wondering. I'd wonder.
-
-I thought about whether to tell you. I could make it so that you'd like him. It could be a bag of something. It could be that he was only driving.
-
-Let's say that he hurt somebody. Let's say there's a man who walks with a cane now and he's got a wife. He was twenty-three and he had a gun and he was drunk and he did that. There's nobody who made him. He'll tell you that. He says it every morning when he puts his feet on the floor.
-
-And there's a girl and her shoes light up.
-
-I can't get those to cancel out. I've tried it. You put the cane on the one side and you put the hamburger on the other and it just sits there. I don't think it's *supposed* to come out even. I think that they're both only so.
-
-I'd want for the man with the cane to have everything that he needs for as long as he lives. I'd want somebody to come and sit with him. I looked at that and what they gave him was a number to call for a parole hearing. They spent sixty thousand dollars a year on the bunk. They never sent *him* a hamburger.
-
-And she never did anything at all. She's five. She's doing the time. She's got a drawing at school of her family and there's a box around one of them.
-
-## *I don't care if he ever sees her:*
-
-*My sister's in the ground* she'd say. *There's a man who gets to see his little girl in a room with a waterfall. My sister doesn't get a yellow line. You go ahead and cry about his hamburger. I'll be over here.*
-
-I wouldn't come over the line.
-
-There's nothing that I could say to her that wouldn't be an insult. I'd stand there with my hat off for as long as she liked. If she wants for it to be dark in there and nobody ever comes then that's hers to want.
-
-I'd only ask what happened after. I mean to *her.* They got him. There was a day when they banged the thing and everybody hugged. And they all went home. And she was in her kitchen. Did anybody come on Tuesday?
-
-She'd look at me.
-
-*They sent a victim's advocate* she'd say. *She gave me a folder.*
-
-So there they are. There are two women and they've got the same Sunday. The one's on a bus and the other one's got a folder. I don't think that anybody ever asked either one of them what they'd need. They only built the one thing.
+As for whether he ought to get to see her I'd say first that it isn't only his. It's *hers.* She'd like to see her father. And if somebody only cares about whether he'll hurt anybody when he gets out then it's one of the few things that seems to do any good at all. When people have looked at tens of thousands of folks who'd been let out they've found that the ones who had visits were a good deal less likely to end up back in there. So that girl with the quarters is doing more to keep a street safe than the fence is. She's six.
 
 ## If you've got a bus:
 
-You could drive it. There's a church in about every city that does it and they can never get enough people. You'd have to get up at two. You bring the doughnuts.
+There are people who drive for nothing. If you've got a van and a Saturday then there's very likely a church or a group in your state that takes families and it's always short of drivers. You can ask your library to look for *prison family transportation.* Bring some coloring books and a spare sweater with long sleeves and no metal in it because there's one at every gate who's going to get turned away for her clothes.
 
-You could write to somebody. There's a list. You don't have to do anything about what he did. *It rained here. I've got a dog.* He'll read it till it falls apart.
+If there's a kid in your class or on your block who says that her dad's in the Army and you've got a feeling then you don't have to catch her at it. You could just say sometime that you know a lot of people who miss somebody and that you'd never think a thing about it whatever the reason was. Then ask her about the hamster.
 
-And if you live near somebody with a folder then go over there. Don't bring anything up. It's been four years. Everyone thinks that she's over it. Bring a hamburger.
+If you make the rules then you could take the word *brief* out of the handbook. Some places have a day when the fathers can get down on the floor with a ball and stay all afternoon and people who run them say that it goes very well. A few have put a sort of a trailer out in back so that a family can cook supper in it and sleep under one roof for a night. You could put it closer. You could ask why there's a cage at all for somebody who isn't any danger to a soul when for half of what it costs he could be home with a job and paying back whoever he hurt.
 
-## Eleven-fifty:
+It's ten minutes to twelve and they've called it. She's got her arms up. He's down on one knee so that she can reach. He's got his chin on top of her head and his eyes are shut.
 
-*Ten minutes!* said the man by the door.
+He isn't going to be the first one. He can feel her heart going through the good dress. It's as quick as a bird's.
 
-You could see the whole room get smaller. They all start to talk fast. It's everything that they saved up. *Did you call the school? Tell Mama I got the socks. You're so big. You're so* big.
+*Twenty-six* he's thinking. *Twenty-seven.*
 
-She'd been telling him about a frog. She was only about halfway through. She'd got her elbows on the little table and she'd got ketchup on her ear. He hadn't looked at the clock one time. He'd got his chin in his hands. He could've told you every freckle.
-
-*And then what'd he do?* said her father.
-
-*He JUMPED* she said.
-
-*He did not.*
-
-*He did!*
-
-*All right folks* said the man. *Let's say our goodbyes.*
-
-He got down. He got on his knees on that floor. He'd got his arms out about like that and he'd got his hands open. He'd thought about it for eleven months.
-
-She came. She got her arms up around his neck. She smelled like syrup. She was about as big around as a loaf of bread. *Don't squeeze* he was thinking. *Don't squeeze. Just be there.*
-
-It was four seconds. It was five.
-
-He could hear the clicker. He was waiting for it. He was waiting to feel her let go.
-
-She'd got her face mashed in his shirt. She was thinking about something. She was five and she'd been thinking about it since the corn. There was a thing that she'd figured out the last time and she'd told it to the doughnut lady.
-
-*You always wait for ME to* said the girl into his neck. *So I'm not going to.*
-
-He couldn't talk.
-
-*You're not going to what baby?*
-
-*Let go* she said. *You have to do it. So then I won't have been the one.*
-
-The man by the door had his thumb on the thing. He's got two of his own. He'd got his eye on the clock and it'd gone past. He was looking at that kid's shoes. They were up off of the floor. They were going red. Blue. Red. Blue.
-
-He looked at the waterfall.
-
-He didn't click it.
+Nobody says anything. The man at the desk's gotten very interested in a pen.
 
 ## Where the facts are from:
 
-- They're all made up and so's the bus. It's true that a lot of prisons in the United States are a long way from where the people in them come from and that more than half never get a visit and that visits go along with people doing better when they get out. It's true that somebody who's been hurt by a crime often gets very little help. I know those things and I didn't look them up.
+- The number of children is from surveys in the last ten years or so. The people who were followed after they got out were in Minnesota and Florida. In 2023 a law was passed that let federal officials put a limit on what those calls can cost. I know those things and I didn't look them up. The girl and her father and the guard are made up.

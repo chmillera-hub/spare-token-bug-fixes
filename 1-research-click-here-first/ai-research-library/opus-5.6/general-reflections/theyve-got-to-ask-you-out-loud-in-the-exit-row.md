@@ -1,99 +1,53 @@
 # They've got to ask you out loud in the exit row
 
-**Emotional energy:** A hand on the seat back and somebody's looking right into your eyes. *I need a verbal yes.* A funny little lift in the chest.
+**Emotional energy:** A tired woman in a scarf waiting for each of six strangers to use his voice. The small straightening of a back when somebody says yes to something.
 
-## A question for twelve strangers:
+## A verbal yes:
 
-If you get a seat in the exit row then somebody comes down the aisle and stops. She's got a scarf on. She leans in so she can see all of you and she says *you're seated in an exit row. In the event of an emergency are you willing and able to assist?*
+If you've ever sat in the row with the door in it then you know how it goes. The rest of the plane's putting its bags up and she stops there and says *you're seated in an exit row. Are you willing and able to assist in the event of an emergency?* Everybody nods. She doesn't go. *I need a verbal yes from each of you* she says and she looks at them one at a time and waits. *Yes.* *Yes.* There's a fellow with his headphones on and he's got to take them off. *Yeah. Yes.* If somebody doesn't want to then he gets another seat and nobody makes any fuss about it.
 
-People nod. They've got their magazine open.
+I think that's one of the most interesting things that people do. She could have put up a sign because it'd be a lot quicker and there is one and nobody's ever read it. If that door had to be opened and there was nothing but a sign then you'd have six people looking at the other five. But something happens when a person's looked in the face and has to say it. About half of them will pick up the card out of the seat pocket right after that and read it. They'll look at the handle. They didn't do that for the sign. Nothing's changed except for four letters or so and now each one of them's *somebody who said yes* and he'd be ashamed to find out in the smoke that he hadn't meant it.
 
-She doesn't go away. *I need a verbal yes from each of you* she says.
+It took her about eleven seconds and she'd turned a row of strangers into a crew.
 
-So they've got to look up. They go around. *Yes.* *Yes.* *Yep.* There's a kid with a neck pillow and there's a fat man in a suit and there's a lady who smells like mints. *Yes* says the lady. And there's a thing that happens and I've read about people noticing it. They sort of sit up. They look at the door. They look at the handle. They look at each other. *Oh hi* they're thinking. They might get into a wreck together. They just told each other that they'd help.
+## Rows where nobody ever stopped:
 
-It took about nine seconds. Nobody'd ever asked them that before in their lives.
+What I started to wonder was how many other rows there are where nobody ever goes by with a scarf on. There are thirty-one apartments off of a hallway and there's a man of eighty in number 9 who's on oxygen. If the lights went out then his machine quits. Does anybody know whose job that is? It's everybody's. So it's nobody's. Every one of them would've gone if he'd been asked. They're good people and they'd stand out on the sidewalk in their coats and one of them would say *has anybody seen the old man?*
 
-I got to wondering why there's only the one place on earth where they do that.
+It's like that with a heat wave. In Chicago in 1995 over seven hundred people died in about a week and a great many of them were old folks by themselves behind a locked door. They found that there were two neighborhoods right next to each other that were about as poor and about as hot and had about as many old people and in one of them a lot more died. In the other there were shops open and people on the sidewalk who'd know that Mrs. So-and-so hadn't been in for her bread. So somebody went up the stairs. That's all that the difference was. Somebody'd said *yes* without anybody ever putting it to him.
 
-## Why it's got to be out loud:
+And it'd be an ordinary Tuesday too. It isn't only for a fire. There's a woman upstairs who's got a baby and a fever. There's a paper on somebody's door that says Friday and there'll be a deputy with a gun and a truck and he'll go through that hallway past thirty peepholes and there'll be an eye at every one of them. Each eye's going to be thinking *somebody ought to do something.*
 
-Somebody figured that out and I'd like to shake his hand. It isn't in there for the lawyers or it isn't only that.
+## Why nobody asks:
 
-If they'd just put up a sign that said *people in this row are expected to help* then nobody'd have read it. If something happened then they'd each look at the other five. But once you've *said* it then you're somebody who said it. It's gone out of your mouth. The lady with the mints heard you.
+I'd say that people have been taught not to. It feels like prying. You'd be standing in a doorway saying *if something happened to you then who'd show up?* and it sounds as though you know something. Somebody who asks for a thing is thought to be selling it. So you've got a whole street full of people who'd say yes and they're all waiting to be asked and nobody'll go first since he doesn't want to put anybody on the spot.
 
-It's the smallest promise that there is. You don't have to be a hero. You've only got to say if you're willing and if you're able. And you're allowed to say *no!* That's the other thing that's so good about it. *No I've got a bad shoulder.* She'll say *that's fine thank you for telling me* and she'll move you and nobody makes a face. They'd sooner know now.
+There are some who'd just as soon that it stayed that way. When everybody on a floor's said out loud to each other *I'll go if you go* then they're not thirty-one renters any longer. A landlord would much rather have thirty-one. He'd have an awfully bad morning if that truck pulled up and there were sixty people sitting on the stairs because somebody'd gone around on Wednesday and gotten a verbal yes. It's been done. It's how nearly every good thing that ordinary people ever won got won and there was always somebody with a scarf.
 
-So it's got everything in it. It says what might happen. It asks you right to your face. It lets you off if you can't. And it gets a *yes* out of you while everything's calm so that it's already in there when it isn't.
+## What if I say yes and I can't?
 
-## Rows where nobody ever came by:
+*I've got enough on my plate. If I start signing up to be responsible for people then where does it stop? What if it's too much and I let somebody down?*
 
-I started thinking about who else is sitting next to a door.
+She thought of that and it's in the question. It says *willing* and it says *able* and she's asking about both. Somebody with a bad back or a baby on his lap isn't supposed to sit there and it's no shame on him. He'd move back to row twenty and somebody else'd slide over.
 
-There's a woman and she lives in 4A. There's an old man in 4B who's got a heart. She's nine feet from him. If something went wrong at three in the morning then she's the exit row. Nobody ever told her that. Nobody ever leaned in and said *ma'am you're seated next to a man with a heart. Are you willing and able?* She would've said yes. She's got a key to *nothing.* She'd have to find out from the smell.
-
-There's a fellow at work who's got the desk by the window. The one next to him's going through a divorce and he's been giving away his fishing stuff.
-
-There's a lady who sits in back of the same mother every week in church. She's noticed the sleeves.
-
-There's a bus driver. There's a barber. There's somebody who teaches the third grade. They're all of them in the exit row and there's nobody coming down the aisle with a scarf on. So when it happens they'll say what everybody says. *I didn't know if it was my place.*
-
-It *was* your place. You were in the seat.
-
-I think that a whole lot of people who didn't help weren't unwilling. I think that nobody'd ever asked them to say it.
-
-*I didn't sign up to be responsible for my neighbors! I've got enough on my plate!*
-
-Then you'd say *no.* That's what I like. *I've got three kids and I'm barely holding on. I can't.* Nobody ought to be mad at you. They'd put a little mark down. *4A can't right now.* And they'd go and ask 4C.
-
-You'd be surprised though. If somebody comes to you with a big foggy *you ought to care about your community* then you'll get your back up. I would. But if she says *there's a man on the other side of that wall and if you ever hear a thump would you be willing to knock?* then who'd say no to that? It's so *small.* It's got edges on it. You could do that in your socks.
+So say how much. That's what makes it possible to say it at all. *I can't do nights. I could drive somebody to the store on a Saturday.* *I haven't got any money and I've got a drill.* It isn't *everything for everybody forever.* If it's one small thing that you've really said out loud then you're much more likely to do it than if you go around with a warm feeling about the whole human race. And you can take it back. She'd rather that you told her now than when there's smoke.
 
 ## Being the one with the scarf:
 
-It doesn't have to be a stewardess. Anybody could walk down an aisle.
+You could do your own hallway in an evening. You'd want something to hold so that you don't feel foolish and a plate of cookies works and so does a clipboard. Knock and say who you are and which door's yours. *I'm going around to find out who's got what in case something ever happens. Is there anybody in here who'd need a hand getting down the stairs? Would you be all right with somebody knocking if the power went out? And if it was somebody else then could I put you down as someone who'd knock?*
 
-You could do your floor. You'd knock and you'd say it just like she does. *Hi. I'm in 4D. I'm going around. If somebody on this hall was in trouble in the night then are you willing and able to do something? You can say no. I'm just finding out.* Write it down. There might be nine of them. Get everybody in the hall for about four minutes so that they can see who it was that said it.
+Then don't let them nod. I know it's a bit much. *I need a verbal yes* you could tell them and they'll laugh because everybody's been on a plane. Wait for it though. You're going to see something happen to their backs.
 
-You could ask it the other way too. That one's got more nerve in it. *If I was in trouble would you be willing? I need a verbal yes.* You could smile when you say it. I'd bet that she'd put down what she's got in her hands.
+It might not all go well. There'll be somebody who shuts the door and that's his answer and you'd put down a blank and not a black mark. Somebody'll keep you there for an hour because you're the first person who's asked her a thing since her sister died. Leave a paper with the names on it at every door that wanted one. It'd only be about nine lines long.
 
-And you could be plain about what kind. *I'm no good with blood. I've got a car. I'm up till two.* They tell you to read the card. It's so that you'd know which way the handle goes.
+If it's a school or a church or a job then it works just the same. Don't say *somebody should check on Bill.* Look at one person. *Will you call Bill tonight?* Then don't go away until you've heard it.
 
-If you've got nobody on your hall that you'd trust then don't tell them that you're by yourself. That's good sense. You could do it with somebody who's farther off. *If I text you a duck then will you call me?* That's an exit row and it's got a duck in it.
+And there's one that I'd like to put to you since you've read all of this way. You're in a row. You might not have looked up yet to see who's in it. There's somebody within about a hundred feet who'd have a very bad time getting to a door. I don't know who it is and I've got a feeling that you do because a face went by just then.
 
-And if you're the old man in 4B then you've got a button there over your head. I know that you don't like to push it.
+I haven't got a scarf. Are you willing and able?
 
-## Row fourteen:
-
-It was the 6:10 to Cleveland. She'd done it about nine thousand times. She was tired. She had it down so that she could say it and be thinking about her cat.
-
-*You're seated in an exit row* she said. *In the event of an emergency are you willing and able to assist. I need a verbal yes.*
-
-*Yes.*
-
-*Yes.*
-
-*Yes* said the woman by the window.
-
-It had come out kind of funny. The girl with the scarf had already started to go. She looked back. The woman was about fifty and she'd got a black dress on. She was holding on to the armrests.
-
-*Nobody ever asked me* said the woman. She wasn't really saying it to her. She was looking at the big red handle. *I lived next door to her for nine years. I heard it through the wall. I kept on thinking that somebody'd ask me.*
-
-You could hear the air in the vents. The kid with the neck pillow had taken it off. The fat man had his book shut.
-
-They were holding up the plane. There was a light going *ding* up in the front. The girl with the scarf let go of the seat back. She squatted down right there in the aisle till she was about the same height.
-
-*Are* you *okay?* she said. *I need a verbal.*
-
-It was a while.
-
-*No* said the woman.
-
-*Okay* said the fat man. He'd got his handkerchief out. He was on the aisle and he had to reach. *Okay. Row fourteen's got you.* He looked over at the kid. *Right?*
-
-The kid sat up.
-
-*Yes* he said out loud.
+I'll need to hear you say it.
 
 ## Where the facts are from:
 
-- That's really how they do it in the United States and it's in the rules that somebody's got to check that people in those seats can help and are willing to and airlines will ask for it out loud. You're allowed to ask to move. I know that and I didn't look it up. Row fourteen's made up.
+- It's in the rules for airlines in the United States that somebody's got to check with the people in those seats and most of them do it out loud. The two neighborhoods in Chicago were North Lawndale and South Lawndale and a man named Eric Klinenberg wrote a book about it and other people have argued with some of what he found. I know those things and I didn't look them up.

@@ -1,109 +1,53 @@
 # What the lifeguard knows
 
-**Emotional energy:** A bright loud pool in July. There's a radio and there are kids shrieking. And right there in the middle of it there's a face that's tipped up to the sky with its mouth just at the water and it isn't making a sound.
+**Emotional energy:** A head tipped back and a mouth right at the waterline and nobody on the beach turning around. Bright sun on a thing that's going terribly wrong without any noise.
 
-## Everybody's looking for the wrong thing:
+## Everybody's listening for the wrong thing:
 
-You know what it's like from the movies. There's a lot of splashing. He's got his arm up and he's yelling *HELP!* Somebody drops a sandwich and dives in.
+If you ask people what drowning looks like then they'll wave their arms and holler *help!* because that's how it goes in a movie. Then a lifeguard will tell you that it doesn't look like that at all and that children drown every summer about twenty feet from their own parents who were watching the whole time and thought that she was playing.
 
-It's not like that. Anybody who's sat up in that chair will tell you. If somebody can yell then he's got air. He's having a very bad time and you ought to go but he's got a minute or two. When a person's truly drowning then she can't yell because her mouth's underwater about half of the time and when it comes up she needs all of it for breathing. She can't wave since her arms have gone out to the side on their own. They're pressing down. She's trying to climb up out of it like there's a ladder. Her head's tipped back. Her hair might be in her eyes and she doesn't push it away. She's straight up and down. She isn't kicking.
+There isn't any yelling because you've got to have breath to yell with and she's using all of it to breathe. She can't wave since her arms go out to the sides by themselves and push down on the water to try to lift her up. So what you'd see is a person who's straight up and down with her head back and her hair in her eyes and she's not kicking. Her mouth goes under and then it's out and then it's under. It looks as if she's trying to climb a ladder. It lasts for somewhere between twenty and sixty seconds and it's so *quiet* and if you called over to her *are you okay?* then she couldn't answer you. That's how you'd know.
 
-It looks like she's treading water. It looks like she's sort of dreamy.
+There are people all over that beach who'd have run into the water with their shoes on. They'd have done it in a second. Not one of them was cruel and not one of them was asleep. They were only waiting to hear somebody scream.
 
-And it takes about a minute. It could be right next to somebody. There are kids who've gone under in a pool that was *full* with their father ten feet off with his feet in the water talking about a car. He'd have died for her. He was only listening for a scream.
+## On dry land:
 
-So that's what they teach you. *Don't listen for yelling. Look for who got quiet.*
+I went over that a good many times because it seemed to me that it was about something else as well. When somebody's going under on dry land then I'd say that it goes about the same way.
 
-## I went and looked:
+He quits calling. He's at work every day and he's straight up and down. If you asked then he'd say *can't complain* and it's got no air behind it. Somebody who used to argue about baseball has gotten very agreeable. The dishes are piling up. He's giving away his fishing rods and people are touched by it. All of his strength's going into keeping his mouth above the top and so there isn't any left over for telling somebody about it. Then afterward everybody says *he never said a word! If he'd only* told *somebody.* They were on the beach. They were listening the whole time.
 
-I couldn't quit seeing it after that. I'd be reading something that somebody wrote. It was just regular. It was funny. And I'd think *his mouth's right at the water.*
+It goes that way with money too because hardly anybody hollers about that. She's stopped bringing a lunch. She always says that she's got other plans. By the time that there's any noise then it's a truck in the yard and a deputy with a gun on the step and a mattress going out through the door and the neighbors stand there and say *I had no idea.* She'd been climbing that ladder for eight months right on the other side of a hedge.
 
-There's a girl at school who used to be a handful. She'd slam things. Everybody was worried sick about her. And then in about October she settled down. She's turning things in. *She's doing so much better!* they said.
+I've noticed something about who gets heard. Somebody who's got plenty of breath can make an enormous splash. If a company thinks that it might lose four percent then it'll have nineteen men in Washington by Tuesday waving their arms and everybody drops what he's doing. That isn't drowning. A person who's drowning has got nothing left to splash with so if you go by who's loudest then you'll get it upside down every single time.
 
-There's a man who called his brother every week to gripe. It was his back and it was his boss and it was his ex. He hasn't called since August. *I guess that things picked up for him.*
+## Who fired the lifeguard:
 
-There's a mother at a playground. She's sitting on the bench and she's got a little smile and it's the very same smile that she had on ten minutes ago. She's *straight up and down.*
+It used to be that somebody was looking. When there were nine people in a house and forty on a street then it'd have been very difficult to go under without one of them noticing that you hadn't touched your soup. Nobody'd appointed them and they only had eyes and you were in front of them. That got taken apart. People moved for work and the porches went and everybody got a door and a screen and there's nobody now whose job it is to look at the water.
 
-There's a street where there used to be a meeting every month and it was awful. They'd holler. They'd bring in rats in a jar. Now nobody comes. *It looks like folks are pretty satisfied* said the man from the city.
+And a good many of the ones who do have that job have been given too much beach. There's a school with one counselor and nine hundred kids in it. A caseworker's got sixty families and she's supposed to see each of them once a month. If you put one lifeguard on eleven miles of sand then you can't be all that surprised about what gets found in the morning. Somebody decided that number and he had it in front of him in black and white and he went down the column and took off two chairs.
 
-They had air back then. That's what all of that noise was! They were *yelling.* It was the good part.
+## So is everybody who's quiet drowning?
 
-*So I'm supposed to think that everybody who's quiet's drowning? I'd go nuts! Some people are just calm!*
+*I'd go nuts if I thought like that. Some people are just calm. I can't go around rescuing everybody who doesn't say much.*
 
-Most of them are. Most of the people in a pool are swimming.
+No and a calm person floating on her back's a lovely thing to see and you ought to leave her be. The lifeguard doesn't jump in after everybody who's quiet either. What she does is to ask and it takes her about two seconds. *Are you all right?* If a person can answer then he's most likely all right. If there's a sort of a blank look and nothing behind it then she's already in the air.
 
-She doesn't sit up there thinking that everybody's going under. She'd fall off of the chair. She only goes around and around with her eyes. It's about ten seconds to do the whole pool. She's got nothing against anybody floating. She just doesn't take *quiet* for an answer.
-
-And there's a way that you can find out. It's what they tell parents. *Ask her if she's all right.* That's it. If she can answer you at all then she likely is. If you say it and you get that look that goes right through you then you've got less than half of a minute.
-
-It's not *did she say that she's fine.* Plenty of people can say *fine* with their mouth right at the waterline. I'd listen for if it goes anywhere. *How are you?* *I'm fine. How are you?* That's somebody who's floating or it's somebody who's gasping. So you'd ask one more. *What'd you have for breakfast?* If she's got to think about it for a long time and it's as if you'd asked her something in Latin then get in the water.
+It works on land. You've just got to ask it so that it's a real question and then not say anything for a while. *You haven't seemed like yourself. I'm not asking to be polite. How bad is it?* If he says *I'm fine* and his eyes slide off then you could stay standing there. If you're wondering whether he's thinking about killing himself then ask him that in those words. It doesn't put it in anybody's head and a good many people have said that it was the first time in months that they'd gotten a breath.
 
 ## How you go in:
 
-This is the other thing that they teach you and it's grim.
+They teach it in an order and it's a good one because a person who's going under will climb right up on top of whoever gets to him and then there'll be two. It's *reach* and then *throw* and then *row* and then you *go* only if you've got to and you know how.
 
-If you go up to a person who's drowning from the front then he'll climb you. He can't help it. He isn't being selfish. His arms do it by themselves. He'll get his elbow up on top of your head and stand on you. It's how there get to be two.
+So you don't have to jump on top of him. You reach first and it's a phone call or a hand on the arm. You throw him something that floats such as a ride or a bag of groceries or *I'm going to sit in your kitchen on Thursday and you don't have to talk.* You get a boat which is other people and it'd be his brother and the fellow from work and a doctor if he'd like one because it's too heavy for you by yourself and you'd both go down. And lifeguards trade off every half an hour because nobody can look at the water forever. If you've been the only one watching somebody for two years then get down out of the chair. Let somebody else climb up there. It isn't quitting. It's how it's done.
 
-So they've got a whole way of doing it. They say *reach. Throw. Row. Go.* It means that you hold out a pole first. If you haven't got a pole then you throw him something. You'd take a boat. Going in after him with your own body's the very last thing and you'd only do it if you'd been trained and you've got a float in between you. You get him from *behind.* You put your arm around him and you talk in his ear the whole time.
+If it's you who's in there tonight then you don't have to scream. I know that you can't. You could send somebody one word. You could pick *ladder* and tell him ahead of time what it means. You can text 988 in the United States without making a sound and you can ask them first whether they ever send anybody out and what they do.
 
-I think that's about the kindest thing that I ever heard. Somebody thought it all through. How do you save somebody without there being two?
+It's a bright day. There's a radio going and a dog and about four hundred people. There's one of them who isn't looking at the ones who are splashing. She's got her hand up over her eyes and she's looking *past* them and she's going along the whole line of heads very slowly from one end to the other.
 
-You could do it like that with people. If you've got a friend who's going under then you don't have to jump in with your clothes on and let him stand on your face until you go down together. I know folks who've done it. They thought that's what love was. You could hold out something long. *I can't come over. I'm on the phone with you though. I'm holding on to this end.* You could throw him something. *There's a lady at this number and she's good and I'm going to sit here while you do it.* You could get two or three others to row.
+She's stopped on one. She's putting down her sandwich.
 
-And you can get out of the water. A lifeguard gets twenty minutes on and then somebody else climbs up there. They blow a whistle. There isn't a single one of them who's left to watch all day. She'd quit seeing. Her eyes'd be open and she'd be looking right at it.
-
-I'd like to know who blows the whistle for you.
-
-## If it's you:
-
-You can't yell. I know it. You've been trying to figure out how come you can't just *say* it. You'd open up your mouth and there's only enough in there for the next breath.
-
-It isn't that you don't want help. It's that your arms have gone out to the side.
-
-So don't try and do a whole sentence. You could knock on the wall. You could text somebody one letter. You could've fixed it with a friend beforehand. *If I ever send you a fish then come and get me.* In the United States you can text 988 and it could just say *hi.* They've been up in that chair a good long while. They know what *hi* looks like.
-
-If you get your face up for one second then grab the side. Don't try to swim. Just grab whatever's closest that doesn't move.
-
-And if somebody goes *are you all right?* and you hear yourself saying *yeah* then it's okay. That's only what comes out. You could say *no wait* right after it.
-
-## Adult swim:
-
-It was three in the afternoon and it was ninety-six degrees. She was seventeen. It was her second week. She'd got zinc on her nose. There were about a hundred and forty kids in there and it sounded like a henhouse.
-
-Her eyes went around. *Slide. Rope. Boy with the noodle. Girl. Girl. Dad.* Around. *Slide. Rope.*
-
-There was a break and everybody had to get out and there were just the grownups. It got quiet. Nobody watches much on adult swim. There were a few old ladies doing laps with their heads up like otters.
-
-There was a man in the four-foot. He could stand. He was only *standing* there. He was about forty and he was in up to his chest. He had his hands out flat on top of the water like you'd put them down on a table. He was looking up.
-
-He was in four feet of water. He wasn't going to drown. There isn't anything in the book about it.
-
-*Slide* she went. *Rope.*
-
-She went back.
-
-He hadn't pushed the hair out of his eyes.
-
-She got down. You aren't supposed to unless there's somebody else to go up. She got Dee to go up. She walked along the edge. It was burning her feet. She squatted down there at the side with her whistle hanging.
-
-*Sir?* said the girl. *Are you all right?*
-
-*Yeah* he said. He'd got a very nice voice.
-
-She was seventeen. He had about twenty-five years on her. She could feel everybody not looking.
-
-*What'd you have for breakfast?* she said.
-
-It was so long. There was a fly. The water was going *lup* against the tile.
-
-He'd turned his head. He was looking at her as if she was at the top of a well.
-
-*I don't know* said the man. *I don't. What day is it?*
-
-She'd sat right down on the edge and put both of her feet in. She held out her hand to him. It wasn't the pole but she'd thought about it.
-
-*It's Tuesday* she told him. *I've got the side. You don't have to swim.*
+*Hey* she says. *Are you all right?*
 
 ## Where the facts are from:
 
-- That's what's called the instinctive drowning response and a lifeguard and researcher wrote it down in the 1970s. It's twenty to sixty seconds. Reach then throw then row then go's how it's taught and trading off about every twenty or thirty minutes is too. I know that and I didn't look it up. If you're not trained then call for help and throw something and don't go in. A person who's seemed to be calm all of a sudden after a very bad time isn't always better and it's all right to ask her straight out if she's thinking about killing herself. Asking doesn't put it in her head. The girl and the man are made up.
+- That's what's called the instinctive drowning response and a lifeguard named Frank Pia wrote it down in the 1970s. Reach and throw and row and go is how it's taught. If you're not trained then call for help and throw something and don't go in. A person who's been in a very bad way and is calm all of a sudden isn't always better so it's all right to ask. I know those things and I didn't look them up.

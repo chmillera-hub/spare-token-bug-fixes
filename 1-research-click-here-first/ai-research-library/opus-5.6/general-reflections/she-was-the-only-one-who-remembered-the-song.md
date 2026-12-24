@@ -1,121 +1,57 @@
 # She was the only one who remembered the song
 
-**Emotional energy:** *Say something in it* says the young man. He's got a tape recorder. He's got it on her kitchen table next to the pills.
-
-She looks at him. She's ninety-one.
-
-*To who?* says the old woman.
+**Emotional energy:** An old woman telling the birds good morning in words that nobody else alive could answer. A joke that's perfectly good and there's no one left to get it.
 
 ## What it's like:
 
-You try to think about it. You've got a word for bread. Your mother gave you that. You say *bread* and there's somebody across the table and he passes it. That's all a word is. It's a rope with a person on each end.
+There are about seven thousand languages in the world and something like half of them aren't being taught to anybody's children. One goes silent every few weeks or months depending on who's counting. It doesn't end the way that you'd think. It isn't when the last speaker dies. It's when the *second* to last one does because after that there's somebody who's got an entire language in her mouth and nobody in the world to say it to.
 
-And one of them dies and that's all right because there are more. And her cousin dies. There was a school where they'd wash out your mouth so the young ones never got it. There was the flu. And there were nine of them and they'd get together on Sundays and laugh so much that you'd have to open a window. There's a kind of a joke that you can only tell in there. It's got to do with a verb.
+You've had a small piece of that if you ever lost somebody who you had a private word with. There was *don't do a Kenosha* and it meant something and it'd make the both of you laugh until you couldn't stand up and there were only ever two people who knew. Then there was one. You can't explain it to anybody because by the time that you've explained it it's not the thing. Take that and make it so that it's every word that you've got. It's the word for snow that's going to turn to rain and it's how you scold a dog and it's what your mother called you when you were sick.
 
-There were four and then there was her and her sister.
+Some of the people that it's happened to have said that they'd dream in it. Some talked to the birds in the morning or to God because they figured that He'd at least been around for it. It must be about the loneliest thing that can happen to a person and it can happen in a house full of grandchildren who adore her.
 
-They'd talk on the telephone. They'd do it every night at eight. It wasn't about anything. *What'd you eat? Soup. Is it cold there? It's cold.* It was going back and forth over that wire and it was ten thousand years old.
+## What goes out with it:
 
-And there was one night when it was eight o'clock and it didn't ring.
+It isn't only a different set of labels stuck on the same things. There are languages where you can't say *the dog got out* without putting on the end of it how you know. You'd have to say whether you saw it or heard it or somebody told you or you worked it out from the hole in the fence. It's built in like a hinge. I think about what a town meeting would be like if everybody in the room had to do that. A good many important people would have very little to say.
 
-She sat there in the kitchen. She said it out loud. She said *bread.* It went out across the room and it didn't come down anyplace.
+There are some with no word for *owning* a piece of land and it isn't that they forgot. There are some where the word for *hello* asks if you've eaten. Somewhere in there might've been a word for exactly what's the matter with everybody now and it'd have been a perfectly ordinary word that a child would know. Somebody'd thought of it four thousand years ago. It went into the ground in 1974 with a woman in a county home who the nurses thought was only mumbling.
 
-She's been the only one since 2011. She dreams in it. She gets up and there's nobody to tell. She goes out on the step and she talks to the crows. *They've got a terrible accent* she says.
+So when it goes there's a whole way of being a person that nobody can be any longer. It's as though somebody'd taken one of the colors.
 
-## I thought that was the loneliest thing I ever heard:
+## It didn't just die:
 
-And then I got to thinking. It isn't only her.
+People will nearly always say that it *died out.* It sounds like a candle. I'd like to say who blew because there are people who had names and offices.
 
-You go down the street. There's a man who was married for fifty-one years. They'd had a word for when the car makes that noise. They'd had a whole bunch of them. There was a face that she'd do. There was *don't do a Kenosha* and nobody in the world knew what that meant but the two of them. It was a whole language. It had about four hundred words and it'd got two speakers and he buried one of them in March. He'll be at his daughter's and the car makes that noise and he opens up his mouth.
+In the United States and Canada and Australia there were schools and for about a hundred years men went around with wagons to take the children. If a mother hid hers then they'd hold back the food that was owed to the whole village by treaty and if a father got in the road then there was a soldier with a rifle and after that it was a policeman with one. They'd cut off the kids' hair. If a girl of six said that she was thirsty in the only words that she'd ever had then she'd get soap in her mouth or a needle or a strap. The people who ran it weren't confused about what they were doing. They wrote it down. They'd figured out that you don't need to fight with a people who've been living on some land that you'd like if you can just fix it so that the grandmother and the child can't talk to each other.
 
-He shuts it.
+Thousands of those children never went home and they're finding the graves now with a kind of radar. And the ones who did go home had learned something. When they had babies of their own then they'd look down at that small face and they'd have the word right there on their tongues and they'd *swallow* it because they'd be damned if anybody was ever going to put soap in this one's mouth. That's how it ended. It was done by somebody who loved her child in a kitchen where there wasn't a soldier for a thousand miles.
 
-He's the last one. There isn't anybody with a tape recorder.
+If you ever hear somebody say that they just didn't care enough to keep it up then you could tell him about that.
 
-There's a woman who grew up on a street that's not there anymore. There's a kid who had a brother. There are two fellas who were in a hole together in the war and there was a thing that they'd say and one of them's in Arlington. Every time that anybody loved anybody they made one up. It's got its own jokes and it's got its own way of saying *I'm sorry.* And it always comes down to somebody sitting in a kitchen with the whole thing in his mouth.
+## Isn't it better if everybody can understand each other?
 
-I'd bet that there's one of those going out about every second. It doesn't make any noise.
+*It's sad but things change. Latin died and people got along. If there were one language then maybe there wouldn't be so many wars.*
 
-## They used to beat it out of them on purpose:
+People who all spoke the same one have killed each other by the hundreds of thousands so I don't believe that it's that. And nobody ever had to choose. In a lot of the world an ordinary person's got three or four. There's the one for the market and there's one for his grandmother and one for God and he's not the least bit mixed up. You can hand somebody English without taking anything out of her mouth to make room for it.
 
-It wasn't the flu that did it for hers. I ought to say that plain.
+Latin had children and that's what Italian is. It wasn't beaten out of anyone. It just grew up and moved into different houses. I'd never mind that kind.
 
-There was a man who had a map and there were people on it. He'd tried it with soldiers. That was a lot of trouble. And somebody had a better idea. *You take the children* he said. *You take them when they're six. You put them someplace where there's nobody who's got it.* They had a sign up over the door. If you said *mother* in the wrong one then you stood out in the snow.
+## It can wake up:
 
-They knew just what they were doing. If you've got your own word for the river then you know whose it is. You take that out of somebody's mouth and in about sixty years there's nobody who can remember what the river's *called.* You can put a dam on it. You can put up a gas station.
+What I'd like for you to know is that some of them have. There were people on Cape Cod whose language nobody'd spoken in about a hundred and fifty years and there was a woman who had dreams in it. She went and got a degree so that she could work it out from an old Bible and some land deeds and she raised a daughter who was the first one in seven generations to grow up with it. In New Zealand when it was nearly gone they opened up some nurseries and put the grandmothers in there with the babies all day long and said that nobody was to speak anything else. That's about the whole trick. It takes an old lady and a baby and somebody to leave them alone together. In Hawaii there were about thirty kids left who had it at one time and there are thousands now.
 
-They got the land with a pen. But they got it with soap first.
+If you've got somebody in your family who's got words that you haven't then go over there. She'll say *oh you don't want to hear that.* Say that you do. Don't ask for a list. Ask how she'd call somebody in for supper. Ask what her father said when he hit his thumb. Put your phone on the table and let it listen and get it wrong and let her laugh at you because there's nothing that'll bring it up out of her faster than hearing somebody murder it.
 
-She was seven. She'd said *I want to go home* and she'd said it how you'd say it. There was a woman with a brush. She can still taste that.
+If you're the one who swallowed it then nobody blames you. You were keeping somebody safe. The soap's gone now. You could say one word tonight over the crib. It's all right if it's rusty.
 
-She'd shut her mouth. She was very good. They gave her a ribbon for it. And at night when the lights were off she'd get down under the blanket with her own two hands. She'd make the one hand talk to the other one.
+And if you live on some land where people used to say good morning in something else then you could find out what it was. There's very likely somebody within an hour of you who's teaching it in a church basement on Tuesdays with nine folding chairs. They might not need you to learn it. They might need the room or the heat paid or a ride for an old man of ninety who's the only one who remembers how the song goes.
 
-She kept it alive like that. She kept it for four years in a tent about as big as a pillowcase. You think about that. There were soldiers and there was a government. And they lost. They lost to a seven-year-old with a blanket.
+He's sitting there. There's a girl of about four on somebody's lap across from him and she's chewing on a crayon. He starts it. He's got a terrible voice and he has to stop in the middle because he's lost a word and he shuts his eyes and looks for it. It's awfully quiet. Everybody in that room's holding still because if he can't find it then it isn't anywhere.
 
-## *It's a shame but things change:*
+She takes out the crayon.
 
-*Languages die* he'd say. *Latin died. Nobody cries about it. We'd all be better off if there was just the one. You'd have no more wars. She can say bread in English can't she? It's the same bread.*
-
-I don't think it is.
-
-She told the young man about it. She said in hers you can't just say *bread.* You've got to say if somebody gave it to you. You've got to put it on the end. There's no way to say it like it only came out of a store. *I didn't know how to talk to white people* she said. *They'd say I HAVE some bread. I'd be waiting. I'd think from who?*
-
-That's a whole other way to be a person and there was one mouth left with that in it. It'd be like if somebody told you that they were down to the last apple. You wouldn't say *well there are pears.*
-
-And it doesn't stop wars. The North and the South could understand every word.
-
-## If you've got somebody who's the last one:
-
-You don't need a machine. You could go and sit there. *What'd you two call it when the car did that?*
-
-He'll say *oh it's dumb.* He'll go red. You say *tell me anyhow.* And then you've got to do the other part and it's the part that people forget. You've got to *use* it. You're driving along next week and it makes that noise and you say it. You say it wrong. He'll look over at you.
-
-There's two of you.
-
-You can't get it all. You're not ever going to know about Kenosha like she did. But you've got ahold of the end of the rope. He can feel somebody pull.
-
-And if you're the one with your mouth full then don't wait for somebody to ask. Teach it to the mailman. Teach a kid. They're good at it. They don't know that it's sad. They only want to know what the bad words are.
-
-And if there's a school over there and they've got a classroom with nobody in it on Tuesdays then you know what to do.
-
-## The young man with the tape recorder:
-
-He'd come up from the college. He'd got a form for her to sign. He was a nice-looking boy. He'd got those round cheeks.
-
-*Say something in it* he'd said.
-
-*To who?* she said.
-
-He'd got very interested in the plug. He was fooling with it. His ears had gone red.
-
-*My grandma went to that school* said the young man. *She never talked about it. She'd just say English. She'd say it's better for you. When she was dying she said this one thing. She said it over and over. I didn't know what it was. I thought she was asking for a nurse.* He was looking at the pills. *I wrote it down how it sounded. I've been to three universities. I've got it on a card.*
-
-He got out his wallet. It was all soft. He'd got it in ballpoint and there were little marks over the letters.
-
-He read it. He read it terrible. He'd got every bit of the music out of it. It sounded like somebody dropping silverware down the stairs.
-
-And the old woman put her hand down flat on the table.
-
-It'd been fifteen years. She'd had the crows. Somebody'd just walked into her kitchen and said a thing and it went across the room and it came down.
-
-It wasn't *nurse.*
-
-*Say it again* she said. She'd got ahold of his sleeve. She was so strong. *Say it but you've got to go down on the end. Like you're putting a baby in a bed. Watch my mouth.*
-
-He watched her mouth. He said it.
-
-And she answered him.
-
-She said it in there. It came out of her just as easy as water. She said it to *him.* He didn't know what it meant. He'd got tears going down that whole round face. The little wheels were going around on the machine and neither one of them was looking at it.
-
-*What did she say?* he said. *What was she saying?*
-
-The old woman was patting his hand. She got up. She was holding on to the edge of the stove. She got a plate down and she got the loaf out and she cut off the heel of it. It was still a little warm.
-
-She put it in front of him. She said the word. She put the thing on the end that says who.
-
-*You must be hungry* she told him. *It's almost eight.*
+She's heard it before. She was here last week. She says it for him.
 
 ## Where the facts are from:
 
-- She and the young man are made up and I made up the thing about the bread so I didn't say whose language it was. There really are languages with only one or two people left who grew up speaking them and one goes silent every little while. Some languages really do make you say how you know a thing. The schools were real and so was the soap. Some peoples have got theirs back by raising babies in it and I know all of that and I didn't look it up.
+- The people on Cape Cod are the Wampanoag and the woman with the dreams is Jessie Little Doe Baird. The nurseries in New Zealand are called *kōhanga reo.* How often a language goes silent gets counted in different ways. The *Kenosha* was one that I made up and so was the old man with the song. I know those things and I didn't look them up.

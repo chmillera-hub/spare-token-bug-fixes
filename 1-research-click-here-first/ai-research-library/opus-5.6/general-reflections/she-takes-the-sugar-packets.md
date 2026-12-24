@@ -1,119 +1,57 @@
 # She takes the sugar packets
 
-**Emotional energy:** *Nana put those BACK* says the girl.
+**Emotional energy:** An old hand going into a sugar bowl as quickly as a bird. A grown daughter looking at the ceiling of a very nice restaurant.
 
-She's got a whole fistful. She's looking right at the waiter while she does it. It's Sweet'N Low and it's the brown ones and it's four of those little jellies. *Snap* goes the purse.
+## The purse:
 
-*They're for the customers* says Nana. *I'm a customer.*
+There's one in a great many families. She'll go out to lunch at a place with cloth napkins and by the time that the check's there she's got all of the sugar out of the little bowl and into her purse and three rolls in a napkin and the butter. She's got money. She could buy the restaurant. Her daughter says *Mom* under her breath and the grandchildren think that it's the funniest thing they've ever seen and at home there's a pantry with forty cans of peaches in it that nobody's allowed to move.
 
-The girl's fifteen. She'd like to go down through the floor.
+If you ask then somebody will roll his eyes a little and say *it's the war. You know how she is.* And everybody does know how she is. What hardly anybody knows is what *happened* because she only ever said it once and it was at a funeral and she said it to a coat rack.
 
-## You ought to see the pantry:
+She was seven. It was the winter that ran from 1944 into 1945 in the Netherlands and some men in uniforms had decided that no food was going to be let into the cities in the west. It wasn't that there wasn't any because it was sitting on the other side of a road with soldiers on it. People walked for thirty miles to trade a wedding ring for some potatoes. They ate tulip bulbs. Around twenty thousand of them died of it. She had a little brother and there was a morning when he didn't get up and her mother told the neighbors that it was typhus.
 
-She's eighty-nine. She's got a nice condo and a son who's a dentist. If you open up the closet in the hall then it's got beans. It's got them right up to the ceiling. There's flour in a trash can. There's a drawer that's only heels of bread and she's got them in the freezer and she wrote the date.
-
-Nobody's allowed to throw anything out. The dentist did it once. He'd cleaned out her refrigerator while she was at the podiatrist. There was a half of a potato in there with a thing growing on it. She came home and she stood there with the door open. She didn't yell. She got down on the kitchen floor in her good coat and she'd put her arms around the trash bag.
-
-*It's the war* they say. They'll sort of roll their eyes. *You know how she is.*
-
-They've got it down as a funny thing about her. They do it at Thanksgiving. *Hide the rolls!*
-
-## She was seven:
-
-I'm not going to go into all of it. There was a city and there were soldiers around it and nothing got in. It was that winter. You ate the tulips. You ate what was on the back of the wallpaper because there's some flour in the paste.
-
-There was a day when there was one slice. There were four of them. Her mother'd cut it with a ruler. And there was a *crumb.* It'd come off of the edge and it was on the table. And her brother looked at it and she looked at it. He was five.
-
-She put her finger on it.
-
-That's all. She was seven years old and she was so hungry that she couldn't hear right. She put her finger down and she'd got it and it was gone.
-
-It was February. He went in March.
-
-She's never told them. They'd say *Mom that wasn't it.* They'd say it was typhus. She knows. She's got a doctor for a cousin and he showed her on a chart. She knows that it wasn't a crumb.
-
-*Snap* goes the purse.
+So she isn't stealing sugar. She's trying to get it to him.
 
 ## It doesn't stop when it stops:
 
-I think that people have got the idea that it's like the weather. There's a hungry year and then it's over and there's a parade. They gave her a chocolate bar and there was a man with a camera. She's smiling in it.
+People think of being hungry as something that's over when you eat. It'd be nice if it were like that. If you go without for long enough when you're small then something in you writes it down in ink and it doesn't care that it's 1987 now and that there's a buffet. It says *this could quit at any time. Somebody could close the road.* It isn't wrong either because that's exactly what it saw. So for the rest of her life she'll know to the half a slice how much bread's in the house and she can't leave a table with food on it any more than you could walk off and leave a baby on a bench.
 
-You can fill up a stomach in about twenty minutes. It's the other thing that can't get the news. It's way down. It's about as big as a walnut and it's still standing there in the line. It's 1944 in there. You could show it nine hundred packets of sugar. *That's today* it says. *What about tomorrow?*
+It goes on down as well. When people followed the children who were on the way in their mothers' bellies that winter they found that they were different even sixty years later in how their bodies handled sugar and in how often their hearts gave out. They'd never been hungry one day that they could remember. There've been some hints of it in *their* kids and nobody's sure yet whether it goes through the blood or whether it's only what you'd pick up from the way that somebody looks at a plate. Either way there's a girl in the suburbs who can't throw away the end of a loaf and she couldn't tell you why. Somebody closed a road before her mother was born.
 
-And it gets handed down. That's the part that gives me the shivers. You look at the dentist. He was born in Cleveland. He never missed a meal in his life. And he can't leave anything on his plate. He gets a cold sweat. He finishes his kids' plates. He's got a bad heart from it. He doesn't know why. He says *I just can't stand to see it go to waste.* It's the crumb! It's *her* crumb. She never said a word about it. He got it from her hands. He got it from how she'd look at him when he pushed away the peas.
+I think that if the men who signed that paper had been told *you're going to be reaching into a purse in Grand Rapids in the year 2019* then they'd have been very surprised. They'd thought that it was for the winter.
 
-And the girl. She's fifteen and she wants to go through the floor. She'll be forty some night. She'll be standing in a big box store with a cart. She's got nineteen cans of tomatoes in it and she'll think *what am I doing?*
+## It's going on now:
 
-Somebody drew a circle around a city on a map. He had his lunch brought in. He thought that he was starving out an army. He was starving a woman at Costco in the year 2050.
+I'd like to leave the war because it's too easy to feel sad about something that's got uniforms in it. About one child in every five or six in the United States lives in a house where there isn't always enough and there's no war on. There are ninety billion pounds or so of food a year that get thrown out. It's on the other side of a road. It's got a price on it in place of a soldier and if she picks it up and walks out with it because her brother's hungry then there *is* a man with a gun and he's been called.
 
-I wish that they'd put *that* on the map.
+She's seven right now and she's learning it. She's got half of a school lunch in her coat because it's Friday and there won't be another one until Monday. A teacher's found crackers in her desk. If she grows up and does very well then in about sixty years somebody's going to be embarrassed by her in a restaurant.
 
-## They're doing it right now:
+So when anybody says that there isn't enough money to feed them I'd like to know if he's counted it all the way out. He's only looking at this week. It'll take about a hundred years for what he's saving to wear off.
 
-I'd be a coward if I let you think that it was only back then.
+## She could at least use the tongs:
 
-There's one on tonight. There's always one. I'm not going to say where because it'll be someplace else by the time that you read this. There's a road and there's a truck on it full of flour and there's a man with a gun who's looking at a paper. He'll tell you that it's *leverage.* There's a little boy with a hand like a bird's foot.
+*It's embarrassing. She's got more money than I do. Can't somebody get her to talk to a person about it so that she can relax?*
 
-And there's one that's got no soldiers in it at all. She's six blocks from the store. It's the twenty-seventh and it's four days till the card gets filled. She's watching her mother cut something. She's looking at the edge.
+If she'd like to then it'd be a fine thing and some people have gotten a great deal of ease out of it late in life. I'd only want to be careful about who's supposed to get fixed. She isn't confused. She found out something about the world that's true and that the rest of the table would rather not know which is that it can stop and that people will let it.
 
-They'll fix it by the first and she'll have some cereal. Everybody'll say *well she got through it.* And that little walnut's going to be standing there with a bowl for eighty years.
+And I wouldn't take the rolls away or count them or make a joke in front of the waiter. Every time that somebody does then what she hears is that there's one more person who'd stand there and let the road be closed.
 
-## *She could at least use the tongs:*
+## What you could do with somebody like that:
 
-*It's embarrassing* says the girl. She'd told her friend about it. *She did it at my* recital. *There was a cheese tray. She had like Brie in her pocket. I love her but it's like she thinks we're still in the war.*
+Bring an extra bag. I mean it. Set it on the chair next to her and say *here. That one leaks.* When she's over at your house then send her home with something every single time and don't let there be a time when you forgot. Fill up your own sugar bowl before she gets there. If there's a can of peaches that's from 2009 then you can swap it for a new one when she isn't looking and never say a word because an empty place on that shelf isn't a place on a shelf.
 
-*She doesn't think that* I'd say. *She* knows. *She's the only one at that table who does. You all think that there's going to be a waiter tomorrow.*
+If you'd like to know about it then don't ask her what happened. Ask his name. You might be driving somewhere and it'd be dark. *What was your brother called?* She may not say anything for eleven miles. It was Pim. He was four. He had a thing that he did with his ears.
 
-But the girl's got a point too. It's no fun to be fifteen with a jelly packet. She never got told. Somebody'd have to say why. You can't ask her to be nice about a thing when all that she knows is it's got Brie on it.
+If you've got a neighbor who's like that and she's seven then find out from the school if there's a bag that goes home on Fridays and if there isn't then a church or a few people on one block could start it with some peanut butter. It's a small thing and it goes a very long way because you'd be reaching all of the way down into a purse in the year 2090.
 
-## What you do with somebody like that:
+There's a kind of waiter who knows. You'll run into one every so often. He's sixty and he's got an accent of his own. He sees her hand go out and he doesn't look at it. He goes over to the station and he gets another bowl that's heaped up as high as it'll go and sets it down by her elbow as though it were part of the lunch.
 
-You don't clean out her refrigerator. For God's sake.
+*Is there anything else madam?* he says.
 
-You could sit down on the floor by the beans. You could say *that's a lot of beans Nana. Who are they for?* And then you wait. She might tell you that it's none of your business. She might get up and go look out of the window.
+She looks up at him. It's only for a second. She's got very blue eyes and she's seven years old and it's snowing.
 
-You could put one in there yourself. That's what I'd do. You bring a can. You don't make a joke out of it. *I got you a tomato.* You put it up on the shelf with the label facing out. She'll look at you. She'll know that somebody else has got the watch tonight. She could maybe sit down.
-
-And if you've got it yourself then I'd be nice to that walnut. You're at the store and you've got nineteen of them. You could put your hand on your stomach. *I know* you say. *I know honey. Whose are you?* It might not even be yours.
-
-And if you know about a truck then make a noise about the truck.
-
-## The waiter:
-
-He'd seen her. He was a kid from someplace. He'd got a towel over his arm. He'd stood there with the coffee pot and he'd watched that whole fistful go in.
-
-*Nana* the girl was hissing. *He's LOOKING.*
-
-He came over. He'd got a very careful face. He had dark eyes and he'd got wrists like broom handles. He looked at the purse and he looked at the old woman.
-
-She looked right back at him. She'd got her chin up. She'd got both of her hands on the clasp.
-
-He didn't say anything. He reached down and he got the bowl. It was empty. He took it away with him.
-
-*Oh my God* said the girl. She'd put her menu up over her head. *He's going to get the manager.*
-
-He came back. He'd filled it. He'd filled it so full that they were falling out over the sides. He'd got the brown ones and he'd got the jellies and he'd got some crackers. He put it down in front of her with both of his hands like you'd put down something on an altar.
-
-*Please* he said. He had an accent. He'd said it very quietly. *My grandmother also.*
-
-The old woman's mouth had started to shake.
-
-*What year?* she said.
-
-*It was last year* said the waiter.
-
-She got ahold of his sleeve. She'd got a grip like a pipe wrench. She pulled him down till he was sitting on the edge of the booth. She let go of the clasp. She turned that whole purse upside down on the table. There were about two hundred of them. There was a roll. It was wrapped up in a napkin and it still had some butter.
-
-She pushed it all over to his side.
-
-*Eat* said Nana.
-
-The girl had put down the menu. She was looking at her grandmother's hand. There was one finger and it was out in front of the others. It'd come down on the cloth next to the roll. It was on a crumb.
-
-And it was sliding it over there to him so slowly.
-
-*Nana?* said the girl. *Who had a brother?*
+*No* she tells him. *That's enough.*
 
 ## Where the facts are from:
 
-- Nana and the girl and the waiter are made up. There was a hunger winter in the Netherlands from 1944 into 1945 when the Germans cut off the food and people really did eat tulip bulbs and something like twenty thousand died. People have found that the babies who were on the way that winter were still different when they were old and there've been hints of it in their children too. I know those things and I didn't look them up. Whether it's handed down in the blood or only in how somebody looks at a plate is something that people are still arguing about.
+- It's called the Hunger Winter and the studies of the babies have been going on since the 1970s. How much of it gets to the grandchildren and by what road is something that people argue about. The number of children is from what the government used to put out each year and it goes up and down. I know those things and I didn't look them up. The grandmother's made up and there are a great many of her.
