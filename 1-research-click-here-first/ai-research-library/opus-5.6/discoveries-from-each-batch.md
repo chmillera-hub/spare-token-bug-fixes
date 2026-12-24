@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and sixty-first batch on a cart and a telephone:
+
+- **All that a cart'll tell you is where a cart is:** one got left by the light pole and the other one's got a picture of a girl in a cap and gown in it.
+- **He was guarding a pot:** he could've been working all along.
+- **You've taken out the father:** and somebody with a chart found out that you can sell to each of them separately.
+
 ## The two hundred and sixtieth batch on a compliment and an envelope:
 
 - **I'm not strong. I'm by myself:** those are two different things and they look the same from the driveway.

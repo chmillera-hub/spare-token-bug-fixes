@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (723 pages):
+### Added 24 December 2026 (725 pages):
 
+- [He put the cart back](general-reflections/he-put-the-cart-back.md): There's an idea going around that you can tell what a person's made of by whether he puts his shopping cart back. A long look at that parking lot and at the man on the far side of it who'd be arrested for the same cart.
+- [You had to get past her father](general-reflections/you-had-to-get-past-her-father.md): There used to be one telephone and it was on the wall in the kitchen and whoever was closest got it. A long look at what went away when everybody got his own.
 - [You're so strong](general-reflections/youre-so-strong.md): It's what people say to somebody right before they go home. A long look at the compliment that means that nobody's staying and at what it does to a person who's gotten it four hundred times.
 - [They gave her a gift card with rules on it](general-reflections/they-gave-her-a-gift-card-with-rules-on-it.md): Somebody hands her twenty-five dollars and then tells her what it isn't for. A long look at every kind of help that's got a hand still holding on to the other end of it.
 - [Unable to contact](general-reflections/unable-to-contact.md): I wrote a small program with three hundred people in it who are waiting for a home and a telephone. Nobody in it's unfair to anyone. One half waits for a year and five months and the other half waits for more than two years.
