@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:21 PM · <a name="can-i-get-back-into-the-bed-tomorrow-index-a"></a>[It’s a Bed. Can I Get Back Into It Tomorrow?](can-i-get-back-into-the-bed-tomorrow.md#can-i-get-back-into-the-bed-tomorrow-index-b)
+
+A vacant bed can solve a terrible problem for one night. I want to know how often a person has to reestablish their right to sleep before a room begins to be a place to live.
+
+### 10:21 PM · <a name="the-kids-already-know-each-other-index-a"></a>[The Kids Already Know Each Other. What Does the School Need the Line For?](the-kids-already-know-each-other.md#the-kids-already-know-each-other-index-b)
+
+A school boundary can divide up who gets lessons before anybody has found out what the children might enjoy together. I want some of the budget and time moved back across it.
+
 ### 10:19 PM · <a name="learn-it-well-enough-to-ask-for-bread-index-a"></a>[Could You Learn It Well Enough to Ask for Bread?](learn-it-well-enough-to-ask-for-bread.md#learn-it-well-enough-to-ask-for-bread-index-b)
 
 A recording can preserve the way somebody says a word. I’m interested in what it would take for the listener to be able to say it back next week.
