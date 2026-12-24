@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and eighty-fifth batch on eight more Gemini essays:
+
+- **He's got no answer to the back of a head:** where to turn your chair when somebody's been cruel.
+- ***Who's eaten?*** the question that anybody'd be right to ask about a thousand essays.
+- **Turn them in by a foot and it's a different planet:** what two chairs in a hall can do.
+- **A flood isn't somebody:** how to tell which of your troubles have got a signature at the bottom.
+- **You wouldn't say a prayer for the man and the truck:** what's the matter with blessing both sides.
+- **You can say no with your whole self and be holding perfectly still:** getting home from a blank face.
+- **It went from none to about nine:** who was in danger before and after somebody dialed.
+- **If it's ignorance you take the lever away and if it's malice you take the lever away:** what to do while everybody's arguing about whether he knows.
+
 ## The three hundred and eighty-fourth batch on eight more Gemini essays:
 
 - **You don't have to buy the rest of the song in order to have the sun rise:** for anybody whose throat shut at the third verse.
