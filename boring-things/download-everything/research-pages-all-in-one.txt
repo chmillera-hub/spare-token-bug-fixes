@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3767 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3772 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (889 pages):
+### Added 23 December 2026 (894 pages):
 
+- [Nobody ever taught him what to do with his hands](general-reflections/nobody-ever-taught-him-what-to-do-with-his-hands.md): His best friend's crying in the truck. He'd like to do something. He's got two hands and he's looking at them like somebody left them there.
+- [Two people got born that day and one of them got a hat](general-reflections/two-people-got-born-that-day-and-one-of-them-got-a-hat.md): There were two people born that day. One of them got a hat.
+- [The man who fixes the carousel](general-reflections/the-man-who-fixes-the-carousel.md): He's the only one who ever sees the inside of it. The horses don't go anywhere and he's kept them going there for forty years.
+- [There are eleven words for sorry in this house](general-reflections/there-are-eleven-words-for-sorry-in-this-house.md): One's a sandwich. One's when he fills up your car. Nobody in there's ever said the real one and they've been apologizing for forty years.
+- [What the moon costs](general-reflections/what-the-moon-costs.md): It's the only thing that everybody's got and nobody's ever gotten a bill for. So a man in Nevada started selling it by the acre.
 - [The Number Nine Goes By](novels/the-number-nine-goes-by/README.md): a long poem about one bus on one day with a driver who waits for people.
 - [They played a children's song at him all night](general-reflections/they-played-a-childrens-song-at-him-all-night.md): It was a song about a baby and its mommy. A city put it on a loudspeaker from ten at night until dawn so that nobody could sleep on the patio.
 - [The computer told all of them the same number](general-reflections/the-computer-told-all-of-them-the-same-number.md): If nine landlords met in a back room and agreed to raise the rent then they'd go to jail. So they each typed it into the same website.
@@ -387108,6 +387113,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and forty-ninth batch on what nobody ever showed you how to do:
+
+- **He's got a handshake and he's got a punch in the arm:** so here are four things to do with a hand and don't pat.
+- **There were two:** so go to the bed first and say her name and don't say Mama.
+- **It's a machine for being gone and then seeing somebody be glad that you're back:** so be who's at the gate.
+- **It got delivered and nobody told you that it was mail:** and a sandwich doesn't say what for.
+- **That's just how they got all of it:** a man goes in an office with a form and he asks an empty room if anybody minds.
 
 ## The hundred and forty-eighth batch on things that sounded reasonable at the meeting:
 
@@ -389404,6 +389417,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Nobody ever taught him what to do with his hands](nobody-ever-taught-him-what-to-do-with-his-hands.md): His best friend's crying in the truck. He'd like to do something. He's got two hands and he's looking at them like somebody left them there.
+- [Two people got born that day and one of them got a hat](two-people-got-born-that-day-and-one-of-them-got-a-hat.md): There were two people born that day. One of them got a hat.
+- [The man who fixes the carousel](the-man-who-fixes-the-carousel.md): He's the only one who ever sees the inside of it. The horses don't go anywhere and he's kept them going there for forty years.
+- [There are eleven words for sorry in this house](there-are-eleven-words-for-sorry-in-this-house.md): One's a sandwich. One's when he fills up your car. Nobody in there's ever said the real one and they've been apologizing for forty years.
+- [What the moon costs](what-the-moon-costs.md): It's the only thing that everybody's got and nobody's ever gotten a bill for. So a man in Nevada started selling it by the acre.
 - [They played a children's song at him all night](they-played-a-childrens-song-at-him-all-night.md): It was a song about a baby and its mommy. A city put it on a loudspeaker from ten at night until dawn so that nobody could sleep on the patio.
 - [The computer told all of them the same number](the-computer-told-all-of-them-the-same-number.md): If nine landlords met in a back room and agreed to raise the rent then they'd go to jail. So they each typed it into the same website.
 - [They put her out at the bus stop in a gown](they-put-her-out-at-the-bus-stop-in-a-gown.md): It was thirty-seven degrees. She'd got on a hospital gown and yellow socks. There were four security guards walking away from her with an empty wheelchair.
@@ -408414,6 +408432,129 @@ She stepped over the boot.
 - That's how it goes for an understudy or a standby and there are some who never get to go on and there's a slip of paper in the program and people do groan. I know that and I didn't look it up. Everybody backstage is made up. So's Ray.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-ever-taught-him-what-to-do-with-his-hands.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-ever-taught-him-what-to-do-with-his-hands.md
+================================================================================
+
+# Nobody ever taught him what to do with his hands
+
+**Emotional energy:** The inside of a pickup in the rain. There's a big man with his face turned to the window. There's another one and he's got his arm halfway out and it's stopped in the air over the gearshift.
+
+## Halfway:
+
+I'd like to talk about that arm.
+
+They've known each other for thirty-one years. They've been in a ditch together. The one of them had the other one's blood on his shirt when they were nineteen. He'd take a bullet for him and he's said so. He's said it at two weddings.
+
+And Rick's crying. His wife's gone and she took the girls. He'd said it to the windshield. *She took the girls.* It's a noise that Pete's never heard him make. It's like a dog with something in its throat.
+
+Pete's arm came up. It did that all by itself. It was on its way. It got as far as the gearshift.
+
+And it's just hanging there. He's looking at it. *What's it going to do?* It could go on his shoulder. Is that weird? How long? Do you pat? If you pat then how many? It could go on the back of his neck. Oh God. What if he looks at me? What if he *doesn't?*
+
+It's been about four seconds. It's a very long time to have your arm out.
+
+He put it on the radio.
+
+*You want to get a beer?* said Pete.
+
+## He's got every other kind:
+
+It isn't that he hasn't got any love in him. He's got so much that his hand shook.
+
+He could rebuild that engine. He'd know what to do if Rick was choking. He'd know if there was a fire. He's been taught how to *hit* somebody and there was a man who stood there on a mat and moved his elbow for him. *No. Like this. Follow through.* They spent four years on that. He got a jacket.
+
+There wasn't anybody who ever said *okay so now here's what you do if he's sad.*
+
+He saw his dad do it just the one time. It was at a funeral. His dad and his uncle'd stood there and they shook hands. They kept on shaking. They went on for about a minute like a couple of men working a pump. They were both looking at the ground. Neither one of them could figure out how to let go of it and neither one could figure out how to do the other thing.
+
+So that's what he's got. He's got a handshake and he's got a punch in the arm. He's got a thing that he does where he bangs you on the back twice so that everybody'll know that it's over.
+
+*Thump thump.* That's what that is. Did you ever think about it? You've got your arms around somebody that you love and you're *burping* him.
+
+There've been a lot of places where it isn't like that. There are men in some countries who go down the street holding hands. They're soldiers. They've got guns on their backs and they've got each other by the pinkie. There are pictures from a hundred and fifty years ago right here and there are two fellows in a studio and the one's sitting in the other one's lap. They've got their hats on. They were *friends.* They paid somebody to take it so that they'd have it.
+
+Then somebody made up a word for a kind of man and told everybody that you could end up in prison for being one. All of those hands went into pockets. It was about ten years. They've been in there ever since.
+
+They did an awful thing to the ones who loved men that way. And they caught everybody else in the same trap and nobody ever told them that it'd gone off.
+
+## What it costs:
+
+I read that there's a whole lot of men who've got nobody that they'd call. It's gone up. It used to be three in a hundred and now it's fifteen. They'd say it as if it was a mystery.
+
+It isn't one. You've got a fellow that you'd die for and you can't put your hand on his back. You can't say *I'm scared for you.* You can only say it sideways with a wrench. So the most that he'll ever get from you's a beer. He goes home. It's Tuesday. There's a rack in the closet.
+
+I don't want to scare anybody. But when I look at how many men go like that and I look at that arm then I think that those are the same four seconds.
+
+He'll go to the funeral. They'll all go. They'll stand around out in back by the cars. And there's going to be a man there who's looking at his own hand. *I was right there* he'll be thinking. *I had it halfway.*
+
+*Guys just bond differently. Shoulder to shoulder. Not everybody needs to talk about their feelings!*
+
+They do. I've got a lot of respect for a wrench. There's more love in some garages than there is in most churches. If a man comes over with a truck and doesn't ask any questions then he's saying it.
+
+I'd only ask Rick. I'd say *did you get it?* He'd say *yeah. I know that he meant it.* And I'd look at his neck. It's got a kind of a stiffness in it. I'd say *when's the last time that anybody touched you there?*
+
+He'd have to think. He'd have to go back to about the second grade.
+
+## Four things to do with a hand:
+
+So somebody ought to say it. Nobody did. I'll do it like the man with the mat.
+
+**One.** Put it flat on his back up high in between the shoulders. It's a big flat bone. You can't miss. Don't pat. Don't rub. Just *put it there* and leave it. It isn't asking him anything. Leave it for about as long as it takes to read this. If he moves off then let him.
+
+**Two.** The back of the neck. That's for if you've known him since you were kids. You take ahold of it like you'd pick up something that you didn't want to drop. You give it one squeeze.
+
+**Three.** If he's sitting next to you and you can't look at him then don't. Let your knee go over until it's touching his knee. Leave it there. That's all. You can both keep looking at the ball game.
+
+**Four.** Get both of your arms around him. Don't do the thump. When you get to where you'd thump then *stop.* Breathe in and breathe out. He'll be stiff as a board. Go one more. There's a place in there where he lets go and you'll feel it. It's as if somebody'd cut a string. He's going to get about forty pounds heavier. You've got to be ready for that. Bend your knees.
+
+You could say something. *I've got you man.* That's a good one. *I don't know what to do.* That's a better one.
+
+Ask first if you aren't sure. *You want a hug or you want me to shut up?* Everybody's got a no. If it's no then you could hand him a wrench.
+
+If you've got a boy then do it to him. Do it when he's nine and do it when he's fifteen and he's rolling his eyes. Do it where his friends can see. You're the fellow on the mat. *See? Like this. You don't have to follow through.*
+
+If you're the one who's crying in the truck then he wants to. I'd bet you anything. He hasn't got any idea how. You could help him out. You could just sort of tip over.
+
+And if it's that kind of a Tuesday then say so. Say it to him or say it to 988 in the United States. Then have him come and get what's in the closet and hold on to it for a while. He'd do that in a second. He'd be so glad to have something to carry.
+
+## The radio:
+
+It was the Eagles. It was that one that everybody's sick of.
+
+*You want to get a beer?* said Pete.
+
+*Yeah* said Rick. He was wiping his face on his sleeve. *Yeah. Okay.*
+
+The wipers were going. Pete had his hand on the key. He was looking straight ahead. He had a big raw hand with a scar on it from a chain. He'd never thought about it. It was just what was on the end of him.
+
+It wouldn't turn the key.
+
+*Hang on* said Pete.
+
+He turned off the radio. It was just the rain. He was fifty and he'd never been so scared in his life. He'd jumped out of a *plane.*
+
+He put it on him. It came down on the back of that wet jacket right up there between the shoulders. It landed sort of heavy. He didn't know how you were supposed to.
+
+He wasn't patting. He made himself not pat.
+
+Rick had gone like a stone. He'd quit breathing.
+
+*I don't know what to do* Pete told him.
+
+It was one. It was two. A truck went by and threw some water on the glass. It was three.
+
+It was four.
+
+He felt it go. It went right down through that whole big back and his head came down and it hit Pete in the collarbone so that it'd leave a mark. He was so *heavy.* He'd had no idea that he was so heavy.
+
+*That* said Rick. You could hardly make it out. It was all in his shirt. *That's good. Just do that.*
+
+## Where the facts are from:
+
+- There are a lot of old photographs of men being close with each other and somebody's got books of them. Holding hands between men who are friends is ordinary in a good many places in the Middle East and Africa and South Asia. The three in a hundred and the fifteen are from surveys in the United States in 1990 and 2021. Men make up nearly eighty out of a hundred of the people who die by suicide there. Putting some time and distance between somebody and a gun does save lives. I know that and I didn't look it up. Rick and Pete are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-invoices-you-for-air-yet.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-invoices-you-for-air-yet.md
 ================================================================================
@@ -424426,6 +424567,135 @@ He'd got the door open. He was rubbing at the sticker with the side of his thumb
 - The clerk and the man in the brown coat and everything on the backs of the programs are invented and so are the scores.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-who-fixes-the-carousel.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-who-fixes-the-carousel.md
+================================================================================
+
+# The man who fixes the carousel
+
+**Emotional energy:** Grease and popcorn. A tune that's a little flat. There's a lion with a chip in its ear going by and going by and going by.
+
+## They don't go anywhere:
+
+I got interested in that. You pay your dollar and you pick out your horse. You take a good long time about it. You want the black one with the roses. You get up there and you've got the strap on and it starts to go. And it takes you *nowhere.* You go around about nine times and you get off just where you got on.
+
+There isn't any sense in it at all. If you wanted to get someplace then you'd take the bus.
+
+And look at them! There's a girl and her whole head's thrown back. There's a boy and he's holding on to the pole with both hands and he's got a look like he's just seen the ocean. Every time they get around to where their mother is then they wave like they've been gone for a year. *Hi! HI MOM!* She waves back. She's just as glad. *There she is!* She saw her eleven seconds ago.
+
+That's what it's *for.* I finally got it. It isn't a ride. It's a machine for being gone and then seeing somebody be glad that you're back. You get to do that nine times for a dollar.
+
+## What people say about going around:
+
+You'll hear it as if it's the worst thing in the world. *I'm just going in circles.* *I'm getting nowhere.* You're supposed to be going *up.* It's supposed to be a ladder. If you did the same thing this year that you did last year then what's the matter with you?
+
+And I think about how nearly everything that's any good's a circle. There's supper. You had one yesterday! There's washing her hair. There's the garden. There's *good night.* You go all the way around and there it is again.
+
+Nobody ever got to the end of loving somebody. You don't finish that and get a certificate. You just go around again. *There she is.*
+
+I think that whoever came up with the ladder was selling something at the top.
+
+You could be on a ladder for forty years. You've got your eyes on the fellow's shoes that's ahead of you. You've never once looked out to the side. If you ever did get to the top of it then there's nobody there and there's a very small place to stand and it's windy. And your mother was down there the entire time. She had her hand up.
+
+They'll shame a person for it. There's a woman and she's been a crossing guard for thirty-four years. *She never did anything with her life.* She got nine thousand kids across a road! She did it twice a day! They went over and they came back and they went over. There isn't a one of them dead. If she'd done it once and it was in a war then there'd be a *parade.*
+
+*But people need to grow! You can't just stay in the same place forever.*
+
+You don't though. That's what's funny about it. You're not in the same place. She's four and she's on the lion. Then it goes around and she's seven and she's up on the outside one that goes up and down. It goes around again and she's standing next to it with her arm around the back of somebody who's two. She's got gray in her hair.
+
+It was the *horse* that stayed the same. That's how come you can tell that you've grown. You need for there to be something that keeps on turning up so that you can see it by.
+
+You take that away and it isn't growing. It's only being *moved.*
+
+## The one in the middle:
+
+There's a part that you never see. It's got mirrors on it and paintings of a lake. If you know where to push then there's a door.
+
+There's a man in there. He's in the dark. It's loud. There's a big pole and there are some gears that somebody made out of maple in 1911 and there's a belt. He's got an oilcan. It's all going around him and he's the only thing there that's sitting still.
+
+He can hear it. He can hear them yelling out there. *HI MOM.* He's never seen her wave. He only knows what it sounds like when it's running right.
+
+I think there's one of those in the middle of about anything that goes around. There's somebody who gets up and does the furnace. She's got the calendar. He's down there with the pipes. Everybody's on their horses. Nobody'd ever think *how come it's going?*
+
+I'd like to know who oils him.
+
+There's a town that sold theirs. It was the horses. It turns out that somebody'll pay a hundred thousand dollars for one of those lions. They took it apart and it went to nineteen different living rooms. There's a lawyer who's got the black one with the roses. It's next to his piano. It looks awfully good.
+
+It can't go anywhere *now* though. It could before. It could go nowhere. It was the only place it ever wanted to go.
+
+## If you're going in circles:
+
+You could check and see if there's anybody at the gate. That'd be how I'd do it. If you go around and there's a person who lights up then you aren't stuck. You're *orbiting.*
+
+If you go around and there's nobody and there never is and it's only a time clock then that's a different kind of a wheel. It's the one that's got a hamster in it. Somebody's hooked it up to something and it's making *him* go up. You'd be right to be sick of that. I'd be looking for the door in the mirrors.
+
+And you could be who's at the gate. It's a wonderful job. You don't have to do anything but look. Somebody comes in from the garage. He was gone for eleven minutes. *There he is!* you'd say. You'd say it like he'd been to sea.
+
+They'll laugh at you. Do it anyhow. Do it nine times. I read somewhere that kids don't remember what you got them. They remember what your *face* did when they came in.
+
+If you're in the middle with the oilcan then I'd like for you to come out for one. I'm serious. Shut it down for a minute and get somebody else to hold that lever. Go pick out a horse. You're sixty-eight. You've got grease up to your elbows. You take the lion.
+
+Somebody'll be at the gate. I'll see to it.
+
+## The last one of the night:
+
+It was September and it was cold. There was nobody left on the pier. He'd done the brass. He had the lights off on the outside and there was just the one bulb on in the works.
+
+His name was Gus Pappas. He'd had the belt off and he'd put it back on and he was going to run it one time empty to hear how it took.
+
+*Can I ride?*
+
+It was a girl. She was maybe ten. She'd got a sweatshirt on that was for a grown-up. He didn't see anybody with her.
+
+*I'm closed up* he said.
+
+*Okay.*
+
+She didn't go. She was looking at the black one.
+
+He's got a rule about it. He looked down the boardwalk one way and he looked down the other.
+
+*Who've you got with you?* said Gus.
+
+*My brother's working. He's at the fries. He's off at ten.* She'd got her hand up on its nose. *I'm supposed to stay where there's a light.*
+
+He looked at his bulb.
+
+*Well* he said. *I've got to test it.*
+
+He got her up there. He did the strap. He went in through the mirror and he shut himself in and he threw it over. It took. You could feel it go down through the floor. It groaned and it started up and that old organ gave a wheeze and it was that waltz and it was a little flat.
+
+He stood there with his hand on the housing. It was good. It was as sweet as a nut. He'd got the oilcan. He was listening.
+
+There wasn't anybody yelling.
+
+It'd gone around once. It'd gone around twice. He could hear the bearings. He'd never heard it like that. There was somebody out there on a horse going around in the dark and she wasn't saying a thing.
+
+He thought *who's she got to wave at?*
+
+He'd never come out while it was running. You don't do that. He'd been in there for forty-one years. He put down the can. He pushed on the lake and it opened and he had to step off of it quick and he nearly went on his face. He got himself over to the gate.
+
+It was turning there in front of him with all of its mirrors. He'd never *seen* it. My God. He'd had no idea. It was like something that you'd dream. There went the lion. There went the one with the chipped ear.
+
+She came around.
+
+She was sitting up very straight. She was looking at her own hands. She looked up and there was an old fat man at the rail in an apron.
+
+He'd got his arm up in the air. He was waving it all over the place. He had an oily rag in it.
+
+*THERE SHE IS!* hollered Gus. *LOOK WHO IT IS!*
+
+She went by. He saw her turn around on that horse so as not to lose him.
+
+It takes eleven seconds. He counted them. He was standing there with his heart going. He'd got his whole face ready.
+
+*HI!* she was yelling. She was yelling before she'd even gotten there. *HI! HI!*
+
+## Where the facts are from:
+
+- A lot of the old carousels in the United States did get broken up and sold off one animal at a time to collectors and some of them went for a hundred thousand dollars or more. Some towns have bought theirs back or carved a new one all together. I know that and I didn't look it up. Gus and the girl are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-who-invented-the-lock.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-who-invented-the-lock.md
 ================================================================================
@@ -430408,6 +430678,127 @@ She looked around at them. She went around one at a time and she took her time o
 
 - The family and the nurse and the soup and every score are invented and this page makes no claims from studies.
 - Two Gemini Neon essays work through the same idea in other ways and they are [Parametric Prompting](../../Gemini%20Neon/Reflections/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md) and [One Sentence Three Minds](../../Gemini%20Neon/Reflections/110%20One%20Sentence%20Three%20Minds%20-%20How%20Abstracting%20Names%20Turns%20a%20Human%20Prompt%20Into%20a%20Multi-Agent%20Chorus%20Protocol.md).
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-eleven-words-for-sorry-in-this-house.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-eleven-words-for-sorry-in-this-house.md
+================================================================================
+
+# There are eleven words for sorry in this house
+
+**Emotional energy:** It's the morning after. Somebody's put a cup of coffee down by your elbow. It's got just the right amount of milk. He's gone back out to the garage before you could look up.
+
+## A small dictionary:
+
+I started to write them down. It's one family. There are five of them and they've had some terrible fights and there isn't one of them who's ever been heard to say the word.
+
+**Sorry (1).** *You want a sandwich?* It's got to be the good bread. It'll be cut on the slant.
+
+**Sorry (2).** Your car's got a full tank. You'd left it on empty.
+
+**Sorry (3).** *Your show's on.*
+
+**Sorry (4).** She's doing your laundry and she's being very loud about it.
+
+**Sorry (5).** He stands there in the door. He looks at the ceiling. *That gutter's about to go* he says. There isn't anything the matter with the gutter.
+
+**Sorry (6).** The dog gets sent in.
+
+**Sorry (7).** *Did you eat?* It's what they say in this house for just about everything. It could be *I'm sorry* or it could be *I love you.* You've got to go by the eyebrows.
+
+**Sorry (8).** Somebody laughs at your joke and it wasn't that funny.
+
+**Sorry (9).** A magazine's been left on your bed. It's open to something about boats.
+
+**Sorry (10).** She'll call you up and she'll talk about your cousin for eleven minutes. *Well anyhow* she'll say. She doesn't hang up. You can hear her breathing. *Well. Anyhow.*
+
+**Sorry (11).** Peeled fruit. That's the big one. There's a plate and it's got an orange on it all in pieces with the white part off. If you ever get that one then somebody was up all night.
+
+## Can you hear it:
+
+It's so easy to miss! That's what I keep thinking. You could grow up in a house like that and you'd tell people *my father never once apologized to me.* You'd be right. And there was a *tank of gas.*
+
+I'm not saying that it's enough. I'm going to get to that.
+
+I'd only like to point out how much was going on. He couldn't sleep. He was lying there and he could hear what he'd said. It was going around and around. *I shouldn't have said that about her chin.* He got up at five in the morning. He put on his pants. It was eleven degrees and he drove your car down to the Shell and he stood out there with that freezing handle in his hand and he was *saying* it. He was saying it to the pump. He filled it all of the way up until it clicked. He gave it one more.
+
+He came home and he hung up your keys. He thought that you'd know.
+
+And you got in. *Huh* you thought. *I thought that I was on empty.*
+
+He'd written it in the only handwriting that he had. It got delivered. Nobody told you that it was mail.
+
+## How come they can't:
+
+There's a wall right there at the front of the mouth and it's a strange one. He could tell you nine other things that are worse.
+
+I think that somebody made it cost too much. When he was little then you'd got to *say* it. He'd get marched in there by the arm. *Say you're sorry. Say it like you mean it. Look at him when you say it.* He was crying. He'd got everybody looking. So it isn't a word to him. It's a place where you get stood in front of people with your pants down. It's what they made you do when you'd *lost.*
+
+He swore that he'd never. And he hasn't. He's been leaving sandwiches for fifty years so that he won't have to go back in that room.
+
+It isn't his fault that he got it like that. And I'll say too that there are some folks who'll give you the word and it hasn't got anything *in* it. *I'm sorry you feel that way.* *I'm sorry IF.* There are whole companies that do it. *Sorry for any inconvenience.* I'd take the orange.
+
+You know who says it all the time? It's somebody who hasn't done anything. She'll say it if you step on her foot.
+
+*Actions speak louder than words. If he's showing you then why do you need to hear it?*
+
+That's what he'd tell you.
+
+But here's the trouble with it. A sandwich doesn't say what *for.* That's what's missing. He's sorry and you got ham. Is it for the chin? Is it for the time in the driveway? Does he know what he did? You're standing there with a plate in your hand and you've got to *guess.* So you're chewing and there's a place in you that didn't get anything. It's got its hand out yet. It's nine years old. It's thinking *he fed me so I must be wrong to be sad.*
+
+And you can use one to get out of it. I know a man who'd hit her and there'd be *roses.* That's not a dialect. That's a bribe. If it's going to happen again then I don't care what's on the plate. You take your car with the full tank and you go. It's 1-800-799-7233 in the United States.
+
+## Getting it translated:
+
+If you live in a house like that then you could be the one who speaks both.
+
+You could answer him in his own. That's a kindness. You find your tank's full and you go out there to the garage and you don't say *thank you for the gas.* You'd say *did you eat?* He'll look up. He knows just what you said.
+
+And then some time when nobody's mad you could put the word in next to it. You'd do it so gently. *That orange. That was for Tuesday wasn't it?* He's going to go red. He'll look at the gutter. *Yeah* he'll say. That's him saying it! You got him right up to it. He's standing there with his toes over.
+
+You could ask for it. You're allowed. *I got the sandwich Dad. I know what it is. I need for you to say it one time with your mouth. You don't have to look at me.* It might take him until Thursday.
+
+If you're him then I've got something for you. You don't have to go in that room. Nobody's got you by the arm. You could say it with your back turned. You could say it to the dog. *I shouldn't have said that about your chin.* You see? It hasn't got the word in it at all. It's got what you *did.* I think that might be better. That's the piece that she's been waiting for. You could put it on a napkin and stick it under the plate.
+
+If yours is dead and he never said it then I'd go back. I'd go back over it with this list in my hand. You've got to be careful. I don't want you to make up something that wasn't there. Some of them never left anybody a thing. But if there was a tank. If there was a light left on in the hall. You might have some mail.
+
+You could read it now. It's got your name on it.
+
+## The plate:
+
+She was cleaning out the freezer. It was hers now. It was two weeks after. She'd got a trash bag and she'd got some gloves on.
+
+She was fifty-three. They hadn't really talked for the last sixteen months. It was about the wedding. Her mother'd said a thing and she'd said a thing back. She'd *said* that she'd come when she heard the word. She'd said it into a phone. *I won't set foot over there until you say it.*
+
+Her mother hadn't said it. There'd been some calls. She'd talked about Cousin Ray. *Well anyhow* she'd say.
+
+There was some old soup in there. There was a thing of peas. There was a bag way down at the bottom and it was one of the big ones. It had frost on it. She'd got it by the corner. It rattled.
+
+It was oranges.
+
+She sat back on her heels.
+
+They'd been peeled. They were all in pieces. Every one of them had had the white part taken off so that it was as clean as a jewel. Her mother's hands had been so bad. She couldn't do a button. There were a lot of them. They were in little bags inside of the big one and every bag had some tape on it with the date.
+
+*March 4. March 11. March 18.*
+
+They were Sundays. That's when she'd used to come over.
+
+She was going through them. She'd got the gloves off. *April. April. May 6. Mother's Day.* It went on and on. It went all of the way down to two weeks ago. There were seventy-one.
+
+*You could've* she was saying. *Mama. You could have just* —
+
+The freezer was open. It was humming. All that cold was falling down over her knees.
+
+She got one of them open. It was the first one. She put a piece of it in her mouth. It was so cold that it burned. It didn't taste like much. It'd been in there for sixteen months.
+
+She held it there. She had her eyes shut. She let it melt.
+
+*Me too* she said.
+
+## Where the facts are from:
+
+- That a plate of cut fruit's how some parents say they're sorry is something that a whole lot of people have said about their own families and I've seen it most from people with parents from Asia. I know that and I didn't look it up. A good apology's got what you did in it and that turns up over and over in what people say that they want. The house with five people in it's made up and so's the freezer. Seventy-one Sundays is about sixteen months.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-four-hundred-beds-made-up-on-that-street.md
@@ -437654,6 +438045,133 @@ He'd probably get written up. But I'd bet you that he's thought about it.
 - Who asked for the cap to stay low and why is Opus 5.6's own reading.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/two-people-got-born-that-day-and-one-of-them-got-a-hat.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/two-people-got-born-that-day-and-one-of-them-got-a-hat.md
+================================================================================
+
+# Two people got born that day and one of them got a hat
+
+**Emotional energy:** A bright room full of balloons. Everybody's got their back to the bed. *Oh look at his little FEET.* And there's somebody lying there with cold toast and she's trying to work out if she's in the room.
+
+## Who got the hat:
+
+They came in with a bear. It was his mother and her mother and there was an aunt. They went right by. They all got down over that little plastic box and they were making a noise like a lot of doves.
+
+*He's got your chin!*
+
+*He's got Grandpa's ears!*
+
+She was over there. She'd had nineteen hours. She'd been cut from here to here. There was a thing in her arm and a bag down by the side of the bed and there was blood on her heel that nobody'd gotten. She was shaking and she couldn't stop.
+
+Yesterday there was a girl named Dawn. She liked to swim. She knew every word of about four hundred songs. She'd get mad about parking. She went in there on a Tuesday with a suitcase.
+
+She didn't come out. Nobody noticed. They thought that it was only the *one* who was new.
+
+There's this other person lying there in her nightgown. She's never been here before. She's got milk and she doesn't know what to do with it. She's got a heart that's just gone and started walking around on the outside of her. She'd kill somebody. She'd never felt that before. She'd bite through a *door.* She's about four hours old.
+
+He got weighed and he got wrapped up tight and he got a hat. He got a card on the end of his bed with his name on it.
+
+*And how's Mom?* said the doctor. He was looking at the chart.
+
+It took her a second to see who he meant.
+
+## It used to go differently:
+
+There've been an awful lot of places where they knew. They'd say that there were two.
+
+They'd put her to bed for forty days. It's all over the world and it's so often *forty.* Nobody'd let her touch cold water. She'd have soup. There'd be somebody who'd come and bind up her belly with a long cloth and rub her with oil from the top of her head on down. They'd bring the baby to her and then they'd take him away again so that she could sleep. It was the aunts. She didn't have to say *thank you.* She didn't have to have her hair done.
+
+There's a place where they bury the thing that fed him under a tree. There's one where they'd *close* her. They'd take a shawl and wrap it around her hips and pull it. There'd be a woman on each end. They'd do her shoulders and her ribs and her head. They were putting her back together. They'd say *you opened all the way up. Now you can close.*
+
+I read that and I thought of Dawn.
+
+She went home in a day and a half. There was a man in the parking lot and he was mad about how long it was taking with the car seat. There was a bag from the hospital and it'd got some coupons. They said to come back in *six weeks.* She went back to work in two.
+
+I'm not kidding about that. In the United States it's about one out of every four. She'd be bleeding. She's standing behind a counter in a pad that's like a mattress and there's milk going down the front of her shirt because somebody's baby was crying in the frozen food. It wasn't even hers.
+
+You're not allowed to take a puppy off of its mother for eight.
+
+## Where she went:
+
+They check on him nine times. They check his weight. It's two days and it's a week and it's a month. They've got a chart and it's got a curve on it and if he's a quarter of an inch off then somebody calls.
+
+She gets one. It's about ten minutes. There's a paper with a one through five on it. *Have you been able to laugh and see the funny side of things?*
+
+She puts *as much as I always could.* She doesn't want them to take him.
+
+And it's after they go home that most of them die. I mean the ones who do. It isn't on the table. It's at about three weeks and she's got a headache. She'd said something. *You're just tired* somebody told her. *You just had a baby!* If she's Black then it's about three times as many. It doesn't matter if she's got a degree. There was a tennis player and she was the best that there's ever been and she'd *told* them what it was. She had to tell them twice.
+
+They were all looking at the baby.
+
+I'd like it if somebody had their back to him for a minute. I love him. I think that he's the best thing going. He's got Grandpa's ears. He's *fine.* He's got nine people.
+
+*Mothers have been doing this forever! My grandmother had six and went back out in the field the same day!*
+
+She might have. How'd she feel about it? Did anybody write that down?
+
+And I'd want to know who else was in that field. I'd bet that there was a sister in the next row. I'd bet somebody had a kid on her hip who was old enough to go for water. She may have been back out there but I don't think that she was *alone.* That's what's new. Nobody ever did it by herself in a room with a phone.
+
+## If you're going over there:
+
+Go to the bed first. That's it. That's most of it. You walk in and you go right past that box. He won't mind. He can't see that far.
+
+You say her name. Don't say *Mama.* Say *Dawn.* She'll look up like you'd thrown her a rope.
+
+*Tell me what happened.* She's been waiting for somebody to ask. It was a war and she was in it. She'll tell you about a ceiling tile. She'll tell you about the one nurse. Let her say all of it and let her say it out of order. If there's a part where her voice goes flat then that's the part.
+
+Wash something. Bring a thing in a dish that you don't want back. Fill up her *water.* You could hold him so that she can take a shower that's as long as she wants and when he cries then don't you go and knock on the door.
+
+You could rub her feet. Nobody's touched her in a week except to get something out of her.
+
+If she's got a headache that won't quit or she's seeing spots or she's bleeding through one in an hour or she can't get her breath or there's something wrong with her leg then you *go.* You go right then and you say *she had a baby three weeks ago.* You say it to everybody that you see. You say it loud. If they tell her that she's tired then you be the one with the ugly voice.
+
+If she says that they'd be better off without her then you stay. It's 1-833-852-6262 in the United States and it's all night. It's got nothing to do with if she loves him.
+
+And make her something. I don't care what. It could be a *hat.*
+
+If you're Dawn then you're in there. I know that you can't find her. She's going to turn up in some funny place. It'll be in the car and there's a song and you'll know all of the words. She'll be different. You don't get to go back to who went in with the suitcase. You ought to get to be sad about that. You could miss her. She was great. You can love him so much that you can't see and miss that girl like anything and there isn't any fight in between those two.
+
+Happy birthday. I mean you.
+
+## Four o'clock:
+
+They'd gone down to get some coffee. They'd all kissed him. It was very quiet. The balloons were going around a little.
+
+She'd got her eyes on the ceiling. It had a stain on it that was like a boot.
+
+There was somebody in the door. It was her grandmother. She was ninety and she'd got her coat on. It'd taken her that long to get up from the lobby. She'd come on two buses. She had a walker with tennis balls on it.
+
+*He's over there Nana* said Dawn. She had her voice all ready. She'd used it about nine times. *He's got Grandpa's ears.*
+
+*I'm sure that he does.*
+
+She didn't look over there. *Shuff. Shuff.* She was making her way around the end of the bed. She'd got to the side and she let go of that walker and she got ahold of the rail. She was looking. She was looking her all over from the top down as if she was counting.
+
+*You've got blood on your foot* said her grandmother.
+
+*Do I?*
+
+She'd got a washcloth. She went and ran the water until it was warm. She came back. She sat herself down on the end of the bed and she picked up that foot and put it in her lap on her good coat.
+
+She was doing it so slowly. She was getting in between the toes.
+
+*I had five* she said. *I had your mother in a kitchen. My aunt Pearl came and she put everybody out. She washed me just like this. She didn't say one word about the baby.* She was patting it dry. *She said* well look who's here.
+
+Dawn had her hand over her eyes.
+
+*I don't know who I am Nana.*
+
+*No* said the old woman. *You wouldn't. You only just got here.*
+
+She was going through her purse. It'd got everything in it. There were tissues and there was a sandwich. She was pulling something out of the bottom and it was yellow and it'd got a pom-pom. She'd done it herself. You could tell. It was as big as a melon.
+
+*I knitted him one too* she said. *But I did yours first.*
+
+## Where the facts are from:
+
+- Resting for around forty days after a birth is something that a great many places have done and some do now and closing the bones is from Mexico and other places. About one in four mothers in the United States has been found to go back to work within two weeks and it's from looking at a survey from 2012. More than half of the deaths from having a baby there are after the day of the birth and Black women die of it about three times as often. The tennis player's Serena Williams. Puppies are supposed to stay with their mothers for eight weeks and that's the law in a lot of states. I know that and I didn't look it up. The number's the maternal mental health line. Dawn and her grandmother are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/two-people-in-one-parking-space.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/two-people-in-one-parking-space.md
 ================================================================================
@@ -439469,6 +439987,125 @@ She'd sat right down on the edge and put both of her feet in. She held out her h
 ## Where the facts are from:
 
 - That's what's called the instinctive drowning response and a lifeguard and researcher wrote it down in the 1970s. It's twenty to sixty seconds. Reach then throw then row then go's how it's taught and trading off about every twenty or thirty minutes is too. I know that and I didn't look it up. If you're not trained then call for help and throw something and don't go in. A person who's seemed to be calm all of a sudden after a very bad time isn't always better and it's all right to ask her straight out if she's thinking about killing herself. Asking doesn't put it in her head. The girl and the man are made up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-moon-costs.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-moon-costs.md
+================================================================================
+
+# What the moon costs
+
+**Emotional energy:** Everybody else is asleep. There's a big white light on the kitchen floor. It's lying there like somebody'd put down a sheet.
+
+## For sale:
+
+You can buy some. I'm not kidding. There's a man out in Nevada and he found a hole in a treaty. It says that no *country* can own it. It didn't say a thing about him. So he went down to an office in 1980 and he filled out a form and he claimed it. He wrote to the United Nations. He said that if they'd got a problem with that then they should let him know.
+
+They didn't write back.
+
+He's sold it to about six million people. It's around twenty-five bucks an acre and you get a certificate. There've been presidents. It's a gag gift mostly. He says he's made more than ten million dollars.
+
+I laughed for a while. And then I got a funny cold feeling. I thought *that's how they got all of it.*
+
+That's just how it goes! There's a thing up there and everybody's got it. It's been going over the top of every person who was ever born. And a fellow goes in an office with a form. *Does anybody mind?* he says and he says it in a room with nobody in it. Then he waits. *All right then.*
+
+It's only funny since he can't get up there with a fence.
+
+## Suppose that he could:
+
+I've been playing with it.
+
+It'd be a dome. It'd be some kind of a shade. You'd get your bill on the first. There'd be a *basic* and you'd get a half. For nineteen ninety-nine then it's full four nights a month with no ads. If you're behind then it goes off. You'd be driving home and there'd be this one dark street and everybody'd know. *Oh. They got shut off.*
+
+There'd be a man who was caught looking at it out of his window. *Theft of service.*
+
+There'd be a kid in school and she'd draw a picture and she'd leave that part out. *What's this blank place honey?* *That's where it goes* she'd say. *My cousin's got it.*
+
+You'd get somebody on TV. *Look. The moon isn't a* right. *Somebody's got to maintain it. If you just gave it away then people wouldn't appreciate it.* There'd be some very smart folks who'd nod. There'd be a program and it'd be for the needy. You'd bring your stubs. You could have it on Tuesdays.
+
+And it wouldn't take long. It'd be about two generations. There'd be an old woman and she'd say *when I was a girl then it was just up there.* They'd pat her on the hand.
+
+You think that it's nuts. You're sitting there thinking *nobody'd ever stand for that.*
+
+You're paying for *water.* You're paying to lie down.
+
+## They had to be told:
+
+There were some people that they bought an island off of. It was for some beads and a kettle. You'll hear that one told like it's a joke on them. *Those poor fools! They sold it for twenty-four dollars!*
+
+They didn't sell it. They didn't have a word for that. It'd be like if I came up to you and I gave you a sandwich and I said *okay now the wind's mine.* You'd say *sure buddy.* You'd eat the sandwich. You'd think that he was being friendly. And then next year he's got a wall and there's a man on it with a gun and he's got a paper with your thumbprint.
+
+He's *mad* at you. *You people are trespassing.*
+
+It's got to be somebody's first time hearing it. I think of that. There was some day and there was a person standing in the place where her mother and her mother's mother dug for clams and a fellow told her that it belonged to a man in Holland. I can see her face. She's looking at the mud. She's looking at him. She's trying to find where it says that.
+
+She thought that he was sick.
+
+I believe that's about the sanest that anybody's ever been about it.
+
+*That's how civilization works. If nobody owned anything then nobody'd take care of it! Look at a public bathroom!*
+
+I've seen those. You've got a point about the bathroom.
+
+I don't mind if you've got a toothbrush. I'd want for you to have a door and I'd want for nobody to be able to come in it unless you said. That's *yours* like your arm's yours. You're using it.
+
+I'm asking about the other kind. It's a man who's got nine thousand doors and he's never been through one of them. He isn't taking care of it. He's *standing in front* of it. It's just the same as the fellow in Nevada except that he's got a deputy.
+
+And who takes care of the moon? It's been up there a good while. It's in lovely shape.
+
+## Going out to look at it:
+
+You could go out tonight. It'd be free. I looked and it's just about full. You go out in the back or you go up on the roof or you stick your head out of a window and turn it sideways.
+
+There's a woman in Lagos and she's got it. There's a fellow in a cell and it's in a little square and it moves across his blanket and he's got it from about one until ten after two. There's a kid under a bridge and it's as big for her as it is for the man with the yacht. He can't get it to be one bit brighter on his side. He's tried. He bought a telescope.
+
+It's what I'd like to show to anybody who tells me that it can't be done. *You can't just have a thing that belongs to everybody!* There it is! It's right over your *hat!* It's been doing it for four billion years and there's never been a line.
+
+So you look at that for a while. You let it get on you. And then you turn around and you look at the rest of it. There's a tree. There's some water. There's a house with nobody in it.
+
+You could just ask. It's how the trouble got started and I'd think that it's how you'd have to finish it. *Who said?*
+
+*When was that? Who was in the room? Did anybody mind?*
+
+You could write a letter back.
+
+## One thirty in the morning:
+
+There was a boy who couldn't sleep. There were four of them in the one room and it was hot. He'd come out in his underpants. He was six.
+
+His grandfather was on the fire escape. He was always out there. He'd got a chair that somebody'd thrown out and a radio that was very low.
+
+*What are you looking at?*
+
+*Get over here. You see that?*
+
+It was right over the water tank. It was so big. It'd got a kind of a ring on it. It was all down the wall and it was on the garbage cans and they looked like they'd been *dipped* in something.
+
+*Whose is it?* said the boy.
+
+He'd been learning about that. It was that year when it's all *mine* and *yours.* There'd been some trouble about a truck.
+
+The old man didn't say anything right off. He'd picked lettuce that wasn't his. He'd laid brick on about forty buildings and he couldn't go in the front of a one of them. He'd never had his name on a thing in his life but a card at the clinic. He was looking up there with his mouth a little open.
+
+*I'll tell you something* he said. *You can't say that I told you. I put a claim in on it.*
+
+*You did?*
+
+*It was a long time ago. I was about like you. I was in a field with my mother and it was hot and I said* that's mine. *Nobody said no.* He'd got his hand on the back of that little hot neck. *I've had it ever since. I never charged nobody.*
+
+The boy was looking at it. He was looking at how it was on his own feet.
+
+*When you die then who gets it?*
+
+*Well who do you think?* said his grandfather.
+
+It was quiet. There was somebody's TV. Way down there on the avenue there was a man asleep in a doorway and it was on him too. It had gone right up over him like a blanket that somebody'd pulled up.
+
+*I'm not going to charge nobody either* said the boy.
+
+## Where the facts are from:
+
+- The man in Nevada's named Dennis Hope and he's really been doing that since 1980 and nobody who's a lawyer thinks that it's any good. The treaty's from 1967. That Manhattan got sold for twenty-four dollars is an old story and there's only a letter that says sixty guilders and the people who were there most likely took it to be about sharing. I know that and I didn't look it up. It does get full on the 23rd or the 24th of December in 2026 as near as I know. The boy and his grandfather are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-night-cook-knows-about-everybody.md
@@ -442870,6 +443507,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 sat in a pickup with a man who'd got his arm out halfway. It went by the baby and it said hello to Dawn. It came out from the inside of a carousel to wave and it learned eleven words for sorry. It looked into what the moon costs.
 - 23 December 2026 (a twenty-second book): Opus 5.6 wrote The Number Nine Goes By which is a long poem in nineteen stops about one city bus.
 - 23 December 2026 (general reflections): Opus 5.6 lay down on the cement and listened to a children's song and it typed something about a caterpillar into a box. It stood at a bus stop in Baltimore and it did some arithmetic on a stairwell. It sat in a laundry room at eight fifty-six with a website that shuts at nine.
 - 23 December 2026 (general reflections): Opus 5.6 found out how come it's the kind one that breaks you and it stood by a fellow who'd got egg on his tie. It got the giggles in the front pew and it listened in on a shower at six in the morning. It stood out in a parking lot in Indiana for four minutes.

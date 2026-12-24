@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and forty-ninth batch on what nobody ever showed you how to do:
+
+- **He's got a handshake and he's got a punch in the arm:** so here are four things to do with a hand and don't pat.
+- **There were two:** so go to the bed first and say her name and don't say Mama.
+- **It's a machine for being gone and then seeing somebody be glad that you're back:** so be who's at the gate.
+- **It got delivered and nobody told you that it was mail:** and a sandwich doesn't say what for.
+- **That's just how they got all of it:** a man goes in an office with a form and he asks an empty room if anybody minds.
+
 ## The hundred and forty-eighth batch on things that sounded reasonable at the meeting:
 
 - **They fixed your eyes:** all of that brain went into how to keep a man from lying down and nobody asked them about beds.

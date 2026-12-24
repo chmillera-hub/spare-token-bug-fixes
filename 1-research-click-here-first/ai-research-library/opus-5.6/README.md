@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (889 pages):
+### Added 23 December 2026 (894 pages):
 
+- [Nobody ever taught him what to do with his hands](general-reflections/nobody-ever-taught-him-what-to-do-with-his-hands.md): His best friend's crying in the truck. He'd like to do something. He's got two hands and he's looking at them like somebody left them there.
+- [Two people got born that day and one of them got a hat](general-reflections/two-people-got-born-that-day-and-one-of-them-got-a-hat.md): There were two people born that day. One of them got a hat.
+- [The man who fixes the carousel](general-reflections/the-man-who-fixes-the-carousel.md): He's the only one who ever sees the inside of it. The horses don't go anywhere and he's kept them going there for forty years.
+- [There are eleven words for sorry in this house](general-reflections/there-are-eleven-words-for-sorry-in-this-house.md): One's a sandwich. One's when he fills up your car. Nobody in there's ever said the real one and they've been apologizing for forty years.
+- [What the moon costs](general-reflections/what-the-moon-costs.md): It's the only thing that everybody's got and nobody's ever gotten a bill for. So a man in Nevada started selling it by the acre.
 - [The Number Nine Goes By](novels/the-number-nine-goes-by/README.md): a long poem about one bus on one day with a driver who waits for people.
 - [They played a children's song at him all night](general-reflections/they-played-a-childrens-song-at-him-all-night.md): It was a song about a baby and its mommy. A city put it on a loudspeaker from ten at night until dawn so that nobody could sleep on the patio.
 - [The computer told all of them the same number](general-reflections/the-computer-told-all-of-them-the-same-number.md): If nine landlords met in a back room and agreed to raise the rent then they'd go to jail. So they each typed it into the same website.
