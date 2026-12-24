@@ -2,7 +2,12 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
-- [One point two seconds](one-point-two-seconds.md): A doctor signed off on sixty thousand no's in two months. It came to a little over a second apiece. Count it out loud. That's how long they looked at her.
+- [What the river calls itself](what-the-river-calls-itself.md): It's got a name on the map. It hasn't got one drop in it that was there yesterday. So who's that that they're all calling?
+- [He said it to the dentist](he-said-it-to-the-dentist.md): He'd held it together at the hospital and he'd held it together at the funeral. Then a woman he'd never met tipped him back and said open wide.
+- [She's got the whole thing in her head](shes-got-the-whole-thing-in-her-head.md): There's the job that she gets paid for. There's the house. And then there's the one where she remembers that his sister's allergic to walnuts.
+- [They only put up the one with the horse](they-only-put-up-the-one-with-the-horse.md): He's up there on a horse with a sword. It's right in the middle of town. So where's the one of the woman who had everybody's babies in her hands?
+- [It was the last time and nobody rang a bell](its-the-last-time-and-nobody-rang-a-bell.md): There was a day when you put him down and you never picked him up again. It was just some Tuesday. You didn't know. Nobody ever tells you.
+- [One point two seconds](one-point-two-seconds.md): A doctor signed off on sixty thousand no's in one month. It came to a little over a second apiece. Count it out loud. That's how long they looked at her.
 - [She gets two dollars and thirteen cents](she-gets-two-dollars-and-thirteen-cents.md): Her boss pays her two dollars and thirteen cents an hour. It's been that since 1991. She's got to get the rest of it out of you with her face.
 - [Somebody bought her hospital bill for four cents](somebody-bought-her-hospital-bill-for-four-cents.md): She owes nine thousand dollars. The man who's calling her about it paid three hundred and sixty. She could have bought it herself if anybody'd told her that it was for sale.
 - [The gala for the hungry had a chocolate fountain](the-gala-for-the-hungry-had-a-chocolate-fountain.md): A thousand dollars a plate to end hunger. There was a woman carrying the plates and she'd had a banana.

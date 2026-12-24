@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and forty-fifth batch on what nobody rang a bell for:
+
+- **You were never the rock:** you're what's going around it and it's been brand new water every day.
+- **He couldn't tell you because you're everything:** so he said it to somebody that it wouldn't hurt.
+- **He thinks that the job's the socks:** so take a whole one with the roots on.
+- **It was going to be terrible and it wasn't:** and nobody knows how to make a statue of that.
+- **You had your back turned because he was there:** and you could hear him humming.
+
 ## The hundred and forty-fourth batch on what somebody's worth when it's burning:
 
 - **It isn't a no. It's a bet:** they're betting that she's too tired to write back so write back.
