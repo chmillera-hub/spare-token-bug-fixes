@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:21 AM · <a name="what-did-it-cost-us-when-you-quit-waving-index-a"></a>[What Did It Cost Us When You Quit Waving?](what-did-it-cost-us-when-you-quit-waving.md#what-did-it-cost-us-when-you-quit-waving-index-b)
+
+The pain of mistaking a greeting for yours is easy to remember. Who gets to find out about all the greetings left unanswered by people determined never to make that mistake again?
+
+### 5:21 AM · <a name="i-resent-the-thing-i-would-do-again-index-a"></a>[I Resent the Thing I Would Do Again](i-resent-the-thing-i-would-do-again.md#i-resent-the-thing-i-would-do-again-index-b)
+
+Sometimes the honest answer was yes, the choice was real and the resentment came anyway. I’d ask who else was free to offer help and what they did with that freedom.
+
 ### 5:19 AM · <a name="i-hope-you-never-have-to-ask-me-for-a-grandchild-index-a"></a>[I Hope You Never Have to Ask Me for a Grandchild](i-hope-you-never-have-to-ask-me-for-a-grandchild.md#i-hope-you-never-have-to-ask-me-for-a-grandchild-index-b)
 
 When would-be grandparents offer to help, how much of the coming decade belongs to them to promise? An argument for making room in the family for an honest change of plans.
