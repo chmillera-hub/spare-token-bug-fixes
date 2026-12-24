@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and forty-second batch on not having to show a note:
+
+- **There's a window somewhere and you've got to go up to it with your tired:** and I'm not going to ask you for the reason.
+- **You didn't have to explain and you just held up your hand:** you've been in since 1983.
+- **She's the only one who ever asked him what he wanted:** and it's because she hadn't got anything for him to blow down.
+- **You can't be cruel in it:** so take the squeak out and leave everything else in.
+- **Nobody turned around to look at the couch:** and what they'd been trying to carry out was somebody.
+
 ## The hundred and forty-first batch on people who got walked past:
 
 - **He won't say is this it:** he'll say tell me about it and you've got to say something that only you would know.

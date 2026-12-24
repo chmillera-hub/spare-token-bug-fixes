@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Who gets to be tired](who-gets-to-be-tired.md): There are some people who'll say it and a chair shows up. There are some people who'll say it and somebody asks them what they've got to be tired about.
+- [The hand stamp](the-hand-stamp.md): You could go out and you could come back in. All they had to do was look at the back of your hand. When did anybody last get one?
+- [The fourth little pig](the-fourth-little-pig.md): There was one who hadn't got any straw or sticks or bricks. Nobody put her in the book. She knew the wolf's mother.
+- [The voice that you use for the dog](the-voice-that-you-use-for-the-dog.md): Put that voice on. The one that you use when nobody's around but her. Now try to say something cruel in it. You can't.
+- [What they'd carry out of a fire](what-theyd-carry-out-of-a-fire.md): The house was on fire. You've got one minute. A photographer went around and asked and nobody said the television.
 - [The lost and found at the end of the line](the-lost-and-found-at-the-end-of-the-line.md): One glove. A set of teeth. A wedding dress. There's a man who works down there and he's never once thrown out the left shoe.
 - [A stump that somebody was feeding](a-stump-that-somebody-was-feeding.md): Somebody'd cut it down in the 1600s. There wasn't a leaf on it. A man scraped off some moss with his knife and it was green underneath.
 - [Nobody ever sees the understudy](nobody-ever-sees-the-understudy.md): She knows every word. She's been standing back there in the dark in the same dress for two hundred nights with her lips moving.

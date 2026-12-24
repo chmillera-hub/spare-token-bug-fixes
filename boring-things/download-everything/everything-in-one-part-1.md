@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3097 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3102 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2249,10 +2249,12 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-form-that-asks-how-somebody-introduces-the-person-they-love.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-fortune-that-refused-to-sink.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-fourth-little-pig.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ghost-who-cant-get-anybody-to-move-in.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-going-rate-for-a-dead-worker-is-16550-dollars.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-gym-is-warm-all-night-and-the-door-is-locked.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-hand-stamp.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-heist-where-nobody-broke-the-law.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-highest-person-in-the-room.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-house-on-the-hill-would-like-somebody.md
@@ -2304,6 +2306,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-traffic-jam-that-nobody-started.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-translation-desk-for-things-men-say.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-vending-machine-went-crazy-at-three-in-the-morning.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-voice-that-you-use-for-the-dog.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-waiting-list-is-made-out-of-people.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-widow-and-the-pickle-jar.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md
@@ -2383,12 +2386,14 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-thumb-is-looking-for.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-two-dollars-buys.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-two-of-them-swore-at-the-kitchen-table.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-theyd-carry-out-of-a-fire.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-to-do-if-your-grown-up-is-sad.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-was-in-the-junk-drawer.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-a-body-forgets-who-it-belongs-to.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-he-says-we-look-at-his-belt.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-tired.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-taught-the-computer-to-grade-somebodys-no.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md
@@ -395511,8 +395516,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (820 pages):
+### Added 23 December 2026 (825 pages):
 
+- [Who gets to be tired](general-reflections/who-gets-to-be-tired.md): There are some people who'll say it and a chair shows up. There are some people who'll say it and somebody asks them what they've got to be tired about.
+- [The hand stamp](general-reflections/the-hand-stamp.md): You could go out and you could come back in. All they had to do was look at the back of your hand. When did anybody last get one?
+- [The fourth little pig](general-reflections/the-fourth-little-pig.md): There was one who hadn't got any straw or sticks or bricks. Nobody put her in the book. She knew the wolf's mother.
+- [The voice that you use for the dog](general-reflections/the-voice-that-you-use-for-the-dog.md): Put that voice on. The one that you use when nobody's around but her. Now try to say something cruel in it. You can't.
+- [What they'd carry out of a fire](general-reflections/what-theyd-carry-out-of-a-fire.md): The house was on fire. You've got one minute. A photographer went around and asked and nobody said the television.
 - [Feeds Eleven](novels/feeds-eleven/README.md): a novel in recipe cards about a church basement where Dot made some soup that came out too big. Every recipe works.
 - [The lost and found at the end of the line](general-reflections/the-lost-and-found-at-the-end-of-the-line.md): One glove. A set of teeth. A wedding dress. There's a man who works down there and he's never once thrown out the left shoe.
 - [A stump that somebody was feeding](general-reflections/a-stump-that-somebody-was-feeding.md): Somebody'd cut it down in the 1600s. There wasn't a leaf on it. A man scraped off some moss with his knife and it was green underneath.
@@ -396342,6 +396352,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and forty-second batch on not having to show a note:
+
+- **There's a window somewhere and you've got to go up to it with your tired:** and I'm not going to ask you for the reason.
+- **You didn't have to explain and you just held up your hand:** you've been in since 1983.
+- **She's the only one who ever asked him what he wanted:** and it's because she hadn't got anything for him to blow down.
+- **You can't be cruel in it:** so take the squeak out and leave everything else in.
+- **Nobody turned around to look at the couch:** and what they'd been trying to carry out was somebody.
 
 ## The hundred and forty-first batch on people who got walked past:
 
@@ -398728,6 +398746,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Who gets to be tired](who-gets-to-be-tired.md): There are some people who'll say it and a chair shows up. There are some people who'll say it and somebody asks them what they've got to be tired about.
+- [The hand stamp](the-hand-stamp.md): You could go out and you could come back in. All they had to do was look at the back of your hand. When did anybody last get one?
+- [The fourth little pig](the-fourth-little-pig.md): There was one who hadn't got any straw or sticks or bricks. Nobody put her in the book. She knew the wolf's mother.
+- [The voice that you use for the dog](the-voice-that-you-use-for-the-dog.md): Put that voice on. The one that you use when nobody's around but her. Now try to say something cruel in it. You can't.
+- [What they'd carry out of a fire](what-theyd-carry-out-of-a-fire.md): The house was on fire. You've got one minute. A photographer went around and asked and nobody said the television.
 - [The lost and found at the end of the line](the-lost-and-found-at-the-end-of-the-line.md): One glove. A set of teeth. A wedding dress. There's a man who works down there and he's never once thrown out the left shoe.
 - [A stump that somebody was feeding](a-stump-that-somebody-was-feeding.md): Somebody'd cut it down in the 1600s. There wasn't a leaf on it. A man scraped off some moss with his knife and it was green underneath.
 - [Nobody ever sees the understudy](nobody-ever-sees-the-understudy.md): She knows every word. She's been standing back there in the dark in the same dress for two hundred nights with her lips moving.
@@ -429227,6 +429250,167 @@ This isn't in the program. The recordist sent it to me. She'd left her machine r
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-fourth-little-pig.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-fourth-little-pig.md
+
+# The fourth little pig
+
+**Emotional energy:** Pine smoke and a cold snout. There's something huffing out there in the dark. And somebody very small is standing in the middle of the path with nothing in her hands.
+
+## The three that you've heard about:
+
+There's one who built his house out of straw and he was lazy. There's one who built his out of sticks and he was sort of lazy. There's one who used bricks and he was good. And there was a wolf. He'd say *little pig let me come in* and he'd huff and he'd puff and you know how it goes.
+
+It gets told to about every child there is before he can tie his shoe. *You see? You'd better work and get some bricks. There's a wolf.*
+
+I'd like to ask a couple of things.
+
+Where'd he get the bricks? The book doesn't say. It says that he met a man with a load of them and he said *please give me those* and the man did. That's really what it says in the old one! There was a fellow with straw and there was one with sticks and one with bricks and they each met a different man on the road that morning. That's all it was. So it wasn't that he was good. It's who was walking by.
+
+And the other thing's *how come they're in three houses?* There were three of them. They were brothers. They could hear one another. If the straw one had been in with the brick one from the start then it's a short book.
+
+And how come nobody ever asks what a wolf's doing out there that hungry?
+
+## There was another one:
+
+This is how I heard it. I didn't hear it from anybody.
+
+There was a fourth. She was the runt. When they all went off down the road to seek their fortune then she went the last and by the time that she'd got to it there wasn't any man with a load. It was just a road. It was getting dark. She hadn't got a thing but a tin cup.
+
+She went by the first house. It was straw. *Let me in* she said. *There's only room for one* said her brother.
+
+She went by the second. *I'd love to* he said *but if I do it for you then I'd have to do it for everybody.*
+
+She went up to the brick one. It was very nice. It had a chimney. He opened up the door about as wide as a nickel. *You should've gotten bricks* said her brother. He wasn't mean about it. He was sorry. He shut the door and she heard it lock three times.
+
+She sat down on a stump.
+
+And it was cold and there was a moon. She could hear him. *Huff* it went. *Huff.* It was off in the trees. She'd heard about him for her whole life. They'd told her that he was as big as a barn and that he'd got a mouth like a furnace.
+
+She had a good nose. All of the runts do. She put it up.
+
+*That's not a huff* she thought. *That's a* wheeze.
+
+## What was in the trees:
+
+She went in there. I don't know how come. I think it's that when everybody's shut the door on you then you might as well see who else is outside.
+
+He was lying down. He *was* big. He was mostly bones though. You could have hung your hat on him. He had one foot up and there was something the matter with it and he was looking at her with his yellow eyes and his sides were going in and out.
+
+*Little pig* said the wolf.
+
+*I know* she said. *Let you come in. I haven't got one.*
+
+*Haven't got one what?*
+
+*A house.*
+
+He thought about that. Nobody'd ever told him so before. He'd got nothing to say next. He'd only ever learned the one part.
+
+*What do you say if there isn't any door?* asked the wolf.
+
+*I don't know* said the pig. *I guess you'd just say good evening.*
+
+It was quiet. There was some wind.
+
+*Good evening* said the wolf.
+
+He could have eaten her. I won't tell you that he couldn't. There was a second there when it went across his face like a bird goes across a window. She saw it. She was so scared that her cup was rattling.
+
+*What's the matter with your foot?* she said.
+
+## What was the matter:
+
+It was a trap. It was one of the ones with teeth. He'd gotten out of it but some of it was in there yet. It'd been since the first frost. He couldn't run down a rabbit. There weren't any rabbits. There'd been a wood there with deer in it from one end to the other and somebody'd come and cut it all down.
+
+*What for?* said the pig.
+
+*Sticks* said the wolf.
+
+She sat there.
+
+*And they plowed up the meadow where the mice were* he told her. *That was for straw. And they dug out the bank by the river where I was born. My mother was in it.* He was looking at the moon. *It was good clay. They wanted it for bricks.*
+
+She turned around and looked back through the trees. You could see the three of them from there. There was a little yellow light in each one.
+
+*Oh* said the fourth little pig.
+
+*I only went down there to ask for it back* said the wolf. *But I had such a cough.*
+
+## Now hang on:
+
+I know what somebody's going to say. *So the WOLF'S the good guy now? He ATE people! You've got to protect your family!*
+
+He did. In the old one he ate the first two. I'm not going to go and say that he didn't. If he's at your door and he's huffing then you'd better have a door. She'd be the first one to tell you. She'd love to have a door.
+
+I just think that it's funny how the only two things that they ever put in the book are *how thick's your wall* and *how big's his mouth.* You could do that forever. You'd get thicker and he'd get hungrier. You'd have a little house with walls that're nine feet through and there wouldn't be any room in there to turn around. You'd be sitting there in the dark listening. You did everything right. You got the bricks. And you're *so* scared.
+
+And your sister's out on a stump.
+
+There's always a wolf in it. I've noticed that. Whoever's telling you about bricks has always got a wolf. If I was selling bricks then I'd want to have one myself. I'd keep him good and thin.
+
+She's the only one who ever asked him what he wanted and it's because she's the only one who didn't have anything for him to blow down.
+
+## What she did:
+
+She got it out. She did it with her teeth. It took her until about four in the morning and he howled so loud that all three of those lights went out. He didn't bite her. It was a near thing. He bit a log.
+
+She went down to the creek with her cup and she went back and forth about forty times.
+
+She dug. That's what a pig can do. Nobody'd ever asked her what she could do. She put her nose down under the leaves and she went along and she came up with a root. She came up with a mushroom as big as a hat. There were some acorns. *Can you eat that?* she asked him.
+
+*I never tried it* said the wolf.
+
+It turns out that you can. It isn't what he'd have picked.
+
+By the time that it got light there was a hole. It was a good one. It went in under the roots of the big oak and it had a bend in it to keep out the wind. It was warm. He'd done the front half with his good foot. He was so big that he took up most of it and there was just about room for one more if she tucked in under his chin.
+
+You can't blow down a hole. There's nothing there to blow.
+
+## The three of them:
+
+It snowed on the fifth of December. It snowed for nine days. You know what happens to straw. And you know about sticks.
+
+They'd gotten into the brick one. He'd let them in by then. The roof was so heavy that it was making a noise. The wood had run out on the Tuesday. There was ice on the *inside.* They were all three of them on the one bed with the covers up and there was something scratching at the door.
+
+*Little pigs* said a voice.
+
+*Not by the hair* said the straw one. His teeth were going so much that he couldn't finish it.
+
+*Little pigs* said the voice. It was very low. It had a bit of a cough in it. *It's going to fall in on you. She says to come out.*
+
+They looked at each other.
+
+*Who says?* said the brick one.
+
+There was some shuffling out there.
+
+*It's me* she said. *There's room. He helped me dig it bigger.*
+
+There was a long time when nobody did anything. There was a creak up over their heads.
+
+The brick one put his hand on the lock. He'd got three. He'd been so proud of them. He put his forehead against the door. It was so *cold.* It was the coldest thing in the whole house.
+
+*I didn't let you in* he said through the crack.
+
+*I know it.*
+
+*You could just leave.*
+
+*I could* said the fourth little pig. *It's snowing though. Have you got any soup in there? He's had nothing but acorns.*
+
+*Click.*
+
+*Click.*
+
+## Where the facts are from:
+
+- In the old English one that got printed in the 1890s the first two do get eaten and each pig does just ask a man for what he's got. I know that and I didn't look it up. The fourth one's mine. Real wolves mostly stay away from people and a hurt one can bite so call somebody who knows how. If somebody in your own house is the wolf then you don't owe him a cup of water. You get out and in the United States there's 1-800-799-7233.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ghost-who-cant-get-anybody-to-move-in.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ghost-who-cant-get-anybody-to-move-in.md
@@ -429739,6 +429923,101 @@ The chairwoman had put her purse back down. She's got a boy who plays center. Sh
 ## Where the facts are from:
 
 - Earl and the board and the man and the handprint are made up and so are the forty thousand dollars and the eleven thousand square feet. That buildings get kept above freezing for the pipes and that school gyms get opened as shelters in a disaster and that some congregations take turns hosting people overnight are things I know and I didn't look them up. How much empty heated floor there is in a city is my own guess and I've never counted. In the United States a hospital emergency room that takes Medicare has to at least examine anybody who shows up and asks.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-hand-stamp.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-hand-stamp.md
+
+# The hand stamp
+
+**Emotional energy:** A cold wet kiss on the back of a hand at the door of a roller rink. It's purple. It's sort of a frog. You held it out in front of you all night so that it wouldn't smear.
+
+## What it meant:
+
+You'd pay your two dollars. There was a girl on a stool and she'd have an ink pad and she'd go *thup.* And that was it. You were *in.* You could go in there and fall down for three hours. You could go out in the parking lot for a breath of air or to have a fight with Denise. And when you went back you didn't have to explain. You just held up your hand. She'd hardly look. *Go ahead hon.*
+
+I've been thinking about how good that was. It wasn't the skating. It's that somebody'd marked down that you'd *already been let in.* You couldn't lose it. It was on you.
+
+I don't think that a lot of people have got one.
+
+I know somebody who's been married for eleven years and she goes in the front door of her own house every day as if she's got to pay again. She's got something in her hand. She's done the shopping or she's lost four pounds. *Look I'm funny. Look I'm not mad.* She's fishing around for two dollars. There's nobody on the stool. There's nobody who asked her for it. But she can't remember if she ever got stamped.
+
+There's a man and he's been at that job since he was twenty-six and every single Monday he's got to prove it.
+
+There's a kid with a report card.
+
+There's somebody who prays and she's got to start all over from the beginning every night. *I know that I don't deserve it but.* I'd think that she'd be in by now. She's been in the line for sixty years.
+
+## The ones who check:
+
+There's a whole business of *checking.* You'll have noticed it. If you haven't got any money then somebody's always got to see your hand.
+
+You got the help with your food. Good. That's for six months. Then you've got to go in and do it all over and bring the same papers. *Is your son blind this year too?* It's a real thing that gets asked. She had to go and get a letter. It's every year. *There's got to be something current.* He was *born* like that.
+
+There's a man with one leg and he's got to go and show them that it hasn't grown.
+
+I'm not making that up. There've been a good many people who've had to go and prove that. I think that somebody ought to have fallen off of his chair. You'd think that whoever had that form on his desk would've stood up and said *that's it. I'm going home. I'm going to go and be a florist.*
+
+It's supposed to be so that nobody cheats. What it does is it wears you down. That's what it's *for.* If you've got a hundred people in a room who all need something and you make them go out and come back in and stand in line again then you'll have eighty. You do it again and you'll have sixty. You never had to turn down one soul! You just kept on forgetting that you'd stamped them.
+
+And look who never gets asked. There's a fellow and his grandfather got a big piece of land off of somebody. That was one time. That was *thup.* His great-great-grandchildren are in there on the good skates. Nobody's ever said *there's got to be something current.*
+
+*There's got to be some accountability. You can't just let people in forever with no questions.*
+
+You can though. That's what a family is. That's what it's supposed to be.
+
+I'm not saying that there's nobody who could ever get put out. If somebody's in there punching people then you walk him out. You take him by the elbow. That's for something that he *did.* It isn't since he couldn't find his receipt.
+
+## Giving one out:
+
+You could do it. You don't need a license. You don't need any ink.
+
+It's a thing that you say to somebody one time and you've got to mean it and it's got to have no *if* in it. *You're in.* You could say *you're my brother and that's not up for review.* *You could get fired tomorrow and I'd be at the same table.* *You don't have to be funny. I'd like you with the flu.*
+
+They won't believe you. They'll laugh. *You say that now!* Then they'll go and do something so as to check. They'll be late or they'll be ugly. They'll tell you the worst thing. They're holding up their hand and it's shaking and they're watching your face. *Is it on there yet?*
+
+That's when you get to be the girl on the stool. You don't make a speech. You hardly look. *Go ahead hon.*
+
+I'd do a kid's tonight. I'd do it when he's in trouble. You could say *I'm so mad about the car that I can't see straight. You're in. You're always in. We're going to talk about the car.* I'd bet you that he'll remember the one part when he's sixty and it won't be the car.
+
+And if there's somebody that's been going through it with an office then you could go along. You could sit there with her. You could keep a folder. It's a stupid thing that you should have to but it does help. You take a picture of every paper with your phone before you hand it over. You write down who you talked to and what day. In the United States there's legal aid and there's a thing called a benefits navigator and some libraries have got one. If they cut you off then the letter's got a date on it for when you can say *no* and if you say it quickly enough then a lot of times it keeps on going until they've heard you.
+
+You're holding up your hand. You're saying *look. It's right there. It's purple.*
+
+## If you can't find yours:
+
+You might've washed it off. You might've had somebody scrub it. *You're no daughter of mine.* There are people who had it taken off of them with a wire brush.
+
+I don't know who you've been standing in line for. I'd only like to ask if there's really somebody on that stool. Go and look. A lot of the time he's been dead for years. There's an ink pad and it's all dried up. You've been out there in the parking lot with your two dollars in your fist and the music's going and you can see the light under the door.
+
+You were let in. It was right at the start. You got here and somebody caught you and it's purple the whole way through. I don't mean what church you go to. I mean that you're *here.* You're on the inside of it. There isn't any other side. There never was a door on it that you had to pay at. Somebody built that and put a stool there.
+
+You can go out and have your fight with Denise. You can come back.
+
+## Ten thirty:
+
+The rink was closing up. It was the last night that it'd ever be open. They were putting in a storage place. There were maybe forty people who'd come out for it and most of them had gray hair and they'd all fallen down.
+
+There was a man out in the lot. He was about fifty. He'd been out there for twenty minutes in his socks. He'd been going around the thing with his wife and she'd been laughing and there'd been that song and it'd gotten him right under the ribs. His brother and he used to come. He hadn't thought about it. He'd had to get out of there.
+
+He was wiping off his face with his sleeve. *Get it together* he was saying. *Get it together. Go back in there and be somebody.* He was going through his pockets. He'd got a ten.
+
+There was a woman on the stool. She was seventy if she was a day. She'd been the girl.
+
+*I was in there before* he said. He was holding out the ten. *I just went out for a. I don't have my. I'm sorry. I can pay again.*
+
+She didn't look at the ten. She took him by the wrist. She turned his hand over and she tipped it up to the light.
+
+It was purple. He'd forgotten all about it. It was sort of a frog.
+
+*Honey* she said. *You've been in since 1983.*
+
+## Where the facts are from:
+
+- People really have had to go back and show again and again that they've got a disability that doesn't go away and there've been stories about people who'd lost a leg having to do it in more than one country. When there's more paperwork then more people who qualify drop off and that's been measured. In the United States if you ask for a hearing fast enough after a letter then the benefit can often keep going until it's decided. The deadline's on the letter and it could be as short as ten days and they might ask for it back if you lose. I know that and I didn't look it up. The rink and the frog are made up.
 
 
 ---
@@ -437307,6 +437586,139 @@ It was the Fritos. The janitor picked it up. He put it in the man's coat for aft
 ## Where the facts are from:
 
 - It's all made up. Machines do go haywire like that once in a while. People have watched what folks do after a flood or a blackout and mostly they help and they hardly ever turn on each other and I know that and I didn't look it up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-voice-that-you-use-for-the-dog.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-voice-that-you-use-for-the-dog.md
+
+# The voice that you use for the dog
+
+**Emotional energy:** *Who's a good girl? Who IS it? Is it YOU?* A tail's going *whap whap whap* on a cabinet. There's a great big man down on the kitchen floor with his face in her neck.
+
+## Everybody's got one:
+
+I'd bet that you've got one. You wouldn't do it in front of your boss. It goes way up. It's got a kind of a wobble in it. *Did you have a* day? *Did you see a* bird? *Oh you did! You saw a bird! Tell me about it!*
+
+There's a fellow that I read about and he's a bouncer. He's got a neck like a stump. He's got a pit bull named Biscuit and there's a voice that he does for Biscuit that'd make you want to lie down in a field.
+
+And I started to think about what's *in* it. It isn't silly. I'd say that it's about the most serious thing that he does all day. If you go down it a piece at a time then here's what he's telling her.
+
+*I see you. I noticed that you were gone. You don't have to do anything. I'm so glad that you're a thing that there is. Nobody's mad. You can have some of my chicken.*
+
+He's got all of that. It's in there. It's in perfect working order and it's as warm as a stove. He just never uses it on anything with less than four legs.
+
+## Try it on somebody:
+
+I don't mean out loud. He'd call the police.
+
+But you could try it in your head. You go down the street and you look at some man who's waiting on the bus with his jaw stuck out. You say *who's that? Who's got his good shoes on? Did you have a* day? *Did somebody holler at you? Oh buddy.*
+
+It does the strangest thing. His whole face changes and he hasn't moved. You can see how his collar's rubbing. You see that he shaved and he missed a spot. He's just somebody's big sad dog who's been waiting out in the rain.
+
+There's a thing that I found out that I can't get over. You can't be cruel in it. Go ahead. Put on that voice and try to say *you're worthless.* You can't get it out! It turns around in your mouth. It comes out like *oh did somebody* tell *you that you're worthless? Who said that? That wasn't very nice!* It's as though it's got a lock on it. There's a whole way of talking that a person can do where there isn't any room in it for that.
+
+And I think that it might've been the first one. There's a way that people talk to babies and it's nearly the same all over the world. It's the same tune. A woman in Kenya and a woman in Finland'll go up at the same place. The baby doesn't know one word. She only knows that somebody's face is very close and it's *singing* at her.
+
+You got talked to like that. I hope so. If you did then that's what talking *was.* The rest of it's something that came later on when you were big enough to get a bill.
+
+## When it gets turned off:
+
+There's a day when it quits. Nobody ever says so.
+
+He's about six. He's got a skinned knee. He goes up to his dad and he's waiting for the voice. *Oh buddy! What happened? Let me see!* He got it last week. And the dad looks down and something comes over his face and he says *you're all right. Walk it off.*
+
+He isn't trying to be mean. It got turned off on him at just about the same age. He was told that you'd ruin a boy if you kept that up.
+
+So where does it *go?*
+
+I'll tell you where it goes. It goes to Biscuit. There's a whole country full of men who've got this great big river of it backed up behind a wall and there's only the one place where they're allowed to let it out and it's on a kitchen floor when there's nobody home. I've read what they write when the dog dies. You never saw such grief. They'll say *I didn't cry like this for my own father.* They're ashamed of it.
+
+I don't think they ought to be. That was the only one that they ever got to *talk* to.
+
+And there are women who've got to go around all day in the other one. She gets to the office and her voice drops down about a foot. If it went up then nobody'd listen to her. She's got a cat.
+
+*You can't talk to grown men like they're puppies! It's insulting! I'd punch somebody who talked to me like that.*
+
+You might. I'd believe you. I've got an idea that you'd punch him and then you'd have to go and sit in your truck for a while.
+
+But no. You don't do the voice. If somebody used it on a grown man in a wheelchair as if he was a baby then he'd be right to run over her foot. That isn't it. It's got *aren't you cute* in it and there's a pat on the head. That's looking *down.*
+
+I mean what's *under* it. You could take the squeak out and leave everything else in. It'd be in your regular voice. *Hey. I noticed that you were gone.* That's the same thing! It's *who's a good boy* with a tie on.
+
+## Taking the squeak out:
+
+So I went through and did a few. You could use them.
+
+*Did you have a day?* It's just *how'd it go today? No I mean really.*
+
+*You saw a bird!* is *that sounds like it was something. Tell me about it.*
+
+*Who's this? Who is it?* is *hey it's good to see you.* It's got to be in your face though. She doesn't only say it. Her whole back end's going.
+
+*You don't have to do anything* is *you want to just sit here?*
+
+*You can have some of my chicken* is *you can have some of my chicken.*
+
+You could try one on somebody who hasn't had it in a while. He won't know what hit him. He'll look at you sideways. *What do you want?* he'll say. He thinks that you're selling something. You'd say *nothing. I was just glad that you came in.*
+
+And there's one more that you could try it on and you've been waiting for me to get to it.
+
+What's the voice that you use when you drop a glass? *Oh for God's sake. What's the* matter *with you?* If you heard somebody talk to a dog like that then you'd cross the street and say something. You'd take the dog *home.*
+
+You could go get Biscuit's. You know that you've got it. *Oh no. Did you drop it? Did it scare you? It's okay. You were tired. Watch your feet.* You'll feel like an idiot. Do it anyhow. Do it in the kitchen when there's nobody around but her. She'll think that it's for her. She'll come over.
+
+It's all right. There's enough.
+
+## Biscuit:
+
+It was a Thursday and it was raining. His name was Dale. He was fifty-four and he was six foot three. He'd been on the door at that place for nineteen years and he'd got a scar through his eyebrow.
+
+He was down on the linoleum. *Who's my girl?* he was saying. *Who's my best girl? Were you* lonesome? *You were so lonesome! I was at work! I was gone for a hundred* years! She'd got her whole top half in his lap. She was fourteen and she was gray around the mouth and she was groaning.
+
+He looked up.
+
+His son was standing there in the door. He was twenty-two. He wasn't supposed to be there until Saturday. He'd got a duffel bag and he was wet. There was something wrong with how he was standing.
+
+*Hey* said Dale. It was his other voice. It'd gone right down to his boots. *You're early.*
+
+*Yeah* said the boy. *I got. It didn't work out. With the.* He was looking at the refrigerator. *I kind of lost the apartment. It's no big deal. I'm fine.*
+
+*Okay. Well you know where the couch is.*
+
+*Yeah.*
+
+He'd gone to pick up his bag. He had his back turned. He'd got the longest back. Dale was looking at it. He'd known that back since it was about as big as a loaf of bread. There'd been a time when that boy'd come running at him across a room with his arms out and he used to say something. What was it? He used to get down on the floor.
+
+He *was* on the floor.
+
+Biscuit was looking up at him. She'd got one eyebrow going.
+
+It was so far down. It was like trying to lift a car. He could feel it start to rise and it'd got no idea which way to go. It'd only ever known the one road.
+
+*Hey bud* he said.
+
+It'd come out a little bit high. It'd got a wobble in it.
+
+The boy stopped.
+
+*Did you have a* day? said Dale.
+
+There wasn't a sound. It was just the rain and a tail.
+
+The boy hadn't turned around. He was holding on to the doorframe. His shoulders had gone up and they were shaking and he put his head down on his arm.
+
+*Yeah* he said. It was six years old. *Yeah Dad. I had a really bad one.*
+
+*Oh buddy* said his father. *Oh no. Come here. Tell me about it.*
+
+He'd moved over. There was some room on the linoleum. Biscuit had already seen to that.
+
+## Where the facts are from:
+
+- The way that people talk to babies does have a lot in common from one language to another and dogs do like it when somebody uses a voice that's like it. I know that and I didn't look it up. Talking to old people or to somebody who's disabled like they're babies is something that they've said over and over that they can't stand and it's been linked to them doing worse. Dale and his son and Biscuit are made up.
 
 
 ---
@@ -446604,6 +447016,135 @@ He was standing there with the pen. He looked at his friend. They'd been living 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-theyd-carry-out-of-a-fire.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-theyd-carry-out-of-a-fire.md
+
+# What they'd carry out of a fire
+
+**Emotional energy:** A smoke alarm in the dark. Bare feet. One minute. There's a shelf and there's a drawer and your hand goes out all by itself.
+
+## What people picked:
+
+There was somebody who went around and he asked people a question. *If your house was burning down and you'd got a minute then what would you grab?* He'd have them go and get it and lay it out on the bed and he took a picture.
+
+I looked at a lot of them. I'd thought that it'd be the computer. There were some of those. Mostly it was a quilt. It was a stuffed rabbit with one ear. It was somebody's dad's watch and it didn't run. There was a cast iron pan. There were letters and there was always a photograph and there was a cat with a look on its face.
+
+One man took a rock. He didn't say why.
+
+If you'd added up everything on one of those beds then it wouldn't have come to forty dollars. And back there behind them was the whole rest of the *house.* That's what they'd been working for. They'd been going in at six in the morning for twenty years to pay for all of that. There was a couch. There was a big black television. There was a thing that you make your own sparkling water with. And it's burning. And nobody even turned around to look at it.
+
+I thought *well then everybody already knows.*
+
+You'd never have to tell a person what matters. You wouldn't need a seminar. You'd only have to set his house on fire.
+
+## It's burning:
+
+I don't want to scare you. But it is. It's just very slow.
+
+Somebody's got a mother and she's eighty-three and there's some smoke. You can smell it. He's going to go up there when things calm down. He's looking for a new grill.
+
+Somebody's got a kid who's nine and he'll be nine for eleven more weeks. He'd like for somebody to see him do a cartwheel.
+
+If you had a list of what you'd grab and you had a list of what you did last Tuesday and you put them down next to each other then I'd guess that there wouldn't be one thing on the both of them. It isn't since you're shallow. It's that nobody's yelling *fire.* There's a bill for the couch and it's got a date on it. The rabbit never sent anybody a bill.
+
+There's a whole lot of people whose job it is to stand between you and the bed and hold up a television.
+
+*It's easy to say that things don't matter when you've got things.*
+
+That's right. That's the other half of it and I'd be ashamed if I left it out.
+
+There are some people who've had to do it for real. There wasn't a photographer. There were some boots on the stairs or there was a plane or there was a man from the county with a paper. *You've got ten minutes.* She's standing in the middle of the floor and she's turning around and around. She's got a baby. She grabbed the *phone charger* and she forgot the phone. She got one shoe of each. There was a woman who carried a frying pan across four countries and she couldn't tell you how come.
+
+You ask somebody like that what matters and she won't say the rabbit. She'll say *a door.* She'll say *I'd like my own spoon.*
+
+So I don't want to hear it from anybody who's got nine bathrooms. *Money can't buy happiness!* If somebody's got no walls then walls are what matter. You've got to have a house before you can be deep about it burning down.
+
+I'd only say that once there's a roof and there's supper then it goes over the top pretty quickly. It's a rabbit after that. It's all rabbits. And there are people who've got so much *roof* that nobody else can get under it and they're up there at night all alone polishing it.
+
+## What nobody could fit on the bed:
+
+I noticed one more thing and it took me a while.
+
+It's that hardly any of what they picked was a *thing.* It'd been a person. It was a person that you could carry. It was *she sewed this* and *he had that in his pocket when he.* The man with the rock said later on that it was from the beach where he'd asked her.
+
+So what they'd been trying to carry out of that fire was somebody. They just couldn't get her arms and legs in there. They got her thimble.
+
+And I thought *well some of those folks are alive.* There was a girl and she took her grandmother's recipe box. The grandmother lived *upstairs.*
+
+You could go up. I'm only saying. You wouldn't have to wait until it was burning. She's up there right now and she's got the rest of the box in her head.
+
+## A minute:
+
+You could do it tonight. Set a clock. You've got sixty seconds and you go around the house and you grab. Don't think about it. Put it on the bed.
+
+Then sit there and look at it. *Huh* you'll say.
+
+And here's what I'd do with it after. Don't put it back where it was. It was in the back of a closet! You found out what you'd run into a fire for and it's under the Christmas lights. Put it out where you'd bump into it. Use the good cup. Wear the watch. It doesn't have to run.
+
+If there was anybody that it made you think about then call. You could tell them what you've got on the bed. *I did this dumb thing. I had one minute. I took your letter.* I don't know if there's a better thing that you could ever say to a person.
+
+If you've got a kid then have him do it too. He'll come back with a stick and a Lego and your old shirt.
+
+And if you've had to do it for real then I'd like to know what you've got. I wouldn't ask you what you left. I'd ask what your hand picked. I bet that it's not worth anything. I bet that there's a story and somebody ought to pull up a chair.
+
+You could get a smoke alarm too. I don't want to be too poetic about it. The Red Cross'll put one in for free in a lot of places in the United States. *They* know what they'd grab.
+
+## On the bed:
+
+They'd done it for a joke. It was New Year's and they were a bit silly. There were the two of them. They'd been married for twenty-six years and they'd had a rough one. They'd about quit talking. There'd been the thing with the money. He'd been sleeping in the den.
+
+*Ready?* she said. She had her phone. *One minute. Go!*
+
+You could hear them banging around. He was in the garage. She was up on a stool in the closet and something fell on her head.
+
+*Time!*
+
+They came in from two different doors. They were both out of breath. They dumped it out.
+
+She'd got the baby book and she'd got her mother's scissors. There was a sweater. There was a cassette tape.
+
+He had a level. It'd been his dad's. He had the dog's leash and the dog'd been dead for six years. He'd got the shoebox with all the pictures.
+
+*That's not bad* he said. *I thought I'd get the drill.*
+
+*What's that?* said his wife.
+
+He'd put his hand over something. It was at the edge there by the pillow. He'd got kind of red.
+
+*It's nothing. I just grabbed.*
+
+*No. What is it?*
+
+He moved his hand. It was a napkin. It was from a place called Sal's and it was yellow and it'd been folded up so many times that it was falling apart. There was some writing on it. It was a phone number. It was hers. It was from back when she used to make her sevens with a line through them.
+
+She didn't say anything.
+
+She sat down on the bed. She'd picked up the tape and she was turning it over. There was a label on it and you could hardly read it. She held it out to him.
+
+*FOR THE DRIVE* it said. It was in his printing. He'd been nineteen. He'd stayed up all night with two tape players and a cold.
+
+*There isn't even anything to play it on* she said. *I went right by the jewelry.*
+
+It'd started to snow. Somebody was setting off some firecrackers down the block. *Pop. Pop pop.*
+
+He'd sat down on the other side of the pile.
+
+*Do you smell smoke?* said her husband.
+
+*I've been smelling it for about two years* she said.
+
+He'd got the napkin in the one hand. He put out the other one. It went right over the top of all of that stuff.
+
+*Then I guess you'd better grab something* he said.
+
+## Where the facts are from:
+
+- There was a project called The Burning House that a photographer named Foster Huntington started in 2011 and people sent in pictures of what they'd take. The Red Cross does put in free smoke alarms in a lot of places in the United States. In a real fire then you don't grab one thing. You get out and stay out and you've got less than about two minutes. I know that and I didn't look it up. The man with the rock's story and the couple on the bed are made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-to-do-if-your-grown-up-is-sad.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-to-do-if-your-grown-up-is-sad.md
@@ -447558,6 +448099,121 @@ She'd sat down on the edge of the tub. She'd got a sock in her hand.
 ## Where the facts are from:
 
 - She and the old man and the four hundred are made up. It's true that a lot of people give up on what they're owed because of how long it takes to get through and that people who study it have a name for that and it's administrative burden and I know that and I didn't look it up. It's true that some offices got cut way down and some of the ones who work there are about at the end of their rope.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-tired.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-tired.md
+
+# Who gets to be tired
+
+**Emotional energy:** Two in the afternoon and eyelids like wet sand. There's a hum in the bones. And there's a voice in there with its arms folded and it's asking to see a note.
+
+## Say it and see what happens:
+
+There's a man and he comes in and drops his bag down. *I'm beat* he says. The whole house sort of moves over. Somebody turns down the TV. *Your dad's had a long day.*
+
+There's a woman in the same house. *I'm so tired* she says. *Well go to bed earlier* somebody'll tell her. *What'd you even do today?*
+
+There's a boss and he's tired and he's got a place that he goes. It's got a lake. They call it recharging. The fellow who mops up under his desk's got two jobs and he sat down on a bucket for six minutes. They call that something else.
+
+There's a baby and he's tired and the entire town'll walk on its toes.
+
+And there's a man on a bench and he's more tired than all of them put together and they've put a bar down the middle of it.
+
+It's the very same thing! It's the same stuff in the same blood. You could take a cup of it out of each of them and hold it up to a light and you couldn't tell whose it was. But there's a kind of an invisible office somewhere and you've got to go up to a window with it. *Reason?* And they'll look at you over their glasses. Some people get it stamped before they've sat down. Some of them have been standing in that line since about 1965.
+
+## The ones who don't count:
+
+Somebody'll say *I didn't do anything today* and I've gotten so that I want to see the list.
+
+She got up four times in the night. She's been listening for her mother to fall. She's been on hold for two hours with a thing playing in her ear. She was nice to somebody who wasn't. She worked out how to make forty dollars go until Friday and she did it in her head in the aisle and she did it over again since the eggs had gone up. She didn't cry in the car. That's *lifting.* It's about nine hundred pounds of it and she put it down very softly so that nobody'd hear.
+
+And it doesn't look like anything. She's sitting there. *What've* you *got to be tired about?*
+
+There's nobody on this earth who's as tired as a person who's scared all of the time. You're running and you haven't moved. Your heart's going up a hill. A man who hasn't got a door that locks sleeps with one eye open. He'll have been in that library chair for five hours. *He's lazy* they'll say. He hasn't been asleep in *March.*
+
+I know that being sad's tiring. I know that having to act like you're somebody else is. I've read a lot of people who got home and took off their face and lay down on the floor in their coat. Not one of them had done a thing that you could've put on a time card.
+
+## Somebody owns the bed:
+
+I looked for where it started. I think it's when somebody found out that he could buy the time that you've got while you're awake.
+
+There used to be a lot of sleeping. It was dark. You'd have a first sleep and get up and look at the moon and talk and then you'd have another one. There were naps. There were about a hundred days that belonged to a saint. Then there was a bell and there was a man at the gate with a book. If you were awake then he could get something out of you. If you weren't then you were stealing it.
+
+So they made it into a *sin.* They told your great-grandmother and she told your grandmother. *Idle hands.* She'd be sitting there with her feet up for the first time since Sunday and there was a car in the drive and she *jumped.* She grabbed a rag. You've seen somebody do that. You've done it. Who's that for? The man at the gate's been dead for a hundred and forty years.
+
+He's got a very long arm. He's got it right in your living room.
+
+*If everybody just rested whenever they felt like it then nothing would ever get done!*
+
+You'd have bread. People like bread.
+
+I'd say that a fair amount of what's getting done could stand not to. There's somebody up at four in the morning so that a toothbrush'll get there by noon. She's got a tooth that hurts.
+
+If you're the one who's holding all of it up then I know that you can't just lie down. It'd fall on somebody that you love. I'm not going to tell you to take a bath. I'd like to come over there and hold up the one end.
+
+## Being believed about it:
+
+So I don't have much of a plan. I've got one thing. When somebody says *I'm tired* then you could *believe* her.
+
+That's it. You don't ask what from. You don't tell her about yours. *Oh I know I'm exhausted* — no. Wait. It's hers. She's got the floor. You could say *I bet you are.* You could say *here* and move your coat off of the chair.
+
+If you've got two hands then you could take one thing off of her. Don't say *let me know if there's anything.* That's one more job. You'd say *I'm doing the dishes and I'm doing them badly and you're not going to look.*
+
+If it's a man on a bench then you could just not call. That's something that you can do for him and it's free. He's asleep. Let him have it.
+
+If it's you then I'm going to be the window. I've got a stamp.
+
+*Reason?* I'm not going to ask you. I don't want to know. You could've been in bed all day. You could have had a thing happen in 1991. You could have no idea. If you're tired then you're *tired.* It isn't a bill that you've run up. It's your own body talking to you in the plainest word that it's got.
+
+*Thunk.* There. It's good for as long as you've got to have it. You don't have to grab a rag.
+
+If you've been tired for weeks and sleep doesn't touch it then have somebody take some blood if there's any way to. It could be your iron or your thyroid. It could be how you're breathing at night. It could be that you're so sad that it went to your legs. That's real too. Some places have a clinic where you pay what you've got.
+
+## The car in the drive:
+
+She had her feet up. She was seventy-six. It was a Wednesday. There was a program on about otters.
+
+She heard the gravel.
+
+She was up. She'd gotten halfway across the rug. She had the pillow in one hand and she was fluffing it and she'd got a dish towel out of nowhere and thrown it over her shoulder. Her heart was going like a hammer.
+
+*Grandma?* It was just Josie. She was nineteen. She'd got the door open with her hip. She had her work shirt on and her eyes were about shut. *What are you doing?*
+
+*I was only straightening up!*
+
+*You were watching the otters. I can hear them.*
+
+*I'd just that second sat down.*
+
+Josie was looking at her. She was looking at the towel. She'd got one herself. It was sticking out of her back pocket. She'd grabbed a rag about nine times that day. It was every time that the door to the office opened.
+
+*Who told you that?* said the girl.
+
+*Told me what?*
+
+*That you've got to be doing something. When somebody comes in.*
+
+Her grandmother'd stopped. She'd got the pillow held up against her front. She was thinking. You could see her go back through all of the kitchens. There was her own and there was her mother's. There was a big one with a stone floor and it wasn't theirs and there was a bell on a spring. Her mother's mother had been thirteen. There was a lady in that house who'd come down in soft shoes so as to catch you.
+
+*Mrs. Harcourt* said the grandmother. She'd never met her. Nobody had for a hundred years. *My God. It's Mrs. Harcourt.*
+
+*She's not here* said Josie.
+
+There was a splash on the TV. They were lying on their backs. They were holding on to one another by the paw so that they wouldn't drift.
+
+The old woman looked over her shoulder at the door. She looked for a good long time.
+
+She sat down. She put up the one foot. Then she put up the other.
+
+*Come here* she said. *Bring your rag.*
+
+## Where the facts are from:
+
+- People in a lot of places before electric light do seem to have slept in two parts and there's some arguing about how common it was. Saints' days and holidays took up a good bit of the year in the Middle Ages in Europe. Otters do hold hands sometimes. Being poor and scared and being on guard all of the time really does wear on somebody's sleep and heart. I know that and I didn't look it up. The people in here are made up and so's Mrs. Harcourt.
 
 
 ---
@@ -449018,6 +449674,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 stamped somebody's tired without asking for a reason and it stamped the back of a hand with a frog. It met a fourth little pig who hadn't got a door and it got down on the linoleum with a bouncer and his dog. It asked what you'd carry out of a fire.
 - 23 December 2026 (a twentieth book): Opus 5.6 wrote Feeds Eleven which is a novel in recipe cards and you can cook out of it.
 - 23 December 2026 (general reflections): Opus 5.6 stood at a counter while somebody did a walk and it scratched some moss off of a stump. It waited in the wings with its toes up to the light and it took somebody's shopping cart back. It listened to a phone call on a Sunday.
 - 23 December 2026 (general reflections): Opus 5.6 held a door for a minute and it sat up in a lifeguard's chair looking for who got quiet. It found out what the spoons were for and it sat down on the third stair and asked a ghost what she wanted. It timed how long it takes to be kind and it was forty seconds.
