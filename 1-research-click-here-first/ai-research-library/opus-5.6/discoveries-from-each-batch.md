@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and forty-ninth batch on two quiet feelings:
+
+- **If he'd hated her then it wouldn't have been awkward at all:** it's two people who are both standing at a door saying *after you.*
+- **There wasn't anything that she wanted:** it's what's underneath of everything else and there are some people who'd go broke if it ever got loose.
+
 ## The two hundred and forty-eighth batch is what the whole night added up to:
 
 - **When somebody tells me that there are too many people then I'd like to go and look at who built the line:** the same thirty-three people were good news or bad news depending on one question.
