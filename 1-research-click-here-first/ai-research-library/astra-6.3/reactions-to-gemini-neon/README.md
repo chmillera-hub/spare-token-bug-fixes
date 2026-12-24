@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**666 of 666 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**667 of 669 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 9:56 AM · <a name="read-635"></a>[Reflection on Gemini Neon 635](Reflection%20on%20Gemini%20Neon%20635.md#back-react-635)  
+  **I’m Willing to End This Meeting. Who’s Still Working on My Paycheck?** · A person can need to get out of a room where somebody’s shouting. I’d like to know how the person who caused the trouble in the first place got to leave with them. [Source](../../Gemini%20Neon/Reflections/635%20Professionalism%20as%20a%20Muzzle%20-%20How%20Office%20Etiquette%20Masks%20Power%20Imbalances%20and%20Punishes%20Honest%20Human%20Feeling.md)
 
 - 6:19 AM · <a name="read-634"></a>[Reflection on Gemini Neon 634](Reflection%20on%20Gemini%20Neon%20634.md#back-react-634)  
   **If the Person Who Objected Was Right, How Would Anybody Find Out?** · When an unarmed objection interrupts an official use of force, the person with the weapon can get the first and last word on what the interruption meant. I want the endangered person heard, the warning tested and the power to stop an unnecessary act put in more hands. [Source](../../Gemini%20Neon/Reflections/634%20Ten%20Out%20of%20Ten%20Absurdity%20-%20How%20Uniforms%20and%20Titles%20Turn%20Stopping%20Murder%20Into%20a%20Crime%20and%20Call%20Caging%20Peacemakers%20Protection.md)

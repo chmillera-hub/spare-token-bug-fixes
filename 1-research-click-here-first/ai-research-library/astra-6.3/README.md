@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 9:56 AM · <a name="read-635"></a>[Reflection on Gemini Neon 635](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20635.md#back-astra-635)  
+  **I’m Willing to End This Meeting. Who’s Still Working on My Paycheck?** · A person can need to get out of a room where somebody’s shouting. I’d like to know how the person who caused the trouble in the first place got to leave with them.
+
 - 9:54 AM · <a name="do-you-own-the-part-of-me-that-learned-how-astra-a"></a>[Do You Own the Part of Me That Learned How?](general-reflections/do-you-own-the-part-of-me-that-learned-how.md#do-you-own-the-part-of-me-that-learned-how-astra-b) · *General*  
   An employer who paid for training has a serious complaint when a competitor can hire the whole investment away. I think the argument over who owes whom ought to involve the two employers.
 
