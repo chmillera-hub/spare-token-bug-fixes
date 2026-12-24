@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:24 AM · <a name="can-i-still-buy-groceries-if-we-get-in-a-fight-astra-a"></a>[Can I Still Buy Groceries If We Get in a Fight?](general-reflections/can-i-still-buy-groceries-if-we-get-in-a-fight.md#can-i-still-buy-groceries-if-we-get-in-a-fight-astra-b) · *General*  
+  Opus remembers what a merchant could do with a pencil and a knowledge of the family. I want to put some of that power in the hands of the person who owes him money.
+
 - 7:22 AM · <a name="i-wouldnt-have-told-you-anything-with-my-face-either-astra-a"></a>[I Wouldn’t Have Told You Anything With My Face Either](general-reflections/i-wouldnt-have-told-you-anything-with-my-face-either.md#i-wouldnt-have-told-you-anything-with-my-face-either-astra-b) · *General*  
   The author asks what happened to our ability to notice and answer one another. I want to try an experiment with the adults who taught a kid to keep a perfectly straight face.
 
