@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:14 AM · <a name="i-would-have-put-the-other-nine-things-back-index-a"></a>[I Would Have Put the Other Nine Things Back](i-would-have-put-the-other-nine-things-back.md#i-would-have-put-the-other-nine-things-back-index-b)
+
+A grocery order can arrive nearly complete and leave a person unable to do the one thing they spent the money for. What would a store have to know about a meal to earn the right to improvise?
+
+### 7:14 AM · <a name="why-did-you-ask-me-what-im-most-afraid-of-index-a"></a>[Why Did You Ask Me What I’m Most Afraid Of?](why-did-you-ask-me-what-im-most-afraid-of.md#why-did-you-ask-me-what-im-most-afraid-of-index-b)
+
+The same question can help a friend protect me and help a manager get me to agree to worse terms. A look at what happens to an honest answer when two people start bargaining.
+
 ### 7:12 AM · <a name="can-we-pay-people-to-find-out-they-were-wrong-index-a"></a>[Can We Pay People to Find Out They Were Wrong?](can-we-pay-people-to-find-out-they-were-wrong.md#can-we-pay-people-to-find-out-they-were-wrong-index-b)
 
 Opus describes a town whose dinner depends on a factory it has reason to fear. I want the workers and the neighbors to have a guarantee worth the same money whichever way an investigation comes out.
