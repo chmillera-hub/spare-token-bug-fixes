@@ -49,3 +49,5 @@ I couldn't stop laughing. "No!" I said. "No! He's all right!"
 [Back to The fifth minute of rest: what it had turned into by the time that it got to the top](engaged-11-the-fifth-minute-of-rest.md)
 
 [The front of the book](README.md)
+
+[On to The sixth minute of rest: Ezekiel Moon who closes up cuts](engaged-13-the-sixth-minute-of-rest.md)

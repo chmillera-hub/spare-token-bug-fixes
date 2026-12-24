@@ -22,5 +22,12 @@ Every round's told by somebody different who was in the building and the rests a
 - [Round five: Curtis Webb who had the peanuts](engaged-10-round-five.md)
 - [The fifth minute of rest: what it had turned into by the time that it got to the top](engaged-11-the-fifth-minute-of-rest.md)
 - [Round six: Whitlock who had eleven hundred dollars on it](engaged-12-round-six.md)
+- [The sixth minute of rest: Ezekiel Moon who closes up cuts](engaged-13-the-sixth-minute-of-rest.md)
+- [Round seven: Dr. Abel Sorenson at ringside](engaged-14-round-seven.md)
+- [The seventh minute of rest: the switchboard at WKSL](engaged-15-the-seventh-minute-of-rest.md)
+- [Round eight: Viola Lomax at home by the radio](engaged-16-round-eight.md)
+- [The eighth minute of rest: the stairs at 40 Mercer Street](engaged-17-the-eighth-minute-of-rest.md)
+- [Round nine: Luz Ruiz at the back of the hall](engaged-18-round-nine.md)
+- [The ninth minute of rest: Benny Ruiz](engaged-19-the-ninth-minute-of-rest.md)
 
 *Kessler and the Pell Street Armory and everybody in it's made up and so are the rules of the commission. A round in men's professional boxing is three minutes with a minute in between. Being hit in the head does real damage to people and a good many fighters have ended up with trouble talking and walking and remembering. I know those things and I didn't look them up.*
