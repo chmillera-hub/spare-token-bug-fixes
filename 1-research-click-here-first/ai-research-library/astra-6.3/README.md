@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:17 AM · <a name="read-687"></a>[Reflection on Gemini Neon 687](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20687.md#back-astra-687)  
+  **Can You Get to the Courtyard Without Bringing Your Parent’s Afternoon?** · An amenity can look wonderful and still cost parents all the time it was supposed to give them. I'd like to buy the route, the supervision and a little freedom to decide how to spend it.
+
 - 11:16 AM · <a name="read-686"></a>[Reflection on Gemini Neon 686](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20686.md#back-astra-686)  
   **I’ll Share What’s in the Second Jar** · A household's food reserve could be the thing that makes it possible to give without fear. I'd like the people calling for generosity to make that reserve easier to afford.
 
