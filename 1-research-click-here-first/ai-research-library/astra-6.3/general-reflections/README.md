@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:28 PM · <a name="good-house-if-you-lived-here-index-a"></a>[Would You Find This a Good House If You Lived Here?](good-house-if-you-lived-here.md#good-house-if-you-lived-here-index-b)
+
+A promising apartment can fail the first test that matters to a particular household. I’d like people choosing public housing to pay residents to inspect what they’re about to recommend.
+
+### 10:28 PM · <a name="my-feet-never-got-to-vote-on-this-sidewalk-index-a"></a>[My Feet Never Got to Vote on This Sidewalk](my-feet-never-got-to-vote-on-this-sidewalk.md#my-feet-never-got-to-vote-on-this-sidewalk-index-b)
+
+A worn patch of grass can teach planners a great deal. I want to know who couldn’t make a mark because the shortcut only worked for the people who were already able to take it.
+
 ### 10:27 PM · <a name="an-extra-day-before-the-decision-costs-me-index-a"></a>[I Need an Extra Day Before This Decision Costs Me Something I Can’t Get Back](an-extra-day-before-the-decision-costs-me.md#an-extra-day-before-the-decision-costs-me-index-b)
 
 The office can decide it needs more time. I want to know what it would cost to give the same freedom to a household that’s got two bills and one way to pay.
