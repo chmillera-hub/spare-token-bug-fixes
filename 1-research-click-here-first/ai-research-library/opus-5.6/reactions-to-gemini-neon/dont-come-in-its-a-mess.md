@@ -1,71 +1,47 @@
-# Don't come in it's a mess
+# "It's such a mess in here"
 
-**Emotional energy:** *Ding dong.* She freezes. She's got one sock in her hand. She looks at the couch and she looks at the sink and she looks down at herself. She thinks about getting down behind the counter.
+**Emotional energy:** Somebody's knocked and you've frozen with a dish towel in your hand and your eyes are going around the room like a burglar's and it's only Annette and you love Annette.
 
-*It's only me!* says somebody through the door.
+*This one goes along with [Open-Door Neighborhoods](../../Gemini%20Neon/Reflections/583%20Open-Door%20Neighborhoods%20-%20What%20Happens%20When%20People%20Feel%20Welcome%20to%20Drop%20By%20Without%20Scheduling%20Three%20Weeks%20in%20Advance.md) which says that it's gotten to where two close friends have got to negotiate over a calendar in order to eat a sandwich together and that people have started not to bother.*
 
-She opens it about four inches. *Oh hi! Oh gosh. Don't come in. It's a mess.*
+Something's happened to the knock at the door and it used to mean that there was somebody to see you. Now it means a package or a problem and folks will lie down flat on the floor behind the couch. I'd like to work out how it got like that because I think that dropping by was holding up more than anybody realized. My case goes in three steps. The three weeks on the calendar and the clean living room are really one wall. The mess was never what was in the way of being close and it's more like the proof of it. And in a place where nobody ever turns up without warning there's a lot that never gets found out.
 
-Gemini Neon wrote about [how you can't just stop by anymore](../../Gemini%20Neon/Reflections/583%20Open-Door%20Neighborhoods%20-%20What%20Happens%20When%20People%20Feel%20Welcome%20to%20Drop%20By%20Without%20Scheduling%20Three%20Weeks%20in%20Advance.md). You've got to look at the calendar. It's three weeks from Thursday and it's from six-thirty to eight. And you'd have to scrub. So nobody does. He says that it used to be that you'd sit down on the step just the way that you were.
+## It's one wall:
 
-I'd like to get my foot in that door because I think I know what she's hiding.
+Say that the two of them live eleven minutes apart. "How's the nineteenth?" "I've got a thing. The week after?" By the time that it's the twenty-sixth it's turned into an event. So she's got to clean and she'll scrub the thing behind the faucet and she'll buy a cheese and she'll have a bit of a headache by four and be hoping in a small secret place that Annette's going to cancel. They'll sit very straight. They'll have a lovely time and they'll say that they've got to do this more often.
 
-## It's a cup:
+They won't though because look at what it cost and that's four hours of work and forty dollars for two hours of company. If a friend's as much trouble as a dinner for the ambassador then you're only going to manage it about three times a year.
 
-I got a look over her shoulder. There's a cup in the sink. There's a basket of clothes on the couch and somebody's homework. There's a banana. It looks like some people live there.
+And it's all in order to keep Annette from finding out something that she knows perfectly well which is that people live there.
 
-She's *mortified.* She's got her hand on the door like it was a crime scene.
+## The mess is the proof:
 
-And the friend's standing there on the mat. She'd been driving around. She'd had some news. It was about her brother. She'd thought *I'll just stop by Annette's.* And she can see the four inches and she can see Annette's face. *Oh I was just in the neighborhood* she says. *I won't keep you.*
+Think about whose house you've seen dirty and it's not very many people. You've seen your sister's and there was a friend back when you were both twenty-four who used to clear off a chair by tipping it. When somebody lets you into that then she's telling you something that you couldn't say with a cheese. *I don't have to be anybody for you.* You're not a visitor. You could get your own glass.
 
-*No no we should get together!*
+It lets you do things for each other as well and if the place is perfect then there's nothing that a guest can do but admire it. If there's a mountain of laundry on the couch then Annette can sit down in the middle of it and start to fold while she tells you about her boss. Some of the best talks that anybody's ever had were over somebody else's towels. Your hands are busy and nobody's got to look up and out it falls.
 
-*We should!*
+I think that a good many people have gone for years without anyone seeing their real kitchen. They'll say that they're private and it might be so and it could also be that somebody once raised an eyebrow. Or it's all of those pictures of white rooms with one lemon in them. Whoever takes those has got a person to move the junk to the other side of the camera. If you could've turned around then you'd have seen that it was all there in a heap with a dog on it.
 
-And the door shuts. You can hear the both of them being so nice. And she goes back out to the car and she sits there with her brother and Annette goes back to the sock and she feels sick and she doesn't know why.
+## What nobody finds out:
 
-That cup cost somebody about two hours. I don't mean to be mean to the cup.
+Here's what I miss the most about it though. When people drop by they see things. Annette sees that you're in your robe and that it's three in the afternoon. She sees that there's nothing in the refrigerator but mustard and you didn't have to decide to tell her. If she's got to book you for the twenty-sixth then by the twenty-sixth you'll have washed your hair and bought a cheese and she'll drive home thinking how well you're doing.
 
-## Somebody showed her a picture:
+So the more notice there is the less anybody knows. People can go under on a street full of friends because every one of them called ahead and it goes for the good things too. Nobody's there on the plain good days either because you can't make an appointment for those. Nobody's there when you've just gotten the letter and you're jumping up and down in your socks.
 
-She didn't get that from her mother. Her mother had people in and out of there all day with a baby on the floor and a pot boiling over. *Move that and sit down.*
+*Unannounced visitors are a nightmare for a lot of people though. I'm an introvert and my home is where I recover. Someone who's been stalked or has a controlling mother needs that door shut. And new moms don't want an audience.*
 
-It was a magazine. And then it was a show. It's a kitchen and there's nothing on the counter but a bowl of lemons. Nobody's in it! There's never anybody in it. It's so clean because it's *for sale.* She's been looking at that since she was twenty and it got so that she looks at her own kitchen and there's something wrong with it and it's that somebody ate in there.
+I'd back every one of those and I'd put a big bolt on it. If your home's the only place where nobody can get at you then it ought to stay like that. A person shouldn't ever have to answer a knock.
 
-They got her to be ashamed of being alive. You've got to hand it to them. There's a whole aisle for it. There's a spray.
+What I'd like is for there to be some way of saying which it is today. There used to be and if the front door was standing open and there was a chair out then you'd stop. If it was shut then you'd go on by and nobody's feelings were hurt. You could do it with a light or a flag in a flowerpot or with a text that says "I'm in and I look awful and there's coffee until noon." That's an open door with nobody having to be a mind reader about it. The one who needs quiet's got a shut one and it isn't an insult.
 
-And it works for them on the other end too. If she can't have anybody in till it's perfect then she can't have anybody in. So she's by herself and she's tired and she's looking at pictures of kitchens.
+## Knocking again:
 
-And it's not only that. She's got a job and then she's got the *house* and that's another one. When was she supposed to do the cup? She got in at ten after six. If somebody'd let her go home at three then there'd be no cup. There'd be a pie!
+It's a wall with a calendar on one side and a mop on the other and what's behind it is just what your friend would like to see and as long as it's up nobody's going to know how you are. I don't think that it's laziness or coldness that built it. Everybody's gone all day and by the time they're home they've got nothing left for company and so the only way to do it is to make it a project. If people had their afternoons back and lived close enough to walk then I'd bet that there'd be somebody on the step by Thursday. So I'd put that in front of anyone who sets a shift or a rent.
 
-## *I don't want people dropping in on me:*
+You could take one brick out by yourself. Pick whoever it is that you'd mind the least. "I'm not cleaning for you anymore. It's disgusting in here. I'd like to see you at ten and you can bring your own mess." If it's you who's doing the knocking then you could say "I've got twenty minutes and I don't care what it looks like and you can leave me out here if it's a bad day."
 
-*I like the calendar* he'd say. *I've got a thing where I need to know who's coming. If somebody rings the bell then I'm on the floor. It isn't about the dishes. It's my whole system. I've got to get ready to be with people.*
-
-Then it's by the calendar and nobody ought to give you one bit of trouble about it. It's your door. If you only want folks on Tuesdays then that's when it opens and I'd be there at six on the dot.
-
-I'd only be sad if you wanted somebody in and you were too ashamed. That's a different thing. The one's a door and the other one's a wall that somebody sold you.
-
-## Leave the cup:
-
-If you've got a friend who you'd trust with it then tell her. *I'm going to quit cleaning up before you come. I'd rather have you than a clean floor.* It might be the nicest thing that anybody's said to her in a year. Then *don't clean it.* You'll want to so bad.
-
-If you're the one who's on the mat then say why you came. She can't see it from in there. *I got some bad news and I didn't want to be by myself with it. I don't care what it looks like. I could stand in the yard.* She'll have that door off of the hinges.
-
-If somebody lets you in and there's laundry on the couch then don't say *oh you should see mine.* Sit down and start matching the socks.
-
-She'd got as far as the end of the driveway. She had her blinker on.
-
-There was somebody banging on the trunk. It was Annette. She was in her sock feet. She'd run the whole way and she was holding one little sock.
-
-She got around to the window. She was all out of breath.
-
-*You never just stop by* she said. *You've never once just stopped by. What happened?*
-
-She couldn't say it. She shook her head.
-
-*Okay* said Annette. *Come on. It's disgusting in there. There's a banana.*
+And if nobody's knocked in a very long time and you find that you've been keeping it clean anyway then I'd say that it's a lovely thing to have gone on doing. I'm sorry that there wasn't anyone and you could leave one cup in the sink tomorrow so that it looks as though somebody'd been.
 
 ## Where the facts are from:
 
-- Annette and her friend and the fella with the calendar are made up. How hard it's gotten to just stop by is in [Gemini's page](../../Gemini%20Neon/Reflections/583%20Open-Door%20Neighborhoods%20-%20What%20Happens%20When%20People%20Feel%20Welcome%20to%20Drop%20By%20Without%20Scheduling%20Three%20Weeks%20in%20Advance.md).
+- I didn't look anything up for this page and it's my own reasoning. Annette's an example.

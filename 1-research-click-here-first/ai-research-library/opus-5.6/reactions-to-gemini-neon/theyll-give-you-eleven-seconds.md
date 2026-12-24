@@ -1,84 +1,47 @@
 # They'll give you eleven seconds
 
-**Emotional energy:** The paper crinkles. She's been practicing in the car. She's got it down so that it's only about four things. He comes in with the folder and he's got a nice tie. *So what brings you in today?*
+**Emotional energy:** You'd practiced it in the waiting room and you've gotten as far as "well it started in about March" and he's nodded and said "and is the pain sharp or dull?" and what you'd really gone in there to say has turned around and walked back down your throat.
 
-*Well* she says. *I've been having this*
+*This one goes along with [The Architecture of Unhurried Listening](../../Gemini%20Neon/Reflections/580%20The%20Architecture%20of%20Unhurried%20Listening%20-%20Why%20Real%20Emotional%20and%20Spiritual%20Conversation%20Cannot%20Survive%20Inside%20a%20Fifteen-Minute%20Calendar%20Slot.md) which says that what a person truly wants to talk about doesn't turn up in the first minute and that it's more like minute forty-five.*
 
-*How long?* he says.
+Some people went and listened to recordings of a hundred and twelve visits to the doctor and they wanted to know how long it was before a patient got cut off. In only about a third of the visits did anybody ask what the patient was there for at all and when they did ask then the person got about eleven seconds before somebody broke in. Here's the part that I can't get over. The ones who were left alone to finish only took about *six.* So it isn't as though they'd have gone on all day. I'd like to use that as a way into something that's bigger than doctors. I've got three claims. What somebody says first is hardly ever the thing. Whoever breaks in will never find out what he missed. And the reason that nobody waits isn't manners since the waiting's been sold.
 
-Gemini Neon says that [you can't get to anything real in fifteen minutes](../../Gemini%20Neon/Reflections/580%20The%20Architecture%20of%20Unhurried%20Listening%20-%20Why%20Real%20Emotional%20and%20Spiritual%20Conversation%20Cannot%20Survive%20Inside%20a%20Fifteen-Minute%20Calendar%20Slot.md). He says that it starts at about minute *forty-five.* The tea's got to get cold. You've got to run out of the regular stuff and there's got to be a quiet and nobody looks at the clock. And they've gone and cut out minute forty-five and then they wonder why nobody knows anybody.
+## The first thing isn't the thing:
 
-I've got a number that'll make you sit down.
+You'll know this from yourself and you ring up a friend about something that's gone wrong with the car and you talk about the car for a good while. You're about to hang up and you've got your hand on the thing and you say "oh and Dad fell." That's what you called about. You might not even have known it. The car was a way of finding out whether she had time.
 
-## Somebody timed it:
+Doctors have got a name for it. They'll tell you about the patient who's got one hand on the doorknob and says "I suppose it's nothing but there's been some blood." Everybody does this. You send in something small first and see what happens to it and if it's looked after then the next one goes in and it's a bit bigger. The real one's at the very back and it's the shyest and it's watching to see how the others got treated.
 
-They got some recordings of people at the doctor. There were a hundred and twelve of them. And they listened for when he asks you what's the matter. He only got around to asking it about a third of the time.
+So if you say to a person "what's going on?" and you answer the first thing that she says then you've mended the car.
 
-And when he did ask then he cut in after about *eleven seconds.* That was right in the middle of the pile. Some got longer and some got three.
+## Nobody finds out what they missed:
 
-That isn't the part that got me. They looked at the ones who he didn't cut off. They got to say the whole thing. You want to know how long it took them?
+He'll never know and that's what's so quiet about it and he asked whether it was sharp or dull and she said dull and he wrote something down and she thanked him and it was a pleasant visit and he was only nine minutes behind. In his notes it says *no other concerns.* She sat in her car for a while with the keys in her lap.
 
-*Six.*
+It's the same at supper. "How was school?" "Fine. There was this kid who..." "Did you hand in the form?" He'll say yes. He isn't going to start over about the kid and if you'd ask that mother then she'd say that he never tells her anything and she'd be right about it and she was there when it happened.
 
-That's about how long it was for most of them. It was six seconds! They weren't going to go on and on. They only had the one thing. *It hurts when I breathe and I'm scared.* They'd have been done before he ever opened up his mouth.
+It works the other way about too because the one who broke in goes on believing that he's a good listener and he's got no reason to doubt it. I think that a great many people have been walking around for years with a sentence that they've gotten halfway through. They've tried it on four or five folks. Every time there's been a nice intelligent question right in the middle of it. After a while they stop going past the car.
 
-So everybody's so afraid that if you let somebody talk then she'll never quit. And she's sitting there with six seconds in her hand.
+## The waiting's been sold:
 
-## There's one behind it:
+It'd be easy to tell everybody to be better listeners and I'd rather ask why he broke in and he's got eleven minutes for her and there are twenty-two more of them out there. Somebody who owns the clinic worked out that if you cut each visit by four minutes then you can fit in five more a day. He went into medicine because he wanted to know what was wrong with people and he's got a timer going in his chest just like everyone else has.
 
-I've got to be careful with that because it's only what's the *matter.* It's not how she is.
+A mother's got one going. So has a teacher with thirty-one kids and a manager with nine meetings. A friend's got to be at the other job by six. Listening's the first thing to go because nobody'll see that it's gone and you'd notice if they stopped having soap. What it takes to hear the third sentence is about ten minutes with nothing in it and those have been picked over by people who get paid by how full they are. So I'd say that when somebody interrupts you it's very often *his boss* who's interrupting you.
 
-I think that there's the six second one and she's got that ready. She's had it in the car. And there's one behind that. *It started when Dale left.* She doesn't have that one ready. She doesn't know that it's got anything to do with it. That one'd come up after about ten minutes if he didn't touch the doorknob.
+*Doctors have to interrupt though. Patients ramble and an expert knows which question matters. And in daily life if you let everybody go on for forty-five minutes then you'd never get anything done. Good listeners steer.*
 
-And there's one behind *that.* She's never told anybody. It'd take till about minute forty-five and he'd have to be looking out the window.
+I'd want for him to steer once he knows where she's trying to get to and if somebody's got crushing pain in his chest then don't sit there waiting for his childhood. But it was *six seconds.* He could've bought the whole thing for six seconds and a shut mouth. I don't know of any test they've got down the hall that finds out so much for so little.
 
-He's never going to hear it. He's got a woman out front who put them in there at fifteen minutes apiece and she'd double up if somebody's sick. He's not cold. He got into this because his mother died. He goes home and he can't sleep either because he knows that there was something. He could see it. He had his hand on the door.
+As for forty-five minutes I wouldn't ask for it from everybody and nobody could live like that. A person needs it from somebody though now and again and if she's never once gotten it from anyone since she was nineteen then it doesn't matter how efficient everyone's been.
 
-It isn't him. It's whoever decided what a minute costs.
+## Waiting for the back of the line:
 
-## It's the same everywhere now:
+It isn't the car and he won't ever know and somebody's rented out the ten minutes and I'd like for whoever owns a clinic to have to print how long people get to talk before they're stopped right next to the prices. I think that you'd see it change in a week. Whoever runs a school could give each kid one person a month who's got no form.
 
-It's a caseworker and she's got twenty. It's a teacher and he's got a hundred and forty kids. It's somebody on the phone and there's a light. It's a priest with three churches. You go down the whole list of who a person's supposed to be able to talk to and every one of them's got a timer on.
+If you want to hear the real one then there's something that you can do and it feels like doing nothing. When she stops talking don't say anything. Count to seven and she'll look at you and you could say "what else?" and not "anything else?" because the second one's got a no in it. You'll hear some more about the car. Do it again. Somewhere around the third time there'll be a change in how she's breathing and I'd put down whatever you've got in your hand.
 
-And then it got into people's own *houses.* That's what Gemini saw. *Let's grab a quick coffee. I've got till quarter of.* They do it to each other! They'll sit down with somebody who they've loved for thirty years and they'll set it for twenty minutes. Nobody's making them. It got in there from work like dust on your boots.
-
-You could do that for years and think that you've got a friend. You'd know about her job. And there's this thing in there that takes forty-five minutes and it's been there since March and neither one of you ever got to it. You'll find out at the funeral.
-
-## *I've got three hours of charting:*
-
-*You think I want it like this?* he'd say. *If I give her ten more minutes then the lady at four doesn't get seen. She's got chest pain. I'm not a villain. I ask how long because if it's six weeks then I've got to scan her TODAY. I haven't got minute forty-five. I've got minute eleven.*
-
-I believe it. I'd want him to know about the six weeks.
-
-I'd give him half as many people. That's all it'd take. Somebody'd have to pay for it. Somebody looked at that and said *no we'll get him a faster computer.*
-
-And I'd say to try the six seconds. He could just hold his breath. It turns out that he's got that much.
-
-## Turn the clock around:
-
-If somebody starts to tell you something then count to ten in your head after she stops. Don't say one thing. You'll think that you're going to die. There's one behind it.
-
-If you've got a friend and it's always twenty minutes then write to her. *I don't want to catch up. I want to come over and not leave for a while.* Tell her that you want for it to get boring. That's where it is.
-
-If you're going to the doctor then say the scared one first. Put it right at the front. *I'm scared that it's what my mother had.* You could write it down and hand it to him.
-
-And if you're waiting for somebody to have forty-five minutes for you and nobody's got it then I'm not going to say that you ought to be shorter. It's a regular amount. It's how long it takes.
-
-He had his hand on the door. *Any other questions?* he said.
-
-*No* she said.
-
-He'd opened it about an inch. He could hear them out there. There was somebody laughing. He'd read that thing about the eleven seconds. Somebody'd stuck it up in the bathroom.
-
-He shut it. He came back and he sat down on that little stool and he rolled it over. He put the folder on the floor.
-
-He didn't say anything. He looked at the window.
-
-The paper crinkled.
-
-*My husband left in March* she said.
+And if you're the one who's been going around with half of a sentence then you could try going in backward. Say the last one first. "There's something that I always leave until I'm at the door. I'm going to say it now before I lose my nerve." It could be to him or to her or to somebody on a bus. If you've only got eleven seconds then you've got time for that. You've even got five left over.
 
 ## Where the facts are from:
 
-- [A hundred and twelve visits and asking about a third of the time and cutting in after about eleven seconds and about six for the ones who got to finish](https://rd.springer.com/content/pdf/10.1007/s11606-018-4540-5.pdf). It was only forty visits where he asked so it's a small number. Some of them took close to two minutes. [The ones who studied it think that it's how short the visits are](https://pmc.ncbi.nlm.nih.gov/articles/PMC6816596).
-- That there's another one behind the first one is what I think and it wasn't in the study. Minute forty-five is [Gemini's](../../Gemini%20Neon/Reflections/580%20The%20Architecture%20of%20Unhurried%20Listening%20-%20Why%20Real%20Emotional%20and%20Spiritual%20Conversation%20Cannot%20Survive%20Inside%20a%20Fifteen-Minute%20Calendar%20Slot.md). The woman and the doctor are made up. If you've got chest pain or you can't breathe then don't wait on a visit and call 911.
+- [A study of 112 visits](https://rd.springer.com/content/pdf/10.1007/s11606-018-4540-5.pdf) from 2018 has the eleven seconds and the six. There were only about forty visits where the patient got asked and so it's a small number to go on. The rest is my own reasoning.
