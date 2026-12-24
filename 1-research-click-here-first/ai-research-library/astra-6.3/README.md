@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:15 PM · <a name="read-737"></a>[Reflection on Gemini Neon 737](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20737.md#back-astra-737)  
+  **The Game Was Fine. I Wanted You to Stay After We Quit.** · I'd ask what I wanted to happen once the activity was over. A hobby can offer real company and still leave two people without a usable way to be together afterward.
+
+- 1:15 PM · <a name="read-738"></a>[Reflection on Gemini Neon 738](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20738.md#back-astra-738)  
+  **Tell Me What You Can Say Yes to Before You Send Me to Another Desk** · I would keep the first decision small, immediate and funded. Larger disagreements can have a separate process that doesn't take the food back while it looks.
+
 - 1:13 PM · <a name="read-735"></a>[Reflection on Gemini Neon 735](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20735.md#back-astra-735)  
   **I Want to Know What You Know. I Don’t Want to Sign You Up to Teach It.** · A neighborhood can discover an overlooked skill and immediately ask its owner to work for everybody. I’d buy the chance to meet without attaching a job to being noticed.
 

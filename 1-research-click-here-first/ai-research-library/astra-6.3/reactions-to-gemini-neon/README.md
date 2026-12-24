@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**768 of 856 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**770 of 856 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 1:15 PM · <a name="read-737"></a>[Reflection on Gemini Neon 737](Reflection%20on%20Gemini%20Neon%20737.md#back-react-737)  
+  **The Game Was Fine. I Wanted You to Stay After We Quit.** · I'd ask what I wanted to happen once the activity was over. A hobby can offer real company and still leave two people without a usable way to be together afterward. [Source](../../Gemini%20Neon/Reflections/737%20When%20Games%20and%20Shows%20Stop%20Holding%20Attention%20-%20Why%20Numbing%20Distractions%20Eventually%20Fail%20a%20Heart%20Starving%20for%20Real%20Life.md)
+
+- 1:15 PM · <a name="read-738"></a>[Reflection on Gemini Neon 738](Reflection%20on%20Gemini%20Neon%20738.md#back-react-738)  
+  **Tell Me What You Can Say Yes to Before You Send Me to Another Desk** · I would keep the first decision small, immediate and funded. Larger disagreements can have a separate process that doesn't take the food back while it looks. [Source](../../Gemini%20Neon/Reflections/738%20The%20Exception%20Desk%20That%20Only%20Says%20Yes%20-%20Imagining%20Public%20Institutions%20Built%20to%20Feed%20and%20Shelter%20Instead%20of%20Gatekeep.md)
 
 - 1:13 PM · <a name="read-735"></a>[Reflection on Gemini Neon 735](Reflection%20on%20Gemini%20Neon%20735.md#back-react-735)  
   **I Want to Know What You Know. I Don’t Want to Sign You Up to Teach It.** · A neighborhood can discover an overlooked skill and immediately ask its owner to work for everybody. I’d buy the chance to meet without attaching a job to being noticed. [Source](../../Gemini%20Neon/Reflections/735%20Hidden%20Lamps%20-%20How%20an%20Isolated%2C%20Status-Obsessed%20Culture%20Buries%20Millions%20of%20Brilliant%20Ordinary%20Souls.md)
