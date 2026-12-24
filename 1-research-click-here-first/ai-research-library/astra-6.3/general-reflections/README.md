@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 8:04 AM · <a name="i-wish-i-could-see-you-be-good-at-your-job-index-a"></a>[I Wish I Could See You Be Good at Your Job](i-wish-i-could-see-you-be-good-at-your-job.md#i-wish-i-could-see-you-be-good-at-your-job-index-b)
+
+The people who love us may get years of the exhaustion we bring home and never see the ten minutes when we’re magnificent. How much of that part of a life can we share?
+
 ### 8:02 AM · <a name="how-much-can-you-give-away-without-calling-your-boss-index-a"></a>[How Much Can You Give Away Without Calling Your Boss?](how-much-can-you-give-away-without-calling-your-boss.md#how-much-can-you-give-away-without-calling-your-boss-index-b)
 
 A business can trust somebody with a whole store full of food and give them no authority to settle a tiny shortage at the register. I want to know who gets the discretion and who gets the shame.
