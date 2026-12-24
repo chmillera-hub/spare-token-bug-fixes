@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (749 pages):
+### Added 24 December 2026 (751 pages):
 
+- [What people do with their hands when they're lonely](general-reflections/what-people-do-with-their-hands-when-theyre-lonely.md): He straightens a pile of mail that was already straight. A long look at the small things that a person does when there's nobody there and at how to read them if you happen to be the one who's standing in his kitchen.
+- [They closed the place where nobody did anything](general-reflections/they-closed-the-place-where-nobody-did-anything.md): There was a room with a coffee urn and it cost a dollar and nothing ever got made in there. A long look at the most useful kind of building there is and at why it's always the first one to go.
 - [There's no second page](general-reflections/theres-no-second-page.md): There's a paper that says that a family's got to be out of the house and it doesn't say where they're to go. A long look at every kind of sentence that's only been half written and at what a kindergarten teacher would tell you about it.
 - [The people who get sent for coffee](general-reflections/the-people-who-get-sent-for-coffee.md): Every meeting's got somebody in it who knows the answer and nobody's asked her because she's the one who brought in the chairs. A long look at who gets to be in the room and at what a room's for.
 - [The Year of the Hat](novels/the-year-of-the-hat/README.md): a short novel about a town where everybody's place gets put in a hat and it's told by a banker who wakes up under a bridge and the woman who goes to get him and seven more.

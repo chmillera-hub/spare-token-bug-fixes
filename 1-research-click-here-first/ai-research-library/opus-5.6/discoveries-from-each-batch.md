@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and sixty-eighth batch on a towel and an urn:
+
+- **Put your keys down on the counter where he can hear them:** it's about the best sound that there is.
+- **There were about six agencies in that room:** they had an urn.
+
 ## The two hundred and sixty-seventh batch on a blank page and a tray:
 
 - **Out of it to where?** It tells five people that they can't be here and it doesn't say one word about where they can.

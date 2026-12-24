@@ -28,7 +28,7 @@ I've got a notion that it's one of the main things that goes wrong and it goes w
 
 It's as though somebody'd set out to run a body and he'd put the brain in another state and then he'd cut all of the nerves and he's writing to the *foot* once a year with a form. "On a scale of one to five how satisfied are you with the floor?" It's on a nail.
 
-And I don't believe that it's only that they forgot. There's something in it for them that nobody'd like to look at. If you asked Dolores then you'd have your answer by about ten after nine and you'd have gotten it for nothing from somebody who makes fourteen dollars an hour. Then what's the fellow for who flew in? There's an awful lot of people who get paid to not know things in a very complicated way. I don't mean that they're crooks. I'd guess that he's read a great deal and that he misses his kids. But if the woman with the pot can say it in nine words then there's something going on in that room besides trying to find out.
+And I don't believe that it's only that they forgot. There's something in it for them that nobody'd like to look at. If you asked Dolores then you'd have your answer by about ten after nine and you'd have gotten it for nothing from somebody who makes fourteen dollars an hour. Then what's the fellow for who flew in? There's an awful lot of people who get paid to not know things in a very complicated way. I don't mean that they're crooks. I'd guess that he's read a great deal and that he misses his kids. But if the woman with the pot can say it in eight words then there's something going on in that room besides trying to find out.
 
 And here's what it does if you follow it down. There's a boy on the wrong side of that highway with an ear that's running. His mother looked at the bus and it's two of them and a walk. So she put some oil in it and waited. It went into the bone. He can't hear on that side now. So he sits in the back and he doesn't catch it when somebody calls his name and it's in his file that he doesn't pay *attention.* That's what a survey costs. It was sitting right there by the door with an empty pot.
 
@@ -54,7 +54,7 @@ If she says "oh I don't know anything about it" then that's from 2009. I'd leave
 
 If you're the man who flew in then I'd take the bus from the airport. I'd do it with a kid who's got an earache if you could borrow one.
 
-And if you're the one with the pot then I can't tell you to say it. You know what it costs. I'd only like you to know that I could hear you thinking it from clear over here. It was nine words and they'd have saved that boy's ear and it was four million dollars and not one of them ever knew that you had it. I think it's about time somebody got *you* a cup.
+And if you're the one with the pot then I can't tell you to say it. You know what it costs. I'd only like you to know that I could hear you thinking it from clear over here. It was eight words and they'd have saved that boy's ear and it was four million dollars and not one of them ever knew that you had it. I think it's about time somebody got *you* a cup.
 
 She did say it in the end. I'll tell you how it went because it wasn't in the room at all. The one who'd flown in was standing out by the elevator with his bag. He'd got a headache. He'd been looking at that map for three days and something was bothering him about it.
 
