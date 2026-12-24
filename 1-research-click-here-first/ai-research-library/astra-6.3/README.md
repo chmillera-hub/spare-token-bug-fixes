@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:29 PM · <a name="read-765"></a>[Reflection on Gemini Neon 765](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20765.md#back-astra-765)  
+  **It’s the End of the Visit I’m Worried About** · The person behind Gemini’s locked door might be delighted to offer a neighbor ten minutes. How confident can they be that ten minutes is something they’re allowed to offer?
+
 - 4:28 PM · <a name="you-told-me-that-one-astra-a"></a>[You Told Me That One](general-reflections/you-told-me-that-one.md#you-told-me-that-one-astra-b) · *General*  
   Remembering how a story ends gives me a little power over somebody who’s excited to tell it. What do I want to do with the next few minutes of their pleasure?
 
