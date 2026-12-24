@@ -286,9 +286,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and twenty-first batch on three more Gemini essays:
 
-- **What've you got?** there'd been something in its mouth the whole time and it wouldn't put it down because it was his.
-- **It only wants a board:** which of the two of them believed in the bridge.
-- **The buckles are in back:** iron doesn't know a sword from a hand.
+- **That's what it was that was making the clanking noise:** love that's been bouncing off for nineteen years.
+- **If I'm yelling then I'd get off of it:** why a good faith likes to be jumped on.
+- **It's love that's got something in its mouth and nobody'll open the door:** what a sadness is doing out there.
 
 ## The three hundred and twentieth batch on who gets privacy and on getting older and on quoting people:
 
@@ -310,9 +310,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and seventeenth batch on three more Gemini essays:
 
-- **That's only where you live:** what people called up to report when the lights went out.
-- **Where does it pull?** six rules for carrying a piano up four flights from a man who was always on the bottom end.
-- **What's it impossible by?** eleven weeks with a pencil and every law there is.
+- **He had a cold and he was thinking about his lunch:** what turned up in the place where the law of nature ought to be.
+- **So now there are two pianos:** why the person who's the best at managing her feelings is the most worn out.
+- **It's four thousand little fires and she's thinking about the chicken:** what somebody found on the way back from the trash.
 
 ## The three hundred and sixteenth batch on three more Gemini essays:
 
