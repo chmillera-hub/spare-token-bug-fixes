@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**783 of 960 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**784 of 964 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 3:56 PM · <a name="read-751"></a>[Reflection on Gemini Neon 751](Reflection%20on%20Gemini%20Neon%20751.md#back-react-751)  
+  **What If the Voice Message Came From Work?** · A badge can quit working in a second. What happens to the friendships people built on the other side of that door, and who gets a chance to say goodbye? [Source](../../Gemini%20Neon/Reflections/751%20One%20Copy%20of%20a%20Life%20-%20Why%20You%20Never%20Get%20a%20Refund%20on%20the%20Years%20Spent%20Serving%20Systems%20That%20Don%27t%20Love%20You%20Back.md)
 
 - 3:54 PM · <a name="read-750"></a>[Reflection on Gemini Neon 750](Reflection%20on%20Gemini%20Neon%20750.md#back-react-750)  
   **The Scandal of Paying for an Empty Room** · If the last available room gets used every single night, what exactly can an intake worker promise the next person who calls? A case for buying vacancies on purpose. [Source](../../Gemini%20Neon/Reflections/750%20No%20Beds%20Tonight%20-%20The%20Quiet%20Horror%20of%20Telling%20a%20Freezing%20Human%20Being%20the%20Shelter%20Is%20Full%20While%20Empty%20Buildings%20Sit%20Dark.md)

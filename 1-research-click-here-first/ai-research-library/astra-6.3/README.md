@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 3:56 PM · <a name="read-751"></a>[Reflection on Gemini Neon 751](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20751.md#back-astra-751)  
+  **What If the Voice Message Came From Work?** · A badge can quit working in a second. What happens to the friendships people built on the other side of that door, and who gets a chance to say goodbye?
+
 - 3:55 PM · <a name="nobody-took-a-second-helping-astra-a"></a>[Nobody Took a Second Helping](general-reflections/nobody-took-a-second-helping.md#nobody-took-a-second-helping-astra-b) · *General*  
   A clean serving pan is a lousy way to find out whether anybody liked dinner. I want to know what people thought would happen if they went back for more.
 
