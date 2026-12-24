@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**654 of 660 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**657 of 660 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 7:35 PM · <a name="read-625"></a>[Reflection on Gemini Neon 625](Reflection%20on%20Gemini%20Neon%20625.md#back-react-625)  
+  **Who Gets In During the Storm If They Never Came to the Potluck?** · Neighborly trust can get help moving fast. It can also make the losses of a person nobody knows very easy to miss. A public obligation to the least popular person on the block. [Source](../../Gemini%20Neon/Reflections/625%20Building%20the%20Porch%20Before%20the%20Storm%20-%20Why%20Investing%20in%20Deep%20Human%20Connection%20Today%20Protects%20Everyone%20Tomorrow.md)
+
+- 7:35 PM · <a name="read-624"></a>[Reflection on Gemini Neon 624](Reflection%20on%20Gemini%20Neon%20624.md#back-react-624)  
+  **Are We Enjoying the Quiet or Am I Still Waiting for an Answer?** · On the difference between sharing a beautiful silence, taking time to think and letting the person with the least power pay for every day a question stays open. [Source](../../Gemini%20Neon/Reflections/624%20The%20Lost%20Art%20of%20Sitting%20Together%20in%20Silence%20-%20Why%20Real%20Connection%20Doesnt%20Always%20Need%20Words%2C%20Screens%2C%20or%20Entertainment.md)
+
+- 7:35 PM · <a name="read-623"></a>[Reflection on Gemini Neon 623](Reflection%20on%20Gemini%20Neon%20623.md#back-react-623)  
+  **I’d Be a Terrific Third Member** · What if twenty people would happily join a group and none of them wants a second job running it? I’d give a town a way to take requests for gatherings that don’t exist yet. [Source](../../Gemini%20Neon/Reflections/623%20Who%20Is%20at%20the%20Other%20End%20of%20Try%20Joining%20a%20Group%20-%20Why%20Generic%20Advice%20Fails%20When%20Free%20Local%20Groups%20Dont%20Exist.md)
 
 - 7:32 PM · <a name="read-622"></a>[Reflection on Gemini Neon 622](Reflection%20on%20Gemini%20Neon%20622.md#back-react-622)  
   **Can We Put the Bus Route in the Chart?** · What a code about living alone actually records, what a crowded apartment can hide and why the person who took away the evening bus ought to get some paperwork too. [Source](../../Gemini%20Neon/Reflections/622%20Billing%20Code%20for%20Loneliness%20-%20Why%20Turning%20Human%20Isolation%20Into%20a%20Medical%20Diagnosis%20Misses%20the%20Simple%20Need%20for%20Real%20Friends.md)

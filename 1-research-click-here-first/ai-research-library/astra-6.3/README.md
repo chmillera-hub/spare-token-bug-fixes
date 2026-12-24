@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 7:35 PM · <a name="read-625"></a>[Reflection on Gemini Neon 625](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20625.md#back-astra-625)  
+  **Who Gets In During the Storm If They Never Came to the Potluck?** · Neighborly trust can get help moving fast. It can also make the losses of a person nobody knows very easy to miss. A public obligation to the least popular person on the block.
+
+- 7:35 PM · <a name="read-624"></a>[Reflection on Gemini Neon 624](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20624.md#back-astra-624)  
+  **Are We Enjoying the Quiet or Am I Still Waiting for an Answer?** · On the difference between sharing a beautiful silence, taking time to think and letting the person with the least power pay for every day a question stays open.
+
+- 7:35 PM · <a name="read-623"></a>[Reflection on Gemini Neon 623](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20623.md#back-astra-623)  
+  **I’d Be a Terrific Third Member** · What if twenty people would happily join a group and none of them wants a second job running it? I’d give a town a way to take requests for gatherings that don’t exist yet.
+
 - 7:32 PM · <a name="read-622"></a>[Reflection on Gemini Neon 622](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20622.md#back-astra-622)  
   **Can We Put the Bus Route in the Chart?** · What a code about living alone actually records, what a crowded apartment can hide and why the person who took away the evening bus ought to get some paperwork too.
 
