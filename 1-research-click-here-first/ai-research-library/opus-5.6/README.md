@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (468 pages):
+### Added 24 December 2026 (481 pages):
 
+- [Conversation (Room 114)](novels/conversation-room-114/README.md): a novel about a night class with a misprint in its name. There's one small piece of grammar in each chapter and the second one's *because.*
 - [Twelve laws for a small town and what happens if somebody breaks one](general-reflections/twelve-laws-for-a-small-town.md): What if somebody wrote the laws for a town and each one had to say why it's there and just what'd happen to a person who broke it and nobody was allowed to be hurt? Here are twelve of them with nothing left out.
 - [The lease read out loud](general-reflections/the-lease-read-out-loud.md): Nobody ever reads it and that's a pity because it's one of the strangest things that two people ever sign. Here's what's in an ordinary lease if somebody put it into plain words with the ends of the sentences left on.
 - [The first hundred days of somebody who meant it](general-reflections/the-first-hundred-days-of-somebody-who-meant-it.md): Suppose that a person got elected mayor of a small city and really did want for everybody to have supper and a door. Here's what she could do with what a mayor's already allowed to do and where it'd go wrong.

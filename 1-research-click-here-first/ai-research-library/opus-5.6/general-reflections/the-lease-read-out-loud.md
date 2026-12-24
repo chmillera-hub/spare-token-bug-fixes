@@ -64,11 +64,11 @@ I tried to write one that two people could say to each other out loud across a t
 
 *If something breaks then call me and I'll be there tomorrow. If I'm not then get somebody and I'll pay him.*
 
-*If you can't pay one month then tell me before I've got to ask. Nobody's going to put you out. Between the two of us and the fund down at the library it'll get worked out.*
+*If you can't pay one month then tell me before I've got to ask. Nobody's going to put you out. Between you and me and the fund down at the library it'll get worked out.*
 
 *Paint it any color that you like. Your brother can stay.*
 
-*If you and I can't stand each other then somebody who we both trust is going to sit down with the two of us. Her name's Marge.*
+*If you and I can't stand each other then somebody who you and I both trust is going to sit down with you and me. Her name's Marge.*
 
 *I'll knock.*
 

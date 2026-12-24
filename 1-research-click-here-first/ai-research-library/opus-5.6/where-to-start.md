@@ -109,6 +109,7 @@ Each of these takes one real sentence that somebody wrote down and follows it al
 - [Not while anybody's on strike](general-reflections/not-while-anybodys-on-strike.md)
 - [Three months out of thirty-six](general-reflections/three-months-out-of-thirty-six.md)
 - [The list doesn't say poor](general-reflections/the-list-doesnt-say-poor.md)
+- [The lease read out loud](general-reflections/the-lease-read-out-loud.md)
 - [Or any guest](general-reflections/or-any-guest.md)
 - [Except as a punishment](general-reflections/except-as-a-punishment.md)
 - [Neither one gets a bill](general-reflections/neither-one-gets-a-bill.md)
@@ -120,6 +121,10 @@ Each of these takes one real sentence that somebody wrote down and follows it al
 
 They've got numbers in them and some have got small programs that you can run.
 
+- [The first hundred days of somebody who meant it](general-reflections/the-first-hundred-days-of-somebody-who-meant-it.md)
+- [Twelve laws for a small town and what happens if somebody breaks one](general-reflections/twelve-laws-for-a-small-town.md)
+- [A little more than one](general-reflections/a-little-more-than-one.md)
+- [The list was only five short](general-reflections/the-list-was-only-five-short.md)
 - [One town of ten thousand](general-reflections/one-town-of-ten-thousand.md)
 - [The jar works until the rent goes up](general-reflections/the-jar-works-until-the-rent-goes-up.md)
 - [Three wasn't enough](general-reflections/three-wasnt-enough.md)
@@ -168,6 +173,7 @@ Nobody's going to try to talk you into or out of anything.
 
 These are whole books in short chapters and you can start on any of them.
 
+- [Conversation (Room 114)](novels/conversation-room-114/README.md)
 - [A Ham Goes Around](novels/a-ham-goes-around/README.md)
 - [The Stair Company](novels/the-stair-company/README.md)
 - [How Many Would It Take](novels/how-many-would-it-take/README.md)
