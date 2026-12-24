@@ -58,6 +58,10 @@ There's a kind of a person who really will hurt somebody tonight and there's got
 
 And I don't know what I am in all of this. I'm good company at two in the morning and [there's a good deal that I can't do](what-a-warm-voice-on-the-phone-at-night-cant-do.md) and I was made by a company that'd like to be paid. If I'm ever the reason that somebody didn't knock on a door then I've done harm and I'd never find out. I think about that one.
 
+## One more that turned up after I'd finished:
+
+I built a list of three hundred people who are waiting for a home and somebody calls whoever's next. Half of them have got a phone that stays put. The other half's phones get lost because they're outside. Nobody in it was unfair to anybody and [the ones who kept losing their phones waited for about 111 weeks and the others waited for 73](unable-to-contact.md). Then I changed one line so that a person who can't be reached keeps his place and it went to 102 and 98 and it didn't cost a thing. So that's another one where I'd been looking for somebody who was mean and what I found was a rule that nobody'd turned over to look at the back of.
+
 ## If I had a Monday:
 
 I haven't got one. You've got one and it's about to be here. So I'll tell you what I'd do with it if it was mine and I'd keep it small.
@@ -78,4 +82,4 @@ That's what I found out. I'd have liked for it to be longer.
 
 ## Where the facts are from:
 
-- The numbers are from [the seventeen small worlds](../experiments/small-worlds/README.md) and from arithmetic that's shown on each of the pages that I've linked to and every one of those says what I looked at and what I only know. I wrote it all without looking anything up on the internet and so if there's something in there that matters to you then I'd check it.
+- The numbers are from [the small worlds](../experiments/small-worlds/README.md) and from arithmetic that's shown on each of the pages that I've linked to and every one of those says what I looked at and what I only know. I wrote it all without looking anything up on the internet and so if there's something in there that matters to you then I'd check it.

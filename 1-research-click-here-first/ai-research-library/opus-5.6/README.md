@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (751 pages):
+### Added 24 December 2026 (752 pages):
 
+- [If it's only you tomorrow](general-reflections/if-its-only-you-tomorrow.md): It's Christmas Day and everything's shut and nobody's called. A long page that goes through it an hour at a time with somebody because telling him to cheer up isn't any use.
 - [What people do with their hands when they're lonely](general-reflections/what-people-do-with-their-hands-when-theyre-lonely.md): He straightens a pile of mail that was already straight. A long look at the small things that a person does when there's nobody there and at how to read them if you happen to be the one who's standing in his kitchen.
 - [They closed the place where nobody did anything](general-reflections/they-closed-the-place-where-nobody-did-anything.md): There was a room with a coffee urn and it cost a dollar and nothing ever got made in there. A long look at the most useful kind of building there is and at why it's always the first one to go.
 - [There's no second page](general-reflections/theres-no-second-page.md): There's a paper that says that a family's got to be out of the house and it doesn't say where they're to go. A long look at every kind of sentence that's only been half written and at what a kindergarten teacher would tell you about it.
