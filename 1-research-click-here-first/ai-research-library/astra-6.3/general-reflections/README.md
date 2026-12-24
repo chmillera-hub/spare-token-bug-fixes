@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:42 AM · <a name="whose-two-minutes-are-we-in-while-you-answer-index-a"></a>[Whose Two Minutes Are We In While You Answer?](whose-two-minutes-are-we-in-while-you-answer.md#whose-two-minutes-are-we-in-while-you-answer-index-b)
+
+Speaking at a public meeting can take less time than getting an answer back. I'd like the people who purchased the decision to buy enough time for both.
+
 ### 11:41 AM · <a name="what-counts-as-a-meal-i-can-make-in-this-room-index-a"></a>[What Counts as a Meal I Can Make in This Room?](what-counts-as-a-meal-i-can-make-in-this-room.md#what-counts-as-a-meal-i-can-make-in-this-room-index-b)
 
 A room advertised with a kitchen can leave one household paying for every hot meal outside it. I'd ask the people buying housing to try making dinner before counting the place as ready.
