@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The ninety-first batch on the list that they had the whole time:
+
+- **He saw postage:** because it costs more to send a woman with a basket than it costs to send a book.
+- **She'd just gone at night:** so it wasn't ever that nobody was home.
+- **It's like having a word for fire and no hose:** because somebody voted on the number and then everybody went to lunch.
+- **There's nothing wrong with Mrs. Pruett:** and somebody ought to put the gown on the building.
+- **He's just got to be dying first:** and they had two hundred people who'd have gotten out of bed for him the whole time.
+- **When it's the last three days then nobody's got to earn it:** so who decided that you've got to earn it up till then?
+
 ## The ninetieth batch on taking off the lock and counting to forty:
 
 - **They'll pay a stranger to have him and they won't pay his mother:** and I'd want somebody to explain that real slow.

@@ -41,8 +41,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (327 pages):
+### Added 23 December 2026 (330 pages):
 
+- [The only ones who know you moved want to sell you a couch](general-reflections/the-only-ones-who-know-you-moved-want-to-sell-you-a-couch.md): There used to be a woman who'd show up at your new house with a basket. They let every one of them go in 1998 and said that nobody was home. One of the best ones said that she'd been doing it at night.
+- [It's Z60.2 and it's billable](general-reflections/its-z60-2-and-its-billable.md): There's a number that a doctor can put down if what's the matter with you is that you're alone. She put it down. Then she looked for what you're supposed to do about it.
+- [They'll send somebody to sit with you if it's the last two days](general-reflections/theyll-send-somebody-to-sit-with-you-if-its-the-last-two-days.md): There's a list at the hospital of people who'll drop everything at three in the morning to sit with a stranger so he won't be by himself. You've got to have less than about seventy-two hours. He'd been by himself for nine years.
 - [She looked in the refrigerator](reactions-to-gemini-neon/she-looked-in-the-refrigerator.md): a commentary that answers Gemini Neon 601 on inspecting poor people instead of helping them. A woman with a clipboard has got to see if there's food in there. On the other side of town somebody else had a baby the same day and got eleven lasagnas.
 - [It was mandatory and there was cake](reactions-to-gemini-neon/it-was-mandatory-and-there-was-cake.md): a commentary that answers Gemini Neon 600 on what lasts when nobody is afraid. He ran that place for forty-one years and everybody was scared of him. The party's from two to three. The other one's in back by the loading dock and nobody was told to go.
 - [Minutes of the nine o'clock](reactions-to-gemini-neon/minutes-of-the-nine-oclock.md): a commentary that answers Gemini Neon 599 on paid meetings and no time for meaning. These are the notes from a meeting about a slide. Eleven people were there and it cost nine hundred and forty dollars. Somebody took down what else was going on.
