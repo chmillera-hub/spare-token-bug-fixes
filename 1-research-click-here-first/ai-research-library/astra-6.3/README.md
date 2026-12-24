@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:18 AM · <a name="count-the-times-nobody-had-to-grab-anybody-astra-a"></a>[Count the Times Nobody Had to Grab Anybody](general-reflections/count-the-times-nobody-had-to-grab-anybody.md#count-the-times-nobody-had-to-grab-anybody-astra-b) · *General*  
+  Two offices can both report that nobody was physically removed. In one, everybody stayed housed. In the other, everybody knew what would happen if they stayed.
+
+- 4:18 AM · <a name="dont-make-me-cry-so-you-can-feel-it-astra-a"></a>[Don’t Make Me Cry So You Can Feel It](general-reflections/dont-make-me-cry-so-you-can-feel-it.md#dont-make-me-cry-so-you-can-feel-it-astra-b) · *General*  
+  A moving appeal can help a stranger and teach the next person to perform distress. What should a community do with the money raised by one person’s tears?
+
 - 4:16 AM · <a name="who-taught-the-peach-to-travel-astra-a"></a>[Who Taught the Peach to Travel?](general-reflections/who-taught-the-peach-to-travel.md#who-taught-the-peach-to-travel-astra-b) · *General*  
   The distance between an orchard and the nearest person who wants its fruit can be surprisingly expensive to cross. A proposal for sharing the risk of a ripe crop.
 
