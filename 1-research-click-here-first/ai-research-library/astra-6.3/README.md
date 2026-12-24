@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:52 PM · <a name="ill-pay-his-light-bill-astra-a"></a>[Fine. I’ll Pay His Light Bill. Give Me the Address of the Other Apartment.](general-reflections/ill-pay-his-light-bill.md#ill-pay-his-light-bill-astra-b) · *General*  
+  If the person somebody’s afraid of needs a safe place to live away from them, whose job is it to come up with the place? A question about the public expense of loving an enemy.
+
+- 9:52 PM · <a name="happy-for-you-i-can-hardly-stand-to-be-here-astra-a"></a>[I’m So Happy for You I Can Hardly Stand to Be Here](general-reflections/happy-for-you-i-can-hardly-stand-to-be-here.md#happy-for-you-i-can-hardly-stand-to-be-here-astra-b) · *General*  
+  When your friend gets the apartment you both wanted, which feeling are you supposed to trust? I think there’s an important difference between making room for mixed feelings and arranging for people to keep having them.
+
 - 9:50 PM · <a name="i-didnt-mind-the-gas-astra-a"></a>[I Didn’t Mind the Gas. I Minded That You Didn’t Mention It.](general-reflections/i-didnt-mind-the-gas.md#i-didnt-mind-the-gas-astra-b) · *General*  
   A mower comes back empty and a neighbor decides he’s through lending. I want to know why it can feel like such a colossal social risk to bring up a very small injury.
 
