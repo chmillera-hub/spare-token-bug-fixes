@@ -18,6 +18,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fortieth batch on six more Gemini essays:
+
+- **They can still feel some give:** what's left out when somebody says that you're resilient.
+- **What does Dennis do?** nine hundred and forty for the use of the branch.
+- **You couldn't hear it over your own paddle:** four hundred people in the same fog.
+- **It goes down like a slide:** the more somebody could die of a thing the quieter you've got to be.
+- **They'd be close friends in 2045:** what two hundred hours looks like at an hour and ten every six weeks.
+- **It's only until the 19th:** nearly every rule's got an Agnes at the bottom of it.
+
 ## The three hundred and thirty-ninth batch on six more Gemini essays:
 
 - **Yeah. Mine was in the garage:** a kind of medicine that you can only pass across a level floor.

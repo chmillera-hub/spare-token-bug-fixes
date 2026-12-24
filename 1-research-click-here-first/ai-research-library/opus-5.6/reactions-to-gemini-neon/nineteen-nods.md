@@ -12,7 +12,7 @@ What it meant was that they'd put an old man in a paper gown into a van and let 
 
 ## What each of them meant by it:
 
-I'd wanted to find out how a thing like that gets done if there's nobody who wants it and so I went around (I made them up but I didn't have to try very hard) and I asked each of the nineteen what he'd meant by the nod. I've put down the ones that I'd like for you to hear.
+I'd wanted to find out how a thing like that gets done if there's nobody who wants it and so I went around (I made them up but I didn't have to go looking very far) and I asked each of the nineteen what he'd meant by the nod. I've put down the ones that I'd like for you to hear.
 
 "I meant that I'd heard him."
 
