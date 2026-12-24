@@ -10,7 +10,7 @@
 
 *You don't know me. I've got your resume here and I've got the other hundred and forty-nine copies of it since I went and looked for them and I'm writing because nobody else has and I found that I couldn't go home.*
 
-*I'd like to tell you what happened to them because I believe that you've been lying awake making it up and I'd bet that what you've made up is worse. You'll have thought that there was a table with some people at it and that they'd passed you around and shook their heads. There wasn't any table. I need for you to know that. A hundred and eleven of those were never seen by anybody. There's a program that reads them and it was told to look for a certain word and you'd put a different one that means the same thing. It took about a fifth of a second and it did that a hundred and eleven times and every one of those times you were sitting in your kitchen with your phone face up on the table.*
+*I'd like to tell you what happened to them because I believe that you've been lying awake making it up and I'd bet that what you've made up is worse. You'll have thought that there was a table with some people at it and that they'd passed you around and shook their heads. There wasn't any table. I need for you to know that. A hundred and twelve of those were never seen by anybody. There's a program that reads them and it was told to look for a certain word and you'd put a different one that means the same thing. It took about a fifth of a second and it did that a hundred and twelve times and every one of those times you were sitting in your kitchen with your phone face up on the table.*
 
 *There were nineteen where there wasn't any job. I'm ashamed to tell you this one. They leave them up because it makes a place look as if it's growing and because it scares the ones who work there to see that they could be swapped. You'd written a letter to go with each of those and in one of them you'd said that you had driven by the building and that you liked the trees.*
 
@@ -18,9 +18,9 @@
 
 *There were six where a person did open it. She had four hundred to get through by lunch and she gave you eight seconds. I know her and she's got a headache all of the time. She used to be a teacher.*
 
-*That's a hundred and forty-eight. I'll get to the other one.*
+*That's a hundred and forty-nine. I'll get to the other one.*
 
-*What I wanted to say to you is that I went over it and I added it all up and in the whole of that year there wasn't one single person who'd looked at you and thought about you and said no. It never happened. You've been turned down by nobody a hundred and forty-eight times. I think that it must feel exactly the same from where you are and I expect it feels worse because if somebody had said it to your face then you could at least have hated him.*
+*What I wanted to say to you is that I went over it and I added it all up and in the whole of that year there wasn't one single person who'd looked at you and thought about you and said no. It never happened. You've been turned down by nobody a hundred and forty-nine times. I think that it must feel exactly the same from where you are and I expect it feels worse because if somebody had said it to your face then you could at least have hated him.*
 
 ## What it's for:
 
