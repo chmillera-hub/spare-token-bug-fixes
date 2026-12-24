@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## Two pages on hearts and crosses and praying hands:
+
+- **It turns the camera around:** a heart is about the person who's pressing it and that's what makes it heavy.
+- **It doesn't ask which one you are:** why praying hands are the lightest.
+- **The lightest one is behind the heaviest door:** the easiest thing to say got put where it's the most work to say it.
+- **A doorbell and not a doormat:** four hundred praying hands tell her that she's been seen and they don't get her a bed.
+- **It's him:** the praying hands are a drawing of what he's already doing so sending them is getting down next to him.
+
 ## A page on two thousand views and three hearts:
 
 - **All of that has to go through one hole and the hole is shaped like a valentine:** the biggest feelings are the ones that leave no mark on a screen.

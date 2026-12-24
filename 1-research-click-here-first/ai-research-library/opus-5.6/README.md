@@ -44,8 +44,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1430 pages):
+### Added 24 December 2026 (1432 pages):
 
+- [His hands were already folded](general-reflections/his-hands-were-already-folded.md): The praying hands picture turns out to be a drawing of what he's already doing at the start of the video. A short reflection on getting down next to somebody when you haven't got anything to say.
+- [What does a heart weigh?](general-reflections/what-does-a-heart-weigh.md): A heart and a cross and a pair of praying hands get put on a scale under a video of a prayer. Why a heart asks for a confession and why the lightest thing to say is behind the heaviest door and what four hundred praying hands can't do on a Friday.
 - [Work that you can watch land](reactions-to-gemini-neon/work-that-you-can-watch-land.md): a commentary that answers Gemini Neon 789 on why some work fills a person up and some work empties her out and why the pay runs backward. A cook can watch her work go into a child. A lot of office work never gets to anybody. Why people need to see their work land and why the jobs that keep people alive pay the least.
 - [Belonging isn't at the end of the treadmill](reactions-to-gemini-neon/belonging-isnt-at-the-end-of-the-treadmill.md): a commentary that answers Gemini Neon 790 on why getting better and faster and richer does not get anybody a village. Lonely people get told to fix themselves first and that friends will follow. Why that advice points the wrong way and what happens to the people who do reach the top of it.
 - [Who gets paid when neighbors hate each other](reactions-to-gemini-neon/who-gets-paid-when-neighbors-hate-each-other.md): a commentary that answers Gemini Neon 791 on why hating the other side takes so much work and who does well out of it. Hating a whole group of people does not just happen. Somebody has to keep it fed every night. What the people on both sides have in common and who would lose money if they noticed.
