@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and seventy-seventh batch on a mat and a card:
+
+- **There's got to be a reason and it's got to be something that hurts or something that you've won:** two men can hold on to each other as long as there's a whistle.
+- **They'd each of them thought this isn't it:** a fellow asked what Christmas means and somebody went to check on the rolls.
+
 ## The two hundred and seventy-sixth batch on a scale and a spider:
 
 - **The gram never was what was heavy:** if the weight's up over the pivot then a cat hair will do it and taking the cat hair off won't undo it.

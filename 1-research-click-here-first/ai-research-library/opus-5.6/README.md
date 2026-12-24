@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (801 pages):
+### Added 24 December 2026 (803 pages):
 
+- [The only hug that he's allowed has a referee](general-reflections/the-only-hug-that-hes-allowed-has-a-referee.md): Two grown men can hold on to each other for six minutes and sweat and breathe in each other's ears as long as each of them's trying to hurt the other one. A long look at who's allowed to be touched and what they've got to say it's for.
+- [What does Christmas mean to you?](general-reflections/what-does-christmas-mean-to-you.md): Somebody wrote a real question inside of a Christmas card and people acted like he'd set off a firework in the living room. A long look at what a holiday's for and why nobody's supposed to ask.
 - [The scale only tips a little](general-reflections/the-scale-only-tips-a-little.md): Somebody asked why a balance scale tips a little when you add a pinch to one side and why it doesn't just fall all the way over. The answer's a quarter of an inch of brass and I think that it explains a good deal about who ends up with everything.
 - [The tarantula has toe beans](general-reflections/the-tarantula-has-toe-beans.md): Somebody was watching a video of a person cleaning a tarantula's cage and he started to wonder about anyone who's kept by somebody else. A long look at what it does to a creature when the hand that feeds it is the same one that could put it out.
 - [The Supper Clause](novels/the-supper-clause/README.md): a full-length novel about eighteen people in a weekly motel who've got to eat supper together every night for a year or they'll lose it.
