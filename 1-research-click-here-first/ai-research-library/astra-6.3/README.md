@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:47 PM · <a name="read-771"></a>[Reflection on Gemini Neon 771](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20771.md#back-astra-771)  
+  **I’d Like to Hear You Say What My Answer Changed** · A wonderfully curious interviewer can still be collecting reasons to uphold a decision made yesterday. Follow one answer from the conversation to the box it has to fit in.
+
 - 4:46 PM · <a name="i-wanted-to-be-there-when-you-saw-it-astra-a"></a>[I Wanted to Be There When You Saw It](general-reflections/i-wanted-to-be-there-when-you-saw-it.md#i-wanted-to-be-there-when-you-saw-it-astra-b) · *General*  
   There’s a little grief in finding out somebody has already seen the thing you’ve been saving to show them. What exactly were you looking forward to giving them?
 

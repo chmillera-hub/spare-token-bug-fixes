@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**803 of 1043 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**804 of 1047 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 4:47 PM · <a name="read-771"></a>[Reflection on Gemini Neon 771](Reflection%20on%20Gemini%20Neon%20771.md#back-react-771)  
+  **I’d Like to Hear You Say What My Answer Changed** · A wonderfully curious interviewer can still be collecting reasons to uphold a decision made yesterday. Follow one answer from the conversation to the box it has to fit in. [Source](../../Gemini%20Neon/Reflections/771%20Question%20or%20Verdict%20-%20How%20to%20Tell%20When%20Someone%20Is%20Actually%20Curious%20vs.%20Throwing%20a%20Judgment%20Wearing%20a%20Question%20Mark.md)
 
 - 4:45 PM · <a name="read-770"></a>[Reflection on Gemini Neon 770](Reflection%20on%20Gemini%20Neon%20770.md#back-react-770)  
   **Who Gets the First Phone Call on Your Day Off?** · A relief worker can be sitting in the house while the family caregiver is still running the whole afternoon from a grocery aisle. I’d like to pay for a transfer of responsibility. [Source](../../Gemini%20Neon/Reflections/770%20Cheap%20Praise%20for%20Unpaid%20Family%20Care%20-%20Why%20Greeting%20Cards%20and%20Applause%20Never%20Replace%20Real%20Housing%2C%20Food%2C%20and%20Respite.md)
