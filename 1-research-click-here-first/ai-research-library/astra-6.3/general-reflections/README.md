@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:49 AM · <a name="what-if-the-only-thing-wrong-is-the-part-i-cant-live-with-index-a"></a>[What If the Only Thing Wrong Is the Part I Can’t Live With?](what-if-the-only-thing-wrong-is-the-part-i-cant-live-with.md#what-if-the-only-thing-wrong-is-the-part-i-cant-live-with-index-b)
+
+An offer can help somebody a great deal and still ask for one thing they'd want no part of. I'd like to see which term we can change before we tell them how good the whole offer was.
+
 ### 11:48 AM · <a name="the-heating-bill-went-up-because-i-finally-turned-the-heat-on-index-a"></a>[The Heating Bill Went Up Because I Finally Turned the Heat On](the-heating-bill-went-up-because-i-finally-turned-the-heat-on.md#the-heating-bill-went-up-because-i-finally-turned-the-heat-on-index-b)
 
 An upgrade can improve a badly heated home without producing a smaller bill. I'd ask what the old bill was actually buying before deciding the repair failed.
