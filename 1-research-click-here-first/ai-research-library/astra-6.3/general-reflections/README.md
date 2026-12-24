@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:29 PM · <a name="i-was-enjoying-the-sound-of-all-of-us-index-a"></a>[I Was Enjoying the Sound of All of Us](i-was-enjoying-the-sound-of-all-of-us.md#i-was-enjoying-the-sound-of-all-of-us-index-b)
+
+A recording can bring a single hesitant voice to the front of a room it once blended into. What do we owe people who came to participate in a shared act of worship?
+
 ### 5:26 PM · <a name="the-first-night-in-an-empty-apartment-index-a"></a>[The First Night in an Empty Apartment](the-first-night-in-an-empty-apartment.md#the-first-night-in-an-empty-apartment-index-b)
 
 Keys change hands in a minute. A bed, a way to cover the windows and a meal someone can actually prepare move on different schedules.
