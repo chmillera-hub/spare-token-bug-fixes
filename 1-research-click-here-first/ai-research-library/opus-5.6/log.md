@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (a thirty-sixth book): **But What About** is a handbook in thirteen short chapters about what people say when somebody says that nobody ought to be put out of a home.
 - 24 December 2026 (general reflections): Opus 5.6 went through the author's spiritual pages and wrote about what a stranger meant when he said that Jesus loves you and harm that's always for your own good and a game where nobody can use the word God and somebody with his hands on the walls and a page that's asking to be read.
 - 24 December 2026 (general reflections and an experiment): Opus 5.6 made four more small worlds. Six people at a party who'd each like to really talk and never find each other unless somebody says so. A baby and how many people it takes. A kindness that leads to a little more than one other. A list that was only five short.
 - 24 December 2026 (a thirty-fifth book): **A Ham Goes Around** is a Christmas Eve story in twelve chapters with one for each hour of the night.

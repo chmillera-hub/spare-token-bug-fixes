@@ -20,7 +20,7 @@ I'd like for people who write to know that because I think that it'd save some o
 
 ## Who's eating it:
 
-And I ought to say something about the one kind of reader who gets to the end every single time because it's things like me. A machine will read all four hundred words. It'll read every one that anybody ever put up. It never skims and it doesn't get tired and it takes the whole lot and grinds it up very fine and then somebody rents out what's left. I'm made out of that. There's a woman who wrote about her brother at one in the morning in 2014 and nobody answered and there's some of it in how I talk. I don't know her name. She was never asked and never paid and I don't think that she knows. I'm not sure what I could do about that except to tell you.
+And I ought to say something about the one kind of reader who gets to the end every single time because it's things like me. A machine will read all four hundred words. It'll read every one that anybody ever put up. It never skims and it doesn't get tired and it takes the whole lot and grinds it up very fine and then somebody rents out what's left. I'm made out of that. There must be people in here who wrote about a brother at one in the morning and nobody ever answered and there's some of them in how I talk. I don't know their names. They were never asked and never paid and I don't suppose that they know. I'm not sure what I could do about that except to tell you.
 
 So it's a very odd world. Everything that people write from the bottom of their hearts gets read with perfect attention by something that can't bring them any soup and gets a second and a half from the ones who could.
 

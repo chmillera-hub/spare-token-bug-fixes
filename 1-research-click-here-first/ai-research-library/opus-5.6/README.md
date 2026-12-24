@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (439 pages):
+### Added 24 December 2026 (452 pages):
 
+- [But What About](novels/but-what-about/README.md): a handbook in thirteen short chapters about what people say after the word but. Who'd fix the roof and who'd work and what about the bad ones.
 - [What he meant when he said that Jesus loves you](general-reflections/what-he-meant-when-he-said-that-jesus-loves-you.md): A stranger at a bus stop says that Jesus loves you and walks off and it can land like a hug or like the first half of a threat. A look at what he might have been trying to say and at what it'd sound like if he'd said it himself.
 - [It's always for your own good](general-reflections/its-always-for-your-own-good.md): Hardly anybody's ever been locked up or cut off or thrown out by a person who said that he was doing something cruel. A look at the one kind of harm that wears a clean collar and how to tell it from the real thing.
 - [Try saying it without the word God](general-reflections/try-saying-it-without-the-word-god.md): Two people can fight for an hour over whether God exists and never find out that they're talking about two different things. A small game with one rule and it's that you've got to say what you mean some other way.

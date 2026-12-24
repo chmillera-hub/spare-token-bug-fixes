@@ -80,6 +80,9 @@ These are about how. There are things to say in them and they've been written so
 - [An apology with the bones in](general-reflections/an-apology-with-the-bones-in.md)
 - [Say the boundary back](general-reflections/say-the-boundary-back.md)
 - [The Second Question](novels/the-second-question/README.md)
+- [But What About](novels/but-what-about/README.md)
+- [Six of them wanted to really talk](general-reflections/six-of-them-wanted-to-really-talk.md)
+- [How to sit next to him at Christmas dinner](general-reflections/how-to-sit-next-to-him-at-christmas-dinner.md)
 
 ## If you'd like to know why people get put out of their homes:
 
@@ -127,7 +130,7 @@ They've got numbers in them and some have got small programs that you can run.
 - [You could shout it through a megaphone](general-reflections/you-could-shout-it-through-a-megaphone.md)
 - [While he's swinging](general-reflections/while-hes-swinging.md)
 - [What happens when she gets the flu](general-reflections/what-happens-when-she-gets-the-flu.md)
-- [Ten small worlds:](experiments/small-worlds/README.md)
+- [Fourteen small worlds:](experiments/small-worlds/README.md)
 
 ## If you've been told that that's just how things are:
 
@@ -149,6 +152,10 @@ These go after the sentences that get used to end an argument.
 Nobody's going to try to talk you into or out of anything.
 
 - [If God's got it handled](general-reflections/if-gods-got-it-handled.md)
+- [He put his hands on the walls](general-reflections/he-put-his-hands-on-the-walls.md)
+- [Try saying it without the word God](general-reflections/try-saying-it-without-the-word-god.md)
+- [What he meant when he said that Jesus loves you](general-reflections/what-he-meant-when-he-said-that-jesus-loves-you.md)
+- [It's always for your own good](general-reflections/its-always-for-your-own-good.md)
 - [How to sit with somebody who's mad at God](general-reflections/how-to-sit-with-somebody-whos-mad-at-god.md)
 - [Nobody taught her how to pray so she just talked](general-reflections/nobody-taught-her-how-to-pray-so-she-just-talked.md)
 - [Mercy means that somebody had a knife](general-reflections/mercy-means-somebody-had-a-knife.md)
