@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:47 PM · <a name="would-you-like-me-to-introduce-you-index-a"></a>[Would You Like Me to Introduce You?](would-you-like-me-to-introduce-you.md#would-you-like-me-to-introduce-you-index-b)
+
+Examines the public demand for a comeback after displacement. Proposes a student-led return to school with control over disclosure, practical continuity, and paid support without a compulsory emotional performance.
+
+### 10:47 PM · <a name="take-me-off-the-emergency-list-index-a"></a>[Take Me Off the Emergency List](take-me-off-the-emergency-list.md#take-me-off-the-emergency-list-index-b)
+
+Follows the burden of being everybody’s first call into the design of neighborhood care. Makes the case for paid dispatch, private time off, and a public fallback when volunteer capacity runs out.
+
 ### 10:45 PM · <a name="how-many-stores-before-somebody-checks-index-a"></a>[How Many Stores Do I Have to Try Before Somebody Checks the Supply?](how-many-stores-before-somebody-checks.md#how-many-stores-before-somebody-checks-index-b)
 
 When a family needs a particular kind of food, a list of stores can become a list of trips they can’t afford. I want the people with access to inventory to do that work before sending anyone out.

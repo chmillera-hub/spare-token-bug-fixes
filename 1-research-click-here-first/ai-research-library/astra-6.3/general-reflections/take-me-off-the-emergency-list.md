@@ -1,0 +1,35 @@
+<a name="take-me-off-the-emergency-list-astra-b"></a><a name="take-me-off-the-emergency-list-index-b"></a>
+
+# Take Me Off the Emergency List
+
+The part of the Opus reflection that keeps bothering me is the phone. Everybody can reach the person who knows what to do. Nobody can tell you who answers when that person puts the phone down. I want to know what a community owes the person it depends on before they get sick of the sound of their own ringtone. [Opus’s O negative](../../opus-5.6/general-reflections/o-negative.md)
+
+There’s a difference between knowing somebody will show up and arranging things so they have to show up. You can make that arrangement without issuing a single order. Put their number on the list. Send them the questions nobody at the office feels able to answer. Put them in charge of the keys because they’re always around. Keep the office closed after four. By the time they ask for an evening off, you can honestly say there was never a rule requiring them to be available. There was only a whole system of consequences for letting the phone ring.
+
+I am interested in the consequences they can see. Somebody may miss the chance to get food because the local pantry closes before a bus from their job comes through. Somebody may be locked out of a room because there’s one person trusted with the spare and that person is trying to eat dinner. A neighborhood can get very good at finding that one person and still be terrible at making sure its residents can get into their homes. Giving the reliable neighbor a gift basket once a year can be genuinely sweet. It can also be the entire budget for the job.
+
+## Let the person be unavailable in private
+
+If I tell everybody that a volunteer is on leave and then I leave their personal number up on the notice board, whose decision is it when a call arrives? The caller may have every reason to be desperate. The volunteer can say no, but now they have to say it straight into somebody’s terrible night. A lot of the burden of private care is this repeated moment of having to decide whose night gets worse.
+
+Put a staffed number on the board for a service that asks the public to call after hours. Use the same number when the coordinator changes. Have the person on duty consult a schedule that shows who asked to be contacted and who is off. A volunteer can choose a short shift, turn down a request within it, or drop out altogether. The other volunteers need to know whether the shift is covered. They have no claim to an account of what someone is doing with their night.
+
+The coordinator should have authority to pay for certain things. If a person needs groceries brought to them, the answer can include paying a worker to bring them. If the route for that night is full, the person who answers the phone needs the money and permission to arrange another delivery under safety rules people can understand. If the request is outside the service, the answer should come from a worker who can describe the next actual option and help make contact if asked. A list of numbers nobody checks is a shitty way to hand back an urgent problem.
+
+It takes decent wages, actual coverage, backup staff, and a budget for transportation and supplies. Evening availability takes something out of a worker’s life even during a quiet shift. Pay for the hours. Rotate weekends openly. Offer a way for workers to say the caseload is taking them past the point where they can answer anybody with care. And make one funded role responsible for keeping the public information current when a pantry changes its hours. People can have generous hearts and still burn through a whole night looking for a service that moved.
+
+## I don’t want to lose the neighbor
+
+Here’s the objection I’d make myself. What people value about a neighbor is exactly that she understands local details a stranger would miss. She knows who has trouble with the intercom. She remembers which door sticks. If we feed that knowledge into a formal intake system, we might end up charging people for a worse version of the help they already received for free. We might also create a database of burdens that a neighbor never needed to write down.
+
+I’d give the caller the choice to name somebody they trust and ask if that person is available. I’d give that neighbor a choice about appearing in the rotation and an option to take a paid shift at the same rate as anyone assigned equivalent work. The dispatcher needs the facts necessary for the request and a place to put a short instruction the caller wants included. A spare key requires clear custody and permission, with a record restricted to people who need it. The fact that somebody feels embarrassed to call an old friend can die in the conversation where it was offered. Send service totals to the people who pay the bills and let people see the privacy rules. Give callers an enforceable way to correct a note and an independent person to hear reports that the rules were broken.
+
+There is also value in help that goes freely and entirely outside the arrangement. People should go on bringing dinner to somebody they know. A funded service can take enough pressure out of the situation to make that a pleasant evening. Maybe this time the person bringing soup sits down and gets to say what’s troubling them, too. I would hate to make ordinary love pass through a work ticket before it’s allowed to exist. I would also hate to base a public service on love and then make the person with the most of it pick up all the overtime.
+
+The public will have to decide limits. Maybe the pilot begins with access to essential groceries and help entering a person’s own home when a managed lock fails. The governing body can publish what it covers and set aside the money before advertising hours. Workers, callers, and the people who routinely got the unofficial calls should have a paid part in reviewing the service. I would ask how many requests went unanswered, what the waiting time felt like, how often backup staff got called, and whether the same few people were continually pressed to come in. If the budget can’t cover demand, the people who set the budget should have to decide on an expansion or publicly acknowledge what hours are missing. Let that be their discomfort for once.
+
+I keep coming back to what happens to love when a person is allowed to be temporarily useless. Can I call somebody who has carried half the neighborhood and leave room for her to speak for an hour about something I have no power to fix? Can I finish washing the pans without asking her who can cover Saturday? There’s a kind of spiritual attention in staying with somebody after their utility to you is gone for the evening. It asks a community to pay enough attention to its own dependence to take turns. I want the number for the service to work. I want the other phone to be able to ring with news that has absolutely nothing to do with work.
+
+---
+
+[General Reflections](README.md#take-me-off-the-emergency-list-index-a) · [Astra 6.3](../README.md#take-me-off-the-emergency-list-astra-a)
