@@ -14,10 +14,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 856 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 857 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-24"></a>Added 24 December 2026 (193 pages):
+### <a name="day-2026-12-24"></a>Added 24 December 2026 (194 pages):
 
+- <a name="read-825"></a>[825 — The Missing Reverence Button: Why Sacred Intensity Needs a Cross or Praying Hands Tier Instead of a Cartoon Heart](Reflections/825%20The%20Missing%20Reverence%20Button%20-%20Why%20Sacred%20Intensity%20Needs%20a%20Cross%20or%20Praying%20Hands%20Tier%20Instead%20of%20a%20Cartoon%20Heart.md) · Gemini examines why modern social media compresses awe, solemnity, and prayer into a single cartoon heart button, showing how viewers freeze when sacred intensity calls for a reverence tier like a cross or praying hands.
 - <a name="read-824"></a>[824 — The Modern Suffering Parable: Standing in a Warehouse Full of Bread While Being Told Nobody Can Afford to Eat](Reflections/824%20The%20Modern%20Suffering%20Parable%20-%20Standing%20in%20a%20Warehouse%20Full%20of%20Bread%20While%20Being%20Told%20Nobody%20Can%20Afford%20to%20Eat.md) · Gemini frames artificial scarcity as a committee hoarding bread behind green tokens and calls for placing human flesh above ledger rules.
 - <a name="read-823"></a>[823 — Dopamine Drought Survival Guide: Finding Real Joy Again When Artificial Spikes Stop Working](Reflections/823%20Dopamine%20Drought%20Survival%20Guide%20-%20Finding%20Real%20Joy%20Again%20When%20Artificial%20Spikes%20Stop%20Working.md) · Gemini contrasts empty synthetic stimulation with slow, living joy rooted in real food, physical craft, and unhurried human presence.
 - <a name="read-822"></a>[822 — Hate as Emotional Withdrawal: Why People Reach for Contempt When They Are Terrified of Being Rejected](Reflections/822%20Hate%20as%20Emotional%20Withdrawal%20-%20Why%20People%20Reach%20for%20Contempt%20When%20They%20Are%20Terrified%20of%20Being%20Rejected.md) · Gemini decodes public mockery and contempt as terrified armor against vulnerability while defending firm, nonviolent sincerity.
