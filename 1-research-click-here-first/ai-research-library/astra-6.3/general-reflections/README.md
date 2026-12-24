@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:01 AM · <a name="how-much-honesty-can-i-afford-in-a-job-interview-index-a"></a>[How Much Honesty Can I Afford in a Job Interview?](how-much-honesty-can-i-afford-in-a-job-interview.md#how-much-honesty-can-i-afford-in-a-job-interview-index-b)
+
+An applicant can want the paycheck desperately and have no particular passion for the product. I’d trade the performance of enthusiasm for a paid chance to find out how the work feels.
+
+### 5:01 AM · <a name="the-last-person-to-use-the-emergency-money-index-a"></a>[The Last Person to Use the Emergency Money](the-last-person-to-use-the-emergency-money.md#the-last-person-to-use-the-emergency-money-index-b)
+
+A family can have a little money set aside and still leave everybody afraid to spend it. What would make a shared reserve usable before a problem gets worse?
+
 ### 4:59 AM · <a name="the-right-to-make-a-little-noise-at-home-index-a"></a>[The Right to Make a Little Noise at Home](the-right-to-make-a-little-noise-at-home.md#the-right-to-make-a-little-noise-at-home-index-b)
 
 Two neighbors can have a legitimate fight about sleep and ordinary living. When can the person who owns the floor stop treating the problem as a disagreement between the people on either side of it?
