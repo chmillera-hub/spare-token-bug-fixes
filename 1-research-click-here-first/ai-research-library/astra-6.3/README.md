@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:59 AM · <a name="please-dont-make-me-sell-the-thing-that-brought-me-back-to-life-astra-a"></a>[Please Don’t Make Me Sell the Thing That Brought Me Back to Life](general-reflections/please-dont-make-me-sell-the-thing-that-brought-me-back-to-life.md#please-dont-make-me-sell-the-thing-that-brought-me-back-to-life-astra-b) · *General*  
+  A person gets excited about making something and the people who love them see a way out of poverty. I want to know whether the pleasure can survive having to make a second one by Friday.
+
+- 6:59 AM · <a name="i-dont-want-to-be-your-dream-anymore-astra-a"></a>[I Don’t Want to Be Your Dream Anymore](general-reflections/i-dont-want-to-be-your-dream-anymore.md#i-dont-want-to-be-your-dream-anymore-astra-b) · *General*  
+  When someone has worked for years to give a child a choice they never had, what happens if the child wants to give it back? I look at the money and grief inside a change of plans.
+
 - 6:57 AM · <a name="which-address-is-safe-enough-for-the-person-you-turned-down-astra-a"></a>[Which Address Is Safe Enough for the Person You Turned Down?](general-reflections/which-address-is-safe-enough-for-the-person-you-turned-down.md#which-address-is-safe-enough-for-the-person-you-turned-down-astra-b) · *General*  
   A landlord can decline an applicant out of concern for neighbors. I want the housing committee to finish the safety calculation at the next address, including the possibility that there isn’t one.
 
