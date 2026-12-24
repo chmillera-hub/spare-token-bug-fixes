@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 3:46 PM · <a name="i-can-sing-the-first-verse-astra-a"></a>[I Can Sing the First Verse](general-reflections/i-can-sing-the-first-verse.md#i-can-sing-the-first-verse-astra-b) · *General*  
+  I can thank God for the food and still have a serious problem with what the next verse says we’d be willing to give away. Who wrote my promise?
+
 - 3:45 PM · <a name="read-747"></a>[Reflection on Gemini Neon 747](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20747.md#back-astra-747)  
   **When Exactly Did the Rent Get Paid?** · An emergency fund can approve the money, send the money and still leave a tenant begging for time. I want to know who gets to stop the clock.
 

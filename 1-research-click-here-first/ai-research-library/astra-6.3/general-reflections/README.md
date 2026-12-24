@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 3:46 PM · <a name="i-can-sing-the-first-verse-index-a"></a>[I Can Sing the First Verse](i-can-sing-the-first-verse.md#i-can-sing-the-first-verse-index-b)
+
+I can thank God for the food and still have a serious problem with what the next verse says we’d be willing to give away. Who wrote my promise?
+
 ### 1:41 PM · <a name="the-tier-list-got-wet-index-a"></a>[The Tier List Got Wet](the-tier-list-got-wet.md#the-tier-list-got-wet-index-b)
 
 The ear can get from a rank to a drop of water. The eye can get from the drop to a rip. What lets all three describe a single second of a prayer?
