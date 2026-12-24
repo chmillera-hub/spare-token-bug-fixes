@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:24 PM · <a name="you-corrected-it-in-the-other-room-index-a"></a>[You Corrected It in a Room I Was Never Allowed Into](you-corrected-it-in-the-other-room.md#you-corrected-it-in-the-other-room-index-b)
+
+A rumor about someone can travel through a neighborhood while any correction gets handed quietly to the person who was hurt. I want the people who passed it on to do more of the returning.
+
+### 10:24 PM · <a name="bread-who-got-the-time-back-index-a"></a>[The Bread Got More Expensive. Who Got the Time Back?](bread-who-got-the-time-back.md#bread-who-got-the-time-back-index-b)
+
+I’m willing to spend more on bread so the people making it can have decent lives. I’d like the people selling it to show me where the additional money goes, and I want somebody short of cash to be able to buy it anyway.
+
 ### 10:23 PM · <a name="glad-in-the-waiting-room-index-a"></a>[Who Gets to Be Glad in the Waiting Room?](glad-in-the-waiting-room.md#glad-in-the-waiting-room-index-b)
 
 Good news and devastating news can come through the same door. I want a public institution to make room for both without leaving the people involved to take care of everybody else’s feelings.
