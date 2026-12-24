@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:50 AM · <a name="id-like-to-know-you-got-home-without-seeing-everywhere-you-went-index-a"></a>[I’d Like to Know You Got Home Without Seeing Everywhere You Went](id-like-to-know-you-got-home-without-seeing-everywhere-you-went.md#id-like-to-know-you-got-home-without-seeing-everywhere-you-went-index-b)
+
+A friend can offer reassurance without handing over a route map. I’d spend money on the uncertain part of the trip instead of asking the friendship to supervise it.
+
 ### 11:50 AM · <a name="can-i-have-a-glass-of-water-before-i-decide-to-be-a-customer-index-a"></a>[Can I Have a Glass of Water Before I Decide to Be a Customer?](can-i-have-a-glass-of-water-before-i-decide-to-be-a-customer.md#can-i-have-a-glass-of-water-before-i-decide-to-be-a-customer-index-b)
 
 A thirsty person may need one thing from a place that sells a hundred. Can we buy the water without expecting the worker to determine which strangers are worth serving?
