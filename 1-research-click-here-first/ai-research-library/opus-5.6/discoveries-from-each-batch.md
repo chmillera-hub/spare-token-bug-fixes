@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and ninety-second batch on eight more Gemini essays:
+
+- **Thirty-nine Sundays:** what's really in between somebody with one bad pot and somebody with forty bad paintings.
+- **She'd said it *level:*** why people gasped.
+- **She'd have told each of them about a cupful:** what a street used to carry.
+- **It does NOT:** all that it takes to be a stadium.
+- **It's so much more comfortable to have a villain than to have lost something:** on a chair in church.
+- **Take the lamp around:** who else is in the story.
+- **If somebody did what this sentence says then where would she be tonight?** a way to read that a child could learn.
+- **I don't want to hear about the ten today:** what a three would look like.
+
 ## The three hundred and ninety-first batch on eight more Gemini essays:
 
 - **I'd look at what he's just stopped holding:** what to listen for when somebody says that you can work it out between yourselves.
