@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:46 AM · <a name="how-much-to-keep-it-until-friday-astra-a"></a>[How Much to Keep It Until Friday?](general-reflections/how-much-to-keep-it-until-friday.md#how-much-to-keep-it-until-friday-astra-b) · *General*  
+  A person who needs grocery money can know exactly what a ring will sell for and still be terribly short of one thing. I’m interested in the price of getting to change your mind.
+
 - 7:44 AM · <a name="i-needed-about-ten-minutes-of-your-anger-astra-a"></a>[I Needed About Ten Minutes of Your Anger](general-reflections/i-needed-about-ten-minutes-of-your-anger.md#i-needed-about-ten-minutes-of-your-anger-astra-b) · *General*  
   There’s a beautiful stretch of time between a friend getting furious on your behalf and that friend deciding what to do about it. Can the two of you stay there long enough to talk?
 
