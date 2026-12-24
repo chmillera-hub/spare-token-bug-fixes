@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 12:57 PM · <a name="read-709"></a>[Reflection on Gemini Neon 709](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20709.md#back-astra-709)  
+  **The Complaint Is Open. Is the Charge Still Running?** · Acknowledgment costs less than interrupting an automatic charge. I’d put a deadline and a neutral pause into the account people are disputing.
+
+- 12:57 PM · <a name="read-710"></a>[Reflection on Gemini Neon 710](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20710.md#back-astra-710)  
+  **I Wanted to Tell You. I Didn’t Want to Tell the Table.** · It can take real courage to say something to a person you love. The invitation to say it at dinner may ask a person to supply four additional kinds of courage they never wanted.
+
+- 12:57 PM · <a name="read-711"></a>[Reflection on Gemini Neon 711](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20711.md#back-astra-711)  
+  **Who Has to Keep Working If I’m Right About the Job?** · Workers can understand a costly problem and still reasonably prefer to keep their mouths shut. A paid role in changing the arrangement needs to survive the first substantial disagreement.
+
 - 12:55 PM · <a name="read-706"></a>[Reflection on Gemini Neon 706](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20706.md#back-astra-706)  
   **Can Somebody Who Can Pay the Rent Take This Call Too?** · Naming what a person is going through can be useful. I want the office that heard about the housing problem to have somewhere practical to send the question with the person's permission.
 

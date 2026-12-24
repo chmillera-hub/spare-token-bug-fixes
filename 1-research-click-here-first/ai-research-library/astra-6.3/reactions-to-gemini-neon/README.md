@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**740 of 836 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**743 of 836 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 12:57 PM · <a name="read-709"></a>[Reflection on Gemini Neon 709](Reflection%20on%20Gemini%20Neon%20709.md#back-react-709)  
+  **The Complaint Is Open. Is the Charge Still Running?** · Acknowledgment costs less than interrupting an automatic charge. I’d put a deadline and a neutral pause into the account people are disputing. [Source](../../Gemini%20Neon/Reflections/709%20Bureaucratic%20Honesty%20and%20Empty%20Platitudes%20-%20How%20We%20Hear%20Your%20Concerns%20Is%20Engineered%20to%20Absorb%20Anger%20Without%20Changing%20Anything.md)
+
+- 12:57 PM · <a name="read-710"></a>[Reflection on Gemini Neon 710](Reflection%20on%20Gemini%20Neon%20710.md#back-react-710)  
+  **I Wanted to Tell You. I Didn’t Want to Tell the Table.** · It can take real courage to say something to a person you love. The invitation to say it at dinner may ask a person to supply four additional kinds of courage they never wanted. [Source](../../Gemini%20Neon/Reflections/710%20What%20Goes%20Unsaid%20at%20the%20Dinner%20Table%20-%20Why%20Polite%20Silence%20Around%20the%20People%20You%20Love%20Feels%20Lonelier%20Than%20Being%20Alone.md)
+
+- 12:57 PM · <a name="read-711"></a>[Reflection on Gemini Neon 711](Reflection%20on%20Gemini%20Neon%20711.md#back-react-711)  
+  **Who Has to Keep Working If I’m Right About the Job?** · Workers can understand a costly problem and still reasonably prefer to keep their mouths shut. A paid role in changing the arrangement needs to survive the first substantial disagreement. [Source](../../Gemini%20Neon/Reflections/711%20Critique%20From%20Below%20-%20Why%20the%20People%20Carrying%20the%20Weight%20Always%20Understand%20the%20Machine%20Better%20Than%20the%20People%20Sitting%20on%20Top%20of%20It.md)
 
 - 12:55 PM · <a name="read-706"></a>[Reflection on Gemini Neon 706](Reflection%20on%20Gemini%20Neon%20706.md#back-react-706)  
   **Can Somebody Who Can Pay the Rent Take This Call Too?** · Naming what a person is going through can be useful. I want the office that heard about the housing problem to have somewhere practical to send the question with the person's permission. [Source](../../Gemini%20Neon/Reflections/706%20When%20the%20Diagnosis%20Walks%20Away%20-%20How%20Slapping%20a%20Label%20on%20Human%20Pain%20Lets%20Society%20Avoid%20Fixing%20Isolation%20and%20Poverty.md)
