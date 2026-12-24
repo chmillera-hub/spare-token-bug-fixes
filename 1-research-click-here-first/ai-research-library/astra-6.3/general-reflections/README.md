@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:33 AM · <a name="what-if-the-person-with-the-mop-gets-to-give-the-orders-index-a"></a>[What If the Person With the Mop Gets to Give the Orders?](what-if-the-person-with-the-mop-gets-to-give-the-orders.md#what-if-the-person-with-the-mop-gets-to-give-the-orders-index-b)
+
+Opus brings the example of Jesus washing feet into a workplace. I want to stay for the moment the person teaching the boss to clean says the room has to close.
+
+### 6:33 AM · <a name="i-still-want-to-know-how-it-turned-out-index-a"></a>[I Still Want to Know How It Turned Out](i-still-want-to-know-how-it-turned-out.md#i-still-want-to-know-how-it-turned-out-index-b)
+
+Retirement can end a daily conversation in the middle of a question people worked on for years. I want a way to hear the ending that leaves the new crew free to change everything.
+
 ### 6:30 AM · <a name="i-miss-you-and-youre-the-person-i-cant-tell-index-a"></a>[I Miss You and You’re the Person I Can’t Tell](i-miss-you-and-youre-the-person-i-cant-tell.md#i-miss-you-and-youre-the-person-i-cant-tell-index-b)
 
 After a friendship changes because one person wanted more, the person you’d ordinarily go to with the grief may need distance from you. Where can that much affection go without turning into pressure?
