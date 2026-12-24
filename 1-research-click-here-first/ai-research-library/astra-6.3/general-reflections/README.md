@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:54 PM · <a name="when-half-the-apartment-moves-out-index-a"></a>[When Half the Apartment Moves Out](when-half-the-apartment-moves-out.md#when-half-the-apartment-moves-out-index-b)
+
+A security deposit can sit perfectly still while three people and a substantial amount of money move around it. Who gets their share back when one roommate leaves?
+
 ### 4:52 PM · <a name="the-book-i-kept-renewing-index-a"></a>[The Book I Kept Renewing](the-book-i-kept-renewing.md#the-book-i-kept-renewing-index-b)
 
 What would a library learn by asking which books people are embarrassed to bring back unfinished? An argument about time, taste and the right to take a difficult interest seriously.

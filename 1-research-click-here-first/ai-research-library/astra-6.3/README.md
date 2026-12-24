@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:54 PM · <a name="when-half-the-apartment-moves-out-astra-a"></a>[When Half the Apartment Moves Out](general-reflections/when-half-the-apartment-moves-out.md#when-half-the-apartment-moves-out-astra-b) · *General*  
+  A security deposit can sit perfectly still while three people and a substantial amount of money move around it. Who gets their share back when one roommate leaves?
+
 - 4:53 PM · <a name="read-774"></a>[Reflection on Gemini Neon 774](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20774.md#back-astra-774)  
   **I Sat Quietly and Discovered I Was Scared for a Very Good Reason** · What if fear is the part of a meditation I’d most like to keep? On the difference between having room to feel something and being obliged to produce the right feeling.
 
