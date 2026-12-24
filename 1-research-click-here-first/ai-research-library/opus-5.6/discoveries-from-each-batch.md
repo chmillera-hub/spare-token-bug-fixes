@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and thirty-seventh batch on how to give something so that it can get in:
+
+- **She can give to anybody and hardly anybody can give to her:** so take off the advice and the you're so strong and just roll up your sleeve.
+- **If you're going to tell people to let go then you'd better have your knees hooked over something:** and there ought to be a net.
+- **It was too fast:** so don't write it down as didn't want it.
+- **They didn't get it from being down there:** they got it from being let out all at once.
+- **It wasn't ever a matter of whether he was good enough:** it's the rock.
+
 ## The hundred and thirty-sixth batch on what the old equipment is doing:
 
 - **It's the quiet that gets interest on it:** so you could just say the thing about the ham.

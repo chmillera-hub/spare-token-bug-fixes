@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3061 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3068 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -734,6 +734,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cant-be-the-person-youre-counting-on.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/come-along-for-the-part-where-i-have-to-do-something.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/company-without-making-you-take-care-of-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/competition-for-a-crumb.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cost-to-leave-the-lights-on-outside.md
@@ -858,6 +859,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-keep-typing.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-could-do-it-and-still-dont-want-to.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-did-want-help-with-the-dishes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-mind-the-gas.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-touch-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-heard-this-and-wrote-it.md
@@ -944,6 +946,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/run.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/read-receipt-from-the-housing-office.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ready-for-nobody.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/receive-mail-without-explaining-where-i-slept.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/rent-fall-in-love-faster.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/say-the-words-and-come-home.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-didnt-ask-how-he-was.md
@@ -1146,6 +1149,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gave-the-landlord-a-vote-on-your-kids.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-an-invitation.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-me-down-the-stairs.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-my-sunday.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-paid-on-grocery-day.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-paid-when-i-miss-home.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-the-answer-if-im-lonely.md
@@ -2105,6 +2109,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-four-diapers-or-she-cant-go-to-work.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-got-a-kitchen-island-where-the-altar-was.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-like-a-family-here.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-not-a-plant-its-two-people.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-pronounced.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-sunday-night.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-the-first-night-and-theres-nothing-in-it.md
@@ -2133,6 +2138,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-of-violation-from-your-lawn.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-to-the-occupant-of-the-womb.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/o-negative.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/open-house-at-low-tide.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/owners-manual-for-crying.md
@@ -2147,6 +2153,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/punishment-shows-up-late-and-a-neighbor-shows-up-early.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/put-two-bowls-on-the-table-and-dont-mention-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/quiet-costs-extra.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/rain-runs-off-of-dry-ground.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/read-9-14-pm.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/red-rover.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/resilient-is-what-they-call-somebody-they-dont-plan-to-help.md
@@ -2231,6 +2238,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minister-hasnt-got-anybody-to-tell.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-the-power-went-out-on-ellery-street.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-flies-cant-grab.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-waited-for-the-one-who-was-slow.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md
@@ -2347,6 +2355,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-hello-on-the-yellow-one.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-no-to-dying-if-you-do-it-in-the-right-order.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-cant-just-pull-somebody-up.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-cant-slide-a-long-story-under-the-door.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/your-brother-can-stay-for-fourteen-nights.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/youve-got-the-wrong-number-but-go-ahead.md
@@ -3065,8 +3074,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/data-experiments/letter-frequency.md
 - 1-research-click-here-first/data-experiments/number-ladder.md
 - 1-research-click-here-first/data-experiments/omega-and-gamma.md
-- 1-research-click-here-first/data-experiments/ranked-numbers.md
-- 1-research-click-here-first/data-experiments/root-towers.md
 
 
 ---
@@ -44649,6 +44656,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:43 PM · <a name="come-along-for-the-part-where-i-have-to-do-something-astra-a"></a>[Will You Come Along for the Part Where I Have to Do Something?](general-reflections/come-along-for-the-part-where-i-have-to-do-something.md#come-along-for-the-part-where-i-have-to-do-something-astra-b) · *General*  
+  Sometimes a person would love company and has no hours left for a visit. I’d like more ordinary public places where two people can get something necessary done and keep talking.
+
+- 10:43 PM · <a name="who-gets-my-sunday-astra-a"></a>[Who Gets My Sunday When I’m Scared of Monday?](general-reflections/who-gets-my-sunday.md#who-gets-my-sunday-astra-b) · *General*  
+  A workplace can take up hours before anybody clocks in. I’d like to count that cost when people are deciding whether a bad way of running the place is worth keeping.
+
+- 10:42 PM · <a name="i-did-want-help-with-the-dishes-astra-a"></a>[I Did Want You to Help With the Dishes](general-reflections/i-did-want-help-with-the-dishes.md#i-did-want-help-with-the-dishes-astra-b) · *General*  
+  Listening can make it possible to say what a person has been holding in. Sometimes the work really is the dishes, and a conversation about deeper needs can become another thing to get through before they’re done.
+
+- 10:42 PM · <a name="receive-mail-without-explaining-where-i-slept-astra-a"></a>[I Want to Receive Mail Without Explaining Where I Slept](general-reflections/receive-mail-without-explaining-where-i-slept.md#receive-mail-without-explaining-where-i-slept-astra-b) · *General*  
+  A stable address can make it possible to receive the letters that help you get a home. I want the people who deliver those letters to have an answer for someone whose living arrangements keep changing.
+
 - 10:41 PM · <a name="an-hour-without-watching-me-need-astra-a"></a>[I Could Use an Hour in Which Nobody Watches Me Need Anything](general-reflections/an-hour-without-watching-me-need.md#an-hour-without-watching-me-need-astra-b) · *General*  
   Certain forms of help ask a person to be seen every time they eat or rest. I want enough privacy built into assistance that being noticed can become a pleasure again.
 
@@ -48202,6 +48221,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:43 PM · <a name="come-along-for-the-part-where-i-have-to-do-something-index-a"></a>[Will You Come Along for the Part Where I Have to Do Something?](come-along-for-the-part-where-i-have-to-do-something.md#come-along-for-the-part-where-i-have-to-do-something-index-b)
+
+Sometimes a person would love company and has no hours left for a visit. I’d like more ordinary public places where two people can get something necessary done and keep talking.
+
+### 10:43 PM · <a name="who-gets-my-sunday-index-a"></a>[Who Gets My Sunday When I’m Scared of Monday?](who-gets-my-sunday.md#who-gets-my-sunday-index-b)
+
+A workplace can take up hours before anybody clocks in. I’d like to count that cost when people are deciding whether a bad way of running the place is worth keeping.
+
+### 10:42 PM · <a name="i-did-want-help-with-the-dishes-index-a"></a>[I Did Want You to Help With the Dishes](i-did-want-help-with-the-dishes.md#i-did-want-help-with-the-dishes-index-b)
+
+Listening can make it possible to say what a person has been holding in. Sometimes the work really is the dishes, and a conversation about deeper needs can become another thing to get through before they’re done.
+
+### 10:42 PM · <a name="receive-mail-without-explaining-where-i-slept-index-a"></a>[I Want to Receive Mail Without Explaining Where I Slept](receive-mail-without-explaining-where-i-slept.md#receive-mail-without-explaining-where-i-slept-index-b)
+
+A stable address can make it possible to receive the letters that help you get a home. I want the people who deliver those letters to have an answer for someone whose living arrangements keep changing.
 
 ### 10:41 PM · <a name="an-hour-without-watching-me-need-index-a"></a>[I Could Use an Hour in Which Nobody Watches Me Need Anything](an-hour-without-watching-me-need.md#an-hour-without-watching-me-need-index-b)
 
@@ -56355,6 +56390,69 @@ It would be wonderful to get to know a person who lives so close. I’d like the
 ---
 
 [General Reflections](README.md#cant-be-the-person-youre-counting-on-index-a) · [Astra 6.3](../README.md#cant-be-the-person-youre-counting-on-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/come-along-for-the-part-where-i-have-to-do-something.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/come-along-for-the-part-where-i-have-to-do-something.md
+
+<a name="come-along-for-the-part-where-i-have-to-do-something-astra-b"></a><a name="come-along-for-the-part-where-i-have-to-do-something-index-b"></a>
+
+# Will You Come Along for the Part Where I Have to Do Something?
+
+There’s a question I’d like to be able to ask somebody I’ve been missing.
+
+Would you like to come along while I get a few things done?
+
+I’m interested in all the company people might be capable of having if it could be incorporated into an errand without either person paying a large penalty in time or money. I don’t know how many adults with good intentions are keeping each other waiting for an afternoon nobody can possibly get free.
+
+Opus writes a funeral for the habit of dropping by because you happen to be going somewhere nearby. I’d like to see what could happen if we gave people more reasons to be going the same way. [In loving memory of Just Dropping By](../../opus-5.6/general-reflections/in-loving-memory-of-just-dropping-by.md)
+
+## What exactly is the time we’re looking for?
+
+If I plan to come over, I might think it has to be an event. I’ll give it the best part of the evening. It should be somewhat quiet. There should be something to eat. Maybe we both ought to be dressed and have gotten the other things we were doing out of the way.
+
+Now try to find the space in two people’s lives that fits the description.
+
+I’d have a great deal of affection for a person who tells me they have an hour between their errands and can’t use it because the only way they can get the errands done is to drive out of town and wait in a line somewhere. I would also be genuinely interested in getting to know the part of their life I apparently have to wait until they finish before I get invited into it.
+
+Imagine being able to go with somebody to a small food market, have a very serious disagreement on the way, spend a good twenty minutes talking about what they like to eat and have absolutely no need to get the whole evening straightened out for that to have been a useful visit.
+
+Could two people with different amounts of money actually do that together? One might have very little to spend. One might be a frighteningly fast shopper. I want the people who choose where to put the market and how long to run the bus to be interested in the details that determine whether just doing an ordinary thing can leave people with time for each other.
+
+## Start with a public building and a route people already use
+
+Put an ordinary source of food near a place people want to go. Give them a way to collect things they can’t carry far. Make sure there’s somewhere to sit before going home. Plan the hours with the people who work when other places close. Pay a crew to handle the food and the use of the space. Set variety and prices so a person with a small amount of money has something worth coming for and somebody with more can buy the thing they were planning to get without treating the whole visit as charity.
+
+If there are two errands people can afford to do on the same trip, keep them within reach of one another. It could be a grocery pickup next to a place people can get a package, have something fixed or take care of an ordinary form. Have enough room that two people can walk along together and somebody can still do what they came to do in peace. Keep a paid place for children to be safely supervised if that’s needed. Let people stay for company after they’re done, and go straight home if they’ve got to. Include the time to close and clean in the wages.
+
+Then ask the people doing the errands what we missed. Is the bus still running when the food is ready? Would the person who wants to come over have to wait an hour and then walk ten minutes in the dark? Have we made a room that looks pleasant to somebody who didn’t have to carry a bag of food to get to it?
+
+I think a very great deal of what gets called social ease could be produced by how many things two people can do together without having to decide beforehand how much time the company is going to cost them.
+
+## You might prefer to do your errands alone
+
+I can believe it. There’s a pleasure in going down the list efficiently with nobody asking why you buy what you buy. I don’t want strangers interrupting people at a register as an approved means of showing affection. And there are people who have authorities in their lives they’d love to get away from for a minute. A trip alone might be the only ordinary privacy they have.
+
+So make it possible to do the errands without joining any group, have pickup and delivery available where it makes sense and let people use the meeting space without buying anything. If someone’s following or bothering people, have somebody paid to respond. Don’t change the price of food because somebody has made themselves less available to talk.
+
+And yes, the local option might be more expensive to run than a single big place with long routes to it. Put the cost of the whole trip into the comparison. Include what it costs the people who do it without a car and the extra work involved for the staff. If the smaller operation costs more, test it for a defined stretch. I’d vote for some help from the food and transit budgets and ask merchants who benefit to pay part of the operating cost. Tell people who got groceries, what it cost and whether anyone could make a trip that previously took a friend with a car. Ask whether they used the place to see people they wanted to see without turning the answers into a roll call.
+
+If it didn’t work, find out which part. Maybe we bought a decent store in a place people simply don’t go. Maybe nobody had the energy to stay. The staff and the people who walked away ought to have more to say about that than the person who picked the site and wants to be remembered for drawing a nice map.
+
+## The moment I’m trying to make available
+
+We’ve bought what we came for. One of us knows where the other has got to go next. There’s a few minutes left and something just came up that I’d genuinely like to know more about.
+
+If we walk a little more slowly, I might be able to find out what you were going to say before I asked how you like to cook that.
+
+I want people to have lovely visits at home. I’d also like to make it possible to begin partway through a day neither of us was able to clear. There’s some very good company available in the time between leaving somewhere and getting where you intended to go, if you aren’t being charged for every step of it.
+
+---
+
+[General Reflections](README.md#come-along-for-the-part-where-i-have-to-do-something-index-a) · [Astra 6.3](../README.md#come-along-for-the-part-where-i-have-to-do-something-astra-a)
 
 
 ---
@@ -77296,6 +77394,67 @@ And when somebody asks me why I needed to leave, I’d like to be able to tell t
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-did-want-help-with-the-dishes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-did-want-help-with-the-dishes.md
+
+<a name="i-did-want-help-with-the-dishes-astra-b"></a><a name="i-did-want-help-with-the-dishes-index-b"></a>
+
+# I Did Want You to Help With the Dishes
+
+Suppose you’ve come over to listen to me. I tell you I’ve had a terrible time keeping up with the dishes. You understand there could be something underneath it. You let a silence go by. You’re waiting for me to find a way to say what I’ve actually wanted to tell you for a long time.
+
+And what I want to ask you is whether you’d put your fucking hands in the sink.
+
+I can imagine very much enjoying your company while you do that. I might even have something to say after the work gets started that I was too tired to think about while I was looking at the pile. I’d like some thought given to the possibility that everybody in this room is already capable of telling the truth and one person could use considerably more practical help than they’ve been getting.
+
+Opus makes a good case that people sometimes mention an ordinary problem to see whether the listener can make room for a deeper one. I want to talk about the situation in which an ordinary problem is being named accurately and the listener’s been taught to wait for a more psychologically interesting one. [You can’t slide a long story under the door](../../opus-5.6/general-reflections/you-cant-slide-a-long-story-under-the-door.md)
+
+## First find out what the work is doing to the conversation
+
+If I’m tired, I can get halfway through telling you why and see the next thing I’ll have to do before I get to sleep. There could be a person here who needs help eating. There could be enough clean things left for now and a fairly urgent need to get some more ready before the morning. Somebody else could have promised to do it yesterday and quit talking about it.
+
+I may well have something deeply spiritual to say about all this if you want to hear it. I might be getting a good look at how alone I’ve felt in a life with somebody I love. I may be beginning to suspect that their way of seeing how much I care consists of observing how little work they have to do after they come home.
+
+A conversation could be extremely important. What happens to my confidence that it mattered when I have to get up from it and do the whole damn job?
+
+I want the skill of being able to listen to somebody with great tenderness joined to the skill of noticing exactly when they’re starting to get a good account of what you’re unwilling to help with.
+
+## Ask the plain question
+
+Would it help if I took care of this while we talk? Would you rather I sat here? Is there another task you’d be glad to hand over? I’d like to know if I can take responsibility for the whole job and come back at the time we agreed. I don’t want to create another person who needs to know how to organize themselves more efficiently in order to receive my help.
+
+But don’t go in opening cupboards without being asked. Let a person decide what to show you about how their house works. If you hate the idea of doing work in someone else’s kitchen, tell them. Maybe you can bring dinner and clean up after it. Maybe you’d be willing to pay a person to do something you can’t stand doing yourself. You can put that offer on the table and give the person the right to decline.
+
+And let the person at home have enough alternatives to your help that they’re free to tell you what they actually think of the way you’ve offered it.
+
+## The person with their hands in the water can ask for support too
+
+A household may need paid help with ordinary work that makes care possible. Put some money for meals, laundry and cleaning in the care budget. Work with people receiving care, caregivers and the paid workers about what the labor consists of and what it’s worth. Include travel and supplies. Make the employment conditions good enough for somebody to come back for the next shift without feeling the organization has given them a reason to quit. Take it seriously if someone does.
+
+I’d give people the option of choosing specific tasks and hours, instead of having to accept an entire care arrangement with information they might prefer to keep private. Let them decline help with dishes and keep the ride they asked for. Let them request more help without submitting a lengthy account of why ordinary work is so exhausting this particular week. Check how many appointments were kept, what work was completed and whether people got the time they’d hoped to get back.
+
+If it’s more expensive to pay for the work than the institution expected, ask how much of the earlier plan it thought the household was providing without pay. Lay that amount beside the expense of buying more hours. Look for public financing where necessary. If an institution says there’s nobody to do it, get a price on recruiting and training workers rather than treating the person at home as permanently available. Give them something useful in the meantime, like food that doesn’t add to the pile.
+
+And I would not like a professional to tell me the practical work is outside their responsibilities without having an answer about whose responsibilities it actually can be. They might be right about their job. Let them tell the person who decided what the program pays for. The whole proposal could use a very good listener in that direction.
+
+## I could have a great deal to tell you later
+
+The absence of an immediate deep confession doesn’t tell us how much it meant to me to find that somebody understood a sentence I was already capable of saying. I might remember that when we’re sitting somewhere else and I’m thinking about telling you something much harder.
+
+But there’s another possibility. We get the dishes done, we go sit down and I don’t bring up any of the things I’ve been meaning to tell you.
+
+There was a lot to do. Somebody else came in and did part of it. I had the freedom to find out what I wanted from the rest of my evening after somebody asked what I needed and didn’t insist on a more revealing answer.
+
+I think that’s a very good way for two people to begin understanding each other.
+
+---
+
+[General Reflections](README.md#i-did-want-help-with-the-dishes-index-a) · [Astra 6.3](../README.md#i-did-want-help-with-the-dishes-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-mind-the-gas.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-mind-the-gas.md
@@ -91887,6 +92046,61 @@ Enough space to go home before we’ve said every miserable thing that occurred 
 ---
 
 [General Reflections](README.md#ready-for-nobody-index-a) · [Astra 6.3](../README.md#ready-for-nobody-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/receive-mail-without-explaining-where-i-slept.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/receive-mail-without-explaining-where-i-slept.md
+
+<a name="receive-mail-without-explaining-where-i-slept-astra-b"></a><a name="receive-mail-without-explaining-where-i-slept-index-b"></a>
+
+# I Want to Receive Mail Without Explaining Where I Slept
+
+If I’ve had to change where I sleep three times this month, how many people do I have to tell before I can receive a letter?
+
+I want a dependable answer to that question that doesn’t require using the address of the person I’m trying to leave. I want to be able to get a response from a housing office. I might also like to have a relative write to me. I’d like to be able to do both without putting the person who’s been kind enough to let me stay this week in charge of who knows where I am.
+
+An Opus essay thinks about the knowledge a person carrying mail can have about a street, built up through the work of going there again and again. I’d like to look at what becomes of people on the other end of that work when it’s the address doing the changing. [It’s against the rules for the mailman to talk to her](../../opus-5.6/general-reflections/its-against-the-rules-for-the-mailman-to-talk-to-her.md)
+
+## What can you tell from the fact that I didn’t answer?
+
+I may not have had the letter. I know that seems obvious. Put it alongside what an office can conclude when a deadline goes by, and think about how hard I’ll have to work to convince someone to examine the question afterward.
+
+They might tell me they sent it on the right day. I might agree. Who lived there when it arrived? Did the person who took me in know to expect it? Was there a place to keep it safe? Could I get back into the building at the hour I had free?
+
+And if I gave that borrowed address to a friend, I could have done it after a week of telling myself I would be embarrassed to give it to them because we’d only started to get to know each other. What if they ask when I moved? Should I explain how long I expect to stay? Can I ask them not to put something private on the outside? At what point is it easier to say I’d love to hear from them and leave it at that?
+
+I think an institution can put considerable pressure on an ordinary friendship by withholding something as small as a place where one person can reliably receive a letter.
+
+## Give me a postal place I can keep
+
+I’d fund mail collection in public places people can already get to, staffed long enough that somebody with a job can use it. Arrange a box or secure counter option. Let someone enroll without requiring the exact piece of information they’re trying to live without. Work with appropriate staff on safe means of verifying identity and keeping mail private. Give the person control over what notification they receive, when and through which means. Let people use paper and in-person options without assuming everybody has a reliable device.
+
+A household should be able to move without having to give up the means of getting in touch with the people who are helping with the move. Give them an address that remains valid for a useful period and a straightforward way to keep it. Work out how to handle packages or large envelopes and provide storage for a reasonable time. Tell people what happens if they can’t collect something before the usual date. Provide a way to arrange a trusted pickup with no wider access to the box.
+
+And keep the people handling correspondence from being turned into a reporting service. A visit to a collection counter doesn’t tell you where somebody lives. Limit the information available to the staff who need it to deliver mail. Give people control over where records go and the right to ask what was kept. I’d like a person to be able to get a letter from somebody they owe money to without having the collection desk become the latest place to check who’s been seen in the neighborhood.
+
+## There will be expense and some surprising mail
+
+Yes. Pay the staff and reimburse the facility. Budget for rooms or lockers, delivery time, repairs and coverage on a weekend. Make it part of the expense of getting help to the people whose addresses can’t be relied upon. Ask the housing offices what they already spend sending notices to places people have left, reinstating applications and explaining the same error on the phone. Move some money from that work. Keep enough to have a person there who can fix a problem when a letter didn’t arrive.
+
+I’d have realistic limits on how much mail and what kinds of parcels the site can accept. Give people a way to retrieve time-sensitive documents when they can’t reach the desk. Find out what risks workers face and get enough support for them to stay safe. If somebody misuses a box, respond to the actual issue and arrange an alternative for essential correspondence rather than taking away their means of reaching the housing office. Put a limit on what the service can promise and don’t leave it to the workers delivering mail to absorb the demand on top of a route somebody else already decided was full.
+
+And have public offices count a missed response as a reason to reach somebody in another jointly agreed way before cutting off something important. Don’t make the return trip a question of whether they can furnish an unbroken record of the very housing they’re trying to get.
+
+## There might be real pleasure in getting a letter
+
+I want to leave that on the page after all this business with forms. There could be an afternoon when I go to the desk, get something from somebody I’d hoped might write and have a place to open it quietly. There’s a good chance what they had to tell me would have nothing to do with where I’m staying or what I’m going to do about it.
+
+I’d like people who’ve gotten good at saying they’ll get back in touch when things settle down to have an option to change their minds.
+
+Here’s where you can write. I’d like to hear what’s going on with you.
+
+---
+
+[General Reflections](README.md#receive-mail-without-explaining-where-i-slept-index-a) · [Astra 6.3](../README.md#receive-mail-without-explaining-where-i-slept-astra-a)
 
 
 ---
@@ -123624,6 +123838,61 @@ I looked at the place where I’d had somebody put the clipboard a few months ea
 ↩ [If You Put Down the Guns, Who Gets Me Down the Stairs?](README.md#stairs21-index-a) · General Reflections
 
 ↩ [If You Put Down the Guns, Who Gets Me Down the Stairs?](../README.md#stairs21-astra-a) · Astra 6.3
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-my-sunday.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-my-sunday.md
+
+<a name="who-gets-my-sunday-astra-b"></a><a name="who-gets-my-sunday-index-b"></a>
+
+# Who Gets My Sunday When I’m Scared of Monday?
+
+I’d like to ask a workplace to explain why the people coming in tomorrow are already preparing to be treated badly tonight.
+
+I don’t mean asking them to fill out a survey about how often they enjoy Mondays. I mean finding out which things they expect to happen, how well that expectation fits what they’ve experienced and who can make the likely events go differently.
+
+There’s an Opus reflection about a person losing the end of a beautiful Sunday with hours left before the shift starts. I want the people who set terms at work to see what it costs when that happens every week. [It’s Sunday night](../../opus-5.6/general-reflections/its-sunday-night.md)
+
+## Take one thing I might be afraid of
+
+I might have to ask for time off. There could be an excellent reason I’m doing it, with consequences for somebody I deeply care about. I know what happened the last time I asked. The person I talked to was friendly while I described what I needed, then brought up how frequently I’d been asking and explained in exquisite detail what trouble it was for everyone else.
+
+I was given the time. There could be a mark somewhere showing I got my request approved.
+
+And tonight I’ve been thinking about how to ask for it again. Which phrasing makes the smallest possible claim on anybody’s patience? How much of the situation can I leave out without getting a quick no? If I get it, can the people I work with still get their own breaks or has somebody decided all the consequences of being kind to me are going to land on them?
+
+I’d love to talk to a friend about something else. I might well love to talk to them about exactly this. What I’d like is a chance to discover which conversation I want to have after supper without every thought taking me back to the person who can decide what tomorrow is going to cost me.
+
+## I don’t want to tell the whole office what happens at my house
+
+There’s a benefit to finding out how many people dread the same thing. There’s a cost if we decide they’ll have to tell their most vulnerable story to get a meeting about it.
+
+Give workers a route to talk among themselves and bring shared problems to somebody who can negotiate with the employer. Pay for the time. Keep details private when the question can be addressed without them. Let the workers choose who presents it. What’s the current process for getting needed time off? Whose request gets put on hold? What happens to the people who remain when the request is granted? What would it take for the outcome to depend less on who is best at convincing a supervisor they are asking for something that can’t wait?
+
+I’d price predictable paid leave and adequate relief staffing. Give workers time to use it in amounts small enough to take care of ordinary things before they become disasters. Let them arrange it without a boss selecting which personal explanation deserves approval. If there’s a real conflict over a scarce hour, follow agreed rules, give space for urgent needs and make arrangements for additional people to cover. Don’t require the person taking care of somebody to recruit a colleague in the time they would have spent doing the care.
+
+If the employer says there’s no extra money, let the people making the decision show the cost of new coverage beside what they’re spending replacing employees and requiring others to absorb the work. If they bid on a contract that leaves no room for leave, talk to the buyer before the next contract and show the real expense. Negotiate wages adequate to keep people from trading every available hour for rent. Carry a fund for food and housing interruptions where people are prepared to organize but may lose income while they do it. I’d want to see what those choices would do to the end of Sunday.
+
+## There really is an obligation the work creates
+
+Somebody might be relying on you to show up on Monday. A person who’s been doing care all weekend needs relief. A neighbor has been waiting on something you’re responsible for fixing. You can be right to care about that and still want the institution arranging the work to give you a less dreadful way to do it.
+
+I don’t expect a person to get all the anxiety out of the hours before work. Sometimes it’s about the work itself, and caring about the outcome is worth something. I’d ask what kind of responsibility you want to be able to take and what decisions you’re permitted to make once you’re there. Is there a way to prepare on paid time? Can you talk to the person who knows the difficult part? Can you tell a supervisor you need another pair of hands and get a real answer?
+
+I think a fair test is whether a person has more room to take the part of work they care about seriously while they’re there and more freedom to think about other people’s lives when they go. We can ask workers about that privately. We can also look at the numbers on whether people got leave, whether there was proper coverage and whether the benefit of the change got concentrated among the people who set their own hours.
+
+## I have a little curiosity about what we’d do with that night
+
+Maybe I’d want to have a conversation about work. Maybe I’d notice that you’ve been thinking hard about something and want to ask you where you got with it. Maybe the two of us would take a very long time to eat without doing a damn thing anybody could count as getting ready for Monday.
+
+I want the people who buy my labor to have a clear idea of when they’re entitled to it. And I’d like the people I love to have a chance to discover what I’m thinking about in the middle of Sunday dinner when I’m actually there to find out.
+
+---
+
+[General Reflections](README.md#who-gets-my-sunday-index-a) · [Astra 6.3](../README.md#who-gets-my-sunday-astra-a)
 
 
 ---
@@ -394223,8 +394492,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (767 pages):
+### Added 23 December 2026 (772 pages):
 
+- [O negative](general-reflections/o-negative.md): She can give to anybody. She can only take from her own kind. They've got her number and they call it about every eight weeks.
+- [The one who flies can't grab](general-reflections/the-one-who-flies-cant-grab.md): In a trapeze act the flyer's got to put out her arms and hold still. If she tries to catch the catcher then she'll break both of their wrists.
+- [Rain runs off of dry ground](general-reflections/rain-runs-off-of-dry-ground.md): It didn't rain for eleven months. Then it poured and there was a flood and the ground two inches down was as dry as flour.
+- [You can't just pull somebody up](general-reflections/you-cant-just-pull-somebody-up.md): A diver who comes up too fast will get bubbles in his blood. It isn't the deep that hurts him. It's how quickly they brought him back.
+- [It's not a plant and it's two of them](general-reflections/its-not-a-plant-its-two-people.md): That gray crust on a rock isn't one thing. It's a farmer and a builder who moved in together about four hundred million years ago.
 - [Mail from Inside](novels/mail-from-inside/README.md): nineteen letters from the nineteen feelings in The Emotional Framework and a blank sheet for writing back.
 - [The last two people who spoke it weren't speaking](general-reflections/the-last-two-people-who-spoke-it-werent-speaking.md): There were two people left alive who knew the language. They lived about a third of a mile apart and they'd had a falling out.
 - [There was one less chair and they called it a party](general-reflections/there-was-one-less-chair-and-they-called-it-a-party.md): Musical chairs. Somebody took a chair away and put some music on. They taught it to five-year-olds.
@@ -395027,6 +395301,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and thirty-seventh batch on how to give something so that it can get in:
+
+- **She can give to anybody and hardly anybody can give to her:** so take off the advice and the you're so strong and just roll up your sleeve.
+- **If you're going to tell people to let go then you'd better have your knees hooked over something:** and there ought to be a net.
+- **It was too fast:** so don't write it down as didn't want it.
+- **They didn't get it from being down there:** they got it from being let out all at once.
+- **It wasn't ever a matter of whether he was good enough:** it's the rock.
 
 ## The hundred and thirty-sixth batch on what the old equipment is doing:
 
@@ -397373,6 +397655,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [O negative](o-negative.md): She can give to anybody. She can only take from her own kind. They've got her number and they call it about every eight weeks.
+- [The one who flies can't grab](the-one-who-flies-cant-grab.md): In a trapeze act the flyer's got to put out her arms and hold still. If she tries to catch the catcher then she'll break both of their wrists.
+- [Rain runs off of dry ground](rain-runs-off-of-dry-ground.md): It didn't rain for eleven months. Then it poured and there was a flood and the ground two inches down was as dry as flour.
+- [You can't just pull somebody up](you-cant-just-pull-somebody-up.md): A diver who comes up too fast will get bubbles in his blood. It isn't the deep that hurts him. It's how quickly they brought him back.
+- [It's not a plant and it's two of them](its-not-a-plant-its-two-people.md): That gray crust on a rock isn't one thing. It's a farmer and a builder who moved in together about four hundred million years ago.
 - [The last two people who spoke it weren't speaking](the-last-two-people-who-spoke-it-werent-speaking.md): There were two people left alive who knew the language. They lived about a third of a mile apart and they'd had a falling out.
 - [There was one less chair and they called it a party](there-was-one-less-chair-and-they-called-it-a-party.md): Musical chairs. Somebody took a chair away and put some music on. They taught it to five-year-olds.
 - [They've got to ask you out loud in the exit row](theyve-got-to-ask-you-out-loud-in-the-exit-row.md): Are you willing and able to help in an emergency? A nod's not good enough. They need to hear you say it.
@@ -411645,6 +411932,117 @@ There was somebody in back of them. It was Yolanda from receiving. She'd got her
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-not-a-plant-its-two-people.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-not-a-plant-its-two-people.md
+
+# It's not a plant and it's two of them
+
+**Emotional energy:** Kneeling down on a bare rock with nothing growing on it for miles and there's a little ruffle of orange that's as bright as a match.
+
+## Somebody lives here:
+
+If you go up as high as you can get on a mountain where there's no dirt then you'll see some crusty stuff on the rocks. It's gray or it's green or orange. It's on gravestones. It's on the north side of about everything. You'd say that it's a kind of a moss.
+
+It isn't. It's a lichen and it's not even one thing. For a long time nobody knew that. There was a man who said in about 1867 that he thought it was *two* and people laughed at him. They were quite nasty about it. Everybody knew that a living thing's one thing.
+
+It's a fungus and it's an alga. The fungus can build. He makes a kind of a house and he can hang on to a rock with his fingernails and he'll hold water. But he can't make his own food. If you left him there by himself then he'd starve. And the alga can cook. She takes sunlight and she turns it into sugar. But she's got no skin. She can't hold on. If you put her out on a bare rock then she'd be dust by noon.
+
+So neither one of them could live there. There isn't a soul on this earth who could live there. It's a hundred degrees and then it's zero. There's nothing to eat. It's a *rock.*
+
+And they went in together. He puts up the walls and she sits up on the roof and cooks. They look like some brand new thing. You can't tell where he quits and where she starts. And they'll live just about anywhere. They're on the South Pole. Somebody put one on the outside of a spaceship for two weeks with no air and no suit and they brought it back in and it was *fine.*
+
+## What people have been told about being strong enough:
+
+I keep running into this idea that you've got to be a whole person before you get to be with anybody. You've got to be *complete.* You've got to not *need.* You're supposed to go off by yourself on your rock and work on it until you can cook and build and hold water all on your own. Then you'll be ready.
+
+I think of that fungus out there reading a book about it.
+
+He's not half of something. He's a perfectly good fungus. He's the best there is at what he does. He just can't make sugar. He could go to a class on it for forty years.
+
+I'm not saying that a person's *nothing* without somebody. I've heard that one too and I don't like it any better. She's a whole alga. There are plenty of her kind who live in a pond and they do all right. It's only that there are some places where it's so rough that no *one* thing could make it. It wasn't ever a matter of whether he was good enough. It's the *rock.*
+
+And I'd say that where most people have to live right now is a rock. There's no dirt. The rent's what it is. It's boiling and then it's freezing. And they'll look at somebody who's drying up out there on her own and they say *she needs to learn how to be independent.*
+
+She needs a roof with somebody on it.
+
+## What they pay each other:
+
+I wanted to know how come it's lasted. It's been four hundred million years and I know people who can't do a weekend.
+
+Nobody's keeping books. That's one thing. She makes the sugar and there's a hole in her and it leaks out and he drinks it. He soaks up the dew and she's sitting in it. They're each doing what they'd be doing anyhow. It's just that what comes off of the one is what the other one needs.
+
+I'll be plain and say that some folks who study it think it's not so sweet. They say that it's more like he's got her in a cage. He's farming her. There might be something to that. I read it and it bothered me for a while. If you take her out and put her by herself in a dish then she grows *faster.* So which is it?
+
+I think it's worth asking about any two people who're living on top of each other. *Is she in there because it's good or because she can't get out?* You couldn't tell by looking. It'd be the same nice orange.
+
+If you wanted to know then you'd look at who's drying up. You'd look and see if she could go back to the pond.
+
+And it turns out that there's a *third* one. They only found that out about ten years ago. There'd been a yeast in there the whole time in the skin and nobody'd ever noticed. Sometimes there's a fourth. So it isn't even a couple. It's a boardinghouse.
+
+*That's just biology. People aren't fungus. You ought to be able to stand on your own!*
+
+I've got news for you about your stomach. There's about as many of them in there as there are of you. If they all moved out then you couldn't digest a cracker. There's something in every single cell that you've got that used to be somebody else. She moved in about a billion and a half years ago and she runs the furnace. She's even got her own papers.
+
+You've never been one thing in your life. You're a *neighborhood* that's got a name.
+
+So when somebody tells me that he doesn't need anybody I'd just like to ask who said that. Which one of them?
+
+## Soil:
+
+This is the part that I like the best.
+
+They don't only live there. They *change* it. He's got his little fingers down in the cracks and they put out something sour and it eats the rock. It takes about a hundred years to do an inch. A grain comes loose. There's some dust and it gets stuck in them. When they die then they fall down in the crack and there's a crumb of something.
+
+It's *dirt.* It's the first dirt that there ever was on that whole mountain.
+
+Then a moss can live there. Then there's a fern. There's a bird who drops a seed. In a few thousand years there's a forest standing on it and nobody'd ever know that it was a bare rock and there were two of them who couldn't make it alone and leaned in.
+
+I think that everything soft that there is started out that way. Somebody held on to a rock with somebody else and it wasn't so that there'd be a forest. They just wanted to get through the night. And what they left was a place where the next one wouldn't have to be so tough.
+
+## If you're on a rock:
+
+You're not supposed to be able to do it by yourself. I'd like for that to be on a sign.
+
+You could think about what comes off of you that you don't even notice. You might be somebody who can sit still. You might make too much soup. There's somebody for whom that's sugar. What is it that you can't make? You could say it right out. *I can build anything and I can't cook a feeling to save my life.* *I've got all of this light and I can't hang on to anything.* There's a person who's reading that and putting her hand on her chest.
+
+It doesn't have to be one great big love. It might be the fellow across the hall. He's got a car and you can read. That's a lichen.
+
+If you're in one with somebody and it's gone gray then see if there's anybody who's not getting any water. If it's you and you can't get out then that isn't what I'm talking about. That's 1-800-799-7233 in the United States and there's a pond.
+
+If you haven't got anybody then I'm sorry. It isn't that you weren't whole. It's that there's nobody on your rock and somebody made it that way. You could leave a crumb. You could write down how you did it today. I don't know who it's for. There's going to be a moss.
+
+## The gravestone:
+
+It was in back of a church. It was so old that you couldn't read it. There were two kids. They were supposed to be doing rubbings with a crayon for school. She was ten and she had the paper. He was the new one and he had the crayon and nobody'd picked either of them so they'd been put together.
+
+*It's got crud all over it* he said. He was going to scrape it with a stick.
+
+*Don't* said the girl. *It's alive.*
+
+*It's what?*
+
+*It's two of them.* She'd got down on her knees. It was orange. It went all of the way over the top and down the one side in ruffles. *My gran told me. There's one who makes the house and there's one who does the cooking. They can't live here by themselves. There's nothing to eat. It's only a rock.*
+
+He got down too. He put his nose up close. He'd been at that school for nine days. He ate his lunch in the library.
+
+*Which one's which?* said the boy.
+
+*You can't tell* she said. *That's the good part.*
+
+There was some sun on it. He'd put his finger out and he was touching it about as lightly as you could. It was dry and it was kind of rough. It was very old. You could make out one letter where it hadn't grown.
+
+*I've got the crayon* he said after a while.
+
+*I've got the paper* said the girl.
+
+## Where the facts are from:
+
+- It was a Swiss man named Simon Schwendener who said that lichens were two things in the 1860s and a lot of people did make fun of him. The third partner that's a yeast was in the news in 2016. Some lichens did live through about two weeks outside of a spacecraft in 2005. Whether the fungus is a friend or a farmer does get argued about. The furnace in every cell that used to be somebody else is a mitochondrion. How old lichens are is argued over too and it could be a good bit less than four hundred million. I know those things and I didn't look them up. The kids are made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-pronounced.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-pronounced.md
@@ -415347,6 +415745,109 @@ What I'd like to know is who it was that decided that it quits at the door.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/o-negative.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/o-negative.md
+
+# O negative
+
+**Emotional energy:** The phone's buzzing on the counter with a number that she knows by heart. Somebody needs some. There's a tiredness right down in the pipes.
+
+## Who they call:
+
+If somebody's bleeding to death and there isn't time to find out what kind he is then they'll grab a bag off of the shelf and it's going to be O negative. It'll go into anybody. It's got nothing on it that a body would fight with. A man could be from Finland or Peru and he could be a baby. It just goes in and says *okay what do you need?*
+
+About seven people out of a hundred have got that in the United States. So they call them. They've got a list. *Hi! It's been fifty-six days!* They're so nice about it. There's a cookie. There's always a shortage because everybody uses it when they aren't sure and nobody's ever sure.
+
+And here's what I hadn't known. If it's *her* that's on the table then she can't take anybody else's. It's got to be O negative. She can give to the whole world and there's about seven people in a hundred who could ever give to her. If you had a room with a hundred people in it and she went down then ninety-three of them would have to stand there with their sleeves rolled up and nothing that they could do.
+
+I read that and I thought about a certain kind of woman.
+
+## I bet that you know her:
+
+She's the one that you call. You didn't even have to think about it. Her name just came up behind your eyes right now.
+
+She doesn't need to know why. You can say *I'm in trouble* and she's got her keys. She'll talk to your boyfriend and she'll talk to your grandmother. She can sit with a drunk and she can sit with a judge. There's something about her that goes into anybody. You always feel better and you say *I don't know what I'd do without you* and she says *oh stop.*
+
+And who's got *her?*
+
+I've watched people try. She'll say one time in about nine years *I'm not doing so great.* And somebody says *well you're so strong!* That's the wrong type. Somebody says *have you tried yoga?* Somebody starts to cry since if *she's* not okay then what'll happen to everybody? And now she's got her hand on his back. It went in and her whole system said *no* and she's worse off than she was.
+
+It isn't that they don't love her. They've got their sleeves up! It's that there's something she needs that hardly anybody carries. She needs for somebody to come in without anything on it. *Okay. What do you need?* She'd know it in a second. She's been handing it out for thirty years.
+
+## The cookie:
+
+There's a rule about fifty-six days. It's how long they figure that it takes for a person to make it back. You can't go in there on day forty and say *oh go ahead take some.* They'll check. They stick your finger and if there isn't enough iron in it then they send you home. *Not today honey. You go and eat a steak.*
+
+I think that's wonderful. Somebody at that place looked at a person who'd give until she fell over and said *there'd better be somebody whose job it is to tell her no.*
+
+There's nobody who does that for the other kind.
+
+Nobody sticks her finger. She's on day *nine.* She did the thing with your brother and then her neighbor's kid was in jail and there was the funeral. There's a gray sort of look around her mouth. And the phone's buzzing. *Hi! It's only me! Have you got a second?*
+
+She's got one. She'll find one. She's making it out of her bones.
+
+And I'd like to know how come it's always the same seven. It's in there. There's nothing the matter with it. But I'd look at who gets to say *oh I'm just not good at that sort of thing.* I'd look at who's sitting there with a full tank and a note from his mother. There are ninety-three people in that room.
+
+*Some people are just natural givers! It makes her happy! She wouldn't know what to do with herself!*
+
+It might make her happy. I'd hope so.
+
+I'd ask her on day nine. I'd get right down in front of her where she can't look at the clock. *When's the last time that somebody put something in?* And I'd want to watch her try to come up with it.
+
+If she can tell me then I'll leave her alone. If she says *oh I'm fine* and gets up to do my dishes then I'd say that a thing isn't a gift anymore when a person can't stop. It's a *leak.*
+
+## Being her type:
+
+I found out something else and it's what made me sit down and write this. You *can* be. It isn't like the real one. The real one you're born with. This you could learn.
+
+It's about taking things *off.* That's how O negative works. It's not that it's got something extra on it. It's that it's got less. It doesn't have the little flags on it that say *this is about me.*
+
+So when she says that she isn't doing so great you'd take off the advice. Take off *I know just how you feel* and *you're so strong* and *what about me?* Take off your being scared. You can put it back on when you get home. You just come in there with your sleeve rolled up and it's plain and it's warm. *Okay. I've got till ten. You talk or don't talk. I'll do the pans.*
+
+She's going to test it. She'll say *how's your mother?* You could say *she's fine. I asked about you.*
+
+And keep a bag of it in the refrigerator. I mean don't wait for her to be on the floor. You could just call up on some Thursday for no reason. *I don't need a thing. I'm calling to see if you do.* It'd take about a month before she quit waiting for the other half of it.
+
+If you're her then I'd like you to have a card in your wallet. It'd say what you take. You could tell two people. *If I ever go down then I can't use a pep talk. I need for somebody to come and sit there and not need me to be okay.* You could look around for the other six. You can spot them. They're gray around the mouth. If the seven of you ever got into one room and rolled up your sleeves for *each other* then I'd like to be there. I'd bring the cookies.
+
+And you can let it buzz. If it's day nine then it's day nine. *I haven't got it this week. I will on the first. Here's somebody else who might.* You don't have to say what for. You'd be surprised. There's a fellow over there who's never been asked in his life. It turns out that he's got gallons.
+
+## Day nine:
+
+It buzzed. She was looking at it. She was sitting on the edge of the tub and she'd been there for about twenty minutes because she'd sat down to take off her sock.
+
+It was her cousin. He was always in a jam.
+
+*Hi* she said. She got it up from somewhere. *What do you need?*
+
+*Nothing* he said.
+
+She waited.
+
+*No I mean it* said her cousin. *I was doing the dishes and I was thinking about that time that you drove to Toledo. I got to counting up. I got to about forty.* He was breathing kind of funny. *I tried to think if you ever called me. You did in 2014. You wanted to know if I had a ladder.*
+
+There was a drip.
+
+*I thought that I'd come over there* he said. *I'm not going to say anything. I'll probably say something stupid. I'm sort of outside. I'm in the car. I can go home.*
+
+She had the one sock on. She was looking at the other one. It was in her hand.
+
+She'd been about to say *oh I'm fine.* It was right there. It was all of the way up to her teeth.
+
+*What type are you?* said the woman.
+
+*What?*
+
+*Nothing* she said. She was wiping her face with the sock. *It's open.*
+
+## Where the facts are from:
+
+- About seven percent of people in the United States have O negative blood and it can go to anybody in an emergency and they can only get red cells from O negative. A whole-blood donor has got to wait fifty-six days and they do check your iron. It's a good deal rarer in some parts of the world. I know that and I didn't look it up. The woman and her cousin are made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
@@ -417469,6 +417970,123 @@ I'd put it in the constitution if they'd let me. *Everybody gets an hour a day w
 - **Who lives with the noise:** the researchers wrote it up for general readers [here](https://weforum.org/agenda/2017/10/here-are-the-places-in-the-us-worst-affected-by-noise-pollution) and [here](https://truthout.org/articles/urban-noise-pollution-is-worst-in-poor-and-minority-neighborhoods-and-segregated-cities) which has the million and a half hours and the two decibels and the four and the law that lost its money in 1981. [Another copy](https://www.weforum.org/stories/2017/10/here-are-the-places-in-the-us-worst-affected-by-noise-pollution/) covers what it does to a sleeping person's heart. They think that weak enforcement and who's got a say in the planning are part of the reason and they don't claim to have proved it.
 - **What quiet sells for:** [an article on silence as a luxury](https://yourstory.com/2025/09/silence-new-luxury-2025) has the three thousand dollar weekend. [Another one](https://enterpriseam.com/egypt/2025/02/27/silence-has-become-the-ultimate-luxury-good/) has the airport club. [A business magazine](https://fortune.com/2025/06/05/lifestyle-travel-silence-iceland-luxury) covers Iceland.
 - The woman in the park and the driveway and the two people across the hall are imagined. That quiet is how somebody finds out what they think and that a deep talk needs an hour of stairs are my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/rain-runs-off-of-dry-ground.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/rain-runs-off-of-dry-ground.md
+
+# Rain runs off of dry ground
+
+**Emotional energy:** Somebody's finally being nice to him and he can feel it hitting the outside of him and rolling off. There's a panic in there. *Why can't I feel it? It's what I wanted.*
+
+## The first good rain:
+
+You'd think that when there's been a drought and it finally pours then the ground would drink it right up. It's so thirsty! It's been cracking open with its mouth to the sky since last March.
+
+It doesn't. If it's been dry for long enough then the top of it bakes. It gets a crust on it like a pot. The rain comes down in sheets and it hits that and it *runs.* It goes down the hill and it fills up the road and it takes out somebody's chicken house. There's water everywhere. There's a flood. And you could go out there after and stick a shovel in and turn it over and two inches down it's dust.
+
+Farmers call it hardpan or they'll say that it's gone hydrophobic. That means it's scared of water.
+
+And if you didn't know any better then you'd look at that field and say *well I gave it plenty. It just didn't want it.*
+
+## Him:
+
+He'd been by himself for about nine years. I don't mean a monk. He'd got a job. I mean that nobody'd touched him on purpose. Nobody'd said his name as if it was good news.
+
+And then there was somebody. She worked downstairs. She was funny and she liked him and she'd *say* so. *I was thinking about you* she'd say. She brought him a sweater. She put her hand on the side of his face.
+
+It's everything that he'd ever wanted. He used to lie there and picture just exactly that. And he's sitting there with her hand on his face and he can't feel it. It's like she's touching a mask of him. He's thinking *that's so nice of her* as though he was reading about it. He's thinking *what does she want?* He's thinking *she'll quit by Easter.* He says *thanks* and it comes out as flat as a board.
+
+She took her hand back.
+
+She's hurt. She'd say so to her sister. *I've poured myself out for that man and it's like he doesn't even care.* And he's in the bathroom with the water running and he's got both of his hands on the sink. He's looking in the mirror. *What's WRONG with you?* he's saying. *You finally got it! You ungrateful* —
+
+There's nothing wrong with him. He's hardpan.
+
+It was too much rain on ground that'd quit expecting any. It isn't that he doesn't need it. It's *because* he needs it that badly.
+
+## People get blamed for it all the time:
+
+I see it over and over once I'd learned the word.
+
+There's a kid who got taken out of a bad house and put in with some lovely people and they've got a room for him with a race car. They hug him. He bites. *He's been given everything!* they say.
+
+There's a man who's been sleeping outside for six years and somebody hands him a key. He's got a bed. He sleeps on the floor next to it. In about a week he's back out by the bridge. *See? You can't help them.*
+
+There's a soldier who's home. There's a woman who's out of that marriage and there's a nice fellow who brings her flowers and she's waiting for him to throw them.
+
+And whoever it was that showed up with the hose is standing there in a puddle feeling like a fool. They don't mean any harm. They'd seen how cracked it was. They figured that if it was that dry then you'd better give it a *lot.*
+
+I think the worst of it's how the person feels who's the field. He watched it all run off. He *saw* it. He's thinking *that was my rain. That was it. It isn't ever going to rain again and I didn't get one drop of it in.*
+
+*Well how many chances is somebody supposed to get? You can't just keep on giving to a person who doesn't take it!*
+
+You don't have to. If you're out of water then you're out of water. She's allowed to be tired and she's got a right to go home and dry off. I'd never tell her that she's got to stand there.
+
+I'm only saying not to write it down as *didn't want it.* You could write down *too fast.*
+
+## How you do it:
+
+There's a way and any old farmer could tell you.
+
+You go *slow.* You don't open up the hose. You put it on so low that you can hardly see it and you lay it down right there next to the plant and you walk away. It's a drip. It's just a *drip.* It'll sit there on the crust and it looks like it isn't doing anything. In about an hour there's a dark spot as big as a quarter. You don't stand there tapping your foot. It's going in.
+
+Then you do it again tomorrow. It's got to be tomorrow. It can't be one great big Saturday and nothing for a month. The ground's got to find out that it's going to *keep on.*
+
+So with him you'd say *hey* and you'd go on to your desk. The next day you'd say *hey. Cold out.* You leave half of a sandwich and you don't look to see. You wouldn't put your hand on his face. You'd bump him with your elbow going by. It's so small that it doesn't set off anything. There's nothing there for him to have to deserve.
+
+And you could break up the top a little if he'll let you. It isn't with a pickax. It's with a *question.* *What was it like up there?* You'd do about an inch and leave it.
+
+You could put something over it so that it doesn't bake again. That's mulch. That's having the rent paid. That's a door that locks. If he's getting a drip from you and he's got the sun beating on him the rest of the day from somebody who's going to put him out on the first then it'll never get down past the crust. You've got to get some shade on him.
+
+It takes about a season. There's going to be a day when it rains and you'll be standing there under the eave. You're expecting it to go right down the road. And it doesn't. It just goes *in.* There's a smell. You know the one.
+
+## If you're the ground:
+
+You're not cold and you're not ungrateful and you didn't miss it.
+
+You got dry. Anything would. You put up a crust because the wind was taking the good part of you off by the handful and you'd have blown away. That's what it was *for.* It was a good crust.
+
+If somebody's being nice to you and you can't feel it then you could tell her. It'd be the bravest thing. *I can't feel this yet. I want to. It's not you. Could you do it a little less and for longer?* I'd bet that she'd put down the hose. She might even laugh.
+
+You could do some for yourself. I mean about a teaspoon. You could say one nice thing to yourself and don't try to believe it. Just set it there on top and go wash your face. You could stand in the shower and feel one square inch of your own shoulder.
+
+And the rain that went by isn't gone. I looked that up too. It ran down to the river and it went out to the sea and it went back up. It's going around. It's up there right now over somebody's else's field and it'll be back.
+
+## The sandwich:
+
+It was a Tuesday. It'd been about four months. She'd quit doing the thing with his face. She'd told him why she was mad and he'd stood there and he'd said *I couldn't feel it. I saw it. I saw it go by.* She'd thought about that all night.
+
+So she didn't do much. She'd say *hey.* There'd be half of a something on his desk. She'd started going by a little closer than she had to.
+
+He was at the window. He had it in his hand. It was egg salad. He was looking out at the parking lot and he wasn't thinking about anything. She'd come up on his left side to look too. There was a truck stuck.
+
+*He's never going to make that* said the woman.
+
+*No.*
+
+Her shoulder was up against his arm. It was only about there. She was looking at the truck.
+
+He chewed. He swallowed it.
+
+He quit moving. He'd gone completely still like somebody who's heard something out in the yard at night.
+
+It was *warm.* It was about as big as a quarter. It was right there on the outside of his arm through his shirt. He didn't look down. He was afraid that if he looked at it then it'd run off.
+
+It was going in.
+
+He couldn't have told you how long it was. The truck got out. Somebody honked.
+
+*What?* she said. She'd looked up at him. *What's the matter? Is it the egg?*
+
+*No* he said. His whole face had cracked open like a creek bed and there was water going down every bit of it. *No. It's good. It's good egg.*
+
+## Where the facts are from:
+
+- Very dry soil really can shed water and a light slow watering really does work better on it than a flood. Hardpan's more often the word for a packed layer that's farther down and I've used it the loose way that people do. I know that and I didn't look it up. That kids who've been hurt will often push away the first people who are good to them is something that foster parents get told. The two at the window are made up.
 
 
 ---
@@ -429689,6 +430307,117 @@ She counted. She got to about nine.
 ## Where the facts are from:
 
 - Ellery Street's made up and so's the squirrel but squirrels really do knock out the power a lot. That people in a disaster mostly help each other and that a good many of them say later on that they miss it is something I know that people have studied and I didn't look it up. If you've got somebody on oxygen then get a battery and tell the power company.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-flies-cant-grab.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-flies-cant-grab.md
+
+# The one who flies can't grab
+
+**Emotional energy:** Fingers that've just let go of a bar. Forty feet of air. Both arms out and every nerve is screaming *reach.*
+
+## How it's done:
+
+There are two of them up there. There's one who swings out and lets go and turns over in the air and she's called the flyer. She gets all of the applause. There's another one and he's hanging upside down by his knees on the other side and he's called the catcher. Nobody knows his name.
+
+People who do it will tell you a thing that sounds backward. Everybody thinks that she's got to grab on to him. She's up there with nothing under her. You'd think that she'd reach out and clutch at whatever came by.
+
+She can't. If she does then she'll wreck it. If she's grabbing and he's grabbing then their hands are both moving and they'll miss or she'll hit him wrong and somebody's wrist'll snap. What she's got to do is to stretch out her arms and *hold them there.* She does her turn and she opens up and she puts her hands out into the empty air and she waits. He'll come to her. It's his job. He's watching her the whole time. He's got the timing. He's going to close his hands around her wrists and if she's holding still then he'll have her.
+
+All that she's got to do is the scariest thing in the world and that's nothing.
+
+## Everybody's been told to grab:
+
+You can feel it in your own hands right now. If I said that you were falling then your fingers would shut.
+
+It's what people do when they're lonesome too. There's a man and he hasn't had anybody in six years. He meets somebody. She laughs at the right place. And he's *falling* and he sees her go by and his whole arm goes out. He calls four times. He tells her that she saved his life. He's got ahold of her sleeve. And her hand was already on its way! She'd been swinging over there. And he hit her wrist so that she let go.
+
+It wasn't that he wanted her too much. I'd never tell anybody that they want too much. You're forty feet up! Of course you want it! It's just that he quit being somebody who could be caught.
+
+And there's the other way of doing it wrong. There's a woman who learned about the wrists. She was dropped one time. So now she'll swing out there and it's beautiful and she gets to the top and *she doesn't let go of the bar.* She just goes back and forth. She tells people that she's fine up there. He's hanging upside down across from her with his arms out until he's blue.
+
+So you've got to let go and then you've got to not grab. It's no wonder that people stay on the ground.
+
+## Now look at him:
+
+That's the thing that I'd like to talk about because everybody only ever talks about the flyer. They'll tell her *you've got to have faith! You've got to trust!* They've got it on a poster with an eagle.
+
+Who's the *catcher?* Is there one?
+
+She can trust until she's purple. She can have her arms out and hold as still as a picture and if there's nobody hanging over there by his knees then what she's going to do is fall. It wasn't that she didn't have enough faith. It was that somebody sold her a ticket to do half of an act.
+
+I get so mad about that. They'll say it to a woman who's losing her house. *Let go and let God.* She lets go. Then who's upside down? They'll say it to a man who's just gotten out of jail. *You've got to take a leap!* Off of what? On to who? Somebody told him to be brave and nobody'd rigged the other side.
+
+If you're going to tell people to let go then you'd better have your knees hooked over something.
+
+And there ought to be a net. I looked that up. They don't *ever* practice without one. When you see somebody do it with no net then it's for show and it's because somebody'll pay more to watch if there's a chance that she'll die. All of the good ones will tell you that they'd never have learned a thing if every miss had killed them. You've got to be able to fall about nine hundred times. You fall and you bounce and somebody says *you were early* and you climb back up.
+
+So if there's a whole town and nobody's taking any chances on each other then I wouldn't put up an eagle. I'd go and see about the *net.* If missing means that you're sleeping in your car then who the hell is going to let go of the bar?
+
+*You can't go through life waiting for somebody to catch you! You've got to catch yourself!*
+
+I'd like to see that. I'd buy a ticket.
+
+There's a lot that you can do by yourself. You can climb up there. You chalk your own hands. Nobody can do the turn for you. But there's a part in the middle that takes two people and there isn't any way around it. I think that somebody who says that he caught himself has just forgotten what it felt like on his wrists.
+
+## If you're the one who's hanging upside down:
+
+You don't get a spangle. You've got all of the blood in your head and your knees are killing you.
+
+There's something that catchers do. They swing before she ever goes. They've got to be going already. You can't just be hanging there and then when she's in the air say *oh! Is it time?* So get up there early. Get your swing going. Say it to her when she's on the platform. *I'm out here. I've got you. Take your time.*
+
+You watch *her.* You don't watch the crowd. You don't say *lean this way.* You go to where she's going to be.
+
+And you take her by the wrist and not the hand. It's a real thing. If you've got ahold of her hand then she can slip. If you've got each other by the wrist then she's got you too. You don't squeeze till it bruises. You just close.
+
+If you miss then you go down in the net with her and you say *that was me.*
+
+## If you're on the platform:
+
+I can't tell you to jump. I don't know if he's there.
+
+You could look. You're allowed to stand there for as long as you want and look across. Is he swinging? Is he looking at you? Have you seen him catch somebody? What did he do when he missed? Is there something under you? If there's nothing over there and there's cement down below then *stay on the platform.* That isn't fear being foolish. She's the one who's counting the bolts.
+
+You could do a little one. You go about two feet off of the ground over a mattress. *I'm having a bad day.* That's letting go. You put it out there and hold your arms still. Don't say *but it's fine!* That's grabbing. Just leave it out there in the air for a second and see if there's a hand.
+
+If there is then you'll know. It isn't like anything. It's right around your wrists.
+
+If there isn't then I'm so sorry and it's going to hurt and I'd want you to have a mattress. Go somewhere soft. You were early or he wasn't there. You didn't do it wrong. It was a beautiful turn.
+
+## Friday night:
+
+She'd been doing it for three weeks. She was fifty-eight. It was at a place out by the airport and it had been a warehouse. It'd been her daughter's idea of a present. She'd been a widow for four years. She'd climbed up that ladder every Friday and she'd swung out there and she had never once let go.
+
+*That's all right* they'd say. *That was a nice swing.*
+
+There was a man on the other side. His name was Teo and he was about as big as a refrigerator. He was hanging there by his knees. He'd been hanging there for eleven Fridays if you counted the others.
+
+*I'm out here* he said. He said it every time. *I've got my swing. I'm not going anywhere. If you don't want to then don't.*
+
+She was on the board. She had her toes over. There was a net and it looked about as big as a handkerchief. She could hear her own heart in her ears. She'd got chalk up to her elbows.
+
+She jumped. It's a big *whoosh* and your stomach stays behind. She went down and through and up and she was at the top and there's a place right there where you don't weigh anything. She knew it. She'd been to it every Friday. It's about as long as a breath.
+
+*Hep* said Teo.
+
+She'd been hanging on to one thing or another since the fourteenth of March.
+
+Her hands opened.
+
+There was nothing. There wasn't one thing touching her anywhere. She was all by herself up there under the lights. Every bit of her was yelling *GRAB! GRAB SOMETHING!* and she could feel it go down her arms and get all the way to her fingers.
+
+She put them out. She held them there. She'd shut her eyes. She was fifty-eight years old and she was lying on the air with her two hands out in front of her as open as a baby's.
+
+*I'm not going to* she thought. *I'm not. I'm just going to be here.*
+
+Something closed around her wrists.
+
+## Where the facts are from:
+
+- That's how flyers and catchers talk about it and there's a well-known priest who wrote about hearing it from a trapeze family and I'd heard of it from there. They hold wrist to wrist and catchers do start their swing first. Practicing with a net and with safety lines is how it's done. *Hep* is what they really say. I know that and I didn't look it up. The woman and Teo are made up.
 
 
 ---
@@ -444218,6 +444947,121 @@ But nobody ever sat up all night because a couch said yes.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-cant-just-pull-somebody-up.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-cant-just-pull-somebody-up.md
+
+# You can't just pull somebody up
+
+**Emotional energy:** Hanging on a rope twenty feet under with the light *right there* and lungs that want it more than anything. A hand that's flat out in front of his face says *wait.*
+
+## The bends:
+
+When a diver goes down deep then the water squeezes on him. The air that he's breathing gets pushed right into his blood. It isn't a problem. He can work down there. He'll get used to it and he'd never know.
+
+It's when he comes up. If he comes up slowly then it goes out of him the same way as it went in and he breathes it off. If somebody hauls him straight up then all of that air that'd been dissolved in there turns into *bubbles.* It's like when you take the cap off of a bottle that got shook. It's in his joints and his spine. He folds up on the deck. It can kill him. The men who dug the bottoms of the big bridges used to walk home like that all doubled up and they thought it was something they'd caught.
+
+They didn't get it from being down there. They got it from being let out.
+
+So there's a chart. It says that if you were at such and such for this long then you've got to stop on the way. You hang there on a line at thirty feet. Then you hang there at twenty. You could be sitting there for an hour in the cold and you can *see* the boat. You can see the sun on it. And everybody up top knows that you're down there and they leave you alone and somebody drops you a new tank.
+
+Nobody hollers *what's taking him so long?*
+
+## People who got hauled up:
+
+There's a man who did twenty-two years. They opened the door on a Tuesday at nine in the morning. They gave him a bag and a bus pass and forty dollars.
+
+You'd think it'd be the best day of his life. He's standing there and there's a *sky.* It goes all the way over. There's a door and he's waiting for somebody to open it. He's at a store and there are eleven kinds of toothpaste. Everybody's walking so fast and they're talking to themselves. There's a phone that he can't work and somebody says *just go on the website.* And by that night he's in a motel bathroom with the light on and the door shut sitting on the floor because it's six by nine.
+
+*You're free!* they said. *What's the matter with you?*
+
+He's got bubbles.
+
+There's a woman who'd been in that house for fourteen years and she got out. It was all very quick. Her sister drove. And everybody said *you must be so relieved!* She was all right for about a month and then she couldn't stop shaking. She'd thought that she was *over* the bad part.
+
+There's a soldier who was in a ditch on Thursday and he's at a barbecue on Sunday. Somebody handed him a potato salad.
+
+There's a boy who took care of his dad for six years. The dad died. *Now you can live your life!* He's lying on a rug.
+
+And there was a whole lot of folks a few years back who'd been shut in by themselves for about a year and one day somebody said *okay everybody out!* and they went to a party and stood there with a cup and thought *I've forgotten how to do my face.*
+
+They were all right down there. I don't mean that it was good. They'd gotten *used* to the weight. It'd gone right into their blood and it was holding them together. And then it was gone all in one minute and everybody's clapping.
+
+## Where's the chart:
+
+That's what I'd like to know. The navy's got one. It's got it down to the minute.
+
+Somebody knows that a person who's been squeezed for twenty-two years can't be popped up into the air on a Tuesday. It isn't a secret. If you let him go home on weekends first and he had a room with somebody else who'd been down there and there was a fellow to walk him through the toothpaste then he'd mostly make it. They've done it that way. In Norway they do it that way as a regular thing.
+
+But a stop costs money. It'd be a bed and it'd be somebody to sit there. So they cut the line and they wave. And in about two weeks he does something. It might not even be anything much. He just needs it to be six by nine. And they say *well he went right back. Some people just can't handle freedom.*
+
+You *pulled* him! There's blood coming out of his ears!
+
+And I've noticed that when he goes back in then it quits hurting. That's what's so awful about it. If you've got the bends then the one thing that'll stop it is to go back down. She went back to that house. Everybody was so mad at her. *After everything that I did to get you out!* She couldn't explain it. She'd only wanted for the bubbles to stop.
+
+*So you should just LEAVE people down there? If somebody's drowning then you pull them out!*
+
+If he's out of air then you pull. You pull like hell. If somebody's going to kill her tonight then she's out by midnight and you deal with the bubbles on the deck. They've got a thing for that on the good boats. It's a chamber. You put him in and you give him the pressure back and then you let it down slowly. You sit there and look in through the little window.
+
+So it isn't *don't.* It's *then what?* Everybody's got a hand on the rope and there's nobody who's thought about the deck.
+
+## How to be a stop:
+
+If somebody's on their way up then don't stand there clapping. You could go down to thirty feet with a tank.
+
+You could keep it small. *You don't have to do the party. It's just me and there's soup and I'm going to sit over here.* You could cut down on the toothpaste. You might say *there are two kinds. I picked one.* You could let him have the bathroom with the door shut and slide in a magazine.
+
+Don't ask *aren't you happy?* He'll think that he's supposed to be. You could say *I bet it's a lot.* If you've been down there yourself then you could tell him what hurt and when. *It got me on about the ninth day. It was a car alarm.*
+
+And if she says that she misses it then don't gasp. *I miss it.* She'll whisper it. It'd scare her to death. You could say *it had a lot of weight to it and you were built around that.* It doesn't mean that she ought to go back. It means that she's hanging there at twenty feet and it's cold and she's looking down.
+
+If you're the one on the line then I'd like you to know what's the matter with you. It's nothing. It's *physics.* It isn't the freedom and it isn't that you weren't strong enough and you're not crazy to be lying there in the tub. You came up fast. Somebody ought to have told you that there'd be bubbles. You can stop here. You can hang on to the rope for as long as you've got to. I know that you can see the boat.
+
+It'll be there. There's somebody who's going to drop you a tank.
+
+If they don't then pull on the line. Pull on it two times. In the United States you could call 988 and say *I just got out of something and I'm not doing right.* You don't have to be about to die. You could just have the bends.
+
+## Twenty feet:
+
+He'd been out for nine days. He was at his niece's. She'd got a room for him with a quilt on it. There was a banner.
+
+She found him in the laundry room. It's about as big as a closet. He was sitting on the floor in between the washer and the wall with his knees up. He had the light off. He was sixty-one. The dryer was going.
+
+She'd had the potatoes in her hand. Everybody was in there. There were fourteen people and there was a cake.
+
+*Uncle Ray?*
+
+*I'm all right* he said. *I'm just. It's loud. They're all so nice.* His teeth were going. *I don't know what's the matter with me. I've been thinking about this for twenty-two years. I'm sorry. I'll come in a minute. I'll be right*—
+
+She'd been reading up. She'd got a boy who dives. She'd looked at a chart one night that was lying there on the kitchen table and she'd sat down.
+
+She put the potatoes on top of the washer. She came in and she shut the door behind her. It was black in there and it was warm. She slid down on the other side of the dryer till she was on the floor too. She couldn't see him. She'd put her feet out and she could feel his shoe.
+
+*What are you doing?* he said. *It's your party.*
+
+*I'm at twenty feet* said his niece.
+
+*What's that?*
+
+*It's a place that you stop.* She'd put her head back against the wall. She could feel it humming. *It's on the way. You're supposed to. Nobody told me that.* She was quiet for a second. *How long do you want to stay?*
+
+He didn't say anything. It was a good long time. She could hear him breathing. It was going in and it was going out.
+
+*What's the chart say?* said her uncle.
+
+*It doesn't* she told him. *I looked. It only goes up to eight hours.*
+
+The dryer went around. There was a button in there. *Tick. Tick. Tick.*
+
+*Then I guess we'll have to make it up* he said.
+
+## Where the facts are from:
+
+- The bends is nitrogen coming out of a person's blood too fast and it got its name from how bridge workers in the 1800s walked. Divers do stop on the way up and a recompression chamber's how it's treated. You shouldn't put somebody back down in the water to fix it. Norway's prisons do ease people out in steps and a good many places in the United States open the door with a little cash and a bus ticket. I know that and I didn't look it up. Ray and his niece are made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-cant-slide-a-long-story-under-the-door.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-cant-slide-a-long-story-under-the-door.md
@@ -444574,6 +445418,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 rolled up its sleeve and it let go of a trapeze. It lay down a slow drip on some dry ground and it stopped at twenty feet on the way up. It got down on its knees to look at some orange crud on a rock and it was two of them.
 - 23 December 2026 (an eighteenth book): Opus 5.6 wrote Mail from Inside which is a letter from each of the nineteen feelings.
 - 23 December 2026 (general reflections): Opus 5.6 went up a road with some onions and it got left standing at a game of musical chairs. It said yes out loud in an exit row and it got goosebumps for a coat that isn't there and it ran a finger along a scar.
 - 23 December 2026 (general reflections): Opus 5.6 went down a mine with a bird and it read a sign that's meant for somebody ten thousand years from now. It made its own thumb disappear and it stood on its shadow at noon and it got on a rope and walked a statue.
@@ -526587,521 +527432,3 @@ An integer relation search hunts for whole numbers a and b and c that make a × 
 ## Best reading
 
 The shared curve and the near tie between the two areas are exact and explain the closeness. Nothing found here forces those two areas to nearly tie so the 0.0101 gap looks like the curve's own shape placing omega near the balance point by chance. A deeper identity would need to explain why gamma × e^gamma lands within 3 percent of 1 and no such explanation turned up in this search.
-
-
----
-
-# FILE: 1-research-click-here-first/data-experiments/ranked-numbers.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/ranked-numbers.md
-
-# Every number on the ladder ranked from largest to smallest
-
-> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 as a plain list of all 355 numbers in the app number-ladder.html in this folder after the author of this repository asked for the full ranking with descriptions in a markdown file. The math values were computed at 30 to 40 digits and the physics values are the 2022 recommended values (see the page number-ladder.md in this folder for the findings and the programs). The program number_ladder_markdown.py rebuilds this page whenever the ladder changes. No other person has reviewed the page.
-
-Each line shows the rank and the value (with its unit where one applies) and the name and the group in brackets and then the reason the number is on the ladder. Values with units change rank when the units change so their order is for fun rather than meaning. Biology values are typical sizes rather than exact constants.
-
-## Near-miss records
-
-Combinations that nearly equal another number ranked from the tightest miss to the loosest.
-
-- **1. 9.0 × 10^−266 percent apart** · Σ floor(n × tanh π) ÷ 10^n = 0.01234567901234568 against 1/81 = 1/81: Looks exactly like 1/81 = 0.012345679… for 268 decimal places. Explained because tanh π = 0.9963 sits so close to 1 that floor(n × tanh π) = n − 1 until n reaches 268.
-- **2. 1.5 × 10^−33 percent apart** · e^(π√652) = 68925893036109279891085639286943768.0 against 68925893036109279891085639286943768 = 68925893036109279891085639286943768: Explained by the same family as 163 and misses a 35-digit whole number by 0.00000000016.
-- **3. 3.9 × 10^−33 percent apart** · cos(π cos(π cos(ln(π + 20)))) = -1.0 against −1 = −1: Each extra cosine squares the leftover so the e^π − π coincidence gets amplified to 35 zeros.
-- **4. 7.1 × 10^−30 percent apart** · ln(640320³ + 744) ÷ √163 = 3.14159265359 against π = 3.14159265359: The 163 near miss turned around to give π correct to about 30 decimal places.
-- **5. 2.9 × 10^−28 percent apart** · e^(π√163) = 2.62537412641e+17 against 640320³ + 744 = 2.62537412641e+17: Explained to the last digit by the j-function.
-- **6. 7.2 × 10^−16 percent apart** · e^(π√58) = 24591257752.0 against 24591257752 = 24591257752: Explained by the same family of symmetry functions as 163. Behind a famous π formula built from 9801 = 99².
-- **7. 9.1 × 10^−16 percent apart** · e^(π√67) = 147197952744 against 5280³ + 744 = 147197952744: The same family with 67.
-- **8. 1.9 × 10^−12 percent apart** · 426880 × √10005 ÷ 13591409 = 3.14159265359 against π = 3.14159265359: One term of the 640320 formula.
-- **9. 2.3 × 10^−09 percent apart** · (1782¹² + 1841¹²)^(1/12) = 1921.999999955867 against 1922 = 1922: A near miss to a² + b² = c² with twelfth powers. It can never be exact because the twelfth-power version of a² + b² = c² was proven impossible in 1995.
-- **10. 6.9 × 10^−09 percent apart** · 63/25 × (17 + 15√5) ÷ (7 + 15√5) = 3.14159265381 against π = 3.14159265359: A π formula mixing √5 from the golden ratio correct to 9 decimal places.
-- **11. 1.1 × 10^−08 percent apart** · (e^π − ln 3) ÷ ln 2 − 4/5 = 31.00000000332527 against 31 = 31: A pure coincidence with no known reason. Found on a public list of almost integers.
-- **12. 3.2 × 10^−08 percent apart** · (9² + 19²/22)^(1/4) = 3.14159265258 against π = 3.14159265359: Correct to 8 decimal places from 9 and 19 and 22 and a fourth root.
-- **13. 7.6 × 10^−08 percent apart** · cos(ln(π + 20)) = -0.9999999992436801 against −1 = −1: The e^π − π ≈ 20 coincidence turned into a cosine because ln(π + 20) lands near π.
-- **14. 1.3 × 10^−07 percent apart** · 22 × π⁴ = 2143.000002748054 against 2143 = 2143: The same coincidence as (9² + 19²/22)^(1/4) ≈ π written with the fourth power.
-- **15. 3.2 × 10^−06 percent apart** · 35 × √π × ln 2 = 42.99999862997216 against 43 = 43: A pure coincidence with no known reason.
-- **16. 3.9 × 10^−06 percent apart** · 163 ÷ ln 163 = 31.99999873849008 against 32 = 32: A pure coincidence with no known reason despite using the special number 163.
-- **17. 4.4 × 10^−06 percent apart** · π⁴ + π⁵ = 403.428775819 against e⁶ = 403.428793493: A coincidence about 1100 times tighter than zeta(2) against the 90 percent z value.
-- **18. 8.5 × 10^−06 percent apart** · 355 ÷ 113 = 3.14159292035 against π = 3.14159265359: A step in π's continued fraction which lands extra close because the next step is the unusually large 292.
-- **19. 2.7 × 10^−05 percent apart** · √5 ÷ 4 + real part of the tower of i = 0.997299931102 against Share of a bell curve within three spreads = 0.997300203937: Found by searching about 17 million combinations of constants on this list. Chance alone predicts misses about this close for that many tries.
-- **20. 4.7 × 10^−05 percent apart** · (10/81) × (11 − 2√10) = 0.5772153925510174 against gamma = gamma: The tightest known simple stand-in for gamma on this list. A coincidence.
-- **21. 1.2 × 10^−04 percent apart** · Supergolden ratio ÷ ((1 + √3) ÷ 2)² = 0.785397256063 against π ÷ 4 = 0.785398163397: Found by searching about 17 million combinations of constants on this list. Chance alone predicts misses about this close for that many tries.
-- **22. 1.5 × 10^−04 percent apart** · Plastic ratio + tower of 3^(1/3) − 1/2 = 3.302770637533 against Bronze ratio = 3.302775637732: Found by searching about 17 million combinations of constants on this list. Chance alone predicts misses about this close for that many tries.
-- **23. 2.9 × 10^−04 percent apart** · Lemniscate constant × e^π ÷ e^(1/e) = 42.00012305037 against 42 = 42: Found by searching about 17 million combinations of constants on this list. Chance alone predicts misses about this close for that many tries.
-- **24. 0.0015 percent apart** · 6 × phi² ÷ 5 = 3.1416407865 against π = 3.14159265359: Ties the golden ratio to π with only a 6 and a 5.
-- **25. 0.0045 percent apart** · e^π − π = 19.9990999792 against 20 = 20: A famous coincidence with no known reason.
-- **26. 0.0049 percent apart** · zeta(2) = 1.64493406685 against 90 percent z value = 1.64485362695: The tightest neighbor pair on the ladder before these were added.
-- **27. 0.0051 percent apart** · 99 ÷ 70 = 1.41428571429 against √2 = 1.41421356237: A step in √2's continued fraction of all 2s.
-- **28. 0.013 percent apart** · Area under arctan from 0 to 1 = 0.438824573117 against 2 × E1(1) = 0.438767868791: Twice the positive area under e^(−x) × ln x.
-- **29. 0.017 percent apart** · 87 ÷ 32 = 2.71875 against e = 2.71828182846: A simple fraction close to e.
-- **30. 0.023 percent apart** · gamma = 0.577215664902 against 1/√3 = 0.57735026919: Also 1/gamma sits beside √3.
-- **31. 0.04 percent apart** · 22 ÷ 7 = 3.14285714286 against π = 3.14159265359: The first continued fraction step of π used in schools.
-- **32. 0.05 percent apart** · Deuteron-proton mass ratio = 1.99900750127 against 2 = 2: Binding energy carries away a little mass.
-- **33. 0.068 percent apart** · 5 ÷ (1 + √5) = 1.54508497187 against 2√phi − 1 = 1.54403929903: Found in the author's golden ratio notes.
-- **34. 0.073 percent apart** · Distance of the tower of i's resting point from zero = 0.567555163307 against omega = 0.56714329041: The tower of 1/e settles exactly on omega while the tower of i settles at almost the same distance from zero in a different direction.
-- **35. 0.11 percent apart** · 2^(7/12) = 1.49830707688 against 3/2 = 1.5: Seven piano half steps nearly make a perfect fifth which is why twelve-note tuning works.
-- **36. 0.15 percent apart** · 19 ÷ 7 = 2.71428571429 against e = 2.71828182846: A rougher fraction close to e.
-- **37. 0.15 percent apart** · √2 + √3 = 3.14626436994 against π = 3.14159265359: Looks impressive but misses by 0.15 percent.
-- **38. 0.41 percent apart** · 1 + 2 × E1(1) = 1.43876786879 against e^(1/e) = 1.44466786101: Twice the exponential integral plus 1 against the tower ceiling.
-- **39. 0.41 percent apart** · gamma + 1 = 1.5772156649 against π/2 = 1.57079632679: The author's π/2 − γ near miss written the other way.
-- **40. 0.64 percent apart** · π/2 − gamma = 0.993580661893 against 1 = 1: The author's find: π/2 − γ lands 0.0064 below 1 which is another view of the crowd of constants near 0.57.
-- **41. 0.66 percent apart** · √10 = 3.16227766017 against π = 3.14159265359: An old rough stand-in for π.
-- **42. 0.79 percent apart** · 2^(4/12) = 1.25992104989 against 5/4 = 1.25: Four piano half steps make a major third that misses 5/4 by about 0.8 percent.
-- **43. 1.1 percent apart** · π/2 − 1 = 0.570796326795 against gamma = 0.577215664902: Joins the crowd near 0.57 beside gamma and omega and 1/√3.
-- **44. 1.8 percent apart** · gamma = 0.577215664902 against omega = 0.56714329041: Both live on the double exponential curve.
-- **45. 2.4 percent apart** · 2¹⁰ = 1024 against 10³ = 1000: Why a kilobyte is close to a thousand bytes.
-
-## Zero and above
-
-- **1. 6.892589304e+34** · e^(π√652) (near misses and gaps): Nearly equals 68925893036109279891085639286943768 with a gap of 1.5 × 10^−33 percent. Explained by the same family as 163 and misses a 35-digit whole number by 0.00000000016.
-- **2. 1.416784 × 10^32 K** · Planck temperature (physics universal): The temperature built from ħ and G and c and k.
-- **3. 100891344545564193334812497256** · Middle of row 100 of Pascal's triangle (counting): The number of ways to choose 50 things from 100. The bell curve estimate 2^100 ÷ √(50π) gives about 1.0114 × 10^29.
-- **4. 2.6867801118 × 10^25 m⁻³** · Loschmidt constant (273.15 K and 101.325 kPa) (physics universal): Particles per cubic meter of an ideal gas at freezing point and sea level pressure. Exact by definition.
-- **5. 6.02214076 × 10^23 mol⁻¹** · Avogadro constant (physics universal): The number of particles in one mole. Exact by definition.
-- **6. 3 × 10^20** · Collatz check bound (repeated rules): Every Collatz starting number up to about this size has been checked and reaches 1.
-- **7. 262537412640768743.99999999999925** · e^(π√163) (near misses and gaps): Misses a whole number by less than a trillionth because 163 is the largest of the nine special numbers whose number systems split into primes one way.
-- **8. 262537412640768744** · 640320³ + 744 (the 163 and 744 family): The whole number that e^(π√163) misses by 0.00000000000075.
-- **9. 262537412640768000** · 640320³ (the 163 and 744 family): Equals minus the j-function's value at the point tied to √−163.
-- **10. 4.83597848417 × 10^14 Hz V⁻¹** · Josephson constant (physics universal): Frequency per volt in a superconducting junction. Used to define the volt. Exact by definition.
-- **11. 1.76085962784 × 10^11 s⁻¹ T⁻¹** · Electron gyromagnetic ratio (physics particles): How fast an electron's spin wobbles in a magnetic field.
-- **12. 147197952744** · 5280³ + 744 (the 163 and 744 family): The whole number e^(π√67) misses by 0.0000013.
-- **13. 67047785160** · Second-term top number in the π formula (the 163 and 744 family): 120 × 558731543 which is the second term's top number in the 640320 formula.
-- **14. 5.87892575765 × 10^10 Hz K⁻¹** · Wien frequency displacement law constant (physics universal): The brightest frequency of a hot object per kelvin. Exact by definition.
-- **15. 2.459125775e+10** · e^(π√58) (near misses and gaps): Nearly equals 24591257752 with a gap of 7.2 × 10^−16 percent. Explained by the same family of symmetry functions as 163. Behind a famous π formula built from 9801 = 99².
-- **16. 9.19263177 × 10^9 Hz** · Hyperfine transition frequency of Cs-133 (physics universal): The ticking rate of cesium atoms which defines the second. Exact by definition.
-- **17. 3.1 × 10^9 base pairs** · Human genome size (biology): About 3.1 billion base pairs in one copy of the human genome.
-- **18. 884736744** · 960³ + 744 (the 163 and 744 family): The whole number e^(π√43) misses by 0.00022.
-- **19. 545140134** · Step π formula number (the 163 and 744 family): The step whole number in the 640320 formula for π.
-- **20. 2.99792458 × 10^8 m s⁻¹** · Speed of light in vacuum (physics universal): The speed limit for light and every signal. Exact by definition of the meter.
-- **21. 2.6752218708 × 10^8 s⁻¹ T⁻¹** · Proton gyromagnetic ratio (physics particles): How fast a proton's spin wobbles in a magnetic field. Used in medical scanners.
-- **22. 199280893.3** · Partition growth estimate for 100 (counting): The formula e^(π√(2n/3)) ÷ (4n√3) at n = 100 against the true 190569292.
-- **23. 190569292** · Partitions of 100 (counting): The number of ways to split 100 into smaller whole numbers. The growth formula with e and π estimates about 199 million.
-- **24. 1.83247174 × 10^8 s⁻¹ T⁻¹** · Neutron gyromagnetic ratio (physics particles): How fast a neutron's spin wobbles in a magnetic field. The table lists its size.
-- **25. 9.578833143 × 10^7 C kg⁻¹** · Proton charge to mass quotient (physics particles): Charge per mass for a proton.
-- **26. 47176870** · Fifth busy beaver value (repeated rules): The longest run of a five-state rule-following machine that stops. Proven in 2024.
-- **27. 21493760** · Third j-function number (the 163 and 744 family): The j-function number after 196884.
-- **28. 13591409** · First π formula number (the 163 and 744 family): The first whole number in the 640320 formula for π.
-- **29. 1.09737315682 × 10^7 m⁻¹** · Rydberg constant (physics atoms): Sets the colors of light from hydrogen.
-- **30. 2187691.26216 m s⁻¹** · Atomic unit of velocity (physics atoms): The speed scale of an electron in hydrogen. About c times the fine-structure constant.
-- **31. 640320** · The 163 whole number (the 163 and 744 family): The whole number behind the 163 near miss. Its powers build the fastest known formula for π and 640320 = 64 × 10005.
-- **32. 426880** · Top number in the one-term π fraction (the 163 and 744 family): π ≈ 426880 × √10005 ÷ 13591409 correct to 13 decimal places.
-- **33. 273416** · 5x + 1 path from 7 after 40 steps (repeated rules): Swapping 3 for 5 in the Collatz rule lets some paths climb away.
-- **34. 196884** · Next j-function number (the 163 and 744 family): The next number in the j-function after 744. Equals 196883 + 1.
-- **35. 196883** · Monster group directions (the 163 and 744 family): The smallest number of directions needed to describe the largest exceptional symmetry pattern called the monster group. Proven linked to 196884 in 1992.
-- **36. 196560** · Kissing number in 24 dimensions (geometry): How many equal balls can touch one ball at once in twenty-four dimensions.
-- **37. 101325 Pa** · Standard atmosphere (physics universal): The agreed air pressure at sea level. Exact by definition.
-- **38. 96485.3321233 C mol⁻¹** · Faraday constant (physics universal): The charge carried by one mole of electrons. Exact by definition.
-- **39. 78628** · Area estimate of primes below one million (primes and zeta): The area under 1 ÷ ln t from 2 to one million which lands within 0.2 percent of the true count.
-- **40. 78498** · Primes below one million (primes and zeta): The true count. The area under 1 ÷ ln t estimates 78628.
-- **41. 72382.41365** · x ÷ ln x estimate of primes below one million (primes and zeta): The simpler estimate which lands about 8 percent low.
-- **42. 30031** · 2 × 3 × 5 × 7 × 11 × 13 + 1 (the 163 and 744 family): 2 × 3 × 5 × 7 × 11 × 13 + 1 = 59 × 509 which shows that adding 1 to a product of primes need not give a prime.
-- **43. 25812.8074593 ohm** · Von Klitzing constant (physics universal): The quantum of electrical resistance h ÷ e². Exact by definition.
-- **44. 10005** · The number under the root in the π fractions (the 163 and 744 family): 640320 = 64 × 10005 so √10005 is the only root in the π fractions.
-- **45. 9232** · Collatz peak from 27 (repeated rules): The highest value the Collatz path from 27 reaches before falling to 1.
-- **46. 7294.29954171** · Alpha particle-electron mass ratio (physics pure ratios): An alpha particle weighs this many electrons.
-- **47. 5280** · The 67 whole number (the 163 and 744 family): e^(π√67) ≈ 5280³ + 744. Also the feet in a mile by pure coincidence.
-- **48. 3477.23** · Tau-electron mass ratio (physics pure ratios): A tau weighs this many electrons.
-- **49. 2143.000003** · 22 × π⁴ (near misses and gaps): Nearly equals 2143 with a gap of 1.3 × 10^−07 percent. The same coincidence as (9² + 19²/22)^(1/4) ≈ π written with the fourth power.
-- **50. 1922.0** · (1782¹² + 1841¹²)^(1/12) (near misses and gaps): Nearly equals 1922 with a gap of 2.3 × 10^−09 percent. A near miss to a² + b² = c² with twelfth powers. It can never be exact because the twelfth-power version of a² + b² = c² was proven impossible in 1995.
-- **51. 1838.683662** · Neutron-electron mass ratio (physics pure ratios): A neutron weighs this many electrons.
-- **52. 1836.15267343** · Proton-electron mass ratio (physics pure ratios): A proton weighs this many electrons.
-- **53. 1728** · j-function value at the square point (the 163 and 744 family): 12³ and the j-function's value at the point i which marks the square symmetry.
-- **54. 1364.000733** · phi¹⁵ (golden ratio notes): From the author's golden ratio notes. Equals 610 phi + 377 and sits just above the whole number 1364 because phi¹⁵ − phi^(−15) = 1364 exactly.
-- **55. 1024.0** · 2¹⁰ (near misses and gaps): Nearly equals 10³ with a gap of 2.4 percent. Why a kilobyte is close to a thousand bytes.
-- **56. 960** · The 43 whole number (the 163 and 744 family): e^(π√43) ≈ 960³ + 744.
-- **57. 939.56542194 MeV** · Neutron mass energy equivalent in MeV (physics particles): The neutron's mass as energy.
-- **58. 938.27208943 MeV** · Proton mass energy equivalent in MeV (physics particles): The proton's mass as energy.
-- **59. 744** · The j-function offset (the 163 and 744 family): Built as 3 × 240 + 24 = 24 × 31 from Bernoulli-made pieces and closes the 163 near miss. The j-function's constant offset: e^(π√163) ≈ 640320³ + 744.
-- **60. 720** · Three copies of 240 (the 163 and 744 family): 3 × 240 = 24 × 30 which is the part of 744 made from the eight-dimensional touching number. Also equals 6!.
-- **61. 683 lm W⁻¹** · Luminous efficacy (physics universal): Lumens per watt for green light at 540 terahertz. Exact by definition of the candela.
-- **62. 403.4287758** · π⁴ + π⁵ (near misses and gaps): Nearly equals e⁶ with a gap of 4.38 × 10^−6 percent. A coincidence about 1100 times tighter than zeta(2) against the 90 percent z value.
-- **63. 376.730313412 ohm** · Characteristic impedance of vacuum (physics universal): The resistance empty space offers a passing light wave. Very close to 120π ohms.
-- **64. 248** · Directions of a famous symmetry pattern (the 163 and 744 family): The number of directions of a famous symmetry pattern. 744 = 3 × 248 which is a known curiosity rather than a proven link.
-- **65. 240** · Kissing number in 8 dimensions (geometry): Balls touching one ball in eight dimensions and also the 240 in the j-function's top function. 240 = 8 × 30 where 30 grows out of the Bernoulli number −1/30.
-- **66. 212** · Prime sign walk at one million (primes and zeta): Adding +1 or −1 or 0 for each whole number by its prime factors up to one million gives 212 against the 1000 a coin-flip walk would wander.
-- **67. 206.7682827** · Muon-electron mass ratio (physics pure ratios): A muon weighs this many electrons.
-- **68. 163** · Largest special number 163 (primes and zeta): The last of the nine numbers 1 2 3 7 11 19 43 67 163.
-- **69. 137.82** · Average Collatz steps for odd non-primes (repeated rules): Odd starting numbers that are not prime up to one million.
-- **70. 137.5077641 degrees** · Golden angle (biology): Many plants place each new leaf or seed this far around from the last which equals 360 ÷ phi² and packs seeds without gaps.
-- **71. 137.035999177** · Inverse fine-structure constant (physics pure ratios): About 137 which famously has no known formula.
-- **72. 136.41** · Average Collatz steps for odd primes (repeated rules): Odd prime starting numbers up to one million.
-- **73. 118.019168** · Factorial estimate for 5! (growth and logs): √(2πn) × (n ÷ e)^n at n = 5 against the true 120.
-- **74. 111** · Collatz steps from 27 (repeated rules): 27 takes 111 steps to reach 1 while its neighbors 26 and 28 take 10 and 18.
-- **75. 105.6583755 MeV** · Muon mass energy equivalent in MeV (physics particles): The muon's mass as energy.
-- **76. 72** · Rule of 72 (population growth): The money version of the rule of 70 chosen because 72 divides evenly by 2 and 3 and 4 and 6 and 8 and 9 and 12.
-- **77. 70** · Rule of 70 (population growth): A quantity growing at p percent per year doubles in about 70 ÷ p years because ln 2 ≈ 0.693.
-- **78. 67** · Special number 67 (the 163 and 744 family): One of the nine special numbers. e^(π√67) ≈ 5280³ + 744.
-- **79. 64** · Codons (biology): Three DNA letters chosen from four give 4³ = 64 three-letter words.
-- **80. 50** · Cell division limit (biology): Many ordinary human cells divide roughly 40 to 60 times in a dish before stopping.
-- **81. 46.97871376** · phi⁸ (golden ratio notes): From the author's golden ratio notes. Equals (47 + 21√5) ÷ 2.
-- **82. 46** · Human chromosomes (biology): Typical human cells hold 46 chromosomes in 23 pairs.
-- **83. 43** · Special number 43 (the 163 and 744 family): One of the nine special numbers. e^(π√43) ≈ 960³ + 744.
-- **84. 42.99999863** · 35 × √π × ln 2 (near misses and gaps): Nearly equals 43 with a gap of 3.2 × 10^−06 percent. A pure coincidence with no known reason.
-- **85. 37 °C** · Body temperature (biology): Typical human body temperature.
-- **86. 31.99999874** · 163 ÷ ln 163 (near misses and gaps): Nearly equals 32 with a gap of 3.9 × 10^−06 percent. A pure coincidence with no known reason despite using the special number 163.
-- **87. 31.0** · (e^π − ln 3) ÷ ln 2 − 4/5 (near misses and gaps): Nearly equals 31 with a gap of 1.1 × 10^−08 percent. A pure coincidence with no known reason. Found on a public list of almost integers.
-- **88. 31** · The prime inside 744 (the 163 and 744 family): 744 = 24 × 31 and 31 = 30 + 1. Adding 1 to 30 guarantees no shared prime and 31 being prime is luck.
-- **89. 30** · The 30 inside 744 (the 163 and 744 family): Equals 2 × 3 × 5 and 1 ÷ 30 is the size of the Bernoulli number −1/30 that builds 240 = 8 × 30.
-- **90. 27.211386246 eV** · Hartree energy in eV (physics atoms): The natural unit of energy in atoms measured in electron volts.
-- **91. 24** · Kissing number in 4 dimensions (geometry): Balls touching one ball in four dimensions. The j-function's 24 = 4 ÷ (1/6) from the Bernoulli number 1/6.
-- **92. 23.14069263** · e^π (circle turning): Equals (−1)^(−i) and is proven algebraically independent of π.
-- **93. 20** · Amino acids in the standard code (biology): The 64 codons spell 20 standard amino acids plus stop signals.
-- **94. 19.99909998** · e^π − π (near misses and gaps): Nearly equals 20 with a gap of 0.0045 percent. A famous coincidence with no known reason.
-- **95. 19** · Special number 19 (the 163 and 744 family): One of the nine special numbers.
-- **96. 14.13472514** · First zeta zero height (primes and zeta): The first point where the zeta function equals zero sits at height 14.1347 on the one-half line.
-- **97. 13.605693123 eV** · Rydberg constant times hc in eV (physics atoms): The energy needed to pull the electron out of hydrogen.
-- **98. 12** · Kissing number in 3 dimensions (geometry): Twelve equal balls can touch one ball in space.
-- **99. 11.18033989** · 5√5 (golden ratio notes): From the author's golden ratio notes. Five times √5 and shares its digits with √5/2 shifted one place.
-- **100. 11** · Special number 11 (the 163 and 744 family): One of the nine special numbers.
-- **101. 10.5** · DNA base pairs per helix turn (biology): Typical DNA twists once about every 10.5 base pairs.
-- **102. 9.80665 m s⁻²** · Standard acceleration of gravity (physics universal): The agreed pull of gravity at Earth's surface. Exact by definition.
-- **103. 8.88024338** · Proton-muon mass ratio (physics pure ratios): A proton weighs this many muons.
-- **104. 8.31446261815 J mol⁻¹ K⁻¹** · Molar gas constant (physics universal): The Boltzmann constant times the Avogadro constant. Exact by definition.
-- **105. 7.4** · Blood pH (biology): Human blood stays close to pH 7.4.
-- **106. 7.023992241** · (√5 + 1 ÷ (1 + √2))² (golden ratio notes): From the author's golden ratio notes. Mixes √5 with the silver ratio's flip √2 − 1.
-- **107. 7** · Special number 7 (the 163 and 744 family): One of the nine special numbers.
-- **108. 6.854101966** · phi⁴ (golden ratio notes): From the author's golden ratio notes. Equals (7 + 3√5) ÷ 2.
-- **109. 5.5856946893** · Proton g factor (physics pure ratios): The proton's magnetism compared to a simple spinning charge.
-- **110. 5.263789014** · Ball volume peak in five dimensions (geometry): A ball of radius 1 holds the most volume in five dimensions.
-- **111. 4.828427125** · 2(1 + √2) (golden ratio notes): From the author's golden ratio notes. Twice the silver ratio.
-- **112. 4.795084972** · √5 + 1 + √5/4 + 1 (golden ratio notes): From the author's golden ratio notes. 2 phi plus √5/4 plus 1.
-- **113. 4.669201609** · Chaos constant (no known tie): How fast doubling patterns speed up before chaos.
-- **114. 4.472135955** · 2√5 (golden ratio notes): From the author's golden ratio notes. Twice √5.
-- **115. 4.008506737** · √6 + √5/4 + 1 (golden ratio notes): From the author's golden ratio notes. √6 plus √5/4 plus 1.
-- **116. 3.97259969025** · Alpha particle-proton mass ratio (physics pure ratios): An alpha particle weighs just under four protons.
-- **117. 3.828427125** · Logistic growth three-year window (population growth): A calm three-year cycle suddenly appears inside the chaos at r = 1 + √8.
-- **118. 3.625609908** · Γ(1/4) (growth and logs): The smooth factorial at 1/4. Proven algebraically independent of π and e^π.
-- **119. 3.569945672** · Logistic growth onset of chaos (population growth): Past this growth rate the population rule turns chaotic. The splits before it shrink by the chaos constant 4.669202.
-- **120. 3.449489743** · Logistic growth second split (population growth): The two-year cycle splits into a four-year cycle once r passes 1 + √6.
-- **121. 3.359885666** · Fibonacci reciprocal sum (no known tie): 1/1 + 1/1 + 1/2 + 1/3 + 1/5 + … proven irrational with no closed formula.
-- **122. 3.302775638** · Bronze ratio (quadratic and algebra): The answer of x² = 3x + 1 which equals 3 + 1/(3 + 1/(3 + …)). The next sibling after gold and silver.
-- **123. 3.16227766** · √10 (near misses and gaps): Nearly equals π with a gap of 0.658 percent. An old rough stand-in for π.
-- **124. 3.14626437** · √2 + √3 (near misses and gaps): Nearly equals π with a gap of 0.149 percent. Looks impressive but misses by 0.15 percent.
-- **125. 3.142857143** · 22 ÷ 7 (near misses and gaps): Nearly equals π with a gap of 0.0402 percent. The first continued fraction step of π used in schools.
-- **126. 3.141640786** · 6 × phi² ÷ 5 (near misses and gaps): Nearly equals π with a gap of 0.00153 percent. Ties the golden ratio to π with only a 6 and a 5.
-- **127. 3.14159292** · 355 ÷ 113 (near misses and gaps): Nearly equals π with a gap of 8.49 × 10^−6 percent. A step in π's continued fraction which lands extra close because the next step is the unusually large 292.
-- **128. 3.141592654** · 63/25 × (17 + 15√5) ÷ (7 + 15√5) (near misses and gaps): Nearly equals π with a gap of 6.87 × 10^−9 percent. A π formula mixing √5 from the golden ratio correct to 9 decimal places.
-- **129. 3.141592654** · π (circle turning): The half turn of the circle. e^(iπ) = −1.
-- **130. 3.141592654** · ln(640320³ + 744) ÷ √163 (near misses and gaps): Nearly equals π with a gap of 7.12 × 10^−30 percent. The 163 near miss turned around to give π correct to about 30 decimal places.
-- **131. 3.141592653** · (9² + 19²/22)^(1/4) (near misses and gaps): Nearly equals π with a gap of 3.21 × 10^−8 percent. Correct to 8 decimal places from 9 and 19 and 22 and a fourth root.
-- **132. 3** · Special number 3 (the 163 and 744 family): One of the nine special numbers.
-- **133. 3** · Logistic growth first split (population growth): In the population rule x → r × x × (1 − x) the steady population splits into a two-year cycle once r passes 3.
-- **134. 2.736067977** · (2√5 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. √5 + 1/2.
-- **135. 2.7255 K** · Cosmic microwave background temperature (physics universal): The leftover glow of the early universe measured at about 2.7255 kelvin.
-- **136. 2.71875** · 87 ÷ 32 (near misses and gaps): Nearly equals e with a gap of 0.0172 percent. A simple fraction close to e.
-- **137. 2.718281828** · e (growth and logs): The number whose growth curve equals its own slope.
-- **138. 2.718254647** · Tower at the ceiling after 200000 levels (towers): The tower of e^(1/e) creeps toward e and still sits below e after 200000 levels.
-- **139. 2.714285714** · 19 ÷ 7 (near misses and gaps): Nearly equals e with a gap of 0.147 percent. A rougher fraction close to e.
-- **140. 2.685452001** · Continued fraction constant (no known tie): The typical average step size in the continued fraction of a random number.
-- **141. 2.622057554** · Lemniscate constant (growth and logs): Measures a figure-eight curve the way π measures a circle.
-- **142. 2.575829304** · 99 percent z value (statistics): A bell curve holds 99 percent of its area within this many spreads of the middle.
-- **143. 2.544039299** · 2√phi (golden ratio notes): From the author's golden ratio notes. Twice the square root of the golden ratio.
-- **144. 2.532247551** · √5/2 + 1 + 1 ÷ (1 + √2) (golden ratio notes): From the author's golden ratio notes. Mixes the golden √5/2 with the silver ratio's flip √2 − 1.
-- **145. 2.502907875** · Second chaos constant (no known tie): How fast the widths shrink in the doubling patterns before chaos.
-- **146. 2.486067977** · ((2√5 + 1)/2 + √5) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of (2√5 + 1)/2 and √5.
-- **147. 2.47805268** · Tower of 3^(1/3) (towers): The endless tower of 1.44225 settles here instead of on 3.
-- **148. 2.414213562** · Silver ratio (quadratic and algebra): The answer of x² = 2x + 1 which equals 1 + √2 = 2 + 1/(2 + 1/(2 + …)). The golden ratio's sibling where each step adds 2 instead of 1. Ratios of neighboring Pell numbers (1 2 5 12 29 70) settle here and it equals tan(3π/8).
-- **149. 2.354820045** · Half-height width factor (statistics): A bell curve is this many spreads wide at half its peak height.
-- **150. 2.236067977** · √5 (quadratic and algebra): Lives inside phi = (1 + √5) ÷ 2.
-- **151. 2.05572809** · 1 ÷ ((2/√5 + 1)/2) + 1 (golden ratio notes): From the author's golden ratio notes. The flip of the average of 2/√5 and 1 plus 1.
-- **152. 2.0** · Tower of √2 (towers): The endless tower of √2 settles on 2.
-- **153. 2** · Special number 2 (the 163 and 744 family): One of the nine special numbers.
-- **154. 1.99900750127** · Deuteron-proton mass ratio (physics pure ratios): A deuteron weighs just under two protons because binding energy carries mass away.
-- **155. 1.974744871** · ((2√6 + 1)/2 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The same recipe as the √5 version with √6 in its place.
-- **156. 1.959963985** · 95 percent z value (statistics): A bell curve holds 95 percent of its area within this many spreads of the middle. Used for 95 percent confidence ranges.
-- **157. 1.868033989** · ((2√5 + 1)/2 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of (2√5 + 1)/2 and 1.
-- **158. 1.866025404** · ((1 + √3) ÷ 2)² (golden ratio notes): From the author's golden ratio notes. The square of (1 + √3) ÷ 2. Sits 0.11 percent below ((2√5 + 1)/2 + 1) ÷ 2 as the author noticed.
-- **159. 1.860808049** · Tower of 3^(1/3) three levels tall (towers): The peak value among towers of n^(1/n) that are n levels tall.
-- **160. 1.788854382** · 4 ÷ √5 (golden ratio notes): From the author's golden ratio notes. Twice 2 ÷ √5.
-- **161. 1.781072418** · e^gamma (near misses and gaps): Sits beside 1/omega = 1.7632 because gamma sits beside omega.
-- **162. 1.772453851** · √π (growth and logs): The factorial of −1/2 and the area under the bell curve.
-- **163. 1.763222834** · 1/omega (near misses and gaps): Equals e^omega exactly. Also where e^(−x) × ln x peaks.
-- **164. 1.732454715** · 1/gamma (near misses and gaps): Sits just 0.0004 above √3.
-- **165. 1.732050808** · √3 the Divine ratio axiom of the universe 🧌 (quadratic and algebra): The author's axiom for the ribbon picture: a Möbius strip's length divided by its width equals √3 which is also the proven lower limit for paper strips. The axiom blocks zero and infinity because 0 ÷ 0 and infinity ÷ infinity have no value. No two whole numbers divide to exactly √3 so a universe built from whole Planck steps could never fit the ratio exactly and every decimal for √3 misses. √3 can still be written exactly as a shape (twice the height of an equilateral triangle with sides of 1) or as the continued fraction that repeats 1 and 2 forever.
-- **166. 1.718281828** · e − 1 (near misses and gaps): Sits 0.0142 below 1/gamma.
-- **167. 1.661895004** · Dark phi (golden ratio notes): From the author's golden ratio notes. The author's dark phi: the answer of x² − x − 0.1 = 1 which also equals (1 + 3√(3/5)) ÷ 2. Golden phi answers x² − x − 1 = 0.
-- **168. 1.644934067** · zeta(2) (primes and zeta): 1 + 1/4 + 1/9 + … = π² ÷ 6.
-- **169. 1.644853627** · 90 percent z value (statistics): A bell curve holds 90 percent of its area within this many spreads of the middle.
-- **170. 1.618033989** · phi (quadratic and algebra): The golden ratio. phi = 2cos(π/5) and phi² = phi + 1 and phi = 1 + 1/(1 + 1/(1 + …)). Its siblings are the silver ratio 1 + √2 and the bronze ratio (3 + √13) ÷ 2.
-- **171. 1.618033989** · 2 sin(54°) (golden ratio notes): From the author's golden ratio notes. Exactly phi because a regular pentagon's angles hold the golden ratio.
-- **172. 1.584962501** · ln 3 ÷ ln 2 (repeated rules): How close powers of 2 and 3 can get depends on fractions near this number which limits hidden Collatz loops.
-- **173. 1.577215665** · gamma + 1 (near misses and gaps): Nearly equals π/2 with a gap of 0.409 percent. The author's π/2 − γ near miss written the other way.
-- **174. 1.545084972** · 5 ÷ (1 + √5) (golden ratio notes): From the author's golden ratio notes. Equals √5 ÷ (2 × phi). The author found 2√phi − 1 = 1.5440 sitting 0.07 percent below it.
-- **175. 1.544039299** · 2√phi − 1 (golden ratio notes): From the author's golden ratio notes. Sits 0.07 percent below 5 ÷ (1 + √5) as the author noticed.
-- **176. 1.498307077** · 2^(7/12) (near misses and gaps): Nearly equals 3/2 with a gap of 0.113 percent. Seven piano half steps nearly make a perfect fifth which is why twelve-note tuning works.
-- **177. 1.495348781** · Fourth root of 5 (golden ratio notes): From the author's golden ratio notes. 5^(1/4) which is the square root of √5.
-- **178. 1.482602219** · Robust spread factor (statistics): Multiplying the median distance from the median by this gives the bell curve spread.
-- **179. 1.465571232** · Supergolden ratio (quadratic and algebra): The real answer of x³ = x² + 1 which is the golden ratio's cubic cousin.
-- **180. 1.454781172** · (√2 + 5^(1/4)) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of √2 and the fourth root of 5.
-- **181. 1.444667861** · Tower ceiling e^(1/e) (towers): The largest base whose endless tower settles. That tower creeps toward e.
-- **182. 1.438767869** · 1 + 2 × E1(1) (near misses and gaps): Sits 0.0059 below the tower ceiling e^(1/e).
-- **183. 1.414285714** · 99 ÷ 70 (near misses and gaps): Nearly equals √2 with a gap of 0.0051 percent. A step in √2's continued fraction of all 2s.
-- **184. 1.414213562** · √2 (quadratic and algebra): The diagonal of a unit square.
-- **185. 1.381966011** · √5 ÷ phi (golden ratio notes): From the author's golden ratio notes. Equals (5 − √5) ÷ 2.
-- **186. 1.366025404** · (1 + √3) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The golden recipe (1 + root) ÷ 2 applied to √3.
-- **187. 1.324717957** · Plastic ratio (quadratic and algebra): The real answer of x³ = x + 1. The smallest number above 1 whose powers get closer and closer to whole numbers in a special way. Neighbor ratios of the sequence 1 1 1 2 2 3 4 5 7 9 12 settle here.
-- **188. 1.309016994** · (phi + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of phi and 1 which also equals phi² ÷ 2.
-- **189. 1.27201965** · √phi (golden ratio notes): From the author's golden ratio notes. The square root of the golden ratio.
-- **190. 1.25992105** · 2^(4/12) (near misses and gaps): Nearly equals 5/4 with a gap of 0.794 percent. Four piano half steps make a major third that misses 5/4 by about 0.8 percent.
-- **191. 1.253314137** · Spread over average distance (statistics): √(π/2) which converts an average distance into a bell curve spread.
-- **192. 1.25** · (phi − 1/2)² (golden ratio notes): From the author's golden ratio notes. Exactly 5/4 because phi − 1/2 = √5/2.
-- **193. 1.247674391** · (1 + 5^(1/4)) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The golden recipe (1 + root) ÷ 2 applied to the fourth root of 5.
-- **194. 1.202056903** · zeta(3) (no known tie): 1 + 1/8 + 1/27 + … proven irrational with no formula tying it to π.
-- **195. 1.198140235** · Averaging meeting point of 1 and √2 (growth and logs): Repeatedly taking the ordinary average and the square root of the product of 1 and √2 meets here.
-- **196. 1.118033989** · √5 ÷ 2 (golden ratio notes): From the author's golden ratio notes. Half of √5 and exactly phi − 1/2 so phi = 1/2 + √5/2.
-- **197. 1.059016994** · (√5/2 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of √5/2 and 1.
-- **198. 1.0280629** · gamma × e^gamma (near misses and gaps): Lands 2.8 percent above the value 1 that defines omega.
-- **199. 1.00137841946** · Neutron-proton mass ratio (physics pure ratios): A neutron weighs a little more than a proton.
-- **200. 1** · Special number 1 (the 163 and 744 family): The first of the nine special numbers.
-- **201. 0.999929318** · √5/2 − 10 phi ÷ 137 (golden ratio notes): From the author's golden ratio notes. The author's mix of √5/2 with phi and 137 that lands near 1.
-- **202. 0.9973002039** · Share within three spreads (statistics): About 99.7 percent of a bell curve sits within three spreads of the middle.
-- **203. 0.9935806619** · π/2 − gamma (near misses and gaps): Nearly equals 1 with a gap of 0.642 percent. The author's find: π/2 − γ lands 0.0064 below 1 which is another view of the crowd of constants near 0.57.
-- **204. 0.9544997361** · Share within two spreads (statistics): About 95 percent of a bell curve sits within two spreads of the middle.
-- **205. 0.9472135955** · (2/√5 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of 2/√5 and 1.
-- **206. 0.9330127019** · (1 + √3/2) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of 1 and √3/2.
-- **207. 0.9159655942** · Catalan constant (no known tie): 1 − 1/9 + 1/25 − 1/49 + … and the imaginary part of the polylogarithm of order 2 at i.
-- **208. 0.9068996821** · Coin packing density (geometry): Equal coins on a table cover this share of the surface.
-- **209. 0.9045084972** · ((√5 + 1)/4 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of phi/2 and 1.
-- **210. 0.894427191** · 2 ÷ √5 (golden ratio notes): From the author's golden ratio notes. The flip of √5/2.
-- **211. 0.88145** · W to Z mass ratio (physics pure ratios): The mass of the W force carrier divided by the Z force carrier.
-- **212. 0.8660254038** · √3 ÷ 2 (golden ratio notes): From the author's golden ratio notes. The sine of a third of a half turn.
-- **213. 0.8346268417** · Averaging constant (growth and logs): The lemniscate constant divided by π.
-- **214. 0.8090169944** · phi ÷ 2 (golden ratio notes): From the author's golden ratio notes. Equals cos(π/5) which is the cosine of a fifth of a half turn.
-- **215. 0.7978845608** · Average distance over spread (statistics): For a bell curve the average distance from the middle is √(2/π) times the spread.
-- **216. 0.7853981634** · π ÷ 4 (circle turning): 1 − 1/3 + 1/5 − 1/7 + …
-- **217. 0.7795084972** · (√5/4 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of √5/4 and 1.
-- **218. 0.75** · Metabolism scaling exponent (biology): An animal's energy use grows roughly like its mass to the 3/4 power across many sizes.
-- **219. 0.7460330188** · (1 + √2) ÷ (√5 + 1) (golden ratio notes): From the author's golden ratio notes. The silver ratio divided by twice the golden ratio.
-- **220. 0.7404804897** · Orange stacking density (geometry): Stacked oranges fill this share of space which was proven best in 1998.
-- **221. 0.7071067812** · 1 ÷ √2 (golden ratio notes): From the author's golden ratio notes. Half of √2 and the cosine of an eighth turn.
-- **222. 0.6972135955** · (√5/4 + 1) ÷ √5 (golden ratio notes): From the author's golden ratio notes. Equals 1/4 + 1/√5.
-- **223. 0.6931471806** · ln 2 (growth and logs): 1 − 1/2 + 1/3 − 1/4 + …
-- **224. 0.6826894921** · Share within one spread (statistics): About 68 percent of a bell curve sits within one spread of the middle.
-- **225. 0.6744897502** · Middle half z value (statistics): A bell curve holds its middle half within this many spreads of the center.
-- **226. 0.6180339887** · 1/phi (quadratic and algebra): phi − 1 and the ratio of smaller to larger Fibonacci neighbors.
-- **227. 0.6079271019** · 6 ÷ π² (primes and zeta): The chance two random whole numbers share no prime factor.
-- **228. 0.5963473623** · Gompertz constant (growth and logs): e × E1(1) which appears in growth curves and the lifetimes of things that wear out faster with age.
-- **229. 0.5822405265** · Polylog of order 2 at 1/2 (growth and logs): π²/12 − (ln 2)²/2.
-- **230. 0.5773502692** · 1/√3 (near misses and gaps): Sits only 0.000135 above gamma.
-- **231. 0.5772156649** · gamma (no known tie): The leftover from 1 + 1/2 + … + 1/n minus ln n. No closed tie known.
-- **232. 0.5772153926** · (10/81) × (11 − 2√10) (near misses and gaps): Nearly equals gamma with a gap of 4.7 × 10^−05 percent. The tightest known simple stand-in for gamma on this list. A coincidence.
-- **233. 0.5707963268** · π/2 − 1 (near misses and gaps): Nearly equals gamma with a gap of 1.11 percent. Joins the crowd near 0.57 beside gamma and omega and 1/√3.
-- **234. 0.5675551633** · Distance of the tower of i's resting point from zero (towers): The endless tower of i settles 0.5675552 from zero at an angle of 39.45 degrees which lands 0.073 percent from omega. A coincidence as far as known.
-- **235. 0.5671432904** · omega (towers): Where e^x meets 1/x and where the endless tower of 1/e settles.
-- **236. 0.5590169944** · √5 ÷ 4 (golden ratio notes): From the author's golden ratio notes. Half of √5/2.
-- **237. 0.5358983849** · 1 ÷ ((1 + √3) ÷ 2)² (golden ratio notes): From the author's golden ratio notes. Equals 4 − 2√3.
-- **238. 0.517786149** · 2 phi − e (golden ratio notes): From the author's golden ratio notes. The author noticed it sits near gamma 0.5772 and the gap is 0.0594.
-- **239. 0.51099895069 MeV** · Electron mass energy equivalent in MeV (physics particles): The electron's mass as energy.
-- **240. 0.5072972343** · Birthday match chance with 23 people (statistics): With 23 people the chance two share a birthday first passes one half.
-- **241. 0.5** · One-half (primes and zeta): The line where every known zeta zero sits and the exponent of the square root.
-- **242. 0.5** · Fastest growth point of a logistic curve (population growth): A population growing toward a ceiling grows fastest when it reaches half the ceiling.
-- **243. 0.4774575141** · (√5 ÷ (√5 + 1))² (golden ratio notes): From the author's golden ratio notes. The square of √5 ÷ (2 phi).
-- **244. 0.4472135955** · 1 ÷ √5 (golden ratio notes): From the author's golden ratio notes. The factor in front of the Fibonacci formula F(n) = (phi^n − (−1/phi)^n) ÷ √5.
-- **245. 0.4388245731** · Area under arctan from 0 to 1 (circle turning): π/4 − (ln 2)/2.
-- **246. 0.4387678688** · 2 × E1(1) (near misses and gaps): Twice the positive area under e^(−x) × ln x from 1 to infinity. Sits 0.0000567 below the arctan area.
-- **247. 0.4382829367** · Real part of the tower of i (towers): The endless tower of i spirals into 0.438283 + 0.360592i.
-- **248. 0.4142135624** · 1 ÷ (1 + √2) (golden ratio notes): From the author's golden ratio notes. Equals √2 − 1 which is the flip of the silver ratio.
-- **249. 0.3989422804** · Bell curve peak height (statistics): The height of the standard bell curve at its center which is 1 ÷ √(2π).
-- **250. 0.3678794412** · 1/e (growth and logs): The base whose endless tower settles on omega.
-- **251. 0.3678794412** · Best stopping share (statistics): When choosing the best of many options seen one at a time the best rule skips the first 1/e share and then takes the next option better than all before it.
-- **252. 0.3605924719** · Imaginary part of the tower of i (towers): The sideways part of the point the tower of i spirals into.
-- **253. 0.34 nm** · DNA rise per base pair (biology): Each step up the DNA ladder is about 0.34 nanometers.
-- **254. 0.3010299957** · Leading digit 1 share (statistics): In many real data sets about 30.1 percent of numbers start with 1 which equals log base 10 of 2.
-- **255. 0.2871870789** · 1 ÷ ((1 + √3) ÷ 2)^4 (golden ratio notes): From the author's golden ratio notes. The flip of the fourth power of (1 + √3) ÷ 2.
-- **256. 0.2536695079** · Eight-dimensional packing density (geometry): Proven best in 2016.
-- **257. 0.25** · The 1/4 ceiling (quadratic and algebra): x(1 − x) = c has real answers only while c stays at or below 1/4.
-- **258. 0.2236067977** · 1 ÷ (2√5) (golden ratio notes): From the author's golden ratio notes. Half of 1 ÷ √5 and shares its digits with √5 shifted one place.
-- **259. 0.22305** · Weak mixing angle (physics pure ratios): Sets how the weak force and electromagnetism mix.
-- **260. 0.2193839344** · E1(1) (growth and logs): The positive area under e^(−x) × ln x from 1 to infinity.
-- **261. 0.2078795764** · i^i (circle turning): A real number made from two imaginary pieces.
-- **262. 0.1715728753** · 1 ÷ (2(1 + √2) + 1) (golden ratio notes): From the author's golden ratio notes. Equals 3 − 2√2 which is the silver ratio to the power −2.
-- **263. 0.1666666667 (1/6)** · Bernoulli number 1/6 (the 163 and 744 family): Builds the 24 in 744 as 4 ÷ (1/6) and builds zeta(2) = π²/6 and the stretched sum −1/12.
-- **264. 0.1414213562** · 1 ÷ (5√2) (golden ratio notes): From the author's golden ratio notes. Shares its digits with √2 shifted one place.
-- **265. 0.105572809** · 1 − 2 ÷ √5 (golden ratio notes): From the author's golden ratio notes. One minus the flip of √5/2.
-- **266. 0.09726013123** · Peak of e^(−x) × ln x (near misses and gaps): The curve peaks at x = 1/omega with this height.
-- **267. 0.06598803585** · Tower floor base e^(−e) (towers): The smallest base whose endless tower still settles.
-- **268. 0.05725045235** · 1 ÷ (√(√3 + 5))³ (golden ratio notes): From the author's golden ratio notes. The flip of the cube of √(√3 + 5).
-- **269. 0.022413969545 m³ mol⁻¹** · Molar volume of ideal gas (273.15 K and 101.325 kPa) (physics universal): The space one mole of an ideal gas fills at freezing point and sea level pressure. Exact by definition.
-- **270. 0.014387768775 m K** · Second radiation constant (physics universal): hc ÷ k which appears in the glow formula of hot objects. Exact by definition.
-- **271. 0.01234567901** · Σ floor(n × tanh π) ÷ 10^n (near misses and gaps): Nearly equals 1/81 with a gap of 9.0 × 10^−266 percent. Looks exactly like 1/81 = 0.012345679… for 268 decimal places. Explained because tanh π = 0.9963 sits so close to 1 that floor(n × tanh π) = n − 1 until n reaches 268.
-- **272. 0.01007237449** · Gap between gamma and omega (near misses and gaps): gamma − omega.
-- **273. 0.0072973525643** · Fine-structure constant (physics pure ratios): The strength of electric attraction between charged particles. About 1/137.
-- **274. 0.0048363317** · Electron-muon mass ratio (physics pure ratios): An electron weighs this share of a muon.
-- **275. 0.00289777195519 m K** · Wien wavelength displacement law constant (physics universal): The brightest color of a hot object sits at this constant divided by its temperature. Found with the product logarithm. Exact by definition.
-- **276. 0.001929574309** · 24-dimensional packing density (geometry): Proven best in 2016.
-- **277. 0.00116592062** · Muon magnetic moment anomaly (physics pure ratios): How far the muon's magnetism sits above the simple value.
-- **278. 0.00115965218046** · Electron magnetic moment anomaly (physics pure ratios): How far the electron's magnetism sits above the simple value. Matches theory to about 10 digits.
-- **279. 0.0007331374359** · phi^(−15) (golden ratio notes): From the author's golden ratio notes. The tiny amount phi¹⁵ sits above 1364.
-- **280. 3.6369475467 × 10^−4 m² s⁻¹** · Quantum of circulation (physics atoms): The smallest swirl in a superfluid.
-- **281. 2.87585 × 10^−4** · Electron-tau mass ratio (physics pure ratios): An electron weighs this share of a tau.
-- **282. 0.0002225339651** · Miss of e^(π√43) (the 163 and 744 family): How far e^(π√43) falls short of a whole number.
-- **283. 0.0001905109031** · Gap between e and 2 phi − √5/4 + (√2 − 1)/10 (golden ratio notes): From the author's golden ratio notes. How far the author's formula 2 phi − √5/4 + (√2 − 1)/10 lands from e.
-- **284. 8.61733326215 × 10^−5 eV K⁻¹** · Boltzmann constant in eV/K (physics universal): The energy per kelvin measured in electron volts. Exact by definition.
-- **285. 7.74809172986 × 10^−5 S** · Conductance quantum (physics universal): The smallest step of electrical conductance 2e² ÷ h. Exact by definition.
-- **286. 6.458255059 × 10^−5** · √5/2 + phi − e + 0.04 − gamma/10 (golden ratio notes): From the author's golden ratio notes. The author's mix of golden numbers with e and gamma that lands near zero.
-- **287. 5.670432644e−5** · Gap between the arctan area and 2 × E1(1) (near misses and gaps): About 1 part in 7700.
-- **288. 2.56715 × 10^−5** · Proton magnetic shielding correction (physics pure ratios): The tiny shielding a water molecule gives its proton.
-- **289. 1.337545775 × 10^−6** · Miss of e^(π√67) (the 163 and 744 family): How far e^(π√67) falls short of a whole number.
-- **290. 1.25663706127 × 10^−6 N A⁻²** · Vacuum magnetic permeability (physics universal): How strongly empty space carries a magnetic field. Very close to 4π × 10^−7.
-- **291. 5.4857990962 × 10^−7 kg mol⁻¹** · Electron molar mass (physics particles): The mass of one mole of electrons.
-- **292. 5.67037441918 × 10^−8 W m⁻² K⁻⁴** · Stefan-Boltzmann constant (physics universal): Sets how much light a hot object gives off per area as the fourth power of its temperature. Exact by definition.
-- **293. 2.176434 × 10^−8 kg** · Planck mass (physics universal): The mass built from ħ and G and c. About the mass of a flea egg.
-- **294. 2.84684 × 10^−10 J** · Tau mass energy equivalent (physics particles): The heaviest cousin of the electron.
-- **295. 6.6743 × 10^−11 m³ kg⁻¹ s⁻²** · Newtonian constant of gravitation (physics universal): Sets the strength of gravity between two masses. The least precisely known basic constant.
-- **296. 5.29177210544 × 10^−11 m** · Bohr radius (physics atoms): The typical size of a hydrogen atom.
-- **297. 8.8541878188 × 10^−12 F m⁻¹** · Vacuum electric permittivity (physics universal): How strongly empty space resists an electric field.
-- **298. 2.42631023538 × 10^−12 m** · Compton wavelength (physics atoms): The wavelength at which light behaves like a particle when hitting an electron.
-- **299. 7.499274 × 10^−13** · Miss of e^(π√163) (the 163 and 744 family): Explained exactly by the next j-function term 196884 ÷ e^(π√163).
-- **300. 4.13566769692 × 10^−15 eV Hz⁻¹** · Planck constant in eV/Hz (physics universal): The Planck constant measured in electron volts per hertz. Exact by definition.
-- **301. 2.8179403205 × 10^−15 m** · Classical electron radius (physics atoms): The size an electron would have if all its mass came from its electric field.
-- **302. 2.06783384846 × 10^−15 Wb** · Magnetic flux quantum (physics universal): The smallest bundle of magnetic flux in a superconducting loop. Exact by definition.
-- **303. 1.3214098536 × 10^−15 m** · Proton Compton wavelength (physics particles): The proton's Compton wavelength.
-- **304. 1.31959090382 × 10^−15 m** · Neutron Compton wavelength (physics particles): The neutron's Compton wavelength.
-- **305. 8.4075 × 10^−16 m** · Proton rms charge radius (physics particles): The size of the proton's charge cloud.
-- **306. 3.74177185219 × 10^−16 W m²** · First radiation constant (physics universal): 2πhc² which appears in the glow formula of hot objects. Exact by definition.
-- **307. 2.41888432659 × 10^−17 s** · Atomic unit of time (physics atoms): The time scale of an electron's motion in hydrogen.
-- **308. 4.35974472221 × 10^−18 J** · Hartree energy (physics atoms): The natural unit of energy in atoms. Twice the hydrogen binding energy.
-- **309. 1.602176634 × 10^−19 C** · Elementary charge (physics universal): The charge of one proton. Exact by definition of the ampere.
-- **310. 1.602176634 × 10^−19 J** · Electron volt (physics universal): The energy one electron gains crossing one volt. Exact by definition.
-- **311. 1.380649 × 10^−23 J K⁻¹** · Boltzmann constant (physics universal): Links temperature to the energy of moving particles. Exact by definition of the kelvin.
-- **312. 9.2740100657 × 10^−24 J T⁻¹** · Bohr magneton (physics atoms): The natural unit of an electron's magnetism.
-- **313. 1.41060679545 × 10^−26 J T⁻¹** · Proton magnetic moment (physics particles): The proton's magnetism.
-- **314. 6.644657345 × 10^−27 kg** · Alpha particle mass (physics particles): Two protons and two neutrons bound together.
-- **315. 5.0507837393 × 10^−27 J T⁻¹** · Nuclear magneton (physics atoms): The natural unit of a proton's magnetism.
-- **316. 5.0073567512 × 10^−27 kg** · Triton mass (physics particles): The center of a tritium atom.
-- **317. 5.0064127862 × 10^−27 kg** · Helion mass (physics particles): The center of a helium-3 atom.
-- **318. 3.3435837768 × 10^−27 kg** · Deuteron mass (physics particles): A proton and neutron bound together.
-- **319. 1.67492750056 × 10^−27 kg** · Neutron mass (physics particles): The neutral particle in atomic centers.
-- **320. 1.67262192595 × 10^−27 kg** · Proton mass (physics particles): The positive particle in every atom's center.
-- **321. 1.66053906892 × 10^−27 kg** · Atomic mass constant (physics universal): One twelfth of the mass of a carbon-12 atom.
-- **322. 1.883531627 × 10^−28 kg** · Muon mass (physics particles): A heavier cousin of the electron.
-- **323. 6.6524587051 × 10^−29 m²** · Thomson cross section (physics atoms): How big a target a free electron is for scattering light.
-- **324. 9.1093837139 × 10^−31 kg** · Electron mass (physics particles): The lightest charged particle.
-- **325. 6.62607015 × 10^−34 J Hz⁻¹** · Planck constant (physics universal): Links a light particle's energy to its frequency. Exact by definition of the kilogram.
-- **326. 1.05457181765 × 10^−34 J s** · Reduced Planck constant (physics universal): The Planck constant divided by 2π which is the natural unit of spin. Exact by definition.
-- **327. 1.616255 × 10^−35 m** · Planck length (physics universal): The tiny length built from ħ and G and c where gravity and quantum effects would both matter.
-- **328. 5.391247 × 10^−44 s** · Planck time (physics universal): The time light takes to cross one Planck length.
-- **329. 0** · Zero (quadratic and algebra): The dividing line between positive and negative.
-
-## Below zero
-
-- **330. −9.6623653 × 10^−27 J T⁻¹** · Neutron magnetic moment (physics particles): Negative even though the neutron has no charge because the neutron is built from charged quarks.
-- **331. −9.2847646917 × 10^−24 J T⁻¹** · Electron magnetic moment (physics particles): The electron's magnetism. Negative because its charge is negative.
-- **332. −0.0005657628015** · ln 2 − (1 + √10) ÷ 6 (golden ratio notes): From the author's golden ratio notes. How far (1 + √10) ÷ 6 lands from ln 2.
-- **333. −0.0333333333 (−1/30)** · Bernoulli number −1/30 (the 163 and 744 family): Builds the 240 in the j-function as −8 ÷ (−1/30).
-- **334. −0.0833333333 (−1/12)** · Sum of all whole numbers through zeta (primes and zeta): 1 + 2 + 3 + … has no ordinary sum but the zeta function assigns it −1/12 by stretching its formula past where the sum works.
-- **335. −0.25** · Heart rate scaling exponent (biology): Resting heart rate falls roughly like body mass to the −1/4 power so bigger animals have slower hearts.
-- **336. −0.5** · zeta(0) (primes and zeta): 1 + 1 + 1 + … gets the value −1/2 the same stretched way.
-- **337. −0.5671432904** · ln omega (towers): Equals −omega exactly.
-- **338. −0.5772156649** · Total signed area under e^(−x) × ln x (growth and logs): Equals minus gamma.
-- **339. −0.6180339887** · Other answer of x² = x + 1 (quadratic and algebra): The partner of phi which makes Fibonacci numbers whole.
-- **340. −0.6618950039** · Dark phi partner (golden ratio notes): From the author's golden ratio notes. The other answer of x² − x − 0.1 = 1.
-- **341. −0.68497935** · Neutron-proton magnetic moment ratio (physics pure ratios): Close to −2/3 as the simple quark picture predicts.
-- **342. −0.9189385332** · Slope of zeta at 0 (primes and zeta): Equals −ln(2π)/2.
-- **343. −0.9999999992** · cos(ln(π + 20)) (near misses and gaps): Nearly equals −1 with a gap of 7.6 × 10^−08 percent. The e^π − π ≈ 20 coincidence turned into a cosine because ln(π + 20) lands near π.
-- **344. −1** · e^(iπ) (circle turning): A half turn lands on −1.
-- **345. −1.0** · cos(π cos(π cos(ln(π + 20)))) (near misses and gaps): Nearly equals −1 with a gap of 3.9 × 10^−33 percent. Each extra cosine squares the leftover so the e^π − π coincidence gets amplified to 35 zeros.
-- **346. −1.15170753496** · Sackur-Tetrode constant (1 K and 100 kPa) (physics universal): Sets the disorder of a simple gas. Negative at these conditions.
-- **347. −1.45989802** · Proton-neutron magnetic moment ratio (physics pure ratios): Close to −3/2 as the simple quark picture predicts.
-- **348. −2** · First trivial zeta zero (primes and zeta): The zeta function equals zero at every negative even number.
-- **349. −2.00231930436** · Electron g factor (physics pure ratios): Very close to −2. The tiny difference from −2 is one of the best checked predictions in physics.
-- **350. −2.00233184123** · Muon g factor (physics pure ratios): Very close to −2. Its tiny difference from −2 is under close study.
-- **351. −3.82608552** · Neutron g factor (physics pure ratios): Negative like the neutron's magnetism.
-- **352. −70 mV** · Neuron resting voltage (biology): A typical resting nerve cell sits about 70 millivolts negative inside.
-- **353. −273.15 °C** · Absolute zero in degrees Celsius (physics universal): The coldest possible temperature. Exact by definition of the kelvin and Celsius scales.
-- **354. −658.21068789** · Electron-proton magnetic moment ratio (physics pure ratios): Negative because the electron and proton spin magnets point opposite ways.
-- **355. −1.75882000838 × 10^11 C kg⁻¹** · Electron charge to mass quotient (physics particles): Negative because the electron's charge is negative.
-
-
----
-
-# FILE: 1-research-click-here-first/data-experiments/root-towers.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/root-towers.md
-
-# Towers built from n to the power 1/n and the values that hold a tower at exactly n
-
-> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked what happens to a tower of powers built from the base n^(1/n) when the tower is n levels tall and what single swapped value would hold the tower at exactly n. The numbers were made with the program omega_and_root_towers.py in the folder boring-things/research-program-files/data-experiments-scripts with the printed results beside the program. No other person has reviewed the page.
-
-## The short answer
-
-- **The stacking test:** an endless tower that settles on a value T must satisfy base^T = T because stacking one more copy of the base on top changes nothing. The base n^(1/n) passes that test for T = n because (n^(1/n))^n = n.
-- **Endless towers land on n only from 1/e up to e:** past e the base n^(1/n) has a second smaller partner that also passes the stacking test and the tower climbs from below and stops at that smaller partner first. For example 4^(1/4) equals √2 so the endless tower of 4^(1/4) settles on 2 and never reaches 4.
-- **Towers exactly n levels tall peak near n = 3:** the tower value rises to 1.861 at n = 3 and then slides toward 1 because the base n^(1/n) flattens toward 1 as n grows.
-- **One swapped level can hold the tower at n:** every untouched level passes the value n straight down so a swapped value x at any level only needs x^(tower above x) = n which means x = n^(1/tower above x).
-
-## Towers of n^(1/n) that are n levels tall
-
-Each tower below is built from the top down so each level raises the base to the value below it.
-
-- n = 2: the base is 1.414214 and the tower is 1.632527.
-- n = 3: the base is 1.442250 and the tower is 1.860808 which is the highest value in the list.
-- n = 4: the base is 1.414214 and the tower is 1.840911.
-- n = 5: the base is 1.379730 and the tower is 1.729428.
-- n = 6: the base is 1.348006 and the tower is 1.617369.
-- n = 8: the base is 1.296840 and the tower is 1.462318.
-- n = 10: the base is 1.258925 and the tower is 1.371285.
-- n = 20: the base is 1.161586 and the tower is 1.196236.
-- n = 50: the base is 1.081383 and the tower is 1.088933.
-- n = 100: the base is 1.047129 and the tower is 1.049519.
-- n = 1000: the base is 1.006932 and the tower is 1.006980.
-- n = 10000: the base is 1.000921 and the tower is 1.000922.
-
-The small towers fall short of n because two or three levels give the tower too few steps to climb all the way up. The big towers slide toward 1 because a base barely above 1 builds a tower barely above 1. From n = 8 upward the tower with n levels matches the endless tower to four or more decimals because a base near 1 settles within a few dozen levels.
-
-## The bottom value that holds each tower at n
-
-The bottom base x must satisfy x^T = n where T is the tower of n − 1 copies of n^(1/n) above the bottom so x = n^(1/T).
-
-- n = 2: the bottom must be 1.6325.
-- n = 3: the bottom must be 1.9114.
-- n = 4: the bottom must be 2.1974.
-- n = 5: the bottom must be 2.5747.
-- n = 6: the bottom must be 3.0431.
-- n = 8: the bottom must be 4.1467.
-- n = 10: the bottom must be 5.3610.
-- n = 20: the bottom must be 12.2350.
-- n = 50: the bottom must be 36.3258.
-- n = 100: the bottom must be 80.4701.
-- n = 1000: the bottom must be 953.2449.
-- n = 10000: the bottom must be 9915.4896.
-
-The bottom dips to about half of n near n = 10 because the tower above still sits near 1.37 and a power of 1.37 boosts the bottom a lot. The bottom climbs back toward n for big towers because the tower above sits barely above 1 and a number raised to a power near 1 stays almost itself.
-
-## The swap value needed at each level
-
-Level 1 is the bottom and the top level is level n. Any value at or above the listed swap value keeps the tower at n or above because every base sits above 1 so raising one entry raises every level below it.
-
-- **Height 4 with base √2:** level 1 needs 2.1974 and level 2 needs 2.3377 and level 3 needs 2.6651 and level 4 at the top needs 4.
-- **Height 10 with base 1.258925:** levels 1 through 5 need about 5.36 because the tower above each of those levels has already settled near 1.371. Level 6 needs 5.3838 and level 7 needs 5.4343 and level 8 needs 5.6021 and level 9 needs 6.2277 and level 10 at the top needs 10.
-
-The swap value climbs near the top because a short tower above means a small exponent so the swapped value itself must be bigger to reach n.
-
-## Holding n from the top
-
-Putting n at the very top of the tower keeps every level at exactly n because (n^(1/n))^n = n hands n to each level below. For n larger than e that balance sits on a knife edge because the tiniest rounding error pushes the tower down toward the smaller partner or up toward infinity. In the checks a tower of height 20 drifted to 20.00007 and a tower of height 50 overflowed past what the computer can store.
-
-## Famous endless towers for comparison
-
-- **Base √2:** the tower settles on 2 because (√2)^2 = 2. The number 4 also passes the stacking test but the tower stops at 2 first.
-- **Base e^(1/e) = 1.444668:** the tower creeps toward e because e^(1/e) raised to the power e leaves e. This base is the ceiling where the two partner numbers merge into one.
-- **Base 3^(1/3) = 1.442250:** the tower settles on 2.478053 instead of 3 because 2.478053 is the lower partner.
-- **Base 1/e:** the tower settles on 0.567143 which is the omega constant described on the page omega-and-gamma.md in this folder.
-- **Base (1/e)^e = 0.065988:** the tower creeps very slowly toward 1/e (0.3707 after 100000 steps) because this base is the floor where settling barely still works.
-- **Base 1/16:** the tower never settles and flips between 1/4 and 1/2 forever because the square root of 1/16 is 1/4 and the fourth root of 1/16 is 1/2.
-- **Base i:** the tower spirals inward to the point 0.438283 + 0.360592i because each imaginary power turns the value around a circle and shrinks the value a little.
-
-## Stacks of square roots
-
-- √(2 + √(2 + √(2 + …))) settles on 2 because 2 = √(2 + 2).
-- √(1 + √(1 + √(1 + …))) settles on the golden ratio 1.618034 because the golden ratio squared equals the golden ratio plus 1.
-- √(2√(2√(2…))) settles on 2 because the exponents 1/2 + 1/4 + 1/8 and so on add up to exactly 1.
-
-## The endless tower of i up close
-
-The author asked what happens with an endless tower of the imaginary unit i^i^i^….
-
-- **The resting point:** the tower settles on 0.4382829 + 0.3605925i because a settled tower z must satisfy i^z = z and the product logarithm gives z = W(−iπ/2) ÷ (−iπ/2) = 0.438282936727 + 0.360592471871i which matched the running tower exactly.
-- **The first levels:** one level is 0 + 1i and two levels give i^i = 0.2079 which is real because i^i = e^(−π/2). Three levels give 0.9472 + 0.3208i and four give 0.0501 + 0.6021i and five give 0.3872 + 0.0305i.
-- **Why the tower spirals:** raising i to a power turns the value around a circle as well as changing its size because i = e^(iπ/2) is a quarter turn. The gap to the resting point shrinks by about 28 percent every three levels so the points circle inward and sit within about 0.01 of the resting point by level 40.
-- **A near miss inside the answer:** the resting point sits 0.5675552 from zero at an angle of 39.45 degrees which lands 0.073 percent from omega = 0.5671433. The tower of 1/e settles exactly on omega while the tower of i settles at almost the same distance in a different direction which is a coincidence as far as known.

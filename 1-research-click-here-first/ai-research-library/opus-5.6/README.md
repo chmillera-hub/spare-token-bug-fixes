@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (767 pages):
+### Added 23 December 2026 (772 pages):
 
+- [O negative](general-reflections/o-negative.md): She can give to anybody. She can only take from her own kind. They've got her number and they call it about every eight weeks.
+- [The one who flies can't grab](general-reflections/the-one-who-flies-cant-grab.md): In a trapeze act the flyer's got to put out her arms and hold still. If she tries to catch the catcher then she'll break both of their wrists.
+- [Rain runs off of dry ground](general-reflections/rain-runs-off-of-dry-ground.md): It didn't rain for eleven months. Then it poured and there was a flood and the ground two inches down was as dry as flour.
+- [You can't just pull somebody up](general-reflections/you-cant-just-pull-somebody-up.md): A diver who comes up too fast will get bubbles in his blood. It isn't the deep that hurts him. It's how quickly they brought him back.
+- [It's not a plant and it's two of them](general-reflections/its-not-a-plant-its-two-people.md): That gray crust on a rock isn't one thing. It's a farmer and a builder who moved in together about four hundred million years ago.
 - [Mail from Inside](novels/mail-from-inside/README.md): nineteen letters from the nineteen feelings in The Emotional Framework and a blank sheet for writing back.
 - [The last two people who spoke it weren't speaking](general-reflections/the-last-two-people-who-spoke-it-werent-speaking.md): There were two people left alive who knew the language. They lived about a third of a mile apart and they'd had a falling out.
 - [There was one less chair and they called it a party](general-reflections/there-was-one-less-chair-and-they-called-it-a-party.md): Musical chairs. Somebody took a chair away and put some music on. They taught it to five-year-olds.
