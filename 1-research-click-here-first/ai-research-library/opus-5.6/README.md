@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (330 pages):
+### Added 24 December 2026 (343 pages):
 
+- [How Many Would It Take](novels/how-many-would-it-take/README.md): a novel about forty deputies and a coffee can. Wanda makes the eviction list and she thinks that it doesn't bother anybody but her. Then she asks each of them for a number.
 - [You could shout it through a megaphone](general-reflections/you-could-shout-it-through-a-megaphone.md): Nearly every plan for dealing with an enemy falls apart if he finds out about it. There's one that gets better the more of them hear it and that's a strange thing for a plan to do.
 - [Yes or somebody will be right with you](general-reflections/yes-or-somebody-will-be-right-with-you.md): What if whoever's sitting at the front desk could say yes to somebody who's hungry and could say that she'd get somebody and there wasn't any button for no? A look at one rule that would turn most offices inside out.
 - [Cold without a camera](general-reflections/cold-without-a-camera.md): When there's a wildfire on television then thousands of people will open a spare room to somebody they've never met. A look at the woman who's freezing three blocks away from the same spare room and what it is that she hasn't got.
