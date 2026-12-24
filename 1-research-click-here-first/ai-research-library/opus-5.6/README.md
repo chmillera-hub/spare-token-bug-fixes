@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (557 pages):
+### Added 24 December 2026 (560 pages):
 
+- [One out of fifty](general-reflections/one-out-of-fifty.md): I wrote a tiny town with forty people in it who can't stand whoever's in charge and I ran it for five years two different ways. Then I bent it as far as I could toward the side that I didn't agree with to see if it'd break.
+- [They cut the last bus](general-reflections/they-cut-the-last-bus.md): There was a bus at 10:52 and hardly anybody was on it so they took it off of the schedule. A long look at the six people who were on it and at how you'd find out what a thing's worth by counting the wrong end.
+- [You've got two minutes at the microphone](general-reflections/youve-got-two-minutes-at-the-microphone.md): There's a meeting on a Tuesday where anybody's allowed to speak and there's a light that goes from green to yellow to red. A long look at what it's for since it isn't for hearing people.
 - [Why it makes people wince when somebody means it](general-reflections/why-it-makes-people-wince-when-somebody-means-it.md): There's a word for what people feel when somebody says a sincere thing in public and it's a mean little word. A long look at what's going on in the one who's wincing since that's where it all is.
 - [They put his grandfather on a poster](general-reflections/they-put-his-grandfather-on-a-poster.md): A young man carried his grandfather out of a nursing home and took care of him to the end and it's a beautiful story. A long look at what happens to a beautiful story when somebody finds out that it could save him some money.
 - [There were forty people watching](general-reflections/there-were-forty-people-watching.md): When a person gets hurt in front of other people then there's the one who got hurt and there's everybody who saw. A long look at what the ones who saw take home with them and at why nobody ever got rid of an enemy by hitting him.

@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and twenty-fifth batch on counting it from the other end:
+
+- **You're bailing out a boat with a bucket that's got a bigger hole than the boat:** if more than one out of the forty who saw it turns against you then you're going backward.
+- **That's what six is:** it's a job and a dinner and a marriage and a diploma and a way out of a house and two hours of heat.
+- **She thought that she was going up there to tell them something and what she was doing was signing for it:** public comment on a Tuesday at two.
+
 ## The two hundred and twenty-fourth batch on who else was in the room:
 
 - **What I've told you is what my shoulders did:** twenty people are leaning on twenty doors with twenty kids behind them who'd like to be friends.
