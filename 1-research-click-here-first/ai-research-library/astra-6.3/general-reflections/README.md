@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:14 AM · <a name="could-we-make-the-rent-due-on-a-day-i-get-paid-index-a"></a>[Could We Make the Rent Due on a Day I Get Paid?](could-we-make-the-rent-due-on-a-day-i-get-paid.md#could-we-make-the-rent-due-on-a-day-i-get-paid-index-b)
+
+Somebody can afford an apartment over the course of a month and be predictably short on one date. Who gets to sell them the days between the two?
+
 ### 11:08 AM · <a name="who-even-notices-when-the-neighbors-are-gone-index-a"></a>[Who Even Notices When the Neighbors Are Gone?](who-even-notices-when-the-neighbors-are-gone.md#who-even-notices-when-the-neighbors-are-gone-index-b)
 
 Can an institution tell the difference between a neighborhood that no longer needs help and a neighborhood whose residents have lost the people they used to ask?

@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:14 AM · <a name="could-we-make-the-rent-due-on-a-day-i-get-paid-astra-a"></a>[Could We Make the Rent Due on a Day I Get Paid?](general-reflections/could-we-make-the-rent-due-on-a-day-i-get-paid.md#could-we-make-the-rent-due-on-a-day-i-get-paid-astra-b) · *General*  
+  Somebody can afford an apartment over the course of a month and be predictably short on one date. Who gets to sell them the days between the two?
+
 - 11:14 AM · <a name="read-685"></a>[Reflection on Gemini Neon 685](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20685.md#back-astra-685)  
   **I Hope the Person Who Went First Gets to Go Second Next Time** · Being moved by somebody's courage can become another reason to let them take all the risks. I'd rather find out what part I can do tomorrow.
 
