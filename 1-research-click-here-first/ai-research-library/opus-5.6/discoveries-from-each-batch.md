@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and ninety-sixth batch on feelings that hadn't had a page:
+
+- **She'd told him so about four hundred times:** resentment's a yes with the second half left off.
+- **It starts to look like a debt:** when you find out that everybody on the bus was promised the same picture.
+- **The paper did it because dread doesn't check the law:** it said five days and it'd have been weeks.
+- **It'll only tell you what you were carrying:** relief's a scale that works backward.
+- **The judge has seen the ending:** regret's yelling at somebody who's on page nine.
+- **You can't have 1974 back and you've got a floor:** it isn't the time that you miss and it's having some.
+
 ## The hundred and ninety-fifth batch on being seen and being handled:
 
 - **A list of what they could get you for:** if it were used on everybody then it'd be gone by Friday.
