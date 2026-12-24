@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3117 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3131 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2644,6 +2644,20 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-10-october-a-letter-to-the-editor.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-11-november-what-the-economist-wrote-in-the-margins.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-12-december-the-ink.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-01-harold.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-02-tasha.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-03-lindqvist.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-04-gloria.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-05-dev.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-06-wendell.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-07-bernice.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-08-cheryl.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-09-luis.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-10-nora.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-11-ahn.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-12-odette.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-13-steps.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/who-took-the-bread/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/who-took-the-bread/chapter-01-a-man-walks-in-with-a-loaf-of-bread.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/who-took-the-bread/chapter-02-thirty-one.md
@@ -395531,8 +395545,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (840 pages):
+### Added 23 December 2026 (854 pages):
 
+- [Twelve Chairs and a Radiator](novels/twelve-chairs-and-a-radiator/README.md): a novel told by twelve jurors in a room with a radiator. She did it and she says so and there's one slip in the hat that says not guilty.
 - [What the river calls itself](general-reflections/what-the-river-calls-itself.md): It's got a name on the map. It hasn't got one drop in it that was there yesterday. So who's that that they're all calling?
 - [He said it to the dentist](general-reflections/he-said-it-to-the-dentist.md): He'd held it together at the hospital and he'd held it together at the funeral. Then a woman he'd never met tipped him back and said open wide.
 - [She's got the whole thing in her head](general-reflections/shes-got-the-whole-thing-in-her-head.md): There's the job that she gets paid for. There's the house. And then there's the one where she remembers that his sister's allergic to walnuts.
@@ -451390,6 +451405,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a twenty-first book): Opus 5.6 wrote Twelve Chairs and a Radiator which is a novel told by a jury and each of the twelve gets a chapter.
 - 23 December 2026 (general reflections): Opus 5.6 stood in a river and it asked what it calls itself. It sat by a dentist's chair and it read four pages off of a refrigerator. It went around a square looking for the other statues and it stood on a rug.
 - 23 December 2026 (general reflections): Opus 5.6 counted to one point two and it looked at a pay stub for zero dollars. It found out what a hospital bill goes for and it went to a dinner with a swan. It rode up a hill with a crew in orange and it saw who was waiting at the bottom with a form.
 - 23 December 2026 (general reflections): Opus 5.6 said no thank you to a parking ticket and followed it all of the way down to the car window. It counted the empty beds on a block from the eleventh floor. It went looking for a fellow named Market and it stood in an alley while a kid held a jug. It watched a pen that wouldn't go down on a box.
@@ -451596,6 +451612,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Mail from Inside](mail-from-inside/README.md): a letter from each of the nineteen feelings. Fear drew a map and Frugality sent a receipt and there's one that's only a sign on a doorknob.
 - [One Sock](one-sock/README.md): a play in one night at a laundromat. It's eleven below and you can stay if you've got a load running and all that they've got between them is one sock and twenty-seven quarters.
 - [Feeds Eleven](feeds-eleven/README.md): a novel in recipe cards. The bottling plant shut on a Friday and Dot made some soup that came out too big and the story's all in the notes on the back. You can cook out of it.
+- [Twelve Chairs and a Radiator](twelve-chairs-and-a-radiator/README.md): a novel told by a jury. A woman got into an empty house with a spoon on the coldest night of the year and the law says that they must. There were eleven slips that said guilty and one that didn't.
 
 
 ---
@@ -473095,6 +473112,980 @@ I heard the first bell. It was the Methodists and they're always early. Judge Ha
 ---
 
 [Back to November: What the Economist Wrote in the Margins](chapter-11-november-what-the-economist-wrote-in-the-margins.md)
+
+[The front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/README.md
+
+# Twelve Chairs and a Radiator
+
+**Emotional energy:** A room that's ninety degrees with a window that's been painted shut. There's a yellow pad and there's a hat with twelve slips of paper in it.
+
+*A novel told by a jury.*
+
+There was a house that'd been empty for four years. It was the ninth of January and it was twenty-four below with the wind. A woman named Renee Calloway got the plywood off of the back door with a spoon and she took her two kids in there and she fixed the pipe.
+
+Nobody's saying that she didn't. She said so herself. The judge read them the law and it says that they *must.*
+
+They all wrote it down on a slip of paper. There were eleven that said *guilty* and there was one that didn't. Nobody'll say whose it was.
+
+Each of them tells a part. There's a girl with her coat on and there's a landlord with a paper in his jacket. There's a man who drove a bus and there's a woman who was nine in 1951. There's somebody who hasn't said a word since Monday.
+
+## The chairs:
+
+- [Chair One: Harold](chair-01-harold.md)
+- [Chair Two: Tasha](chair-02-tasha.md)
+- [Chair Three: Lindqvist](chair-03-lindqvist.md)
+- [Chair Four: Gloria](chair-04-gloria.md)
+- [Chair Five: Dev](chair-05-dev.md)
+- [Chair Six: Deacon Wendell](chair-06-wendell.md)
+- [Chair Seven: Bernice](chair-07-bernice.md)
+- [Chair Eight: Cheryl](chair-08-cheryl.md)
+- [Chair Nine: Luis](chair-09-luis.md)
+- [Chair Ten: Nora](chair-10-nora.md)
+- [Chair Eleven: Mr. Ahn](chair-11-ahn.md)
+- [Chair Twelve: Miss Odette](chair-12-odette.md)
+- [The Steps](chair-13-steps.md)
+
+## Where the facts are from:
+
+- The town and the case and all twelve of them are made up.
+- A jury in the United States really can say *not guilty* when it thinks that a law's wrong or that it'd be wrong to use it on somebody. Nobody can undo it and nobody can punish them for it. It's got a name and it's jury nullification. Judges mostly won't tell a jury about it and they'll often take somebody off if she says that she's planning on it. It's been used for good and it's been used for terrible things. There were juries who wouldn't convict people for hiding somebody who'd run from slavery and there were all-white ones who wouldn't convict a man for killing somebody Black.
+- If it's cold and a person's got to break in someplace to live then some courts will let him say so and that's called necessity and a lot of times a judge won't allow it.
+- The numbers that Nora gives are about right. If somebody's quit shivering and she's sleepy and mixed up then it's an emergency. Get her in someplace warm and call and handle her gently.
+- David and the bread's in the first book of Samuel and it comes up again in Mark. The man with the barns is in Luke.
+- I know those things and I didn't look them up. A lawyer in your own state would know what's different there.
+- If you're out in it tonight then 211 in the United States can tell you where's open.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-01-harold.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-01-harold.md
+
+# Chair One: Harold
+
+**Emotional energy:** Eleven slips of paper that all say the same thing. Then there's one that doesn't. A radiator goes tock in the corner.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+They made me the foreman because I'd worn a tie.
+
+My name's Harold Byers. I was a claims adjuster for thirty-six years. I mention that so you'll know that I'm not a sentimental person. I've stood in people's burned-down kitchens with a clipboard. I've said *is there a receipt for that?*
+
+It was the third week of March. They'd put us in a room on the second floor with a long table and twelve chairs. There was a window that'd been painted shut. There was a radiator that you couldn't turn down and about every forty seconds it went *tock.* I'm going to tell you what happened in there as it happened and then I'll let the others have a turn. That was the agreement.
+
+Here's the case. It isn't complicated.
+
+There's a house at 418 Linden. A bank had put a family out of it and then nobody'd bought it. It had been standing empty for four years. In January a woman named Renee Calloway took the plywood off of the back door and she went in there with two children. She was in there for seventy-one days. A neighbor saw a light. There were two deputies and a locksmith.
+
+It was breaking and entering. In this state that's a felony. It's up to three years.
+
+She didn't deny a thing. That's what was so odd about it. Her lawyer was about twelve years old and he kept trying to say something about the weather and the judge kept telling him that he couldn't. Then she got up there herself. The prosecutor asked her if she'd known that it wasn't her house. *Yes sir* she said. He asked her if anybody'd given her permission. *No sir. There wasn't anybody to ask.* He asked her what she'd used on the plywood.
+
+*A spoon* said Mrs. Calloway.
+
+So there you are. The judge read us the law. It took nine minutes. If you find that she entered and that she knew it wasn't hers and that she hadn't got leave to be there then you *must* find her guilty. That was the word. *Must.*
+
+I figured on being home by three.
+
+I said that we ought to take a vote right off so that we'd know where everybody was. I tore up a sheet of my yellow pad. Everybody wrote on one and folded it. I had a man's hat. I took them out one at a time and I put them down in a row.
+
+*Guilty. Guilty. Guilty. Guilty.*
+
+There was a girl at the other end who'd already got her coat on.
+
+*Guilty. Guilty. Guilty. Guilty. Guilty. Guilty. Guilty.*
+
+That's eleven. I unfolded the last one.
+
+I've gone over that moment a good deal. I had my thumb on it. It was in pencil. It was two words and they were very small and very neat.
+
+*Not guilty.*
+
+Somebody said *oh for crying out loud.*
+
+It's got to be all twelve. You'll know that. If it's eleven and one then you've got nothing. I looked down one side of that table and I looked back up the other one. I had a perfectly calm face on. It's a professional skill.
+
+*All right* I said. *Whose is it?*
+
+Nobody said a thing. They were all looking at each other. There was a big fellow with plaster on his boots. There was an old lady in a yellow cardigan. There was a man who hadn't said one word since Monday. A dozen people and every one of them had the same expression.
+
+*Well somebody wrote it* said the man in Chair Three. He was already getting red. *It didn't write itself. Who's the bleeding heart?*
+
+*Tock* said the radiator.
+
+I want to put something down here. I said that I'd tell it as it happened. I knew whose that was. I'd known before I ever unfolded it. I had a chance right then to say so and I didn't. I squared up the slips and I put a rubber band around them.
+
+*It doesn't matter whose* I told them. *I guess that we'd better talk.*
+
+---
+
+[The front of the book](README.md)
+
+[On to Chair Two: Tasha](chair-02-tasha.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-02-tasha.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-02-tasha.md
+
+# Chair Two: Tasha
+
+**Emotional energy:** A coat that's half on. A phone that got taken away at the door. That feeling when you're about to be late and you can't even tell anybody.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+okay so I'm the one with the coat on.
+
+I'm Tasha. I'm twenty-two. I work at the coffee place in the train station and I'd been in that building for four days at like seventeen dollars a day and nobody'd cover my Thursday. So I'm going to be real with you. I wrote guilty in about one second. I didn't even think *she's guilty.* I thought *3:15 bus.*
+
+I'm not proud of it. Harold said to say it how it was.
+
+So then there's this one slip and nobody'll own up and Chair Three's name is Lindqvist and he's going around the table like a cop. *Was it you? Was it you?* And he gets to me and I said *do I LOOK like it was me? I've got my coat on.*
+
+And this lady in the yellow sweater goes *why do you?*
+
+I said *why do I what?*
+
+She said *have your coat on dear.* She wasn't being mean. She was all tiny. She had a thing of peppermints.
+
+I said that I had to be at work.
+
+She said *and what'll happen if you aren't?*
+
+I said that I'd get written up. If you get three then you're out. I've got two. One's from when my grandma was in the hospital and the other one's from this. It's supposed to be against the law to write somebody up for jury duty but he put *attitude.*
+
+She said *and then what?*
+
+And I was going to say *then I get another job.* But it's a weird thing. Nobody's got their phone in there. There's nothing to look at. There's just this old lady's face and that stupid radiator. So I kept going. I said well I'd be short for April. And my roommate's already covering me for half of March and she's about done. So she'd get somebody else in there. And I can't go to my mom's because of my mom's boyfriend.
+
+She said *and then what?*
+
+I said *I don't know. I'd figure it out.*
+
+*What would you figure?*
+
+I'm doing it in my head. Like there's my car but it's got no heat. There's a girl from work who's got a couch but it's her and three guys. There's this one stop at the end of the line where they don't make you get off until one a.m. I know that. Why do I *know* that? I've never needed to know that. I've had it back there the whole time like a fire exit.
+
+I got to the bottom of it in about four *and then whats.* I counted later. Four.
+
+I thought about her with the spoon.
+
+I hadn't really looked at her before. That's messed up right? I'd been sitting twenty feet away from her for four days. I'd noticed her shoes. She had these black flats on and the one of them had been fixed with that glue that you can see. I thought *that's what I'd do.* I thought that and I went right on by it.
+
+*How old is she?* I said. I said it to everybody. *Renee. Does anybody know?*
+
+Chair Five had notes. He's got everything in like an outline. *Thirty-one* he said.
+
+She's nine years older than me. I'd thought she was old.
+
+I didn't change my vote or anything. I'm not going to say that there was music. Harold asked if anybody wanted to say something and Lindqvist was off again about how it's black and white. And I just remember that I was really hot. It's like ninety degrees in there. I was sweating.
+
+I took my coat off. I hung it on the back of the chair.
+
+The yellow sweater lady pushed the peppermints over at me. She didn't say anything. I took one.
+
+*I'm going to miss the bus* I said.
+
+*Yes* she said. *I believe you are.*
+
+---
+
+[Back to Chair One: Harold](chair-01-harold.md)
+
+[The front of the book](README.md)
+
+[On to Chair Three: Lindqvist](chair-03-lindqvist.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-03-lindqvist.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-03-lindqvist.md
+
+# Chair Three: Lindqvist
+
+**Emotional energy:** A jaw like a vise. Hands with old paint in the creases. He's right and he knows that he's right and there's something about it that's making him yell.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+I'm the bad guy. Go ahead. Everybody needs one.
+
+Paul Lindqvist. I've got four units. It's two duplexes on Sumner. I didn't inherit anything. My dad drove a bread truck. I bought the first one when I was twenty-six and it had a tree growing up through the kitchen. I put in every pipe that's in that place. I've been called out on Christmas Eve for a toilet. So when some college kid tells me that I'm a *parasite* then I'd like for him to come over and hold the flashlight.
+
+I'll tell you how I see it and I'll say it plainer than that prosecutor did.
+
+You can't just *take* a house.
+
+That's it. That's all I've got. If she can walk into that one then somebody can walk into mine. If it's all right because she's cold then who's going to say when it's not? Everybody's got a story. I've had them all. I've had *the check's in the mail* and I've had *my mother died* and I've had the same mother die two times. You let one slide and the next thing that you know then you're the one who's out in the street.
+
+That's what I told them. I was on my feet. I said *it's called a* law. *You don't have to like it. It's what keeps this whole thing from going to hell.*
+
+Nobody said anything. That big roofer was cracking his knuckles. The girl had her chin on her hand and she was looking at me.
+
+And the old lady said *who's behind?*
+
+I said *what?*
+
+She said *one of your people's behind. Which one is it?*
+
+I don't know how she did it. It was in my ears. I could hear my own blood.
+
+It's 2A. I'll tell you because I said that I would. It's a fellow named Marcus and he's got a girl in the second grade. He was with me for six years. He was never late. He shovels the walk for the other three and I never asked him to. They cut his shift in November. It's four months now. I've been going by there. I'll sit out in the truck. I've got the paper in the glove box. You've got to hand it to him yourself or tape it up. I've had it since the tenth of February. It's got a coffee ring on it.
+
+I can't carry him. You don't understand. They think I'm made of money. I've got a note on that place. It reset in the fall and it went up eleven hundred a *month.* I've been late myself. I've had two letters. I haven't told my wife. If I miss the next one then do you know whose name's at the top of that letter?
+
+It's the same one. It's the same bank that's got 418 Linden.
+
+I didn't tell them that. I didn't tell them any of it. I said *none of your business.* I sat down. My chair made a noise.
+
+I kept thinking about that place though. It'd been sitting there for *four years.* I'd driven by it. The gutters are down. You know what a house does when there's nobody in it? It dies. It's about the saddest thing that you ever saw. The pipes go and it gets in the walls. They put a family out so that they could have it and then they let it *rot.* I'd have given my right arm for that house. There's oak in there.
+
+I wouldn't do that to a dog.
+
+*It's the law anyhow* I said. I said it to the table.
+
+*Tock.*
+
+I'll tell you what I couldn't get rid of. It's a stupid thing. It was when he'd asked her what she did for all that time. He was trying to make her look bad. *And what were you doing in there for seventy-one days?*
+
+She'd thought it over.
+
+*I did the gutters* she said.
+
+---
+
+[Back to Chair Two: Tasha](chair-02-tasha.md)
+
+[The front of the book](README.md)
+
+[On to Chair Four: Gloria](chair-04-gloria.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-04-gloria.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-04-gloria.md
+
+# Chair Four: Gloria
+
+**Emotional energy:** A lunch bag. Reading glasses on a chain. Somebody who knows the name of every kid in a building and what's in his coat pocket.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+I'm Gloria and I can't help it. I talk. You'll have to stop me.
+
+I'm the school secretary at Fillmore Elementary. I've been there for twenty-three years. The principal's the principal but if you want to know anything then you come to the desk. I've got the Band-Aids. I've got the *extra pants.*
+
+So I want to tell you what I did and it might've been wrong. When they pick you they ask you if you know anybody in the case. I didn't. I'd never laid eyes on her. Our school's clear over on the other side. I said no and it was the truth.
+
+It wasn't until the second day. They'd put up a picture. It was of the upstairs in that house. It was to show that she'd *moved in.* It was a bedroom and it had two mattresses on the floor with the covers pulled up nice. And there was a thing taped up on the wall. You couldn't hardly see it. Nobody said anything about it. It was a certificate.
+
+I know that certificate. Everybody uses the same ones. I mean that all of the schools in the district do. I order them. They're nine dollars for a pack of thirty and they've got a gold sun.
+
+It's for perfect attendance.
+
+I'd got my hand up over my mouth. I had to pretend that I was coughing.
+
+*Do you know what that* means? I said to them. I was standing up by this time. I'd got a carrot stick. *It was January and it was February! There was no* heat *in that house. There was no bus over there. She'd have had to walk that child. It's nineteen blocks. I looked it up in my head. She'd have had to have that girl up and washed and she'd have had to wash her in what? It'd be a* pot. *And get the both of them dressed in the dark. And they were on* time. *For a* quarter. *I've got people with a three-car garage who can't do that!*
+
+Nobody'd known about it. It wasn't evidence. Chair Five said so. He said *technically it's in the exhibit.*
+
+I said *well then technically look at it!*
+
+So Harold sent for the picture. You're allowed to. The bailiff brought it in. It went around the table. Some of them had to hold it out at arm's length and some of them had to hold it up close.
+
+You see how it's taped? It's got tape on all four of the corners. It's *straight.* She'd have used a ruler or else she's got an eye. They hadn't got a chair in there. They hadn't got a lamp. And that's the first thing that you'd see when you woke up.
+
+I'll tell you something about my desk. There's a drawer. When there's a new family then there's a form and there's a line on it for *address.* And every year there are more and more of them who stop there. They've got the pen and they go sort of still. I used to say *it's just your address hon.* I don't anymore. I say *you can leave that one. I'll fill it in.*
+
+I've been putting down my own. I've had eleven children living at my house this year. I've got a one-bedroom.
+
+So that's a crime too I'd guess.
+
+I'd written guilty. I want to be fair. I thought that you had to. I thought it was like when they hand you the form.
+
+It got around to that quiet man in Eleven. He had it for the longest time. He'd got his thumb right underneath the sun.
+
+He passed it on. He didn't say anything. But I'm a school secretary and I know when somebody's got something in his pocket.
+
+---
+
+[Back to Chair Three: Lindqvist](chair-03-lindqvist.md)
+
+[The front of the book](README.md)
+
+[On to Chair Five: Dev](chair-05-dev.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-05-dev.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-05-dev.md
+
+# Chair Five: Dev
+
+**Emotional energy:** A very neat outline. Roman numerals. Somebody who trusts a thing if it's got steps in it. And there's a step missing.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+I write software. I'm going to do this in order.
+
+**One.** I voted guilty. I'd like to explain why because I don't think that it was thoughtless. The judge gave us a function. There were three inputs. Did she go in? Did she know that it wasn't hers? Did she have permission? If it's yes and yes and no then it returns *guilty.* I checked the inputs. She'd confirmed all of them herself under oath. I've never in my career had cleaner data.
+
+**Two.** So it bothered me that there was a twelfth slip. In my work when eleven tests pass and one doesn't then you don't take a vote. You go and look at the one. It's nearly always the one that's found something.
+
+**Three.** I asked if I could have the instructions again. They'd given us a copy. I read it out loud. I was looking for the bug.
+
+*If you find that the State has proven each element beyond a reasonable doubt then you must find the defendant guilty.* That's page four.
+
+There's a page six. I don't think that anyone had read page six. It says that if you find that the State *hasn't* proven it then you *must* find her not guilty.
+
+I looked at those two. I put them side by side. I had them next to each other for about ten minutes and everyone was arguing around me and I couldn't have told you what about.
+
+They aren't the same.
+
+I mean that they're not *built* the same. I went back and I asked myself what would happen in each case if you just didn't do it. If she hadn't done it and we said guilty then there's a whole machine for that. The judge can throw it out. She can appeal. There's a court over that court.
+
+If she *had* done it and we said not guilty then what? What happens?
+
+I looked. There isn't a next line.
+
+There's nothing. It just ends. She'd go home. Nobody can take it back. They can't try her again. They can't come and ask you why. They can't do anything to *you.* It's a door with no handle on the other side.
+
+I said that out loud. I said *does anybody else see this?*
+
+*See what?* said Mr. Lindqvist.
+
+*It says* must. *But there isn't anything holding it up.*
+
+**Four.** So a note went out to the judge. I wrote it. Harold signed it. It said *Do we have to?*
+
+I'd put it better than that. I had a paragraph. But the old lady in Twelve read it over my shoulder and she took the pencil out of my hand and she crossed out all of it but three words. *Never use ten when it's three* she said to me.
+
+It was forty minutes. A clerk came back. It was the judge's own writing.
+
+*You have your instructions.*
+
+They passed it around. Mr. Lindqvist said *there. That's a yes.*
+
+*No* I said. *It isn't.* I could feel my neck getting hot. I'm not somebody who talks. *If it was a yes then she'd have said yes. It's one word. It's* shorter. *She's a judge. She picked those words. She's telling us that she can't tell us.*
+
+**Five.** I grew up in a very orderly house. My parents came here with two suitcases and they did every single thing that was on every form. They're lovely people. They're terrified. They've been terrified for thirty-four years. I got that from them. I've always thought that if you followed all of the steps then nothing bad could happen.
+
+And I'd been going to do that. I'd been going to follow the steps and it was going to return a value and somebody was going to come and take that woman's children to a building. I'd never even have thought that I did it. I'd have thought *it* did.
+
+But it's not a function. A function hasn't got twelve people in it. If they'd only wanted for somebody to check the three boxes then they could have used a *clerk.* They could use me. I could've written it in an afternoon.
+
+So why's there a room? Why've they got chairs?
+
+**Six.** I didn't have a six. I'd put the number down and I sat there looking at it.
+
+*Tock.*
+
+---
+
+[Back to Chair Four: Gloria](chair-04-gloria.md)
+
+[The front of the book](README.md)
+
+[On to Chair Six: Deacon Wendell](chair-06-wendell.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-06-wendell.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-06-wendell.md
+
+# Chair Six: Deacon Wendell
+
+**Emotional energy:** A big slow voice that's used to reaching the back pew. A Bible that's got so many ribbons in it that it won't shut.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+I am a deacon at Greater Mount Olive. I drove a city bus for thirty years. I've seen the front of folks and I've seen the back.
+
+I put down guilty and I put it down with a prayer.
+
+I'd got it settled in my mind. *Thou shalt not steal.* It's one of the ten. It isn't one of the maybes. I raised up five children on that. I had a boy who took a candy bar one time and I walked him back into that store by his ear and I stood there while he said it. So I knew where I was.
+
+And Mr. Lindqvist said to me *you tell them. You're a man of God. Is it stealing or isn't it?*
+
+I stood up. I do better on my feet. I had it all ready to go. I opened up my mouth and what was in there was a question.
+
+*What did she steal?* I said.
+
+*She stole a* house!
+
+*Is it gone?*
+
+He looked at me.
+
+*When somebody steals a thing then you go to get it and it's not there* I said. I was going slow because I was finding it out myself. *That's how you know. My boy took a candy bar and there was a hole on the shelf. I'd like to know what it is that the bank went to reach for on the seventy-first day and couldn't find. It was all there. It was there and the* gutters *were fixed.*
+
+*It's the principle!*
+
+*Now that's something else* I told him. *That's not one of the ten.*
+
+I'll say what was happening in me. There's a story and I've preached on it and I've heard it preached on. There's a man and he's rich and he's got his barns all full. It's so much that he hasn't got the room. So he says *I'll tear down my barns and I'll build bigger.* There's not one word in there that he ever stole anything. He came by it honest. And the Lord said *you fool.* That's about the only time He ever calls a man that to his face. It's for having it and sitting on it.
+
+I'd always preached that on the *rich man.* I'd say it and everybody'd say amen and I'd look out there and there wasn't a rich man in the building. I never thought about it that you could be sitting in a jury box and be the one that's holding up the *barn.*
+
+And then it came to me about David. He was hungry. He was running for his life and he went into the house of God and there was some bread up there on the altar. It was holy. It was against the law for anybody to touch it but a priest. He had some men with him. He ate it. He passed it out. And you know there was a day when some folks came up to the Lord all mad about who'd broken what rule and He said *haven't you read what David did?*
+
+He took David's side.
+
+I had to sit down. I'm a big man and I sat down like somebody had cut a rope.
+
+Thirty years I drove that bus. In the wintertime I'd get to the end of the line and there'd be somebody back there with his hat over his eyes. The rule was that he had to get off. I had a radio. I was supposed to call it in. I'll tell you what I did. I'd get out and I'd walk all around that bus and kick the tires. I'd take my time. I'd get back in and I'd say real loud *well I don't see anybody.*
+
+I did that for *thirty years.* Then somebody put me in a chair and gave me a piece of paper and I forgot every bit of it. I wrote down *guilty* as if I'd never been cold in my life.
+
+*Mr. Byers* I said. *I'd like my slip back.*
+
+He'd got them in a rubber band. He was having some trouble with it. His hands weren't working right.
+
+*It's anonymous* said Harold.
+
+*It's not now* I told him. *I'm Wendell Tubbs. And I don't see anybody.*
+
+---
+
+[Back to Chair Five: Dev](chair-05-dev.md)
+
+[The front of the book](README.md)
+
+[On to Chair Seven: Bernice](chair-07-bernice.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-07-bernice.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-07-bernice.md
+
+# Chair Seven: Bernice
+
+**Emotional energy:** A kitchen table out on a sidewalk with the oilcloth on it. It's 1951. A girl's holding a goldfish.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+I was nine.
+
+I'm eighty-four now. I go to the pool. I've buried two husbands and I've got a good hip and a bad one. I hadn't said much. I'd been listening to all of them. When you get to be my age then people talk across you as though you were a lamp.
+
+It was when the deacon asked for his slip. I thought *well. If he can.*
+
+*They put my mother out in 1951* I said.
+
+It got quiet. I don't think that they'd known I could talk.
+
+It was on Tilden Street. It was me and Mama and my brother Ray. Papa'd been hurt at the yards. I came home from school and all of our things were on the sidewalk. I thought that it was a sale. I thought *that lady's got a lamp just like ours.* Then I saw Mama. She was sitting at the kitchen table. It was *out there.* It had the oilcloth on it and the salt and pepper. She was just sitting at it with her hands folded and there were people going around her.
+
+There was a man on the porch and he was putting a lock on. He was whistling. He'd got a badge pinned to his shirt.
+
+You know I've told that my whole life and I've always told it that it was *Papa's back.* I'd say *Papa hurt his back and we lost the house.* I said it to both of my husbands. As if it had slipped down behind something.
+
+I had a goldfish. His name was Admiral. I'd gone up and I'd got him out of all of that and I was standing there with the bowl. It was November. It'd started to get a little ice on it around the edge. And I went up to that man. I wasn't afraid of anybody then. I said *mister could I please go in and get him some warm water?*
+
+He looked at me. He'd quit whistling. He had some gray in his mustache.
+
+*It's not up to me honey* he said.
+
+I've thought about that for seventy-five years. He had the *screwdriver* in his hand.
+
+I looked at Mr. Lindqvist when I said that. I didn't do it to be ugly. He was looking at his own hands.
+
+*Where'd you go?* That was the little girl. That was Tasha.
+
+I said that we'd gone all over. There was an aunt. There was a church basement. Mama and I had one bed and Ray went to some people. He was six. It was only going to be for the winter. They were nice to him and he had a dog there. When we'd got a place then he didn't want to come. He didn't know what to call her.
+
+*That's what they'll do with hers* I said. *They'll say that it's only for the winter.*
+
+*That's not something that you're allowed to consider* said the young man in Five. He wasn't being snippy. He was looking at a page. *It says that you can't think about what the punishment is.*
+
+*Who told you that?*
+
+*It's in the. It's right here.*
+
+*They'd like for you not to* I said. *I'd expect so.*
+
+I've got a great-niece who does the family tree. She found the paper. It was from the court. It's got our name spelled wrong. It says that the judgment was for *forty-one dollars.* And it says that there was a jury. It took them eleven minutes.
+
+I've got that in my dresser. I've looked at it so many times. *Eleven minutes.* There were twelve men. They'd have had wives. They'd have gone home and had their supper. I've always wanted to know if there was even one of them who thought about it. I used to make him up. When I was in that basement I'd lie there and I'd think *there was one. He had brown shoes. He said* hang on.
+
+I never got to be a thing in my life but a secretary and somebody's wife. I'd been sitting there since Monday with my purse in my lap thinking that they'd made a mistake to pick me.
+
+I got out my glasses. I had a pencil in there from the bank.
+
+*I'm eighty-four* I said. *I'd like to be the one with the brown shoes.*
+
+That's three. Harold had to write it on the board.
+
+---
+
+[Back to Chair Six: Deacon Wendell](chair-06-wendell.md)
+
+[The front of the book](README.md)
+
+[On to Chair Eight: Cheryl](chair-08-cheryl.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-08-cheryl.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-08-cheryl.md
+
+# Chair Eight: Cheryl
+
+**Emotional energy:** A thermos of coffee and a straight back. She's twisting a ring. She's got something behind her teeth and it's been there for years.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+My husband's a deputy sheriff.
+
+I said so when they picked me. The lawyer asked if I could be fair and I said yes. I thought that it'd get me out of it. I think he figured that I'd be an easy guilty. He was right. I was.
+
+I wasn't going to say anything. I'd made up my mind. It's a thing that you learn. You don't talk about it at the grocery store. There's people who'll love you for it and there's people who'll spit.
+
+But that old lady'd said *he had the screwdriver in his hand* and I felt it go in. It was just like when you've got a splinter and somebody's finally got it by the end.
+
+*He throws up* I said.
+
+They all turned around.
+
+I'd better tell you his name. It's Dan. He's not a monster. He coaches T-ball. When he was in the academy then they told him that he was going to help people. He got on civil process because it's days. It's got weekends. There was the baby.
+
+It's four or five of them a week. He goes with the paper and then he goes back with the crew. He'll stand there. He's got to be there with a gun on because that's how come they go. He's told me that. He said *Cher I don't even have to say anything. I just stand in the door.* That's the job. He's the reason that nobody argues.
+
+There was one at Christmas. He won't tell me about it. I got it off of his partner's wife. There was a man in a wheelchair and they had to carry him down in it. It took four of them. He had a cat.
+
+Dan came home and he took off his belt and put it up on top of the refrigerator the way that he always does. He played with the baby. He was real nice. He ate his supper. I was doing the pans and I heard the shower go on. And I heard him underneath of it.
+
+It's every Tuesday and it's every Thursday. He turns on the water so that I won't hear. I turn on the radio so that he won't know that I did. Neither one of us has ever said one word about it. It's been six years.
+
+*Was he there?* It was that nurse. *Was he one of the two at Linden?*
+
+I'd been twisting my ring. I couldn't stop it.
+
+*No* I said. *It was Kevin Ott and a new kid. But it could have been. I looked. I was so scared when they walked in. I was looking at their shoes.* I had to quit for a second. *That new kid's twenty-four. You remember when he was on the stand? They asked him what the little boy said. He said* I don't recall. *He recalled. I was watching his neck.*
+
+I don't know what the little boy said.
+
+*If you say guilty* I told them *then they'll do it again. That's all that it means. It means that Dan's right. It means that it's a good job that he's got and he ought to go on back Tuesday. He'd never say it. He's waiting on somebody to tell him that he can stop. He can't be the one. There's the house and there's me and the baby. If he says no then there's just a different guy.*
+
+*And if you say not guilty?* said Harold.
+
+It was so hot in there. I was looking up at that radiator.
+
+*Then I'd go home* I said. *And I'd turn off the radio.*
+
+I couldn't write it. My hand was going. That big fellow next to me held down the paper.
+
+---
+
+[Back to Chair Seven: Bernice](chair-07-bernice.md)
+
+[The front of the book](README.md)
+
+[On to Chair Nine: Luis](chair-09-luis.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-09-luis.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-09-luis.md
+
+# Chair Nine: Luis
+
+**Emotional energy:** Big scarred hands holding a photograph by the edges. He's looking at a joint of pipe the way that somebody else would look at a face.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+I do roofs mostly. I do some plumbing.
+
+I'm not good with the talking so I asked to see the pictures. All of them. The bailiff had a box.
+
+Everybody else was looking at the one with the beds. That's fine. I wanted the one of the basement. It was Number 14. The State put it up there to show *damage.* The lawyer pointed with his stick. *Here you can see where the defendant tampered with the plumbing.*
+
+I asked if anybody had a magnifying glass. The lady in Twelve did. I don't know why. She's got everything in that purse.
+
+I looked at it for a long time.
+
+*She didn't tamper* I said.
+
+They waited. I had to think how to say it.
+
+Okay. So a house sits there for four years with no heat. The first winter the water in the pipe freezes. It splits it. It's copper so it opens up like a. It's like a little mouth. It's about that long. Then spring comes and it thaws and if nobody shut it off then you've got a river in your basement. The bank didn't shut it off right. They never do. You can see it. There's a line on the wall *here.* That was water. It was up to the second step.
+
+She'd got in there and it was dry by then but there's no water in the house. She turns it on at the street and it comes out of the split. So most people would put tape on it. Or a clamp. You see that all the time. It'd hold for about a week.
+
+*Look at that.* I had it down on the table with my finger on it. *That's not tape. She cut it out. She cut it on both sides. She cleaned it. You've got to do it with sandpaper until it shines or it won't take. And she put in a new piece and she* sweated *it. You need a torch for that. You've got to heat up the pipe and not the solder. Everybody gets that wrong. If you do it right then it runs all the way around by itself like a. It's like it wants to.* You could see it. There was a silver ring and it was as thin as a hair. It didn't have one drip. *That's as good as mine* I told them. *That's better than my brother's.*
+
+*Where'd she learn to do that?* the girl asked me.
+
+I said that I didn't know. The library. YouTube.
+
+*It took her maybe nine tries* I said. *It's got burn marks on the wood behind it. She messed it up and she did it over. She did it in the dark in January and her hands would've been.* I held mine up. *You can't feel the pipe. You can't feel if it's hot. She'd have burned herself. And she kept doing it until it was right. She could've put tape on it! It wasn't* hers. *She was going to have to leave. She had to know that.*
+
+I had to stop. I'm not good with this.
+
+My father built houses in Jalisco. He never had one. He used to say you leave it so that the next man isn't ashamed of you.
+
+*That's not somebody who broke in* I said. *When somebody breaks into a house then they take the copper* out. *They sell it. I've seen it a hundred times. They rip it out of the walls. She put it* in.
+
+I was thinking of the word. The judge had used it nine or ten times. *Breaking and entering.*
+
+*She did the entering* I told them. *I don't see any breaking. The bank did the breaking.*
+
+Mr. Lindqvist had got up. He'd come all the way around the table. He didn't ask me. He just took the glass out of my hand and he leaned over that picture. He was breathing through his nose. He's done some pipe. You could tell.
+
+He looked for a good minute.
+
+*That's a nice joint* he said. It sounded like it'd cost him something.
+
+---
+
+[Back to Chair Eight: Cheryl](chair-08-cheryl.md)
+
+[The front of the book](README.md)
+
+[On to Chair Ten: Nora](chair-10-nora.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-10-nora.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-10-nora.md
+
+# Chair Ten: Nora
+
+**Emotional energy:** A calm voice with nothing in it. It's the voice that nurses use when it's very bad. Numbers.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+I'm an emergency nurse. I work nights at County.
+
+I'd kept quiet for a reason. When they pick you they tell you that you can only go by what came in on that stand. You aren't supposed to bring in what you know. And there'd been something the entire week that everybody in that courtroom knew and nobody would say. The boy lawyer had tried three times.
+
+*Your Honor the temperature on the night of*
+
+*Objection.*
+
+*Sustained.*
+
+It's called necessity. I asked my brother-in-law after. If you've got to break a law to keep somebody from dying then you're allowed to say so. But the judge had decided beforehand that it didn't count. She'd said that there was a *shelter system.* So the jury wasn't to hear about it. It wasn't that they told us something false. They told everybody that there was a hole there and not to look in it.
+
+So I'm sitting there with it in my mouth and it's like holding a live thing.
+
+I'd worked that night. It was the ninth of January. I remember it since I had two.
+
+*I'm going to tell you something* I said to them *and then you can report me if you like.*
+
+It was six below. The wind made it twenty-four. They'd opened up the overflow at the Armory and it was full by five. They called over to us to see if we had chairs.
+
+A child's got more skin for what he weighs. He loses it faster. A girl who's seven weighs about fifty pounds. If you've got her in a car with the engine off on a night like that and a good coat and a blanket then she starts to shiver at about ninety-five. That's her *body* temperature. It's a great big shiver. Everybody thinks that's the bad part. It's the good part. It means that she's working.
+
+At around ninety she stops.
+
+She'll get clumsy. She'll be cross. Then she isn't cross anymore. She'll say that she's sleepy. She might take her mittens off. Her mother'll think *oh good. She's settled down.*
+
+I was using my work voice. I know that I do it. It's got no floor in it. Somebody'd told me once that it's worse than yelling.
+
+*I had a boy that night* I said. *He was four. They'd been in a van. She'd given him her own coat. I won't tell you about it. I only want you to know what 418 Linden was. When she took that plywood off then there were two directions that it could go. One of them was in. I was at the end of the other one. I was standing there with a warm blanket and a form.*
+
+*She said no to me.* That's how I think of it. *She looked at all of it and she got out a spoon and she said* no. *I never had to meet her. I've got two kids that I didn't have to meet. Do you know how many mothers I'd give anything to have never met?*
+
+Nobody moved. The girl was crying. She was doing it without any noise.
+
+*It took them nine minutes to read us that law* I said. *They read the whole thing. They had that. They had the time to tell us what kind of a tool it was. And there was one thing that was the matter in that whole case and it was that it was going to* kill *them. And somebody stood up in a nice suit and he said* objection.
+
+I'd run out. I put my hands in my lap. They were steady. They're always steady. I hate that sometimes.
+
+It was the bus driver. He'd got his eyes shut.
+
+*Write it down* he said. *Somebody put that up on the board where it goes.*
+
+So Harold did. He'd got the chalk. He'd been writing down the votes. He'd made two columns and he put it in between them right up at the top. He's got very good handwriting.
+
+*24 below.*
+
+He stood there with his back to everybody. He didn't turn around for some time.
+
+---
+
+[Back to Chair Nine: Luis](chair-09-luis.md)
+
+[The front of the book](README.md)
+
+[On to Chair Eleven: Mr. Ahn](chair-11-ahn.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-11-ahn.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-11-ahn.md
+
+# Chair Eleven: Mr. Ahn
+
+**Emotional energy:** A man who's sat with both feet on the floor for five days. His collar's very clean. There's a toothbrush in his inside pocket.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+I do not speak in groups.
+
+I was a piano tuner. The company was sold. My wife was ill for a long time before that. I will not take up the paper with it.
+
+By six o'clock the board had eight on the one side. It had three on the other. There was Mr. Lindqvist and there was the young man Dev who said that he was *thinking about it* and there was Harold who had not said. And there was a question mark with a circle and that was me.
+
+They were all very kind about it. *Mr. Ahn? Do you want to say anything?*
+
+I'd shaken my head on Monday and on Tuesday. On Wednesday they had stopped asking.
+
+I will tell you what I had been thinking about. It was the light.
+
+A neighbor saw a light. That was how it began. It was at Linden Street and it was at 9:40 at night. They'd asked Mrs. Calloway about it. They said *if you knew that you weren't supposed to be there then why did you put on a light?*
+
+She said that it was a candle. She said that her son does not like the dark. She said *I'd put it down on the floor. I put it in back of the tub. I don't know how anybody saw it.*
+
+I know how. There is always a crack. You think that you have covered it. You've put a towel along the bottom. But you are inside of it so you cannot see.
+
+I have a blue Toyota. It's in the garage under this building. It is nine dollars a day and the court gives you a ticket for it. It has been the best week that I've had since October. It's warm there. There is a washroom on the first level that opens at six. I'd been called for jury duty. It came to my old address and the woman there was good enough to hold it for me. When they said that it might take a week then I had to look down so that no one would see my face.
+
+I have one white shirt. I wash the collar.
+
+I had been sitting across from Mrs. Calloway for four days. She'd looked at the jury one time. She looked along the whole row. Her eyes went by me and then they stopped and they came back.
+
+*She* saw it. She'd seen the crack. There were twelve jurors and a judge and two lawyers and she was the only person in that room who knew where I'd slept.
+
+She didn't say anything. She only moved her head. It was very small. It is what you'd do if you passed someone on a stair.
+
+So I had known since Tuesday what I would write. I'd put *guilty* on the first one because I was afraid. I thought that if I wrote the other then they'd say *whose is this?* And someone would look at me. They'd ask what I do. They'd ask where I live. They would see.
+
+I was so ashamed of that slip. She had hidden me. And I'd put a light on her.
+
+It was quiet. The radiator had just gone.
+
+It's an E flat. I don't think that anyone had noticed. It is a very little bit under.
+
+*I'm sorry* I said. My voice was not good. It hadn't been used. *I would like to change mine. I'd like to say why. I think that I should have to say why.*
+
+I stood up. I buttoned my jacket.
+
+*I live in the garage* I told them.
+
+You will have noticed that there is a kind of a silence where people are thinking about what to do with their faces. I waited for it. I've gotten very good at waiting for it.
+
+There wasn't one.
+
+Mrs. Gloria had put down her lunch bag. She'd put it down in front of me. She had been eating out of it for five days and I saw that there were two sandwiches in it. I saw that there had been two every day. She'd always left the one. She'd left it right on the table by my elbow when she went to throw out the bag.
+
+*It's egg* she said. *I didn't know how to say it.*
+
+I'd thought that she forgot them.
+
+---
+
+[Back to Chair Ten: Nora](chair-10-nora.md)
+
+[The front of the book](README.md)
+
+[On to Chair Twelve: Miss Odette](chair-12-odette.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-12-odette.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-12-odette.md
+
+# Chair Twelve: Miss Odette
+
+**Emotional energy:** A yellow cardigan. A purse with everything in it. She's known since the first five minutes and she's been sitting on her hands.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+I taught third grade for forty-four years. I taught penmanship.
+
+I'd like to say that I'm a patient woman. I'm not. I've only had a great deal of practice.
+
+I put *guilty* on mine. I won't hide it. I'd copied it off of the judge as nice as you please and I hadn't thought about what it said. I've taken points off for less.
+
+I knew whose slip that was the moment that he laid it down. It was across the table and it was upside down. I'd had to look at that yellow pad all week. There's a way that a man makes a *t* when he was taught by the nuns. He goes up and down on the one line and he crosses it from right to left. And I'd watched him sign for the coffee.
+
+I thought *well Harold.*
+
+I thought that I'd better give him a minute. A child'll very often own up if you give him a minute. If you say *I know that it was you* then you've only taught him that he got caught. So I didn't say a thing. I passed the peppermints. I asked that girl why she had her coat on. I asked poor Mr. Lindqvist who was behind. I wasn't doing anything. I was just opening windows.
+
+I'd never seen a man suffer so. He had the first *not guilty* in that whole room and he'd had it since before any of them. And he sat there at the head of that table and he wrote down everybody else's. Every time that somebody stood up then he'd get a shade grayer. The deacon asked for his slip. Bernice got out her pencil. Mr. Ahn stood up and buttoned his jacket. And there was Harold with the chalk in his hand.
+
+It was ten past six. There were ten on the board. The young man Dev had come over. He'd gotten to his number six. He said *it's that they didn't want a clerk. They wanted somebody who could say no.* He'd written it down. He'd underlined it.
+
+So that left Mr. Lindqvist and it left the foreman.
+
+*I'm not going to be the one who holds this up* said Mr. Lindqvist. He was sitting with his elbows on his knees. *I'm not. But I want to ask something and I want somebody to answer it. What do I say to the next one? If it's 2A. If he says* well they let her.
+
+Nobody had a thing to say. It was a fair question.
+
+I looked down the table. I said it in my school voice. I hadn't had it out for years.
+
+*Harold. Would you like to share with the class?*
+
+He'd gone as white as that chalk.
+
+He put it down in the tray. He wiped off his hands and he took his time about it. He got out his wallet. I thought *what on earth.* He took out a picture. It was a Polaroid. It'd gone all orange.
+
+*It was 1987* said Harold. *It was a house on Fifth. There'd been a fire. It was a space heater. They hadn't paid the premium for two months. It was forty-one dollars. I'd gone out there and I'd stood in it. She was sitting on the curb with a blanket on. She said* is it going to be all right? *And I had the form.* He had to stop. *It's very clear. If it's lapsed then it's lapsed. There were three boxes. I checked them. I said* I'm sorry ma'am. It isn't up to me.
+
+*Tock.*
+
+*I took a picture of it for the file. I was supposed to turn it in. I've had it in my wallet for thirty-nine years. That's her. You can see her elbow.*
+
+He laid it down on the table by the one of the pipe.
+
+*I wrote that slip* he told them. *It was me. I wrote it before I'd sat down. I've been waiting all my life for somebody to hand me that form over again. And then you all said* guilty *and I got scared. I put a rubber band on it. I let you think that it was somebody else. I'd have let you go right on thinking it.* He was looking at Mr. Ahn. *I sat here and watched you stand up.*
+
+I've seen a good many boys at a good many desks. There's a look that they get when it's finally out. It's like a fever breaking.
+
+Mr. Lindqvist had got the picture. He was holding it by the corner. He was looking at that elbow.
+
+*What do I say to him?* he said. It wasn't loud. *To Marcus.*
+
+*I don't know* said Harold. *I only know what it's like if you don't say anything.*
+
+It was a long time. Somebody's stomach growled.
+
+Mr. Lindqvist reached into his jacket. He took out a paper. It'd been folded in three and it had a coffee ring on it. He looked at it. He turned it over. He got the pencil off of the table and he wrote on the back.
+
+He pushed it down to me since I was the closest.
+
+I've read a lot of handwriting. I could tell you that he'd learned it from his father and that his father had driven something for a living. It was all in capitals.
+
+*NOT GUILTY* it said.
+
+And under that he'd put *THIS DOESN'T MEAN THAT I LIKE IT.*
+
+I'd have given it a gold star.
+
+---
+
+[Back to Chair Eleven: Mr. Ahn](chair-11-ahn.md)
+
+[The front of the book](README.md)
+
+[On to The Steps](chair-13-steps.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-13-steps.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-13-steps.md
+
+# The Steps
+
+**Emotional energy:** Cold air after five days. A set of wide stone stairs. Twelve people who don't know how to say goodbye. And a woman with nowhere to go home to.
+
+*From [Twelve Chairs and a Radiator](README.md)*
+
+*(This is Harold. They made me do this part.)*
+
+The judge asks you if you've reached a verdict. You stand up and you say it. I've got a dry sort of voice and I'd worried that nobody would be able to hear.
+
+*Not guilty.*
+
+There was a noise. I'd thought that she'd shout. It was only as though someone had let go of a rope that they'd been holding for so long that they'd forgotten that there was a rope. She put her head down on that table.
+
+The prosecutor asked to have us polled. So the judge went down the row. She's got to ask each of us. *Is that your verdict?* She got twelve yeses. When she'd come to Mr. Ahn he'd stood up. You don't have to. Mrs. Calloway was looking at him. He moved his head. It was very small.
+
+The judge looked at us over her glasses. She had her hand on a paper. I believe that it was the note. *Do we have to?* I thought that I saw something. I couldn't swear to it.
+
+*The jury's thanked and excused* she said. *Mrs. Calloway you're free to go.*
+
+And that was that. It was a quarter past seven. It was dark out. They gave us back our phones.
+
+We were all out there on the steps. You'd have thought that somebody'd go home. It was about nineteen degrees. The girl was calling her boss. *I don't CARE* she was saying. *Put it on the paper. Put down that it was my attitude.* Bernice had ahold of the deacon's arm. That young deputy's wife was sitting down on the bottom step with her phone in her lap and she hadn't dialed yet. I heard her say *Dan? No. I'm okay. Turn off the water a minute.*
+
+The big door opened up behind us.
+
+It was her. She had a boy by the hand and there was a girl with a backpack. There was a lady from the county with them and she had a folder. She was saying something about paperwork. Mrs. Calloway had her coat on. She came out to about the third step and she stopped.
+
+She was looking up the street. She looked down the other way.
+
+I'd got it right in the pit of my stomach. I think that it hit all of us at the same time.
+
+*She was free to go.*
+
+*Oh my God* said Tasha. *Where?*
+
+We'd been in there for five days. We'd found out that a jury can do anything. Nobody can stop you. You could turn the whole law around with a pencil. And there wasn't one of us who'd thought about it. We'd got her off. We hadn't got her *in.*
+
+It was very quiet. There was a bit of snow. She'd seen us. She'd seen all twelve of us standing there on those stairs like a lot of pigeons. She didn't know what to do with her face.
+
+*Thank you* she said. *I don't. Thank you.*
+
+Nobody could think of what to say.
+
+It was somebody clearing his throat. It sounded like a truck.
+
+*There's a 1B* said Paul Lindqvist.
+
+We all turned around. He was over by the rail. He was looking at the street.
+
+*It's empty. It's been empty since January. I was going to paint. It's got a* smell. He was getting red again. I could see it even in that light. *I didn't say anything in there. I should've. I had it in my pocket the whole time. I was sitting there yelling about the law and I had a* two-bedroom.
+
+She was just looking at him.
+
+*It's not free* he said. *I can't do free. I've got the bank on me. I don't know what it is. We'd have to work it out. I'll tell you what though.* He'd finally looked at her. *There's a pipe.*
+
+*What kind?* said Mrs. Calloway.
+
+*It's half-inch. It's under the sink. It's been going since Christmas and I put a clamp on it.*
+
+*Oh you don't want to do that* she told him.
+
+*I* know *I don't.*
+
+The boy had let go of her hand. He was about five. He'd come down a step or two. He was looking at Mr. Ahn's shirt. I think that he liked the collar.
+
+*Has it got a light?* the boy said.
+
+*What's that son?*
+
+*In the bedroom. Has it got one that you can leave on?*
+
+I saw that Cheryl had her hand up to her mouth. I knew what it was. I'd wondered too. I expect that's what he'd said to the deputy.
+
+Paul Lindqvist got down on his heels. He's not a small man. He'd got his keys out. There was a big ring of them. He was going through them with his thumb and he was having a good bit of trouble seeing.
+
+*It's got one in the hall* he said. *You can leave it on all night. Nobody's going to say anything.*
+
+Luis had gone to get his truck. Gloria was telling somebody about pants. I was standing there with a yellow pad and no hat. I'd started a list. I'd put *mattresses.* I'd put *Mr. A. — couch? mine folds out.* I hadn't asked him yet. I was trying to think of how you'd say it.
+
+A small person in a cardigan took the pencil out of my hand.
+
+*Three words Harold* said Miss Odette.
+
+---
+
+[Back to Chair Twelve: Miss Odette](chair-12-odette.md)
 
 [The front of the book](README.md)
 

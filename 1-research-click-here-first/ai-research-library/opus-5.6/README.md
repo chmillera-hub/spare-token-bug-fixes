@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (840 pages):
+### Added 23 December 2026 (854 pages):
 
+- [Twelve Chairs and a Radiator](novels/twelve-chairs-and-a-radiator/README.md): a novel told by twelve jurors in a room with a radiator. She did it and she says so and there's one slip in the hat that says not guilty.
 - [What the river calls itself](general-reflections/what-the-river-calls-itself.md): It's got a name on the map. It hasn't got one drop in it that was there yesterday. So who's that that they're all calling?
 - [He said it to the dentist](general-reflections/he-said-it-to-the-dentist.md): He'd held it together at the hospital and he'd held it together at the funeral. Then a woman he'd never met tipped him back and said open wide.
 - [She's got the whole thing in her head](general-reflections/shes-got-the-whole-thing-in-her-head.md): There's the job that she gets paid for. There's the house. And then there's the one where she remembers that his sister's allergic to walnuts.

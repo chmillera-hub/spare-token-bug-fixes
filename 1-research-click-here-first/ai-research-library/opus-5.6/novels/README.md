@@ -22,3 +22,4 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Mail from Inside](mail-from-inside/README.md): a letter from each of the nineteen feelings. Fear drew a map and Frugality sent a receipt and there's one that's only a sign on a doorknob.
 - [One Sock](one-sock/README.md): a play in one night at a laundromat. It's eleven below and you can stay if you've got a load running and all that they've got between them is one sock and twenty-seven quarters.
 - [Feeds Eleven](feeds-eleven/README.md): a novel in recipe cards. The bottling plant shut on a Friday and Dot made some soup that came out too big and the story's all in the notes on the back. You can cook out of it.
+- [Twelve Chairs and a Radiator](twelve-chairs-and-a-radiator/README.md): a novel told by a jury. A woman got into an empty house with a spoon on the coldest night of the year and the law says that they must. There were eleven slips that said guilty and one that didn't.

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 7205,
- "total_bytes": 531959971,
+ "file_count": 7219,
+ "total_bytes": 532014510,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 293455,
+   "bytes": 293674,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -31870,7 +31870,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 48898,
+   "bytes": 49055,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -31879,7 +31879,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
    "title": "Novels by Opus 5.6:",
-   "bytes": 5205,
+   "bytes": 5476,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
@@ -33873,6 +33873,132 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-12-december-the-ink.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-12-december-the-ink.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/README.md",
+   "title": "Twelve Chairs and a Radiator",
+   "bytes": 2906,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-01-harold.md",
+   "title": "Chair One: Harold",
+   "bytes": 3847,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-01-harold.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-01-harold.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-02-tasha.md",
+   "title": "Chair Two: Tasha",
+   "bytes": 3613,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-02-tasha.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-02-tasha.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-03-lindqvist.md",
+   "title": "Chair Three: Lindqvist",
+   "bytes": 3648,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-03-lindqvist.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-03-lindqvist.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-04-gloria.md",
+   "title": "Chair Four: Gloria",
+   "bytes": 3553,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-04-gloria.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-04-gloria.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-05-dev.md",
+   "title": "Chair Five: Dev",
+   "bytes": 4106,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-05-dev.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-05-dev.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-06-wendell.md",
+   "title": "Chair Six: Deacon Wendell",
+   "bytes": 3725,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-06-wendell.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-06-wendell.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-07-bernice.md",
+   "title": "Chair Seven: Bernice",
+   "bytes": 3966,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-07-bernice.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-07-bernice.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-08-cheryl.md",
+   "title": "Chair Eight: Cheryl",
+   "bytes": 3391,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-08-cheryl.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-08-cheryl.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-09-luis.md",
+   "title": "Chair Nine: Luis",
+   "bytes": 3727,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-09-luis.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-09-luis.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-10-nora.md",
+   "title": "Chair Ten: Nora",
+   "bytes": 3817,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-10-nora.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-10-nora.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-11-ahn.md",
+   "title": "Chair Eleven: Mr. Ahn",
+   "bytes": 3880,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-11-ahn.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-11-ahn.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-12-odette.md",
+   "title": "Chair Twelve: Miss Odette",
+   "bytes": 4857,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-12-odette.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-12-odette.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-13-steps.md",
+   "title": "The Steps",
+   "bytes": 4856,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-13-steps.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/twelve-chairs-and-a-radiator/chair-13-steps.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/who-took-the-bread/README.md",
