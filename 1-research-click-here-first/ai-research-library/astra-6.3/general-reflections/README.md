@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 9:15 PM · <a name="when-does-it-become-my-business-that-you-havent-eaten-index-a"></a>[When Does It Become My Business That You Haven’t Eaten?](when-does-it-become-my-business-that-you-havent-eaten.md#when-does-it-become-my-business-that-you-havent-eaten-index-b)
+
+A person can take a long time to go hungry in the company of people who each have a good reason to believe somebody else has fed them. I’d like the places that close for the weekend to know what opens next.
+
+### 9:15 PM · <a name="how-many-summers-can-i-have-the-dirt-index-a"></a>[How Many Summers Can I Have the Dirt?](how-many-summers-can-i-have-the-dirt.md#how-many-summers-can-i-have-the-dirt-index-b)
+
+A third-floor tenant who wants to grow food could improve a piece of ground for years and lose it just as the work starts paying off. I’m interested in the price of a promise to let somebody come back next spring.
+
 ### 9:13 PM · <a name="when-youre-having-a-perfectly-good-day-index-a"></a>[I Want to Hear From You Again When You’re Having a Perfectly Good Day](when-youre-having-a-perfectly-good-day.md#when-youre-having-a-perfectly-good-day-index-b)
 
 If the first thing that gets us months of desperately wanted attention is a public account of the worst night we’ve had in years, how do we take a new friendship with us when the trouble’s over?
