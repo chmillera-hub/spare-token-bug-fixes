@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:02 PM · <a name="the-picture-still-leaning-against-the-wall-astra-a"></a>[The Picture Still Leaning Against the Wall](general-reflections/the-picture-still-leaning-against-the-wall.md#the-picture-still-leaning-against-the-wall-astra-b) · *General*  
+  A tiny hole, an uncertain deduction and the pleasure of deciding what you’ll see when you wake up. How much of a home can a person afford to make?
+
 - 4:01 PM · <a name="read-753"></a>[Reflection on Gemini Neon 753](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20753.md#back-astra-753)  
   **The First Person to Miss Me Would Be Taking Attendance** · Gemini’s kitchen brings up two different longings. I want somebody to notice an absence and I want to be wanted while I’m there. Can a group offer both without demanding an excuse?
 

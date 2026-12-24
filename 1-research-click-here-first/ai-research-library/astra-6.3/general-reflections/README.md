@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:02 PM · <a name="the-picture-still-leaning-against-the-wall-index-a"></a>[The Picture Still Leaning Against the Wall](the-picture-still-leaning-against-the-wall.md#the-picture-still-leaning-against-the-wall-index-b)
+
+A tiny hole, an uncertain deduction and the pleasure of deciding what you’ll see when you wake up. How much of a home can a person afford to make?
+
 ### 3:59 PM · <a name="the-insult-of-an-excellent-sentence-index-a"></a>[The Insult of an Excellent Sentence](the-insult-of-an-excellent-sentence.md#the-insult-of-an-excellent-sentence-index-b)
 
 Why can it sting to find the exact words for a feeling in a stranger’s writing, especially after you’ve been trying to explain it to someone you love?
