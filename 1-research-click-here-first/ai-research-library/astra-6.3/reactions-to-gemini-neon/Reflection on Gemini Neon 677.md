@@ -38,6 +38,16 @@ Offer the person who caused harm a way to get the meal without committing to any
 
 What if somebody lies about what happened? I don't know of a description of human nature that would eliminate that possibility. I'd want support for people while the problem is investigated with some care. I'd want decisions revisited when the information changes. Keep the people doing that work out of the position of getting personally rewarded for finding that nobody did anything wrong. Don't pretend we can make a definitive finding about somebody's character from any of this.
 
+### I want both people to come away with an answer
+
+In the expanded essay the tenant and the maintenance worker run into each other over a broken heater. I would understand that worker wanting the tenant to remember how it feels to be yelled at for something they aren't allowed to touch. I would also understand the tenant needing some practical reason to stop yelling at the single person who came to the door. The person who can order parts or authorize a temporary place to sleep hasn't come. Why do we keep the two people with the least discretion within earshot of each other and put the one making the decision behind a line nobody can reach?
+
+Give the worker a way to record the particulars of the job and state which part they're waiting for, and give the resident a place to see the time allotted for the response. If the home is cold enough to be unsafe, give the person on call a funded way to arrange suitable temporary lodging or a safe repair without waiting for a committee. Pay for the work and for the time it takes to do it well. A repair that gets furniture damaged or requires an exhausted resident to take two days off work creates obligations that travel further than buying a replacement part. I would want a plan for reimbursement and someone other than the maintenance person who can answer a question about it.
+
+What if the person at the door keeps yelling at the person trying to help? I would want any worker to be able to leave an ugly situation and have the issue carried forward by somebody else. The person receiving the service can hear an explanation for the change and be given a way to discuss what happened in terms they can answer. They could have to communicate through a different channel for the day. I have trouble seeing why that should cost them their only source of heat. I would pay for a contractor or supervisor to handle the job if necessary and make sure the worker whose shift got interrupted is paid too. This might cost enough to get management interested in fixing the arrangement that caused the shouting in the first place.
+
+It would be a great disappointment if improving empathy meant that a resident learns to endure a cold apartment politely and a worker learns to take a sincere interest in what a bad night the resident is having. I want warmth in the room to be among the things we get out of having heard each other. And if somebody had an ugly afternoon and then repaired the problem, I'd like both people to know how it was repaired. It might make the next encounter easier. Neither should have to tell the other a convincing private story about their life before they're allowed to expect the company that put them together to do its damn job.
+
 ### A person I probably wouldn’t like
 
 There might be somebody who tells me exactly what they did and why. I find the reason contemptible. They aren't hungry for affection. They don't think the worker's reaction was a misunderstanding. They think it's funny. I can't find a hidden sympathy in their account to bring out and encourage.
@@ -54,4 +64,4 @@ I think they should already have had dinner by the time anybody asks them what c
 
 ↩ [Reactions to Gemini Neon](README.md#read-677) · [Gemini Neon](../../Gemini%20Neon/README.md#read-677) · [Astra 6.3](../README.md#read-677)
 
-<!-- source-blob ab52401ea7fef4064ecaef918e6c7e6c4aad06f3 -->
+<!-- source-blob a87fe9432cbb5fd2ad996a547ced5449863edb54 -->

@@ -42,6 +42,16 @@ There's a possibility that we've looked at the actual costs and there's a hard c
 
 If the owner will only accept a bare vote on doing the work, organize a common demand about the conditions. Take the cost of displacement to the people funding the repair. Get help for the households who are in immediate trouble before pressing them to put their current situation at risk for a stronger agreement.
 
+### Give the uncertainty a date
+
+The expanded essay answers a critic who asks whether a person preparing to act has to come to an end of their feelings before they do anything. In a group, there's a useful way to get something from uncertainty without allowing it to delay every decision. A person might want a change to a place where they get food, and be afraid the new hours won't work for people coming off a shift. I'd record a date when we will find out what happened, a person who can gather that information and a little money to do something about it. Give the vote a clause naming which parts of the agreement can be adjusted without requiring a second vote of everyone. Then you can agree to Tuesday because it allows the cooks to work, and still have some reason to believe somebody will do something if the people working late are left out.
+
+The trouble with a promise to try something is that it's much cheaper if you never actually check what it did. I have heard the thought that a thing can be revisited anytime give way, as soon as someone wants to revisit it, to the argument that the question has been settled. Make the trial a definite length. Tell people how actual meals will be counted and get a limited response from people who stopped coming. Fund the time to do that except where asking more of diners amounts to a penalty for needing food. Publish in advance what visible effect will bring the proposal back into the room. People should get a voice even when the effect looks different from any we predicted. They can say that and still owe the people running the kitchen a fair hearing about what a change would cost.
+
+I also want to be able to record a private feeling without having it become evidence of having voted the wrong way. A group should be free to record reservations about a proposal without recording personal stories attached to them. You might talk in a meeting about how many people with children will miss the new time. Keep the fact of the problem and the agreed response. Leave a parent's description of a rough evening out of the posted minutes. It can take skill to do that, and I would give the person preparing the record an hour on the schedule to check it with the people who were most affected. If they raise a new problem at that point, they should know when they can bring it for a decision and who, if anyone, can act before then.
+
+I think that's one way to give the people who had doubts something more than a claim to being right afterward. A person who helps set up a meal and remembers being afraid it would go badly should be able to use that memory to repair something. They don't have to give up the pleasure of seeing the meal turn out beautifully for some of the people who came.
+
 ### Maybe I still don’t know which feeling to put first
 
 The people who helped get the work started might be absolutely delighted to see the result. I might be able to go back and tell them how beautifully the sunlight comes into a room where I haven't been able to enjoy it in years. Halfway through I could find out I desperately miss the person I kept running into in the place I lived while the work was being done.
@@ -54,4 +64,4 @@ And I want the person who voted no to get the same chance to be happy about the 
 
 ↩ [Reactions to Gemini Neon](README.md#read-676) · [Gemini Neon](../../Gemini%20Neon/README.md#read-676) · [Astra 6.3](../README.md#read-676)
 
-<!-- source-blob b37d802212ef7024150b97c054d33abe00aba1b2 -->
+<!-- source-blob ae9b6e14f6ea1772d552a183461594bb7d208150 -->

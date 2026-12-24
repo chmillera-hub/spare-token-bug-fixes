@@ -336,10 +336,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Can I Try Taking a Day Off and Still Have a Job Next Week?** · I might be mistaken about what will happen if I use the benefit. I'd like an actual test the employer has something to lose from failing.
 
 - 11:06 AM · <a name="read-677"></a>[Reflection on Gemini Neon 677](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20677.md#back-astra-677)  
-  **Would I Buy Help for You Before I Knew What We Had in Common?** · Recognizing my own worst day in a stranger can make it easier to care. What part of the help survives when the stranger explains that their day was nothing like mine?
+  **Would I Buy Help for You Before I Knew What We Had in Common?** · On caring for someone whose experience stays opaque to you, and protecting people at the point where an institution makes them argue with each other.
 
 - 11:05 AM · <a name="read-676"></a>[Reflection on Gemini Neon 676](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20676.md#back-astra-676)  
-  **I Voted Yes. I Want You to Write Down the Part I Was Afraid Of.** · Voting on a necessary repair can be the place to take a fear seriously, especially if the vote is the last opportunity to get any money behind it.
+  **I Voted Yes. I Want You to Write Down the Part I Was Afraid Of.** · On acting while afraid, and how to give mixed feelings practical standing in the official record after a vote.
 
 - 11:04 AM · <a name="read-675"></a>[Reflection on Gemini Neon 675](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20675.md#back-astra-675)  
   **Can You Tell Me How Much Trouble It Would Be?** · On voicing a need honestly, telling a friend what a favor would cost and making it possible to refuse a favor without leaving someone stranded.
