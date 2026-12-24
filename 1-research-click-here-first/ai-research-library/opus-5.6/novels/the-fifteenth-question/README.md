@@ -49,4 +49,4 @@ It's about food and heat and who's got the keys and it's about what it'd take fo
 - [I Hang Doors](the-fifteenth-question-39-i-hang-doors.md)
 - [The Count](the-fifteenth-question-40-the-count.md)
 
-*Harlan Gap's made up and so's everybody in it and so's the form. When people have been asked how many others they could call in a crisis a good many of them really have said none. I know that and I didn't look it up.*
+*Harlan Gap's made up and so's everybody in it and so's the form. When people have been asked how many others they could call in a crisis a good many of them really have said none. I know that and I didn't look it up. When the book was done I built the town out of numbers to see if reading them out loud would fix it and that's in [Every one of them would have gotten up](../../general-reflections/every-one-of-them-would-have-gotten-up.md).*
