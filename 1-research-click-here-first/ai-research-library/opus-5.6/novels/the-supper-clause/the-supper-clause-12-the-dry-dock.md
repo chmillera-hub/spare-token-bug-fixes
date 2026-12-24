@@ -34,9 +34,9 @@ She took a while. "He'll want to be dead" said Jolene. "He'll want a hole to ope
 
 It was Monday.
 
-So here's what they did and nobody ever gave an order that I heard. Marisol had to be at the plant and it was her lunch at eight and that was eleven miles the other way. But the river road's on the way to 9 if you don't mind going around. They loaded up the flatbed. Somebody finished the onions. It was Teo and he'd never made a thing in his life but he'd stood next to that man for eighty-six nights and watched and so he knew. He got up on a milk crate. He put in the bay leaf.
+So here's what they did and nobody ever gave an order that I heard. Marisol had traded that Monday with Paz for a Saturday so she was there and she'd got her coat on before anyone. They loaded up the flatbed and they backed it up to 17 and Warren went from the one dark box into the other without being asked twice. Somebody finished the onions. It was Teo and he'd never made a thing in his life but he'd stood next to that man for eighty-six nights and watched and so he knew. He got up on a milk crate. He put in the bay leaf.
 
-They didn't take the table in. You couldn't have gotten that truck into the lot. So they left it out on the shoulder with the flashers on and they walked in with the bowls and the milk can and there were five cars parked in the back of the Dry Dock and they put out the supper on the hoods.
+They didn't take the table in. You couldn't have gotten that truck into the lot. So they left it out on the shoulder with the flashers on and with Warren up in front of it with his curtain open by about a foot so that he could see and the rest of them walked in with the bowls and the milk can and there were five cars parked in the back of the Dry Dock and they put out the supper on the hoods.
 
 I'd wondered if that'd count. I looked at Wade. He was standing there in his new coat holding a pickle. "A table's just a flat place that people have agreed on" said Mr. Whitlock and Wade nodded and he set down the pickle very carefully on the hood of a Buick.
 

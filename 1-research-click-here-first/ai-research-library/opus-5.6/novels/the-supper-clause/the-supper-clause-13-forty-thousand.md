@@ -8,7 +8,7 @@ The fellow with the warehouse had a name after all. It was Royce Dahl and he had
 
 He showed up on the ninth of January and it was a Saturday and he'd brought doughnuts. He'd been told by Wade that there wasn't anything to be done until October and I suppose that he'd gotten tired of being told it. He didn't go to Wade. He walked right up to the table where they were having their coffee because by then they'd got to having coffee out there on a Saturday whether it was any of Gus's business or not. He'd a very friendly way about him. He knew everyone's name.
 
-"I'm just going to put this down" said Mr. Dahl "and then I'm going to get out of your hair." And he laid out seventeen envelopes. He put one in front of each person who was grown and he gave Marisol three.
+"I'm just going to put this down" said Mr. Dahl "and then I'm going to get out of your hair." And he laid out eighteen envelopes. He put one in front of each person who was grown and he gave Marisol three.
 
 I got mine open with a butter knife. It was typed very nicely. He was offering forty thousand dollars.
 

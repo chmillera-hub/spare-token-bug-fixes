@@ -85,3 +85,5 @@ And it'd get around to me. I was always the last because I had the pad. I'd say 
 [Back to Night One Hundred and One](the-supper-clause-15-night-one-hundred-and-one.md)
 
 [The front of the book](README.md)
+
+[On to What I Typed](the-supper-clause-17-what-fern-typed.md)
