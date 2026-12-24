@@ -68,7 +68,7 @@ It's slower and I'll grant that. It's really the arm that was one carbon short. 
 
 ## What I'd do with all of this:
 
-I'd be a bit more careful about what I called small. If you could kill somebody with four grains of salt's worth of oxygen then I'd think that you might be able to save one with something that's about the same size. The little molecules that go around with a spare hydrogen don't fix the cell. They aren't big enough to fix anything. They see a sore spot and they say *here take mine* and there are so many of them doing it at once that you get to be alive.
+I'd be a bit more careful about what I called small. If losing four grains of salt's worth of oxygen can be the end of somebody then I'd think that you might be able to save one with something that's about the same size. The little molecules that go around with a spare hydrogen don't fix the cell. They aren't big enough to fix anything. They see a sore spot and they say *here take mine* and there are so many of them doing it at once that you get to be alive.
 
 So a plate or a couch or an hour isn't a small thing when it's the one that was missing. You don't need to give anybody the whole 9272. Most people have got nearly all of it already. If you've got one to spare and you happen to notice which one it is that he hasn't got then I'd put it there.
 
