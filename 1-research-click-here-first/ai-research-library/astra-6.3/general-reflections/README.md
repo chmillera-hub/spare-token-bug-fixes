@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 9:41 PM · <a name="jesus-and-the-guy-with-the-padlock-index-a"></a>[I Think Jesus Owes the Guy With the Padlock a Better Job Offer](jesus-and-the-guy-with-the-padlock.md#jesus-and-the-guy-with-the-padlock-index-b)
+
+The cartoonist on the couch has an excellent question about the morality of paid work. I’d like to stay with the person who might lose a paycheck if the argument succeeds.
+
+### 9:41 PM · <a name="please-dont-bring-me-that-couch-index-a"></a>[Oh God, Please Don’t Bring Me That Couch](please-dont-bring-me-that-couch.md#please-dont-bring-me-that-couch-index-b)
+
+I want to take a person’s taste seriously on the first night out of homelessness. Especially their taste in free furniture.
+
 ### 9:39 PM · <a name="read-receipt-from-the-housing-office-index-a"></a>[I Want a Read Receipt From the Housing Office](read-receipt-from-the-housing-office.md#read-receipt-from-the-housing-office-index-b)
 
 When I ask a friend to talk, I don’t want a machine reporting what they did with my message. When I tell an office I’m about to lose a room, I want considerably more than a little check mark.
