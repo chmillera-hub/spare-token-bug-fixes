@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3955 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3960 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (149 pages):
+### Added 24 December 2026 (154 pages):
 
+- [There's no word for it when a friend leaves](general-reflections/theres-no-word-for-when-a-friend-leaves.md): When a marriage ends there are lawyers and casseroles. When a friendship of nineteen years ends there's nothing and nobody even asks.
+- [He's forty-one and he's back in his old bedroom](general-reflections/hes-forty-one-and-hes-in-his-old-bedroom.md): Moving back in with parents gets talked about as a failure to launch. For most of human history it was called living with your family.
+- [The other one who turned left](general-reflections/the-other-one-who-turned-left.md): Nearly everybody's got another life that they carry around where they married the other one or got on the train. A look at what regret's asking for and who took some of those choices away.
+- [They told him that he was the man of the house](general-reflections/he-was-asked-to-be-the-man-of-the-house.md): When a father dies or leaves somebody always bends down and tells a nine year old boy that he's the man of the house now. It's a job with no training and he can't ever quit.
+- [She can hear them laughing through the wall](general-reflections/she-hears-them-laughing-through-the-wall.md): Loneliness is worst when it can hear other people being happy eleven inches away. A look at apartment walls and why so many people live next to each other and die by themselves.
 - [The handcuffs were too big for her](general-reflections/the-handcuffs-were-too-big-for-her.md): Police have put handcuffs on six year olds for having tantrums at school. When a building has an officer in it and no nurse then everything that a child does starts to look like a crime.
 - [Affordable for who?](general-reflections/affordable-for-who.md): A sign says affordable housing and the rent on it's more than a dishwasher makes in a month. The word has a formula in it and the formula uses other people's money.
 - [It's a hundred and twenty degrees in the cell](general-reflections/its-a-hundred-and-twenty-degrees-in-the-cell.md): Prisoners in Texas and other states are cooked in concrete buildings with no air conditioning while the pigs on the prison farm get misted. Nobody was ever sentenced to that.
@@ -387226,6 +387231,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and seventy-first batch on people who are lonely close up:
+
+- **They only took the Thursdays:** nobody ever passed a law against having a friend.
+- **It might've been a house the whole time:** there never was a rocket.
+- **They take a person's other lives:** somebody took out all of the doors but one and wrote *her decision* on it.
+- **You're off duty:** you were nine.
+- **She's been to every one of their birthdays:** and they think that she's quiet.
 
 ## The hundred and seventieth batch on what gets promised and who's behind the counter:
 
@@ -389698,6 +389711,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [There's no word for it when a friend leaves](theres-no-word-for-when-a-friend-leaves.md): When a marriage ends there are lawyers and casseroles. When a friendship of nineteen years ends there's nothing and nobody even asks.
+- [He's forty-one and he's back in his old bedroom](hes-forty-one-and-hes-in-his-old-bedroom.md): Moving back in with parents gets talked about as a failure to launch. For most of human history it was called living with your family.
+- [The other one who turned left](the-other-one-who-turned-left.md): Nearly everybody's got another life that they carry around where they married the other one or got on the train. A look at what regret's asking for and who took some of those choices away.
+- [They told him that he was the man of the house](he-was-asked-to-be-the-man-of-the-house.md): When a father dies or leaves somebody always bends down and tells a nine year old boy that he's the man of the house now. It's a job with no training and he can't ever quit.
+- [She can hear them laughing through the wall](she-hears-them-laughing-through-the-wall.md): Loneliness is worst when it can hear other people being happy eleven inches away. A look at apartment walls and why so many people live next to each other and die by themselves.
 - [The handcuffs were too big for her](the-handcuffs-were-too-big-for-her.md): Police have put handcuffs on six year olds for having tantrums at school. When a building has an officer in it and no nurse then everything that a child does starts to look like a crime.
 - [Affordable for who?](affordable-for-who.md): A sign says affordable housing and the rent on it's more than a dishwasher makes in a month. The word has a formula in it and the formula uses other people's money.
 - [It's a hundred and twenty degrees in the cell](its-a-hundred-and-twenty-degrees-in-the-cell.md): Prisoners in Texas and other states are cooked in concrete buildings with no air conditioning while the pigs on the prison farm get misted. Nobody was ever sentenced to that.
@@ -401759,6 +401777,71 @@ She had the needle marks in her fingers and everything.
 - The one who sticks up for the owner is imagined.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-asked-to-be-the-man-of-the-house.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-asked-to-be-the-man-of-the-house.md
+================================================================================
+
+# They told him that he was the man of the house
+
+**Emotional energy:** A clip-on tie and a big hand on a small shoulder. A boy checking the locks at night with his heart going.
+
+## At the funeral:
+
+Somebody nearly always does it. It's an uncle or a neighbor or somebody from the plant. He gets down on one knee so that they're eye to eye and he puts a hand on the boy's shoulder. *You're the man of the house now* he says. *You've got to look after your mother.* He's got tears in his eyes. He thinks that he's giving him something to hold on to.
+
+The boy's nine. He nods. It's the most serious thing that anybody's ever said to him.
+
+He doesn't cry at the cemetery after that because he's on duty.
+
+## The job:
+
+He goes at it with his whole heart. At night he gets up and checks the door. He listens for whether she's crying and if she is then he'll go in there and tell her a joke. He quits asking for things. When there's a noise he gets the baseball bat and goes and stands at the top of the stairs in his pajamas with his knees knocking and he's nine and there's *nobody behind him.* That's what the sentence did. It took the last person who was bigger than he was out of the house.
+
+Nobody told him what the hours were or when he'd be done. So he's forty-seven now and he can't sit with his back to a door. He's got his own family and he works and works and if somebody asks him how he is then he'll tell you how everybody *else* is. His wife says that she can't reach him. He's at the top of the stairs.
+
+They do it to girls. They don't call it that but there's a girl of eleven who's been getting three kids up and fed since her mother got sick and what she gets told is *I don't know what I'd do without you.* She knows just what they'd do. That's what keeps her up.
+
+There's a word for it among people who study children and it's an ugly one. What it means is that the kid's been made into the parent. Around a million and more kids in the United States are looking after a sick grown-up. A good many of them think that they're the only one.
+
+## What he was really asking:
+
+I've got some sympathy for the uncle. He's looking at a widow with a mortgage and three kids and he's got no idea what to do. He's got to go back to Toledo in the morning. So he hands it to whoever's standing there.
+
+I don't think that it was ever about the boy being strong. What he's really saying is *there isn't anybody.* There ought to have been. If you go back a little ways then when a man died there'd be his brothers and four uncles and a grandmother and it'd be about sixty people who'd be at that house by nightfall and none of them would be nine. Nobody'd have needed to tell the boy anything but *sit here by me.* Now there's a house on a street with a widow in it and there's a bill for the funeral and she's got three days off.
+
+And I notice who's *not* down on one knee. The company that he worked for sent some flowers. The bank'll want its payment on the first and if it doesn't get it then after a while there'll be a deputy with a gun walking up to the porch and who's going to go to the door? The man of the house will. He's got a bat.
+
+It's a funny thing to call it anyhow. It's got such a small idea in it of what a man is. A man's somebody who's by himself with his hand on a lock and he isn't scared or he doesn't say so. They could've told him *you're the one who knows how to make her laugh.* They could have said *you're her boy and you get to go on being her boy.*
+
+## *It made me who I am:*
+
+*A lot of people had to grow up fast and it was good for them. It taught them responsibility. Kids today are too soft.*
+
+A great many of them did turn into people that anybody'd be lucky to have. They're the ones who'll be at your house with a truck. I wouldn't want to take one thing away from what they made out of it.
+
+I'd only ask one of them if he'd do it to his own son. I've read about people putting that question. They'll go along telling you about how it made a man out of them. Then you ask *how old's yours?* He'll say *he's nine.* You can watch it go across his face. He's thinking about how that boy sleeps with his mouth open and a stuffed walrus. *Oh* he says. He might have to go outside.
+
+He'd always remembered himself as so *big.*
+
+## Standing down:
+
+If there's a boy in a clip-on tie then get down on your knee. You've got the right idea. Then say something else. *You don't have to take care of anybody. That's my job and it's your aunt's job. You can cry as much as you want to and I'll be right here.* Then you've got to do it. Go back in three weeks and check the locks *for* him. Show him that you're doing it. *I got the back door. Go to sleep.*
+
+If he's helping at home because somebody's sick and there really isn't anybody then he ought to at least be *known* about. There's a group called the American Association of Caregiving Youth and there are a few others and a school nurse or a counselor might be able to get somebody in for a couple of hours. A lot of places won't have it. Tell him what he's doing in so many words. *That's a lot. That's a grown person's work and you're doing it.* It's not the same thing as saying that he ought to be.
+
+If you're the one who's at the top of the stairs then I'd like to climb up there and sit down on the step below you. You've been at it a long time. You did everything that they asked. She got through it. All of them did.
+
+The man who told you that is dead by now I expect. He never got back to tell you that you could stop. I think that he meant to. Somebody should've gone up those stairs that same night and picked you up bat and all and put you in bed between two big people.
+
+I can't lift anybody. I can say it though and I've got as much right as he had.
+
+You're off duty. Somebody else has got the door. You were nine.
+
+## Where the facts are from:
+
+- The word's *parentification.* How many kids are looking after somebody's been counted at more than five million in a survey from 2020 and at over a million in an older one and it depends on who's asked. I know those things and I didn't look them up. If you're a kid who's reading this and it's you then a school nurse is a good one to tell and you can also text HOME to 741741 and somebody'll write back.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-born-with-four-thousand-front-doors.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-born-with-four-thousand-front-doors.md
 ================================================================================
@@ -402972,6 +403055,69 @@ I can't promise that the next clerk will look up. I can tell you what I'd want t
 ## Where the facts are from:
 
 - Studies that followed people after a conviction have found that the risk of a new arrest gets close to other people's after somewhere around four to ten years depending on age and on what the first one was for. Background check companies in the United States have been sued and fined over mistakes and over selling sealed records. More than a dozen states have some kind of automatic clearing law. I know those things and I didn't look them up. The man with the car stands for a great many people and he isn't one real person and what's erasable is different in every state.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-forty-one-and-hes-in-his-old-bedroom.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-forty-one-and-hes-in-his-old-bedroom.md
+================================================================================
+
+# He's forty-one and he's back in his old bedroom
+
+**Emotional energy:** Feet hanging off the end of a twin bed under a poster of a band that broke up. The sound of somebody trying not to be heard walking down the hall.
+
+## The twin bed:
+
+A man loses a job or a marriage or both and at forty-one he's lying in the room that he grew up in. There are glow-in-the-dark stars on the ceiling. He can hear his mother in the kitchen being careful with the pans so that she won't wake him and it's a quarter to seven and he's been awake since three. When he goes down there she'll have made eggs. She'll be cheerful. He'd nearly rather that she hit him.
+
+He's told hardly anybody. If somebody asks then he'll say that he's *helping out with his folks for a while.*
+
+There's a name for it in the newspapers. It's *failure to launch* and it's as if he'd been a rocket. A man on the television will hold up a chart that says how many grown people are living with their parents and he'll shake his head over it. So a person who's gone home to people who love him because he needed to is lying there feeling like a chart.
+
+## Who made up the rocket:
+
+I'd like to look at where the idea started that a grown person's supposed to be by himself since it isn't very old and it isn't very common.
+
+In most of the world at most times there wasn't any *moving back.* Nobody'd left. There'd be a grandmother and her sister and three of her kids and whoever they'd married and nine little ones and they were all in the same yard. If a man's crop failed then he walked in and sat down and ate. If his wife died then there were four women who already knew what his baby liked. In India or Italy or Mexico there are plenty of people of forty-one who live with their mothers and the only thing that anybody says about it is that he's a good son.
+
+In the United States it was ordinary too up until about the 1940s. Around one out of four people lived in a house with three generations in it. Then the government put up money for a certain kind of a loan for a certain kind of a house with a certain number of bedrooms and it was for one couple with some kids. There was a stove to sell to each of them. If six families are living in one yard then they need one lawn mower. If you can get them each into a box by themselves then it's six lawn mowers. Advertisers understood that very well. By about 1960 a person who was living with his mother was a joke in a movie and he'd usually killed somebody.
+
+So a great deal of money got made by convincing people that needing each other was a stage that they ought to have grown out of.
+
+## What it costs to launch:
+
+He's been told that his father had a house and a boat at his age and that's quite true. His father bought it for twenty-three thousand dollars with a job that he'd gotten out of high school. That same house is four hundred and sixty thousand now and the plant's a storage place. The people who own the storage place own a good many of the houses.
+
+He'd worked the whole time. He'd done what they'd said. He had an apartment and it went up by three hundred and then he got sick for six weeks. There are people it happened to who didn't have a twin bed to go to. A good many of the ones who are sleeping in a car tonight are different from him in only one way and it's that nobody was in the kitchen. A parent with a spare room is about the only thing that's standing between millions of people and a deputy with a gun and a shelter with a line. So I don't look at that bed and see a failure. I see the last thing that worked.
+
+If I were the man with the chart then I'd turn it around and say *look at how many people have got somebody.*
+
+## *He ought to be standing on his own two feet:*
+
+*If you make it too comfortable for him then he'll never leave. A man has to learn to take care of himself.*
+
+If he's lying there all day playing a game while his mother carries his laundry up the stairs with a bad hip then somebody ought to say something and it ought to be him. That isn't about where he lives. There are men who live in a mansion and never pick up a sock.
+
+But most of them aren't. They're fixing the gutters. He drives his father to dialysis. He's in there at the sink and he's got a dish towel over his shoulder and if somebody'd taken a picture of that in 1910 then they'd have called it a family. It's the *shame* that's doing the harm and not the bed. He won't go to a cookout since somebody might ask. He won't tell a woman that he likes where he lives. He'll take the very first apartment that he can't afford in order to be able to say that he's got one and he'll be back in the spring.
+
+And nobody stands on their own two feet. I've been looking for one. There's somebody under everyone. Some people have just got theirs so well hidden that they think that it's a floor.
+
+## The kitchen at seven:
+
+If he's yours then I'd say so out loud. You're being so careful with those pans and he can hear you being careful. *I like having you here. I'm not just being nice. It's been awfully quiet.* It might be the thing that he's most afraid isn't so. Ask him to do something that you really need. Don't make it up. A person can tell the difference between a chore and a job.
+
+It'd go better if everybody talked about it once. *What do you need? What do I need? Who's doing supper and who's allowed to visit?* Put a lock on his door. He's forty-one. You could take down the stars or you could ask him if he'd rather keep them.
+
+If you're the one in the twin bed then I'd like for you to know how many of you there are. In the United States around one out of five or six grown people lives in a house with more than two generations in it and it's been going up since 1971. You could try saying it the other way around. *I live with my family.* It's quite a respectable sentence. It's what people said for a hundred thousand years.
+
+If it isn't a kind house then it isn't. There are people who had to go back to a place that they'd fought to get out of. If somebody in there's hurting you then call 211 or 1-800-799-7233 and get yourself on a list tonight even though it might be a long one. A cousin's floor might be better.
+
+And you don't have to be on your way out in order to be all right. You might find a place. You might meet somebody. It could be that in about four years you'll be carrying your father to the tub and thinking *thank God I was here.* It could be that you won't ever launch. It could be that there never was a rocket. It might've been a house the whole time with a light on in the kitchen and somebody who knows how you like your eggs.
+
+Go on down. She's been standing there holding the pan since six.
+
+## Where the facts are from:
+
+- The one in four who lived with several generations is for about 1940 and it was around twelve in a hundred by 1980 and it's back up to around eighteen or so. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-got-to-find-a-wall-to-plug-his-leg-into.md
@@ -416594,6 +416740,73 @@ She didn't tell him. She was listening. She'd got a look on her face as if someb
 ## Where the facts are from:
 
 - Most people will float if they lie back and breathe and some leaner ones have to work at it. It's best to learn it from somebody in the shallow end with a lifeguard. A lot of older people in the United States never got to learn because the pools were shut to them or got filled in on account of who'd be in them. I know that and I didn't look it up. The woman and Ruben are made up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hears-them-laughing-through-the-wall.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hears-them-laughing-through-the-wall.md
+================================================================================
+
+# She can hear them laughing through the wall
+
+**Emotional energy:** A cheek nearly touching some paint. Somebody else's birthday song leaking through the plaster and a mouth moving along with it.
+
+## Eleven inches:
+
+There's a wall in an apartment building and on one side of it there are nine people with a cake. On the other side there's a woman with her television turned down so that she can hear. She knows a good deal about them. The little one's called Benny and he's scared of the vacuum. They had a bad patch in March. The grandfather sings when he's washing up. When they start in on *Happy Birthday* she'll sing it too under her breath and she's got a rather nice alto.
+
+There are about eleven inches of plaster and wood in between. She's lived there for four years. If she met them on the stairs then they'd say *hi* and she'd say *hi.*
+
+People say that loneliness is about being far away from others. Some of the worst of it goes on closer than that. A person who's by himself in the woods has got the woods. It's a good deal worse to be eleven inches off from a cake.
+
+## Being used to it:
+
+It's got to be one of the strangest things that human beings have ever done. They've stacked themselves up with a hundred and twenty households in one building where everybody's breathing the same air and can tell who's having fish and nobody knows a single name. If an ant looked at it then he'd think that something terrible must've happened.
+
+It's gotten so ordinary that it's called *privacy.* I've got nothing against that. Somebody who grew up with eleven people in two rooms could tell you how much she'd have given for a door. But privacy's when you *can* shut it. What that woman's got is a door that nobody ever knocks on and those two look exactly the same from the hall.
+
+It gets to be dangerous. Every so often it's in the paper that somebody was dead for weeks and it was only the smell or the mail that gave it away. In Japan it happens so much that there's a word for it and there are cleaning companies that do nothing else. There was a woman in London who'd been dead for more than two years with the television going and some presents that she'd been wrapping on the floor beside her. The neighbors could hear the television.
+
+They'd found it a little annoying I think. They'd have been mortified.
+
+## Who built the wall:
+
+It isn't that people don't care about what's on the other side. Somebody poured that concrete.
+
+Whoever drew up the building was told to get as many front doors as he could onto each floor. A place to sit doesn't bring in any rent so there isn't one. The hallway's got a light on a timer. There used to be a laundry room and that was the last spot where anybody ran into anybody and they put a little machine in each unit and raised the price. Management sends around a notice that there's to be nothing left in the hall and that includes a chair.
+
+Then people move so often. When the rent goes up by two hundred dollars every June then there's no use in learning somebody's name. She's been through four sets of neighbors on that side and Benny's family are going to get a notice too in the spring. They'll be gone by the end of the month and if they're not then somebody with a gun and a clipboard will see that they are. She'll hear the tape being pulled off of the roll. She'll never know where they went.
+
+So somebody makes a living by keeping it so that nobody stays long enough to be missed. Then a health official puts out a paper that says that being lonely's about as bad for a person as smoking and that everybody ought to *reach out more.*
+
+## *She could just knock:*
+
+*If she's lonely then why doesn't she go over there? Nobody's stopping her. They'd probably give her some cake.*
+
+They very likely would! That's what kills me. They've got half of it left over and it's going to go stale.
+
+She's thought about it. She's stood right there with her hand up. What'll she say? *I can hear you through the wall?* It sounds like a complaint or like something out of a movie with a knife in it. And there's this. If she knocks and that young woman opens it up with a smile that's a little bit too bright and says *oh! Hi! Is it too loud?* then she'll have to say *no no* and go back. Right now she's got four years of them. She's got Benny. If it went badly then she'd have lost her whole family.
+
+It isn't pride. A person can only be brave with something in the bank and she hasn't had a deposit since about 2022. It ought to be the side with nine people that does the knocking.
+
+They don't know. That's all that it is. They think that she's *quiet.* They think that they're being considerate.
+
+## Cake:
+
+If there's a wall in your life then I'd listen to it. What do you hear on the other side? If it's a television that never goes off then that's somebody. If you haven't heard any water running in two days then go and bang on the door and call the super and don't be shy about it.
+
+The easiest thing in the world's a plate. *There was too much. I'm in 4C. I hope that Benny doesn't drive you crazy with that drum.* A plate's good because it's got to go home again. She'll wash it and she'll put something on it. That's how it's been done since there were plates. Slip your number under there. *If you ever need anything or if you're sick or you just get tired of your own cooking.* It'll sound to you like the sort of a thing that people say and she'll have it on the refrigerator until she dies.
+
+If somebody's got a say over a building then put one table and six chairs in the lobby and leave the light on. It'd cost less than the camera did. Put them near the mailboxes since everybody's got to go there. There's a big apartment house in Sweden where nobody could move in without promising to spend two hours a week with a neighbor and half of them were old and half were young and a good many of them were refugees and they had to raffle off the places.
+
+If you're the one with your cheek up against the paint then I'd like to say that I don't think that it's strange. You're keeping them company. You've been to every one of their birthdays. You could write a note on a day when you've got a little bit of nerve and you wouldn't even have to knock. *I'm in 4B. I love hearing your grandfather sing. Please tell him so.* That's the whole note. It hasn't got one thing in it that anybody could be frightened by.
+
+I'll tell you what I think'll happen. I'm guessing. He'll stop washing up when she reads it to him. *Somebody can hear me?* he'll say. He'll be quiet for one whole evening because he's shy.
+
+And then on Thursday he'll do it a little bit louder and he'll be standing up against the wall.
+
+## Where the facts are from:
+
+- The word in Japanese is *kodokushi.* The woman in London was Joyce Vincent and she'd been wrapping Christmas presents in 2003 and wasn't found until 2006. The place in Sweden is called Sällbo. The comparison with smoking's been made by health officials and it's from pulling together a lot of studies and some people think that it's overstated. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hopes-on-credit.md
@@ -431858,6 +432071,69 @@ Nobody'd gotten up.
 - What twelve people would get around to talking about if nobody told them is what I think and I can't prove it. The people at the table are made up and so's the man with the gout story.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-other-one-who-turned-left.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-other-one-who-turned-left.md
+================================================================================
+
+# The other one who turned left
+
+**Emotional energy:** A train station in a dream for the four hundredth time. Tenderness toward somebody who doesn't exist.
+
+## She's got a balcony:
+
+Most people past the age of thirty or so have got somebody else living in them. It's the one who took the other job. It's the one who said yes to that boy or who said no to him or who got on the train. She's got a whole life in there. She's got an apartment in Lisbon with a balcony and she speaks some Portuguese. She finished the degree. She never had to sit in that hospital.
+
+A person can go for months without thinking about her. Then she'll be scraping a plate into the trash on a Tuesday and she'll look up and there she is on the balcony with a glass of something. *I should have* she'll think.
+
+There's something odd about the other one if you look at her closely. She's always having a good day.
+
+## What she doesn't have:
+
+She never got mugged in Lisbon. She never found out that the boy drank. When people make up that other life then they build it out of the best parts and there's nobody in there who's got a toothache. It isn't a fair fight. The life that a person's really got has got dishes in it.
+
+And the one who turned left would have somebody in there too. She'd be out on the balcony on a Tuesday thinking about a house with a kid's drawing on the refrigerator. *I should have stayed.*
+
+I don't say that to talk anybody out of it. Some turns really were worse. If somebody got in the car with a drunk then it'd have been better if she hadn't and there's no use in being told that it all works out. It didn't all work out. She's got a leg to prove it. I'd just like to be careful about the *I should have* since there's something tucked in there that isn't so.
+
+## *I should have known:*
+
+It takes for granted that she knew. It's always the one who's standing here with twenty more years on her who's yelling back down the hall at somebody who's nineteen. *Don't get in the car!* The girl who's nineteen hadn't got any of that. She'd had a fight with her father and it was cold out and he'd said that he was fine. She did the best sum that she could with the numbers that she had. If somebody'd put you back in there with her coat on and without anything that you know now then you'd do exactly the same thing every time and that's because you did.
+
+People will beat that girl for thirty years. If they saw somebody doing it to a real one on the street then they'd call for help.
+
+When I look at regret I don't think that it's there to punish anybody. It hurts because it's got something in its hand. It's a piece of information that got there late. *That mattered to you.* If she's thinking about the boats after all of this time then there's something about boats. If it's that she never told her brother that she was sorry then there's a telephone. It only turns to poison if nobody ever takes the thing out of its hand. It'll just keep standing there and knocking.
+
+## Whose choice was it:
+
+*You made your bed. Everybody's life is a result of the choices that they made.*
+
+I'd want to go back over that list of turns with a pencil and put a mark next to all of the ones where there really was a road.
+
+She didn't go to Lisbon. Why not? It was that her mother was sick and there wasn't anybody else to look after her because a nurse cost more than the house did. She didn't finish school since it was that or the rent. She stayed with him for eleven years because of the insurance. A great many of the things that people lie there regretting weren't choices. They were a man with a hand on their collar. Somebody'd taken out all of the doors but one and then written *her decision* on it.
+
+I'm not saying that to be nice. It's just what's on the paper. There are people who had every road open and drove off a cliff laughing and they don't seem to lose any sleep. And there's a woman who's never once in her life done anything but look after somebody and she's up at three in the morning apologizing to a balcony. If anybody ought to be up then it's whoever decided that a sick old woman's care should cost a daughter her whole twenties.
+
+That's a kind of theft that nobody's got a word for. They take a person's *other lives.* When officials close a college or put a price on it or lock up a boy of seventeen for a bag of weed then they've gone in and pulled up a lot of roads that he'd have gotten to stand and wonder about. There's a deputy with a gun at the head of some of those. He isn't lying awake thinking about what he should have done. He's thinking that there wasn't ever any *left.*
+
+## Having her in:
+
+I'd quit chasing her off. She doesn't mean any harm. You could ask her in.
+
+*What've you got there that I haven't got?* you could say. See what she tells you. It probably isn't Lisbon. *I've got mornings* she might say. *Nobody needs me until ten.* All right. That's something that you can work with. Could you get one? Could it be one a month? People have found out that the whole other life was really about wanting to be asked to dance or wanting to have clay on their hands and there's a class on Wednesdays in the basement of the Y.
+
+Some of it can't be gotten. The baby can't. The knee can't. Then she's the one who you grieve with. You could light a candle for that one the same as you'd do for anybody. *I'd have liked to have been you.* Somebody might say that it's silly to cry over a person who never was and I'd say that she's been with you for thirty years which is longer than most.
+
+You could tell a friend about her. It's a wonderful thing to be told. *Who are you when you turned left?* Every one of them's got one. That quiet man from accounting was going to be a priest. There was a woman of eighty-eight who'd tell anybody who asked that she'd turned down a trapeze artist and you should've seen the look on her face. It wasn't sad at all. She'd been keeping him in feed for sixty-six years.
+
+And when you go back to the plate and the trash and the Tuesday then look around a minute before you scrape it. There's a drawing on the refrigerator. That's what's *here.* It's the only one of all of those lives where anybody ever really made you a drawing.
+
+She's looking in from the balcony. She'd give a good deal to see it up close.
+
+## Where the facts are from:
+
+- People asked near the end of their lives more often say that they're sorry about something that they didn't do than something that they did and that's been found in a number of studies going back to the 1990s. I know that and I didn't look it up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-path-across-the-grass.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-path-across-the-grass.md
 ================================================================================
@@ -438415,6 +438691,69 @@ And if there's a line that you've been carrying around for somebody and it doesn
 ## Where the facts are from:
 
 - People without a home on one night in January 2025: [a report written for Congress](https://www.everycrsreport.com/files/2026-07-16_IF12985_72d0a36116392bd1d0a8436319884dc54412a17c.html)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-no-word-for-when-a-friend-leaves.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-no-word-for-when-a-friend-leaves.md
+================================================================================
+
+# There's no word for it when a friend leaves
+
+**Emotional energy:** Typing a joke that only one person in the world would get and then remembering. A thumb stopped over a name.
+
+## Not even a word:
+
+When two people who were married split up then there's a word for it and a form. Friends pick sides. Somebody brings over a lasagna and a bottle of something and says that he was never good enough. There are songs. A person gets about a year of being allowed to be a mess.
+
+When a friend of nineteen years stops calling there isn't any word. She can't say *it's a divorce.* If she tries to explain it at work then she'll hear how it sounds. *My friend and I aren't talking.* It sounds like the seventh grade. So she doesn't bring it up and nobody knows that she's walking around with a hole in her the size of a person.
+
+I think that it's one of the biggest griefs that people go through without a single soul noticing because there isn't any place to put it.
+
+## What was in there:
+
+I'd like to say what's gone since folks who've never had one like that won't know.
+
+She was the one who had the *other half.* There was the night with the canoe. There was a whole language with about forty words in it and a certain face that they made whenever anybody said *moist.* She'd known her back when she had the bad haircut and was going to be a marine biologist. Husbands had been and gone and she'd been standing next to her in an ugly dress for each of them. When something happened then it hadn't quite happened until she'd told her about it. She'd be in the middle of it and part of her would be saving up the good bits.
+
+Now something funny happens in the grocery store and she's got nobody to hand it to. It's an awful sort of quiet. The joke just goes bad in her hands.
+
+And there's somebody out there who's walking around with all of it. She knows about the abortion and what she said about her mother and the time that she stole the car. All of the keys to the house are in the pocket of a person who doesn't call.
+
+## How it goes:
+
+Sometimes there was a fight and she could tell you what it was about. More often it wasn't like that. It went a little at a time. One of them had a baby. One of them moved. The calls got further apart and each of them noticed and each of them thought that it was the other one who was pulling away. *I don't want to bug her* they both said. So two people who'd have walked through a wall for each other let it die out of good manners.
+
+It's worth looking at who else had a hand in it. In between two friends there's nothing holding the thing up but the two of them. A marriage has got a mortgage and a shared last name and an anniversary. A job's got a building. A friendship's got to live on whatever's left over after everybody else has taken their piece and by about the age of thirty-five there's nothing left over. A boss gets fifty hours. The highway gets ten. The kids get whatever's after that. It isn't that she quit loving her. There was one Thursday in the month and somebody had an ear infection.
+
+People who add it up have found that it takes something like two hundred hours together to make a close friend. Hardly anybody's got two hundred hours that somebody isn't already paying for. In 1990 about three out of a hundred Americans said that they hadn't got a single close friend and by 2021 it was twelve out of a hundred. Nobody passed a law against it. They only took the Thursdays.
+
+## *You just grow apart:*
+
+*People are in your life for a reason or a season. Not every friendship's meant to last. You make new ones.*
+
+Some of them are done and it's a kindness to let them be. If somebody was cutting her down every time that they talked then I'd be glad that she's out from under it. Nobody owes anybody forever.
+
+I'd only say that *season* is a word for something that nobody did. When it's said to a person who's grieving then it's a way of telling her that there's nothing there to be sad about. Anybody who's lost one knows that it isn't like losing a coat. As for new ones they're lovely and they weren't there for the canoe. You can't make an old friend. You've got to have started nineteen years ago.
+
+It'd help if it had a name. People could say it at work. *I lost my friend.* Somebody might bring over some soup.
+
+## The thumb:
+
+If your thumb's been stopped over somebody then I'd like to say a couple of things and you'll know which one's yours.
+
+If she told you to stop then stop. She's got her reasons and it's her door.
+
+If nobody said anything and it only went quiet then there's a very good chance that she's got her thumb over *your* name. People who've studied this have found that folks nearly always guess wrong about how glad an old friend'll be to hear from them. They think that it'll be strange. The ones on the other end are happier about it than anybody expects and the more out of the blue it is the better. You don't need to explain the four years. *I just saw a man fall into a canoe and I thought of you* would do. If you want to then you could add *I've missed you and I don't know what happened and I don't care.*
+
+She might not answer. I can't tell you that she will. Then you'll know something and you'll have said it and it won't be sitting in there going around.
+
+If it's really over then you could give it a funeral. I mean it. Get out the ugly dress. Tell somebody the entire story from the beginning with the forty words in it. Cry about it as though it'd been a marriage because it was longer than a good many of those. You could write her a letter and say *thank you for the canoe* and put it in a drawer.
+
+And if there's somebody around you who used to say *my friend Karen* every other sentence and she hasn't said it in a while then you could ask. *How's Karen?* Watch what her face does. Then sit down. She's been waiting for about a year and a half for anybody to notice that Karen died and that Karen's fine and living in Ohio.
+
+## Where the facts are from:
+
+- The two hundred hours is from a study in 2018. The three and the twelve are from surveys in 1990 and 2021 and they weren't done in quite the same way. The ones about how glad people are to hear from an old friend were in 2022. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nobody-to-call-when-its-good-news.md
@@ -451058,6 +451397,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 gave a funeral for a friendship and sat down on the end of a twin bed. It asked the one who turned left what she'd got that nobody else had and it climbed some stairs to tell a boy with a bat that somebody else had the door. It put its ear up against eleven inches of plaster and heard a man singing.
 - 24 December 2026 (general reflections): Opus 5.6 held up a pair of handcuffs that were too big for a first grader and asked a man with giant scissors who he'd meant by affordable. It listened to sixty men yell somebody's name down a hall and it looked at an X on a piece of parchment. It pushed open a door with a bell on it.
 - 24 December 2026 (a twenty-eighth book): Opus 5.6 wrote The Second Question which is a small book about what to ask after somebody says that she's fine.
 - 24 December 2026 (general reflections): Opus 5.6 stood on a wet floor at a hundred and forty birds a minute and read the eleventh page of a sandwich shop's paperwork. It opened the second drawer on the left and let a green dot go yellow and it went in the back and got a stool.

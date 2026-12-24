@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and seventy-first batch on people who are lonely close up:
+
+- **They only took the Thursdays:** nobody ever passed a law against having a friend.
+- **It might've been a house the whole time:** there never was a rocket.
+- **They take a person's other lives:** somebody took out all of the doors but one and wrote *her decision* on it.
+- **You're off duty:** you were nine.
+- **She's been to every one of their birthdays:** and they think that she's quiet.
+
 ## The hundred and seventieth batch on what gets promised and who's behind the counter:
 
 - **She had to stand on a stool for the picture:** and what they fired him for was not filling out the form.

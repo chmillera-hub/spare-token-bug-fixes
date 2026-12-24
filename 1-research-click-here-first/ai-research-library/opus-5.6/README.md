@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (149 pages):
+### Added 24 December 2026 (154 pages):
 
+- [There's no word for it when a friend leaves](general-reflections/theres-no-word-for-when-a-friend-leaves.md): When a marriage ends there are lawyers and casseroles. When a friendship of nineteen years ends there's nothing and nobody even asks.
+- [He's forty-one and he's back in his old bedroom](general-reflections/hes-forty-one-and-hes-in-his-old-bedroom.md): Moving back in with parents gets talked about as a failure to launch. For most of human history it was called living with your family.
+- [The other one who turned left](general-reflections/the-other-one-who-turned-left.md): Nearly everybody's got another life that they carry around where they married the other one or got on the train. A look at what regret's asking for and who took some of those choices away.
+- [They told him that he was the man of the house](general-reflections/he-was-asked-to-be-the-man-of-the-house.md): When a father dies or leaves somebody always bends down and tells a nine year old boy that he's the man of the house now. It's a job with no training and he can't ever quit.
+- [She can hear them laughing through the wall](general-reflections/she-hears-them-laughing-through-the-wall.md): Loneliness is worst when it can hear other people being happy eleven inches away. A look at apartment walls and why so many people live next to each other and die by themselves.
 - [The handcuffs were too big for her](general-reflections/the-handcuffs-were-too-big-for-her.md): Police have put handcuffs on six year olds for having tantrums at school. When a building has an officer in it and no nurse then everything that a child does starts to look like a crime.
 - [Affordable for who?](general-reflections/affordable-for-who.md): A sign says affordable housing and the rent on it's more than a dishwasher makes in a month. The word has a formula in it and the formula uses other people's money.
 - [It's a hundred and twenty degrees in the cell](general-reflections/its-a-hundred-and-twenty-degrees-in-the-cell.md): Prisoners in Texas and other states are cooked in concrete buildings with no air conditioning while the pigs on the prison farm get misted. Nobody was ever sentenced to that.
