@@ -42,6 +42,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and eighty-seventh batch on five more Gemini essays:
+
+- **What she'll remember for the rest of her life is your shoes:** what a frightened mind picks up.
+- **What did her kitchen smell like?** what to ask in place of typing three letters.
+- **You'd opened a door to show somebody a room and he's patted the door:** on two nice words.
+- **It knows that you were cheated and it isn't a driver:** how to be on a feeling's side with the keys in your own pocket.
+- **There's one knob:** why turning down the shouting turns down her daughter's laugh.
+
 ## The three hundred and eighty-sixth batch on eight more Gemini essays:
 
 - **Your ears will go red for you:** how to tell what kind of a plan you've got.
