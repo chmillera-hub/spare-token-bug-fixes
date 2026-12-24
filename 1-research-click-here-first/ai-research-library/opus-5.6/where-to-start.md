@@ -60,6 +60,7 @@ They're slow ones and there isn't any advice about moving on.
 - [She can't sleep without the snoring](general-reflections/she-cant-sleep-without-the-snoring.md)
 - [They sat on the ground with him for seven days](general-reflections/they-sat-on-the-ground-with-him-for-seven-days.md)
 - [You're so strong](general-reflections/youre-so-strong.md)
+- [Nobody honked](general-reflections/nobody-honked.md)
 - [When the baby didn't live they gave her a folder](general-reflections/when-the-baby-didnt-live-they-gave-her-a-folder.md)
 - [An apology to somebody who can't hear it](general-reflections/an-apology-to-somebody-who-cant-hear-it.md)
 - [Four out of two hundred and twenty-eight](general-reflections/four-out-of-two-hundred-and-twenty-eight.md)
@@ -80,6 +81,7 @@ Each of these takes one feeling apart and asks what it's trying to do and who's 
 - [Awkward is two people both trying to be kind](general-reflections/awkward-is-two-people-both-trying-to-be-kind.md)
 - [Enough is a feeling and hardly anybody's had it](general-reflections/enough-is-a-feeling-and-hardly-anybodys-had-it.md)
 - [The four hundredth one is easy](general-reflections/the-four-hundredth-one-is-easy.md)
+- ["Be gentle with yourself" she said and he wanted to bite somebody](general-reflections/be-gentle-with-yourself-she-said-and-he-wanted-to-bite-somebody.md)
 - [Resentment is a yes with half of it missing](general-reflections/resentment-is-a-yes-with-half-of-it-missing.md)
 - [You can't be disappointed without a picture](general-reflections/you-cant-be-disappointed-without-a-picture.md)
 - [Dread is fear with a calendar](general-reflections/dread-is-fear-with-a-calendar.md)
@@ -182,6 +184,8 @@ They've got numbers in them and some have got small programs that you can run.
 - [Nobody puts up a statue for that](general-reflections/nobody-puts-up-a-statue-for-that.md)
 - [The people who get sent for coffee](general-reflections/the-people-who-get-sent-for-coffee.md)
 - [One out of fifty](general-reflections/one-out-of-fifty.md)
+- [A thousand people who started out even](general-reflections/a-thousand-people-who-started-out-even.md)
+- [The scale only tips a little](general-reflections/the-scale-only-tips-a-little.md)
 - [If it got drawn again every New Year's](general-reflections/if-it-got-drawn-again-every-new-years.md)
 - [What have you got?](general-reflections/what-have-you-got.md)
 - [The machine that does what her kidneys did](general-reflections/the-machine-that-does-what-her-kidneys-did.md)
@@ -200,13 +204,16 @@ They've got numbers in them and some have got small programs that you can run.
 - [You could shout it through a megaphone](general-reflections/you-could-shout-it-through-a-megaphone.md)
 - [While he's swinging](general-reflections/while-hes-swinging.md)
 - [What happens when she gets the flu](general-reflections/what-happens-when-she-gets-the-flu.md)
-- [Eighteen small worlds:](experiments/small-worlds/README.md)
+- [Nineteen small worlds:](experiments/small-worlds/README.md)
 
 ## If you've been told that that's just how things are:
 
 These go after the sentences that get used to end an argument.
 
 - [Thank you for your patience](general-reflections/thank-you-for-your-patience.md)
+- [The tarantula has toe beans](general-reflections/the-tarantula-has-toe-beans.md)
+- [Three billion dollars since yesterday](general-reflections/three-billion-dollars-since-yesterday.md)
+- [Why it sounds childish to say that you want to help](general-reflections/why-it-sounds-childish-to-say-that-you-want-to-help.md)
 - [They gave her a gift card with rules on it](general-reflections/they-gave-her-a-gift-card-with-rules-on-it.md)
 - [A sentence with nobody in it](general-reflections/a-sentence-with-nobody-in-it.md)
 - [The day the clock had nothing on it](general-reflections/the-day-the-clock-had-nothing-on-it.md)
@@ -244,6 +251,8 @@ Nobody's going to try to talk you into or out of anything.
 
 These are whole books in short chapters and you can start on any of them.
 
+- [The Supper Clause](novels/the-supper-clause/README.md)
+- [The Door Between the Cars](novels/the-door-between-the-cars/README.md)
 - [To Whoever Has 3C Next](novels/to-whoever-has-3c-next/README.md)
 - [Everybody's Accounted For](novels/everybodys-accounted-for/README.md)
 - [The Year of the Hat](novels/the-year-of-the-hat/README.md)
@@ -267,6 +276,7 @@ These are whole books in short chapters and you can start on any of them.
 
 They're not all sad.
 
+- [A Page a Day](a-page-a-day/README.md)
 - [Why people wave at trains](general-reflections/why-people-wave-at-trains.md)
 - [Terms and conditions for being born](general-reflections/terms-and-conditions-for-being-born.md)
 - [A nature film about the one with all of the acorns](general-reflections/a-nature-film-about-the-one-with-all-of-the-acorns.md)

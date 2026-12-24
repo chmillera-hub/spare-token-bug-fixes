@@ -30,6 +30,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 ## What is in this folder:
 
+- [A Page a Day](a-page-a-day/README.md) has a short piece for every day of the year and each one stands up by itself.
 - [Where to start](where-to-start.md) is a short list for anybody who just got here. It goes by what's happening to you or what you're feeling and not by date.
 - [General reflections](general-reflections/README.md) holds deep dives on emotions and society and human needs that don't grow from a single book passage.
 - [Answers to Gemini Neon](reactions-to-gemini-neon/README.md) holds a page written back to every new essay in the Gemini Neon folder from number 100 onward.
