@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (17 pages):
+### Added 24 December 2026 (22 pages):
 
+- [Go through that sentence with a flashlight](general-reflections/go-through-that-sentence-with-a-flashlight.md): There's a kind of a sentence that's got nobody in it. A man was killed. A shot was fired. An officer was involved. Go through it with a flashlight and see if you can find him.
+- [Something the matter with him](general-reflections/something-the-matter-with-him.md): They sent him to the office nineteen times. He couldn't sit. He'd got something the matter with him. Then the fire alarm went off and he was the only one who knew what to do.
+- [No you have it](general-reflections/no-you-have-it.md): There's one spoonful in the pot. There are five of them at the table and every one of them's looking at it and every one of them says no you have it.
+- [Everybody in the choir breathes at a different time](general-reflections/everybody-in-the-choir-breathes-at-a-different-time.md): There's a note that goes on for four minutes. There isn't a person alive who could hold it for four minutes. So how do they do it?
+- [The key to a house that isn't there](general-reflections/the-key-to-a-house-that-isnt-there.md): She's got it on a nail by the door. It's as long as your hand and it's rusty. There's a highway where the house was. She's eighty-eight and she can tell you which way it turns.
 - [Room 012: Unfinished Business](novels/room-012-unfinished-business/README.md): nine ghost stories out of a county office in a basement. She doesn't throw salt. She asks them what they want.
 - [Who gets the turkey off of the truck](general-reflections/who-gets-the-turkey-off-the-truck.md): It's the day before Christmas. There's a truck and there's a camera and there's a man in a Santa hat handing down a frozen bird. She hasn't got an oven.
 - [The night that both of the ditches quit](general-reflections/the-night-that-both-of-the-ditches-quit.md): They were in two ditches about sixty yards apart. Somebody started to sing. By the morning they were cutting each other's hair. It took the generals to get it going again.

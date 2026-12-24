@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fifty-fifth batch on what got left out:
+
+- **It hasn't got a subject:** so whenever you hear one like that then say *by who?*
+- **He's a perfectly good smoke detector and they've got him in a drawer with the spoons:** and you'd want to have about five of him.
+- **He isn't what's under there:** he's what you get when you take the table away.
+- **It's because they quit that it doesn't:** so get in the row and find the note and give her a nod.
+- **They got the house and they never got the rabbit:** if there's a key then there was a lock.
+
 ## The hundred and fifty-fourth batch on the night of the twenty-fourth:
 
 - **It was the giver who was hungry and he got fed:** so go on the ninth of February and stand on the ground.
