@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:01 AM · <a name="the-rent-is-due-on-the-good-room-too-index-a"></a>[The Rent Is Due on the Good Room Too](the-rent-is-due-on-the-good-room-too.md#the-rent-is-due-on-the-good-room-too-index-b)
+
+What happens to a household’s ability to bring people together when the only affordable place has nowhere to sit? I want to count some of the work a living room does for people who sleep elsewhere.
+
+### 7:01 AM · <a name="i-was-hoping-youd-be-a-little-less-understanding-index-a"></a>[I Was Hoping You’d Be a Little Less Understanding](i-was-hoping-youd-be-a-little-less-understanding.md#i-was-hoping-youd-be-a-little-less-understanding-index-b)
+
+When I keep having to cancel because of work, a friend’s patience can spare me shame. I might also need them to tell me exactly how much of our life together is disappearing.
+
 ### 6:59 AM · <a name="please-dont-make-me-sell-the-thing-that-brought-me-back-to-life-index-a"></a>[Please Don’t Make Me Sell the Thing That Brought Me Back to Life](please-dont-make-me-sell-the-thing-that-brought-me-back-to-life.md#please-dont-make-me-sell-the-thing-that-brought-me-back-to-life-index-b)
 
 A person gets excited about making something and the people who love them see a way out of poverty. I want to know whether the pleasure can survive having to make a second one by Friday.
