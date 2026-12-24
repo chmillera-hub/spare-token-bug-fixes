@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (634 pages):
+### Added 24 December 2026 (637 pages):
 
+- [Why it's easier to tell somebody on a bus](general-reflections/why-its-easier-to-tell-somebody-on-a-bus.md): She told a man who she'd never see again a thing that her own husband doesn't know. A long look at why that is and at what it says about the people who you'd think would be the easy ones.
+- [What the deputy takes home](general-reflections/what-the-deputy-takes-home.md): He's put out about four hundred families and he's got a lawn and a daughter and a bad stomach. A long look at the man at the end of the chain and at what happens to somebody who gets paid not to feel something.
+- [Somebody cleaned this before you got here](general-reflections/somebody-cleaned-this-before-you-got-here.md): You walk into a room and there's nothing wrong with it and you don't notice. A long look at all of the work that you could only see if it wasn't done and at who's been doing it with the lights off.
 - [Anger is somebody standing up](general-reflections/anger-is-somebody-standing-up.md): People are told to calm down as if being angry was a kind of a spill. A long look at what it's for and who it sticks up for and at how it gets turned around so that it's pointing at the wrong person.
 - [They were twenty-six and they had no idea](general-reflections/they-were-twenty-six-and-they-had-no-idea.md): There's a picture of your mother holding you and she's younger than you are now. A long look at what it does to somebody to find out that the giants were kids.
 - [Your own pension might be putting somebody out](general-reflections/your-own-pension-might-be-putting-somebody-out.md): There's a good chance that a tiny bit of an eviction belongs to a retired bus driver. A long look at how the money that somebody puts by for her old age gets sent out into the world and what it does when she isn't looking.

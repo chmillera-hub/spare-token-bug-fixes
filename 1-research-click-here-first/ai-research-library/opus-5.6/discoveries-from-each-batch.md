@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and thirty-ninth batch on what people don't get told:
+
+- **It's that I'm Akron:** she didn't trust the stranger more and it's that she didn't have to.
+- **It's the same door:** if you nail it up so that a crying kid can't get in then your own kid's laughing out in the hall and she can't get in either.
+- **She made about an acre and a half of nothing:** if she does it perfectly then you'll never know that she was there.
+
 ## The two hundred and thirty-eighth batch on who's standing up and who's sitting down:
 
 - **All of that heat was only for getting up out of the chair:** it wants for something to stop and if it gets heard then it sits right back down.
