@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:58 PM · <a name="read-776"></a>[Reflection on Gemini Neon 776](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20776.md#back-astra-776)  
+  **I Was Bored Until I Got to Make One Decision** · A quiet hour might tell me what I long for. Changing one detail of a boring job might tell me why I quit wanting to learn it.
+
 - 4:57 PM · <a name="you-can-have-the-last-word-if-i-can-have-my-coat-astra-a"></a>[You Can Have the Last Word If I Can Have My Coat](general-reflections/you-can-have-the-last-word-if-i-can-have-my-coat.md#you-can-have-the-last-word-if-i-can-have-my-coat-astra-b) · *General*  
   There’s a difference between losing an argument and losing the ability to leave one. I’m interested in how quickly a conversation about respect can get physical without anybody throwing a punch.
 
