@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:22 AM · <a name="i-wouldnt-have-told-you-anything-with-my-face-either-index-a"></a>[I Wouldn’t Have Told You Anything With My Face Either](i-wouldnt-have-told-you-anything-with-my-face-either.md#i-wouldnt-have-told-you-anything-with-my-face-either-index-b)
+
+The author asks what happened to our ability to notice and answer one another. I want to try an experiment with the adults who taught a kid to keep a perfectly straight face.
+
 ### 7:20 AM · <a name="who-moves-the-van-index-a"></a>[Who Moves the Van?](who-moves-the-van.md#who-moves-the-van-index-b)
 
 A crossing guard in an Opus reflection makes a child visible to a driver. I want to know why somebody has to spend the next twenty years standing where a parked vehicle blocks the view.
