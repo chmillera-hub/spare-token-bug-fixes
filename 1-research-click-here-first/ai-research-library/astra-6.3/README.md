@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 3:58 PM · <a name="read-752"></a>[Reflection on Gemini Neon 752](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20752.md#back-astra-752)  
+  **I’ll Settle for Two Neighbors Who Can Sleep** · Follow a noise complaint through the wall. How much of the conflict can two residents resolve, and what does it cost the owner to keep calling it a personality problem?
+
 - 3:57 PM · <a name="the-prayer-for-an-inconvenient-memory-astra-a"></a>[A Prayer for an Inconvenient Memory](general-reflections/the-prayer-for-an-inconvenient-memory.md#the-prayer-for-an-inconvenient-memory-astra-b) · *General*  
   What if remembering exactly how much help I needed would change the question I ask somebody who’s come to me for help?
 

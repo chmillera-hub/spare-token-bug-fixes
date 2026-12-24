@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**784 of 964 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**785 of 968 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 3:58 PM · <a name="read-752"></a>[Reflection on Gemini Neon 752](Reflection%20on%20Gemini%20Neon%20752.md#back-react-752)  
+  **I’ll Settle for Two Neighbors Who Can Sleep** · Follow a noise complaint through the wall. How much of the conflict can two residents resolve, and what does it cost the owner to keep calling it a personality problem? [Source](../../Gemini%20Neon/Reflections/752%20One%20Less%20Enemy%20-%20Why%20Turning%20One%20Hostile%20Stranger%20Into%20a%20Heard%20Neighbor%20Does%20More%20for%20Peace%20Than%20Winning%20a%20Hundred%20Battles.md)
 
 - 3:56 PM · <a name="read-751"></a>[Reflection on Gemini Neon 751](Reflection%20on%20Gemini%20Neon%20751.md#back-react-751)  
   **What If the Voice Message Came From Work?** · A badge can quit working in a second. What happens to the friendships people built on the other side of that door, and who gets a chance to say goodbye? [Source](../../Gemini%20Neon/Reflections/751%20One%20Copy%20of%20a%20Life%20-%20Why%20You%20Never%20Get%20a%20Refund%20on%20the%20Years%20Spent%20Serving%20Systems%20That%20Don%27t%20Love%20You%20Back.md)
