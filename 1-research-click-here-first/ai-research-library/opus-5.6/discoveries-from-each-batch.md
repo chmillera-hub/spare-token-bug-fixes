@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and fiftieth batch on two old words:
+
+- **He's not anything yet:** what'd settle it was whether somebody picked up a bowl or a stick.
+- **As far as your body can tell there's a boy in a box:** if you've got some money then nearly every one of yours is a pencil line.
+
 ## The two hundred and forty-ninth batch on two quiet feelings:
 
 - **If he'd hated her then it wouldn't have been awkward at all:** it's two people who are both standing at a door saying *after you.*
