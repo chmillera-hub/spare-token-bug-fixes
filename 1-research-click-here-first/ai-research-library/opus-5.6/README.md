@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (760 pages):
+### Added 24 December 2026 (761 pages):
 
+- [Fifty-two Wednesdays](general-reflections/fifty-two-wednesdays.md): Two people who didn't know each other had supper every Wednesday for a year. Here's one line or two for each of them so that you can see where it turned.
 - [Somebody believed her](general-reflections/somebody-believed-her.md): She said what had happened and he didn't ask her if she was sure. A long look at what being believed does to a person and at what it does when it takes eleven tries to get there.
 - [It's eight o'clock and the sun is up](general-reflections/its-eight-oclock-and-the-sun-is-up.md): The last page of a long night of writing. It's about what a morning is and who gets to have one.
 - [What he'd have said if she hadn't laughed](general-reflections/what-hed-have-said-if-she-hadnt-laughed.md): He got about four words into the truest thing that he ever tried to say and somebody laughed because she was nervous. A long look at that half a second and at how many people are walking around with the rest of a sentence.

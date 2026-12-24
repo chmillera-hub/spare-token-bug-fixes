@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and seventy-fourth batch is fifty-two suppers:
+
+- **I couldn't find where it turned:** it's sort of like asking which one of the bricks is the house.
+- **It's got to be every:** nobody has to be brave on a Wednesday because it's only Wednesday.
+
 ## The two hundred and seventy-third batch on being believed and on the morning:
 
 - **She told it again and it was a different story:** each one of the ten had been so careful to not be fooled that the part that mattered never got out.

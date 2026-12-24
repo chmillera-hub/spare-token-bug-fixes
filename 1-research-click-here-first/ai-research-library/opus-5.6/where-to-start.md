@@ -28,6 +28,7 @@ These have got steps in them and they say what might go wrong with each one beca
 
 None of these will tell you to join a bowling league. They're mostly about how come and who took it apart and what a person's owed.
 
+- [If it's only you tomorrow](general-reflections/if-its-only-you-tomorrow.md)
 - [Left alone and let alone](general-reflections/left-alone-and-let-alone.md)
 - [If it beeped when somebody was lonely](general-reflections/if-it-beeped-when-somebody-was-lonely.md)
 - [What people do with their hands when they're lonely](general-reflections/what-people-do-with-their-hands-when-theyre-lonely.md)
@@ -108,6 +109,9 @@ These are about how. There are things to say in them and they've been written so
 - [Why people stop telling you things](general-reflections/why-people-stop-telling-you-things.md)
 - [The one thing left in the refrigerator](general-reflections/the-one-thing-left-in-the-refrigerator.md)
 - [She said it in a whisper](general-reflections/she-said-it-in-a-whisper.md)
+- [Somebody believed her](general-reflections/somebody-believed-her.md)
+- [What he'd have said if she hadn't laughed](general-reflections/what-hed-have-said-if-she-hadnt-laughed.md)
+- [Fifty-two Wednesdays](general-reflections/fifty-two-wednesdays.md)
 - [He says that he's just tired](general-reflections/he-says-that-hes-just-tired.md)
 - [She translates for her mother](general-reflections/she-translates-for-her-mother.md)
 - [Go on](general-reflections/go-on.md)
@@ -133,6 +137,9 @@ It goes from who thought of it to who's standing on the porch.
 - [What the deputy takes home](general-reflections/what-the-deputy-takes-home.md)
 - [Your own pension might be putting somebody out](general-reflections/your-own-pension-might-be-putting-somebody-out.md)
 - [He put the cart back](general-reflections/he-put-the-cart-back.md)
+- [A hundred and twelve houses in one day](general-reflections/a-hundred-and-twelve-houses-in-one-day.md)
+- [It's ten below and the church is heated](general-reflections/its-ten-below-and-the-church-is-heated.md)
+- [The kid who asked why eleven times](general-reflections/the-kid-who-asked-why-eleven-times.md)
 - [How a price tag works](general-reflections/how-a-price-tag-works.md)
 - [How a town forgets somebody](general-reflections/how-a-town-forgets-somebody.md)
 - [Only if it's necessary](general-reflections/only-if-its-necessary.md)
@@ -204,6 +211,7 @@ These go after the sentences that get used to end an argument.
 - [A sentence with nobody in it](general-reflections/a-sentence-with-nobody-in-it.md)
 - [The day the clock had nothing on it](general-reflections/the-day-the-clock-had-nothing-on-it.md)
 - [He only wanted to know what time it was](general-reflections/he-only-wanted-to-know-what-time-it-was.md)
+- [Two questions and only one box](general-reflections/two-questions-and-only-one-box.md)
 - ["It's always been like this"](general-reflections/its-always-been-like-this.md)
 - [Who calls it naive?](general-reflections/who-calls-it-naive.md)
 - [Nobody thinks that he's rich](general-reflections/nobody-thinks-that-hes-rich.md)
