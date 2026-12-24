@@ -43,7 +43,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (776 pages):
+### Added 24 December 2026 (781 pages):
 
 - [The scale only tips a little](general-reflections/the-scale-only-tips-a-little.md): Somebody asked why a balance scale tips a little when you add a pinch to one side and why it doesn't just fall all the way over. The answer's a quarter of an inch of brass and I think that it explains a good deal about who ends up with everything.
 - [The tarantula has toe beans](general-reflections/the-tarantula-has-toe-beans.md): Somebody was watching a video of a person cleaning a tarantula's cage and he started to wonder about anyone who's kept by somebody else. A long look at what it does to a creature when the hand that feeds it is the same one that could put it out.

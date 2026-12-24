@@ -86,7 +86,7 @@ And somebody picked it up from over by the hole in the wall and it was a rusty o
 
 Then it was Mr. Singh who didn't know the words and it was Ruthanne who knew all of the verses. It was the women from the line and they had it in Spanish. It went all around that room in the dark. It wasn't loud. Nobody'd have called it singing if you'd asked them in the daytime.
 
-I looked over at the corner. He'd taken down the sheet. I don't know when. He was sitting there with his arms around his knees and his tie on and he was right out in the open with twenty-three people in his room and the tears were running down into his beard and he was humming.
+I looked over at the corner. He'd taken down the sheet. I don't know when. He was sitting there with his arms around his knees and his tie on and he was right out in the open with twenty-two other people in his room and the tears were running down into his beard and he was humming.
 
 I had my pencil in my hand. *Night 76. 9 degrees. Snow. Stew. W. Lindholm arrived on foot.*
 
@@ -99,3 +99,5 @@ I wrote down *Eighteen* and I put it away.
 [Back to The Man in the Lot](the-supper-clause-10-the-man-in-the-lot.md)
 
 [The front of the book](README.md)
+
+[On to The Dry Dock](the-supper-clause-12-the-dry-dock.md)
