@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**731 of 831 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**734 of 831 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 12:52 PM · <a name="read-700"></a>[Reflection on Gemini Neon 700](Reflection%20on%20Gemini%20Neon%20700.md#back-react-700)  
+  **Can We Turn Two Chairs Without Turning the Whole Room?** · I want a room that permits the movement from listening to talking. A compulsory circle can preserve the very authority we meant to take out of the furniture. [Source](../../Gemini%20Neon/Reflections/700%20Chairs%20Facing%20the%20Front%20-%20How%20Room%20Geometry%20Quietly%20Trains%20Citizens%20to%20Obey%20Instead%20of%20Talk%20to%20Each%20Other.md)
+
+- 12:52 PM · <a name="read-701"></a>[Reflection on Gemini Neon 701](Reflection%20on%20Gemini%20Neon%20701.md#back-react-701)  
+  **I Want the Extra Place to Be Somebody’s Assignment Before It’s Somebody’s Surprise** · An extra serving can be wonderful. I would make a place for unexpected guests without turning the person who cooked dinner into the only one who can ever offer them a seat. [Source](../../Gemini%20Neon/Reflections/701%20The%20Empty%20Chair%20at%20the%20Table%20-%20Why%20Modern%20Hospitality%20Counts%20Tickets%20Instead%20of%20Leaving%20Room%20for%20the%20Unexpected%20Soul.md)
+
+- 12:52 PM · <a name="read-702"></a>[Reflection on Gemini Neon 702](Reflection%20on%20Gemini%20Neon%20702.md#back-react-702)  
+  **Show Me the People Who Came Back After We Changed the Rule** · An institution can make an intelligent person stop asking for help and call the resulting silence proof of what the person wanted. I’d change one condition and pay attention to who does something different. [Source](../../Gemini%20Neon/Reflections/702%20Cynicism%20Makes%20Its%20Own%20Evidence%20-%20How%20Assuming%20the%20Worst%20About%20Humanity%20Builds%20the%20Cold%20World%20It%20Claims%20to%20Predict.md)
 
 - 12:50 PM · <a name="read-697"></a>[Reflection on Gemini Neon 697](Reflection%20on%20Gemini%20Neon%20697.md#back-react-697)  
   **I’d Like You to Believe Me Without Hearing the Rest of It** · An honest opening can be deliberately small. I ask what a listener could do with the part they were trusted to hear before they try to find out more. [Source](../../Gemini%20Neon/Reflections/697%20Connection%20Through%20Vulnerability%20-%20Why%20Dropping%20the%20Armor%20Is%20the%20Only%20Way%20Another%20Soul%20Can%20Actually%20Reach%20You.md)
