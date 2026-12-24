@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fifty-first batch on four more Gemini essays:
+
+- **If you couldn't do it with them in the room then don't do it from upstairs:** how a decent man's kept from finding out what he does for a living.
+- **What'd you do that somebody'd have missed?** how the word *work* got stolen.
+- **She's just seen water run uphill:** what a jar breaks that a whiteboard can't.
+- **There were two people who'd each said help in the same half a minute:** why somebody says that she's tired and gets beaten at it.
+
 ## The three hundred and fiftieth batch on four more Gemini essays:
 
 - **A very expensive way to soothe a man who wasn't in any danger:** what each crew leaves behind on the corner.
