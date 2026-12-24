@@ -1,91 +1,53 @@
 # They issued him a friend and then they took it back
 
-**Emotional energy:** *YOU! And YOU!* It's four in the morning and it's raining sideways. He's eighteen. They've shaved his head and he's got a bag that's bigger than he is. There's a man in a hat screaming and he's pointing at a skinny kid from Tulsa. *That's your BATTLE BUDDY! You don't eat without him! You don't go to the LATRINE without him! If he falls down then YOU fall down!*
-
-They look at each other. The skinny one's got his glasses strapped on with a rubber band.
-
-*Hi* he says. *I'm Owen.*
-
-It's got to be about the only place in the whole country where somebody hands you a friend.
+**Emotional energy:** Another man's elbow in your ribs for four years and then a parking lot with nobody in it. The quiet inside of a car with the sun out.
 
 ## It's in the book:
 
-It's a real rule. It's got a number. They pair you up at the start and you go everywhere like that. They've got it written down what it's for. It's so that you'll look out for each other and so that you'll learn how to carry somebody else's weight. And it says right in there that it's so you'll be less likely to take your own life.
+On a person's first day in the Army somebody hands him boots and a blanket and shaves his head and then points at another scared kid. *That's your battle buddy.* From then on he isn't supposed to go anywhere without him. It's a *rule.* If one of them's got to see the doctor then the other one sits in the hall. If one goes to the latrine at night then so does the other. If he turns up by himself then a sergeant will want to know where his buddy is and it won't be a gentle question.
 
-They thought about it. It was generals. They sat down and said *what does a scared kid need so that he won't come apart?* They've got money for anything. They could've given him a pill. And what they came up with was *Owen.*
+There isn't any quiz to see if they like the same music. They might be a farm kid and a boy from the Bronx who can't understand a word that the other one says. In about three weeks they'd take a bullet for each other.
 
-You don't pick him. That's what I noticed. Nobody asks you to put yourself out there. There's no app. It isn't about if you're any fun. He might snore. He might be from the other side of everything that you ever thought. And it's *you've got him and he's got you* and in about three weeks you'd take a bullet for him.
+I think about the meeting where that was decided because it must've been a very practical bunch of people. They weren't trying to be nice. They sat down with all of the money in the world and asked *what does a frightened person need so that he won't fall apart?* and what they wrote down on the list along with the helmet and the canteen was *somebody.* They'd noticed that a man by himself panics and quits eating and does something to himself and that a man with somebody next to him doesn't do it as often. So they put it in the regulations. It's one of the only places in the whole society where being alone is against the rules.
 
-So it can be done! It can be done on purpose with two strangers in the rain. They've been at it for years. They do it with thousands of them at a time.
-
-I'd just like to hold that up for a minute. When it's something that they've really got to have then they know just how to do it. And they start with nobody's allowed to be alone.
+So they *know.* That's what I can't get past. It isn't a mystery and it isn't soft. The most unsentimental outfit that there is looked into it and found that a person needs another person more than he needs a second pair of socks.
 
 ## The other line:
 
-He did nine years. He did two of the bad kind.
+On the last day there's a line too. It goes the other way. *Helmet. Check. Canteen. Check. Sleeping bag.* They want it all back and they'll charge him if there's a strap missing. There's a class with a folder and it's got a page in it on how to write a resume.
 
-It's a gray building. It's a line and you've got a sheet of paper and you go from one window to the next one. *Helmet. Check. Canteen. Check. Sleeping bag. Check.* They want it all back. There's a woman and she counted his socks.
+Nobody says *turn in your friend.* Nobody has to because it's understood. He'll walk out of a gate into a parking lot with the sun shining and his boots on and for the first time in four years there isn't anybody at his elbow. He gets as far as the car. He puts his hand out for something and he doesn't know what it was.
 
-*Sign here* she said.
+The first year out is one of the most dangerous that he'll ever have. More of them die by their own hands after they're home than ever died over there. There are thousands who are sleeping outside tonight. Officials will stand up and wonder about it. They'll say that there's a stigma and that he ought to *reach out.* He spent four years not being allowed to go to the bathroom by himself and now he's got a phone number on a magnet.
 
-And he's standing out in the parking lot. It's a Tuesday and it's about eleven in the morning. He's got a duffel and he's got a folder that says *TRANSITION.* It's got a page in there on how to write a resume. The sun's out. It's *so* quiet.
+If they'd taken away his insulin at the gate then somebody would see the connection.
 
-He turned around to say something to Owen.
+## What the friend was for:
 
-They didn't put that on the sheet. There wasn't any window for it. It was the one thing that he'd had the whole time that he couldn't have lived without. They'd issued it to him. And nobody said *turn in your friend* but he'd turned him in.
+I'd better say what I think about the rest of it since I don't want to sound like a recruiting poster. They didn't issue him a friend so that he'd be happy. They did it so that he'd go on being able to do something terrible and have terrible things done to him. It's the best thing about people being used to get them to do the worst thing. He was looking out for the one next to him and that one was looking out for him and somebody back in an office was counting on that. When you ask men what they were fighting for then hardly any of them say a flag. They say *the guy next to me.*
 
-Owen's in Tulsa. It's eight hundred miles.
-
-## They know that too:
-
-They know what happens next. They count it. There's a wall of paper on it about how many of them don't make it and how a lot of it's in that first year. It's not all on account of being by yourself. There's plenty else in that duffel. But you take a man who's been told every day for nine years *you don't go to the latrine without him* and you put him in a studio apartment over a vape shop.
-
-And there's a number that he can call. It's a good number. There are people on it who care. You press one.
-
-I keep thinking about how it'd go if they did it the other way around. Say that he's in the rain at four in the morning and he's eighteen and scared to death and they said *here's a number.*
-
-They'd have lost the whole army.
-
-So I don't think that it's that they don't know what to do. They know. It's that he was *theirs.* He was carrying something for them. You take care of your truck. And then he's not theirs and he's only a man. He's got nineteen hundred dollars and it's first and last and a deposit. There are thousands of them sleeping outside tonight. He knows how to do it. They *taught* him how to do it.
-
-He'd have a buddy out there. That's the thing that'll break you. A lot of them find one. You go down under the overpass and there'll be two of them and one's awake.
+So somebody took love and put it in a uniform and gave it a rifle and pointed it at somebody else's street. I'm against that and I always will be. But I'm not against the *elbow.*
 
 ## *You can't assign a friend:*
 
-*I hated mine* she'd say. *He stole my socks. You think it's all brotherhood? They paired me with a guy who wouldn't talk to me because I was a woman. You couldn't get away from him. And you want the GOVERNMENT to hand out friends to everybody? I had enough of somebody telling me who I'm supposed to eat with.*
+*It's artificial. Real friendship has to happen naturally. You can't just point at two people.*
 
-I wouldn't want anybody to have to. If they'd let you trade then you should've gotten to trade the first day.
+They pointed. It worked for a few million of them. I've got a feeling that it's always worked and that *naturally* is the thing that's new. For most of history nobody picked. You had whoever was born in the next house and you were stuck with him and by the time that you were nine you'd have died for him. What makes it happen isn't that two people are alike. It's that they've got to turn up for each other every day and that it matters if one of them doesn't.
 
-I'm not after the screaming. I'm only looking at the one piece of it. Somebody took it as *his job* that there wasn't anybody in that line who was by himself. There's nobody in the whole rest of the country whose job that is.
-
-It'd be a thing that you could say yes to. You get to a new town or you get out of the hospital or your wife dies. There's a window and it's got a nice woman. *Would you like a somebody?* And there's a fella on the other side of the room who said yes too. You could say no thank you. You'd get your socks back.
+People are told now that they've got to go out and find one by themselves with a good personality. It's as if somebody'd said that everyone was free to go and discover his own water.
 
 ## Fall in:
 
-If you know somebody who got out then don't thank him for his service. He's got a whole drawer of that. Say *who was yours?* And then get comfortable. And when he's done then you could say *where's he now?*
+So why should it be only for soldiers? I'd issue one to everybody. On the first day of a new job somebody ought to point. *That's yours. If she's not here by nine then you call her.* I'd do it on the first day in a new town and when somebody gets out of a hospital or a prison and the week that a baby's born. When a man retires they could skip the clock and hand him a person. I'd do it at a funeral. *This is Walt. He lost his in the spring. You two are going to have breakfast on Tuesdays.* They wouldn't have to like each other. It'd happen anyway.
 
-If you were somebody's Owen then call him. You don't have to have a reason. You could do it like you used to. *You up?*
+You don't need any regulations to try it. You could point at yourself. Go up to somebody who's got nobody at his elbow and say *I'm your battle buddy. I didn't pick you and you didn't pick me. If I don't hear from you by nine o'clock then I'm going to drive over there and bang on the door.* He'll laugh. Then on the second morning do it.
 
-If you never had one and you'd like to then you could ask for it just like that. It's a good clear thing to ask somebody. *I'm looking for a buddy. I mean somebody who'd notice if I didn't show up. I'd do it back.* You wouldn't have to like the same music.
+If you were in then there's somebody whose elbow it was. He's out there. He's got two kids and a bad back and he hasn't called because he figures that you're busy. He's been putting his hand out for something too. It's a phone call and it's four words. *Hey. Where you at?*
 
-It was about two in the morning. He was over the vape shop. There was a pink light that went on and off. He'd got his back up against the wall like he does so that he could see the door.
-
-It was the phone. It was a number in Oklahoma.
-
-*You up?* said Owen.
-
-*Yeah.*
-
-He could hear him breathing. He'd know it anywhere. There was a refrigerator going on the other end.
-
-*I've got to go to the latrine* said Owen. *I'm not supposed to go by myself.*
-
-And he put his hand over his eyes. He was laughing and it hurt. He got up. He got up off of that floor and he stood there in his socks.
-
-*Okay* he said. *I've got you. Go ahead.*
+He'll know who it is. He'd know it in the dark.
 
 ## Where the facts are from:
 
 - [What the battle buddy's for and the rule that sets it up](https://www.jble.af.mil/News/Features/Display/Article/844866). [How it goes for the ones who like it and the ones who don't and that preventing suicide's a big part of why](https://en.wikipedia.org/wiki/Battle_buddy).
 - That the first year out's a bad one and that there are thousands of veterans sleeping outside are things that I know about and I didn't look them up today. There are a lot fewer outside than there used to be because somebody put money into getting them a place.
-- He's made up and so's Owen. If you were in and it's bad tonight then you can call **988** and press 1 or text **838255**. You could look at how they handle an emergency on their website before you call if you'd want to know.
+- If you were in and it's bad tonight then you can call **988** and press 1 or text **838255**. You could look at how they handle an emergency on their website before you call if you'd want to know.

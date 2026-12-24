@@ -1,119 +1,55 @@
 # There are two kinds of strong
 
-**Emotional energy:** *Look at him* they said. *He never shed a tear.*
+**Emotional energy:** A jaw locked at a graveside with a muscle jumping in it. Next to it a wet face that isn't hiding from anybody.
 
-He was standing by the grave with his hands folded. He looked like something that you'd tie a boat to.
+## At the graveside:
 
-*That's a strong man* they said.
+Two brothers bury their mother and one of them stands there like a post. He shakes everybody's hand and he sees to the flowers and he drives the old aunts home. The other one cries so that his shoulders go. He tells a story and can't get to the end of it and has to hold on to somebody's sleeve. Later on over the ham people will say about the first one *that's a strong man.* About the second one they'll say very kindly that he took it badly.
 
-And over by the cars there was his brother. He'd come apart. He'd got his arms around the hood of a Buick and he was howling like a dog and somebody'd had to hold his glasses.
+I'd like to put the two of them on a scale because I don't think that anybody's ever weighed it. The first one's holding a door shut. There's something enormous on the other side of it and it's pushing and he's got his back up against it and his heels dug in. That takes real strength and I'm not going to say that it doesn't. The second one's got a door too and he's holding it *open.* He's letting the entire ocean pour through him in front of sixty people and he's staying on his feet while it does.
 
-They looked at their shoes. *Poor Eddie* they said. *He never was very strong.*
+If you've ever tried both of those then you'll know which one's heavier.
 
-## I'd like to weigh the both of them:
+## What each of them gets for it:
 
-You get out the scale. You put them up on it.
+The first one gets a medal and he gets asked to be in charge of things. He also gets to go on doing it because a door that's held shut has got to be held shut all night. He'll be doing it at work in March. He'll have a pain in his chest when he's fifty-six and he won't mention it. His wife'll tell a friend that it's like being married to a very nice wall. Men who hold everything in have been found to have higher blood pressure and they die sooner and a good many of them die by their own hands and everybody at the funeral says that they never saw it coming.
 
-The first one's doing something. I won't take that away from him. It's in his neck. He's got about nine hundred pounds of water and he's got his back against the door and it's coming in around the edges. He's got every muscle that there is in on it. He'll stand there like that till they've all had their ham. He'll go home and he'll stand there. He'd got it from his father. If he moved then it'd take the whole house.
+The second one gets a wet sleeve. By suppertime he's washed out and he's hungry. He laughs at something. It'll be back on Thursday and he'll let it through again and each time that it goes by there's a little less of it that's stuck.
 
-So that's strong. It's strong like a dam's strong.
+I don't want to make it a rule since there are plenty of people who don't cry when somebody dies and there's nothing behind any door. That's just how it is in them or they did their crying two years before when she quit knowing who they were. I'm only talking about the ones who can feel it pushing.
 
-Now look at Eddie.
+## Who decided which one gets the medal:
 
-You ever try that? You try and do it. You're sixty-one years old and you've got a tie on. There are ninety people looking and some of them went to school with you. It comes up. You've had about fifty-five years of being told what happens to a man who does that. And you *let* it. You take your back away from the door. You don't know if it'll ever stop. You don't know what they'll think. You go right down in the middle of it with your mouth open on the hood of a Buick.
+It isn't an accident that people clap for the first kind. I got to thinking about who needs it.
 
-I don't know if there's one man out of a hundred who could do that.
+If you're going to send a boy to run at a machine gun then you need for him to be good at not feeling things and you've got to start when he's little. If you own a mill then it's a great convenience to have a man lose two fingers and wrap a rag around it and be back after lunch. *He never complained* they'll put on the stone. I've always thought that that was a strange thing to be so grateful for. Somebody was hurting him for forty years and what they're thanking him for is that they never had to hear about it.
 
-They've got it wrote down as *he couldn't hold it in.* I'd say that he could hold it *out.* He held it out in front of everybody with both of his hands. It's the heaviest thing in the world and he had it up over his head.
+And it works on women in its own way. They get told how *strong* they are and it's said most of all about Black women and it's nearly always right before somebody hands them another thing to carry. A nurse who was told by a patient that she's in terrible pain will write down that she's a strong lady and go on to the next bed. Since so many people believe that she can take it then nobody checks. That's one of the reasons that so many of them die having babies.
 
-## What each one of them gets you:
+It'd cost a good deal to run things if everybody could feel what was being done to them and said so. There'd have to be a lot more deputies with guns. When people hold their own doors shut then it gets done for nothing.
 
-You go and see them in the winter.
+## Who'd make the calls?
 
-The one's sitting in his chair. He's got the TV on. He's got a sore stomach. His wife asks him something and he says *what.* He's not being rude. It takes all of him to run that door. There's nobody left over to hear about the car. He hasn't said his mother's name since October. He goes by her picture like you'd go by a cop. He's very strong. He's got nothing in his hands and he can't put it down.
+*If everybody fell apart then who'd make the calls? There were children there. You can't just let go whenever you feel like it.*
 
-And Eddie's in the kitchen. He's got an apron on. He's doing her gravy. *You've got to stand there!* he's saying. *She'd say you can't leave it! She'd say what've you got that's so important?* He's laughing and there's a little water running down and he wipes it off with his wrist and he keeps on stirring. He's got two kids up on the counter. They know all about her.
+That's so and thank God for whoever drove the aunts. When there's a fire you want the person who says *you get the baby and you get the dog* and she can shake later. It's one of the finest things that people do for each other and I wouldn't want it to go out of the world.
 
-He got through it. That's what it was *for.* It goes through you like a train. If you lie down in front of it then it's over in a while and you can cross. If you stand there with your hand up then you've got a train.
+What goes wrong is that nobody ever tells her that it's later. There ought to be somebody whose job it is to walk up to that brother at about nine o'clock at night when the last car's gone and take the dish towel out of his hands. *All right. I've got it now. You can put it down.* If there's always going to be one who holds it together then it ought to be a different one each time.
 
-## So who decided which one gets the medal:
-
-I got to thinking about who'd *like* for people to be the first kind.
-
-You've got a line of men in a field. You want them to walk at those guns. You want them to see what's going to happen to the fella next to them and not sit down in the grass and hold on to his head. You'd need the first kind for that. If they were all Eddies then you couldn't have a war! They'd get about as far as the first one who yelled and they'd *all* be down there with him. They'd be hollering *would somebody look at this kid?* From both sides.
-
-You've got a mine and it's got twelve hours in it. You want a man who'll say *can't complain.*
-
-You've got a woman with nine kids and she's not to say that she's tired.
-
-So they put up statues. It's got a jaw on it like a mailbox. They'll say it over you when you're about three and you fell down. *Big boys don't.* They'll say it like they're giving you something. *There's my little soldier.* He's got a skinned knee.
-
-They never put up one of a man on a Buick. They'd have to have asked themselves what he's crying about.
-
-It's awful handy. You've got a whole country of people holding a door shut and they're so tired that they can't hold up a sign. And they're proud of it. They'll tell you *I never asked for a thing.*
-
-## *Somebody's got to:*
-
-*And who's going to drive the car?* he'd say. *You've got Eddie on the hood. You've got ninety people who've got to get to the church hall. Somebody's got to tell the guy where to put the flowers. It's always me. I'd LOVE to fall apart. I'm the one who's got the keys.*
-
-Oh. I had to stop when he said that.
-
-He's right. I walked right by it. There's a kind of love in there and it's got its back turned. He didn't cry because he was making a place where Eddie could. He was the wall that Eddie got to fall down next to. He'd been doing it since they were boys and their dad came home.
-
-I'd never seen that before. I'd put him down for a dam. He's a *porch.*
-
-So I take it back about the medal. I'd give him one.
-
-But I'd want to ask him who's got the keys on *his* day. When's that? You'd have to have two people for that. You'd have to trade.
-
-## How you'd switch:
-
-It might be Tuesday. It's got to be somebody who you trust.
-
-*I've got it* she says. *I've got the car. I've got the kids and I've got the ham. It's all taken care of. You go ahead.*
-
-He won't know what to do. He'll stand there. He'll say *I'm good.* He'll look around for something to pick up. He'll fix your sink.
-
-You've got to say it again. You've got to say it like you'd say it to somebody who's been up on a roof holding on to a wire since 1971. *I've got the other end. You can let go. I'm not going to let the house fall down.*
-
-And if you're Eddie then it's *you.* You've had your turn. You know where the water is. You go stand in his yard with your glasses on and you hold out your hand.
-
-*Give me the keys* you say.
+And I'd say about the children that they'd have been all right. They'd been looking from one brother to the other. One of them told them that when somebody dies you turn into a post. The other one told them that you can go all to pieces and go on knowing everybody's name and that somebody will hold on to your sleeve and that afterward there's ham.
 
 ## In the kitchen:
 
-He'd come over to bring back the folding chairs. That's all that he was there for. He'd got four of them under each arm. He'd got them stacked up by the back door and he was wiping off his hands. He'd got his coat on.
+If you're the one with your back against the door then I wouldn't tell you to fling it open. It's been shut for a long time and it'd knock you down. You could open it a crack with one person in the room. Pick somebody who's already seen you with the flu. It might only be a sentence such as *I keep going to call her.* See if you're alive after it. You will be.
 
-*You want some gravy?* said Eddie.
+It does help to be doing something with your hands. A lot of men find that it'll rise up while they're stirring something or sanding a board because nobody's looking at them. Let it. You don't need to stop stirring.
 
-*I ate.*
+If somebody you love's a post then don't push on him. You could stand next to him with your own door open. *I miss her so much I could spit.* Then hand him an onion. He might only grunt. He's heard you and he's heard that the roof stayed on.
 
-*Come and taste it. I can't tell if it's right.*
+And if you're somebody who's always been told that you're too soft and that you took it badly then I'd like to hang something on you. I haven't got a medal. I'd only like to point out that everybody at that funeral felt a little better after they'd stood next to you and that they couldn't have said why.
 
-*It's fine Ed.*
-
-*You didn't taste it.*
-
-He was holding the spoon out. There was steam on it. The kids were looking. One of them had a paper crown on.
-
-So he leaned over. He did it to be polite. He'd got his one hand on his tie.
-
-It was the sage. She'd put in too much. Everybody always told her that it was too much.
-
-He stood there with it in his mouth.
-
-You could see it hit the door. It hit so that the whole frame shook. He'd got his jaw shut. He'd got his hand out behind him feeling for the chairs. *I've got to*— he said. *I left the car*—
-
-*I moved it* said Eddie.
-
-He'd turned off the burner. He'd got down his apron. He's five foot six. He came around the end of the counter and he had flour on his glasses. He got ahold of his brother by the front of his good coat with both hands and he planted his feet.
-
-*I've got the keys* said Eddie. *Go ahead. I've got you.*
-
-And that great big man looked down at him. He looked like he was seven.
-
-He took his back off of it.
+You'd held it open. They got to go through.
 
 ## Where the facts are from:
 
-- Eddie and his brother are made up. Plenty of people don't cry when somebody dies and there's nothing the matter with them and they're not holding any door. Some of them loved him just as much and it comes out some other way or it doesn't come out at all. I only meant the ones who can feel it pushing.
+- That holding feelings in goes along with worse health for a lot of people has been found in a good many studies and it isn't so for everybody and in every culture. That Black women's pain gets underrated by doctors and nurses has been found over and over. I know those things and I didn't look them up. If you've had a pain in your chest and you haven't mentioned it then mention it today.

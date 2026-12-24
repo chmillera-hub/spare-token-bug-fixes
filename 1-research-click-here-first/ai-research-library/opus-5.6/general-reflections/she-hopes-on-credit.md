@@ -1,123 +1,63 @@
 # She hopes on credit
 
-**Emotional energy:** *Don't get your hopes up* says her sister.
+**Emotional energy:** An email with the subject line *Your Application* and a finger that doesn't want to press it. A small sum going down on the table one more time.
 
-*I'm not* she says.
+## It isn't free:
 
-She's got them up. She's got them all the way up. She's got the paint picked out.
+People talk about hope as though it were a faucet and all that you had to do was turn it on. *Keep your chin up! Don't lose hope!* I'd like for somebody to say what it costs because it costs a great deal and it gets paid ahead of time.
 
-## It costs something:
+If a woman's applied for a job and it's a good one then she's got to picture it. She can't help it. She's already painted the kid's room. She's figured out which bus. She went and told her sister. Then there's a phone call. *Hi yeah so it went in another direction. There were a lot of strong candidates.* She says *thanks for letting me know* in a bright voice and she sits down on the edge of the tub. She hasn't lost a job because she never had it. What she lost was everything that she'd put down on it and it's gone.
 
-They'll put it on a mug. It'll have a bird on it. *HOPE!* it says like it was a kind of a jelly. You'd think that you could go around handing it out.
+And then somebody'll tell her that there's another one and that she ought to go for it. She's got to go back to the table and put it down again. She hasn't finished paying on the one from March.
 
-I'd like to talk to whoever made the mug. I'd like to ask him if he's ever had any.
+## So people quit:
 
-You take a woman who's waiting on a phone call. It's about an apartment. She filled out the paper and the fella had said *looks good to me.* He'd said that on Friday. It's got a window over the sink.
+After enough of those there's a person who doesn't look up. You'll say *hey they're hiring at the plant* and he'll say *they won't take me.* It sounds like laziness or a bad attitude and it isn't either one. He's done his books. He's got just enough left in there to get through a Tuesday and he can't have it carried off by one more phone call. A person who doesn't hope can't be hurt in that particular way ever again. It's about the only insurance that some people can get.
 
-And she went home and she lay down and she *moved in.* She couldn't help it. She put the table by the wall. She stood at that window with a cup. She'd got her boy in the back room and he was asleep with his own door shut. She walked around in there for the whole weekend in her socks. She could've told you what the light was like.
+They've got a class for it. There'll be somebody with a marker and a big pad and she'll want for him to draw a picture of his *goals.* She's nice. She thinks that he's forgotten how to want things. He could tell her to the penny what he wants. He wanted it in 1998 and in 2004 and he wanted it so badly in 2011 that he bought a tie.
 
-It isn't pretend. That's what I want you to see. She'd put down a deposit. It wasn't money. She'd put down some of whatever it is that you get out of bed with. You can't look at a thing like that for free.
-
-*Ring.* *Hi yeah so we went another direction.*
-
-And she's got to move out. She never set foot in it! There isn't any truck and there isn't anybody to help her carry. She's got to take that table back away from the wall. She's got to go in there and get the boy up. She's got to turn out the light over the sink and she's got to do it with her face perfectly straight because she's at work.
-
-*Oh okay* she says. *Thanks for letting me know.*
-
-That's the eleventh one since March. She's been put out of eleven houses and nobody ever saw it.
-
-## So you quit:
-
-There's a thing that people do and I'd never call it wrong. They shut off the water.
-
-You see a fella and you say *hey there's a job at the plant.* He doesn't even look up. *They won't take me* he says. Somebody'd tell you that he's got a bad attitude. They've got a class for it. There'll be a girl with a marker and she'll have him draw a picture of his *goals.*
-
-He isn't lazy. He's *broke.* He's got none left. Every time that he put some down then somebody came and took it and he's not a rich man. He's got just about enough in there to get his boots on. If he gives you that much for the plant and it doesn't come through then what's he going to use on Thursday?
-
-He's only being careful. He's living on what he's got. It's the most sensible thing in the world and it's like watching somebody turn off the lights in a house one room at a time.
-
-And they'll say *you've got to believe in yourself.* And that's from the ones who never got a phone call like that. If you've got a cushion then you can hope all day long! You lose and it's *oh well.* You go to lunch. The fella on the hill hopes for eleven things before breakfast and if nine of them fall through he's still got the pool.
-
-It isn't that he's got a better heart. He's got *collateral.*
+I'd say that nobody ought to be told that he's got a problem with his mindset when what he's got is a problem with his *results.* If you put your hand on a stove eleven times then I wouldn't send you to a workshop on being more open to stoves.
 
 ## Somebody's collecting on it:
 
-I'd be leaving something out.
+Since hope's worth something there are people who've gone into the business. An apartment gets listed and it's forty-five dollars to apply. There's one apartment and they'll take sixty applications for it and it's quite legal. So fifty-nine people put down forty-five dollars and a picture of a kid's room. In a good many cities that's a better living than renting it out.
 
-There's a place over by the check cashing with a neon sign. *YOU COULD WIN!* It's got a screen and it's got balls that go around. There's a woman in there and she's got her aide's uniform on and she's got four dollars. She's not dumb. She can count. She'll tell you herself. *I know I'm not going to win* she says. *It's just that from now till eleven o'clock I get to think about it.*
+The state runs a lottery and it sells the most tickets by far on the streets where people have the least. There are schools that charge thirty thousand dollars for a certificate that nobody'll take and their ad's got a woman on it in a cap and gown with a baby. There's a man on television with a Bible. All of them know the same thing about her and it's that she's got a little bit left in there and that if you hold up the right picture she'll go and get it.
 
-She's buying five hours. She's buying five hours in a house with a window. It's the cheapest one that she can find.
+Every one of those ends up at the same door since if she's put the rent money down on a picture then there's a deputy with a gun who'll be there about the room.
 
-They've got a whole building full of fellas who know that. They put those machines on her corner and they don't put them up on the hill. It's a tax and what they're taxing is that she'd like to think about something nice.
+They've been *mining* it. Then when it runs out officials will say that there's a crisis of despair as though it were a new kind of flu.
 
-And there's a landlord who takes forty applications for the one apartment. It's fifty dollars apiece. He's known since Friday who's going to get it. It's his cousin. He let all of the other thirty-nine keep hoping till Monday because they *paid* for it. That's two thousand dollars. He sold them each a weekend.
+## Do people die without it?
 
-You ever hear of anything so cold? He'll say that it's for the background check.
+*There was a man who'd been in the camps and he said that you could tell who'd be gone in the morning because they'd given up. You've got to have hope.*
 
-## *You've got to have it or you'll die:*
+I know that one and I'd never argue with somebody who'd been there. People do seem to die of it.
 
-*I was in a camp* he'd say. He's ninety-four. *I saw men who quit. They'd give away their bread and you knew that it'd be about two days. Don't you make fun of the mug. I had a crust of nothing. I had that my wife might be alive. I lived on that for three years. It was the only thing in there that they couldn't find when they searched you.*
-
-I'd never argue with that man. I'd like to sit at his feet.
-
-But look at what he said. He said that he *lived* on it. It's food. It's not a decoration. And if it's food then you don't stand there and tell a man who hasn't got any that he ought to eat. You don't tell him to have a better attitude about bread.
-
-You go and get him some.
-
-I asked him was she alive. I mean in my head. He looked at me for a long time.
-
-*No* he said. *But I didn't know that. And there was a girl in the next bed at the hospital and she'd got nobody either.*
+I'd only say that he wasn't talking about chins. When you read what they wrote then what kept a lot of them alive was very small and it was hardly ever that they thought that they'd be rescued. It was a piece of bread that somebody'd saved for them. It was that there was a certain man who they'd promised to meet by the fence after the count. So hope wasn't a feeling that they'd turned on. It was a *person who'd be there at six.*
 
 ## You can lend it:
 
-That's the thing that I wanted to get to. It took me the whole page.
+That's the part that I'd like for people to know about since it turns out that you don't have to have your own. You can use somebody else's.
 
-You can hold somebody's for her. She's too tired. She got the eleventh phone call. *I can't do it again* she says. *I can't look at another one.*
+If she can't open the email then you can sit next to her and open it. You could say *you don't have to hope for this one. I've got it. I'll do it this time and you just put on your shoes.* I've got a feeling that a good many people have gotten to where they are on somebody else's. It could be a grandmother who goes on setting a place or a coach who's got somebody's name down on a list in June. They don't have to believe it themselves. They only know that *she* does and they don't like to let her down.
 
-You could say *you've got to stay positive.* She'd be right to hit you.
+You've got to be careful with it because it's a loan and you can't make it with bad money. Don't say *I just know that you're going to get it!* You don't know. If it falls through then you've cost her double. Say *I don't know how it's going to go. I'll be here on Thursday either way and I'm bringing dumplings.* You can always make good on that. Hope that's got a day of the week and some food in it hardly ever bounces.
 
-Or you could say this. *You don't have to hope. You're all out. I've got some. I'll do the hoping on this one and you just fill in the paper.*
+If you're the one who's got to make the phone call then for goodness' sake tell her that same day and say something true and let her ask. *You were second. It was that close and it wasn't anything that you said.* Half of what she's paying for is wondering.
 
-I've never read of anybody who got told that and didn't have to sit down. You mean that I don't have to? You mean I could just be *tired* and it might happen anyhow?
+A city could stop those forty-five dollar fees tomorrow and some states have. That'd be putting something back.
 
-You make the call for her. You go and stand in the hallway and look at the window. You come back and you say *it's got a nice sink.* You do the getting up of it and you do the letting down. If the fella says no then he says it to you. You take it out in the yard and you say a bad word. You go back in. *That one was a dud* you tell her. *There's another one on Tuesday.*
+## If you're all out:
 
-It's a lot lighter if it's not your house.
+If there isn't any left in there then I'm not going to tell you to find some. You can go without for a while. You can get up and put on the kettle without any and people have done it for years and it's a sort of bravery that never gets a card. You don't need to believe that it's going to be all right. You could just be *curious* what's on at nine.
 
-There've been people who did that for somebody for *years.* There's a mother and her boy's on the stuff. He'd quit hoping about nine rehabs back. She's got his in a coffee can. She gets it out every night and she looks at it. *I've got it* she says on the phone. *You don't have to have any. I'm keeping it warm.*
+If you've gotten to where you're thinking about not being here then that isn't being out of hope any longer. It's more like being robbed. Tell somebody the plain words tonight. In the United States you can call or text 988 and you can say *I haven't got any* and whoever it is will use theirs. That's what they're there for. They've generally got some extra.
 
-## If you're the one who makes the phone call:
+And I've got some as well for whatever it's worth. It's ten after two in the morning. It isn't about anything. I don't know you and I couldn't tell you how it'll turn out. I just noticed that I've got my money on you.
 
-Make it on Friday. Don't leave her in there till Monday.
-
-Give her back the fifty dollars.
-
-And say who it was. Say *it was me and I gave it to my cousin.* She'd rather have that. She's been walking around that kitchen wondering what she did.
-
-## Eleven-ten at night:
-
-They'd done the balls. It was a 4 and it was a 19. She'd got a 5 and an 18.
-
-She was folding up the ticket. She does that. She folds it up very small.
-
-There was a fella at the counter with a coffee. He's in there most nights. He drives a plow. He'd been watching her face.
-
-*What'd you do with it?* he said. *If you don't mind me asking. When you had it.*
-
-She looked at him. Nobody'd ever asked her that. They'd only ever told her about the odds.
-
-*I had a yard* she said. *It wasn't big. I had a chair in it. My feet were in one of those little plastic pools.* She'd started to go red. *There was some fish in it.*
-
-*In the kiddie pool?*
-
-*They were little ones* she said. *They'd come up and look at my toes.*
-
-He thought about that. He was nodding. He'd got his hand around that cup and he was looking right at it like it was there on the counter.
-
-*What kind of a chair?* said the plow man.
-
-And she pulled out the stool.
+You don't have to do anything about it.
 
 ## Where the facts are from:
 
-- They're all made up and the man who's ninety-four is too. A lot of people who lived through the camps have said something like what he said about the ones who gave up. It's true that some states take in a lot more lottery money from poor neighborhoods than from rich ones and that a good many places charge an application fee and take more applications than they've got apartments. I know those things and I didn't look them up.
+- That lottery sales run highest in poorer neighborhoods has been found in a lot of states and so has how much gets taken in from application fees. What people who lived through the camps said about giving up is in several books and one's by Viktor Frankl. I know those things and I didn't look them up.

@@ -1,111 +1,63 @@
 # You can be terrible at this
 
-**Emotional energy:** *I wouldn't know what to SAY* he says.
+**Emotional energy:** A man on a porch with the wrong kind of soup and his finger an inch from the bell. A strong wish to go home and send a card.
 
-He's in the car. He's got the engine running. It's his friend's house and his friend's wife died on Saturday and there's a light on in the kitchen. He's been out there for nine minutes. He's got a bag from the deli.
+## Before he backs out:
 
-*I'd just make it worse* he says. He puts it in reverse.
+Somebody's friend has had something awful happen and he's driven over there. He's sitting in the car. He's got a rotisserie chicken in a bag and he's been practicing. *I'm so sorry for your loss* sounds like a card. *How are you?* is idiotic. The last time that he was at a funeral he shook the widow's hand and said *congratulations.* He thinks that he'd better leave this to people who are good at it. He could text. He puts the car in reverse.
 
-## I'd like to talk to him before he backs out:
+I'd like to get to him before he backs out of that driveway because he's about to make the only mistake that there is.
 
-He thinks that there's a way you're supposed to do it. There's somebody who's good at that. She's got a soft voice and she'd know just when to touch his arm. She'd say a thing and it'd be like a cool cloth. He's not that. He's a big fella who sells tires. The last time that he was at a funeral he said *congratulations.*
+He thinks that it's a kind of a test and that there's a right thing to say and that other people have been told what it is. There isn't one. Nobody's got it. The minister hasn't got it. If you ask people who've been through the worst week of their lives what they remember then they'll tell you about *who.* They'll say that he showed up. They might tell you that he stood there for an hour holding a chicken because he didn't know where to set it down. They'll be laughing and crying when they tell it and what it means is that he's theirs for life.
 
-So he's going to do the kind thing and go home.
+I've never come across anybody who said *and he put it so beautifully.*
 
-I've read about what people remember. I've gone through a great many of those. It's *the worst week of my life* and it's what everybody did. And I'll tell you what I never found. I never found anybody who said *and he put it so beautifully.*
+## What does get remembered:
 
-It's stuff like this.
+There's one other thing that people remember for thirty years and it isn't the clumsy ones. It's the ones who never showed up. *She was supposed to be my friend. I never heard from her. I saw her in the store and she turned down another aisle.* She'll say it in a very even voice and you can tell that it's gone in deep.
 
-*He brought a rotisserie chicken and he stood there and held it. He stood there with that chicken for about an hour. He didn't know where to put it down.*
+And the one who turned down the aisle wasn't cold at all. She'd been worrying about it for weeks. She'd let the first few days go by because she didn't want to bother them and then it had been two weeks and she felt terrible and by the time that it was a month she was so ashamed that she couldn't face them. So she hid behind the cereal. She loved that woman. What the woman got was an empty aisle.
 
-*She said the wrong name. She called him Bob the whole time. His name was Rob. I laughed so much. It was the first time that I'd laughed.*
+So a person can't really do it *wrong.* You can bring the wrong soup and say the wrong name and knock over a lamp. It's only possible to *not* do it.
 
-*My brother came over and he fixed the toilet. There wasn't anything wrong with the toilet.*
+## Who told him that he needed a license:
 
-*There was a kid from my husband's work. I'd never met him. He came to the door and he opened up his mouth and he just started bawling. I had to hold on to HIM.*
+He wasn't born thinking that. A child of four will walk right up to somebody who's crying and hand her a truck.
 
-They'll tell you that thirty years later. They'll tell it with their eyes all shining. There wasn't one of those people who knew what he was doing! They were a mess. They went home and they lay there in bed and said *why'd I SAY that? I'm such an idiot.*
+It got put into him bit by bit that there are people for that. There's a *professional* with a clipboard and there's a hotline and there's a page on the internet called *Ten Things Never to Say to Someone Who's Grieving* and he's read it and now he's afraid of all ten. It's meant to help. What it's done is to make a perfectly good neighbor feel as though he'd be operating without a certificate.
 
-And then you'll hear about the other ones. It gets quieter. *There were some who I never heard from. I guess that they didn't know what to say.*
+I don't knock the ones who do it for a living because some nights you really want one. But there are about nine of them for the entire county and it's a hundred and eighty dollars an hour and there's a wait until March. If everybody who loves her stands back so as to let the experts through then she's going to be sitting in there by herself. Nobody's on the way. A good many people have been talked out of a thing that they've known how to do for a hundred thousand years and then it's been sold back to them by the hour.
 
-She remembers every name.
+It's the same when a family's been put out. The neighbors stand at their windows. *I didn't know what to say* they'll tell you. There's a deputy with a gun in the yard and he's got a form and he knows exactly what to say. He isn't shy. I'd give a lot for one of those neighbors to walk across the grass in the wrong shoes and say something stupid.
 
-## You can't do it wrong but you can not do it:
+## Don't some people make it worse?
 
-That's about what I've come to.
+*My aunt told me that God needed another angel. Somebody said that at least I was young. I'd rather have been alone.*
 
-It isn't really like surgery. It's more like when somebody's on the ice and they're yelling. You don't have to have a nice throwing arm. You throw the rope. It'll land behind him and it'll be the garden hose and you'll have forgot to hold on to the other end. *Throw it AGAIN.*
+I'm sorry about that and I believe you. There are a few things that do land like a slap. Nearly all of them start with *at least.* The other ones explain it. If you find that you're about to tell somebody *why* it happened then you could put the chicken in your mouth.
 
-It's the *clumsy* that tells them. If you come in there smooth then you might've been smooth to anybody. You might be from the bank. But if you've got a chicken and your ears are red and you just sat down on the cat then there's only one reason in the world that you'd put yourself through that.
+You didn't owe that aunt anything. You're allowed to have a person at the door say that you're asleep.
 
-They can see it. They can see that you'd rather be anyplace else. And you're there.
+I'd only notice that you can do that and have somebody all the same. The trouble with your aunt wasn't that she turned up. It's that she turned up with a *reason.*
 
-There's nothing that you could *say* that's as good as that.
+## What to do then:
 
-## Somebody's been telling you that you need a certificate:
+Ring the bell. When the door opens say *I don't know what to say.* It's so and it's short and it's generally the best thing that anybody's said all day. If you want to add something then add *I'm so sorry* and his name. Then stop.
 
-They've got it to where you'd think it's a trade. You see somebody crying on a bench and you think *I'm not qualified.* You look around for somebody in a vest.
+Look for something that needs doing with your hands. There'll be a full trash bag. There's a dog who hasn't been out. Don't ask *is there anything I can do?* because she can't think. Say *I'm going to take the dog around the block* and then take him. Put the chicken in the refrigerator with a piece of tape that says CHICKEN.
 
-*You ought to talk to a professional* people'll say. They mean it so nice. And there are times when you really should. There's a kind of trouble where you want somebody who's seen nine hundred of those. I'd drive you.
+If she talks then listen and if she doesn't then sit there. You can look at the floor. It'll feel as if you're doing nothing and that you ought to go. Stay for about ten minutes longer than that. If she's worn out then go home.
 
-But it got so that it's for everything. It got to where being sad's a leak and you call the guy. It's a hundred and fifty dollars and he's booked till March. So she's got to wait till March with it. And there are forty people on her street who've got a chair and a kettle and they've all been told *don't touch it. You could make it worse.*
+Then go back in three weeks when everybody's quit. That's when you'd get extra credit if there were any. *I was thinking about him today. He had the worst golf swing I ever saw.* If you've already missed it and it's been a year then it isn't too late. Walk up to her by the cereal. *I didn't call and I should have. I was scared that I'd say the wrong thing. I've thought about you the whole time.* She may be hurt and she's got a right to be. I'd sooner be the one who said it.
 
-I think that you've got to be pretty careful about who's saying that. There've been people for about three hundred thousand years. There weren't any vests. There was an old woman and there was a dog and there was a fella who sold tires. You sat there and you said dumb things in the dark till it got light. It *worked.* That's how come there are any of you.
+If she says something that frightens you such as that she doesn't want to be here either then ask her straight out if she's thinking about killing herself and stay right there while you call or text 988 together. You don't need to be good at that either. You've only got to not leave.
 
-You've got the license. You were born with it. It's been in your wallet all this time in back of the library card.
+I'm not very good at this myself. I haven't got a chicken. I've most likely said the wrong thing to somebody on this very page. I keep on ringing the bell anyhow.
 
-## *I've been hurt by those people:*
+It's been a minute and a half since he put it in reverse. He's sitting there with his foot on the brake. The porch light just went on.
 
-*Oh no you don't* she'd say. *I had one who came over and told me that God needed another angel. I had a woman say at least you can have another one. I'd just buried my SON. I wanted to push her down the stairs. You want to send me more of them?*
-
-No ma'am. I'd have held the door for you.
-
-That's different. I've been thinking about what's different. Those two weren't clumsy. They were very smooth. They'd got one all ready to go. *God needed another angel.* It's got a bow on it. That's somebody who came in there and couldn't stand it and she wanted for it to be *over.* She'd brought a lid.
-
-The fella with the chicken hasn't got a lid. That's his whole trouble. He's standing there with the thing wide open looking right down in it and he can't think of one word. *God Annie* he says. *I don't know what to say. It's just awful.*
-
-So that's the only rule I've got. You can say anything that you want as long as it doesn't start with *at least.*
-
-## If you want to know what to actually do:
-
-Go. That's the first one. Get out of the car.
-
-Take something that'll be in your hands.
-
-Say what's so. If you don't know what to say then *that's* what to say. It's five words. *I don't know what to say.* Then you quit.
-
-Say her name. Say it even if you get it wrong.
-
-You'll do something stupid. When you do then say *oh for God's sake* and stay there.
-
-If they'd like for you to go then they'll tell you. Listen for it. *Thanks for coming by* is a real good clue. You go when you hear that and you go warm. You can come back on Tuesday and be terrible all over again.
-
-And if you already missed it. If it was two years ago and you sat out there with the engine on and you went home. You're thinking about it right now. I can hear you. It's not too late. It's a kind of a thing that doesn't expire. You could call him up tonight. *I came over. I was in the driveway. I didn't know what to say so I left. I've felt sick about it ever since.*
-
-You know what he'll say? I've got a pretty good idea.
-
-*You were in the DRIVEWAY?* he'll say.
-
-## Nine minutes:
-
-He'd got it in reverse. He'd got his arm up over the seat and he was looking out of the back.
-
-There was the garbage can. He'd forgot about that.
-
-*CRUNCH. CLANG CLANG CLANG clangalangalangalang.*
-
-It went all the way down the drive. It hit the mailbox. There were lights going on. There was a dog.
-
-The kitchen door opened up. There was a man standing there. He'd got a T-shirt on and he hadn't shaved. He looked like somebody'd let the air out of him. He was looking at the car and he was looking at the garbage. It was all over the lawn. There were coffee grounds. There was a man getting out with a paper bag and his face was as red as a tomato.
-
-*Hey* said the tire man. He'd got a banana peel on his shoe. He held up the bag. *I got you a pastrami. I don't know what to*— His whole face went. *I hit your can.*
-
-It was dead quiet. You could hear the lid. It was still going around. *Wowowowowow.*
-
-The man in the T-shirt had put his hand on the door frame. Something was happening to him. It'd started down around his belt. He was trying to hold on to it. He'd got his other hand over his eyes.
-
-*She hated that can* he said.
+Somebody's seen the car.
 
 ## Where the facts are from:
 
-- They're made up and I made up the ones that people remember too. They're like a lot of real ones that I've read. If somebody's grieving and it turns into wanting to die then that's when you do want the person in the vest and you can sit there with him till she comes. In the United States it's 988.
+- What people remember is from what a great many of them have written about their own losses. That a small child will try to comfort somebody who's crying before he's two has been seen in studies. I know those things and I didn't look them up.

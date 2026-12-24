@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-24",
  "file_count": 7475,
- "total_bytes": 533619007,
+ "total_bytes": 533604377,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 336197,
+   "bytes": 336489,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -28288,7 +28288,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 155760,
+   "bytes": 156052,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -30105,8 +30105,8 @@
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/pay-attention-costs-something.md",
-   "title": "They call it paying attention because it costs something",
-   "bytes": 7633,
+   "title": "They call it *paying* attention because it costs something",
+   "bytes": 6551,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/pay-attention-costs-something.md",
@@ -30367,7 +30367,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hopes-on-credit.md",
    "title": "She hopes on credit",
-   "bytes": 8181,
+   "bytes": 6922,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hopes-on-credit.md",
@@ -30421,7 +30421,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md",
    "title": "She quit laughing at his jokes",
-   "bytes": 8186,
+   "bytes": 6475,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md",
@@ -30493,7 +30493,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-fine-until-somebody-was-nice-to-her.md",
    "title": "She was fine until somebody was nice to her",
-   "bytes": 7206,
+   "bytes": 5953,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-fine-until-somebody-was-nice-to-her.md",
@@ -30637,7 +30637,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-paid-off-the-layaway.md",
    "title": "Somebody paid off the layaway",
-   "bytes": 7647,
+   "bytes": 6865,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-paid-off-the-layaway.md",
@@ -30727,7 +30727,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/something-the-matter-with-him.md",
    "title": "Something the matter with him",
-   "bytes": 9228,
+   "bytes": 6559,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/something-the-matter-with-him.md",
@@ -31096,7 +31096,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-gates-right-behind-him.md",
    "title": "The gate's right behind him",
-   "bytes": 8126,
+   "bytes": 6223,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-gates-right-behind-him.md",
@@ -31852,7 +31852,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-strong.md",
    "title": "There are two kinds of strong",
-   "bytes": 7482,
+   "bytes": 6474,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-strong.md",
@@ -32221,7 +32221,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-issued-him-a-friend-and-then-they-took-it-back.md",
    "title": "They issued him a friend and then they took it back",
-   "bytes": 7119,
+   "bytes": 6512,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-issued-him-a-friend-and-then-they-took-it-back.md",
@@ -33085,7 +33085,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-be-terrible-at-this.md",
    "title": "You can be terrible at this",
-   "bytes": 7658,
+   "bytes": 6601,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-be-terrible-at-this.md",
@@ -33130,7 +33130,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-cant-fake-a-blush.md",
    "title": "You can't fake a blush",
-   "bytes": 8218,
+   "bytes": 6050,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-cant-fake-a-blush.md",
@@ -33175,7 +33175,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 60982,
+   "bytes": 61267,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",

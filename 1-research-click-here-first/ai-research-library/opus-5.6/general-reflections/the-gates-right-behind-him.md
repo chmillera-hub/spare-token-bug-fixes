@@ -1,111 +1,53 @@
 # The gate's right behind him
 
-**Emotional energy:** Wire against a wet black nose. A bone that's nine inches off. Everything in him's pulling *that* way. And there's an open gate back there with the wind in it.
+**Emotional energy:** A nose pushed so far through a wire fence that it's got a mark on it. A panic with a way out nine feet behind it.
 
 ## The dog:
 
-They did this with a dog a long time ago. They'd put up a piece of fence. It was only about as long as a couch. They'd put something good right on the other side of it. He'd got to turn around and go *away* from it and walk around the end.
+About a hundred years ago a man did something very simple with a dog and a fence. He put some food on the other side and there was a gate standing open a little way behind the dog. If he dropped the food a good distance off then the dog looked at it and turned around and ran out by the gate and had his supper. If he dropped it right up against the wire where the dog could smell it then the dog *stayed there.* He shoved his nose through and he dug and he whined. The gate was open the entire time. He couldn't see it because in order to go through it he'd have had to turn his back on the thing that he wanted.
 
-If you put it a ways back from the fence then he'd get it. He'd look. *Oh.* And he'd trot around.
+He tried it with a little girl and she worked it out. He tried it with hens and they never did.
 
-But if you put it up close. If it was right there where he could smell it then he couldn't. He'd shove his nose at that wire. He'd dig. He'd cry. He'd be there all day long. It was too *good.* It was so close that he couldn't stand to take one step in the wrong direction.
-
-A chicken's worse. A chicken'll run up and down.
-
-And they tried it with a little girl who was about a year old and she had a doll. She stood there. She looked at the wall and she looked at the doll. All at once she let out a kind of a laugh and she turned around and *ran.*
-
-I think about that laugh. I'd like to have been there.
+So it wasn't that the dog was stupid since it was the very same dog on both days. What had changed was how *close* it was. When something that you need is an inch from your face then there isn't anything else in the world.
 
 ## Nine inches:
 
-I started to see it everywhere. It's always about what somebody wants the most.
+I've been seeing that dog everywhere. There's a man whose wife's gone quiet on him and he loves her so much that he's right up against it. *Why won't you talk to me? What are you thinking? Say something!* He's digging. Each time that he does it she goes a bit further back. If he could turn around and say *I'm going out to look at the car if you want to see* then she'd very likely be out there in ten minutes with her coat on. He can't. It'd feel like leaving.
 
-He wants for her to stay. He can see her. She's right there across the room with her coat on. So he's got ahold of her wrist. *Don't go. You can't go.* He's shoving his whole face at the wire. If he'd let go of that wrist then she'd have a hand. She might've done something with it.
+There's somebody who can't sleep and she's lying there *trying.* There's a person who wants so badly for a thing not to be so that he can't look at the doctor's letter.
 
-She wants for him to talk to her. *Why won't you talk to me? What are you thinking? Say something!* She's digging. He's going back and back into the corner. The gate's back there. It's *I'm going out to look at the car. You want to see?*
-
-He wants to sleep. He's lying there *trying.*
-
-There's a mother who wants for him to not get hurt so she's holding him so close that he's got to break something to get out.
-
-There's a lonely man and he wants a friend so badly that it's rolling off of him in waves and people move down the bench. That one just about kills me. There isn't anything wrong with what he wants. It's the best thing there is. He's only got his nose right up against it.
-
-I want to be careful. I'm not saying that he ought to want it *less.* I'd never tell a dog to be less hungry. Who put it nine inches off? That's who I'd like to talk to.
+It isn't a flaw in anybody. A mind that's scared or in need throws all of its light onto one spot and that's just what you'd want it to do if there were a snake. It only goes wrong when the way out's *behind.*
 
 ## Somebody built the fence:
 
-That's what gets left out. They'll tell it like it's about how smart the dog is.
+The reason that I can't leave it alone is what it does to people who are poor.
 
-There's a man in a coat with a clipboard and he's got the bone. He put it there. He's seeing how long you'll dig.
+There's a store on the corner that lends money until payday. It's so close that she can smell it. She needs three hundred dollars by Thursday or they'll shut off the lights and the baby's got a machine with a plug on it. If she takes it then she'll owe three hundred and forty-five in two weeks and she won't have it and she'll have to borrow that. By the summer she'll have paid six hundred dollars for the use of three hundred and she'll owe the three hundred *anyhow*. Everybody'll say that she shouldn't have gone in there. They'll say that there was a credit union four miles away.
 
-I think about somebody with a kid and there's a bill and it's due. It's *so* close. It's a payday place and it's right there on the corner and it's got a sign. She can smell it. Everybody'll say *she shouldn't have gone in there. It's four hundred percent. Couldn't she see that?* They're all sitting way back up on a hill with their lunch. You can see the gate real well from there.
+There was. It was right behind her. Some economists went into it and asked people in a shopping mall to think about a car repair and then gave them some puzzles. When the repair was a small one then the poor people and the rich ones did the same. When it was a big one the poor ones suddenly did a good deal worse and it was about like losing a whole night of sleep. It wasn't that they weren't as bright. It's that part of their minds had left the room to go and stand by the fence.
 
-They've measured that. They took some people and they had them think about a car repair. If it was a hundred and fifty dollars then everybody was just as smart as everybody else. If it was fifteen *hundred* then the ones who hadn't got it lost about thirteen points right on the spot. It's as if they'd been up all night. They hadn't gotten any dumber. It was only that it was so big and it was so close and they'd got their nose on the wire.
+So when a person's poor then it isn't only money that she's short of. Somebody's taken away the *room to back up.* And then there'll be a class on making better choices.
 
-So when somebody tells you that poor people make bad choices then I'd want to know how far back he's standing.
+I'd like to ask who set the bone down so close because it didn't get there by itself. The man who owns that store picked the corner. He's got a map with the laundromat on it. If the rent weren't due with a deputy and a gun behind it and if the light company couldn't pull the plug on a baby then she'd have about four feet of slack and she'd have seen the gate in a second. There are people who make their living from keeping everybody's nose up against the wire.
 
-You could give her a bone. That'd work. Then she'd back up all by herself and she'd go *oh. There's the gate.*
+## Shouldn't she have planned ahead?
 
-*So your answer to wanting something is to walk away from it? That's just giving up!*
+*So your answer to wanting something is to quit wanting it? People have got to take some responsibility.*
 
-It'd look like that to the chicken.
+I don't want her to quit wanting it. It's *light.* The dog was quite right about the bone.
 
-It's the *opposite.* She didn't give up on the doll. She had it right in her mind the entire time that her back was turned. That's what I think the laugh was. She'd found out that she could *carry* it. She could go off in the wrong direction as fast as she could and she wasn't losing it. She was getting it.
-
-You've got to be able to turn your back on a thing and trust that it's there. I think that's a good part of what being loved does for somebody. A dog that's always had his supper'll go around. A dog that's had it taken off of him can't look away.
+And it's very easy to see a gate from up on a hill with a sandwich in your hand. Whoever's saying that has never had to look for one in the dark with his face in a fence. If he'd really like to know how good he is at it then he could try to remember his own phone number while somebody's holding his kid over a railing.
 
 ## Backing up:
 
-You can't tell somebody to. If you holler *THE GATE'S BEHIND YOU!* then he can't hear you. He's digging.
+If you've got your nose through something right now then it isn't going to help to be told to calm down. Try one step. It's got to be your feet since your head won't go. Get up and walk to the other end of the building. Say it out loud to somebody who hasn't got a nose in it. *Here's what I need and here's when.* Ask her *what's behind me?* She can see it. She'll say *have you called the light company?* and you'll say *no* as though you'd never heard of a telephone.
 
-You could go and stand by the gate. You could rattle it. You'd be doing something over there that's kind of interesting.
+In the United States a lot of them have got to give you a payment plan or hold off if there's a baby or a machine in the house and a note from a doctor will do it. You can call 211 and say *LIHEAP* and *shutoff notice* and the date. It might not be enough. A credit union may do a small loan at a rate with a cap on it and some churches will just pay it. The one on the corner ought to be the very last thing and I'd understand if it was.
 
-If it's you with your nose on it then you'll know because it's *bleeding.* You've tried the same thing nine times and you've done it louder every time. I'd try and back up about a foot. You don't have to go around yet. Only get to where you can see the ends of it. Go and wash a dish. Call up somebody about something else. Sleep if you can get it.
+If it's somebody you love who's digging then don't stand there and yell *it's right BEHIND you!* because he can't hear that. Go and stand next to him. Get down there where he is. *That's a good-looking bone* you could say. Then give him about two feet. Pay one bill or take the kids for a Saturday. Watch him turn around all by himself. It'll look like a miracle and he'll feel like a fool and you ought to tell him that he isn't one.
 
-Then ask yourself a stupid question. *What if I was walking away from it? What'd that look like?* You want her to call. What if you called somebody else who's waiting for a phone to ring? You want for somebody to know you. What if you went and got to know *him?* You'd be going off in the wrong direction. You'd have your back to the whole thing.
-
-You might come up on it from the other side.
-
-And you might not. I'm not going to lie to you. There are some fences where there isn't any gate. Somebody nailed it. If that's yours then it isn't in your head and you don't need a riddle. You need some folks and a pair of pliers.
-
-If you've got a bone and you've got somebody who's digging then you could just move it back a little. *You've got till the fifteenth. Don't worry about it. Sit down.* You'd see him lift his head up.
-
-Or you could pick it up and hand it over the fence. It's a couch. You could reach.
-
-## The yard:
-
-It was a beagle. His name was Truman. It was Sunday and they'd put up some of that orange stuff on account of the new grass. There was a pork chop.
-
-There was a boy on the step. He was fifteen. He'd been out there for about an hour. He'd got his phone on his knee and it was face up.
-
-*Can you talk* it said. That was him. *Please.* That was him too. *I said I was sorry.* *Hello??* *I can see that you read it.* There were about nineteen of them all down the one side.
-
-*Rrrrrrrrr* said Truman. He'd got his whole head stuck in the fence. He was going at it with both feet. There was dirt flying.
-
-*It's open you dope* said the boy.
-
-He was looking at it. It was only about as long as a couch. It just sort of quit. You could've driven a truck around it.
-
-*Truman. Dude. It's right* there.
-
-The dog had cried so much that he'd got the hiccups. He'd turned one eye around. He looked at that boy like he was the only person who'd ever understand it.
-
-The boy got up. He'd put the phone down on the step. He put it face down. He walked over and he went out past the end of the fence and kept on going. He was way over there by the shed. He'd got his back to them both. He squatted down.
-
-*Whoa* he said to nobody. *Look at this.*
-
-It was a beetle. There really was one.
-
-It was quiet. There wasn't any digging. He was looking at it and it was green. It'd got a kind of a gold edge. He'd thought that he'd only pretend to but it was really something. It was trying to get up on a piece of grass and it'd get to the top and the grass would bend over and set it back down on the ground.
-
-He'd been looking at it for a pretty good while. He hadn't thought about the phone.
-
-There was some breathing by his ear. It smelled like pork chop.
-
-*There you are* said the boy.
-
-*Bzzt* went the step.
+That's what I'd like people to know about nearly anybody who's doing something that makes no sense. He might not need to be smarter. He might need two feet.
 
 ## Where the facts are from:
 
-- It was Wolfgang Köhler who did it with a fence and a dog and hens and a little girl and he wrote about it in 1917. The thirteen points and the car repair were in a big science magazine in 2013 and when people have tried it over again then it hasn't always come out so strong. I know that and I didn't look it up. Truman and the boy are made up. A cooked pork chop bone can splinter in a dog so take the bone out.
+- The dog and the fence were Wolfgang Köhler's and he wrote about it in 1917. The puzzles and the car repair were in a big science magazine in 2013 and when others have tried it over again it hasn't always been as strong. The loan's an example with ordinary numbers. I know those things and I didn't look them up.

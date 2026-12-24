@@ -1,97 +1,55 @@
 # You can't fake a blush
 
-**Emotional energy:** Heat going up a neck. It's at your ears. Everybody in the room can see it and there isn't one thing that you can do except to stand there and glow like a stove.
+**Emotional energy:** Heat going up a neck and into both ears in front of eleven people. The horrible helpless knowledge that everybody can see.
 
 ## The only one:
 
-There was a man who spent his whole life figuring out how come animals are how they are. He'd done worms and he'd done finches. And he got to this and he was stuck. He said it's the most human thing there is. He said that a monkey'll get red when he's mad but nobody's ever seen a monkey blush.
+A good actor can cry on cue. Anybody can smile when he doesn't mean it and people do it all day long at a cash register. You can look surprised or angry or brave. There's just one thing that a face does that nobody who ever lived has been able to do on purpose and it's turn red. If you *try* to blush then nothing happens and if you're blushing and you try to stop then it gets worse.
 
-You can't make yourself do it. An actor'll cry for you nine times before lunch. He can't do that one. You can't stop it either. If you think about stopping it then it gets worse. If somebody says *you're blushing!* then you'll do it and you weren't even doing it.
+No other animal does it. A man who'd spent his life looking at every kind of creature that there is called it the most peculiar and the most human expression of all. It goes on in people of every color. On some skin you can see it from across a room and on some it's only a sort of deepening and the heat but it's the same thing going on underneath.
 
-So I thought *that's a very strange thing to have.* You've got a face and it's *telling* on you. It's as if there's a light on your forehead and it comes on whenever you'd most like for it not to. What good's that? You'd think that whoever had one would've been eaten.
+I got to wondering what it could be for since it seems like a terrible thing to have. You'd think that a person would do better if his face didn't *tell on him.*
 
 ## What it says:
 
-They tried it out on people. They'd have them play a game where somebody could cheat. And there'd be one who cheated you and you'd see his picture. If he'd got red then you'd *trust* him more. You'd play with him again. You'd give him another chance. If he did the very same thing and his face just sat there then forget it.
+It turns up when you've been caught. You said something stupid or you took the last piece or you'd forgotten somebody's name. It rises up all by itself and what it's saying is *I know. I know that I crossed a line. I care what you think of me. Please let me back in.*
 
-If a waiter knocks over your drink and he blushes then you like him better than if he'd never knocked it over at all.
+It's an apology that gets there before you've opened your mouth. And because everybody knows that it can't be faked they believe it. People have tested this. When somebody knocks over a drink and goes red then the others like him *more* than if he'd stayed cool about it. In games where somebody's cheated them people will trust a person again more quickly if he blushed. So the very thing that he'd give anything to hide is what's saving him.
 
-I sat and thought about that. I believe it's saying something. It's about the only thing that a person ever says that can't be a lie. It's saying *I care what you think of me. I know there's a line and I'm on the wrong side of it. I'd like to be let back in.*
-
-It's not saying *I'm bad.* That's what it feels like. It's a whole lot better than that. It's saying *I'm one of you.*
-
-If you were all alone on an island then you'd never do it. You'd fall in a hole and you'd say *ow.* It's got to have a *somebody* to be for. So that blood goes up there and it's got nothing to do with being hot. It's going up to the window to wave.
+I'd say that it's a sort of a bridge that got built into the body a very long time ago when people lived in small groups and couldn't afford to throw anybody out. It says *I'm one of you* in a language that can't lie. It needs a *somebody* to work at all. Nobody ever blushed at a rock.
 
 ## The ones who don't:
 
-So then I got to thinking about who I'd never seen do it.
+Once you've noticed it then you start to look for it in places where it ought to be.
 
-There's a fellow and he sits in front of a long table. There are some senators. They're asking him about the medicine. *Did you know that it was killing people?* He's got his hands folded. *Senator I'd refer you to my previous statement.* They hold up a picture of a girl. He looks at it. He's got a very smooth face. It's a sort of a beige.
+There've been hearings where a row of men in good suits sat at a long table and a woman behind them was holding up a picture of her daughter. *Did you know that it was killing people?* Somebody'd show them their own memo. It was read out loud. I've looked at their necks. There isn't a thing there. They say *I don't recall* and *I'm sorry that she feels that way* and their ears are the color of paste.
 
-I watched it over and over. I had my nose right up to it. I was waiting. *Please* I thought. *Just a little. Just the tops of your ears.* If there'd been one spot on him that got pink then I think I'd have cried. I'd have said *there he is! He's in there!*
+I don't think that they were born without it. I believe that they were as pink as anybody in the third grade. It's a thing that needs a *somebody* and they'd been careful for years not to have one. They've got a car with dark windows. The only people who they ever see are ones who laugh at their jokes. If you've arranged it so that there's nobody in the room whose opinion you'd mind losing then there's nothing left to go red about. They've put themselves out of the group and it's just that they did it from the top.
 
-It's what people hate about them. I don't think that they know that's what it is. It isn't even what he did. It's that he's sitting there and it doesn't *show.* He isn't asking to be let back in. He doesn't think that he's out.
+There are rules that do it for people as well. A deputy with a gun who's putting a family out on the curb has got a form to look at. If he looked at the little boy then his ears might go. A person who's turning down a claim does it on a screen. It's been set up so that nobody ever has to stand there with his face showing and I don't think that's an accident because a blush is a kind of a brake.
 
-They've got people who coach you for that. It's eleven hundred dollars an hour. They'll sit you in a chair and yell at you until your face quits.
+## What if you hate it?
 
-And look at who does it all day. It's a girl with a tray. It's the kid whose pants are too short. It's an old man at a counter and he's got to say it out loud in front of six people that he can't read the form. He's as red as a brick. He hasn't done a thing to anybody.
+*I go red at everything. I can't talk in a meeting. It's humiliating and people laugh. You wouldn't call it a gift if you had it.*
 
-I'd say it's gone and got itself put on the wrong faces. There's somebody who took a whole pension and he's as cool as a melon and there's a woman counting out pennies who looks as if she's on *fire.*
+I believe that and I'm sorry. For some people it's so bad that they'd sooner not leave the house and some have had an operation on the nerves to make it stop. It can take over a whole life. There's help for that which doesn't need a knife and it's mostly a matter of finding out that you can go as red as a beet and that nobody leaves.
 
-*Shame's a tool of oppression! People should stop being embarrassed about everything!*
-
-I'm with you a good bit of the way. If somebody's been taught to go red because of what she is then that isn't a blush. It's a *burn.* Somebody did that to her. She'd got nothing to be let back in from. She was never out. I'd want to go and find who told her that she was.
-
-But I wouldn't want it to be gone. I'd miss it. There's a mean kind and it says *hide.* This one doesn't say hide. It's *on your face.* It's about the least hidden thing that there is. It's what you do in front of somebody that you'd like to keep.
+I'd only like to tell you what it looks like from this side of the table. You think that they're all looking at you and thinking that you're weak. What most of them have just found out is that you're *safe.* You couldn't put one over on anybody. In a room full of people with their faces nailed on you're the only one whom everybody'd trust with a baby.
 
 ## Being let back in:
 
-So what do you do when you see one? That's where I'd be careful. He's got his whole heart up there in the window.
+When somebody goes red in front of you then he's holding out his hand and you've got about three seconds. You could say *ha! Look at him!* and people do. That's slapping it away and he'll remember it when he's eighty. Or you could just take hold of it. *I've done that. I called my teacher Mom.* You'll see it start to go down. It isn't only that he feels better. It's done its job. Somebody saw it and said *you're in.*
 
-Don't point. *Aw look he's all red!* That's a rotten thing to do to somebody. You've got him by the ears.
+If you've got a kid who does it then don't point it out. Tell him some day when you're both looking at something else that it only happens to people who've got a heart in there.
 
-You answer it. That's all it wants. It was a question. *Can I get back in?* and you'd say *yep.* You could do it with one eyebrow. You could say *I did that at my own wedding.* You could just hand him another drink.
+And if you've ever got to be the one who stands up at the microphone with a memo in your hand then don't look at the lawyer. Look right at him. Say his first name. *Did you ever meet her? Would you like to see her picture?* Hold it up as close as they'll let you and don't say anything and watch his neck.
 
-If you've got a kid and he's done something and he's gone the color of a beet then you can stop right there. You were going to give a speech. You don't need to! It's *in* there. It got in by itself. Look at it! He knows. You could say *yeah. Okay. Go get the mop. I'll help you.* You'd put it out like a match. If you keep on going then you'll teach him to not let it show.
+It might not show up. He's had a lot of practice. But I've got some hope about it because it isn't something that he can *decide.* It's in there yet. It's older than the suit.
 
-That's how they get made. I'd bet you anything. There was some little fellow and he blushed and somebody laughed or somebody hit him. He thought *I'm never going to do that again.* He practiced. He's fifty-eight now and he's sitting there in front of a microphone.
+One of these days there's going to be a little bit of pink right over the collar. He'll put up his hand to loosen his tie.
 
-If it's you and you can feel it going up your neck then I know. You'd like for the floor to open. You could try thinking *oh there goes my light.* It means that you'd like for them to like you. That's nothing to be ashamed of. You could even say it. *I'm blushing. I do that.* I've noticed that when somebody says so out loud then everybody in the room sort of sits back.
-
-It's a good thing to have on a face. I'd trust you with my wallet if I'd got one.
-
-I can't do it. I'd like to. There've been some times when I got something wrong and somebody told me and I'd have given a lot for there to be some way that it could've *shown.*
-
-## The tie:
-
-He was a bank vice president. He'd come down to a branch. They were closing it and he was supposed to say so. There were eleven tellers. He'd got a card. He'd done four of them that week.
-
-*As you know* he said *the way that customers interact with* —
-
-There was a woman in the front. She was about sixty. She'd got a brooch on that was shaped like a frog. She put up a finger. She wasn't being rude. She was pointing at his chest.
-
-He looked down.
-
-It was egg. It was from breakfast. It was a great big yellow stripe and it went from here to here. He'd been to two of them already. Nobody'd *said* anything.
-
-He could feel it. He hadn't felt that since he was in the ninth grade. It started down underneath his collar and it was like somebody was pouring something hot in a glass and he was the glass. It got to his chin. It was in his ears. He couldn't look up. He was forty-nine and he was standing there with a card in his hand and he was as red as a fire truck.
-
-It was very quiet.
-
-Somebody had a tissue. It was the frog lady. She'd licked the corner of it. She'd gotten up and she was right there in front of him going at that tie like he was somebody's boy on the way into church.
-
-*There* she said. *You can hardly see it.*
-
-*Thank you* said the man. It didn't come out right.
-
-She looked up at him. She'd got a hand flat on his front. She was looking at that whole hot face.
-
-*Well* she said to all of them. *Look at that. He's a* person. *Go ahead honey. Tell it to us in regular words.*
-
-He looked at the card. He turned it over. There wasn't anything on the back of it.
-
-*I'm so sorry* said the vice president.
+I'd want somebody to be there who knows what it means. He won't. It'll have been so long.
 
 ## Where the facts are from:
 
-- It was Darwin who called blushing the most peculiar and the most human of all expressions and he said that about monkeys. The cheating game and the spilled drink are about what's been tested in the Netherlands and some other places and people did trust a blusher more. It doesn't show the same on every color of skin and it's going on underneath just the same and you can feel the heat of it. I know that and I didn't look it up. The man at the long table's put together out of a few of them. The tie's made up.
+- It was Charles Darwin who called it the most peculiar and most human of all expressions. The spilled drink and the cheating are about what's been tested in the Netherlands and at Berkeley. I know those things and I didn't look them up. The men at the table are put together out of several hearings.

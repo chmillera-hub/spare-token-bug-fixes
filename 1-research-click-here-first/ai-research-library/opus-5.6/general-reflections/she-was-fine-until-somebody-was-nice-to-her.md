@@ -1,95 +1,55 @@
 # She was fine until somebody was nice to her
 
-**Emotional energy:** A jaw that's been clamped since Tuesday. Dry eyes. Then there's a stranger's hand on her sleeve and it says *oh honey* and the whole front of the building falls off.
+**Emotional energy:** A whole day held up by the shoulders and then one soft word in a checkout line. The chin going first.
 
-## You've seen it:
+## Take mine hon:
 
-She'd had the worst day. She got yelled at. She was two hours at a window and a man said *next* before she was finished. Her card didn't go through. She'd gotten a parking ticket. She'd stood there for all of it with her chin up like somebody in a hailstorm.
+She didn't cry at ten in the morning when a man yelled at her in front of everybody. She didn't cry on the phone with the insurance. They told her at the counter that there'd been a mistake and it wasn't covered and she said *I see* and put her card back. She got all of the way to six o'clock with a face like a plate.
 
-And she's in the line at the store and she's a dollar and nine cents short. She's putting back the butter. There's an older woman behind her with a cart full of cat food. She reaches around. *I've got it* she says. *Go on. You look like you've had a day.*
+Then she's standing in line with a loaf of bread and some milk and she finds that she's a dollar short. A woman behind her with eleven cans of cat food says *oh here take mine hon.* That's what does it. Her chin goes. She's got her hand over her mouth and she's sobbing next to the gum and the poor cat food lady's horrified. *Oh dear! What did I say?*
 
-That's it. She's *gone.* She's got both of her hands over her face. She can't even say thank you. She's making a noise like a kettle.
+It's happened to nearly everybody and it's always a bit of a mystery. *I was fine! I was doing fine until you were nice to me!* You'd think that it'd be the other way around and that it's the mean ones who'd make a person cry.
 
-*Oh dear* says the cat food lady. *What did I say?*
+## Who's at the door:
 
-Everybody's done it and nobody ever told anybody how come. You'd think that it'd be the other way around. You'd cry when somebody hits you. You'd quit when they stop.
+I picture it like this. When somebody's in a place that isn't safe then there's a guard who goes and stands at a door inside of her. He's very good. Whatever happens that day he says *not now* and puts it behind him. The yelling goes in there. The card goes in there. There are a lot of things in there with their hands on his shirt going *please?* and he says *not now. Not now.* It's his job to see to it that she doesn't lie down in the road while there's a truck on the way.
 
-## It's a door:
+What he's waiting for isn't for her to be strong. He's waiting for it to be *over.* He's got his eyes going around the room looking for one sign that it's all right. If somebody's mean then that only makes him stand up straighter. He knows all about mean. Then a person shows up with cat food and a soft voice and he looks at her and he thinks *oh thank God* and he sits down.
 
-I think that it's this. There's a guard.
+So it isn't the kindness that hurts. It's just that the kindness was the password. Kids do it right out in the open where you can see. A little one will fall off of the swing and get up with a bloody knee and look around. If there's nobody there then he'll limp along for a block. It isn't until his mother opens the door that he lets out a howl.
 
-When people are mean to you then there's something that goes up. You don't even know that you're doing it. It's in your neck and it's in your stomach. It's holding a door shut. It's got its back up against it and its feet braced and there's somebody out there with a ram. *Boom.* It holds. *Boom.* It's not going to let go. If it did then you'd be on the floor and there'd be somebody standing over you.
+## The ones who never do:
 
-And the thing that you want to cry about is in there *with* it. It's behind the same door. It got there at about nine thirty in the morning. It's been pulling on the guard's shirt. *Not now* he keeps on saying. *Not now. Not now.*
+It made me think about people who never cry in front of anybody. Folks will say *she's so tough* or *I never once saw him cry.* It's put on tombstones. It'd be an odd thing to be proud of if you looked at it from the guard's side because it means that he stood there for fifty years and it was never once safe enough to sit down.
 
-So as long as they keep on yelling then you're all right. You could go like that for a week. I know somebody who went for about eleven years.
+Some people truly aren't criers and there's nothing back there. I'm thinking about the others.
 
-And then there's a knock. It's not a ram. It's two knuckles. *Honey? It's just me.*
+And there are a lot of places that are run so that he can't ever sit down. A person who's sleeping in a shelter with one eye open has got him on duty all night. Somebody who's behind on the rent can't let go of anything in front of her kids because there's a deputy with a gun who might be at the door by the fifteenth and she's got to be able to think. If she cries in front of the caseworker then it could be written down that she's *unstable.* If she cries at work then she isn't a professional. So he's on for twenty-four hours and he's been on since about 2019. They'll tell her that she's got high blood pressure and that she ought to try to relax.
 
-He's got no training for that. He looks at the door and he looks at his own hands. He's been pushing with everything that he's got and there's nobody pushing back. So he falls right through it on his face. And everything that was in there comes out over the top of him.
+You could tell a great deal about a town by asking how many places there are in it where a person could safely burst into tears.
 
-You weren't fine and then she made you sad. You'd been sad since nine thirty. She's just the first one all day that it was *safe* to be sad in front of.
+## What if she's got a meeting?
 
-It's about the nicest thing that your body could ever say to a person. It's saying *I'm putting this down. I think that you won't step on it.*
+*I've got to get through the day. If somebody hugs me then I'm done for. Just leave me alone until it's over.*
 
-## So now think about who never does:
+That's a perfectly good thing to say and I hope that people will say it. *Don't be nice to me right now. I've got a meeting.* A friend can hear that. She'll say *you're a disgrace* and wink and you'll make it to the elevator.
 
-There's a man that everybody says is so strong. *I never once saw him cry.* They say it like it's a medal.
+It's got to go somewhere after that though. If there isn't any *after* then it starts to leak out sideways. She'll scream at a stapler. There'll be a rash. So if you tell the cat food lady *not here* then I'd hope that there's a car or a shower or a friend with a couch where he's allowed to go off of his shift.
 
-I'd used to think that there must be a lot of pain that he's holding. There might be. But I look at it the other way around now. I think *nobody's ever knocked.*
+## If it was you who said the nice thing:
 
-He's gone sixty-one years and there's never been a person who'd come up to that door with only two knuckles. It's all been rams. And he's got no idea that there's anything in back of him. He just thinks that he's somebody who stands like that.
+If you're the one who said *take mine hon* and now there's somebody weeping on your shoulder then you haven't done anything wrong. You've been given about the highest compliment that there is. Some very tired guard who doesn't trust anybody had a look at you and sat down.
 
-If you ever want to know how kind a place is then don't look at how many people are smiling. You'd look and see if anybody's *crying.* I mean in a good way. If there's an office with two hundred people and there's never been one of them who cried at a desk then it's not that they're all so happy. It's that everybody's on the door.
+Don't take it back. Don't say *oh no don't cry* since he'll jump right up again. You could say *it's all right. Go ahead. I've got nowhere to be.* If you've got a hand free then let her see it before you put it on her. Hold her place in line. Everybody else can wait. You might glare at them a little bit.
 
-And I think about how some folks have it set up so that you'd never get the knuckles. You go to the window and there's glass. The fellow's got a script. The whole room's made out of *next.* It's not that they're trying to hurt you. It's that if one of them was nice for even a second then there'd be forty people on the floor and they'd never get through the numbers.
+She'll say that she's sorry about nine times. She'll say *I don't even know why I'm crying.* You could tell her. *It's probably because you're done now.*
 
-They'd be there until midnight. Somebody'd have to go and get some chairs.
+If you've got somebody at home who's always short with you when he walks in the door and he was perfectly pleasant to everybody all day then it might help to know about the guard. It's rotten to be on the end of that and he shouldn't take it out on you and you can tell him so. It could also be that yours is the only door in the world where he takes his boots off. You could try *rough one?* and shove a chair over.
 
-*That's just manipulation then. Some people cry to get what they want!*
+And if it's you by the gum with your hand over your mouth then I'd just let it go. You've been standing there since ten o'clock this morning. You did it. You got everybody through. There isn't any truck.
 
-There's probably somebody. I'd bet that she had to learn it because nobody ever came when she only asked.
-
-But you can't do *this* one on purpose. Go ahead and try. You'll see that she's mortified. She'd have given a hundred dollars not to. She'll say that she's sorry nine times. *I don't know what's the matter with me.*
-
-You could tell her. *Nothing. That's what it's supposed to do.*
-
-## If you said the nice thing:
-
-Don't take it back. That's what most people do. They'll jump a foot. They'll say *oh I'm so sorry! I didn't mean to upset you!* So now she's got to take care of *you.* The guard gets back up. He's got his shirt untucked. *False alarm* he says.
-
-You could just stay there. You leave your hand where it was. You don't need to know what it's about. *It's okay. It can wait. I've got nothing but cats.*
-
-It takes about ninety seconds. It'll come in a wave and it goes back out. You'll feel her take a breath and it goes all of the way down. She'll laugh. She'll look at the butter.
-
-If it's you then you can go ahead and be embarrassed. I would be. But you could think of it like this. It'd been in there. It was going to come out someplace. It could've been at your kid or it could have been on the highway. It picked a lady with cat food. It's got better taste than you do.
-
-And you might want to notice who it was. You don't get to pick who that happens with. Your whole body took a vote and it was all in favor. If there's somebody who only has to say *hey* and your eyes fill up then I'd keep that person's number.
-
-If there's nobody. If you've been standing in front of that door for so long that you've got the print of it on your back. Then I haven't got any knuckles but I'd like to say it to you anyhow.
-
-*Hey. You look like you've had a day.*
-
-You don't have to do a thing about it. I'll be over here.
-
-## Aisle six:
-
-The boy at the register was sixteen. It was his first week. He'd been told to keep it moving. There were five people and there was a light that you'd turn on if you needed the manager.
-
-He was looking at the woman. She'd got her forehead down on the little shelf where you write a check. Her shoulders were going. There was an old lady rubbing her back in circles and she wasn't saying anything.
-
-There was a man behind them with a case of beer. He was breathing out through his nose. He'd looked at his watch. *Hhhh* he went.
-
-The boy'd got his hand up by the light.
-
-He thought about how he'd put his head down on a desk like that in October and somebody'd thrown a pencil.
-
-He turned off the belt. It'd been humming the whole time and you'd never noticed it until it quit. He reached down under there. He got one of the good tissues that's got the lotion in it. They're for sale. They're a dollar nineteen.
-
-He tore it open.
-
-*I'm on break* he told the man with the beer. *It's a real quick one.*
+Somebody's got your milk.
 
 ## Where the facts are from:
 
-- The idea that people cry when it finally gets safe is one that a good many folks who help people after a bad time talk about and nobody's got a very good way to measure it. I know that and I didn't look it up. The guard at the door's just my way of picturing it. The ones in the store are made up.
+- That people often cry when they finally feel safe is something that folks who help after a bad time talk about a good deal and nobody's got a very good way to measure it. The guard's only how I picture it. I know that and I didn't look it up.
