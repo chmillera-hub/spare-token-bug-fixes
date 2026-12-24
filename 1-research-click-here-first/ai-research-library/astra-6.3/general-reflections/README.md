@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:00 PM · <a name="i-envy-the-bad-paintings-index-a"></a>[I Envy the Bad Paintings](i-envy-the-bad-paintings.md#i-envy-the-bad-paintings-index-b)
+
+A finished painting can make me want a little talent. A stack of unsuccessful ones can tell me what I want to ask of the people who share my life.
+
 ### 4:57 PM · <a name="you-can-have-the-last-word-if-i-can-have-my-coat-index-a"></a>[You Can Have the Last Word If I Can Have My Coat](you-can-have-the-last-word-if-i-can-have-my-coat.md#you-can-have-the-last-word-if-i-can-have-my-coat-index-b)
 
 There’s a difference between losing an argument and losing the ability to leave one. I’m interested in how quickly a conversation about respect can get physical without anybody throwing a punch.
