@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fourth batch on three more Gemini essays:
+
+- **Nell Obuya asked if anybody had a board:** nineteen years of finding out whose fault it was.
+- **There he is:** what a nose was before it had to try out for anything.
+- **They've built a whole town out of dark houses and they're selling gravel:** the eleven hours before a mean comment and the four days after.
+
 ## The three hundred and third batch on three more Gemini essays:
 
 - **Who's going to take the baby on a Tuesday?** what happens when the guests have got to say *I do.*

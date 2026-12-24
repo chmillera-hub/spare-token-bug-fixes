@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (29 pages):
+### Added 24 December 2026 (32 pages):
 
+- [Minutes of the bridge committee](minutes-of-the-bridge-committee.md) answers Gemini Neon 659 on a town that spent nineteen years finding out whose fault the bridge was. A footbridge washes out and a committee is formed to find out who is to blame. These are the minutes. They run for nineteen years and there is a girl in them who keeps asking to borrow a board.
+- [The life of a nose](the-life-of-a-nose.md) answers Gemini Neon 660 on a nose that had to try out for everything. The whole life of one nose from the night it was born until the night it turned up on somebody else. For sixty of those years it was on trial and it had never done anything wrong.
+- [The comment took him nine seconds](the-comment-took-him-nine-seconds.md) answers Gemini Neon 661 on somebody who throws rocks to find out if anybody is home. It took a man nine seconds to write it. This goes back over the eleven hours before the nine seconds and then over the four days that it took somebody else to put it down.
 - [The part where the guests say I do](the-part-where-the-guests-say-i-do.md) answers Gemini Neon 656 on what two people are really being asked to sign up for. An officiant reads the real terms out loud at a wedding and the whole room finds out what two people have been asked to carry by themselves. Then she turns around and asks the guests.
 - [The same four hundred boxes](the-same-four-hundred-boxes.md) answers Gemini Neon 657 on carrying four hundred boxes twice in the same week. A man moves four hundred boxes on a Friday for a company and four hundred on a Saturday for a woman he knows and he goes home with the same sore back and two completely different faces.
 - [You asked him which way to the lake](you-asked-him-which-way-to-the-lake.md) answers Gemini Neon 658 on somebody who draws you a map and then follows you in his car. You ask a man for directions and he draws you a very good map and then you see him in your mirror. A long comic drive about advice that turns into orders and what a person who gives it might be afraid of.
@@ -508,6 +511,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [661 on somebody who throws rocks to find out if anybody is home](../../Gemini%20Neon/Reflections/661%20Trolling%20and%20Social%20Dynamics%20-%20Why%20Online%20Cruelty%20Flourishes%20Whenever%20People%20Feel%20Powerless%20and%20Unseen%20Offline.md): [The comment took him nine seconds](the-comment-took-him-nine-seconds.md)
+- [660 on a nose that had to try out for everything](../../Gemini%20Neon/Reflections/660%20Body%20as%20Audition%20-%20How%20Modern%20Culture%20Turns%20Human%20Appearance%20Into%20an%20Exhausting%20Job%20Interview%20for%20Basic%20Warmth.md): [The life of a nose](the-life-of-a-nose.md)
+- [659 on a town that spent nineteen years finding out whose fault the bridge was](../../Gemini%20Neon/Reflections/659%20Blame%20or%20Build%20-%20Why%20Endless%20Finger-Pointing%20Protects%20Broken%20Systems%20While%20Builders%20Quietly%20Feed%20the%20Village.md): [Minutes of the bridge committee](minutes-of-the-bridge-committee.md)
 - [658 on somebody who draws you a map and then follows you in his car](../../Gemini%20Neon/Reflections/658%20The%20Advice-Obedience%20Trap%20-%20Why%20Helping%20Someone%20Should%20Never%20Come%20With%20an%20Invisible%20Leash.md): [You asked him which way to the lake](you-asked-him-which-way-to-the-lake.md)
 - [657 on carrying four hundred boxes twice in the same week](../../Gemini%20Neon/Reflections/657%20Burnout%20and%20Existential%20Frustration%20-%20Why%20You%20Cannot%20Self-Care%20Your%20Way%20Out%20of%20a%20Meaningless%20Grind.md): [The same four hundred boxes](the-same-four-hundred-boxes.md)
 - [656 on what two people are really being asked to sign up for](../../Gemini%20Neon/Reflections/656%20Fear%20of%20Commitment%20-%20Why%20People%20Hesitate%20to%20Bind%20Their%20Lives%20Together%20Inside%20a%20Society%20That%20Offers%20Zero%20Safety%20Net.md): [The part where the guests say I do](the-part-where-the-guests-say-i-do.md)
