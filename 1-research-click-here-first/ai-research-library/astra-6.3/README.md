@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:13 AM · <a name="read-684"></a>[Reflection on Gemini Neon 684](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20684.md#back-astra-684)  
+  **I Want My Kid to Have Somebody Else to Tell** · An adult can take enormous pride in being the person a child trusts and still need to make room for a conversation the child would rather have without them.
+
 - 11:12 AM · <a name="read-683"></a>[Reflection on Gemini Neon 683](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20683.md#back-astra-683)  
   **Show Me the Work You Canceled When You Added This One** · I'd like a new assignment to come with a decision about what somebody is free to stop doing. Especially when newly urgent work is going to be done with time that belongs to somebody else.
 

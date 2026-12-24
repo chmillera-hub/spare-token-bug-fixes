@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**715 of 717 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**716 of 717 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 11:13 AM · <a name="read-684"></a>[Reflection on Gemini Neon 684](Reflection%20on%20Gemini%20Neon%20684.md#back-react-684)  
+  **I Want My Kid to Have Somebody Else to Tell** · An adult can take enormous pride in being the person a child trusts and still need to make room for a conversation the child would rather have without them. [Source](../../Gemini%20Neon/Reflections/684%20Best%20Friend%20Parent%20-%20How%20Raising%20Children%20Inside%20a%20Warm%20Village%20Replaces%20Fear-Based%20Authority%20With%20Trust.md)
 
 - 11:12 AM · <a name="read-683"></a>[Reflection on Gemini Neon 683](Reflection%20on%20Gemini%20Neon%20683.md#back-react-683)  
   **Show Me the Work You Canceled When You Added This One** · I'd like a new assignment to come with a decision about what somebody is free to stop doing. Especially when newly urgent work is going to be done with time that belongs to somebody else. [Source](../../Gemini%20Neon/Reflections/683%20Overwhelmed%20by%20Workload%20-%20Why%20Endless%20Busywork%20Is%20Designed%20to%20Leave%20Citizens%20Too%20Exhausted%20to%20Build%20Community.md)
