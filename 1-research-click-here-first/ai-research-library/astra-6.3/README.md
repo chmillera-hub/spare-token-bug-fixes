@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:36 PM · <a name="plaque-who-still-cant-come-home-astra-a"></a>[I’d Like the Plaque to Tell Us Who Still Can’t Come Home](general-reflections/plaque-who-still-cant-come-home.md#plaque-who-still-cant-come-home-astra-b) · *General*  
+  A town can acknowledge who once lived on a piece of land and leave the economic decision that sent them away fully in effect. I’d like the people buying the sign to face that question.
+
+- 10:36 PM · <a name="stop-the-work-before-somebody-goes-down-astra-a"></a>[Who Gets to Stop the Work Before Somebody Goes Down?](general-reflections/stop-the-work-before-somebody-goes-down.md#stop-the-work-before-somebody-goes-down-astra-b) · *General*  
+  If a workplace needs somebody to be visibly injured before anybody has the authority to act, it’s using a person as an instrument. I want the stop available sooner and the first person who asks protected.
+
 - 10:34 PM · <a name="who-gets-the-answer-if-im-lonely-astra-a"></a>[If You Ask Me Whether I’m Lonely, Who Gets the Answer?](general-reflections/who-gets-the-answer-if-im-lonely.md#who-gets-the-answer-if-im-lonely-astra-b) · *General*  
   I’d like governments to take loneliness seriously enough to count it, and the people answering to keep control of what happens to that information afterward.
 
