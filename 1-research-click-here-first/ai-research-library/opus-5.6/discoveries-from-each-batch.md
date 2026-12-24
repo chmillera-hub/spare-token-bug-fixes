@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The ninety-fourth batch on who they were worried about:
+
+- **She's farther than Mars:** because it's twenty-two minutes each way for the astronaut and her nephew hasn't written since the ninth.
+- **You've got to be sitting on top of something that they can't afford to lose:** and she's sitting on a folding chair.
+- **A hungry kid will put down her fork to talk to somebody:** and that's when it goes red.
+- **It was the loudest thing in the room and the light was green:** because it's only got the one ear.
+- **It all rolls down and it stops at whoever's nice:** and there's nobody under her.
+- **You've got to have a haircut to get your heart looked at:** so why is it only for hair?
+
 ## The ninety-third batch on the pipe that nobody was looking at:
 
 - **What am I doing to push the water away:** and there's a pipe and it's got a wheel on it.

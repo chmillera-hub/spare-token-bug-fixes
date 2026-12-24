@@ -41,8 +41,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (342 pages):
+### Added 23 December 2026 (345 pages):
 
+- [They're very worried about the four people in the box](general-reflections/theyre-very-worried-about-the-four-people-in-the-box.md): They locked four people in a house with no windows for 378 days to see what it'd do to them. There were doctors watching to be sure that they didn't get too lonely. There's a woman across town who's on day two thousand and nobody's got a chart.
+- [There's a traffic light in the lunchroom](general-reflections/theres-a-traffic-light-in-the-lunchroom.md): It hangs on the wall and it's got a microphone in it. If the kids get to talking too much then it goes red. They've been quiet since eight and they'll be quiet till three and this was the part where they got to know each other.
+- [Fifty-five heads a week and she knows about all of them](general-reflections/fifty-five-heads-a-week-and-she-knows-about-all-of-them.md): Somebody counted up what a hairdresser does all day. About a third of it is people telling her the worst thing in their lives. There's a state that gave her an hour of training for it.
 - [It snowed eleven inches and everybody was home](reactions-to-gemini-neon/it-snowed-eleven-inches-and-everybody-was-home.md): a commentary that answers Gemini Neon 607 on a day that everybody has off. Nobody on that street had ever had the same day off. Then it came down all night. It's about the one boss who can close the whole town.
 - [Motion detected in the kitchen](reactions-to-gemini-neon/motion-detected-in-the-kitchen.md): a commentary that answers Gemini Neon 606 on machines that check on old people. His mother's got a thing on the wall that sends his phone a message when she gets up. He knows what time she opened the refrigerator. He's known for two years and he hasn't called.
 - [Her line is the longest one in the store](reactions-to-gemini-neon/her-line-is-the-longest-one-in-the-store.md): a commentary that answers Gemini Neon 605 on grading workers on how fast they go. There's a number on her screen and it's red. She's the slowest cashier they've got. There are three open registers and nobody's in them.
