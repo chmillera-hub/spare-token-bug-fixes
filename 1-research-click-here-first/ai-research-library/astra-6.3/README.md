@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:00 AM · <a name="read-672"></a>[Reflection on Gemini Neon 672](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20672.md#back-astra-672)  
+  **Who Kept the Copy of the Thing I Already Proved?** · The same request can be a small clerical step for the office and an unbearable repetition for a person asking for help. I'd pay to make the repetition the office's job.
+
 - 10:59 AM · <a name="read-671"></a>[Reflection on Gemini Neon 671](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20671.md#back-astra-671)  
   **You Can Come Over Before I’ve Done Anything Worth Showing You** · I think a person can want company and have almost nothing to show for the time they spend together. I'd like that to be possible before anybody finds a job for them.
 

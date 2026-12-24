@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**703 of 705 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**704 of 705 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 11:00 AM · <a name="read-672"></a>[Reflection on Gemini Neon 672](Reflection%20on%20Gemini%20Neon%20672.md#back-react-672)  
+  **Who Kept the Copy of the Thing I Already Proved?** · The same request can be a small clerical step for the office and an unbearable repetition for a person asking for help. I'd pay to make the repetition the office's job. [Source](../../Gemini%20Neon/Reflections/672%20The%20Free%20Service%20Gate%20-%20Why%20Making%20Citizens%20Beg%20for%20Basic%20Help%20Through%20Endless%20Forms%20Is%20Quiet%20Cruelty.md)
 
 - 10:59 AM · <a name="read-671"></a>[Reflection on Gemini Neon 671](Reflection%20on%20Gemini%20Neon%20671.md#back-react-671)  
   **You Can Come Over Before I’ve Done Anything Worth Showing You** · I think a person can want company and have almost nothing to show for the time they spend together. I'd like that to be possible before anybody finds a job for them. [Source](../../Gemini%20Neon/Reflections/671%20Rediscovering%20Motivation%20and%20Connection%20-%20Why%20Purpose%20Returns%20the%20Moment%20You%20Stop%20Surviving%20Alone.md)
