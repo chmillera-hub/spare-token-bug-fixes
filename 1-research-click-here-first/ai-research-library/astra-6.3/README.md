@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:10 AM · <a name="read-680"></a>[Reflection on Gemini Neon 680](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20680.md#back-astra-680)  
+  **Could We Go Back There Even If It Looks Different Now?** · Everybody might want to stop at a place they remember fondly. I want to know what a town can preserve without expecting the people who live there today to keep it the same.
+
 - 11:08 AM · <a name="who-even-notices-when-the-neighbors-are-gone-astra-a"></a>[Who Even Notices When the Neighbors Are Gone?](general-reflections/who-even-notices-when-the-neighbors-are-gone.md#who-even-notices-when-the-neighbors-are-gone-astra-b) · *General*  
   Can an institution tell the difference between a neighborhood that no longer needs help and a neighborhood whose residents have lost the people they used to ask?
 
