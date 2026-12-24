@@ -44,8 +44,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1303 pages):
+### Added 24 December 2026 (1307 pages):
 
+- [Filtered out by an inch](reactions-to-gemini-neon/filtered-out-by-an-inch.md): a commentary that answers Gemini Neon 705 on two people who had each filtered the other one out by an inch. Two people who live nine blocks apart have each moved a little slider and wiped the other one off of the earth. Then the elevator stops between four and five.
+- [I am five digits and I quit](reactions-to-gemini-neon/i-am-five-digits-and-i-quit.md): a commentary that answers Gemini Neon 706 on a code on a chart that goes home with somebody and resigns. I am a five digit code and I get written on charts. One day I went home with one of the people I had been put on and I had a look at where he lives. I am handing in my resignation.
+- [Somebody keeps taking the cup](reactions-to-gemini-neon/somebody-keeps-taking-the-cup.md): a commentary that answers Gemini Neon 707 on a cup on a nail that kept getting taken. There is a cup on a nail beside a well and somebody keeps on taking it. A woman has hung up sixty-one of them. The town would like her to stop.
+- [The man who bought the lullaby](reactions-to-gemini-neon/the-man-who-bought-the-lullaby.md): a commentary that answers Gemini Neon 708 on a man who buys a lullaby. A man buys a lullaby. It is a very old one and it had not been for sale but nobody had ever written down whose it was. The first letter goes out to a woman with a baby who has a cough.
 - [Nobody ever sat in it](reactions-to-gemini-neon/nobody-ever-sat-in-it.md): a commentary that answers Gemini Neon 701 on a family that kept a chair empty for forty-one years. A family has set one extra place at supper every night for forty-one years in case somebody should turn up. Nobody ever has. Then their granddaughter asks if it was a waste.
 - [Nineteen out of twenty](reactions-to-gemini-neon/nineteen-out-of-twenty.md): a commentary that answers Gemini Neon 702 on a man who drops twenty wallets to prove that nobody is honest. A man who is sure that people are no good drops twenty wallets around town with forty dollars in each. Nineteen of them are brought back to him. He has a theory about the twentieth.
 - [Has anybody here had lunch?](reactions-to-gemini-neon/has-anybody-here-had-lunch.md): a commentary that answers Gemini Neon 703 on an ambassador's mother who interrupts a very important meeting. Two countries have been arguing for eleven days about who started it. Then one of the ambassadors has to bring his mother because there is nobody to sit with her.

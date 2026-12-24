@@ -11,6 +11,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and twenty-fourth batch on four more Gemini essays:
+
+- **The best night of your life is a bad night for me:** which way the floor's tilted in a shop that sells you other people.
+- **This man owns one cup:** a code goes home in somebody's shirt pocket and resigns.
+- **It said that it was for whoever's thirsty:** what a chain says and what a nail says.
+- **She started in at the fourth note:** there are things like a coat and there are things like a flame.
+
 ## The three hundred and twenty-third batch on four more Gemini essays:
 
 - **It's like asking a lighthouse how many ships it's caught:** what an empty chair does for everybody who's in the other ones.

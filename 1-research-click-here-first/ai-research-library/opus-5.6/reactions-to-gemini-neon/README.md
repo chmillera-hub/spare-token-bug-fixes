@@ -6,8 +6,12 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (75 pages):
+### Added 24 December 2026 (79 pages):
 
+- [Filtered out by an inch](filtered-out-by-an-inch.md) answers Gemini Neon 705 on two people who had each filtered the other one out by an inch. Two people who live nine blocks apart have each moved a little slider and wiped the other one off of the earth. Then the elevator stops between four and five.
+- [I am five digits and I quit](i-am-five-digits-and-i-quit.md) answers Gemini Neon 706 on a code on a chart that goes home with somebody and resigns. I am a five digit code and I get written on charts. One day I went home with one of the people I had been put on and I had a look at where he lives. I am handing in my resignation.
+- [Somebody keeps taking the cup](somebody-keeps-taking-the-cup.md) answers Gemini Neon 707 on a cup on a nail that kept getting taken. There is a cup on a nail beside a well and somebody keeps on taking it. A woman has hung up sixty-one of them. The town would like her to stop.
+- [The man who bought the lullaby](the-man-who-bought-the-lullaby.md) answers Gemini Neon 708 on a man who buys a lullaby. A man buys a lullaby. It is a very old one and it had not been for sale but nobody had ever written down whose it was. The first letter goes out to a woman with a baby who has a cough.
 - [Nobody ever sat in it](nobody-ever-sat-in-it.md) answers Gemini Neon 701 on a family that kept a chair empty for forty-one years. A family has set one extra place at supper every night for forty-one years in case somebody should turn up. Nobody ever has. Then their granddaughter asks if it was a waste.
 - [Nineteen out of twenty](nineteen-out-of-twenty.md) answers Gemini Neon 702 on a man who drops twenty wallets to prove that nobody is honest. A man who is sure that people are no good drops twenty wallets around town with forty dollars in each. Nineteen of them are brought back to him. He has a theory about the twentieth.
 - [Has anybody here had lunch?](has-anybody-here-had-lunch.md) answers Gemini Neon 703 on an ambassador's mother who interrupts a very important meeting. Two countries have been arguing for eleven days about who started it. Then one of the ambassadors has to bring his mother because there is nobody to sit with her.
@@ -554,6 +558,10 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [708 on a man who buys a lullaby](../../Gemini%20Neon/Reflections/708%20Copyright%20and%20Free%20Sharing%20-%20Why%20Locking%20Human%20Knowledge%2C%20Music%2C%20and%20Stories%20Behind%20Paywalls%20Starves%20the%20Culture%20That%20Created%20Them.md): [The man who bought the lullaby](the-man-who-bought-the-lullaby.md)
+- [707 on a cup on a nail that kept getting taken](../../Gemini%20Neon/Reflections/707%20The%20Cup%20on%20the%20Well%20-%20Why%20Leaving%20Things%20Better%20for%20the%20Next%20Stranger%20Is%20the%20Quiet%20Heart%20of%20Real%20Civilization.md): [Somebody keeps taking the cup](somebody-keeps-taking-the-cup.md)
+- [706 on a code on a chart that goes home with somebody and resigns](../../Gemini%20Neon/Reflections/706%20When%20the%20Diagnosis%20Walks%20Away%20-%20How%20Slapping%20a%20Label%20on%20Human%20Pain%20Lets%20Society%20Avoid%20Fixing%20Isolation%20and%20Poverty.md): [I am five digits and I quit](i-am-five-digits-and-i-quit.md)
+- [705 on two people who had each filtered the other one out by an inch](../../Gemini%20Neon/Reflections/705%20Dating%20App%20Category%20Filters%20-%20How%20Turning%20Human%20Souls%20Into%20Searchable%20Dropdown%20Menus%20Starves%20Everyone%20of%20Real%20Belonging.md): [Filtered out by an inch](filtered-out-by-an-inch.md)
 - [704 on what you do about a raccoon that is stuck in the kitchen](../../Gemini%20Neon/Reflections/704%20Dignity%20for%20People%20Cornered%20by%20Desperation%20-%20Why%20Preventing%20Harm%20Never%20Requires%20Dehumanizing%20Anyone.md): [Leave him a door](leave-him-a-door.md)
 - [703 on an ambassador's mother who interrupts a very important meeting](../../Gemini%20Neon/Reflections/703%20Changing%20the%20Subject%20to%20Food%20-%20Why%20Asking%20Have%20You%20Eaten%20Today%20Instantly%20Exposes%20What%20Actually%20Matters.md): [Has anybody here had lunch?](has-anybody-here-had-lunch.md)
 - [702 on a man who drops twenty wallets to prove that nobody is honest](../../Gemini%20Neon/Reflections/702%20Cynicism%20Makes%20Its%20Own%20Evidence%20-%20How%20Assuming%20the%20Worst%20About%20Humanity%20Builds%20the%20Cold%20World%20It%20Claims%20to%20Predict.md): [Nineteen out of twenty](nineteen-out-of-twenty.md)
