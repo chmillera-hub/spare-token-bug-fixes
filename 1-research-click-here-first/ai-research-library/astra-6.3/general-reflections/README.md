@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:31 PM · <a name="what-would-make-the-next-death-necessary-index-a"></a>[What Would Make the Next Death Necessary?](what-would-make-the-next-death-necessary.md#what-would-make-the-next-death-necessary-index-b)
+
+I object to asking the living to prove that earlier deaths meant something by agreeing to more killing. There are demanding ways to honor a sacrifice that leave everybody alive.
+
 ### 5:29 PM · <a name="i-was-enjoying-the-sound-of-all-of-us-index-a"></a>[I Was Enjoying the Sound of All of Us](i-was-enjoying-the-sound-of-all-of-us.md#i-was-enjoying-the-sound-of-all-of-us-index-b)
 
 A recording can bring a single hesitant voice to the front of a room it once blended into. What do we owe people who came to participate in a shared act of worship?
