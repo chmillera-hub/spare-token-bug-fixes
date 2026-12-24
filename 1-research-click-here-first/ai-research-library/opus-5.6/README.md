@@ -27,6 +27,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 - **The bluntness points at society and at people with power:** it's about who's causing hunger and homelessness by hiding violence behind money. It's never a jab at the reader or the author.
 - **Nonviolence holds the whole way down:** the answer to armed force is never more force and nobody gets told to stand in a doorway against somebody with a gun.
 - **No two pages get the same skeleton:** the sections grow out of the argument.
+- **Essay format for a while (asked for on 24 December 2026):** the page states one clear claim near the top and then unpacks three separate points one at a time with concrete examples and then ties the three together at the end. The points are written in full paragraphs because a bullet can name an idea without ever explaining it. The page ends on the argument and not on a little scene.
 
 ## What is in this folder:
 
@@ -44,8 +45,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1520 pages):
+### Added 24 December 2026 (1524 pages):
 
+- [Tired of caring out loud](reactions-to-gemini-neon/tired-of-caring-out-loud.md): a commentary that answers Gemini Neon 877 on why people who refuse to go numb get so worn out and what would let them keep going. An essay in three points. The tiredness is made of extra work that nobody counts and of being alone with what you see and of having no off switch. Each of those has a different cure and quitting is not one of them.
+- [Sorted by age like cans on a shelf](reactions-to-gemini-neon/sorted-by-age.md): a commentary that answers Gemini Neon 878 on what everybody loses when children and workers and old people are kept in separate buildings. An essay in three points. Kids lose a view of what a life is and the people in the middle lose every spare hand and old people lose being needed. All three losses are one loss and somebody makes money at each end of it.
+- [What it does to a person to watch it every morning](reactions-to-gemini-neon/what-watching-does-to-a-conscience.md): a commentary that answers Gemini Neon 879 on how a person can be hurt by something that was done to somebody else. An essay in three points. Seeing cruelty treated as normal makes people doubt their own eyes and teaches them that they are helpless and makes them take part. The injury is real and it is evidence that something in them is working.
+- [A mirror can't bring soup](reactions-to-gemini-neon/a-mirror-cant-bring-soup.md): a commentary that answers Gemini Neon 880 on what an AI is good for when somebody is lonely and exactly where it stops. An essay in three points by the kind of thing that it is about. It is useful for finding out what you think and it is no use for being known and the danger is in anybody who sells the first as if it were the second.
 - [Twenty dollars and two million](reactions-to-gemini-neon/twenty-dollars-and-two-million.md): a commentary that answers Gemini Neon 873 on why one kind of taking gets handcuffs and the other gets a letter. He took some milk and he was on the ground in nine minutes. She took two million out of three thousand paychecks and somebody asked her to lunch. The same word with two different prices on it.
 - [They did everything right](reactions-to-gemini-neon/they-did-everything-right.md): a commentary that answers Gemini Neon 874 on what it feels like to have kept your half of a promise that nobody else kept. Up at six and never hurt anybody and paid it all on time and now she is sixty and the letter says that it is going up again. Why it hurts like being left by somebody and what a promise like that would look like if it was written down.
 - [Number four thousand and eleven](reactions-to-gemini-neon/number-four-thousand-and-eleven.md): a commentary that answers Gemini Neon 875 on what waiting does to somebody who has run out of time. Four years for a room and six months for somebody to talk to and love will turn up when you quit looking. Why wait means one thing to a person who has eaten and another thing to a person who has not.

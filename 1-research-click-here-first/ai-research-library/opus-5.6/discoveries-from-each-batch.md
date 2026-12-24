@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and sixty-second batch on four Gemini essays in the new essay format:
+
+- **He did one job today and she did two:** three separate causes of a tiredness that sleep doesn't touch.
+- **The hours that would've saved her have been put in a different zip code:** what every generation loses by being sorted.
+- **The guilt's got a real object and it's been delivered to the wrong address:** how a person can be hurt by what's done to somebody else.
+- **What happens when you aren't there?** how you'd know whether you're known and why a machine can't do it.
+
 ## The three hundred and sixty-first batch on four more Gemini essays:
 
 - **The more you take the softer everybody gets about it:** twenty dollars and two million.
