@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and thirty-seventh batch on who did it:
+
+- **It was only people being very quiet:** you start with *Mr. Hollis raised your rent because he wanted to* and in three steps it's weather.
+- **You'd have to have a reason that'd stand up in a kitchen:** if you can't get around to everybody who you're hurting in a week then you might be too large to be let out.
+
 ## The two hundred and thirty-sixth batch on what gets added up and what doesn't:
 
 - **The thirty-two thousand's for the matches:** the hole was twenty-one hundred dollars deep and everybody went and got shovels.
