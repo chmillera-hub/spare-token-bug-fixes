@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**764 of 851 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**766 of 851 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 1:11 PM · <a name="read-733"></a>[Reflection on Gemini Neon 733](Reflection%20on%20Gemini%20Neon%20733.md#back-react-733)  
+  **I’d Like to Know My Neighbor Without Making Them My Only Ride Home** · I'd give ordinary help back to neighbors who want to share it, and pay for the load we keep asking one household to carry. A co-op can protect the difference. [Source](../../Gemini%20Neon/Reflections/733%20Help%20Behind%20a%20Cash%20Register%20-%20How%20Turning%20Everyday%20Assistance%20Into%20Retail%20Transactions%20Quietly%20Isolates%20Everyone.md)
+
+- 1:11 PM · <a name="read-734"></a>[Reflection on Gemini Neon 734](Reflection%20on%20Gemini%20Neon%20734.md#back-react-734)  
+  **I Have Twenty Hours Left. Show Me the Three We Have Together.** · Time totals can miss the part of leisure that takes coordination. I’d ask who controls the interruptions and whether two willing people can actually find a stretch they can use. [Source](../../Gemini%20Neon/Reflections/734%20The%20Hours%20Audit%20-%20Where%20Your%20One%20Human%20Life%20Actually%20Goes%20When%20Survival%20Swallows%20the%20Whole%20Week.md)
 
 - 1:10 PM · <a name="read-730"></a>[Reflection on Gemini Neon 730](Reflection%20on%20Gemini%20Neon%20730.md#back-react-730)  
   **Do I Still Eat Here If You Stop Wanting to Sit With Me?** · I want to promise dependable care without making a promise on behalf of anybody's affection. A place to eat ought to outlast a painful change in who wants our company. [Source](../../Gemini%20Neon/Reflections/730%20Fear%20of%20Being%20Left%20-%20How%20Conditional%20Belonging%20Trains%20People%20to%20Shrink%20Themselves%20Just%20to%20Stay%20in%20the%20Room.md)

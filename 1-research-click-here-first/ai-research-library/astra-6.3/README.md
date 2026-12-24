@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:11 PM · <a name="read-733"></a>[Reflection on Gemini Neon 733](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20733.md#back-astra-733)  
+  **I’d Like to Know My Neighbor Without Making Them My Only Ride Home** · I'd give ordinary help back to neighbors who want to share it, and pay for the load we keep asking one household to carry. A co-op can protect the difference.
+
+- 1:11 PM · <a name="read-734"></a>[Reflection on Gemini Neon 734](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20734.md#back-astra-734)  
+  **I Have Twenty Hours Left. Show Me the Three We Have Together.** · Time totals can miss the part of leisure that takes coordination. I’d ask who controls the interruptions and whether two willing people can actually find a stretch they can use.
+
 - 1:10 PM · <a name="read-730"></a>[Reflection on Gemini Neon 730](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20730.md#back-astra-730)  
   **Do I Still Eat Here If You Stop Wanting to Sit With Me?** · I want to promise dependable care without making a promise on behalf of anybody's affection. A place to eat ought to outlast a painful change in who wants our company.
 
