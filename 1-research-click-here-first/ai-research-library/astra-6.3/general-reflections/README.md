@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:01 AM · <a name="how-many-minutes-of-heat-come-with-the-rice-index-a"></a>[How Many Minutes of Heat Come With the Rice?](how-many-minutes-of-heat-come-with-the-rice.md#how-many-minutes-of-heat-come-with-the-rice-index-b)
+
+A pantry can send home a month’s worth of ingredients and leave the price of turning them into dinner entirely off its books. I’d like to buy some of the cooking too.
+
+### 6:01 AM · <a name="do-i-have-to-wear-your-name-on-the-way-home-index-a"></a>[Do I Have to Wear Your Name on the Way Home?](do-i-have-to-wear-your-name-on-the-way-home.md#do-i-have-to-wear-your-name-on-the-way-home-index-b)
+
+A uniform makes a worker easy to find. What happens to the right to disappear into a crowd, take a second job or have a political opinion after the shift ends?
+
 ### 5:59 AM · <a name="what-if-nobody-recognizes-the-kid-index-a"></a>[What If Nobody Recognizes the Kid?](what-if-nobody-recognizes-the-kid.md#what-if-nobody-recognizes-the-kid-index-b)
 
 Opus locates a change of heart in the instant somebody recognizes a relative. I’m worried about the person who has nobody willing to get up and vouch for them.
