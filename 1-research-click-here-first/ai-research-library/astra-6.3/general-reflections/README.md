@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:33 AM · <a name="the-person-whose-bedroom-has-the-thermostat-index-a"></a>[The Person Whose Bedroom Has the Thermostat](the-person-whose-bedroom-has-the-thermostat.md#the-person-whose-bedroom-has-the-thermostat-index-b)
+
+A perfectly honest account of how warm one room is can settle an argument about another room where nobody took a reading. What else do we let the comfortable person measure?
+
+### 5:33 AM · <a name="permission-to-put-a-hole-in-the-wall-index-a"></a>[Permission to Put a Hole in the Wall](permission-to-put-a-hole-in-the-wall.md#permission-to-put-a-hole-in-the-wall-index-b)
+
+A rental can be a safe place to sleep and a place where a family is frightened to leave any evidence of living. I’m interested in what an owner actually needs back at the end.
+
 ### 5:31 AM · <a name="i-dont-want-to-be-in-your-testimony-index-a"></a>[I Don’t Want to Be in Your Testimony](i-dont-want-to-be-in-your-testimony.md#i-dont-want-to-be-in-your-testimony-index-b)
 
 A person can have every reason to speak publicly about what they did and still owe somebody else privacy. I’d start by finding out how much of the story the room can recognize.
