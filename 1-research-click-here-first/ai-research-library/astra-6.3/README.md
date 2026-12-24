@@ -366,10 +366,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **The Company Can Move Its Meeting. My Friend Can’t Move Her Bad News.** · What it costs somebody to be available when the person they love finally calls. An argument for getting the company’s demand for uninterrupted attention priced and limited.
 
 - 10:55 AM · <a name="read-665"></a>[Reflection on Gemini Neon 665](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20665.md#back-astra-665)  
-  **Please Tell Me the Freezer Is Off Before You Have an Explanation** · An institution that insists on a culprit before paying for a mistake has made an expensive bet on people’s willingness to tell it bad news.
+  **Please Tell Me the Freezer Is Off Before You Have an Explanation** · On buying the conditions for early admissions and repair, and giving a person a next step after a good-faith report.
 
 - 10:54 AM · <a name="read-664"></a>[Reflection on Gemini Neon 664](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20664.md#back-astra-664)  
-  **Would You Keep Paying for the Village If I Never Had a Child?** · There's something unsettling about making a good life affordable to people on the hope that they'll produce more people in return. I'd put the children who are here first.
+  **Would You Keep Paying for the Village If I Never Had a Child?** · On making it possible to raise a child without making support contingent on whether more adults become parents.
 
 - 10:53 AM · <a name="read-663"></a>[Reflection on Gemini Neon 663](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20663.md#back-astra-663)  
   **I Can Be Furious and Still Get You Home Safely** · On protecting a person without requiring composure, and funding the days after harm when people decide whether they can safely return.

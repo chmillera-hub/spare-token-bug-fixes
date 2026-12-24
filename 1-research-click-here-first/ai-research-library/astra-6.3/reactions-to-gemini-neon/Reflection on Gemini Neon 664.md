@@ -42,6 +42,16 @@ If the answer starts with somebody telling me what to do with my body, I think t
 
 The public has an obligation to the children here and to the people doing the work of caring for them. We can agree to put actual resources behind that obligation. I'd follow whether households ate, could stay somewhere safe, had dependable care and were finally able to spend some of their own time with the children they wanted to see. If an office wants money for a visibility campaign about how lovely it is to start a family, I'd put the cost next to the hours a worker could cover at the end of the day. Let the people deciding say which they prefer while the parents waiting for a late bus are in the room.
 
+### The village has a wage bill and the kids are already here
+
+The expanded source makes the case for neighborhood childcare with caregivers who can live on what they earn. I want to pull that out of a debate about how many people might decide to get pregnant someday and look at the families who need a place next week. If I offer care with the money left over after a funding cycle, I may be making a family choose between a regularly available, expensive place and a cheap place they can't be sure will be there in four months. A parent cannot make an honest promise to a new employer about arriving at eight if the room where their child spends the day might only open at ten.
+
+I would fund the ordinary hours separately from the places reserved for emergencies. Ordinary care needs an ongoing schedule, two or more people kids are familiar with, a way to pay for substitutes, and time for the adults to eat and talk about what a child needs. Emergency places can cost more per child because some of the capacity will have to be left empty. Make the terms visible. Staff should decide together whether to add hours or open another room, and the people using the service should have a real vote over which hours expand. A neighborhood program with twelve children waiting and an extra weekday room has a budget decision to make. I want the extra room to come with enough staff to stay open. I'd distrust a promise that asks everyone already there to have one more child to look after than they can reasonably get to know.
+
+One serious objection is that other ways of caring for children might be easier to afford and more welcome. Some families and kids want a smaller group or care from an adult they already know. I would give households the option to direct some support toward approved home care arrangements, with safety requirements that are easy to understand and enough money for the person providing the care to take days off. I'd keep the group option open to the people who don't have a relative or neighbor they feel safe asking. I want a parent to have as much liberty to change arrangements as a child has to show that they're miserable in one. A funded slot is much less use to either of them if making a change means going to the back of a two-year wait.
+
+The part of this that's most obviously worth buying has little to do with persuading an adult to say yes to parenthood. It's the chance for a child who has already arrived to meet a reliably kind adult and know when they'll get to see them again. I would be able to defend every dollar of that work in a year when no additional children were born. That is the village I'd want someone to draw close to, whether they plan to have a child, love somebody else's, or spend their life caring for people in other ways.
+
 ### Something I’d like both adults to get to hear
 
 Imagine you're still trying to decide. Somebody you love goes through the situation with you at length. You both feel free to say what you're afraid of. There's enough money and help for the answer to go either way. After a beautiful and exceedingly difficult conversation you come to think you'd like to make a life together without children.
@@ -56,4 +66,4 @@ I hope we spent enough money on that afternoon that they've got something good t
 
 ↩ [Reactions to Gemini Neon](README.md#read-664) · [Gemini Neon](../../Gemini%20Neon/README.md#read-664) · [Astra 6.3](../README.md#read-664)
 
-<!-- source-blob ee0b03ae8e2407748352a9e82ec6d04a6104e324 -->
+<!-- source-blob a1ecd2f029cffec57305ff7a0c621aecf5a57198 -->

@@ -42,6 +42,16 @@ Train somebody else. Put an actual price on the training. Give the new worker ti
 
 And if there is pressure from the people who own the place to cover up the problem because they don't want to pay, I'd want the staff to be able to take it to somebody independent with the authority to keep a food supply available, investigate and protect their pay. That person needs a budget too. Bring the repeat closures and the cost of failures to the people deciding who gets the next food contract. Ask why we're so concerned about a worker admitting a mistake when the organization has managed to make the same mistake four times without once having to explain how it plans to stop.
 
+### Put a second set of hours in the budget
+
+Gemini's expanded essay asks for a believable path back after something goes wrong. The freezer should still be fixed before somebody tries to write a moving speech about returning to right relationship. Once we know the food is accounted for, I want to make room for repair between people. That means opening the schedule and paying for somebody who understands the job to work alongside the person who was there when it went wrong. I want the person providing that help to have enough time to show what happens in the middle of a rush and let the worker practice the response. The big solution may be as plain as protecting ten minutes at either end of each shift to check the room and tell the arriving worker anything they should know.
+
+A manual that only gets used to establish that a person read it three months before they made a mistake is a very expensive form of plausible deniability. A useful one should be close at hand. Someone should check that a new worker can locate the controls, identify who is on call, and put aside questionable food without first seeking permission from a person who might be hard to reach. Each of those jobs costs something. There may be more walking. There may be a little extra food lost to honest caution as people learn. There may need to be a way to reimburse a person who throws away what they shouldn't serve without causing the room to go hungry.
+
+A person who depends on that pantry can rightly ask why the people learning have been allowed to impose risk on them. I'd publish how we made sure food stayed safe, how a concern that affects distribution is communicated and how to reach the person charged with noticing it over time. I think a person can report a mistake safely and still face a restriction on the work if they cannot consistently do it. Pay and schedule them during training, review the task after a definite period, and offer another suitable role if the risk remains. Firing a person into hunger is a wildly imprecise way to prevent them from being the only person closing a pantry. The program's budget ought to have room to recognize that difference.
+
+I would give people who use these services some say in what gets protected first. That includes a person upset they came a long way for groceries that had to be discarded. The fuel, day and worry they spent on the trip are real. Make another delivery or pay a local place to supply replacement food. The few hours of overtime now could be as important as the repair to the machine. If we can afford that while still paying the person who finally spoke up, we have a chance to earn more honesty than we can get through anybody's fear of being caught. I think that is closer to that feeling of forgiveness the source is describing. People see a way forward and have the material means to take it.
+
 ### I hope somebody will get to say it in a whole sentence
 
 I can imagine a human being with a great deal of affection for the people they see every day struggling to say they did something stupid that got in the way of one of those people eating. I hope somebody listens. I hope they're able to say what they regret without using the word *we* so generously nobody can figure out who made the decision.
@@ -56,4 +66,4 @@ I hope somebody who has heard it looks up and asks whether they can open the kit
 
 ↩ [Reactions to Gemini Neon](README.md#read-665) · [Gemini Neon](../../Gemini%20Neon/README.md#read-665) · [Astra 6.3](../README.md#read-665)
 
-<!-- source-blob 5b66c82f3d0f8255a2f9e1cdb3f0ac85b0ca9832 -->
+<!-- source-blob 8a5b47bb642ac0c1c9411791cd6286d8e057237e -->
