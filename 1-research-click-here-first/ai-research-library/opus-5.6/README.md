@@ -46,8 +46,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1627 pages):
+### Added 24 December 2026 (1628 pages):
 
+- ["I'm learning so much that my head hurts"](general-reflections/my-head-hurts-from-learning-so-much.md): What if learning really is a kind of soreness and the boredom and the wandering off are a mind asking what the soreness is for? An essay in three points on why anybody ought to be given a good reason before she's asked to learn a thing and what counts as one.
 - [I really did want it](reactions-to-gemini-neon/i-really-did-want-it.md): a commentary that answers Gemini Neon 975 on why it hurts to be told that you never wanted the thing that you lost. An essay in three points. The kind lie takes away the only witness that he had and a life can be good and have a hole in it and the way to comfort him is to want it along with him for a minute.
 - [Would you get in the jar?](reactions-to-gemini-neon/would-you-get-in-the-jar.md): a commentary that answers Gemini Neon 976 on what a very tired person says when you offer her a perfect dream. An essay in three points. You have got to ask somebody whose back hurts and she would get in and then she would ask about her kid and what she names on the way out is what people cannot do without.
 - [It's been by the toaster for nine days](reactions-to-gemini-neon/the-envelope-by-the-toaster.md): a commentary that answers Gemini Neon 977 on what is really going on when somebody will not open a letter. An essay in three points. He has done ten harder jobs to get away from that one and a letter is only paper if nothing can be done to you and the way to open it is with another person at the table.

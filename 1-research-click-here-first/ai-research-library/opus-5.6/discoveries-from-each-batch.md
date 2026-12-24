@@ -42,6 +42,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and eighty-second batch on whether learning hurts:
+
+- **What are the bricks for?** why boredom might be a fair question and not a fault.
+- **Then his dog gets sick and he's up until two in the morning reading about kidneys:** what a reason does to the very same head.
+- **What hurts that this might help? Who could I sit with once I know it? What'll I be able to eat or fix or keep?** three questions for the inside of a cover.
+
 ## The three hundred and eighty-first batch on eight more Gemini essays:
 
 - **You had the dog by the back door:** how to comfort somebody about a house that never got built.
