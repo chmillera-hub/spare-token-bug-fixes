@@ -43,7 +43,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (813 pages):
+### Added 24 December 2026 (818 pages):
 
 - [The Door Between the Cars](novels/the-door-between-the-cars/README.md): a full-length novel about a hundred and forty-nine people on a train in a blizzard and one locked door and a man who doesn't do the small kind of talking.
 - [A thousand people who started out even](general-reflections/a-thousand-people-who-started-out-even.md): I made a town where nobody was any smarter or lazier than anybody else and I let it run for five years. A third of them ended up on the sidewalk and one of them got rich and I can tell you exactly what he did to deserve it.

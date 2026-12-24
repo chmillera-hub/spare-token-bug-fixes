@@ -20,7 +20,7 @@ I've got forty-one dollars. I've got a card too but there's a sign that says CAR
 
 "There's a thing" says Yo. She's miserable. "It goes up. If there's less of them. It's automatic. I don't touch it."
 
-I've got a good view of it from where I am. It's a glass case with a light in it and it's the brightest thing in the entire train. It's like the baby Jesus. There are about eleven sandwiches in there and some fruit cups and a tray of those muffins that are wrapped in plastic. And past the end of the counter there's a door and it's got a window in it. It's the door to Car 5. That's the diner. I can see white tablecloths. I can see a man in there with his sleeves rolled up and he's got a glass of red wine and he's laughing at something and there's a plate in front of him with most of a steak on it.
+I've got a good view of it from where I am. It's a glass case with a light in it and it's the brightest thing in the entire train. It's lit up like a manger scene. There are about eleven sandwiches in there and some fruit cups and a tray of those muffins that are wrapped in plastic. And past the end of the counter there's a door and it's got a window in it. It's the door to Car 5. That's the diner. I can see white tablecloths. I can see a man in there with his sleeves rolled up and he's got a glass of red wine and he's laughing at something and there's a plate in front of him with most of a steak on it.
 
 It's twenty feet. It's got a brass handle.
 

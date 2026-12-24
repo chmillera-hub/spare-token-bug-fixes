@@ -48,7 +48,7 @@ I hear it go out into the air of that train. I want to get up on my knees and gr
 
 He's not laughing. He's turned and he's looking at me now for the first time and his eyebrows have gone up in the middle. He's got kind of a beat-up face and it's wide open. You can see everything that goes across it like weather over a field. He looks as if I'd reached in my drugstore bag and pulled out a live bird.
 
-"That's not stupid" says Owen. "That's about the least stupid thing that I've heard since October." He lets out his breath. "In your *face*" he says to himself. "Jesus. Yeah. It'd be right in here wouldn't it?" and he puts his two dirty thumbs up on his own cheekbones and presses.
+"That's not stupid" says Owen. "That's about the least stupid thing that I've heard since October." He lets out his breath. "In your *face*" he says to himself. "Boy. Yeah. It'd be right in here wouldn't it?" and he puts his two dirty thumbs up on his own cheekbones and presses.
 
 And I start to laugh. I can't help it. It's not the one that I use. It's got a snort in it. The blind lady turns her head around an inch.
 
