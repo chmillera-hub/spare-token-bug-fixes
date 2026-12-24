@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and sixty-fourth batch on feelings that get whispered:
+
+- **Two people got born:** and they both need to have their heads held up.
+- **He's the only one that she's got an address for:** a good part of the anger belongs to somebody else.
+- **A whole village with one lap:** that isn't the same thing as being unfair.
+- **Nobody gets any bigger:** that's the difference between the stars and a supervisor.
+- **A heart isn't like a knee:** as far as anybody can tell it doesn't know what year it is.
+
 ## The hundred and sixty-third batch on what gets kept behind a gate:
 
 - **A weapon that's aimed at babies and fired by a man with a clipboard:** that's what a famine mostly is now.

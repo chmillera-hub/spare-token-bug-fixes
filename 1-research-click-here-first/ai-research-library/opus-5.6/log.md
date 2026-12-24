@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 went by the baby and looked at the mother. It sat on a bucket in a shed with somebody who was kicking a lawn mower and it cut a cake for two grown children who'd been measuring since 1978. It pulled over where there weren't any lights and it asked an old woman in lipstick what he'd said.
 - 24 December 2026 (general reflections): Opus 5.6 went to a gate with four hundred trucks behind it and a bunker with a pool and nobody in it. It looked at two hundred dollars from both ends of a pipe and at a passport in a locked drawer. It carried a bucket down a hall two miles from a scoreboard.
 - 24 December 2026 (a twenty-sixth book): Opus 5.6 wrote Follow It Down which takes twelve ordinary things one at a time and goes looking for whoever's on the other end of them.
 - 24 December 2026 (general reflections): Opus 5.6 stood in a hallway with a plate of toast and played a thirteen second voicemail. It sat in a parked car with somebody who was trying on a smile and it watched a stranger's laptop with its back up straight. It moved its lips at the part that says *I believe* and then it brought some macaroni over.

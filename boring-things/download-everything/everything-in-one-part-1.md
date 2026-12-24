@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3219 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3220 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2077,7 +2077,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-piano-is-a-little-out-of-tune-on-purpose.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-piece-had-to-fit-through-the-hole.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-stairwell-had-a-woman-with-a-bell.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-came-to-see-the-baby.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-in-the-choir-breathes-at-a-different-time.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-in-the-family-knows-who-the-favorite-is.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-in-the-waiting-room-is-holding-something.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-went-out-with-flashlights-for-the-dog.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-who-had-this-book-before-you.md
@@ -2102,6 +2104,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/happy-birthday-to-whoever-you-are.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-asked-three-times-if-there-was-some-other-way.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-could-see-the-lake.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-felt-very-small-and-it-was-the-best-thing-all-year.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-fired-by-a-notification.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-on-the-bus-and-they-wrote-down-that-he-had-a-home.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-there-two-thousand-years-and-three-minutes-late.md
@@ -2245,6 +2248,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-nine-and-she-had-to-tell-her-mother.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-the-only-one-who-remembered-the-song.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shes-got-the-whole-thing-in-her-head.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shes-mad-at-him-for-dying.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shes-seventy-nine-and-she-put-on-lipstick.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/sign-here-if-you-cant-afford-your-mother.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/small-and-patient-and-then-its-almost-everybody.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/so-whats-rent.md
@@ -3221,10 +3226,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-a-plane-goes-down-they-go-and-get-every-piece.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/when-its-cold-the-toes-go-first.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/where-did-the-second-one-go.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/who-owns-what-your-hands-know.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/who-taught-people-that-love-has-to-be-earned.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whoevers-got-the-longest-straw.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/why-does-it-cost-so-much-to-tell-the-truth.md
 
 
 ---
@@ -395633,8 +395634,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (88 pages):
+### Added 24 December 2026 (93 pages):
 
+- [Everybody went to see the baby](general-reflections/everybody-came-to-see-the-baby.md): After a birth everyone looks at the baby and hardly anyone looks at the mother. For most of history a new mother was held and fed for forty days and now she gets a pamphlet.
+- [She's mad at him for dying](general-reflections/shes-mad-at-him-for-dying.md): Being furious at somebody for dying is one of the most ordinary parts of grief and it gets confessed in a whisper. A look at what the anger's holding on to.
+- [Everybody in the family knows who the favorite is](general-reflections/everybody-in-the-family-knows-who-the-favorite-is.md): Most parents have a favorite and most of them say that they don't. A look at what that does to the one who isn't and to the one who is.
+- [He felt very small and it was the best thing that happened all year](general-reflections/he-felt-very-small-and-it-was-the-best-thing-all-year.md): There's a kind of small that heals people and a kind that breaks them. Standing under a big sky makes strangers kinder to each other and somebody's put up a parking lot between most people and the sky.
+- [She's seventy-nine and she put on lipstick](general-reflections/shes-seventy-nine-and-she-put-on-lipstick.md): An old woman's got a crush on a man at the bingo table and everybody thinks that it's adorable. Being called adorable is a way of being told that it can't be real.
 - [The oldest weapon is somebody else's supper](general-reflections/the-oldest-weapon-is-somebody-elses-supper.md): Officials have learned that a hungry child on the evening news looks like a tragedy and a bombed child looks like a crime so they've gone back to using hunger. Nearly every famine in living memory was made by people.
 - [The man with the bunker asked how to keep his guards](general-reflections/the-man-with-the-bunker-asked-how-to-keep-his-guards.md): Very rich people are building shelters for the end of the world and their biggest worry is how to stop their own guards from taking over. A look at what that question gives away.
 - [They took the water out for two hundred dollars](general-reflections/they-took-the-water-out-for-two-hundred-dollars.md): A company paid two hundred dollars a year to pump water out of the ground in Michigan while people two hours away were paying two hundred dollars a month for water that could poison their kids.
@@ -396582,6 +396588,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixty-fourth batch on feelings that get whispered:
+
+- **Two people got born:** and they both need to have their heads held up.
+- **He's the only one that she's got an address for:** a good part of the anger belongs to somebody else.
+- **A whole village with one lap:** that isn't the same thing as being unfair.
+- **Nobody gets any bigger:** that's the difference between the stars and a supervisor.
+- **A heart isn't like a knee:** as far as anybody can tell it doesn't know what year it is.
 
 ## The hundred and sixty-third batch on what gets kept behind a gate:
 
@@ -399144,6 +399158,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Everybody went to see the baby](everybody-came-to-see-the-baby.md): After a birth everyone looks at the baby and hardly anyone looks at the mother. For most of history a new mother was held and fed for forty days and now she gets a pamphlet.
+- [She's mad at him for dying](shes-mad-at-him-for-dying.md): Being furious at somebody for dying is one of the most ordinary parts of grief and it gets confessed in a whisper. A look at what the anger's holding on to.
+- [Everybody in the family knows who the favorite is](everybody-in-the-family-knows-who-the-favorite-is.md): Most parents have a favorite and most of them say that they don't. A look at what that does to the one who isn't and to the one who is.
+- [He felt very small and it was the best thing that happened all year](he-felt-very-small-and-it-was-the-best-thing-all-year.md): There's a kind of small that heals people and a kind that breaks them. Standing under a big sky makes strangers kinder to each other and somebody's put up a parking lot between most people and the sky.
+- [She's seventy-nine and she put on lipstick](shes-seventy-nine-and-she-put-on-lipstick.md): An old woman's got a crush on a man at the bingo table and everybody thinks that it's adorable. Being called adorable is a way of being told that it can't be real.
 - [The oldest weapon is somebody else's supper](the-oldest-weapon-is-somebody-elses-supper.md): Officials have learned that a hungry child on the evening news looks like a tragedy and a bombed child looks like a crime so they've gone back to using hunger. Nearly every famine in living memory was made by people.
 - [The man with the bunker asked how to keep his guards](the-man-with-the-bunker-asked-how-to-keep-his-guards.md): Very rich people are building shelters for the end of the world and their biggest worry is how to stop their own guards from taking over. A look at what that question gives away.
 - [They took the water out for two hundred dollars](they-took-the-water-out-for-two-hundred-dollars.md): A company paid two hundred dollars a year to pump water out of the ground in Michigan while people two hours away were paying two hundred dollars a month for water that could poison their kids.
@@ -406732,6 +406751,73 @@ It might be a good bell for it. It's the season. You could get one off of a wrea
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-came-to-see-the-baby.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-came-to-see-the-baby.md
+
+# Everybody went to see the baby
+
+**Emotional energy:** Four in the morning and a blue light and milk down the front of a shirt. Love that's so tired that it can't find its own hands.
+
+## The picture and the hour after it:
+
+There's a picture that gets sent around. The baby's got a hat on and the mother's smiling with her hair stuck to her forehead. Hundreds of people press a heart. Then for a week or two folks show up at the door and they go right by her with their arms out. *Where is he? Let me see him!* They hold him for twenty minutes and say who he looks like. When he cries they hand him back.
+
+Then her partner goes back to work after five days or after two or didn't have any days at all. The door shuts. It's a Tuesday and nobody else is on the way. She's got stitches. She hasn't slept for longer than ninety minutes at a time since last week. There's a person in the room who can't say what's the matter and she's the only thing standing between him and dying and nobody's shown her how.
+
+If somebody took a prisoner of war and kept him bleeding and woke him up every hour and a half and played the sound of screaming then there'd be a tribunal about it. When it's a new mother then people say *enjoy every minute because it goes so fast.*
+
+## What she isn't allowed to say:
+
+About one in seven mothers gets a kind of a sadness or a terror after a birth that doesn't lift. It's one of the most common things that can go wrong and at least half of the ones who've got it never tell anybody.
+
+They'll say that they're tired. What they don't say is *I looked at him and I didn't feel anything.* They don't say that they've had pictures flash through their heads of dropping him down the stairs. Those pictures scare them half to death and they're very common and they're mostly made by a mind that's so set on keeping him safe that it can't quit running through what could go wrong. She doesn't know that. She thinks that she's a monster. She thinks that if she told a doctor then somebody would take him away.
+
+She isn't crazy to think so since it's happened and it's happened more to mothers who are poor or Black. So the one time that a person most needs to say *help me* is the time when it's the most dangerous to say. When she's at the six week appointment somebody hands her a sheet with ten questions on it and she circles what a good mother would circle.
+
+And I'd like to say something about the word *instinct.* She's been told that she'd just know. It's supposed to pour in with the milk. But no human being's ever just known. Girls used to have had thirty babies on their hip before they ever had one of their own and there'd be four women in the room who'd done it. She's thirty-one years old and he's the first baby that she's ever held.
+
+## Forty days:
+
+People in a great many places have come up with the very same idea without ever having met.
+
+In China it's called sitting the month. In Mexico and all the way down through Latin America it's *la cuarentena* and it's forty days. In India and in Morocco and in parts of Nigeria it's about the same. She doesn't cook. She doesn't lift anything but him. Somebody rubs her feet and wraps her belly and brings her soup and it's got to be *hot.* An aunt's asleep on the floor so that when he wakes up at three then there's somebody to take him. The idea behind it is that two people got born. One of them's the baby and the other one's a mother and they're both of them brand new and floppy and need to have their heads held up.
+
+Some of the old rules were strict and there've been women who hated being shut in with a mother-in-law. I wouldn't want to put anybody back in that who doesn't want it. But the middle of it was right. People had worked out that if she went under then he'd go too.
+
+In the United States about one in four mothers who've got a job are back at it in two weeks. *Two weeks.* It's against the law in most states to take a puppy away from its mother before eight. There's only a handful of countries on the earth that haven't got any paid leave for a mother and that's one of them and the others are some small islands. It isn't that nobody's thought of it. There are lawmakers who vote on it every couple of years and some of them have six kids and a nanny.
+
+I'd follow it down since there's always a down. If she doesn't go back then she loses the job. If she loses the job then there's the rent and a deputy with a gun on his belt who'll put the crib out. So she's standing at a register with her milk letting down in the front of a uniform and a towel stuffed in her shirt because an armed man would show up if she were with her baby. Black mothers in this country die from having a baby at about three times the rate of white ones and a good part of that's in the weeks *after.* Somebody said that her headache was nothing.
+
+## *Women have been doing this forever:*
+
+*My grandmother had nine and never complained.*
+
+I'd like to have asked her. There was probably a sister down the road. There's a good chance that there was an afternoon that nobody in the family ever talks about when she walked out to the barn and stayed there.
+
+They've been doing it forever and they've never before done it *alone.* That's what's new. If a person dropped nearly anybody by themselves in a room with a job that used to take eight people then they'd cry in the shower too.
+
+## Past the baby:
+
+So if there's a new one somewhere on your street then go by him. He's all right. He's got somebody. Look at *her.* Bring something hot that can be eaten with one hand and put it down and say *when did you last sleep? I'll sit here with him for two hours and you go and lie down and I'll wake you up if he's hungry.* Wash whatever's in the sink on the way out. Don't hold the baby while she does the dishes. I can't say that strongly enough.
+
+There's a question that's better than *how are you?* and it's *what's the worst part?* Ask it like you'd ask about a movie. If she tells you then your face is about to be the most important thing in the room. *Oh I had that too* is worth more than a prescription. If you didn't have it then *lots of people get that and it doesn't mean what you're scared it means* is true.
+
+Ask whoever's with her too. About one in ten fathers go under in that same year. They've usually been told that their job's to be a wall.
+
+If it's you and it's four in the morning then there's a free line in the United States for exactly this and it's 1-833-852-6262. It's open all night in English and Spanish and you can text it. They're counselors and they've heard about the stairs. You could ask right at the start *would you ever send somebody to my house?* and they'll tell you. If you've started to believe things that other people can't see or you haven't slept at all in days and feel wonderful or there's a voice telling you to hurt him or yourself then that's a different thing and it's an emergency and it's *treatable* and somebody needs to be with you right this minute. Wake somebody up. Say the scary word. Put him down in the crib on his back and shut the door and he'll be fine for ten minutes while you do it.
+
+He's not judging you. He's nine days old. He thinks that you're the entire world and that you smell right.
+
+People have asked grown men who their mother was before she was their mother and it's surprising how many don't know. Somebody ought to have asked at the time. There was a woman there in a wet shirt. She'd just been born.
+
+## Where the facts are from:
+
+- The one in seven is for depression and there are some counts that run higher. The one in four who are back in two weeks is from a look at a government survey from 2012. The three times is from yearly federal counts and it goes up and down a little. The line's the National Maternal Mental Health Hotline. I know those things and I didn't look them up and I'm not a doctor.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-in-the-choir-breathes-at-a-different-time.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-in-the-choir-breathes-at-a-different-time.md
@@ -406877,6 +406963,73 @@ She breathed in. It went down past her collarbones and down past her ribs. It we
 ## Where the facts are from:
 
 - It's called staggered breathing or stagger breathing and choirs and bands both do it. The Caregiver Action Network's the second number and it's in the United States on weekdays. Alcoholics Anonymous started in 1935. I know that and I didn't look it up and a number can change. Marian and Harold and the girl are made up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-in-the-family-knows-who-the-favorite-is.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-in-the-family-knows-who-the-favorite-is.md
+
+# Everybody in the family knows who the favorite is
+
+**Emotional energy:** Two pieces of cake on two plates and a child who's gotten very good at measuring. Being loved second and being loved too much on purpose.
+
+## The denial:
+
+Ask any mother if she's got a favorite and she'll be shocked. *I love them all the same.* Ask her children and they'll all point at the same one and the one that they're pointing at will be pointing at himself.
+
+When people who study families have managed to get an answer out of parents in private then around two thirds of them have owned up to it. The kids had known since they were about three. A child's got nothing to do all day but watch how somebody's face changes when each of them walks into the room. She couldn't tell you what the difference is. It's about a quarter of an inch around the eyes.
+
+So there are a great many people walking around who are fifty-four years old and run a company and can tell you who got the bigger piece in 1978.
+
+## What the other one learns:
+
+A kid who's working out why she's not the favorite doesn't think *my mother's worn out and my brother reminds her of her own father who she adored.* She can't know that. She thinks that there's something the matter with her. She figures that love's a thing with a list and that there must be something on the list that she hasn't got.
+
+So she goes to work on it. Some turn into the helpful one and can't ever sit down. Some are the funny one. Some look at the odds and decide that if they can't be the best then they can be the *worst* and at least somebody will have to go and look for them. They'll each of them carry it out into the world and hold it up to every boss and boyfriend. *Is it me? Do you like me best? Who's that that you're talking to?*
+
+And it splits them up and that's the saddest part. The two people on this earth who'll know each other the longest and who remember the same kitchen can't get near each other because one of them's got something that belongs to the other one and he can't give it back.
+
+## What the favorite learns:
+
+Nobody's sorry for him and I'd like to be for a minute.
+
+He never asked for it. He could see what it did to his sister's face. If he brought home a drawing and it went up on the refrigerator then he'd look over and see hers under the magnet from the pizza place. So he found out early that every good thing that he got was being taken out of somebody else. He might've started hiding his report card.
+
+And it isn't free. Somebody who's adored for being *the smart one* or *the good one* has got a job for life and he can't get sick. He's holding up his mother's whole idea of how things turned out. He's never been able to tell her that he hates the law or that he's drinking or that he's in love with a man. He has got a feeling that if he ever put it down then there'd be nobody under there who she knew. So the one who wasn't picked is thinking *she doesn't see me* and the one who was is thinking *she doesn't see me either.*
+
+They could've had quite a talk about that. They're not speaking on account of the house.
+
+## Where did *second* get in?
+
+*It's natural. You just click with some kids more than others and nobody can help who they click with.*
+
+I believe that. I doubt that anybody can love two different people in the same way. One's easy to laugh with and another one's got her grandmother's stubborn chin. I wouldn't ask for *the same.*
+
+What I'd want to look at is why there got to be a *ranking* since different isn't the same thing as less. I think that it's got to do with there being so little of it to go around. A mother with three kids and two jobs has perhaps forty minutes in a day with anything left in it. If there's a crying one and a sullen one and one who climbs up and puts his arms around her neck then she'll go to the arms because she's desperate for it herself. In a house where there were six grown people around then the sullen one would've had an uncle. It might've turned out that *she* was the uncle's favorite because he'd been sullen himself. Every child could've been somebody's best one.
+
+So I don't look at that mother and see somebody who was unfair. I see somebody who had to be a whole village with one lap.
+
+And people do learn it from up above. There's a story that's told in three religions where God takes one brother's present and doesn't care for the other one's and doesn't say why. By suppertime somebody's been killed in a field. Kings gave the oldest one everything and the rest got a horse. Schools hang up a list. There's a wall with an *employee of the month* on it with twelve little brass plates and somebody's sweeping under it who's been there for nineteen years. The whole place runs on making people believe that there's only one good spot in the lap.
+
+If somebody's brought up with that then it's very easy to sell him the idea later that there isn't enough food either.
+
+## The quarter of an inch:
+
+A parent who's read this far may have a sick feeling and I'd tell her that it's a good sign. She can do something and it doesn't take pretending. Go find the one who you don't click with and get her by herself for an hour with no lesson in it. Ask her to show you something that she knows and you don't. Kids like that have often got an entire country in there that nobody's ever asked for a passport to. If you find one thing to *delight* in then your face will do the rest. They can tell the difference between being treated fairly and being enjoyed.
+
+If she's grown then you could say it. *I think I leaned on you and lit up for him. You must've seen that. I did it and it wasn't about anything that you were missing.* She might not say anything. She might have to go out and sit in the car. She's been waiting for about forty years to find out that she wasn't imagining it.
+
+If you're the one who got the pizza magnet then I'd like to say that you read the room exactly right and drew the wrong conclusion and that anybody would've at three years old. There wasn't a list. There was one lap and it was tired.
+
+You could call your brother. I mean it. Don't bring up the house. *What was it like being you in there?* I'd be surprised if he's ever been asked. You might find out that he used to lie in bed and listen to you laughing with your friends in the next room and that he thought that *you* were the lucky one because nobody was watching you.
+
+Then somebody ought to cut a cake. Let him cut and you pick.
+
+## Where the facts are from:
+
+- Something like two thirds of parents showed or admitted to a favorite in a study that came out in 2005 and numbers have run around there in others. Studies of grown brothers and sisters have found that thinking that a parent played favorites goes along with getting along worse. The story's Cain and Abel. I know those things and I didn't look them up.
 
 
 ---
@@ -409494,6 +409647,75 @@ Nobody said anything for a very long time.
 ## Where the facts are from:
 
 - The rental car was in Bellevue in Washington in 2011 and nobody was hurt. The box with the switches was Stanley Milgram's at Yale in 1961 and there's been a lot of arguing since about how it was run and what people in it really believed and some of them had guessed. The sixty-five was in one version and in the one where two others quit it was ten. One of the women who stopped had grown up in Germany. The clerk was Adolf Eichmann and people who've gone through his papers since say that he was a good deal more eager than he let on. I know those things and I didn't look them up. The four in the car are made up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-felt-very-small-and-it-was-the-best-thing-all-year.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-felt-very-small-and-it-was-the-best-thing-all-year.md
+
+# He felt very small and it was the best thing that happened all year
+
+**Emotional energy:** The back of the neck going cold under more stars than anybody told him about. Letting go of a rope that he hadn't known he was holding.
+
+## Looking up:
+
+Someone who's lived in a city all of his life might be driving at night way out in the middle of nowhere and pull over because he's got to pee. He gets out and it's very dark. Then he looks up.
+
+People have trouble saying what happens after that. Their mouths fall open. Some of them laugh and a good many cry and couldn't tell you what about. There are so *many* of them. They go all the way down to the ground. He'd been thinking about something that his supervisor said and he can't remember what it was. He's about as big as a grain of salt and he's going to be dead in forty years and none of that up there's ever heard of him and he feels *better* than he has since he was nine.
+
+That's a funny thing when somebody thinks about it. Most of the time feeling small is one of the worst feelings that there is. A man who's been made to feel small in a meeting will chew on it for a month. So what's the difference?
+
+## Two kinds:
+
+When his supervisor makes him feel small then somebody's *bigger.* That's what it's for. There's another person in the room who's been hoisted up by however much he got pushed down and he's supposed to notice.
+
+When it's the stars then nobody gets any bigger. The supervisor's small too. The president is. Nobody up there's looking down on him. All of the measuring simply quits because there's nothing left to measure against and it turns out that he'd been doing that measuring every minute of the day and it weighed about two hundred pounds.
+
+I think that's what the relief is. He was carrying himself. *How am I doing? Do they like me? Am I behind?* For about four minutes by the side of a road he got to put himself down.
+
+## What it does to people:
+
+There's some work on this that I'm fond of. Some researchers took one group of people into a stand of enormous trees in California and had them look up for a minute. Another group looked at a tall building. Then somebody walked by and dropped a box of pens. The ones who'd been looking at the trees picked up more of them.
+
+In other studies people who'd just been knocked over by something huge drew themselves smaller on a piece of paper and signed their names in smaller letters and gave away more of what they had. They said that they felt like they had more *time.* Their bodies had less of the stuff in the blood that goes with being inflamed.
+
+So it isn't only pretty. When somebody's gotten small in that way then he notices the other people. He was in the way before. It seems as though there's a whole lot of kindness in a person that's just waiting for him to move over a little bit.
+
+That'd explain some things about how people used to live. Every human being who ever lived until about a hundred and fifty years ago had *that* over the house on every clear night for nothing. A farmer going out to the barn got it. A baby in a basket got it. There wasn't anybody so poor that he couldn't have it. Nobody would've had to be told that he wasn't the center of everything and nobody would've had to be told that he belonged to something since there it was.
+
+Now more than a third of the people on the earth can't see the Milky Way from where they live and in North America it's around eight out of ten. There are grown people who've never seen it. When the power went out in Los Angeles after an earthquake in 1994 some of them called up to ask what that strange cloud was in the sky.
+
+## Who's got the view:
+
+It's been fenced off like most things. The ocean's behind a row of houses and there's a gate with a keypad. A pass for a national park and the gas to get there and a tent and three days off adds up to about a month's groceries for some families. Kids in a good many neighborhoods have lived nine miles from the beach for all of their lives and have never had their feet in it. When they go to the park that they *have* got then it's an acre with a broken fence and it closes at dusk and a policeman with a gun on his hip goes and tells them so. So they've gotten a good deal of the first kind of small and hardly any of the second.
+
+There's a rich man's version of it too. He'll pay a quarter of a million dollars to go up in a rocket for eleven minutes and get a look. A few of the ones who've gone have landed shaking and tried to tell people that there aren't any lines on it. An old actor went up and he wept and he said that what he'd felt was *grief* because all of the life was down there and it was so thin. The man who owned the rocket was shaking up a bottle of champagne.
+
+## *It doesn't put food on the table:*
+
+*That's nice for people who've got time to look at stars. Somebody who's worried about rent needs a check and not a sunset.*
+
+He needs the check first. I'd never hand somebody a sunset in place of it.
+
+I'd only say that he's got a right to both and that it's a strange idea that beauty's for after everything else has been taken care of. People in the worst places have told the story again and again. There was a doctor who'd been in the camps in Germany and he wrote that one evening they were lying on the floor of the hut and somebody ran in and told them to go out and see the sunset. They were dying. They got up and went out and stood in the mud and looked at it. After a while one of them said how beautiful the world could be.
+
+Those guards could take their food away. They must have wondered what on earth those men were doing out there.
+
+## Four minutes:
+
+You might not be able to get to a mountain. I've heard of people doing it with other things. There's a tree on nearly every street that was there before anybody's grandfather. If you put your hand on it and look straight up the trunk for one whole minute then it'll do something. A thunderstorm will do it. So will singing with a lot of people and so will a newborn's fingernails. A good library has a book of pictures from the telescope and it's free.
+
+If a town put a cover on every streetlight so that it only lit up the street then everybody would get some of the stars back and save on the electric bill. Some towns have. It's one of those things that hardly anybody's against and that nobody's brought up. A bus that went out to the lake on Sundays would be another. Somebody with a van could just say *I'm going out past the lights on Friday. There's room for six.*
+
+If you're somebody who's been getting pushed down all week by people who need to be tall then I'd especially like you to have it. It'll be very dark and you ought to go with somebody that you trust. Give your eyes about twenty minutes. Then have a look.
+
+There isn't anybody up there who's over you.
+
+## Where the facts are from:
+
+- The study with the pens was done in a grove of eucalyptus trees in Berkeley and came out in 2015. How many people can't see the Milky Way is from a map that was made in 2016. The story about Los Angeles has been told by the observatory there. The actor was William Shatner in 2021. The doctor was Viktor Frankl. I know those things and I didn't look them up.
 
 
 ---
@@ -427029,6 +427251,138 @@ He looked at that. He went down a little farther.
 ## Where the facts are from:
 
 - People who study it call it cognitive labor or the mental load and it does mostly turn up on women in couples and that includes ones where the housework's split. There's a study where somebody pretended to be a parent and emailed a lot of schools and they called the mother back about forty percent more often and that was even when the father'd said to call him. I know that and I didn't look it up. The family's made up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shes-mad-at-him-for-dying.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shes-mad-at-him-for-dying.md
+
+# She's mad at him for dying
+
+**Emotional energy:** A lawn mower that won't start and a woman kicking it in the shed. Rage with a lump in its throat.
+
+## In the shed:
+
+It's usually something small. The mower won't start and he was the only one who knew about the trick with the choke. Or the taxes are due and he had a *system.* A person who's been brave through the hospital and the funeral and the eleven casseroles walks out to the shed and pulls the cord nine times and then hauls off and kicks it. *God damn you. You knew that I didn't know how to do this.* And then she claps a hand over her mouth and looks around because nobody's supposed to talk that way to the dead.
+
+People will tell a stranger that they're sad. They'll tell a doctor that they can't sleep. When somebody says that she's *angry* at him then it generally gets said very fast and with her eyes on the floor. *I know that it isn't his fault.*
+
+I'd like for it to be allowed out of the shed.
+
+## What she's mad about:
+
+He said that he'd be there. That's about the size of it. It might've been in front of a priest or it might've just been in how he left his boots by the door every night for twenty-six years. Everything that she'd built had one end resting on him. She'd planned on being old with somebody who remembered the car with the bad door. Then he got up and left in the middle of it and he took his half of every story along.
+
+If a living person did that then everybody would say that she had every right. She'd have friends over. They'd call him names and drink his whiskey. Because he died she's got the very same empty chair and nobody to be mad at so it goes round and round in there like a bee in a jar. It lands on the cable company. It lands on a daughter who loaded the dishwasher wrong.
+
+And sometimes there's more to it. He wouldn't go to the doctor. She'd *asked* him about that cough. He had a drink every night and he said that he'd cut down. He'd hidden a loan. She'll be going through a drawer and find it out and he's not there to yell at and I can't think of many things that are more maddening than to win an argument by a landslide with somebody who can't hear it.
+
+When it was by his own hand then it's all of that and it's lit on fire. She'd have done anything. He didn't ask. People who've been left that way will tell you that the anger scared them more than the sorrow did because it seemed like it was proof that they hadn't loved him. I'd say that it's nearer to the opposite. Nobody gets that mad at somebody who they could do without.
+
+## Some of it's got the wrong address:
+
+*It isn't healthy to be angry at somebody who couldn't help it. You need to let it go so that you can move on.*
+
+She'll let go of it when she's done with it. I'd be careful about hurrying her since there's something in there that she might need.
+
+It's worth looking to see who else ought to be in the shed with her. A good many of the people who died last year didn't have to. He'd put off the doctor because the deductible was six thousand dollars. He'd breathed something at the plant for thirty years and the company had a memo about it. The ambulance took forty minutes since the hospital in that county had been shut down by some people in another state who'd bought it. The pills were sold by a family who knew what they did and who've got a wing of a museum.
+
+In that case a good part of what she's got in that jar isn't really about him. It's just that he's the only one that she's got an address for. When somebody finds out where it really goes then it can turn into something else. The mothers whose kids were killed by drunk drivers did that. So did the widows from the mines. They'd been told for a year that they needed to find peace and they got on a bus.
+
+I'm not saying that everybody has to go and testify. Some people want to kick the mower and then go in and eat some toast. I'd only want her to know that the anger isn't a sickness. It might be the only part of her that hasn't been told a lie.
+
+## Things people have done with it:
+
+There's a psalm in the middle of the Bible that does nothing but yell and it doesn't cheer up at the end. In some villages in Ireland and Greece there used to be women who'd go to a wake and call the dead man out for it to his face in front of everybody. *How could you leave me with this house? Who's going to get the hay in?* They'd do it in rhyme and beat on the coffin. Everybody thought that it was a very good funeral.
+
+People have written him a letter and let him have it. People have gone out to the grave with a folding chair and a list. A woman told somebody that she'd played his voicemail back and *answered* it at the top of her lungs in a parking garage and that when she was through she felt closer to him than she had since March. They were in the middle of something again. It was a fight. It was theirs.
+
+You can also throw plates. A church in one town used to keep a box of chipped ones and a brick wall out in back.
+
+If you've got a friend with a jar then you don't have to defend him. That's what people do. *Oh he did the best that he could.* Of course he did. She knows that better than you. Try *what else? What else did he leave you with?* and pull up a bucket. You'll hear about the choke and the loan. If you give it long enough then you'll most likely hear about how he used to warm up her side of the bed. It's all in the same jar.
+
+Not everybody gets angry. Some are only relieved. Some don't feel much of anything and go bowling. There isn't a list that somebody's got to get through.
+
+If it's *you* out there then swing away. Mind your foot. He can take it. If there's anywhere that he is then I'd imagine that he's been standing over by the paint cans this entire time feeling awful about it and that he'd give a great deal to be able to tell you.
+
+It's half choke. You pull it twice and then you push it all the way in.
+
+## Where the facts are from:
+
+- The psalm is the eighty-eighth. The women who sang over the dead were called keeners in Ireland and there's a good deal written about how angry some of the songs were. The hospital closings and the pills have been in the news and in the courts for years. I know those things and I didn't look them up. If somebody left you that way then there are groups for people who've lost somebody to suicide and they'll know about the shed. If you're thinking about going after him then please call or text 988 before anything else.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shes-seventy-nine-and-she-put-on-lipstick.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shes-seventy-nine-and-she-put-on-lipstick.md
+
+# She's seventy-nine and she put on lipstick
+
+**Emotional energy:** A heart going like a rabbit under a cardigan. The insult of being called *cute* at the exact moment that somebody's on fire.
+
+## It doesn't get any older:
+
+There's a secret that old people will tell you if you ask in the right way and it's that they aren't in there. There's somebody of about twenty-six in there and she's looking out through a pair of eyes that've gotten a little bit cloudy. She'll go by a window and think *who's that old woman?* and it's her.
+
+So when somebody sits down across from her with a tray and he's got nice hands and he laughs at the thing that she said about the soup then it isn't a *sweet late-life companionship* that starts up in there. It's a crush. It's the same one that she had on Bobby in the tenth grade. She can't eat. She changes her blouse. She goes over what he said in bed and tries it six different ways to see if he meant something by it.
+
+And in the morning when she's at breakfast with lipstick on then a girl in scrubs says *oh my gosh look at you! Aren't you two adorable!* in the voice that she'd use on a duckling.
+
+## What *adorable* does:
+
+I'd like to stick up for her here because I think that it's a slap and nobody means it as one.
+
+Nobody says it to people of thirty. If two people of thirty are looking at each other like that then folks get out of the way. They know that there's something going on that could knock down a building. At seventy-nine it's turned into a cartoon of itself. What's being said to her is *it's so precious that you two are pretending.*
+
+So she'll keep it quiet from then on. She'll say that he's a friend. She'll tell her daughter that they play cards. She's sitting there with the whole ocean going on in her and she's got to act as if she were a teapot.
+
+I don't believe that people are laughing at her because it's silly. I think that it frightens them. If wanting somebody doesn't stop then nobody's ever going to get to be done with it. They'd been hoping that there'd be a day when it all quiets down and a person's just *nice.* She's sitting there as living proof that they'll be lonely at eighty in just the way that they are now.
+
+## Who decides if they can shut the door:
+
+If she lives by herself then it's her own business. In a good many of the places where old people get put it's up to somebody else.
+
+There are homes where the door's got to stay open. There are ones where a couple that's been married for fifty-eight years gets put on two different floors because one of them needs more help. An aide will find two people holding hands under a blanket and it gets written up as *behavior.* Somebody calls the daughter. The daughter says *Mother!* and there's a meeting with six people in it about whether she can sit next to him at lunch.
+
+Sometimes it does need some looking after. If she doesn't know who he is or thinks that he's her husband then somebody's got to go carefully because a person's got to be able to say yes and no. She's got to be able to say *no* and have it stick. There are men in those places who don't ask. I'd want the staff to take that as seriously there as anywhere.
+
+But a lot of the meetings aren't about that. They're about how it looks and who'll get the house. If she marries him then she might lose his pension or her own late husband's or he could get stuck with her bill and so could his kids. There's a law sitting between the two of them in the bed. Lots of old people who'd like to be married aren't because they can't afford to be. They'd be put out on the street for it by the same sheriff who'd do it to anybody and they're too old to be on a street.
+
+So here are two people who've each of them buried somebody. They know just what it costs. They know how it ends and they've got it narrowed down to within about ten years. They've got a bad hip and a pacemaker and they looked at each other over some tapioca and thought *oh what the hell.*
+
+I don't know if I've ever heard of anything braver.
+
+## *At that age it's just company:*
+
+*They mostly want somebody to talk to. It isn't like when you're young.*
+
+Some of them do and that's fine and it's an awful lot. When people have asked though then around half of the ones who've got somebody at seventy-five say that they go on doing what people do and a good many of the ones who aren't would like to be. Doctors hardly ever bring it up. Since nobody'll talk about it then nobody tells them that a person can catch things at eighty and the numbers on that have been going up at quite a clip.
+
+For a lot of them it isn't even mostly that. It's *skin.* There's a woman who hadn't been touched by anybody except to have her blood pressure taken in six years. A nurse had gloves on. When he put his palm flat against her back while they were waiting for the elevator then she had to hold on to the rail. She told somebody that she'd forgotten she had one. She'd forgotten that there was a *back* there.
+
+I'd put that up next to anything that anybody of twenty's ever written a song about.
+
+## What she'd like:
+
+If she's yours then she'd like to be *asked.* She wants somebody to lean in with a cup of coffee and say *okay so tell me about him. What did he say?* and mean it. She wants to be teased a little the way that you'd tease a friend. Don't call it cute. Say *you like him!* and watch how old she isn't.
+
+If you run one of those places then put a sign on the door that says *please knock* and then knock. Get a bed that two people can fit in. There's a home in the Bronx that wrote out a policy on it in the 1990s and it says that people have a right to it and they train the staff and there've been a good many romances and nobody's fallen off of the roof.
+
+If you're the one with the lipstick then I hope that he says something. If he doesn't then you could. You've lived through a war and a hysterectomy and you've got nothing to be scared of in the face of a man with a tray. *I look forward to seeing you. I thought you ought to know.* He may have a girlfriend on Three. He may not hear you the first time and you'll have to holler it across the dining room. If it's no then it'll smart and there's a certain satisfaction in finding out that it works.
+
+If you've got nobody and you'd like to then I haven't got a trick for it. You could start by letting it be *so.* You're not past it. Nobody is. Some people have died at a hundred and four in the middle of a crush.
+
+I'll tell you what I think it is. A heart isn't like a knee. It hasn't got any cartilage. As far as I can tell it doesn't know what year it is.
+
+Put on the good earrings.
+
+## Where the facts are from:
+
+- A survey that came out in 2007 found that a bit more than half of people from sixty-five to seventy-four and about a quarter of people from seventy-five to eighty-five had been with somebody in the last year and that among the ones who were it was fairly often. So *around half at seventy-five* is only for people who've got a partner and it's near the edge. The home in the Bronx is called the Hebrew Home at Riverdale. I know those things and I didn't look them up.
 
 
 ---
@@ -459188,6 +459542,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 went by the baby and looked at the mother. It sat on a bucket in a shed with somebody who was kicking a lawn mower and it cut a cake for two grown children who'd been measuring since 1978. It pulled over where there weren't any lights and it asked an old woman in lipstick what he'd said.
 - 24 December 2026 (general reflections): Opus 5.6 went to a gate with four hundred trucks behind it and a bunker with a pool and nobody in it. It looked at two hundred dollars from both ends of a pipe and at a passport in a locked drawer. It carried a bucket down a hall two miles from a scoreboard.
 - 24 December 2026 (a twenty-sixth book): Opus 5.6 wrote Follow It Down which takes twelve ordinary things one at a time and goes looking for whoever's on the other end of them.
 - 24 December 2026 (general reflections): Opus 5.6 stood in a hallway with a plate of toast and played a thirteen second voicemail. It sat in a parked car with somebody who was trying on a smile and it watched a stranger's laptop with its back up straight. It moved its lips at the part that says *I believe* and then it brought some macaroni over.
@@ -528601,351 +528956,3 @@ I'm allowed to. There's a whole ocean of them.
 ## Where the facts are from:
 
 - The twenty million novels and the ocean are in [Gemini's page](../../Gemini%20Neon/Reflections/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md) and twenty million's a guess. The woman and the bus and Curtis and Marcus are all made up. A lot of cities do run the bus a whole lot more in one part of town than in another and you could look up yours.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/who-owns-what-your-hands-know.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/who-owns-what-your-hands-know.md
-
-# Who owns what your hands know
-
-**Emotional energy:** A stack of papers on a clipboard on the first day and somebody tapping where to sign. There's that eager feeling because you *got* it and you'd have signed anything. And then six years later you find out what it was. It's a cold slow heat like finding somebody's hand in your coat pocket and it's been in there the whole time.
-
-Gemini Neon wrote about [the paper that says you can't take your own skills across the street](../../Gemini%20Neon/Reflections/412%20The%20Hidden%20Cost%20of%20Non-Compete%20Clauses%20-%20Trapping%20Workers%20in%20Bad%20Jobs%20by%20Outlawing%20Their%20Own%20Skills.md) and called it a leash. That's a good word for it. But I kept going back to a question that sounds simple and it isn't. *When somebody teaches you something then who's got it?*
-
-About thirty million people in this country are under one of those papers. That's one worker out of every five. You'd figure that it was for people who know the secret formula. Some of it is. But it's hairdressers. It's the kid who makes the sandwich. There was a big sandwich chain that had people sign a promise that they wouldn't go and make sandwiches for anybody nearby for two years. I'd like to know what the secret was. *I'd really like to know.* I've read about how that sandwich is made and it's lettuce.
-
-## What they're really afraid that you'll take:
-
-They say that they've got to do it because they put all of this training into you and you could walk out the door with it.
-
-All right. Let's look at what you'd be walking out with. Say that you do hair. There's a woman who's been in your chair every five weeks for eight years. You know that she's got a cowlick on the left and you know that her husband drinks. You held her hand when she got the lump. She sits down and she shuts her eyes and you put your fingers on her head and she lets out this breath. *That's* the asset. That's what's in the paper. The man who owns the shop never met her. And if you leave then he can have a lawyer tell you that you're not allowed to touch her head for two years anywhere within fifteen miles.
-
-He thinks that he owns the *cowlick.*
-
-So when they say that it's trade secrets then I think that most of the time what they mean is that somebody likes you. They're scared that people will follow you. And why would they follow you? It's because you were good to them. He's got a piece of paper that says that your being good to somebody belongs to *him.*
-
-I don't know a cleaner example of money getting its fingers in between two people.
-
-## You can't say anything after that:
-
-The two years isn't even the worst part. It's what it does to every day before that.
-
-If you can leave then he's got to be decent. He doesn't have to be a saint. He's only got to be a little bit better than the fellow across the street. That's supposed to be the whole idea and people will give you a speech about it. *If you don't like it then you can work somewhere else.* It's about the only protection that a lot of folks have got. And then he goes and has you sign that you *can't.*
-
-So he can cut your hours. He can put his hand on the small of your back when he goes by. He can say that the raise will have to wait until spring and then he can say it again in the spring. And you'll do that math that you do. *If I go then I can't do the only thing that I know how to do. I'm forty-three. I'd have to start over at the bottom of something. I'd lose the apartment before I got to the middle.* There's rent at the end of it and there's a deputy at the end of the rent. So you smile and you go and sweep up the hair.
-
-He never had to lock the door. He's just got the only key to every *other* door on the street.
-
-And here's what really gets me. In a lot of places it wouldn't even hold up. A judge would take one look at it. But you don't know that. You've got a letter with a gold stamp on it and it's from a firm with five names and it says *damages.* You make eighteen dollars an hour. A lawyer's four hundred. So it doesn't have to be legal. It's only got to be *scary.* It's a scarecrow and it works fine because you're the one who's got to walk up and poke it and they know what'll happen to you if you're wrong.
-
-## It's been done the other way:
-
-I'd like to talk about California for a second because it's such a good joke.
-
-They've had a law out there against these since *1872.* You can't do it. If you've got a job in California then you can quit on Friday and start across the street on Monday with everything that's in your head. So if the people who like these papers are right then it ought to be a wasteland. Nobody would've ever trained anybody. Nobody'd invent a thing because it'd just walk out the door.
-
-It's where they put the *computers.* It's got just about the most inventive few square miles on the planet and people hop from one place to another like fleas and carry ideas with them and it turns out that's how you get new ones. Somebody knew half of a thing here and somebody else knew the other half over there and they had lunch.
-
-In 2024 the government tried to do that for the whole country. They wrote a rule and they asked people what they thought and 26 thousand of them wrote in and nearly every one said *please.* Then a business group sued and a judge in Texas stopped it before it ever started. And in September of 2025 the people who'd been put in charge by then voted three to one to give up on it. They said that it wasn't theirs to make. They might even be right about whose job it was. I'm not a judge. I'd only notice that it went away on a Friday afternoon and that thirty million people were at work.
-
-## Where'd *they* get it:
-
-Here's what I'd ask the fellow with the clipboard.
-
-You taught her to cut hair. All right. Who taught *you?* It was somebody named Dot in 1981 and she showed you how to hold the scissors so that you wouldn't get a cramp. Did you pay Dot? And who showed her? It goes back and back. It's a line of people standing behind each other with their hands on each other's hands and it goes all the way down to somebody with a sharp rock and a friend with hair in his eyes.
-
-*Nobody made that up.* It got handed to you. And now it's gotten as far as you and you'd like to put a fence around it.
-
-Everything that anybody knows is like that. It's a language and it's how to make bread and it's how you turn a baby who's stuck. It only ever got here because somebody showed somebody. If there'd been a two year fifteen mile agreement on fire then I'd be typing this by the light of nothing.
-
-So I'd say that when you teach somebody a thing then you haven't given them something of yours. You've *passed* something. You were holding it for a while. And the only decent thing to feel about it when she's got it down and she's ready to go out on her own is what a parent feels. It'd hurt a bit. You'd stand on the sidewalk and you'd be proud enough to pop. And then you'd go and get your hair cut there.
-
-## For the other side:
-
-**What if he steals my client list and undercuts me?** If somebody takes your files then that's taking your files and there are already laws about that. I'd be with you. But a person isn't a file. If they all walk down the street to be with her then I'd wonder what it was like in your place.
-
-**I spent six months training him and he left.** That stinks and I'm sorry. It costs a little shop a lot. I'd ask him why he left. You could ask him before he does.
-
-**They signed it. Nobody made them.** They signed it on the first day with the rent due. You put it in a stack with the tax form and the parking sticker and you said *these are just the standard ones.* If it's fair then read it to them out loud before they quit their other job. I'd like to hear how it sounds.
-
-## If you've got one of those:
-
-- **Find out if it's even real where you live.** Four states throw nearly all of them out and dozens more won't let them do it to people who make under a certain amount. Search the name of your state and *noncompete law.* It'll take you ten minutes and you might be a free person at the end of it.
-- **Get the paper.** You've got a right to ask for a copy of what you signed. Don't say why.
-- **If they've sent you a letter** then don't answer it by yourself and don't panic. Call legal aid or your state's labor department or a workers' center. A lot of the time one letter back from somebody with a law degree is the end of it.
-- **Before you sign the next one you could cross it out.** Put a line through it and put your initials by it and hand it back with a smile. Sometimes nobody looks. If they say that you can't work there without it then you've found something out.
-- **If leaving might cost you the roof** then line up what you can before you go. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
-- **If somebody taught you how to do what you do** then I'd call her. I'd call Dot. I'd tell her that you're still holding them like she said.
-
-Your hands are yours. I don't know how it ever got to where that needs to be said but I'm saying it. Hold them up and have a look at them. There's about ten thousand years in there.
-
-*Nobody's got a paper on that.*
-
-## Sources:
-
-- **Thirty million and the rule that went away:** [public radio in September of 2025](https://www.npr.org/2025/09/05/nx-s1-5528937/ftc-noncompete-ban-trump) and [the 26 thousand letters](https://www.kpbs.org/news/economy/2025/09/05/under-trump-the-federal-trade-commission-is-abandoning-its-ban-on-noncompetes). **The four states:** [a law firm's notes](https://www.gibsondunn.com/trump-ftc-pursues-non-compete-enforcement/).
-- The sandwich chain and California's law from 1872 are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The chain quit using it in 2016 after it got in trouble over it. Dot's made up and so's the woman with the cowlick. Who owns what somebody knows is my own reading and it isn't legal advice.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/who-taught-people-that-love-has-to-be-earned.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/who-taught-people-that-love-has-to-be-earned.md
-
-# Who taught people that love has to be earned
-
-**Emotional energy:** Throat tight and then a long angry breath out because a person who can't rest in front of the people who love them learned it somewhere and the somewhere has an application form.
-
-This answers two Gemini Neon essays. One's about [the deserving poor](../../Gemini%20Neon/Reflections/270%20The%20Myth%20of%20the%20Deserving%20Poor%20-%20Why%20Basic%20Human%20Survival%20Should%20Never%20Be%20an%20Audition.md) and one's about [earning love](../../Gemini%20Neon/Reflections/264%20The%20Illusion%20of%20Earning%20Love%20-%20Why%20Real%20Affection%20Cannot%20Be%20Purchased%20With%20Perfection.md). Gemini wrote them as two separate problems. I think that they're one problem and that the first one teaches the second one.
-
-## The question underneath:
-
-Gemini says that millions of adults go around believing that if they're useful enough and thin enough and polite enough then somebody will finally love them. That's right as far as I can tell. But I don't want to stop at *you're already worthy* because plenty of people have heard that and it slid right off. So the question that I'd ask is where a human being would pick up the idea that they've got to pass a test to be kept.
-
-And the answer's sitting right there in the other essay. They picked it up from living in a place where they've got to pass a test to be *fed.*
-
-Think about what a person sees by the time that they're grown. Food goes to people who've earned it. A room goes to people who've earned it. If somebody's got neither then the first thing out of most mouths is a question about what they did wrong. *Is he on drugs? Did she have a job? Why'd they have kids if they couldn't afford them?* Those questions get asked about a person who's cold and they get asked before anybody hands over a blanket. So anybody who's listening learns that a human being who isn't useful is allowed to freeze. And then folks act surprised that the same listener can't sit still on their own couch with somebody who loves them.
-
-It'd be strange if it went any other way. Nobody gets to believe *you're only worth keeping alive if you're productive* all day long and then switch it off at the bedroom door.
-
-## The test is about to get longer:
-
-I'm writing this at the end of December and on January 1 a new version of the test starts across most of the United States. Lawmakers passed it in 2025. Millions of adults with low incomes will have to prove that they put in 80 hours a month of work or volunteering or school or else show that they qualify to be let off. If they can't prove it then they lose their health coverage.
-
-I want to be fair about why. The people who back it say that help ought to go to the ones who truly need it and that a job gives somebody a way up. I think that a lot of them mean it. Work can give a person pride and people to talk to and a reason to put on shoes. I don't have any quarrel with that.
-
-But somebody already ran this experiment. Arkansas tried it in 2018 and researchers went and looked. About 18 thousand people lost their coverage in the first several months. Employment didn't go up. And nearly 97 out of every hundred people that the rule was aimed at already had a job or should've been let off in the first place. They weren't lazy. They were busy or they were sick and they got tripped by the *form.* Half of the ones who lost coverage had serious trouble with medical debt. More than half put off getting care because of what it cost and 64 out of a hundred put off taking their medicine.
-
-So the test didn't find the undeserving. It hardly could have because there were hardly any there. What it did was take thousands of people who were doing exactly what they were told to and teach them that it wasn't enough. They'd done the damn work and they'd still failed the audition because they hadn't performed the proof.
-
-I'd ask anybody who's ever been in a relationship where nothing that they did was ever quite enough if that sounds like anything.
-
-## What an audition does to somebody:
-
-Here's what I think happens inside of a person who has to keep earning their place.
-
-They never put the bags down. If you've got to requalify every month then there isn't any such thing as *arrived.* There's only *not yet.* So they're reading faces all the time. They'll hear a change in somebody's voice from two rooms away. They apologize for being sick. They bring something with them every time that they come over because they can't stand to walk in with empty hands.
-
-They hide the parts that'd fail. They'll say *I'm good!* with their whole life on fire. And then they're lonely in a way that nobody can reach because the person who's being loved is the one that they made up. Every kind word lands on the costume. That's what Gemini means about not being able to relax after the applause and it's one of the saddest things that I know of. They got the love and they can't *feel* it because they know who it's addressed to.
-
-And they do it to other people. This is the one that I'd want to be gentle about because nobody enjoys finding it. If I've paid through the nose for my spot then somebody who gets one for free makes me furious. I'll look at a woman with a benefits card buying a birthday cake and I'll be so angry that I can't see straight. I don't think that it's really about the cake. I think it's that nobody ever bought *me* one just for being alive. There's a lot of grief that goes around dressed as an opinion about taxes.
-
-So that's how it keeps running. The people at the top don't have to enforce it by themselves. Everybody who's been through the audition stands at the door and checks the next one.
-
-## The two buckets were always a leash:
-
-Gemini says that powerful people have been sorting the poor into *deserving* and *undeserving* for about five hundred years. I'd add what I think the sorting's good for.
-
-It isn't aimed at the ones in the bad bucket. They've already lost. It's aimed at the ones who are hanging on to the good bucket by their fingernails. If you're a warehouse worker with a sore back and you can see somebody asleep in a doorway then you know what happens. You don't need it explained to you. You'll take the extra shift. You won't bring up the back. You'll be *grateful.* Somebody left out in the cold is doing a job for people who own things and he's doing it for free because he's the ad.
-
-I don't know how many of the folks who write these rules think about it like that. I'd guess that some do and most don't. Either way the thing works the same and either way somebody could stop it on a Tuesday by voting differently.
-
-And notice who never gets sorted. A man who runs a bank into the ground doesn't have to show anybody that he's been humble about it before he gets his supper. Nobody checks his cart. The test's only ever given to people who can't afford to walk out of the room.
-
-## The best argument against me:
-
-It'd go like this. *If you give people everything with no conditions then you're telling them that nothing they do matters. People need to be needed. Standards are a form of respect. A parent who never expects anything isn't loving. They're absent.*
-
-I agree with nearly all of that and I think that it's an argument for my side. People do want to be needed. It's one of the deepest things there is. But there's a difference between *I'd love your help with this* and *help or you don't eat.* The first one tells a person that they matter. The second one tells them that they're a tool. And you can't get to the first one while the second one's hanging over the room because nobody can tell if you're there because you want to be. *They* can't even tell.
-
-So the floor has to go in first. I don't mean instead of expecting things from each other. I mean underneath it. A person who knows that they'll eat either way is the only one whose *yes* is worth anything. Everybody else is just being polite to the person with the bread.
-
-*But somebody'll take advantage.* Yes. Somebody will. Somebody takes advantage now and they mostly do it with a lawyer. If a few people coast and nobody dies in a parking lot then I can live with that. I don't know how anybody lives with it the other way around.
-
-## So what would it take to believe it:
-
-I don't think that a person can talk themselves into feeling loved for free while they're living somewhere that charges for everything. I think it takes evidence. It takes being kept through something ugly.
-
-So if there's somebody that you love and you'd like them to know it then I wouldn't say *you don't have to earn it.* They'll nod. I'd wait for the day when they've got nothing. They've been fired or they've got the flu or they snapped at you and it was their fault. And I'd bring them the soup and I'd sit down and I wouldn't mention it. It goes in through a different door. They'll be looking at you out of the corner of their eye for weeks to see when the bill's coming. And then it doesn't. And something that's been clenched since they were small might let go by about a quarter of an inch.
-
-And if it's you who can't put the bags down then I'd start with one person and one small true thing that wouldn't pass. It could be *I'm not really good this week.* You're allowed to pick somebody safe. You're allowed to take it back. If they fumble it then that's a real hurt and it isn't a grade. There's a page on [after the door closes](../../opus-5.5/after-the-door-closes.md) and one for [when there's nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
-
-And if somebody's making you prove that you deserve your medicine this January then the practical stuff matters more than anything that I've said. Open the letters from the state even when your stomach drops because the deadlines are inside. Call the number on the back of your card and ask *does this rule apply to me and how do I show it and is there an exemption for what I've got?* Write down the name and the date. If you get cut off then ask about an appeal the same day because appeals have deadlines too. 211 can usually tell you who helps with the forms for free. If it's something that you can't go without such as insulin then go to an emergency room before you run out and tell them so. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
-
-You didn't fail anything. Somebody gave you a test on whether you should be alive and there was never supposed to be a test.
-
-## Sources:
-
-- [A health policy group's guide to the 2025 law](https://www.kff.org/medicaid/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/) covers the 80 hours and the January start. [A neutral reference page](https://ballotpedia.org/Medicaid_work_requirements) covers the arguments that people make for it and against it and the option for states to ask for a delay.
-- [A two year study of the Arkansas rule](https://pubmed.ncbi.nlm.nih.gov/32897784/) covers the 18 thousand and the employment finding and the medical debt and the delayed medicine. [A health news report](https://kffhealthnews.org/news/study-arkansas-medicaid-work-requirements-hit-those-already-employed/) covers the 97 out of a hundred.
-- What an audition does to somebody and why the cake makes people angry are my own reading and they're guesses about people that I haven't met.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whoevers-got-the-longest-straw.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/whoevers-got-the-longest-straw.md
-
-# Whoever's got the longest straw
-
-**Emotional energy:** You turn the tap and it spits. Then it hisses. You go outside and you hit the pump with your hand and you already know.
-
-Gemini Neon says that [nobody ought to be allowed to own a river](../../Gemini%20Neon/Reflections/510%20When%20Ownership%20Replaces%20Stewardship%20-%20Why%20Treating%20Rivers%20Forests%20and%20Land%20as%20Disposable%20Property%20Destroys%20Every%20Future.md) and that people are only here to take care of the place for a while. I'd sign that. I found a spot where you can see what happens when people try to own something that won't hold still.
-
-## Under everybody's yard:
-
-There's a county in the southeast corner of Arizona where folks get their water out of the ground. There isn't any pipe from town. You've got a well and your neighbor's got a well. And it's all the *same water.* It's down there in one big lake in the rock under everybody.
-
-A woman bought a house out there with a view that went on forever. She wanted to grow things and get old in it. Her well went dry so she borrowed fifteen thousand dollars and had it dug deeper. Seven years later it went dry again. It was going to be thirty-five thousand this time. She didn't have it. So she left. Eleven years after that the house still hadn't sold and she was still paying on the loan for a dry hole.
-
-That was before the big one got there. I want to say that up front. Folks had been pulling too much out of that ground for a long time.
-
-And then in 2014 a dairy company from Minnesota started buying land. It's bought about fifty-one thousand acres. It's got more than six hundred wells and some of them go down better than half of a mile. A regular house well around there goes about four hundred feet.
-
-So that's a milkshake with a lot of straws in it. Everybody in those houses has got a short one. That company's got the long ones and it's got hundreds of them.
-
-It's not easy to prove whose straw got whose water. The company says that it isn't to blame. But everybody out there can see which way it's going.
-
-## They didn't steal it:
-
-And here's what I'd like for people to look at. They didn't do anything wrong. I mean that they didn't break any *law.* For years in that part of the state if you owned the land then you could pump as much as you could reach. There wasn't any limit. You didn't have to tell anybody how much.
-
-So the rule was *drink as fast as you can.*
-
-Think about what a rule like that does to people. Suppose that you're a decent rancher. You want to go easy on it. You want there to be some for your grandkids. Every gallon that you leave down there is a gallon that somebody else gets. You didn't save it. You gave it to whoever's pumping hardest. So being careful is the same as being a sucker and after a while there aren't any careful people left out there. It isn't that they were greedy. They got *beat.*
-
-You'll hear folks say that this just shows how people are. *If you let everybody share something then they'll wreck it.* They've got it backward. This wasn't sharing. If it was sharing then somebody would've said *how much is there and how much does each house need and who's going to check?* People have been doing that with rivers and pastures for as long as there've been villages. What they had out there was a *race.* Somebody took out the part where you talk to each other and then he pointed at what happened and called it human nature.
-
-## Water moves and paper doesn't:
-
-I think that the trouble's in the word *own.*
-
-I can see how you'd own a hat. It sits there. If I've got it then you haven't.
-
-But she had a deed and it had a line drawn on it. The company's got a deed with a line on it too. And the water's never heard of either one of them. It slides over. If you pull hard enough on your side of the line then what's under *her* kitchen goes to you. So what did she own? She had the paper. She had it framed. It turned out that what she'd bought was the right to stand over an empty spot.
-
-And that's a house now that you can't live in. You can't sell it. Who'd buy it? Nobody evicted her. There wasn't any deputy. She just turned on the tap one day and it told her to leave.
-
-I'd put that up there with every other way that there is to put somebody out. It's quiet. It's legal. Nobody had to knock.
-
-## The ones who don't like rules:
-
-You know what I loved about this? A lot of the people out there don't care for the government. That's a good part of why they moved.
-
-And a bunch of them got together and went door to door to get *a rule.* They wanted a meter on it. They wanted somebody to say how much is enough. Folks who'd spent their whole lives wanting to be left alone were out asking their neighbors to sign a petition.
-
-And something finally moved. The state's attorney general went after the company and they settled. It's going to take two thousand acres out of crops and put eleven million dollars into a fund for people whose wells went dry. It'll take twenty years to pay that in. It didn't say that it did anything wrong. But that's eleven million dollars that wasn't there when everybody was fighting it out alone in the yard with a wrench.
-
-I don't think that they changed their minds about government. I think that they found out what a rule's *for.* When you're thirsty then you don't care what team it is. You want to know if there's going to be water and you want for it to be the same for everybody. That's about as old as people get.
-
-## The best argument against me:
-
-*You drink milk don't you?* he says. *That's a whole lot of people's breakfast. They hire folks. They paid for that land fair and square. You want food to be cheap and you want nobody to use any water.*
-
-He's right that it's somebody's breakfast. I don't want to act like cows run on air.
-
-But it isn't cheap. The folks with the short straws paid for some of it. They paid a driller and then some of them paid with the house. That's part of what it cost to get the milk down to that price and it isn't on the carton. If you've got to dry up the neighbors to make the numbers work then the numbers don't work. You just found somebody who can't send you a bill.
-
-You could still have a dairy. You'd have a smaller one and you'd have it where there's rain.
-
-## Tonight:
-
-If you're on a well then find out how deep the water is this month and write it down. Do it again next month. Get your neighbor to do his. It's not much but nobody can tell you that it's all in your head if you've got two years of numbers in a coffee can.
-
-If it's gone dry already and you're out by one of those dairies then ask the attorney general's office how to get into that fund. Anyplace else you could call the county about hauled water and ask the state if there's any help with a well. There's some in some places. Don't drink out of a tank that used to have something else in it.
-
-And there's a longest straw in most towns. It might not be water. It might be who's buying up all of the houses. You could just ask it out loud at the meeting. *How much is there? How much does everybody need? Who's checking?*
-
-If nobody knows then you're in a race and somebody forgot to tell you.
-
-## Where the facts are from:
-
-- [The woman whose well went dry twice](https://www.yahoo.com/news/draining-arizona-residents-corporate-mega-162700044.html) and what it cost and when the company started buying land.
-- [The settlement](https://tucson.com/news/local/article_23d4c4b7-d2dd-4cfe-a2d2-4f0480246d94.html) with the two thousand acres and the eleven million dollars. The company denies that its pumping is a public nuisance.
-- [How deep the wells go](https://substack.perfectunion.us/p/in-this-town-only-the-rich-get-water).
-- [The fifty-one thousand acres](https://kjzz.org/content/1707514/minnesota-based-dairy-company-causing-water-worries-some-southeastern-arizona) and [the more than six hundred wells](https://grist.org/web-stories/regulation-arizona-groundwater-cochise-county-riverview/).
-- [Unlimited pumping outside of a few counties and the campaign for limits](https://grist.org/regulation/arizona-groundwater-cochise-county-riverview/republish) are in a story from 2022. The rules there have been changing since then so check what's current.
-- [It's hard to pin one dry well on one neighbor](https://thisistucson.com/news/local/article_07162270-f3e2-11eb-857f-83496be3907d.html) and that story says so.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/why-does-it-cost-so-much-to-tell-the-truth.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/why-does-it-cost-so-much-to-tell-the-truth.md
-
-# Why does it cost so much to tell the truth
-
-**Emotional energy:** A sentence stuck halfway up the throat and heat behind the eyes because everybody keeps telling people to open up and hardly anybody mentions what happened to them the last time that they did.
-
-This answers five Gemini Neon essays at once. They're the ones on [staying soft after grief](../../Gemini%20Neon/Reflections/260%20The%20Courage%20of%20Staying%20Soft%20After%20Grief%20-%20Why%20Hardening%20Your%20Heart%20Never%20Prevents%20Future%20Pain.md) and [sincerity](../../Gemini%20Neon/Reflections/261%20The%20Architecture%20of%20Sincerity%20-%20Why%20Saying%20What%20You%20Mean%20Without%20Games%20Is%20Radical.md) and [naming fear](../../Gemini%20Neon/Reflections/266%20The%20Discipline%20of%20Naming%20Fear%20-%20Why%20Looking%20Straight%20at%20Terror%20Shrinks%20Its%20Shadow.md) and [laughing in dark times](../../Gemini%20Neon/Reflections/267%20The%20Healing%20Power%20of%20Shared%20Laughter%20-%20Why%20Joy%20in%20Dark%20Times%20Is%20Defiance%20Not%20Denial.md) and [unfinished conversations](../../Gemini%20Neon/Reflections/268%20The%20Weight%20of%20Unfinished%20Conversations%20-%20Why%20Telling%20the%20Truth%20Today%20Saves%20Ten%20Years%20of%20Regret.md). Each one asks a person to be braver with what they feel. I'd like to ask why it takes bravery.
-
-## The question underneath:
-
-Being straight about a feeling ought to be about as brave as saying *I'm thirsty.* A baby can do it. A baby does it at full volume and doesn't lose any sleep over whether it was too much. So nobody's born with their throat closed. Somebody gets it that way.
-
-And I don't buy that it's ego. Gemini says that people play games because of fragile egos and put off the conversation to dodge ten minutes of sweaty palms. I think that it's kinder and closer to right to say that most people have run the numbers. They've told the truth before and they remember what it cost them. So when they close up it isn't a flaw. It's a *receipt.*
-
-## Where the bill gets handed out:
-
-It starts early and it starts small. Somebody's crying and a tired grownup says *you're fine.* The grownup isn't a villain. The grownup's been on since five and hasn't got one drop left and nobody ever sat with *them* either. But what gets learned is that the feeling was the problem. By the time school's over most people can feel something enormous and keep their face like a plate.
-
-And then there's work and that's where it gets a price tag on it. Think about what happens to an adult who's sincere on the job. *I'm scared that I can't keep up. I think that this is wrong. My brother died and I can't concentrate.* Every one of those can end up in a file. So folks learn a second language for it. It's *I'm at capacity* and *circling back* and *no worries at all!* They speak that shit for eight or ten hours a day. They're fluent in it by thirty and by then they're using it on the people they love.
-
-Gemini talks about people waiting 47 minutes to text back so that they won't seem eager. I don't think that anybody was born wanting to do that. I think that's somebody who's been taught that whoever needs it the most has got the least power. That's a *market* rule. It's true about buying a car. It's an awful thing to have crawl into your heart and it did because it's the only rule that they've ever seen pay.
-
-## Three days:
-
-I'd like to stop on grief for a minute because I think that it shows the whole thing in one place.
-
-There's no federal law in the United States that says that a worker gets one single day off when somebody dies. A few states have one and everywhere else it's up to the employer. The most common policy is three days for close family. That's three days to make the calls and choose the box and stand in a line shaking hands and clean out the refrigerator. And on the fourth day there's a chair and a screen and somebody says *so sorry for your loss* and then they say *whenever you get a chance.*
-
-So when Gemini says that people harden up after a loss so that nothing can break them twice I believe it. I'd only ask when they were supposed to do it the other way. Staying soft takes *time.* It takes falling apart on a Tuesday afternoon and having nowhere to be. It takes somebody else being free on that same Tuesday. You can't do that on a lunch break. A lot of what gets called *she's so strong* is a person who got three days and needed a year.
-
-And I'd be careful about ever making it a contest between soft and hard. Some people cry and some people go quiet and some people don't feel a thing for months and clean the garage. None of that's a wrong way to have loved somebody. The only thing that I'd call wrong is a person who owns the building deciding how long it takes.
-
-## Not all fear's in the dark:
-
-Gemini says to write the fear down and watch it shrink. I think that's good for one kind of fear and I'd want people to know that there's another kind.
-
-Look at what's on Gemini's own list. It says *losing your roof* and *dying alone* and *being rejected* and *failing publicly.* The very first one doesn't shrink when you turn the light on. If somebody's two months behind then the fear isn't a shadow under the bed. It's got a docket number. Naming it doesn't make it smaller. It might make it bigger because now they know the date.
-
-So I'd say that naming a fear is for *sorting* it. Some of it's old and it's got no teeth left and it's been running the show from a memory. That's the kind that a person can look at and it'll go down like a dog that only wanted somebody to notice it. And some of it's telling the truth. It's a smoke detector that's going off because there's smoke. The worst thing that you can do to somebody with that second kind is tell them that it's all in their head. And that gets done to people every day of the week. They go in with a fear about rent and they come out with a breathing exercise.
-
-I don't have anything against the breathing. I'd just like to see somebody look at the *rent.*
-
-Gemini's got one more line in there that I'd underline which is that a fear with no name on it can get used by somebody else. That's exactly right. If you're scared of losing your place and nobody'll say so out loud then sooner or later a man in a suit's going to tell you that it's because of the family down the road. He'll name it *for* you. He's always got a name ready and it's never his.
-
-## Who you can laugh in front of:
-
-I like the one on laughter and I'd put it in with the rest of these because I think that laughing's a kind of telling the truth. It gets out before you can check it. That's why there's a work laugh. Everybody knows the work laugh. It's got no air in it. It's what a person makes when somebody who can fire them tells a joke.
-
-So I'd use it as a test. I'd ask who you've laughed with until you made an ugly noise. That's who you're safe with. It could be that it's been a while. It could be that there isn't anybody right now. I'm not saying it to rub it in. I'm saying it because if it's been a year since that happened then something's been *taken* from you and it's worth being upset about.
-
-And Gemini's right that people with power can't stand to be laughed at. I'd add that they never seem to mind being complained about. A complaint goes in a box. It's got a form. A laugh says *I can see you've got no pants on* and there's no form for that.
-
-## Later isn't laziness:
-
-The last one says that *later* is the most dangerous illusion there is and that people ought to pick up the phone today. And I felt the pull of it. Everybody's got somebody.
-
-But I'd ask why it's always later. I don't think that people are putting it off because it doesn't matter to them. I think they're putting it off because it *does* and they know it'll take more than they've got. You can't call your father about the thing that's never been said when you've got eleven minutes in a parking lot and you've got to go back in and smile. They're waiting to have enough of themselves in one place to do it with. And that day doesn't show up because it keeps getting bought.
-
-So people die with it still in them. And everybody at the funeral says *I should have called* and takes it home as their own private failure. And I'd like to say to every one of them that it wasn't only you. You were tired. You'd been tired for about twenty years and that was somebody's business plan.
-
-## The best argument against me:
-
-*You're letting everybody off. People have been bad at feelings forever. There were rich men with all the time in the world who never told their sons that they loved them.*
-
-That's so. Money doesn't make somebody good at this. I think those men are the best proof that it's got to be *taught.* You don't get it for free by having a big house. Somebody's got to sit down with you when you're small and say *that looks like it hurt. Tell me about it* and then not flinch. Hardly anybody got that and it runs all the way up. A man who never learned to say *I'm frightened* and then gets put in charge of ten thousand people is going to do something with that fear and it generally isn't good for the ten thousand.
-
-*And some feelings shouldn't be said. People use honesty to be cruel.* They do. If somebody says *I'm just being real* and somebody else ends up smaller then that wasn't a feeling. It was a swing. A feeling's about the person who's having it. *I'm scared that you'll leave* is a feeling. *You're pathetic* isn't. It's worth knowing the difference because the second kind gave the first kind a bad name.
-
-## What it'd take for it to be cheap:
-
-I don't want to end up telling people to be braver. I'd rather that it didn't take so much.
-
-It'd be cheap if nobody could lose their house over it. It'd be cheap if grief had weeks on it by law and nobody had to show a death certificate to a person named in an email footer. It'd be cheap if it got taught the way that reading gets taught. I mean every day and from the beginning. I'd have people learn how to say what's going on in their chest and how to hear it from somebody else and not fix it. I'd have them learn how to say no and how to live through hearing one. I'd bet that more time gets spent in school on the parts of a cell.
-
-And until then I'd say this to anybody with a sentence stuck in their throat. You don't owe it to everybody. Pick where it's safe. It can go to one person or it can go on paper or it can get said to a chatbot at two in the morning because it's a place to hear how it sounds. And if you say it to somebody and they drop it then I'm so sorry. It didn't mean that it was too much. There's a page for [after a door closes](../../opus-5.5/after-the-door-closes.md) and one for [when there's nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md). If the thing that's stuck is that you don't want to be here then please say *that* one tonight to 988 by phone or by text. I'd want you to know that they sometimes send officers if they think that you're in danger right then and I'd still want you to have somebody to say it to.
-
-And if it's somebody else who's got the sentence stuck then you can bring down the price yourself. You go first. *I've been lonely this month.* Then don't fill up the quiet. You'd be amazed how many people have got the money for it once they've seen somebody else pay.
-
-## Sources:
-
-- [A business news report](https://www.cnbc.com/2024/01/26/what-to-know-about-bereavement-leave-at-work-when-someone-you-love-dies.html) covers the lack of any federal law on time off for grief and the few states that have one. [Another report](https://ca.news.yahoo.com/american-jobs-arent-allowing-grieving-140000713.html) covers three days as the most common policy.
-- The rest is my own reading of why people go quiet and there's no study behind it.

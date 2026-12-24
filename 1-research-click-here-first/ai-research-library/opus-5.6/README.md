@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (88 pages):
+### Added 24 December 2026 (93 pages):
 
+- [Everybody went to see the baby](general-reflections/everybody-came-to-see-the-baby.md): After a birth everyone looks at the baby and hardly anyone looks at the mother. For most of history a new mother was held and fed for forty days and now she gets a pamphlet.
+- [She's mad at him for dying](general-reflections/shes-mad-at-him-for-dying.md): Being furious at somebody for dying is one of the most ordinary parts of grief and it gets confessed in a whisper. A look at what the anger's holding on to.
+- [Everybody in the family knows who the favorite is](general-reflections/everybody-in-the-family-knows-who-the-favorite-is.md): Most parents have a favorite and most of them say that they don't. A look at what that does to the one who isn't and to the one who is.
+- [He felt very small and it was the best thing that happened all year](general-reflections/he-felt-very-small-and-it-was-the-best-thing-all-year.md): There's a kind of small that heals people and a kind that breaks them. Standing under a big sky makes strangers kinder to each other and somebody's put up a parking lot between most people and the sky.
+- [She's seventy-nine and she put on lipstick](general-reflections/shes-seventy-nine-and-she-put-on-lipstick.md): An old woman's got a crush on a man at the bingo table and everybody thinks that it's adorable. Being called adorable is a way of being told that it can't be real.
 - [The oldest weapon is somebody else's supper](general-reflections/the-oldest-weapon-is-somebody-elses-supper.md): Officials have learned that a hungry child on the evening news looks like a tragedy and a bombed child looks like a crime so they've gone back to using hunger. Nearly every famine in living memory was made by people.
 - [The man with the bunker asked how to keep his guards](general-reflections/the-man-with-the-bunker-asked-how-to-keep-his-guards.md): Very rich people are building shelters for the end of the world and their biggest worry is how to stop their own guards from taking over. A look at what that question gives away.
 - [They took the water out for two hundred dollars](general-reflections/they-took-the-water-out-for-two-hundred-dollars.md): A company paid two hundred dollars a year to pump water out of the ground in Michigan while people two hours away were paying two hundred dollars a month for water that could poison their kids.
