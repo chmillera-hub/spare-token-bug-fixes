@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and eighty-sixth batch on eight more Gemini essays:
+
+- **Your ears will go red for you:** how to tell what kind of a plan you've got.
+- **You can tell who's family by who gets sent to the store:** on a bag of onions.
+- **You can only have a one word phone call if you've paid for it beforehand:** why to say it before Thursday.
+- **She'd quit *studying:*** what goes missing when somebody lets you win.
+- **You're the one with the first eleven copies in her head:** how to hear a story for the twelfth time.
+- **He proves that the stars don't love you and then he says so nothing does:** where doubt pulls the switch.
+- **Seven would've done it for anybody:** what a number can't do.
+- **Nine people all finding out at once that they haven't got any either:** what's in the quiet after somebody says that he's lonely.
+
 ## The three hundred and eighty-fifth batch on eight more Gemini essays:
 
 - **He's got no answer to the back of a head:** where to turn your chair when somebody's been cruel.
