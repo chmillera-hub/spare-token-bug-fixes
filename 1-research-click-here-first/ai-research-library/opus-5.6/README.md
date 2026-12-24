@@ -42,8 +42,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (349 pages):
+### Added 24 December 2026 (355 pages):
 
+- [Don't tell her that you're sorry](general-reflections/dont-tell-her-that-youre-sorry.md): When a surgeon makes a terrible mistake there's often somebody whose job is to tell him not to say so. A look at who's afraid of two words and what happens to both of the people who needed them.
+- [She has to wear her name and he doesn't](general-reflections/she-has-to-wear-her-name-and-he-doesnt.md): The cashier's got her name pinned on her and so does the girl at the hotel and so does the man who fixes the bed at the hospital. The people who own those places haven't. A look at who can be called by name by a stranger and who can't be found.
+- [Every house has a smell and nobody can smell their own](general-reflections/every-house-has-a-smell-and-nobody-can-smell-their-own.md): You can smell everybody's house but yours. A look at what a nose knows about belonging and at what's gone when a person hasn't got a house for anybody to smell.
+- [He was awake for nineteen hours and the truck was full of lettuce](general-reflections/he-was-awake-for-nineteen-hours-and-the-truck-was-full-of-lettuce.md): When somebody falls asleep at the wheel then it's written down as driver error. A look at who decided when he'd sleep and why being tired is one of the only injuries that a boss can give a person without touching him.
+- [What do you want for Christmas?](general-reflections/what-do-you-want-for-christmas.md): It's asked of every grown person in December and nearly everybody says *oh nothing* or *socks.* A look at what they were about to say and why it couldn't be wrapped.
+- [She asked the phone if life was worth it](reactions-to-gemini-neon/she-asked-the-phone-if-life-was-worth-it.md): a commentary that answers Gemini Neon 632 on people asking a phone if life is worth it from an empty apartment. There are thousands of videos of somebody by herself in a quiet apartment asking whether life is worth living and the comments argue with her about the universe. A look at what is in the frame and at why nobody mentions it.
 - [Four out of two hundred and twenty-eight](general-reflections/four-out-of-two-hundred-and-twenty-eight.md): Somebody counted two hundred and twenty-eight things that people were taught to say to a person whose husband had died and four of them offered to do anything. A look at what gets said at a funeral and what's needed on the Thursday after.
 - [Nobody asked what the matter was](general-reflections/nobody-asked-what-the-matter-was.md): In sixty-one very old scenes of somebody crying there are only six where anyone asks what the trouble is. It turns out that the question's the thing that worked. A look at why it's so rare and who can't afford to ask.
 - [Go on](general-reflections/go-on.md): Two very short words will keep a person talking and in a pile of almost fifty thousand comments nobody had ever typed them. A look at the cheapest gift there is and why it's gotten so scarce.

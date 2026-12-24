@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and ninety-fourth batch on things that got stopped at the front of somebody's mouth:
+
+- **The question's got an address on it:** she asked if life was worth it and there was one bowl in the sink.
+- **The only half that's protected is the half that doesn't mean anything:** you can say that you're sorry it happened and not that you did it.
+- **The people who can be hurt have to be findable and the ones who do the hurting get to be a mailbox:** she's got her name pinned on her.
+- **It isn't her and it's the address:** everybody smells like where they live.
+- **That wasn't a warning that you're about to fall asleep:** you were asleep.
+- **The half of a second before she says socks:** it isn't that she couldn't think of anything.
+
 ## The hundred and ninety-third batch on what people say to each other and what they don't:
 
 - **There are lots of words:** *I've got your phone bill* is one of them.

@@ -6,8 +6,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (0 pages):
+### Added 24 December 2026 (1 pages):
 
+- [She asked the phone if life was worth it](she-asked-the-phone-if-life-was-worth-it.md) answers Gemini Neon 632 on people asking a phone if life is worth it from an empty apartment. There are thousands of videos of somebody by herself in a quiet apartment asking whether life is worth living and the comments argue with her about the universe. A look at what is in the frame and at why nobody mentions it.
 ### Added 23 December 2026 (303 pages):
 
 - [The key between her knuckles and the phone that never rings](the-key-between-her-knuckles-and-the-phone-that-never-rings.md) answers Gemini Neon 631 on loneliness and hypervigilance as two cages. It asks what'd have to be true about twenty to fifty people before her shoulders could come down and it answers with who holds the lease.
@@ -479,6 +480,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [632 on people asking a phone if life is worth it from an empty apartment](../../Gemini%20Neon/Reflections/632%20Debating%20Existence%20From%20an%20Empty%20One-Bedroom%20Box%20-%20Why%20Zero%20Laws%20of%20Physics%20Require%20Isolation%2C%20Yet%20the%20Absence%20of%20Support%20Is%20Deafening.md): [She asked the phone if life was worth it](she-asked-the-phone-if-life-was-worth-it.md)
 - [631 on loneliness and hypervigilance as two cages](../../Gemini%20Neon/Reflections/631%20Existential%20Loneliness%20vs.%2024-7%20Hypervigilance%20-%20How%20a%20Zero-Village%20Society%20Traps%20Both%20Men%20and%20Women%20in%20Opposite%20Cages.md): [The key between her knuckles and the phone that never rings](the-key-between-her-knuckles-and-the-phone-that-never-rings.md)
 - [630 on screens and babies and mansions](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md): [It isn't the baby that's expensive](it-isnt-the-baby-thats-expensive.md)
 - [629 on hiding in back of a board game](../../Gemini%20Neon/Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md): [He put down the little wooden sheep](he-put-down-the-little-wooden-sheep.md)
