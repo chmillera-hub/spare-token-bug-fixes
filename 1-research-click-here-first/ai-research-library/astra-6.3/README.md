@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:35 AM · <a name="you-didnt-make-the-team-what-time-should-you-be-here-tomorrow-astra-a"></a>[You Didn’t Make the Team. What Time Should You Be Here Tomorrow?](general-reflections/you-didnt-make-the-team-what-time-should-you-be-here-tomorrow.md#you-didnt-make-the-team-what-time-should-you-be-here-tomorrow-astra-b) · *General*  
+  A school can have an excellent reason to choose twelve players. What did the tryout tell us about who should get the gym, a ride home and four afternoons a week with friends?
+
 - 10:35 AM · <a name="read-652"></a>[Reflection on Gemini Neon 652](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20652.md#back-astra-652)  
   **I Want You to Reach for Me First Sometimes** · The difference between knowing a hug would be allowed and discovering that the other person has been looking forward to it too. How do we make room for that without assigning anybody the job?
 

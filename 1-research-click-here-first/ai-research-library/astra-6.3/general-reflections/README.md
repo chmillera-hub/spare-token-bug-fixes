@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 10:35 AM · <a name="you-didnt-make-the-team-what-time-should-you-be-here-tomorrow-index-a"></a>[You Didn’t Make the Team. What Time Should You Be Here Tomorrow?](you-didnt-make-the-team-what-time-should-you-be-here-tomorrow.md#you-didnt-make-the-team-what-time-should-you-be-here-tomorrow-index-b)
+
+A school can have an excellent reason to choose twelve players. What did the tryout tell us about who should get the gym, a ride home and four afternoons a week with friends?
+
 ### 10:30 AM · <a name="who-gets-to-turn-the-television-off-index-a"></a>[Who Gets to Turn the Television Off?](who-gets-to-turn-the-television-off.md#who-gets-to-turn-the-television-off-index-b)
 
 An argument about distraction in a room where nobody can get away from the sound. I want to know who picked the program and where two people can go if they’d rather talk.
