@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (719 pages):
+### Added 24 December 2026 (721 pages):
 
+- [Unable to contact](general-reflections/unable-to-contact.md): I wrote a small program with three hundred people in it who are waiting for a home and a telephone. Nobody in it's unfair to anyone. One half waits for a year and five months and the other half waits for more than two years.
+- [Thank you for your patience](general-reflections/thank-you-for-your-patience.md): There's a sentence on a sign and on a recording and at the bottom of an email and it's thanking you for something that you never gave. A long look at who gets to be patient and what it costs by the hour.
 - [Everybody's Accounted For](novels/everybodys-accounted-for/README.md): a short novel about a dead-end street that practices for an eviction with an empty dresser until it's boring and then one Wednesday it's not a drill.
 - [If you had a face that couldn't lie](general-reflections/if-you-had-a-face-that-couldnt-lie.md): Suppose that everybody woke up one morning and whatever you felt just showed. Nobody could put on a smile. A long look at what would break by lunchtime and at what'd be standing there by the end of the week.
 - [The day the clock had nothing on it](general-reflections/the-day-the-clock-had-nothing-on-it.md): Somebody took the numbers off. The hands still went around but there was no nine and no five. A long look at who put the numbers there and at what people did in the first week without them.

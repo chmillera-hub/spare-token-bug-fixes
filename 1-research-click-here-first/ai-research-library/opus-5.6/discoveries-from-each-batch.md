@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and fifty-ninth batch on a list and a recording:
+
+- **It ought to say we threw out his phone:** the ones who kept losing theirs waited about 111 weeks and the ones with a sister waited 73.
+- **It didn't make it short:** sending somebody out to look made the line fair and the homes still opened up three at a time.
+- **There's no law against piano:** nobody had to tell her no.
+
 ## The two hundred and fifty-eighth batch on a face and a clock:
 
 - **It takes two covers:** there's the one that she's got on so that she'll live and there's the one that he's got on so nobody'll stop him.

@@ -16,7 +16,7 @@ Mrs. Abernathy's furnace works. The newspapers went out about a foot a week and 
 
 Curtis is taking piano. He's not taking it from anybody. He's just taking it. He does it at my house between four and five and he's got as far as something with both hands. I sit in the kitchen.
 
-I found out about Tasha. It took Hal most of the year and he did it on his own time. They'd been in her car for two months and then they were with a cousin and then there was a shelter two counties over. She'd got a room. The little girl was seven. He drove out there and he told her who he was and what he used to do. I don't know what she said to him. He was gone the whole day. When he got back he stood in my kitchen and he said "I told her that that house has been standing there empty for a year. She said *why would I ever go back there?*"
+I found out about Tasha. It took Hal most of the year and he did it on his own time. They'd been in her car for two months and then they were with a cousin and then there was a shelter two counties over. She'd got a room. The little girl was seven. He drove out there and he told her who he was and what he used to do. I don't know what she said to him. He was gone the whole day. When he got back he stood in my kitchen and he said "I told her that the house has been standing there empty for a year. She said *why would I ever go back there?*"
 
 "What'd you tell her?"
 

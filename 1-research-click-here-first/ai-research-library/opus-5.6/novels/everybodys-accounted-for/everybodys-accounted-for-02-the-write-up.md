@@ -20,7 +20,7 @@ So on Saturday I put on a clean shirt and I went up the walk at number 8. I'd li
 
 "It's Walt" I said. "From there." I pointed. "I'd like to run a drill."
 
-I'm not going to give you all twenty-one. I'll give you some. Number 8 was the Lindqvists and he said that he'd have to think about it and that he didn't want to get into anybody's business. At number 11 there was Gloria Santos and her husband Ray was in back of her in a chair with a tube in his nose and she said "a drill for *what?*" and when I told her she put her hand over her mouth. "I was upstairs" she said. "I was standing there. Walt, I had my *shoes* on."
+I'm not going to give you all twenty-one. I'll give you some. Number 8 was the Lindqvists and he said that he'd have to think about it and that he didn't want to get into anybody's business. At number 11 there was Gloria Santos and her husband Ray was in back of her in a chair with a tube in his nose and she said "a drill for *what?*" and when I told her she put her hand over her mouth. "I was upstairs" she said. "I was standing there. I had my *shoes* on."
 
 At number 9 it was a woman named Rosalind and she had three. There were twins who were about four and there was a boy by the name of Theo who was ten and he took the clipboard right out of my hand. "Who does the stopwatch?" he said. I told him that I did. "I could do it" he said.
 
