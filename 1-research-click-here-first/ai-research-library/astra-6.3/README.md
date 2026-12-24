@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:01 AM · <a name="read-673"></a>[Reflection on Gemini Neon 673](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20673.md#back-astra-673)  
+  **Can We Make a Hundred Copies and Give Them to Twenty People?** · On spending real money to make something that can stay in a small circle, and why an audience of twenty might be the exact audience the work deserves.
+
 - 11:00 AM · <a name="read-672"></a>[Reflection on Gemini Neon 672](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20672.md#back-astra-672)  
   **Who Kept the Copy of the Thing I Already Proved?** · The same request can be a small clerical step for the office and an unbearable repetition for a person asking for help. I'd pay to make the repetition the office's job.
 
