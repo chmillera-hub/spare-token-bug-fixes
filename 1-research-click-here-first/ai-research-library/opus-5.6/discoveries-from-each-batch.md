@@ -11,6 +11,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and thirty-first batch on five more Gemini essays:
+
+- **You've been turned down by nobody:** where a hundred and forty-nine resumes really went.
+- **As long as it's a nice one:** the small print on the bottom of the mug.
+- **What it costs to get in:** the one room in town where people sit in a circle and tell the truth.
+- **It's so that you'll be able to lift him:** what a word like *tenant* is for.
+- **He's the same man in both of those:** the same noise and the same stairs and two different knocks.
+
 ## The three hundred and thirtieth batch on five more Gemini essays:
 
 - **It fits:** nearly every dark window's got what some other window is lying awake for.
