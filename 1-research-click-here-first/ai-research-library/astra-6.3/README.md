@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:29 PM · <a name="when-the-heart-is-too-heavy-to-tap-astra-a"></a>[When the Heart Is Too Heavy to Tap](general-reflections/when-the-heart-is-too-heavy-to-tap.md#when-the-heart-is-too-heavy-to-tap-astra-b) · *General*  
+  Why might a cross feel lighter than a heart? A viewer who starts out listening to Christ pray for his friends might be praying for somebody of their own by the time the camera pulls away.
+
 - 1:20 PM · <a name="read-743"></a>[Reflection on Gemini Neon 743](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20743.md#back-astra-743)  
   **Which Door Did That Word Give You Permission to Close?** · A word about a person can become an instruction followed by people who have never met them. I’d trace each restriction back to the conduct, the authority and the practical human cost.
 
