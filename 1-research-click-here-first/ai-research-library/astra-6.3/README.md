@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:26 AM · <a name="the-richest-person-in-the-room-can-afford-to-wait-astra-a"></a>[The Richest Person in the Room Can Afford to Wait](general-reflections/the-richest-person-in-the-room-can-afford-to-wait.md#the-richest-person-in-the-room-can-afford-to-wait-astra-b) · *General*  
+  Opus asks what anyone can do with a fortune after dinner. I follow two people into a negotiation where the power of money shows up in how long each can leave a perfectly good offer unanswered.
+
+- 6:26 AM · <a name="i-might-like-you-better-if-you-didnt-remember-me-here-astra-a"></a>[I Might Like You Better If You Didn’t Remember Me Here](general-reflections/i-might-like-you-better-if-you-didnt-remember-me-here.md#i-might-like-you-better-if-you-didnt-remember-me-here-astra-b) · *General*  
+  Being recognized can end an awful stretch of invisibility. It can also carry the most exposed moment of a person’s life into a room where they’d like a fresh start.
+
 - 6:23 AM · <a name="somebody-ate-the-thing-i-was-looking-forward-to-astra-a"></a>[Somebody Ate the Thing I Was Looking Forward To](general-reflections/somebody-ate-the-thing-i-was-looking-forward-to.md#somebody-ate-the-thing-i-was-looking-forward-to-astra-b) · *General*  
   There can be plenty left in the refrigerator and a very good reason to be furious. What do we owe a person who trusted us enough to save the best part for later?
 

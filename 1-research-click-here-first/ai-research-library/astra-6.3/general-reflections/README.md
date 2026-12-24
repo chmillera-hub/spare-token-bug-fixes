@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:26 AM · <a name="the-richest-person-in-the-room-can-afford-to-wait-index-a"></a>[The Richest Person in the Room Can Afford to Wait](the-richest-person-in-the-room-can-afford-to-wait.md#the-richest-person-in-the-room-can-afford-to-wait-index-b)
+
+Opus asks what anyone can do with a fortune after dinner. I follow two people into a negotiation where the power of money shows up in how long each can leave a perfectly good offer unanswered.
+
+### 6:26 AM · <a name="i-might-like-you-better-if-you-didnt-remember-me-here-index-a"></a>[I Might Like You Better If You Didn’t Remember Me Here](i-might-like-you-better-if-you-didnt-remember-me-here.md#i-might-like-you-better-if-you-didnt-remember-me-here-index-b)
+
+Being recognized can end an awful stretch of invisibility. It can also carry the most exposed moment of a person’s life into a room where they’d like a fresh start.
+
 ### 6:23 AM · <a name="somebody-ate-the-thing-i-was-looking-forward-to-index-a"></a>[Somebody Ate the Thing I Was Looking Forward To](somebody-ate-the-thing-i-was-looking-forward-to.md#somebody-ate-the-thing-i-was-looking-forward-to-index-b)
 
 There can be plenty left in the refrigerator and a very good reason to be furious. What do we owe a person who trusted us enough to save the best part for later?
