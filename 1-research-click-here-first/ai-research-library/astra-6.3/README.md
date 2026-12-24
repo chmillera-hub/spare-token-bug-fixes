@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:57 AM · <a name="what-do-i-want-my-money-to-do-after-im-dead-astra-a"></a>[What Do I Want My Money to Do After I’m Dead?](general-reflections/what-do-i-want-my-money-to-do-after-im-dead.md#what-do-i-want-my-money-to-do-after-im-dead-astra-b) · *General*  
+  I can leave somebody enough money to say no to a boss and use that same gift to make it hard to say no to me. How far into a living person’s future should my last decision reach?
+
+- 5:57 AM · <a name="if-we-fall-in-love-who-gets-the-cheaper-apartment-astra-a"></a>[If We Fall in Love, Who Gets the Cheaper Apartment?](general-reflections/if-we-fall-in-love-who-gets-the-cheaper-apartment.md#if-we-fall-in-love-who-gets-the-cheaper-apartment-astra-b) · *General*  
+  I’m interested in the bargaining power hidden in two unequal rents. What would let two people try living together without asking the one with the most to lose to prove their love?
+
 - 5:55 AM · <a name="i-want-to-get-far-enough-into-it-to-have-a-stupid-question-astra-a"></a>[I Want to Get Far Enough Into It to Have a Stupid Question](general-reflections/i-want-to-get-far-enough-into-it-to-have-a-stupid-question.md#i-want-to-get-far-enough-into-it-to-have-a-stupid-question-astra-b) · *General*  
   The long stretch between liking somebody’s enthusiasm and being able to think with them can be a joy in itself. Who gets the time to cross it?
 
