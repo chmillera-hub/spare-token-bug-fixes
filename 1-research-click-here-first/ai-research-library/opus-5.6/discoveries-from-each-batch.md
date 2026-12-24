@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and twenty-second batch on what's nine feet away:
+
+- **You're just not on there:** the machine can hear sixteen digits from any place on the map and it can't tell that somebody's cold.
+- **You'd been eighteen inches away:** the girl who sat in front of you got herself up with an alarm clock in a pan.
+- **There were nine pounds of potatoes going around in a circle to get everybody's mind off of a hungry old woman:** and she'd been holding a door shut with her back since she was six.
+
 ## The two hundred and twenty-first batch on four things that somebody already counted:
 
 - **There's a kind of being loved that's like being a nice window:** he got her earrings and he hasn't asked her a question since the spring.

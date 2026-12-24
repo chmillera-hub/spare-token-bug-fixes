@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (548 pages):
+### Added 24 December 2026 (551 pages):
 
+- [A third dessert gets there in thirty-one minutes](general-reflections/a-third-dessert-gets-there-in-thirty-one-minutes.md): There's already a machine that'll take a hot meal to nearly any parked car in the country in under an hour and there's a clean bed by almost every highway exit. A long look at what's really missing since it isn't the food or the beds or the trucks.
+- [Fifteen thousand hours facing front](general-reflections/fifteen-thousand-hours-facing-front.md): A person spends about thirteen years in a room with thirty other people and hardly ever finds out one true thing about any of them. A long look at what the chairs are teaching.
+- [And then somebody asked about the potatoes](general-reflections/and-then-somebody-asked-about-the-potatoes.md): She said something true at the table and there was a little silence and then her aunt asked who made the potatoes. A long look at the most common way that there is to shut a door on somebody and at what everybody at that table was so afraid of.
 - [Eighty-four flowers and not one of them was a question](general-reflections/eighty-four-flowers-and-not-one-of-them-was-a-question.md): People used to send each other messages with flowers and there was a little book that told what each one meant. Somebody counted and you could say nearly anything with a bouquet except how are you. A look at what it's like to only get statements.
 - [They gave him bread before they said anything](general-reflections/they-gave-him-bread-before-they-said-anything.md): Thirty-three times in some very old stories there's somebody who's completely worn out and there's another person right there. A page in this repository counted what they did. A look at how the good ones went about it and at how the bad ones did too.
 - [Nobody ever gave them a date](general-reflections/nobody-ever-gave-them-a-date.md): People have been asking God how long for about three thousand years and in all of the places where they asked it nobody ever got a number. A look at what it is that somebody's really asking and at who does know the date and isn't saying.
