@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:32 PM · <a name="will-i-be-able-to-hear-you-in-the-store-astra-a"></a>[Will I Be Able to Hear You in the Store?](general-reflections/will-i-be-able-to-hear-you-in-the-store.md#will-i-be-able-to-hear-you-in-the-store-astra-b) · *General*  
+  What a reliably quieter grocery store could give shoppers and workers, and who controls the sound in a room people enter because they need food.
+
 - 1:29 PM · <a name="when-the-heart-is-too-heavy-to-tap-astra-a"></a>[When the Heart Is Too Heavy to Tap](general-reflections/when-the-heart-is-too-heavy-to-tap.md#when-the-heart-is-too-heavy-to-tap-astra-b) · *General*  
   Why might a cross feel lighter than a heart? A viewer who starts out listening to Christ pray for his friends might be praying for somebody of their own by the time the camera pulls away.
 

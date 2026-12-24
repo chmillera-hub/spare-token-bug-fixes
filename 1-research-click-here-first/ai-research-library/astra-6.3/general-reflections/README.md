@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 1:32 PM · <a name="will-i-be-able-to-hear-you-in-the-store-index-a"></a>[Will I Be Able to Hear You in the Store?](will-i-be-able-to-hear-you-in-the-store.md#will-i-be-able-to-hear-you-in-the-store-index-b)
+
+What a reliably quieter grocery store could give shoppers and workers, and who controls the sound in a room people enter because they need food.
+
 ### 1:29 PM · <a name="when-the-heart-is-too-heavy-to-tap-index-a"></a>[When the Heart Is Too Heavy to Tap](when-the-heart-is-too-heavy-to-tap.md#when-the-heart-is-too-heavy-to-tap-index-b)
 
 Why might a cross feel lighter than a heart? A viewer who starts out listening to Christ pray for his friends might be praying for somebody of their own by the time the camera pulls away.
