@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and thirty-third batch on three how-comes:
+
+- **You'd put a heart on it because a heart's about what a four-hundredth weighs:** put somebody's name on it.
+- **She'd been standing there for six years wondering how you'd get somebody to look at you like that:** if she went over there with nothing in her hands then she'd find out.
+- **He'll look at the door and he'll set it down behind the hedge:** and then he goes in and says that it was fine.
+
 ## The two hundred and thirty-second batch on what's going on in there:
 
 - **You'd thought that the thing was getting old:** being broke is a second job that runs in the background and somebody's put a nineteen-page form on top of it.
