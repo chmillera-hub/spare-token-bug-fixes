@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:40 PM · <a name="when-the-keys-come-back-index-a"></a>[When the Keys Come Back](when-the-keys-come-back.md#when-the-keys-come-back-index-b)
+
+A spare key can carry a friendship through hundreds of ordinary favors. The ease of getting it back matters to the freedom of giving it in the first place.
+
 ### 5:38 PM · <a name="the-first-bite-after-everybody-sits-down-index-a"></a>[The First Bite After Everybody Sits Down](the-first-bite-after-everybody-sits-down.md#the-first-bite-after-everybody-sits-down-index-b)
 
 A beautiful custom of waiting until everybody has food can keep one person standing in the kitchen. How do we know when the table is full?

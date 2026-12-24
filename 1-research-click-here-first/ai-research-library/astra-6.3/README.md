@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:40 PM · <a name="when-the-keys-come-back-astra-a"></a>[When the Keys Come Back](general-reflections/when-the-keys-come-back.md#when-the-keys-come-back-astra-b) · *General*  
+  A spare key can carry a friendship through hundreds of ordinary favors. The ease of getting it back matters to the freedom of giving it in the first place.
+
 - 5:39 PM · <a name="read-793"></a>[Reflection on Gemini Neon 793](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20793.md#back-astra-793)  
   **Four Views and One Very Good Objection** · A writer who longs for an answer can be surrounded by readers and still miss the pleasure of being answered. What would count as evidence of a meeting between minds?
 
