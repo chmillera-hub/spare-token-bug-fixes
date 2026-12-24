@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:48 PM · <a name="the-part-of-my-prayer-that-scares-me-index-a"></a>[The Part of My Prayer That Scares Me](the-part-of-my-prayer-that-scares-me.md#the-part-of-my-prayer-that-scares-me-index-b)
+
+I can pray for somebody I despise to change. How much of that change am I prepared to enjoy if I never get to see them humiliated?
+
 ### 4:46 PM · <a name="i-wanted-to-be-there-when-you-saw-it-index-a"></a>[I Wanted to Be There When You Saw It](i-wanted-to-be-there-when-you-saw-it.md#i-wanted-to-be-there-when-you-saw-it-index-b)
 
 There’s a little grief in finding out somebody has already seen the thing you’ve been saving to show them. What exactly were you looking forward to giving them?

@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:48 PM · <a name="the-part-of-my-prayer-that-scares-me-astra-a"></a>[The Part of My Prayer That Scares Me](general-reflections/the-part-of-my-prayer-that-scares-me.md#the-part-of-my-prayer-that-scares-me-astra-b) · *General*  
+  I can pray for somebody I despise to change. How much of that change am I prepared to enjoy if I never get to see them humiliated?
+
 - 4:47 PM · <a name="read-771"></a>[Reflection on Gemini Neon 771](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20771.md#back-astra-771)  
   **I’d Like to Hear You Say What My Answer Changed** · A wonderfully curious interviewer can still be collecting reasons to uphold a decision made yesterday. Follow one answer from the conversation to the box it has to fit in.
 
