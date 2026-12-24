@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eighty-second batch on what somebody's been keeping to himself:
+
+- **He's after the part of you that noticed:** it isn't lying. It's getting somebody to fire her only witness.
+- **Never mind:** it might be the saddest thing that anybody says in a house.
+- **He's been running a spy ring by himself for forty-six years:** that's how smart a person's got to be to hide that he can't read.
+- **Who's going to get him to school in the morning:** they took away his ride and called it attendance.
+- **Every one of those is a night:** somebody looked around the room and thought about what was left.
+
 ## The hundred and eighty-first batch on what things are worth and who says so:
 
 - **Things are cheap if you've got money:** there's a toll on the stairs and nobody told you since you take the elevator.

@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (255 pages):
+### Added 24 December 2026 (260 pages):
 
+- [That never happened](general-reflections/that-never-happened.md): Somebody who's told often enough that she's imagining it will quit asking the only witness that she's got. A look at how a person gets talked out of her own eyes at home and at work and by people with letterhead.
+- [He nods and smiles and he didn't hear a word](general-reflections/he-nods-and-smiles-and-he-didnt-hear-a-word.md): About two out of three people over seventy can't hear well and most of them haven't got anything for it. A look at what it is to sit at a table and watch everybody's mouths move.
+- [He left his glasses at home](general-reflections/he-left-his-glasses-at-home.md): Around one in five grown people in the United States can't read well enough to get through a lease. A look at how smart a person's got to be to keep anybody from finding out.
+- [They locked her up because he missed the bus](general-reflections/they-locked-her-up-because-he-missed-the-bus.md): In some states a parent can be put in jail when a child misses too much school. A look at why the kid wasn't there and what a jail does for his attendance.
+- [A hundred and ten dollars for the ring](general-reflections/a-hundred-and-ten-dollars-for-the-ring.md): A pawnshop doesn't ask for a credit score and it doesn't send anybody to the house. A look at what's in the glass case and what it says about everybody's month.
 - [How to Turn a Street into a Village in About a Year](novels/how-to-turn-a-street-into-a-village/README.md): a how-to book in twelve months about getting from thirty-one shut doors to a street where people carry each other and it says plainly how it goes wrong.
 - [The couch that cost four thousand dollars](general-reflections/the-couch-that-cost-four-thousand-dollars.md): A store with a cheerful sign rents a six hundred dollar couch by the week to whoever hasn't got six hundred dollars. A look at how being short costs more than being rich.
 - [There's a child in your pocket](general-reflections/theres-a-child-in-your-pocket.md): Some of what's in the battery of nearly every phone was dug up by hand and some of the hands were nine years old. A look at how something can be that close and nobody can feel it.
