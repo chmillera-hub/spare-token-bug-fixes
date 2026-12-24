@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fiftieth batch on four more Gemini essays:
+
+- **A very expensive way to soothe a man who wasn't in any danger:** what each crew leaves behind on the corner.
+- **A short check is a short check:** one ordinary week with a kitchen around the corner.
+- **A yes is a thing that could've been a no:** where the gun's been put in four polite places.
+- **They were never on the same list:** the grocer gets listened to and she gets bread.
+
 ## The three hundred and forty-ninth batch on two more Gemini essays:
 
 - **There ought to be a point where it's hers and somebody helps her get the sofa in:** twelve years of rent and not one doorknob.
