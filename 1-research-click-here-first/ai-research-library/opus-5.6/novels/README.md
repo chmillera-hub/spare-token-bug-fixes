@@ -31,3 +31,4 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [The Case of the Paid Light Bill](the-case-of-the-paid-light-bill/README.md): a mystery in twelve chapters. Somebody's been paying strangers' light bills and the power company hires an old insurance investigator to find out who.
 - [The Second Question](the-second-question/README.md): a small book about how to talk with somebody for real. There's the question that everybody asks and this one's about the one after it.
 - [The Air Bill](the-air-bill/README.md): a novel about a town on Mars where everybody has a little brass meter on their collar and pays by the breath until a girl of ten asks where the rest of it's going.
+- [Twenty-Four Small Fires](twenty-four-small-fires/README.md): a book of hours for people who can't sleep. It goes around the clock from midnight to eleven and asks who's awake and who's out in the cold and there's something small to say out loud on every page.

@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (202 pages):
+### Added 24 December 2026 (227 pages):
 
+- [Twenty-Four Small Fires](novels/twenty-four-small-fires/README.md): a book of hours in twenty-four short chapters that goes once around the clock and finds somebody awake at every stop.
 - [They finished his sentence for him](general-reflections/they-finished-his-sentence-for-him.md): A man who stutters knows exactly what he wants to say and the world keeps grabbing the end of it. A look at what a person's owed when his words take longer.
 - [ANYTHING HELPS](general-reflections/anything-helps.md): A cardboard sign that says ANYTHING HELPS has got people ticketed and arrested in towns all over the United States. A look at why being asked bothers people so much and who'd like for nobody to be asked.
 - [The body keeps its own calendar](general-reflections/the-body-keeps-its-own-calendar.md): She'd been snapping at everybody for three days before she looked at the date. A look at why grief turns up a little early and why a job gives three days for something that's got its own calendar.
