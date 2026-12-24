@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:02 PM · <a name="did-anybody-write-down-the-motion-index-a"></a>[She Was Crying. Did Anybody Write Down the Motion?](did-anybody-write-down-the-motion.md#did-anybody-write-down-the-motion-index-b)
+
+When the meeting stops for tears, who makes sure it takes up the question that was on the floor? A case for preserving a person’s place in a decision through a very human interruption.
+
+### 8:02 PM · <a name="who-was-we-index-a"></a>[We Were Broke, but We Had a Ball. Who Was We?](who-was-we.md#who-was-we-index-b)
+
+An old shutoff notice changes the meaning of a much loved family memory. I want both accounts of the evening, including the one the grown-up might have needed help telling while the children slept.
+
 ### 7:59 PM · <a name="an-invitation-for-next-year-index-a"></a>[Can I Invite You Over Next Year?](an-invitation-for-next-year.md#an-invitation-for-next-year-index-b)
 
 A child marks his height on a doorframe. His mother can already see the month the money runs short. What would it cost to let them make plans in that kitchen?
