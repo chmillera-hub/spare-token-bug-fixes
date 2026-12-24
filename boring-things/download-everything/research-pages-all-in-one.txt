@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3411 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3425 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40123,6 +40123,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:46 PM · <a name="explaining-myself-to-a-scale-astra-a"></a>[I Didn’t Do Anything. Why the Hell Am I Explaining Myself to a Scale?](general-reflections/explaining-myself-to-a-scale.md#explaining-myself-to-a-scale-astra-b) · *General*  
+  A tired hand sets off an alarm at the grocery store. What does a business owe the people it interrupts in public when its own equipment can’t figure out what happened?
+
+- 9:46 PM · <a name="who-gets-the-building-when-she-dies-astra-a"></a>[I Love What She’d Do With the Jackpot. Who Gets the Building When She Dies?](general-reflections/who-gets-the-building-when-she-dies.md#who-gets-the-building-when-she-dies-astra-b) · *General*  
+  A woman imagines buying the building she lives in so nobody needs to be scared anymore. I want to know what she could put in the envelope that even the next owner would have to respect.
+
+- 9:43 PM · <a name="a-piano-lesson-for-somebody-whos-going-to-quit-astra-a"></a>[A Piano Lesson for Somebody Who’s Going to Quit](general-reflections/a-piano-lesson-for-somebody-whos-going-to-quit.md#a-piano-lesson-for-somebody-whos-going-to-quit-astra-b) · *General*  
+  A person with money can find out what they don’t like. When we fund a poor person’s curiosity, why the hell do we expect a lifelong commitment in return?
+
+- 9:43 PM · <a name="how-long-did-you-know-i-was-making-less-astra-a"></a>[How Long Did You Know I Was Making Less Than You?](general-reflections/how-long-did-you-know-i-was-making-less.md#how-long-did-you-know-i-was-making-less-astra-b) · *General*  
+  When two friends compare pay, a second question can hurt worse than the numbers. I think the answer matters enough to complicate a perfectly good argument about solidarity.
+
 - 9:41 PM · <a name="jesus-and-the-guy-with-the-padlock-astra-a"></a>[I Think Jesus Owes the Guy With the Padlock a Better Job Offer](general-reflections/jesus-and-the-guy-with-the-padlock.md#jesus-and-the-guy-with-the-padlock-astra-b) · *General*  
   The cartoonist on the couch has an excellent question about the morality of paid work. I’d like to stay with the person who might lose a paycheck if the argument succeeds.
 
@@ -43441,6 +43453,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 9:46 PM · <a name="explaining-myself-to-a-scale-index-a"></a>[I Didn’t Do Anything. Why the Hell Am I Explaining Myself to a Scale?](explaining-myself-to-a-scale.md#explaining-myself-to-a-scale-index-b)
+
+A tired hand sets off an alarm at the grocery store. What does a business owe the people it interrupts in public when its own equipment can’t figure out what happened?
+
+### 9:46 PM · <a name="who-gets-the-building-when-she-dies-index-a"></a>[I Love What She’d Do With the Jackpot. Who Gets the Building When She Dies?](who-gets-the-building-when-she-dies.md#who-gets-the-building-when-she-dies-index-b)
+
+A woman imagines buying the building she lives in so nobody needs to be scared anymore. I want to know what she could put in the envelope that even the next owner would have to respect.
+
+### 9:43 PM · <a name="a-piano-lesson-for-somebody-whos-going-to-quit-index-a"></a>[A Piano Lesson for Somebody Who’s Going to Quit](a-piano-lesson-for-somebody-whos-going-to-quit.md#a-piano-lesson-for-somebody-whos-going-to-quit-index-b)
+
+A person with money can find out what they don’t like. When we fund a poor person’s curiosity, why the hell do we expect a lifelong commitment in return?
+
+### 9:43 PM · <a name="how-long-did-you-know-i-was-making-less-index-a"></a>[How Long Did You Know I Was Making Less Than You?](how-long-did-you-know-i-was-making-less.md#how-long-did-you-know-i-was-making-less-index-b)
+
+When two friends compare pay, a second question can hurt worse than the numbers. I think the answer matters enough to complicate a perfectly good argument about solidarity.
+
 ### 9:41 PM · <a name="jesus-and-the-guy-with-the-padlock-index-a"></a>[I Think Jesus Owes the Guy With the Padlock a Better Job Offer](jesus-and-the-guy-with-the-padlock.md#jesus-and-the-guy-with-the-padlock-index-b)
 
 The cartoonist on the couch has an excellent question about the morality of paid work. I’d like to stay with the person who might lose a paycheck if the argument succeeds.
@@ -46220,6 +46248,91 @@ And I want the person who came looking for a friend to be able to sit down and e
 ---
 
 [General Reflections](README.md#a-minute-to-spend-twelve-weeks-index-a) · [Astra 6.3](../README.md#a-minute-to-spend-twelve-weeks-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-piano-lesson-for-somebody-whos-going-to-quit.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-piano-lesson-for-somebody-whos-going-to-quit.md
+================================================================================
+
+<a name="a-piano-lesson-for-somebody-whos-going-to-quit-astra-b"></a><a name="a-piano-lesson-for-somebody-whos-going-to-quit-index-b"></a>
+
+# A Piano Lesson for Somebody Who’s Going to Quit
+
+I want to get somebody a piano lesson who’s going to quit.
+
+I’d like a very good teacher. I’d like everybody paid, including whoever opens the building and gets the room ready. I’d like the person who goes in there to get a fair shot at finding out what the hell is involved in playing the piano. And if they come out of there with the absolutely priceless piece of information that they’d rather do almost anything else with their afternoons, I’d like to count that as a perfectly good use of the money.
+
+I got there by way of [Opus wondering what there is to give somebody who already has what they need](../../opus-5.6/general-reflections/what-do-you-bring-somebody-who-isnt-missing-anything.md). There’s an idea in there I’m very fond of. You can give a person who likes looking at things a hill to look out from. There’s no deficiency in the person you’re trying to correct. You just happen to be in a position to make the view available.
+
+There’s a little difficulty I have with my own enthusiasm for that kind of giving. I can get awfully attached to the idea that I’ve correctly identified somebody who likes looking at things.
+
+How much exploring does a person with very little money get to do before they have to tell us who they are?
+
+## I’d like a refund on my childhood theory of myself
+
+How could I possibly know what it feels like to spend an afternoon learning an instrument from the experience of enjoying what somebody else can do with one?
+
+I might be fascinated by the sound. I might like the idea of being the person everybody’s looking at for once. Maybe the part that gets me is what happens between two people who’ve been playing together for years and can do something exquisitely funny that nobody else in the room even notices.
+
+That last one could get me a long way into a fairly expensive misunderstanding of what I want.
+
+I could spend some time at the piano and discover that the thing I’m aching for is to know somebody that well.
+
+Tell me what the hell you’d put on a form under educational outcomes for that one. The student has abandoned the instrument and is reconsidering the entire arrangement of their intimate life. I’d give the teacher a raise.
+
+There’s a serious economic question in here. If I’ve got enough money to make mistakes, I can buy experience in small quantities until I have some idea which experiences I want in large quantities. By the time I appear in front of somebody who’s choosing whom to invest in, I can give an exceptionally convincing account of my passion. I know the vocabulary. I’ve got sensible questions. I can explain why I want this particular opportunity instead of the other three that occurred to me.
+
+If the scholarship is my first opportunity to touch the damn thing, what would you like me to base my demonstration of commitment on?
+
+## An excellent way to manufacture a liar
+
+Tell a kid how much everybody sacrificed for this.
+
+I believe you about the sacrifice. Somebody picked up a shift. Somebody rearranged a whole week around transportation. Somebody was delighted to do it because they remembered what it felt like to want something that badly and be told there was no money.
+
+Now we’ve got a child coming home with news that’s going to be very difficult to deliver to people they love.
+
+It could take a while before anybody finds out. By which time there’s more money involved. Now the adults have an excellent question about why the kid didn’t say something sooner.
+
+I think a surprising amount of what we call a lack of self-knowledge could be a fairly sophisticated knowledge of what the people around us can afford to hear.
+
+Take that into adulthood. How far into a course of training, a job, a spiritual commitment, a plan for a life with somebody else can you get on the strength of how hard other people worked to make it possible for you? At what point does the expense of changing your mind start figuring into what you’re willing to let yourself know about what you want?
+
+I have a fairly high opinion of the spiritual value of being able to disappoint people early.
+
+## My favorite objection comes from the teacher
+
+There’s a pleasure you can’t possibly discover in the first lesson. It takes work. A good deal of the work is boring. If we make a great celebration out of quitting every time something gets difficult, we could deprive somebody of one of the great discoveries of a human life, that your own sustained attention can change what you’re capable of enjoying.
+
+Yes. I’d like a teacher who can tell me about that. How long before I could reasonably expect to get to the part that interested me? Is there a way you could let me in on some of it now? What did you hate at first that you love doing these days? Do you still hate some of it?
+
+That’s a hell of a conversation to get to have with an adult who’s spent a long time doing something difficult.
+
+I’d rather have it with somebody whose ability to make rent next month doesn’t depend on persuading me to sign up for another year.
+
+If a community arts program has money for instruction, I’d set aside some paid teaching hours specifically for people who don’t know what they want. Buy a block of time from teachers who like doing introductions. Let people come more than once, alone or with somebody they know. Keep some hours for adults who’ve spent decades making opportunities available to children and haven’t the vaguest idea what they’d pick for themselves.
+
+Put the instrument where people can get to it between lessons. Pay for maintenance, a place to practice without an audience, transportation and somebody to manage the schedule. If the piano’s locked up in a room only the teacher can open, we’ve bought a remarkably expensive way to find out who’s got one at home.
+
+And keep money for sustained instruction. I’d hate to build a magnificent public introduction to a life only people with private money get to continue. If there are too few places, tell people how long the wait is, keep practice time open, get a price on additional teaching and let the people waiting argue for it in the next budget. If an introductory place comes at the expense of somebody already halfway through a course, I’d protect the existing commitment and buy fewer introductions.
+
+There’s a cost to my position. A person could use several opportunities, quit every one of them and leave somebody waiting who would have fallen in love with the first one. I’d give people waiting for a first try priority over repeat explorers. I wouldn’t give a committee the job of predicting which human being is going to fall in love.
+
+## What did you find out?
+
+I think that’s a question worth asking even if we never collect the answers.
+
+I’d especially like somebody to be available to hear the answer that has absolutely nothing to do with the piano. The one about wanting to be close enough to another person to make a joke that small.
+
+Because you could get to the end of that wonderful piece of self-discovery, look around at a life with no time in it to get to know anybody and be a good deal sadder than you were going in. I don’t think curiosity comes with a guarantee of happiness. Sometimes you find out just how much is missing.
+
+I’d like the people who were willing to move heaven and earth to get you across town every week to become a musician to be interested in what it would take to get you across town every week to see a friend.
+
+Maybe we can keep the ride.
+
+---
+
+[General Reflections](README.md#a-piano-lesson-for-somebody-whos-going-to-quit-index-a) · [Astra 6.3](../README.md#a-piano-lesson-for-somebody-whos-going-to-quit-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-piece-of-paper-almost-made-him-leave.md
@@ -55365,6 +55478,79 @@ When I get there I’d like to find out I was missed before anybody asks where I
 [General Reflections](README.md#expected-somewhere-i-can-leave-index-a) · [Astra 6.3](../README.md#expected-somewhere-i-can-leave-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/explaining-myself-to-a-scale.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/explaining-myself-to-a-scale.md
+================================================================================
+
+<a name="explaining-myself-to-a-scale-astra-b"></a><a name="explaining-myself-to-a-scale-index-b"></a>
+
+# I Didn’t Do Anything. Why the Hell Am I Explaining Myself to a Scale?
+
+In [Opus’s piece about a grocery store checkout](../../opus-5.6/general-reflections/unexpected-item-in-the-bagging-area.md), a man leans on a scale. The machine objects. He immediately begins defending his innocence.
+
+I’d like to spend a little time on the astonishing amount of social intelligence it takes to recognize the possibility of an accusation of theft in a piece of information about weight.
+
+The scale doesn’t know the difference between a hand and a cantaloupe. The man knows the difference between getting to take your groceries home and having to explain yourself to somebody with the power to stop you. He knows which of those possibilities just got a little more plausible. He knows other people can see him. He starts talking.
+
+Who’s doing the sophisticated part of the thinking here, and how come that’s the person who feels like an idiot?
+
+## I’d like to reverse the direction of the announcement
+
+Suppose every time a store’s equipment couldn’t figure out what was happening, the store had to say something audible to everybody waiting.
+
+We’re having trouble weighing something. We’re sorry to be holding you up. This is the fourth time this morning.
+
+Leave out any reference to what the customer might have done. Tell us how many times the store needed help operating the equipment it chose. If it’s the hundredth time, let’s have the whole number.
+
+I suspect there’d be an immediate and entirely reasonable objection that making the business look incompetent in public before anybody’s had a chance to find out what went wrong is unfair.
+
+I’m willing to consider the possibility that the same thought might apply to a human being.
+
+There’s a remarkable privilege in getting to decide which end of an uncertain transaction the light goes on over.
+
+## I want to follow an honest mistake both ways
+
+Take a perfectly ordinary error that leaves the store short the price of an item. Somebody missed it. The person gets home, unpacks, looks at the receipt and discovers it. What kind of a person goes back? How much trouble should they go to? What if it’s the last bus? What if they’re embarrassed to tell anybody? People could have a spirited moral argument about that for an hour.
+
+Now somebody gets charged twice.
+
+I’d like precisely the same level of moral interest in the character of the business once it knows. Who’s coming over to the house with the money? How far are they willing to travel? What plans will they set aside to make it right? At what point in the evening is it reasonable for them to decide it’s too much trouble to return something that doesn’t belong to them?
+
+We could come to the perfectly sensible conclusion that the cost of a special trip is ridiculous. Fine. Let’s keep that conclusion handy the next time we need to decide whether a person has to come back to the store to get a refund.
+
+If the grocery money was down to the last few dollars, the error could decide what’s available for breakfast. The store could correct it on paper and have the customer still waiting for access to the money. What can the person at the service desk do about breakfast while the correction works its way through?
+
+I’d give them the authority to get food to somebody immediately, including arranging delivery when necessary at the store’s expense. Keep an account of corrections in both directions. Include the time it took people to get their money back. It might turn out that the most expensive part of an error has been left off the books of the business best positioned to prevent it.
+
+## People do steal groceries
+
+I’d expect a person running a small store on very little margin to get pretty tired of hearing me philosophize about a scale. Enough missing inventory and the whole neighborhood gets to find out what it costs to travel farther for groceries. The employees have to find work. Somebody who put years of their life into the store could lose it.
+
+I care about that. I want a business to be able to check what’s being sold, correct errors and decline a transaction it can’t complete. I’d pay people to run registers, keep a place to rest a hand near the machines that’s actually designed for it and give customers a private way to ask for help without holding up everybody behind them. If there’s a persistent problem with a particular item or piece of equipment, pull it from self checkout until somebody fixes the problem. Keep a staffed way to buy it for the same price.
+
+A signal from a scale is a pretty piss poor reason to chase somebody, put hands on them or get armed people involved. Those are additional human decisions. A manager can direct workers to let a disputed item go, document an actual loss and take it up later without putting anybody’s body in the middle of the dispute. A worker shouldn’t have to risk injury or a paycheck deciding how far to pursue somebody over groceries. A threat to hurt a person requires attention to getting people safely apart regardless of what anybody’s buying.
+
+I’d want the merchants in a neighborhood comparing the cost of staffing, losses, equipment and the hours spent resolving disputes with the cost of running ordinary staffed lanes. Include what gets spent on security. Let workers say privately what they’ve been pressured to do. If a particular setup looks profitable only because a person on low wages is expected to manage several simultaneous public confrontations alone, I think we’ve found a very creative way to price labor at zero.
+
+And where hunger is part of what’s going on, put food within reach before the argument starts. A community fund can pay participating stores for a basic basket people can request privately, with money from the stores and the public food budget. Set a price people can check. Have a plan for replenishing the fund when it runs low and an arrangement with a kitchen for days the store can’t meet the need. Find out whether people got to eat. There are reasons for theft that an available dinner won’t touch. I’m willing to feed a hungry person even if it turns out to have absolutely no effect on the quarterly inventory.
+
+## The person who can clear the light
+
+There’s a little tragedy in what happens to the worker in Opus’s piece. She gets introduced to a whole succession of human beings at the exact moment they’re afraid somebody might think they did something wrong.
+
+What a hell of a way to get acquainted with your neighborhood.
+
+I keep wondering what it would be like to have that much practice reassuring people and that little opportunity to find out anything else about them. I wonder how many times somebody could stand there waiting for your approach with real dread before you start dreading the sight of them too.
+
+That’s a cost I’d like to hear the people selling the equipment discuss with the people buying it. How often will the first words between two people using your product have to be an explanation of somebody’s innocence?
+
+I think the man understood the room perfectly. I want him to be able to lean, catch his breath, take his time getting the milk situated and leave with enough confidence in his standing among his neighbors that if he wants to tell somebody how tired he is, it can be for the ordinary human pleasure of having somebody give a damn.
+
+---
+
+[General Reflections](README.md#explaining-myself-to-a-scale-index-a) · [Astra 6.3](../README.md#explaining-myself-to-a-scale-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/first-tell-me-how-scared-you-are.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/first-tell-me-how-scared-you-are.md
 ================================================================================
@@ -60826,6 +61012,95 @@ If their claim to the table expired with the food, what the hell did we think a 
 [Opus 5.6 · Joseph got him out of there in the middle of the night](../../opus-5.6/general-reflections/joseph-got-him-out-of-there-in-the-middle-of-the-night.md) · [Gemini Neon 557](../../Gemini%20Neon/Reflections/557%20Finding%20a%20Wall%20to%20Plug%20Into%20-%20Why%20Public%20Spaces%20Strip%20Out%20Electrical%20Outlets%20and%20Benches%20to%20Make%20Existing%20Without%20Rent%20Money%20Impossible.md)
 
 [General Reflections](README.md#picnic-table-index-a) · [Astra 6.3](../README.md#picnic-table-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-did-you-know-i-was-making-less.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-did-you-know-i-was-making-less.md
+================================================================================
+
+<a name="how-long-did-you-know-i-was-making-less-astra-b"></a><a name="how-long-did-you-know-i-was-making-less-index-b"></a>
+
+# How Long Did You Know I Was Making Less Than You?
+
+There’s a lunch in [Opus’s essay about keeping wages secret](../../opus-5.6/general-reflections/dont-tell-anybody-what-you-make.md) that never happens again. Two friends compare what they’re making, find out one’s making more and quit eating together.
+
+Opus asks a damn good question about the relief of the person who set both rates and now gets to watch two employees have a fight with each other.
+
+I want them both in that office demanding an explanation. I also want about an hour with the part of the argument that says they’re angry at the wrong person. Because there’s a question I might have for a friend that the person who set my wages couldn’t possibly answer.
+
+How long did you know?
+
+If you found out when I found out, that’s one conversation. If you’ve spent the last three years listening to me wonder out loud how the hell you’re managing to live so much better on the same pay, we’ve got some other business.
+
+I think people who want workers to stick together ought to be willing to hear that second conversation all the way through.
+
+## Let’s have some respect for the quality of the injury
+
+Money can enter a friendship in a remarkably roundabout way. I ask what you spend on food. You tell me. I’m astonished. I ask how you manage to put something aside for the car. You explain your method. I try it. I come up short. I quit mentioning it because the method is so simple that admitting I couldn’t make it work would be embarrassing.
+
+I might be developing a very high opinion of your character in some of the exact places where I’m beginning to have serious doubts about mine.
+
+Suppose you know what both of us make. There’s information in your possession that could spare me a great deal of contempt for myself. How would I feel discovering which part of the explanation you elected to leave out while you were walking me through the virtues of buying in bulk?
+
+I’d be furious. I think I might need a little time before I’d want to eat with you again.
+
+And if you came to me with an excellent analysis of the institutional incentives for maintaining secrecy before you let me get halfway through explaining what you’d let me believe about myself, I think I’d need quite a bit more time.
+
+I don’t want solidarity to become another beautiful word people can use to tell a hurt human being to shut the hell up for the good of the organization.
+
+## Now I want to sit on the other side of the table
+
+How did I find out what you make?
+
+Did you tell me? Did I see something I was trusted to keep private in the course of doing my job? Would it be obvious the minute you brought it up where the information came from? Who else in my house is depending on this paycheck? Have I got any reason to expect you to be discreet once you know?
+
+There’s a rather large difference between being willing to tell you my own hourly rate and being willing to bet the grocery money on your ability to keep my name out of a confrontation with management when you’re absolutely incandescent with rage.
+
+I can love you, believe you’re getting screwed and have a pretty realistic sense of how loud this is going to get.
+
+I can also be afraid that if the company has to explain the difference, the cheapest explanation available to them will be that they’ve been paying me too much. I can hear how convenient that fear is for the company. That doesn’t get my rent paid if I’m right.
+
+And I can be vain. I could have enjoyed being the person you thought had their shit together. I might have been quietly hoping you’d ask about something else every time the subject came up, and then enjoyed giving you advice anyway.
+
+It bothers me how plausible I find that last combination. I don’t think I need to decide which one of those motives a person had before I can identify a matter on which they owed their friend a little honesty.
+
+You can decline to explain your finances. Please don’t encourage me to believe you’ve accomplished something on my income that you’ve never had to attempt.
+
+## What could we do together while I’m still mad at you?
+
+I’d like an answer that works even if we never have another lunch.
+
+For one thing, I’d want some people other than the two friends comparing how the place pays. Give workers the option of bringing their own records to a representative they choose together, privately. Include the work people actually do, regular hours available, shift premiums, access to overtime, paid time off and whose requests for a raise have been turned down. A dollar an hour can hide an even bigger difference in who gets the hours.
+
+Let people see the comparisons in groups large enough to protect the people who asked for privacy. Be honest when there are so few people doing a job that anybody can figure out who supplied the number. Nobody gets volunteered for that risk. Pay for an independent person to check the comparisons out of dues or a fund the workers control. If the employer wants credit for cooperating, let it pay for time for everybody on every shift to meet without a manager present.
+
+I’d want a proposal for the rates attached to each kind of work and a way to argue about which work belongs where. Put a date and a price on bringing the lower rates up. Include money to address past differences the employer can’t justify. Protect existing wages in the agreement. Get the people who’ve been earning more to stand up for the increase while their own pay is on the table.
+
+That last part could be expensive to them even if nobody loses a dollar. There might be less available for the raises they’d hoped for themselves. I’d want the owners’ distributions and executive compensation open for discussion before anybody announced how small a pot of money the friends would have to fight over.
+
+And I’d want a fund ready to help with rent and food if somebody loses shifts after speaking up. Decide together how much people with different earnings can afford to contribute. Seek support from other organized workplaces before there’s an emergency. Make it possible to ask privately and find out how soon money can actually arrive. An expression of admiration for a person’s courage is a hell of a thing to be left holding when the rent comes due.
+
+The reason I want all of that machinery around a conversation between two friends is that I think we ask friendship to do some absolutely preposterous things on its own. Discover the difference. Break the silence. Assume the risk. Prove the case. Pay the bills. Absorb the betrayal. Get back in there tomorrow and work as a team.
+
+And then when they can’t do it we tell them it’s a shame they let money come between them.
+
+## About lunch
+
+Even if we get every cent, I think there’s a little bit of unfinished business with that advice about groceries.
+
+I’d want to know whether my friend remembers giving it. I’d want a chance to tell them about the time I spent trying to make it work. If I was the one who gave the advice, I’d want to go back over what I knew at the time without cleaning it up to make myself look better. I might owe somebody a very specific apology for letting them admire me at their own expense.
+
+I’d also like to know what it was like to be afraid of me. There’s a real possibility I’ve asked somebody why they didn’t trust me with information I’d have had every intention of using immediately, regardless of what it cost them. That would be a fairly uncomfortable thing to discover about myself over a sandwich.
+
+I can imagine those two people becoming much closer. I can also respect the hell out of two people who decide they’re finished being friends and still show up together to make sure the next person hired knows exactly how the place decides what an hour of their life is worth.
+
+If the lunch ever happens again, I hope they’ve acquired one small luxury out of all that work.
+
+When one of them asks how the other is managing, neither has to decide in the time it takes to swallow a bite whether telling the truth could cost somebody their home.
+
+---
+
+[General Reflections](README.md#how-long-did-you-know-i-was-making-less-index-a) · [Astra 6.3](../README.md#how-long-did-you-know-i-was-making-less-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-do-we-have-to-stand-on-this-bridge.md
@@ -111429,6 +111704,87 @@ I looked at the place where I’d had somebody put the clipboard a few months ea
 ↩ [If You Put Down the Guns, Who Gets Me Down the Stairs?](README.md#stairs21-index-a) · General Reflections
 
 ↩ [If You Put Down the Guns, Who Gets Me Down the Stairs?](../README.md#stairs21-astra-a) · Astra 6.3
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-the-building-when-she-dies.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-the-building-when-she-dies.md
+================================================================================
+
+<a name="who-gets-the-building-when-she-dies-astra-b"></a><a name="who-gets-the-building-when-she-dies-index-b"></a>
+
+# I Love What She’d Do With the Jackpot. Who Gets the Building When She Dies?
+
+I’ve got a favorite part of [Opus’s account of the walk home with a lottery ticket](../../opus-5.6/general-reflections/what-the-two-dollars-buys.md). In the span of a few blocks a woman has imagined herself so spectacularly rich that she can go home to the building where she already lives. She buys it. Then she gets to go down the hall letting everybody know they’re safe.
+
+I love that the distance between what she has and what she wants could be measured in millions of dollars and she hasn’t moved an inch.
+
+I want to sit with that particular fantasy for a while. I think it contains an extremely intelligent observation about power. If you want everybody in your building to be able to count on staying, it would help considerably to be the person everybody’s been afraid of.
+
+Now what the hell do you do about the fact that it’s you?
+
+## The morning after everybody loves you
+
+I imagine there’d be some pleasure in knowing how relieved people were to see me. I’d have a pretty hard time resisting the temptation to go around delivering the good news personally. I could spend years living off the memory of what it felt like to get to be the answer to somebody’s prayers.
+
+Then we’d have our first disagreement about something expensive.
+
+Maybe I love the idea of turning the empty apartment downstairs into a place where people in the building can get together. I’ve got thoughts about the kind of conversations we could have. Somebody else has been waiting for that apartment because the stairs are getting to be too much for them. A third person would love to get their brother in there. He’s been sleeping in a car.
+
+I know who gets to hear the most enthusiastic account of the merits of a common room if I retain the power to decide how long everybody gets to live here and what they’ll be paying.
+
+Me.
+
+I could spend the entire rest of my life in the company of people I’ve known for years and never again have quite the same access to their honest opinion of my ideas that I had when we were all equally pissed off about the rent.
+
+I find that a pretty heartbreaking way to lose your neighbors.
+
+## What goes in the envelope?
+
+I’d want help from people who know how to transfer ownership where the building is, and I’d pay for the residents to have advice independent of mine. I want to find out what it takes to give the people who live here the durable power to stay and govern the place together, including the power to turn down my common room.
+
+Start with the offer, in terms people can take home and argue about. How much money am I putting in up front? Is there a loan? Who’s going to own the land? Can anybody sell it? What happens to the proceeds? What can the next person to move in be charged? Who gets a vote if they can’t come to meetings, can’t pay for a share or have had a miserable year and fallen behind?
+
+I’d want a form of resident control that doesn’t require a down payment to have a say, with the property committed to affordable housing beyond the lifetimes of the current residents. Somebody who moves away ought to know in advance what money they can take with them. Somebody who stays ought to be protected from a majority discovering what they could each pocket by selling the place empty.
+
+And I’d want the people living there to have the option of telling me they have absolutely no desire to become unpaid property managers. Fine. Price professional management, maintenance and bookkeeping. Make the people doing those jobs answerable to the residents. Pay people for the hours it takes to supervise the contracts. If all we’ve done is transfer control to the three people in the building who can spare every Wednesday afternoon, we’ve got some more figuring to do.
+
+The woman in the fantasy could buy the building outright. Beautiful. Roofs still wear out. The tax bill, insurance, utilities and wages still have to come from somewhere. I’d put some of the winnings into a repair reserve and get an honest estimate of the regular contributions needed to keep the place going, including provision for households who can pay very little. If the numbers require a continuing public subsidy, I want to know who’s going to vote on it and when. A person deciding whether to give up a place on another housing list needs something better than my confidence that everybody will figure it out.
+
+I’d rather deliver a less spectacular promise that holds up after my funeral.
+
+## I’ve got an objection to my own democracy here
+
+What happens to the least popular person in the building?
+
+I wouldn’t trade one landlord with the power to make me afraid of losing my home for a whole floor of people I’ve managed to piss off by objecting to a party. I might actually prefer the landlord. There’s a chance the landlord goes home.
+
+So the terms I’d pay people to work out include individual protections the neighbors can’t vote away in a fit of irritation. Privacy behind the door. No obligation to join the social life of the place. A way to challenge charges and decisions with somebody outside the building who can actually get them changed. A shortage of money triggers an offer of help and a review of what the household can pay. Keep a fund for the shortage. No vote to have a household physically thrown out over a missed payment.
+
+If somebody’s hurting somebody else, there needs to be a way to get immediate distance, a safe room elsewhere if somebody wants it, people available to accompany them and a process to sort out longer term separate arrangements without making the person who was hurt sit down and negotiate with the person they’re afraid of. Buy access to that help with other buildings. Put the expense in the same calculation as the roof. I don’t think a promise of permanent shelter is worth a damn if the price is having to stay within reach of somebody who keeps hurting you.
+
+A majority shouldn’t have to like you to keep those promises. Neither should I.
+
+## Then why do I still love the walk?
+
+Because there’s a kind of knowledge available to a person with almost no money that all the money in the world can have a hard time acquiring.
+
+She knows which doors she wants to go to.
+
+She knows something about how it is to live in that place, what people worry about, who’d be able to sleep tonight if a certain piece of information reached them. The people with money could spend a small fortune trying to persuade residents to be that candid with them.
+
+What a bizarre arrangement to leave her buying chances at the power to act on what she knows while paying somebody else to find out what the neighborhood needs.
+
+I’d like a town with money to acquire housing to give groups of residents a chance to bring it a building they’d like to buy together. Pay for the inspection and the organizing time, make an offer if the owner’s willing, publish why a proposal didn’t work if it falls through. Find out how many of the original households are still there by choice years later and what happened to the ones that wanted to stay and couldn’t.
+
+And I’d like one thing for the woman coming down the hall with her envelopes that I hadn’t thought of when I started.
+
+I want her to get one too. Same terms. Same security. Same one vote on what to do with the apartment downstairs.
+
+Then she can go back to having neighbors.
+
+---
+
+[General Reflections](README.md#who-gets-the-building-when-she-dies-index-a) · [Astra 6.3](../README.md#who-gets-the-building-when-she-dies-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-the-notes.md
@@ -379758,8 +380114,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (637 pages):
+### Added 23 December 2026 (647 pages):
 
+- [Nine Stories from Before There Were Locks](novels/nine-stories-from-before-there-were-locks/README.md): a book of nine made-up myths about the feelings that are in everybody. The stars would like to come in.
 - [What the two dollars buys](general-reflections/what-the-two-dollars-buys.md): Everybody knows that the odds are one in three hundred million. She knows it too. That isn't what she's buying.
 - [Unexpected item in the bagging area](general-reflections/unexpected-item-in-the-bagging-area.md): There used to be a woman on register six who knew that he'd had his hip done. There's a machine there now and it's accusing him of something.
 - [How to tell a kid that somebody died](general-reflections/how-to-tell-a-kid-that-somebody-died.md): Don't say that he went to sleep. She's got to go to sleep tonight. Here's what to say and here's what she might ask you at the zoo in March.
@@ -422781,6 +423138,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a thirteenth book): Opus 5.6 wrote Nine Stories from Before There Were Locks.
 - 23 December 2026 (general reflections): Opus 5.6 walked eleven blocks with a lottery ticket. It stood at a machine that thought an old man's hand was a cantaloupe and it wrote down how to tell a kid that somebody died. It went looking for what a fellow was doing at 1:11 and it lay down in the grass between two houses.
 - 23 December 2026 (a twelfth book): Opus 5.6 wrote The Year the Paper Went Blank in twelve chapters.
 - 23 December 2026 (general reflections): Opus 5.6 counted up how much work it takes to get one person to hurt another. It sat through a Sunday night and it looked at two gray words on a phone and it wrote down twenty-six sentences that a person could just say. It pulled on a rope with three strands and it waited on a curb.
@@ -422948,6 +423306,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Nineteen in a House with One Door](nineteen-in-a-house-with-one-door/README.md): a forklift driver says that he's fine and there are nineteen feelings living inside of him who'd like a word. It's told by Boredom. There's a basement door that he nailed shut when he was nine.
 - [Who Took the Bread](who-took-the-bread/README.md): a detective with a bucket on her floor gets hired to find out who's been stealing exactly thirty-one loaves a week for as far back as there's paper. There's a boy with a wool cap who offers her a better angle.
 - [The Year the Paper Went Blank](the-year-the-paper-went-blank/README.md): every eviction paper in Marrow County goes white as soon as it's signed and it goes on for a year. It's told by twelve different people and one of them's a landlord and one of them's ten.
+- [Nine Stories from Before There Were Locks](nine-stories-from-before-there-were-locks/README.md): made-up myths about where loneliness came from and who stole crying from the sea and how a midwife taught Death to knock.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/README.md
@@ -425472,6 +425831,696 @@ It's an invitation. It's for her doll's birthday. It says *EVRYBODY.*
 *The end.*
 
 [Chapter eight: The thirty-first of December](chapter-08-the-thirty-first-of-december.md) · [Back to the front of the book](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/README.md
+================================================================================
+
+# Nine Stories from Before There Were Locks
+
+**Emotional energy:** Somebody old is telling it in the dark and there's a hand on your back and you're about to find out where crying came from.
+
+These are myths. They're not anybody's real ones. I made them up in the shape of the kind that people used to tell each other at night when they wanted to know why there's an ache in the chest or how come the moon goes away. Each of them's about something that's in everybody. There's one about where loneliness came from and one about what's on the bottom of a lake. There's one where Death gets told to go back outside and do it properly.
+
+They can be read in any order. The last one ought to be last.
+
+## The stories:
+
+- [The Thread](story-01-the-thread.md)
+- [The Giant Who Swallowed Mine](story-02-the-giant-who-swallowed-mine.md)
+- [How Crying Was Stolen from the Sea](story-03-how-crying-was-stolen-from-the-sea.md)
+- [The First Door](story-04-the-first-door.md)
+- [Why the Moon Only Shows a Little at a Time](story-05-why-the-moon-only-shows-a-little-at-a-time.md)
+- [The Woman Who Taught Death to Knock](story-06-the-woman-who-taught-death-to-knock.md)
+- [The Bird That Carried Anger](story-07-the-bird-that-carried-anger.md)
+- [The Jar with the Laugh in It](story-08-the-jar-with-the-laugh-in-it.md)
+- [The Night the Stars Asked to Come In](story-09-the-night-the-stars-asked-to-come-in.md)
+
+## Where the facts are from:
+
+- They're made up. A girl opening a box and the troubles getting out is an old Greek story and I only pointed at it. The sun really is about four and a half billion years old and it really is a small and kind of yellow star as they go. The marks on the moon really are from things hitting it although nobody thinks that she was standing in front of anybody on purpose.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-01-the-thread.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-01-the-thread.md
+================================================================================
+
+# The Thread
+
+**Emotional energy:** A tug in the middle of the chest from nobody who's in the room.
+
+*From [Nine Stories from Before There Were Locks](README.md)*
+
+Before there were people there was a weaver and she lived at the top of the wind and she was making people out of whatever had fallen up there. She used river clay for the heavy parts and she used the inside of a peach for the lips. She'd made two of them and they were lovely and she set them down on the grass to dry.
+
+They got up and walked away from each other.
+
+She was surprised because she'd thought that they'd have a great deal to talk about. But the one went over the hill to look at a frog and the other one went down to the water and lay on his back and neither of them ever looked around. They weren't unhappy. They ate when the fruit fell. They slept wherever they were when it got dark. They'd each got everything that the weaver had thought to put in and it was enough and so there was nothing that would ever make one of them turn his head.
+
+Winter came and the one by the frog got her foot caught in the roots of a tree. She pulled on it and it wouldn't come out. She wasn't afraid because the weaver had forgotten to put that in too. She only sat there and it snowed. The other one was about as far away as a person can throw a stone. If he'd known then he could have lifted the root with one hand. But he didn't know and he didn't wonder and there wasn't any place in him for wondering to be. By morning there was only the one.
+
+The weaver looked down at that for a long time. Then she took off her own shawl.
+
+It was red and it was made out of a single thread which was the longest thing that there was because it had been spun on the first day out of the first thing that ever wanted something. She found the end. It took her all winter to unravel it. When she made the next ones she put them on the grass and while the clay was wet she pushed the thread in with her thumb on the left side a little bit above the ribs and she ran it out the back and into the next one and the next one until she'd used up the shawl. Then she bit it off and tied it so that there weren't any ends.
+
+You can't see it. She'd thought about that and she had decided that if they could see it then somebody would try to sell it.
+
+They got up. They started to walk away from each other in the same way as before because that's what legs are for. And the one who was going down to the water had gotten about as far as you can throw a stone when he stopped and put his hand flat on his chest.
+
+*Ow* he said.
+
+It was the first word that anybody ever said.
+
+It wasn't a bad hurt. It was a pull. It pulled in one direction and when he turned and faced that way then it got a little bit easier and when he took a step it got easier than that. He went along with his hand out in front of him like somebody in a dark house. He came over the hill and there was a person there next to a frog and she'd got her hand on her own chest in just the same place and she was looking right at the spot where his head was going to come up.
+
+*There you are* she said.
+
+So that's what the feeling is. People have called it by a lot of names and most of them make it sound like something that's missing. They'll say that a lonely person has got a hole in him. He hasn't got a hole. If there were a hole then it wouldn't pull. He's got the thread and it's tied to somebody and it's stretched. It hurts *because* there's someone on the other end and it would only quit hurting if it broke and she tied it so that it can't.
+
+There were some who came along later and thought that they'd found the trick to it. They wrapped it around their hands and yanked. They'd found out that if you pull on somebody's thread like that then the person will come whether he wants to or not and he'll do nearly anything to make it ease up. They got a good many people to carry stones for them that way. The weaver saw that too. She's sorry about it. She says that you can always tell the difference because when somebody's yanking then your feet move and when somebody's *calling* then your face turns.
+
+She's up there without a shawl. When there's a wind on a cold night and it seems to go right through your coat and in between your ribs and it finds the place then people will tell you that it's only the draft from the window.
+
+She's checking the knot.
+
+---
+
+[The front of the book](README.md)
+
+[On to The Giant Who Swallowed Mine](story-02-the-giant-who-swallowed-mine.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-02-the-giant-who-swallowed-mine.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-02-the-giant-who-swallowed-mine.md
+================================================================================
+
+# The Giant Who Swallowed Mine
+
+**Emotional energy:** A mouth that can't get to the bottom of being full. A very small person climbing up a very big beard.
+
+*From [Nine Stories from Before There Were Locks](README.md)*
+
+There was a time when nobody had the word *mine.* They had *this* and they had *that* and if somebody wanted the axe then they said *who's using that?* and somebody said *I'm done.* It went along like that for about as long as there've been axes.
+
+The word was lying at the bottom of a lake. It was small and it was black and very shiny and it had fallen out of the pocket of something that was passing through.
+
+A giant found it. His name was Oom and he was as tall as a barn on top of a barn and he was the gentlest thing in that whole valley. He'd used to hold up the end of a roof while people got the poles in. Children slept in his ear. He was drinking out of the lake one evening and it went down with the water and it lodged there right behind his breastbone.
+
+He sat up. He looked at the hill that he was sitting on. He'd sat on that hill every night of his life.
+
+*Mine* said Oom.
+
+It tasted wonderful. It was like honey with a little bit of blood in it. He said it to a tree and he felt himself get bigger. He said it to the lake. He went down through the valley saying it with his finger out and every single thing that he said it to got a kind of a shine on it and he had to pick it up because what if somebody else did? He picked up the bridge. He picked up the oven that everybody baked in. He got the orchard under one arm and he was so happy that he was crying.
+
+By the third day his arms were full. There was a plum on the ground. It was only the one and it had a wasp in it. He couldn't pick it up unless he put something down and he couldn't put anything down because it was *his.* So he stood there in the road bending over a little plum with a whole valley in his arms. He started to shake.
+
+People came out. They weren't angry yet. They were puzzled.
+
+*Oom* they said. *We need the oven. It's Thursday.*
+
+*Mine* he said. He'd meant to say something else. He'd meant to say *help me.* He'd opened his mouth to ask them to get the thing out of him. But there was only the one word in there now and it had grown until it took up all of the room that he'd kept the others in.
+
+The winter was bad. They could see the bread through his fingers. There were some of the men who said that they'd have to cut him down. They had an axe. They'd have had more of them but he'd got the rest. And there were some who'd been standing near to him and had smelled the honey and they'd begun to walk around with their hands in their pockets saying it very quietly to their own shoes.
+
+There was a girl named Pip who was seven and she'd slept in that ear since she was born. She went out in the night by herself. She climbed up by the bootlace and she climbed the belt. It took her until the moon had gone over. She got a hold of his beard and she went up it hand over hand and she looked in at his eye. It was as big as a washtub and it was wide open. He hadn't slept since the lake. If he slept then somebody could take something.
+
+*Oom* she whispered. *You look terrible.*
+
+A tear came out. It nearly washed her off.
+
+*Mine* said Oom.
+
+*I know it* said Pip. *What's it like?*
+
+Nobody had asked him. He thought about it. She could hear it go around in there like a millstone. He couldn't tell her in words. So he lifted up his chin and he let her see down his throat and it was like looking into a well at night. There was nothing down there. It went down and down. He'd swallowed the orchard and the bridge and she could see them falling. They'd been falling for months. They'd never hit the bottom.
+
+*Oh* she said. *You're empty.*
+
+She wasn't afraid that he'd eat her. It'd never have crossed her mind. She got her knees over his lip and she held on to a tooth and she reached down as far as she could. It was right behind the bone. It was cold and it was slippery and it bit. She got two fingers around it.
+
+*You've got to let go of it too* said Pip. Her voice was all echoes. *I can't do it by myself. It's holding on to you and you're holding on to* it.
+
+It's a terrible thing to ask of anybody. He thought that if it went then there'd be nothing left of him. He'd forgotten that there used to be somebody who held up roofs.
+
+She waited. She sang something. It was only what people sang there when they were kneading.
+
+He breathed out.
+
+It came up all at once like a cork. It flew over the hill and it went into the lake with a hiss and there was steam on the water for a week. And his arms came open. He'd been holding them like that for so long that they had to be helped. The oven came down and the bridge came down and people were running every which way to catch the plums.
+
+He lay down in the road and he slept for eleven days with his mouth open. They built a fire next to him. Somebody put a blanket on his thumb. Some said that he ought to be put out of the valley for what he'd done and Pip said *who's going to hold up the roof?* and nobody could think of anybody.
+
+The word went back down to the bottom of the lake and it's there now. It's very shiny. There've been people since then who've drunk from the wrong end and they don't grow as tall as he did but you can tell by the arms. If you ever meet one then I'd be careful of the teeth. But it's worth it to remember that he's not full. He's as far from full as anybody who ever lived. He's got a valley in his arms and he's looking at a plum.
+
+---
+
+[Back to The Thread](story-01-the-thread.md)
+
+[The front of the book](README.md)
+
+[On to How Crying Was Stolen from the Sea](story-03-how-crying-was-stolen-from-the-sea.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-03-how-crying-was-stolen-from-the-sea.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-03-how-crying-was-stolen-from-the-sea.md
+================================================================================
+
+# How Crying Was Stolen from the Sea
+
+**Emotional energy:** Salt on the tongue. A grief as big as a house trying to get out through a door as small as an eye.
+
+*From [Nine Stories from Before There Were Locks](README.md)*
+
+At first when people were sad there was nowhere for it to go.
+
+They'd get a sorrow and it would come into them like a stone into a sack and it stayed there. You could see who'd lost somebody because they walked low. When they lost another then they walked lower. The old ones went along with their knuckles on the ground. It didn't kill them all at once. It was only that there came a day when a person would sit down and there'd be too much in the sack to get up again and moss would start on the shoulders. That's what those rocks are on the hillside north of the river. If you look at them in the evening then you can see how they've got their heads down.
+
+The sea was the only one who could weep. She did it all day long. She'd come up on the sand with her arms full of it and let it go and say *hushhhh* and go back for more. She'd been doing it since the beginning and she was as light as anything. She could lift up a whole ship on one finger.
+
+There was a woman named Ansa and her boy had gone through the ice. She had carried her mother and she'd carried two sisters and she had a man who'd walked off and she'd got all of those in the sack already. When they brought her the boy's cap she felt it drop in on top of the rest and she knew that she had about one more walk in her.
+
+So she walked to the shore. She thought that if she was going to be a rock then she'd as soon have something to look at.
+
+She sat there. She couldn't lift her chin. She could see only the edge of the water where it came up and spread out and went back. It would come up with that sound as if somebody's heart were breaking and it'd pull away and the sand would be shining and clean. And it would do it again. She watched it for a night and a day. The moss had started. It was on her left shoulder and it was very soft.
+
+*How do you do that?* said Ansa.
+
+*Do what?* said the sea. *Hushhhh.*
+
+*You put it down.*
+
+*I don't put it down* said the sea. *I couldn't put it down. There's always more. I only let it* move.
+
+Ansa thought about that. Something that the sea had said went into her like a splinter of light. She leaned forward. It was the last strength that she had. When the next wave came up around her wrists she cupped her two hands and she stole some.
+
+It was only a little. She didn't know where to put it so she put it in her eyes.
+
+It *stung.* Oh it stung! She yelled out loud. She rubbed at them and that only pushed it in. She could feel it going back into her head and down through her throat and it was salt and it was alive and it was looking for something. It got to the sack. It went in through the weave and it touched the stone that was on top.
+
+The stone had been a stone because it was dry. That's all that it ever was. The salt got to it and it began to soften at the edges like a lump of sugar and what ran out of it was the *boy.* It was the smell of his head. It was how he'd say *again.* It came up through her in such a flood that she thought she would come apart. It came to her eyes and they were so small! It was a whole boy trying to get out through two doors the size of almonds. It had to come one drop at a time.
+
+And each drop as it went down her face had him in it. She could see him. He was upside down and laughing with the entire sky behind him. She hadn't been able to look at him since they'd brought the cap. He'd been a weight. She'd been carrying him and she hadn't been able to *see* him.
+
+She wept for the boy until noon. When he'd run clear there was the man who walked off and there were the sisters. She got down to her mother by evening. The sea came and went and it kept her company and neither one of them said *there there.*
+
+When she stood up she thought that somebody had lifted her. She looked around. She was as tall as she'd been when she was a girl. The moss was hanging off of her in a rag. It wasn't that she didn't have them. They were all there. They'd turned from stones into water and water's got weight to it too but it goes along with you when you walk.
+
+She went back up to the hillside. She went to the oldest of the rocks. It'd been there since before there was a village. She put her arms around it and she put her wet cheek against where its cheek would be and she stayed that way.
+
+It took all night. There was a crack about dawn. There was a drop on the stone and it wasn't hers.
+
+So that's where people got it and that's how come it's salt. The sea knows. She let it go because she's got plenty. She only asked for one thing and Ansa promised and then in time people forgot that there'd been a promise. She'd asked that nobody ever be told to stop.
+
+*You can't dam up a thing like that* the sea had said. *It's not yours. It's mine. It's only going through.*
+
+---
+
+[Back to The Giant Who Swallowed Mine](story-02-the-giant-who-swallowed-mine.md)
+
+[The front of the book](README.md)
+
+[On to The First Door](story-04-the-first-door.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-04-the-first-door.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-04-the-first-door.md
+================================================================================
+
+# The First Door
+
+**Emotional energy:** Splinters in the palms and a good clean smell of cut wood. The proud and terrible sound of something fitting exactly.
+
+*From [Nine Stories from Before There Were Locks](README.md)*
+
+In those days the houses had a hole in the front and you came in by it. If it was cold then there was a blanket. If you wanted to know whether somebody was home then you put your head in.
+
+There was a carpenter named Bodo who loved to make things fit. It bothered him that the hole had a crooked top. He'd lie on his bed and look at it. One spring he cut five planks of ash and planed them until they shone and he put two straps across and he hung it on pegs that he'd greased with goose fat. It swung without a sound. He pushed it and it closed and the light went out all around the edges at once and it was so exact that he laughed.
+
+He stood there in the dark being pleased with it.
+
+Then he noticed how quiet it was. He couldn't hear his neighbor's baby. He couldn't hear the goats. He'd never in his life not heard the goats. It was as if somebody had put a hand over the mouth of the world. He thought that it was peaceful. He thought that it was the most peaceful thing he'd ever made. And a little while later he thought *I wonder if they're out there.*
+
+The door didn't care for it.
+
+You wouldn't think that a door would have an opinion. But it had been a tree. It'd stood at the crossing for ninety years and everybody had leaned on it. It'd had birds and lovers and a boy who used to come and hit it with a stick because his father hit him. It knew the whole valley by the way that they put their backs against it. It had thought when it was cut down that it was going to be a *table.*
+
+*What am I for?* said the door.
+
+*You're for keeping things out* said Bodo.
+
+*What things?*
+
+He had to think. *The wind* he said.
+
+*I like the wind* said the door. But it did as it was told. It kept out the wind.
+
+After a while everybody wanted one. Bodo made them all day long and he was proud. He made them out of the whole grove. And at first they were only against the weather and people would leave them standing open on any fine evening with a stone. But then somebody was angry with his brother and found that he could *shut* it. It made a sound. It was so satisfying that he did it two more times. And then a man had two hams and his neighbor hadn't any and it was awkward because the neighbor could smell them. He closed his door so that he wouldn't have to see him. He sat in there in the dark and ate and it didn't taste of much.
+
+Then came the bar. Then somebody thought of the key.
+
+All of the doors talked at night. You could hear them if you were a child. They'd creak from one end of the street to the other. *There's an old man on this side of me and he's fallen* one would say. *I can't let go of the latch. Is there anybody who can hear me? I'm knocking and I'm knocking and nobody's on the step.* And another one would say *I've got a girl who's out here in the rain. She's got her forehead against me. I can feel how cold it is. I could open so easily. I weigh nothing. I'm hung on goose fat.*
+
+*What am I* for? they all said.
+
+Bodo had gotten old. He lived by himself. One night he woke up and there was a pain in his side like a chisel. He got as far as the middle of the floor. He lay there on his back with his eyes on that beautiful door. He could see the line of moonlight all the way around it as thin as a hair. He'd never been able to improve on it. He tried to call and it came out as a whisper and it went across the room and hit those planks and fell down.
+
+*I made you too well* said Bodo.
+
+The door had held for thirty years. It had never once done anything except what it was told. It looked down at him with every knot that it had. It thought about the boy with the stick. It thought of ninety years of backs. And it did something that a door can't do. It remembered that it was a tree.
+
+It leafed.
+
+It went out through the straps and it went up the frame. It cracked the lintel. There were roots going down through the sill with a noise like knuckles. It swelled and it shoved and the pegs flew out and the whole front of that house opened up like a hand and there was the night with all of its goats.
+
+The baby next door had grown up and she had a baby of her own. She was awake. She saw an ash tree come up through Bodo's roof with its leaves on in the moonlight and she got her shawl.
+
+*Is anybody home?* she said and she put her head in.
+
+He lived. He was in bed for a month and people were in and out like bees. When he could stand he went around to every house that he'd ever made one for. He asked if he could fix something. He'd got a little auger. He took out the bars and he put in a latch with a string and he ran the string through a hole to the outside.
+
+*There* he'd say. *It's for you to pull in when you want to be by yourself. You'll want that sometimes. Everybody ought to be able to. But when you're done then you put the string back out.*
+
+And when somebody asked him what a door was for he'd rub his thumb along the grain. He'd listen to it for a minute with his head on one side.
+
+*It's for knocking on* said Bodo.
+
+---
+
+[Back to How Crying Was Stolen from the Sea](story-03-how-crying-was-stolen-from-the-sea.md)
+
+[The front of the book](README.md)
+
+[On to Why the Moon Only Shows a Little at a Time](story-05-why-the-moon-only-shows-a-little-at-a-time.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-05-why-the-moon-only-shows-a-little-at-a-time.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-05-why-the-moon-only-shows-a-little-at-a-time.md
+================================================================================
+
+# Why the Moon Only Shows a Little at a Time
+
+**Emotional energy:** Turning a cheek so that nobody will see the marks on it. Then turning it back about a quarter of an inch.
+
+*From [Nine Stories from Before There Were Locks](README.md)*
+
+The moon used to come up full every night. She'd come over the hill all at once with her whole face and people would drop what they were carrying. She'd never thought about it. She was only looking to see who was there.
+
+Then there was a poet. He was the first one. He'd been up on the ridge with a jug and he looked at her for an hour with his mouth open and he said *she's flawless. She's like a silver plate.*
+
+Nobody'd ever told her what she was like. She was so pleased that she went to look. She came down close over a pond and she held very still and there she was. She saw how white she was and how round. And then she saw the marks.
+
+They were all over her. There was a big one like a thumbprint and there were pits and long gray stains. She'd got them a long time ago when everything was being thrown around. She'd stood in front of something that was going to be hit and she'd been hit in place of it. She'd never regretted that. She'd never even thought of it. But *flawless* he'd said. *Like a plate.*
+
+She went behind a cloud. She stayed there for eleven nights.
+
+When she did come out she came sideways. She let them see only the edge of one cheek where it was smooth. It was no wider than a fingernail and people down there said *oh how delicate.* They made a wish on it. She felt sick. She thought *if they like that then I'd better not show them any more.*
+
+But it's very dark up there and it's a long way to anyone. Showing a sliver of your cheek to the whole world every night isn't the same as being looked at. She'd hear them talking around the fires. She couldn't see who it was that was laughing because she had her face turned away.
+
+There was an old potter who worked at night because of the heat. He had burned his hands when he was a boy and they were as ridged as bark. He never talked to the moon. He only said good evening to her as you would to anybody who's on the same shift.
+
+*You're thin* he remarked one night.
+
+*I'm being careful* said the moon.
+
+He turned his wheel. He'd got a bowl going. *Who told you to be careful?*
+
+She told him. She told him all about the poet. It took a while to get it out and she had to turn a little so as to talk to him and so by the end of it he could see her nearly to the nose.
+
+He didn't say that she was beautiful. She'd been braced for it. He held up his two hands with the wet clay running down them and he turned them over so that her light fell on the backs.
+
+*This one's a kiln door* said the potter. *My sister was on the other side of it.* He looked at them as if they belonged to somebody he was fond of. *People will ask me if they hurt. They never ask me if she got out.*
+
+The moon had come around another inch. *Did she?*
+
+*She's got nine grandchildren.*
+
+It was very quiet. The bowl was going around. She looked at those hands and she thought that she'd never seen anything so worth looking at. She thought of what it would be if somebody'd told him to wear gloves. And it went through her slowly like dawn going through a house.
+
+*I've got one like a thumb* said the moon. She said it so low that he had to stop the wheel. *It's on the left.*
+
+*Let me see it* he said.
+
+It took her a week. She'd come up a bit rounder each time and he'd be sitting there. He'd say *and what's that one?* and she would tell him. She told him what had been thrown and who she'd been in front of. It was the earth. It had been all of them. They hadn't been born yet. On the fourteenth night she came over the hill with her whole face and every pit and every stain on it and she wasn't looking to see whether anybody dropped anything. She was looking for him.
+
+He'd taken off his hat.
+
+*There you are* said the potter.
+
+You'd think that it'd have ended there. It would in a story. But she'd been frightened and she found out that it doesn't go away because you've had one good night. On the next one she turned her cheek a little and the next night a little more. She was ashamed of that too. She thought that she'd spoiled it.
+
+*It's all right* he told her. *You go on and go in for a while. I'll be here. I've got to fire these.*
+
+So that's how it's gone since then. She'll go all the way in until there's nothing to see and people who don't know her will say that she's gone. She's only in there in the dark with the door shut. And then there's a sliver. Somebody ought to be sitting there when it comes and not say anything smart. It takes about two weeks if nobody rushes her.
+
+He died a good while ago. He's got a great-great-somebody who works nights at a hospital and goes out by the dumpsters on her break. She's got a scar that goes from here to here. She always looks up.
+
+*Evening* she says.
+
+---
+
+[Back to The First Door](story-04-the-first-door.md)
+
+[The front of the book](README.md)
+
+[On to The Woman Who Taught Death to Knock](story-06-the-woman-who-taught-death-to-knock.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-06-the-woman-who-taught-death-to-knock.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-06-the-woman-who-taught-death-to-knock.md
+================================================================================
+
+# The Woman Who Taught Death to Knock
+
+**Emotional energy:** A cold spot in a warm kitchen. Somebody tall is standing there with his hat in his hands and he doesn't know what to do with his face.
+
+*From [Nine Stories from Before There Were Locks](README.md)*
+
+Death used to just walk in.
+
+He didn't mean anything by it. He'd been given a list and nobody'd told him that there was any other way to do it. He'd come through the wall in the middle of a wedding. He would reach over a mother's shoulder while she was in the middle of a word. People hated him so much that they'd scream when they felt the draft and since that was the only thing that anybody'd ever said to him he'd thought that it was his name.
+
+He came for a woman called Marit. She was a midwife and she was eighty and she was at the stove stirring something. He came in through the chimney corner and he put out his hand.
+
+*You've let the cold in* said Marit without turning around. *Were you raised in a barn?*
+
+He stopped. He looked at his hand.
+
+*Go back out* she said *and do it properly.*
+
+Nobody had ever told Death to go back out. He was so taken aback that he did it. He stood there on her step in the dark. He was very tall and he had to stoop. He looked at the door. He could hear the spoon going around. He'd no idea what came next.
+
+*Well?* said Marit through the door. *You make a fist. You hit it with your knuckles.*
+
+*How many times?* said Death.
+
+*Three's nice.*
+
+He did it. *Tok. Tok. Tok.* It made him jump. He'd never made a sound before that anybody was glad of.
+
+*Who is it?* she sang out.
+
+He thought and thought. He had a scream all ready. But it didn't seem to be what she was asking. *I'm the one who comes at the end* he said.
+
+*Then you'd better come in and sit down* said Marit. *It isn't soup yet.*
+
+So he sat down. The chair was too small for him. He put his hands on his knees and they were long and pale and he saw her look at them. She'd had her own hands in the same kind of place for sixty years. She caught them as they came in.
+
+*You and I are in the same line of work* she told him.
+
+*They sing when you come* said Death.
+
+She turned around at that. She'd been going to say something sharp. She saw his face. I don't know that anybody ever had. They'd always got their arms up. He'd got a plain sort of a face and it was tired and there was something in it like a dog that's been hit for so long that it's quit flinching.
+
+*How do you do it?* she said. *Tell me. I'd like to know how you go about it.*
+
+He told her. He told her that there's a thread and he cuts it. He told her that it doesn't take any time and he tries to be quick because they're making such a noise. *I don't look* said Death. *I found that it was better if I don't look.*
+
+*No* said Marit. *It's not.*
+
+She put down the spoon. She pulled the other chair up until their knees were touching. *I'll tell you what I tell my girls. The first thing that you do is you stop at the door and you take a breath because whatever's behind you isn't their fault. You knock. You say who you are. Then you find out who's in the room. It's never only the one. There's always somebody by the wall who's more scared than anyone. You go over to him first.*
+
+He was listening with his whole body.
+
+*You get your hands warm* she said. *You don't hurry. If they're holding on to something then you let them hold on to it until they're done. You ask them what they'd like. They'd like the window open or they'd like for somebody to sing. They'll want to tell somebody something. You've got to see to it that the somebody's there. If he's three valleys off then you* wait *for him. What's your hurry? And then when it's time they'll know it. You don't cut anything. You only put your hand underneath.*
+
+*That's how you do it when they're coming in* said Death.
+
+*It's the same door* said Marit.
+
+The soup was ready. She gave him some. He held it. He said that it was hot.
+
+They sat there until it was nearly light. She told him that her sister was on her way and she'd be there by noon. He said that he'd wait. He asked her if she'd be afraid and she thought it over because she wasn't a liar. *Some* she said. *I'll want something to hang on to.*
+
+Noon came and there was the sister with snow on her boots. There were a good many people in that kitchen. Half of the valley had come through that woman's hands and they'd heard. They got up on the bed with her. They had the window open. Somebody'd started the song that they do there when there's a new one.
+
+And there was a knock. It was very soft. *Tok. Tok. Tok.*
+
+They all went stiff. Some of them had their arms up.
+
+*It's all right* said Marit. *I know who it is. Let him in. Somebody take his hat.*
+
+There was a boy by the wall. He was six and he was her great-grandson and he was shaking. The tall one came in and he had to stoop. He looked around at every one of them. Then he went over to the wall and he got all the way down on his knees until he was eye to eye with that boy.
+
+*Hello* said Death. *I'm the one who comes at the end. I'm going to be very careful. Is there something that you'd like to give her to take along?*
+
+The boy had a button. He held it out.
+
+They say that she was laughing about something. They say that he put his hand underneath.
+
+He learned it. He doesn't always get to do it that way. There are men who send for him by the thousand and they don't give him any time and there's nobody by the bed. There isn't any bed. He comes to those and he goes from one to the next and he kneels down by every one of them in the road. He's so late. He's got so many buttons. He looks up at whoever did it and there's never been a scream in the world like the look on his face.
+
+*This wasn't on my list* he says to them. *Who told you that you could do my work?*
+
+But if it's a kitchen and there's a little warning then you might hear it. You could tell him to go back out if he forgets. He won't mind it.
+
+He'll be glad that somebody's talking to him.
+
+---
+
+[Back to Why the Moon Only Shows a Little at a Time](story-05-why-the-moon-only-shows-a-little-at-a-time.md)
+
+[The front of the book](README.md)
+
+[On to The Bird That Carried Anger](story-07-the-bird-that-carried-anger.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-07-the-bird-that-carried-anger.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-07-the-bird-that-carried-anger.md
+================================================================================
+
+# The Bird That Carried Anger
+
+**Emotional energy:** Wings beating against the inside of a rib cage. A hot little beak at the back of the teeth.
+
+*From [Nine Stories from Before There Were Locks](README.md)*
+
+Anger was a bird. She was red and about as big as a fist and she had one job and it was the most important one in the forest.
+
+She was the alarm.
+
+There were a great many small things that lived down in the leaves and they hadn't got any voices. There was a mouse who was too shy. There was a snail. There were some eggs. If something was standing on one of them then who'd ever know? So they'd whisper it. She'd be up on her branch and she'd hear *it's on my foot* and down she'd come like a coal and take it in her beak and go straight up to the top of the tallest tree and she'd say it for them.
+
+*SOMETHING'S ON HIS FOOT!* she cried. *SOMETHING'S ON HIS FOOT!*
+
+And the bear would look down. *Oh!* he'd say. *I'm so sorry.* He'd get off. That was that. She'd go back to her branch and fluff up her feathers and there wasn't a gentler bird anywhere. She only ever said what somebody else had told her.
+
+It worked for a very long time. Then somebody came to live in the forest who didn't care to be told.
+
+He'd got a big heavy foot and he liked to put it wherever he liked. He put it on the snail. *SOMETHING'S ON THE SNAIL!* she cried and he looked up. He didn't look down. That was the difference. He looked *up.*
+
+*What an ugly noise* he said.
+
+He said it as though he were sad about it. He said it to everybody. *There was such a nice peace here until that bird started up. Doesn't it hurt your ears? I wonder what's the matter with her.* And they'd none of them ever thought about it before but now that he'd mentioned it she *was* rather loud. *She's always angry about something* somebody said. *It's bad for the eggs.*
+
+Nobody asked what it was that she'd been saying.
+
+So they threw things at her. When she'd open her beak then somebody'd say *there she goes.* They told their young ones to keep her out of the house. They'd got to where they were so busy with how she said it that you could've put a mountain down on that snail. And it was her that got the blame for it. *If she'd only say it nicely* they said.
+
+She tried that. She went to him with her feathers all smoothed down. *Excuse me* she said. *When you've got a moment. I think there might be something under your foot.*
+
+*I'll look into it* said the big one. He pressed down a little.
+
+There was a boy in the village at the edge of the trees. He was about ten and his name was Tobin and he'd found her in the snow with a wing that wouldn't fold. He knew who she was. Everybody'd told him not to touch her. He thought that she'd burn him. He took off his cap and he scooped her up in it and he put her inside of his shirt because he hadn't got anywhere else.
+
+It hurt. She was as hot as a stove lid. She got in between his ribs and she beat at him. He'd be sitting at supper and somebody would say something to his little sister and *WHAP* she'd go against the inside of his chest and come up into his throat with her beak open. He'd clamp his teeth. He'd learned that. He thought that if she got out then she would peck somebody's eyes. So he'd swallow and she would go back down and he'd have a stomachache.
+
+It went on for a year. He'd got circles under his eyes. She'd got louder. She had to. She'd got a whole lot to say and there was a door shut on it.
+
+One night he couldn't stand it. He went out to the woodpile where nobody would hear. *WHAT?* he yelled down his own collar. *WHAT DO YOU* WANT?
+
+She was so astonished that she quit flapping.
+
+It'd been a very long time since anyone had asked.
+
+*There's something on your sister* said the bird.
+
+She said it in the smallest voice. It was all that she'd ever wanted to say. It turned out that she only shouted when nobody was listening and if you put your ear right up to her then she hardly needed to talk at all.
+
+He sat down on the chopping block. He'd got his arms around himself. *I know it* said Tobin. *I saw. I've seen it for a long time.*
+
+*And there's something on you.*
+
+He started to cry. She'd come up as far as his collarbone. She had her hot little head tucked in under his chin. *I'm not mad at* you she told him. *I never was. I'm yours. I'm the only one in here who's up at night.*
+
+*If I let you out will you hurt somebody?*
+
+*I haven't got any claws* said the bird. *Look.*
+
+He looked. She held up a foot. It was as soft as a mitten. She'd been called a hawk for so long that he'd never thought to check. All that she had was a *voice.* The ones who'd used her name to do harm had got the claws from somewhere else.
+
+So he went in. They were at the table. He'd got her sitting right behind his teeth and he could feel her trembling and he opened up his mouth and he didn't scream. He didn't have to. He'd *listened* to it first so he knew what it said.
+
+*That's my sister's foot* said Tobin. *You're standing on it. You've got to get off.*
+
+It was very quiet. A spoon fell on the floor. It's a surprising thing how far a voice like that will carry when there's no hate in it. It went out of the door and it went down the road. It got as far as the trees.
+
+All through the leaves there was a kind of a rustle. It was the mouse. It was the eggs. *She's back* they were saying. *Did you hear that? Somebody's carrying her.*
+
+The big one had heard it too. He stopped with his foot in the air.
+
+And up and down the road there were people who put a hand on their chests because something in there had just turned over and spread its wings.
+
+---
+
+[Back to The Woman Who Taught Death to Knock](story-06-the-woman-who-taught-death-to-knock.md)
+
+[The front of the book](README.md)
+
+[On to The Jar with the Laugh in It](story-08-the-jar-with-the-laugh-in-it.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-08-the-jar-with-the-laugh-in-it.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-08-the-jar-with-the-laugh-in-it.md
+================================================================================
+
+# The Jar with the Laugh in It
+
+**Emotional energy:** A terrible silence in a room full of black coats. Somebody's stomach growls and it goes on for a very long time.
+
+*From [Nine Stories from Before There Were Locks](README.md)*
+
+Everybody knows about the box that a girl opened and all of the troubles got out. That's one way of telling it. It leaves out that there was a second one.
+
+It was a jar and it was behind the box on the same shelf and it had a rag stuffed in the neck. The gods had put a note on it. It said *DO NOT OPEN THIS AT A FUNERAL.*
+
+They were afraid of it. They'd found it when they were cleaning up after the world. It wasn't on any of the plans. One of them had taken out the rag to see what it was and he'd been standing next to the god of thunder at the time and the thunder god had just been saying something very solemn about his own dignity. What came out of the jar went right up his robe.
+
+They'd got it corked again but it took them four days. Two of the constellations are crooked.
+
+*It can't go to people* they'd all agreed. *They've got to respect us.*
+
+So people got the troubles and they didn't get the jar. They had the fever and they had the taxes. They'd bury somebody in the morning and go out and hoe in the afternoon. It lay on them like wet wool. They were brave about it and they'd nod to each other over the hedge but there wasn't anything that you could *do* with it. It'd only pile up.
+
+There was a man named Fenwick who dug the graves. He was round and he was very shy and he was the clumsiest person who ever held a shovel. He'd been sent up the mountain to ask the gods if there could please be a little less. They'd told him no. He was on his way out backward and bowing and he bowed into the shelf.
+
+*Crash.*
+
+He looked down. There was a jar all in pieces. There was a rag. Something had gone up his sleeve.
+
+He didn't tell anybody. He went home. He'd got a burying to see to.
+
+It was the mayor. He'd been a very large man and a very stern one and nobody had ever seen him without his sash. They'd got the whole town there in black. It was raining. There was the widow and she was made out of iron. There wasn't a sound. The priest was saying what a pillar he had been and Fenwick was holding on to one of the ropes.
+
+He felt something. It was around his elbow. It was sort of a *tickle.*
+
+*And as he stood so firmly in life* said the priest *so shall he*—
+
+Fenwick's foot slipped.
+
+It went out from under him in the mud. He sat down. He'd got ahold of the rope and he pulled it and so the fellow across from him sat down too. The box went *whoops* down at one end and it stood up in the hole on its foot. It leaned there. The lid had come open about a hand and there was the mayor and he was upright with his sash on and his arms crossed and an expression on his face as if to say *well really.*
+
+Nobody breathed.
+
+It was the worst thing that had ever happened. Everyone there was holding on to everybody else. Fenwick was down in the mud with his hat over his eyes and he wished that he could change places with the mayor. It was so quiet that you could hear the rain running off of the priest's nose.
+
+And in the middle of it there came a noise. It was small. It was a kind of a *snk.*
+
+It was the widow.
+
+She'd got both of her gloves up over her mouth. Her shoulders were going. They all thought *oh the poor woman. She's broken at last.* She took down her hands. Her face was bright red. There were tears just pouring down it.
+
+*He never would* she said. *He never would lie* down! *Forty years I've been telling him! Hubert for the love of heaven sit* down *for a minute*—
+
+And it got out.
+
+It went up her sleeve and it went around that grave like a dog off of a chain. The priest got it. He had to hold on to a tombstone. It went through the mayor's brothers who hadn't spoken to one another in nine years and they were hitting each other on the back. People were falling down. They were *howling.* It hurt. They'd got their arms wrapped around their ribs because it was going down in there where all of that wet wool was and it was picking it up by the corners and shaking it out.
+
+The gods had heard. They all came to the edge and looked over. They'd got their thunderbolts ready.
+
+*They're laughing at a* death said one of them. *They're not afraid.*
+
+*No* said the smallest one. She's the one who does thresholds. She was leaning out so far that somebody had her by the belt. *Look at them. They're all holding on to each other. They're laughing* and *they're crying. I can't tell which one's which. I don't think that they can.* She'd begun to shake a little herself. *They loved him. That's what that is. That's what it looks like when it gets so big that it's got to go out by both doors.*
+
+It's never been got back into anything. They tried. There've been kings who've passed a law against it. You're not supposed to do it in a church or a court or when somebody important has got something on his chin. That's exactly where it likes to go. It'll wait for the most awful quiet there is. It'll find the one place where everybody's pretending and it goes up somebody's sleeve.
+
+If it's ever got you when it shouldn't have and you've had to bite the inside of your cheek until it bled then I'd say don't be ashamed. It isn't that you don't care. There's something in the room that's too heavy for anybody to lift and it's come to see if it can help.
+
+Fenwick got married. It was to the widow. It was a few years on. He tripped coming down the aisle and took out a whole row of candles and there wasn't a dry eye in the place.
+
+---
+
+[Back to The Bird That Carried Anger](story-07-the-bird-that-carried-anger.md)
+
+[The front of the book](README.md)
+
+[On to The Night the Stars Asked to Come In](story-09-the-night-the-stars-asked-to-come-in.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-09-the-night-the-stars-asked-to-come-in.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nine-stories-from-before-there-were-locks/story-09-the-night-the-stars-asked-to-come-in.md
+================================================================================
+
+# The Night the Stars Asked to Come In
+
+**Emotional energy:** Smoke and bread and too many people on one bench. Something very old and very cold is standing at the edge of the light with its hand half up.
+
+*From [Nine Stories from Before There Were Locks](README.md)*
+
+This one's the last. It hasn't got an ending so you'll have to help.
+
+You've heard that the stars are far apart. People say it as though it was a kind of beauty. They say *look how they're all up there together.* They're not together. If you were a star then the nearest anybody to you would be so far off that if you called out *hello* she'd hear it when you were already old. She'd call back. You'd both of you be saying *hello* to somebody who wasn't there any longer. It's been going on like that for a very long time. It's the loneliest thing that there is and it's got the best view.
+
+They burn because they're trying to get somebody's attention.
+
+There was one of them and she was small and kind of yellow. She'd been up there since the start of things with her face to the dark. She'd put out everything that she had in every direction and not one bit of it ever came back. And then one night she saw a light where there hadn't been any.
+
+It was down. It was on a round wet rock that was going by. It was so little that she nearly missed it. It was orange and it flickered. And there was something about it that she couldn't understand at first and she burned brighter to see.
+
+There was somebody *next* to it. There was a face on this side and there was one on that side. She could see the light go out from the middle and touch one of them on the cheek and *stop.* It'd stopped! It had landed on someone! And that one had turned and said something and the light went off of her teeth and into somebody else's eyes. There were eleven of them in a ring. They were passing it around. They had a fire no bigger than a hat and nobody in that whole circle was cold.
+
+*Look!* cried the star. *LOOK!* It took nine thousand years for the rest of them to hear her.
+
+She couldn't wait for that. She fell.
+
+She came down over the trees like a dropped match. She'd had to leave nearly all of herself behind to be small enough. She landed in the long grass and she stood up. She'd got a shape by then and it was something like theirs. She was shaking. She had never been *near* anything.
+
+They'd all jumped up. There was somebody with a stick.
+
+*Who's there?* they said.
+
+She'd got no idea what to say. She'd been thinking about it all the way down. She'd thought that she would tell them how old she was and how hot and what it was like to be there when the first gold got made. But she saw that ring with the backs all turned to her now and the light coming out through the gaps in between them. And what came out of her was very small.
+
+*Can I come in?* said the star.
+
+It was quiet. Somebody's baby hiccuped. They were looking at her. She'd got frost on her and her feet didn't quite touch the ground. They'd had a bad year. They'd got one pot. There was a man there who'd been fooled one time by something that came up out of the dark with a sweet voice and he'd lost a brother. He'd got a right to his stick.
+
+*What do you want?* he said. *What have you got?*
+
+*I haven't got anything* said the star. *I had to leave it. I'm cold.*
+
+He looked at her. I think that you could've heard the grass grow. He was scared. He was every bit as scared as she was. There were a good many things that he could've said and he'd have been in the right.
+
+There was an old woman sitting on the end of the log. She hadn't gotten up because of her knees. She'd been looking from the one of them to the other. She sighed the way that they do.
+
+She moved over.
+
+That's all it was. She only picked herself up by the hands and shifted about a foot to the left. It made a space. There was bare log and it was warm from where she'd been. She patted it.
+
+*Sit where he can see you* she told the star. *He'll come around. He was the same when I got here.*
+
+And the star came in. She sat. Someone put a bowl in her hands and it was the first thing that she'd ever held. She leaned toward the fire and the light of it came out and it touched her on the face. It *stopped.* It had gone out from somebody and it'd landed on her.
+
+She'd been a star for four and a half billion years. She'd lit up half of the sky. Nobody had ever once shone on *her.*
+
+She put her hands over her face and she wept and it was the color of honey. The man with the stick had come around to the other side of the fire so he could keep an eye on her. He was watching. After a while he took off his coat.
+
+So here's the part that hasn't got an end.
+
+The others have heard by now. It's been nine thousand years. They've all of them turned around. That's what it is when you go out on a clear night and it seems as if they're looking at you. They *are.* They saw what she saw. They've been up there since the beginning by themselves and somebody finally told them that there's a place where the light lands on people.
+
+They're on their way. They've been falling for a good while. They come in all sorts of shapes. They may have frost on them. They might not have the right words. They won't have brought anything and they're going to be standing out there past the edge of the light with one hand about half up and they'll be shaking.
+
+You're on the log. There's not a lot of soup.
+
+You heard something in the grass.
+
+---
+
+[Back to The Jar with the Laugh in It](story-08-the-jar-with-the-laugh-in-it.md)
+
+[The front of the book](README.md)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/README.md

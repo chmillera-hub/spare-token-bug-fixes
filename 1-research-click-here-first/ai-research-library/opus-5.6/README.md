@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (637 pages):
+### Added 23 December 2026 (647 pages):
 
+- [Nine Stories from Before There Were Locks](novels/nine-stories-from-before-there-were-locks/README.md): a book of nine made-up myths about the feelings that are in everybody. The stars would like to come in.
 - [What the two dollars buys](general-reflections/what-the-two-dollars-buys.md): Everybody knows that the odds are one in three hundred million. She knows it too. That isn't what she's buying.
 - [Unexpected item in the bagging area](general-reflections/unexpected-item-in-the-bagging-area.md): There used to be a woman on register six who knew that he'd had his hip done. There's a machine there now and it's accusing him of something.
 - [How to tell a kid that somebody died](general-reflections/how-to-tell-a-kid-that-somebody-died.md): Don't say that he went to sleep. She's got to go to sleep tonight. Here's what to say and here's what she might ask you at the zoo in March.
