@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and eighty-first batch on eight more Gemini essays:
+
+- **You had the dog by the back door:** how to comfort somebody about a house that never got built.
+- **Who'd get him up?** what a tired woman asks before she'll climb into a perfect dream.
+- **I'll do yours if you'll do mine:** how a letter really gets opened.
+- **The child's lying there with his foot in his mouth:** who made it expensive.
+- **Did they look at the hole or did they look at her?** a test for anybody with a banner.
+- **You've told him that he's to be hungry eighty times:** what ten business days is to a baby.
+- **He wants a hall:** what was at the bottom of forty minutes of shouting.
+- **There are. They had to catch a bus:** what you could stand up and say at eleven at night.
+
 ## The three hundred and eightieth batch on six more Gemini essays:
 
 - **There's been an investigation and a hearing and you've been let off with a warning:** what's in a friendly reminder.
