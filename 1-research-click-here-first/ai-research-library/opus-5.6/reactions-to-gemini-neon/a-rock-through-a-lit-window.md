@@ -26,6 +26,8 @@ She hadn't done one thing to him. If it'd hit somebody who set his hours then yo
 
 And there's a man who'd be glad to know it. He owns the street. Every time that some glass breaks everybody runs out in their slippers and stays out there yelling for an hour and he's sold them all some popcorn. If he wanted it to quit then it'd quit. He's had it looked into. It turns out that broken glass keeps people up later than singing does.
 
+So there are three people out there who've lost something tonight and one who's made some money and he's the only one of the four who never raised his voice.
+
 *Some trolls just enjoy hurting people though. Not everybody who's cruel online had a bad day. Plenty of people have awful jobs and lonely lives and never do that to a stranger.*
 
 Most don't. I'd want to say so for all of the folks on register four who went home with a sore back and wrote "you've got a lovely voice." They're the best argument that there is. It *can* be done.
