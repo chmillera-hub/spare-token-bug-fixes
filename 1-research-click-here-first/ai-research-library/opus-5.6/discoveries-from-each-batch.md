@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and forty-eighth batch on things that sounded reasonable at the meeting:
+
+- **They fixed your eyes:** all of that brain went into how to keep a man from lying down and nobody asked them about beds.
+- **An empty room's got a job and it's to scare the lady next door:** and the one person who doesn't know what 3A's paying is 3B.
+- **Someone looked at her and thought that she might slip:** and it's got wheels and it rolls in both directions.
+- **He made more off of who he said no to:** and she'd never looked at the other people in the line.
+- **If you built a thing to get people off and you couldn't say so then it ran like a watch:** I'd like to know how a website gets to close.
+
 ## The hundred and forty-seventh batch on what a body does when nobody's told it to:
 
 - **You'd been sad since nine thirty:** she's just the first one all day that it was safe to be sad in front of.

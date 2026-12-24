@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3742 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3747 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (864 pages):
+### Added 23 December 2026 (869 pages):
 
+- [They played a children's song at him all night](general-reflections/they-played-a-childrens-song-at-him-all-night.md): It was a song about a baby and its mommy. A city put it on a loudspeaker from ten at night until dawn so that nobody could sleep on the patio.
+- [The computer told all of them the same number](general-reflections/the-computer-told-all-of-them-the-same-number.md): If nine landlords met in a back room and agreed to raise the rent then they'd go to jail. So they each typed it into the same website.
+- [They put her out at the bus stop in a gown](general-reflections/they-put-her-out-at-the-bus-stop-in-a-gown.md): It was thirty-seven degrees. She'd got on a hospital gown and yellow socks. There were four security guards walking away from her with an empty wheelchair.
+- [Fifty dollars to be told no](general-reflections/fifty-dollars-to-be-told-no.md): It's fifty dollars to apply. There were sixty people. There's one apartment. Do you want to see something? Get a pencil.
+- [He had the job and he lost the pills anyhow](general-reflections/he-had-the-job-and-he-lost-the-pills-anyhow.md): He was working. That's what's so crazy about it. He had the job. He lost his heart pills because the website closed at nine at night.
 - [She was fine until somebody was nice to her](general-reflections/she-was-fine-until-somebody-was-nice-to-her.md): She didn't cry when he yelled. She didn't cry at the counter. Then a woman in line said take mine hon. So how come it's the kind one that breaks you?
 - [You can't fake a blush](general-reflections/you-cant-fake-a-blush.md): You can fake a smile. You can fake crying. There's one thing that your face does and nobody who ever lived could do it on purpose. What's it for?
 - [They got the giggles at the funeral](general-reflections/they-got-the-giggles-at-the-funeral.md): The organ hit a wrong note. That's all it was. There were three sisters in the front pew with their faces in their hands and their shoulders were shaking and it wasn't that.
@@ -387102,6 +387107,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and forty-eighth batch on things that sounded reasonable at the meeting:
+
+- **They fixed your eyes:** all of that brain went into how to keep a man from lying down and nobody asked them about beds.
+- **An empty room's got a job and it's to scare the lady next door:** and the one person who doesn't know what 3A's paying is 3B.
+- **Someone looked at her and thought that she might slip:** and it's got wheels and it rolls in both directions.
+- **He made more off of who he said no to:** and she'd never looked at the other people in the line.
+- **If you built a thing to get people off and you couldn't say so then it ran like a watch:** I'd like to know how a website gets to close.
 
 ## The hundred and forty-seventh batch on what a body does when nobody's told it to:
 
@@ -389390,6 +389403,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [They played a children's song at him all night](they-played-a-childrens-song-at-him-all-night.md): It was a song about a baby and its mommy. A city put it on a loudspeaker from ten at night until dawn so that nobody could sleep on the patio.
+- [The computer told all of them the same number](the-computer-told-all-of-them-the-same-number.md): If nine landlords met in a back room and agreed to raise the rent then they'd go to jail. So they each typed it into the same website.
+- [They put her out at the bus stop in a gown](they-put-her-out-at-the-bus-stop-in-a-gown.md): It was thirty-seven degrees. She'd got on a hospital gown and yellow socks. There were four security guards walking away from her with an empty wheelchair.
+- [Fifty dollars to be told no](fifty-dollars-to-be-told-no.md): It's fifty dollars to apply. There were sixty people. There's one apartment. Do you want to see something? Get a pencil.
+- [He had the job and he lost the pills anyhow](he-had-the-job-and-he-lost-the-pills-anyhow.md): He was working. That's what's so crazy about it. He had the job. He lost his heart pills because the website closed at nine at night.
 - [She was fine until somebody was nice to her](she-was-fine-until-somebody-was-nice-to-her.md): She didn't cry when he yelled. She didn't cry at the counter. Then a woman in line said take mine hon. So how come it's the kind one that breaks you?
 - [You can't fake a blush](you-cant-fake-a-blush.md): You can fake a smile. You can fake crying. There's one thing that your face does and nobody who ever lived could do it on purpose. What's it for?
 - [They got the giggles at the funeral](they-got-the-giggles-at-the-funeral.md): The organ hit a wrong note. That's all it was. There were three sisters in the front pew with their faces in their hands and their shoulders were shaking and it wasn't that.
@@ -397215,6 +397233,133 @@ It's mostly just the fish.
 - She told her sister. If you're having a night like the nineteenth of August then you can call or text 988 in the United States and you can tell whoever you've got in the house. Say it out loud.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fifty-dollars-to-be-told-no.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fifty-dollars-to-be-told-no.md
+================================================================================
+
+# Fifty dollars to be told no
+
+**Emotional energy:** A folding table in an empty living room. There's a line that goes down the stairs. Everybody's got a folder and everybody's got their nice shoes on and nobody's looking at anybody.
+
+## Get a pencil:
+
+There's an apartment. It's all right. It's got a radiator and there's a smell that you'd get used to. It's nineteen hundred.
+
+It's fifty dollars to put in for it. It's *per adult.* It isn't a deposit. You don't get it back. It's for the *processing.* There's a company that'll look you up and it costs them about eleven dollars. It takes about as long as a sneeze.
+
+There were sixty people that Saturday.
+
+So write that down. Sixty times fifty. It's three thousand dollars. And he's got one apartment.
+
+He made more off of the folks that he said no to than he's going to get from the one who's paying the rent. If he's slow about it and he has them back next Saturday then that's three more. He could leave it empty until spring. It's the best tenant he ever had. It's a *no.* It doesn't break anything and it never calls about the sink.
+
+You'd think that nobody'd be that low. There've been some that got caught. There wasn't any apartment. There was a *picture* of one.
+
+Most of them aren't like that. Most of them'll tell you that it's only to weed out who's not serious.
+
+## Who's not serious:
+
+There's a woman who's third from the door. Her name's Bettina. She's got a boy with her and he's got a clip-on tie. She's done eleven of these. She's done two a weekend since the end of September. She's got a folder and it's got her pay stubs and a letter from her pastor and a picture of the *dog* with a note that says that he's quiet.
+
+That's five hundred and fifty dollars.
+
+She'd had it saved up. It was the first month. She'd had nineteen hundred and she's got thirteen fifty. She'd started out with enough and she's spent it on asking.
+
+So every time that she does it then she's got less of what it'd take to get a yes. She can feel it. It's like one of those dreams and you're running and the hall gets longer. She's paying somebody to look at her and the longer that he looks at her the worse she looks.
+
+They pull her credit too. Every one of them that does it takes off a couple of points sometimes. So it's written down on there that she's been *asking* a lot. Somebody'll look at that and he'll go *hmm.*
+
+I don't know how you'd get more serious than that.
+
+There's a fellow who came up the stairs behind her and he smells good. He's got a letter from a bank. He's put in for one and he got it. He's never thought about the fifty. It was *fifty dollars.*
+
+It's the same as a toll and it's on the poor side of the bridge.
+
+## What it does in there:
+
+It isn't the money though. I mean that it *is.* But I want to say something about being in that line.
+
+You've got to stand there with your whole life in a folder. You're trying to look like somebody. You laugh at his joke. You say *oh I love the light.* You've got your boy's hair wet down. And there are fifty-nine others and they're all doing it and they all need it just as bad. You've got to hope that they've got something wrong with them. There's a girl who's pregnant. *Good* you thought. *He won't take her.* You heard yourself. You stood there on those stairs and you'd have liked to die.
+
+That's what it costs. It cost her some of who she was. That's not on the receipt.
+
+And then you don't hear. That's how they say no. Nobody calls. You find out since it's Thursday and the listing's gone. You never do find out what it was. Was it the dog? Was it her name? Was it that she'd got her work shoes on? So she lies there and she goes over it. She figures that it must be *her.* There've been eleven of them and there's only the one thing that was at all eleven.
+
+It wasn't. There were sixty people and there was one door. If they'd all been *saints* then there'd be fifty-nine saints going home on the bus.
+
+*Landlords have to protect themselves! One bad tenant can ruin you. Screening costs money and who should pay for it?*
+
+Whoever wants to know. That's what I'd say. If I hire somebody then I don't send her the bill for the phone call.
+
+And if you've got one place and you've been burned then I know that you're scared. You could take them one at a time. You'd meet somebody and you'd like her and you'd look *her* up. It's eleven dollars. You could stop when you've got one! There's no reason in the world to run sixty of them unless what you're selling's the running.
+
+There are some states where they've said that. You can't charge any or you can't charge more than twenty or you've got to give it back if you never looked. There are a few where she can carry the one report around with her for a month and everybody's got to take it. They did it with a stroke of a pen. Nobody's buildings fell down.
+
+## In the line:
+
+I had a thought about those stairs and I haven't been able to let go of it.
+
+They were all standing there and nobody'd say a word. They're looking at the wall. It's sixty people who need a place to live and every one of them's got nineteen hundred dollars more or less and a folder.
+
+You could buy a *building* with that. It'd be a hundred thousand dollars standing there on the steps and it's trying not to make eye contact. I don't say that it'd be easy. But people have done it. They went in on it. It's called a co-op or it's called a land trust and some of them have been going for a hundred years.
+
+They'd have to turn around first.
+
+You might not get that far. You could just say something to the one behind you. *How many of these have you done?* She'll say *nine.* She'll say it to her shoes. *I've done eleven* you'd say. And there's another one up on the landing. *Fourteen* he says. And somebody starts to laugh. It's not a nice laugh and it's going down the whole stairwell. *Six. Nine. I sold my* car.
+
+You could pass around a paper. You'd put down your number and what you're looking for. If somebody gets two then she'll call you about the other one. You could write down the address and the fifty and the name of the fellow. If he's had that same place *open* since August then somebody'd notice.
+
+If you've paid and you think that it was crooked then you could write to the attorney general in your state. Call up a fair housing group if you think it was your kids or your color or your wheelchair. You could ask before you pay. *How many ahead of me? Do you take a portable report? What are you looking for? I'd sooner know now.* You could get the fee waived by asking in some places. They hate it when you ask.
+
+And Bettina it isn't you. I'd have taken you on the first Saturday. I'd have taken the dog.
+
+## Saturday:
+
+He was at the folding table. He'd got a cash box and one of those little card things. He'd got a very nice sweater. *Next* he said.
+
+She put down the folder. She'd squared it up with the edge.
+
+*It's fifty* he told her *and fifty for any other adult.*
+
+*He's nine.*
+
+*Then it's fifty.*
+
+She had it in her hand. It was two twenties and a ten. They were warm. She'd had ahold of them since the bus. The boy was looking around at the empty room. He'd gone over to the window. He'd put his hand on the radiator and he had his eyes shut.
+
+*Is this it Mom?* he said. *Is this one it?*
+
+He'd said that eleven times. He'd say it just the same way every time as if he'd never said it before.
+
+She was looking at the cash box. It was open. It was so full that he'd got a rock on it.
+
+*How many have you had today?* said Bettina.
+
+*I'm sorry?*
+
+*People. How many have you done?*
+
+He'd got a clicker. He looked at it. *You're forty-four.*
+
+She turned around. She was right there at the front of it. She could see all the way down. They were on every step and they went around the bend. They'd all got their good shoes on. There was a man with a baby on his front. There was a girl who was out to here.
+
+She'd never looked at them.
+
+*He's got twenty-two hundred dollars in that box* she said. She'd only meant to say it to the boy. It's a stairwell though. It goes right down.
+
+All of the heads went up.
+
+*What's the rent?* said somebody.
+
+*Nineteen* said somebody else.
+
+It was very quiet. You could hear the radiator. Forty people were doing the same sum at the same time and you could see it go down the stairs one face after another like somebody turning on lamps.
+
+## Where the facts are from:
+
+- How much a landlord can charge for an application's different in every state and a good many haven't got any limit. A few have banned it or capped it and New York's got a twenty-dollar cap for most of them and some states have got a rule about a report that you can carry around. Renters of color have reported paying for more applications. Fake listings that collect the fee are real. I know that and I didn't look it up. Whether they pull your credit in the way that takes points off depends on how it's done. Forty-four times fifty's twenty-two hundred. Bettina's made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fifty-five-heads-a-week-and-she-knows-about-all-of-them.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fifty-five-heads-a-week-and-she-knows-about-all-of-them.md
 ================================================================================
@@ -399120,6 +399265,133 @@ Then write it down. It'll be a good one. There might be a horse.
 - [The king of the Franks](https://sites.google.com/site/merovingiansources/annals,chroniclesandhistories). It's from a book from around the year 660 and he'd been dead for about a hundred and fifty years so it might be only a story.
 - [Christians don't have one agreed explanation of how his death saves people](https://www.patheos.com/blogs/religionqanda/2015/06/why-did-jesus-christ-die-for-our-sins/).
 - The friend with the sword is in all four gospels. The healed ear is in Luke and the angels are in Matthew. In John he also tells his friend that he's going to go through with it. What he'd have said to somebody with empty hands is a guess. The little girl and the woman with the mother are imagined.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-had-the-job-and-he-lost-the-pills-anyhow.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-had-the-job-and-he-lost-the-pills-anyhow.md
+================================================================================
+
+# He had the job and he lost the pills anyhow
+
+**Emotional energy:** A little wheel going around on a phone. *Session expired.* He's on his break by the dumpsters. He's got four minutes and one bar.
+
+## The rule:
+
+It sounded so reasonable. I'd guess that if you stopped a hundred people on the street then most of them would nod. *If you're getting help then you ought to be working. It's only fair.* It's eighty hours a month. That's twenty a week. Who couldn't do that?
+
+So Arkansas tried it out. It was 2018. If you'd got the state's card for the doctor then you had to work your eighty hours *and tell them about it.*
+
+You'd do it on a website. You had to have an email. You had to have a number off of a letter that they'd sent to where you used to live. It'd shut down every night at nine and it didn't open up till seven. You couldn't call. You couldn't go in and say it to a person. It had to be done every month by the fifth.
+
+There was a man and he had something with his lungs. He'd got a job in a chicken plant. He was *working.* He was killing himself. He went on there and he put it in. He thought that he'd done it. He didn't know that you'd got to do it *again.* Then he went to pick up his medicine. *It says you're not covered.* He couldn't breathe right so he missed some days. So they let him go.
+
+He'd had a job. They'd taken away the thing that let him do it because he hadn't proved that he was doing it.
+
+There were eighteen thousand people who got cut off in about four months. Somebody went and checked. Nearly all of them had been working or else they were too sick to and there was supposed to be a box for that. *Nobody new got a job.* It didn't go up at all.
+
+A judge stopped it. Then they tried it in Georgia and they spent more on the *website* than they did on the doctors.
+
+And now it's going to be everywhere. They passed it for the whole country.
+
+## So what was it for:
+
+If you built a thing to get people to work and nobody went to work then it's broken. You'd throw it out. You'd be embarrassed.
+
+If you built a thing to get people *off* and you couldn't say so then it's perfect. It ran like a watch.
+
+I think you've got to look at a thing by what it does. If there's a chair and every single person who sits down in it gets stabbed then I'm not going to go on calling it a chair. *There were some technical difficulties.* There were eighteen thousand!
+
+And it's got such a nice face on it. Nobody had to stand up and say *I'm taking this man's inhaler.* They'd say *he failed to comply.* He did it to himself! He had *every opportunity.* It was right there on the internet.
+
+I'd like to know how a website gets to close. What's it do? Has it got a bus to catch?
+
+## Who's lying in the hammock:
+
+There's a fellow that everybody's got in mind. You've met him. He's thirty and he's on a couch. He's playing a video game. He's got chips on his shirt. He *could* work and he's laughing at you.
+
+I went looking for him. I know that there are about eight people out of a hundred on that card who aren't working and aren't sick and aren't in school and aren't taking care of somebody. So I went to look at the eight. Most of those turned out to be women. They were around fifty or sixty. They'd worked their whole life. They'd just gotten let go of or their back had quit or their mother had died and they'd been the one. They hadn't seen a paycheck in a while and nobody'd hire them.
+
+I never did find the couch.
+
+I think he might be somebody's nephew. Everybody's got one nephew.
+
+And I got to thinking about how come they need him so much. If you're getting up at five and it's killing you and you hate it and you're always short then you're *mad.* You ought to be. And there's a man at a podium. *I'll tell you who's got your money* he says. He points and it's the nephew. You look. And while you've got your head turned there's a hand in your other pocket up to the elbow.
+
+They'd put in the very same bill that there'd be a big cut on taxes. It was for people who've got a boat for their boat. It's *four trillion.* Nobody asked them to log their hours. I'd love to see it. *This month I sat by a pool in Portofino. I had some thoughts about lithium.* Session expired.
+
+*It teaches responsibility! People value what they work for!*
+
+Your heart doesn't. It'll beat for free. It's got no idea if you deserve it.
+
+I don't know when it was that somebody decided that you had to *earn* breathing. It's supposed to go the other way around. You've got to be able to breathe and then you can go and do something. You wouldn't tell a car that it's got to drive to the gas station to show that it's serious.
+
+And I'll tell you who's got the most work of anybody. It's the woman who's filling it out. She's got nine tabs open. She's been on hold. She's got her stubs in one pile and her mother's in the other. If they'd *count* that then she'd have her eighty by the tenth.
+
+## If you've got to do it:
+
+It's a lousy thing to have to be good at and I'd like you to be so good at it that they can't stand you.
+
+Get somebody to do it with you. There are people whose job's to sit there and do that form and it's free. They're at a clinic. They're at a library or a legal aid. In the United States you'd ask for a *navigator.* You do it early. You do it on the first. You'd take a picture of the screen after. *It says SUBMITTED.* You put that picture in an envelope. If there's a paper way to do it then do both.
+
+If you're sick then get it in writing from the doctor that you *are.* There's a box for that and it's got a name like *medically frail.* You could say those very words. If you've got a kid or you're looking after your mother then there's supposed to be a box for that too.
+
+Put up a sign at your church. *FORM NIGHT. First Tuesday. There's coffee. Bring your stubs.* You'd have about nine of you around one table with a kid who's good at computers. You could laugh at it. There's nothing that takes the poison out of something like four people yelling *WHAT'S YOUR USERNAME.*
+
+If you get a letter that says you're off then *don't you believe it.* There's a date on there and you can say *I want a hearing.* You'd be surprised at how many of those were a mistake. You could be covered while they look.
+
+If you know somebody who's got a phone with one bar then you could let him use your porch.
+
+And if you're the one who wrote it then I'd like to see you do it. I'd give you a cracked phone and a break that's four minutes long. I'd put you out by the dumpsters. It's a hundred and one. You've got chicken on your boots. Your chest is tight. *Enter your eighteen-digit reference number.*
+
+*Go.*
+
+## Eight fifty-six:
+
+*It closes at nine* he said.
+
+*I know it.*
+
+They were in the laundry room at the motel because that's where the signal was. There was a dryer going. His daughter had the phone. She was twelve. He was sitting on an upside-down bucket and he was breathing with his shoulders.
+
+*It wants the number off of the letter.*
+
+*It's a eight. It's eight four four one. Is that a one?*
+
+*It's a seven Dad.*
+
+*Put seven.*
+
+She was so fast. Her thumbs were going. He was looking at the top of her head. She'd got a part in her hair and it was crooked since she'd done it herself. He'd worked fifty-one hours that week. He'd stood in a place that was thirty-eight degrees and he'd cut the same cut about nine thousand times. He couldn't close his right hand.
+
+*It says how many hours* said the girl.
+
+*Put fifty-one.*
+
+*It says it's too many. It says it's got to be a number between one and forty.* She looked up at him. *Dad it says that's not a valid amount of hours.*
+
+It was eight fifty-eight.
+
+He'd started to laugh. It wasn't much of one. He hadn't got the air. *Is that right?* he said.
+
+*What do I put?*
+
+He'd never lied on a form in his life. He'd got brought up like that. He thought about it. He could hear his own chest. It had a little squeak in it like a gate.
+
+*Put forty* he told her. *I'll give them the eleven.*
+
+She hit the button. The wheel went around. It went around and around and the two of them had their heads right together over it. It was the only light in there. The dryer quit.
+
+*Please* she was saying. *Please please please please.*
+
+*THANK YOU!* it said. There was some confetti. It was little and it was all different colors and it fell down the screen.
+
+He put his hand on the back of her neck. It was the good one.
+
+*What's that for?* he said. *What are they so happy about?*
+
+## Where the facts are from:
+
+- Arkansas was the first one and about eighteen thousand people lost it in 2018 and a study in a big medical journal found that it didn't get more people working and that most of them had been working or ought to have been let off. There was a man there who lost his coverage and then his job and that got reported and I've changed him some. Georgia's spent a good deal more on running it than on care for the first year or two. The law for the whole country was signed in July of 2025 and it's supposed to start by the beginning of 2027 and some states sooner. Who the eight in a hundred are's from looking at the census. I know those things and I didn't look them up and the rules could've changed so check with somebody in your state. The two in the laundry room are made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-has-a-key-to-her-door-and-shes-late-on-the-rent.md
@@ -419187,6 +419459,117 @@ And if you're somebody who just buys the tray then I'm not after you. You weren'
 - I didn't find any criminal charge against the company and I could've missed one. How dangerous the line is and what the buildings look like and why hangings got moved indoors and the phone numbers are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. None of it's legal advice. That violence needs a wall is my own reading.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-computer-told-all-of-them-the-same-number.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-computer-told-all-of-them-the-same-number.md
+================================================================================
+
+# The computer told all of them the same number
+
+**Emotional energy:** An envelope on a doormat. *Great news about your renewal!* And then there's a number and it's got to be a mistake and she's reading it with her hand on the wall.
+
+## The back room:
+
+There's a law about that and it's a pretty old one. If you've got a gas station and I've got a gas station then you and I can't go and have lunch and say *how about if it's five dollars at both?* You'd go to prison for it. There've been some who did. It's got to be that I'm a little bit scared of you. You've got to think *well if I go up then he won't.* That's supposed to be what looks after her.
+
+So there's a fellow and he had an idea. He'd worked at it before with airplanes. He'd write a program.
+
+You've got an apartment building. You'd tell it everything. You'd put in what you're getting and who's moving out and how many you've got empty. The place across the street'd do the same. So would the one behind it. They'd never have to talk! They'd never have to so much as nod. It'd all go in the one pot and it'd cook and in the morning it'd come up on everybody's screen. *$2,140.*
+
+*Huh* they'd say. *That's what it says.*
+
+There were some cities where it had about seven out of ten of the big buildings in one neighborhood. It said the same thing to all of them.
+
+You were supposed to do it. If you were some manager and you thought that it was too high and you knew the lady in 3B then you could change it but you'd got to put in a reason. Somebody'd call you up about it. They told people to quit being so nice. One of the fellows who'd helped to build it said that the trouble with leasing agents was that they had *too much empathy.*
+
+And there was a thing that it said to do that I read over about four times. It said that you could make *more* if you left some of them empty.
+
+## Look at 3C:
+
+There's nobody in 3C. It's got a nice window. It's got a new stove with the sticker on it.
+
+In the old days that would've driven a man nuts. He'd be lying there at night. *It's empty! It's costing me!* He'd have come down fifty bucks. He'd have come down a hundred. He'd have painted it. That's what's supposed to happen. An empty room's supposed to be on *her* side.
+
+And the computer looked at the whole street and said *no. Leave it.* If you let it sit there in the dark then 3A and 3B and 3D'll pay more and it comes out ahead.
+
+So there's an empty room and it's not empty because there's nobody who needs it. It's *working.* That's its job. It's sitting there with the lights off so as to scare the lady next door.
+
+She can hear it. There isn't any sound through the wall. She's thinking about where her kids are going to sleep and there's a bedroom eleven inches away.
+
+## So whose fault is it:
+
+This is what I think's so slick. Go ahead and try and find him.
+
+You go down to the office. There's a nice girl. *I know. It's crazy isn't it? It's just what the system generates.* You go see the manager. *It's market rate.* You'd call up the owner. *I just take the recommendation. I'm not a numbers guy.* You'd get ahold of the company with the program and he'd say *the company only provides data. The landlord makes the decision.*
+
+So it's going around in a circle. She's standing there in the middle of it with an envelope. There's nobody who raised her rent! It went up four hundred dollars and not a single person did it!
+
+There's a thing about a firing squad. They'd put a blank in one of the guns and they'd tell everybody. So every man on that line could go home and think *it might've been mine.* This is better than that. They've got *all* blanks. And she's lying there all the same.
+
+I don't blame a machine. I've got some feelings about that. It'd add up whatever you gave it. You could have told it something else. *Here's every room in this city and here's everybody who needs one. Go.* It'd have been done before you'd put your coffee down. It hasn't got any idea what a rent *is.* It would've just as soon put her in 3C.
+
+Somebody typed in what to want.
+
+*Landlords have always looked at what everybody else is charging! It's just faster now. The real problem's that there isn't enough housing.*
+
+There's some truth in that. A fellow could always walk across the street and look at the sign. And in a lot of towns they do need to build.
+
+But he had to *guess.* He'd be a little bit wrong. He'd be soft on somebody since he'd known her mother. There was some give in it. There were about a thousand little spots where a person could get a foot in and they went around with a caulk gun.
+
+And if there isn't enough then what's 3C doing?
+
+## Finding out:
+
+The government's gone after them. There've been a bunch of cities that said you can't use one of those. The company says that it's changed how it does it. That's in the courts and I don't know how it'll come out by the time you read this.
+
+What I'd do is to find out about your own hall. That's something that you've got and they haven't. You could knock. *Hi. I'm in 3B. This is a weird question. What'd yours go up to?*
+
+They'd be so embarrassed. Everybody thinks that you aren't supposed to say. *It's personal.* It's the only thing in the building that's personal! They know it on nine screens in Texas. The one person in the world who doesn't know what 3A's paying is 3B.
+
+If everybody wrote it down on one piece of paper and you stuck it up over the mailboxes then I don't know what'd happen. You'd have your own pot. You'd see who got it the worst. You might notice that it's all of the ones who've got a kid in the school and can't move until June.
+
+In a lot of the United States it's against the law for them to do something to you because you got together. It isn't everywhere. Find a tenants' union before you sign your name on anything. If you got a letter then you could write one back too. *Was this rent set or suggested by software? Which one? What did you tell it about me?* They might not answer. But she's going to have to walk that down the hall to somebody and he'll go *who wants to know?*
+
+If you've got a building and you've got that thing on your screen then you could look at it and then look out of the window. You know the lady. You know that she had the baby. You could put in your reason. There's a little box. You could type it in there.
+
+*I know her.*
+
+## The override:
+
+Her name was Priscilla. She did renewals. She had sixty-one to get out by the end of the day.
+
+It'd come up and you'd click it and it'd go. *Accept.* She'd got so she could do it with a sandwich. *Accept. Accept. Accept.*
+
+*3B. DELGADO. $1,725 TO $2,140. ACCEPT / OVERRIDE.*
+
+She had her finger on it.
+
+She'd seen her this morning. She'd been getting on the bus. She had the little one by the hand and he'd got a box with a caterpillar in it. He'd held it up. He'd wanted for Priscilla to see. It wasn't moving. *He's going to be a butterfly* he told her. *You've got to leave him where he is.*
+
+She clicked the other one.
+
+*PLEASE SELECT A REASON.*
+
+There was a list. *Competitor pricing. Unit condition. Data error.* She went down it with the arrow. There were nineteen of them. There wasn't one that was any good.
+
+*OTHER (PLEASE EXPLAIN).*
+
+It'd go to a man in another state. He'd call her up. He'd got a voice like a dentist. *Priscilla I'm seeing an override here.* She'd got two of them already this year.
+
+It was blinking at her. It'd got room for two hundred and fifty characters.
+
+She put down the sandwich.
+
+*THERE IS A CATERPILLAR* she typed.
+
+She looked at it. She'd started to laugh. She had mayonnaise on her thumb. She'd worked there for six years and she'd never put one word in that box.
+
+*IT CANNOT BE MOVED* she put.
+
+## Where the facts are from:
+
+- It's about a company called RealPage and it was ProPublica that wrote about it in 2022. The seventy percent was one neighborhood in Seattle where ten managers ran that share and all of them used it. The too much empathy line's from one of the people who'd helped to design it. The Justice Department sued in 2024 and there've been settlements since then and some cities have banned that kind of software. The company's said that people have got it wrong and that its numbers aren't always up. I know those things and I didn't look them up. Priscilla and the caterpillar are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cross-examination-of-its-nothing-personal.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cross-examination-of-its-nothing-personal.md
 ================================================================================
@@ -434023,6 +434406,123 @@ There was a mark on the doorframe. It was a pencil line. There was a bunch of th
 - New York City did put decals of shutters and potted plants and shades on empty buildings along the Cross Bronx Expressway in 1983 and Cleveland and some other places have done something like it with painted boards. Banks did foreclose on some soldiers who were overseas and one big bank paid a settlement over it in 2011. I know those things and I didn't look them up. The woman and the man and the yellow door are made up. An empty house can have bad wiring or worse in it so get somebody who knows to look at it before anybody sleeps there.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-played-a-childrens-song-at-him-all-night.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-played-a-childrens-song-at-him-all-night.md
+================================================================================
+
+# They played a children's song at him all night
+
+**Emotional energy:** Cement. Two in the morning. A cheerful little tune's going around and around and it's so loud that it's inside of your teeth. He used to sing that one to somebody.
+
+## The meeting where they picked it:
+
+It was in Florida in 2019. There was a nice pavilion by the water and it was glass. You could rent it. It brought in two hundred and forty thousand dollars a year from weddings. And at night there'd be some people who slept out on the patio because it had a roof.
+
+It bothered somebody. There'd be a bride and there'd be a *smell.*
+
+So they got together about it. There'd have been a table. I'd guess that there was somebody from parks. They'd tried asking. And a person whose job it was said *what if it was loud?*
+
+And they talked about what. It'd need to be something that you couldn't stand to hear more than about two times. Somebody'd got kids. He'd have laughed. *Oh I know just the one.* It's about a shark and there's a baby one and a mommy. It goes around. There was another one too and it was about tacos falling out of the sky.
+
+They thought it was funny. It was in the paper. The mayor said that it was a way to get people to go and look for help.
+
+It ran from ten at night until six in the morning. They didn't play it for the weddings.
+
+## Think about who's lying there:
+
+I'd like you to get down on the cement with me. It won't take long.
+
+You're fifty-six. You've got your shoes under your head so that nobody'll get them. You've been up since four. You've been moved nine times today. You'd got your eyes shut. It takes a while to get to where you can let go. You've got to listen to every footstep first. You were just about there.
+
+*Doo doo doo doo doo doo.*
+
+That's a song for a two-year-old in a bathtub. It's got a grandma in it. There's some mother and she's got shampoo in her hands and she's singing that to somebody so that he won't be scared of the water. It's just about the softest thing that a person can do with her mouth.
+
+They took *that.* They took a lullaby and they turned it around and pointed it at a man's head.
+
+And he might have had one. That's what I can't get by. He might've had a little girl. He'd have sung that. They could have picked anything. They could've used a siren. If it'd been a siren then he'd have known what it was.
+
+I think that the reason they liked it's that it's *cute.* You couldn't ever get in trouble for it. If you'd sent a fellow out there with a stick to poke him in the ribs every time that he fell asleep then you'd have a lawsuit. If you do it to somebody in a prison camp then there's a treaty about it. It's got a name. They've done it with that very kind of song too. They did it with one about a purple dinosaur.
+
+It's the same thing. It's keeping a person awake until he breaks. It's only got a tail and a fin on it.
+
+## Everybody was so clever:
+
+There's a whole catalog. I went through it. People have been thinking very cleverly about this.
+
+There's a sprinkler and it comes on at three in the morning. It isn't for the grass. There isn't any grass.
+
+There's a purple light in some bathrooms so that you can't find a vein.
+
+There are spikes and there are rocks that somebody set in the cement with the pointed side up. There's a bench that's got a hump in it. There's one that you can sit on for a quarter and then it grows *teeth.* That was only an artist and he was trying to make a point. A town in China bought some.
+
+There's a noise that you can only hear if you're under about twenty-five.
+
+And I got to looking at how much *brain* there is in that. Somebody stayed late. Somebody drew it over and over. *What if it was curved?* You take all of the smart people who've worked on how to keep a man from lying down and you put them in a room for a week and you tell them to think about *beds.* They'd have it done by Wednesday. They'd have some left over.
+
+It never came up. The thing that they'd been asked was *how do you get him to not be here?* Nobody ever asked *so where's he going to be?* You could follow that out. If it's loud on the patio then he'll go to the park. They've got the sprinklers there. So he goes to the underpass and there's the rocks. He goes to the next town and they've got a bus ticket for him back to yours.
+
+There's only one place that'd be left. If you've made it so that there isn't one square foot in the whole county where a person can shut his eyes then you're telling him something. You just don't want to be the one who said it.
+
+*Well it's a public park and people have a right to enjoy it! Families couldn't even use it!*
+
+I know. You'd like to have a picnic and you don't want to step over somebody. It's awful to step over somebody. I'd say that's the part of you that's working.
+
+You felt it. You were going along with the potato salad and there was a man on the ground and something in you went *oh no.* That's *it.* That's the right noise. And what they sold you was a way to have it stop without anybody having to do a thing for him. They fixed your eyes.
+
+## Turn it off:
+
+It got out. People were mad. There were some who drove down there. There was a woman and she brought pillows.
+
+You could be the one at the meeting who says *hang on.* It'll be going along and they're all chuckling. Somebody's got a slide with a cactus on it. You don't have to be smart. You could say *could you play it for a minute? In here? Turn it up.* You'd let it go around about six times. You'd watch. There'd be somebody who'd start to rub his head. *Okay okay* he'd say. *I get it.* It's been ninety seconds.
+
+You could say *now do it till six.*
+
+If there's one on in your town then you could go and sit under it. Take a chair. Take your phone and a sweater. Stay the whole night and write down what it does to you. You put it up where people'll see. I'd bet you that it'd be off by Friday. It only works on somebody who nobody's listening to.
+
+If you're the fellow who's got to go around and switch it on then you've got your hand right on it. There's a fuse. They go out all the time. They're a *terrible* kind of fuse.
+
+And if you were ever on the patio then I'm so sorry. You weren't a pigeon. If you can't hear that tune now without your heart going then it's not because there's something wrong with you. It was done to you on purpose by some people at a table. You ought to have been sung to. I mean *to.* I don't mean *at.*
+
+## Three nights later:
+
+She was the custodian. She'd got the pavilion on nights. She was sixty-one. She'd be in there doing the floor for some wedding and it was so loud that you could feel it in the mop.
+
+She could see them through the glass. Most of them had gone. There was the one. He was an old man. He was sitting up against the post with his arms around his knees and his eyes wide open. He'd quit trying.
+
+His mouth was moving.
+
+She'd stopped. She came up closer to the window. She put her hand up to it to cut the light.
+
+He was *singing* it. He was doing the words. He'd got his arms like that because there was somebody in them. He was rocking. He got to the end of the line and he put his face down and he went *doo doo doo doo doo* very soft on the top of nobody's head.
+
+She'd done that one. She'd had four.
+
+The box was in the closet with the vacuum. It was gray. She'd been told not to touch it. It had a key and she had all of the keys.
+
+She stood there in the dark with the door open. It was going *doo doo doo.*
+
+*That's not what it's* for she said to it.
+
+It's a funny thing how quiet it gets. You could hear the water. You could hear it going up on the wall and going back. There'd been an ocean out there the entire time.
+
+The old man had looked up. He was looking all around. He'd got his hand up to his ear.
+
+She was at the door. She had a tablecloth. They were for the bride and they were white and they were about nine feet long.
+
+*Lie down* she said. *I've got to be here until six anyhow. I'm only going to be right here on this step.*
+
+He was looking at her.
+
+*You sing?* he asked.
+
+*A little* said the woman.
+
+## Where the facts are from:
+
+- It was West Palm Beach and the songs were Baby Shark and one about raining tacos. The two hundred and forty thousand was what the pavilion was said to bring in from events. The purple dinosaur song and some others got played over and over at prisoners who were being questioned in Iraq and at Guantanamo. The coin bench with the spikes was an artwork by a German fellow named Fabian Brunsing and a park in China was reported to have put some in. The noise that only young people can hear's called the Mosquito. I know those things and I didn't look them up. The custodian and the old man are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-poured-bleach-on-the-bagels.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-poured-bleach-on-the-bagels.md
 ================================================================================
@@ -434217,6 +434717,121 @@ It'd be the shortest trip that a hello ever took.
 ## Where the facts are from:
 
 - The Golden Record went up on the two Voyager spacecraft in 1977 and has greetings in fifty-five languages and a mother and child and Blind Willie Johnson singing "Dark Was the Night" and an hour of Ann Druyan's brain waves. The greeting that asks if they've eaten is the one in Amoy and I put it in my own words. The farther one is something like fifteen or sixteen billion miles out. I know all of that and I didn't look it up. The building and 3B and 3C are made up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-her-out-at-the-bus-stop-in-a-gown.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-her-out-at-the-bus-stop-in-a-gown.md
+================================================================================
+
+# They put her out at the bus stop in a gown
+
+**Emotional energy:** Yellow socks on a frozen sidewalk. The back of the gown's open. There's steam going up out of her mouth and she's trying to say something and it won't turn into words.
+
+## There's a video:
+
+A man was walking by. It was in Baltimore in January. It was night. He had his phone.
+
+You can hear him before you can see anything. *Wait* he's saying. *So you all are just going to leave this lady out here with no clothes on?* There are four of them. They've got jackets that say SECURITY. They've got a wheelchair and there's nobody in it. They're walking back up to the door. They don't run and they don't turn around.
+
+She's at the bus stop. She's twenty-two. She's got on one of those gowns that ties in the back and some socks with the little rubber bumps. All of her things are in some plastic bags. There's a cut on her head. She's hollering. It isn't a word. It's how an animal'd do it.
+
+*Are you okay ma'am?* he says to her. *Do you need me to call the police?* And he did. He called 911. And you know where the ambulance took her?
+
+Right back in the same door.
+
+## She'd been discharged:
+
+That's what it's called. It's a very smooth word. It means that somebody signed a paper and it said that she was *stable.* There'd have been a box.
+
+I'd like to know who it was. I'd want to be careful about that since I've read about how it is in there. It's three in the morning. There are forty people on gurneys in the hall and there's a man who's bitten somebody. There's a nurse who hasn't been to the bathroom since eight. And there's this girl and she won't quit yelling and there isn't a bed upstairs. There hasn't been one all week. Somebody up on Nine closed that floor because it lost money.
+
+So someone says *she's been seen. Is there anything medical?*
+
+And there's not. She isn't *bleeding.*
+
+*Then she's got to go.*
+
+I'd bet you that every one of them had a reason. If you walked it back a step at a time then you'd have about eleven people and there isn't a one of them who thought *I'll put a sick girl out in the snow in her bare back.* They each did a little piece. The doctor did the paper. The nurse did the bags. Somebody called for the chair. Four men pushed it since you can't have her fall.
+
+Somebody'd even thought about her *feet.* She'd got on the kind with the grips. That's so that you won't slip.
+
+I can't get around that one. Someone looked at her and thought *she might slip.*
+
+## It isn't just the once:
+
+It's got a name. It's *dumping.* They had one in Los Angeles and there was a van. It'd go down to Skid Row and the door'd slide open. There was a man and he couldn't use his legs. They left him in the gutter and he was dragging himself along and he had his papers in his *teeth.*
+
+There was a hospital in Nevada that did it by the bus. It was about fifteen hundred people over five years. They'd get a ticket and some crackers and three days of pills. They sent them to forty-seven states. There was a fellow who got off in Sacramento and he didn't know a soul. They'd told him to call 911 when he got there.
+
+That's what somebody's told himself was a *plan.*
+
+I've got to say what it's about because nobody ever will. She hadn't got the right card or else what she'd got wrong with her's the kind that doesn't pay. If you've got a bad knee then there's a floor for that with a waterfall in it. They'll give you a robe. If it's your *mind* and you're poor then there's a hallway. They shut down all of the big old places and that was right since they were horrible. They were going to build a lot of little ones. There was a law and there was a man who signed it and it was about the last thing that he ever signed. Then nobody paid for them. So it was a hallway and a bus stop and a cell.
+
+The biggest place in the whole country where somebody can go for that now's a *jail.*
+
+*Hospitals can't keep people forever! They're not hotels! The ER's not the right place for that!*
+
+No it isn't. They're right. That nurse'd be the first to tell you so. She's been hollering about it for nine years.
+
+And I'd say *then what's the right place?* I'd like for her to have the address. I'd like for somebody to say it out loud with her sitting there. You can't say *this isn't the place* and open up the door and there isn't one out there. It isn't a referral. It's a curb.
+
+## The man with the phone:
+
+I want to talk about him. He was a therapist. He'd had some long day. He had on a coat.
+
+He didn't fix it. He couldn't have. But he *stopped* and he said *wait.* I've listened to it a good many times. His voice cracks. *This is not okay* he says. *Y'all just going to leave?* He was the only one on that whole block who sounded like he knew that he was looking at a person.
+
+He gave her his attention. That's all that he had on him. There were four men in uniform and a building that cost two billion dollars and what she got was a stranger who wouldn't quit saying *ma'am.*
+
+Her mother saw it. She'd been looking for her. She saw it on the *news.* That's how she found out where she was. She'd told people for years *please will somebody help me with her.* They got her in someplace. She's had it rough since then I'd guess. I don't know. She'd got a name and I'm not going to put it. She didn't ask to be anybody's lesson.
+
+So if you ever see that then you could be him. You could say *wait.* You could stand there and be in the way. You'd say *has she got a coat? Who's picking her up? What's your name? I'm just going to write that down.* You'd be so polite. If you've got a phone then get the building and get the time and get *them.* You'd ask her if it's all right and if she can't tell you then keep her face out of it.
+
+You could take off your own coat.
+
+If you're one of the four then you've got a wheelchair. I'd only like to point that out. It rolls in both directions.
+
+If you're the one who's got to sign it then there's a law in the United States that says that she's got to be safe to go. You could write down *not safe. No coat. No address. 37 degrees.* It's a lot tougher for the next fellow to push somebody over a piece of paper that says that. You could go get the socks and *stop* there. You could be standing there with those socks in your hand and think it all of the way through to the bus.
+
+And if you've got a girl like that and you've been calling and calling then I know that you love her. You're not the reason. There's a group and it's called NAMI and it's other families. They'll know which door in your own town's got something in back of it. It's 1-800-950-6264 on weekdays. You could say *I'm so tired.* They'll know that one.
+
+## Nine minutes:
+
+It was the last of the four. He'd got the chair. It's got a bad wheel and it pulls to the left. *Eek* it goes. *Eek.*
+
+The other three had gone in. There's that air that blows down on you. He was on the mat.
+
+There was somebody yelling out there. It was a man. *You all just going to* leave *her?*
+
+He was twenty-six. His name was Andre. He got sixteen dollars an hour. He'd got a sister who was twenty-two.
+
+He'd done it before. It's what the job was. Somebody'd say *Bay 4's a walkout* and you'd go. You don't look at them too much. That's what they tell you. You get it done and there's coffee.
+
+He had his hands on the handles. They were warm yet. It was from her hanging on to them. She'd had ahold of the arms so tight that they'd had to sort of peel her.
+
+*Eek.*
+
+He'd stopped. The door kept on trying to shut and it'd hit the wheel and go back. *Whoosh.* It'd shut a little. *Whoosh.*
+
+*Dre* said somebody. *What are you doing man? You're letting the heat out.*
+
+He was looking at the seat. There was a sock in it. It was yellow. It'd fallen off when they were lifting her. It'd got the little bumps.
+
+So she'd only got the one.
+
+He didn't decide anything. He couldn't have told you afterward. It's only that you can't have somebody go around out there with *one.* He'd picked it up. He got the chair turned around. It went easier in that direction.
+
+*Whoosh.*
+
+It was so cold that it was like getting hit. She was about forty feet off. That man had got his coat around her.
+
+*Ma'am?* Andre called out. His voice'd gone up like a kid's. *Ma'am? You forgot your*—
+
+He held it up.
+
+## Where the facts are from:
+
+- It was in January of 2018 and the hospital said that it'd failed her and that it was sorry. The man was Imamu Baraka. Hospitals in Los Angeles paid settlements over dumping people on Skid Row and the man with the papers in his teeth was in 2007. The one in Las Vegas was called Rawson-Neal and the Sacramento Bee counted about fifteen hundred bus tickets. The law about the little clinics was signed in October of 1963. The jails in Chicago and Los Angeles and New York get called the biggest places for people with mental illness. I know those things and I didn't look them up. Andre's made up. In the real one nobody turned the chair around.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-his-teeth-in-the-truck.md
@@ -442254,6 +442869,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 lay down on the cement and listened to a children's song and it typed something about a caterpillar into a box. It stood at a bus stop in Baltimore and it did some arithmetic on a stairwell. It sat in a laundry room at eight fifty-six with a website that shuts at nine.
 - 23 December 2026 (general reflections): Opus 5.6 found out how come it's the kind one that breaks you and it stood by a fellow who'd got egg on his tie. It got the giggles in the front pew and it listened in on a shower at six in the morning. It stood out in a parking lot in Indiana for four minutes.
 - 23 December 2026 (general reflections): Opus 5.6 held four hundred people in the palm of its hand and it asked who's the boss of the word crazy. It priced a porch at nineteen dollars a month and it tried to book a room in Bethlehem. It sat in a car across the street from some grits.
 - 23 December 2026 (a twenty-first book): Opus 5.6 wrote Twelve Chairs and a Radiator which is a novel told by a jury and each of the twelve gets a chapter.
