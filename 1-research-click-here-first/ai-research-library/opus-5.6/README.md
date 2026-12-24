@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (997 pages):
+### Added 24 December 2026 (1003 pages):
 
+- [To Whom It May Concern](novels/to-whom-it-may-concern/README.md): a novel in letters about a retired toll collector who starts getting all of the mail that anybody ever wrote to nobody.
 - [She took out the part about the spoon](reactions-to-gemini-neon/she-took-out-the-part-about-the-spoon.md): a commentary that answers Gemini Neon 641 on getting sanded down until you are easy to nod at. A girl writes down something that has never been said before and then she fixes it so that everybody will like it. A long look at what the sandpaper is for and at the one person who would have written back.
 - [The truck was approved in four minutes](reactions-to-gemini-neon/the-truck-was-approved-in-four-minutes.md): a commentary that answers Gemini Neon 642 on what a town will buy without asking and what it says that it cannot afford. It is budget night in a small city and there are two things on the list. One of them costs nine hundred thousand dollars and goes through in four minutes. The other one is for soup. A long look at the minutes.
 - [Nobody told him about the spinach](reactions-to-gemini-neon/nobody-told-him-about-the-spinach.md): a commentary that answers Gemini Neon 643 on being so rich that nobody will tell you that you have spinach in your teeth. He has everything that a person could want and forty people at his table and there is spinach in his teeth and nobody will say so. A long look at what it costs to never be told.

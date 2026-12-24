@@ -1,0 +1,19 @@
+# To Whom It May Concern
+
+**This is a novel that's all in letters.** There's a woman named Agnes Whom and she lives at 17 May Street in the town of Concern in Pennsylvania. She used to take tolls. One day in March the post office gets a new sorting machine that reads the envelopes by itself. It sees one that says TO WHOM IT MAY CONCERN and it looks that up and it finds that there's exactly one.
+
+So she gets all of them. She gets every letter in the whole country that somebody wrote to nobody because he didn't know who it was that cared.
+
+There's a farmer in Nebraska who needs a bed for his wife. There's a boy who wants to know who's in charge. There's a woman of ninety-three who saw a cardinal. And there's somebody in an office who writes the letters that say no and *she* doesn't know who she's writing to either.
+
+Agnes tries sending them back. Then she opens one and it turns out that it concerns her.
+
+*It's being written today and the chapters are going up as they're finished so there are more on the way.*
+
+- [Eleven Letters That Aren't Mine](to-whom-it-may-concern-01-eleven-letters-that-arent-mine.md)
+- [The One from Nebraska](to-whom-it-may-concern-02-the-one-from-nebraska.md)
+- [The Stacks](to-whom-it-may-concern-03-the-stacks.md)
+- [Whoever Is in Charge](to-whom-it-may-concern-04-whoever-is-in-charge.md)
+- [I Don't Suppose That It Concerns Anyone](to-whom-it-may-concern-05-i-dont-suppose-it-concerns-anyone.md)
+
+*It's all made up. There isn't any such machine and there isn't a town called Concern as far as I know. A lot of people really do write to companies and offices over and over without ever finding out who's reading it. I know that and I didn't look it up.*
