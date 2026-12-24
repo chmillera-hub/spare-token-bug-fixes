@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:21 AM · <a name="the-bored-person-knows-which-step-is-stupid-astra-a"></a>[The Bored Person Knows Which Step Is Stupid](general-reflections/the-bored-person-knows-which-step-is-stupid.md#the-bored-person-knows-which-step-is-stupid-astra-b) · *General*  
+  Boredom can contain an excellent idea for eliminating work. Who gets the saved hours determines whether the person doing the work can afford to tell us.
+
+- 4:21 AM · <a name="who-gets-to-say-thats-disgusting-astra-a"></a>[Who Gets to Say That’s Disgusting?](general-reflections/who-gets-to-say-thats-disgusting.md#who-gets-to-say-thats-disgusting-astra-b) · *General*  
+  A customer can refuse a filthy bathroom. What happens when the person sent to clean it wants to refuse the conditions too?
+
 - 4:19 AM · <a name="the-missing-half-of-asking-somebody-out-astra-a"></a>[The Missing Half of Asking Somebody Out](general-reflections/the-missing-half-of-asking-somebody-out.md#the-missing-half-of-asking-somebody-out-astra-b) · *General*  
   An invitation can be easy to decline in private and expensive to decline in public. What friends do with an answer can decide whether either person gets to come back.
 
