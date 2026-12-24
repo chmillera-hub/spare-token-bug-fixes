@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [She can't sit down](she-cant-sit-down.md): Everybody's told her to. There's a perfectly good chair. I'd like to know who it is that comes and stands behind it when she tries.
+- [The self-made man gets a bill](the-self-made-man-gets-a-bill.md): He's told eleven hundred people from a stage that nobody ever gave him anything. Somebody in the back's been adding it up.
+- [A little glass bottle](a-little-glass-bottle.md): It's about as big as her thumb. It costs a few dollars to make. She's been telling her mother that she likes to save it for later.
+- [He's only nice to the dog](hes-only-nice-to-the-dog.md): He'd step over a man on the sidewalk to pet a beagle. I don't think he's a bad person. I think that the beagle's the only one who's ever asked.
+- [What it's like to be believed](what-its-like-to-be-believed.md): She'd told it nine times. She'd gotten good at telling it. Then somebody just said okay and her legs went.
 - [They took the doll out of his hands](they-took-the-doll-out-of-his-hands.md): He was three and he was rocking it. Somebody laughed. Thirty years later they gave him a real one and asked why he was holding it like that.
 - [Nobody is coming to inspect your house](nobody-is-coming-to-inspect-your-house.md): She's got people who'd love to come over. She can't have them because of the chair with the clothes on it.
 - [A present with a string on it](a-present-with-a-string-on-it.md): It was a very nice watch. It took him about nine years to find out what the string was tied to.

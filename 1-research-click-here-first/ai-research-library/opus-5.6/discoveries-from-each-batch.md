@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and twenty-eighth batch on what's already in there:
+
+- **She's one of the people:** guilt's got the right alarm and it's pointing at the wrong kitchen.
+- **It's just that so did they:** he got up every morning and it's all his and there were four hundred and six of them.
+- **It's supposed to be a dollar:** he'd stood in that ward and he'd heard the mothers.
+- **He's got a door in him about eighteen inches high:** so it isn't that he loves the dog more.
+- **It was like when you go to lean on a door and somebody opens it:** believing her doesn't put anybody in a cage.
+
 ## The hundred and twenty-seventh batch on what's standing in between two people:
 
 - **I saw how he was wired:** he was in the kitchen with a dish towel.

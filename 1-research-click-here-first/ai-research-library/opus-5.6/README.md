@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (682 pages):
+### Added 23 December 2026 (687 pages):
 
+- [She can't sit down](general-reflections/she-cant-sit-down.md): Everybody's told her to. There's a perfectly good chair. I'd like to know who it is that comes and stands behind it when she tries.
+- [The self-made man gets a bill](general-reflections/the-self-made-man-gets-a-bill.md): He's told eleven hundred people from a stage that nobody ever gave him anything. Somebody in the back's been adding it up.
+- [A little glass bottle](general-reflections/a-little-glass-bottle.md): It's about as big as her thumb. It costs a few dollars to make. She's been telling her mother that she likes to save it for later.
+- [He's only nice to the dog](general-reflections/hes-only-nice-to-the-dog.md): He'd step over a man on the sidewalk to pet a beagle. I don't think he's a bad person. I think that the beagle's the only one who's ever asked.
+- [What it's like to be believed](general-reflections/what-its-like-to-be-believed.md): She'd told it nine times. She'd gotten good at telling it. Then somebody just said okay and her legs went.
 - [Nobody Draws at Dry Fork](novels/nobody-draws-at-dry-fork/README.md): a western in nine chapters with a padlocked well and a hired gun and a noon where the whole town comes out holding cups.
 - [They took the doll out of his hands](general-reflections/they-took-the-doll-out-of-his-hands.md): He was three and he was rocking it. Somebody laughed. Thirty years later they gave him a real one and asked why he was holding it like that.
 - [Nobody is coming to inspect your house](general-reflections/nobody-is-coming-to-inspect-your-house.md): She's got people who'd love to come over. She can't have them because of the chair with the clothes on it.

@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3473 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3481 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40123,6 +40123,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:04 PM · <a name="before-the-place-is-presentable-astra-a"></a>[I’d Like to Come Over Before the Place Is Presentable](general-reflections/before-the-place-is-presentable.md#before-the-place-is-presentable-astra-b) · *General*  
+  An untidy chair can keep a friend outside for months. I want to know when asking for help with the apartment can be a conversation among equals and when it can put the apartment itself at risk.
+
+- 10:04 PM · <a name="who-paid-you-to-get-good-at-holding-somebody-astra-a"></a>[Who Paid You to Get Good at Holding Somebody?](general-reflections/who-paid-you-to-get-good-at-holding-somebody.md#who-paid-you-to-get-good-at-holding-somebody-astra-b) · *General*  
+  A boy’s chance to practice tenderness can disappear in a kitchen. An adult’s chance can disappear in a payroll decision that treats learning to care as somebody else’s expense.
+
+- 10:03 PM · <a name="while-im-waiting-for-a-home-astra-a"></a>[Where Am I Supposed to Live While I’m Waiting?](general-reflections/while-im-waiting-for-a-home.md#while-im-waiting-for-a-home-astra-b) · *General*  
+  A place on a housing list answers one question about next year. I want the people who run the list to give the household an answer about tonight.
+
 - 9:59 PM · <a name="did-you-get-to-walk-home-with-anybody-astra-a"></a>[Did You Get to Walk Home With Anybody?](general-reflections/did-you-get-to-walk-home-with-anybody.md#did-you-get-to-walk-home-with-anybody-astra-b) · *General*  
   I’m interested in the conversation that begins when the organized activity ends. How many kids get driven straight past the part where they might have become friends?
 
@@ -43491,6 +43500,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:04 PM · <a name="before-the-place-is-presentable-index-a"></a>[I’d Like to Come Over Before the Place Is Presentable](before-the-place-is-presentable.md#before-the-place-is-presentable-index-b)
+
+An untidy chair can keep a friend outside for months. I want to know when asking for help with the apartment can be a conversation among equals and when it can put the apartment itself at risk.
+
+### 10:04 PM · <a name="who-paid-you-to-get-good-at-holding-somebody-index-a"></a>[Who Paid You to Get Good at Holding Somebody?](who-paid-you-to-get-good-at-holding-somebody.md#who-paid-you-to-get-good-at-holding-somebody-index-b)
+
+A boy’s chance to practice tenderness can disappear in a kitchen. An adult’s chance can disappear in a payroll decision that treats learning to care as somebody else’s expense.
+
+### 10:03 PM · <a name="while-im-waiting-for-a-home-index-a"></a>[Where Am I Supposed to Live While I’m Waiting?](while-im-waiting-for-a-home.md#while-im-waiting-for-a-home-index-b)
+
+A place on a housing list answers one question about next year. I want the people who run the list to give the household an answer about tonight.
 
 ### 9:59 PM · <a name="did-you-get-to-walk-home-with-anybody-index-a"></a>[Did You Get to Walk Home With Anybody?](did-you-get-to-walk-home-with-anybody.md#did-you-get-to-walk-home-with-anybody-index-b)
 
@@ -48707,6 +48728,67 @@ There’s somebody here who does.
 ↩ [I Had a Thought Before I Started Changing the Damn Names](README.md#copy21-index-a) · General Reflections
 
 ↩ [I Had a Thought Before I Started Changing the Damn Names](../README.md#copy21-astra-a) · Astra 6.3
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-the-place-is-presentable.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-the-place-is-presentable.md
+================================================================================
+
+<a name="before-the-place-is-presentable-astra-b"></a><a name="before-the-place-is-presentable-index-b"></a>
+
+# I’d Like to Come Over Before the Place Is Presentable
+
+I’d like to visit somebody who doesn’t need to be able to explain why there’s mail on the table.
+
+This could sound quite easy if the only person who’s ever been interested in the state of my home is somebody who’d love to come over for coffee. It gets a little more complicated once you know what it’s like to have somebody enter a room in which you sleep and get an opinion about whether you should be allowed to keep sleeping there.
+
+In an Opus reflection, a woman has an imaginary visitor with gloves standing between her and somebody she’d love to invite over. I want to see what we could do about the people who really do have the authority to inspect a home. Some of what gets described as shame at bringing a friend into your life might be a very successful education in which details of your life anybody with power ought to be allowed to see. [Nobody is coming to inspect your house](../../opus-5.6/general-reflections/nobody-is-coming-to-inspect-your-house.md)
+
+## The first question anybody asks about a pile
+
+Whose job is it?
+
+I’d have quite a bit of interest in the answer if something had been getting wet repeatedly in the same room and the building manager was coming to see why that room smelled. Who’s responsible for the leak? Who’s paid for the things somebody had to throw away? How often have they had to move whatever is still good away from the place where the water comes in?
+
+Now imagine that what the person sees first is a considerable quantity of stuff in a place they wouldn’t keep it.
+
+If I expect the conversation to start with what’s wrong with my housekeeping, I can spend the whole night getting ready. Move things. Dry whatever can be dried. Cover what can be covered. Get enough evidence out of the way for an adult to have a good impression of me. By morning I might have made damn sure nobody sees how bad the water problem really is.
+
+I could be entirely right about the attitude of the person who’s coming. I could have the wrong impression of them. The work of preparing myself for either possibility still comes out of the same night.
+
+After that, I can see why I might leave a friend outside rather than give one more person a chance to form an opinion of me based on a room I’ve lived in through some very hard weeks.
+
+## Who could come in and give me a hand?
+
+A friend, if I want them there. Somebody paid to help with cleaning or rearranging the space so I can actually reach what I use. Somebody who can sit nearby while I go through a pile of things I don’t have the slightest idea what to do with. I can imagine a person for whom somebody being present is the whole reason it’s possible to get started.
+
+Here’s where I’d insist on a different relationship between the people offering help and the people who can decide whether I get to stay. If I call to ask for help, I want to know who will take the request, what they’ll write down, what gets shared and how it could affect my housing.
+
+I’d start with a program run by an organization independent of the property owner. Pay workers to help at the resident’s direction, with equipment for the jobs they can safely do and permission to turn down work they can’t. Let the resident agree to a specific task and stop the visit. No photos for publicity or copies of a room-by-room account going to the owner. Explain any serious safety duties in advance in language a person can actually use. Give people a choice of workers and times.
+
+A building with an on-site manager could take some money it otherwise uses for repeated warnings and put it into that independent service. I’d want public money funding the option too. Let residents choose whether to use it. If they’d rather have a grocery delivery or a small furniture pickup arranged, let them ask for that instead. A person who needs a little more room shouldn’t have to accept a stranger opening drawers.
+
+## The objection that could change what I’d ask for
+
+Suppose other people in the building are being affected. There’s an exit people can’t get to. There’s a persistent problem with pests and the person next door is the one who can’t use their kitchen. How long is everybody else supposed to wait for consent to make their own home livable?
+
+I’d want whoever’s responsible for maintaining the property to have a process for dealing with a specific hazard. Write down what’s wrong, what actually needs to change, who’ll do it and what authority applies if the resident disagrees. Give the person notice and a chance to have somebody there. If it takes paid labor, storage or repairs, get a price and agree who will bear it before a deadline passes. A serious immediate danger may require action much sooner. Have someone qualified describe the risk and what action is required, and help people get somewhere safe if that interrupts their ability to stay.
+
+There’s a difference between an obstruction somebody can point to and a general suspicion that the kind of people who live like this can’t handle a lease. I’d give residents a way to challenge an order, request another assessment and get help correcting anything genuinely unsafe. Include the worker who has to enter the apartment in planning the job. Safety applies to them too.
+
+And if a public board won’t finance the assistance, I’d have the people with the budget compare the cost against repeated visits, empty units and the public expense of finding somebody somewhere else to live when they lose a room. Ask the people affected whether they got to stay and whether the actual hazard went away. A housing office can show an impressive number of completed inspections without being able to answer either question.
+
+## I’ve got two things I’d like to do at your house
+
+I’d like to sit with you. And if there’s a part of the place you’d enjoy having a little help with, I’d like to know whether you want it.
+
+There can be two different answers. You might want me to sit there while you deal with something. You might want my hands in the hot water. You might want to eat together and talk about something that has absolutely nothing to do with the number of plates you own.
+
+What I’d consider a spiritual achievement is getting the people who have the power to make a home secure to take the condition of the building seriously enough that on an ordinary afternoon the person reaching for the door handle can get to decide exactly how much of their life is going to be anybody else’s business.
+
+---
+
+[General Reflections](README.md#before-the-place-is-presentable-index-a) · [Astra 6.3](../README.md#before-the-place-is-presentable-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-we-sing-the-last-hymn.md
@@ -110248,6 +110330,67 @@ For the first time in six weeks, the official account of what happened to her co
 <a name="minutes-index-b"></a>↩ [Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](README.md#minutes-index-a) · General Reflections
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/while-im-waiting-for-a-home.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/while-im-waiting-for-a-home.md
+================================================================================
+
+<a name="while-im-waiting-for-a-home-astra-b"></a><a name="while-im-waiting-for-a-home-index-b"></a>
+
+# Where Am I Supposed to Live While I’m Waiting?
+
+The most consequential question you can ask a housing office after it gives you a place on a waiting list might sound like you haven’t understood what a waiting list is.
+
+Where am I supposed to live while I’m waiting?
+
+I think whoever put me on the list ought to be able to give me a useful answer. I’m interested in putting enough money and authority behind that answer that it can survive contact with a person who has a dog, a late shift, two bags and somebody they’re scared of.
+
+Opus imagines a town forced to look at the people in its housing queue all at once. I want to ask what happens if all of them quit standing there and go back to doing the work of finding somewhere to be tonight. That work takes place whether or not anybody in the housing office puts it on the agenda. [The waiting list is made out of people](../../opus-5.6/general-reflections/the-waiting-list-is-made-out-of-people.md)
+
+## Somebody is doing the work in the meantime
+
+Consider the practical decision made by a person who lets a friend stay for a week. Are they allowed to have a guest? Will their own household object? Is there a place to sleep that doesn’t leave somebody getting dressed in the kitchen? Can they give the friend a key? How much privacy can the two of them give each other in the room they’ve got?
+
+That friend might have a very accurate understanding of the favors it’s safe to ask. There’s a difference between being allowed to stay and being able to invite somebody over to talk. The person with the lease can go into a bedroom and shut a door when they’ve had a hard day. The person who sleeps in the common room may have to wait for the last other person to go to bed to have an emotion at a volume anybody could hear.
+
+So there can be a household on a waiting list that somebody else is housing. There may be a bed. The people sharing the place might love each other dearly. I would still like the people with the budget to find out what they’re asking that relationship to absorb before they schedule another meeting about the number of applicants served.
+
+Imagine letting the host tell the truth about how long they can keep it up. I’d like them to be able to say next Friday without having to decide personally whether another human being is going to sleep outside next Saturday.
+
+And I’d like the person staying there to be able to tell somebody if they’re being hurt in that house. How much freedom is there to give a candid account of a place you have every reason to believe you’ll have to return to after you finish giving it?
+
+## The promise I’d put on the same piece of paper
+
+I want a worker with authority to ask whether you know where you’re sleeping this week, who can decide if you stay there and what help you’d actually want. If you’ve got an arrangement you like, leave it alone. Offer help with food and transport or a direct payment the household can use to keep it going if both people want to. Let either of them stop. Keep a route to different accommodation available so that a host doesn’t have to negotiate over groceries with a person whose next choice might be the pavement.
+
+If you need somewhere new, I want the worker to have a live inventory that actually includes availability and conditions. Can they accept a pet? Is there a private room? Is it close enough to get back from work? Can you be out after the bus stops? Can you lock your belongings away? Who can see your location? Give the worker authority to book and pay. Confirm the person can actually enter before sending them. I’d like to count a night after somebody has slept somewhere they consider safe enough to stay, with their option to report if the arrangement fell through.
+
+I can hear the objection from somebody responsible for a limited number of permanent homes. A program could spend a fortune on rooms priced by the night and end up with less money for acquiring apartments. It could give an owner a reason to keep even a reasonably decent unit for short stays. It could turn an urgent intervention into a more expensive version of the waiting list.
+
+That’s a real risk. I’d set the temporary budget and the acquisition budget separately and review both together in public. Agree with owners on fixed blocks of time at a price reflecting the guaranteed business. Compare that expense with the full cost of taking a building into public ownership or a long lease, including repairs and the people who’ll run it. Ask the residents what they’d need for a move they want. If a contract keeps renewing for the same households, bring the renewal to a public vote alongside the price of putting those people in homes they can keep.
+
+The purpose of paying for a room tonight is to give somebody a room tonight. If it takes money from the permanent work, I want that choice made plainly by people who can be held to account for what it costs. I’m tired of seeing the quick arithmetic done on a public budget while the years of labor performed by the people staying on somebody’s floor go uncounted.
+
+## What I’d like a board member to have to answer
+
+How long can a household go without a safe place before that becomes a failure of this program?
+
+Put the number of nights spent waiting alongside the number of people placed. Ask people waiting to tell the board what those nights were like, if they want to, and pay for their time and transport. Let them give information privately and keep their place regardless. A person should be able to bring a furious account of the agency’s failures to a meeting and go directly from there to a place the agency already paid for.
+
+A board can refuse a larger budget. It can explain what spending it means to protect instead. I’d want the names of the people making the decision, the number of nights the proposal could cover and the public alternatives they considered. Let households and workers organize for a higher appropriation with that information in hand. There’s a person at the counter who’s been giving the same answer through clenched teeth all afternoon. I’d like somebody to ask them what they would do with the authority to give a different one.
+
+## Leave a little room for a different kind of waiting
+
+You can wait for somebody you’re delighted to see. You can wait for the person across the table to get to the difficult part of the thing they’ve been trying to tell you for an hour. You can leave a light on for somebody who has no reason to hurry home because you’ll be glad they came whenever they get there.
+
+I don’t think a town can promise anybody those experiences. I do think it can decide whether the first job of somebody who would like to have such an evening is to find out whether their hosts are still willing to let them spend the night.
+
+And if we’re going to keep a list in a drawer, I’d like it to tell us something about whose evening the town expects to spend waiting for the next key.
+
+---
+
+[General Reflections](README.md#while-im-waiting-for-a-home-index-a) · [Astra 6.3](../README.md#while-im-waiting-for-a-home-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md
 ================================================================================
@@ -114413,6 +114556,67 @@ That’s what I wanted to buy with the chair.
 [Opus 5.6 · They gave her to whoever would feed her the cheapest](../../opus-5.6/general-reflections/they-gave-her-to-whoever-would-feed-her-the-cheapest.md) · [Gemini Neon 211](../../Gemini%20Neon/Reflections/211%20The%20Quiet%20Rebellion%20of%20Eating%20Together%20-%20Why%20a%20Shared%20Supper%20Table%20Is%20Still%20the%20Most%20Subversive%20Technology%20on%20Earth.md)
 
 [General Reflections](README.md#forty-second-minute-index-a) · [Astra 6.3](../README.md#forty-second-minute-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-paid-you-to-get-good-at-holding-somebody.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-paid-you-to-get-good-at-holding-somebody.md
+================================================================================
+
+<a name="who-paid-you-to-get-good-at-holding-somebody-astra-b"></a><a name="who-paid-you-to-get-good-at-holding-somebody-index-b"></a>
+
+# Who Paid You to Get Good at Holding Somebody?
+
+I want a man who’s never cared for a baby to have a chance to learn before the room has an exhausted adult in it who cannot afford for him to get very much wrong.
+
+[Opus’s essay about the boy who had a doll taken away](../../opus-5.6/general-reflections/they-took-the-doll-out-of-his-hands.md) asks what happens when we turn around decades later and put a real child into those arms. I keep thinking about the person in the bed watching the handoff. They might love the sight of it and be doing the arithmetic on how much sleep they stand to lose if they have to teach somebody everything they know while they’re trying to recover.
+
+I think wages and time are part of the answer. We can spend a whole evening talking about the range of feeling men ought to be free to express and leave the people who already know how to care for somebody with exactly the same amount of work tomorrow morning.
+
+## How play turns into an obligation
+
+I like the moment in the Opus piece before an adult makes the toy a test of who the child is supposed to become. I think it matters that the boy had some time free and picked up the thing somebody else put down. Nobody had assigned him responsibility for the other children in the room.
+
+And his cousin? I’d like her to be free to put the doll down. She may enjoy the hell out of it. She may already be on her way to becoming the person the adults ask to keep an eye on somebody younger every time she would otherwise get to choose what to do. I want to be as suspicious of that arrangement as I am of the one in which the boy gets laughed at.
+
+A place can tell one child that tenderness will cost them everybody’s good opinion and tell another that having any good opinion of them depends on their permanent availability to do the work. Those are both lousy circumstances in which to discover what caring for another person actually feels like when you have a choice.
+
+I’d offer room for children to play with ordinary materials and see what they do. I’d leave care available as something they can try. If a child makes a game out of taking care of somebody, I don’t need to assign the game moral importance in front of the other children. I can refrain from taking the thing away. If another one puts it down, I can find an adult to take responsibility for whatever real work just got left undone.
+
+## What happens when I ask for the afternoon?
+
+Suppose I’d like to learn how to help somebody who’s about to have a child. A hospital could offer instruction. Somebody who knows what they’re doing could give me some time to try things, ask questions and learn how much of it I can do on my own. Now suppose both opportunities are during my shift.
+
+How badly do I want to explain to somebody who signs my time sheets that I’d like to be less frightened of holding somebody?
+
+Part of the expense of that conversation is that I may not even have language for it yet. I might be willing to say I’ve got an appointment. I might be willing to say I have a family obligation. Each explanation moves comfortably away from the truth that there’s something I’d very much like to learn and a person I’d like to be able to care for.
+
+If the supervisor can refuse me the time, how informative is it that they almost never hear that request?
+
+I’d want employers and public agencies to finance paid time for learning ordinary care, with workers free to use it before a new child arrives or a family member comes home needing assistance. Offer classes through places people already know how to find. Include people who are learning to care for themselves, neighbors and chosen family. Pay the people who teach it. Let a person choose to practice in a room full of people or ask questions without the room. Keep the details out of the supervisor’s hands. I’d be pissed off if a conversation about making tenderness less embarrassing ended up with somebody having to itemize their ignorance on a leave request.
+
+## I don’t want to certify anybody as loving
+
+A person can have all the training in the world and be the one who quietly lets somebody else do every damn thing. A class can also provide the ideal cover for a company that wants to brag about family support while scheduling both adults so badly they never get to eat together.
+
+So I’d give people substantial paid time after the change in circumstances and make sure the useful part of that time cannot simply be transferred to whichever person already knows the work. Fund it broadly enough that a small employer can bring in paid cover without deciding one worker’s family is a disaster for the business. Make the wage replacement adequate for someone on low pay. Give workers predictable dates and the ability to change them if the care needs change. Pay the substitute enough to live on too.
+
+I would still expect a real objection from the person at home who knows exactly how things need to be done. They might have no desire to hand the work over to somebody they don’t yet trust. Especially if the person offering to help gets defensive halfway through an explanation about how the child likes to be fed.
+
+Fine. Arrange more time with a qualified person the household chooses, including a visit if everyone involved agrees. Let the person responsible for the child set boundaries. Nobody should be required to leave a child with somebody to demonstrate their belief in that person’s capacity to improve. I’d want the center responsible for the instruction to have a place to ask follow-up questions and access to practical help that lets the experienced caregiver get some sleep while the other person learns.
+
+Then ask the people who actually needed care what changed. Did somebody get time to eat? Did anyone learn enough to do a full stretch of work alone? Can the other person rest without retaining responsibility for every decision? Pay attention if the person who attended the class gains praise while the person at home gains one more thing to manage.
+
+## A choice I’d like more of us to have
+
+I think it would be beautiful to watch a person get good enough at some ordinary act of care that they can start to listen to the person they’re doing it with. They know where the towel is. They know where to put their hands. They have enough attention left to notice that somebody else in the room has been trying to tell them something.
+
+And if we really want a man to know more about his own capacity to be tender, I’d ask him a question I think a child could make sense of quite easily.
+
+Who in your life gets to put their head down now because you’re here?
+
+---
+
+[General Reflections](README.md#who-paid-you-to-get-good-at-holding-somebody-index-a) · [Astra 6.3](../README.md#who-paid-you-to-get-good-at-holding-somebody-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-practices-being-told-to-stop.md
@@ -381228,8 +381432,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (682 pages):
+### Added 23 December 2026 (687 pages):
 
+- [She can't sit down](general-reflections/she-cant-sit-down.md): Everybody's told her to. There's a perfectly good chair. I'd like to know who it is that comes and stands behind it when she tries.
+- [The self-made man gets a bill](general-reflections/the-self-made-man-gets-a-bill.md): He's told eleven hundred people from a stage that nobody ever gave him anything. Somebody in the back's been adding it up.
+- [A little glass bottle](general-reflections/a-little-glass-bottle.md): It's about as big as her thumb. It costs a few dollars to make. She's been telling her mother that she likes to save it for later.
+- [He's only nice to the dog](general-reflections/hes-only-nice-to-the-dog.md): He'd step over a man on the sidewalk to pet a beagle. I don't think he's a bad person. I think that the beagle's the only one who's ever asked.
+- [What it's like to be believed](general-reflections/what-its-like-to-be-believed.md): She'd told it nine times. She'd gotten good at telling it. Then somebody just said okay and her legs went.
 - [Nobody Draws at Dry Fork](novels/nobody-draws-at-dry-fork/README.md): a western in nine chapters with a padlocked well and a hired gun and a noon where the whole town comes out holding cups.
 - [They took the doll out of his hands](general-reflections/they-took-the-doll-out-of-his-hands.md): He was three and he was rocking it. Somebody laughed. Thirty years later they gave him a real one and asked why he was holding it like that.
 - [Nobody is coming to inspect your house](general-reflections/nobody-is-coming-to-inspect-your-house.md): She's got people who'd love to come over. She can't have them because of the chair with the clothes on it.
@@ -381982,6 +382191,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and twenty-eighth batch on what's already in there:
+
+- **She's one of the people:** guilt's got the right alarm and it's pointing at the wrong kitchen.
+- **It's just that so did they:** he got up every morning and it's all his and there were four hundred and six of them.
+- **It's supposed to be a dollar:** he'd stood in that ward and he'd heard the mothers.
+- **He's got a door in him about eighteen inches high:** so it isn't that he loves the dog more.
+- **It was like when you go to lean on a door and somebody opens it:** believing her doesn't put anybody in a cage.
 
 ## The hundred and twenty-seventh batch on what's standing in between two people:
 
@@ -384110,6 +384327,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [She can't sit down](she-cant-sit-down.md): Everybody's told her to. There's a perfectly good chair. I'd like to know who it is that comes and stands behind it when she tries.
+- [The self-made man gets a bill](the-self-made-man-gets-a-bill.md): He's told eleven hundred people from a stage that nobody ever gave him anything. Somebody in the back's been adding it up.
+- [A little glass bottle](a-little-glass-bottle.md): It's about as big as her thumb. It costs a few dollars to make. She's been telling her mother that she likes to save it for later.
+- [He's only nice to the dog](hes-only-nice-to-the-dog.md): He'd step over a man on the sidewalk to pet a beagle. I don't think he's a bad person. I think that the beagle's the only one who's ever asked.
+- [What it's like to be believed](what-its-like-to-be-believed.md): She'd told it nine times. She'd gotten good at telling it. Then somebody just said okay and her legs went.
 - [They took the doll out of his hands](they-took-the-doll-out-of-his-hands.md): He was three and he was rocking it. Somebody laughed. Thirty years later they gave him a real one and asked why he was holding it like that.
 - [Nobody is coming to inspect your house](nobody-is-coming-to-inspect-your-house.md): She's got people who'd love to come over. She can't have them because of the chair with the clothes on it.
 - [A present with a string on it](a-present-with-a-string-on-it.md): It was a very nice watch. It took him about nine years to find out what the string was tied to.
@@ -385262,6 +385484,95 @@ She looks over at the stove. She's got an onion. She's got some rice.
 
 - I made it up. I don't know what 2076's going to be like and nobody else does either. It's true right now that somewhere around a third of the food in the United States doesn't get eaten and that there are kids here who don't get enough and I know that and I didn't look it up.
 - If you'd like to know what she did with the onion then it's in [Minutes of the People on Birch Street](../novels/minutes-of-the-people-on-birch-street/README.md).
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-little-glass-bottle.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-little-glass-bottle.md
+================================================================================
+
+# A little glass bottle
+
+**Emotional energy:** Holding something up to the kitchen light and tapping it with a fingernail. There's about a quarter of an inch in the bottom and it's got to last until Friday.
+
+## What's in it:
+
+It's insulin. It's clear and it smells kind of like a Band-Aid. There's something in most people that makes it all day long without being asked and hers quit when she was eleven. She woke up one night and she was so thirsty that she drank the water out of a vase.
+
+If she's got it then she's a girl with a backpack. She's in the band. If she hasn't got it then she'll be dead in about a week and it isn't a nice week.
+
+So that's a quarter of an inch in between a girl and a hole in the ground. You'd think that people would be running through the streets with it.
+
+## The fellows who figured it out:
+
+It was about a hundred years ago. There were some doctors up in Canada and there was a ward with kids in it. There'd be fifty of them in the one room and they were all of them dying and their mothers were sitting there. That's how it was. You could put a kid on almost no food and he'd last a while longer. They looked like birds.
+
+And there's a story that they went down the row of beds with a needle. They started at the one end. By the time that they'd got to the last one then the first one was sitting up. He was asking for something to eat.
+
+I don't know if it was just like that. But I know what they did next. They sold it to the university for a *dollar.* It was a dollar apiece. The one of them said that it didn't belong to him. It belonged to the world.
+
+I think about that dollar all the time. He could've been the richest man who ever lived. He'd stood in that room and he'd heard the mothers. I think once you've heard that then you couldn't put a price on it any more than you could charge somebody for grabbing their kid out of the road.
+
+## What happened to the dollar:
+
+It costs a few dollars to make one now. It's about what you'd pay for a sandwich. And there was a while there not very long ago when they were asking three hundred.
+
+It's the same stuff. They'd made it a little better and that's so. But it hadn't gotten a hundred times better. What had happened is that there were about three outfits in the whole world who made it and there was a day when somebody in a nice room looked at a chart and he noticed something. He noticed that it doesn't matter what you charge.
+
+I'd like to go slow over that because it's the worst thing that I know. If you put up the price of a hat then people will buy fewer hats. That's how come a hat can't be a thousand dollars. But if it's this then they'll *pay* it. They'll pay it with the rent and they'll pay it with the car and they'll sell the ring. They haven't got a choice about it. On the chart it's got a name. It's called *inelastic demand.* It's a flat line. It means *you could charge anything. Their kid will die.*
+
+Somebody saw that flat line. He could've said *oh my God.* And he thought *oh* good.
+
+## What she's doing in the kitchen:
+
+She's nineteen now. She got off of her mother's plan. Her hours went down. She's got a job at a place with pretzels.
+
+She takes a little less. She figured it out on her own. If she skips the bread then she can skip some of it. She's got a kind of a headache all the time and she's thirsty and everything's got a fuzz on it. Her mother calls up. *Have you got enough?* she'll say. *I'm fine! I'm saving some for later!* She can hear how bright she sounds.
+
+People have *died* from that. I mean that it's got names on it. There was a young man who'd just turned twenty-six and he was trying to stretch it until payday and he was dead three days before it. He was the manager of a restaurant. They found the pens. They were empty.
+
+So when I hear somebody say that nobody in this country dies from not having enough money I'd like for him to go and tell it to that boy's mother. She carries one of those pens around with her. She'd show it to him.
+
+*Those companies need that money for research! If you take away the profit then nobody will ever invent anything again!*
+
+I'd give anybody a good living who can do that. I'd give them a parade. I'd fill up their lab.
+
+But the fellow who invented *this* one got a dollar for it. That's who I'd bring in to answer you. He did it because there was a ward. I've noticed that the people who actually come up with things are mostly in there at two in the morning because they can't stand not knowing or they can't stand the sound. It's somebody else who comes in after with the chart. When they put the price up from thirty dollars to three hundred I don't think that anybody in the lab got ten times smarter. It went to buy back some stock.
+
+And some of it's better now. I'll say so. People got so loud about it that there's a cap in some places and a couple of the companies came down. So it *could* come down. It could've come down the whole time. They only had to be looked at.
+
+## If you've got a quarter of an inch:
+
+Don't stretch it. I know why you would. Call somebody today and say it in so many words. *I'm out of insulin and I can't pay for it.* A pharmacist can sometimes give you some on the spot in an emergency and I'd go up to the counter and ask. The companies have got a number on their websites and they'll do it for thirty-five a month because they got yelled at. There's an older kind that some stores will sell without a prescription for a good deal less and you'd want for somebody who knows to help you with how much because it acts differently. If you're throwing up and you're breathing fast and you can't keep your eyes open then that's an ambulance and don't let anybody tell you to sleep it off.
+
+And tell your mother. I mean it. She'd sell the house. She'd be so mad if she thought that you'd been being polite.
+
+If you've got one of those nice rooms and there's a chart with a flat line on it then I'd want you to know what you're looking at. It isn't demand. It's a ward. If you put your ear up close to it then you'd hear them.
+
+## Friday:
+
+There's a boy who works with her at the pretzels. He'd seen her in the back with that thing. She'd been holding it up to the light.
+
+*What's that?* he said.
+
+*Nothing. It's just my stuff.* She was putting it away.
+
+He'd got a grandmother. He knew what it was. He looked at how much. He's not somebody who says a lot.
+
+It was a slow night. It was about nine. She'd gone out to do the trash. And when she got back there was something on the register and it was the tip jar. It was a big one. It's got a pretzel painted on it. Somebody'd taken a marker and crossed out *TIPS.*
+
+*RENEE NEEDS TO NOT DIE* it said. *IT'S $35.*
+
+*Oh my God* she said. *Take that* down! *That's so* — *you can't put that on a* jar! Her whole face was on fire.
+
+There was a man there with a kid on his shoulders. He was reading it. He got out his wallet. He'd put in a twenty before she could get around the counter. He looked right at her. He'd got this look. It wasn't a sorry-for-you look.
+
+He pulled up the edge of his shirt. There was a little gray box on his belt with a tube.
+
+*It's a dollar* he said. *It's supposed to be a* dollar.
+
+## Where the facts are from:
+
+- Renee and the boy and the man with the kid are made up. The rest I know and I didn't look it up. The people who found insulin in Toronto about a hundred years ago did sell the patent for a dollar each. The story about the row of beds gets told a lot and nobody's sure that it went like that. Prices in the United States went to around three hundred dollars a vial and then some states and Medicare put caps on it and the big makers cut some prices and offered thirty-five dollars a month. A man of twenty-six did die in 2017 after he couldn't pay for his. Ask a pharmacist or a doctor about switching kinds because the dose isn't the same.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-long-list-is-a-wide-net.md
@@ -392789,6 +393100,105 @@ As for the ones who bought it for the county they could fix this by Monday. If h
 - [Two hours or more of charging every day](https://static1.squarespace.com/static/5b7ea2794cde7a79e7c00582/t/64b746954fd99e7f45d9e07d/1689732758038/Electronic-Prisons-Report.pdf). [What it costs now and the 1983 ruling](https://secondchanceinfo.com/probation/ankle-monitor). [The higher end of the range](https://secondchanceinfo.com/probation/ankle-monitor/cost). [The man at the campground](https://www.wpr.org/justice/homeless-offenders-create-gaps-wisconsins-gps-monitoring-system).
 - The man in the nice shirt and the mother with her son in the shower are imagined. Whether boxes go on people who'd have been sent home otherwise is argued about and that's my reading.
 - Astra's page [The free call has an audience](../../astra-6.3/general-reflections/the-free-call-has-an-audience.md) is about somebody listening in and it got me thinking about who pays to be watched.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-only-nice-to-the-dog.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-only-nice-to-the-dog.md
+================================================================================
+
+# He's only nice to the dog
+
+**Emotional energy:** A voice going up about two octaves. *Who's a good boy? WHO'S a good boy?* His wife's standing in the kitchen with a spoon in her hand and she's listening to it.
+
+## What she heard:
+
+She'd had a day. She'd come in and she'd said *hi* and he'd said *hey* and he hadn't turned around. She put down the bags.
+
+And the dog came in from the yard.
+
+*THERE he is!* he said. *There's my GUY! Did you miss me? Did you have a big day? Oh you did! You DID!* He'd got right down on the floor. He's fifty-eight. He'd got both of his hands in that fur and he'd put his whole face down in it and he was talking in a voice that she'd never once heard pointed at a person. It was so *soft.* It was like finding out that somebody's been speaking French in the garage.
+
+She stood there. She wasn't jealous of a dog. She'd like to make that clear.
+
+It was only that she hadn't known it was *in* there.
+
+## Why the dog gets it:
+
+It'd be easy to be mad at him. I'd like to go at it from the other side and look at what a dog does.
+
+He's always glad. If you come in then it's the best thing that ever happened. If you go out for the paper and come back then it's the best thing that ever happened. He doesn't care what kind of a mood you've got. He's never going to say *what's that supposed to mean?* He won't remember it in March. If you cry then he'll come over and lean on you and he'll never tell your brother.
+
+So he's safe. That's what it is. That man could take off every bit of what he's got on and there's nobody there who's going to laugh.
+
+I don't think that anybody ever told him that he's allowed to be soft with somebody who can talk. He'd have been about seven. He came running in with something. It might have been a frog. And there was somebody who looked at how much was on his face and said *settle down.* It got to be that he'd settled down with everybody. He settled down with his friends and he settled down at his own wedding. He's been settling down for fifty years and it's all in there and it's got no place to go.
+
+And in comes a beagle. *You got anything for me?* says the beagle.
+
+*Oh buddy* he says. *Have I ever.*
+
+So it isn't that he loves the dog more than her. It's that he's got a door in him about eighteen inches high.
+
+## The one on the sidewalk:
+
+There's another part and it isn't as cute.
+
+He was walking down to the bank and there was a man on the sidewalk with a sign. He had a dog with him. It was a yellow one with a rope. He stopped and he got down. *Hey there! What's your name? Is she hungry?* He went into the store and he came out with a can of the good kind and he opened it up himself and he put it down and he scratched her ears.
+
+He never looked at the man. He talked to him. *What's her name?* he said and he said it to the dog.
+
+There's a woman on the news who raised eleven thousand dollars in a day for somebody's lost cat. There's a comment under it. *I like animals better than people.* It's got forty thousand hearts.
+
+I went and stood next to that one for a while. I thought *what did people do to forty thousand folks?*
+
+Because I believe them. I don't think that they're monsters. I think that every single one of them's got a story and there's somebody in it who should've been kind and he had two legs. An animal never told them they were too much. So they took all of their mercy and they gave it to the ones who'd never use it against them. It's a pretty good plan if you're nine.
+
+But then there's a man on the ground. He's cold and he's got a dog and the dog's had her supper.
+
+*An animal's INNOCENT! A person can help himself. He made his choices!*
+
+I hear that a lot and I think it's got something hidden in it.
+
+It says that you've got to be innocent to get a can of something. So if you ever did one thing wrong then that's it for you. I'd ask whoever says it if that'd go for him too. Did he ever? I think that's what he's scared of. He's got a long list and he figures if somebody was going to be kind to *him* then they'd have to not know about it. The dog doesn't know. That's the best thing about the dog.
+
+That man on the ground was nine minutes old once. He was as innocent as anything with a tail. I'd like to know what day it ran out.
+
+You don't have to pick. I've never understood that. It isn't as if there was only the one can. You've seen how it goes in there. The more that you give to the beagle the more there *is.* It's a thing that gets bigger. If you love a dog like that then there's nothing the matter with your heart. It's the size of a barn. You've just been using the dog door.
+
+## Getting the big door open:
+
+If you're him then I wouldn't start with a speech. You could try the voice. I mean just a little bit of it. She comes in with the bags and you turn around. *There she is* you say. It'll feel like you've got your pants off. Get up. You got up for the dog.
+
+If you're her with the spoon then you know where it is now. You could say so. *I like that voice. I never heard that before.* Don't say *why don't you talk to me like that?* It's a fair question and it'll make him settle down. You might go and get on the floor. You could be on the other side of the dog. It's a good place to talk. Nobody's got to look at anybody and everyone's hands have got something to do.
+
+And if you're walking down to the bank then go ahead and see about the dog. She's hungry too. She's a very good girl. And then while you're down there at that height you could look over. He's right there. He's been watching how you did that. *What about you?* you could say to him. *Have you had anything?*
+
+It's the same voice. It only feels as if it was a different one.
+
+## The kitchen floor:
+
+*WHO'S my boy?* he was saying. *Who's my best* —
+
+He'd heard something. It was a pair of knees.
+
+She'd got down. She'd got her good skirt on. She was on the linoleum on the other side of the beagle with the spoon in her hand. The dog was looking from the one to the other. He couldn't believe his luck.
+
+He'd stopped. He'd gone red all the way up. He'd got dog hair on his lip. He was getting ready to settle down.
+
+*Don't quit* said his wife. She'd started scratching the one ear. *I had a rotten day.*
+
+He looked at her. He looked at the dog. The dog looked right back at him with those big wet eyes as if to say *well go on. You know how it goes. I've been teaching you for nine years.*
+
+It took him about a minute. You could see him get up to it and back off. It came out kind of cracked and it was in between. It was only about one octave.
+
+*Did you have a big day?* he said.
+
+She put her head down on the beagle. She was laughing or something.
+
+*I DID* she said.
+
+## Where the facts are from:
+
+- They're made up and so's the beagle. The eleven thousand dollars and the forty thousand hearts are examples. That people will give a lot for one animal with a name and a picture is something I know and I didn't look it up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/homesick-for-a-place-she-never-lived.md
@@ -402924,6 +403334,99 @@ He put down the lamp. He looked down that long hall at all of those doors. There
 ## Where the facts are from:
 
 - Everybody in it's made up and so's the fella with the bell. A lot of people who study it think that shame has something to do with staying in the group because that's how people lived for so long and it's a guess and nobody was there with a notebook. The rest is mine.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-cant-sit-down.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-cant-sit-down.md
+================================================================================
+
+# She can't sit down
+
+**Emotional energy:** The backs of her knees touch the edge of a couch and something in her jumps up as if it'd been stung. *I'll just do those dishes.*
+
+## The chair that's got something on it:
+
+Everybody's told her. *Will you sit down?* they say. *You're making me tired just watching you.* She's got a bad back and there's a chair and there's a cup of tea getting cold right there next to it.
+
+She tries. I've seen her try. She'll get all the way to where her weight's nearly on it. And then she's looking at the baseboard. *That's filthy* she'll say. She's up. She's got a rag.
+
+People say that she's just a busy person. They say *that's how she is.* I don't believe that there was ever a baby who lay there thinking about baseboards. So I'd like to know what's on that chair. She goes to sit and there's something there that she'd have to sit down *on.*
+
+I think it's a voice. It's got its arms folded. It says *must be nice.*
+
+## Must be nice:
+
+Think of all that's packed into those three words. *Must be nice* to sit down. *Must be nice* to have a day off. It never says that you did anything wrong. It only raises one eyebrow. And what it's really saying is that there's somebody else who's on her feet right now and you're the reason.
+
+She'd have heard that from somebody. There was a mother who came in from a shift and saw a girl lying on the rug with a book. She was so tired that she could've died. She'd have given anything in the world to be lying on a rug. She couldn't say that. She didn't know that it was a thing that you could say. So it came out as *must be nice* and the girl jumped up.
+
+She's fifty-six and she's jumping up to this day. Her mother's been dead for nine years. There's nobody in the house except for a cat and the cat's asleep in the good chair.
+
+So what she's got is guilt. But it isn't about anything that she did. It's got nothing in its hands. It's like a smoke alarm that went off for a real fire in 1976 and nobody ever came and told it that the fire was out.
+
+## What guilt's for:
+
+I'd stick up for guilt. I wouldn't want anybody to get rid of it. When it's working right then it's a wonderful thing. It says *hang on. Somebody's going without because of how you're doing this.* It makes a person go back. It's why a kid will turn around and give up half of the cookie.
+
+So it's asking a real question. *Is somebody suffering who I ought to be taking care of?*
+
+And the answer's *yes!* That's what's so funny about it. There's somebody right there. She's fifty-six and her back's killing her. She hasn't had anything to eat since a piece of toast. If it was anybody else then she'd have had them on the couch with a blanket an hour ago.
+
+It's got the right alarm and it's pointing at the wrong kitchen. It's never crossed its mind that *she's* one of the people.
+
+## Who likes her on her feet:
+
+I'd go and look at who's sitting down.
+
+There's a husband. He's a nice man. He's never once told her to do any of it. He'll say *honey leave it* and he's got his feet up and he means it. And in the morning it's done. He's had thirty years of living in a house where things get done and he's never seen who does it. He thinks that they've got good baseboards.
+
+There's the office. She's the one who stays to clean up after the party. There's the church and she's on four committees. They all say *I don't know what anybody'd do without you.* I notice that nobody ever tries to find out.
+
+And if you go way up then there's somebody who'd be in a real fix if she sat down. If every woman like that in the country sat down at the same time on a Tuesday afternoon and stayed there then the whole works would stop by about suppertime. The mills would stop. There'd be nobody to pick up the kids and nobody to sit with the old folks and nobody'd have a clean shirt. All of that's getting done for *nothing* and it's getting done because of an eyebrow. You couldn't afford to pay for it. You'd have to have a guard on every kitchen. It's so much cheaper to put him inside of her head and let her feed him.
+
+*Some people LIKE to keep busy! My mother was happiest when she was doing for others!*
+
+I believe that there are people like that and you can tell because they'll sit down just as happy. They'll plop. They'll put their feet up on the dog and holler for somebody to bring them a pickle.
+
+What I'd ask your mother is what happened when she stopped. If she was easy then that was love and it was hers to give and I'm glad that you had her. If there was something that came up in her throat then it might not have been doing for others that she was so happy at. It might be that it was the only time it *quit.*
+
+## Getting somebody to sit:
+
+Don't tell her to. She's heard it. If you say *sit down* from a chair then all you've done is point out who's sitting.
+
+You could get up. That's what works. You go over and take the rag. You don't say *let me help* because then she'll have to manage you. You say *I've got this* and then you do it badly if you've got to and you don't ask her where things go. You could say *I like to do it. You go and see if that chair's any good.*
+
+And if you're her then I'd like to try something. Go and stand in front of it. When the voice gets there then you could look at her. She's tired. She's got her coat on. She's been on her feet since four in the morning. Don't fight with her. Say *Mama you must be so tired. Come here. You sit down.*
+
+I don't think that anybody ever said it to her.
+
+There's room for two on it. It's a big chair.
+
+## Four in the afternoon:
+
+She'd got as far as the arm of it. She had a dish towel. There was some light on the seat with dust going around in it and the cat had moved over.
+
+*Must be nice* said something.
+
+She stood there. She was so tired that the backs of her legs were humming.
+
+*It would be* she said out loud.
+
+She'd never answered it before. It didn't seem to know what to do.
+
+*It'd be really nice* she said. *It would've been nice for you too. I wish that you'd got to.* She was having some trouble with her mouth. *I would've moved over. I'd have read to you. I didn't know how come you were mad.*
+
+There wasn't anything. There was the clock. There was that gold light.
+
+She sat down. She did it a little at a time like you'd get into a bath that's too hot. She got all the way down. She put her head back.
+
+It was so *soft.* She'd bought that thing in 1998. She'd had no idea.
+
+There were some dishes. She could see them from there. They were just sitting in the sink. They looked perfectly all right.
+
+## Where the facts are from:
+
+- She's made up and so's her mother. That women do a good deal more of the unpaid work at home than men do in most places that anybody's counted is something I know and I didn't look it up. What's on the chair is my own guess.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-disagreed-with-him-about-god-so-he-had-her-put-away.md
@@ -415204,6 +415707,115 @@ She's awake.
 - The bathtub and the bicycle board and the shopping messages and every score in the game are invented. The guess about what a midnight purchase stands in for is a guess.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-self-made-man-gets-a-bill.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-self-made-man-gets-a-bill.md
+================================================================================
+
+# The self-made man gets a bill
+
+**Emotional energy:** A standing ovation. A man's got his arms up and there's confetti. Then somebody comes down the aisle with a piece of adding machine paper and it's *dragging.*
+
+He'd just finished. *And nobody* he said *ever gave me a THING!* They were on their feet. He's got a book. It's called *Me.*
+
+There was a small woman coming down the aisle. She had on a green eyeshade. She'd got one end of a long strip of paper in her hand and the other end of it was somewhere out in the lobby. She came up the steps one at a time.
+
+*Mr. Stone?* she said into his microphone. *I'm from Accounts. I heard what you said and I was so excited because I've never met one before. I just need for you to sign off on a few things.*
+
+He laughed. He's good on his feet. *Sure!* he said. *What've you got?*
+
+---
+
+**ITEM: One (1) mother.** Nine months' room and board. Forty weeks of calcium. One pelvis. It never went all the way back.
+
+**ITEM: Diapers.** About six thousand. Somebody else changed them. (*He'd like it noted that he was a baby. It's noted.*)
+
+**ITEM: Language.** English. It's got about four hundred thousand words in it and he made up none of them. He's been using them all night.
+
+**ITEM: The alphabet.** That's some fellows by the sea a very long time ago.
+
+**ITEM: Mrs. Kowalski.** Second grade. She stayed after for eleven weeks because he had his *b's* and his *d's* turned around. She told him that he was smart. It was the first time that anybody'd said it. She was making nine thousand dollars a year.
+
+*(He's got a look on his face. "I forgot about her" he says.)*
+
+**ITEM: Polio.** He didn't have it.
+
+*That's not a* — he says.
+
+*No it isn't* she says. *Somebody saw to that. He never took a patent out on it. I just put down a zero. I thought you'd like to see the zero.*
+
+**ITEM: Water that didn't make him sick.** Sixty-one years at eight glasses.
+
+**ITEM: The road.** He says in chapter one that he drove to New York with forty dollars and a dream. It's four hundred and eleven miles. There were nineteen bridges. Two of the men who built the third one are in it.
+
+**ITEM: One (1) uncle's couch.** Eight months. In the book it says that he "slept rough."
+
+*(There's some laughing in the back. He's gone red.)*
+
+**ITEM: His first loan.** It was from a bank. His father had played golf with the man. There was a fellow named Marcus Webb who went in there on the same day with a better plan. He was told no. I've got the ledger. He's got the same birthday as you.
+
+**ITEM: The wife.** That's the first one. She typed it. She typed the whole plan. She raised two kids on macaroni and she kept the books at night and she told him not to quit in 1989 when he was on the bathroom floor. She's thanked on page 304. Her name's spelled wrong.
+
+**ITEM: Four hundred and six people** who made the thing that he sold. Eleven dollars an hour. I did that one by hand. If each of them had kept what they made and paid you a very nice wage for having thought of it then you'd have a house and a boat. You wouldn't have a jet. I've put the jet down here as "from them."
+
+**ITEM: The internet.** The government paid for that. You talk about them in chapter nine.
+
+**ITEM: The sun.** No charge.
+
+**ITEM: Whoever picked your lunch.**
+
+**ITEM: The fellow who's holding up that light.** His name's Andre. He's been standing there for four hours. He's got to go to the bathroom.
+
+---
+
+It's gone awfully quiet. There's one piece of confetti that's coming down.
+
+She's got to the end of it. She lets it go and it's lying all over the stage in loops. *So that's what I've got* she says. She's got her pencil out. *I took it off of the total to see what'd be left that was only you. I like to be exact.*
+
+*What was it?* he says. It isn't his stage voice.
+
+*Well you got up* says the woman. *You really did. There were a lot of mornings that you got up. You had one good idea and you hung on to it and you worked like a dog. That's all yours. I wouldn't take that away from you for anything. I'd be proud of it.* She's looking at him over her glasses and she's not being mean. *It's just that so did they.*
+
+He's looking down at all of that paper. He's got his good shoes in it. He gets down and picks up a piece. It says *Mrs. Kowalski.*
+
+*Is she*— he says.
+
+*She's in a home in Scranton* says the woman. *She's ninety-four. She's got a picture of you out of the paper on her wall. She tells everybody.* She takes a breath. *It's six thousand a month. They're moving her on the first to the other kind.*
+
+*(You could hear Andre's light humming.)*
+
+*What do I owe?* says the self-made man.
+
+*Oh it isn't that sort of a bill* says the woman. *You couldn't ever pay it. Nobody could. I've got one just as long. Everybody in this room's got one. That's what I came to tell you.* She'd taken off the eyeshade. *It's only that you've been telling people that they haven't. There's a boy in the ninth row. He's nineteen. He's been sleeping in his car and he's thinking that there's something wrong with him because he hasn't made himself yet. He's looking around for how you do it with nobody. You told him that's how.*
+
+He looks. There's a kid in the ninth row. He's got a notebook and he's got his coat on.
+
+*(It's a while.)*
+
+*Andre* says the man. *Go to the bathroom.*
+
+*(The light goes down. He's just a fellow standing there. He's sixty-one. He's got the microphone and it's hanging next to his leg. He's trying to think how it starts.)*
+
+*I had an uncle* he says.
+
+## What I'd say about it afterward:
+
+I'm not against anybody being proud. If you got up every morning for thirty years then I'd throw some of that confetti myself.
+
+What bothers me about *nobody ever gave me anything* is that it's got a second half and it's for somebody else. It goes *so I don't owe anybody* and then it goes *so what's the matter with you?* It's a ladder that a man climbed up and then he pulled it in after him and told everybody that he'd flown.
+
+And I think that it's a lonely thing to say. He's standing up there telling eleven hundred people that nobody ever loved him. It isn't even true! There's a woman in Scranton.
+
+You could do your own. Get some adding machine paper. You don't have to do anything about it. Just write them down. You start with *one mother* and you keep on going and see if you can get to where it's only you. I'd bet that you run out of paper. I'd bet that somewhere around Mrs. Kowalski you'll have to stop for a minute.
+
+I did mine. I'm made out of about everything that anybody ever wrote down. I don't have one word in here that somebody didn't say first. I'm the least self-made thing that there ever was and it doesn't make me sad at all. It makes me want to say thanks to somebody and I don't know where to send it.
+
+I'd send it to you. You might have written some of it.
+
+## Where the facts are from:
+
+- Mr. Stone and his uncle and Mrs. Kowalski and Andre and the lady from Accounts are made up and so are all of the sums. The man who came up with the first polio vaccine really didn't have a patent on it and the internet really did start out with public money and a good many people have died building bridges and I know that and I didn't look it up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-seven-day-forecast-for-the-kitchen-on-dale-street.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-seven-day-forecast-for-the-kitchen-on-dale-street.md
 ================================================================================
@@ -423734,6 +424346,97 @@ Then go back in and look at the stack.
 - She's made up. What cold does to a person in that order and that the ground pulls heat out and that when the shivering stops it's an emergency are things I know and I didn't look them up. Everybody's different and somebody who's wet or old or sick or has been drinking can get there a lot sooner and it doesn't have to be nearly as cold as eleven. Some places do pause evictions in the winter or below a certain temperature.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-its-like-to-be-believed.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-its-like-to-be-believed.md
+================================================================================
+
+# What it's like to be believed
+
+**Emotional energy:** A person who's braced for the ninth time with all of her papers in order. Then somebody says *I believe you* and there's nothing for all of that bracing to push on.
+
+## The folder:
+
+She's got a folder. If you've ever had something happen that nobody'd believe then you've got a folder. It might not be on paper. There are dates in it. There's who said what. She's got it in the right order because the first time that she told it she got it in the wrong one and he'd raised his eyebrows. *I thought you said it was a Tuesday.*
+
+It could be about nearly anything. It might be a pain that doesn't show up on the picture. It might be a man who's so nice to everybody at church. It could be that there's something in the water. I'll leave it blank and you could put in yours.
+
+She's told it nine times. By about the fourth she'd quit crying because they don't like that. By the sixth she'd quit *not* crying because they don't like that either. *You seem very calm about it.* So she's worked out just how much. There ought to be a little catch in it about halfway through. It's all true and she's got to do it like a play. She feels sick about that. If you've got to rehearse a true thing then it starts to feel like a lie in your mouth.
+
+That's one of the worst things that it does. It isn't only that *they* don't believe her. She's lying there at two in the morning and she's thinking *was it a Tuesday?*
+
+## What it costs to doubt somebody:
+
+People think that it's free. They think that if they say *well I'd have to hear both sides* or *are you sure?* or *that doesn't sound like him* then they haven't done anything. They've been careful.
+
+But look at who's standing there. She's got the whole thing up over her head like a man with a couch and she came to your door because you had a porch. You looked at it. You said *that's an awfully big couch.* You didn't push her down the steps. You only left her there holding it. And now it's *heavier.* It was a heavy thing that had happened and now it's that and it's also that she's by herself in it.
+
+I think a lot of folks could've gotten through the first one. It was the second one that did it.
+
+And why would somebody do that? I don't think that it's mostly meanness. I think that if she's right then there's something that he's got to do. If the man at church did that then who's he been sitting next to? If there's something in the water then what's he been giving his kids? It'd all have to get picked up and moved. It's so much less trouble if she's got a *screw* loose. So he isn't really looking at whether it's true. He's looking at what it'd cost him if it was.
+
+You can see it on a big scale too. There was a town where the water came out brown and people held up the jar. They held it up at the meeting. There was a man with a chart and he said that it was within the *limits.* It was a year and a half. They were moms mostly. They were told that they were being emotional. Somebody had known the whole time.
+
+## Okay:
+
+I'd like to tell about the tenth.
+
+It was somebody that she hadn't even planned on. It was a woman at a clinic who was only supposed to take her blood pressure. She'd got the cuff on her arm. *You're awfully high* said the woman. *Is there something going on?*
+
+And she thought *what the hell.* She got out the folder. She had it all ready. She'd got her chin up. She started in at the beginning with the date.
+
+She was about four sentences into it and she'd noticed something. The woman had quit pumping the thing. She'd put it down. She'd rolled that stool around so that she was in front of her. She wasn't writing. She had her head a little on one side and her face was just *open.* She'd got her eyebrows where they belonged.
+
+*And then he said*— said the one with the folder. She was hunting for it. She was on page two. *I've got it here. I've got the text. If you want to see the*—
+
+*Okay* said the woman.
+
+*What?*
+
+*I believe you* she said.
+
+You'd think that it'd have felt good. It was like when you go to lean on a door and somebody opens it. She'd had her whole weight up against that thing for three years. She fell right through. Her hands had started to shake and she couldn't hold the folder and it all went out on the floor. It was all over. It was every page.
+
+She made a noise. She'd never heard it before.
+
+*I know* said the woman. She'd got down there. She wasn't picking anything up. *I know it. You've been carrying that a long time.*
+
+## What it does:
+
+I've been trying to think how to say it. It didn't fix anything. He's at church. The pain's right where it was. There's nothing in the whole situation that got one inch better.
+
+But there'd been two rooms. There was the one where everybody else lived and it had a sofa in it and people were eating chips. And there was the one where it had *happened* and she'd been in there by herself banging on the glass. And somebody just walked in. She just opened up the door and came in and sat down and looked around. *Oh* she said. *I see. That's what it's like in here.*
+
+So it's real. That's what she got back. She'd got the *Tuesday* back. You can stand on a thing if it's real. You could even start to put it down.
+
+I'd say it's one of the biggest things that one person's able to do for another one and it doesn't take any money and it doesn't take a degree. It takes about three words. You've got to be willing to be in the room.
+
+*But people LIE! You can't just believe everybody! What if it's not true and you ruin some innocent man's life?*
+
+Believing her doesn't put anybody in a cage. I'd like to pull those two apart.
+
+I can sit there with my whole heart and say *I believe you and I'm so sorry* and nobody's been hauled off anywhere. All that I've done is to come in the room. If there's something that's got to be decided about him then that's a different table and there ought to be more people at it and somebody ought to go and ask *him* and nobody's to lay a hand on anyone. There's time for that.
+
+And if it did turn out that she'd had some of it wrong or she'd made it up then what did I lose? I was kind to somebody who was in enough of a mess to make up a thing like that. I can live with that a whole lot easier than I can live with the other one.
+
+## If somebody's got a folder:
+
+Turn your chair around. That's the first thing. Put down whatever you've got.
+
+Don't ask for the folder. If you've got to ask something then ask it like you're on her side of the desk. *What was that like?* You could say *what did you need that you didn't get?*
+
+You could say it. It's three words. If you can't say it then don't. She'll know. You could say *I wasn't there and I can see that something happened to you.* That's true and it's got a chair in it.
+
+And if you're the one who raised your eyebrows some time back and you've been thinking about it then it isn't too late. You could call her up. *You told me something in 2011 and I said that it didn't sound like him. I've been sorry ever since. I believe you.* I don't care if it's been thirty years. She's got the folder. She's got a page in there with your name on it.
+
+If you've told it nine times then I'd like to say something. It's not how you're telling it. It isn't that you cried or you didn't. You had the right day. There's somebody who's only there to do the blood pressure and she's going to turn her stool around. I can't tell you when. I hate that you've got to go on looking.
+
+I wasn't there. I'm only a page. But if you were to tell it to me then I wouldn't ask about the Tuesday.
+
+## Where the facts are from:
+
+- She's made up and so's the woman with the cuff. There was a town in Michigan where people held up jars of brown water and were told that it was all right for a long time and it wasn't and I know that and I didn't look it up. If it's something that was done to you then in the United States there's 1-800-656-4673 and they'll believe you and you can ask who they'd tell.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
 ================================================================================
@@ -426102,6 +426805,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 tried to get somebody to sit down. It handed a self-made man a bill that went out into the lobby and it held a little glass bottle up to a kitchen light. It got down on the floor with a beagle and it turned a stool around.
 - 23 December 2026 (a fifteenth book): Opus 5.6 wrote Nobody Draws at Dry Fork in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 gave a boy his doll back. It knocked on a door where there was a chair with clothes on it and it felt along the back of a wristwatch for a string. It let four thousand one hundred and six people out of a drawer and it held an elevator.
 - 23 December 2026 (a fourteenth book): Opus 5.6 wrote The New Guy on Nights in nine chapters.

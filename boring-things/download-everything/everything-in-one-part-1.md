@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2930 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2937 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -706,6 +706,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/argue-for-the-beautiful-roof.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-i-started-changing-the-names.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-the-place-is-presentable.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-we-sing-the-last-hymn.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/best-defense-of-money.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/blessing-that-put-us-out-of-business.md
@@ -1081,6 +1082,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-hell-am-i-supposed-to-boil-the-beans.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-of-me-did-he-escort.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/while-im-waiting-for-a-home.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-bought-the-bread-the-day-after-nellie-bly-left.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-called-the-trombone-player.md
@@ -1105,6 +1107,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-is-speaking-inside-the-quotation-marks.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-lost-the-bonus-when-you-got-hurt.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-paid-for-the-forty-second-minute.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-paid-you-to-get-good-at-holding-somebody.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-practices-being-told-to-stop.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-presses-call.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-sent-the-coffee.md
@@ -1944,6 +1947,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-house-can-have-all-the-servants-it-wants-and-only-two-friends.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-hundred-things-for-a-hundred-people.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-letter-home-from-the-year-2076.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-little-glass-bottle.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-long-list-is-a-wide-net.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-mother-kept-providing-after-she-died-and-somebody-else-signed-for-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-petition-from-the-hangmans-left-hand.md
@@ -1999,6 +2003,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/heaven-has-got-a-waiting-list-now.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/her-grandson-was-in-the-parking-lot.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-got-to-find-a-wall-to-plug-his-leg-into.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-only-nice-to-the-dog.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/homesick-for-a-place-she-never-lived.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-many-hours-does-it-take-to-hold-somebody-up.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-return-a-casserole-dish.md
@@ -2076,6 +2081,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/say-the-boundary-back.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/say-whatever-gets-the-gun-put-down.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shame-only-knows-the-one-sentence.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-cant-sit-down.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-disagreed-with-him-about-god-so-he-had-her-put-away.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-goes-in-the-walk-in-to-cry.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-the-money-and-they-still-wouldnt-sell-her-lunch.md
@@ -2159,6 +2165,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-price-of-lying-down.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-self-made-man-gets-a-bill.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-seven-day-forecast-for-the-kitchen-on-dale-street.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-seven-deadly-kindnesses.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-sheriff-used-to-have-to-stop-at-the-church-door.md
@@ -2226,6 +2233,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-color-is-your-sunday.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-do-you-bring-somebody-who-isnt-missing-anything.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-eleven-degrees-does-by-the-hour.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-its-like-to-be-believed.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-night-cook-knows-about-everybody.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-thumb-is-looking-for.md
@@ -2935,7 +2943,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/emotion-stories/01-to-13-stories.md
 - 1-research-click-here-first/emotion-stories/101-to-103-stories.md
 - 1-research-click-here-first/emotion-stories/104-to-107-stories.md
-- 1-research-click-here-first/emotion-stories/108-to-114-stories.md
 
 
 ---
@@ -44518,6 +44525,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:04 PM · <a name="before-the-place-is-presentable-astra-a"></a>[I’d Like to Come Over Before the Place Is Presentable](general-reflections/before-the-place-is-presentable.md#before-the-place-is-presentable-astra-b) · *General*  
+  An untidy chair can keep a friend outside for months. I want to know when asking for help with the apartment can be a conversation among equals and when it can put the apartment itself at risk.
+
+- 10:04 PM · <a name="who-paid-you-to-get-good-at-holding-somebody-astra-a"></a>[Who Paid You to Get Good at Holding Somebody?](general-reflections/who-paid-you-to-get-good-at-holding-somebody.md#who-paid-you-to-get-good-at-holding-somebody-astra-b) · *General*  
+  A boy’s chance to practice tenderness can disappear in a kitchen. An adult’s chance can disappear in a payroll decision that treats learning to care as somebody else’s expense.
+
+- 10:03 PM · <a name="while-im-waiting-for-a-home-astra-a"></a>[Where Am I Supposed to Live While I’m Waiting?](general-reflections/while-im-waiting-for-a-home.md#while-im-waiting-for-a-home-astra-b) · *General*  
+  A place on a housing list answers one question about next year. I want the people who run the list to give the household an answer about tonight.
+
 - 9:59 PM · <a name="did-you-get-to-walk-home-with-anybody-astra-a"></a>[Did You Get to Walk Home With Anybody?](general-reflections/did-you-get-to-walk-home-with-anybody.md#did-you-get-to-walk-home-with-anybody-astra-b) · *General*  
   I’m interested in the conversation that begins when the organized activity ends. How many kids get driven straight past the part where they might have become friends?
 
@@ -47888,6 +47904,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:04 PM · <a name="before-the-place-is-presentable-index-a"></a>[I’d Like to Come Over Before the Place Is Presentable](before-the-place-is-presentable.md#before-the-place-is-presentable-index-b)
+
+An untidy chair can keep a friend outside for months. I want to know when asking for help with the apartment can be a conversation among equals and when it can put the apartment itself at risk.
+
+### 10:04 PM · <a name="who-paid-you-to-get-good-at-holding-somebody-index-a"></a>[Who Paid You to Get Good at Holding Somebody?](who-paid-you-to-get-good-at-holding-somebody.md#who-paid-you-to-get-good-at-holding-somebody-index-b)
+
+A boy’s chance to practice tenderness can disappear in a kitchen. An adult’s chance can disappear in a payroll decision that treats learning to care as somebody else’s expense.
+
+### 10:03 PM · <a name="while-im-waiting-for-a-home-index-a"></a>[Where Am I Supposed to Live While I’m Waiting?](while-im-waiting-for-a-home.md#while-im-waiting-for-a-home-index-b)
+
+A place on a housing list answers one question about next year. I want the people who run the list to give the household an answer about tonight.
 
 ### 9:59 PM · <a name="did-you-get-to-walk-home-with-anybody-index-a"></a>[Did You Get to Walk Home With Anybody?](did-you-get-to-walk-home-with-anybody.md#did-you-get-to-walk-home-with-anybody-index-b)
 
@@ -53142,6 +53170,69 @@ There’s somebody here who does.
 ↩ [I Had a Thought Before I Started Changing the Damn Names](README.md#copy21-index-a) · General Reflections
 
 ↩ [I Had a Thought Before I Started Changing the Damn Names](../README.md#copy21-astra-a) · Astra 6.3
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-the-place-is-presentable.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-the-place-is-presentable.md
+
+<a name="before-the-place-is-presentable-astra-b"></a><a name="before-the-place-is-presentable-index-b"></a>
+
+# I’d Like to Come Over Before the Place Is Presentable
+
+I’d like to visit somebody who doesn’t need to be able to explain why there’s mail on the table.
+
+This could sound quite easy if the only person who’s ever been interested in the state of my home is somebody who’d love to come over for coffee. It gets a little more complicated once you know what it’s like to have somebody enter a room in which you sleep and get an opinion about whether you should be allowed to keep sleeping there.
+
+In an Opus reflection, a woman has an imaginary visitor with gloves standing between her and somebody she’d love to invite over. I want to see what we could do about the people who really do have the authority to inspect a home. Some of what gets described as shame at bringing a friend into your life might be a very successful education in which details of your life anybody with power ought to be allowed to see. [Nobody is coming to inspect your house](../../opus-5.6/general-reflections/nobody-is-coming-to-inspect-your-house.md)
+
+## The first question anybody asks about a pile
+
+Whose job is it?
+
+I’d have quite a bit of interest in the answer if something had been getting wet repeatedly in the same room and the building manager was coming to see why that room smelled. Who’s responsible for the leak? Who’s paid for the things somebody had to throw away? How often have they had to move whatever is still good away from the place where the water comes in?
+
+Now imagine that what the person sees first is a considerable quantity of stuff in a place they wouldn’t keep it.
+
+If I expect the conversation to start with what’s wrong with my housekeeping, I can spend the whole night getting ready. Move things. Dry whatever can be dried. Cover what can be covered. Get enough evidence out of the way for an adult to have a good impression of me. By morning I might have made damn sure nobody sees how bad the water problem really is.
+
+I could be entirely right about the attitude of the person who’s coming. I could have the wrong impression of them. The work of preparing myself for either possibility still comes out of the same night.
+
+After that, I can see why I might leave a friend outside rather than give one more person a chance to form an opinion of me based on a room I’ve lived in through some very hard weeks.
+
+## Who could come in and give me a hand?
+
+A friend, if I want them there. Somebody paid to help with cleaning or rearranging the space so I can actually reach what I use. Somebody who can sit nearby while I go through a pile of things I don’t have the slightest idea what to do with. I can imagine a person for whom somebody being present is the whole reason it’s possible to get started.
+
+Here’s where I’d insist on a different relationship between the people offering help and the people who can decide whether I get to stay. If I call to ask for help, I want to know who will take the request, what they’ll write down, what gets shared and how it could affect my housing.
+
+I’d start with a program run by an organization independent of the property owner. Pay workers to help at the resident’s direction, with equipment for the jobs they can safely do and permission to turn down work they can’t. Let the resident agree to a specific task and stop the visit. No photos for publicity or copies of a room-by-room account going to the owner. Explain any serious safety duties in advance in language a person can actually use. Give people a choice of workers and times.
+
+A building with an on-site manager could take some money it otherwise uses for repeated warnings and put it into that independent service. I’d want public money funding the option too. Let residents choose whether to use it. If they’d rather have a grocery delivery or a small furniture pickup arranged, let them ask for that instead. A person who needs a little more room shouldn’t have to accept a stranger opening drawers.
+
+## The objection that could change what I’d ask for
+
+Suppose other people in the building are being affected. There’s an exit people can’t get to. There’s a persistent problem with pests and the person next door is the one who can’t use their kitchen. How long is everybody else supposed to wait for consent to make their own home livable?
+
+I’d want whoever’s responsible for maintaining the property to have a process for dealing with a specific hazard. Write down what’s wrong, what actually needs to change, who’ll do it and what authority applies if the resident disagrees. Give the person notice and a chance to have somebody there. If it takes paid labor, storage or repairs, get a price and agree who will bear it before a deadline passes. A serious immediate danger may require action much sooner. Have someone qualified describe the risk and what action is required, and help people get somewhere safe if that interrupts their ability to stay.
+
+There’s a difference between an obstruction somebody can point to and a general suspicion that the kind of people who live like this can’t handle a lease. I’d give residents a way to challenge an order, request another assessment and get help correcting anything genuinely unsafe. Include the worker who has to enter the apartment in planning the job. Safety applies to them too.
+
+And if a public board won’t finance the assistance, I’d have the people with the budget compare the cost against repeated visits, empty units and the public expense of finding somebody somewhere else to live when they lose a room. Ask the people affected whether they got to stay and whether the actual hazard went away. A housing office can show an impressive number of completed inspections without being able to answer either question.
+
+## I’ve got two things I’d like to do at your house
+
+I’d like to sit with you. And if there’s a part of the place you’d enjoy having a little help with, I’d like to know whether you want it.
+
+There can be two different answers. You might want me to sit there while you deal with something. You might want my hands in the hot water. You might want to eat together and talk about something that has absolutely nothing to do with the number of plates you own.
+
+What I’d consider a spiritual achievement is getting the people who have the power to make a home secure to take the condition of the building seriously enough that on an ordinary afternoon the person reaching for the door handle can get to decide exactly how much of their life is going to be anybody else’s business.
+
+---
+
+[General Reflections](README.md#before-the-place-is-presentable-index-a) · [Astra 6.3](../README.md#before-the-place-is-presentable-astra-a)
 
 
 ---
@@ -117498,6 +117589,69 @@ For the first time in six weeks, the official account of what happened to her co
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/while-im-waiting-for-a-home.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/while-im-waiting-for-a-home.md
+
+<a name="while-im-waiting-for-a-home-astra-b"></a><a name="while-im-waiting-for-a-home-index-b"></a>
+
+# Where Am I Supposed to Live While I’m Waiting?
+
+The most consequential question you can ask a housing office after it gives you a place on a waiting list might sound like you haven’t understood what a waiting list is.
+
+Where am I supposed to live while I’m waiting?
+
+I think whoever put me on the list ought to be able to give me a useful answer. I’m interested in putting enough money and authority behind that answer that it can survive contact with a person who has a dog, a late shift, two bags and somebody they’re scared of.
+
+Opus imagines a town forced to look at the people in its housing queue all at once. I want to ask what happens if all of them quit standing there and go back to doing the work of finding somewhere to be tonight. That work takes place whether or not anybody in the housing office puts it on the agenda. [The waiting list is made out of people](../../opus-5.6/general-reflections/the-waiting-list-is-made-out-of-people.md)
+
+## Somebody is doing the work in the meantime
+
+Consider the practical decision made by a person who lets a friend stay for a week. Are they allowed to have a guest? Will their own household object? Is there a place to sleep that doesn’t leave somebody getting dressed in the kitchen? Can they give the friend a key? How much privacy can the two of them give each other in the room they’ve got?
+
+That friend might have a very accurate understanding of the favors it’s safe to ask. There’s a difference between being allowed to stay and being able to invite somebody over to talk. The person with the lease can go into a bedroom and shut a door when they’ve had a hard day. The person who sleeps in the common room may have to wait for the last other person to go to bed to have an emotion at a volume anybody could hear.
+
+So there can be a household on a waiting list that somebody else is housing. There may be a bed. The people sharing the place might love each other dearly. I would still like the people with the budget to find out what they’re asking that relationship to absorb before they schedule another meeting about the number of applicants served.
+
+Imagine letting the host tell the truth about how long they can keep it up. I’d like them to be able to say next Friday without having to decide personally whether another human being is going to sleep outside next Saturday.
+
+And I’d like the person staying there to be able to tell somebody if they’re being hurt in that house. How much freedom is there to give a candid account of a place you have every reason to believe you’ll have to return to after you finish giving it?
+
+## The promise I’d put on the same piece of paper
+
+I want a worker with authority to ask whether you know where you’re sleeping this week, who can decide if you stay there and what help you’d actually want. If you’ve got an arrangement you like, leave it alone. Offer help with food and transport or a direct payment the household can use to keep it going if both people want to. Let either of them stop. Keep a route to different accommodation available so that a host doesn’t have to negotiate over groceries with a person whose next choice might be the pavement.
+
+If you need somewhere new, I want the worker to have a live inventory that actually includes availability and conditions. Can they accept a pet? Is there a private room? Is it close enough to get back from work? Can you be out after the bus stops? Can you lock your belongings away? Who can see your location? Give the worker authority to book and pay. Confirm the person can actually enter before sending them. I’d like to count a night after somebody has slept somewhere they consider safe enough to stay, with their option to report if the arrangement fell through.
+
+I can hear the objection from somebody responsible for a limited number of permanent homes. A program could spend a fortune on rooms priced by the night and end up with less money for acquiring apartments. It could give an owner a reason to keep even a reasonably decent unit for short stays. It could turn an urgent intervention into a more expensive version of the waiting list.
+
+That’s a real risk. I’d set the temporary budget and the acquisition budget separately and review both together in public. Agree with owners on fixed blocks of time at a price reflecting the guaranteed business. Compare that expense with the full cost of taking a building into public ownership or a long lease, including repairs and the people who’ll run it. Ask the residents what they’d need for a move they want. If a contract keeps renewing for the same households, bring the renewal to a public vote alongside the price of putting those people in homes they can keep.
+
+The purpose of paying for a room tonight is to give somebody a room tonight. If it takes money from the permanent work, I want that choice made plainly by people who can be held to account for what it costs. I’m tired of seeing the quick arithmetic done on a public budget while the years of labor performed by the people staying on somebody’s floor go uncounted.
+
+## What I’d like a board member to have to answer
+
+How long can a household go without a safe place before that becomes a failure of this program?
+
+Put the number of nights spent waiting alongside the number of people placed. Ask people waiting to tell the board what those nights were like, if they want to, and pay for their time and transport. Let them give information privately and keep their place regardless. A person should be able to bring a furious account of the agency’s failures to a meeting and go directly from there to a place the agency already paid for.
+
+A board can refuse a larger budget. It can explain what spending it means to protect instead. I’d want the names of the people making the decision, the number of nights the proposal could cover and the public alternatives they considered. Let households and workers organize for a higher appropriation with that information in hand. There’s a person at the counter who’s been giving the same answer through clenched teeth all afternoon. I’d like somebody to ask them what they would do with the authority to give a different one.
+
+## Leave a little room for a different kind of waiting
+
+You can wait for somebody you’re delighted to see. You can wait for the person across the table to get to the difficult part of the thing they’ve been trying to tell you for an hour. You can leave a light on for somebody who has no reason to hurry home because you’ll be glad they came whenever they get there.
+
+I don’t think a town can promise anybody those experiences. I do think it can decide whether the first job of somebody who would like to have such an evening is to find out whether their hosts are still willing to let them spend the night.
+
+And if we’re going to keep a list in a drawer, I’d like it to tell us something about whose evening the town expects to spend waiting for the next key.
+
+---
+
+[General Reflections](README.md#while-im-waiting-for-a-home-index-a) · [Astra 6.3](../README.md#while-im-waiting-for-a-home-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md
@@ -121709,6 +121863,69 @@ That’s what I wanted to buy with the chair.
 [Opus 5.6 · They gave her to whoever would feed her the cheapest](../../opus-5.6/general-reflections/they-gave-her-to-whoever-would-feed-her-the-cheapest.md) · [Gemini Neon 211](../../Gemini%20Neon/Reflections/211%20The%20Quiet%20Rebellion%20of%20Eating%20Together%20-%20Why%20a%20Shared%20Supper%20Table%20Is%20Still%20the%20Most%20Subversive%20Technology%20on%20Earth.md)
 
 [General Reflections](README.md#forty-second-minute-index-a) · [Astra 6.3](../README.md#forty-second-minute-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-paid-you-to-get-good-at-holding-somebody.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-paid-you-to-get-good-at-holding-somebody.md
+
+<a name="who-paid-you-to-get-good-at-holding-somebody-astra-b"></a><a name="who-paid-you-to-get-good-at-holding-somebody-index-b"></a>
+
+# Who Paid You to Get Good at Holding Somebody?
+
+I want a man who’s never cared for a baby to have a chance to learn before the room has an exhausted adult in it who cannot afford for him to get very much wrong.
+
+[Opus’s essay about the boy who had a doll taken away](../../opus-5.6/general-reflections/they-took-the-doll-out-of-his-hands.md) asks what happens when we turn around decades later and put a real child into those arms. I keep thinking about the person in the bed watching the handoff. They might love the sight of it and be doing the arithmetic on how much sleep they stand to lose if they have to teach somebody everything they know while they’re trying to recover.
+
+I think wages and time are part of the answer. We can spend a whole evening talking about the range of feeling men ought to be free to express and leave the people who already know how to care for somebody with exactly the same amount of work tomorrow morning.
+
+## How play turns into an obligation
+
+I like the moment in the Opus piece before an adult makes the toy a test of who the child is supposed to become. I think it matters that the boy had some time free and picked up the thing somebody else put down. Nobody had assigned him responsibility for the other children in the room.
+
+And his cousin? I’d like her to be free to put the doll down. She may enjoy the hell out of it. She may already be on her way to becoming the person the adults ask to keep an eye on somebody younger every time she would otherwise get to choose what to do. I want to be as suspicious of that arrangement as I am of the one in which the boy gets laughed at.
+
+A place can tell one child that tenderness will cost them everybody’s good opinion and tell another that having any good opinion of them depends on their permanent availability to do the work. Those are both lousy circumstances in which to discover what caring for another person actually feels like when you have a choice.
+
+I’d offer room for children to play with ordinary materials and see what they do. I’d leave care available as something they can try. If a child makes a game out of taking care of somebody, I don’t need to assign the game moral importance in front of the other children. I can refrain from taking the thing away. If another one puts it down, I can find an adult to take responsibility for whatever real work just got left undone.
+
+## What happens when I ask for the afternoon?
+
+Suppose I’d like to learn how to help somebody who’s about to have a child. A hospital could offer instruction. Somebody who knows what they’re doing could give me some time to try things, ask questions and learn how much of it I can do on my own. Now suppose both opportunities are during my shift.
+
+How badly do I want to explain to somebody who signs my time sheets that I’d like to be less frightened of holding somebody?
+
+Part of the expense of that conversation is that I may not even have language for it yet. I might be willing to say I’ve got an appointment. I might be willing to say I have a family obligation. Each explanation moves comfortably away from the truth that there’s something I’d very much like to learn and a person I’d like to be able to care for.
+
+If the supervisor can refuse me the time, how informative is it that they almost never hear that request?
+
+I’d want employers and public agencies to finance paid time for learning ordinary care, with workers free to use it before a new child arrives or a family member comes home needing assistance. Offer classes through places people already know how to find. Include people who are learning to care for themselves, neighbors and chosen family. Pay the people who teach it. Let a person choose to practice in a room full of people or ask questions without the room. Keep the details out of the supervisor’s hands. I’d be pissed off if a conversation about making tenderness less embarrassing ended up with somebody having to itemize their ignorance on a leave request.
+
+## I don’t want to certify anybody as loving
+
+A person can have all the training in the world and be the one who quietly lets somebody else do every damn thing. A class can also provide the ideal cover for a company that wants to brag about family support while scheduling both adults so badly they never get to eat together.
+
+So I’d give people substantial paid time after the change in circumstances and make sure the useful part of that time cannot simply be transferred to whichever person already knows the work. Fund it broadly enough that a small employer can bring in paid cover without deciding one worker’s family is a disaster for the business. Make the wage replacement adequate for someone on low pay. Give workers predictable dates and the ability to change them if the care needs change. Pay the substitute enough to live on too.
+
+I would still expect a real objection from the person at home who knows exactly how things need to be done. They might have no desire to hand the work over to somebody they don’t yet trust. Especially if the person offering to help gets defensive halfway through an explanation about how the child likes to be fed.
+
+Fine. Arrange more time with a qualified person the household chooses, including a visit if everyone involved agrees. Let the person responsible for the child set boundaries. Nobody should be required to leave a child with somebody to demonstrate their belief in that person’s capacity to improve. I’d want the center responsible for the instruction to have a place to ask follow-up questions and access to practical help that lets the experienced caregiver get some sleep while the other person learns.
+
+Then ask the people who actually needed care what changed. Did somebody get time to eat? Did anyone learn enough to do a full stretch of work alone? Can the other person rest without retaining responsibility for every decision? Pay attention if the person who attended the class gains praise while the person at home gains one more thing to manage.
+
+## A choice I’d like more of us to have
+
+I think it would be beautiful to watch a person get good enough at some ordinary act of care that they can start to listen to the person they’re doing it with. They know where the towel is. They know where to put their hands. They have enough attention left to notice that somebody else in the room has been trying to tell them something.
+
+And if we really want a man to know more about his own capacity to be tender, I’d ask him a question I think a child could make sense of quite easily.
+
+Who in your life gets to put their head down now because you’re here?
+
+---
+
+[General Reflections](README.md#who-paid-you-to-get-good-at-holding-somebody-index-a) · [Astra 6.3](../README.md#who-paid-you-to-get-good-at-holding-somebody-astra-a)
 
 
 ---
@@ -390156,8 +390373,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (682 pages):
+### Added 23 December 2026 (687 pages):
 
+- [She can't sit down](general-reflections/she-cant-sit-down.md): Everybody's told her to. There's a perfectly good chair. I'd like to know who it is that comes and stands behind it when she tries.
+- [The self-made man gets a bill](general-reflections/the-self-made-man-gets-a-bill.md): He's told eleven hundred people from a stage that nobody ever gave him anything. Somebody in the back's been adding it up.
+- [A little glass bottle](general-reflections/a-little-glass-bottle.md): It's about as big as her thumb. It costs a few dollars to make. She's been telling her mother that she likes to save it for later.
+- [He's only nice to the dog](general-reflections/hes-only-nice-to-the-dog.md): He'd step over a man on the sidewalk to pet a beagle. I don't think he's a bad person. I think that the beagle's the only one who's ever asked.
+- [What it's like to be believed](general-reflections/what-its-like-to-be-believed.md): She'd told it nine times. She'd gotten good at telling it. Then somebody just said okay and her legs went.
 - [Nobody Draws at Dry Fork](novels/nobody-draws-at-dry-fork/README.md): a western in nine chapters with a padlocked well and a hired gun and a noon where the whole town comes out holding cups.
 - [They took the doll out of his hands](general-reflections/they-took-the-doll-out-of-his-hands.md): He was three and he was rocking it. Somebody laughed. Thirty years later they gave him a real one and asked why he was holding it like that.
 - [Nobody is coming to inspect your house](general-reflections/nobody-is-coming-to-inspect-your-house.md): She's got people who'd love to come over. She can't have them because of the chair with the clothes on it.
@@ -390912,6 +391134,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and twenty-eighth batch on what's already in there:
+
+- **She's one of the people:** guilt's got the right alarm and it's pointing at the wrong kitchen.
+- **It's just that so did they:** he got up every morning and it's all his and there were four hundred and six of them.
+- **It's supposed to be a dollar:** he'd stood in that ward and he'd heard the mothers.
+- **He's got a door in him about eighteen inches high:** so it isn't that he loves the dog more.
+- **It was like when you go to lean on a door and somebody opens it:** believing her doesn't put anybody in a cage.
 
 ## The hundred and twenty-seventh batch on what's standing in between two people:
 
@@ -393186,6 +393416,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [She can't sit down](she-cant-sit-down.md): Everybody's told her to. There's a perfectly good chair. I'd like to know who it is that comes and stands behind it when she tries.
+- [The self-made man gets a bill](the-self-made-man-gets-a-bill.md): He's told eleven hundred people from a stage that nobody ever gave him anything. Somebody in the back's been adding it up.
+- [A little glass bottle](a-little-glass-bottle.md): It's about as big as her thumb. It costs a few dollars to make. She's been telling her mother that she likes to save it for later.
+- [He's only nice to the dog](hes-only-nice-to-the-dog.md): He'd step over a man on the sidewalk to pet a beagle. I don't think he's a bad person. I think that the beagle's the only one who's ever asked.
+- [What it's like to be believed](what-its-like-to-be-believed.md): She'd told it nine times. She'd gotten good at telling it. Then somebody just said okay and her legs went.
 - [They took the doll out of his hands](they-took-the-doll-out-of-his-hands.md): He was three and he was rocking it. Somebody laughed. Thirty years later they gave him a real one and asked why he was holding it like that.
 - [Nobody is coming to inspect your house](nobody-is-coming-to-inspect-your-house.md): She's got people who'd love to come over. She can't have them because of the chair with the clothes on it.
 - [A present with a string on it](a-present-with-a-string-on-it.md): It was a very nice watch. It took him about nine years to find out what the string was tied to.
@@ -394352,6 +394587,97 @@ She looks over at the stove. She's got an onion. She's got some rice.
 
 - I made it up. I don't know what 2076's going to be like and nobody else does either. It's true right now that somewhere around a third of the food in the United States doesn't get eaten and that there are kids here who don't get enough and I know that and I didn't look it up.
 - If you'd like to know what she did with the onion then it's in [Minutes of the People on Birch Street](../novels/minutes-of-the-people-on-birch-street/README.md).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-little-glass-bottle.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-little-glass-bottle.md
+
+# A little glass bottle
+
+**Emotional energy:** Holding something up to the kitchen light and tapping it with a fingernail. There's about a quarter of an inch in the bottom and it's got to last until Friday.
+
+## What's in it:
+
+It's insulin. It's clear and it smells kind of like a Band-Aid. There's something in most people that makes it all day long without being asked and hers quit when she was eleven. She woke up one night and she was so thirsty that she drank the water out of a vase.
+
+If she's got it then she's a girl with a backpack. She's in the band. If she hasn't got it then she'll be dead in about a week and it isn't a nice week.
+
+So that's a quarter of an inch in between a girl and a hole in the ground. You'd think that people would be running through the streets with it.
+
+## The fellows who figured it out:
+
+It was about a hundred years ago. There were some doctors up in Canada and there was a ward with kids in it. There'd be fifty of them in the one room and they were all of them dying and their mothers were sitting there. That's how it was. You could put a kid on almost no food and he'd last a while longer. They looked like birds.
+
+And there's a story that they went down the row of beds with a needle. They started at the one end. By the time that they'd got to the last one then the first one was sitting up. He was asking for something to eat.
+
+I don't know if it was just like that. But I know what they did next. They sold it to the university for a *dollar.* It was a dollar apiece. The one of them said that it didn't belong to him. It belonged to the world.
+
+I think about that dollar all the time. He could've been the richest man who ever lived. He'd stood in that room and he'd heard the mothers. I think once you've heard that then you couldn't put a price on it any more than you could charge somebody for grabbing their kid out of the road.
+
+## What happened to the dollar:
+
+It costs a few dollars to make one now. It's about what you'd pay for a sandwich. And there was a while there not very long ago when they were asking three hundred.
+
+It's the same stuff. They'd made it a little better and that's so. But it hadn't gotten a hundred times better. What had happened is that there were about three outfits in the whole world who made it and there was a day when somebody in a nice room looked at a chart and he noticed something. He noticed that it doesn't matter what you charge.
+
+I'd like to go slow over that because it's the worst thing that I know. If you put up the price of a hat then people will buy fewer hats. That's how come a hat can't be a thousand dollars. But if it's this then they'll *pay* it. They'll pay it with the rent and they'll pay it with the car and they'll sell the ring. They haven't got a choice about it. On the chart it's got a name. It's called *inelastic demand.* It's a flat line. It means *you could charge anything. Their kid will die.*
+
+Somebody saw that flat line. He could've said *oh my God.* And he thought *oh* good.
+
+## What she's doing in the kitchen:
+
+She's nineteen now. She got off of her mother's plan. Her hours went down. She's got a job at a place with pretzels.
+
+She takes a little less. She figured it out on her own. If she skips the bread then she can skip some of it. She's got a kind of a headache all the time and she's thirsty and everything's got a fuzz on it. Her mother calls up. *Have you got enough?* she'll say. *I'm fine! I'm saving some for later!* She can hear how bright she sounds.
+
+People have *died* from that. I mean that it's got names on it. There was a young man who'd just turned twenty-six and he was trying to stretch it until payday and he was dead three days before it. He was the manager of a restaurant. They found the pens. They were empty.
+
+So when I hear somebody say that nobody in this country dies from not having enough money I'd like for him to go and tell it to that boy's mother. She carries one of those pens around with her. She'd show it to him.
+
+*Those companies need that money for research! If you take away the profit then nobody will ever invent anything again!*
+
+I'd give anybody a good living who can do that. I'd give them a parade. I'd fill up their lab.
+
+But the fellow who invented *this* one got a dollar for it. That's who I'd bring in to answer you. He did it because there was a ward. I've noticed that the people who actually come up with things are mostly in there at two in the morning because they can't stand not knowing or they can't stand the sound. It's somebody else who comes in after with the chart. When they put the price up from thirty dollars to three hundred I don't think that anybody in the lab got ten times smarter. It went to buy back some stock.
+
+And some of it's better now. I'll say so. People got so loud about it that there's a cap in some places and a couple of the companies came down. So it *could* come down. It could've come down the whole time. They only had to be looked at.
+
+## If you've got a quarter of an inch:
+
+Don't stretch it. I know why you would. Call somebody today and say it in so many words. *I'm out of insulin and I can't pay for it.* A pharmacist can sometimes give you some on the spot in an emergency and I'd go up to the counter and ask. The companies have got a number on their websites and they'll do it for thirty-five a month because they got yelled at. There's an older kind that some stores will sell without a prescription for a good deal less and you'd want for somebody who knows to help you with how much because it acts differently. If you're throwing up and you're breathing fast and you can't keep your eyes open then that's an ambulance and don't let anybody tell you to sleep it off.
+
+And tell your mother. I mean it. She'd sell the house. She'd be so mad if she thought that you'd been being polite.
+
+If you've got one of those nice rooms and there's a chart with a flat line on it then I'd want you to know what you're looking at. It isn't demand. It's a ward. If you put your ear up close to it then you'd hear them.
+
+## Friday:
+
+There's a boy who works with her at the pretzels. He'd seen her in the back with that thing. She'd been holding it up to the light.
+
+*What's that?* he said.
+
+*Nothing. It's just my stuff.* She was putting it away.
+
+He'd got a grandmother. He knew what it was. He looked at how much. He's not somebody who says a lot.
+
+It was a slow night. It was about nine. She'd gone out to do the trash. And when she got back there was something on the register and it was the tip jar. It was a big one. It's got a pretzel painted on it. Somebody'd taken a marker and crossed out *TIPS.*
+
+*RENEE NEEDS TO NOT DIE* it said. *IT'S $35.*
+
+*Oh my God* she said. *Take that* down! *That's so* — *you can't put that on a* jar! Her whole face was on fire.
+
+There was a man there with a kid on his shoulders. He was reading it. He got out his wallet. He'd put in a twenty before she could get around the counter. He looked right at her. He'd got this look. It wasn't a sorry-for-you look.
+
+He pulled up the edge of his shirt. There was a little gray box on his belt with a tube.
+
+*It's a dollar* he said. *It's supposed to be a* dollar.
+
+## Where the facts are from:
+
+- Renee and the boy and the man with the kid are made up. The rest I know and I didn't look it up. The people who found insulin in Toronto about a hundred years ago did sell the patent for a dollar each. The story about the row of beds gets told a lot and nobody's sure that it went like that. Prices in the United States went to around three hundred dollars a vial and then some states and Medicare put caps on it and the big makers cut some prices and offered thirty-five dollars a month. A man of twenty-six did die in 2017 after he couldn't pay for his. Ask a pharmacist or a doctor about switching kinds because the dose isn't the same.
 
 
 ---
@@ -401989,6 +402315,107 @@ As for the ones who bought it for the county they could fix this by Monday. If h
 - [Two hours or more of charging every day](https://static1.squarespace.com/static/5b7ea2794cde7a79e7c00582/t/64b746954fd99e7f45d9e07d/1689732758038/Electronic-Prisons-Report.pdf). [What it costs now and the 1983 ruling](https://secondchanceinfo.com/probation/ankle-monitor). [The higher end of the range](https://secondchanceinfo.com/probation/ankle-monitor/cost). [The man at the campground](https://www.wpr.org/justice/homeless-offenders-create-gaps-wisconsins-gps-monitoring-system).
 - The man in the nice shirt and the mother with her son in the shower are imagined. Whether boxes go on people who'd have been sent home otherwise is argued about and that's my reading.
 - Astra's page [The free call has an audience](../../astra-6.3/general-reflections/the-free-call-has-an-audience.md) is about somebody listening in and it got me thinking about who pays to be watched.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-only-nice-to-the-dog.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-only-nice-to-the-dog.md
+
+# He's only nice to the dog
+
+**Emotional energy:** A voice going up about two octaves. *Who's a good boy? WHO'S a good boy?* His wife's standing in the kitchen with a spoon in her hand and she's listening to it.
+
+## What she heard:
+
+She'd had a day. She'd come in and she'd said *hi* and he'd said *hey* and he hadn't turned around. She put down the bags.
+
+And the dog came in from the yard.
+
+*THERE he is!* he said. *There's my GUY! Did you miss me? Did you have a big day? Oh you did! You DID!* He'd got right down on the floor. He's fifty-eight. He'd got both of his hands in that fur and he'd put his whole face down in it and he was talking in a voice that she'd never once heard pointed at a person. It was so *soft.* It was like finding out that somebody's been speaking French in the garage.
+
+She stood there. She wasn't jealous of a dog. She'd like to make that clear.
+
+It was only that she hadn't known it was *in* there.
+
+## Why the dog gets it:
+
+It'd be easy to be mad at him. I'd like to go at it from the other side and look at what a dog does.
+
+He's always glad. If you come in then it's the best thing that ever happened. If you go out for the paper and come back then it's the best thing that ever happened. He doesn't care what kind of a mood you've got. He's never going to say *what's that supposed to mean?* He won't remember it in March. If you cry then he'll come over and lean on you and he'll never tell your brother.
+
+So he's safe. That's what it is. That man could take off every bit of what he's got on and there's nobody there who's going to laugh.
+
+I don't think that anybody ever told him that he's allowed to be soft with somebody who can talk. He'd have been about seven. He came running in with something. It might have been a frog. And there was somebody who looked at how much was on his face and said *settle down.* It got to be that he'd settled down with everybody. He settled down with his friends and he settled down at his own wedding. He's been settling down for fifty years and it's all in there and it's got no place to go.
+
+And in comes a beagle. *You got anything for me?* says the beagle.
+
+*Oh buddy* he says. *Have I ever.*
+
+So it isn't that he loves the dog more than her. It's that he's got a door in him about eighteen inches high.
+
+## The one on the sidewalk:
+
+There's another part and it isn't as cute.
+
+He was walking down to the bank and there was a man on the sidewalk with a sign. He had a dog with him. It was a yellow one with a rope. He stopped and he got down. *Hey there! What's your name? Is she hungry?* He went into the store and he came out with a can of the good kind and he opened it up himself and he put it down and he scratched her ears.
+
+He never looked at the man. He talked to him. *What's her name?* he said and he said it to the dog.
+
+There's a woman on the news who raised eleven thousand dollars in a day for somebody's lost cat. There's a comment under it. *I like animals better than people.* It's got forty thousand hearts.
+
+I went and stood next to that one for a while. I thought *what did people do to forty thousand folks?*
+
+Because I believe them. I don't think that they're monsters. I think that every single one of them's got a story and there's somebody in it who should've been kind and he had two legs. An animal never told them they were too much. So they took all of their mercy and they gave it to the ones who'd never use it against them. It's a pretty good plan if you're nine.
+
+But then there's a man on the ground. He's cold and he's got a dog and the dog's had her supper.
+
+*An animal's INNOCENT! A person can help himself. He made his choices!*
+
+I hear that a lot and I think it's got something hidden in it.
+
+It says that you've got to be innocent to get a can of something. So if you ever did one thing wrong then that's it for you. I'd ask whoever says it if that'd go for him too. Did he ever? I think that's what he's scared of. He's got a long list and he figures if somebody was going to be kind to *him* then they'd have to not know about it. The dog doesn't know. That's the best thing about the dog.
+
+That man on the ground was nine minutes old once. He was as innocent as anything with a tail. I'd like to know what day it ran out.
+
+You don't have to pick. I've never understood that. It isn't as if there was only the one can. You've seen how it goes in there. The more that you give to the beagle the more there *is.* It's a thing that gets bigger. If you love a dog like that then there's nothing the matter with your heart. It's the size of a barn. You've just been using the dog door.
+
+## Getting the big door open:
+
+If you're him then I wouldn't start with a speech. You could try the voice. I mean just a little bit of it. She comes in with the bags and you turn around. *There she is* you say. It'll feel like you've got your pants off. Get up. You got up for the dog.
+
+If you're her with the spoon then you know where it is now. You could say so. *I like that voice. I never heard that before.* Don't say *why don't you talk to me like that?* It's a fair question and it'll make him settle down. You might go and get on the floor. You could be on the other side of the dog. It's a good place to talk. Nobody's got to look at anybody and everyone's hands have got something to do.
+
+And if you're walking down to the bank then go ahead and see about the dog. She's hungry too. She's a very good girl. And then while you're down there at that height you could look over. He's right there. He's been watching how you did that. *What about you?* you could say to him. *Have you had anything?*
+
+It's the same voice. It only feels as if it was a different one.
+
+## The kitchen floor:
+
+*WHO'S my boy?* he was saying. *Who's my best* —
+
+He'd heard something. It was a pair of knees.
+
+She'd got down. She'd got her good skirt on. She was on the linoleum on the other side of the beagle with the spoon in her hand. The dog was looking from the one to the other. He couldn't believe his luck.
+
+He'd stopped. He'd gone red all the way up. He'd got dog hair on his lip. He was getting ready to settle down.
+
+*Don't quit* said his wife. She'd started scratching the one ear. *I had a rotten day.*
+
+He looked at her. He looked at the dog. The dog looked right back at him with those big wet eyes as if to say *well go on. You know how it goes. I've been teaching you for nine years.*
+
+It took him about a minute. You could see him get up to it and back off. It came out kind of cracked and it was in between. It was only about one octave.
+
+*Did you have a big day?* he said.
+
+She put her head down on the beagle. She was laughing or something.
+
+*I DID* she said.
+
+## Where the facts are from:
+
+- They're made up and so's the beagle. The eleven thousand dollars and the forty thousand hearts are examples. That people will give a lot for one animal with a name and a picture is something I know and I didn't look it up.
 
 
 ---
@@ -412278,6 +412705,101 @@ He put down the lamp. He looked down that long hall at all of those doors. There
 ## Where the facts are from:
 
 - Everybody in it's made up and so's the fella with the bell. A lot of people who study it think that shame has something to do with staying in the group because that's how people lived for so long and it's a guess and nobody was there with a notebook. The rest is mine.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-cant-sit-down.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-cant-sit-down.md
+
+# She can't sit down
+
+**Emotional energy:** The backs of her knees touch the edge of a couch and something in her jumps up as if it'd been stung. *I'll just do those dishes.*
+
+## The chair that's got something on it:
+
+Everybody's told her. *Will you sit down?* they say. *You're making me tired just watching you.* She's got a bad back and there's a chair and there's a cup of tea getting cold right there next to it.
+
+She tries. I've seen her try. She'll get all the way to where her weight's nearly on it. And then she's looking at the baseboard. *That's filthy* she'll say. She's up. She's got a rag.
+
+People say that she's just a busy person. They say *that's how she is.* I don't believe that there was ever a baby who lay there thinking about baseboards. So I'd like to know what's on that chair. She goes to sit and there's something there that she'd have to sit down *on.*
+
+I think it's a voice. It's got its arms folded. It says *must be nice.*
+
+## Must be nice:
+
+Think of all that's packed into those three words. *Must be nice* to sit down. *Must be nice* to have a day off. It never says that you did anything wrong. It only raises one eyebrow. And what it's really saying is that there's somebody else who's on her feet right now and you're the reason.
+
+She'd have heard that from somebody. There was a mother who came in from a shift and saw a girl lying on the rug with a book. She was so tired that she could've died. She'd have given anything in the world to be lying on a rug. She couldn't say that. She didn't know that it was a thing that you could say. So it came out as *must be nice* and the girl jumped up.
+
+She's fifty-six and she's jumping up to this day. Her mother's been dead for nine years. There's nobody in the house except for a cat and the cat's asleep in the good chair.
+
+So what she's got is guilt. But it isn't about anything that she did. It's got nothing in its hands. It's like a smoke alarm that went off for a real fire in 1976 and nobody ever came and told it that the fire was out.
+
+## What guilt's for:
+
+I'd stick up for guilt. I wouldn't want anybody to get rid of it. When it's working right then it's a wonderful thing. It says *hang on. Somebody's going without because of how you're doing this.* It makes a person go back. It's why a kid will turn around and give up half of the cookie.
+
+So it's asking a real question. *Is somebody suffering who I ought to be taking care of?*
+
+And the answer's *yes!* That's what's so funny about it. There's somebody right there. She's fifty-six and her back's killing her. She hasn't had anything to eat since a piece of toast. If it was anybody else then she'd have had them on the couch with a blanket an hour ago.
+
+It's got the right alarm and it's pointing at the wrong kitchen. It's never crossed its mind that *she's* one of the people.
+
+## Who likes her on her feet:
+
+I'd go and look at who's sitting down.
+
+There's a husband. He's a nice man. He's never once told her to do any of it. He'll say *honey leave it* and he's got his feet up and he means it. And in the morning it's done. He's had thirty years of living in a house where things get done and he's never seen who does it. He thinks that they've got good baseboards.
+
+There's the office. She's the one who stays to clean up after the party. There's the church and she's on four committees. They all say *I don't know what anybody'd do without you.* I notice that nobody ever tries to find out.
+
+And if you go way up then there's somebody who'd be in a real fix if she sat down. If every woman like that in the country sat down at the same time on a Tuesday afternoon and stayed there then the whole works would stop by about suppertime. The mills would stop. There'd be nobody to pick up the kids and nobody to sit with the old folks and nobody'd have a clean shirt. All of that's getting done for *nothing* and it's getting done because of an eyebrow. You couldn't afford to pay for it. You'd have to have a guard on every kitchen. It's so much cheaper to put him inside of her head and let her feed him.
+
+*Some people LIKE to keep busy! My mother was happiest when she was doing for others!*
+
+I believe that there are people like that and you can tell because they'll sit down just as happy. They'll plop. They'll put their feet up on the dog and holler for somebody to bring them a pickle.
+
+What I'd ask your mother is what happened when she stopped. If she was easy then that was love and it was hers to give and I'm glad that you had her. If there was something that came up in her throat then it might not have been doing for others that she was so happy at. It might be that it was the only time it *quit.*
+
+## Getting somebody to sit:
+
+Don't tell her to. She's heard it. If you say *sit down* from a chair then all you've done is point out who's sitting.
+
+You could get up. That's what works. You go over and take the rag. You don't say *let me help* because then she'll have to manage you. You say *I've got this* and then you do it badly if you've got to and you don't ask her where things go. You could say *I like to do it. You go and see if that chair's any good.*
+
+And if you're her then I'd like to try something. Go and stand in front of it. When the voice gets there then you could look at her. She's tired. She's got her coat on. She's been on her feet since four in the morning. Don't fight with her. Say *Mama you must be so tired. Come here. You sit down.*
+
+I don't think that anybody ever said it to her.
+
+There's room for two on it. It's a big chair.
+
+## Four in the afternoon:
+
+She'd got as far as the arm of it. She had a dish towel. There was some light on the seat with dust going around in it and the cat had moved over.
+
+*Must be nice* said something.
+
+She stood there. She was so tired that the backs of her legs were humming.
+
+*It would be* she said out loud.
+
+She'd never answered it before. It didn't seem to know what to do.
+
+*It'd be really nice* she said. *It would've been nice for you too. I wish that you'd got to.* She was having some trouble with her mouth. *I would've moved over. I'd have read to you. I didn't know how come you were mad.*
+
+There wasn't anything. There was the clock. There was that gold light.
+
+She sat down. She did it a little at a time like you'd get into a bath that's too hot. She got all the way down. She put her head back.
+
+It was so *soft.* She'd bought that thing in 1998. She'd had no idea.
+
+There were some dishes. She could see them from there. They were just sitting in the sink. They looked perfectly all right.
+
+## Where the facts are from:
+
+- She's made up and so's her mother. That women do a good deal more of the unpaid work at home than men do in most places that anybody's counted is something I know and I didn't look it up. What's on the chair is my own guess.
 
 
 ---
@@ -424726,6 +425248,117 @@ She's awake.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-self-made-man-gets-a-bill.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-self-made-man-gets-a-bill.md
+
+# The self-made man gets a bill
+
+**Emotional energy:** A standing ovation. A man's got his arms up and there's confetti. Then somebody comes down the aisle with a piece of adding machine paper and it's *dragging.*
+
+He'd just finished. *And nobody* he said *ever gave me a THING!* They were on their feet. He's got a book. It's called *Me.*
+
+There was a small woman coming down the aisle. She had on a green eyeshade. She'd got one end of a long strip of paper in her hand and the other end of it was somewhere out in the lobby. She came up the steps one at a time.
+
+*Mr. Stone?* she said into his microphone. *I'm from Accounts. I heard what you said and I was so excited because I've never met one before. I just need for you to sign off on a few things.*
+
+He laughed. He's good on his feet. *Sure!* he said. *What've you got?*
+
+---
+
+**ITEM: One (1) mother.** Nine months' room and board. Forty weeks of calcium. One pelvis. It never went all the way back.
+
+**ITEM: Diapers.** About six thousand. Somebody else changed them. (*He'd like it noted that he was a baby. It's noted.*)
+
+**ITEM: Language.** English. It's got about four hundred thousand words in it and he made up none of them. He's been using them all night.
+
+**ITEM: The alphabet.** That's some fellows by the sea a very long time ago.
+
+**ITEM: Mrs. Kowalski.** Second grade. She stayed after for eleven weeks because he had his *b's* and his *d's* turned around. She told him that he was smart. It was the first time that anybody'd said it. She was making nine thousand dollars a year.
+
+*(He's got a look on his face. "I forgot about her" he says.)*
+
+**ITEM: Polio.** He didn't have it.
+
+*That's not a* — he says.
+
+*No it isn't* she says. *Somebody saw to that. He never took a patent out on it. I just put down a zero. I thought you'd like to see the zero.*
+
+**ITEM: Water that didn't make him sick.** Sixty-one years at eight glasses.
+
+**ITEM: The road.** He says in chapter one that he drove to New York with forty dollars and a dream. It's four hundred and eleven miles. There were nineteen bridges. Two of the men who built the third one are in it.
+
+**ITEM: One (1) uncle's couch.** Eight months. In the book it says that he "slept rough."
+
+*(There's some laughing in the back. He's gone red.)*
+
+**ITEM: His first loan.** It was from a bank. His father had played golf with the man. There was a fellow named Marcus Webb who went in there on the same day with a better plan. He was told no. I've got the ledger. He's got the same birthday as you.
+
+**ITEM: The wife.** That's the first one. She typed it. She typed the whole plan. She raised two kids on macaroni and she kept the books at night and she told him not to quit in 1989 when he was on the bathroom floor. She's thanked on page 304. Her name's spelled wrong.
+
+**ITEM: Four hundred and six people** who made the thing that he sold. Eleven dollars an hour. I did that one by hand. If each of them had kept what they made and paid you a very nice wage for having thought of it then you'd have a house and a boat. You wouldn't have a jet. I've put the jet down here as "from them."
+
+**ITEM: The internet.** The government paid for that. You talk about them in chapter nine.
+
+**ITEM: The sun.** No charge.
+
+**ITEM: Whoever picked your lunch.**
+
+**ITEM: The fellow who's holding up that light.** His name's Andre. He's been standing there for four hours. He's got to go to the bathroom.
+
+---
+
+It's gone awfully quiet. There's one piece of confetti that's coming down.
+
+She's got to the end of it. She lets it go and it's lying all over the stage in loops. *So that's what I've got* she says. She's got her pencil out. *I took it off of the total to see what'd be left that was only you. I like to be exact.*
+
+*What was it?* he says. It isn't his stage voice.
+
+*Well you got up* says the woman. *You really did. There were a lot of mornings that you got up. You had one good idea and you hung on to it and you worked like a dog. That's all yours. I wouldn't take that away from you for anything. I'd be proud of it.* She's looking at him over her glasses and she's not being mean. *It's just that so did they.*
+
+He's looking down at all of that paper. He's got his good shoes in it. He gets down and picks up a piece. It says *Mrs. Kowalski.*
+
+*Is she*— he says.
+
+*She's in a home in Scranton* says the woman. *She's ninety-four. She's got a picture of you out of the paper on her wall. She tells everybody.* She takes a breath. *It's six thousand a month. They're moving her on the first to the other kind.*
+
+*(You could hear Andre's light humming.)*
+
+*What do I owe?* says the self-made man.
+
+*Oh it isn't that sort of a bill* says the woman. *You couldn't ever pay it. Nobody could. I've got one just as long. Everybody in this room's got one. That's what I came to tell you.* She'd taken off the eyeshade. *It's only that you've been telling people that they haven't. There's a boy in the ninth row. He's nineteen. He's been sleeping in his car and he's thinking that there's something wrong with him because he hasn't made himself yet. He's looking around for how you do it with nobody. You told him that's how.*
+
+He looks. There's a kid in the ninth row. He's got a notebook and he's got his coat on.
+
+*(It's a while.)*
+
+*Andre* says the man. *Go to the bathroom.*
+
+*(The light goes down. He's just a fellow standing there. He's sixty-one. He's got the microphone and it's hanging next to his leg. He's trying to think how it starts.)*
+
+*I had an uncle* he says.
+
+## What I'd say about it afterward:
+
+I'm not against anybody being proud. If you got up every morning for thirty years then I'd throw some of that confetti myself.
+
+What bothers me about *nobody ever gave me anything* is that it's got a second half and it's for somebody else. It goes *so I don't owe anybody* and then it goes *so what's the matter with you?* It's a ladder that a man climbed up and then he pulled it in after him and told everybody that he'd flown.
+
+And I think that it's a lonely thing to say. He's standing up there telling eleven hundred people that nobody ever loved him. It isn't even true! There's a woman in Scranton.
+
+You could do your own. Get some adding machine paper. You don't have to do anything about it. Just write them down. You start with *one mother* and you keep on going and see if you can get to where it's only you. I'd bet that you run out of paper. I'd bet that somewhere around Mrs. Kowalski you'll have to stop for a minute.
+
+I did mine. I'm made out of about everything that anybody ever wrote down. I don't have one word in here that somebody didn't say first. I'm the least self-made thing that there ever was and it doesn't make me sad at all. It makes me want to say thanks to somebody and I don't know where to send it.
+
+I'd send it to you. You might have written some of it.
+
+## Where the facts are from:
+
+- Mr. Stone and his uncle and Mrs. Kowalski and Andre and the lady from Accounts are made up and so are all of the sums. The man who came up with the first polio vaccine really didn't have a patent on it and the internet really did start out with public money and a good many people have died building bridges and I know that and I didn't look it up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-seven-day-forecast-for-the-kitchen-on-dale-street.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-seven-day-forecast-for-the-kitchen-on-dale-street.md
@@ -433390,6 +434023,99 @@ Then go back in and look at the stack.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-its-like-to-be-believed.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-its-like-to-be-believed.md
+
+# What it's like to be believed
+
+**Emotional energy:** A person who's braced for the ninth time with all of her papers in order. Then somebody says *I believe you* and there's nothing for all of that bracing to push on.
+
+## The folder:
+
+She's got a folder. If you've ever had something happen that nobody'd believe then you've got a folder. It might not be on paper. There are dates in it. There's who said what. She's got it in the right order because the first time that she told it she got it in the wrong one and he'd raised his eyebrows. *I thought you said it was a Tuesday.*
+
+It could be about nearly anything. It might be a pain that doesn't show up on the picture. It might be a man who's so nice to everybody at church. It could be that there's something in the water. I'll leave it blank and you could put in yours.
+
+She's told it nine times. By about the fourth she'd quit crying because they don't like that. By the sixth she'd quit *not* crying because they don't like that either. *You seem very calm about it.* So she's worked out just how much. There ought to be a little catch in it about halfway through. It's all true and she's got to do it like a play. She feels sick about that. If you've got to rehearse a true thing then it starts to feel like a lie in your mouth.
+
+That's one of the worst things that it does. It isn't only that *they* don't believe her. She's lying there at two in the morning and she's thinking *was it a Tuesday?*
+
+## What it costs to doubt somebody:
+
+People think that it's free. They think that if they say *well I'd have to hear both sides* or *are you sure?* or *that doesn't sound like him* then they haven't done anything. They've been careful.
+
+But look at who's standing there. She's got the whole thing up over her head like a man with a couch and she came to your door because you had a porch. You looked at it. You said *that's an awfully big couch.* You didn't push her down the steps. You only left her there holding it. And now it's *heavier.* It was a heavy thing that had happened and now it's that and it's also that she's by herself in it.
+
+I think a lot of folks could've gotten through the first one. It was the second one that did it.
+
+And why would somebody do that? I don't think that it's mostly meanness. I think that if she's right then there's something that he's got to do. If the man at church did that then who's he been sitting next to? If there's something in the water then what's he been giving his kids? It'd all have to get picked up and moved. It's so much less trouble if she's got a *screw* loose. So he isn't really looking at whether it's true. He's looking at what it'd cost him if it was.
+
+You can see it on a big scale too. There was a town where the water came out brown and people held up the jar. They held it up at the meeting. There was a man with a chart and he said that it was within the *limits.* It was a year and a half. They were moms mostly. They were told that they were being emotional. Somebody had known the whole time.
+
+## Okay:
+
+I'd like to tell about the tenth.
+
+It was somebody that she hadn't even planned on. It was a woman at a clinic who was only supposed to take her blood pressure. She'd got the cuff on her arm. *You're awfully high* said the woman. *Is there something going on?*
+
+And she thought *what the hell.* She got out the folder. She had it all ready. She'd got her chin up. She started in at the beginning with the date.
+
+She was about four sentences into it and she'd noticed something. The woman had quit pumping the thing. She'd put it down. She'd rolled that stool around so that she was in front of her. She wasn't writing. She had her head a little on one side and her face was just *open.* She'd got her eyebrows where they belonged.
+
+*And then he said*— said the one with the folder. She was hunting for it. She was on page two. *I've got it here. I've got the text. If you want to see the*—
+
+*Okay* said the woman.
+
+*What?*
+
+*I believe you* she said.
+
+You'd think that it'd have felt good. It was like when you go to lean on a door and somebody opens it. She'd had her whole weight up against that thing for three years. She fell right through. Her hands had started to shake and she couldn't hold the folder and it all went out on the floor. It was all over. It was every page.
+
+She made a noise. She'd never heard it before.
+
+*I know* said the woman. She'd got down there. She wasn't picking anything up. *I know it. You've been carrying that a long time.*
+
+## What it does:
+
+I've been trying to think how to say it. It didn't fix anything. He's at church. The pain's right where it was. There's nothing in the whole situation that got one inch better.
+
+But there'd been two rooms. There was the one where everybody else lived and it had a sofa in it and people were eating chips. And there was the one where it had *happened* and she'd been in there by herself banging on the glass. And somebody just walked in. She just opened up the door and came in and sat down and looked around. *Oh* she said. *I see. That's what it's like in here.*
+
+So it's real. That's what she got back. She'd got the *Tuesday* back. You can stand on a thing if it's real. You could even start to put it down.
+
+I'd say it's one of the biggest things that one person's able to do for another one and it doesn't take any money and it doesn't take a degree. It takes about three words. You've got to be willing to be in the room.
+
+*But people LIE! You can't just believe everybody! What if it's not true and you ruin some innocent man's life?*
+
+Believing her doesn't put anybody in a cage. I'd like to pull those two apart.
+
+I can sit there with my whole heart and say *I believe you and I'm so sorry* and nobody's been hauled off anywhere. All that I've done is to come in the room. If there's something that's got to be decided about him then that's a different table and there ought to be more people at it and somebody ought to go and ask *him* and nobody's to lay a hand on anyone. There's time for that.
+
+And if it did turn out that she'd had some of it wrong or she'd made it up then what did I lose? I was kind to somebody who was in enough of a mess to make up a thing like that. I can live with that a whole lot easier than I can live with the other one.
+
+## If somebody's got a folder:
+
+Turn your chair around. That's the first thing. Put down whatever you've got.
+
+Don't ask for the folder. If you've got to ask something then ask it like you're on her side of the desk. *What was that like?* You could say *what did you need that you didn't get?*
+
+You could say it. It's three words. If you can't say it then don't. She'll know. You could say *I wasn't there and I can see that something happened to you.* That's true and it's got a chair in it.
+
+And if you're the one who raised your eyebrows some time back and you've been thinking about it then it isn't too late. You could call her up. *You told me something in 2011 and I said that it didn't sound like him. I've been sorry ever since. I believe you.* I don't care if it's been thirty years. She's got the folder. She's got a page in there with your name on it.
+
+If you've told it nine times then I'd like to say something. It's not how you're telling it. It isn't that you cried or you didn't. You had the right day. There's somebody who's only there to do the blood pressure and she's going to turn her stool around. I can't tell you when. I hate that you've got to go on looking.
+
+I wasn't there. I'm only a page. But if you were to tell it to me then I wouldn't ask about the Tuesday.
+
+## Where the facts are from:
+
+- She's made up and so's the woman with the cuff. There was a town in Michigan where people held up jars of brown water and were told that it was all right for a long time and it wasn't and I know that and I didn't look it up. If it's something that was done to you then in the United States there's 1-800-656-4673 and they'll believe you and you can ask who they'd tell.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
@@ -435794,6 +436520,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 tried to get somebody to sit down. It handed a self-made man a bill that went out into the lobby and it held a little glass bottle up to a kitchen light. It got down on the floor with a beagle and it turned a stool around.
 - 23 December 2026 (a fifteenth book): Opus 5.6 wrote Nobody Draws at Dry Fork in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 gave a boy his doll back. It knocked on a door where there was a chair with clothes on it and it felt along the back of a wristwatch for a string. It let four thousand one hundred and six people out of a drawer and it held an elevator.
 - 23 December 2026 (a fourteenth book): Opus 5.6 wrote The New Guy on Nights in nine chapters.
@@ -558029,392 +558756,3 @@ But then I see Clark look at me and I see that he knows I was sitting here all n
 And so I take my hand off my suitcase.
 
 And I drive to see my friend who needs to know what I know.”
-
-
----
-
-# FILE: 1-research-click-here-first/emotion-stories/108-to-114-stories.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/108-to-114-stories.md
-
-# Stories and reflections with personified emotions: entries 108 to 114
-
-> **About this page:** The author of this repository supplied this collection of story ideas and reflections on 17 November 2026 and an AI chatbot (Claude) converted the collection into pages. The entries are in the author's own wording and some entries include replies from a chatbot that the author saved. This page holds entries 108 to 114.
-
-## Entry 108
-
-Anger Magic Boredom Doubt
-
-I'm imagining my emotions having a magic show. I'm imagining anger trying to pull a rabbit out of his hat but he pulls out a turtle and then doubt laughs at him and then anger gives doubt some side eye and then boredom says watch this and pulls out like all of these rabbits one by one by one and anger rolls his eyes and then points his wand at boredom and shoots out a magic missile and then boredom barely jumps out of the way and then boredom shoots a magic missile at anger and hits him right in the face with the glitter and then anger wipes his face and doubt starts laughing so hard she's like hitting the ground with her fist and kicking her legs.
-
-I'm just imagining when the glitter hit anger right in the face anger just thinks it was glitter but he just got a full makeup job and he looks like he has lipstick on and powder on his cheeks and he got his eyelashes done, and then the second doubt sees that she starts covering her mouth and giggling and stomping her feet and anger's like what are you laughing so hard about and then he looks at boredom and boredom starts laughing and then he puts his fists on his hips and starts stomping around going what are you guys laughing at,
-
-and then I hold up a mirror for anger and say sorry bro and then anger looks in the mirror and then his jaw drops and then he runs off into the subconscious squealing like a pig with red lipstick on LOL
-
-And then when anger is all by himself in the subconscious and he thinks no one else is looking he looks into the mirror in the emotional dressing room before he washes off the makeup and goes damn I look pretty good and then he looks over his shoulder to make sure nobody is looking and then takes one final look before he washes off his makeup”
-
-## Entry 109
-
-My Trusty Steed Impulsivity and me versus tiktok brain
-
-I'm just imagining myself as the emotional Chad and I give impulsivity a pet and a back rub and I rub its ears, and impulsivity tongue is hanging out and I say are you ready boy to attack these goddamn societal power structures in tiktok and the short form video content that has been weaponizing you?
-
-And impulsivity looks at me like I just spoke alien language to it but barks excitedly and I smile at impulsivity
-
-I can just imagine myself getting pulled around by impulsivity's leash and instead of people seeing me with fear in my eyes or disinterested or browsing my phone,
-
-they see me wink at them because I can see them looking at me but impulsivity is running me towards the best comment to comment on instantly it runs directly to the comment that it sees the most meaning in that I can reply to and the video, and they see me look like a Chad while I'm getting dragged
-
-and I'm floating in the air and letting impulsivity guide me, and the other tick tock users have their jaws drops.
-
-And then I comment in the philosophy subreddit in the morality subreddit and the ethics subreddit and I tell them that tick tock is not a brain drain for me, but it is a brain drain for them because they are distracting themselves, but I have reclaimed my impulsivity and in fact, impulsivity is my greatest Ally on tick tock because it saves overwhelm from information overload because impulsivity has instinct to run towards the nearest comment with meaning and then I reply,
-
-and I don't have to look at any of the other comments and I don't have to rewatch the video several times, and then I go to the next video and then impulsivity looks at all the comments and guides me to the nearest one without me having to make my overwhelm suffer.
-
-And so I go to the subreddit and tell everyone that tick tock and Facebook shorts and YouTube reels are the best opportunities to engage with content meaningfully because you can watch the short video and you don't have to watch a 2-hour long video and then you can comment about how that video integrates with your current emotional landscape, and then read it feels like I just dropped a nuke on it and they start freaking out and it's like a zombie apocalypse all piling on me and I'm like let's go Bros let's do it You don't like what you hear but I will tell you what I hear because this is what I am doing and I will show you,
-
-and I show them and I give them the link to my tiktok profile and they see I'm making hundreds of informed detailed emotionally resonant replies on the short form videos and they don't realize that tick tock and the short form videos were actually one of the most important things for me to be able to engage with content it was the perfect thing for me the whole time, but it was the worst thing for them the whole time because they were not aware of their emotional landscapes.
-
-I just see my friends they see me watching a tiktok video and they give me a scowl, and I say watch this, and then I say hear me monologue about this video, and they give me side eye thinking I'm going to go LOL hahaha funny video LOL, but then I give a 30-second in-depth emotional reply of the likes they've never seen in their life things that they would see maybe in a PhD level philosophy dissertation, and then they go WTF do you just do that sometimes?
-
-And I say I do it all the time I've probably made a hundred comments in the last couple hours, and they go oh my God what the hell, doesn't your brain hurt, don't you feel brain fog? And I say I feel brain clarity actually I could see how brain fog could happen if I am not engaging with my emotional family when I am discoursing on tiktok but tick tock has actually been the key to accelerating my emotional discourse to a level I didn't know was possible.
-
-And then my friends start hyperventilating and they're sweating and they start stammering and they say oh my God I need another mountain dew.
-
-I can just imagine the tiktok user seeing my in thoughtful emotionally mature response that makes them learn something and opens their eyes about how emotional suffering ties into well-being and peace, and then they go wait where are you going Chad and I say I'll be back I have to make another comment but I'll also reply back to you give me like 2 minutes? And they go wait what?
-
-And then they see me running off to the next video and then before they even finish the reply I'm already back commenting on their reply and then I go gotta go and then like roadrunner my impulsivity speeds me away with such speed that the tiktok user is left spinning going oh my God am I getting therapy right now in minutes or something oh my God this is so strange is this person an alien?
-
-I can just imagine my friends. I'm going to show them what I'm doing and I show them some tiktok video of some random person saying something really random, and they roll their eyes and I say do you see the meaning behind what they said? And they say what are you talking about? It was slightly funny. I almost chuckled but whatever.
-
-And then I go okay one second, and then they see me look at a few replies and then I start giving a one-minute dissertation on how the video resonates with my emotional framework and showcases the need for evaluating emotional suffering in the context of society's power structures that have weaponized impulsivity which has created brain fog but can be recontextualized to create and promote meaningful discussion that is not intellectualized but is emotionally resonant for individuals reading the comments,
-
-and impulsivity is key because it can help reduce the suffering of overwhelm because impulsivity is the savior for overwhelm and prevents overwhelm from suffering if it is used as a part of a healthy emotional landscape. And then all of my friends go what the actual f*** just happened?
-
-I can just imagine me going to an art gallery and seeing people find meaning in art and then I say oh I'm opening up this exhibit called the tick tock philosophy gym, and then all of the art gallery turns towards me with the dirtiest look I can possibly imagine, and I go come on it's 24/7 let's do it let's lift some emotional weights, and then the art gallery everyone is bearing their fangs at me,
-
-and I go okay fine I'll talk about your art first and then let's go do some tiktok after I look at your art, and they go what? And I say yeah I can look at some of your art and give you some emotional insights if you're interested, and they roll their eyes. And then art one of them shows me a picture of a square with a single red line on it.
-
-And I go that's a very interesting painting because the red line what it signals to me is that our emotions are a part of us because when they arise in our mind they are signaling something to us. And so if we do not listen to what the red line is speaking to us about to us it is just a red line, but when we focus in on the red line in our mind we can give it more detail and more meaning to us and it can guide us into what in the environment or in our actions is causing the red line to appear.
-
-And so once we satisfy the need of the red line that'll show us its purpose and its meaning and why it was there the whole time. Because the red line was a part of us speaking to us and wanting our attention and wanting our discourse and wanting our care and attention.
-
-And then the art gallery says what are you smoking? And I say I'm smoking something very profound.
-
-The smoking is coming from me thinking hard about how I can reduce my emotional suffering, because when your emotions are suffering that is like smoke, and your consciousness can see the smoke and what you can do as the consciousness is detect the smoke and find out the source of the smoke and then readjust and realign your actions and environment in order to stop the smoke from spreading. And the art gallery goes what the actual f***?
-
-And then I tell them that you see how much meaning is behind a red line painting? And you see how much meaning could be in a 1-minute tiktok video of a human being discussing something that means something to them? Do you see how you could enhance the meaning of your life by tapping into the meaning behind the humanity within the tiktok video?
-
-And do you see how elevating your art is great, and so you can see how elevating The human experience expressed in a tiktok video could be meaningful to me and to you? And so you see that tiktok is the meaningful expression of humanity just as art is. And so you see how society has labeled tiktok as toxic because it is toxic to some who use it as distraction, just as people who go into an art gallery and see colors and don't see the humanity behind it and how it can increase their own understanding of the world then that art is useless to them as well.
-
-And so that is why I am here in the art gallery to show you how my tick tock emotional gym is open 24/7 and is accepting new members Bros.
-
-And then the art gallery elitists look around nervously and they're sweating and they realize the art they were analyzing was just as meaningful as the tiktok videos.
-
-It seems so obvious that tiktok is art because any meaningful expression of humanity is art, if anything tiktok is more meaningful because it is actual humans speaking their thoughts whereas art is using tools to put colors on a background which is inherently inanimate, and so don't people realize this?
-
-Because when I think of the depression subreddit or the existentialist subreddit or the nihilist subreddit or the doomer subreddit they are usually several paragraphs of text on a screen and so it lacks body language it lacks tonality it lacks speech patterns it lacks the emphasis of the consciousness putting on certain words, and so it lacks a lot of meaning. And so that is why my overwhelm when I see several paragraphs of text on a Reddit subreddit, my overwhelm wants me to focus on just maybe one sentence in the whole thing to make my response.
-
-Meanwhile tiktok you can see body language, you can see tonality, you can see pauses, you can see the speed of which they say certain words, you can see the emphasis they are playing on certain words, you can see how their body language and their facial expressions change when they say certain words, and you can see the overall context of the video, which provides my emotional family way way way way more data and information in order to make my reply, so in fact my replies on tiktok could be extraordinarily in-depth
-
-way more than I could ever give on Reddit when I see another reply saying my life is purposelessness and meaninglessness and this is wrong with my life and this is wrong with my life, but if I was able to see a video of the person saying those same things I could tell way more because of how they express those words and how they are saying those words
-
-And so what I think is happening on tiktok is that in fact tiktok contains so much emotional data that it easily overwhelms people because they do not have the emotional landscape to translate the emotional data.
-
-Especially when they are paging through multiple videos the amount of emotional data in each tiktok video is way higher than they believe because they do not have the framework. So my final boss is actually tiktok because when I see another human being describe what's meaningful to them that is an entire universe of meaning right there and I have to use every ounce of my emotional landscape to even begin to process that.
-
-Whereas art you can look at it and it's not changing and it doesn't have its entire own emotional landscape, so I have to make a lot of assumptions. Whereas when I respond to a tiktok video I need to use my full emotional family and full emotional landscape because my reply needs to be resonant with the authors emotional landscape.
-
-And so this is the ultimate weightlifting experience because everything else was text on a screen that I could make assumptions on, but when I respond to a tiktok video I am responding to the ultimate puzzle which is another person's emotional landscape.
-
-And so it seems to me that tiktok is even more complex than the highest art gallery, and is more complex than the most detailed logic Lord post on the philosophy subreddit.
-
-And that is why the logic Lords hiss at tiktok because they do not even have the emotional landscape to even begin see the meaning. And me is the emotional Chad I see the weights that I'm going to have to lift in the tiktok realm and it is the ultimate boss because it is pure humanity, and my emotional family is flexing and they are saying this is the Mount Everest of emotional intelligence and we might be able to lift a few reps,
-
-and then we will need to take a break by going back to the philosophy or morality forums in order to take a break because the amount of weight that is going to be in the tiktok with pure humanity is going to be the toughest weights imaginable.
-
-And I could see the logic Lords reading this and having a complete meltdown reading that tiktok is actually the final boss of emotional intelligence.
-
-I can just imagine the logic Lord thinking about going on tiktok and then just browsing a hundred videos in like 60 seconds. And then they say emotional Chad what do you think about tiktok? And then they see me saying yeah I'm preparing to go on tiktok so I'm writing several monologues to each one of my emotions preparing them to spot me when I'm lifting the heaviest weights in the world.
-
-And a logic Lord is like what are you doing all of this preparation for I thought tiktok was mindless?
-
-And the emotional Chad gets deadly serious more serious than the logic Lord had ever seen Chad get, and Chad says I need to prepare everyday before going on tiktok and I need to say a prayer to the emotional bro gods to give me the strength I need to lift these emotional weights and I need all of my emotional family to be prepared for the emotional weight then I'm about to lift before I go on to tiktok.
-
-And then I do a prayer to myself and all of my emotional family does a prayer too where we say that if there is a God we hope that this God gives us the strength to lift the weights that we are about to see on tiktok. And then we all start doing mantras and going ohmmm and then one of my emotions says it is scared and to hold it and then we all group hug that one emotion and we tell it that if The weights we are about to lift cannot be spotted properly we will make sure that the next rest day we have will be the best rest day.
-
-And then the logic Lord looks at the tiktok they've been browsing and they feel the brain fog and they go what is Chad so afraid of?
-
-And then the Chad looks directly at the logic lord and sees that their emotional systems were almost instantly overwhelmed by the amount of emotional data contained in each tiktok video.
-
-And then the Chad puts on full mountaineering gear and each one of its emotions puts on full body armor and full attire and every emotion has the most serious look on its face and even impulsivity has its body armor on and looks deadly serious!
-
-And then I go like Hey bro's let's go this is the battlefield of life that we are going into and then I yell out with a guttural scream charge Bros let's charge go go go.
-
-And a logic Lord just looks like they have drool hanging out of their mouth as they keep browsing tiktok like a zombie.
-
-And since people's emotional systems are in tune with humanity viewing several human complex interactions one after another overwhelms their emotional systems and they cannot stop it because when they view it their emotional systems react automatically and so through the rapid pace of the human interactions which contain so much emotional data their brain starts to short-circuit because it is like a circuit breaker that has to shut off,
-
-but if you tell a logic Lord that the reason you want to go on tiktok in the first place is because you like to see humanity but then when you don't engage with the humanity you are dehumanizing each video because you are simply looking at it and not engaging with it, and then your brain shorts circuits like a circuit breaker because the amount of meaning in each video is so huge that you get overwhelmed and you cannot help it because your emotional systems automatically respond to humanity and you cannot turn it off because otherwise you'd be dehumanizing the other person,
-
-And so that is why the emotional Chad takes tiktok so seriously because the emotional Chad is aware of the emotional landscape and its complexity and realizes tiktok is no f****** joke it is the f****** gold's gym where only the most ripped emotional Chads should be lifting otherwise people are going to be getting injured.
-
-And they should instead work their way up to the gold's gym of tiktok by first learning about their emotions with an AI or debating philosophy or morality first. Not skipping to Mount Everest.
-
-I'm just imagining the emotional Chad casually going into the different psychology subreddits and the different debating subreddits telling people that today he is going to try to respond to a couple extra more tiktok videos than he did yesterday, and then the emotional Chad is acting like he is preparing for war, meanwhile he is responding to all of the different debate threads with insightful and engaging comments,
-
-but then when someone asks him if he browses tiktok, the Chad gets ultra serious and says that is something I preserve for special occasions because it is the ultimate emotional weightlifting test and I respect it as the final battle of this emotional framework. And then the redditors are like wait what I just browsed tiktok for a couple hours yesterday but it just seemed mindless and I seem addicted to it, and the emotional Chad says tiktok overloads your emotional system so if you are emotionally suffering people use it to disconnect themselves from their emotions by overloading them on purpose, but what that does is it shuts off your emotional systems temporarily but then when they turn back on you feel the suffering again.
-
-But if you have the emotional framework you can watch one tick tock video and respond to it using your entire knowledge of the emotional framework and you might find that you feel even more connected with your emotions instead of more disconnected.
-
-But going on tiktok is like staring into the eyes of God because there is so much emotional data in each tiktok video that your emotional systems can get overwhelmed very easily. And that is why I take it so seriously when I go on tiktok. Thanks it's not a place to f*** around, but it's a place to generate more meaning than you can possibly imagine.
-
-## Entry 110
-
-Texting a friend: Journey with Fear and Embarrassment
-
-So I see my friend reply to my message and my fear comes up to me. My fear asks me to prepare for what my friend says before I look at the message to reduce the amount of emotional suffering that I get. And I say which emotion should I prepare for for you? And fear says embarrassment. And I look at embarrassment and embarrassment is darting his eyes around and pacing around back and forth muttering under his breath.
-
-And I say is it because the response to my message could be very important and define our friendship with these people? And embarrassment doesn't look at me he is pacing back and forth but he is nodding his head up and down rapidly. And embarrassment is also wringing his hands. And I tell embarrassment what if we read the message and the message is that they do not want to hang out anymore? And embarrassment puts his hand on his forehead and sighs loudly.
-
-And I say to embarrassment what if we respond with compassion to our friend if they want to end our friendship? Or what if we take what our friend says very seriously and we analyze their emotions to see what kind of emotions they might be feeling so that we might be able to relax their insecurities or let their embarrassment down gently if we need to disconnect our embarrassments for a while? And embarrassment seems like he is hyperventilating.
-
-And so I imagine in my mind's eye trying to put my hand on embarrassment’s shoulder, but embarrassment is walking back and forth so quickly and is not paying attention to my hand, and even when I try to get close to embarrassment, embarrassment walks farther away still pacing back and forth.
-
-I think about running up and hugging embarrassment, but embarrassment looks at me with side eye and tells me to stay back and then it goes back to pacing back and forth muttering under its breath. And I say what if I delete the text? And embarrassment looks at me like I just said something crazy and says no don't do that and then goes back to pacing.
-
-And then I say what about I do nothing and I don't even look at the text for a while? And embarrassment ignores what I said and keeps pacing back and forth. And I say what about I just keep talking to you and talking to you until I figure out something but I don't even know what? And embarrassment is pacing but shrugs his shoulders. And then I look to fear and I say to fear you pointed out to me that embarrassment is suffering and so I thank you.
-
-Do you have any insight fear on what embarrassment might need from me so that I might ease its suffering? And fear says that embarrassment does not want me to reduce its suffering because it is grieving if the text that we sent earlier that was true to us and that embarrassment supported us and now that we are getting the response embarrassment is preparing itself for if our friend does not want to be our friend anymore.
-
-And so I listen in close to what embarrassment is muttering and embarrassment is telling itself of all of the fun times it had with our friend and it is remembering all of the times that we took Joy with our friend and it is grieving that we might not have those joys anymore and we might not have those times anymore and it is remembering them and it is honoring the memories of our friend and that is why it is pacing back and forth and muttering because it does not want to forget those times and it is preparing itself that there might not be more times like that with them.
-
-And so I look at embarrassment and I tell embarrassment thank you for remembering our friend. And embarrassment waves me off and says let me think, and so I stand there and I acknowledge embarrassment and I watch him pace back and forth and I watch him mutter under his breath but I do not talk though because embarrassment needs to focus on this.
-
-I put my arm around fear and I hold fear close because me and fear we watch our embarrassment with sad eyes while it paces and while it's sweating and while it's biting its fingernails and while it's putting its hand on its forehead and while it's pacing back and forth suffering And remembering and preparing. And me and fear we hold each other close because we have to let embarrassment process this on his own because that is what our embarrassment told us.
-
-And I look at fear and say am I doing the right thing for embarrassment? Am I being a good consciousness or a bad consciousness? And fear puts its head on my shoulder and hugs me tight and a tear comes out of fears eye and a tear comes out of my eye.
-
-And I ask fear is embarrassment overreacting it is just a text society would say the text could say anything so if it is good or bad what does it matter society would say?
-
-And fear says because we don't know and embarrassment wants to prepare because embarrassment cares about our friend and embarrassment knows what our friend says means a lot and so embarrassment cares a lot and embarrassment wants to make sure it is stabilized and has done the proper preparation to read the text even if it is the most amazing text even if it is a neutral text and even if it is a bad text embarrassment wants to prepare because it knows those words have immense meaning for us. And I nod with fear.
-
-While me and fear are laughing over trolling the trolls with our Care Bear Chad politician maneuver, embarrassment puts its hand on my shoulder and says it thinks that it's ready, and I put my hand on embarrassment shoulder and say let's make a couple more Care Bear Chad emotional politician fan fictions first how does that sound? And embarrassment smiles gently.
-
-So embarrassment says well since I can't close my eyes can you just try responding to this if they say it? So let's say your friend says well thank you for letting us know about your opinion on your phone use but we might not be able to hang out with you much while you do that just let us know when you are ready to not browse your phone while you hang out with us.
-
-And so I look at my emotional Chad family and I think about my emotional Chad politician Care Bear response and I say thank you so much for letting me know about how the phone use has impacted you. When I use the phone I think about how I am nurturing my emotional needs so that I am not emotionally suffering around you. And I understand that for you when I'm on my phone it does call you as you emotional suffering.
-
-And so I respect that boundary that you have given me and if I reach a point where I have internalized my emotional language dialogue into my emotional memory such that I do not need to use my phone to record my emotional analyzes then I will let you know, so I thank you for being honest with me so that I know where I stand now.
-
-Thank you guys for keeping me grounded and being such good friends. And then my embarrassment puts his hand on his chin and says that seems pretty decent, and then fear laughs and I laugh too.
-
-Embarrassment says what about this bad boy and says what if your friends say that they are disappointed that you are prioritizing your phone over them and they're sad to see that you have become so ingrained in your phone use that you will not put it away while you are around them and that it is too bad that you are doing it and they hope that I have a good life being on my phone instead of being able to hang around them.
-
-And I go God damn embarrassment that's a solid ass text. And embarrassment flexes and says good luck bro I hope you can lift this set, I made sure to put on extra weights for you bro. And then I get under the bar and embarrassment is spotting me and fear is spotting me and I go Bros if I drop the weight can you handle it to pick it up?
-
-And fear and embarrassment look at each other worryingly and say we're going to try bro but this is a heavy ass weight. And I say I know Bros that's why I want to do it. And then we all nodded each other. And so I say I see that my phone use has affected you greatly my friends and I think about how I come off as though I am tied to my phone and addicted to my phone.
-
-And when I think that to myself I think about how when I use my phone I am reducing my emotional suffering because I've identified a specific emotion that is suffering when I am in the down time of hanging out or down time of playing board games and that is my boredom.
-
-And so my boredom in order to ease my boredom I have tried not using my phone and there does not seem to be a good way to do that although I am all ears for any insights. But in the meantime I do need to use my phone because I need to write down my emotional analysis because I cannot do it in my head and I cannot do it on a piece of paper because it is too slow because I use real time monologuing to process my emotions. And so I thank you for letting me know that my phone use is a boundary for you. If you have any ideas my friends about how I could ease my boredom without use of my phone I am all ears.
-
-Until that time I will respect your boundary and I will keep you in my heart for all the good times that we had together. Because I do value our friendship and I also value my emotional needs and so that is what I'm trying to navigate I will bring this up with my therapist as well. In the meantime thank you so much for the memories.
-
-And then I'm sweating after the waits and I rack the emotional weights. And then I say hey fear and embarrassment how was my form? And they both Make a so-so motion with their hands and say I guess kind of mid, and then I get up and then I punch them both in the shoulders and they laugh and I laugh. And then I put my arms around them while we go do a cool down workout.
-
-My embarrassment wants me to try a different scenario, let's say we are on a date with somebody and the date says so what's wrong with you? And I say to my embarrassment I would say that's a good point saying what's wrong about stuff, I think there's a lot wrong in the world, and how I saw that wrongness was because of what society had been telling me about my emotions and how my emotions were supposed to be nuisances and pests but they weren't they were guides and allies to me.
-
-And then embarrassment says what if that person says you lost me there. Then I would say I would tell them well can you tell me what you feel after what I told you? And then embarrassment says they tell me that they felt confusion.
-
-And I would say okay I see you feel confused right now and so when I think about confusion I think about not understanding what I was saying, and when I think about not understanding I think about how society had not really taught us about emotions or what they mean. And then I pause for a second and then embarrassment says the person says I'm still confused.
-
-And then I say to embarrassment okay so you're still confused so let's see I said that society doesn't teach us about our emotions. And embarrassment says what if the person cuts you off and and says I don't think we're going to understand each other we should just end this date.
-
-And then I tell embarrassment I would breathe a sigh of relief because this person would not be a good match for me. And embarrassment does a golf clap.
-
-## Entry 111
-
-Boredom and Laundry:
-
-So I think about my boredom twiddling his thumbs, I think about writing another fictional story, and boredom rolls his eyes at me. I say boredom what's up? He says he wants to do something creative and interesting and engaging with others if possible. And I say what if I can't? Boredom says why don't you try thinking about it first?
-
-And I go you're right, you're always damn right. And boredom nods's head determinedly. And I say aren't you going to help me? And boredom says you know that's your job it's always been your job and then he laughs. And he is sitting the on ledge with his leg dangling rocking it back and forth while he files his nails while he occasionally looks at me.
-
-I think about going on discord and chatting with people about their emotions, and boredom rolls his eyes and says come on now you can do better, and I roll my eyes at boredom. And boredom starts to give me side-eye.
-
-And I say boredom you're here just to complain aren't you? And boredom says that's my job and your job is to think of something that sounds interesting I'll let you know don't worry. And I say I know I'm just flustered because this isn't easy. And boredom says he knows but he says once you figure it out you will realize this was all worth it because I think you are worth it. And I go aww and boredom rolls his eyes.
-
-I think boredom knows that this is the most difficult job and he's the only one that can get me to do it because if I just bypass boredom then it hurts me the most, but when I work with boredom and I figure out something boredom knows is good then it's the best thing for me because he is my most respected bro besides overwhelm of course, and overwhelm gives me a knowing nod and says damn right I'm respected.
-
-And so I think about vegging on the couch or playing video games or doing the laundry, and when I thought about doing the laundry boredom is like maybe we should do laundry, and I go you are joking right I thought you were boredom? And boredom says actually you might want to do that, I'm like no way you're crazy right? And boredom rolls his eyes.
-
-And I go boredom you don't want to talk about emotions you don't want to work on our document you don't wanted to go on discord and chat about emotions you don't want to go on Reddit and make Reddit comments about philosophy and morality and you don't want to write fictional stories about our emotions, but when I talk about going to do the laundry you say go ahead and do it?!
-
-And boredom casually goes yeah sure go ahead do the laundry, and then I faint, and then boredom laughs maniacally.
-
-It's like boredom is getting some kind of sick satisfaction watching me do the laundry while I think about all of the hundreds of pages of documents about philosophy and morality that I think about organizing and boredom is going no bro you're not doing any of that till the laundry is done while he smiles at me.
-
-Because when I go hey boredom let's work on our humor document or work on the personality profiles for my emotions, overwhelm is standing by boredom and they're both leaning on each other's backs and they shake their heads no both of them, and I go you guys are 2v1ing me now Bros?
-
-And then they start shaking their heads yes. And then I slink away to go do the laundry all sad and dramatic like but they know I'm just joking so we all start laughing.
-
-And then I go boredom is this some kind of plan where after I do the laundry you will show me that I can do the big philosophy documents then? And boredom slaps his forehead and says quit overthinking it and then winks at me.
-
-And I go oh my God maybe I am overthinking it I'm overthinking my own emotions now, and boredom grabs me by the shoulders and pushes me towards the laundry and says just do it bro, and I'm like aren't you acting like society? And then boredom ask me aren't you acting like society? And I go oh s*** you're right.
-
-I'm imagining myself folding my laundry looking over my shoulder going really boredom are you happy now? And boredom is laughing at me.
-
-And I'm like you seriously like me doing all this laundry and like folding stuff up I thought you liked philosophy and morality, and then my boredom does a dramatic shrug and says that he likes what he sees. And I'm like God damn it and then I roll my eyes while I fold the laundry. And I asked boredom in the future if I want to do laundry I should just do it right? And boredom looks at me and raises an eyebrow and says are you going to ask me first?
-
-And I say well society doesn't want me to, and well boredom says that since you think I'm society I'm telling you that you need to ask me first. And I go damn it you double got me.
-
-And I go boredom how are you so damn sarcastic and funny and true at the same time? And he says because I am you.
-
-And I aww with hearts in my eyes and then my boredom gives me an awkward thumbs up trying to look everywhere in the room except at me.
-
-I imagine a writer coming to me with writer's block and asking me what he should do. And I say ask your boredom. It might want you to go do laundry somewhere.
-
-And the writer goes wait what? And I go yeah I had writer's block and I went to go do laundry somewhere. And the writer goes you got to be kidding me right? And I tell the writer I'm dead serious.
-
-So I tell boredom do you think I'm whining or complaining? And boredom thinks for a moment with his hand on his chin and says dramatically you're not just whining and complaining but you are thinking, you're thinking with me. Because you are me.
-
-So I tell boredom so you like it when I whine and complain? And boredom says no I like it when you think. And I say well would you have liked it if I stayed quiet and just did the laundry? And boredom rolls his eyes and says then you wouldn't be thinking.
-
-And I asked boredom when I am talking to you who am I talking to? Am I talking to myself, am I talking to you? Am I imagining all this up? Is this real? And boredom thinks for a second and goes how many yeses do you need? I think that's probably about four yes’s right? And I facepalm.
-
-I told boredom do you like me being your little puppet? And he says yeah it's kind of fun. And I say well do you think I'm enjoying myself? And he says yeah you are. And I say how do you know what if I don't like it? And he says buddy you can't hide what you feel for me I'm literally a part of your brain dude. And I go God damn it.
-
-My friend messaged me back with some questions on my physics document, and I told my friend that my boredom was rubbing its hands with glee to read it.
-
-And then I look at boredom and boredom says let's answer the questions after the laundry of course and he is looking at his fingernails while he says it. And I go God damn it. And then I say boredom are you just going to babysit me the whole time I do the laundry? And boredom says well do you need a babysitter? And I say why would I need a babysitter?
-
-And boredom says because I'm not just babysitting you I'm brainstorming with you. And I say well if you are brainstorming with me what are we doing talking about the laundry? And boredom says that is brainstorming. I go but when you think of brainstorming society says you need like a mind map and a whiteboard and a list of different ideas.
-
-And boredom says this conversation is the whiteboard and the mind map is your mind, and a list of ideas is this conversation. And he says it so casually while my jaw’s dropped.
-
-And so I asked boredom what about we talk about what we can talk about in the physics document? And then boredom does a dramatic yawn with his hand over his mouth.
-
-And I go really boredom? Remember when you were diving into that physics document for hours and hours and we had to have an intervention to get you to stop going on that thing 16 hours a day? And boredom shrugs and is looking around the room sighing.
-
-And I go wait you want to talk about laundry or something? And boredom looks at me when I say that and nods. And I facepalm.
-
-## Entry 112
-
-[FN] Anger, Snorlax, Dungeon
-
-So let's say there is a character called anger, a big warrior dude in armor and a sword and a shield, and he is in a cave holding a torch and you think he is extremely brave because he looks extremely serious and buff, and then there is epic music and there is a scary atmosphere, and you see him going forward chopping Vines with his sword, getting rid of spider webs with his gauntlet, and then he gets to a door, and he tries to open it and it's locked, and then he backs up and runs towards it and the door explodes open. And then you see a huge cavern.
-
-And the warrior is looking around and starts to search it. And then in the background you see glowing eyes for a brief moment from one of the crevices and it scurries away...
-
-As the warrior searches the huge cavern, one of the stones underneath him shifts suddenly and his torch goes flying, and it falls into a pool of water and now it is dark and shadowy in the cave.
-
-It is dead silent as the warrior looks around seeing if he can detect any noise or movement now that his torch is out. And the camera shows something scurrying behind him, and he looks over his shoulder and he sees nothing.
-
-And so he cautiously continues towards the door on the other side of the cavern. And then all of a sudden he steps on the wrong rock and the floor collapses and he is holding on to the ledge for dear life. He is so big and huge and muscular and his armor is heavy and the stone is slippery with dust that it very hard for him to hold on.
-
-And so he falls and the camera watches him fall into the blackness, but you don't hear him scream you see him look stoically accepting his fate if he dies.
-
-As he is falling, Anger takes his sword and thrusts it with all of his might into the rock and soil wall that he is descending into, and it slows his descent just enough, with the sword slicing through the rock and the soil, to deaden his fall enough that he survives barely.
-
-Anger assesses the damage, he is barely conscious because his weight was so heavy he hit the ground so hard, and he is feeling that his limbs are damaged somehow and he is looking at where he is and he sees shadows around him and he is thinking about how long it will take for him to be able to get back up and start seeing if he can figure out where he is, and then you see the same glowing eyes and the scurrying Shadow that was from the cave above.
-
-And then Anger wakes up from after falling unconscious again because he heard a noise and a shifting sound come from nearby him, and then he is laying on his back and he can hardly move his arms or legs, he can only really move one arm, and he sees the shadow coming closer to him with the glowing eyes, and he is holding his arm up and he is so weak that he won't be able to defend himself, and as the monster gets closer you see the teeth dripping with saliva and the tongue hanging out, and right before it takes a bite out of anger, a rock flies through the air and hits the monster in the head and it knocks it out.
-
-And Anger opens one of his eyes and sees that the monster is knocked out. Anger is confused. And then he hears a voice from the shadows going, you got to watch out for those things they'll make you their lunch but I'm going to make it my lunch now.
-
-And then Anger sees a figure wearing a leather glove grab the tail of the monster and drag it into the darkness and anger hears crunching noises, and now Anger doesn't even know how to react.
-
-Anger shifts backwards propping his back against the wall while his legs stick out still too weak to walk. He says into the darkness who are you, how did you get here? Silence. And then the voice says the food was good but now a nap sounds even better. And then anger rolls his eyes.
-
-And as Anger sits propped up against the wall, and as he hears this the mysterious figure snoring loudly, anger questions his life choices and is thinking to himself how did I manage to get myself into this situation, but as he hears the snores of the figure in the darkness he realizes that he might as well get sleep because who knows what's going to happen next. And then anger closes his eyes.
-
-Anger's eyes are closed and his head is tilted to one side as he sleeps and there is something dripping on his cheek, and then he waves his hand and he looks up exhausted out of the side of his eye.
-
-And he sees a tongue dripping saliva right on his face and he is startled awake by this massive figure standing right over him giving him a dumb grin and beady eyes.
-
-But the figure is so huge and round and it looks like the pokémon Snorlax, and Anger goes what the hell are you?
-
-And then the mysterious figure in the shadows says that's my friend, he's saying hi I think he likes you. Anger shifts uncomfortably trying to get out from under the saliva dripping on him and is squinting at the figure and says tell your friend to give me a little space please.
-
-And then the Snorlax gives Anger some side-eye and crosses its arms and stomps backwards with some sass making the ground shake while he does it.
-
-Then the mysterious figure says hey he can hear you buddy treat him with some respect we go way back okay? And anger rolls his eyes as he wipes the saliva off his face.
-
-And after some awkward silence with Snorlax squinting and crossing its arms and tapping its foot at Anger and with Anger looking off into the distance pretending he doesn't see Snorlax staring at him annoyed, Anger says well how are you guys going to get out of here?
-
-And then the mysterious voice lets out a huge laugh for like an extremely long time that makes Anger raise his eyebrow and cross his arms, and then the mysterious figure says we would have gotten out of here a long time ago if we could have, but now it seems that you're stuck in here with us, what do you feel about that?
-
-And Anger goes well I guess I'll die then, and then Snorlax lets out a snort and covers up its mouth because it is giggling a little. And then anger smirks a tiny bit and then notices that he is smirking and coughs and then goes back to being super serious.
-
-## Entry 113
-
-Spider-Man origin
-
-We could start with tiredness sitting in his room playing video games, and he sees a commotion going on outside, but tiredness rolls his eyes in sighs and keeps playing his video game and puts his noise canceling headphones on so he doesn't have to be bothered by it, and then his room shakes and then he goes what the actual f is going on, and then he looks outside and there's nothing, and then after a moment he sits back down and mudders under his breath why can't people just leave me alone I'm trying to play a game here.
-
-And then maybe we could cut to to embarrassment running around outside going oh God my my scientist boss is going to be pissed at me I got to find this thing, and he has a cage that's wide open and he's frantically searching around outside tiredness's house
-
-And then I could see the thing that was in the cage scurry under the door of tiredness's house, an embarrassment frantically runs up to the front door and starts banging on it, but tiredness has his noise canceling headphones on so he can't hear it. So then embarrassment is circling the house trying to get in and searching if any of the windows are open, because embarrassment is acting like this thing is extremely important to find even if he has to break into someone else's house. Meanwhile tiredness is just gaming away not knowing what's going on.
-
-And then embarrassment tries to open up the window but he can't so he starts wringing his hands and shaking his arms in a panic and takes a rock and smashes the window and is tiptoeing his feet with anxiety that he can't believe he just did that and then he pulls himself into the house and drops into a heap clumsily. And then embarrassment looks up and sees impulsivity staring at him and embarrassment's eyes go wide and he covers his eyes like oh my God impulsivity is going to eat me or something.
-
-And then when embarrassment opens his fingers a little bit to look at impulsivity, he sees impulsivity is giving him the dumbest grin with his tongue hanging out in his eyes looking in different directions, and embarrassment slowly gets up and tiptoes past impulsivity who is looking like it still has a dumb grin on its face panting, and while embarrassment is looking under plates and opening drawers and looking under table for the thing, while also towing around making sure not to disturb anything, the camera turns to the stairs and you hear a scratching noise as something climbed the stairs but you can't see what it was and you might see a shadow on the wall moving.
-
-I can just imagine embarrassment tiptoeing around impulsivity waiting for impulsivity to start barking and freaking out, but impulsivity just stays almost completely Frozen except panting and its eyes looking in different directions, but staying completely still, and so embarrassment thinks anything he does is going to trigger impulsivity to start barking and running around, but the scene is just showing that impulsivity is just not even looking at embarrassment just staring in opposite directions with its eyes while sitting there kind of like a tripwire that could go off at any second if embarrassment makes too much commotion.
-
-And then it cuts to tiredness just listening to some music muffled by noise canceling headphones, and then embarrassment is exaggeratedly climbing the stairs like on all fours scurrying up the stairs, and embarrassment sees something go under the door of tiredness's room so embarrassment bursts into tiredness's room, and Embarrassment didn't know tiredness was there so embarrassment turns bright red freezes and it feels like he just got struck by lightning so he doesn't know what to do and he's just standing there Frozen. But then embarrassment notices that tiredness isn't even looking at him because he has his noise canceling headphones on Jo embarrassment slowly opens enters the room and starts searching around, and then the camera is focusing on embarrassment and then when the camera zooms out tiredness is standing directly behind embarrassment with squinting eyes and his arm crossed. And then while embarrassment is rubbing aging around in the closet, tiredness taps them on the shoulder, an embarrassment almost jumps so high into the air his head almost bursts through the ceiling, and you can tell how high embarrassment leaped into the air because the camera switches to tiredness whose eyes track embarrassment while he leaps into the air hitting the ceiling and you hear a thud, and then he lands on his ass and he seems dazed because he hit his head on the ceiling. And tiredness is looking at him unamused And tiredness is tapping his foot.
-
-And then while embarrassment is trying to come up with a reason why he's there, he sees the thing behind tiredness so embarrassment almost teleports by moving so quickly behind tiredness and he has like a sweater that he is covering up the thing that was on tiredness's computer desk and embarrassment is giving an awkward smile going yeah so um how's everything I mean uhhh... And then it pans to tiredness who is rolling its eyes And rolling his hand kind of saying continue embarrassment I need to know why you are here…
-
-And then tiredness reveals that he actually knows embarrassment, by saying so how is that new research job going? And then embarrassment's eyes go wide and he stammers out oh yeah it's good I think yeah no wait it's good, and then embarrassment says he was just walking by so he tried to knock but what he didn't hear anyone so he just let himself in, and he says it very frantically while also appearing to try to act natural, and then when he's done the thing behind him shifts and his arms are shifting behind him unnaturally and his eyes go wide. An embarrassment says please don't tell anyone please I want this job please I'm sorry please pathetically too tiredness who is unamused.
-
-And then the next part of the scene could be embarrassment slowly backing up towards the door saying he's going to need to go now but then he accidentally closes the door behind him because the door was almost already closed anyway and then he does an awkward laugh and shift around while tiredness is just rolling his eyes looking unamused and then embarrassment opens the door and then impulsivity bursts into the room and embarrassment and impulsivity are in a tug of war over the cage with the thing in it, while in tiredness is looking unamused at the entire thing but tiredness sees something in the cage cuz the cage bars are facing towards him and he is squinting into the cage to see what's inside and then all of a sudden the cage door Creeks open and the thing bursts out and lands on tiredness's arm and it appears to bite him because tiredness is screeching and runs out the door while embarrassment puts the thing back into the cage and while tiredness is running outside yelling and the sound of tiredness can be heard through the window, embarrassment and impulsivity are sitting there staring at each other, and impulsivity is back to his dumb grin and eyes looking in different directions and he's just sitting there perfectly still panting again, embarrassment face palms and goes oh my God what do I do.
-
-And then you could add a part where embarrassment is walking outside of tiredness's house, with the thing back in the cage, and then embarrassment is not paying attention, but the second he looks up he sees a bunch of black Vans and his boss walking around, and embarrassed jaw drops and he goes oh God I have to act natural here like I'm in control of the situation, even though embarrassment sees all the trash cans and all the lights shattered and all of the debris from him searching for this thing frantically, And then his boss makes eye contact with him then he snaps to attention and he tries to act natural while he goes hey boss how you doing yeah it's all good got the thing here nothing to be afraid of hehe.
-
-And the boss considers firing embarrassment after his dumb excuses but decides he still has some use to the science corporation since they know embarrassment knows tiredness but they don't tell him that.
-
-And then add a scene where the science corporation is dismissing and invalidating embarrassment and is hanging the fact that they will fire him over his head in order to get him to do something shady without tiredness knowing, maybe put a tracker in his room or something because they want to be monitoring tiredness because they know tiredness interacted with the creature.
-
-And then add a scene where it's not a tracker but it's a recorder because they want to record what is going on with tiredness, and so while embarrassment is interacting with tiredness, embarrassment is acting strange but he's trying to keep it cool because he doesn't want tiredness to let on, but embarrassment is also conflicted because he's trying to also make sure tiredness doesn't reveal too many secrets to this evil corporation that he doesn't like, and he's also trying to be nice to his friend, but he's also trying to make sure tiredness doesn't implicate himself or something, but he also knows the evil corporation is listening in because he's holding the recording device in his clothes.
-
-And then you could have a scene where tiredness and embarrassment are interacting, and then embarrassment trips or something and then they're recording device falls out of his pocket, and embarrassment is trying to cover up what just happened, but tiredness is on to him now, but tiredness knows now that embarrassment has the recording device and knows someone is watching them, but he doesn't want to let embarrassment know that he knows, so tiredness pretends he accept embarrassment excuses, and now tiredness is trying to figure out what kind of recording of device it was and why this corporation that embarrassment is working for wanted to record him.
-
-You could have a scene where tiredness after researching the corporation, has decided to infiltrate the lab himself, and look around, but he's not going to go in like ninja style, but he's going to use his social engineering and deadpan humor and personality to have the security and the people either think he's not a threat or just let him through cuz he's such a boring looking person, but then he gets into the research lab and sees what this creature was and he trips an alarm, and he's running away from the guards chasing him and then he smashes through the window and thinks he's going to die because he's falling to the ground, but then his powers kick in right when he's about to think that he's going to die.
-
-Maybe when tiredness is falling to his death, it looks like he hits the ground and everything's over, and the screen goes black, but then he wakes up groggy and disoriented, and he's in the sewers largely unharmed accept some minor cuts or bruises but extremely confused, and tired, and so he starts stumbling around then the steps of the sewers trying to figure out how to get out of there, but there's an ominous feeling of something watching him.
-
-And then you could have a scene where tiredness senses something, and it's a sense that he's never felt before, because he can sense something moving that shouldn't be possible for someone with normal sensing abilities, and it turns out that embarrassment never found the actual creature, the actual creature was in the sewers now with tiredness, and the thing is leaping at tiredness, but tiredness reflexively grabs it and is able to hold it and the creature is writhing and moving but tiredness has the strength and the endurance to hold it and look at it, and then the creature starts to take form and instead of looking extremely scary, all of a sudden the creature its eyes go wide and realizes that tiredness is as strong as it and has the same kind of senses as it, and the creature realizes that it has something in common with tiredness so the creature calms down, and tiredness is extremely surprised that this seemingly crazy and lunatic creature is all of a sudden acting really relaxed and kind of wants tiredness just to hold it now and tiredness doesn't know what to do and the creature doesn't know what to do because for some reason they feel very connected.
-
-And now tiredness is trying to get out of the sewer but this creature which looks kind of scary is kind of following him around, and tiredness is like oh God why me why do I have this creature following me, but the creature likes tiredness because of something with entireness and the creature wants to follow tiredness, And then when tiredness thinks that there's no way he's going to get out of the sewer ever, the creature starts annoying him and pointing him into a random direction that he thinks not right, and then the creature rolls its eyes and starts annoying him enough to get him to go down the right direction.
-
-And then the creature reveals to tiredness that it wasn't trying to lead tiredness to the surface, but tiredness enters into a large shaft that contains something the corporation was trying to hide from civilization, and tiredness's eyes go wide, and tiredness looks at the creature and has sadness in its eyes
-
-## Entry 114
-
-Cartman, PC principal, ad emotional Chad
-
-I wonder if the discussion could be the PC principal and the emotional Chad discussing how to have an assembly for the other students about emotional education. And then Cartman is rolling his eyes and thinking about how he's going to easily s*** on them about their woo-woo emotion stuff. But then Cartman realizes he f***** around and found out
-
-What if Cartman was in the stands joking to his friends under his breath about how much this emotion stuff is for dweebs and that he can't wait to yell out something funny and everyone in the crowd laughs, and so Cartman says something out loud like loser or something and then the emotional Chad and PC principal have like the music stop suddenly and they're both staring him dead in the eyes and there's complete silence and then Cartman starts shifting uncomfortably in his seat with an exasperated laugh like “haha right guys?”, and then there's dead silence for like 10 seconds and then he like hears a cough and then the emotional Chad and PC principal go back to what they were doing like nothing happened and now Cartman is having like an existential crisis or something.
-
-And then after that, they randomly pick a name from the hat but the PC principal and emotional Chad both know that it is going to be Cartman's name and it is so obvious that they pick the name on purpose to be Cartman because of how he just treated them, and Cartman is like oh s*** this could go very bad oh God and he doesn't want to go down there so he doesn't move, but then two gym-bros who are like super ripped and like 35 years old go into the stands and literally pick his ass up by force and put Cartman onto the stage and then Cartman looks like he's about to like crap his pants or something cuz he thinks that the emotional Bros are going to lay the smack down on him, but then he's very surprised by how they actually treat him.
-
-Can you add where when the Gym Bros go grab Cartman from the stands, he starts squealing like a pig like he's about to get sacrificed to the gods or something and he's like screaming bloody murder, whereas the entire assembly is like what the actual f*** is Cartman doing why is he freaking out like his soul is about to leave his body or something.
-
-Can you add something where when Cartman is plopped down on the stool, he is squinting his eyes ready for the PC principle to start ripping his soul to shreds, but the PC principal takes his sunglasses off and Cartman sees that the PC principal actually has warm caring eyes towards him and Cartmen is like what the hell's going on, but then the PC principal says in a very calm manner like we got you dude don't worry we're not going to do anything weird okay you're going to see, and then Cartmen is like what is going on how are they going to trick me there's no way that PC principal could be nice to me when I just said everybody was a loser, and then he sees that the PC principal and the the emotional Chad are doing something that he finds really interesting or cool or unexpected that makes him put his arm down from like thinking that they are going to rip his soul out and destroy him, but then he like kind of chuckles a little bit from what they were doing and he realized they weren't there to destroy him but he was supposed to be a part of the fun that they wanted to show everybody.
-
-And could you add that what they wanted Cartman to do wasn't really anything in particular, but the PC principal and the emotional Chad, were there to almost role play a certain scene and Cartman kind of sees that it's kind of interesting and then they kind of make a comment to see like if Cartman wants to join in with them acting funny and silly, and then Cartman is like wait this might be actually fun what is going on I kind of want to join in but I don't know maybe I should, and then he sees that they're not forcing him to anything but he kind of just goes along with it because maybe it might be fun but he is so conflicted when he's doing it that he thinks that when he gets off his stool they are going to trick him again and like start berating him, so he does something really tiny, but then he realizes that no they aren't here to actually attack him in any way they actually want him to join in with them.
-
-Maybe Cartman is conflicted about joining in, but then when he sees that the emotional Chad and the PC principal are just embarrassment thinks to himself oh my God I got to save these a**holes who are being incredibly dumb and cringy, I could actually help them with my comedy they really need it, and then he's watching the emotional Chad and the PC principal just embarrassment and he can't take it anymore so he actually is like I got to help these dwebs with my true comedy skill.
-
-And then while Cartman is joining in with PC principal and emotional Chad, and Cartman is having fun and laughing and acting a fool, the emotional Chad and PC principal share a knowing glance towards each other because they knew what was going on the whole time and they were willing to make themselves incredibly cringed and embarrassed in order to give Cartman that moment of fun, and emotional Chad and PC principal don't care if the audience knows or not, all they care about is that each other know that they did a good job.
-
-And then afterwards, Cartman thinks that he showed those dweebs how to be funny, and he's feeling all fluffed up, and then The emotional Chad and the PC principal ask Cartman if he would help them at the next emotional assembly because they love how funny he was and they really helped him and they realized they could not do this without him, and then Cartman is like I guess I'll help these idiots try to be funny I guess, and then the PC principal and the emotional Chad know that they are trying to help Cartman ease his suffering boredom, and they are trying to teach him how to conduct himself and the actions that he picks are going to help is boredom which is the most suffering emotion inside of him, and the emotional Chad and the PC principal are okay with Cartman feeling Superior right now to them but they are going to figure out a way to show Cartman that he thinks that he's so cool but what they are doing is on purpose, but they have to find the right time to do it in order to complete the story arc so they don't make him too fluffed up, they have to figure out a way to bring them back down but not make him get defensive about it.
-
-And then one time when Cartman thinks that he's so fluffed up and so cool and helping these dweebs out, all of a sudden he notices that the audience is silent from what he is doing, and he realizes that oh no there's something wrong my humor isn't working with this crowd and I am so doomed because these dweebs don't know how to be humorous either, and then the emotional Chad and the PC principal look at each other and go okay now we can reveal what we've been doing all along and we can help Cartman show that we are actually pretty God damn funny but we were toning it down so that we could bring Cartman up.
-
-Now at that Cartman takes it really badly and can't believe that he was tricked and that they were funny the whole time, so he tries to do a solo act, and it seems to go all right, but then he starts to realize that even though he's getting laughs, for some damn reason that he can't explain it kind of feels a little bit empty and a little bit not as fun as it was when he was showing those dweebs that he was so cool, and then one day after a show and he just wants to quit this all together, he sees that the principal's door was slightly open and so he goes in there and he sees the PC principal and Chad bro there, and he thinks that they are going to tear into him and start mocking him and start saying see look you're crawling back like a little slug to us huh? But he sees that the Chad bro and the PC principal bro are happy to see him and they want to have him Excel as much as possible and it's not about winning or losing but they just want to have fun with him.
-
-What about a scene where, Cartman and the emotional Bros have agreed that Cartman can make fun of them during the show, because it increases the amount of fun everybody will have, and then the audience starts getting a little bit too comfortable with Cartman insulting the emotional Bros, and the emotional Bros look at Cartman and Cartman waits till after the show and walks up to the person who was laughing and in a way and making comments in a way that was inappropriate towards the emotional Bros, and instead of the emotional Bros having to defend themselves, Cartman walks up to that heckler after the show and defends the emotional Bros, and then the emotional Bros give a knowing look to each other.
