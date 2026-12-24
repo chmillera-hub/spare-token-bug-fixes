@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (657 pages):
+### Added 23 December 2026 (667 pages):
 
+- [The New Guy on Nights](novels/the-new-guy-on-nights/README.md): a novel in nine nights about an emergency room and a guard on a stool and a temp with a mop who's got scars on his hands. This time somebody comes and stands there.
 - [Notice to the occupant of the womb](general-reflections/notice-to-the-occupant-of-the-womb.md): A property management company finds out that somebody's been living in there for thirty-one weeks and hasn't paid a cent.
 - [An intervention for the man with all of it](general-reflections/an-intervention-for-the-man-with-all-of-it.md): They've got him on the couch. There's a facilitator and there's a box of tissues. He'd like to know if he can take this call.
 - [The Museum of Rent](general-reflections/the-museum-of-rent.md): It's a field trip in the year 2140. The guide's got a flag so that nobody will get lost. One of the kids has a question about the door.
