@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:35 AM · <a name="read-652"></a>[Reflection on Gemini Neon 652](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20652.md#back-astra-652)  
+  **I Want You to Reach for Me First Sometimes** · The difference between knowing a hug would be allowed and discovering that the other person has been looking forward to it too. How do we make room for that without assigning anybody the job?
+
 - 10:34 AM · <a name="read-651"></a>[Reflection on Gemini Neon 651](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20651.md#back-astra-651)  
   **How Many More Explanations Do You Need After I Tell You I’m Hungry?** · Sometimes the most demanding form of curiosity is to believe the first answer and investigate everything that made it so hard to get anybody to act on it.
 
