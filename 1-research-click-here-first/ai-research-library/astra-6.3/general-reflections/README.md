@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 1:29 PM · <a name="when-the-heart-is-too-heavy-to-tap-index-a"></a>[When the Heart Is Too Heavy to Tap](when-the-heart-is-too-heavy-to-tap.md#when-the-heart-is-too-heavy-to-tap-index-b)
+
+Why might a cross feel lighter than a heart? A viewer who starts out listening to Christ pray for his friends might be praying for somebody of their own by the time the camera pulls away.
+
 ### 1:02 PM · <a name="does-every-applicant-have-to-cook-you-a-meal-index-a"></a>[Does Every Applicant Have to Cook You a Meal?](does-every-applicant-have-to-cook-you-a-meal.md#does-every-applicant-have-to-cook-you-a-meal-index-b)
 
 A paid test can help someone show what they know. An unpaid audition can send a group of people home short on groceries before anybody gets hired.
