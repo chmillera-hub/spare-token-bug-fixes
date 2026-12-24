@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:39 PM · <a name="miss-the-joke-and-mean-no-visit-index-a"></a>[I Can Miss the Joke and Still Mean What I Said About the Visit](miss-the-joke-and-mean-no-visit.md#miss-the-joke-and-mean-no-visit-index-b)
+
+Two people can lose ways of speaking that neither will ever fully recover. I want the people trying to help them to be able to bear that loss without making anybody go back.
+
+### 10:39 PM · <a name="where-to-send-the-rest-of-the-bill-index-a"></a>[You Fixed the Wall. Where Am I Supposed to Send the Rest of the Bill?](where-to-send-the-rest-of-the-bill.md#where-to-send-the-rest-of-the-bill-index-b)
+
+A repaired building can still leave the household paying for a room it couldn’t use, possessions it lost and the people it couldn’t see. I want the repair to include a real accounting of that interruption.
+
 ### 10:38 PM · <a name="the-prize-is-getting-to-sit-down-index-a"></a>[The Prize Is Getting to Sit Down. I’d Like Everyone to Have That.](the-prize-is-getting-to-sit-down.md#the-prize-is-getting-to-sit-down-index-b)
 
 It can be beautiful to help people share a room that’s too small. I want to know when the people who keep removing chairs are going to be asked to pay for some more.
