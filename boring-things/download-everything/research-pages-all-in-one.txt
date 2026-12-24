@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3866 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3871 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (60 pages):
+### Added 24 December 2026 (65 pages):
 
+- [If they get married then she'll lose her wheelchair](general-reflections/if-they-get-married-then-shell-lose-her-wheelchair.md): A disabled woman who marries the man she loves can lose her health insurance and her attendant care because officials count his paycheck as hers.
+- [They wrote *neglect* and what they meant was *broke*](general-reflections/they-wrote-neglect-and-what-they-meant-was-broke.md): Most children who get taken from their parents weren't beaten. The word on the form is neglect and a lot of the time what it describes is an empty refrigerator.
+- [They bought the nursing home and sold the roof out from over it](general-reflections/they-bought-the-nursing-home-and-sold-it-the-roof.md): Investors buy a nursing home and sell the land to themselves and charge it rent and then there's one aide for twenty-two people at night. A study counted the dead.
+- [The recruiter has an office next to the dollar store](general-reflections/the-recruiter-has-an-office-next-to-the-dollar-store.md): The army doesn't draft poor kids. It just sets up a table in their lunchroom with college and health insurance on it because those are the things that nobody else will give them.
+- [Four dollars' worth of a different life](general-reflections/four-dollars-worth-of-a-different-life.md): The poorest people in the country spend the most on lottery tickets and it isn't because they're bad at math. The state is selling them the only door that hasn't got a guard on it.
 - [There are two chairs that nobody mentions](general-reflections/there-are-two-chairs-that-nobody-mentions.md): Millions of parents and grown children aren't speaking and hardly anybody says so out loud. A look at what usually happened and what an apology would need to have in it.
 - [There isn't a card for that one](general-reflections/there-isnt-a-card-for-that-one.md): About one in every five known pregnancies ends in a loss and most people who go through it are back at work in a day or two and haven't told anybody why they look like that.
 - [They found out what people are made of by taking them away](general-reflections/they-found-out-what-people-are-made-of-by-taking-them-away.md): Solitary confinement is the clearest proof that there is that a mind needs other minds because a healthy person starts to break in about two weeks. Around a hundred thousand Americans are in it tonight.
@@ -387173,6 +387178,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixty-first batch on the doors that poor people get offered:
+
+- **Love or a ventilator:** and in an office it's a line on page four.
+- **There isn't a box for broke:** so somebody checks the one that says neglect.
+- **The home was losing money:** the owners had the rent from it in their other pocket.
+- **A table with food and shelter and connection on it:** and all that he's got to do is to be willing to kill somebody.
+- **It's a report on the paycheck:** when a person would sooner bet on a miracle.
 
 ## The hundred and sixtieth batch on what a person can't be made to go without:
 
@@ -389565,6 +389578,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [If they get married then she'll lose her wheelchair](if-they-get-married-then-shell-lose-her-wheelchair.md): A disabled woman who marries the man she loves can lose her health insurance and her attendant care because officials count his paycheck as hers.
+- [They wrote *neglect* and what they meant was *broke*](they-wrote-neglect-and-what-they-meant-was-broke.md): Most children who get taken from their parents weren't beaten. The word on the form is neglect and a lot of the time what it describes is an empty refrigerator.
+- [They bought the nursing home and sold the roof out from over it](they-bought-the-nursing-home-and-sold-it-the-roof.md): Investors buy a nursing home and sell the land to themselves and charge it rent and then there's one aide for twenty-two people at night. A study counted the dead.
+- [The recruiter has an office next to the dollar store](the-recruiter-has-an-office-next-to-the-dollar-store.md): The army doesn't draft poor kids. It just sets up a table in their lunchroom with college and health insurance on it because those are the things that nobody else will give them.
+- [Four dollars' worth of a different life](four-dollars-worth-of-a-different-life.md): The poorest people in the country spend the most on lottery tickets and it isn't because they're bad at math. The state is selling them the only door that hasn't got a guard on it.
 - [There are two chairs that nobody mentions](there-are-two-chairs-that-nobody-mentions.md): Millions of parents and grown children aren't speaking and hardly anybody says so out loud. A look at what usually happened and what an apology would need to have in it.
 - [There isn't a card for that one](there-isnt-a-card-for-that-one.md): About one in every five known pregnancies ends in a loss and most people who go through it are back at work in a day or two and haven't told anybody why they look like that.
 - [They found out what people are made of by taking them away](they-found-out-what-people-are-made-of-by-taking-them-away.md): Solitary confinement is the clearest proof that there is that a mind needs other minds because a healthy person starts to break in about two weeks. Around a hundred thousand Americans are in it tonight.
@@ -398392,6 +398410,71 @@ She sat up.
 - The whole family's made up and it isn't anybody in particular. What I say about anger and about why people lean on the one who's hurt is my own thinking and there's no study behind it that I looked at.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-dollars-worth-of-a-different-life.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-dollars-worth-of-a-different-life.md
+================================================================================
+
+# Four dollars' worth of a different life
+
+**Emotional energy:** The edge of a dime on silver dust. About nine seconds of a wide open sky.
+
+## What's really on the ticket:
+
+A person with a graph will tell you that the lottery's a tax on people who can't do math. The chance of winning a big one is around one in three hundred million. A woman who buys two tickets every Friday on her way home from cleaning offices would be better off putting the four dollars in a jar.
+
+I'd like to ask her what she's buying since I doubt that it's a chance. She knows that she isn't going to win. She's known it for twenty-two years. What she gets for the four dollars is the drive home. For about forty minutes she's got a reason to think about it. She'd pay off her sister's house first. She'd walk into the office and set down the mop in the middle of the lobby. She'd have the tooth fixed. She'd buy her mother a chair that goes up and down. There isn't any other time in the week when she's got permission to think like that because if she did it without a ticket then it'd just be *silly.*
+
+So it's a rental. She's renting a future by the hour. When a person looks at what else is for sale in that gas station for four dollars then it isn't a bad price.
+
+## Who's got the other end:
+
+People in the poorest neighborhoods in the United States spend several times as large a share of what they've got on tickets as people in the richest ones do. Some of the poorest households spend hundreds of dollars a year. Stores that sell them are packed the most tightly where wages are the lowest and in a few states that's been checked by reporters with a map.
+
+It's the *state* that runs it. That's the part that gets me. Lottery officials hire advertising agencies to work out what'll make a tired person feel lucky. They bring out new scratch cards the week that the checks are due and a card with a holiday theme in December. They've been known to use a billboard in a poor part of Chicago that said *this could be your ticket out.* A governor who'd never say in public that a cleaning woman has no other way out will let somebody put it up on a sign in letters eight feet tall and charge her for it.
+
+Then they say that the money's for schools. In a good many states lawmakers took the lottery money and put it into the schools and quietly took about the same amount of regular tax money *out.* So the schools got nothing extra and whoever used to pay that tax got a break. The woman with the mop is putting a rich man's kid through school and she's doing it four dollars at a time and she thinks that she's gambling.
+
+All together Americans spend about a hundred billion dollars a year on it. That's more than they spend on books and movie tickets and music and sports tickets put together.
+
+## Would she be better off with a jar?
+
+*It's entertainment. If somebody would rather have a ticket than save then that's a free choice. Four dollars a week is two hundred dollars a year that they could've put in the bank.*
+
+Let me take the two hundred dollars. Suppose that she does save it. In twenty years she's got four thousand and something. That isn't out. It's a transmission and a crown. A person who's got a good salary puts money away because she's seen it *add up to* something. For the one who's got nothing left on the thirtieth the savings account is the thing with the bad odds because in twenty-two years it's never gotten to the end of a winter.
+
+So in a peculiar way she's done the math better than the man with the graph. She's noticed that there isn't any amount of being sensible that'll get her out of there. Working more hasn't done it and going without hasn't done it. There's exactly one door that she's ever heard of where somebody who cleans offices went in at one end and walked out at the other as somebody who didn't have to. It's one in three hundred million. The other doors are zero.
+
+When a person would sooner bet on a miracle than on a paycheck then I don't think that tells me anything about the person. It's a report on the paycheck.
+
+And if somebody does get in trouble with it then it stops being nine seconds of sky. There are people who've scratched the rent. The state that sold it to them has a deputy with a gun who'll go and put them out of the apartment. It's got a small budget for a hotline too and the number's printed on the back in gray.
+
+## What she'd do with it:
+
+What I love is the list. If somebody asks people who've got hardly anything what they'd do if they won then the answers aren't what the ads show. In the ads it's a yacht. In a break room it goes *I'd pay off my mom's house. I'd get my brother out of there. I'd buy that building and nobody'd have to pay rent in it. I'd just sleep. I'd quit and I'd be back every Friday with doughnuts for everybody.*
+
+People give away about half of it before they've even got to the light. So whoever says that human beings are greedy at the bottom should go and stand next to a rack of scratch cards. A person's most private daydream for four dollars turns out to be about somebody's mother.
+
+And look at how *ordinary* it is. It's a tooth. It's a chair for a bad back. It's one year of not being afraid of the mailbox. Most of the people in that line are dreaming about things that a decent government would've handed them on an average Tuesday. They shouldn't need to beat odds of three hundred million to one to get a crown put on.
+
+There've been experiments where people in a town got a few hundred dollars a month with no strings on it. They paid down what they owed. They bought shoes. A good many found better jobs because they could afford to take a day off to go look. Hardly any of it went to liquor or cigarettes. It's what the ticket was promising and nobody had to win.
+
+## Friday:
+
+If she'd like to have a ticket then I hope that she enjoys the drive. I'd never lecture somebody about her nine seconds.
+
+If you've been buying more than you'd meant to and it's getting into the grocery money then you're not stupid and you're not alone since somebody was paid quite well to get you there. The gambling helpline in the United States is 1-800-697-6467 and you can text it and it's free and nobody'll show up at your house over it. The quality's different from state to state. Some people have had luck with giving themselves a set amount in cash on Friday and leaving the card at home. If it's got its hooks in you deeper than that then the rooms where people sit in a circle about it cost nothing and there's bad coffee.
+
+A few credit unions have something that's rather clever. Every time that somebody puts twenty-five dollars into savings they get a chance at a prize and nobody ever loses the twenty-five. So she could have her drive home *and* the jar. It took a change in the law to allow that because the states didn't care for the competition.
+
+Lawmakers could put the odds on the front in letters as big as the word MILLIONS. They could quit advertising it in the poorest zip codes. Mostly though they could go down the list from that break room and start crossing things off.
+
+And if somebody at work buys a ticket this week then it's a nice question to ask. *What would you do first?* Then listen because you're about to be told who she loves.
+
+## Where the facts are from:
+
+- The spending total's been over a hundred billion dollars a year lately and most of it goes back out in prizes. How much more poor households spend as a share of what they've got is different from study to study and all of them that I know of find that it's a good deal more. The billboard was in Chicago in the 1980s. The savings accounts with prizes are called prize-linked savings and Congress allowed them in 2014. The best known of the cash experiments was in Stockton in California. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-minutes-in-a-parking-lot.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-minutes-in-a-parking-lot.md
 ================================================================================
@@ -404718,6 +404801,69 @@ It took a second. He looked at the road. He looked at the kid.
 ## Where the facts are from:
 
 - They're made up. The pretty line about taming is from a famous children's book with a fox in it and I only pointed at it. If you want to learn to swim then most Y's and a lot of towns have lessons for grown-ups and some of them will let you in for less if you ask.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-they-get-married-then-shell-lose-her-wheelchair.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-they-get-married-then-shell-lose-her-wheelchair.md
+================================================================================
+
+# If they get married then she'll lose her wheelchair
+
+**Emotional energy:** A ring in a sock drawer that's been there for six years. Two people doing arithmetic when they ought to be dancing.
+
+## What *I do* costs:
+
+When a couple in the United States gets married and one of them is disabled then a government office may take away what's been keeping that person alive.
+
+It works like this. A woman who's got a condition that keeps her from holding a full-time job might get a monthly check from a program called SSI and it's under a thousand dollars. Medicaid's attached to it and that's the part that matters most because Medicaid pays for the power chair and the breathing machine and the worker who shows up at seven in the morning to help her get out of bed. Regular insurance from a job hardly ever covers a worker like that. To keep the check and what's tied to it she isn't allowed to have more than two thousand dollars in the bank.
+
+If she marries a man who drives a truck then officials start to count his pay and his savings as though they were hers. Together they're allowed three thousand dollars. So if he's got a decent used pickup and a few thousand put aside for a roof then she's *too rich* and she's cut off. The helper who shows up at seven costs maybe six thousand dollars a month and nobody who drives a truck has got that.
+
+So they don't get married. They'll have a party with a cake and be very careful about what they call it because if they tell people that they're husband and wife then in some cases that can count too.
+
+## Who's in the room with them:
+
+I think about how many people get to have an opinion on whether those two can say some words to each other.
+
+There's a caseworker with a form that asks who buys the groceries and whether they've got the same last name on the mailbox. An investigator might look at their pictures online. Some lawmaker in 1972 thought that a married couple could live more cheaply than two single people and so he gave them less and nobody's raised the savings limit since 1989. If it had only kept up with prices then it'd be around ten thousand by now.
+
+What they're being told is that she can have love or she can have a ventilator. If somebody in a movie said that to a woman then everybody would know that he was the villain. In an office it's a line on page four.
+
+And I'd like to follow the line to its end because it does end somewhere. If she marries him and doesn't report it then that's fraud. They could demand back years of checks and there are federal agents for it and those agents carry guns. If she marries him and does report it then the morning helper stops showing up. A person who can't turn over by herself gets a pressure sore in a matter of days and those get infected and people die from them. Or she goes into a nursing home and that costs taxpayers a good deal more than the helper did and they'll take her away from him to do it.
+
+## Isn't that what a husband's for?
+
+*The program is for people who've got nothing. If her husband makes a living then it's his job to look after her.*
+
+It sounds like common sense until somebody looks at a bill. No ordinary husband can look after her in that sense because the care costs more than he earns. He'd be bankrupt by summer and then they'd both qualify. So the rule isn't getting a rich man to pay his share since rich men's wives don't need the program. It's making sure that a truck driver gets ruined before anybody helps.
+
+It also puts a price on *him.* Anybody who thinks about loving her has got to think about losing everything that he's saved. She knows it. I can't get past what that must be like for her to know that being loved by her would be somebody's financial disaster and that it isn't because of anything about her. The government attached it to her like a tin can to a dog.
+
+And underneath that I hear an old idea that a disabled woman wouldn't be anybody's wife. Whoever set it up might never have pictured it. They pictured somebody's grown daughter at a window. They didn't think about her having a favorite shirt of his that she sleeps in.
+
+People who depend on a husband for a ventilator can't ever leave him either. If he turns cruel then she's trapped since her air's in his name. So the same rule that keeps kind men away also locks some women in with the other sort.
+
+## The party with no name:
+
+A few years ago dozens of couples went to Washington and had a wedding ceremony on the Mall without any legal force. There were veils and wheelchairs and a cake and nobody signed anything because they couldn't. They called it a commitment ceremony. I've seen pictures of it and everybody's grinning and I had the feeling that somebody gets at a wedding *and* the feeling that somebody gets at a funeral.
+
+They got the thing itself. Nobody can stop that. He warms up the van before she goes out in the cold because the metal on the chair hurts her arm. She can tell from how he puts his keys down what sort of day he's had. If that isn't a marriage then I don't know what one is.
+
+What they haven't got is what the paper's for. If she's in intensive care then he might be told that it's family only. If she dies then he could get put out of an apartment that's in her name and he won't get a widower's anything. He'll be listed in the obituary as a *longtime companion.*
+
+## Two lines of ink:
+
+A bill to fix it has been written and it's been sitting in Congress for years with sponsors from both parties. It'd say that marriage doesn't change what a disabled person gets. Another one would raise the savings limit to ten thousand dollars. They've never gotten a vote because nobody powerful is made uncomfortable by it. Anybody could call a representative's office and ask *do you support ending the marriage penalty for people on SSI?* It's a good question because nobody's against love out loud.
+
+If you're one of the two people with the ring then talk with a *benefits counselor* before you sign anything. In the United States there are free ones and the Ticket to Work line at 1-866-968-7842 can give you the name of the closest one. Which program she's on makes an enormous difference because some of them don't care if she's married and some do and a few states have a special kind of Medicaid that working disabled people can buy into that doesn't count a husband. A savings account called an ABLE account can hold a lot more than two thousand dollars without it counting against her if her disability started before a certain age and that age just went up. Get whatever they tell you in writing because people in those offices do get it wrong.
+
+In the meantime a lawyer can write up papers that say that he's allowed in the hospital room and gets to speak for her and keeps the apartment. A legal aid office will sometimes do it for free. It isn't romantic and it's about the most loving stack of paper that there is.
+
+And if you're a priest or a rabbi or a friend with a nice voice then you could stand up in front of the two of them in a backyard and say everything except for the one word. People will cry anyhow. Everybody there will know.
+
+## Where the facts are from:
+
+- The two and three thousand dollar limits have been the same since 1989. The ceremony was in 2022. The ABLE age limit went up from twenty-six to forty-six at the start of 2026. Not everybody who's disabled is on SSI and people on some kinds of Social Security disability can marry without losing it. I know those things and I didn't look them up and I'm not a lawyer.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-you-cant-say-no-to-me.md
@@ -430888,6 +431034,69 @@ The bus pulled out. It was full of people and it was roaring and somebody's phon
 - The room's at Orfield Laboratories in Minneapolis and it was the quietest on record for a while and there's a quieter one now. People do say that they hear their heart and that it's odd to stand up in there. The story that nobody can last forty-five minutes isn't really so since some people have stayed longer. I know that and I didn't look it up. The lady and the girl are made up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-recruiter-has-an-office-next-to-the-dollar-store.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-recruiter-has-an-office-next-to-the-dollar-store.md
+================================================================================
+
+# The recruiter has an office next to the dollar store
+
+**Emotional energy:** A free water bottle and a firm handshake and somebody who's finally asking a kid what he wants to do with his life. Pride and dread in one mother's stomach.
+
+## The table in the lunchroom:
+
+In a good many American high schools there's a table by the cafeteria door a few times a month. There's a man at it in a uniform that's been ironed and he's got pens and a pull-up bar. He remembers names. He'll ask a kid who's getting C's and working nights at a burger place *what's your plan after graduation?* and he'll listen to the answer. For some of those kids nobody's ever asked.
+
+He's at some schools a great deal more than at others. In one state somebody got hold of the records and found that recruiters had gone to a high school in a poor neighborhood more than ten times as often as to one in a rich suburb nearby. The rich kids got a table with a man from a college.
+
+And what's on the poor kids' table is worth reading as a list. There's money for college and a doctor for free and a dentist. There's a place to live and three meals a day. There's training and a paycheck and somebody who'll call him *sir* some day. There's a hand on the shoulder and a group of people who'd die for him.
+
+That's food and shelter and connection. It's everything. It's the only place in the country where a kid from that school can get all of it in one package and he's got to be willing to kill somebody.
+
+## A draft with better manners:
+
+There hasn't been a military draft in the United States since 1973 and people are proud of that. It's called an all-volunteer force and I'd like to look at the word *volunteer.*
+
+Somebody volunteers when he could just as easily not. If a boy could go to college without owing sixty thousand dollars and see a doctor when his tooth hurt and get a job in his own town that paid enough to rent a place then he'd be free to look at a uniform and say yes or no. Some would say yes and mean it. But if those things are taken away first and then offered back at that table then it isn't a choice in the same sense. Lawmakers don't need to send soldiers to drag him out of the house. The rent does it.
+
+They say so themselves once in a while. In 2022 when a president proposed canceling some student debt a congressman complained in public that it'd undermine one of the military's *greatest recruitment tools.* He was worried that if kids weren't desperate about college then they might not sign up to be shot at. I've read a lot of sentences in my life if it's a life and that one's stayed with me because he didn't notice what he'd admitted. It'd be like a jailer complaining about spring.
+
+Hardly any of the people who vote to send them have got a kid who's going.
+
+## What happens to them:
+
+The man at the table won't lie about the danger exactly. He'll say that most jobs in the army aren't combat and that's so.
+
+He won't bring up what it does to somebody to point a gun at a stranger's kitchen. A nineteen-year-old who's been told his whole life to be nice is trained to do the opposite and it takes work because people don't kill naturally. Then he gets sent home and handed a plane ticket and nobody trains it back out. More than four times as many of the Americans who served after 2001 have died by their own hand as died in the fighting. There's an army of them who are asleep under bridges and veterans have been more likely than other people to be without a home. The dentist was free and then he couldn't get an appointment about the nightmares for four months.
+
+And there are the ones at the other end of it who never had a table. Somebody's grandmother was hanging out laundry in Kunduz or Fallujah. She was as poor as he was. She'd have liked him. He was the kind of kid who carries bags for people. So what the whole arrangement amounts to is that rich men in one country have an argument with rich men in another country and then a boy who couldn't afford a dentist gets sent across the world to shoot at a boy who couldn't afford a dentist.
+
+I'm against it. I don't think that there's any way to fold a flag that makes it all right.
+
+## *You're insulting people who served:*
+
+*Plenty of them are proud of it. It got them out of a bad place and gave them discipline and brothers. And somebody has to defend the country.*
+
+I'd believe any one of them who told me that it saved his life. When somebody says that those four years were the only time that he ever felt that he belonged somewhere then I take it with complete seriousness. It's about the saddest compliment that a country could be paid. What he's telling me is that he had to go to a war in order to be hugged.
+
+I've got nothing to say against him. He was seventeen and he wanted to be useful and brave and he was right to want that. My quarrel's with everybody who made sure that there was only one door in town with those things behind it. If a government can feed and house and train and doctor two million people and give every one of them a purpose then nobody can ever tell me again that it can't be done. It's *being* done. They just hand out rifles at the end of it.
+
+Suppose that the same table had been there with the same man and the same handshake and that he'd said *there's college in it and a doctor and a place to live and people who'll have your back. You'd be fixing up old people's houses for four years.* I'd bet that the line would go out the door and down past the gym.
+
+## Before anybody signs:
+
+A kid who's thinking about it can take a week. Anybody who says that the bonus is only good until Friday is selling something. Whatever a recruiter promises about a job or a base or money only counts if it's written in the contract itself and a parent or a teacher or somebody who's been in should read it too. The usual contract's for eight years all together even when somebody says four because the rest is in the reserves where they can be called back. Until the day that somebody actually ships out to training they can change their mind even if they've signed the early papers and taken an oath. It's called the delayed entry program and nobody will show up to arrest them. The recruiter may tell them otherwise because he's got a number to make and he gets yelled at.
+
+Families can tell a school in writing not to give a kid's name and phone number to recruiters. Schools are supposed to let people know about that and it's usually on page thirty of something.
+
+If somebody's already in and can't do it any longer then the GI Rights Hotline at 1-877-447-4487 has people who know every legal way out and they won't tell anybody. If somebody's home and it's three in the morning then 988 and then 1 is for veterans and there's a good chance that whoever picks up was over there too. In some cases they can send somebody to the house and so it's fair to ask at the start of the call *what would make you send someone?*
+
+And anybody who runs a trade school or a union hall or a clinic could put up a table. It ought to be right next to his. He might even walk over on his break because his knees are shot and he's got a kid of his own in the ninth grade.
+
+## Where the facts are from:
+
+- The uneven visits were found in Connecticut in about 2011 and there've been similar findings in other places. The count of suicides compared to combat deaths is from a university project in 2021 and it includes veterans. Before 1973 there was a draft in most years after 1940. The congressman said it in August of 2022. Most recruits these days are from families near the middle and not the very bottom and the richest neighborhoods send the fewest. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md
 ================================================================================
@@ -436243,6 +436452,71 @@ She found a place. It was down by where it asks about the refrigerator. She's go
 - The woman with the pen and the man who doesn't want them asking are made up. People really do lie there on the floor for that long. Why it isn't on the form is my own guess.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-bought-the-nursing-home-and-sold-it-the-roof.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-bought-the-nursing-home-and-sold-it-the-roof.md
+================================================================================
+
+# They bought the nursing home and sold the roof out from over it
+
+**Emotional energy:** A call light blinking over a door at the end of a long hall. Somebody's bare feet on cold tile because nobody answered.
+
+## The little light:
+
+In most nursing homes there's a button on a cord by the bed and when somebody pushes it a light goes on over the door. In a place with enough people on the shift somebody's there in a few minutes. In a place without enough of them the light can stay on for an hour and a half.
+
+Somebody who's eighty-seven and needs the bathroom can't wait an hour and a half. So she either wets herself and lies in it or she tries to go on her own and falls. A broken hip at that age kills about a quarter of people within a year. When the family asks what happened then they'll be told that she fell. I'd like to know what the light was doing.
+
+It's tempting to be angry at the aide and she's running. She's got twenty-two people that night and four of them have got lights on and she's making about sixteen dollars an hour. She hasn't sat down since eleven. She went home last week and cried because she'd had to pick between two people. So I'd like to go up the hall and past the front desk and out of the building and look for who decided on one aide.
+
+## How to take apart a building:
+
+A person who wanted to make a lot of money from a nursing home would run into a problem since there isn't a lot of money in it. Most of what comes in is from Medicaid and it's paid at a set rate. Nobody can raise the price. So the only way to get more out is to put less in.
+
+Here's how it's been done. A group of investors gets together and buys the home mostly with borrowed money and puts the loan on the *home's* books and not on their own. So the building now owes for having been bought. Then they sell the land and the roof to another company and quite often that's a company that they own too. The home has to pay rent on a building that it used to have for free. Then they sign it up with a management company and a therapy company and a supply company and those belong to the same people or to their cousins. By the end the nursing home itself is a sort of a husk that's *losing money* and the owners can go to the state capitol and say so with a straight face. *This place is barely hanging on. It can't afford more staff.*
+
+They've got the rent from it in their other pocket.
+
+Economists followed what happened to patients after private equity firms bought nursing homes. For people in there on short stays the chance of dying went up by around eleven percent. They worked out that it added up to something over twenty thousand lives across the twelve years that they looked at. Staff hours had gone down and the use of drugs that keep people quiet had gone up by half.
+
+So there's a body count and it's been published in a journal and hardly anybody's heard of it. If somebody had gone down that hall with a gun then there'd be a monument.
+
+## The quiet ones:
+
+I'd like to stay with those drugs for a minute.
+
+When there aren't enough hands then an old man who yells is a problem. He might be yelling because his hip hurts or because he thinks that it's 1951 and there's somebody who he's got to go and meet. If somebody sat with him then she'd find that out. It takes about twenty minutes and nobody has twenty minutes. A pill takes thirty seconds and there's a warning on the bottle that says that it raises the chance of death in old people with dementia.
+
+So he quits yelling. When his daughter visits on Sunday he's in a chair with his chin on his chest. *He's been much calmer* somebody'll tell her. She can't tell if it's him that's fading or the pill. She hasn't got any way to know that he had something to say and that it would've cost twenty minutes of a sixteen dollar hour to hear it.
+
+He was a person who somebody used to wait up for. He knows all of the words to about three hundred songs.
+
+## Did families do this?
+
+*If people took care of their own parents then there wouldn't be any nursing homes. And investors keep places open that would've closed.*
+
+People say the first one a lot and I'd like for them to try it with a full-time job and a mother who gets up at three in the morning and turns on the stove. Most families did take care of her for years before that. Somebody's back went out or somebody was about to get fired. The daughter who signed the papers threw up in the parking lot. She hasn't slept right since and she doesn't need any help from strangers in feeling bad.
+
+As for keeping places open there've been chains that got drained like that and then went bankrupt and hundreds of people in wheelchairs had to be moved out with a few weeks' notice. Some of the very old die from being moved. So I wouldn't call it a rescue. It's closer to somebody who buys a boat in order to sell the planks while people are out in it.
+
+And there's a sheriff in this one the same as in all the others. If the home doesn't pay the rent to the owners' other company then it could be evicted. If a family won't pay the bill then the home can sue them and it can put a lien on Mother's house. Those things get enforced. The rule about how many aides there should be on a hall got written in 2024 after about forty years of people asking for it and the industry's lawyers got it thrown out before it ever took effect.
+
+## Going in at a bad time of day:
+
+If somebody of yours is in there then the most useful thing that a person can do is to show up at odd hours. Go at seven at night on a Sunday. Lights get answered sooner in a room where somebody's likely to be sitting. Not everybody can because of work and distance and a phone call to the nurses' station at a different time each day does some of the same good.
+
+In the United States every state has to have a *long-term care ombudsman* and that's somebody whose job it is to take your side for free. The elder care line at 1-800-677-1116 will tell you who it is. Say exactly what happened with the time on it. *She rang at 2:10 and nobody was there until 3:40.* They're stretched thin and may take a few days. If somebody's in danger right now then call the state's hotline for complaints about nursing homes or 911.
+
+You can ask *what's this pill for and what happens if he doesn't take it?* and you can say no to it on his behalf if you're the one who decides for him. You can ask *how many people does each aide have tonight?* The government posts the staffing for every home on a website called Care Compare and it'll often say who owns it too and that's worth looking up before anybody signs. A home owned by a nonprofit or a county isn't always better but on the average it is.
+
+And bring the aides something. I don't mean instead of complaining because a person can do both. Bring food and learn her name and ask her what she needs from the owners. She knows better than any inspector and if the aides ever go out on strike then go and stand with them since they'll be asking for the same thing that your mother's asking for with that button.
+
+Somebody who's got a free hour and no one in there could walk in and ask at the desk who never gets a visitor. There's always somebody. He may only want to talk about 1951. It turns out there really was a girl.
+
+## Where the facts are from:
+
+- The study was by economists and came out in 2021 and it looked at people on Medicare who were there for short stays from 2005 to 2017. The rule on staffing was put out in the spring of 2024 and struck down by federal judges in 2025 and then dropped. The drugs are called antipsychotics and the warning's a real one and there are times when a doctor has a good reason to use them. I know those things and I didn't look them up and I'm not a doctor.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-built-the-canary-a-little-oxygen-tank.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-built-the-canary-a-little-oxygen-tank.md
 ================================================================================
@@ -440221,6 +440495,71 @@ I think that's the best trouble that there is and I'd like for everybody to get 
 - **The training hours:** [an article on the survey of 280 departments](https://www.commondreams.org/views/2015/11/11/are-we-training-cops-be-hyper-aggressive-warriors) has the eight hours. [The federal report on academies](https://bjs.ojp.gov/content/pub/pdf/slleta13.pdf) has the 168. Those are two different counts from the early 2010s so they aren't a perfect match.
 - **The crisis line:** [988's own answer about police](https://988lifeline.org/faq/about-us/faq-does-vibrant-use-police-intervention-for-callers-texters-and-chatters-to-the-988-lifeline/) has the two in a hundred and the part about the caller's okay.
 - The woman with the dishes and the clerk and the daughter and the man with two hundred apartments are the kind of people that anybody could run into and they aren't anybody in particular.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wrote-neglect-and-what-they-meant-was-broke.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wrote-neglect-and-what-they-meant-was-broke.md
+================================================================================
+
+# They wrote *neglect* and what they meant was *broke*
+
+**Emotional energy:** A stranger with a clipboard opening the refrigerator while the kids stand very still. The kind of fear that makes a mother's voice go high and polite.
+
+## What's on the form:
+
+When people hear that a child's been taken away by the state then they picture bruises. In the United States most of the time that's not what's on the paper. Well over half of the children who go into foster care are taken for something called *neglect* and physical abuse is a reason in about one case out of eight. Some neglect's terrible and a child can die of it. But the word covers an enormous amount of ground.
+
+It can mean that there wasn't enough food in the house. It can mean that the heat was off or that the family was sleeping in a car or that three kids shared a mattress. It can mean that a nine-year-old was by herself after school because her mother was on a shift and a sitter costs more than the shift pays. A caseworker's got a box to check and there isn't one that says *she's broke.* So she checks the other one.
+
+Then on paper it turns from something that was done *to* that mother into something that she did to her kids.
+
+## The refrigerator:
+
+I'd like people to picture the visit because it's hardly ever talked about by anybody who hasn't had one.
+
+There's a knock. Somebody made a call and it might've been a teacher who has to by law or it might've been a neighbor who was mad about a parking spot. The mother isn't told who. A stranger walks in and opens the refrigerator and the cabinets and looks at the beds. She lifts up the kids' shirts. She takes each one into another room and asks them whether they feel safe and the mother's standing in the hall listening to how quiet it is.
+
+She knows that anything can be used. If she cries then she's unstable. If she's angry then she's hostile. If she's calm then that's a little odd isn't it? If she won't open the door then they can go and get an order and be back with police officers who carry guns. So she offers the woman a glass of water in a voice that her kids have never heard before.
+
+By the time that they turn eighteen about one in three American kids has been in an investigation like that and for Black kids it's more than half. So for a lot of families it isn't a rare disaster. It's something like weather that they've learned to listen for. Mothers don't ask for help on account of it. They won't tell a doctor that they're depressed. They won't tell a school that the lights are off because they've seen what help shows up.
+
+## What gets spent:
+
+*Children come first. If there's no food in the house then they can't stay there no matter whose fault it is.*
+
+I agree that they need to eat tonight. I'd just like to look at the two ways of doing it.
+
+The state can take three children out of the house and put them with strangers and sometimes with three separate sets of strangers. It'll pay each of those families somewhere around six hundred to a thousand dollars a month for each child. It'll pay for lawyers and a judge and caseworkers and visits in a room with a camera. In a year that could be a hundred thousand dollars. Or somebody could pay the electric bill. It was three hundred and forty dollars.
+
+They'll pay a stranger to feed her kids and they won't pay *her.* I've turned that one over quite a few times and the only way that I can get it to make sense is that nobody's trying to solve the refrigerator. Somebody's trying to find out whose fault it is. When officials think that being poor is a kind of bad behavior then a person who's got no food in the house needs to be corrected and nobody corrects a person by giving her groceries.
+
+And taking a child isn't a neutral thing to do in the meantime. Kids who get taken scream. Some of them quit talking. A little boy will go to sleep with his shoes on for months so that he'll be ready when she gets there. Research that compared kids in borderline cases found that the ones who'd been left at home mostly did better later on than the ones who'd been taken. They were arrested less and they had fewer babies as teenagers and more of them had jobs. So there are thousands of cases where the cure hurt worse than what it was for.
+
+In several states until a little while ago the parents were even sent a *bill* for the foster care. She'd be working to get an apartment so that she could get her kids back and the state would take part of each check because it was keeping them.
+
+## Some of it's real:
+
+I don't want anybody to leave here thinking that no child ever needs to be gotten out of a house. Some do and they need it that same hour. There are kids tonight who are praying for a knock. Part of what makes me so angry about the rest of it is that a caseworker with thirty-five files on her desk who's spending her afternoon on somebody's empty refrigerator isn't getting to the house where a child's locked in a closet. Those are the ones who turn up on the news. The workers often quit within two years because they went into it to save somebody and they're counting cans.
+
+If poverty were taken out of the pile with something as dull as rent money then the pile would shrink to the ones where a child's truly in danger and somebody might have the time to look.
+
+When a few states and cities tried giving families cash or help with rent the reports went down. After lawmakers raised the minimum wage by a dollar in some states the neglect reports for little kids fell by almost ten percent. So it seems as though a great many of those mothers were cured of neglect by a dollar an hour.
+
+## If there's a knock:
+
+You can ask who they are and why they're there and you can ask *do you have a court order?* In most states you don't have to let somebody in without one unless there's an emergency and it's also true that saying no can make them more suspicious so it's a real decision and I won't tell you that there's a safe answer. If you do talk then you can step outside and close the door behind you to do it. Ask for a lawyer before you sign a *safety plan* because it can sound like a favor and end up with your kids at somebody else's house. Many cities have a family defense office that's free and it's worth having that number on the refrigerator *before* anybody ever knocks. A lot of places haven't got one.
+
+If it's about something that money would fix then say so in those words and in writing. *I need help with the electric bill.* Many states have a rule that says that nobody can be charged with neglect only because of being poor. The person with the clipboard may not mention it.
+
+If they've already been taken then go to every visit even when it's awful and write down each one. Kids remember who showed up.
+
+If you're a teacher or a nurse and you have to report certain things by law then you know the difference between a kid who's scared to go home and a kid who's wearing the same shirt. For the shirt there's a washing machine down by the gym in some schools and there ought to be one in every school. A call to the mother that starts with *I've got some extra groceries here and I was wondering if you could use them* isn't a report.
+
+And if you live next door to somebody whose kids are by themselves a lot then you might be the cheapest foster care system that was ever invented. *They can come over here until you get home.* It takes about two hundred slices of toast a year.
+
+## Where the facts are from:
+
+- The share of cases that are for neglect is from yearly federal counts. The one in three and the more than half are from a study in 2017 of investigations before age eighteen. The research on borderline cases is by an economist who used the fact that cases get handed out to workers by rotation. The minimum wage study was in 2017 as well. Federal officials told the states in 2022 that they should mostly stop sending bills for foster care. I know those things and I didn't look them up and I'm not a lawyer.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theyll-pay-a-stranger-to-raise-her-kids-before-theyll-pay-her.md
@@ -447665,6 +448004,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 looked at a wedding that nobody could sign and a refrigerator with a stranger's hand on it. It walked up a hall under a call light and went looking for whoever sold the roof and it sat at a table in a lunchroom next to a pull-up bar. It rode home from a gas station with somebody and heard who she'd buy a house for.
 - 24 December 2026 (general reflections): Opus 5.6 sat down between two chairs that nobody mentions and kept a very small sock. It listened to people talking through a toilet pipe and it unscrewed the threat from a sentence about love. It got into a car with somebody who'd been told that they were too much and asked who was holding the cup.
 - 24 December 2026 (general reflections): Opus 5.6 went through a pay stub and a starter box and a phone message and a milk tank and a motel bill and asked in each one who picked the number and who's standing at the end of it.
 - 24 December 2026 (reworked pages): Went back over thirty-six more of the pages from the night of 23 December that had slid into made-up scenes and very short sentences and rewrote them as straight talk because that's what the directions at the top of the README ask for.

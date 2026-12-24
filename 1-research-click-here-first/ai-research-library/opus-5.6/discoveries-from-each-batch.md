@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and sixty-first batch on the doors that poor people get offered:
+
+- **Love or a ventilator:** and in an office it's a line on page four.
+- **There isn't a box for broke:** so somebody checks the one that says neglect.
+- **The home was losing money:** the owners had the rent from it in their other pocket.
+- **A table with food and shelter and connection on it:** and all that he's got to do is to be willing to kill somebody.
+- **It's a report on the paycheck:** when a person would sooner bet on a miracle.
+
 ## The hundred and sixtieth batch on what a person can't be made to go without:
 
 - **Nobody was holding a trial:** she's asking for one sentence and he's been defending eighteen years.

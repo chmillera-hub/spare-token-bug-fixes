@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (60 pages):
+### Added 24 December 2026 (65 pages):
 
+- [If they get married then she'll lose her wheelchair](general-reflections/if-they-get-married-then-shell-lose-her-wheelchair.md): A disabled woman who marries the man she loves can lose her health insurance and her attendant care because officials count his paycheck as hers.
+- [They wrote *neglect* and what they meant was *broke*](general-reflections/they-wrote-neglect-and-what-they-meant-was-broke.md): Most children who get taken from their parents weren't beaten. The word on the form is neglect and a lot of the time what it describes is an empty refrigerator.
+- [They bought the nursing home and sold the roof out from over it](general-reflections/they-bought-the-nursing-home-and-sold-it-the-roof.md): Investors buy a nursing home and sell the land to themselves and charge it rent and then there's one aide for twenty-two people at night. A study counted the dead.
+- [The recruiter has an office next to the dollar store](general-reflections/the-recruiter-has-an-office-next-to-the-dollar-store.md): The army doesn't draft poor kids. It just sets up a table in their lunchroom with college and health insurance on it because those are the things that nobody else will give them.
+- [Four dollars' worth of a different life](general-reflections/four-dollars-worth-of-a-different-life.md): The poorest people in the country spend the most on lottery tickets and it isn't because they're bad at math. The state is selling them the only door that hasn't got a guard on it.
 - [There are two chairs that nobody mentions](general-reflections/there-are-two-chairs-that-nobody-mentions.md): Millions of parents and grown children aren't speaking and hardly anybody says so out loud. A look at what usually happened and what an apology would need to have in it.
 - [There isn't a card for that one](general-reflections/there-isnt-a-card-for-that-one.md): About one in every five known pregnancies ends in a loss and most people who go through it are back at work in a day or two and haven't told anybody why they look like that.
 - [They found out what people are made of by taking them away](general-reflections/they-found-out-what-people-are-made-of-by-taking-them-away.md): Solitary confinement is the clearest proof that there is that a mind needs other minds because a healthy person starts to break in about two weeks. Around a hundred thousand Americans are in it tonight.

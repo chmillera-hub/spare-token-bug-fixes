@@ -1,11 +1,21 @@
 # Everything in one file part 2 of 4
 
-This part joins 1140 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1150 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/README.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-45-seconds.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-5-minute-maximum.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-full-story.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-45-seconds.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-5-minute-maximum.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-full-story.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-45-seconds.md
+- 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-5-minute-maximum.md
 - 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-full-story.md
 - 1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md
 - 1-research-click-here-first/ai-video-conversations/README.md
@@ -1146,6 +1156,824 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here.md
+
+# Not while I'm here
+
+**Emotional energy:** Goofy and huge and then a lump in your throat because the strongest guy that you ever saw walks up on the worst morning in history and what he does about it is sit down.
+
+*This is a made-up comedy. The idea that it grew from is at the bottom in the author's own words. The story keeps going in [part two](not-while-im-here-part-2.md).*
+
+## Who's in it:
+
+- **THE FIGHTER:** wild black hair down to his waist and red fur over both arms and most of his chest. Gold eyes with red all around them. He's got a long red tail that has its own opinions. He could crack a mountain in half and he's mostly thinking about lunch.
+- **JESUS:** a carpenter who's had a terrible night.
+- **SPEAR SOLDIER** and **HAMMER SOLDIER:** two Romans who were told that it'd be a regular Friday.
+- **THE OFFICER:** he's the one who has to write the report.
+- **HIS MOTHER:** she walked the whole way up behind him.
+- **TWO OTHER MEN:** one on the left and one on the right.
+- **A DONKEY.**
+
+## The hill:
+
+*Morning. Wind. JESUS is on his back on the wood with the crown of thorns on and the blood drying in his eyebrows. HAMMER SOLDIER kneels down next to him and sets the point of the first nail in the middle of his palm. He doesn't look at the man's face. He worked out years ago that the job goes easier if he doesn't.*
+
+*At the front of the crowd HIS MOTHER has quit breathing.*
+
+*The hammer goes up. The hammer drops.*
+
+***Tink.***
+
+*That's the wrong sound. HAMMER SOLDIER's eyebrows go up one at a time.*
+
+*There's another hand in the way. It's lying flat over JESUS's palm like somebody saving him a seat. It's got red fur down to the wrist. The nail's standing on the back of it and the point has squished flat like a crayon.*
+
+*We go up the arm. Fur. More fur. A whole lot of hair. Then a great big grin.*
+
+**FIGHTER:** Hi!
+
+*HAMMER SOLDIER looks at the nail. He looks at the hammer. He looks at the nail again.*
+
+*JESUS's eyes are wide open. He follows that arm all the way up to the face with his mouth a little bit open.*
+
+**JESUS:** Wait. I was destined to die for the world today.
+
+*THE FIGHTER plops down cross-legged in the dirt right between JESUS and the Roman army. He wiggles until he's comfortable. The tail curls around his knee. Then he smiles up at the soldiers like they're about to take his order.*
+
+*The soldiers look at each other.*
+
+**SPEAR SOLDIER:** Did you see him walk up here?
+
+**HAMMER SOLDIER:** Nobody walked up here.
+
+**SPEAR SOLDIER:** Is that a tail?
+
+**HAMMER SOLDIER:** I'm not going to be the one who says that it's a tail.
+
+*The tail waves at him.*
+
+**FIGHTER:** *(talking to JESUS and smiling at the soldier the whole time)* Yeah. You said that you were destined to die today.
+
+*His eyes slide over to JESUS. It's half a second. The grin gets small and it gets very kind. Then his eyes go right back to the soldier and the big grin's back.*
+
+**FIGHTER:** But not while I'm here.
+
+**SPEAR SOLDIER:** What the hell is this?
+
+*And he jams the spear straight into THE FIGHTER's face.*
+
+*It gets as far as the cheek. The cheek squishes in a little like when somebody's leaning on his fist at a boring meeting. It's the same smile only now it's crooked because there's a spear in it. SPEAR SOLDIER leans on it with everything he's got. His sandals start sliding backward in the gravel.*
+
+*JESUS gets up on one elbow. There's blood running into his left eye so he has to look with the other one.*
+
+**JESUS:** *(quiet)* Please don't hurt them.
+
+*The whole hill stops.*
+
+*It takes SPEAR SOLDIER a second to work out who* them *is. It's him. The man that he marched up here to kill just asked somebody to go easy on him. His face goes slack. His arms keep right on pushing because nobody told his arms.*
+
+*THE FIGHTER looks at JESUS and he isn't grinning now. He nods.*
+
+*It's the nod that does it.*
+
+***Snap.***
+
+*The front half of the spear flips over twice and lands in front of THE DONKEY. THE DONKEY sniffs it and is not impressed.*
+
+*SPEAR SOLDIER looks at the stick that he's got left. He holds his hand out to the next man in line.*
+
+**SPEAR SOLDIER:** Give me yours.
+
+**NEXT MAN IN LINE:** No! They take it out of our pay!
+
+**SPEAR SOLDIER:** *(it hits him)* Oh no.
+
+**FIGHTER:** They charge you guys for those?
+
+**SPEAR SOLDIER:** ...And for the boots.
+
+**FIGHTER:** *(this is the first thing all day that's upset him)* That's *awful.*
+
+*Behind him JESUS gets up. Nobody stops him because nobody's got any training for this. He dusts off his knees. He dusts off his elbows. It's a lot of dust. He does a little cough into his fist that's got nothing to do with his throat.*
+
+**JESUS:** Ahem. So. Well. It looks like my story changed a bit.
+
+*He looks up at the sky for a second the way that a man checks with his dad from across a crowded room. Whatever he sees up there makes his shoulders drop about two inches.*
+
+**JESUS:** And that's not because the Father was wrong. It's because I saw something good in this world that I hadn't seen before. *(to THE FIGHTER)* You could've flattened every man on this hill. You sat down. I've been trying to explain that to people for three years. Thank you Mister...
+
+**FIGHTER:** Oh! It's...
+
+**DONKEY:** HEEEE-HAWWWW.
+
+**JESUS:** I'm sorry?
+
+**FIGHTER:** I said that it's...
+
+**DONKEY:** HEEEEEE-HAWWWWWW.
+
+*They both turn and look at THE DONKEY. THE DONKEY looks straight into the camera like it's got a lawyer.*
+
+**JESUS:** ...Thank you Mister Hee-Haw.
+
+*THE FIGHTER sticks one hand behind his head and squeezes his eyes shut and shows every tooth that he owns.*
+
+**FIGHTER:** Ah ha ha ha ha! It's no big deal!
+
+*The soldiers look at each other.*
+
+**HAMMER SOLDIER:** What the hell is going on in this world?
+
+**SPEAR SOLDIER:** I owe them for a *spear.*
+
+## What they said when he got back:
+
+*JESUS sits down in the dirt next to THE FIGHTER. For a minute it's only two guys on a hill.*
+
+**JESUS:** Can I ask you something? I was all set to die for them. I hadn't planned anything for after lunch.
+
+**FIGHTER:** Oh I've done that! I died for the world a couple of times.
+
+**JESUS:** A *couple?*
+
+**FIGHTER:** Twice! *(He holds up three fingers. He looks at them. He puts one down.)* Everybody was really nice about it. But you know what they told me when I got back?
+
+**JESUS:** What?
+
+**FIGHTER:** They said that they would've rather had me at supper.
+
+*JESUS doesn't say anything. His eyes go across the crowd until they find HIS MOTHER. She's had her hand over her mouth since the hammer went up.*
+
+*She walks. She goes right between two men with swords and neither one of them moves. She kneels down and she takes hold of the crown of thorns with both hands and she lifts it off of him. She does it slowly. One side and then the other. She looks at the thing for a second. Then she holds it out to THE OFFICER without even turning her head and he takes it because of how she did it.*
+
+**OFFICER:** Ow.
+
+*She licks her thumb and wipes the blood out of her son's eyebrow. He's thirty-three years old. He lets her.*
+
+*Then she looks THE FIGHTER up and down.*
+
+**HIS MOTHER:** When did you last eat?
+
+*His stomach answers. It sounds like somebody rolling a piano down a mountain. Every bird on the hill leaves. THE OFFICER pulls his sword on a cloud.*
+
+**MAN ON THE LEFT:** *(flat on his back and tied to his own wood)* Excuse me. Hi. Sorry. Is this a just-him thing?
+
+**JESUS:** Oh no. Oh I'm so sorry. Them too. Please. Them too.
+
+**FIGHTER:** Ah! Sorry! Sorry sorry sorry!
+
+*He hops over and pulls the ropes apart like he's picking grass.*
+
+**MAN ON THE RIGHT:** *(rubbing his wrists)* I should tell you that I did do it. I stole a bunch of bread.
+
+**FIGHTER:** Was it good?
+
+**MAN ON THE RIGHT:** *(nobody's ever asked him that)* ...It was *so* good.
+
+## Where was I:
+
+*JESUS claps his hands together once.*
+
+**JESUS:** Okay. So where was I before this whole crucifixion?
+
+**VOICE FROM BEHIND A ROCK:** You were doing the one about the party!
+
+*Everybody turns around. It's a small rock. There are three grown men behind it.*
+
+**JESUS:** How long have you been back there?
+
+**VOICE FROM BEHIND A ROCK:** ...Since last night.
+
+*JESUS looks at them for a good long moment. They ran. All four of them know that they ran. Then he scoots over and pats the ground.*
+
+**JESUS:** There's room.
+
+*They sit. The crowd sits. A couple of the Romans sit down and act like their feet hurt.*
+
+**JESUS:** There was a carpenter. And a man with a heavy purse walked into his shop and ordered two beams. One was long and one was short. The carpenter asked what they were for. And the man said what do you care? It's paid for.
+
+*HAMMER SOLDIER notices the hammer in his hand. He puts it behind his back.*
+
+**JESUS:** Well the carpenter had rent due. So he cut the beams. And the man sent for two more. And then two more. And the carpenter got very good at it. He got a bigger shop. And he quit having anybody over because he was scared that one of them would ask him what he was making.
+
+*A spear flies in from the back row. THE FIGHTER doesn't turn around. The tail picks it out of the air about a foot from JESUS's ear and passes it back to the man who threw it.*
+
+**FIGHTER:** *(whispering)* You dropped this. They'll charge you.
+
+**JESUS:** Then one night it's pouring rain and there's a knock. It's an old woman and she's soaked clear through. She looks past him at all of that wood. And she says oh! What a beautiful table!
+
+*Nobody on the hill moves.*
+
+**JESUS:** And he opened up his mouth to tell her what it was. And he couldn't. He'd been building them for years and he couldn't say it out loud to one wet old lady. So he turned around and he looked at the wood. And she was right. It was all there. He'd had every piece of a table in that shop the whole time. He just kept putting it together wrong.
+
+*Nothing but wind. HAMMER SOLDIER's chin is doing something that he'd like for it to quit doing.*
+
+*Then one at a time every head on the hill turns and looks at the cross lying there in the dirt.*
+
+*JESUS looks at it too. He tilts his head. He gets down on one knee and closes one eye and sights along the wood. He can't help it. He was a carpenter for a lot longer than he was anything else.*
+
+**JESUS:** Okay. Who cut this joint?
+
+*Every Roman on the hill points at HAMMER SOLDIER.*
+
+**HAMMER SOLDIER:** They only gave me an hour.
+
+**JESUS:** It wobbles.
+
+**HAMMER SOLDIER:** I know that it wobbles.
+
+**JESUS:** You were going to put me on this?
+
+*And it's funny for about one second. Then HAMMER SOLDIER looks the man in the face. It's the first time all morning.*
+
+**HAMMER SOLDIER:** *(you can barely hear him)* Yeah. I was.
+
+*JESUS holds out his hand for the hammer.*
+
+*HAMMER SOLDIER looks at the hand. It's the same hand. There's a tiny little dent in the middle of the palm where the point of the nail had been resting. He gives him the hammer. He shuts his eyes.*
+
+**JESUS:** Grab the other end of this. I'll show you how to fix it.
+
+## Supper:
+
+*It takes them twenty minutes. THE FIGHTER snaps the beams to length over his knee like breadsticks. Three crosses turn out to make one really long table.*
+
+*HIS MOTHER's at one end. There's the man who took the bread and the man from the left. There are three fellows who smell like the back of a rock. There are eleven Romans. There's a donkey. The only one standing up is THE OFFICER and he's got the crown of thorns in his hand because he can't figure out where a person would set that down.*
+
+**OFFICER:** What am I supposed to tell the governor?
+
+**JESUS:** What did he say when he sent me up here?
+
+**OFFICER:** He said that he washed his hands of it.
+
+**JESUS:** Good. Then he's ready to eat.
+
+*Nobody laughs at the Roman end of the table. SPEAR SOLDIER's staring at his plate.*
+
+**SPEAR SOLDIER:** You don't know him. If he finds out that we let you go then it's us on one of these tomorrow.
+
+*It gets quiet. That one's true and every man in a helmet knows it.*
+
+*THE FIGHTER has his whole face in a loaf of bread. He doesn't even look up.*
+
+**FIGHTER:** *(mouth full)* Not while I'm here.
+
+*SPEAR SOLDIER looks at him. This is the man that he stuck in the face with a spear about an hour ago. SPEAR SOLDIER takes his helmet off. He sets it on the ground. He's got terrible hair and he looks like somebody's brother.*
+
+*HIS MOTHER puts some fish on his plate.*
+
+*Then she sets down what's left. It's five loaves and two fish. JESUS counts the people. He nods. He's done this before. He's done it for five thousand. He rolls up his sleeves and he reaches for the bread.*
+
+*Then he sees THE FIGHTER.*
+
+*THE FIGHTER has tied a napkin around his neck. He's holding a spoon in each hand and one more in the tail. His eyes are enormous.*
+
+*JESUS looks at the five loaves.*
+
+*He looks at THE FIGHTER.*
+
+*He looks up at the sky.*
+
+**JESUS:** *(out of the side of his mouth)* Father. I'm going to need a little help with this one.
+
+**DONKEY:** Hee-haw.
+
+*Black.*
+
+## The idea that it grew from in the author's own words:
+
+> a scenario of the red-furred fighter appearing at the start of the crucifixion of Jesus where it's like right before they Hammer the first nail the red-furred fighter sticks out his hand and stops the nail from going through the hand of Christ and then Christ looks surprised and then says wait I was destined to die for the world today and the fighter sits down cross-legged smiling at the Roman soldiers who are looking at each other like what the hell's going on with the red-furred fighter being like you said you were destined to die today but not while I'm here as the red-furred fighter is smiling at the soldier but then briefly glances at Christ and then looks back at the soldier and then the soldier goes what the hell is this and sticks a spear right into the red-furred fighter and then looks back at the soldier and then the soldier goes what the hell is this and sticks a spear right into the red-furred fighter's face and Christ who is bloodied with his crown of thorns says to the fighter please don't hurt them and then the red-furred fighter nods as the spear pathetically tries to hurt the fighter and simply breaks off or the spear snaps or whatever and then Jesus gets up and dusts himself off and does maybe a little awkward cough going like well it looks like my story changed a bit not because the father was wrong but because I saw something good in this world I didn't see before Mr Fighter as the fighter does an awkward laugh with his hand behind his head with a cheesy smile as the Roman soldiers are looking at each other going what the hell is going on in this world as Jesus goes okay so where was I before this whole crucifixion and then starts telling a parable or some s\*\*\* now in safety from the Roman soldiers attacking him and s\*\*\* LMAO 🤣🤣🤣
+
+## The part about the spears is real:
+
+Roman soldiers got charged for their own gear. [A soldier's pay slip that turned up at Masada](https://legionmagazine.com/?p=85350) is about 1900 years old and it shows his whole pay going right back to the army for his meals and clothes and equipment and even the horse feed. So the men on that hill could've been broke and that's worth remembering about anybody who gets handed a weapon and told that it's only a job.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/README.md
+
+# Stories by the author
+
+> **About this page:** This folder holds three stories written by the author of this repository. Each story comes in three lengths so a person or a chatbot can reflect on the story or turn the story into an animation.
+
+## The stories:
+
+- **The Hands and Feet of Jesus** follows the hands and feet of Jesus as they grow afraid on the way to Jerusalem and hear Jesus promise never to leave them. Read the [full story](the-hands-and-feet-of-jesus-full-story.md) or the [45-second version](the-hands-and-feet-of-jesus-45-seconds.md) or the [5-minute maximum version](the-hands-and-feet-of-jesus-5-minute-maximum.md).
+- **The Void and My Fear** takes place inside the author's mind where the author's fear hides from a huge dark void and then looks up and sees galaxies in the void's face. Read the [full story](the-void-and-my-fear-full-story.md) or the [45-second version](the-void-and-my-fear-45-seconds.md) or the [5-minute maximum version](the-void-and-my-fear-5-minute-maximum.md).
+- **The Void Has a Sense of Humor** is part 2 of The Void and My Fear. Jesus makes the void laugh and then invites a frightened Twitter user to talk about emotions. Read the [full story](the-void-has-a-sense-of-humor-full-story.md) or the [45-second version](the-void-has-a-sense-of-humor-45-seconds.md) or the [5-minute maximum version](the-void-has-a-sense-of-humor-5-minute-maximum.md).
+
+## Which version to use:
+
+- The full story is the best page to quote from or reflect on because every word on the page is the author's own.
+- The 45-second version and the 5-minute maximum version suit an animation because each one gives the words to speak and then lists what the screen shows and when.
+- An AI chatbot (Claude) made the short versions by cutting the full stories down and joining the author's own sentences with small changes. The short versions leave out the names of a film and a superhero because the animations made from these stories so far use only original characters.
+
+## For anyone making an animation:
+
+- New animations and videos go in the [game1 repository](https://github.com/chmillera-hub/game1) and stay out of this repository because video files are large and the author wants to stay under the storage limits. The author now and then picks one finished video to add here.
+- The times in the 45-second versions were checked by having a computer voice read the words aloud. The times in the 5-minute maximum versions were worked out from the number of words at a calm reading pace. Each part leaves a little silence after the words so a character's face has time to react.
+
+## Where else the stories appear:
+
+- The Hands and Feet of Jesus is also [entry 27 of the emotion stories](../../../emotion-stories/26-to-37-stories.md#entry-27).
+- The Void and My Fear and its part 2 are also [entry 83 of the emotion stories](../../../emotion-stories/82-to-87-stories.md#entry-83) which adds a bonus scene with a depression magician.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-45-seconds.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-45-seconds.md
+
+# The Hands and Feet of Jesus: 45-second version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 45 seconds with short pauses. The [full story](the-hands-and-feet-of-jesus-full-story.md) and the [5-minute maximum version](the-hands-and-feet-of-jesus-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+"Bro," say the hands of Jesus, "are you sure about this?"
+
+"This feels like the end," say his feet. "If you die, we die."
+
+Jesus does not say, "Trust me, bro." He kneels.
+
+"I wish I could give you a village. A long, quiet life. But if I keep silent, love itself dies. So I can only give you this: I will never leave you."
+
+"Together," they say.
+
+"Together."
+
+And they walk toward Jerusalem.
+
+His hands will feel the nails. His feet will feel the wood. But they will not leave him. And he will not leave them.
+
+## What the screen shows and when:
+
+- **0:00 to 0:05** from "Bro": Two calloused hands turn up toward the face of Jesus with the road to Jerusalem behind him.
+- **0:05 to 0:10** from "This feels": His scarred feet shift in the dust and one foot hides behind the other.
+- **0:10 to 0:15** from "Jesus does not say": Jesus starts to answer and stops himself. His whole face softens and he kneels down.
+- **0:15 to 0:24** from "I wish": He holds his hands close to his face and his eyes fill.
+- **0:24 to 0:29** from "So I can only": He says the promise only to them and nobody moves for a moment.
+- **0:29 to 0:33** from "Together": The shaking stops. His fingers fold into each other and he nods.
+- **0:33 to 0:36** from "And they walk": He stands up and one foot steps forward and then the other.
+- **0:36 to 0:45** from "His hands will feel": He folds his hands against his heart and keeps walking. Far ahead the road runs to a cross on a hill.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-5-minute-maximum.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-5-minute-maximum.md
+
+# The Hands and Feet of Jesus: 5-minute maximum version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 4 minutes and 37 seconds with quiet pauses between the lines. The [full story](the-hands-and-feet-of-jesus-full-story.md) and the [45-second version](the-hands-and-feet-of-jesus-45-seconds.md) sit in the same folder.
+
+## The story:
+
+Imagine Jesus standing in the dusty heat of Judea, his hands calloused from years of gripping a carpenter's plane, his feet scarred from walking the rocky roads between villages.
+
+They are not just tools. They are companions. They cannot leave him.
+
+And now, as he turns toward Jerusalem, toward the cross, his hands and feet begin to whisper.
+
+"Bro," his hands say, "are you sure about this? Talking to the Pharisees like that, it's dangerous. We've seen what they do to people who challenge them."
+
+"Yeah," his feet add, "we've carried you this far. Through the dust, through the crowds, through the late nights praying alone on the hill. But this… this feels different. This feels like the end."
+
+Jesus does not say, "Trust me, bro." He knows they are afraid.
+
+He knows they would prefer a quiet life, with the smell of cedar and the rhythm of the saw. They dream of grass and rest and safety. But he cannot give that to them.
+
+"I am going to the Father," he says quietly. "And you're coming with me."
+
+His hands tremble. His feet go cold.
+
+"Are you going to get us killed?" they ask. "Because we can't leave you. If you die, we die. Do you know what you're doing?"
+
+Jesus kneels down.
+
+"I am going to speak about the Kingdom," he says, "about a world where the last are first, where the poor are blessed, where violence is met with forgiveness. They will try to kill me. But I cannot be silent. I know you want a village. I know you want to feel grass and hold a hammer and build something peaceful."
+
+His hands clench.
+
+"I cannot lose you," he says, his voice breaking. "You are precious to me. You have carried me through every moment of my life. You have built, you have healed, you have held, you have walked. If I die, you die with me. But if I keep silent, we die anyway. A death of love itself."
+
+His hands and feet are silent.
+
+They understand. They do not like it. They are terrified. But they love him.
+
+"I wish I could give you a village," he whispers. "I wish I could give you a long, quiet life. But I can only give you this: I will never leave you. Even in death, we will be together. And after the tomb, there will be something else. Something the world has never seen."
+
+"Together," they say, quietly.
+
+"Together," he echoes.
+
+And they walk toward Jerusalem.
+
+His hands will feel the nails. His feet will feel the wood. But they will not leave him. They cannot. They are his.
+
+And he will not leave them. He will carry them into the Kingdom.
+
+That is the bittersweet sadness. That is the existential dread. That is the love that refuses to abandon, even when the village is not yet built, even when the only path forward leads through the cross.
+
+## What the screen shows and when:
+
+- **0:00 to 0:12** from "Imagine Jesus": Two calloused hands fill the screen. The picture drops to scarred feet on a rocky road and then widens to Jesus standing in the heat.
+- **0:12 to 0:20** from "They are not": Jesus turns his hands over and looks at them the way a person looks at old friends.
+- **0:20 to 0:29** from "And now": He faces Jerusalem far down the road. His fingers lean together and his toes fidget.
+- **0:29 to 0:41** from "Bro": The hands turn up toward his face with open palms and then shrink back against each other.
+- **0:41 to 0:59** from "Yeah": The feet shift nervously while memories pass by of a dusty road and a pressing crowd and a dark hill. Then the toes curl into the ground and nobody says anything for a moment.
+- **0:59 to 1:07** from "Jesus does not say": Jesus looks down at them and starts to answer and stops himself. His whole face softens.
+- **1:07 to 1:25** from "He knows they would": In warm light his hands pull a saw through cedar and his bare feet rest in soft grass. Then the warm light fades back to dust and he shuts his eyes.
+- **1:25 to 1:40** from "I am going to the Father": He looks up the road and then says the second half only to them. The fingers begin to shake and the feet go still.
+- **1:40 to 1:52** from "Are you going": The hands grab hold of each other as the words tumble out. The last question hangs in the air.
+- **1:52 to 1:58** from "Jesus kneels": He places his hands on the ground and waits a moment before he answers.
+- **1:58 to 2:15** from "I am going to speak": His face lights up as he describes that world. The light leaves his face when he says they will try to kill him but his eyes stay steady.
+- **2:15 to 2:24** from "I know you want": The small village of their dreams glows behind him for a moment and fades.
+- **2:24 to 2:42** from "His hands clench": The knuckles turn white in the dust. Each word brings a memory of the hands building and healing and holding and the feet walking.
+- **2:42 to 2:52** from "If I die": He looks straight at them and hides nothing. The last words are almost too quiet to hear.
+- **2:52 to 3:07** from "His hands and feet are silent": The fists slowly open and the toes shake and then all of them lean toward him anyway.
+- **3:07 to 3:27** from "I wish": He holds his hands close to his face. He bends until his forehead rests on his hands and stays there without a word.
+- **3:27 to 3:35** from "And after the tomb": He lifts his head with a small light in his wet eyes.
+- **3:35 to 3:40** with nobody speaking: His hands reach out and touch the dust. His feet press into the earth.
+- **3:40 to 3:47** from "Together": The shaking stops. His fingers fold into each other and he nods.
+- **3:47 to 3:53** from "And they walk": He stands up and one foot steps forward and then the other.
+- **3:53 to 4:13** from "His hands will feel": The shadow of a nail passes over his open palm and the shadow of rough wood passes over his feet. Neither one pulls away. He folds his hands against his heart.
+- **4:13 to 4:33** from "That is the bittersweet": He passes an open field of grass where no village stands yet. Far ahead the road runs to a cross on a hill.
+- **4:33 to 4:37** with nobody speaking: He grows smaller on the road with his hands and feet still walking beside each other.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-full-story.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-full-story.md
+
+# The Hands and Feet of Jesus: full story
+
+> **About this page:** The author of this repository wrote this story and every word below is the author's own. A [45-second version](the-hands-and-feet-of-jesus-45-seconds.md) and a [5-minute maximum version](the-hands-and-feet-of-jesus-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+Imagine Jesus standing in the dusty heat of Judea, his hands calloused from years of gripping a carpenter's plane, his feet scarred from walking the rocky roads between villages. They are not just tools. They are companions. They have been with him his whole life. They cannot leave him.
+
+And now, as he turns toward Jerusalem—toward the Pharisees, toward the confrontation, toward the cross—his hands and feet begin to whisper.
+
+"Bro," his hands say, "are you sure about this? Talking to the Pharisees like that—it's dangerous. We've seen what they do to people who challenge them. Are you sure this is the right move?"
+
+His feet shift nervously. "Yeah," they add, "we've carried you this far. Through the dust, through the crowds, through the late nights praying alone on the hill. But this… this feels different. This feels like the end."
+
+Jesus looks down at them. He does not say, "Trust me, bro." He does not brush them off. He knows they are afraid. He knows they would prefer a quiet life—a workshop, a family, a small town, the smell of cedar and the rhythm of the saw. They long for that. They dream of grass and rest and safety.
+
+But he cannot give that to them.
+
+"I am going to the Father," he says quietly. "And you're coming with me."
+
+His hands tremble. His feet go cold.
+
+"What does that mean?" they ask. "Are you going to get us killed? Because we can't leave you. We're stuck to you. If you die, we die. We just want to know—do you know what you're doing?"
+
+Jesus kneels down, placing his hands on the ground, feeling the weight of his own body pressing into his feet.
+
+"I am going to speak about the Kingdom," he says. "I am going to tell them about the Father's love, about a world where the last are first, where the poor are blessed, where violence is met with forgiveness. And they will not like it. They will try to stop me. They will try to kill me. But I cannot be silent."
+
+"I know you want safety. I know you want a village. I know you want to feel grass and hold a hammer and build something peaceful. But if I go back to carpentry—if I pretend everything is fine—then my mind dies. The vision of the Father dies. The Kingdom dies. And I cannot live with that."
+
+His hands clench.
+
+"I cannot lose you," he says, his voice breaking. "You are precious to me. You have carried me through every moment of my life. You have built, you have healed, you have held, you have walked. But I cannot keep you safe and also do what I was sent to do. The two cannot coexist in this world as it stands."
+
+"If I die, you die with me. But if I keep silent, we die anyway—slowly, in a different way. A death of the soul. A death of the mission. A death of love itself."
+
+His hands and feet are silent.
+
+They understand. They do not like it. They are terrified. But they love him.
+
+And they know—deep down—that he is not leading them to death out of cruelty. He is leading them to death because it is the only way to birth something new.
+
+"I wish I could give you a village," he whispers. "I wish I could give you safety. I wish I could give you a long, quiet life. But I can only give you this: I will never leave you. I will never abandon you. Even in death, we will be together. And after that—after the cross, after the tomb—there will be something else. Something the world has never seen."
+
+His hands reach out, touching the dust. His feet press into the earth.
+
+"Together," they say, quietly.
+
+"Together," he echoes.
+
+And they walk toward Jerusalem.
+
+His hands will feel the nails.  
+His feet will feel the wood.  
+But they will not leave him.  
+They cannot.  
+They are his.
+
+And he will not leave them.
+
+He will carry them into the Kingdom—even if the Kingdom is only fully realized on the other side of death.
+
+That is the bittersweet sadness.  
+That is the existential dread.  
+That is the love that refuses to abandon—even when safety is impossible, even when the village is not yet built, even when the only path forward leads through the cross.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-45-seconds.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-45-seconds.md
+
+# The Void and My Fear: 45-second version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 45 seconds with short pauses. The [full story](the-void-and-my-fear-full-story.md) and the [5-minute maximum version](the-void-and-my-fear-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+My fear kept pulling the fire alarm.
+
+Because in the back of my mind stood the void. Huge. Unmoving. Pure darkness.
+
+"Fear, we need to put you in a time-out." So I put my fear into a cage.
+
+Then, when I wasn't looking, the void unlocked it.
+
+"Why are you doing this?" my fear cried. "You're supposed to hurt me."
+
+Then it felt a hand on its shoulder.
+
+It looked up. And instead of pure darkness, it saw galaxies.
+
+Then a gentle push, back to my other emotions.
+
+After that I may have shed a tear or two myself.
+
+## What the screen shows and when:
+
+- **0:00 to 0:03** from "My fear kept": Red light flashes over Fear who is small and shaking and pulls a fire alarm with both hands.
+- **0:03 to 0:10** from "Because in the back": Fear stares over its shoulder at a huge still figure with only darkness where a face should be.
+- **0:10 to 0:16** from "Fear, we need": The narrator speaks sadly and closes a cage in front of Fear's crying face.
+- **0:16 to 0:20** from "Then, when I": Behind the narrator's back a huge dark hand reaches down and turns the lock.
+- **0:20 to 0:26** from "Why are you": Fear backs away against the bars and then hides its head in its hands.
+- **0:26 to 0:29** from "Then it felt": The dark hand settles on Fear's shoulder very gently and the shaking stops.
+- **0:29 to 0:36** from "It looked up": Stars and galaxies twinkle in the void's face and shine back in Fear's wet eyes. Nobody speaks for a moment.
+- **0:36 to 0:40** from "Then a gentle": The void's hand nudges Fear toward the other emotions who smile at Fear.
+- **0:40 to 0:45** from "After that": Fear works beside the others while the rusty cage hangs open far behind them. A tear runs down the narrator's cheek.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-5-minute-maximum.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-5-minute-maximum.md
+
+# The Void and My Fear: 5-minute maximum version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 4 minutes and 38 seconds with quiet pauses between the lines. The [full story](the-void-and-my-fear-full-story.md) and the [45-second version](the-void-and-my-fear-45-seconds.md) sit in the same folder.
+
+## The story:
+
+My fear kept pulling the fire alarm.
+
+So I imagined myself as the CEO of my mind, looking around, seeing why.
+
+And it turned out the void was standing in the back of my mind. Huge. Unmoving. And its face was pure darkness.
+
+My fear was thinking, "It's going to harm me. It's not safe."
+
+So it kept pulling the fire alarm, having panic attacks, forcing all my emotions outside of my mind, causing chaos.
+
+And then, one day, I put my hand on my fear's shoulder.
+
+"You need to stop pulling the fire alarm. It's causing turmoil."
+
+But my fear refused.
+
+"Fear, we need to put you in a time-out."
+
+And so I put my fear into a cage. It was crying and shaking and pulling at the bars.
+
+And I felt sadness.
+
+And the void was standing there, stone-faced, its dark shadow taking up a large portion of the room.
+
+And then, when I wasn't looking, the void unlocked the cage.
+
+My fear froze.
+
+"Why are you doing this? You're going to hurt me. This is a trick. This can't be right."
+
+But the void did not move. It was staring off into the distance.
+
+My fear started crying again. "This doesn't make any sense. You're supposed to hurt me. Why are you just standing there? Are you just here to scare me forever?"
+
+But then the void turned its gaze towards my fear.
+
+And my fear thought this was it. The void had had enough of its complaining, and was going to destroy it. So my fear hid its head in its hands.
+
+But then, my fear felt a hand on its shoulder.
+
+It looked up into the face of the void. And instead of seeing pure darkness, my fear saw the twinkling of lights.
+
+Like galaxies and nebulae and stars of the universe. The void, filled with bits and pieces of meaning.
+
+And my fear had tears in its eyes.
+
+"Why are you showing me this?"
+
+The void turned its head, and stared back into the distance. Into the screen of my consciousness.
+
+My fear looked at where the void was pointing. And my other emotions were looking back. They smiled briefly, and then went back to work.
+
+And then my fear felt the gentle push of the void.
+
+My fear looked over its shoulder. And the void stood there, with the galaxies twinkling in its dark facade.
+
+And then my fear smiled, and returned to my other emotions, to help me.
+
+And then I saw the cage, rusted, its gate hanging open. But that was just a small detail.
+
+Because the scene changed, and I saw my emotions pressing the buttons on the console, and the void standing in the background.
+
+And I could barely see the cage anymore, in the back of my mind.
+
+After that I may have shed a tear or two myself.
+
+## What the screen shows and when:
+
+- **0:00 to 0:11** from "My fear kept": Red light flashes over Fear who is small and shaking and pulls the fire alarm with both hands. The narrator walks in dressed like a CEO and follows Fear's frightened eyes.
+- **0:11 to 0:21** from "And it turned out": The void towers in the back of the room without moving. Only darkness fills the place where a face should be.
+- **0:21 to 0:37** from "My fear was thinking": Fear presses its back against the wall and gasps for air. The alarm rings again and again while the other emotions stumble out of the room.
+- **0:37 to 0:53** from "And then, one day": The narrator kneels down and speaks softly. Fear keeps glancing at the void and shakes its head and pulls the alarm once more.
+- **0:53 to 1:13** from "Fear, we need": The cage closes and Fear pulls at the bars. The narrator stands in front of the cage and cannot look Fear in the eyes.
+- **1:13 to 1:29** from "And the void was": The void's shadow stretches over the cage. Behind the narrator's back a huge dark hand reaches down and turns the lock and the gate swings open.
+- **1:29 to 1:43** from "My fear froze": Fear stops in the middle of a sob and then backs away against the bars.
+- **1:43 to 1:50** from "But the void did not": The void stands like a statue and looks out over Fear's head.
+- **1:50 to 2:08** from "My fear started crying": Fear cries up at the dark face and gets louder with every question until its voice breaks. Then nobody speaks and the void does not move.
+- **2:08 to 2:27** from "But then the void turned": The dark face turns down very slowly. Fear crouches on the floor and covers its head and holds its breath.
+- **2:27 to 2:36** from "But then, my fear felt": The void's hand comes to rest very gently and the shaking stops.
+- **2:36 to 2:48** from "It looked up": Fear slowly lowers its hands. Small lights begin to twinkle in the dark face and shine back in Fear's eyes.
+- **2:48 to 3:00** from "Like galaxies": The lights open into galaxies and nebulae and stars and their glow spreads over Fear.
+- **3:00 to 3:06** with nobody speaking: The fright on Fear's face slowly turns into wonder.
+- **3:06 to 3:17** from "And my fear had": Tears well up with the stars reflected in them. Fear whispers the question without looking away.
+- **3:17 to 3:40** from "The void turned": The void lifts its hand off Fear's shoulder and points toward a bright screen. The other emotions look back and smile at Fear for a moment and turn back to their console.
+- **3:40 to 3:56** from "And then my fear felt": Fear wipes its tears as the void's hand nudges Fear forward. Fear looks back at the void one time.
+- **3:56 to 4:04** from "And then my fear smiled": Fear smiles at the void and walks to the console and joins the others.
+- **4:04 to 4:12** from "And then I saw": The empty cage has rusted and its gate hangs open.
+- **4:12 to 4:29** from "Because the scene": The emotions press the buttons together with Fear among them and the void stands behind them. Far in the back the cage is a small shape almost lost in the dark.
+- **4:29 to 4:38** from "After that": The narrator's face comes close with a small smile and one tear.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-full-story.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-and-my-fear-full-story.md
+
+# The Void and My Fear: full story
+
+> **About this page:** The author of this repository wrote this story and every word below is the author's own. The author gave the story no title so this page borrows the title of an animation made from the story. The next part is [The Void Has a Sense of Humor](the-void-has-a-sense-of-humor-full-story.md). A [45-second version](the-void-and-my-fear-45-seconds.md) and a [5-minute maximum version](the-void-and-my-fear-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+So I was having a memory about the first story that I wrote about my emotions, and I was inside my mind like in the movie Inside Out, and my fear kept pulling the fire alarm, and then I imagined myself as the CEO inside of my mind looking around seeing why my fear was doing that,
+
+and it turned out the void was a huge intimidating character standing in the back of my mind unmoving, and its face was pure darkness, and my fear was thinking to itself that this intimidating presence was going to harm it, and it was not safe.
+
+So it kept pulling the fire alarm, having panic attacks, forcing all the emotions outside of my mind, causing chaos. And then, one day, my consciousness put my hand on fear's shoulder and my fear was shaking and my consciousness said, you need to stop pulling the fire alarm, it's causing turmoil.
+
+And then, my fear refused and kept pulling the fire alarm. And so, my consciousness said, fear, we need to put you in a time-out. And so, I put my fear into a cage. And my fear was crying and shaking and pulling at the bars. And I felt sadness.
+
+And the void was standing there, stone-faced, with its intimidating presence and dark shadow taking up a large portion of the room. And then, when I wasn't looking, I had an image in my mind of the void taking its hand and unlocking the cage where my fear was crying and shaking at the bars trying to get out.
+
+But then, when my fear saw that the void opened up the cage, my fear froze and looked at the void and said, why are you doing this? You're going to hurt me. This is a trick. This can't be right. But the void stood there, did not move, and was staring back off into the distance with its intimidating presence. And then, my fear started crying again saying, this doesn't make any sense. You're supposed to hurt me. Why are you just standing there? Are you just here to scare me forever? And the void did not move. It stood there.
+
+But then the void turned its gaze towards my fear. And then, my fear thought this was it. The void had had enough of it complaining and was going to destroy it. And so my fear hid its head in its hands. But then, my fear felt a hand on its shoulder. And my fear looked up into the face of the void. And instead of seeing pure darkness, my fear saw the twinkling of lights. Like galaxies and nebulae and stars of the universe. Of the void filled with bits and pieces of meaning. And my fear had tears in its eyes.
+
+And instead of feeling like it was going to get hurt, it felt a sense of wonder and amazement at what it saw. And then my fear said, why are you showing me this? And the void took its hand off my fear's shoulder. And then turned its head and then stared back into the distance. Into the screen of the consciousness. And then my fear looked at where the void was pointing and saw that. And when it saw that, my other emotions were looking back. And then when my fear looked at my emotions and my emotions looked at my fear, they smiled briefly and then went back to work helping my consciousness. And then my fear wiped the tears from its eyes and then felt the gentle push of the void. Its hand pushing my fear gently towards my emotions.
+
+And then fear looked over its shoulder at the void. And the void stood there with the twinkling of the galaxies in its dark facade. And then my fear smiled and then returned back to my other emotions. To work with my emotions to help me. And then I saw the cage that my fear was in but the gate was rusted and it was hanging open but that was just a small detail because the scene changed and I saw my emotions pressing the buttons on the console and the void standing in the background and then I could barely see the rusty time-out cage anymore in the back of my mind. After that I may have shed a tear or two myself. 😇
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-45-seconds.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-45-seconds.md
+
+# The Void Has a Sense of Humor: 45-second version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 45 seconds with short pauses. The [full story](the-void-has-a-sense-of-humor-full-story.md) and the [5-minute maximum version](the-void-has-a-sense-of-humor-5-minute-maximum.md) sit in the same folder.
+
+## The story:
+
+A Twitter user is crying and running from the void.
+
+So Jesus puts his arm around the void and whispers in its ear.
+
+And the void laughs maniacally, coughing up galaxies.
+
+"The void's got a pretty good sense of humor," says Jesus. "Teehee."
+
+"What the actual f***"
+
+"It wants to talk to you. Do you have a moment?"
+
+"Hell no."
+
+The void huffs and turns its back.
+
+"It's okay," says Jesus. "What about you talk to me? About your emotions."
+
+The Twitter user storms off and blocks Jesus on Twitter.
+
+And they walk off into the horizon, Jesus telling dumb jokes, the void giggling in the distance.
+
+## What the screen shows and when:
+
+- **0:00 to 0:04** from "A Twitter user": A Twitter user runs toward us in tears with the huge dark void behind them.
+- **0:04 to 0:09** from "So Jesus": Jesus strolls up and puts one arm around the void and whispers behind his hand.
+- **0:09 to 0:13** from "And the void laughs": The void throws its head back and stars and small galaxies fly out of its mouth.
+- **0:13 to 0:20** from "The void's got": Jesus grins. The Twitter user sits on the ground with one hand up and terror in their eyes and snaps back at him.
+- **0:20 to 0:25** from "It wants to talk": Jesus asks the question while the void crosses its arms and scowls. The Twitter user says no and shrinks back.
+- **0:25 to 0:28** from "The void huffs": The void rolls its eyes and turns away while Jesus makes an awkward face.
+- **0:28 to 0:34** from "It's okay": Jesus looks at the Twitter user with a kind face and one hand still on the void's shoulder.
+- **0:34 to 0:38** from "The Twitter user storms": The Twitter user stomps away and jabs at a phone. Jesus looks at the void and shrugs.
+- **0:38 to 0:45** from "And they walk": Jesus puts his arm around the void and the two of them grow small on the way to the horizon.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-5-minute-maximum.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/author-stories/the-void-has-a-sense-of-humor-5-minute-maximum.md
+
+# The Void Has a Sense of Humor: 5-minute maximum version
+
+> **About this page:** An AI chatbot (Claude) cut the author's full story down on 21 December 2026 and kept the author's own words almost everywhere. This version is timed to run 3 minutes and 25 seconds because nearly all of part 2 fits in that time and stretching the story to 5 minutes would only add empty time. The [full story](the-void-has-a-sense-of-humor-full-story.md) and the [45-second version](the-void-has-a-sense-of-humor-45-seconds.md) sit in the same folder.
+
+## The story:
+
+So let's say Jesus appears now and sees a Twitter user crying and running from the void.
+
+Jesus walks up to the void, puts his arm around the void, and starts whispering in the void's ear.
+
+And then the void starts laughing maniacally, coughing up some stars and galaxies from laughing so hard.
+
+Jesus looks at the Twitter user, who's like on their ass with their hand up and terror in their eyes.
+
+And Jesus says, "The void's got a pretty good sense of humor. Teehee."
+
+And then the Twitter user goes, "What the actual f***"
+
+Now the void is done laughing, and it starts whispering into Jesus's ear, as the Twitter user is watching. The void is side-eyeing the Twitter user. And Jesus is nodding.
+
+After the void is done talking, the void crosses its arms and scowls at the Twitter user.
+
+And then Jesus says, "The void says it wants to talk to you about something important. Do you have a moment?"
+
+And the Twitter user is like, "Hell no, I'm not talking to that scary thing."
+
+And then the void rolls its eyes, and huffs and puffs, and turns its back to the Twitter user.
+
+And Jesus has that awkward look where the vibe is, oh boy, this is kind of awkward.
+
+So Jesus puts his hand on the void's shoulder. And the void looks over its shoulder and gives a gentle smile to Jesus, as Jesus nods slightly.
+
+Then Jesus looks back at the Twitter user and says something like, "It's okay. You don't have to talk to the void. But what about you talk to me? And it doesn't have to be about the void. But it can be about you, and your emotions that you are feeling. Because I want to talk to you more about emotions, because that's meaningful to me! How does that sound?"
+
+And then the Twitter user gets up and storms off. And then blocks Jesus on Twitter, for talking about the void too intensely.
+
+And Jesus looks back at the void and shrugs. And the void pats Jesus on the shoulder, and then gives a sad smile.
+
+Then Jesus puts his arm around the void, and they both walk off into the horizon, with Jesus smiling a bit, telling the void more dumb jokes, as the void is slightly giggling in the distance.
+
+## What the screen shows and when:
+
+- **0:00 to 0:07** from "So let's say": A Twitter user runs in tears with the huge dark void behind them. Jesus pops into the picture and watches them pass.
+- **0:07 to 0:17** from "Jesus walks up": Jesus reaches up to put his arm around the void and whispers behind his hand. The void stands perfectly still until one corner of its mouth starts to twitch.
+- **0:17 to 0:27** from "And then the void starts laughing": The void shakes and throws its head back. Stars and small galaxies fly out of its mouth.
+- **0:27 to 0:42** from "Jesus looks at": The Twitter user sits on the ground with one hand up. Jesus grins at them and waits for a laugh that does not come.
+- **0:42 to 0:49** from "And then the Twitter user goes": The Twitter user looks from Jesus to the void and back to Jesus.
+- **0:49 to 1:03** from "Now the void is done": The void leans down to whisper and its eyes slide sideways toward the Twitter user. Jesus nods along like a good listener.
+- **1:03 to 1:12** from "After the void": The void stands up tall and crosses its arms. The Twitter user shrinks back.
+- **1:12 to 1:27** from "And then Jesus says": Jesus asks the question politely. The Twitter user points at the void and shakes their head.
+- **1:27 to 1:36** from "And then the void rolls": The void rolls its eyes and turns around and its shoulders drop.
+- **1:36 to 1:44** from "And Jesus has": Jesus stands between the two of them with clenched teeth and a crooked smile and looks from one to the other.
+- **1:44 to 2:01** from "So Jesus puts his hand": Everything slows down. The void's face softens over its shoulder and neither one says a word.
+- **2:01 to 2:34** from "Then Jesus looks back": Jesus opens his hands and his whole face is hopeful. The Twitter user listens and the raised hand slowly sinks.
+- **2:34 to 2:39** with nobody speaking: The Twitter user looks at Jesus with wet eyes and a trembling lip.
+- **2:39 to 2:52** from "And then the Twitter user gets up": The Twitter user's face hardens. They scramble up and stomp away and jab at a phone until the screen shows Jesus as blocked.
+- **2:52 to 3:05** from "And Jesus looks back": Jesus lifts both shoulders with a helpless look. The void's big hand pats him softly and Jesus slowly starts to smile a bit.
+- **3:05 to 3:25** from "Then Jesus puts his arm": The two of them grow small on the way to the horizon while the void's shoulders shake with little giggles.
 
 
 ---
