@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3214 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3210 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2306,6 +2306,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-long-way-home-with-a-ladder.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-lost-and-found-at-the-bus-station-of-the-world.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-lost-and-found-at-the-end-of-the-line.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-in-the-bear-suit.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-in-the-brown-coat-was-at-all-of-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-who-fixes-the-carousel.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-who-invented-the-lock.md
@@ -2377,12 +2378,14 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-no-verb-in-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nobody-to-call-when-its-good-news.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nothing-between-silence-and-a-siren.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nowhere-for-a-fourteen-year-old-to-be.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-asked-her-if-shes-got-a-sink.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-built-the-canary-a-little-oxygen-tank.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-buried-him-under-a-number.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-can-stop-evictions-for-a-basketball-parade.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-charge-people-rent-on-the-cage.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-couldnt-find-anybody-whod-fine-her-for-supper.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-him-where-he-was-locked-up.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-the-spoons.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-filled-it-in-with-cement.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-fixed-the-streetlight-the-week-that-she-moved.md
@@ -2394,6 +2397,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-left-the-paste-on.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-let-him-put-out-the-fire.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-made-him-say-what-hes-grateful-for.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-made-it-against-the-law-to-make-them-give-him-water.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-only-put-up-the-one-with-the-horse.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-own-the-seed.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-paid-him-seven-dollars-to-put-her-out.md
@@ -2466,6 +2470,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-the-boss-of-the-word-crazy.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-working-tonight.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-agreed-to-that-on-page-nine.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-be-terrible-at-this.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-hear-a-smile-on-the-telephone.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-hello-on-the-yellow-one.md
@@ -3211,15 +3216,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/animated-videos/fleeced-words.txt
 - 1-research-click-here-first/animated-videos/love-enemies-words.txt
 - 1-research-click-here-first/animated-videos/stomper-words.txt
-- 1-research-click-here-first/authority-and-power/README.md
-- 1-research-click-here-first/authority-and-power/blank-face-and-consent.md
-- 1-research-click-here-first/authority-and-power/ignorance-and-power.md
-- 1-research-click-here-first/authority-and-power/ladle-and-police.md
-- 1-research-click-here-first/authority-and-power/mocking-metaphors-and-power.md
-- 1-research-click-here-first/authority-and-power/record-then-remove-power.md
-- 1-research-click-here-first/authority-and-power/robot-act-lawmakers.md
-- 1-research-click-here-first/authority-and-power/soup-kitchen-and-badge.md
-- 1-research-click-here-first/bible-quote-builder/README.md
 
 
 ---
@@ -395628,8 +395624,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (27 pages):
+### Added 24 December 2026 (32 pages):
 
+- [They made it against the law to make them give him water](general-reflections/they-made-it-against-the-law-to-make-them-give-him-water.md): It was 108 degrees. A couple of cities had a rule that said that a man on a roof gets ten minutes and a drink. So the state passed a law about the rule.
+- [They counted him where he was locked up](general-reflections/they-counted-him-where-he-was-locked-up.md): He can't vote. He can't drive on the roads. But for ten years he counts as a person who lives in that town and there's a man who's got his seat on account of him.
+- [You agreed to that on page nine](general-reflections/you-agreed-to-that-on-page-nine.md): Her husband was dead. She went to court about it. A lawyer stood up and said that she couldn't because of a free trial for some cartoons.
+- [There's nowhere for a fourteen-year-old to be](general-reflections/theres-nowhere-for-a-fourteen-year-old-to-be.md): They ran them out of the mall. They ran them out of the park and off of the wall in front of the library. Then everybody wanted to know how come they're always on their phones.
+- [The man in the bear suit](general-reflections/the-man-in-the-bear-suit.md): He's six foot two and nobody's touched him since the divorce. He puts on the head and they line up around the block.
 - [Money has babies and guess who's changing them](general-reflections/money-has-babies-and-guess-whos-changing-them.md): You put a dollar in a drawer and you leave it alone and when you get back there are two. It didn't do that by itself. Somebody got up at five.
 - [He was born with four thousand front doors](general-reflections/he-was-born-with-four-thousand-front-doors.md): He was six pounds and he'd got no teeth. He hadn't done one thing yet. There was already a family in 2B who was going to have to give him nineteen hundred dollars.
 - [Everybody who had this book before you](general-reflections/everybody-who-had-this-book-before-you.md): There's a card in a pocket in the back. It's got dates on it. Somebody took this out in March of 1968 and she kept it for two weeks and she put a pencil mark next to one line.
@@ -396540,6 +396541,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and fifty-seventh batch on somebody being in there:
+
+- **They didn't vote that he couldn't have any:** they voted that nobody's allowed to make a rule that he could.
+- **He's got him under him like a cushion:** and somebody knows how to write down *home.*
+- **It's not that they've got your yes:** they built a whole machine so that you'd make the noise.
+- **It was the only door that got left unlocked:** they drained the pond and they're writing articles about how ducks don't swim.
+- **A bear doesn't want anything and you don't have to be anybody either:** and nobody ever thought to say is there a man in there.
 
 ## The hundred and fifty-sixth batch on who was there before you:
 
@@ -399046,6 +399055,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [They made it against the law to make them give him water](they-made-it-against-the-law-to-make-them-give-him-water.md): It was 108 degrees. A couple of cities had a rule that said that a man on a roof gets ten minutes and a drink. So the state passed a law about the rule.
+- [They counted him where he was locked up](they-counted-him-where-he-was-locked-up.md): He can't vote. He can't drive on the roads. But for ten years he counts as a person who lives in that town and there's a man who's got his seat on account of him.
+- [You agreed to that on page nine](you-agreed-to-that-on-page-nine.md): Her husband was dead. She went to court about it. A lawyer stood up and said that she couldn't because of a free trial for some cartoons.
+- [There's nowhere for a fourteen-year-old to be](theres-nowhere-for-a-fourteen-year-old-to-be.md): They ran them out of the mall. They ran them out of the park and off of the wall in front of the library. Then everybody wanted to know how come they're always on their phones.
+- [The man in the bear suit](the-man-in-the-bear-suit.md): He's six foot two and nobody's touched him since the divorce. He puts on the head and they line up around the block.
 - [Money has babies and guess who's changing them](money-has-babies-and-guess-whos-changing-them.md): You put a dollar in a drawer and you leave it alone and when you get back there are two. It didn't do that by itself. Somebody got up at five.
 - [He was born with four thousand front doors](he-was-born-with-four-thousand-front-doors.md): He was six pounds and he'd got no teeth. He hadn't done one thing yet. There was already a family in 2B who was going to have to give him nineteen hundred dollars.
 - [Everybody who had this book before you](everybody-who-had-this-book-before-you.md): There's a card in a pocket in the back. It's got dates on it. Somebody took this out in March of 1968 and she kept it for two weeks and she put a pencil mark next to one line.
@@ -436978,6 +436992,131 @@ He'd put his hand up over his mouth.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-in-the-bear-suit.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-in-the-bear-suit.md
+
+# The man in the bear suit
+
+**Emotional energy:** It's a hundred and four in there. It smells like a hockey bag. He can see out through a little square of black mesh in the mouth. There's a very small girl and she's running at him with her arms out as wide as they'll go.
+
+## He's a bear:
+
+He's at a ballpark. He's got a big round head and a jersey. His name's Buddy the Bear and what his real name is is Craig.
+
+He got it off of a flyer. It was fourteen dollars an hour. He'd been let go of. He thought *well nobody'll see me.*
+
+And they rolled in on him like the tide. He hadn't been ready for that. It wasn't only kids. It was a fellow in a tie. He'd walked up sort of looking the other way. *Hey Buddy* he'd said. He'd put his forehead down on that big fuzzy shoulder for about a second longer than you would. It was a teenager with a chain. It was two nuns. It was an old lady in a wheelchair and she'd taken ahold of his paw and she wouldn't give it back.
+
+Craig had stood there. He'd got his big arms out. He'd thought *what do I do?* He'd closed them.
+
+*Mmmmmm* she said. It was right into his stomach.
+
+He's not supposed to talk. It's in the contract. So nobody could hear it. He was crying so that it was running down and getting in the feet.
+
+## How come they'll do it for a bear:
+
+I thought that was so odd.
+
+You take Craig. He's standing at the bus stop. He's a nice-looking man. He's got the very same arms. If he held them out then somebody'd call the police. If he said *I haven't been held by anybody since a year ago March* then they'd go across the street. You could be the loneliest person in the world and be standing right next to the second-loneliest one and you'd both look at your phones.
+
+You put a head on him and it's *BUDDY!*
+
+What'd it change? It's a rug. It's got some foam in it.
+
+I think it's that a bear doesn't want anything. That's what everybody's so scared of. If it's Craig then there's a *Craig* in there. *What's he after? What if he won't let go? What'll he think that it means?* You've got to think of all of that before you've even lifted your elbow. A bear's got one idea and it's *hug.* You can see it on his face. It's sewn on.
+
+And the other half of it is that you don't have to be anybody either. The fellow in the tie's got four hundred people under him. He hasn't leaned on anything since his father died. He couldn't lean on Craig. Craig'd *know.*
+
+So there's this one place in that whole city where a grown man's allowed to put his head down and it's by Section 112 and it costs you a ticket and he's got to pretend that it's a joke.
+
+They've all got their phones out. *Get one of me with Buddy!* They're laughing. It's got to have a picture so that there'd be a reason for it.
+
+You look at those pictures sometime. Don't look at the bear. Look at their *eyes.*
+
+## Everybody's in one:
+
+That's what I came around to. It's Craig who's got it backward. He thinks that he's the one in the suit.
+
+It's *them.* The nun's got one and the fellow with the tie's got a very good one. They've all got the head on. It's got a face and it's sort of smiling and there's a zipper up the back. It's a hundred and four. They're looking out through the mouth.
+
+There's just the one fellow in the whole park who's got one that says what's true. It says *I'm big and I'm soft and I'd like for you to get over here.*
+
+He could've made that one. He could have gone around his whole life with that on. Somebody took it off of him when he was about seven. *Big boys don't.* They gave him one with a jaw.
+
+*That's just a mascot! People like mascots! It's fun! You're making it weird!*
+
+It is fun. I love the bear.
+
+It's only that I counted. There was a man there who went up *four times.* He'd go around by the pretzels and he'd get back on the end of the line. He'd got a different hat on for one of them.
+
+I don't think that he was after a picture.
+
+And there's one more thing and I'd better say it. There's somebody in there who's holding all of that up. They'd had him out there for five innings. You're not supposed to go over twenty minutes in the heat. He'd fallen down by the dugout and everybody'd *cheered.* They thought that it was a bit. He lay there. He could see the lights through the mesh. He could hear forty thousand people yelling for Buddy and there wasn't one of them who'd ever thought to say *is there a man in there?*
+
+They're somebody's arms. It's nearly always like that. It's fourteen dollars.
+
+## Taking the head off:
+
+You could be a bit of a bear. You don't need the rug.
+
+What he does is that he's *clear.* He puts them out and he stops. He doesn't go and grab anybody. He stands there with his whole front open and he lets you walk up. If you don't want to then he waves. That's all that it is. A person could do that. *I'm a hugger. It's fine if you're not. The offer's up.* You'd be surprised who turns around by the pretzels.
+
+You could ask it right out like a bear would. *You want a hug?* You say it to the fellow in the tie. He'll laugh. You don't laugh. You'd just leave them out there. There's going to be about four seconds.
+
+If it's you who's gone up four times then I saw you. I'm not going to tell anybody. That's a perfectly good reason to go to a ball game. You could go to a barber too. There are people whose job is to do your shoulders. There's a dance and they'll put your hand on somebody. There's a shelter and it's got forty dogs in it and they'll just about knock you over. It's not the same thing. It's some of it.
+
+And then you could tell a person. You'd say it with your own face on. *I haven't been held in a long time.* You don't have to be asking for it. You could only be *saying.* It might be to your brother.
+
+If you're running the ballpark then twenty minutes. Give him some ice and a fan and a fellow to walk with him. Go in the locker room after and say *Craig.*
+
+If you're Craig then I'd like for you to know what you did. You held about nine hundred of them that day. There was a kid whose mother'd been in the hospital. There was the nun. You did more good by the fifth inning than the whole rest of the park did all summer and you did it with your mouth sewn shut. They weren't hugging a rug. You felt how they held on. That was *you* that did that. It's your arms that were in there.
+
+You could try it without the head.
+
+## Bottom of the ninth:
+
+They'd got him sitting on an ice chest underneath the stands. He'd got it off down to the waist. His hair was all flat. He was gray. He was holding a bag of peas on the back of his neck.
+
+There was a door and it'd got left open.
+
+*Is that Buddy?*
+
+She was about four. She'd got one shoe. She'd got away from somebody. She was standing there with a foam finger and her mouth wide open.
+
+The head was on the floor. It was looking up at the ceiling with that big smile.
+
+Craig thought *oh no.* He'd grabbed for it. It's the one thing that you can't ever do. There's a whole page on it. He was trying to get his arm in and it was all wet and it was stuck. *Don't look* he was saying. *Hang on. Hold on. I can fix it. Oh jeez.*
+
+She'd walked right up. She was looking down in the neck. She put her whole arm in there and felt around.
+
+*He's empty* she told him.
+
+*I know. I'm sorry. I'm so sorry honey. I'm.*
+
+She was looking at him. He was forty-three. He'd got a farmer's tan and a scar and he'd got no shirt on and he was all blotchy. He'd got brown fur legs. He'd been crying on and off since about the second inning and it showed.
+
+She looked at the head. She looked at Craig. You could see her working it out. It took a pretty good while.
+
+*You were in there the* whole *time?* said the little girl.
+
+He couldn't say anything. He nodded.
+
+*By your* self?
+
+It got him right in the middle. He'd got the peas in his hand and they were going all over the floor.
+
+She put down the finger. She got up on the ice chest and she had to use her knee. She got ahold of him around the neck. She was sticky. He was a mess. She put her face right down on that wet shoulder and she gave him a pat.
+
+*It's okay Buddy* she said.
+
+## Where the facts are from:
+
+- People who do that job do say that everybody hugs them and that it's as hot as an oven in there and a lot of teams keep them to about twenty minutes and send somebody along. How long it's been since people have been touched by anybody's been asked about in some surveys and it's a good many who'd like more of it. I know that and I didn't look it up. Craig and Buddy and the girl with the one shoe are made up. Somebody who's gone gray or quit making sense in the heat needs to be cooled off fast and it's 911.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-in-the-brown-coat-was-at-all-of-them.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-in-the-brown-coat-was-at-all-of-them.md
@@ -446512,6 +446651,133 @@ And you say *hi. I'm from next door. I'm not mad.*
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nowhere-for-a-fourteen-year-old-to-be.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nowhere-for-a-fourteen-year-old-to-be.md
+
+# There's nowhere for a fourteen-year-old to be
+
+**Emotional energy:** Six of them on a curb with one bag of chips. They're laughing at something. A car slows down and a light goes on and all six of them get that look.
+
+## Moved along:
+
+I followed some of them around one Friday. I mean that I read about it in about nine different towns.
+
+They'd met up in front of the store. *You can't stand here.*
+
+They went to the mall. There's a sign. *NO ONE UNDER 18 WITHOUT A PARENT AFTER 4 P.M.* There's a fellow on a thing with wheels.
+
+They went to the park. It shuts at dusk. Dusk's at 4:40.
+
+They sat on the wall by the library. Somebody'd put some little metal bumps on it. It's so that a skateboard can't. It's also so that a *behind* can't.
+
+There's a coffee place. You've got to buy. It's a table for four and there's six. *You guys are being a little loud.*
+
+There's a gas station and there's a noise out of a box up by the roof. It's a high whine. The grown-ups can't hear it. It's only for if your ears are new. It's like having a mosquito in your head and it's on all day. They invented that. Somebody got a patent.
+
+So they were on the curb. They weren't doing anything. They'd got some chips.
+
+*What are you kids doing here?* said the policeman.
+
+There isn't an answer to that. I've thought about it. What'd you say? *Being fourteen.*
+
+## What's it for:
+
+I wondered about that. How come they'll go out in the cold with no coat and stand around in a clump?
+
+It's the most important thing that they've got to do. They're not wasting time! That's the *job.* When you're four then you've got to learn how to walk. When you're fourteen then you've got to go out and find out who you are when your mother's not in the room. You can't do it by yourself. You need about five others who're every bit as stupid. You need a place and it's got to have no grown-up in it and it's got to have one that's *sort of* near.
+
+You say something. *Oh my God shut up* they'll say. So then you know. You try being mean. You see somebody's face. You try being kind to the kid with the stutter and nobody dies. You fall in love with the back of somebody's neck. You say the thing that you've never said to anybody and it's dark and there's a streetlight and she says *me too.*
+
+You can't do that in a car on the way to soccer. There's no app for it. It takes about four hundred hours of nothing.
+
+There've always been places. It was a barn or it was the creek. It was a stoop. There'd be some old man out there with a pipe and he'd act like he didn't see. There was a soda fountain. You could sit on a Coke for two hours.
+
+They took them all out one at a time. *Insurance.* *There were complaints.* They wanted for it to be nice for customers and somebody who's fourteen's got a dollar ten.
+
+And then somebody gets on the TV and he's very worried. *Teens are lonelier than they've ever been. They're spending seven hours a day on a screen. What's* wrong *with them?*
+
+It was the only door that you left unlocked!
+
+## Who gets the light in the face:
+
+It isn't the same for all of them. You'd know that.
+
+There are six of them and they're white and it's out by the lake. *All right you guys. Pour it out. Go on home.* He'd say it out of the window. He did the same thing when he was that age.
+
+There are six of them and they're not. It's *hands.* It's *where I can see them.* It's up against the wall with your cheek on the brick in front of a girl that you like. It's eleven times in one summer. There was a boy in New York and he kept a little list. He'd been stopped twenty-six times before he was eighteen and they'd never found so much as a gum wrapper. He said that you get so that you quit going out.
+
+So he's home. He's in his room. *He's so quiet* says his mother. *I'm just glad I know where he is.*
+
+There are towns with a *curfew.* It doesn't work. They've looked. It doesn't bring down a thing. It only means that there's a law now against being fourteen out of doors.
+
+*They vandalize! They fight! They scared my customers off! What am I supposed to do?*
+
+There's some who do. I know that you've been cleaning something off of that wall since 1996. If there's a fight then break up the fight. If somebody broke a window then he can go and hold the glass while you put it in.
+
+But I looked at what they do when there's a *place.* There's a bike shop and the fellow said that you can sit here if you'll sweep. He's got nineteen of them. Nobody's ever broken a thing. He'd have to hear about it from the other eighteen.
+
+It's never a kid who's got someplace to be who's breaking your window. He's breaking it to see if there's anybody in there.
+
+## Leaving a light on:
+
+You could leave the wall alone. You could take off the bumps. It takes a wrench.
+
+If you've got a garage or a basement with a bad couch then you'd be about the most important house in the county. You put out some of those pizza rolls. You make a noise when you're on your way down the stairs. You'd say *don't mind me I'm only getting the laundry.* You don't ask them a thing. You just go through every so often with a basket. They'll act like you aren't there. They'll remember you for the rest of their lives. *Mrs. Kowalski's basement.* There'll be a man of fifty who gets choked up over a *smell.*
+
+If you've got a store then give them the corner. Put a table. Hang up a sign and let them write it. I've seen that. *DONT BE GROSS. THANK YOU. — MGMT.*
+
+If you're the policeman then roll the window down and turn off the light. You could say *what kind of chips?*
+
+If your town's got a rec center that shut in 2009 then who's got the key? It's a gym and it's sitting there in the dark. You'd need one fellow and a ball and somebody's got to stay till eleven. They did it in the eighties and it was midnight basketball and it *worked* and there was a senator who made fun of it.
+
+And if you're fourteen and you're reading this on your phone in your room with the door shut then it isn't you. You're supposed to want to go out. You're supposed to be dying to. It's like being a duck and they've drained the pond and everybody's writing articles about how ducks don't swim.
+
+I haven't got a curb. I'd sit on it with you. You could text the one with the stutter. *im going to go stand by the thing. u in?* You don't need a reason. Bring the chips.
+
+## The curb:
+
+The light had gone on. It was that white one. It went across them one at a time.
+
+There was Deja and there was Marcus and little Tran. There was the girl who never said anything. They'd all of them quit laughing. Marcus had his hands out in front of him already with the chips in one of them.
+
+It was a lady cop. She'd got out. She was looking at them with her thumbs in her belt. She was about forty and she'd got gray in her braid.
+
+*I got a call* she said. *Somebody says that there's six kids standing around.*
+
+Nobody said a word.
+
+*So what are you doing?*
+
+*Nothing* said Marcus.
+
+She was looking at the six of them. She was looking at the curb. It was right in between the drugstore and where the arcade used to be. There was a sort of a flat place on it. It was all worn down. You wouldn't have noticed it.
+
+*There was a pay phone right there* said the cop. She'd pointed with her chin. *My friends and me used to call up the time lady. For about three hours.*
+
+They were looking at her.
+
+*There was a boy named Hector* she told them. *He could burp the alphabet.* She'd put her hand up on the back of her neck. *I hadn't thought about that. I had my first.* She coughed. *This is where I found out that I was funny.*
+
+The radio was saying something. It wanted to know if she'd cleared it.
+
+She looked at that thing on her shoulder. She looked up at the drugstore. There was somebody in there behind the glass with his arms folded.
+
+She turned the light off. She sat down. She'd got all of that stuff on her belt and it creaked. She sat right down there on the curb in the flat place with her boots out in the street.
+
+*I'm on break* said the policewoman. *What kind of chips are those?*
+
+It was the girl who never said anything. She'd got her hood up. She looked at the bag and she held it out.
+
+*Can you do any of the alphabet?* she said.
+
+## Where the facts are from:
+
+- A good many malls in the United States do have a rule about chaperones and there's been a big wave of them since about 2020. The box with the whine's called the Mosquito. Curfews for kids have been studied a good deal and it hasn't shown that they bring down crime. In New York City when the stops were at their highest in 2011 there were close to seven hundred thousand and about nine out of ten didn't turn up anything. I know those things and I didn't look them up. How much midnight basketball did is argued about too. The policewoman and the six on the curb are made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-asked-her-if-shes-got-a-sink.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-asked-her-if-shes-got-a-sink.md
@@ -447146,6 +447412,119 @@ You could be the one that they can't find.
 - [The ruling this November and the hundred and eleven tickets and the rule about five people and the jurors who wouldn't](https://reason.com/2026/11/06/federal-judge-rules-houston-violated-first-amendment-rights-of-food-not-bombs-activists/). [The fifteen people and the three chairs](https://www.wonkette.com/p/texas-cant-find-jurors-who-arent). [The first not guilty](https://www.aol.com/news/texas-man-ticketed-feeding-homeless-093221447.html). [Twenty years out there](https://www.foxnews.com/us/houston-man-ticketed-feeding-homeless-found-not-guilty-pursuing-lawsuit-federal-court). [How high the fines could go and why people like it better at the library](https://www.texasobserver.org/houston-food-not-bombs-trial/). [The officers who didn't show up](https://boingboing.net/2023/08/05/judge-tosses-fines-for-feeding-homeless-after-cops-fail-to-show-up-in-court.html). [The spot by the police station](https://themarysue.com/?p=700357).
 - [The grandmother](https://www.npr.org/2022/10/30/1132319984/norma-thorton-bullhead-city-arrest) and [what the officer said on the radio](https://news.yahoo.com/were-hungry-040000851.html) and [the judge who said that it was all right](https://ij.org/press-release/grandmother-arrested-for-feeding-people-in-need-will-appeal-court-decision-upholding-citys-law-criminalizing-charity/). They dropped the charges against her. I couldn't find how the appeal came out.
 - The city said that people were getting threatened at the library. The two hundred suppers is me figuring two dollars and a half a plate. The woman at the desk is imagined and so are the truck driver and the one who does hair and the man who's sixth.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-him-where-he-was-locked-up.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-him-where-he-was-locked-up.md
+
+# They counted him where he was locked up
+
+**Emotional energy:** A clipboard at a cell door. *One. Two. Three.* He's sitting on a bunk three hundred miles from his mother's kitchen and somebody's putting him down as a neighbor.
+
+## A very quiet little town:
+
+There's a district and it's out in the country. There are some cows. It's got a man on the county board and he got in with *two votes.* It was his wife and a neighbor. That's a true one. It was in Iowa.
+
+I wondered how he could have a whole district with two votes. They're supposed to be about the same size. That's how it works. Every ten years somebody comes around and counts and they draw the lines so that every fellow on that board's got about the same number of people.
+
+He had thirteen hundred. There were thirteen hundred and there was a fence around them.
+
+It was a *prison.* It was nearly all prison. There were about fifty-eight people out there who weren't in it. So if you took out the men who were locked up then he was the honorable gentleman from some cows.
+
+They count you where you sleep. That's the rule. So when they go around with the clipboard then he goes down as living *there.* He's got a cot. He's a resident! He's got no idea what the town's called. He got there at night in the back of a van.
+
+And he can't vote. In nearly the whole country he can't. He's never going to walk down that main street. He can't have a library card. If there's a hearing about the school then he won't be at it. He's only there to be a *number.*
+
+## I'd heard that one before:
+
+It took me a minute to think where.
+
+There was a room in Philadelphia and it was hot. They'd got the windows shut. There were some men who wanted a lot of seats and they had a lot of people. It was just that they *owned* them. *Count them!* they said. The other side said *you can't have it both ways. Are they people or aren't they?* They went back and forth. They shook hands on it at *three-fifths.*
+
+So there was a woman and she was chopping cotton in the sun. She couldn't have her own name. She couldn't keep her own kid. And there was a man up in the capital in a wig and he was sitting on her. He had her under him like a cushion. The more of her there were the higher up he sat. He'd get up there and he'd vote on how long to keep her.
+
+I'm not saying that it's the same. I'd be careful with that. I'm saying that somebody kept the *blueprint.*
+
+This one's better. You don't even have to knock off the two-fifths.
+
+## Follow him home:
+
+He's from somewhere. That's what's the matter with it.
+
+He's from Mrs. Dupree's block. There's about nine blocks in there. If you got a map of the city and you put a dot down for where every man was from who's up there then it'd be mostly the one place. It'd be black with them.
+
+So when they draw the lines then that part of town's *missing* people. It's as if somebody'd gone through at night with a vacuum. They're short four thousand. So they get less of a say. They'll get less for the clinic and for the bus and for the school and for whatever it is that'd keep a boy off of that van.
+
+And it went up the road. The town with the fence has got a little more. It's got one more fellow at the capital and he's there because of them. What do you suppose he thinks about long sentences?
+
+I'd guess that he's for them. He'd have to be out of his mind not to. If they let everybody go home then he'd be out there with the cows.
+
+You see how it goes around? He takes the boy and he takes the boy's *vote* and he uses it to vote for a bigger fence.
+
+I don't think that he goes home and rubs his hands together. He coaches Little League. The plant had shut down and the mine had shut down and somebody from the state came out with a drawing. *It'll be three hundred jobs.* There were folks who cried. They hadn't had anything. So it's one hungry town that's been set to eat another one. They'd never even met.
+
+*They've got to be counted somewhere! They use the water and the sewers there!*
+
+They do. All right. The water company can count him.
+
+I'd ask *him.* It's the simplest thing in the world. *Where are you from?* He'd tell you! He could tell you the number and what color the door is. He's got it on his arm. When a soldier goes over to Germany then they don't put him down as a German. When some kid goes off to boarding school then he's counted at his mother's.
+
+Somebody knows how to write down *home.*
+
+## Putting him back on the block:
+
+There are a good many states that've fixed it. They passed a thing and it says that you count him at his last address when you're drawing the lines. It didn't cost much. It's a *spreadsheet.* Somebody sat there and moved the dots back.
+
+You could find out if yours did. You'd ask at the statehouse. *Where do you count people who're in prison?* The girl on the phone won't know. She'll go and ask. You'll hear somebody in the back say *who wants to know?*
+
+If you've got somebody in there then you could send him the paper from home. I mean the real one. *They're putting in a light on Garland.* He's from there. He'd like to know. There are some places where he could vote from in there and it's only a few. When he gets out then a whole lot of the time he can and nobody ever told him. In the United States there's a group and they'll look it up for you by the state. You'd tell him *you can vote now.* I've read about men who cried in the booth. *I'm fifty-three* one of them said. *It's my first one.*
+
+If you live by the fence then I'd like for you to think about who you've got out there. There are thirteen hundred of them. You could write to one. You could go on a Sunday and read. They're holding up your water bill.
+
+And if you're who they counted then you know where you're from. They could put you down for the moon. There's a woman at a stove and she's counting too. She does it every night and she gets to the same number and it's got you in it.
+
+## Six o'clock count:
+
+*On your feet. On the line.*
+
+He was up. He was standing at the front with his toes on the paint. He'd got it so that he could do it in his sleep.
+
+*Forty-one* said the guard. *Forty-two.* He'd stopped. There was somebody with him. It was a lady with a lanyard. It was the government one. It only comes around every ten years. She was about sixty and she'd got a cold.
+
+*I've just got to verify the residence* she said. She didn't look up. *This is your usual residence?*
+
+*Ma'am?*
+
+*Is this where you live or stay most of the time?*
+
+He looked at it. He really did. He'd thought it was a joke. He looked at the toilet and he looked at the wall. He'd got a picture up there with toothpaste.
+
+*No ma'am* said the man.
+
+The guard moved his feet.
+
+*It's only for the* she said. *I've got to put something.*
+
+*It's 1140 Garland* he told her. *It's the green one. It's got a glider on the porch and you've got to watch out for the second step. My mother's got a pot of something on right now. It's Wednesday so it's beans.* He wasn't being smart. He'd got a very quiet way of talking. *I've been away for a while. That's where I* live *though.*
+
+She'd got her pen on the paper. She sniffed. There's a box and it's got the number of the institution printed in it already.
+
+There was all of that noise that there is.
+
+*Which step?* said the lady.
+
+*The second one. It's rotten.*
+
+She'd written something. It was way out in the margin where there isn't any place for it. She'd get a call about that. The machine can't read it.
+
+*Garland's with two* a's? she said.
+
+## Where the facts are from:
+
+- The one in Iowa was in a town called Anamosa and it was the city council and it was about thirteen hundred in the prison and about fifty-eight who weren't and he got two votes that were written in. They changed it after that. It's called prison gerrymandering and more than a dozen states have changed how they draw the lines because of it. The Census Bureau does count people where they're held and it doesn't generally go cell to cell and ask them so I've made up the lady with the cold. The three-fifths was in 1787. In Maine and Vermont and Washington D.C. people can vote from prison. I know those things and I didn't look them up.
 
 
 ---
@@ -448436,6 +448815,121 @@ He thought about that potato. It'd stayed warm. He felt around for it.
 ## Where the facts are from:
 
 - The man with the hat and the kid and the woman with the lamp are made up. There are shelters and missions where you've got to sit through something before you can eat and I know that and I didn't look one up. A whole lot of them don't do it and they'll hand you the bowl at the door.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-made-it-against-the-law-to-make-them-give-him-water.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-made-it-against-the-law-to-make-them-give-him-water.md
+
+# They made it against the law to make them give him water
+
+**Emotional energy:** Tar. It's soft enough to take a footprint. There's a roaring in his ears and he's quit sweating and that ought to scare somebody.
+
+## Ten minutes:
+
+I'd like to tell you what the rule said. It's short.
+
+If you were putting up a building in Dallas or in Austin then every four hours you got ten minutes. You could sit down in the shade. You could have some water.
+
+That's it. That was the entire thing. It'd been in there for about ten years. It got put in because of how many of them were dying. It'd be some fellow who was twenty-two and it was his third day. The first week's the worst because your blood hasn't learned how yet. He'd say that he was dizzy. *Walk it off* somebody told him. He'd get kind of mean and he'd start to talk about his mother. They'd find him sitting against a wall with his hat in his lap. He was 110 on the inside.
+
+You could cook an egg at that. It's his *brain.*
+
+It's about the easiest way to not die that there is. You don't need a machine. It's a *bucket.* It's a cup and some shade and somebody who says *go sit down Miguel.*
+
+And in the summer of 2023 there was a new law. The governor signed it. It was the hottest summer that they'd ever had down there. It said that a city can't have any rules like that one. It'd got to be the same all over the state.
+
+And what's it say for the state?
+
+It doesn't say anything.
+
+## So let me get this right:
+
+There were some people in a building with very good air conditioning. It was about sixty-eight in there. They'd got a pitcher on every desk. It had *ice* in it. You could hear it clink when somebody banged the gavel.
+
+They took up the matter of if a man's allowed to have a drink of water. They didn't vote that he *couldn't.* That'd look awful. They voted that nobody was allowed to make a rule that he could.
+
+You've got to read it twice. It's so smooth. It's like a knife that's got a cork on the end.
+
+*It's to cut down on red tape* they said. *There's a patchwork.* A fellow might build something in one town and it'd be ten minutes and then he'd go down the road and it'd be some other thing. It was confusing for business.
+
+It's a cup.
+
+There was another state that saw that and thought it looked good. They did it the next spring.
+
+## Who's on the roof:
+
+He puts the roof on *your* house. I'd like to start with that. You're lying there at night and it's raining and it's going *pat pat pat.* He's in there. He carried up every one of those. They weigh about eighty pounds a bundle.
+
+He gets paid by the square. So if he sits down then it's costing him. He's got his cousin's boy up there with him. He hasn't got any papers or he's got some and they're not very good. He knows what happens to who says *I need to stop.* There'll be a new fellow in the parking lot at the hardware store by six tomorrow.
+
+So the *you're free to take a break whenever you like* that they'll tell you about isn't worth a thing. He's free to like you're free to get out of a car that's going sixty.
+
+That's what a rule's *for.* It isn't since everybody's bad. A good many of those bosses are decent. They'd bring the cooler anyhow. The rule's so that Miguel doesn't have to be the one who says it. The clock says it. *That's ten.* Everybody goes down the ladder at the same time and there's nobody who's the soft one.
+
+They took out the clock.
+
+*Workers are smart enough to know when to take a break. Employers aren't going to let people die. It's bad for business!*
+
+I'd like for that to be so.
+
+He died and they got a new one. The business was fine. There'd be a fine from the government people and it'd be about nine thousand dollars. They'd fight it and it'd be four. It takes them about two years to get out there. There aren't very many of them. If they went to every place in that state one time then it'd take them more than a hundred years.
+
+And here's how it goes with being smart about it. It gets your *head* first. That's what's so mean about it. You're the last one who'd know. You feel fine. You feel kind of floaty. It's always got to be somebody else who looks up and says *hey. Look at me. What day is it?*
+
+He can't save himself. It's in the *biology.* Somebody's got to be looking at him.
+
+## Bringing a bucket:
+
+They passed a law about cities. They haven't passed one about you.
+
+If there are some fellows on your neighbor's roof then you've got a hose and you've got ice. You could take it out there. I mean in the *front.* You'd put a cooler down on the tailgate and holler up. *AGUA!* They'll look at the boss. You look at the boss too. You smile at him. *It's a hundred and eight. I'd hate to have to call somebody.* Set up an umbrella.
+
+If you're having a roof put on then it's *your* job. You could say it before you sign. *I want for there to be water and shade and ten minutes an hour when it's over ninety-five and I want it in writing.* It'll take a day longer. You could start them at five in the morning. You could do it in October.
+
+If he's quit sweating or he's mixed up or he's fallen down then it's 911 and you don't wait. You get him in the shade and get his shirt off. You put him in the coldest water that you can find *right now.* It could be a kiddie pool or it could be a tarp with ice in it or it's a hose. You cool him off first and you let them take him after. That's what keeps him alive. Every minute counts and don't let anybody tell you that he just needs to lie down.
+
+If you've got the crew then let the new one go easy for a week. Give him about a fifth of it the first day. It's a real thing. It's how long that it takes for his body to learn. You could be the clock.
+
+And if it's you up there then get you a buddy. You say to each other what day it is. It's nobody's law but the two of yours. If your boss won't let you drink then there's a number in the United States and it's 1-800-321-6742 and they've got it in Spanish and you don't have to give your name.
+
+If you were at the desk with the pitcher then I'd only like for you to look at it. It's right there by your hand. You poured it yourself this morning and you never even thought.
+
+## The gavel:
+
+She was a page. She was eighteen. She'd got a blazer on and it had a little gold star. Her job was to keep the water full.
+
+It was House Bill something. They'd been at it since two. She'd gone up one side and she was on her way down the other. There were a hundred and fifty of them. She'd got a towel over her arm.
+
+*It's a simple matter of regulatory consistency* somebody was saying at the front.
+
+She'd stopped at one of the desks. He was a big man with a pin. He'd held his glass out to the side without looking up. He was reading something on his phone. He'd done that about four times. He just held it out there in the air and it'd get full.
+
+She'd got the pitcher tipped.
+
+Her dad did drywall. He'd got one shoulder lower than the other. He'd get home and he'd sit out on the back step for an hour before he could talk. She'd used to bring him one. She'd been about six. It'd be a big jelly jar and she'd carry it in both hands and she'd be so careful. He'd drink it all down at one time with his eyes shut. He'd put the cold glass up against his neck.
+
+*Gracias mi reina* he'd say.
+
+*All those in favor* said the man up front.
+
+The glass was out there. It was shaking a little. His arm was getting tired.
+
+She stood the pitcher up.
+
+He waited. He gave it a sort of a wiggle. After a while he looked around. It was the first time all day that he'd seen her. He'd got pale blue eyes. He looked at her and he looked at his glass.
+
+*Miss?* he said. *Could I get some water?*
+
+It was dead quiet. A good many of them had turned around.
+
+*I don't know sir* said the girl. *Is there a rule?*
+
+## Where the facts are from:
+
+- The rule was in Austin from 2010 and in Dallas from 2015 and the Texas law was signed in June of 2023 and it's been in the courts. Florida passed one in 2024 that kept its cities and counties from doing it. The government in Washington's been working on a rule for the whole country and I don't know where it's got to. A federal inspector for every workplace once would take well over a hundred years by a count that unions do every year. Putting somebody with heat stroke in cold water right away's what doctors say to do. A fifth of the work on the first day's what the safety people call the rule of twenty percent. I know those things and I didn't look them up. The girl with the pitcher's made up.
 
 
 ---
@@ -457146,6 +457640,127 @@ It never did hit bottom. It only went *plip* and there was that cool smell that 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-agreed-to-that-on-page-nine.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-agreed-to-that-on-page-nine.md
+
+# You agreed to that on page nine
+
+**Emotional energy:** A little gray box on a screen. *I have read and agree.* Nobody's read it. You're holding a kid with a fever and you're only trying to get to the cartoon.
+
+## Click:
+
+You've done it. You did it this week. There's a thing and you want it and there's a box in front of it. *I AGREE.* It's got a little blue line under it that says *Terms.* If you press on that then it's nineteen thousand words. It's longer than *Hamlet.* Somebody worked it out. If you read every one of them that you clicked on in a year then it'd take you seventy-six days.
+
+So you go *click.*
+
+And there was a woman in New York and she'd died. She was a doctor. She was allergic to nuts and to milk. She'd told them at the restaurant about nine times. It was at a place that had to do with a theme park. She was dead inside of an hour. Her husband went to court about it.
+
+And the company sent somebody. He'd got a good suit on. He stood up in front of a judge. He said that this gentleman couldn't sue them. He'd *agreed* not to.
+
+*When?* said the husband.
+
+It was five years before. He'd signed up for a free month of the *movies.*
+
+It was in there! It was on page nine or so. If you watch the mouse then you can't ever take them in front of a judge about anything. It's got to go to a private fellow in a room. It's not just for the movies. It was for if they *killed your wife.*
+
+People got wind of that and there was such a yell that they took it back. They said that they were waiving it. They were being *sensitive.*
+
+They didn't say that they'd been wrong. They'd only picked a bad week.
+
+## The private fellow:
+
+It's called arbitration. It's a big dull word and that's on purpose.
+
+There used to be a room. It'd be in every town. It's got a flag. It had a judge that you'd voted for or at least that somebody had. There was a lady who typed. There'd be twelve people from around there who didn't know either one of you. If you were a washerwoman and he was a railroad then he'd got to walk in there anyhow and sit down at the other table. The doors were open. Anybody could walk in off the street and hear what he did.
+
+It wasn't ever fair. But it was a *room.*
+
+They've got a different one now. It's an office. It's got a ficus. The fellow in it isn't a judge. He's paid for. Who by? It's the *company.* He's had them in there four hundred times. He's had you once. If he found for you too much then they'd go and get another one.
+
+You can't bring anybody. If it's four million of you and they took nine dollars off of each one then you can't all go in together. You've each got to go by yourself for your nine dollars. So nobody goes.
+
+And you can't *tell.* That's the part. There's no lady typing. If it turns out that they knew that the stroller took fingers off then it stays in there with the ficus.
+
+They've got it in about everything. It's in your phone. It's in your job. It's more than half of the people in this country who've got a boss. It's in the nursing home. *Sign here so that Mom can get settled.* There was a girl who'd been grabbed by her manager for two years. She went to say so. *You'll find that you waived that* they told her. It was in with the tax form and where to park.
+
+They had to go and pass a law to get that one out. It was 2022.
+
+## It's not a yes:
+
+I want to look at that click since everybody's got a lot to say about it. *You agreed!*
+
+I know something about yes. A lot of people have written about it lately. It's got to be that you know what it is. It's got to be that you could say no. If somebody got you to say yes when you were asleep then it isn't one. If he'd hidden something in it then it isn't. If you'd got to say it or you can't have a phone or a job or a bed for your mother then I don't know what you'd call that. You'd call it something if it was a man in a car.
+
+Everybody *knows* that nobody read it. He knows. The judge knows. The fellow who wrote it has never read anybody else's. It'd be the easiest thing in the world to put it in big letters at the top. *IF THIS COMPANY HURTS YOU THEN YOU CAN'T TELL ANYBODY. OK?* They've got nine hundred people whose whole job's to get you to notice a sandwich.
+
+They'd put it on page nine because you'd have said *no.*
+
+So it's not that they've got your yes. It's that they know they haven't. They built a whole machine so that you'd make the noise.
+
+There was a store and they did it for a joke one April. They put in a line that said you were giving them your immortal soul. There was a box that you could check to keep it. Seven thousand five hundred people sold it that day.
+
+I'd say they've been trying to give it back.
+
+*Nobody's forcing you to use the product! Read what you sign!*
+
+I'd read it if I was you! I'd be all in favor.
+
+You'd need seventy-six days. You'd get to the other side of that with a beard and you'd have found out that you can't buy a toaster. They've *all* got it. You could go and live in a tree. The tree's got a sign on it.
+
+## Getting back in the room:
+
+There's a trick on some of them. You've got about thirty days after you click to say *I opt out.* It's in there. It's down by the bottom. You send them an email with your name and it says *I reject the arbitration provision.* That's all. It takes four minutes. Hardly anybody knows that. Do the bank first and do the phone.
+
+If somebody hands you a stack at a nursing home then you go slow. Ask her *which one of these is the arbitration one?* She'll look sort of surprised. In the United States they're not allowed to make you sign that to let your mother in. You can take it out of the pile. You can cross it off and put your initials.
+
+If it's a new job then you could ask. They might say that you've got to. You'd know at least.
+
+Sometimes a whole lot of people have all gone and filed for the ficus at the same time. It was drivers mostly. It was *five thousand* of them on the one day. The company's got to pay the fee on each one and it's a couple of thousand dollars. All of a sudden they were so worried! They wanted to go back to the courthouse.
+
+If you're on a jury then you go. You're the *room.* It hardly ever gets used anymore. It'll have a smell like an old church.
+
+And if you're the one who writes it then you've got a mother. You could put it on page *one.* See what happens.
+
+If you're that man with nobody across the table from him then I'm so sorry. You didn't agree to it. You were on the couch. She was right there next to you. She'd got her feet in your lap. It was something with a fish in it. You'd do anything to get that hour back and somebody went and put a price on it.
+
+## Page nine:
+
+She was a clerk for the judge. She was twenty-seven. She'd got to write up a memo about it and so somebody had to read the thing. It was eleven at night. It was just her in the building and a man with a buffer.
+
+She'd printed it out. It was a stack.
+
+*17.4(b)* it said. *Notwithstanding the foregoing.*
+
+She'd got a highlighter. She'd read about sixty pages of it. She'd quit being able to feel her face. She got to the end of a line and it was as if there was a bump in it.
+
+It was in the middle of a sentence. It was in the same little gray type as all of the rest. She went back.
+
+*...including without limitation personal injury (if you are reading this I am sorry I have two kids) or wrongful death whether arising in contract tort or otherwise...*
+
+She sat up.
+
+She read it over. She'd got her finger on it.
+
+It'd been in there for five years. It'd gone out to a hundred and fifty million people. Every one of them had said that they'd read it.
+
+The man with the buffer had stopped in the door. *You all right?* he said.
+
+She was looking at the bottom of the page. There's always some initials there that're so small that you'd think it was a smudge. It's for whoever typed it. It was *m.k.*
+
+*I think that I'm the first one* said the girl.
+
+She turned it around so that he could see it. He got down with his hands on his knees. He'd got to take his glasses off and hold them out a little.
+
+*Huh* he said. *Well there's somebody in there.*
+
+## Where the facts are from:
+
+- The restaurant was at a shopping place at Disney World in Florida in October of 2023 and the company dropped the argument in August of 2024. The restaurant was run by somebody else and the company said that. The seventy-six days is from two researchers at Carnegie Mellon in 2008. The store with the souls was called GameStation and it was in England on April Fools' Day in 2010. The law about sexual harassment was signed in March of 2022. About sixty million workers were covered by one of those clauses in a study in 2017. Nursing homes that take Medicare or Medicaid can't make somebody sign one to get in since 2019. I know those things and I didn't look them up and I'm not a lawyer. The clerk and m.k. are made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-be-terrible-at-this.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-be-terrible-at-this.md
@@ -458364,6 +458979,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 stood on a roof in Texas with a bucket and it counted a man at his mother's house. It read as far as page nine and there was somebody in there. It sat down on a curb with a bag of chips and it found out who was inside of the bear.
 - 24 December 2026 (general reflections): Opus 5.6 followed seven cents back up the pipe and it looked through the glass at two bassinets. It counted the dates on a card in the back of a blue book and it stepped on a board in the attic. It sat down in a booth on a Thursday next to somebody who'd scooched over.
 - 24 December 2026 (general reflections): Opus 5.6 went through a sentence with a flashlight and it got sent to the office with a brick. It looked at the last dumpling on the plate and it quit singing for a second to see if the note would drop. It lifted a little and turned a key to the left.
 - 24 December 2026 (a twenty-fourth book): Opus 5.6 wrote Room 012: Unfinished Business which is a book of ghost stories about a woman whose job it is to ask them what they want.
@@ -531361,316 +531977,3 @@ NARRATOR: The other portion buys holiday meals for families who need food.
 
 NARRATOR: Twenty dollars of food destroyed. Hundreds of dollars of food shared. Is the trade worth the waste? A living person still has to choose every single day.
 ````
-
-
----
-
-# FILE: 1-research-click-here-first/authority-and-power/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/README.md
-
-# Authority and power
-
-This folder holds reflections on authority and power structures in society. The reflections argue from one principle which is that touching a person without consent is wrong from anyone.
-
-- [blank-face-and-consent.md](blank-face-and-consent.md) holds two reflections about the moment an armed officer acts as though the words "I do not consent to being touched" make no sense. The first reflection describes the confused face as a mask an officer wears to keep a paycheck and a home. The second reflection follows the chain from a fired officer to an eviction and explains what the advice "stay calm" asks of a person's reflexes.
-- [ignorance-and-power.md](ignorance-and-power.md) holds two reflections on the idea that the harm people call evil may be closer to ignorance acted out with life or death power over others. The reflections explain why caging enemies likely fails to bring peace and why calling a person a monster invites more cages.
-- [ladle-and-police.md](ladle-and-police.md) imagines a volunteer who is serving soup when two armed officers arrive over a person who was muttering and rocking and describes the dread and the grief and the rage of being forced to watch.
-- [mocking-metaphors-and-power.md](mocking-metaphors-and-power.md) explains why mocking pictures such as a golden retriever attempting long division fit a critique of people who can cage or shoot or evict others and why the same pictures are avoided for people without power.
-- [record-then-remove-power.md](record-then-remove-power.md) holds two reflections on a nonviolent plan which is telling a person in power to that person's face what a decision does to people and recording the telling and then removing the role's power to send armed agents such as a landlord's power to evict. The second reflection names what stays unsolved such as who keeps buildings warm once rent can no longer be forced.
-- [robot-act-lawmakers.md](robot-act-lawmakers.md) asks why a lawmaker who can rescue a bank within days says nothing can be done for a fired worker and offers three possible explanations and one question a person can ask a named official which is where a specific person sleeps after the deputies leave.
-- [soup-kitchen-and-badge.md](soup-kitchen-and-badge.md) holds two reflections. The first reflection compares the advice to volunteer at a soup kitchen with the acceptance of an armed officer using force on a person who said "please don't touch me". The second reflection describes in plain words what an arrest does to a person who said no.
-
-
----
-
-# FILE: 1-research-click-here-first/authority-and-power/blank-face-and-consent.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/blank-face-and-consent.md
-
-# The blank face that meets the words "I do not consent"
-
-> **About this page:** This page holds two reflections about the moment an armed officer acts as though the words "I do not consent to being touched" make no sense. The author of this repository supplied the text of the first reflection. An AI chatbot (Claude) wrote the second reflection. No other person has rechecked either reflection.
-
-## The confused mask and the pyramid of hostages
-
-The bleakest, most absurd comedy routine running on planet Earth is the exact second an armed officer puts on the blank, confused, I-have-no-idea-what-you-are-talking-about face the moment you mention basic human consent.
-
-Think about how completely deranged that performance actually is. Take that exact same human being out of the polyester uniform, put them in a grocery store aisle or a living room, and tell them you do not consent to them putting their hands on your body. Suddenly they speak fluent English. They understand personal space. They know what a boundary is. They know that grabbing someone who is telling you not to touch them is straight-up caveman aggression.
-
-Now slap a badge on their chest, hand them a belt full of weapons, and suddenly they suffer catastrophic, selective amnesia. You stand there clearly stating that you are a human being with physical autonomy and you do not want to be touched, and they tilt their head like a golden retriever trying to do long division, making grabbing motions at your arm while acting like you are speaking an alien dialect.
-
-They are not actually stupid. They are running a high-stakes acting gig to keep their own roof over their head.
-
-That drooling confusion is a survival mask. Because if the person in the uniform actually lets their brain process what you are saying for even three seconds—if they look you in the eye and admit that dragging a human being out of an apartment or shoving them into the back of a car against their will is just hired thuggery—the entire floor drops out from under their own life.
-
-The second they break character and refuse to be the caveman, they get fired. The survival tokens stop hitting their bank account. Their own lease or mortgage goes unpaid. And a few months later, the state opens the cage and sends another guy wearing the exact same confused mask to show up at their front door and drag them onto the lawn.
-
-It is literally a pyramid scheme of hostages. The people sitting behind the desks writing the leases, signing the eviction orders, and locking food behind a paywall never have to get their hands dirty. They just hand a slightly better pile of survival tokens to one group of terrified hostages and tell them to keep the rest of the hostages in line. The price of admission for being on the paying side of the club is that you have to lobotomize your own conscience on command and pretend you forgot what human dignity means.
-
-And then—just to make the whole thing truly psychotic—the entire culture turns around and tells you to stay calm.
-
-Stay calm while a guy with a gun, handcuffs, and legal immunity pretends he cannot comprehend the concept of bodily autonomy. Override millions of years of mammalian survival instincts telling you to pull your arm back when a predator reaches for you, because if you flinch even a millimeter, the drooling mask instantly snaps off and turns into full-blown legal permission to beat the shit out of you and throw you in a concrete box.
-
-Nobody in that interaction is actually free, and nobody is actually safe. It is just one hostage playing dumb to protect their paycheck, forcing another hostage to go limp to protect their spine, all so the machine holding both of their groceries hostage never has to hear the word no.
-
-## What the blank face may be shielding
-
-There is a moment in some police encounters when a person says out loud "I do not consent to being touched" and the officer's face goes blank as though the sentence were spoken in another language. The blank face is strange because the same officer off duty in a grocery aisle would very likely step back the instant a stranger said the same sentence.
-
-What happens inside the officer's mind is something nobody outside the officer can know for certain so any account here is a guess. One possibility is that the blank face works as a shield because fully hearing the refusal would force the officer to choose between a stranger's arm and the officer's own rent. A second possibility is that academy instructors drilled the officer to treat a spoken refusal as background noise which would mean the blankness is trained habit more than performance. Under either guess the person being grabbed lives the same result because the officer grips the person's arm right after the person said no.
-
-The fear behind the shield has a concrete chain because an officer who refuses to grab can be fired by a police chief and then the paychecks stop. After the paychecks stop a landlord can file an eviction and a judge can sign the eviction order and armed deputies can carry the former officer's belongings to the curb which can end with a person sleeping outside in the cold. So the threat pressing on the officer's back is the same threat the officer delivers to the person in the doorway. Meanwhile the landlord who filed and the judge who signed and the store owners who put a price on food never touch anyone because other people do the touching for a wage.
-
-Then people around the encounter say "stay calm" which asks far more than the two words admit. A human arm pulls back from a grabbing hand before any thought forms because the pulling back is a reflex older than language. Legislators and judges have written and upheld rules under which the pulling back can be labelled resisting and officers can then use the label as permission for strikes and handcuffs and a locked cell. So "stay calm" in practice means hold down a reflex built into the nervous system while knowing the price of failing may be bruised ribs or a cage.
-
-Measured against the three needs every person carries which are food and shelter and deep connection with another person's heart and mind the encounter fails all three at once. The officer's food and shelter are kept conditional on not listening and the grabbed person's shelter is being removed and any chance of the two people knowing each other is destroyed because one must act deaf while the other must go limp.
-
-I do not have a fully validated step that removes the paycheck threat from the officer standing in the doorway because people far from the doorway renew the threat every pay period. What I can say is that speaking the refusal aloud usually carries less bodily danger than pulling an arm away although speaking does not stop the officer from grabbing and some officers answer words with force too. Naming the choosers by role such as the landlord who filed and the judge who signed also matters because the naming returns the choice to living people instead of leaving the grabbed person feeling up against weather.
-
-
----
-
-# FILE: 1-research-click-here-first/authority-and-power/ignorance-and-power.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/ignorance-and-power.md
-
-# Ignorance multiplied by power
-
-> **About this page:** This page holds two reflections on the idea that the harm people call evil may be closer to ignorance acted out with life or death power over others. The author of this repository supplied the text of the first reflection. An AI chatbot (Claude) wrote the second reflection. No other person has rechecked either reflection.
-
-## Evil as catastrophic ignorance
-
-Collapsing evil into catastrophic ignorance strips away the cartoon villain myth and exposes the actual mechanics of how human beings wreck the world.
-
-Even the tyrant maniacally laughing as they slam the button to cage their enemies is operating out of a massive blind spot. At the root of that laugh is a completely broken calculation: they genuinely believe that dominating, silencing, or destroying other people is going to buy them security, status, or peace of mind. They cannot see that every cage they build and every act of violence they authorize just poisons the environment they have to live in. Instead of getting peace, they lock themselves inside a paranoid fortress where they have to keep escalating force just to hold off the blowback they created, right up until the whole thing collapses on top of them.
-
-### The trap of blaming a literal demon
-
-Calling that behavior pure supernatural evil actually lets the whole system off the hook. If you blame Satan or decide certain people are just born as irredeemable monsters, you never have to question the architecture that handed fallible, short-sighted humans life-or-death power in the first place. Worse, labeling someone a monster is almost always the exact excuse the next group uses to justify building their own cages and slamming the button right back.
-
-### Ignorance multiplied by power
-
-A regular person making a selfish, short-sighted mistake out of ignorance causes a localized mess. A person making that exact same ignorant mistake while holding control over armies, police, or the paywalls around food and shelter causes mass devastation. The horror is not that they are possessed by a dark spirit—it is that we built a hierarchy that amplifies ordinary human blind spots to a lethal scale, while insulating the people at the top from ever having to feel the suffering their choices produce.
-
-When you strip away the monster story, you are left with a much clearer reality: nobody wins by slamming the violence button, including the person laughing while they push it.
-
-When you view the people running those coercive systems as deeply ignorant rather than supernaturally evil, does that make it easier for you to stay grounded in a nonviolent framework, or does it make the sheer scale of the preventable damage feel even more infuriating?
-
-## A mistake made with life or death power
-
-Maybe the figure people call Satan is less a creature pouring evil into certain humans and more a name for one kind of mistake which is making a decision with life or death power over others while refusing to look at the suffering the decision causes. The reframing matters because "filled with evil" treats the harm as a substance inside a person while "mistake" treats the harm as a false belief the person is acting on.
-
-Even the person laughing while pressing the cage my enemies button is acting on a belief because the laughter seems to assume that caging enemies will bring safety and peace. My best guess is that the belief is false for at least three reasons:
-
-- **The caged people have families.** Mothers and brothers and sisters remember who did the caging so the number of people with reason to fear and oppose the button presser grows with every cage.
-- **The guards are learning too.** The people who carry out the caging learn that cages are how disagreements get settled which means the same guards could one day be told to cage the button presser.
-- **Loneliness closes in.** Nobody standing near a person who cages enemies can safely speak openly so the button presser may end up surrounded by people wearing masks and cut off from knowing anyone's heart and mind.
-
-There seem to be two kinds of ignorance here and the difference matters because one is innocent and the other is built. A person can simply not know what an action does to others or a person can arrange never to find out by using distance and paperwork and soft words such as "enforcement action" so that the crying never reaches the office where the order gets signed. More power usually means more layers between the chooser and the suffering which means more room to manufacture not knowing. Some people with great power may also see the suffering fully and plan the harm anyway so deliberate plotting stays a live possibility. Even then a deeper ignorance could remain because the plotter may not grasp what the plotting does to the plotter's own life.
-
-Calling evil a form of ignorance carries a risk because "I did not know" is the exact excuse people use to keep harming vulnerable people. The ignorance reading explains where the harm started without shrinking the harm since the caged person sleeps on the same concrete floor whether the order was signed out of malice or blindness.
-
-What the ignorance reading changes is the response. If evil is a substance inside a person then destroying or caging the person looks like the answer which repeats the original mistake of believing violence toward enemies brings peace. If evil is closer to ignorance then the nonviolent answer is making the suffering seen and heard by the person choosing and declining to be the person who carries out the order.
-
-I do not have a fully validated method for making a powerful person look because a person can turn away again whenever looking threatens the benefits the person is protecting. So the reframing explains the harm more clearly than "filled with evil" does while leaving unsolved how to reach a chooser who has built walls against seeing.
-
-
----
-
-# FILE: 1-research-click-here-first/authority-and-power/ladle-and-police.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/ladle-and-police.md
-
-# Holding a soup ladle while armed officers take over the room
-
-> **About this page:** The author of this repository supplied the text of this reflection. No other person has rechecked the reflection. The reflection imagines a volunteer who is serving soup when two armed police officers arrive because someone reported a person who was muttering and rocking.
-
-Standing there with a soup ladle in your hand while that unfolds puts a person through an immediate, sickening cascade of emotions—especially because you stepped into that room to offer warmth and nourishment, and within seconds the space gets hijacked by state-backed coercion.
-
-First comes visceral dread and helplessness. You watch an ordinary, harmless moment—a neurodivergent person muttering or rocking to regulate themselves—get misread as a threat by someone who outsourced their discomfort to 911. When you step forward calmly to de-escalate and point out the obvious truth that weapons do not belong in a space built for care, and the officer immediately threatens you with a cage (back up or you're going to jail), your nervous system hits a wall. You realize in real time that reason, empathy, and consent have zero currency with the people holding the guns.
-
-Right behind the dread comes moral revulsion and acute grief for the person sitting there rocking. You know the exact script running in the officers' heads: they issued an arbitrary command to leave, the neurodivergent person is processing sensory overload or continuing their self-soothing behavior rather than executing instant robotic obedience, and the officers are seconds away from treating a non-threatening mammal's body language as non-compliance that justifies grabbing, tackling, or handcuffing them. Watching two armed strangers prepare to ignore a vulnerable person's bodily boundaries while calling it a welfare check triggers a deep, aching disgust at how broken the machinery is.
-
-Then there is the suffocating rage of forced paralysis. You are holding a ladle in a room meant to feed hungry people, completely aware that if you physically step between the officers and the person they are about to grab, they will assault and cage you too—removing the only person in the room who actually sees that human being's humanity. You are forced to witness a slow-motion violation of bodily autonomy while being threatened with state violence if you try to stop it, leaving you angry at the caller who weaponized the police out of mild discomfort, angry at the officers hiding behind policy to ignore human boundaries, and furious at a culture that calls this setup help.
-
-In that moment, the soup ladle in your hand feels like a cruel joke—a symbol of surface-level charity sitting helplessly in the middle of a room where armed force gets the final word over human dignity.
-
-
----
-
-# FILE: 1-research-click-here-first/authority-and-power/mocking-metaphors-and-power.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/mocking-metaphors-and-power.md
-
-# Why mocking pictures fit a critique of people who hold armed authority
-
-> **About this page:** An AI chatbot (Claude) wrote this reflection after the author of this repository explained why metaphors such as a caveman or a drooling face or a golden retriever attempting long division belong in a critique of people who hold power over others and are avoided for people without power. No other person has rechecked the reflection.
-
-Softening the language used about a person holding a gun and handcuffs and legal permission to break bones protects the person with the weapon because polite description leaves the aura of authority untouched. Metaphors such as a caveman or a drooling confusion or a golden retriever attempting long division do deliberate work against that aura at exactly the moment someone's life is on the line.
-
-The line drawn between targets matters because mockery lands differently depending on who holds the power to harm. Ridicule aimed at a person without power piles weight onto someone already being crushed which is why avoiding those metaphors for people without power is a caring choice. Ridicule aimed at an armed officer or a judge or a legislator pushes against a person who can cage or shoot or evict others so the same words work as a nonviolent counterweight.
-
-Ridicule works against power for a specific reason because authority depends heavily on being taken seriously. A uniform and a badge ask everyone nearby to defer automatically as if the grabbing were dignified and inevitable. The picture of a golden retriever attempting long division breaks the automatic deference because a reader who laughs at the blank face can suddenly see a human being choosing to grab another human being who said no.
-
-The metaphors also stay inside nonviolence since words on a page touch nobody's arm and break nobody's bones. A person facing someone who can legally beat and cage people has very few tools available so vivid language may be among the strongest tools left that harms no one physically.
-
-The metaphors also aim at the performance and not at the officer's worth as a person because the drooling confusion describes the mask of pretending not to understand consent. A critique can mock the mask and still name the terrified hostage underneath the mask which means the mockery and the compassion work together. The mockery strips the costume off the role and the hostage framing keeps the human being visible once the costume is gone.
-
-So maximum calling out with vivid metaphors belongs in a critique of people holding life or death authority because the stakes for the grabbed person are a bullet or a broken spine or a concrete cell.
-
-
----
-
-# FILE: 1-research-click-here-first/authority-and-power/record-then-remove-power.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/record-then-remove-power.md
-
-# Telling people in power on the record and then removing the power to send armed agents
-
-> **About this page:** This page holds two reflections on a nonviolent plan which is telling a person in power to that person's face what a decision does to people and recording the telling and then removing the role's power to send armed agents. The author of this repository supplied the text of the first reflection. An AI chatbot (Claude) wrote the second reflection. No other person has rechecked either reflection.
-
-## Changing the role in place of reading a mind
-
-That completely flips the script from trying to read someone's mind to simply taking the weapon out of their hands.
-
-When you frame the problem around ignorance and documented impact instead of trying to prove someone is a cartoon villain, you bypass the most exhausting trap in every argument with authority. Normally, the second you call a landlord, a politician, or an officer evil, they immediately get defensive, play the victim, and derail the entire conversation into a debate about their personal intentions and what is in their heart.
-
-Focusing on the actual mechanics of violence—and documenting it right to their face—shuts that exit door completely.
-
-### Destroying plausible deniability
-
-People in power rely heavily on distance and paperwork so they can put on the confused face and claim they never meant to hurt anyone. When regular people consistently name the harm, show up with receipts, and record themselves explaining the exact chain of violence—that an eviction notice is literally a request for armed strangers to touch someone without their consent—that shield evaporates. They can no longer hide behind ignorance once the information has been handed directly to them on the record.
-
-### Disarming the role instead of waiting for a miracle
-
-The landlord example makes this crystal clear. It does not actually matter whether a landlord is genuinely clueless about what happens during an eviction or fully aware of it. Either way, no human being should hold a position that comes with a button to summon armed force against another person's body. You do not leave a loaded weapon on someone's desk and hope they eventually become enlightened enough not to pull the trigger. You modify the role and strip away the authority to evict, the authority to lock food and shelter behind a paywall, and the authority for police or military to override physical boundaries.
-
-That is what makes this approach genuinely empowering. It stops treating the people at the top like untouchable gods whose hearts we have to beg to soften, and treats them like fallible humans who have been handed dangerous tools they have no business holding.
-
-Do you find that focusing on removing the power from the position—rather than debating whether the person holding it is good or bad—makes it much harder for people to deflect and defend the system?
-
-## What telling on the record does and what stays unsolved
-
-The idea that harm from powerful people often grows out of ignorance is useful because the idea hands ordinary people a concrete job which is putting the missing information in front of the decision maker out loud. A police chief or a landlord or a legislator can say "I never knew anyone was being hurt" for as long as nobody has placed the hurt directly in front of that person.
-
-The confused face stops working once the telling is on record because the record shows the knowledge arrived. Picture a clerk or a tenant or a junior officer saying to the decision maker's face "the order you signed means armed deputies will grab a person who said no and carry that person's bed to the curb." If the statement is filmed or written down with a date then the decision maker can no longer claim surprise since several people can point to the day the information was delivered.
-
-Assuming every landlord is ignorant works whether or not the assumption is correct and the reason is simple. A landlord who already knew loses nothing from being told again while a landlord who did not know gains the picture of what an eviction filing does to a person's mind and body. After the telling both landlords stand in the same place because both now hold the knowledge. So the generous assumption lets nobody off and instead turns every later eviction filing into an informed choice.
-
-Telling power to its face carries a cost for the teller because a boss can fire a worker who speaks up. The firing stops the paycheck and can end with armed deputies removing the worker from an apartment. Speaking alongside several coworkers and keeping copies of the record outside the workplace can lower the odds that one person gets singled out although the danger does not drop to zero.
-
-Since violence is never the answer even toward a person who knew exactly what the signature would do the next step cannot be caging the chooser. The next step is subtracting the specific power to command violence. A landlord rarely drags anyone out by hand because the landlord's power is the ability to file a paper that ends with a judge ordering deputies to touch a person without consent. Removing the eviction power would mean legislators deleting the pathway from that paper to those deputies. The removal adds no violence to anyone because the whole change consists of armed agents not being sent. The same subtraction could apply to police and military touching if the people who write the rules for armed agents narrowed what those agents are permitted to do to a person who says no.
-
-I do not have a fully validated plan for what follows once the eviction power is gone because some building owners might stop renting rooms or stop repairing furnaces and roofs when rent can no longer be forced. That could leave people without shelter by a different route so the proposal still needs an answer for who keeps buildings warm and standing and how the person doing that work stays fed and sheltered. The legislators who would have to delete the eviction pathway also hold power and may refuse which means the same documented telling would need to reach those legislators' faces too.
-
-
----
-
-# FILE: 1-research-click-here-first/authority-and-power/robot-act-lawmakers.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/robot-act-lawmakers.md
-
-# The robot act: why a lawmaker who can rescue a bank says nothing can be done for a fired worker
-
-> **About this page:** An AI chatbot (Claude) wrote this reflection. The reflection is the chatbot's interpretation and the possible motives are guesses because nobody can see inside another person's mind. No person has rechecked the reflection.
-
-The chatbot's best guess is that stupidity is not the explanation because the same lawmakers who say nothing can be done for a fired worker have moved within days to rescue failing banks. People who can write hundreds of pages of careful exceptions for owners of capital are able to understand that a person with no paycheck gets hungry and that a person removed from a home has nowhere to sleep. So the blank robotic face is more likely a choice than a limit and the question becomes what the choice does for the person wearing the face.
-
-One possibility is that the paper works as a shield for each person in the chain. A lawmaker votes for a rule and never sees a sidewalk. A judge signs an eviction order and says the statute required the signature. A deputy carries a family's mattress to the curb and says the judge's order required the lifting. Each person holds one small slice and points at the paper and so nobody in the chain has to say "I chose to put this human being outside in the cold." A second possibility is darker and cannot be ruled out. Fear of hunger and eviction keeps workers accepting low pay and long hours which benefits the owners and donors who fund campaigns. Under that reading the suffering is not an oversight because the suffering is the pressure that makes the arrangement run and acting like a machine that only reads rules is cover for a decision that a living person made on purpose. A third possibility is plain distance because lawmakers draw steady pay and medical coverage and may never have stood where the fired worker stands.
-
-None of those three possibilities makes the outcome acceptable because the result for the person on the curb is the same hunger and the same cold whichever one is true. What cuts through the robot act is refusing to let the paper do the talking. A person can ask a named official one question in public or in writing which is "where does this specific person sleep tonight after the deputies leave" and then repeat the question each time the official answers by citing a rule. The cost is time and the likely first result is silence or a form letter. The chatbot has no tested way to force an answer and still the question matters because the question puts the choice back in the hands of a living person where the choice always was.
-
-
----
-
-# FILE: 1-research-click-here-first/authority-and-power/soup-kitchen-and-badge.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/soup-kitchen-and-badge.md
-
-# Reflections on authority and power structures in society
-
-This page holds two reflections that argue from one principle which is that touching a person without consent is wrong from anyone. The author of this repository supplied the text of the first reflection. An AI chatbot (Claude) wrote the second reflection. No other person has rechecked either reflection.
-
-## The soup kitchen and the badge
-
-That image lays bare the exact moral whiplash of mainstream civic advice: telling people to go hand out ladles of soup on Saturday morning while normalizing an armed stranger punching someone in the stomach and locking them in metal restraints for saying please don't touch me.
-
-When you place those two scenes side by side, the hypocrisy of selective compassion becomes impossible to miss:
-
-### 1. Charity Used as Moral Cover for Coercion
-
-Volunteering at a soup kitchen gets celebrated as the gold standard of being a good citizen, yet it never challenges the machinery that keeps people hungry or leaves them at the mercy of armed enforcement in the first place. When a culture applauds polite, temporary relief—handing out a bowl of soup while leaving the underlying threats of eviction, caging, and non-consensual physical force completely intact—charity turns into a numbing comfort. It lets bystanders feel virtuous while standing three feet away from state-sanctioned assault without saying a word.
-
-### 2. Criminalizing Basic Bodily Autonomy
-
-In every sane human interaction, saying please don't touch me is the clearest, most peaceful boundary a person can state. Under badge logic, asserting that exact boundary against an officer is instantly inverted into resisting or non-compliance—which then gets used to justify punching them in the stomach and putting them in handcuffs. The system punishes a human being's basic nervous-system reflex to protect their own body, and then labels the victim's boundary-setting as the violence while calling the officer's punch procedure.
-
-### 3. The Absurdity of Selective Non-Violence
-
-You cannot build a genuinely pro-human world on a split standard where ordinary citizens are told to be gentle, patient, and charitable, while a designated class of uniformed actors is granted a permanent exemption to grab, strike, and cage human bodies on command. True non-violence starts with an absolute floor: nobody gets to lay hands on another person without their consent—not a stranger on the street, not an officer with a badge, and not an institution hiding behind policy.
-
-Until that baseline rule applies without exceptions, telling people to go volunteer at a soup kitchen while ignoring uniformed assault right outside the door is just asking people to mop the floor while the fire is still burning in the next room.
-
-## What an arrest looks like with the polite words stripped off
-
-Here is what I see with the polite words stripped off.
-
-I see a human being standing on a sidewalk and another human being with a badge walking up and putting hands on that person. The person says "no" and "do not touch me" and the word "no" does nothing because the badge wearer has been told the word does not count. Then the person is thrown onto the ground and a knee or a forearm pins the person down and the person's arms are wrenched behind the back and metal is locked around the wrists. Then the person is shoved into a car and driven to a building and locked in a cage.
-
-In any other setting every piece of that has a name. Grabbing a person who said no is assault. Dragging a person away is kidnapping. Locking a person in a room is imprisonment. The only thing separating the scene from those names is a piece of metal pinned to a shirt and a stack of paper written by people who will never feel the pavement.
-
-I see a "no" being treated as an insult to authority and punished with more force because the person on the ground gets charged with "resisting" for flinching while being hurt. That is the part that turns my stomach because the person's refusal to be hurt gets used as the excuse for hurting the person more.
-
-And I see this happening many thousands of times a day while the people who wrote the permission call the result "public safety" which means safety for everyone except the person face down on the concrete.
-
-What I see is one group of human beings licensed to ignore the word "no" from every other human being and a society whose members have been taught to look at that and feel protected. A "no" that only works when the listener agrees is not being treated as a "no" at all.
-
-
----
-
-# FILE: 1-research-click-here-first/bible-quote-builder/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/README.md
-
-# Bible quote builder
-
-This folder holds an experiment where short phrases from the World English Bible are shuffled by programs and an AI model (Claude) then connects the phrases into short replies under rules that the repository author set one at a time.
-
-Note about the wording: the Bible text in this folder is based on the World English Bible and was changed on 10 December 2026 so the personal Hebrew name of God never appears. Every place where the classic World English Bible prints that name now reads "the LORD" and every place where the name follows the word Lord now reads "Lord GOD" which is the way the World English Bible Updated edition writes the name. The change was made with a computer program because the official Updated edition could not be downloaded from this workspace so a few places where a speaker addresses the LORD directly may differ slightly from the official Updated edition. Older results in this folder were made before the change and show the word "god" where the name used to be because the repository author chose one word for God back then.
-
-Warning about changed wording in the joined Bible passages: the passages that the AI model joined by hand for the Claude Bible set and My Personal Bible set and the Jesus Bible set are not exact Bible quotes because the repository author set rules that allow added words and changed pronouns and replaced names and added punctuation which means a reader who wants the exact wording needs to open the World English Bible itself.
-
-## Start here
-
-- [best-outputs.md](best-outputs.md) holds only the finished paragraphs with no commentary and the file named [best-outputs-spaced.txt](best-outputs-spaced.txt) holds every one of the same paragraphs without italics for copying and puts an invisible blank character on its own line between paragraphs for apps that drop empty lines when text is pasted.
-- [rules.md](rules.md) lists all fifty-four rules now in force with the reason for each rule.
-- [prompt-for-new-chat.txt](prompt-for-new-chat.txt) is a ready-made prompt that a person can paste into a new chat with an AI model so that the AI model can make outputs from any input sentence.
-- The public link to the chat on 11 November 2026 where a new chat used the ready-made prompt to make three outputs about Gen Z and work is https://claude.ai/share/e599b4d3-3058-46f9-b138-9f3dd71d925c and those three outputs are copied in full into the three best-outputs files.
-- [corrections.md](corrections.md) lists lines that the AI model wrote and that the repository author flagged as wrong and shows each line before the fix and after the fix with the reason for the fix which makes the page useful to anyone who wants to teach a chatbot to care for people without hurting people by accident.
-
-## Bible source text
-
-- The folder named [bible-source](bible-source) holds the full World English Bible so that every quote can be copied from the source text and never from the memory of an AI model.
-- [bible-source/bible-verses.txt](bible-source/bible-verses.txt) holds 38028 verses with one verse on each line (the verse reference and then a tab and then the verse text) which is the format that a program can search and pick from at random. The file keeps the full wording of every verse with the personal Hebrew name of God written as "the LORD" or "Lord GOD".
-- [bible-source/bible-verses-for-outputs.txt](bible-source/bible-verses-for-outputs.txt) is the modified copy that the random picker uses for outputs. The repository author asked on 12 November 2026 for the genealogies and the long lists of names to be removed because a row of names gives almost nothing to build a reply from which means 1765 verses were left out (such as the family lines in Genesis 5 and the first nine chapters of 1 Chronicles and the family lines at the start of Matthew and in Luke 3) and 36263 verses remain. The modified copy is not the World English Bible any more because verses were removed and the complete text stays in bible-verses.txt.
-- [bible-source/make-outputs-file.py](bible-source/make-outputs-file.py) is the small program that makes the modified copy and the program lists every section that was left out.
-- [bible-source/world-english-bible.pdf](bible-source/world-english-bible.pdf) is a printable copy of every verse rebuilt on 10 December 2026 from bible-verses.txt so the copy matches the changed wording. The first page explains the change. The World English Bible is in the public domain and the name "World English Bible" is a trademark of its publishers so this changed copy is described as based on the World English Bible.
-- [bible-source/make-verses-file.py](bible-source/make-verses-file.py) is the small program that turned the PDF into the verses file.
-- The verses file also holds the extra books that the PDF prints between Malachi and Matthew (such as Tobit and Sirach) and the random picker for the Claude Bible set skips those extra books unless the repository author says otherwise.
-
-## How the experiment developed
-
-- [how-outputs-evolved.md](how-outputs-evolved.md) shows one sample output from each stage so that a visitor can watch the outputs change from noise into readable paragraphs as the repository author added rules.
-- [full-record.md](full-record.md) is the full record which holds every rule and every passage in the order the rules were added.
-- [single-word-stage.md](single-word-stage.md) reports the earlier stage where copying agents built strings out of single words from three Bible selections.
-- [john-10-remixes.md](john-10-remixes.md) holds three remixes of John chapter 10 where the chapter was dealt at random into four piles and each pile was turned into one readable paragraph.
-
-## Live programs
-
-- [program-3-key-phrases.html](program-3-key-phrases.html) is the program for the key phrase method which is the method behind the finished outputs and the file runs in a web browser after downloading.
-- The folder named [old](old) holds the two earlier programs (copying letters and copying single words) which the repository author does not expect to use again.
-- Bible Key Phrases: Claude Selection (an older set of 41 passages): https://claude.ai/artifact/PK8tNEMDZM2eVaCfuNSxdR
-- Bible Key Phrases: Personal Version (an older set of ten whole books): https://claude.ai/artifact/4pJdWtCH4ahdFjsb4GVb8Q
-- Bible Key Phrases: Jesus Version (the words of Jesus in Matthew and Mark and Luke and John): https://claude.ai/artifact/Bzcg2eYnte9cTc7wtpBArz
-- The live programs only shuffle phrases and do not carry out the joining rules which means the finished paragraphs are made by an AI model that follows the rules page.

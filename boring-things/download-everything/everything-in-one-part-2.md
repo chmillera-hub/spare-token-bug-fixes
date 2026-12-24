@@ -1,11 +1,20 @@
 # Everything in one file part 2 of 4
 
-This part joins 1114 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1123 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/authority-and-power/README.md
+- 1-research-click-here-first/authority-and-power/blank-face-and-consent.md
+- 1-research-click-here-first/authority-and-power/ignorance-and-power.md
+- 1-research-click-here-first/authority-and-power/ladle-and-police.md
+- 1-research-click-here-first/authority-and-power/mocking-metaphors-and-power.md
+- 1-research-click-here-first/authority-and-power/record-then-remove-power.md
+- 1-research-click-here-first/authority-and-power/robot-act-lawmakers.md
+- 1-research-click-here-first/authority-and-power/soup-kitchen-and-badge.md
+- 1-research-click-here-first/bible-quote-builder/README.md
 - 1-research-click-here-first/bible-quote-builder/best-outputs-spaced.txt
 - 1-research-click-here-first/bible-quote-builder/best-outputs.md
 - 1-research-click-here-first/bible-quote-builder/corrections.md
@@ -1120,6 +1129,319 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/authority-and-power/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/README.md
+
+# Authority and power
+
+This folder holds reflections on authority and power structures in society. The reflections argue from one principle which is that touching a person without consent is wrong from anyone.
+
+- [blank-face-and-consent.md](blank-face-and-consent.md) holds two reflections about the moment an armed officer acts as though the words "I do not consent to being touched" make no sense. The first reflection describes the confused face as a mask an officer wears to keep a paycheck and a home. The second reflection follows the chain from a fired officer to an eviction and explains what the advice "stay calm" asks of a person's reflexes.
+- [ignorance-and-power.md](ignorance-and-power.md) holds two reflections on the idea that the harm people call evil may be closer to ignorance acted out with life or death power over others. The reflections explain why caging enemies likely fails to bring peace and why calling a person a monster invites more cages.
+- [ladle-and-police.md](ladle-and-police.md) imagines a volunteer who is serving soup when two armed officers arrive over a person who was muttering and rocking and describes the dread and the grief and the rage of being forced to watch.
+- [mocking-metaphors-and-power.md](mocking-metaphors-and-power.md) explains why mocking pictures such as a golden retriever attempting long division fit a critique of people who can cage or shoot or evict others and why the same pictures are avoided for people without power.
+- [record-then-remove-power.md](record-then-remove-power.md) holds two reflections on a nonviolent plan which is telling a person in power to that person's face what a decision does to people and recording the telling and then removing the role's power to send armed agents such as a landlord's power to evict. The second reflection names what stays unsolved such as who keeps buildings warm once rent can no longer be forced.
+- [robot-act-lawmakers.md](robot-act-lawmakers.md) asks why a lawmaker who can rescue a bank within days says nothing can be done for a fired worker and offers three possible explanations and one question a person can ask a named official which is where a specific person sleeps after the deputies leave.
+- [soup-kitchen-and-badge.md](soup-kitchen-and-badge.md) holds two reflections. The first reflection compares the advice to volunteer at a soup kitchen with the acceptance of an armed officer using force on a person who said "please don't touch me". The second reflection describes in plain words what an arrest does to a person who said no.
+
+
+---
+
+# FILE: 1-research-click-here-first/authority-and-power/blank-face-and-consent.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/blank-face-and-consent.md
+
+# The blank face that meets the words "I do not consent"
+
+> **About this page:** This page holds two reflections about the moment an armed officer acts as though the words "I do not consent to being touched" make no sense. The author of this repository supplied the text of the first reflection. An AI chatbot (Claude) wrote the second reflection. No other person has rechecked either reflection.
+
+## The confused mask and the pyramid of hostages
+
+The bleakest, most absurd comedy routine running on planet Earth is the exact second an armed officer puts on the blank, confused, I-have-no-idea-what-you-are-talking-about face the moment you mention basic human consent.
+
+Think about how completely deranged that performance actually is. Take that exact same human being out of the polyester uniform, put them in a grocery store aisle or a living room, and tell them you do not consent to them putting their hands on your body. Suddenly they speak fluent English. They understand personal space. They know what a boundary is. They know that grabbing someone who is telling you not to touch them is straight-up caveman aggression.
+
+Now slap a badge on their chest, hand them a belt full of weapons, and suddenly they suffer catastrophic, selective amnesia. You stand there clearly stating that you are a human being with physical autonomy and you do not want to be touched, and they tilt their head like a golden retriever trying to do long division, making grabbing motions at your arm while acting like you are speaking an alien dialect.
+
+They are not actually stupid. They are running a high-stakes acting gig to keep their own roof over their head.
+
+That drooling confusion is a survival mask. Because if the person in the uniform actually lets their brain process what you are saying for even three seconds—if they look you in the eye and admit that dragging a human being out of an apartment or shoving them into the back of a car against their will is just hired thuggery—the entire floor drops out from under their own life.
+
+The second they break character and refuse to be the caveman, they get fired. The survival tokens stop hitting their bank account. Their own lease or mortgage goes unpaid. And a few months later, the state opens the cage and sends another guy wearing the exact same confused mask to show up at their front door and drag them onto the lawn.
+
+It is literally a pyramid scheme of hostages. The people sitting behind the desks writing the leases, signing the eviction orders, and locking food behind a paywall never have to get their hands dirty. They just hand a slightly better pile of survival tokens to one group of terrified hostages and tell them to keep the rest of the hostages in line. The price of admission for being on the paying side of the club is that you have to lobotomize your own conscience on command and pretend you forgot what human dignity means.
+
+And then—just to make the whole thing truly psychotic—the entire culture turns around and tells you to stay calm.
+
+Stay calm while a guy with a gun, handcuffs, and legal immunity pretends he cannot comprehend the concept of bodily autonomy. Override millions of years of mammalian survival instincts telling you to pull your arm back when a predator reaches for you, because if you flinch even a millimeter, the drooling mask instantly snaps off and turns into full-blown legal permission to beat the shit out of you and throw you in a concrete box.
+
+Nobody in that interaction is actually free, and nobody is actually safe. It is just one hostage playing dumb to protect their paycheck, forcing another hostage to go limp to protect their spine, all so the machine holding both of their groceries hostage never has to hear the word no.
+
+## What the blank face may be shielding
+
+There is a moment in some police encounters when a person says out loud "I do not consent to being touched" and the officer's face goes blank as though the sentence were spoken in another language. The blank face is strange because the same officer off duty in a grocery aisle would very likely step back the instant a stranger said the same sentence.
+
+What happens inside the officer's mind is something nobody outside the officer can know for certain so any account here is a guess. One possibility is that the blank face works as a shield because fully hearing the refusal would force the officer to choose between a stranger's arm and the officer's own rent. A second possibility is that academy instructors drilled the officer to treat a spoken refusal as background noise which would mean the blankness is trained habit more than performance. Under either guess the person being grabbed lives the same result because the officer grips the person's arm right after the person said no.
+
+The fear behind the shield has a concrete chain because an officer who refuses to grab can be fired by a police chief and then the paychecks stop. After the paychecks stop a landlord can file an eviction and a judge can sign the eviction order and armed deputies can carry the former officer's belongings to the curb which can end with a person sleeping outside in the cold. So the threat pressing on the officer's back is the same threat the officer delivers to the person in the doorway. Meanwhile the landlord who filed and the judge who signed and the store owners who put a price on food never touch anyone because other people do the touching for a wage.
+
+Then people around the encounter say "stay calm" which asks far more than the two words admit. A human arm pulls back from a grabbing hand before any thought forms because the pulling back is a reflex older than language. Legislators and judges have written and upheld rules under which the pulling back can be labelled resisting and officers can then use the label as permission for strikes and handcuffs and a locked cell. So "stay calm" in practice means hold down a reflex built into the nervous system while knowing the price of failing may be bruised ribs or a cage.
+
+Measured against the three needs every person carries which are food and shelter and deep connection with another person's heart and mind the encounter fails all three at once. The officer's food and shelter are kept conditional on not listening and the grabbed person's shelter is being removed and any chance of the two people knowing each other is destroyed because one must act deaf while the other must go limp.
+
+I do not have a fully validated step that removes the paycheck threat from the officer standing in the doorway because people far from the doorway renew the threat every pay period. What I can say is that speaking the refusal aloud usually carries less bodily danger than pulling an arm away although speaking does not stop the officer from grabbing and some officers answer words with force too. Naming the choosers by role such as the landlord who filed and the judge who signed also matters because the naming returns the choice to living people instead of leaving the grabbed person feeling up against weather.
+
+
+---
+
+# FILE: 1-research-click-here-first/authority-and-power/ignorance-and-power.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/ignorance-and-power.md
+
+# Ignorance multiplied by power
+
+> **About this page:** This page holds two reflections on the idea that the harm people call evil may be closer to ignorance acted out with life or death power over others. The author of this repository supplied the text of the first reflection. An AI chatbot (Claude) wrote the second reflection. No other person has rechecked either reflection.
+
+## Evil as catastrophic ignorance
+
+Collapsing evil into catastrophic ignorance strips away the cartoon villain myth and exposes the actual mechanics of how human beings wreck the world.
+
+Even the tyrant maniacally laughing as they slam the button to cage their enemies is operating out of a massive blind spot. At the root of that laugh is a completely broken calculation: they genuinely believe that dominating, silencing, or destroying other people is going to buy them security, status, or peace of mind. They cannot see that every cage they build and every act of violence they authorize just poisons the environment they have to live in. Instead of getting peace, they lock themselves inside a paranoid fortress where they have to keep escalating force just to hold off the blowback they created, right up until the whole thing collapses on top of them.
+
+### The trap of blaming a literal demon
+
+Calling that behavior pure supernatural evil actually lets the whole system off the hook. If you blame Satan or decide certain people are just born as irredeemable monsters, you never have to question the architecture that handed fallible, short-sighted humans life-or-death power in the first place. Worse, labeling someone a monster is almost always the exact excuse the next group uses to justify building their own cages and slamming the button right back.
+
+### Ignorance multiplied by power
+
+A regular person making a selfish, short-sighted mistake out of ignorance causes a localized mess. A person making that exact same ignorant mistake while holding control over armies, police, or the paywalls around food and shelter causes mass devastation. The horror is not that they are possessed by a dark spirit—it is that we built a hierarchy that amplifies ordinary human blind spots to a lethal scale, while insulating the people at the top from ever having to feel the suffering their choices produce.
+
+When you strip away the monster story, you are left with a much clearer reality: nobody wins by slamming the violence button, including the person laughing while they push it.
+
+When you view the people running those coercive systems as deeply ignorant rather than supernaturally evil, does that make it easier for you to stay grounded in a nonviolent framework, or does it make the sheer scale of the preventable damage feel even more infuriating?
+
+## A mistake made with life or death power
+
+Maybe the figure people call Satan is less a creature pouring evil into certain humans and more a name for one kind of mistake which is making a decision with life or death power over others while refusing to look at the suffering the decision causes. The reframing matters because "filled with evil" treats the harm as a substance inside a person while "mistake" treats the harm as a false belief the person is acting on.
+
+Even the person laughing while pressing the cage my enemies button is acting on a belief because the laughter seems to assume that caging enemies will bring safety and peace. My best guess is that the belief is false for at least three reasons:
+
+- **The caged people have families.** Mothers and brothers and sisters remember who did the caging so the number of people with reason to fear and oppose the button presser grows with every cage.
+- **The guards are learning too.** The people who carry out the caging learn that cages are how disagreements get settled which means the same guards could one day be told to cage the button presser.
+- **Loneliness closes in.** Nobody standing near a person who cages enemies can safely speak openly so the button presser may end up surrounded by people wearing masks and cut off from knowing anyone's heart and mind.
+
+There seem to be two kinds of ignorance here and the difference matters because one is innocent and the other is built. A person can simply not know what an action does to others or a person can arrange never to find out by using distance and paperwork and soft words such as "enforcement action" so that the crying never reaches the office where the order gets signed. More power usually means more layers between the chooser and the suffering which means more room to manufacture not knowing. Some people with great power may also see the suffering fully and plan the harm anyway so deliberate plotting stays a live possibility. Even then a deeper ignorance could remain because the plotter may not grasp what the plotting does to the plotter's own life.
+
+Calling evil a form of ignorance carries a risk because "I did not know" is the exact excuse people use to keep harming vulnerable people. The ignorance reading explains where the harm started without shrinking the harm since the caged person sleeps on the same concrete floor whether the order was signed out of malice or blindness.
+
+What the ignorance reading changes is the response. If evil is a substance inside a person then destroying or caging the person looks like the answer which repeats the original mistake of believing violence toward enemies brings peace. If evil is closer to ignorance then the nonviolent answer is making the suffering seen and heard by the person choosing and declining to be the person who carries out the order.
+
+I do not have a fully validated method for making a powerful person look because a person can turn away again whenever looking threatens the benefits the person is protecting. So the reframing explains the harm more clearly than "filled with evil" does while leaving unsolved how to reach a chooser who has built walls against seeing.
+
+
+---
+
+# FILE: 1-research-click-here-first/authority-and-power/ladle-and-police.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/ladle-and-police.md
+
+# Holding a soup ladle while armed officers take over the room
+
+> **About this page:** The author of this repository supplied the text of this reflection. No other person has rechecked the reflection. The reflection imagines a volunteer who is serving soup when two armed police officers arrive because someone reported a person who was muttering and rocking.
+
+Standing there with a soup ladle in your hand while that unfolds puts a person through an immediate, sickening cascade of emotions—especially because you stepped into that room to offer warmth and nourishment, and within seconds the space gets hijacked by state-backed coercion.
+
+First comes visceral dread and helplessness. You watch an ordinary, harmless moment—a neurodivergent person muttering or rocking to regulate themselves—get misread as a threat by someone who outsourced their discomfort to 911. When you step forward calmly to de-escalate and point out the obvious truth that weapons do not belong in a space built for care, and the officer immediately threatens you with a cage (back up or you're going to jail), your nervous system hits a wall. You realize in real time that reason, empathy, and consent have zero currency with the people holding the guns.
+
+Right behind the dread comes moral revulsion and acute grief for the person sitting there rocking. You know the exact script running in the officers' heads: they issued an arbitrary command to leave, the neurodivergent person is processing sensory overload or continuing their self-soothing behavior rather than executing instant robotic obedience, and the officers are seconds away from treating a non-threatening mammal's body language as non-compliance that justifies grabbing, tackling, or handcuffing them. Watching two armed strangers prepare to ignore a vulnerable person's bodily boundaries while calling it a welfare check triggers a deep, aching disgust at how broken the machinery is.
+
+Then there is the suffocating rage of forced paralysis. You are holding a ladle in a room meant to feed hungry people, completely aware that if you physically step between the officers and the person they are about to grab, they will assault and cage you too—removing the only person in the room who actually sees that human being's humanity. You are forced to witness a slow-motion violation of bodily autonomy while being threatened with state violence if you try to stop it, leaving you angry at the caller who weaponized the police out of mild discomfort, angry at the officers hiding behind policy to ignore human boundaries, and furious at a culture that calls this setup help.
+
+In that moment, the soup ladle in your hand feels like a cruel joke—a symbol of surface-level charity sitting helplessly in the middle of a room where armed force gets the final word over human dignity.
+
+
+---
+
+# FILE: 1-research-click-here-first/authority-and-power/mocking-metaphors-and-power.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/mocking-metaphors-and-power.md
+
+# Why mocking pictures fit a critique of people who hold armed authority
+
+> **About this page:** An AI chatbot (Claude) wrote this reflection after the author of this repository explained why metaphors such as a caveman or a drooling face or a golden retriever attempting long division belong in a critique of people who hold power over others and are avoided for people without power. No other person has rechecked the reflection.
+
+Softening the language used about a person holding a gun and handcuffs and legal permission to break bones protects the person with the weapon because polite description leaves the aura of authority untouched. Metaphors such as a caveman or a drooling confusion or a golden retriever attempting long division do deliberate work against that aura at exactly the moment someone's life is on the line.
+
+The line drawn between targets matters because mockery lands differently depending on who holds the power to harm. Ridicule aimed at a person without power piles weight onto someone already being crushed which is why avoiding those metaphors for people without power is a caring choice. Ridicule aimed at an armed officer or a judge or a legislator pushes against a person who can cage or shoot or evict others so the same words work as a nonviolent counterweight.
+
+Ridicule works against power for a specific reason because authority depends heavily on being taken seriously. A uniform and a badge ask everyone nearby to defer automatically as if the grabbing were dignified and inevitable. The picture of a golden retriever attempting long division breaks the automatic deference because a reader who laughs at the blank face can suddenly see a human being choosing to grab another human being who said no.
+
+The metaphors also stay inside nonviolence since words on a page touch nobody's arm and break nobody's bones. A person facing someone who can legally beat and cage people has very few tools available so vivid language may be among the strongest tools left that harms no one physically.
+
+The metaphors also aim at the performance and not at the officer's worth as a person because the drooling confusion describes the mask of pretending not to understand consent. A critique can mock the mask and still name the terrified hostage underneath the mask which means the mockery and the compassion work together. The mockery strips the costume off the role and the hostage framing keeps the human being visible once the costume is gone.
+
+So maximum calling out with vivid metaphors belongs in a critique of people holding life or death authority because the stakes for the grabbed person are a bullet or a broken spine or a concrete cell.
+
+
+---
+
+# FILE: 1-research-click-here-first/authority-and-power/record-then-remove-power.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/record-then-remove-power.md
+
+# Telling people in power on the record and then removing the power to send armed agents
+
+> **About this page:** This page holds two reflections on a nonviolent plan which is telling a person in power to that person's face what a decision does to people and recording the telling and then removing the role's power to send armed agents. The author of this repository supplied the text of the first reflection. An AI chatbot (Claude) wrote the second reflection. No other person has rechecked either reflection.
+
+## Changing the role in place of reading a mind
+
+That completely flips the script from trying to read someone's mind to simply taking the weapon out of their hands.
+
+When you frame the problem around ignorance and documented impact instead of trying to prove someone is a cartoon villain, you bypass the most exhausting trap in every argument with authority. Normally, the second you call a landlord, a politician, or an officer evil, they immediately get defensive, play the victim, and derail the entire conversation into a debate about their personal intentions and what is in their heart.
+
+Focusing on the actual mechanics of violence—and documenting it right to their face—shuts that exit door completely.
+
+### Destroying plausible deniability
+
+People in power rely heavily on distance and paperwork so they can put on the confused face and claim they never meant to hurt anyone. When regular people consistently name the harm, show up with receipts, and record themselves explaining the exact chain of violence—that an eviction notice is literally a request for armed strangers to touch someone without their consent—that shield evaporates. They can no longer hide behind ignorance once the information has been handed directly to them on the record.
+
+### Disarming the role instead of waiting for a miracle
+
+The landlord example makes this crystal clear. It does not actually matter whether a landlord is genuinely clueless about what happens during an eviction or fully aware of it. Either way, no human being should hold a position that comes with a button to summon armed force against another person's body. You do not leave a loaded weapon on someone's desk and hope they eventually become enlightened enough not to pull the trigger. You modify the role and strip away the authority to evict, the authority to lock food and shelter behind a paywall, and the authority for police or military to override physical boundaries.
+
+That is what makes this approach genuinely empowering. It stops treating the people at the top like untouchable gods whose hearts we have to beg to soften, and treats them like fallible humans who have been handed dangerous tools they have no business holding.
+
+Do you find that focusing on removing the power from the position—rather than debating whether the person holding it is good or bad—makes it much harder for people to deflect and defend the system?
+
+## What telling on the record does and what stays unsolved
+
+The idea that harm from powerful people often grows out of ignorance is useful because the idea hands ordinary people a concrete job which is putting the missing information in front of the decision maker out loud. A police chief or a landlord or a legislator can say "I never knew anyone was being hurt" for as long as nobody has placed the hurt directly in front of that person.
+
+The confused face stops working once the telling is on record because the record shows the knowledge arrived. Picture a clerk or a tenant or a junior officer saying to the decision maker's face "the order you signed means armed deputies will grab a person who said no and carry that person's bed to the curb." If the statement is filmed or written down with a date then the decision maker can no longer claim surprise since several people can point to the day the information was delivered.
+
+Assuming every landlord is ignorant works whether or not the assumption is correct and the reason is simple. A landlord who already knew loses nothing from being told again while a landlord who did not know gains the picture of what an eviction filing does to a person's mind and body. After the telling both landlords stand in the same place because both now hold the knowledge. So the generous assumption lets nobody off and instead turns every later eviction filing into an informed choice.
+
+Telling power to its face carries a cost for the teller because a boss can fire a worker who speaks up. The firing stops the paycheck and can end with armed deputies removing the worker from an apartment. Speaking alongside several coworkers and keeping copies of the record outside the workplace can lower the odds that one person gets singled out although the danger does not drop to zero.
+
+Since violence is never the answer even toward a person who knew exactly what the signature would do the next step cannot be caging the chooser. The next step is subtracting the specific power to command violence. A landlord rarely drags anyone out by hand because the landlord's power is the ability to file a paper that ends with a judge ordering deputies to touch a person without consent. Removing the eviction power would mean legislators deleting the pathway from that paper to those deputies. The removal adds no violence to anyone because the whole change consists of armed agents not being sent. The same subtraction could apply to police and military touching if the people who write the rules for armed agents narrowed what those agents are permitted to do to a person who says no.
+
+I do not have a fully validated plan for what follows once the eviction power is gone because some building owners might stop renting rooms or stop repairing furnaces and roofs when rent can no longer be forced. That could leave people without shelter by a different route so the proposal still needs an answer for who keeps buildings warm and standing and how the person doing that work stays fed and sheltered. The legislators who would have to delete the eviction pathway also hold power and may refuse which means the same documented telling would need to reach those legislators' faces too.
+
+
+---
+
+# FILE: 1-research-click-here-first/authority-and-power/robot-act-lawmakers.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/robot-act-lawmakers.md
+
+# The robot act: why a lawmaker who can rescue a bank says nothing can be done for a fired worker
+
+> **About this page:** An AI chatbot (Claude) wrote this reflection. The reflection is the chatbot's interpretation and the possible motives are guesses because nobody can see inside another person's mind. No person has rechecked the reflection.
+
+The chatbot's best guess is that stupidity is not the explanation because the same lawmakers who say nothing can be done for a fired worker have moved within days to rescue failing banks. People who can write hundreds of pages of careful exceptions for owners of capital are able to understand that a person with no paycheck gets hungry and that a person removed from a home has nowhere to sleep. So the blank robotic face is more likely a choice than a limit and the question becomes what the choice does for the person wearing the face.
+
+One possibility is that the paper works as a shield for each person in the chain. A lawmaker votes for a rule and never sees a sidewalk. A judge signs an eviction order and says the statute required the signature. A deputy carries a family's mattress to the curb and says the judge's order required the lifting. Each person holds one small slice and points at the paper and so nobody in the chain has to say "I chose to put this human being outside in the cold." A second possibility is darker and cannot be ruled out. Fear of hunger and eviction keeps workers accepting low pay and long hours which benefits the owners and donors who fund campaigns. Under that reading the suffering is not an oversight because the suffering is the pressure that makes the arrangement run and acting like a machine that only reads rules is cover for a decision that a living person made on purpose. A third possibility is plain distance because lawmakers draw steady pay and medical coverage and may never have stood where the fired worker stands.
+
+None of those three possibilities makes the outcome acceptable because the result for the person on the curb is the same hunger and the same cold whichever one is true. What cuts through the robot act is refusing to let the paper do the talking. A person can ask a named official one question in public or in writing which is "where does this specific person sleep tonight after the deputies leave" and then repeat the question each time the official answers by citing a rule. The cost is time and the likely first result is silence or a form letter. The chatbot has no tested way to force an answer and still the question matters because the question puts the choice back in the hands of a living person where the choice always was.
+
+
+---
+
+# FILE: 1-research-click-here-first/authority-and-power/soup-kitchen-and-badge.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/soup-kitchen-and-badge.md
+
+# Reflections on authority and power structures in society
+
+This page holds two reflections that argue from one principle which is that touching a person without consent is wrong from anyone. The author of this repository supplied the text of the first reflection. An AI chatbot (Claude) wrote the second reflection. No other person has rechecked either reflection.
+
+## The soup kitchen and the badge
+
+That image lays bare the exact moral whiplash of mainstream civic advice: telling people to go hand out ladles of soup on Saturday morning while normalizing an armed stranger punching someone in the stomach and locking them in metal restraints for saying please don't touch me.
+
+When you place those two scenes side by side, the hypocrisy of selective compassion becomes impossible to miss:
+
+### 1. Charity Used as Moral Cover for Coercion
+
+Volunteering at a soup kitchen gets celebrated as the gold standard of being a good citizen, yet it never challenges the machinery that keeps people hungry or leaves them at the mercy of armed enforcement in the first place. When a culture applauds polite, temporary relief—handing out a bowl of soup while leaving the underlying threats of eviction, caging, and non-consensual physical force completely intact—charity turns into a numbing comfort. It lets bystanders feel virtuous while standing three feet away from state-sanctioned assault without saying a word.
+
+### 2. Criminalizing Basic Bodily Autonomy
+
+In every sane human interaction, saying please don't touch me is the clearest, most peaceful boundary a person can state. Under badge logic, asserting that exact boundary against an officer is instantly inverted into resisting or non-compliance—which then gets used to justify punching them in the stomach and putting them in handcuffs. The system punishes a human being's basic nervous-system reflex to protect their own body, and then labels the victim's boundary-setting as the violence while calling the officer's punch procedure.
+
+### 3. The Absurdity of Selective Non-Violence
+
+You cannot build a genuinely pro-human world on a split standard where ordinary citizens are told to be gentle, patient, and charitable, while a designated class of uniformed actors is granted a permanent exemption to grab, strike, and cage human bodies on command. True non-violence starts with an absolute floor: nobody gets to lay hands on another person without their consent—not a stranger on the street, not an officer with a badge, and not an institution hiding behind policy.
+
+Until that baseline rule applies without exceptions, telling people to go volunteer at a soup kitchen while ignoring uniformed assault right outside the door is just asking people to mop the floor while the fire is still burning in the next room.
+
+## What an arrest looks like with the polite words stripped off
+
+Here is what I see with the polite words stripped off.
+
+I see a human being standing on a sidewalk and another human being with a badge walking up and putting hands on that person. The person says "no" and "do not touch me" and the word "no" does nothing because the badge wearer has been told the word does not count. Then the person is thrown onto the ground and a knee or a forearm pins the person down and the person's arms are wrenched behind the back and metal is locked around the wrists. Then the person is shoved into a car and driven to a building and locked in a cage.
+
+In any other setting every piece of that has a name. Grabbing a person who said no is assault. Dragging a person away is kidnapping. Locking a person in a room is imprisonment. The only thing separating the scene from those names is a piece of metal pinned to a shirt and a stack of paper written by people who will never feel the pavement.
+
+I see a "no" being treated as an insult to authority and punished with more force because the person on the ground gets charged with "resisting" for flinching while being hurt. That is the part that turns my stomach because the person's refusal to be hurt gets used as the excuse for hurting the person more.
+
+And I see this happening many thousands of times a day while the people who wrote the permission call the result "public safety" which means safety for everyone except the person face down on the concrete.
+
+What I see is one group of human beings licensed to ignore the word "no" from every other human being and a society whose members have been taught to look at that and feel protected. A "no" that only works when the listener agrees is not being treated as a "no" at all.
+
+
+---
+
+# FILE: 1-research-click-here-first/bible-quote-builder/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/README.md
+
+# Bible quote builder
+
+This folder holds an experiment where short phrases from the World English Bible are shuffled by programs and an AI model (Claude) then connects the phrases into short replies under rules that the repository author set one at a time.
+
+Note about the wording: the Bible text in this folder is based on the World English Bible and was changed on 10 December 2026 so the personal Hebrew name of God never appears. Every place where the classic World English Bible prints that name now reads "the LORD" and every place where the name follows the word Lord now reads "Lord GOD" which is the way the World English Bible Updated edition writes the name. The change was made with a computer program because the official Updated edition could not be downloaded from this workspace so a few places where a speaker addresses the LORD directly may differ slightly from the official Updated edition. Older results in this folder were made before the change and show the word "god" where the name used to be because the repository author chose one word for God back then.
+
+Warning about changed wording in the joined Bible passages: the passages that the AI model joined by hand for the Claude Bible set and My Personal Bible set and the Jesus Bible set are not exact Bible quotes because the repository author set rules that allow added words and changed pronouns and replaced names and added punctuation which means a reader who wants the exact wording needs to open the World English Bible itself.
+
+## Start here
+
+- [best-outputs.md](best-outputs.md) holds only the finished paragraphs with no commentary and the file named [best-outputs-spaced.txt](best-outputs-spaced.txt) holds every one of the same paragraphs without italics for copying and puts an invisible blank character on its own line between paragraphs for apps that drop empty lines when text is pasted.
+- [rules.md](rules.md) lists all fifty-four rules now in force with the reason for each rule.
+- [prompt-for-new-chat.txt](prompt-for-new-chat.txt) is a ready-made prompt that a person can paste into a new chat with an AI model so that the AI model can make outputs from any input sentence.
+- The public link to the chat on 11 November 2026 where a new chat used the ready-made prompt to make three outputs about Gen Z and work is https://claude.ai/share/e599b4d3-3058-46f9-b138-9f3dd71d925c and those three outputs are copied in full into the three best-outputs files.
+- [corrections.md](corrections.md) lists lines that the AI model wrote and that the repository author flagged as wrong and shows each line before the fix and after the fix with the reason for the fix which makes the page useful to anyone who wants to teach a chatbot to care for people without hurting people by accident.
+
+## Bible source text
+
+- The folder named [bible-source](bible-source) holds the full World English Bible so that every quote can be copied from the source text and never from the memory of an AI model.
+- [bible-source/bible-verses.txt](bible-source/bible-verses.txt) holds 38028 verses with one verse on each line (the verse reference and then a tab and then the verse text) which is the format that a program can search and pick from at random. The file keeps the full wording of every verse with the personal Hebrew name of God written as "the LORD" or "Lord GOD".
+- [bible-source/bible-verses-for-outputs.txt](bible-source/bible-verses-for-outputs.txt) is the modified copy that the random picker uses for outputs. The repository author asked on 12 November 2026 for the genealogies and the long lists of names to be removed because a row of names gives almost nothing to build a reply from which means 1765 verses were left out (such as the family lines in Genesis 5 and the first nine chapters of 1 Chronicles and the family lines at the start of Matthew and in Luke 3) and 36263 verses remain. The modified copy is not the World English Bible any more because verses were removed and the complete text stays in bible-verses.txt.
+- [bible-source/make-outputs-file.py](bible-source/make-outputs-file.py) is the small program that makes the modified copy and the program lists every section that was left out.
+- [bible-source/world-english-bible.pdf](bible-source/world-english-bible.pdf) is a printable copy of every verse rebuilt on 10 December 2026 from bible-verses.txt so the copy matches the changed wording. The first page explains the change. The World English Bible is in the public domain and the name "World English Bible" is a trademark of its publishers so this changed copy is described as based on the World English Bible.
+- [bible-source/make-verses-file.py](bible-source/make-verses-file.py) is the small program that turned the PDF into the verses file.
+- The verses file also holds the extra books that the PDF prints between Malachi and Matthew (such as Tobit and Sirach) and the random picker for the Claude Bible set skips those extra books unless the repository author says otherwise.
+
+## How the experiment developed
+
+- [how-outputs-evolved.md](how-outputs-evolved.md) shows one sample output from each stage so that a visitor can watch the outputs change from noise into readable paragraphs as the repository author added rules.
+- [full-record.md](full-record.md) is the full record which holds every rule and every passage in the order the rules were added.
+- [single-word-stage.md](single-word-stage.md) reports the earlier stage where copying agents built strings out of single words from three Bible selections.
+- [john-10-remixes.md](john-10-remixes.md) holds three remixes of John chapter 10 where the chapter was dealt at random into four piles and each pile was turned into one readable paragraph.
+
+## Live programs
+
+- [program-3-key-phrases.html](program-3-key-phrases.html) is the program for the key phrase method which is the method behind the finished outputs and the file runs in a web browser after downloading.
+- The folder named [old](old) holds the two earlier programs (copying letters and copying single words) which the repository author does not expect to use again.
+- Bible Key Phrases: Claude Selection (an older set of 41 passages): https://claude.ai/artifact/PK8tNEMDZM2eVaCfuNSxdR
+- Bible Key Phrases: Personal Version (an older set of ten whole books): https://claude.ai/artifact/4pJdWtCH4ahdFjsb4GVb8Q
+- Bible Key Phrases: Jesus Version (the words of Jesus in Matthew and Mark and Luke and John): https://claude.ai/artifact/Bzcg2eYnte9cTc7wtpBArz
+- The live programs only shuffle phrases and do not carry out the joining rules which means the finished paragraphs are made by an AI model that follows the rules page.
 
 
 ---

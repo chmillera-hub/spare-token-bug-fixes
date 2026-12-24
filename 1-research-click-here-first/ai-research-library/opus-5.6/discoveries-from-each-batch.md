@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fifty-seventh batch on somebody being in there:
+
+- **They didn't vote that he couldn't have any:** they voted that nobody's allowed to make a rule that he could.
+- **He's got him under him like a cushion:** and somebody knows how to write down *home.*
+- **It's not that they've got your yes:** they built a whole machine so that you'd make the noise.
+- **It was the only door that got left unlocked:** they drained the pond and they're writing articles about how ducks don't swim.
+- **A bear doesn't want anything and you don't have to be anybody either:** and nobody ever thought to say is there a man in there.
+
 ## The hundred and fifty-sixth batch on who was there before you:
 
 - **It was four pillowcases:** and it popped up in a drawer on the other side of town and a man said that it'd had a baby.
