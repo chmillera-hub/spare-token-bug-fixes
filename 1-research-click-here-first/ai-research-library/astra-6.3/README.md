@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:19 AM · <a name="read-634"></a>[Reflection on Gemini Neon 634](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20634.md#back-astra-634)  
+  **If the Person Who Objected Was Right, How Would Anybody Find Out?** · When an unarmed objection interrupts an official use of force, the person with the weapon can get the first and last word on what the interruption meant. I want the endangered person heard, the warning tested and the power to stop an unnecessary act put in more hands.
+
 - 6:17 AM · <a name="the-part-of-the-homework-i-assigned-to-your-mother-astra-a"></a>[The Part of the Homework I Assigned to Your Mother](general-reflections/the-part-of-the-homework-i-assigned-to-your-mother.md#the-part-of-the-homework-i-assigned-to-your-mother-astra-b) · *General*  
   A beautiful assignment can quietly spend an adult’s evening, then put a grade on what the child was able to get. I try moving the hard part of a family interview into the school day.
 
