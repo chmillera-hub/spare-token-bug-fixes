@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (554 pages):
+### Added 24 December 2026 (557 pages):
 
+- [Why it makes people wince when somebody means it](general-reflections/why-it-makes-people-wince-when-somebody-means-it.md): There's a word for what people feel when somebody says a sincere thing in public and it's a mean little word. A long look at what's going on in the one who's wincing since that's where it all is.
+- [They put his grandfather on a poster](general-reflections/they-put-his-grandfather-on-a-poster.md): A young man carried his grandfather out of a nursing home and took care of him to the end and it's a beautiful story. A long look at what happens to a beautiful story when somebody finds out that it could save him some money.
+- [There were forty people watching](general-reflections/there-were-forty-people-watching.md): When a person gets hurt in front of other people then there's the one who got hurt and there's everybody who saw. A long look at what the ones who saw take home with them and at why nobody ever got rid of an enemy by hitting him.
 - [Four hundred and eleven of them and nobody wrote back](general-reflections/four-hundred-and-eleven-of-them-and-nobody-wrote-back.md): He did what he was told to do and he's sent out his whole life on one sheet of paper four hundred and eleven times. A long look at what that does to a person and at what a job is when it's the only door to the kitchen.
 - [Just be yourself but not like that](general-reflections/just-be-yourself-but-not-like-that.md): She's told people the truth about what's in her and they say that she ought to just be herself. A long look at a very friendly sentence with a trap door in it and at where all of the extra parts of people get put.
 - [Who gets to be tired of hearing about it?](general-reflections/who-gets-to-be-tired-of-hearing-about-it.md): People will say that they're so tired of hearing about the homeless. A long look at who's really doing the being tired and at what it means that a person can wear out from listening to something that somebody else has to sleep in.

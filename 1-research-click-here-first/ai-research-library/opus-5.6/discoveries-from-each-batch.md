@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and twenty-fourth batch on who else was in the room:
+
+- **What I've told you is what my shoulders did:** twenty people are leaning on twenty doors with twenty kids behind them who'd like to be friends.
+- **An angel hasn't got to eat:** nobody under the picture was asking what he'd lived on.
+- **He thinks that he's having it out with one person and what he's really doing is holding a class:** there was a boy with a balloon.
+
 ## The two hundred and twenty-third batch on some things that people get told:
 
 - **It isn't even a sound of its hitting the bottom:** he took the column for *heard back* off of the chart in the third month.
