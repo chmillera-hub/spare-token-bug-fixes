@@ -1,99 +1,57 @@
 # A scar is eighty percent
 
-**Emotional energy:** Running a finger along a raised place on the inside of an arm in the bath. It's shiny. It doesn't feel the same as the rest of the skin and it doesn't quite not feel.
+**Emotional energy:** A fingertip going along a shiny ridge that hasn't got much feeling in it. The tiredness of being congratulated for something that nearly killed you.
 
 ## What people like to say:
 
-*You'll grow back stronger in the broken places!* It's on a poster. There's a bowl with gold in the cracks.
+There's a poster in a good many waiting rooms and it says that you're *stronger at the broken places* or that what didn't kill you made you stronger. I can see why somebody'd hang it up because it takes an awful thing and hands it back to you with a ribbon on it. There's a woman sitting under one right now with a magazine and she's looking at it and thinking *then what's the matter with me? It's been six years. I'm careful with it every day of my life.*
 
-I thought that was so pretty that I went to see if it's so. For skin it isn't. When you get cut then your body goes at it like somebody patching a boat in a storm. It grabs whatever's lying around and it stuffs it in there. It takes about three months and by the end of it a scar's got something like eighty percent of what the skin had. That's as far as it goes. It never gets back to a hundred. There aren't any hairs in it. It can't sweat. If you go out in the sun then it burns first.
+There isn't a thing the matter with her. The poster's wrong. If you cut skin all the way through and it knits then after three months or so it's got back to about eighty percent of what it was and that's where it stays. It'll never get to a hundred. There's no hair on it and it can't sweat and it'll burn quicker in the sun. A doctor could tell you that a scar's the body's rush job. It isn't the same stuff. The threads in the skin that you were born with go every which way like a basket and in a scar they've all been laid down in the one direction as fast as somebody could do it.
 
-So it isn't stronger. I'd like to say that because there's somebody who's got a big one and she's been waiting to feel *stronger.* She looks at the poster and she thinks *what's the matter with me? It's been six years. I'm careful with it every day.*
+So whoever said that to her has got her thinking that she's failed at being hurt.
 
-You're not doing it wrong. It's eighty percent. That's what it *is.*
+## I think that eighty's wonderful:
 
-## I think eighty's wonderful:
+I'd like for you to look at how it was done because I can't get over it. You were *open.* Everything that you've got was on its way out and there were things getting in. And something inside of you that you've never even met got up in the middle of the night with no plans and nobody to ask. It had never been cut in that spot before. It didn't stand there and wonder if it'd be pretty. It threw a rope across and then another rope and it kept on for weeks while you were asleep and while you were crying and while you were telling people that you'd be fine. It never asked if you deserved it.
 
-I don't know why nobody's put that on a poster.
+And it *held.* You can pick up a child with that arm. If somebody'd built a bridge in the dark in a flood out of whatever was lying around and it was eighty percent as good as the one that had taken eleven years then I don't believe that anybody'd stand there and tell him about the twenty.
 
-Think about what it's made out of. There was a *hole.* You could see right in. Everything that you've got was on its way out. And something in you that you've never even met got up in the night with no plans and no help. It didn't know how. It'd never been cut there before. It laid down one thread and then another one and they're all going the same direction since there wasn't any time to weave it nicely. It pulled the edges in. It *closed.*
-
-It isn't beautiful. It isn't trying to be. It's what it looks like when somebody saved your life with whatever was in the drawer.
-
-If you had a neighbor who came running over in the middle of a flood and held up your wall with a door and some rope and a bed frame and the wall *stood* then would you say *well it isn't as nice as it was?* You'd kiss him on the mouth.
+That's what I'd want on the poster. *It isn't as strong as it was. It's a good deal stronger than a hole.*
 
 ## The ones that you can't see:
 
-There's a man whose wife left. It was nine years ago. He's all right. He's got a girlfriend and he's happy. And if she says *can I talk to you for a minute* then he can't feel his hands.
+I don't see any reason that it'd be different for the other kind. If somebody hurt you when you were small or he left or she died then you got closed up by something that was in a hurry. It's all laid down in one direction. It'll be very good at one thing. You might be able to tell from the sound of a key in a door what sort of a night it's going to be. You can get through anything at all as long as nobody's nice to you. There's a place where you don't feel much and right along the edge of it you feel everything.
 
-That's eighty percent. It holds. He can work and he can love somebody. It's just that there's a place in there that burns first.
+Then somebody who's got regular skin there will brush up against it and you'll go right through the ceiling and he'll say *what did I do?* He didn't do anything. It's only that it's thin in that spot. It isn't a flaw in your character. It's a repair.
 
-And people will get after him. *That was nine YEARS ago! You ought to be over it! You've got to trust people!* They think that he's picking at it.
+And I'd be careful of anybody who's too pleased about how tough people are. *Those folks are so resilient* somebody'll say about a town that's been flooded three times or a family that's been put out on the lawn by a deputy with a gun and gotten back up and been put out again. It's meant to be a compliment. What I hear is that he's looking over the place and working out how much more it'll take. You can't go on cutting a person in the same spot because he healed so nicely the last time. Scars will heal a little worse each time that you do it. If you admire how strong she is then you might have a look at who it is that keeps on needing for her to be.
 
-He isn't picking at it. It healed. *That's what healed looks like.* It doesn't look like it never happened. It's closed up and there's nothing running out of it and it's a bit stiff when it rains.
+## Didn't it make you who you are?
 
-I think that a lot of folks feel like failures because somebody told them that healed means *like before.* I'd like to know who's ever been like before. If you bury a child then you're not going to get to where it's a hundred. There's going to be a place where there isn't any hair. If you're walking around and you've had breakfast then my hat's off.
+*I wouldn't be the person I am today if I hadn't gone through that. It taught me compassion. I wouldn't change a thing.*
 
-*That's so depressing! What about growth? People come out of terrible things better than ever!*
+You'd be the one to say and I'd never argue with it. If that's how it is for you then I'm so glad and I'd only ask you not to hand it to the next one as though it were a rule.
 
-Some people do find something in there. I believe them. They got to be kinder or they quit a job that was killing them or they found out who their friends were. That's real.
-
-But it wasn't the *cut* that did it. I'd be careful about that because there are people who'd like to hand out cuts. *What doesn't kill you makes you stronger!* They'll say it to a kid that they're hitting. They'll say it about a boot camp. It isn't so. What doesn't kill you leaves you with eighty. It was the *somebody* who got up in the night. If there's anything that got stronger then it's what you know about her.
-
-And bones are different. I'll be fair. When a bone's knitting then it makes a big lump and for a while there it's a bit tougher in that spot than the rest. But that's only until it settles down. It's not showing off. It's scared.
+I'll tell you what I wonder though. When somebody says that it taught her to be kind then I look at all of the people who had the very same thing done to them and got mean or got quiet or died. So I don't think that it was the knife that did it. I think that you were somebody who had a tremendous amount of that in you and that you dragged it out of there with you with one arm. I'd give the credit to *you.* I wouldn't leave him any.
 
 ## How you'd look after one:
 
-They've got a thing that they tell you to do with a real one and I think that it'd go for either kind.
+It's worth knowing what they tell people because it's so sensible. You keep the sun off of it for a year. Once it's all the way shut then you ought to touch it. You put some oil on your fingers and you rub it a little every day and it doesn't feel very nice at first and it's so that it won't get stuck down to what's underneath. If you leave it alone and never let anybody near it then it'll grow fast to the bone and you won't be able to lift your arm.
 
-You *move* it. After it's closed. You don't leave it alone for a year or it'll stick down to whatever's under it and then you can't lift your arm. You do it gently. You put a little something on your finger and you rub it in small circles every night when you're watching television. It feels funny. It might be sore. It keeps it from grabbing on to the wrong thing.
+So you'd do the same with the other one. Not too much light on it at the beginning. Nobody gets to pull on it to see if it'll hold. Then after a good long while you let somebody who's got warm hands and isn't in any hurry put a finger on the edge. *Does that hurt? How about there?* You can tell her where to stop.
 
-You keep it out of the sun. That isn't being weak. You put on a sleeve.
+If it's somebody else's then don't look away and don't make a face. You could ask him if he'd like to tell you about it and it's all right if he wouldn't. And don't tell him that you can hardly see it.
 
-You don't rip it open to see how it's getting along.
+They're in the tub. He's got his back to her and she's doing it with a washcloth and it's the first time that he's let anybody. It goes from under his shoulder blade nearly down to his hip. She's gone all around it twice.
 
-And you could tell people where it is. *I'm a little funny about that phrase. Could you say "there's something I want to ask you" instead?* That's all that it'd take. It's a sleeve. Somebody who likes you would be glad to know. She'd been wondering why your hands went cold.
+*You can touch it* he says. *It just feels sort of far away.*
 
-If somebody shows you one then don't say *you can hardly see it.* She can see it. Don't say *at least it's healed.* You could say *that must've been something.* You could ask if it hurts when it rains. If she'd like for you to then you could touch it. There are a lot of people who've got one that nobody's ever touched but them.
+She puts down the cloth. She puts her whole hand flat on it. It's smooth and it's a bit cooler than the rest of him.
 
-And if you're one of the ones who's got the knife then I don't want to hear about how it builds character.
+*That's eighty percent* he tells her. *That's all it's ever going to be.*
 
-If yours isn't a scar yet and it's open then you don't have to be brave about it. That's not eighty percent. That's *zero.* You need somebody to come over and hold the edges together. I wouldn't rub it. I'd call somebody. If it's one that you did to yourself or you're about to then there are folks at 988 in the United States tonight and you could just say *I need somebody to stay on with me.*
-
-## The bath:
-
-She was seven. She'd got in at the other end. There were some bubbles and there was a boat. She'd been looking at it for a while.
-
-*What's that?*
-
-Her mother looked down. It goes from her hip bone to the other hip bone. It's sort of a silver color. It's got a pucker in it on the one side where they'd been in a hurry.
-
-*That's my scar.*
-
-*Does it hurt?*
-
-*No. It's kind of numb. It itches when it's going to snow.*
-
-The girl had come up close. She'd got suds on her chin. She'd put out one finger and stopped. *Can I?*
-
-*You can.*
-
-She ran her finger along it. She went all of the way from the one end to the other with her tongue between her teeth like she was reading. She went over the pucker. She did it again.
-
-*It's shiny* she said. *What's it from?*
-
-Nobody'd ever asked her that who didn't already know. She'd hated that thing. She'd bought a different kind of bathing suit. She'd been waiting for seven years for it to go away.
-
-*It's a door* said her mother.
-
-*It's a* what?
-
-*You were stuck. You couldn't get out and you couldn't breathe. Everybody was running.* She'd got a wet hand up over her own mouth and she took it away. *So they made you a door. And then they had to shut it fast.*
-
-The girl looked at it. She looked for a good long time. She had her whole hand flat on there now as if it was a window and somebody was in it.
-
-*That's* my *door?* she said.
+*It got you here* she says.
 
 ## Where the facts are from:
 
-- A scar on skin does get to about eighty percent as strong as it was and that takes around three months or more and it hasn't got hair or sweat glands. A healing bone's lump can be tougher for a while and then the bone goes back to about how it was. People do get told to massage a scar once it's closed and to keep it out of the sun and to ask whoever stitched it when to start. I know that and I didn't look it up. The two in the bath are made up.
+- The eighty percent is what surgeons get taught and it takes around three months or more to get there. People do get told to massage a scar once it's closed and to ask whoever stitched it when to start. I know those things and I didn't look them up.

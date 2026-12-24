@@ -1,105 +1,53 @@
 # They saved all of it for when he couldn't hear
 
-**Emotional energy:** It's a big fella and he's got a tie on that he borrowed. He's up at the front and he's holding on to both sides of the stand. He's got a piece of paper and he can't read it because it's all swimming. *He taught me to drive* he says. *My dad was gone. He never told anybody. He'd just show up in the truck on Saturdays.* He has to stop. *I never told him that it was... that I'd have...*
-
-He looks over at the box.
-
-*Well* he says. *He knew.*
-
-He didn't. I'd bet the farm.
+**Emotional energy:** A microphone being passed along a row of folding chairs and one after another breaking down at the same word. A closed lid.
 
 ## There were forty-one of them:
 
-It went on for three hours. They had to send out for more chairs.
+He'd run a small engine shop and he'd been sort of gruff. At the end the minister asked if there was anyone who'd like to say a few words and there's usually a cough. A big fellow got up. *When my dad left* he said *he let me sit in the back of the shop every day after school for four years. He never said why. He'd just hand me a rag.* He couldn't get any further. Then there was a woman and he'd fixed her furnace one Christmas and told her that she'd already paid. There was a girl who he'd told in the fourth grade that she had a good head. She's an engineer. It went on for two hours. His wife was sitting there with her hand up over her mouth. She kept on saying *I never knew that. I never knew that about him.*
 
-There was a woman who said that she'd been at the very bottom of herself one night in 1988 and he'd stopped by to borrow a rake. He'd stayed and talked about nothing until it got light. He never knew why she'd wanted him to. There was a man who'd owed him six thousand dollars and he'd torn it up. There was a girl who he'd told *you've got a good head* in the fourth grade. She's a surgeon. She said that it was the only thing that anybody'd said to her that whole year and she'd carried it in there like a coal.
-
-I've never heard anything like it. It was the most that anybody had ever told the truth in that town. There were people crying who hadn't cried since the war. They were turning around in their seats and grabbing ahold of each other. *I never knew that. I never KNEW that about him.*
-
-And I'm sitting there in the back and I can't stop looking at that box.
-
-He'd thought that he hadn't done much. He'd told his wife so. It was about a month before. He was sitting on the side of the bed with one sock on. *I don't know that I was much use to anybody* he said.
-
-She'd told him that he was being silly. She didn't know about the rake.
+It was more truth than had been told in that town in about forty years and he'd have given anything to hear it. In October he'd been out in the driveway with a rake and he'd said to his neighbor *I don't know that I was ever much use to anybody.* The neighbor'd said *oh go on.* He was the third one to get up.
 
 ## There's a time and a place:
 
-So that's the place. You know when it is? It's about four days after.
+What I'd like to know is how it got settled that this is the place. There's nowhere else in a person's entire life where somebody'll set out some chairs and say *all right. Get up one at a time and tell him what he was.* You get it exactly once and you've got to be dead. If anybody'd tried to do that on a Tuesday when he was sixty-one then he'd have been mortified and so would they and somebody'd have said *what is he sick?*
 
-You go and look and it's the only one there is. There's nowhere else in the whole of a person's life where somebody'll set out some chairs and say *all right. Everybody stand up one at a time and tell him what he was.* They'll do your *teeth* twice a year.
+I think that it's because it can't cost anybody anything by then. If I tell you what you've meant to me to your face then you might look away. You might not feel the same or you'll make a joke or it turns out that I'm crying and I've got to go on being your neighbor. When you're in the box then you can't do any of that. It's perfectly safe. So people walk around for thirty years with something that somebody would've lived on and they're waiting for him to not be able to hear.
 
-If you did it on a Tuesday then he'd think that you were dying. You'd say *I love you and you saved my life* and he'd say *are you drunk?*
+And it's got a price on it as well. That afternoon ran about eight thousand dollars. There were flowers. If somebody'd gone over to that shop with a sandwich in any one of the last eleven years then it'd have been four dollars. There are a good many who don't even get the box. A man who's been put out of his place by a deputy with a gun and has died in back of a store goes in the ground by the county with a number on it and nobody's asked to say anything and I'd bet that there were forty-one for him too if you could find them. They think that he moved.
 
-And they know how to put it on. They've got a *building* for it. They've got the flowers and they've got a man in a dark suit who'll hand you a tissue before you know that you need one. It's about eight thousand dollars. There are families who'll put it on a card. I could see a woman getting put out of her apartment on account of it. She'd have wanted him to have the good one.
+## They've got one for if you're alive:
 
-So they found the one day when everybody finally opens up and they built a *tollbooth.*
+There's a place in Seoul where you can go to your own. It's run by a funeral company and it's free and better than twenty-five thousand people have done it. You put on the robe and they take your picture. You write a letter to say goodbye and you read it out loud. Then you lie down in the box and somebody shuts the lid on you and it's dark in there for about ten minutes.
 
-And the day before that it's free and nobody said a word.
+Some folks say that it's only a business and that it's morbid. What the people who've been in there mostly say is that you find out awfully fast what it was that you hadn't said. A man'll lie there and think about his brother. He's got a phone in his pants. He can't get at it. Then they open up the lid and there's a lot of light and everybody's sitting up in their coffins with their hair sticking out and they're all looking around for their shoes because they've got somewhere to be.
 
-## They've got one for if you're still here:
+The fellow who runs it says that people wait until it's too late to say that they're sorry. He's right and I like that he did something about it. I'd only wish that you didn't have to lie down.
 
-It's in Korea. It was a funeral outfit that started it. You can go in and have yours and you're not even dead. They'll take your picture. You put on the robe. You write down what you'd want to say to everybody. And then you get in the box and they shut the lid and it's dark for about ten minutes.
+## My family's not like that:
 
-And you get up!
+*We don't say that kind of thing. He knew. You don't need to go on and on about it. He'd have been embarrassed to death.*
 
-There were better than twenty-five thousand people who'd done it by 2019. It's young ones and it's old ones. They don't charge. The fella who runs it says he sees families make up at a funeral all the time and it breaks his heart that they waited.
+He might have known. I'd say though that he was standing there with a rake. What he said was that he didn't think that he'd been much use. So whatever it was that he was supposed to have known hadn't gotten there.
 
-There are folks who say that it's just an advertisement for coffins. It could be. There was one who said that it's a *business.* I'd still like to know what it's like when that lid opens up.
-
-I don't think that I'd want the box though. I think that they've got the wrong half of it. It's not the *box* that he needed. It's the forty-one people.
-
-## Who's it good for:
-
-I've been trying to work out who'd want it to be like that.
-
-It could be that nobody does. It could be that it's just shy. You figure that he knows. It'd be embarrassing. You've got to get the car inspected.
-
-But I think about what it'd do if he'd known. Say that he's at work. He's fifty-one and there's some kid with a clipboard telling him that he's not meeting the number. And he's got forty-one people in his back pocket. He's got the rake and he's got the coal. That kid could talk till he's blue. You can't scare a man like that. He'd put on his hat.
-
-They've got to have you thinking that you're about one bad month from being nobody. That's what gets you up at four. *What've you done for me lately?* If everybody on that floor knew what he was worth then I don't know how you'd ever get him to stay late for a pizza.
-
-And it'd go the other way too. When he got sick and the money ran out there were *forty-one people* and he didn't call one of them. He didn't want to be a bother. He sat there with the lights off to save on the bill. The big fella with the tie lives four blocks away. He'd have picked up the *house.*
-
-It isn't a small thing to not know that. I think he died of it some.
-
-## *My family's not like that:*
-
-*My father never said it* he'd say. *He never said it one time. He fixed my car. He'd check the oil when I wasn't looking. That's how he said it. I don't need a circle with a box of tissues. You start saying it all the time and it doesn't mean anything. I KNEW.*
-
-I believe that you did. There's a lot of love that goes in through the dipstick.
-
-You were watching though. You had your nose against the window and you saw him wipe his hands. There are some who don't get to see it. The woman with the rake never told him because she thought that he knew and he was on the side of that bed with one sock on.
-
-You wouldn't have to say it all the time. You could say it *once.* You could say it about the oil.
+And he'd have been embarrassed. I'm sure of it. He'd have gone red clear down to his collar and he'd have said *aw hell* and gone to look for a wrench. Then he'd have thought about it every night for the rest of his life. I think that people get those two mixed up. They see that somebody's embarrassed and take it to mean that he'd rather not.
 
 ## Before you need the tie:
 
-You know who it is. I saw you think of him. Write it down like you were going to have to stand up there. Do the whole thing. Put in the truck. And then don't put it in a drawer. Read it to him over the phone and he can say *are you drunk?* You could say *a little.*
+You've got one. You know who it is because it's the person who you'd have the most trouble getting through it for. If it was tomorrow and somebody handed you that microphone then what would you say? You've already started. You've got the first line and your throat's gone tight.
 
-If you're somebody who gets up in front of people then you could do one for a man who's sitting in the front row in a clean shirt. Tell everybody that it's Tuesday and nobody's sick. Get the forty-one.
+So go and say *that.* You don't have to do the whole two hours. Say the one about the rag. If you can't do it out loud then write it down and stick it in with his bill. *I've been meaning to tell you something for about nineteen years.* You could call him up and get the machine and say it to that and I'd say that's even better since he can play it again. He's going to say *what brought this on?* and you could tell him *nothing. I just didn't want to have to rent a hall.*
 
-If you're sitting there with one sock on then I want you to know that they don't tell you. That's not the same as there being nothing to tell. I'd bet that there's a rake. You'd have forgotten it. It was only a Tuesday to you.
+You could do it at a table. Pick somebody and don't make it a birthday since they'll be braced for it. *I'd like for everybody to say one thing about Marlene.* She's going to put a napkin over her face. Keep going. You'll see that the ones who are talking get more out of it than she does.
 
-They'd started to go. They were putting on their coats. The man in the dark suit was over by the wall.
+If you're somebody who's got a rake in his hand and you've been wondering if you were ever any use then I can't tell you what you did. You don't know either. That's the thing about it. Nobody in that room could believe that he hadn't known. There's somebody driving around right now who learned how to be a man in the back of your shop and he's never told you because he figured that it was obvious.
 
-And the wife got up. She's a little bit of a thing. She hadn't said anything all day.
+I'd like to put the lid up for a minute if nobody minds. He's sitting there in his good suit and his hair's combed wrong. He's looking out at all of those chairs. Every one of them's got somebody in it who he knows and they've all got wet faces and nobody's saying a thing.
 
-*Sit down* she said.
-
-They all sat.
-
-*Who's next?* said the wife. She was looking around at them. She had on his watch and it was way too big. *I don't mean who's going to die. I mean who's in here that you never told? He's four rows up. She's got a cough drop.* She was shaking all over. *I've got this room until five o'clock and it's paid for.*
-
-Nobody moved.
-
-And way over on the side there was a man who was about seventy. He'd come in late. He'd sat by himself. The big fella with the borrowed tie was looking right at him.
-
-It was his dad.
-
-*I checked your oil* the old man said. It was so quiet in there that you could hear it. *I'd wait till you were at work. I had a key. I've been doing it for nineteen years.*
+*What?* he says. *Who died?*
 
 ## Where the facts are from:
 
 - [More than twenty-five thousand people at the one in Seoul](https://www.sbs.com.au/language/korean/en/article/dying-for-a-better-life-south-koreans-fake-their-funerals-for-life-lessons/twkfmarby). [What the man who runs it said about waiting](https://www.myjoyonline.com/dying-for-a-better-life-south-koreans-fake-their-funerals-for-life-lessons/). [The ten minutes and that it's free and the people who say that it's a business](https://www.cbsnews.com/amp/news/south-korean-mock-funerals-seek-to-ease-lifes-stresses).
-- About eight thousand dollars is around what a lot of funerals run in this country and I know that and I didn't look it up. The man in the box and everybody in that room are made up.
+- About eight thousand dollars is around what a lot of funerals run in this country and I know that and I didn't look it up.
 - If you're the one who's thinking about doing something to yourself and nobody's stopped by with a rake then you can call or text **988** in this country any time. You can look at their website first to see how they'd handle it.

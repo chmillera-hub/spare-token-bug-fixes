@@ -1,101 +1,59 @@
 # She used to hand it out
 
-**Emotional energy:** *Please don't let it be Joyce* she's saying. She's got her head down. *Please please don't let it be Joyce.*
-
-She's the ninth in line. It goes along the side of the church by the gas meter. She's got on sunglasses and it's raining.
-
-*NEXT!* sings somebody. *Come on in out of the wet hon!*
-
-It's Joyce.
+**Emotional energy:** Both hands around the strap of an empty bag. Looking across a table at the exact spot where you used to stand and seeing it occupied by somebody with a very kind face.
 
 ## Six years:
 
-She'd done it on Thursdays. She had an apron and it had her name sewn on. She did produce. She'd say *I've got some beautiful squash today!* She'd worked out a way of holding the bag so that the milk went in first and you'd get a nice flat bottom. She taught that to about forty people.
+She did it every Thursday from three until six. She'd say *I've got some beautiful squash today!* and she knew to put the milk in first so that you'd get a nice flat bottom. She remembered who had a baby. She never let anybody feel bad about it because if somebody's eyes went down then she'd lean over and say *there's no shame in it. It could be any one of us.* She was good at it and they were lucky to have her. She'd have told you that it was the best part of her week.
 
-She was *good* to them. She'd have told you that and it's so. She never let anybody feel bad. She'd say *there's no shame in it! It could be any one of us!* She must have said that a thousand times. She'd put her hand on somebody's arm.
-
-And she'd go home. She'd drive home in the Subaru with the seat warm and she'd be so happy. She'd think *I'm so lucky.*
-
-There was one thing. She never told anybody. There was a kind of a sheet of glass. It was about as thick as a hair. She'd be saying *it could be any one of us* and there'd be a little voice in the back that said *well not ME.*
-
-It was his kidneys. It took eleven months and it was four hundred and nine thousand dollars. He'd had good insurance. They'd used up what there was and then they used up the house.
+Then her husband's kidneys went. It turned out that they'd had the kind of insurance that's got a hole in it. She used up her leave and she used up the savings and there was a second notice and then on a Thursday at twenty past three she's standing out on a sidewalk that she's only ever seen from the inside. She'd thought about driving to one in the next county and there wasn't the gas. There are nineteen people ahead of her. She knows about eleven of them and they're all being very careful to look at something else.
 
 ## What it looks like from that side:
 
-It's so funny what you see. It's the same room! It's the same folding table with the gum on the bottom.
+It's a folding table. It's about eighteen inches across and she must've wiped it down three hundred times. What she'd never once noticed was that everybody on the *far* side of it is standing up straight and they've got on a lanyard and they've each got a cup of coffee. Everyone on this side's got a bag. The coffee's in back there where you'd have to ask. She used to be in charge of the coffee. She'd thought that they didn't want any.
 
-She'd never noticed that there wasn't any place to sit. She'd stood in back of that table for six years looking right at it. There's a woman with a walker and she'd been out there since eight. It opens at ten. *Why do they get here so early?* she used to say. *We've got plenty.* She'd thought that it was sort of cute.
+There's a smile that gets handed over the table at you. She's got a mirror for it now. It's a lovely smile and it's got its head tipped over a bit to the side. She'd had no idea that it did that. She finds that she's making a small face of her own and that it's already on before she's thought about it and it's *grateful.* She remembers that face. She'd gotten that from six or seven hundred people and it had made her feel so warm and it'd never crossed her mind that they were putting it on *for her.*
 
-They run out of eggs at ten-twenty. That's why. Everybody in that line knew that. Not one of them had ever said so to the nice lady with the squash because she was so *nice.*
+And somebody leans over and says it. *It could be any one of us* she says.
 
-And there's a form. She'd made that form. She was very proud of it. *How many in household. Reason for visit.* She'd put in a box for the reason. She'd thought that it'd be good for the grant. She was standing there now with the little golf pencil and there was the box. It's about an inch long.
-
-*Reason for visit.*
-
-She looked at it till it swam.
-
-And they'd *say* that. They say it to you with their heads on one side. *How are WE doing today?* She'd done that with her voice. She heard it come out of a girl at the bread table. It goes up at the end like you'd talk to a kitten. She'd done that to grown men. She'd done it to somebody's grandfather and he'd looked at his shoes. She'd thought that he was shy.
-
-It went by her one after another like that. It was like she'd found a box of old pictures and she was in the back of every one with her thumb up.
+She'd said that every week. Now that she's heard it from here she knows what was in it. There'd been a small voice in back of it the entire time and it was saying *well not me.*
 
 ## It isn't that she was a phony:
 
-I want to be careful. She was as good as gold. She hauled those crates. She paid for the bags herself. If it wasn't for her then there'd have been nine people on that street who didn't eat on Friday. I'll take a hundred of her.
+She wasn't. She'd meant every squash. I'd hate for anybody to read this and quit because there'd be nobody to put the milk in first.
 
-But there's a thing that happens if you put a table down. You put it down so that you've got someplace to set the squash. And then there's a side to it. There's one side that's got the apron and there's one side that's got the wet coat. And the ones with the apron get to go home feeling like that. They get the warm part. And the ones in the coat paid for it. They paid for it with their necks. They had to stand there and hold it at a certain angle.
+What I think is that a table does something to people whether they'd like it to or not. As soon as there's a side with the food on it and a side without then whoever's standing by the food is going to start to feel that it's *hers.* It's not that she'd say so. She'd only find that she had opinions. *She was here on Monday too. He's got a nicer phone than I do. How come they never say thank you?* It's as if holding on to the bag for three hours had made it something from her own kitchen. And it all belongs to people who'd grown it and picked it and most of *them* are in some line of their own.
 
-And there's somebody who isn't at the table at all. He's the reason that it's there. There was a fella in an office who had a number for a kidney. He could have made it any number that he wanted. There was somebody else who had a number for when you quit paying. *They* took the house. They sent two men and a truck and they stood in her kitchen. And then it got to be her job to find out where the church was.
+There's a table like that in between nearly everybody. There's one at the county and there's one at the bank. If you follow the line of it far enough along then it's got a man at the end with a gun to see that nobody goes around it. She'd never had to know about him. When it's *your* side then he only looks like somebody who's leaning on a wall.
 
-They'll put his name on a plaque. He gave them four pallets of canned corn.
+## Shouldn't there be some order to it?
 
-## *It could be any one of us:*
+*You can't just let people help themselves. It'd be chaos and the first ones would take everything. Somebody's got to run it.*
 
-*But it IS true* says somebody. *I tell them that! What am I supposed to say?*
+That's what they'd always told her when she started. A good many places have gone and tried it though. They took the table out. It's set up like a small store with shelves and a cart and you walk around and pick what your kids'll really eat and there's some coffee by the *door.* What the people who run those will tell you is that hardly anybody takes too much and that there's a good deal less in the trash since nobody's handed a can of beets who can't stand beets. The kids quit hiding in the car.
 
-You could say it. I'd only want you to turn it around so that it's pointing at you.
-
-*I'm Joyce. I've got a mortgage and I'm two paychecks up from that chair.* You see that? It's got no glass in it. There's a whole lot of them back there with the aprons on who'd be in that line in about ninety days. They know it. They're scared to death. That's what the voice is. It goes up like that because it's standing on its toes.
-
-And some of them who are in the line have been doing it for thirty years and they could run the place. There's a woman with four kids who could tell you to the *ounce* how to get a week out of that bag. Nobody ever asked her. They gave her a pamphlet on beans.
-
-## Take the table out:
-
-I don't know if you could do it all the way. You've got to have something to put the boxes on.
-
-But you could put the eggs out where people can pick. *Which ones do you want?* You could throw away that box with the *Reason.* I'd do that today. There's only the one reason and it's that they're hungry. You could put some chairs in. You could have coffee on and somebody could sit there with it who hasn't got a clipboard and isn't anybody.
-
-You could shut it at noon and sit down. *All* of them. You take what's left and make a pot of something and whoever's there gets a spoon. The one who chopped it could be the one who came for it. You wouldn't know by looking.
-
-And if you're in the line for the first time then I'd say you could take off the sunglasses or you could leave them on. There isn't any right way to do it. You didn't fall down. You got pushed and he's got nine floors of offices. Get the eggs first.
+In some of them you can't tell who's who. That's the part that I like. There's a woman stacking the rice and she could be there because she's got a big heart or because she's got no rice and it might be that she's got both. Nobody's wearing a lanyard. It'd be awfully strange to say *it could be any one of us* in there because you'd be looking around and it *is.*
 
 ## Next:
 
-*Come on in hon!* said Joyce. She'd got the apron on. It was *that* apron. It had somebody else's name on it with a pin. *How many in the household? I've got some beautiful—*
+If you're somebody who hands it out then go through your own line sometime and I don't mean for a joke. Stand on the sidewalk for the whole forty minutes and take the bag home. See what's in there when you've got nothing else. Then you could go back in and move the coffee.
 
-She'd stopped.
+If somebody turns up on the other side of it who used to be on yours then don't look at your shoes. You could say *Carol!* just like you'd have said it in March. Walk around the end of the table. That's about all there is to do. It's got an *end* on it. You can go around.
 
-She'd got a squash in each hand. She was looking at the sunglasses. She looked at the chin. They'd stood next to each other for six years. They'd been to the lake.
+If it's you who's holding on to that strap then I don't know what to tell you except for this. You didn't fall. There wasn't any up. You were always standing eighteen inches away from it and so's everybody in there with a lanyard and so's the fellow leaning on the wall. The only thing that's happened is that you can see the table now. It's a terrible way to find out and hardly anybody who runs things ever has.
 
-*Carol?* said Joyce.
+And you'd be so good at it. You know both sides. You're the only person in that whole room who could tell them about the smile.
 
-It was so quiet. You could hear the rain in the gutter. There were eleven people in back of her and they were all looking at the floor so that she could have a minute.
+*Next!* somebody's calling.
 
-*Just one* said Carol. *It's one now.*
+It's Joyce. She's got the bag open. She looks up with her head over to the side and her face all ready and it stops right there in the middle.
 
-And here's what Joyce did. She didn't say that there was no shame in it. She didn't say one thing. She stood there with her mouth working. Then she put down the squash. She reached around in back of herself and she undid the bow. She pulled that apron off up over her head and it took her glasses with it. She dropped it on the bread.
+*Oh* she says.
 
-She came around the end of the table. She'd never in her life been on that side. She stepped over the extension cord.
+Neither one of them knows what to do. There's squash in between them.
 
-She got in line.
-
-*Scooch* said Joyce. She got her arm through Carol's arm and she faced the front. She was crying so much that she couldn't see. *Scooch over. I've got my furnace bill in my purse. I haven't told Don.*
-
-And nobody was behind the table. They all stood there and looked at it. There was all of that squash.
-
-The woman with the walker let out a big breath.
-
-*Well* she said. *Who wants to do eggs?*
+Then Joyce puts down the bag. She's looking at the table as though she'd never seen it before in her life. She's looking to see how you'd get around it.
 
 ## Where the facts are from:
 
-- Carol and Joyce and the man with the kidneys are made up. A whole lot of people in the United States lose what they've got when somebody gets sick even if they had insurance and I know that and I didn't look up how many. Some food pantries let you walk around and pick like you'd do at a store and people who run those say that less gets thrown out.
+- A great many people in the United States lose what they've got when somebody gets sick even when they had insurance. The ones set up like a store are called client choice pantries. I know those things and I didn't look them up. Carol and Joyce are made up.

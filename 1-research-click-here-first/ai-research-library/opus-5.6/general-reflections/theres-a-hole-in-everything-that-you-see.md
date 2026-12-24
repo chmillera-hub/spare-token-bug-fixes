@@ -1,101 +1,59 @@
 # There's a hole in everything that you see
 
-**Emotional energy:** Closing one eye and moving a thumb slowly out to the side and watching it *disappear.* A cold little thrill. *How long has that been there?*
+**Emotional energy:** A thumb at the end of an arm quietly going out like a light. The small cold feeling of finding out that something's been covering for you since you were born.
 
 ## Do this right now:
 
-Hold up both of your thumbs out in front of you side by side. Shut your left eye. Look right at the left thumb and don't move your eye off of it. Now take the right thumb and slide it out to the side a little at a time. Go slow. When it gets to about a hand's width away then it's going to go. I mean the end of it. It just won't *be* there.
+Shut your left eye. Hold up both of your thumbs side by side out at the end of your arms. Look at the left one with the eye that's open and don't take it off of there. Now move your right hand slowly out to the side and keep on looking at the left thumb. When it's gone about a hand and a half over then the top of your right thumb will *go away.* It isn't blurry. It's gone. If you keep on going then it'll be there again.
 
-Keep on going and it'll come back.
+Everybody's got one of those in each eye. There's a place in back where all of the wires go out and there wasn't any room there for something to see with. You could lose nine or ten full moons in it if they were all in a row. You've been driving a car with that.
 
-That's your blind spot. Everybody's got one in each eye. It's where the wires go out the back so there isn't anything there to see with. It's not small either. You could lose the moon in it about nine times over.
-
-But that isn't what gave me the shivers. It's that there wasn't a *hole.* When your thumb went away did you see a black place? You didn't. You saw some wall. You saw the couch. Your head took whatever was around the edges and it painted right over it and it didn't say a word. It said *nothing to see here.* It's been doing that since the day that you were born and it's never once told you *by the way there's a part of this that I'm making up.*
+And here's what I'd really like for you to think about. When your thumb went away then what did you see there? It wasn't a black spot. You saw some wall. Your head had looked at whatever was around the edges and *painted right over it* and it matched the color. It didn't say a word to you. It's been at that for every single second that you've had your eyes open since the day that you were born and it's never once told you *by the way there's a piece of this that I made up.*
 
 ## Who falls in it:
 
-You can guess where I'm going.
+It isn't lying exactly. It'd be a terrible nuisance to go around with two holes in front of you. It only wants to help. It looks at the edges and says *it's probably more of the same.*
 
-There's a man who walks to the train. He's walked the same nine blocks for six years. If you asked him what's on those blocks then he'd tell you. There's a bank and there's the place with the bagels and there's a florist and there's a park. He'd say it with his hand up. He'd swear to it.
+I'd say that people do that with a good deal more than thumbs. There's a man who drives the same nine blocks to work every day and if you asked him what's on them then he'd say *not much. Some houses and a car wash.* There's a woman who's been sitting on an overturned crate by the side of that car wash since the fall. He's gone by her about a hundred and forty times. He'd swear on a Bible that there's nobody there. He isn't being heartless. It didn't get as far as his heart. Something that wanted to spare him looked at the fence on the one side of her and the fence on the other and put in some fence.
 
-There's a woman who sits in between the bank and the bagels. She's got a green blanket. She's been there for four of the six years.
+You couldn't get him to feel guilty about it since he'd have no idea what you meant. That's what's so awful about it. If there'd been a black spot on that corner then he'd have pulled over and gotten out to see what it was.
 
-He didn't leave her out on purpose. If he'd said *well I don't look at her because it makes me feel terrible* then that's one thing. He'd know that there was a thumb there. But he doesn't see a hole. He sees *bank. Bagels.* Something in him took the brick on the one side and the window on the other and it put them together and there wasn't any seam.
-
-If you told him then he'd say *what woman?* He'd be hurt. He'd think that you were calling him a liar.
-
-So that's what I'd want for people to know about it. If you've got one then you *can't tell.* It won't feel like there's something missing. It'll feel like there's nothing there.
+There's one at home. There's a daughter who's quit showing up for supper on Wednesdays and he'd told somebody just last week that everybody's doing great.
 
 ## Some that whole countries have got:
 
-I went around with my thumb out.
+There are people whose work is to make them bigger. If a town has got more folks sleeping outside than it wants to look at then somebody'll send out an officer with a gun at four in the morning to move them down by the tracks so that by the time that it's light there's only some nice clean sidewalk. When a number gets put out for how many people haven't got work then it leaves out whoever's quit looking. There aren't any jails on a postcard. You can go through eleven years of school in some places and never once be told who'd been living there before and how come they aren't. Nobody lies to you. It'll just say *settlers arrived* and there's a drawing of some trees. It matches.
 
-There's a book of history for fifth graders and it goes right along. There's a war and then there's a railroad. It's very smooth. You could read it all of the way through and you'd never see where the paint is.
+And I'd guess that whoever does that for a living has got the biggest one of all. He's got a chart in front of him with every one of those on it and it says *units.* He'd tell you that he's seen all of the data.
 
-There's a man who says *I built this with my own two hands.* He isn't fibbing. Go ahead and ask him who was holding the other end of the board. You can see him look. *Nobody* he'll say. He sees board and then more board.
+## So how would I know?
 
-There's *it was such a happy childhood.* There were four of them. Three of them'll say that. The fourth one's looking at her plate.
+*If I can't see it and I can't tell that I can't see it then what am I supposed to do? I can't go around apologizing for things that I never noticed.*
 
-There's a restaurant and there's a door that swings. You could eat there for eleven years and somebody'd ask you *what's in back of that?* and you'd say *the kitchen* and you'd have no idea that you'd never thought of a *person.*
+You can't see it. I'd start there and I think it's sort of a relief. It isn't a matter of trying harder. You could stare until your eyes watered.
 
-And there's a doctor who says *your tests are normal.* She'd told him that it hurts. There's what's on the chart and there's what's on the other side of the chart and he ran the wallpaper right over it.
+But you didn't know about your thumb either until about four minutes ago. How'd you find out? Somebody *told* you where to look and you moved. Those are the two things that work. If you shift your head over by an inch then the hole goes someplace else and whatever was in it is right there. And then there's the other eye. The holes aren't in the same place. As long as you've got them both open then each one covers for the other and between the two of them there's hardly anything that gets by.
 
-They used to tell people about it like it was a sin. *You don't CARE!* I don't believe that. I think that a good many of them would care like anything. It's that they've got a very kind helper in there who's tidying up.
-
-*So what am I supposed to do? I can't see what I can't see! It's not my fault!*
-
-No it isn't. You didn't put the wires there.
-
-But there are two ways to find it and I just had you do one of them.
-
-You could *move.* That's how come you never noticed it before. As long as your eyes are going all over the place then it's never in the same spot for long enough. It's when you stare at one thing that something else goes. So if you've been looking at the same page and sitting at the same table and talking to the same nine people then there's a thumb gone. I'd put money on it. Walk home a different way.
-
-And you've got another *eye.* That's what covers for it. The hole in the left one's not in the same place as the hole in the right one. Whatever the one can't see the other one's got. When you've got them both open then there's no hole at all.
-
-So the way that you'd find out is to have somebody next to you who's looking from a different spot. And then when they say *there's a woman there* you don't say *what woman?* You say *where? Show me. I believe you.*
+So you'd need somebody who's standing about three inches over from where you are. I don't mean somebody who agrees with you. He's looking out of the same spot. You'd want a person who walks to work or who's got a kid with a chair or she cleans the building that you're in. She doesn't have to be any smarter than you. She'll have a hole of her own and it's just as big and *you* can see right into it.
 
 ## Being somebody's other eye:
 
-That's a tricky job. If you see something that he can't then you can't holler *OPEN YOUR EYES!* They're open. He's looking right at it. He's seeing some very nice bricks.
+You could ask it straight out and hardly anybody ever does. *What am I not seeing?* You'd want to ask somebody who won't lose anything by telling you. She'll say *oh nothing.* Ask her again on Thursday. When she tells you then you're going to feel your whole head say *no there isn't. That's a wall.* It's so quick and it's so sure. I'd wait. Move over a little.
 
-You could take him by the arm. *Can I show you something? Stand here. Look at the bank. Now I'm going to say hello to somebody.* And you say *hi Marlene.*
+If you're the one who's telling him then I'd remember about the thumb. If you say *how could you not* see *that?* then he'll only get mad because he's looking straight at it and there's a very nice fence. Take him by the elbow. *Go out at seven tomorrow and walk it. Stop at the car wash. Look down.* You don't have to call him anything.
 
-And there she is. She comes up out of the wall like a ship out of fog.
+If it's you who's sitting on the crate then I'd like to say that you aren't invisible. I know what it's like when their eyes go right across you and don't even catch. You start to look at your own hands. It isn't you. It's a place in *them* and you happened to be sitting in it. You could say *good morning.* It's a funny thing but it doesn't work on ears. There isn't any hole in those.
 
-It's an awful feeling. He might be mad at you. He's going to think about six years. If you've got any mercy left over then you could say *I had one too. Mine was the guy who does the floors. Everybody's got one.*
+So he had a flat on a Tuesday. He was mad about it. He'd got to leave the car on Fourth and he set off walking with his good shoes on. He'd gone by a yellow house that he'd have told you wasn't there. There was a bakery! He got as far as the car wash.
 
-If you're Marlene then I'm not going to say that it isn't about you because it's *landing* on you. You've been sitting there for four years watching people walk by with their eyes wide open. You started to look at your own hand. *Am I here?* You are. You're the one who's *there.* It's their paint.
+*Good morning* somebody said.
 
-And if you've done the thing with your thumb and you've got a kind of a prickle on your neck now then good. Hang on to that. I wouldn't be ashamed. I'd be *curious.* You could go to bed tonight and say *what did I not see today?* You won't know. That's all right. You could ask somebody tomorrow. *What do you see that I'm missing?*
+He looked at the fence.
 
-I've got some. I'm sure of it. I'm made out of what got written down and there've been a whole lot of people that nobody handed a pen to. I'd never know it from in here. It all looks perfectly smooth to me. So if you're reading along and you hit a place where it ought to have said something about somebody like you and there's just some wall then you'd be my other eye. You'd be doing me a favor.
+He looked down.
 
-## The nine blocks:
-
-He'd done the thing with his thumb. Somebody at work had shown him. He'd been doing it all day. He did it on the elevator.
-
-He was walking along. He'd got his left eye shut. He was sliding his thumb out past the bank and he was watching the end of it go. *That's so weird* he was thinking. *It's just gone. It's just brick.*
-
-He slid it a bit more. It'd come back. It was his thumb and it was right there in front of a green thing.
-
-He stopped.
-
-He'd opened up the other eye.
-
-*You're going to walk into a pole* said a voice. It came from about the height of his knee.
-
-He looked down. She had a gray braid. She'd got a paperback open. She'd got a blanket and it had a picture of a moose on it. She was looking at him over the top of her glasses. She seemed to be sort of enjoying it.
-
-*I've been* — he said. He'd got his thumb out. *How long have you* —
-
-*I'm Marlene* she said. *You're Bagels. You go by at ten to eight and you have the sesame.* She turned a page. *You got new shoes in September. I like the old ones better.*
-
-He couldn't think of one thing to say. He was looking at her. He was looking at the bank and he looked at the window with the bagels. He could see it. He could see just where the seam was.
-
-*Hi* said the man. *Hi Marlene.*
-
-He sat down. There was plenty of room.
+*I've seen you go by* she said. *You sing in the car.*
 
 ## Where the facts are from:
 
-- The blind spot's real and the thumb thing works and it's about five or six degrees across and the moon's about half of one so nine or ten moons in a row would fit across it. The brain does fill in the gap from what's around it. I know that and I didn't look it up. The man and Marlene are made up.
+- The blind spot's real and the thumb trick works and it's about five or six degrees across and the moon's about half of one. The brain does fill in the gap from what's around it. I know those things and I didn't look them up. The man and the woman on the crate are made up.

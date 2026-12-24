@@ -1,103 +1,59 @@
 # The one who waited for the one who was slow
 
-**Emotional energy:** Grass as high as a person's chest and the sun going down. A whole family's backs getting smaller. One of them stops walking and doesn't know why.
+**Emotional energy:** A herd moving off over a rise and one of them stopping with her head turned. The oldest argument that there is going on in one chest and it's between *go* and *but she's back there.*
 
-I'd like to guess about something. Nobody wrote it down because there wasn't any writing and nobody could've told about it because there may not have been any words. But it had to have happened. There had to be a first time.
+## The bones:
 
-## What everybody did:
+People have dug up some bones that are so old that whoever they belonged to wasn't quite a person yet. There's a jaw from about a million and three-quarter years ago that had lost every tooth but one and it'd all healed over and so he'd lived for years like that in a place where there wasn't anything to eat but raw meat and roots. There's a skeleton of a man who'd been a cousin to people and he'd had his arm gone and one eye blind and a bad leg since he was young and he was past forty when he died which was very old. There are thighbones that broke clean through and knit.
 
-They walked. It was a long time ago and I mean a *long* time. There were about fifteen of them and they went where the food went. They weren't mean. If there was a dead thing then they'd share it. If a baby cried then somebody picked it up.
+If you break your leg out in the open and you're an antelope then you're dead by dark. You can't get to the water. So when I look at a bone that healed then what I'm looking at isn't really the bone. It's a picture of somebody who isn't in it. Somebody brought him something. Somebody'd chewed it first. It'd have had to go on for *weeks.*
 
-But if somebody got hurt so that they couldn't keep up then that was that. It wasn't a rule. Nobody'd ever thought about it. The sun was on that side and by the time that it was on this side then you'd want to be at the rocks because there was something in the grass with teeth in it. So they'd go. The one who was slow would get farther and farther back. They'd hear a kind of a calling for a while. Then it'd be dark.
+There's a thing that gets passed around that somebody asked a woman who'd studied people all of her life what the first sign of civilization was and they thought that she'd say a pot or a fishhook and she said that it was a leg bone that had healed. I don't know if she really said it. I think that it's so all the same.
 
-It'd gone like that since there'd been legs. Every deer and every dog and every bird had done it. It worked fine. Everybody who was alive was somebody whose great-grandmother had kept walking.
+## Somebody had to be the first:
 
-## The one who fell:
+What I got to wondering about is that there must've been a day. For millions of years everybody'd kept walking. It isn't that they were cruel. If you were slow then you got left and that was how it went with everything that had legs. It makes perfectly good sense. There's something back there with teeth and whoever stops gets eaten. I'd bet that they looked back. I'd bet that they felt something. Then they went on over the hill.
 
-She was maybe thirty and that was old. She'd stepped in a hole. It made a sound.
+And then there was one who *didn't.* I can't tell you who. I'd put her on a flat gray plain with the light going and the whole bunch of them strung out ahead and there's one behind who's put her foot in a hole. She's making a noise. Everything that this one's got in her is saying *go. What are you doing? Go!* It's the voice that'd kept her mother alive and her mother's mother all the way back to the mud. It's got a hundred million years in back of it.
 
-She got up. She fell down. She got up again and tried to go along on the one leg with a stick. Everybody'd stopped to look. They stood there. An old male smelled at it. Then somebody started to walk because the sun was where it was and then everybody was walking.
-
-She didn't make a fuss. I think that's the part that I'd have the most trouble with if I'd been there. She sat down in the grass with her back against a mound and she looked at them go. She'd done the same thing to her own mother. It was only how things were.
-
-She'd got something in her hand. It was a root. She'd dug it up that morning. She started to eat it.
-
-## The one who stopped:
-
-I don't know who it was. I've tried it with it being a daughter and I've tried it with a friend. I'll say that it was somebody about fourteen and she wasn't anybody's favorite. She had a bad eye. She was toward the back.
-
-She was walking along. She'd got about as far as you could throw a rock four times.
-
-And something was the matter. She couldn't find it. She looked at her foot. She smelled her arm. It was like when you've left something. But she didn't *have* anything. Nobody did. There wasn't anything to leave.
-
-She looked back.
-
-You could just see the top of a head. It was over the grass. The sun was going through the hair and it was all lit up around the edges like something that was on fire. And the head was moving a little bit. It was chewing.
-
-I think that's what did it. I don't think that it was the hurt leg. Everybody'd seen a hurt leg. I think it was that she was *eating.* That one'd used to do a thing where she'd dig up a root and she'd break it and hand over the bigger half without looking. She'd done it about a thousand times. And she was back there with the whole root in her hand and there wasn't anybody to give the big half to.
-
-The one with the bad eye stood there. Everybody's backs were getting small. There was the sun. Every single thing in her said *GO.* It was four hundred million years of *go.* It was in her feet. It had never once been wrong.
-
-And there was something else and it was brand new. It was about as big as a seed. It hadn't got any reasons. It couldn't win an argument. All that it said was *but she's back there.*
-
-She made a noise. It wasn't a word. It was one of those where your throat shuts.
+And there's another one. It's very small and it hasn't got any reasons. It doesn't say that it's the right thing to do since there wasn't any such thing yet. All that it says is *but she's back there.*
 
 She turned around.
 
-## What it cost:
+I think that was the biggest thing that ever happened. I'd put it ahead of the wheel and I'd put it ahead of fire because fire was only something that they *had.* You could draw a line right there on the ground. On the one side of it it's all just animals who happen to be going the same way. On the other side there's a *who.*
 
-It ought to have killed her. It would've nine times out of ten. I'd bet you that it did. I'd bet that it wasn't the first time at all. I think there'd been somebody who turned around and then somebody else a thousand years later and somebody else and the grass got every one of them and so nobody ever found out. It takes a while for a thing like that to catch.
+## It didn't pay:
 
-But there was one time that it didn't.
+People will try to tell you that it did. *It's an evolutionary strategy. If you help somebody then she'll help you later on.* It may have turned out like that after a few thousand years and I don't doubt that whoever stuck together got more of their children through the winter. But she didn't know that. She hadn't got a chart. She went back to somebody who'd very likely be dead by morning and sat down next to her in the dark with a stick and there wasn't one thing in it for her. So whatever that was it was there *before* there was any use for it.
 
-She'd got there. The one on the ground looked up at her. She was so surprised that she quit chewing. She made a kind of a shooing motion. *Go on. What are you doing? GO.* She was scared for her. She was the only one in the world who'd ever been scared because somebody *came back.*
+I keep that in my pocket for when somebody says that people are only out for themselves.
 
-The one with the bad eye sat down. She didn't know what else you'd do. Nobody had ever done it before.
+## It's going on this week:
 
-They looked at each other.
+There's a line walking over a hill right now and it's in quite a hurry. There's a word for whoever can't keep up and it's got to do with *productivity.* She's had a stroke or she's got a kid who can't be left or he's fifty-nine and his hands have quit. If you ask then they'll tell you that it's very sad and that nobody can afford to stop. They've put somebody at the back to keep things moving and he's got a gun. If you sit down then he'll walk up and tell you that you can't sit there.
 
-Then the older one took the root and she broke it. She held out the big half.
+They'll say that it's only natural. *It's survival of the fittest. That's how the world works.* I'd like to point out that it *was.* It worked like that for a very long time and then somebody turned around and everything that anybody's ever been proud of was after that. When a man in a suit tells you that the weak ones have got to go to the wall then he's not being tough. He's about two million years behind. He's gone back over to the other side of the line.
 
-## All night:
+## But you can't save everybody:
 
-They got their backs up against the mound. They had the stick. When something came up in the grass with its eyes shining then there were *two* of them to yell. It'd never heard that. It was used to one. It thought about it for a good long time and it went and found something else.
+*If she stopped every time that somebody fell then they'd all have been eaten. Sometimes you've got to keep going for the sake of the rest. I've got kids of my own to get over the hill.*
 
-It was cold and they had two people's worth of warm.
+It's so and there are nights when a person can only carry who she's got. I'd never tell somebody with a baby on each hip that she ought to have gone back. That voice that says *go* isn't wicked. It got you here.
 
-It took about six weeks. The one would go out and get something and bring it back. The other one'd tell her which ones would make her sick. She knew every plant there was. She'd have taken all of that with her. In the evenings she'd got hold of a couple of rocks and she'd show her how you hit the one with the other. Nobody'd ever had *time* to be shown before.
+I'd only notice that it was one who turned around and then it was *two* who were sitting there and in the morning there were some more who'd walked back to see what was keeping them. Once somebody'd done it then it was a thing that could be done. That's how it's always gone. It isn't that everybody's got to stop. It's that somebody's got to stop first and she's hardly ever the biggest one.
 
-That's a thing that gets left out. People say that it was a kindness and it was a waste and nature can't afford it. But everything that anybody knows came from somebody old and slow who got waited for. If they'd always kept walking then every single person would've had to start from scratch. There'd be no bread. There wouldn't be any songs. There'd only be legs.
+## If you hear it:
 
-So people are what happened after somebody turned around.
+It'll be a small one. It won't have any arguments. You'll be on the way out of a building with everybody and there's somebody who can't get her coat on. You'll have gotten a text that you didn't answer and it's from a fellow who's always sort of a lot of work. The whole table's laughing and there's one who's quit. Something'll say *but he's back there.*
 
-## When they walked up:
+That's *her.* I mean that it's the very same one. It got handed on down from her to somebody and to somebody else for about seventy thousand grandmothers and it's in you. You can hear the other one too and it's a good deal louder.
 
-They were at the rocks. It'd been two moons. There were fourteen of them minus two.
+You could just turn your head. She did that first.
 
-Somebody saw them way off. There was one and she'd got a bad eye and there was another one who was leaning on her and going *step. Drag. Step. Drag.*
+And if you're the one who's got your foot in the hole then holler. I know that it doesn't seem to do any good. They've gone over the top and it's getting dark and you can't hear anybody. You're thinking that you ought to be quiet so as not to be a bother. She was making a *noise.* That's how she got heard.
 
-Nobody'd ever seen that before. When somebody was gone then they were gone. They stood up. The hair was up on all of their necks. The old male took about three steps back.
-
-The one with the limp came up into the middle of them. She'd got something tied up in some grass. She sat down with a grunt. She got out about nine roots and she started to break them.
-
-She held the big half up to the old one. He looked at it. He was the first one who'd walked.
-
-He was *old.* I ought to have said that. His hips had got so bad. He hadn't told anybody because there wasn't any way to tell and there wasn't any reason. He'd been getting to be a little bit farther toward the back every day. He'd known for about a year how it was going to go. He'd seen it a hundred times.
-
-He looked at that root. He looked at her leg. It was all crooked and it'd *healed.*
-
-You could see it get to him. It took a while. He turned his head and he looked at the one with the bad eye and I think if he'd had one word to spend in his whole life then he'd have spent it right there. *You'd come back?* he'd have said. *For* anybody?
-
-## It's still going on:
-
-There's something in you that says *go.* It's very old and it isn't bad and it's kept everybody alive. It says that you're late and it's got a point.
-
-And there's the other one. It's a whole lot younger. It's never won an argument. It'll be on the sidewalk sometime with everybody's backs getting smaller and somebody sitting down against a wall. It won't have a reason. It'll only say *but she's back there.*
-
-People will tell you that the first one's human nature. I think that the first one's just *nature.* The second one's where the human part starts.
-
-There's somebody who's putting up a building right now for people to live in as long as they can keep up. I'd like for him to know who his great-grandmother was. He's only here because she had a bad eye and lousy sense.
+There's somebody standing up there on the rise. You can only see the shape. She's got her weight on one foot like somebody who hasn't made up her mind.
 
 ## Where the facts are from:
 
-- It's a made-up story about something that I think had to have happened in some way. There are very old bones of people and of cousins of people that broke and healed or that belonged to somebody who couldn't have lived without help and I know that and I didn't look it up. Who turned around first and whether some other animals had already done it are things that nobody knows and I think that it's a good bet that elephants would like a word.
+- The jaw's from Dmanisi in Georgia and the man with one arm's a Neanderthal from Shanidar in Iraq. The one about the leg bone gets told about Margaret Mead and nobody's found where she said it. Some other animals will wait for one that's hurt and elephants are the ones that people have seen do it the most. I know those things and I didn't look them up. The two on the plain are a guess.
