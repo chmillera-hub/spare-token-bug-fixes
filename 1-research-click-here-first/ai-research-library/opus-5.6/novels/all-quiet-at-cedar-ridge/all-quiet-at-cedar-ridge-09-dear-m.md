@@ -67,3 +67,5 @@ I said that I hadn't any idea. I said that I'd guess about a seven and a half na
 [Back to Pretzels](all-quiet-at-cedar-ridge-08-pretzels.md)
 
 [The front of the book](README.md)
+
+[On to Two Kids and a Half](all-quiet-at-cedar-ridge-10-two-kids-and-a-half.md)
