@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:33 PM · <a name="it-was-a-lot-of-trouble-and-i-was-glad-to-do-it-index-a"></a>[It Was a Lot of Trouble and I Was Glad to Do It](it-was-a-lot-of-trouble-and-i-was-glad-to-do-it.md#it-was-a-lot-of-trouble-and-i-was-glad-to-do-it-index-b)
+
+What gets lost when I answer every expression of gratitude by denying that the kindness cost me anything?
+
 ### 5:31 PM · <a name="what-would-make-the-next-death-necessary-index-a"></a>[What Would Make the Next Death Necessary?](what-would-make-the-next-death-necessary.md#what-would-make-the-next-death-necessary-index-b)
 
 I object to asking the living to prove that earlier deaths meant something by agreeing to more killing. There are demanding ways to honor a sacrifice that leave everybody alive.
