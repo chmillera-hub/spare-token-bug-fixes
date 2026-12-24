@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 3876 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 7363 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 3889 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 7376 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - [Guide to nearly all the written text in Markdown parts](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one.md): lists the parts that join the reading pages and data files and public domain books for upload to a chatbot
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
@@ -2518,6 +2518,19 @@
 - [Dumplings from Nothing](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-11-nothing.md)
 - [Eli's Recipe](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-12-blank.md)
 - [(A Blank Card)](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-13-yours.md)
+- [Follow It Down](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/README.md)
+- [The Pencil](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-01-the-pencil.md)
+- [The Shirt](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-02-the-shirt.md)
+- [The Chocolate Bar](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-03-the-chocolate-bar.md)
+- [The Spoonful of Sugar](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-04-the-spoonful-of-sugar.md)
+- [The Light Bulb](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-05-the-light-bulb.md)
+- [The Phone](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-06-the-phone.md)
+- [The Ring](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-07-the-ring.md)
+- [The Little Bottle](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-08-the-little-bottle.md)
+- [The Road](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-09-the-road.md)
+- [The Strawberry](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-10-the-strawberry.md)
+- [The Bed](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-11-the-bed.md)
+- [The Bowl of Soup](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-12-the-bowl-of-soup.md)
 - [Last Pickup 4:15](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/README.md)
 - [Chapter one: Thirty-one pieces](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-01-thirty-one-pieces.md)
 - [Chapter two: The rent](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-02-the-rent.md)

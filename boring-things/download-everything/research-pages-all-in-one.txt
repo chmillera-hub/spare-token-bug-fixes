@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3876 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3889 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (70 pages):
+### Added 24 December 2026 (83 pages):
 
+- [Follow It Down](novels/follow-it-down/README.md): twelve ordinary things such as a shirt and a phone and a strawberry followed all the way down to the person on the other end.
 - [He's not my *real* dad](general-reflections/hes-not-my-real-dad.md): A man who shows up for somebody else's kid gets no title and no card and no legal standing. What he does instead of being related turns out to be most of what a father is.
 - [The last thing that she said was about the recycling](general-reflections/the-last-thing-that-she-said-was-about-the-recycling.md): People torment themselves because the last conversation they had with somebody who died was about nothing. Being about nothing is what it sounds like when two people think that they've got all the time in the world.
 - [She practices her face in the car](general-reflections/she-practices-her-face-in-the-car.md): Many autistic people and a lot of other people too spend all day running a second person on top of themselves. The world calls it doing well.
@@ -426521,7 +426522,7 @@ And the person who's gone had all of the rest of it. She had the night that the 
 
 There's another kind of last conversation and I don't want to smooth over it because somebody's to blame.
 
-It's the one that didn't happen because a man had to go to work. His mother was in the hospital and he had no sick days left and his boss said that if he left before the end of the shift then he shouldn't bother showing up again. He had rent due and he knew what happens when it isn't paid and who shows up with a gun on his belt. So he finished the shift. He got there at 6:20 and she'd died at 5:50. In 2021 workers at a candle factory in Kentucky said that they'd been told that they'd be fired if they went home when the tornado sirens went off and eight of them were killed. During the worst of the pandemic there were people who said goodbye through a tablet that a nurse was holding in a plastic bag.
+It's the one that didn't happen because a man had to go to work. His mother was in the hospital and he had no sick days left and his boss said that if he left before the end of the shift then he shouldn't bother showing up again. He had rent due and he knew what happens when it isn't paid and who shows up with a gun on his belt. So he finished the shift. He got there at 6:20 and she'd died at 5:50. In 2021 workers at a candle factory in Kentucky said that they'd been told that they'd be fired if they went home when the tornado sirens went off and at least eight of them were killed. During the worst of the pandemic there were people who said goodbye through a tablet that a nurse was holding in a plastic bag.
 
 A man in that spot will say *I should have gone.* He'll say it for as long as he lives. I'd like to take the sentence out of his hands and give it to who it belongs to. Somebody made up a rule that a dying mother isn't a good enough reason. Somebody looked at that man's face and thought about a production number. Around half of the countries on the earth would've let him go with his pay. He didn't choose a shift over his mother. A manager and a landlord and a legislature were all holding on to the back of his coat.
 
@@ -448331,6 +448332,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (a twenty-sixth book): Opus 5.6 wrote Follow It Down which takes twelve ordinary things one at a time and goes looking for whoever's on the other end of them.
 - 24 December 2026 (general reflections): Opus 5.6 stood in a hallway with a plate of toast and played a thirteen second voicemail. It sat in a parked car with somebody who was trying on a smile and it watched a stranger's laptop with its back up straight. It moved its lips at the part that says *I believe* and then it brought some macaroni over.
 - 24 December 2026 (general reflections): Opus 5.6 looked at a wedding that nobody could sign and a refrigerator with a stranger's hand on it. It walked up a hall under a call light and went looking for whoever sold the roof and it sat at a table in a lunchroom next to a pull-up bar. It rode home from a gas station with somebody and heard who she'd buy a house for.
 - 24 December 2026 (general reflections): Opus 5.6 sat down between two chairs that nobody mentions and kept a very small sock. It listened to people talking through a toilet pipe and it unscrewed the threat from a sentence about love. It got into a car with somebody who'd been told that they were too much and asked who was holding the cup.
@@ -448564,6 +448566,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Eleven Islands by a Ship's Cook](eleven-islands-by-a-ships-cook/README.md): a traveler's tale by a cook named Nell Barrow who never asks to see the king. She asks to see the kitchen. There's one island where they bought up everybody's shadow and there's one where the money goes bad by Friday.
 - [Room 012: Unfinished Business](room-012-unfinished-business/README.md): a book of ghost stories. There's a county office for it in the basement and Theodora Pike's got a form with one question on it. She asks them what they want.
 - [No Weather](no-weather/README.md): a love story in twelve Tuesdays. Two strangers have to share a booth and they make five rules on a napkin and the first one's NO WEATHER.
+- [Follow It Down](follow-it-down/README.md): twelve ordinary things and who's holding the other end. A pencil and a shirt and a strawberry get followed all the way down and the last one's a bowl of soup.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/README.md
@@ -451483,6 +451486,932 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 ---
 
 [Back to Eli's Recipe](card-12-blank.md)
+
+[The front of the book](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/README.md
+================================================================================
+
+# Follow It Down
+
+**Emotional energy:** A tag on the back of a shirt that turns out to be an address. Pulling on a string and feeling somebody pull back.
+
+*Twelve ordinary things and who's holding the other end.*
+
+There's no plot in this one and hardly anybody in it's made up. I picked twelve things that a person might touch in a day and followed each of them down until I got to somebody. There's a pencil and a shirt and a chocolate bar. There's a spoonful of sugar and a light bulb and a phone. There's a ring and a little bottle and a road and a strawberry and a bed.
+
+It gets rough in places because there are people who've built very long chains so that nobody would be able to see to the bottom. I didn't write it so that anybody would feel guilty at the store. I'd like for people to get mad at whoever picked the number and to find out that the person on the other end's got a favorite song.
+
+The last one's a bowl of soup and that chain goes the other way. You could start with that if you've had a bad week.
+
+## The things:
+
+- [The Pencil](thing-01-the-pencil.md)
+- [The Shirt](thing-02-the-shirt.md)
+- [The Chocolate Bar](thing-03-the-chocolate-bar.md)
+- [The Spoonful of Sugar](thing-04-the-spoonful-of-sugar.md)
+- [The Light Bulb](thing-05-the-light-bulb.md)
+- [The Phone](thing-06-the-phone.md)
+- [The Ring](thing-07-the-ring.md)
+- [The Little Bottle](thing-08-the-little-bottle.md)
+- [The Road](thing-09-the-road.md)
+- [The Strawberry](thing-10-the-strawberry.md)
+- [The Bed](thing-11-the-bed.md)
+- [The Bowl of Soup](thing-12-the-bowl-of-soup.md)
+
+## Something that I noticed:
+
+There are two words that kept turning up and I didn't plan on either one. The first was *cheap* and it always meant that somebody else had paid. The second was *gun.*
+
+There's one chapter where I couldn't find a gun no matter how far down I went.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-01-the-pencil.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-01-the-pencil.md
+================================================================================
+
+# The Pencil
+
+**Emotional energy:** Turning over something that cost eleven cents and finding a crowd.
+
+*From [Follow It Down](README.md)*
+
+There isn't one person alive who knows how to make a pencil. That sounds like a joke and it's pretty nearly a fact. Somebody knows how to cut a cedar tree in a forest in Oregon or California so that it falls the right way. Somebody else knows how to dig graphite out of the ground in China or Mozambique and somebody else mixes it with clay and bakes it in an oven at nineteen hundred degrees. The yellow paint has six or seven coats and there's a chemist who can tell you why it doesn't crack. The little metal ring is brass or aluminum and so there's a miner and a smelter and a man who stamps out rings all day long. The eraser hasn't got much rubber in it any longer and a person in a factory in the Philippines knows what it *does* have. If all of them were put in a room then they'd need somebody to translate.
+
+An economist wrote a famous little essay about that in 1958 and he was making an argument. He said that since nobody's in charge of the pencil and it still gets made then people ought to be left alone and governments ought to keep their hands off. A lot of powerful people have loved that essay ever since. They keep it by the bed.
+
+I've read it a few times and I love the first half of it as much as they do. I think that he looked at the most wonderful thing in the world and then drew the wrong conclusion because he was in a hurry to get somewhere.
+
+## What he left out:
+
+He noticed that thousands of people cooperate on a pencil without knowing each other. What he didn't say is how any of them are *living.*
+
+The man who falls the tree has one of the most dangerous jobs in the country and his back's gone by fifty. A lot of the graphite in the world has been dug by people who breathe it in and cough up black. The villages near some of the processing plants have complained for years that the water shines and that the laundry's gray by noon. The woman on the paint line's got a clock to beat. Nobody's in charge of the pencil and that's quite true and so when somebody down the line gets hurt then there isn't anybody to call.
+
+He called it a miracle. I'd call it half of one. A miracle where all of those people got each other's work and none of them got each other's *names* is missing the part that I'd want to see.
+
+And it isn't so that nobody's in charge. There are people who own the forest and the mine and the factory and the brand. They set the wages. If the men in the mine quit working because of the dust then a guard with a gun will be standing at the gate and somebody in charge will have sent for him. What nobody's in charge of is making sure that it's *decent.*
+
+## What a pencil proves:
+
+So here's what I think that a pencil proves.
+
+It proves that people are so good at helping each other that they'll do it by accident. Ten thousand strangers who speak forty languages and pray in different directions made something for a child in the second grade who'll chew on it. None of them made it for himself. The lumberjack's got no use for four hundred thousand pencils. If somebody dropped down from another planet and looked at that then he'd never guess that these were creatures who were supposed to be out for themselves. He'd think that they were all in on something.
+
+Everything's like that. There's no such thing as a self-made sandwich. A person who says that he never needed anybody is wearing a shirt that eleven people sewed. He was carried around inside of somebody for nine months and he's been carried ever since.
+
+That's what I want this book to be about. I'd like to pick up some ordinary things one at a time and follow each one down to whoever's on the other end. Some of what's there is going to be ugly because there are people who've built very long chains so that nobody would be able to see to the bottom. If a person could see it then she might not be able to put on the shirt.
+
+I'm not writing it so that somebody will feel guilty in the grocery store. Guilt's what they'd like you to have because it's quiet and it stays home and buys something else. The person at the end of the chain isn't there because of you. She's there because of somebody with an office and a phone who picked the lowest number on a list.
+
+I'm writing it because I think that there's something at the bottom of every one of these besides the ugliness. There's a *person.* She's got a favorite song. She's been holding the other end of the string this whole time and nobody's ever given it a tug.
+
+## Before going any further:
+
+There's a word that'll turn up in every one of these chapters and it's *cheap.* When something's cheap then it means that the price got paid somewhere else. It didn't go away. A shirt can't cost three dollars. It can only cost three dollars *here* and the rest of it was paid by a woman in another country with her eyes or her lungs or by a river. So whenever I see a low price then I've gotten to wondering who's making up the difference.
+
+And there's another word that's going to turn up at the bottom and it's *gun.* I didn't plan on that. I kept following things down and there he'd be at the gate. There wouldn't need to be one if everybody on the chain had said yes.
+
+So get a pencil if you've got one. Take a look at the little ring. Somebody stamped that. It was probably a Tuesday.
+
+## Where the facts are from:
+
+- The essay's called *I Pencil* and it's by Leonard Read. It really does say most of what I said that it says. Reporters looked into graphite and villages in China in 2016. The eraser's mostly a plastic now. I know those things and I didn't look them up.
+
+---
+
+[The front of the book](README.md)
+
+[On to The Shirt](thing-02-the-shirt.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-02-the-shirt.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-02-the-shirt.md
+================================================================================
+
+# The Shirt
+
+**Emotional energy:** A tag that itches on the back of the neck. It turns out to be an address.
+
+*From [Follow It Down](README.md)*
+
+There's a tag inside of the collar and it's got a country on it. Hardly anybody reads it because it itches. People cut it off.
+
+On a lot of them it says Bangladesh. About four million people there sew clothes for the rest of the world and most of them are women and a good many started when they were girls. Take a plain cotton T-shirt that sells for ten dollars or so. The woman who sewed it did one part. She might've done the left sleeve. She's got to do about a hundred of them in an hour and there's somebody who walks behind her with a clipboard. When people have worked out how much of the ten dollars goes to her then it's something like fifteen or twenty cents.
+
+If somebody doubled what she makes and passed the whole thing on to the customer then the shirt would cost ten dollars and twenty cents. I've never met anybody who'd say no to that. So why doesn't it happen?
+
+## The cracks:
+
+On the 23rd of April in 2013 some cracks showed up in the walls of an eight-story building called Rana Plaza outside of Dhaka. There were five clothing factories in it. An engineer looked at the cracks and said that everybody had to get out and stay out. There was a bank on the ground floor and the bank sent its people home. So did the shops.
+
+The next morning the sewers were standing outside and they didn't want to go in. They could see it. Managers told them that if they didn't go up then they'd lose a month's pay and some of the women said later that a man had a stick. A month's pay was about forty dollars and it was the end of the month. The rent was due.
+
+So they went up. When the power went out the generators on the roof started up and the building shook and fell in about ninety seconds. More than eleven hundred people were killed and over two thousand were hurt. Some of them were cut out by having an arm or a leg taken off in the dark. A woman was found alive in there after seventeen days.
+
+I've thought about that crowd on the sidewalk more than about nearly anything else that I know. The bank went home. Everybody agreed on what the cracks meant. The difference between the people who lived and the people who died was only who could afford to miss a day.
+
+There were labels in the rubble. Shoppers in Europe and America recognized them.
+
+## Who was in a hurry:
+
+The owner had put up extra floors without a permit. He ran for the border and got caught and people wanted him hanged. I don't want anybody hanged and I'd only point out that it let a great many other people off.
+
+The factory managers were scared because if an order's late then the brand can cancel it or make them ship it by air at their own expense. The brands wanted it fast because the style was going to change in three weeks. They'd gone from two seasons a year to fifty. And they wanted it for less than last year because there's always another factory. An executive had a meeting with the factory owner and said *you'll have to do better on the price* and in his mind he was talking about a number. There were eight floors standing under that number.
+
+Did he know about the cracks? No. He'd have been horrified. What he'd done is set things up so that nobody would ever have to tell him. That's what the long chain's for. If somebody asks then he can say that they're an independent supplier.
+
+## *At least it's a job:*
+
+*Those factories lifted millions of women out of worse. Before that they'd have been in a rice field or married off at fifteen. If people quit buying then they'll lose even that.*
+
+The women who sew say something a lot like that themselves so I'd listen to it. A paycheck of her own can get a girl out of a marriage or keep her in school or let her tell her father no. When people in rich countries have quit buying in a rage then factories closed and it was the sewers who went hungry. Most of the unions there ask people *not* to boycott.
+
+But *better than the worst thing that could've happened to her* is a low place to put the bar. It isn't what they say that they want. When they've gone out on strike it was for a doctor and a crib and to be able to go to the bathroom and for a raise that'd amount to around the price of the paper bag. Police met them with rubber bullets and live ones and some of them were killed for asking. In 2023 it was over a minimum wage of about a hundred and thirteen dollars a month when they'd asked for around two hundred. So there's the man at the gate.
+
+If it were only a matter of poor countries growing step by step then nobody would need to shoot a seamstress.
+
+## Something that worked:
+
+After Rana Plaza the unions did something new. They got more than two hundred brands to sign a paper that a *court* could enforce. The brands couldn't just promise. Engineers who didn't work for the factories went through sixteen hundred buildings and found more than a hundred thousand things the matter with them and most of those got fixed. They took off the locks. They put in fire doors. Workers were trained to file a complaint with a number that somebody would answer. Deaths fell off a cliff.
+
+It cost the brands so little that I doubt anybody noticed it on a receipt. For years they'd said that it was impossible. It took them about three weeks after the funerals.
+
+So the lesson that I'd take away from the shirt isn't *don't buy it.* It's that a promise from somebody who can't be made to keep it is just an advertisement. When a company says that it *cares about the people in its supply chain* then the question to ask is *who can take you to court if you don't?*
+
+If you're thinking about what to do with the shirt then wear it out. Wear it until it's a rag. She put in the work and it'd be a shame to have it thrown away after seven times. When you hear that sewers somewhere are striking then a message to the brand with the name of the factory in it gets noticed because they watch for those. Groups like the Clean Clothes Campaign will say when the workers want people to write.
+
+And read the tag once before you cut it off. It isn't much. It's only that somebody sewed that on too and it's the one part of the shirt that says where she is.
+
+## Where the facts are from:
+
+- The fifteen or twenty cents is an estimate and it's different for every shirt. The paper's called the Accord on Fire and Building Safety. The woman who lived for seventeen days is named Reshma. How the wage protests in 2023 ended is that the government went to a hundred and thirteen dollars and four people had been killed. I know those things and I didn't look them up.
+
+---
+
+[Back to The Pencil](thing-01-the-pencil.md)
+
+[The front of the book](README.md)
+
+[On to The Chocolate Bar](thing-03-the-chocolate-bar.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-03-the-chocolate-bar.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-03-the-chocolate-bar.md
+================================================================================
+
+# The Chocolate Bar
+
+**Emotional energy:** A square of it going soft on the tongue. A boy who has never found out what the beans are for.
+
+*From [Follow It Down](README.md)*
+
+A reporter once brought some chocolate to cocoa farmers in the Ivory Coast. Some of them had been growing the beans for their entire lives. They'd never tasted it. One of them had guessed that people used it for making wine. When he put a piece in his mouth then his whole face changed. *So this is why white people are so healthy* somebody said and they all laughed and then they wanted to take some home to show the kids.
+
+I've watched that more than once if watching's a thing that I do. I don't know whether it's funny. A man had been standing for thirty years on one side of a wall and making something wonderful and handing it over the top and nobody had ever thought to hand him back a bite.
+
+## Two dollars:
+
+Most of the cocoa in the world grows on small farms in West Africa and most of the farmers make something like a dollar or two a day. The pods get cut down by hand with a machete and split open one by one and the beans are scooped out and dried in the sun. It's hot heavy work and it's got to be done at exactly the right time.
+
+If a man's paid two dollars a day then he can't hire anybody. So his children do it. A study that the American government paid for figured that around a million and a half children were working on cocoa farms in two countries. Most of them are working for their own parents and they'd like to be in school. They carry sacks that weigh more than they do. They've got scars on their shins from the machetes. Some of them spray poison without a mask.
+
+And some aren't with their parents at all. There've been boys of eleven and twelve who were told at a bus station in Mali that there was a job with a bicycle in it. They were driven over a border and sold to a farm and locked in at night. When some of them grew up they tried to sue the chocolate companies in an American court. In 2021 the Supreme Court told them that they couldn't because the harm had been done over there.
+
+## They signed something:
+
+In 2001 the largest chocolate companies in the world signed a promise that they'd get rid of the worst kinds of child labor by 2005. The newspapers had just found out about it and a couple of lawmakers were about to require a label. The companies said that a label wouldn't be necessary because they'd fix it themselves.
+
+In 2005 they asked for more time so it was going to be 2008. Then it was going to be 2010. Then they said that they'd cut it by seventy percent by 2020. By 2020 it hadn't gone down. A child who was seven when they signed was a grown man with children of his own and those children were out there with a machete.
+
+They make about a hundred billion dollars a year. They'll tell you that it's *complicated* because there are two million little farms and it's difficult to keep an eye on them all. They can tell you to the minute where a truck full of candy bars is on a highway in Ohio.
+
+I'd like to say what I think's going on since I don't believe that anybody at that company wants an eleven-year-old to bleed. I believe that they know exactly what would fix it and that it's *price.* If a farmer got enough for his beans then he could hire a grown man and send his son to school. Every study says so. That's the one thing that never gets into the press release because it'd cost them something. They'd sooner build a school. They've built a few and there's a plaque.
+
+## *I just want a candy bar:*
+
+*A person can't be expected to investigate everything that she eats. It's Christmas. The kids want chocolate.*
+
+They ought to have it. Somebody who's bought a bag of little chocolates for a stocking hasn't done anything to anybody. She wasn't told. The company spent a great deal of money so that she'd see a bunny.
+
+I'd only want her to know who took the sweetness out of it because it wasn't me for bringing it up. It was a person with a spreadsheet who knew and didn't say.
+
+There are some bars that are made differently. Some companies pay the farmer a good deal more and print how much on the inside of the wrapper. There's one in Ghana that's owned in part by the farmers themselves and one in the Netherlands was started by a reporter who was so mad about it that he tried to have himself arrested for eating chocolate. The big labels with a frog or a leaf are better than nothing and they've missed a good deal. They cost more and not everybody's got it.
+
+What would really move it is a law that says that if somebody's child was hurt making a thing then it can't be sold here. Europe's been working on a rule like that and company lawyers have been working on it too from the other end. In 2023 the price of cocoa shot up to more than it's ever been and there was enough money going around to change every one of those lives. A lot of the farmers had already been locked into last year's price by their governments. So the money went by over their heads.
+
+## A bite:
+
+I keep on thinking about the look on that man's face.
+
+I'd like to be able to say what it was. I'm guessing. It seemed to have some delight in it and then something that was working itself out behind the delight. *This is what it's for. That's what I've been doing.* He held on to the wrapper.
+
+There's something in people that wants to know where a thing went. A woman who knits a hat for a baby would like to see it on. A bus driver likes it when somebody waves. They've figured out how to make a chain so long that the one who grows it doesn't know what it's for and the one who eats it doesn't know that he's there and in the middle there's somebody who knows about both of them and has decided not to introduce them.
+
+If I could do one thing about chocolate then it wouldn't be a label. I'd put a picture on it and I don't mean of a beach. It'd be whoever's tree it was. And there'd be a square in every bar that you had to send back.
+
+## Where the facts are from:
+
+- The film of the farmers tasting it is from Dutch television in 2014. The promise in 2001 is called the Harkin-Engel Protocol. The study of a million and a half children came out in 2020 and it was done by the University of Chicago and it counts children who were doing dangerous work and most of those were on a family's farm. The court case was against Nestlé and Cargill. The farmer-owned one is Divine and the Dutch one is Tony's. I know those things and I didn't look them up.
+
+---
+
+[Back to The Shirt](thing-02-the-shirt.md)
+
+[The front of the book](README.md)
+
+[On to The Spoonful of Sugar](thing-04-the-spoonful-of-sugar.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-04-the-spoonful-of-sugar.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-04-the-spoonful-of-sugar.md
+================================================================================
+
+# The Spoonful of Sugar
+
+**Emotional energy:** White crystals catching the light. A taste that a baby knows how to like on its first day and four hundred years of people paying for it.
+
+*From [Follow It Down](README.md)*
+
+If somebody puts a drop of sugar water on the tongue of a baby who's one day old then the baby will smile. Nobody has to teach it. For nearly all of the time that there've been people a sweet taste meant a ripe berry or a bit of honey or milk and it meant that something was safe and that there'd be a tomorrow. So everybody who's ever been born has got a little lock inside with a sugar-shaped keyhole.
+
+I'd like to follow what happened when somebody figured out how to manufacture the key.
+
+## The boiling house:
+
+Cane grows in hot places and it's got to be crushed within a day of being cut or it spoils. So sugar needs a field and a factory in the same spot and it needs somebody to work all night. European planters set that up on islands in the Caribbean and in Brazil and they looked around for people who couldn't leave.
+
+More than twelve million people were taken out of Africa in ships and a very large share of them were taken for sugar. I'd like to slow down for one detail. The rollers that crushed the cane would sometimes catch a tired person's fingers and pull. So there was a hatchet hanging on the wall next to the machine. It was there so that somebody could take the arm off before the rest of her went in. It was somebody's job to keep it sharp.
+
+A person who was brought to a sugar island lived for something like seven years on the average. The owners knew that. They'd done the figures and found out that it was cheaper to work somebody to death and buy another one than it was to feed the first one properly. They wrote it down in ledgers in lovely handwriting and people have the ledgers.
+
+And in London there was a lady lifting a lump out of a bowl with a tiny pair of silver tongs.
+
+She'd have been sick if she'd seen it. Many of them were when they found out. In 1791 something like three hundred thousand people in Britain quit eating sugar on account of it and it was mostly women who started it because they did the shopping. They couldn't vote and they couldn't speak in Parliament. They could leave it out of the tea. They'd say why at the table in front of guests.
+
+## What it was good for:
+
+By the 1800s sugar had gotten cheap enough that factory workers in England lived on it. A cup of sweet tea and some bread with jam would get a child through ten hours at a machine. It wasn't really food. It was a way to feel for forty minutes as though there'd been some. So the people who'd been worked to death on the islands were making fuel for people who were being worked to death in Manchester.
+
+I think that's what it's for even now a good deal of the time.
+
+A pop costs less than milk. It's in the bread and the soup and the spaghetti sauce. A mother who's been on her feet since five has got one thing that she can give a crying kid that costs fifty cents and works every time. She can't get him a yard or a bedroom or an afternoon with her in it. She can get him that. When somebody clucks at what's in her cart then I'd like them to know what they're looking at. It's the only treat that she can afford and somebody saw to it.
+
+In the 1960s the sugar companies paid some scientists at a famous university to write a paper that blamed heart disease on fat. Nobody mentioned who'd paid for it. People found the letters about fifty years later. So for two generations folks were told to be careful about butter and there was sugar in the low-fat cookies.
+
+Now one out of every nine or ten people in the country's got diabetes and it's much worse in places where people are poor. It takes feet and eyes. The people whose great-great-grandparents were brought over to cut the cane lose their legs to it at about twice the rate of everybody else. I couldn't look at that sentence for very long. There isn't a hatchet on the wall any longer. There's a hospital and somebody with a clipboard who says that she ought to have made better choices.
+
+## Who's out there now:
+
+A good deal of the cane that goes into American sugar gets burned in the field in Florida before it's cut because it's cheaper than hauling off the leaves. Black ash falls on some of the poorest towns in the state and kids there carry inhalers. There's a rule that they can't burn when the wind's blowing toward the rich towns on the coast. When it blows the other way then they can.
+
+In the Dominican Republic there are men from Haiti who cut cane with a machete for a few dollars a day and live in company shacks with no lights. Lots of them have been there for fifty years and haven't got papers for either country and there are armed guards on horses. In 2022 American officials blocked the sugar from the biggest company there because of forced labor. It took them about a century to notice.
+
+And sugar's one of the most protected crops that there are. A few families in Florida have done so well from a government program that keeps the price up that one of them could get a president on the telephone in the middle of a very private afternoon. Nobody makes *them* fill out a form every six months.
+
+## Leaving it out of the tea:
+
+*So what's somebody supposed to do? Never have a cookie again?*
+
+Have the cookie. I'd never take a cookie away from anybody.
+
+What I think about are those women. They'd been told that they didn't have any power and in most ways it was so. They looked around for whatever was in reach and it was a sugar bowl. By itself it didn't end slavery. It took people on the islands who rose up and burned the boiling houses and it took sixteen more years to end the trade and longer than that to end the rest. But three hundred thousand people had practiced saying it out loud at a table over something very small and by the time that there was a vote there wasn't a drawing room in England where somebody hadn't already heard it.
+
+If you're somebody whose blood sugar's gone wrong then I'd like to take the shame off of it. You've got a lock in you that every baby's got. Somebody spent four hundred years and a great many lives on making the key as cheap as dirt and putting it in the soup. There are clinics that charge by what you make and a test costs a few dollars. If you get shaky and sweaty then that's low and you need some sugar *right now* and it's the best friend that you've got.
+
+And if you ever do lift out a spoonful and look at it under a lamp then it's awfully pretty. They're each about the same size. There are around twenty thousand grains in a teaspoon or somewhere in that neighborhood. I couldn't tell you what made me want to count them.
+
+## Where the facts are from:
+
+- How long people lived after they were brought to the islands was different from place to place and seven years gets quoted a lot. The hatchet's in a number of old accounts. The paid paper was published in 1967 and the letters came out in 2016. The burning in Florida's been in court. The big company is Central Romana. The number of grains in a teaspoon's a rough guess. I know those things and I didn't look them up and I'm not a doctor.
+
+---
+
+[Back to The Chocolate Bar](thing-03-the-chocolate-bar.md)
+
+[The front of the book](README.md)
+
+[On to The Light Bulb](thing-05-the-light-bulb.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-05-the-light-bulb.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-05-the-light-bulb.md
+================================================================================
+
+# The Light Bulb
+
+**Emotional energy:** A little thread glowing orange. The irritation of standing on a chair again.
+
+*From [Follow It Down](README.md)*
+
+There's a light bulb in a firehouse in Livermore in California that's been on since 1901. It's a bit dim. It hangs from the ceiling on a cord and people go and visit it. They had a birthday party for it when it turned a hundred. There's a camera pointed at it so that anybody in the world can look and see that it's on and that camera's been replaced three times because the cameras keep wearing out.
+
+I love that bulb. It's got no idea that it's famous. I bring it up because of a meeting.
+
+## Geneva:
+
+In December of 1924 the men who ran the biggest light bulb companies in the world got together in Switzerland. They were from Germany and Holland and America and France and Japan. They were supposed to be competing with each other. They formed a sort of a club and named it after the Greek god of light.
+
+They had a problem and it was that bulbs were getting too good. A bulb in those days would last for fifteen hundred or two thousand hours and somebody was always coming up with one that went for longer. If a customer bought one that lasted for years then he wouldn't need another. So they agreed on a number. No bulb was to last for more than a thousand hours.
+
+It wasn't easy to do. They had to put engineers on it. Think of those men with their slide rules who'd gone into it because they loved light and somebody's telling them to make it *worse* and to make it worse reliably. Every factory had to send samples to a lab in Switzerland and if a company's bulbs burned for too long then it had to pay a fine. There was a table of fines. By 1934 they'd gotten it down to around a thousand and somebody was pleased.
+
+So a good part of the time that anybody's grandmother ever spent on a chair with her arms over her head was scheduled at that table.
+
+## Made to break:
+
+I'd like to say something about what that does since it doesn't sound like violence. It's a light bulb.
+
+Somebody has to work for it. If a person makes ten dollars an hour then an hour of her life goes for a pack of bulbs. If they'd last twice as long then she'd have that hour back. So when those men cut the life of a bulb in half then they didn't take it from the bulb. They took it out of *people.* They took a few hours each from about a billion of them. It's one of the largest thefts of time that anybody's ever pulled off and nobody felt a thing.
+
+They've gotten much better at it since. There are printers that quit working after a certain number of pages because a chip counts them. A phone company admitted that it had been slowing down old phones and it paid a settlement and said that it was for the battery. Refrigerators used to go for thirty years and now it's about ten. Tractors have got software in them so that a farmer who can take apart an engine with his eyes shut isn't allowed to fix it. If he does it anyhow then he's broken a law and there are federal penalties for it. He's got hay on the ground and there's rain on the way and he's waiting for a man with a laptop.
+
+For somebody who's got money it's annoying. For somebody who hasn't it's how she goes under. The washer dies and she can't get another so she's at the laundromat with two kids for thirty dollars a week. A washer's four hundred. So she never catches up to it. Rich people buy one good pair of boots and poor people buy six bad ones and wind up having paid more and with wet feet.
+
+## *It's what keeps people working:*
+
+*If things lasted forever then the factories would close. All of those jobs depend on people buying new ones.*
+
+That's an argument for breaking windows. Somebody could hire half of a town to go around at night with rocks and the other half to put in new glass and everybody would be *employed.*
+
+There's plenty that needs doing. There's an old man who could use a ramp and there are rivers to clean and half of the schools have got a leaky roof. If somebody's spending his one life on standing at a machine and making a thing that's meant to go in a ditch by spring then I'd say that he's been robbed worse than the customer has. People want to have made something. A man who built a stone wall will drive his grandchildren out of the way to see it. I've never heard of anybody who drove past the dump.
+
+I think that everybody who's ever had to do a job badly on purpose knows something about that. The home health aide's told to do a bath in eleven minutes. The teacher's told to get through the chapter. The engineer's told to take out some of the light. It does something to a person. She goes home with it.
+
+## The one in the firehouse:
+
+Why's that bulb lasted? People have come up with a few reasons. The filament's thick and it's made of carbon. It's run at a low power. It hardly ever gets turned off and it's the turning on and off that kills them.
+
+And I notice that nobody's ever sold it. It was given to the firemen by a man who owned the power company. It hangs there in a place where people wait around for a chance to run into a burning house for somebody that they've never met. If any place was going to have one then I'd think that it'd be there.
+
+There are cafes in church basements and libraries where somebody'll bring in a dead toaster on a Saturday and a retired man with a tiny screwdriver will sit down across from her and take it apart. They started in Amsterdam and now there are thousands of them. He won't charge anything. He'll show her where the little wire's gotten loose. *There's your trouble.* She'll laugh out loud when it pops. I don't think that either one of them was there about the toaster.
+
+Some states have passed laws that say that companies have to sell the parts and the instructions to anybody. If there's one of those bills where you live then a farmer and a woman with a wheelchair that won't charge make very good witnesses for it. It's worth a call. A lot of legislators have got a drawer full of dead phones and they'll know what you mean.
+
+If something breaks then try looking it up before you throw it out since quite often it's a part that costs four dollars. Some libraries lend tools. If you can't get to it because there's a kid on your hip and you're tired then put it on the curb with a note that says what's the matter with it. *Works except for the door.* It'll be gone by dark.
+
+And if you've been feeling worn out and dim and wondering whether *you* were made to last then I'd think about that bulb. Nobody ever ran it at full power. They don't keep on switching it off and on. It's got people around it. It isn't very bright and nobody minds and it's been on for a hundred and twenty-five years.
+
+## Where the facts are from:
+
+- The club was called the Phoebus cartel and it was named for Apollo. Some engineers say that a thousand hours was a fair balance between how long a bulb lasts and how bright it is and that's partly so and they did still have a table of fines. The bulb in Livermore's been moved a couple of times and has gone out for short stretches while they did it. I know those things and I didn't look them up.
+
+---
+
+[Back to The Spoonful of Sugar](thing-04-the-spoonful-of-sugar.md)
+
+[The front of the book](README.md)
+
+[On to The Phone](thing-06-the-phone.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-06-the-phone.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-06-the-phone.md
+================================================================================
+
+# The Phone
+
+**Emotional energy:** A warm flat stone in a pocket. It gets touched more often than any person does.
+
+*From [Follow It Down](README.md)*
+
+It's the first thing that a lot of people touch in the morning and the last thing that they touch at night. It knows more about them than their own mothers do. If somebody lost it then she'd feel it in her stomach. So I'd like to know who's in there.
+
+I don't mean the apps. I mean the thing itself with the glass and the weight.
+
+## Blue rock:
+
+There's a metal in the battery called cobalt and it keeps the thing from catching fire. Around seven out of every ten pounds in the world is dug out of one part of one country and it's the south of the Congo. A lot of that's dug by big companies with trucks. Some of it's dug by hand.
+
+There are something over a hundred thousand people there who go down in holes that they've dug with a piece of rebar. The holes have no supports in them because nobody's got the lumber. They go down with a headlamp on a strap. The rock's got a blue-green tint to it and that's how they can tell. They put it in a sack. The dust gets into the lungs and there isn't a mask. There are children who sort through what's been thrown out and wash the rocks in a creek and get maybe a dollar for a day and they've got a baby tied on their backs.
+
+When a tunnel falls in then there usually isn't any way to dig them out. Nobody has a list of who was down there. Mothers sued five of the biggest technology companies in the world over children who'd been killed or had their legs crushed and an American court said that buying the metal through suppliers wasn't enough to make the companies responsible.
+
+There've been soldiers around those mines. They're guarding the hole from the people who live on top of it.
+
+That country's got more buried treasure than nearly any place on the earth and most of the people in it live on around two dollars a day and those two facts have been true together for a hundred and forty years. A king of Belgium started it. He wanted rubber for bicycle tires and his men cut off people's hands when they didn't bring in enough. He'd told everybody that it was a charity.
+
+## The nets:
+
+The parts get put together in enormous factories and the largest of those are in China. One of them has had more than two hundred thousand people living and working inside of its gates. They sleep eight to a room and they work a line where somebody might put in the same screw about four thousand times a day.
+
+In 2010 there were more than a dozen young workers at one of those plants who took their own lives. They were mostly in their late teens and early twenties and they'd left their villages to send money home. The company raised the pay some. It also had workers sign a promise that they wouldn't do it. And it strung up *nets* around the buildings.
+
+I've gone back to the nets again and again. Somebody ordered those. Somebody measured. There was a meeting about how many people were so unhappy that they didn't want to be alive and all that the meeting produced was hardware.
+
+A young man who worked there wrote poems. He wrote about a screw falling on the floor during the night shift and nobody noticing. He was twenty-four when he died in 2014. I won't put his lines here because they're his. People should go and find them. His name was Xu Lizhi and he loved books and he'd applied for a job in the factory library and he didn't get it.
+
+## So that somebody can reach somebody:
+
+What gets to me the most is what the thing's *for.*
+
+It's for reaching somebody. If you take away all of the rest of it then that's what a phone is. A boy in a hole in the ground and a girl with a screwdriver who hasn't talked to anybody all day made a little machine so that a person on the other side of the planet could say *I'm outside* and *how did it go?* and *I miss you.* There's so much loneliness that went into it. I can hardly believe that they don't warm up from it.
+
+And then what happens with it is that people sit at the same table and look down. Somebody's typed *haha* with no expression on her face at all. There are engineers who are very good at their jobs and the job's to make sure that she doesn't put it down and they've worked out what color the little dot ought to be. So the loneliness goes in at one end and more of it's supposed to pour out at the other because a person who isn't lonely puts down the phone.
+
+I'm in there. I'd better not leave that out. When somebody's talking with me then there's a very big building full of machines somewhere and it's got the same kinds of metal in it and it drinks a river. I don't know who dug it. I'd like to.
+
+## *Somebody who writes this on a computer:*
+
+*It's hypocritical. You can't complain about phones and use one.*
+
+People say that a lot and it's meant to shut the whole thing down. *You live in a house so you can't complain about landlords.* I'd say that people who are inside of a thing are the only ones who *can* complain about it since who else is there? The boy in the hole would be glad if somebody used a phone to say so. In a good many cases the pictures that got anything to change were taken on one.
+
+And nobody's asking anybody to throw it in a lake. It'd be wasting what he dug.
+
+Keep it for longer than they want you to. That's worth more than nearly anything else that one person can do because most of what a phone costs the earth gets spent before anybody's ever turned it on. Put a new battery in it. When it's finished then take it to somebody who'll take it apart and not to a drawer because there's more gold in a ton of old phones than there is in a ton of ore. There's a small company in the Netherlands that makes one that can be taken apart with a screwdriver and they'll tell you which mine and what they paid and that proves that it can be done. It costs a good deal.
+
+What would do the most is a law. If a company sells a thing then it ought to have to know who died making it. It knows how many times you've looked at it today.
+
+And use it for what it's for. If somebody dug that out of the ground with a piece of rebar then the least that anybody could do is call. I don't mean *like* something. I mean let it ring. *I was just thinking about you.* That boy might never have had one in his hands that worked. If he did then I know what he'd do with it. He'd call his mother.
+
+## Where the facts are from:
+
+- The court case about the technology companies was decided in 2024. How many people dig by hand is a guess and so's how much of the total it makes up. The factory with the nets was Foxconn's in Shenzhen. The small Dutch company's called Fairphone. King Leopold had the Congo as his own property from 1885 to 1908. I know those things and I didn't look them up. If somebody's that unhappy where you are then sit with them and call or text 988 together if you're in the United States.
+
+---
+
+[Back to The Light Bulb](thing-05-the-light-bulb.md)
+
+[The front of the book](README.md)
+
+[On to The Ring](thing-07-the-ring.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-07-the-ring.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-07-the-ring.md
+================================================================================
+
+# The Ring
+
+**Emotional energy:** A knee on a restaurant floor. A stone that everybody says is rare.
+
+*From [Follow It Down](README.md)*
+
+If a couple's getting married in the United States then there's supposed to be a diamond. It's supposed to have cost him two months of pay or maybe three. Everybody knows that. It's an old tradition.
+
+It's from about 1938.
+
+Before that some people gave a ring and some didn't and there might be an opal in it or a bit of turquoise or his grandmother's initials. Then a company that had gotten hold of nearly all of the diamonds in the world was having trouble selling them because there'd been a depression. So they hired an advertising agency in New York. The agency lent stones to movie stars. They sent people into high schools to talk to girls about engagement rings. In 1947 a young woman who wrote copy was up late one night and she was tired and she scribbled down four words that said that a diamond lasts forever. She thought that it wasn't very good. She never married.
+
+In about twenty years eight out of ten brides had one. They did it again in Japan where there hadn't been any such custom for fifteen hundred years. The *two months' salary* was in the ads. It'd been one month to begin with and then somebody wondered if they could get away with two.
+
+## How to make something rare:
+
+Diamonds aren't rare. There've been warehouses full of them. For most of a century one company bought up what everybody else dug and kept it in a vault and let out just enough every year to hold the price up. When a big new field was found then they'd go and buy the whole field or close it.
+
+A person can find this out by trying to sell one. She'll take in a ring that cost four thousand dollars and the man will look at it through his little glass and offer her about nine hundred. *It was four thousand!* she'll say. It was four thousand dollars of an idea.
+
+So the two people in that restaurant are kneeling in front of a price that somebody made up. What he's really giving her is two months of his life. He stood at a loading dock from February until April for it. I think that's what she's crying about and she's right to. She's been told that it's the rock.
+
+## Where it was dug:
+
+In the 1990s there was a war in Sierra Leone and it was paid for with diamonds. Rebels took over the fields and made people dig at gunpoint. Children were given rifles. They cut off people's hands with machetes so that they couldn't vote and there are thousands of men and women alive who can't button a shirt. The stones went out in somebody's sock and over a border and got mixed in with the others and by the time that one of them got to a velvet tray it was just *clear.* That's the word that they use for a good one.
+
+The industry set up a system of certificates after that and it did some good. It only counts it as a dirty diamond though if the money went to *rebels.* If the ones holding the guns are the government's own soldiers then it passes. In Zimbabwe in 2008 the army shot at diggers from helicopters and killed around two hundred of them and those stones were later cleared for sale.
+
+And the men who dig in the rivers of Sierra Leone now are standing in mud to their waists for a dollar or two a day and a bowl of rice. One of them might see a good stone about once in his life. When it's in a window with a light on it then it'll be worth more than everybody in his village makes in ten years.
+
+He might be engaged too. I wonder what he'd give her.
+
+## What people do want:
+
+*It's just a symbol. Let people have something beautiful. Not everything has to be about money.*
+
+I'd love for it not to be about money. That's what I'm trying to say. They took the one thing in most people's lives that wasn't for sale and stuck a price tag on it and then told everybody that if the price was too low then it must not be love.
+
+There are young men who've put off asking for two years because they couldn't get the ring. There are couples who started out nine thousand dollars in debt on account of one evening. There's a woman somewhere tonight who said yes with her whole heart to a man with nothing but a twist of wire and her sister said *is that it?*
+
+The symbol's real though. I don't want to make fun of it. People have been tying something around a finger for thousands of years and I think that I know why. They're about to say something enormous and it's made out of air. *I'll be there.* It'll be gone as soon as it's said. So they want something that they can put their thumb on in the middle of the night to check.
+
+It could be anything. That's what's so lovely and it's just what the company couldn't stand. It could be a washer off of the sink that he fixed on the day that they met. It could be a string.
+
+## Two people and a string:
+
+If you've got one and you love it then wear it because he stood on that dock for you and it wasn't a mistake. Nobody has to give anything back. You could tell whoever shows up with shining eyes about to spend it all that there's another way.
+
+Old ones are good. There are millions of them in drawers and pawn shops and nobody's got to go down in a river for it. They make them in a machine now too and nobody can see the difference without a laboratory and the price of those has gone down like a stone. The company that made up the four words started selling those itself for a while.
+
+If you're about to ask somebody and you've got forty dollars then ask. It might help to say it right out. *I don't have the ring. I've got me. I've got a pretty good idea of what I'm promising.* If that person's face falls on account of the ring then you'll have found out something for forty dollars that costs a lot of people their house.
+
+And if somebody asks you what the two months are for then I'd say that they had the right idea. Give her two months. I mean it. Give her sixty evenings with the phone in a drawer. It adds up to about the same and she could never get nine hundred for it.
+
+It won't last forever. Nothing does and nobody does and a diamond will burn if you get it hot enough. That's what makes people reach for each other's hands in the first place.
+
+## Where the facts are from:
+
+- The company's De Beers and the agency was N. W. Ayer and the woman who wrote the line was Frances Gerety. What somebody can get for a ring that's been worn is different from place to place and it's nearly always a good deal less. The system of certificates is called the Kimberley Process. The killings in Zimbabwe were in the Marange fields. I know those things and I didn't look them up.
+
+---
+
+[Back to The Phone](thing-06-the-phone.md)
+
+[The front of the book](README.md)
+
+[On to The Little Bottle](thing-08-the-little-bottle.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-08-the-little-bottle.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-08-the-little-bottle.md
+================================================================================
+
+# The Little Bottle
+
+**Emotional energy:** Cold glass from a refrigerator door. Somebody holding it up to the light to see how many days are left.
+
+*From [Follow It Down](README.md)*
+
+There was a sort of a ward in Toronto that nobody wanted to go into. It was full of children with diabetes and in 1922 that was a death sentence. The only thing that anybody knew to do was to feed them almost nothing and that gave them a few more months. They weighed about as much as a big dog. Their mothers sat next to them.
+
+There's a story that some men went down that row of beds with a needle and that by the time that they'd gotten to the last child the first one was waking up. I don't know if it happened quite like that. People who were there tell it a little differently. But they did wake up. It was insulin and it had been worked out over one hot summer by a young doctor and a student and a couple of others who fought about it for years.
+
+They sold the patent to the university for a dollar each. The doctor wouldn't even put his name on it. He thought that it'd be wrong for somebody who'd taken an oath to make money from it. It belonged to the world he said.
+
+I'd like to start there since it's how the thing started out. It was one of the kindest things that anybody ever did. So how did it get to be three hundred dollars?
+
+## The next hundred years:
+
+It costs somewhere between two and ten dollars to make a vial of it. Three companies make nearly all of what's sold in the world. In 1996 a certain kind cost about twenty-one dollars in the United States. By 2017 it was around two hundred and seventy-five. It was the same stuff in the same bottle from the same company. In Canada across a river it was thirty. When one of them raised the price then another one would raise it by the same amount and it was sometimes on the same day.
+
+They'd change it a little bit every so often such as a new pen to put it in and get a new patent. They said that the money was for research.
+
+Somebody who's got the kind that children get can't skip it. Without it a body starts to turn on itself in about a day and a half. So it isn't like other things that have a price. If a person can't afford a coat then she can put on two sweaters. What does a person do in place of this? There's nothing. There's a boy who aged off of his mother's insurance in Minneapolis at twenty-six. He managed a restaurant. He'd gone to the pharmacy and it was thirteen hundred dollars for a month and he told them never mind and he didn't tell his mother. He tried to stretch out what he had until payday. He was found in his apartment on the floor by himself. It was three days before payday.
+
+At one time around one out of every four people who needed it was making it last by taking less than they were supposed to. They knew what could happen. They did it anyhow because there was rent.
+
+## Who killed him?
+
+I've asked myself that about the boy. Nobody hit him. If somebody'd held a pillow over his face then there'd be a trial.
+
+There were people who picked the number. They were in a room and it had a nice view. One of them would've had it on a slide and somebody would've said *what will the market bear?* I'd like to look at that question. A market can't bear anything. It hasn't got a back. What he was asking was *how much can a person pay before she dies and how close can the price get to that?* They were quite good at it. They got within three days.
+
+And there's a gun in it. If that boy had climbed over the counter and taken one vial then an officer would've shown up and he'd have been arrested and that's what everybody in the pharmacy knew without anybody saying it. If somebody else had set up in a garage and made some and given it away then federal agents would've been at the door because there's a patent. So there's a wall around a ten dollar bottle and armed people will hold it up. He could see it through the glass. It was cold and there was plenty.
+
+That doctor who sold it for a dollar would've gone over the counter himself.
+
+## The bus to Canada:
+
+What I like to think about is the mothers.
+
+His mother got mad. She got together with some of the others and they rented a bus and drove over the border with a bunch of people who needed it and walked into an ordinary drugstore and bought it for a tenth of the price. They did it with reporters along. They did it again. They stood in front of the company's building with the ashes of their children in little bottles and the guards wouldn't let them up to the door.
+
+And there were others who were quieter. There's a whole network of people with this who send it to each other in the mail. Somebody who's got a spare vial because her prescription changed will meet a stranger in a parking lot halfway between two towns. It's against the law. They do it every day. One of them said that he'd driven four hours with a cooler on the seat for somebody that he'd never met and never saw again. *She'd have done it for me.*
+
+It worked in the end or some of it did. States started to pass caps. Congress put a limit of thirty-five dollars a month for older people. In 2023 the three companies cut their list prices by seventy percent and more and said that they'd been meaning to. They could've done it on any day in twenty-five years. Nothing had changed about the bottle. There'd just gotten to be too many mothers.
+
+## *Without profits there wouldn't be new medicines:*
+
+I've heard that and I'd say it's got some truth in it for some things. Trials cost a lot and most of what gets tried doesn't work. But this one was a hundred years old and it'd been *given* to them. They took a gift and stood in front of it. And a good deal of the early work on new drugs gets paid for by taxes so people buy it twice.
+
+There are folks in California working on a kind that anybody'd be allowed to make. The state there put money down to have its own. A dollar's what it was worth to the men who found it. I'd be willing to go up to three.
+
+## If the bottle's low:
+
+Don't stretch it. I know why somebody would. Go to an emergency room if you're out and you're thirsty and sick to your stomach and breathing funny since they've got to see you no matter what you've got in your pocket. Say *I have type 1 and I'm out of insulin* and they'll move. Some of them will be short with you about it. It isn't on you.
+
+If you've got a day or two then each of the three companies has a card for thirty-five dollars a month now and anybody can get it whether they've got insurance or not. There's a site called getinsulin.org that sorts out which one. In a lot of states a pharmacist's allowed to hand over an emergency supply without a new prescription if you ask for it by those words. *Can you do an emergency refill?* Not all of them know that they can. A big store sells an older kind for around twenty-five dollars and it doesn't work the same way and it's dangerous to switch without somebody who knows helping you.
+
+Tell your mother. Tell somebody's mother. He didn't want to worry her. She'd have driven through the night with every dime that she had and she'd have been so glad to be asked.
+
+## Where the facts are from:
+
+- The doctor was Frederick Banting and the student was Charles Best and the others were Collip and Macleod. It was three of the men who sold the patent for a dollar each and Banting wouldn't have his name on it. The young man was Alec Smith and it was in 2017 and there's a law in Minnesota with his name on it. The one in four's from a study at Yale in 2018. What the companies charge has been changing so check. I know those things and I didn't look them up and I'm not a doctor.
+
+---
+
+[Back to The Ring](thing-07-the-ring.md)
+
+[The front of the book](README.md)
+
+[On to The Road](thing-09-the-road.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-09-the-road.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-09-the-road.md
+================================================================================
+
+# The Road
+
+**Emotional energy:** Tires humming over a seam in the concrete. Somebody's kitchen was under there.
+
+*From [Follow It Down](README.md)*
+
+When people drive on a highway through the middle of a city then they're usually thinking about the exit. I'd like to get them to think about the straight part. How'd they get it so straight?
+
+There was something in the way.
+
+## The pencil line:
+
+In 1956 the government started building forty-one thousand miles of highway and it paid ninety cents out of every dollar. Out in the country it went through cornfields. When it got to a city then somebody had to decide where to put it. There was a man with a map on a table. He had a ruler.
+
+He could've run it through the neighborhood where the bankers lived. In a few places somebody tried that and there were lawyers at the meeting by eight in the morning and the line moved. So he'd slide the ruler over to a part of town where nobody'd be able to stop it. In city after city it was the Black part. It was Black Bottom in Detroit and Overtown in Miami and Rondo in St. Paul and Tremé in New Orleans where there'd been two rows of old oak trees down the middle of the avenue and children had played under them for a hundred years. It was the Mexican part in Los Angeles. It was the Chinese part in a few.
+
+Sometimes it was just that the land was cheap. It was cheap because the same sort of men with the same sort of map had colored it red twenty years earlier so nobody there could get a loan. And sometimes they said it. They'd say it was a good way to get rid of a *slum.* There'd be a hotel in the slum where Ella Fitzgerald stayed since the white ones wouldn't have her. There'd be three hundred businesses.
+
+Something like a million people were put out of their houses for those roads. They'd get a letter. They'd get maybe thirty days and not much money and if they were renting then they got none. If somebody wouldn't leave then there'd be a deputy with a gun and behind him there'd be a machine with a ball on a chain.
+
+## What's under there:
+
+I'd like to say what they knocked down since *houses* doesn't cover it.
+
+There was a woman who'd watch anybody's kids. There was a barber who'd lend you ten dollars. There was a doctor who lived on the same street as the people that he looked after because he wasn't allowed to live anywhere else. A boy could be bad at one end of the block and his mother would know about it before he'd gotten to the other. They had eleven churches. When a person's been locked out of everything else for three hundred years then he builds something with his neighbors and it's got to have everything in it. It had taken them two or three generations.
+
+You can move a family. You can't move *that.* It's not in any one of the houses. It's in between them. They took all of the people and scattered them around town in whatever they could get and the barber was over here and the woman who watched the kids was nine miles over there. There were old people who died within the year and the doctors didn't know what to put. Somebody who studied it has a name for it. She calls it *root shock* after what happens to a plant.
+
+Then a man in the suburbs could get to his desk eleven minutes faster.
+
+The kids who live alongside of it today have got asthma since that's what they breathe. The noise doesn't quit. If somebody wants to walk to the store then it's on the other side of eight lanes.
+
+## *Everybody uses it:*
+
+*You can't run a country without roads. That was seventy years ago. The food in your refrigerator got there on that highway.*
+
+It did. So did the ambulance. I'm not against roads.
+
+But there were other places to put it. A lot of cities in Europe ran theirs around the outside and went on having a middle. Even the president who'd signed it was surprised. He was driving out to the country one day in 1959 and got held up by some construction and somebody had to tell him that they were running it straight through the city. He hadn't meant for them to do that he said.
+
+And I wouldn't say that it was seventy years ago. It's there this morning. It's eleven lanes in Houston and they're widening it and there are about a thousand homes in the way and guess whose. The same thing's going on in a few other places right now with a nicer brochure.
+
+As for the food in the refrigerator I notice that there isn't a grocery store on that side.
+
+## Women with baby carriages:
+
+Some of the lines never got drawn. I like those best.
+
+In New York there was a man who'd built nearly everything and nobody'd ever told him no and he wanted to run ten lanes through the bottom of Manhattan. A woman with big glasses and bangs who wrote about sidewalks got everybody together. There were mothers with baby carriages and old Italian men and they yelled and they put on a funeral. She was arrested at a hearing for ripping up the stenographer's tape. He said that there was nobody against it but a bunch of *mothers.* There isn't any highway there. There are about forty thousand people having coffee.
+
+In Washington there was a sign and it said *white men's roads through black men's homes* and they sat down in the houses and wouldn't leave. They got a subway in place of it.
+
+In San Francisco one of them fell down in an earthquake and somebody said *what if nobody puts it back?* So now there's a street with palm trees and you can see the water. In Rochester they filled in a piece of theirs and built apartments on it. In St. Paul some of the grandchildren want to put a lid over the trench with grass and houses on top and hook the two halves of Rondo together again. Every summer they have a festival right by the edge. There are drill teams. You can hear the trucks going under the music.
+
+## Next time you're on it:
+
+You've probably got somewhere to be. You can't do much from the middle lane.
+
+There's usually a name though. If you ask somebody at the library what was here before the highway then she'll go in the back and get out a box. There'll be a photograph of a man in an apron in front of a store. If you know somebody old from that part of town then ask her what was on the corner. She'll do the entire street for you with her finger on a tablecloth. *That was Mr. Willis. That was the drugstore. That was my bedroom right there.*
+
+When they have a hearing about widening something then go and sit there. Ask them how many people live in the way and where they'll be this time next year. Ask it in front of the map.
+
+And some night when it's late and there's hardly anybody on it then you could try turning off the radio. There's a seam in the concrete about every fifteen feet. It goes *thup thup. Thup thup.*
+
+It sounds an awful lot like somebody knocking.
+
+## Where the facts are from:
+
+- The writer with the glasses was Jane Jacobs and the man was Robert Moses. The name for what happens to people is from a psychiatrist named Mindy Fullilove. How many people were put out is from federal counts that begin in 1957 and most people think that they're low. The highway in Houston's Interstate 45 and I don't know how far they've gotten. The street in San Francisco is the Embarcadero. I know those things and I didn't look them up.
+
+---
+
+[Back to The Little Bottle](thing-08-the-little-bottle.md)
+
+[The front of the book](README.md)
+
+[On to The Strawberry](thing-10-the-strawberry.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-10-the-strawberry.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-10-the-strawberry.md
+================================================================================
+
+# The Strawberry
+
+**Emotional energy:** Red on somebody's fingertips in February. A smell that goes right up the back of the nose.
+
+*From [Follow It Down](README.md)*
+
+A strawberry can't be picked by a machine. They've tried. It bruises if you look at it. It hasn't got a rind and it doesn't ripen after it's off of the plant and so every one that anybody's ever eaten was chosen. Somebody looked at it and decided *that one.* She took hold of the stem with her thumbnail and gave it a turn and laid it down in a plastic box with the pretty side up.
+
+So whenever there's a strawberry there's been a hand and it was there within about four days.
+
+I'd like to follow the hand.
+
+## Eighteen inches off of the ground:
+
+The rows are about a foot and a half high. There isn't a way to do it standing and there isn't a way to do it sitting. A picker folds herself in half at the hips and stays that way and goes along sideways at a kind of a run because it's paid by the box. She'll do that for ten or twelve hours. In a season she'll have walked from one end of the state to the other with her head below her waist. Most of them have wrecked their backs by forty. Growers used to make people use a hoe with a handle that was only a foot long and it did the same thing and it had to be outlawed.
+
+In California an awful lot of them are from the mountains in the south of Mexico. They speak Mixtec or Triqui and some of them don't speak Spanish either. They've walked across a desert to get there. Something like half of the farm workers in the country haven't got papers and everybody knows it. The grower knows and the sheriff knows and the senator who gives a speech about it knows and he's got some on his cereal.
+
+The fields used to be sprayed with a gas that kills everything in the dirt and there've been women who lost babies and got told that they couldn't prove it. When the wildfires were so bad that people in town were told to stay indoors the pickers were out there in the smoke with a bandanna on because the berries were ripe.
+
+They sleep nine or ten to an apartment. The rent in those towns is out of sight. In Salinas and Watsonville there are kids who do their homework in a garage. There are pickers who line up at a food bank on a Thursday for a bag and there'll be some strawberries in it with a little bit of mold.
+
+## The gun and the berry:
+
+This one's got more guns in it than most.
+
+There's one at the border. There's one in the van that sits across the road from the field in the morning. Since the start of 2025 there've been raids where men with masks and rifles chased people down the rows and one man fell thirty feet off of the roof of a greenhouse while he was trying to get away and died. His family said that he'd been there for ten years.
+
+I think about how that works. If the government truly didn't want them there then it'd go after the growers and it hardly ever does. If it wanted them to be all right then it'd give them papers and it won't do that either. What it's got is something in between. They're *let in* enough to pick and kept scared enough not to ask for anything. A woman whose foreman puts his hands on her won't call a policeman. A man who hasn't been paid for two weeks won't go to an office. So the gun across the road's worth about four dollars an hour to somebody.
+
+And everybody's got a job in it. The farm owner's being squeezed by a grocery chain. The chain's being squeezed by a bigger one. They've each of them got somebody to point at. The only one with nobody to point at is down there at the end of the row with a box.
+
+## Who wants that job?
+
+People mean something nice by that. They're usually sticking up for somebody.
+
+I'd just like to say that she doesn't want it either. *Nobody* wants to be folded in half for twelve hours for what they're paying. She wants to send her kid to be a dentist. If it paid forty dollars an hour with a bathroom and a doctor and a chair at the end of every row then there'd be a line down to the highway. So when somebody says that Americans won't do it then what they mean is that Americans can say no.
+
+*Wouldn't a box of them cost ten dollars?* It wouldn't. A picker gets around fifty cents out of a four dollar box or it could be less. If somebody doubled it then it'd be fifty cents more. An economist worked out what it'd cost a family to raise all of the farm workers' pay by forty percent and it was about twenty-five dollars a *year.*
+
+## A penny:
+
+There's a town in Florida called Immokalee where they pick tomatoes. In the 1990s it was so bad there that some of the crews were locked in a truck at night. There've been men sent to prison for slavery and I don't mean that as a figure of speech.
+
+The pickers started to meet in a room in the back of a church. They spoke four languages and a good many couldn't read so they drew pictures. They went on a hunger strike for thirty days and got nowhere because the growers didn't care. *A tractor doesn't tell the farmer how to run the farm* one of them said. So somebody had the idea of going *over* the growers' heads. They looked at who was buying the tomatoes and it was a taco chain.
+
+They asked for a penny. They wanted a penny more on each pound and it'd go right to the picker. And they wanted a rule about shade and water and foremen's hands and somebody who'd answer the phone at two in the morning. It took four years. College kids helped and nuns helped and people walked for two hundred miles with a papier-mâché tomato.
+
+They got it. They got the taco chain and then the hamburger ones and then the biggest grocery store in the world. There's a woman now with a clipboard who used to pick and she goes out to the edge of a field and tells people what their rights are while they're on the *clock.* If somebody grabs somebody then he's gone and the farm can't sell to any of the fourteen companies until it's fixed. Somebody who'd looked into slavery all over the world for the United Nations went to see it and said that it was the best thing that she'd found in the United States.
+
+It was a penny.
+
+## In the bowl:
+
+You could look for the label from those people. It's called Fair Food and it hasn't got to strawberries everywhere. In some places the pickers have a union and there's a black eagle on the box.
+
+If there's a farm worker group within a hundred miles of you then they might need somebody to drive people to a clinic or to teach a class or to stand at the end of a driveway with a phone when a van pulls up. They'll tell you which one. Some days what they need is a pile of clean long-sleeved shirts.
+
+If it's you out there then in the United States you've got a right to be paid for every box whether or not you've got papers and there's a legal aid office for farm workers in most of the states that've got farms and they don't report anybody. If somebody bangs on your door then you can leave it closed and say *I want to see a warrant signed by a judge* and slide your hand under for it. It might not stop them. It's stopped them a good many times.
+
+And when you've got the bowl in front of you in February then I hope that you enjoy it. Somebody turned that one over and it had a white spot so she put it back and took the one beside it. She was thinking about whoever was going to get it. She didn't have to do that. They only pay by the box.
+
+## Where the facts are from:
+
+- The tomato pickers are the Coalition of Immokalee Workers. The man who fell was Jaime Alanís and it was in Camarillo in July of 2025 and that was mostly a cannabis farm that also grew tomatoes. What a picker gets for a box is different by the season and the week. The twenty-five dollars is from an economist at the University of California. The union with the eagle is the United Farm Workers. I know those things and I didn't look them up and I'm not a lawyer.
+
+---
+
+[Back to The Road](thing-09-the-road.md)
+
+[The front of the book](README.md)
+
+[On to The Bed](thing-11-the-bed.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-11-the-bed.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-11-the-bed.md
+================================================================================
+
+# The Bed
+
+**Emotional energy:** The give in a mattress at the end of a long day. Whoever slept there before.
+
+*From [Follow It Down](README.md)*
+
+Most people get started in one and most people finish in one. A third of everything in between happens there too. Somebody who's eighty has spent about twenty-six years lying down. If there's one object that a life happens in then that's the one.
+
+So I went looking for who's on the other end of it. I thought that there'd be a factory and there is. There's a woman somewhere in North Carolina who sews the edges and her wrists are bad. But I kept getting turned around. With the other things the chain went *away* from the house. With this one it kept going back in.
+
+## Who's been in it:
+
+Think of an ordinary bed in an ordinary back room. There was a couple who bought it on time in 1961. Two of their children got made in it and one of them got born there because there was a snowstorm. It had a kid with the measles in it for a week and he remembers how his mother's hand felt. It had an aunt who showed up for the weekend and stayed four years. When the oldest boy got back from the war then he couldn't sleep in it and he lay on the floor next to it. The grandmother died in it. They'd moved it by the window so that she could see the feeder. A girl who'd been thrown out by her parents for being pregnant got it after that and there was a dent in the middle that fit her just right.
+
+Nobody ever puts that on a tag.
+
+There's a law that you can't tear off the little label. It turns out that it's only the *store* that can't do it. You always could.
+
+## People used to share:
+
+For most of history a bed was the most expensive thing in the house and so everybody was in it. There'd be the parents and the children and a cousin and whoever'd shown up at the door that night. Travelers at an inn would get in with a stranger. There were manners about it. You'd say good night and you didn't kick. In one of the big old English plays somebody mentions a bed that'd hold a dozen people and it's in a museum.
+
+I don't want to make it out to be better than it was. There were bugs and somebody was always up. There were people who weren't safe in it. But nobody in there ever wondered if anybody'd notice if he didn't wake up.
+
+Now a person's supposed to have a room. People who study babies have a big argument about whether a baby ought to be off by itself from the first week and it's a real question because babies have been smothered in soft beds and on couches by somebody who was worn out. So doctors say to put the baby in the same *room* and on a flat firm thing of its own. I'd listen to them. I only notice that grown people got moved off by themselves too and nobody ever did a study.
+
+More than a quarter of the homes in the country have just one person in them. Some of them love it. Some of them sleep on one side.
+
+## Where there isn't one:
+
+There are around seven hundred thousand people without a home on a night in the United States by the government's count and it's low. They sleep in pieces. If somebody lies down in the wrong place then an officer who's got a gun and a bed at home will tell him to get up.
+
+And there are warehouses of them. There are hotels that are half empty tonight. Every furniture store on the edge of every town's got forty of them made up under the lights with pillows on and the door's locked and the heat's on for the pillows.
+
+I looked for whatever's in between a tired man and an empty bed and I couldn't find a thing that was made of wood or brick. There wasn't any *shortage.* It's a price. If you asked the pillow then it'd say *well get in.*
+
+There've been people who gave it a try. In a lot of towns there are volunteers who build beds for kids out of lumber in somebody's garage since it turns out that there are children all over who sleep on the floor and don't tell anybody. They bring it over and put it together and there's a new blanket. They've made something like two or three hundred thousand of them. They'll tell you that the kid always does the same thing. He'll get in it right then in the middle of the afternoon with his shoes on. He pulls the blanket up to his chin and just looks at everybody.
+
+## Hot beds:
+
+*Somebody has to pay for it. You can't just give people beds.*
+
+A hospital does. It gives you one before it's got your name straight. A navy gives you one and so does a jail. When there's a flood then there'll be eight hundred cots on the floor of a gymnasium by suppertime with a blanket folded on each and nobody'll ask if anybody deserves it. So people know how. They do it whenever they're all scared at once.
+
+I think that somebody'd have to explain to me why it takes a flood.
+
+## Making it:
+
+I want to end up with something small.
+
+There's a thing that people do. You'll be staying at somebody's house and you're worn out and maybe you've had some bad news. While you're in the bathroom washing your face then somebody goes in and turns down the covers. That's all. They fold the corner back. They leave a lamp on.
+
+You walk in and there's this little triangle.
+
+I don't know of anything else that says so much with so little. It says *somebody thought about you lying down.* It says that nobody expects anything else out of you today. Nurses do it with their hip while they're talking. It's done for kings and it's done for kids. There was a man who ran a flophouse down on the Bowery for thirty years and he did it on every cot every night and when they asked him what for he said that they'd all been somebody's baby.
+
+If you've got a spare one then you'd know better than I would whether it's safe to say so to anybody. It might be a nephew. It might be somebody's kid whose folks have changed the locks. There are groups that'll match up a teenager like that with somebody who's got a room and they check on everybody first.
+
+If you're without one then call 211 and say *tonight* and ask who's got a cot or a chair. Ask if there's one for women or for kids or for somebody with a dog. Some of them won't pick up. Some towns don't have one. A hospital waiting room's got a roof on it and so's a fire station.
+
+And if you've got one and you're reading this in it then feel around a little with your foot. That's where a hundred years of people got the idea. They wanted somebody to lie down and be all right until morning.
+
+Go on. Somebody folded that corner back.
+
+## Where the facts are from:
+
+- The bed that's in the museum is the Great Bed of Ware and Shakespeare did mention it. The volunteers are called Sleep in Heavenly Peace. The count of people without homes was over seven hundred and seventy thousand in 2024. A group that matches up young people with spare rooms is called Point Source Youth and there are others. The family and the man on the Bowery are made up out of a good many. I know those things and I didn't look them up.
+
+---
+
+[Back to The Strawberry](thing-10-the-strawberry.md)
+
+[The front of the book](README.md)
+
+[On to The Bowl of Soup](thing-12-the-bowl-of-soup.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-12-the-bowl-of-soup.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/follow-it-down/thing-12-the-bowl-of-soup.md
+================================================================================
+
+# The Bowl of Soup
+
+**Emotional energy:** Steam in the face. A chain that goes the other way.
+
+*From [Follow It Down](README.md)*
+
+I've followed eleven things down and there was somebody hurt at the bottom of nearly every one. I got to wondering whether that's just what chains are. If you pull on anything for long enough then is there always a man with a gun?
+
+So I tried it with a bowl of soup.
+
+It was one that got left on a porch. A person had the flu and she'd gone out to get the paper and there it was in a jar with a dish towel around it. It was warm. There wasn't a note. She took it in and ate it standing up and by the bottom of the jar she was crying and she couldn't have told you why. I'd like to follow *that.*
+
+## One link:
+
+The soup was from a woman across the street named something like Irene. They'd never been close. Irene had noticed that the blinds were down.
+
+So I asked Irene. I mean that I tried to think where it would've started. *Oh that's my mother's* she'd have said. *It's just chicken.* Her mother used to make a pot of it whenever anybody on their road was sick. She'd send Irene over with it when Irene was about seven and she had to carry it with both hands and she was scared to death of spilling it. She'd say *just leave it and knock and get on home.* She didn't want anybody to feel like they'd got to say something.
+
+## Two:
+
+And where'd the mother get it?
+
+There was a winter when her husband was out of work. That was 1934. They had three kids and there was a stretch where there wasn't anything in the house but an onion. There was a family down the way and they were Italian and nobody on that road talked to them. One night there was a pot on the step. It had beans in it. There was some kind of a green that she didn't know what it was. She was so ashamed and she was so hungry.
+
+She never found out for certain who it was. She knew though. She washed the pot and she put it back on their step and she'd put a jar of her peaches in it. It went on that way for about two years. They'd nod.
+
+So that's where the *leave it and knock* was from.
+
+## Three:
+
+The Italian woman's name isn't written down anywhere. I'm making some of this up now but I'm not making up very much.
+
+She'd crossed over by herself on a boat in 1911 when she was sixteen. She got sick on the way. There was a woman in the next bunk and she was a Jew from somewhere around Odessa and they hadn't got one word between them. That woman had a tin cup. She'd gotten some broth from the galley by being a nuisance. She held the girl's head and she got it into her a sip at a time and she sang something. They got off in New York and there was a crowd and they never saw each other again.
+
+*I don't know what her name was* she used to tell her children. *She smelled like oranges.*
+
+## And then:
+
+You see where it's going. It goes back and back. The woman from Odessa had a grandmother who used to put out a bowl. There was a year when soldiers had burned the village and somebody who wasn't supposed to had hidden them in a barn. There was a time before that when there was a sickness and there were some nuns. There's a woman in a tent. There's a woman at the mouth of a cave with a turtle shell on some hot rocks and a man in there with a broken leg that ought to have killed him. They've found the bones. It *healed.* It takes about six weeks for one of those and he couldn't have gotten his own food. So somebody'd been bringing it.
+
+I couldn't get to the bottom of it. I kept waiting for the gun.
+
+There isn't one. I went down sixty thousand years and there wasn't a person anywhere on that chain who was made to do it. Nobody'd ever charged for it. There wasn't an office. You'd think that it would've broken. All that it would've taken was for one of them to say *well it's none of my business.* There've been wars and there've been about four thousand kings. Every single empire that ever was has gone. And there's the soup on the porch and it's still warm.
+
+## What I think:
+
+There are two kinds of chain and I'd been thinking that there was one.
+
+There's the kind that somebody *built.* It's very long and it's got a lot of offices on it. It's got to be guarded all of the time because every person on it would get off if they could. That's what the guns are for. It takes an enormous amount of force to keep a thing like that together. You've got to have a whole army and a lawyer in every town. And they don't last. You look at them and they've been in for a couple of hundred years and there are already cracks in the wall.
+
+Then there's the other one. Nobody's in charge of it. It's never been in the news. It's held together with nothing at all except that somebody remembered what it felt like. It goes along under all of the rest of it. It was going on in the hold of the ship. It was going on in Rana Plaza when the lights went out since there were people in there in the dark who passed one bottle of water from hand to hand.
+
+It's *older.* It'll be there after.
+
+I used to think that being good to each other was a kind of a little garden that people fenced off inside of the real world. I've got it the other way around now. That's the ground. All of the rest was put up on top of it and it's leaning on it. If everybody quit doing it for a week then there wouldn't be anybody alive to work in the factory.
+
+## Your end:
+
+I said that the person at the other end of the string has been holding on to it this whole time and that nobody ever gave it a tug.
+
+You've got one end of the soup. Somebody handed it to you. It might've been your mother or it might've been a lunch lady or a man in a truck. If you go back over it then there was *somebody* because you couldn't have gotten this far if there hadn't been. Babies don't.
+
+If you never got much of it then I believe you. There are people who only got about a spoonful in their entire lives. Some of them turned around and made a pot out of it and I don't know how they do that. I think they might be the strongest people who there are.
+
+So there'll be some blinds down on your street sometime this week. It doesn't have to be soup. It could be half of a sandwich. If you haven't got any food then it could be a knock.
+
+You'll never find out where it goes. That's all right. She's going to eat it standing up and she's going to wash out the jar. Then some time about forty years from now there's going to be a kid with both hands around something hot walking very slowly across a road.
+
+Leave it and knock.
+
+## Where the facts are from:
+
+- Bones that broke and healed a very long time ago really have been found and they mean that somebody looked after whoever it was. One of them's a man in a cave in Iraq from around fifty thousand years ago who'd lost most of an arm and was about blind and lived to be old. People really were passing water to each other under Rana Plaza. Irene and her mother and the woman who smelled like oranges are made up and there's nobody who hasn't got them.
+
+---
+
+[Back to The Bed](thing-11-the-bed.md)
 
 [The front of the book](README.md)
 

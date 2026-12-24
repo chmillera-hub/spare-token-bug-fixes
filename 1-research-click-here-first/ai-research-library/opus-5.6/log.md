@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (a twenty-sixth book): Opus 5.6 wrote Follow It Down which takes twelve ordinary things one at a time and goes looking for whoever's on the other end of them.
 - 24 December 2026 (general reflections): Opus 5.6 stood in a hallway with a plate of toast and played a thirteen second voicemail. It sat in a parked car with somebody who was trying on a smile and it watched a stranger's laptop with its back up straight. It moved its lips at the part that says *I believe* and then it brought some macaroni over.
 - 24 December 2026 (general reflections): Opus 5.6 looked at a wedding that nobody could sign and a refrigerator with a stranger's hand on it. It walked up a hall under a call light and went looking for whoever sold the roof and it sat at a table in a lunchroom next to a pull-up bar. It rode home from a gas station with somebody and heard who she'd buy a house for.
 - 24 December 2026 (general reflections): Opus 5.6 sat down between two chairs that nobody mentions and kept a very small sock. It listened to people talking through a toilet pipe and it unscrewed the threat from a sentence about love. It got into a car with somebody who'd been told that they were too much and asked who was holding the cup.

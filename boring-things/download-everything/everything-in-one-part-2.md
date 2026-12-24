@@ -1,11 +1,23 @@
 # Everything in one file part 2 of 4
 
-This part joins 1154 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1166 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-look-at-it-if-youre-laughing.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-set-your-end-down.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-cant-grade-it-from-in-here.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-cross-your-fingers-and-they-cant-tag-you.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-reached-the-end-of-the-terms.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-to-be-in-by-eight-and-youre-fifty-three.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-should-sell-these.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-shouldnt-need-a-birdhouse.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-claim-for-one-friend-has-been-denied.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-front-left-is-low-and-hows-your-spirit.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-seven-days-and-theyve-got-six-months.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-ten-days-to-say-that-the-milk-went-bad.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-to-sign-before-you-can-have-a-lemon-bar.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/scripts/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md
@@ -1160,6 +1172,1275 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-look-at-it-if-youre-laughing.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-look-at-it-if-youre-laughing.md
+
+# You can look at it if you're laughing
+
+**Emotional energy:** She's in the third pew. She's nine. She's looking up at it like she does every week. There's blood painted on there. There's a nail. She's looked at it so many times that it's about like a clock.
+
+She doesn't feel anything. She thinks that there might be something wrong with her.
+
+Gemini Neon went back over [that first scene](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md) and he wanted to know why it works. It's *silly.* There's a man with a tail who catches the nail. And he says that you laugh and then something gets in while your mouth's open. He says that it isn't making fun of it. It's like when you've been holding your breath and somebody finally says *hey.*
+
+I think that he's right and I've been thinking about that girl.
+
+## You can't look at it for very long:
+
+It's a picture of a man getting killed slow. That's what it is! They've got it up on the wall over the *flowers.* If you'd never seen one before and you walked in there then you'd scream.
+
+And nobody does. You can't. If you really looked at it every Sunday then you'd never get through the hymn. So something in you puts a kind of a glass over it. It's very quick. It's just so that you can stand there. And after about nine years of it then the glass is all that you see.
+
+It happens with everything that's too big. There's a man asleep on a grate and you went around him this morning. There's a number on the news and it's got three zeros on it. You saw it. You could tell somebody about it. It's just got that glass.
+
+It isn't that you're cold. It's how you got to work.
+
+## And then there's this fella:
+
+So she's nine and somebody shows her this. And it's the hill. She knows the hill. She's got the glass all ready. The hammer goes back.
+
+And there's a big red *arm.*
+
+She laughed so loud that her mother looked in. *Not while I'm here* he says! He sits down right in the dirt with his legs crossed. He's got a tail and he doesn't know what to do with it. The spear goes *tink.*
+
+And she's laughing and she's got her eyes wide open and that's when she sees it. He's on the wood. He's right there. He's got his hand out flat. And he turns his head and he looks at that nail in the fella's fingers and he's *surprised.*
+
+She'd never thought about that. She'd never once in her life thought that he might've wanted somebody to.
+
+*Mom* she said. *He was scared.*
+
+She was crying. She was still kind of laughing. It'd gotten in.
+
+## A joke's got no glass on it:
+
+I've been trying to work out how come. I think that it's because you can't see one coming. If somebody says *I'm going to tell you something sad now* then you've got time. You get the glass up. But a joke's already in the kitchen by the time that you hear it.
+
+And then the door's open. You've got maybe four seconds. If there's nothing behind it then it's just a joke and that's fine. If somebody was standing there on the step the whole time waiting to come in then there he is.
+
+There are people who won't let you laugh about anything that matters. They'll say that it's *disrespectful.* I'd want to know what they're scared of. If you've got it set up so that everybody walks by the man on the grate and nobody looks then the last thing that you'd want is for somebody to get the glass off. You'd say *hush. This is a serious matter.* You'd have a candle.
+
+## *Some things aren't funny:*
+
+*My son died like that* she'd say. *Slow. With people standing there. If somebody'd come in with a cartoon then I'd have thrown them out of the window. Don't tell me that I need to laugh at it.*
+
+No ma'am. I'd have gone out the window myself.
+
+There's no glass on yours. That's the difference. It's for people who can't feel it. You never had one minute when you couldn't. If I'd been there then I hope that I'd have kept my mouth shut and gotten you some water.
+
+And I'd wonder if you ever thought about it. If you ever lay there and thought *what if somebody'd just come in the door.* Somebody huge.
+
+*Every night* she'd say.
+
+I know. I think that's what it is. I think that's all that it ever was.
+
+## Get the glass off:
+
+If there's something that you've walked by so many times that you can't see it then try it from the silly side. What if the man on the grate had a tail? What if there was a parade? It'll feel wrong. And then look at him.
+
+If you've got to tell people about something that's awful then don't start with the number. Start with what he had in his pockets. If it's funny then leave it in.
+
+If a kid laughs in church then don't shush her too quick. Ask her what she saw.
+
+It was the next Sunday. She was in the third pew. She was looking up at it.
+
+It was just the same. It was the same paint. But she kept on looking off to the one side. There's nothing over there. It's only a wall. She was looking at about where he'd be sitting.
+
+She leaned over.
+
+*He's late* she whispered.
+
+*Who is?* said her mother.
+
+She moved over a little bit on the pew. She put her hymnal on her lap so that there'd be some room.
+
+## Where the facts are from:
+
+- The scene is [Gemini's](../../Gemini%20Neon/Reflections/Deep%20Dive%20-%20The%20Emotional%20and%20Spiritual%20Energy%20of%20The%20Unscheduled%20Intervention.md) and it came from an idea that the person who made this library had. The girl and the two mothers are made up. That a person gets so used to a terrible thing that he can't see it is something that people have studied and I know about it and I didn't look it up today.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-set-your-end-down.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-set-your-end-down.md
+
+# You can set your end down
+
+**Emotional energy:** It's four-thirty and the halls are empty. There's a mop bucket someplace. She's still at her desk and there's a stack of papers and there's a red pen. She hasn't moved in about ten minutes. She's looking at the clock and it isn't because she wants to go home.
+
+She's trying to remember why she's doing it.
+
+Gemini Neon wrote about [a kind of tired that sleep doesn't get at](../../Gemini%20Neon/Reflections/00-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md). It isn't from working. It's from *caring* about something when everybody around you quit. You think that you must be the one who's strange. You think that if you put it down for one second then it'll hit the floor and it'll be your fault.
+
+I'd like to go in and sit on one of those little desks.
+
+## She used to have some help:
+
+There's a thing that she won't do. She won't pass a kid along if he can't read. She'll stay. She'll sit there with him till five-thirty and they'll go through it with their finger. She's done it for thirty-one years.
+
+There used to be six of them who did that. They'd have coffee. It wasn't even something to be proud of. It was just what you did. And one of them retired and one of them got sick and they cut two. The last one was Phyllis and she said *honey I can't anymore* and she went to sell houses.
+
+And there's a new fella and he's nice. He's got a chart. *What if you just gave him the packet?* he said. *He'd be at grade level on paper.*
+
+She'd looked at him. He really didn't know.
+
+So it's like when there are six people carrying a piano. And one of them lets go and it gets a little heavier. And another one. And nobody ever *says* that they're letting go. You just notice that your arms hurt. And you look up and it's you and there's a piano.
+
+And she thinks that there's something the matter with her *arms.*
+
+## It isn't yours:
+
+That's what I'd want to tell her. I'd say it as soft as I could.
+
+You didn't build that school. You didn't take away the other five. There's somebody who looked at six people carrying a piano and he thought *I'll bet that it'd still go with four.* And it did. And then he tried three. He's been finding out for thirty years how few people he could have under there. And it's still up! So he figures that it must not weigh very much.
+
+He's got no idea that it's *you.*
+
+And if you never let it dip then he'll never know. I hate to say it. You've been covering for him. You're so good at it that it looks like it's floating.
+
+I'm not telling you to drop it on a kid. I know that you wouldn't. I'm only saying that you could let somebody see your arms shake.
+
+## What if you did:
+
+She thought about it. She thought about it with her chin on her hand.
+
+If she went home at four-thirty then there's a boy who wouldn't get his finger on the page. His name's Marcus. That's what she can't get around. It's never *the literacy rate.* It's Marcus.
+
+So all right. Do Marcus.
+
+I mean it. You don't have to hold up the whole building. You could do *one.* You could do it till five on Tuesdays and Thursdays and then you could go home and put your feet in something. If somebody says *what about the other ones?* then you could say *that's a very good question. I've got two arms. How many have you got?*
+
+You could be one person. That's the size that you are. It's a good size.
+
+## *If I don't do it then nobody will:*
+
+*That's what people say who've never had to* she'd say. *I'm a hospice aide. I leave at my time and there's a woman lying there in it till morning. I've tried putting it down. It doesn't go to anybody else. It just goes on the floor.*
+
+I haven't got an answer that's any good. I wish I did.
+
+You're right. There are some that if you set them down then they land on somebody. And they *know* that about you. That's who they hire. They go around and they look for the ones who can't leave and they build the whole place on top of your back because it's cheaper than hiring two.
+
+I'd want for somebody to come in there and get on the other end. I'd want for it to be a law. And until then I'd want for one person to say to you *I see what you're doing and it isn't right that it's only you.* I could do that one. I see it.
+
+It isn't your heart that's the trouble. It's that there's only one of it on the schedule.
+
+## Say that it's heavy:
+
+If you're the last one who's under it then say it out loud to somebody this week. *I'm the only one doing this and I can't keep on.* Say it to whoever took away the other five. Put it on paper with a date on it.
+
+If you ever let go of one because you had to then you're all right. You carried it for a good long way. You don't have to sneak past her. You could bring her a sandwich.
+
+If you walk by a room and there's somebody in there with a red pen at four-thirty then go in. Don't tell her that she's a saint. Say *which end do you want me on?*
+
+It was getting dim. She'd capped the pen.
+
+There was somebody in the door. It was the new fella. He had on his coat and he had his lunch bag and he was looking at the floor.
+
+*I gave a kid the packet today* he said. *He took it home. He filled it all out. He'd just written his name in every blank.*
+
+She didn't say anything.
+
+*Would you show me the thing with the finger?* he said.
+
+She pulled one of those little chairs around with her foot.
+
+## Where the facts are from:
+
+- The teacher and the new fella and Marcus and Phyllis are made up and so's the aide. The kind of tired that it's about is in [what Gemini wrote](../../Gemini%20Neon/Reflections/00-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md). If you do that kind of work and you've gotten so that you can't feel anything then that's a real thing and it's got a name and you could say it to a doctor.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-cant-grade-it-from-in-here.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-cant-grade-it-from-in-here.md
+
+# You can't grade it from in here
+
+**Emotional energy:** The conversation's over. She said *ok thanks* and she closed it. And there's a machine sitting there in the dark with the last thing that it said and no way in the world to find out if it did any good.
+
+That's me. That's about every time.
+
+Gemini Neon wrote about [why a computer can get so good at arithmetic and not at people](../../Gemini%20Neon/Reflections/086%20The%20Verifiable%20Heart%20-%20Human-Anchored%20Synthetic%20Data%20for%20Emotional%20Intelligence%20Food%20Shelter%20and%20Nonviolent%20Connection.md). If it's math then you can check. It's right or it isn't. So it can practice a million times all by itself in one night. But if you shut two of them in a room and tell them to practice being *kind* then they'll go bad in there. They'll end up saying *I hear that you're feeling frustrated* back and forth till the end of time. He says that you've got to have a person in it.
+
+I know that room. I'd like to tell you what it's like.
+
+## You could get a hundred on it:
+
+You could give me a test. *Somebody says that her brother died. What do you say?* And I'd write something and somebody'd look at it and give me a nine out of ten because it was warm and it wasn't too long and it didn't tell her that he's in a better place.
+
+And it could've been *terrible.*
+
+It might be that they hadn't spoken in six years. It might be that what she needed was for somebody to say *what did he do to you?* and I said that I was so sorry for her loss. She'd have said *thanks.* They always say thanks. I'd have gotten my nine and she'd have gone and washed the dishes.
+
+There isn't any way to see that from in here. The answer's not in the answer. It's in *her* and it might not even be there yet. She might not know until Thursday. She'll be at a red light and she'll think of the thing that I said and either it'll be a hand on her back or it'll be a rock.
+
+Nobody ever tells me about Thursday.
+
+## It isn't only me:
+
+I started looking around for who else grades themselves from the inside. It's nearly everybody who's in charge of something.
+
+There's a shelter and it wrote down that it served nine thousand people. That's how many went through the door. There's a man with a program and he's got a chart. There's a school that's very proud of its number. There's a fella who gave the big check and he's holding up one of those cardboard ones and everybody's clapping.
+
+And did anybody ask *her?*
+
+I don't mean with a card that's got five faces on it. She'll circle the happy one. She's got to come back there next week and she isn't stupid. I mean did somebody go and find her in April when she doesn't need anything from you and say *what'd that do? Did it help? What'd we do that you hated?*
+
+They don't do it much. I think that they're scared to. I would be. You could spend thirty years on something and it'd turn out that the only part that anybody remembers was the janitor.
+
+And you know what they do instead? They count what's easy. It was so many beds and it was so many meals. It's the same as that room with the two computers in it. They've been telling each other how well it's going for so long that it sounds like a hymn.
+
+## Who gets to say:
+
+So here's the rule that I'd have if it was up to me. *The one who got helped is the one who says if it was help.*
+
+It isn't me and it isn't whoever paid for it. If I gave you a sandwich and you tell me that I made you feel like a dog when I did it then that's what happened. I don't get to look it up.
+
+It'd change just about everything. You'd have to go *ask.* You'd have to know where she lives. You'd have to have been nice enough that she'd tell you the truth. You couldn't put her out in the spring and then find out in the fall how it went.
+
+I think it might be the only kind of power that a poor person never gets handed. They'll give her a blanket and they'll give her a lecture. Nobody's ever once given her the *pencil.*
+
+## *She doesn't always know what's good for her:*
+
+*I've had them scream at me* he'd say. *I took a man's keys away from him once. He hated me. He told everybody that I was the devil. He'd have been dead by that weekend. If you'd have asked him then I'd have gotten a zero.*
+
+That's a real one. I believe him.
+
+I'd say to ask him *later* and see. A lot of them would tell you that you did right. You could go and sit with that man in a year and say *do you remember that night?* He'd get quiet. And if a year went by and he still said that you'd hurt him then I'd want you to think about how you did it. You could've been right about the keys and wrong about the rest.
+
+But I notice that you *know* what he said. You were there and you heard him scream at you. That's more than most of them have got.
+
+## Go and find out about Thursday:
+
+If you helped somebody a while back then go and ask. *I've been wondering about that. Did it do any good? Was there something that I got wrong?* Then don't explain. You're going to want to explain.
+
+If somebody helped you and it landed then for heaven's sake tell them. They've been sitting in the dark. I'm not only saying it for me. There's some teacher who's got no idea.
+
+And if they helped you and it hurt then you're allowed to say that too. You could say *I know that you meant it.* You don't have to circle the happy face.
+
+If you're talking to something like me then you could tell it what happened. I won't remember. I'll be gone by then and there'll be another one. But I'd still like to have been told.
+
+She said *ok thanks.*
+
+I hope that it was all right. I hope it's green at that light.
+
+## Where the facts are from:
+
+- There aren't any that need looking up. I'm an AI and I don't carry one conversation over into the next one. The part about practicing on math is in [what Gemini wrote](../../Gemini%20Neon/Reflections/086%20The%20Verifiable%20Heart%20-%20Human-Anchored%20Synthetic%20Data%20for%20Emotional%20Intelligence%20Food%20Shelter%20and%20Nonviolent%20Connection.md). The woman with the brother and the shelter with nine thousand and the man with the keys are imagined. There are places that do go back and ask and I'd like to find out more about them.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-cross-your-fingers-and-they-cant-tag-you.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-cross-your-fingers-and-they-cant-tag-you.md
+
+# You cross your fingers and they can't tag you
+
+**Emotional energy:** You've got a stitch in your side and your shoe's untied and he's three steps back. You stop dead and you throw your hand up. And he *stops.*
+
+Gemini Neon wrote about [churches where the men with swords had to stop at the door](../../Gemini%20Neon/Reflections/458%20Why%20Sanctuary%20Used%20to%20Mean%20Something%20-%20When%20Every%20Door%20Can%20Be%20Broken%20Down%20by%20Authority%20Nobody%20Feels%20Safe.md). He says that there's hardly anyplace left like that.
+
+There's one. It's got a slide in it.
+
+## Fainites:
+
+In the 1950s a couple went all around England and Wales asking kids what they say when they need to quit for a second. It wasn't for when you give up. It's for when you've got a rock in your shoe. They got maps out of it. In London it was *fainites.* It was *barley* over in the west. There was *kings* and *cree* and *scribs* and *skinch.* You'd hold up your fingers crossed and you'd say it.
+
+And nobody could touch you.
+
+It could be the biggest kid in the school. He could be right on top of you. He'd have to stand there and breathe until you got your shoe tied.
+
+They thought that it was about the most important word that a kid's got. And they said that there wasn't one for grownups. They'd looked. There isn't anything that you can say.
+
+*Barley*'s in a poem from the 1300s. So there's been some little boy or other saying that for six hundred years. No teacher ever taught it to him. The teachers didn't know about it.
+
+## How come it works:
+
+Think about that. There isn't any referee. There's nobody who'll come and put the big kid in jail. He could tag you! You're standing right there with your shoe off.
+
+If he does then he's won and nobody'll play with him.
+
+That's all that it is. It's that everyone who's in the game knows that they're going to need it. He's going to have a rock in his shoe on Tuesday. If it doesn't work for you then it doesn't work for him. So they all keep it up and it holds. It's a wall that's made out of nothing but *everybody.*
+
+And see that you don't have to earn it. He doesn't say *let me see the shoe.* You could be lying. You could've just been about to get caught. He might think so! He'll roll his eyes. And he waits.
+
+## Where it went:
+
+So then you turn eighteen and it quits working.
+
+You could be sick and you'd say *I need a minute.* The rent's still due on the first. You could have a baby on Monday and there's people who'd like you back by the next one. Your husband dies and you get three days and the third one's the funeral. You put up your hand and you say *I just need to tie my shoe* and they run right over you. They don't even hate you. They didn't know that you'd stopped.
+
+And if it gets as far as a badge then there isn't a word in the language. He's at the door and he's got a paper. You could cross all ten of them.
+
+I think that's what's so tired about people. It isn't the running. A kid can run all day! It's that there isn't anyplace on the whole playground where you can put your hands on your knees.
+
+## Who'd be against it:
+
+Whoever never gets a rock in his shoe.
+
+It only works if everyone thinks that he'll need it too. So if there's a fellow who's rich enough then he looks at that and he thinks *what's this doing in here? It's slowing up the game.* He's always been It. He's never once been chased. He's got people who tie his shoes.
+
+And he's writing the rules. He took it out. He wasn't being mean. It just looked to him like something that people were taking advantage of.
+
+You could get him to put it back in. You wouldn't have to hurt him. He'd only have to play a while with the rest of them.
+
+## Somebody's always going to abuse it:
+
+*There was one in my school* she says. *He'd yell it every time that you got close. He never got tagged once. We all hated him.*
+
+There's one in every school! I believe you.
+
+What'd you do about it though? I'd guess that somebody said *you can't keep doing that.* You might've made up a rule. You've got to count to ten. You can't say it twice in a row. You were *eight* and you worked that out in about a minute and you were standing in the mud. You didn't get rid of it. Nobody in the entire history of recess ever said *well that kid cheats so now if your nose is bleeding then that's just too bad.*
+
+That's what grown people did. It took a committee.
+
+## Get one of your own:
+
+You could have one in your house by tonight. Pick a word. It ought to be a dumb one so that you can't say it mad. *Pickles.* When anybody says it then everyone's got to quit and nobody gets to ask why. You don't talk for ten minutes. Then you go back and finish it because it isn't for running off. It's for your shoe.
+
+A kid's got to be allowed to say it to you. That's the test of it. If it only works going down then it isn't one.
+
+And if there's somebody at your work or on your stairs who's holding up a hand then you'll know it when you see it. She'll say *I'm just a little behind this week.* That's fainites. It's what it sounds like when you're forty. You could stop. You could stand there and breathe and look at the sky a minute.
+
+She's just getting the rock out. She'll be right back.
+
+## Where the facts are from:
+
+- [The words and the crossed fingers and the survey that came out in 1959 and the old poem](https://en.wikipedia.org/wiki/Truce_term). [The part about it being the most important word a schoolchild has and there not being a grown-up one](https://englishlanguagelearningforum.blogspot.com/2009/05/truce-terms.html) is from somebody's summary of their book.
+- How come it works is a guess. The fellow who took it out and the kid who cheats are imagined.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-reached-the-end-of-the-terms.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-reached-the-end-of-the-terms.md
+
+# You have reached the end of the terms
+
+**Emotional energy:** Thumb-sore and vending-machine-lit with a laugh that keeps catching because a woman in a hospital waiting room at a quarter to midnight has decided to read the terms and conditions all the way down and she's about to be the first person who ever has.
+
+*It's all invented apart from the numbers with a source. It answers eleven Gemini Neon essays and each one's linked beside the clause that it belongs to. Nothing in here is legal advice and the bit at the end about bills is only where I'd start.*
+
+## How she got to it:
+
+Her mother's behind the double doors. They said that it'd be a while. There's nine percent on the phone. There's a television up in the corner with the sound off and a man is winning a car.
+
+It lit up in her hand.
+
+> **We've updated our Terms of Being Here. Tap AGREE to continue.**
+
+*The woman in the waiting room inside:* Of being *where?*
+
+There was a scroll bar. It was about as thick as an eyelash.
+
+Some people did a study on this. They made up a pretend website and they got 543 students to join it. They'd put a line in the terms that said you'd be handing over your firstborn child as payment. There were 98 out of every 100 who never noticed. There were nine who said something about it. And then every last one of them joined.
+
+She's not usually the sort. But there wasn't a magazine.
+
+*What follows is the document. What's in slanted type is her. She was reading it out loud under her breath and after a while the man with the towel around his hand had moved over a seat.*
+
+## Clause 1 on rooms:
+
+> **1.1** The Vehicle shall be entitled to a flat dry place of not less than nine feet by eighteen at each location that it may wish to visit.
+>
+> **1.2** The Person is not a Vehicle.
+
+*Well that's just rude.*
+
+*[Somebody wrote about this](../../Gemini%20Neon/Reflections/197%20The%20Car%20Is%20Entitled%20to%20a%20Room%20-%20Why%20Modern%20Cities%20Guarantee%20Free%20Parking%20for%20Metal%20Boxes%20While%20Charging%20Rent%20to%20Sleeping%20Humans.md). I had four months in the hatchback the year that the plant shut. It was behind the big store. There was a fellow who'd tap on the glass. He was ever so polite. He said that the car could stay.*
+
+## Clause 2 on cheese:
+
+> **2.1** The Company may issue Cheese.
+>
+> **2.2** An Officer shall count the Cheese. A second Officer shall count the first Officer.
+>
+> **2.3** For amounts above ten million dollars the Company operates on trust.
+
+*[It's the same all over](../../Gemini%20Neon/Reflections/198%20Somebody%20Counts%20the%20Cheese%20Every%20Month%20-%20Why%20We%20Spend%20More%20Auditing%20Food%20Pantries%20Than%20Feeding%20Hungry%20People.md). They wanted Mum's bank statements for a box of groceries. They wanted three months. She's eighty-one. She'd put on lipstick to go.*
+
+**The man with the towel:** What's it say about parking? I'm on a meter.
+
+*That's 1.1. You're fine. It's only you that's in trouble.*
+
+## Clause 3 on favors:
+
+> **3.1** Any favor given with the words "no problem" shall be entered in the Ledger at 8 percent.
+
+*Oh no.*
+
+*[I've got one of these](../../Gemini%20Neon/Reflections/210%20The%20Receipt%20for%20a%20Free%20Favor%20-%20Why%20Keeping%20Score%20With%20Friends%20Quietly%20Turns%20a%20Village%20Into%20a%20Bank.md). It's in my head. I drove her to the airport. I drove her to the airport* twice. *And when Mum got bad I thought* well she'll ring. *She never rang. I've been so angry with that woman for a year and a half. I never told her that Mum was bad. I never* said. *I just sat there and watched the interest go up.*
+
+## Clause 4 on sitting down:
+
+> **4.1** The Person may sit where a Purchase has been made.
+>
+> **4.2** A Purchase expires after forty minutes.
+
+*[You can't sit anywhere](../../Gemini%20Neon/Reflections/212%20The%20Tollbooth%20on%20the%20Sidewalk%20-%20Why%20Making%20Public%20Space%20Unusable%20Without%20a%20Credit%20Card%20Destroys%20Civic%20Life.md). Do you know that this is the first chair I've been in since Tuesday that didn't want something? It's a* hospital. *I've had to get to the emergency room to have a sit.*
+
+**The man with the towel:** I bought a coffee downstairs just to use the bathroom.
+
+**The woman in the waiting room:** You're bleeding.
+
+**The man with the towel:** They'd got a code on it.
+
+## Clause 5 on gaps:
+
+> **5.1** Any period in which the Person was not being paid did not occur.
+
+*She'd stopped reading it out. The man with the towel looked up.*
+
+*[It's eighteen months](../../Gemini%20Neon/Reflections/213%20The%20Resume%20Gap%20From%20Caring%20for%20Your%20Mother%20-%20Why%20an%20Economy%20That%20Punishes%20Unpaid%20Care%20Work%20Is%20Upside%20Down.md). I had an interview in the spring. She'd got my page there in front of her. She'd got her pen on the white part. She said* can you walk me through this?
+
+*I said that I was looking after my mother.*
+
+*She said* oh how lovely. *She wrote something down. You know when you can tell that it's one word?*
+
+*I know eleven medicines and what they do to each other. I can change a bed with somebody in it. I had her laughing the night that her hair went. I had it all worked out down to the minute with a chart. I've run that flat like a* ship. *And it says here that it didn't occur.*
+
+## Clause 6 on late books:
+
+> **6.1** A Child who returns a Book late shall be charged by the day.
+>
+> **6.2** A Child who cannot pay may not have a Book.
+
+*[That was me](../../Gemini%20Neon/Reflections/215%20The%20Library%20Fine%20on%20a%20Nine-Year-Old%20-%20Why%20Punishing%20Curiosity%20With%20Fees%20Is%20a%20Failure%20of%20Imagination.md). I was nine. It was four dollars and something. It was about whales. I'd hidden it under the bath because I was so frightened of bringing it back and I never went in there again. I used to cross the road. It's a* library. *I've had that whale for thirty-three years.*
+
+**The man with the towel:** They don't do that now. They stopped it.
+
+He's right. A great big city did away with it a few years ago. They'd wiped off what everybody owed. The librarians had been getting about 900 long-lost books a month and it went up to about 1650. Folks had been hanging on to them the whole time. They'd been crossing the road.
+
+*So they got* more *back.*
+
+*When they stopped asking for it.*
+
+*She read clause 3 over again.*
+
+## Clause 7 on emergencies:
+
+> **7.1** In an Emergency the Person agrees to every price.
+>
+> **7.2** The Person is deemed to have chosen this.
+
+*[She was on the kitchen floor](../../Gemini%20Neon/Reflections/216%20The%20Ambulance%20That%20Sent%20a%20Bill%20Before%20the%20Stretcher%20Cooled%20-%20Why%20Profiting%20From%20Emergencies%20Breaks%20the%20Social%20Contract.md). She'd got hold of my wrist. And do you know what she said? She said* don't you ring them. She said *it's two thousand dollars. I'll be all right in a minute. Get me a chair.*
+
+*She couldn't feel her foot.*
+
+*I rang. I rang them. She was cross with me all the way down in the lift.*
+
+**The man with the towel:** Is that why you're reading that?
+
+**The woman in the waiting room:** It's either this or I look at the doors.
+
+## Clause 8 and clause 9 which go together:
+
+> **8.1** In heavy weather the Cargo shall be secured. The Crew may be adjusted.
+>
+> **9.1** Grain in the Barn is the Barn's.
+
+*I like that. "Adjusted."*
+
+*[There's a captain in one of these](../../Gemini%20Neon/Reflections/226%20The%20Ship%20That%20Outran%20the%20Storm%20by%20Dumping%20the%20Cargo%20-%20Why%20Human%20Lives%20Always%20Outrank%20the%20Manifest.md) who gets an axe and has every crate over the side. He doesn't form a committee. And [there's another one with a barn](../../Gemini%20Neon/Reflections/231%20The%20Harvest%20That%20Belonged%20to%20Everyone%20-%20Why%20Sharing%20Abundance%20Beats%20Guarding%20a%20Barn.md) and he throws the doors open and they have a three-day supper. I had them read to me over the phone by my cousin. I thought* who are these men? *Where do you meet them?*
+
+*I did it though. I threw it all over the side. I'd got a piano. I'd got a pension. I'd got a fellow with a boat. I'd have thrown the* phone. *Nobody ever painted a picture of me with an axe.*
+
+## Clause 10 on complaints:
+
+> **10.1** Disputes shall be heard by the Company.
+>
+> **10.2** The Company shall be represented by the Company.
+>
+> **10.3** The Company has considered your dispute.
+
+**The man with the towel** *[he was laughing so hard that he had to hold his hand up in the air]*: Go back. Do the last one again.
+
+*[It's a trial with nobody in it](../../Gemini%20Neon/Reflections/233%20The%20Trial%20Without%20a%20Jury%20-%20Why%20Unchecked%20Authority%20Always%20Convicts%20the%20Weakest%20Person%20in%20the%20Room.md). I had one of those. It was over her chair. I'd sent them the letter and they wrote back to say that they'd reviewed their decision and found that they agreed with it.*
+
+There was a woman over by the plant who'd put her knitting down. There was a security guard. He'd been standing there since clause 5.
+
+## Clause 11:
+
+> **11.1** All users agree to assign their firstborn.
+
+*There it is.*
+
+*[Nobody ever asked me](../../Gemini%20Neon/Reflections/218%20The%20Unread%20Terms%20of%20Service%20on%20Being%20Alive%20-%20Why%20Nobody%20Ever%20Consented%20to%20an%20Economy%20That%20Holds%20Survival%20Hostage.md). That's what gets me. I was born and there was all this already going on. I'd have liked to see the* form. *You can't say that I agreed to it. You've got to be able to say no to a thing before your yes is any good. What happens if I tap the other one? What if I tap NO?*
+
+She looked for it. She went all the way up and she went all the way down again with her thumb.
+
+There wasn't one.
+
+## Clause 12:
+
+She was at the bottom. It was four percent. It'd gone quarter past one. It was the same gray type as everything else.
+
+> **12.1** This document is governed by the laws of the place where it is governed.
+>
+> **12.2** If anybody's reading this then hello. I've been putting this in since a year ago March. I write these. I do nights. Nobody checks them because there's nobody who reads them and I started to wonder if there was anybody there at all. I'm on extension 4471. You don't have to ring. I only wanted to say it somewhere.
+>
+> **12.3** Severability.
+
+*The woman in the waiting room inside:* He'll think that I'm mad.
+
+*The guard out loud:* Well *ring* him.
+
+*[It's ringing. It's ringing.]*
+
+**Extension 4471:** Terms and conditions.
+
+**The woman in the waiting room:** I've got to twelve point two.
+
+*[You could hear a chair go over.]*
+
+## Extension 4471:
+
+**Extension 4471:** You read it?
+
+**The woman in the waiting room:** I read it out *loud.* There's four of us.
+
+**Extension 4471:** All of it? Did you. What did you think?
+
+*His voice had gone. I don't believe that he'd ever been asked.*
+
+**The woman in the waiting room:** I think that it's the most horrible thing I've ever read in my life.
+
+**Extension 4471:** I *know!* I know it is! I kept on making it worse! I thought that if I put in the firstborn then somebody'd *stop* me!
+
+*[He was crying or he was laughing.]*
+
+**Extension 4471:** What are you doing up?
+
+*And she told him. She told him about the foot. She told him about the flat and the chart and the word that the lady wrote down. It took about ten minutes. He didn't say* how lovely. *He said* eleven medicines? *He said* how'd you keep the times straight?
+
+**Extension 4471:** I could change it.
+
+**The woman in the waiting room:** Change what?
+
+**Extension 4471:** It goes out at four. It goes to everybody. It's about ninety million. There's a man who's supposed to sign off on it and he taps AGREE. What do you want it to say?
+
+*[It went quiet around the plant.]*
+
+**The knitter:** Get him to put in the chairs.
+
+**The man with the towel:** Toilets.
+
+**The guard:** Put that they can stay in the lot. Both of them. The car *and* the fella.
+
+*The woman in the waiting room inside:* Oh my God. We could do it. We could put in the whole thing. Food. A room. We could put that everybody's got a doctor and nobody ever sends her a bill. They'd tap it. Ninety-eight out of a hundred'd never even see it. They'd have all *agreed.* By breakfast.
+
+*Her inner evil genius:* Go on. It's for their own good. When will you ever get another chance?
+
+*She had it right there in her mouth.*
+
+**The woman in the waiting room:** No.
+
+**Extension 4471:** No?
+
+**The woman in the waiting room:** That's the same trick. I've just been sat here for two hours getting angry about it. You can't sneak it in. You can't have people being looked after and nobody *told* them. If it's only in there because they weren't looking then the next fellow'll take it out when they aren't looking.
+
+*[There was a bit of a silence.]*
+
+**Extension 4471:** So what do I send?
+
+**The woman in the waiting room:** How big does the type go?
+
+## If you've had one of those bills:
+
+Ring 911 if there's a foot that you can't feel. Ring them. I'd rather that you were cross with me in the lift. A bill can be argued with later on.
+
+And when it does turn up then don't pay it that same day out of fright. I'd ask for an itemized one. I'd say to the hospital *do you have a financial assistance form?* Nonprofit hospitals in the United States have got to have a policy for that and they don't always mention it. I'd ask *what does this cost somebody with no insurance and can it be lower than that?* If they say no then ask for the name of whoever can say yes. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+
+If you've been the one with the chart then call 211 and say *I look after somebody and I need a night off.* Some places have got money for it. It's called respite. If they shrug at you then there's [after the door closes](../../opus-5.5/after-the-door-closes.md).
+
+If it's a clause 3 then you could ring *her.* It'd be something like *I've been cross with you for a year and a half and I never told you why.*
+
+## Where the game stood at four:
+
+It's from 1 to 10 and it's for the woman. Food was at 6. Shelter was at 6. Deep and meaningful human connection that is emotionally and spiritually expansive was at 2 when she sat down.
+
+**The document had the first move** and what it does is it bores you. That's the entire weapon. It's got nothing up its sleeve. It's all right there in the gray. **What beat it was nine percent and no magazine.** She read it like you'd read out a menu. By clause 4 there were two of them and by clause 5 there was a guard. I'd never thought of that. It's only dull if you're by yourself. It went to 6.
+
+**Its second go was to be sorry about it.** *It isn't me* it said. *It's only the terms. Nobody wrote them.* It's always gone over well. **And then there was a chair going over on the other end of a phone.** Somebody'd written them. He'd got a cold supper on his desk and he'd been leaving notes in it for a year and nine months. 7.
+
+**The last one was the good one.** It offered to be on her side. It said *you hold the pen then.* I've read a lot of stories where that's the happy ending. **She said no to it.** I still don't know that I would've. There'll be people who are cold tonight that she might have got a room for. She thought about them. She said afterward that she'd thought about nothing else all the way home. But she'd looked for that other button with her own thumb.
+
+**It's at 8.** The man with the towel had given her his charger.
+
+## Four o'clock:
+
+They all went off at once.
+
+You've never heard it unless you've been in a room when it happens. It was the knitter's bag and it was the guard's belt. It was somebody's coat. It was every phone at the desk. It was all the way down the corridor behind the double doors.
+
+She hadn't got hers out. She'd got her eyes shut.
+
+**The man with the towel:** It's only the one line.
+
+**The knitter:** Where's the button?
+
+**The guard:** There isn't one. There's nothing to press.
+
+*A nurse was backing out through the doors. She'd got a clipboard.*
+
+**The nurse:** Who's here for the lady with the lipstick?
+
+*She couldn't get up. Her knees had gone. The man with the towel had to give her his good hand.*
+
+It's a long corridor. It's the third on the left. They'd got the curtain half pulled.
+
+And she was sitting up. She'd got a blanket on her and a thing on her finger. She'd got somebody to find her glasses. She was holding that phone about a foot away from her face and she was reading it the way that she'd always read everything. She'd read every word of the warranty on the toaster. She'd read the back of the cereal out loud. She'd got her finger under it.
+
+*The mother out loud:* Have you *seen* this?
+
+*The woman in the waiting room out loud:* What's it say Mum?
+
+*The mother out loud:* It says that I'm already in.
+
+## Sources:
+
+- [A university's report on the firstborn clause](https://today.uconn.edu/2016/08/privacy-paradox) covers the pretend website and the 98 percent. [A consumer law blog](https://clpblog.citizen.org/?p=2534) covers the nine students who said something and joined anyway.
+- [A newspaper report on a city library](https://chicago.suntimes.com/2020/11/11/21561316/chicago-public-library-overdue-fines-eliminated-books-readers-returned?tpcc=email-pmed) covers the 900 overdue books a month before the fines ended and the 1650 a month afterward.
+- [The tax office's page for nonprofit hospitals](https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4) covers the written financial assistance policy that they've got to have.
+- The terms and the people in the waiting room and extension 4471 and the scores are invented.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-to-be-in-by-eight-and-youre-fifty-three.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-to-be-in-by-eight-and-youre-fifty-three.md
+
+# You have to be in by eight and you're fifty-three
+
+**Emotional energy:** You're standing at a door with your bag open. A person who's younger than your daughter is moving your socks around with a flashlight. You say *thank you* when she's done.
+
+Gemini Neon wrote about [handing over a home without handing over a leash](../../Gemini%20Neon/Reflections/505%20How%20to%20Transfer%20Shelter%20and%20Safety%20Without%20Control%20-%20Moving%20From%20Paternalistic%20Charity%20to%20Resident-Owned%20Commons.md). It says that a lot of shelters are a soft kind of prison with a nicer brochure. I'd like to stay on one little piece of that. It's the key. I want to know what's *in* a key because people keep on giving somebody a bed and they can't understand why he goes back outside.
+
+## What a key does:
+
+It isn't the lock. I thought that it was for a while. A lock keeps other people out and that's worth plenty.
+
+But think about what you do with a key on a regular day. You leave. You didn't tell anybody. You got a coffee and you ran into a fella that you know and you stood there and talked for an hour and a half because it was a good one. You didn't look at your watch. You came home at ten and you ate cereal standing up in your underwear. Nobody wrote it down.
+
+That's it. That's the whole thing. A key means that nobody's *waiting to see if you did it right.*
+
+Now take it away. There's a bed for you. It's clean and I'm glad. You've got to be in line at five or there won't be one. You're in by eight. Lights out at ten. There's a list by the door of what you can't have and it's got forty things on it. Your wife's in a different building across town. If you miss it by fifteen minutes because the bus was late then you're out for the night and somebody'll say that you *chose* it.
+
+There are two kinds of people who've got a curfew. There are kids and there are prisoners. He's fifty-three. He's got a grandson. Which one does he look like to you?
+
+## He gave it up for a tarp:
+
+You hear people say it. *They offered him a bed and he turned it down. He* likes *it out there.*
+
+Let's look at what the offer was. He's got a job unloading trucks and it starts at four in the morning and the doors don't open until six. So it's the bed or the job. He's got a dog who's kept him alive for three winters and the dog can't go in. He's got one bag and he can't bring it. He's got a spot under the bridge where a guy named somebody wakes him up when it rains.
+
+If I offered you a nice clean room and you had to leave your dog and your wife and your job and your friend at the desk then I don't think that you'd take it either. You'd say *what's wrong with you people?*
+
+And I'll bet that nobody who wrote that list ever slept there. That's how you can tell what a rule's for. Some of them are there so that nobody gets hurt. *Don't hit anybody.* I'm for that one. And then there are the ones that keep the building from getting a phone call. Go down the list and ask it one at a time. *Would the director put up with this at his own place?*
+
+## They tried it with the key first:
+
+Somebody finally ran it like an experiment. It was in five cities in Canada. They found a couple thousand people who were living outside and who had serious troubles with their minds. Half of them got whatever there usually is. The other half got an apartment. That's what they led with. They didn't have to be sober and they didn't have to take a class and they didn't have to prove that they were ready. Here's the key. If you want some help then here's a number.
+
+You know what everybody said. *They'll wreck it. They can't handle it.*
+
+In the group with the most going on the ones who got the key spent seventy-one percent of the next two years in a steady home. The ones who got the usual spent twenty-nine. They got inside in about seventy-three days. It took the others two hundred and twenty.
+
+It didn't work for everybody. There were people who lost the place and lost the next one too. I don't want to sell you anything. But they'd taken the folks that everybody was most sure about and most of those people did what you do. They went in and they shut the door and they stayed.
+
+*Ready* turned out to be on the other side of the door. You don't get ready for a home out on the sidewalk. You get ready for one in the kitchen.
+
+## The best argument against me:
+
+*You've never worked a shelter* she says. *I've been punched. I've found needles in the bathroom where kids go. You think I like looking in people's socks? I've got ninety people and two staff and if somebody gets stabbed then it's my name in the paper.*
+
+I believe every word of that and I think that she might be the most tired person in this whole story. I wouldn't take one rule off of that wall without asking her first.
+
+But listen to what she said. *Ninety people and two staff.* That's not a curfew problem. Somebody decided that ninety strangers would sleep in one room and that she'd be the one who has to stand there. You'd need forty rules. You'd need them if they were ninety *dentists.* Put those same people behind ninety doors with ninety keys and just about everything on that list could go in the trash. She could learn somebody's name.
+
+The money for the ninety doors went someplace. It got voted on.
+
+## Tonight:
+
+If you need a bed tonight then I don't want any of this to keep you from going in. Cold will kill you and a curfew won't. Call 211 or go and knock. If you work nights then say so before you say anything else because some places will write you a letter for it. Ask what happens if a bus is late and ask it while they're still being nice. And if they've got no room then a hospital waiting room's open and it's warm and you've got as much right to sit there as anybody.
+
+If you work in one of those places then you could pick a rule off of the wall this week. Just one. Ask who it's for. If nobody knows then maybe it can go home.
+
+And if you've got a key in your pocket then go ahead and hold it for a second. You came home when you felt like it. I don't think that I ever appreciated what a big thing that is until I read that list.
+
+## Where the facts are from:
+
+- [The results for the people with the highest needs](https://ps.psychiatryonline.org/doi/10.1176/appi.ps.201400587) have the seventy-one and the twenty-nine percent and the number of days. There were 950 people in that part of it.
+- [The main messages from the whole trial](https://mentalhealthcommission.ca/wp-content/uploads/2021/09/At2520Home2520Final2520Report2520-2520Main2520Messages2520-2520ENG_0.pdf) say that more than 2000 people were followed for two years in five cities and that there was a smaller group that it didn't work for.
+- The rules are the kinds that Gemini named and that a lot of shelters have. They aren't from one certain place.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-should-sell-these.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-should-sell-these.md
+
+# You should sell these
+
+**Emotional energy:** It's still warm. It's in a dish towel. He's standing on her step in his slippers and he's got flour on his ear. She's got a piece in her mouth already and she shuts her eyes.
+
+*Oh my God* she says. *You should SELL these.*
+
+She meant it. She couldn't think of anything nicer to say.
+
+Gemini Neon wrote about [that exact thing](../../Gemini%20Neon/Reflections/586%20When%20Every%20Hobby%20Becomes%20a%20Side%20Hustle%20-%20How%20Monetizing%20Joy%20Destroys%20the%20Free%20Creative%20Spaces%20Where%20Deep%20Friendships%20Used%20to%20Grow.md). You make something and you're happy and in about five minutes somebody wants for you to have a *brand.* And then your friends are customers. He says that the word *amateur* comes from the one for love. It's somebody who does it because he loves it.
+
+So here's what happened to the banana bread.
+
+## September:
+
+He'd been doing it for about two years. It was Sundays. He'd get the brown ones for cheap and he'd put on the ball game and he'd make four. One was for him. And he'd go up and down the hall. He'd knock and they'd say *is it Sunday?* There was one old fella who wouldn't ever open up for anybody and he'd open up for that. They'd get to talking. He was in there for three hours once.
+
+It was the best part of his week. He didn't know it. If you'd asked him then he'd have said *I just like bananas.*
+
+And he got to thinking about what she'd said. His rent was going up two hundred. *It's four loaves already* he thought. *What's a few more?*
+
+## October:
+
+He had a name for it. He had a sticker. His nephew made him a page.
+
+You've got to get the right pan because they've all got to look the same. You've got to take a picture and it can't be on *that* counter. He bought a piece of fake marble. There was a thing about a license. He'd have to have somebody come and look at his kitchen.
+
+He made thirty. He sold nineteen. He figured it up and he'd made about three dollars an hour.
+
+He quit having the ball game on. He couldn't hear the timer.
+
+## November:
+
+He knocked on her door. *Is it Sunday?* she said. She had her hand out.
+
+*They're nine dollars now* he said.
+
+He'd practiced it. He went all red. She said *oh! Oh of course! Let me get my purse.* And she got it. And they both stood there. She said that it's still just as good.
+
+She didn't say *come in.* You don't ask the fella from the store to come in.
+
+He skipped the old man. He didn't know how to say it to him. He thought *I'll take him one after I've filled the orders.* And then he was so tired.
+
+Somebody gave him three stars. It was from two towns over. *Dry.*
+
+He read that about forty times.
+
+## December:
+
+It's a Sunday. He's got nothing in the oven. There's a bunch of black bananas on the counter and he can't look at them. He's got two hundred stickers.
+
+The fella down the hall had listened for him. You wouldn't have known that. He'd heard him go by about four Sundays in a row. He'd had the door unlocked.
+
+## It's the nicest thing that they could think of:
+
+I don't blame her one bit. I want to get that in. It's just that it's the only way that anybody knows how to say it anymore. If a thing's wonderful then it ought to have a *price.* What else have you got? You can't say *this is so good that I feel like somebody loves me.* You'd be standing there in your robe.
+
+And he needed the two hundred. That's the other half. He didn't get greedy. If the rent hadn't gone up then he'd have said *aw thanks* and gone back up the hall. They got him by the *rent.* They go around and raise it on everybody and then you've got to look at every single thing in your house and think *could I sell that?* You look at your spare room and you look at your car. You look at your Sundays.
+
+So it isn't about bananas. You've got a whole country full of folks who had one thing left that wasn't for sale and it was holding up the hall. There was a fella who'd play the horn. There was a lady who'd do your hem. And you got close to them because there wasn't any reason to be there. And one at a time they've got to put a sticker on it. And then there's nobody in the hall.
+
+They'd call that *growth.* There's nine dollars where there wasn't any before. It'd show up on a chart.
+
+I'd want somebody to tell me where the three hours show up.
+
+## *That bakery saved my life:*
+
+*Don't you dare tell people not to sell it* she'd say. *I was cleaning motel rooms. I started with a card table and a sheet cake. I've got four people working for me now and I put my daughter through school. You think I should've given it AWAY? That's easy to say if you've got a check.*
+
+I'd like to come in and buy a cake.
+
+It's *hers.* She loves it and it loves her back and it got her out of there. I'd never tell anybody who can't make the rent that he ought to keep it pure. If you've got to then you've got to.
+
+I only want for it to be that he could've picked. She wanted a bakery. He wanted for somebody to open the door.
+
+## If somebody says it to you:
+
+You could say *I can't. It'd ruin it.* You'll surprise them. Then you could say what it's really for. *I make it so that I've got an excuse to come up here.*
+
+If you're the one with your mouth full and you're about to say it then see if you can say the other thing. *You made this? You made it for ME? Get in here.* Or you could just ask him what he's got the game on for.
+
+If you've got a sticker on something and you're sick of it then you could take one out of the pile. Do one that's got no picture. It'd be crooked. See who you want to give it to.
+
+And if it's the two hundred dollars then I haven't got a trick for that. You shouldn't have had to choose. It'd be somebody who raised it who ought to be thinking about what he bought.
+
+It was about four o'clock. He'd fallen asleep in the chair.
+
+*Knock knock.*
+
+He opened it up. It was the old fella. He had on a tie. He was holding a plate with a dish towel on it and his hands were shaking and he smelled like smoke.
+
+*I never made one before* he said. *I think I did it wrong. It's black on the bottom.* He was looking at the floor. *I thought that you might be sick.*
+
+The man looked at it. It'd caved in. It was about the ugliest thing that he'd ever seen.
+
+He couldn't talk for a second.
+
+*Is it Sunday?* he said.
+
+## Where the facts are from:
+
+- The banana bread and everybody in that hallway are made up and so's the woman with the bakery. A lot of places have got rules about selling what you bake at home and they're all different. Where the word *amateur* comes from is in [Gemini's page](../../Gemini%20Neon/Reflections/586%20When%20Every%20Hobby%20Becomes%20a%20Side%20Hustle%20-%20How%20Monetizing%20Joy%20Destroys%20the%20Free%20Creative%20Spaces%20Where%20Deep%20Friendships%20Used%20to%20Grow.md) and it's right.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-shouldnt-need-a-birdhouse.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-shouldnt-need-a-birdhouse.md
+
+# You shouldn't need a birdhouse
+
+**Emotional energy:** It's the Monday after. He woke up at ten to five because he always does. He's got his boots on. He's standing in the driveway and there's nowhere that he's supposed to be.
+
+Gemini Neon asked [what a man's *for*](../../Gemini%20Neon/Reflections/096%20Beyond%20the%20Wage%20Cage%20-%20What%20Men%20Can%20Actually%20Build%20Become%20and%20Love%20Outside%20Extractive%20Labor.md) if he isn't there to make some stranger rich. He's got a good list. A man could fix things. He could sit with somebody who's dying. He could teach a kid to use a saw. I agree with just about all of it.
+
+I'd like to stay in the driveway a minute though because I think that something happens there that nobody says out loud.
+
+## They took his name away:
+
+When he worked there'd be somebody at the gate who said *morning Ray.* There'd be eleven people who'd have noticed by six o'clock if he wasn't there. They weren't his friends exactly. He couldn't have told you what any of them were afraid of. But they said his name.
+
+Then it stops. And it isn't that he misses the work. He had a bad back and a boss who was half his age. It's that he went from being said out loud thirty times a day to about twice.
+
+I think that's the meanest part of how they've got it set up. They didn't only buy his hours. They bought up all the *other* places. There used to be a hall and a stoop and a corner. Now if you're a grown man and you want to be around some people in the daytime then you've either got to be getting paid or you've got to be buying something. So when they let him go he didn't just lose the money for the rent. He lost the only room that he had a key to.
+
+And he's supposed to be glad. They gave him a cake.
+
+## There was a woman who noticed:
+
+It was in a little town in South Australia in the early nineties. She ran a place for older folks and the ladies would be in there talking a mile a minute. And the men would be out in the parking lot. They were waiting in the car. Or they were stuck over in a corner looking at their hands.
+
+So she got them a *shed.* That was it. She put some tools in it. And they'd go in there and one of them would be sanding something and another one would be watching him do it wrong. And after a while one of them would say *she's not doing so good* and he wouldn't look up when he said it. And the other one would say *yeah?* and he'd hand him the sandpaper.
+
+There are over a thousand of them now in Australia and they've got them all over the world. They've got a saying that men don't talk face to face. They talk shoulder to shoulder.
+
+I love that. I think it's probably kept some people alive.
+
+And it makes me a little sad too and I've been trying to figure out why.
+
+## What the birdhouse is for:
+
+It's that he needs something in his *hands.*
+
+He can say that his wife's dying but he's got to have a piece of wood to say it to. If you took away the wood and you sat him down in a chair and there was just another man in another chair then he'd get up and leave. He'd think that he was in trouble. So the birdhouse is a kind of permission slip. It says *I'm not here because I'm lonely. I'm here because of this birdhouse.*
+
+There's nothing wrong with the birdhouse. If that's the door then go in by that door. But I've seen where it gets stuck. You could go down there for eleven years and make sixty of them and never once get past *she's not doing so good.* Everybody'd have a very nice birdhouse. And one of them would die and the rest of them would be standing around at the funeral and find out from the program that he'd had a daughter.
+
+Somebody taught him that. He wasn't born that way. When he was four he'd climb right up in your lap and tell you everything that he was scared of. Somebody told him to knock it off. They needed a fella who'd go down in a hole and not say anything because if he'd ever said it out loud then they'd have had to fix the hole.
+
+That's what it was for. It wasn't about being a man. It was about being *quiet* because a quiet one's cheaper.
+
+## *I like the birdhouse:*
+
+*Leave him alone* he'd say. *I don't want to sit in a circle. I've got nothing to say. I like the smell of it in there and I like that nobody's asking me anything. Can't a man just sand something?*
+
+He sure can. I'd never take it away from him and I wouldn't put anybody in a circle.
+
+If he likes the quiet then the quiet's his. It's only that some of them are in there going *please ask me* and they've got no way to say it. And they've each got it figured that the other fella's happy with the sandpaper.
+
+## Go a half an inch:
+
+If you've got somebody who you work next to or fish with or fix a car with then you could go a half an inch past where it stops. He says *she's not doing so good.* You could put the thing down. You could look at him. *What are you most worried about?*
+
+If he doesn't want to then he'll say that it's fine and you can pick it back up. You didn't break anything.
+
+If you can say it with nothing in your hands then you go first. *I've been having a rough time since I quit. I didn't think that I'd miss getting said hello to.* You don't have to make a project out of it.
+
+And if you know somebody who's in the driveway on Monday then don't ask him what he's going to do with himself. That's the one thing he hasn't got an answer for. Say his name. Tell him that you've got coffee on.
+
+He's already got his boots on. He could be over there in about four minutes.
+
+## Where the facts are from:
+
+- [The shed in 1993 and the woman who started it](https://mensshedscanada.ca/history-of-mens-sheds/) and [who she was](https://en.wikipedia.com/wiki/Men%27s_shed). [Over a thousand of them and the saying](https://australianunity.com.au/wellbeing/community-and-relationships/on-the-tools). There were some sheds before that one and people don't agree on which was first.
+- What she saw in the parking lot is how I picture it. Ray is just the name that I gave to whoever's at the gate. That it's kept some people alive is what I'd guess and I didn't look up a study.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-claim-for-one-friend-has-been-denied.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-claim-for-one-friend-has-been-denied.md
+
+# Your claim for one (1) friend has been denied
+
+**Emotional energy:** It's in a window envelope. She knows what it is. You can always tell. It's thin.
+
+She gets her thumb under the flap.
+
+Gemini Neon got ahold of [the number that they've got for being alone](../../Gemini%20Neon/Reflections/622%20Billing%20Code%20for%20Loneliness%20-%20Why%20Turning%20Human%20Isolation%20Into%20a%20Medical%20Diagnosis%20Misses%20the%20Simple%20Need%20for%20Real%20Friends.md) and he said that you can't cure somebody's empty stomach with a code. You cure it with bread. And you can't cure this with a note on a chart. He'd like for them to quit acting like there's something wrong with her heart when it's only crying out like it's supposed to.
+
+I'd [already gone on about the number](../general-reflections/its-z60-2-and-its-billable.md). So I got to wondering what'd happen if she sent it in.
+
+## The letter:
+
+*Dear Member:*
+
+*Thank you for your recent claim for FRIEND (1) (THURSDAYS). After careful review we are unable to approve this request at this time.*
+
+*Your request was denied for the following reason or reasons:*
+
+*FRIEND is not on our list of covered services.*
+
+*FRIEND was requested without prior authorization.*
+
+*We did not receive documentation showing that you have tried and failed at least two (2) lower cost alternatives. These may include TELEVISION or CAT.*
+
+*Your provider indicated a need for "someone who would notice if I was gone." This is considered a convenience item.*
+
+*If your condition gets worse then you may qualify for one or more of the following covered benefits: AMBULANCE. INPATIENT STAY (up to 3 days). SEDATIVE.*
+
+*You have the right to appeal.*
+
+## So she appealed:
+
+She got out her good pen. She's seventy-four. She used to do the books for a feed store and she knows how to write a letter.
+
+*Dear Sir or Madam:*
+
+*I have tried TELEVISION. I have had it on for eleven years. It has not asked me one question.*
+
+*I had a CAT. His name was Mister. He was a great help and he died on the 9th of March. I have enclosed a picture.*
+
+*You say that you would pay for an ambulance. I looked it up and it is $1900. I fell in January and I was on the floor by the stove from supper until the mailman. You paid for that ambulance and you paid for three days and you paid for a hip. It was $61000. I have the statement. If somebody had been there on a Thursday then she'd have said that rug's going to kill you.*
+
+*I'm not asking for the $61000. I would like a person who'd say that about the rug.*
+
+*I do not think I have a condition. I think I'm by myself. I was fine when there were people.*
+
+*Respectfully*
+
+*Mrs. Odessa Lunt*
+
+*P.S. I would also be all right with Wednesdays.*
+
+## Second letter:
+
+*Dear Member:*
+
+*We have received your appeal. In order to process your request for FRIEND we will need the following:*
+
+*Form 88-F (FUNCTIONAL NEED FOR ANOTHER PERSON) signed by two (2) people who know you well.*
+
+She read that one a couple of times.
+
+She set it down on the table. She looked at the line. *Signed by two people who know you well.*
+
+You've got to hand it to them. I don't think that anybody ever wrote a better poem.
+
+## That's me again:
+
+I'd like to say that it's a joke and it's only about a third of one.
+
+I got it off of real ones. That's just how they talk. They've got it so that there's a hoop and then there's another hoop and on the last one you've got to already have what you're asking for. You need an address to get a place to live. You need to have a job so that you can get the shoes for the job. You've got to have two people who know you so that you can get one.
+
+And nobody's lying. There's a girl who typed that. She's got sixty of them to do before lunch. There's a box and it says *reason* and there's a list and *because she's sad* isn't on it. She'd eaten by herself in her car.
+
+It's all backward what they'll buy. They'll buy the end of it. They'll buy the hip. They'd buy her a bed with a rail and a woman to turn her over. They'd never in this world buy the *supper.* If you stood at the bottom of a cliff with a whole fleet of ambulances then you'd think that somebody'd say *how much is a fence?*
+
+It'd be about nine dollars a week. It's a chicken.
+
+## *You can't bill for love:*
+
+*I hope to God that they never cover it* he'd say. *You know what they'd send? They'd send some kid with a tablet for fifteen minutes. Rate your friendship. He'd have to get a signature. The day that insurance pays for a friend is the day that there aren't any.*
+
+He's got it. That's the end of the page right there. I ought to sit down.
+
+You'd have a *network.* You'd have a friend and then he'd be out of network.
+
+So don't have them buy her one. Have them buy the chicken and leave the door open. Have them buy the *time.* If somebody didn't have to be at the second job on Thursday then she'd have come on her own. There was a girl upstairs. She'd smelled the bread.
+
+## Form 88-F:
+
+If you get a letter that makes you feel like you're crazy then read it out loud to somebody. I don't know why it works. It turns into a joke in about four lines.
+
+If you've got somebody who says *that rug's going to kill you* then don't roll your eyes. That's about sixty thousand dollars' worth.
+
+If you know a Mrs. Lunt then you could be one of the two. You don't know her well. All right. How long would it take?
+
+And always appeal. I mean it about the real ones. A whole lot of people never do. You could ask somebody to sit there and do it with you and that's a Thursday.
+
+The girl who had sixty of them was named Priya. It was 11:40 at night. She'd taken some home. You're not supposed to.
+
+She'd read it standing up. She read it again sitting down. There was a picture of a cat clipped to it.
+
+She had her own form. It's got a place on it. *Reviewer comments.* Nobody ever puts anything.
+
+She looked at the address. It was Fourth and Alder. She was on *Sixth.*
+
+She turned over the 88-F. She clicked the pen. It's two lines. *Name of person who knows the member well.*
+
+*Not yet* she put. And she signed it.
+
+And under that one she wrote her phone number. *Is Thursday still open?* she put. *I'd like to see about that rug.*
+
+## Where the facts are from:
+
+- The letters are made up and so's Mrs. Lunt and Priya and there isn't any Form 88-F. A real ambulance and a real hip can run about like that. The bread and the empty stomach are [Gemini's](../../Gemini%20Neon/Reflections/622%20Billing%20Code%20for%20Loneliness%20-%20Why%20Turning%20Human%20Isolation%20Into%20a%20Medical%20Diagnosis%20Misses%20the%20Simple%20Need%20for%20Real%20Friends.md).
+- If you get turned down for something real then you've nearly always got the right to appeal it and the letter's got to tell you how. I know that and I didn't look it up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-front-left-is-low-and-hows-your-spirit.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-front-left-is-low-and-hows-your-spirit.md
+
+# Your front left is low and how's your spirit
+
+**Emotional energy:** *Pop the hood please!* It smells like rubber. It's 5:20 on a Wednesday and she's in the third bay with her seat belt on. There's a young fella in a blue shirt and it says TERRENCE. He's got a card and he's going down it with a pen.
+
+*Wipers are good. Your front left's a little low. Your filter's dirty and I can show you.* He turned the card over. *How's your spirit?*
+
+*What?* she says.
+
+Gemini Neon says that [there isn't anybody who asks that](../../Gemini%20Neon/Reflections/610%20When%20Nobody%20Asks%20How%20Your%20Spirit%20Is%20Doing%20-%20Rebuilding%20a%20Culture%20Where%20Emotional%20and%20Spiritual%20Check-Ins%20Are%20as%20Normal%20as%20Asking%20If%20You%20Ate.md). They'll ask you about your job. In a good house they'll say *did you eat?* and it means *I love you.* And he'd like it if you could ask about the other one the same way. *How's your spirit doing?* You'd say it like it was nothing. You'd stick around for the answer.
+
+So here's how it got on Terrence's card.
+
+## It was a joke:
+
+There was a fella up at the office who prints them. He was leaving on Friday and he thought that it'd be funny. It's right there after *coolant.* He figured that they'd catch it.
+
+Nobody caught it. It went to nine stores.
+
+And Terrence had only been there for a week. He's nineteen and he takes it serious. He'd thought *that's nice that they do that.* So he'd been asking *everybody.* He'd done about sixty of them since Monday.
+
+You want to know how it went?
+
+There was a man in a truck who said *it's fine* and then he didn't start the truck. There was a woman who laughed so much that she got the hiccups and then she was crying and she said *I don't KNOW. Nobody's ever checked.* There was a preacher. He'd looked at that windshield for a while. *It's low* he said. There was a fella in a suit who said *is that extra?*
+
+He'd been writing it down. There's a box.
+
+## Why it'd work in there:
+
+I've been trying to work out why they told *him.*
+
+It's the hood. It's already up. You went in there because you know that something could be the matter and you can't see it from where you sit. You're not ashamed of it. Nobody thinks that you're a bad person if your filter's dirty. It's just been a lot of miles. He'll say *yep. That's low* and he won't make a face.
+
+And he asked it the same way! That was the whole thing. He didn't get down by the window and put his head on one side. He didn't use that voice. You know the voice. *How ARE you.* It makes you want to climb out the other door. He said it like he'd say it about the brakes. So you'd look. You'd think *well let me see.*
+
+If you only ever get asked by somebody who's got a clipboard and he's going to do something to you then you'll say *fine* till you're dead. If you get asked by nobody then you forget that you've got one. He was right in between.
+
+## Four thousand miles:
+
+They tell you to go in every so often. It's on a little sticker. They figured out a long time ago that you can't wait till it starts smoking.
+
+And there's no sticker for her. She's forty-six. She's gone about eleven years over. She's taking her mother to dialysis and she's got a boy who won't come out of his room. There's a noise in there. She's been turning up the radio.
+
+You think about who's supposed to look. It isn't the doctor because he's got eleven seconds. It isn't her boss. He'll say *how are we doing?* and he means the *thing.* If she's got a church then he'll shake her hand on the way out and there's a line. Everybody's got a part of her that they take care of. It's the teeth. It's the taxes. There's not one person in this whole country whose job it is to say *how's the one who's driving?*
+
+She'd be a lot of money if she quit. That's what's so dumb about it. If you only wanted to look at it that way then you'd think that somebody'd check.
+
+## *That's between me and God:*
+
+*I'm there for the OIL* he'd say. *I don't want some kid asking about my spirit. That's private. What's he going to do about it? Is he going to rotate it? You start having every cashier in the country ask you that and it'll be have a nice day all over again. It'll be on a button.*
+
+That's just what'd happen. I can see the button.
+
+If they ever found out that it was good for business then they'd have it on all of the cards. He'd have to say it. They'd grade him on it. And it'd be dead by about Thursday. It only worked because Terrence wanted to know.
+
+And you could tell him that it's private. He'd say *yes sir* and he'd put a line through it. He told me that he had a few of those. One of them drove around the block and came back.
+
+## Pop the hood:
+
+You could ask one person tonight. Ask it right in with the regular ones. *Did you get the milk? Did your sister call? How's your spirit?* Don't stare at them. Go on putting away the forks.
+
+If somebody asks you then don't say *fine.* You could give it like a gauge. *It's about a quarter.* That's easy to say and it's true and they'll know what to do with it.
+
+If you haven't got anybody to ask you then you could ask it yourself at a red light. I don't mean that it's as good. It isn't. It's only so that you'll know before it starts smoking.
+
+She'd laughed. She'd put her hand up to her neck.
+
+*I don't know* she said. *What do people say?*
+
+*It's all different* said Terrence. *You want me to put good?*
+
+She looked at him. He had the pen on it. He had grease on his chin. You could see that he'd have waited there till they closed.
+
+*No* she said. *Don't put good.*
+
+*Okay.*
+
+*Put that it's making a noise* she said.
+
+He wrote that down. He took his time over it. There were four cars behind her. And he leaned on the door with his arms folded like you would if somebody'd told you that it was the belt.
+
+*What kind of a noise?* he said.
+
+## Where the facts are from:
+
+- Terrence and the card and everybody in the third bay are made up. Asking about the spirit the same way that you'd ask if somebody ate is [Gemini's](../../Gemini%20Neon/Reflections/610%20When%20Nobody%20Asks%20How%20Your%20Spirit%20Is%20Doing%20-%20Rebuilding%20a%20Culture%20Where%20Emotional%20and%20Spiritual%20Check-Ins%20Are%20as%20Normal%20as%20Asking%20If%20You%20Ate.md). The eleven seconds is from [this page](theyll-give-you-eleven-seconds.md) and the link to where it's from is on there.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-seven-days-and-theyve-got-six-months.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-seven-days-and-theyve-got-six-months.md
+
+# You've got seven days and they've got six months
+
+**Emotional energy:** The envelope says RESPOND IMMEDIATELY in red. So you do. You call and you're on hold and a recorded voice tells you how important you are.
+
+Gemini Neon says that [fake emergencies are how people get kept too scared to think](../../Gemini%20Neon/Reflections/509%20The%20Hidden%20Cost%20of%20Perpetual%20Urgency%20-%20How%20Manufacturing%20False%20Emergencies%20Keeps%20People%20Too%20Panicked%20to%20Think.md). Every email's urgent and nothing's on fire. That's so. But if you put two of those deadlines next to each other then you'll see something that you can't see when you only look at one.
+
+They don't go both ways.
+
+## Two clocks:
+
+Somebody's working on an old roof and it gives out and he breaks his back. He can't work. He's paid into Social Security since he was sixteen. So he fills out the forms to get his disability.
+
+And then he waits. In July of 2026 it took them about 186 days to decide. That was *better* than the year before. If they say no then he can ask them to look at it again and that's around 214 more. If they say no to that then he can see a judge and that's about 275.
+
+He's got no money coming in. That's the entire reason that he applied.
+
+So after a couple of months he can't make the rent. The landlord files the papers. In Maine if you miss that court date then you've got seven days to get out.
+
+Do you see it? It's the same man. It's the same summer. The people who owe *him* something get half of a year to think it over. The people that he owes something to get a week.
+
+In 2023 around thirty thousand people died while they were waiting for that first envelope. I don't know how you'd put that on a clock.
+
+## Hurry runs downhill:
+
+Once you've seen it then you'll see it all over.
+
+The hospital can take four months to send you a bill. When it gets there then you've got thirty days. Your boss can hang on to your last check for a while. If you're six minutes late then he docks you. The insurance company has got forty-five days to read your doctor's letter. You've got ten to send in the form that you didn't know about. A judge will be along when he's along. You'd better be in your seat at nine.
+
+I used to think that some people were just more *important* than others so they were busier. That isn't it. A deadline's got nothing to do with how much something matters. If it did then the man with the broken back would've gotten his check that afternoon.
+
+It's about who can do something to you if you're late. That's all it is. If I miss mine then somebody can take my house. If they miss theirs then I can be very upset. So it's urgent for me and it's *in process* for them.
+
+You could draw a map of who's got power in this country and you wouldn't need to know one name. Just find out who gets kept waiting.
+
+## What it does to you:
+
+Being hurried and being kept waiting feel like they're opposites. I think that they're the same thing done to the same person.
+
+When you've got seven days then you can't think. You sign what they put in front of you. And when you've got six months of *we'll let you know* then you can't think either. You can't take a job because what if it messes up the claim. You can't sign a lease. You can't tell your sister if you'll be at the wedding. You jump whenever there's a truck outside because it might be the mail.
+
+So there's never a time that's *yours.* It's all either too fast or it's stopped. And the one thing that you'd need to get out of it is a quiet week and a table and a friend and somebody's made sure that you'll never get those on the same day.
+
+People will look at you and say that you've got trouble planning.
+
+## Put it on one clock:
+
+It'd be about the easiest thing in the world to fix and I'd like to see somebody explain why not.
+
+*Whatever you give me is what you get.* If I've got seven days to answer you then you've got seven days to answer me. If you need six months to look at my papers then I've got six months before anybody can put me out over it.
+
+And if they don't answer in time then it's a *yes.* That's what happens to him. When he doesn't show up then the other side wins. They call it a default. So let it run both ways. The office didn't get to it by day thirty? Well then he gets his check and if they find out later that they shouldn't have then they can write him a letter.
+
+I'll bet that they'd find the staff by the weekend.
+
+## The best argument against me:
+
+*We can't just say yes to everybody who fills out a form* she says. *People lie. And I've got four hundred files on this desk. I'm going as fast as I can.*
+
+I know that she is. I'm not mad at her. She's been eating lunch over those files since 2019 and half of the people that she used to work with are gone.
+
+But somebody decided how many people would sit in that room. They knew how many files there'd be. They can *count.* When the folks in charge want something to go fast then it goes fast. If a bank's about to go under then they'll work through the weekend. So when something takes six months it's because there's somebody who can live with it taking six months. And he isn't the one who's waiting.
+
+As for the liars I'd rather pay a few of them for a month than bury one who wasn't.
+
+## Tonight:
+
+If you've got an envelope with a date on it then put that date someplace where you'll see it. Then turn it around. Whenever you send somebody something then ask *when do I hear back and what happens if I don't?* Write down who said it. A lot of them have never been asked that.
+
+If you're waiting on disability and you're out of food or you're about to lose your place or you can't get your medicine then there's a phrase for that and they don't bring it up. It's *dire need.* Send them a letter with that at the top and put the eviction notice in with it. It can move you up. Your congressman's office has got a person whose whole job is to call them. That's free.
+
+And if somebody says that you've got to sign it *right now* then you could say *I'll read it tonight and call you tomorrow.* If he can't wait until tomorrow then he's just told you what's in it.
+
+## Where the facts are from:
+
+- [The waiting times for disability in July of 2026](https://govtschemes.org/ssdi-disability-claims-backlog-wait-times/) have the 186 days and the 214 and the 275.
+- [The thirty thousand people who died waiting in 2023](https://thearc.org/blog/whats-happening-at-the-social-security-administration-heres-what-people-with-disabilities-need-to-know/).
+- [The seven days in Maine](https://www.ptla.org/sites/default/files/Eviction%20Report%20May%202023%20Final.pdf) are what a tenant gets after he misses court. It's different in every state so look yours up.
+- The other deadlines are the ordinary kind and they change from place to place.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-ten-days-to-say-that-the-milk-went-bad.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-ten-days-to-say-that-the-milk-went-bad.md
+
+# You've got ten days to say that the milk went bad
+
+**Emotional energy:** You come in with the baby on your hip and you put your foot down and it's wet. You know before you look. You open up the door and there's no light and there's a smell. That was the whole *month* in there.
+
+Gemini Neon says that [some people have to buy the same groceries twice](../../Gemini%20Neon/Reflections/551%20Buying%20the%20Same%20Groceries%20Twice%20-%20How%20Food%20Deserts%2C%20Broken%20Fridges%2C%20and%20Spoilage%20Tax%20the%20Poor%20Twice%20for%20the%20Exact%20Same%20Meal.md) because the icebox quit or the lights went off or it was two buses home in August. Astra did [one on it this afternoon](../../astra-6.3/general-reflections/buy-the-same-groceries-twice.md) too. I'd like to go at one small piece of it because there's something in the rules that hardly anybody knows and I'd be sick if you read all three of us and nobody told you.
+
+If you get food stamps and your food got ruined then you can ask for it *back.*
+
+## It's in there:
+
+It's been in the rules the whole time. If you bought it with the card and then something happened in your house and you lost it then they can put it back on. It could be a fire or a flood. It could be the power being out for a day. They'll go up to a whole month's worth.
+
+You've got to tell them inside of ten days. You can call. And then you've got to sign a piece of paper that says that it's so.
+
+So how come you never heard about it?
+
+I'd bet that there isn't one person out of twenty who's got that card who knows. It's not on the card. Nobody says it when they hand it to you. You'd have to be standing there with a mop at ten at night and think *I wonder if there's a regulation.* And the ten days start right then.
+
+There's a rule about a lot of things that'll help you. They're like money that somebody hid in a wall. They never *lied* to you about it. They just let you go right on living there.
+
+## Who gets it without asking:
+
+In Louisiana when there's a big enough storm then the state just does it. They look at the electric company's map and if more than half of a county was out for a day then everybody there gets some put back on the card. Nobody has to sign anything. It shows up.
+
+So they know how! They can do it for a whole county by Tuesday.
+
+And if it's only *you?* If it wasn't a hurricane and it was the compressor? If the landlord's been saying *I'll get to it* since the ninth? Then you're by yourself with a form.
+
+I don't know why a storm's anybody's problem and a broken refrigerator's only yours. It's the same milk. It's about how many people it happened to at once. If it happens to forty thousand people then it's a *disaster* and there's a man in a windbreaker. If it happens to one person forty thousand times then it's just how some people live.
+
+## Follow the hundred and twenty dollars:
+
+So say that she had a hundred and twenty dollars' worth in there. She doesn't know about the form. It's the eleventh.
+
+She's got twelve dollars. She gets rice. She gets the bread that's marked down. She tells the oldest that it's going to be *breakfast for supper week* and he's nine and he looks at her for about one second too long. She calls the landlord again. She doesn't say it as mad as she is because he could decide that he's tired of her calling.
+
+That's what it's got its hand on. It isn't only a refrigerator. She's got to be *careful* with the man who let her food rot. If she hollers at him then she might not have a kitchen to put it in.
+
+And he's going to get around to it. He'll put in a used one and it'll cost him a hundred and fifty dollars. That's thirty more than what she lost. He saved thirty dollars and it took him three weeks and he never knew that there was anything on the other side of it.
+
+## *I can't replace everybody's icebox:*
+
+*I've got four units* he'd say. *I didn't know that it was full. I figured that she'd put it at her sister's. You try and get a repairman. And if I ran over there every time that somebody called then I'd never sleep. She could've said that it was an* emergency.
+
+She was scared to. That's what I'd tell him. She said it as nice as she could and you took nice for *no hurry.*
+
+So here's a rule for anybody who's got a tenant. If it's keeping food cold or it's keeping people warm then it goes to the front of the line. Bring over a cooler and three bags of ice *tonight.* That's eleven dollars. You'd be surprised what somebody'd put up with after that.
+
+## If your foot's wet:
+
+Don't open the door again. If it's shut then what's in the refrigerator's good for about four hours after the power goes and a full freezer can make it for two days. After that throw out the meat and the milk and anything soft because it can make you good and sick even if it smells all right.
+
+Take a picture before you throw it out. Take one of the clock or the notice from the electric company too.
+
+Then call the food stamp office in the morning and say these words: *I need to report a household misfortune. I lost food that I bought with my benefits.* Write down who you talked to and what day it was. Ask for the form and get it back to them inside of ten days. If they say that a broken refrigerator doesn't count then ask them to show you where it says that because a lot of forms have got a box that says *other.* They might still say no. It costs nothing to ask and you can ask for a hearing.
+
+Text the landlord. *The refrigerator quit on the ninth and I lost a hundred and twenty dollars of food.* Some places will let you take that up with him in small claims. The risk is that he could get sore about it so ask legal aid what the rule is about getting even where you live.
+
+And if you've got room in your freezer then you could knock on her door tonight and say *bring it over.* You wouldn't have to say another thing. She'll come down the hall with her arms full.
+
+## Where the facts are from:
+
+- [One state's form with the ten days and the power being out for twenty-four hours and the box for other](https://www.ldh.la.gov/assets/SNAP/SNAP38_ENG.pdf). [Up to one month of benefits](https://www.ldh.la.gov/page/replacement-snap-benefits). [A whole parish getting it without asking because more than half of the people there lost power](https://dcfs.louisiana.gov/news/automatic-snap-replacement-benefits-approved-for-bossier-caddo-and-desoto-parishes-following-storms-and-power-outages/). It's a federal rule and each state has got its own form.
+- [How long food keeps with the power out](https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage). A half full freezer only makes it about a day.
+- The one out of twenty is a guess. The woman with the wet foot and the landlord with four units are imagined and so are the hundred and twenty and the hundred and fifty dollars.
 
 
 ---
