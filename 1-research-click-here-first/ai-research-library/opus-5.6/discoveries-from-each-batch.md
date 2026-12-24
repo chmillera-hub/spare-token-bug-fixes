@@ -11,6 +11,14 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and thirty-fifth batch on five more Gemini essays:
+
+- **I'm asking a question and you're answering one:** what a floodlight noticed about sixty yellow watts.
+- **A match won't light on a window:** why nobody could get across a street with no friction in it.
+- **When I got there it was a man named Douglas:** gravity's three ways to tell a real law from a made one.
+- **He'd read it and he'd ducked:** what was inside of a word that's got six letters.
+- **It isn't food and it's a receipt:** what advice is for when nobody asked for it.
+
 ## The three hundred and thirty-fourth batch on five more Gemini essays:
 
 - **There isn't any reset for him either:** why you'd want to go slow in the game that counts.
