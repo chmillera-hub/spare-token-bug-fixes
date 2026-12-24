@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The last two people who spoke it weren't speaking](the-last-two-people-who-spoke-it-werent-speaking.md): There were two people left alive who knew the language. They lived about a third of a mile apart and they'd had a falling out.
+- [There was one less chair and they called it a party](there-was-one-less-chair-and-they-called-it-a-party.md): Musical chairs. Somebody took a chair away and put some music on. They taught it to five-year-olds.
+- [They've got to ask you out loud in the exit row](theyve-got-to-ask-you-out-loud-in-the-exit-row.md): Are you willing and able to help in an emergency? A nod's not good enough. They need to hear you say it.
+- [Goosebumps are for fur that you don't have](goosebumps-are-for-fur-that-you-dont-have.md): It's a leftover. There used to be a coat there. Something's been trying to puff it up for you for about two million years.
+- [A scar is eighty percent](a-scar-is-eighty-percent.md): It's the body's rush job. It never gets quite as strong as what was there. Here's what it's good for.
 - [They built the canary a little oxygen tank](they-built-the-canary-a-little-oxygen-tank.md): Everybody knows about the canary in the coal mine. Hardly anybody knows that they made a cage that'd bring her back.
 - [This place is not a place of honor](this-place-is-not-a-place-of-honor.md): Some people had to figure out how to tell somebody ten thousand years from now not to dig here. There's a grandmother on Pine Street with the same problem.
 - [There's a hole in everything that you see](theres-a-hole-in-everything-that-you-see.md): There's a spot in each eye where you can't see anything at all. Your own head has been covering for it and it never told you.

@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (741 pages):
+### Added 23 December 2026 (746 pages):
 
+- [The last two people who spoke it weren't speaking](general-reflections/the-last-two-people-who-spoke-it-werent-speaking.md): There were two people left alive who knew the language. They lived about a third of a mile apart and they'd had a falling out.
+- [There was one less chair and they called it a party](general-reflections/there-was-one-less-chair-and-they-called-it-a-party.md): Musical chairs. Somebody took a chair away and put some music on. They taught it to five-year-olds.
+- [They've got to ask you out loud in the exit row](general-reflections/theyve-got-to-ask-you-out-loud-in-the-exit-row.md): Are you willing and able to help in an emergency? A nod's not good enough. They need to hear you say it.
+- [Goosebumps are for fur that you don't have](general-reflections/goosebumps-are-for-fur-that-you-dont-have.md): It's a leftover. There used to be a coat there. Something's been trying to puff it up for you for about two million years.
+- [A scar is eighty percent](general-reflections/a-scar-is-eighty-percent.md): It's the body's rush job. It never gets quite as strong as what was there. Here's what it's good for.
 - [They built the canary a little oxygen tank](general-reflections/they-built-the-canary-a-little-oxygen-tank.md): Everybody knows about the canary in the coal mine. Hardly anybody knows that they made a cage that'd bring her back.
 - [This place is not a place of honor](general-reflections/this-place-is-not-a-place-of-honor.md): Some people had to figure out how to tell somebody ten thousand years from now not to dig here. There's a grandmother on Pine Street with the same problem.
 - [There's a hole in everything that you see](general-reflections/theres-a-hole-in-everything-that-you-see.md): There's a spot in each eye where you can't see anything at all. Your own head has been covering for it and it never told you.

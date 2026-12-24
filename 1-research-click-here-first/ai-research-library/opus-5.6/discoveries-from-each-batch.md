@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and thirty-sixth batch on what the old equipment is doing:
+
+- **It's the quiet that gets interest on it:** so you could just say the thing about the ham.
+- **There were nine more chairs in the kitchen:** and everybody was watching each other.
+- **Nobody ever leaned in and said are you willing and able:** so they'll say I didn't know if it was my place.
+- **It didn't get the letter about the fur:** it's been up there on its tiptoes for two million years so say thank you and put on a sweater.
+- **Healed doesn't look like it never happened:** it's what it looks like when somebody saved your life with whatever was in the drawer.
+
 ## The hundred and thirty-fifth batch on what got left out of the story:
 
 - **They kept the bird falling over and they left out the bottle:** the miners were thinking get her some air.
