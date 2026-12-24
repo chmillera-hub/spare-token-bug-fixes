@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (55 pages):
+### Added 24 December 2026 (60 pages):
 
+- [There are two chairs that nobody mentions](general-reflections/there-are-two-chairs-that-nobody-mentions.md): Millions of parents and grown children aren't speaking and hardly anybody says so out loud. A look at what usually happened and what an apology would need to have in it.
+- [There isn't a card for that one](general-reflections/there-isnt-a-card-for-that-one.md): About one in every five known pregnancies ends in a loss and most people who go through it are back at work in a day or two and haven't told anybody why they look like that.
+- [They found out what people are made of by taking them away](general-reflections/they-found-out-what-people-are-made-of-by-taking-them-away.md): Solitary confinement is the clearest proof that there is that a mind needs other minds because a healthy person starts to break in about two weeks. Around a hundred thousand Americans are in it tonight.
+- [Love with an *or else* in it](general-reflections/love-with-an-or-else-in-it.md): Plenty of people were taught that God adores them and that he'll burn them forever if they don't love him back. A look at what a threat does to the love that's standing next to it.
+- [Too much for who?](general-reflections/too-much-for-who.md): People who feel things strongly and want to talk about what matters get told that they're a lot. A look at what that sentence measures and who gets to hold the ruler.
 - [The biggest robbery in town is on a pay stub](general-reflections/the-biggest-robbery-in-town-is-on-a-pay-stub.md): Employers take more money out of workers' checks in a year than all of the robbers and burglars and car thieves in the country take put together and hardly anybody ever goes to jail for it.
 - [Somebody can turn off her car from another state](general-reflections/somebody-can-turn-off-her-car-from-another-state.md): Lenders put a box in the cars of people with bad credit so that somebody at a desk can shut the engine off when a payment's three days late.
 - [He got fired by a notification](general-reflections/he-got-fired-by-a-notification.md): Companies hire and time and fire drivers with software and then say that nobody fired him. Somebody wrote the rule and somebody signed off on it.

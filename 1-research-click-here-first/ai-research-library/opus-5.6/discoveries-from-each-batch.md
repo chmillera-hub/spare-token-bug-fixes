@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and sixtieth batch on what a person can't be made to go without:
+
+- **Nobody was holding a trial:** she's asking for one sentence and he's been defending eighteen years.
+- **At least it was early is a measuring tape:** and hope doesn't grow a little at a time like that.
+- **It was built by experts so that nobody could reach anybody:** and they're talking through the toilet.
+- **He's fixed it so that he can't know:** a threat ruins the love that the threatener said he wanted.
+- **My cup's full and you shouldn't be a lake:** those are two very different sentences.
+
 ## The hundred and fifty-ninth batch on what being poor costs extra:
 
 - **The law sends an armed man over the four hundred that she owes:** and it won't send anybody over the four hundred that she was robbed of.

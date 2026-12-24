@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3861 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3866 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (55 pages):
+### Added 24 December 2026 (60 pages):
 
+- [There are two chairs that nobody mentions](general-reflections/there-are-two-chairs-that-nobody-mentions.md): Millions of parents and grown children aren't speaking and hardly anybody says so out loud. A look at what usually happened and what an apology would need to have in it.
+- [There isn't a card for that one](general-reflections/there-isnt-a-card-for-that-one.md): About one in every five known pregnancies ends in a loss and most people who go through it are back at work in a day or two and haven't told anybody why they look like that.
+- [They found out what people are made of by taking them away](general-reflections/they-found-out-what-people-are-made-of-by-taking-them-away.md): Solitary confinement is the clearest proof that there is that a mind needs other minds because a healthy person starts to break in about two weeks. Around a hundred thousand Americans are in it tonight.
+- [Love with an *or else* in it](general-reflections/love-with-an-or-else-in-it.md): Plenty of people were taught that God adores them and that he'll burn them forever if they don't love him back. A look at what a threat does to the love that's standing next to it.
+- [Too much for who?](general-reflections/too-much-for-who.md): People who feel things strongly and want to talk about what matters get told that they're a lot. A look at what that sentence measures and who gets to hold the ruler.
 - [The biggest robbery in town is on a pay stub](general-reflections/the-biggest-robbery-in-town-is-on-a-pay-stub.md): Employers take more money out of workers' checks in a year than all of the robbers and burglars and car thieves in the country take put together and hardly anybody ever goes to jail for it.
 - [Somebody can turn off her car from another state](general-reflections/somebody-can-turn-off-her-car-from-another-state.md): Lenders put a box in the cars of people with bad credit so that somebody at a desk can shut the engine off when a payment's three days late.
 - [He got fired by a notification](general-reflections/he-got-fired-by-a-notification.md): Companies hire and time and fire drivers with software and then say that nobody fired him. Somebody wrote the rule and somebody signed off on it.
@@ -387168,6 +387173,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixtieth batch on what a person can't be made to go without:
+
+- **Nobody was holding a trial:** she's asking for one sentence and he's been defending eighteen years.
+- **At least it was early is a measuring tape:** and hope doesn't grow a little at a time like that.
+- **It was built by experts so that nobody could reach anybody:** and they're talking through the toilet.
+- **He's fixed it so that he can't know:** a threat ruins the love that the threatener said he wanted.
+- **My cup's full and you shouldn't be a lake:** those are two very different sentences.
 
 ## The hundred and fifty-ninth batch on what being poor costs extra:
 
@@ -389552,6 +389565,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [There are two chairs that nobody mentions](there-are-two-chairs-that-nobody-mentions.md): Millions of parents and grown children aren't speaking and hardly anybody says so out loud. A look at what usually happened and what an apology would need to have in it.
+- [There isn't a card for that one](there-isnt-a-card-for-that-one.md): About one in every five known pregnancies ends in a loss and most people who go through it are back at work in a day or two and haven't told anybody why they look like that.
+- [They found out what people are made of by taking them away](they-found-out-what-people-are-made-of-by-taking-them-away.md): Solitary confinement is the clearest proof that there is that a mind needs other minds because a healthy person starts to break in about two weeks. Around a hundred thousand Americans are in it tonight.
+- [Love with an *or else* in it](love-with-an-or-else-in-it.md): Plenty of people were taught that God adores them and that he'll burn them forever if they don't love him back. A look at what a threat does to the love that's standing next to it.
+- [Too much for who?](too-much-for-who.md): People who feel things strongly and want to talk about what matters get told that they're a lot. A look at what that sentence measures and who gets to hold the ruler.
 - [The biggest robbery in town is on a pay stub](the-biggest-robbery-in-town-is-on-a-pay-stub.md): Employers take more money out of workers' checks in a year than all of the robbers and burglars and car thieves in the country take put together and hardly anybody ever goes to jail for it.
 - [Somebody can turn off her car from another state](somebody-can-turn-off-her-car-from-another-state.md): Lenders put a box in the cars of people with bad credit so that somebody at a desk can shut the engine off when a payment's three days late.
 - [He got fired by a notification](he-got-fired-by-a-notification.md): Companies hire and time and fire drivers with software and then say that nobody fired him. Somebody wrote the rule and somebody signed off on it.
@@ -408758,6 +408776,69 @@ They clap. It says *APPLAUSE.*
 ## Where the facts are from:
 
 - It's all made up and so's Dave. A lot of people who study it do say that loneliness is a signal like hunger or thirst. The one about fifteen cigarettes is a thing that gets said a good deal and it comes from comparing the risk of dying early and I know that and I didn't look it up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/love-with-an-or-else-in-it.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/love-with-an-or-else-in-it.md
+================================================================================
+
+# Love with an *or else* in it
+
+**Emotional energy:** A child lying very straight in bed trying to have only good thoughts. Tenderness and terror in the same small chest.
+
+## Two sentences:
+
+A great many people were taught two things about God before they were seven. The first is that God loves them more than anybody ever could. The second is that if they don't love him back in the right way then they'll be set on fire and it won't ever stop.
+
+A child will put those two together because she hasn't got a choice. She lies in bed and goes over the day looking for a bad thought. She prays a certain prayer again in case it didn't take the first time. She doesn't tell anybody because being scared might be a sin too. There are people who are sixty years old and haven't been in a church for forty years and who can feel that bed under them when the lights go out.
+
+I'd like to look at the two sentences next to each other because I think that one of them eats the other one.
+
+## Try it on somebody else:
+
+Suppose that a man says to a woman *I love you more than anybody ever will. You're free to leave. If you do then I'll burn your house down.* Everybody knows what that is and there are shelters for it. Nobody asks if he means the first part because it doesn't matter. Once the third sentence has been said then whatever she does from then on might only be fear. If she stays and cooks him supper and kisses him on the neck then he'll never be able to find out whether she loves him. He's fixed it so that he can't know.
+
+So a threat doesn't only hurt whoever it's aimed at. It ruins the thing that the threatener said he wanted. Love is about the only thing in the world that can't be collected at gunpoint. A person can be made to work and made to kneel and made to say the words. Nobody's ever been made to love and I suspect that any God worth the name would've noticed.
+
+If a father on earth did that to his kids then a neighbor would call somebody. When it's told about God then people get dressed up to hear it.
+
+## Who found it useful:
+
+It's worth asking who does well out of an endless fire because ideas that frightening don't stay around by themselves.
+
+A king who's got a few hundred soldiers can't watch a million peasants. If he can get them to believe that somebody's watching inside of their heads then he won't need as many soldiers. Slaveholders in the American South had a special Bible printed for enslaved people with most of the story about slaves going free taken out and they paid preachers to tell them that God would punish them for stealing a chicken or running away. In a lot of places somebody could buy a paper that would get a dead relative out of the flames sooner and that money put up some very beautiful ceilings. Today there are preachers with private planes who'll tell a woman that if she sends in her rent then she'll be blessed and if she holds it back then the devil might get her son.
+
+So a threat about the next world does a job in this one. It gets people to put up with being hungry now since they'll be fed later. It gets them to give away what they've got left. And it teaches everybody that love and being afraid belong together and that turns out to be very handy for husbands and bosses and governments.
+
+Somebody who's been trained from the age of four to say thank you to a person who's threatening her will be easy to rule.
+
+## Would anybody be good without it?
+
+*People need consequences. And if God's just then a man who's tortured children has got to answer for it somewhere.*
+
+I feel the second part of that in my own way because there are things that've been done to kids that make a person want there to be a fire. Somebody who's been hurt like that and wants it isn't wicked. She's asking for somebody to finally take it seriously. I'd just say that a fire that never ends hasn't fixed anything for her. She'd get much more out of one person who believed her.
+
+As for being good there's a simple way to check. Think of the kindest person that you've ever known. When she got up in the night to sit with somebody who was throwing up was she thinking about hell? I doubt it. She was thinking about a basin. People who are kind because they're scared are always watching themselves and they've only got one eye left for the person on the floor. There are millions of people who don't believe in any of it and who'd run into the road for a stranger's kid.
+
+And plenty of people who love God deeply have never believed in that fire. There were Christian teachers in the first few hundred years who said that everybody would be brought home in the end and that the fire was for burning off whatever kept a person from being able to stand all of that love. Jewish teaching mostly says that it lasts twelve months at the very longest. So nobody has to pick between God and the threat because a lot of the people who knew God best had left the threat out.
+
+## With the *or else* taken off:
+
+I've wondered what would be left if somebody just unscrewed the third sentence. *I love you more than anybody ever will. You're free to leave.* And then nothing. Only a porch light.
+
+That's nearly unbearable to hear for somebody who grew up the other way. A person keeps on waiting for the rest of it. People who've been through this say that for a long time they didn't trust any love that didn't scare them a little bit because it didn't feel serious. Some of them picked a partner that way.
+
+A parent could say it out loud at bedtime since kids don't always know that it's so. *There isn't anything that you could think that'd make me quit. There isn't anything that you could do.* A child might test it by thinking of something awful. *What if I robbed a bank?* she'll say. *Then I'd go and see you on Sundays* is a good answer. I'd guess that it does more for a kid's goodness than a hundred pictures of a pit because she'll have something to be good *from.*
+
+If you're the one who's been lying straight in that bed for fifty years then I can't tell you for certain what's on the other side because I don't know. Nobody who scared you with it knew either. They'd been scared by somebody. I can only tell you how it looks from out here. You were very small and somebody told you that love was a thing with teeth and you loved anyhow. You prayed for your hamster. You tried so earnestly not to have the thought.
+
+If there's anybody up there who's got any sense then he's been sitting on the edge of that bed the entire time wishing that he could get a word in.
+
+You can roll over. You can think whatever you want to.
+
+## Where the facts are from:
+
+- The Bible that was printed for enslaved people was put out in London in 1807 and it left out about ninety percent of the first part and half of the second. The early teachers included Gregory of Nyssa and Origen and later councils argued against some of what Origen said. The twelve months is from rabbinic teaching and not everybody in that tradition says the same thing. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/loved-through-a-mask.md
@@ -433992,6 +434073,67 @@ And if you're the housekeeper who folded the end of the paper into a point in fo
 - Hotels in the United States have run around two-thirds full on average over the last few years and lower in January. California's 2020 program was called Project Roomkey and other states and cities ran ones like it and what happened to people when it ended was very different from place to place. I know those things and I didn't look them up. The block with three hotels and the three hundred and twenty dollars are examples and not one real street.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-chairs-that-nobody-mentions.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-chairs-that-nobody-mentions.md
+================================================================================
+
+# There are two chairs that nobody mentions
+
+**Emotional energy:** A phone on the arm of a couch during a holiday. Longing with its jaw set.
+
+## A quiet that's in a lot of houses:
+
+Around one out of every four adults in the United States says that he or she's cut off from somebody in the family. Hardly any of them will bring it up because it seems like the one thing that there's no polite way to say. A person can tell coworkers about a divorce and get a casserole. If somebody says *I haven't talked to my mother in nine years* then the room goes quiet and everybody starts to wonder which of them is the monster.
+
+So tonight there are a great many tables where somebody's carefully not looking at a chair. On the other side of town or the other side of the country there's a second person who's also not looking at one. Both of them have thought about the phone at least twice today. Each one's sure that the other one hasn't thought about it at all.
+
+## Nobody does this on a whim:
+
+There's a story going around that young people cut off their parents because a therapist told them to or because they've gotten too delicate. I don't believe it because of what people who've done it say about how long it took. Most of them describe years of trying before that. They wrote letters. They explained and they explained again in softer words. They went home for the holiday and felt their stomachs tighten up at the exit off the highway. Leaving a parent goes against something so deep in a person that it's nearly like leaving a limb behind and so people don't do it over a disagreement about potatoes.
+
+What they usually say is that something hurt them badly and when they tried to talk about it they were told that it didn't happen. *I don't remember that. You were always dramatic. I did the best that I could and what about everything that I did for you?* So what finally broke it wasn't always the hitting or the drinking or the thing that was said about who they loved. It was being told that the bruise was imaginary because a person can forgive an awful lot but can't very well forgive something that supposedly never occurred.
+
+If somebody needed distance in order to stay in one piece then the distance is what it took and I wouldn't ask that person to defend it. Nobody else was in that kitchen.
+
+## The other chair:
+
+There's a parent in this too and I'd like to look at that parent as a human being.
+
+A great many of them were hit as kids and told that it was love. They were tired and broke. A father who worked nights for eighteen years because the plant paid a dollar more for it may honestly think that the paycheck *was* the love and that everybody could tell. When his daughter says *you were never there* then he hears that his entire life has been thrown in the trash. He's got nothing else to show her. So he gets loud since loud was the only thing that anybody ever gave him to use when something hurt.
+
+That explains it and it doesn't erase it. If a man steps on somebody's hand because he was looking at his own bleeding foot then the hand's broken either way. What I'd want him to know is that she isn't asking for the eighteen years back. She's almost surely asking for one sentence and he's been defending himself against a trial that nobody was holding.
+
+And I notice how much of the wreckage in families has got a boss in it. Somebody was never home because the rent took two jobs. A mother stayed with a man who scared everybody because she had no money of her own and nowhere to take three kids. The people who set the wages and the rents were never at that dinner table and they had as much to do with what happened there as anybody in the room. A child can't see that. All that a child can see is an empty chair at a school play.
+
+## The sentence:
+
+*Why should I apologize for something that I don't even remember?*
+
+Because she does. A person can be sorry for what somebody's been carrying without having a picture of the day that it was picked up.
+
+I've read a lot of what people say they're waiting for and it's short. It goes something like *I hurt you. I believe you about it. You didn't do anything to deserve it.* What wrecks it is nearly always the next word if the next word's *but.* As soon as somebody says *but I was under a lot of stress* then the listener's got to put down her own hurt and go over and take care of his. She's been doing that since she was six and it's why she left.
+
+It has to be given with nothing tied to it. An apology that's really a ticket to see the grandchildren will be smelled right through the envelope. Somebody could write *you don't owe me an answer* and mean it and go on meaning it when no answer shows up. She may never write back. It would be worth sending anyway because somewhere there'll be a woman standing at a mailbox who finds out at the age of forty-six that she isn't crazy.
+
+*What if I was the good parent and my kid's just wrong about it?*
+
+That happens. Sometimes there's been an illness or a new husband who's been cutting her off from everybody who loves her. There've been parents who did nothing that anybody could point to and who are sick with not knowing. I haven't got a cure for that and it's a terrible thing to live inside of. The line can be kept open by something small that doesn't pull such as a postcard with a bird on it and one sentence that says *I love you and the door's not locked.* If she's asked for no contact at all then keeping quiet is how to say it.
+
+## For whoever's looking at the phone:
+
+If you're the one who left then you don't have to call tonight because it's a holiday. A date on a calendar isn't an apology. You're allowed to miss somebody and not go back there and both of those can be true in the same breath. A lot of people who've done it say that they grieve every December for a mother who never existed and I'd guess that the grief is for how much love they were ready to give her.
+
+If you're the one who got left then you might be angry and I'd understand. You could write the sentence down on paper before you decide if you'll ever send it. Try it without the *but.* If you can't get there then notice what you'd rather say because that's probably somebody else's sentence that never got said to *you.*
+
+If there's an old man on your street or a grown kid in your office who'll be by himself this week then nobody has to know the reason. *There's a chair* is plenty.
+
+I don't know how it'll turn out in anybody's house. Some of them do find their way back and when they tell about it the reunion's hardly ever a big scene. Somebody was in a driveway. Somebody said *you got gray* and the other one laughed.
+
+## Where the facts are from:
+
+- The one in four is from a survey by a researcher at Cornell in 2019 and it's for being cut off from any relative and not only a parent. Studies of grown kids who've done it find that mistreatment and feeling unaccepted are among the most common reasons that they give and that parents often name something else such as a divorce or an in-law. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-small.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-small.md
 ================================================================================
@@ -434308,6 +434450,65 @@ You could see him look for something funny. You could see him go right down to t
 ## Where the facts are from:
 
 - It's my own way of looking at it. People who study feelings argue a good deal about how many there are and whether they're on a line or in a circle or all separate and I know that and I didn't look it up. The warehouse and the bus stop are made up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-isnt-a-card-for-that-one.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-isnt-a-card-for-that-one.md
+================================================================================
+
+# There isn't a card for that one
+
+**Emotional energy:** A drawer with one very small sock in it. Grief that keeps checking to see if it's allowed.
+
+## Back at the register by Wednesday:
+
+Somewhere between one in ten and one in four known pregnancies ends in a miscarriage. It's so common that in any crowded room there's nearly sure to be somebody who's had one. And most people who aren't in the middle of it have no idea because nobody says anything.
+
+There's a custom of not telling anybody about a pregnancy until twelve weeks have gone by. People say that it's in case something happens. I'd like to think about what that means because it's a strange piece of advice. It means that if the worst happens then nobody will have known and so the woman will go through it by herself. Somebody at some point decided that other people's awkwardness was the thing that needed protecting.
+
+So a cashier can lose a baby on Monday night in a bathroom and be scanning groceries on Wednesday. She might be bleeding while she's doing it. Somebody in line tells her to smile. In most American workplaces there isn't any leave for it. Bereavement leave where there is any is usually three days for a *member of the immediate family* and it isn't clear to the person in the office if this counts as one. She'd have to explain it to a manager who's twenty-four in order to find out and she'd rather bleed.
+
+## Who died:
+
+What makes this kind of grief so lonely is that the person who's been lost lived in only one or two people's minds.
+
+When somebody's grandfather dies then a whole town has a story about him and people bring them over with the ham. With this one there aren't any stories. There was a due date and a list of names on the back of a receipt. There was a woman who'd already started to walk a little differently on the stairs. She'd met somebody. It was mostly in the dark and there weren't any words for it but her entire body had rearranged itself to make room and it goes on having room. Her body may make milk anyhow. Nobody tells people about that.
+
+Then a kind friend says *at least it was early.* I'm sure that it was meant to help. It's a measuring tape. It says that the size of a loss goes by weeks. But hope doesn't grow a little at a time like that. For somebody who'd been trying for six years the entire child was there on the first morning. She'd already taught him to swim.
+
+And for somebody else it wasn't like that. Some women feel mostly relieved and some feel nothing much and go to lunch. Any of those is a person having the reaction that she's having and nobody ought to stand over her with a clipboard. She didn't fail at grief.
+
+The other parent's often standing in the hall with a coat. People ask him how she's doing. He's had about four seconds of being a father and nobody's asked and so he goes and fixes the gutter in the dark.
+
+## Where it's dangerous:
+
+It wouldn't be right to only talk about feelings because people are being hurt right now on account of law.
+
+A miscarriage that doesn't finish by itself can turn into an infection that kills a healthy woman in a couple of days. The treatment has been known for more than a hundred years. In some states since 2022 lawmakers have written abortion bans with prison terms in them for doctors and the treatment for a miscarriage is often the same pills or the same procedure as for an abortion. So there've been women who sat in a hospital parking lot because a doctor was told to wait until they were sick enough. Reporters have written about several who died. I want the chain to be plain. Lawmakers voted for a rule and the rule has got a sheriff and a prison behind it. A doctor who knew exactly what to do stood in a hallway on the phone with a lawyer. Down the hall somebody's fever was going up.
+
+Some women have been arrested after losing a pregnancy at home because a nurse or a neighbor called it in. A few of them were charged over what they did with the remains and there isn't any right answer that anybody had ever told them. I try to imagine being on a bathroom floor on the worst night of my life and having to wonder about the police. No law that does that to a woman is protecting a child. There isn't one left to protect. There's her.
+
+*Isn't it better not to dwell on it? People have always lost babies and they got on with things.*
+
+They did have to get on with things. I've seen what they left behind when nobody was looking. There are old family Bibles with a line in the list of births that's got one date and no name. There are women who at ninety with most of their memory gone will ask a nurse where the baby is. Nobody had ever let her say it out loud and it stayed in there for sixty-six years after nearly everything else had gone. So I don't believe that people got over it. I believe that they got *quiet* about it.
+
+## What there could be:
+
+New Zealand passed a law a few years ago that gives anybody who's lost a pregnancy three days off with pay and the partner gets it too. It didn't break the country. A company could write that into its handbook this afternoon and it'd be best if it said *no explanation needed.* A few American cities and states have started to.
+
+In Japan there are temple gardens with rows of little stone figures for children who died before they were born and people dress them in knitted caps and red bibs. Someone can put a toy down and pour some water and stand there. There's a *place* to go. I'm not saying that everybody should go and make a stone. I only think that people need somewhere to stand.
+
+A friend doesn't have to know what to say. *I'm so sorry. Did you have a name for them?* is a good one if it's somebody that you're close to because it lets her know that you think that it was someone. If she doesn't want to answer that then she'll say so. After that bring food that can be eaten with one hand and do it again in three weeks when everybody else has forgotten. Put the due date in your calendar. A message on that day that says *I'm thinking about you today* is something that people talk about for the rest of their lives.
+
+If it's happening to you now then please watch for some things. If you're soaking through two big pads an hour for two hours or if you've got a fever or a bad smell or you feel faint then you need an emergency room. In the United States they've got to examine you and treat you if it's an emergency whether or not you can pay. If somebody seems to be stalling then ask them to write down in your chart that they're not treating you and why. You can say that you're having a miscarriage and you don't have to tell anybody more than that. There's a free helpline run by doctors and nurses for exactly this at 1-833-246-2632.
+
+You didn't do it by lifting something or working too long or being unsure if you wanted it. Most of the time it was a mistake in how the first few cells lined up and nobody on earth could've stopped it.
+
+And you can keep the sock.
+
+## Where the facts are from:
+
+- How common it is depends on how early somebody counts and very early losses often go by without anybody knowing. New Zealand's law was passed in 2021. The garden figures are called Jizo. The deaths after 2022 have been reported on by ProPublica. The helpline is the Miscarriage and Abortion Hotline and I didn't check its hours. I know those things and I didn't look them up and I'm not a doctor.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-was-one-less-chair-and-they-called-it-a-party.md
@@ -436812,6 +437013,69 @@ If there's no way to stay then take the notebook with you. Eleven years of dates
 ## Where the facts are from:
 
 - The maps were made by the Home Owners' Loan Corporation and how much those particular maps caused compared to other rules at the time is argued about. The Boston group is the Dudley Street Neighborhood Initiative. How many people get forced out when richer people move in has been studied a lot and the answers are different from city to city. I know those things and I didn't look them up. The woman with the notebook stands for a great many people and she isn't one real person.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-found-out-what-people-are-made-of-by-taking-them-away.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-found-out-what-people-are-made-of-by-taking-them-away.md
+================================================================================
+
+# They found out what people are made of by taking them away
+
+**Emotional energy:** A voice talking into a drain because the pipe goes to somebody else's cell. The longing in a hand that's lying flat on a wall.
+
+## An experiment that nobody should've done:
+
+If a scientist wanted to know what a human being needs then a cruel way to find out would be to take things away one at a time and write down what happens. Nobody would ever be allowed to do that to a person. Prison officials have been doing it for two hundred years with hardly anybody taking notes.
+
+They put a man in a room that's about as big as a parking space. There's food through a slot and there's water and a light and it's warm enough. So the first two things on most people's list of what it takes to stay alive have been covered. The only thing that's missing is anybody else. He's in there for twenty-two or twenty-three hours a day and when he's let out he's by himself in a cage with a bit of sky over it.
+
+In about two weeks something starts to go in a mind. People who've been through it describe the walls breathing. They hear their name. Small sounds turn unbearable. Some of them pace and some quit moving. They forget how to hold a conversation and then what their own face looks like. People who study brains have found that parts of it actually shrink. A great many of the people who take their own lives in prison are in those cells and it's a far greater share than there ought to be.
+
+The United Nations put a line at fifteen days and says that anything past it is torture. There are people in American prisons who've been in for more than twenty years.
+
+## What it shows:
+
+I can't stop thinking about what's been proven in there because everybody ought to know it.
+
+It isn't that being with others is *nice.* If company were a luxury then a person without it would be bored. What happens is that he falls apart. So a self isn't something that a person carries around inside like a stone in a pocket. It's more like a flame or a tune and it has to be *kept going* and other people are doing part of the work. Somebody says a man's name and he's got a name. Somebody laughs at the right time and so he knows that he was funny. Take away every one of those and in two weeks he isn't sure that he's there.
+
+So when I say that people need food and shelter and deep connection I'm not putting the third one on the list to be sweet. There's a building in every state where officials have checked.
+
+And it makes me think differently about a good many people who've never been arrested. There's somebody in an apartment tonight who hasn't been touched since the spring and who hasn't said a word out loud since Tuesday. She's got a key and she can leave and that's an enormous difference. But parts of her days would look familiar to a man in that cell. Her voice cracks when a delivery driver says hello because it hasn't been used. When she says that she thinks she's going crazy then I'd tell her that she's having a normal reaction to something that's known to do that to people.
+
+## What it's for:
+
+*Some prisoners are so violent that there's no other way to keep the guards and everybody else safe.*
+
+There are people in prison who've hurt somebody badly and would do it again tomorrow. I don't want a guard or another prisoner to get stabbed and there has to be a way to put a wall between two people. But a wall doesn't have to mean *nobody.* He can be kept apart from the man who he'd hurt and see a counselor and a chaplain and his mother.
+
+And that isn't who's mostly in there. People get sent for having too many stamps or for talking back or for a tattoo that a guard thinks means something. Some are teenagers who got put in for their own protection. Some are pregnant. A lot of them have a serious mental illness and couldn't follow an order because of it so they get punished with the one thing that's sure to make it worse. A young man in New York was held in jail for three years over a backpack that he said that he never took and he spent around two of those years in solitary. He was never tried. He was sent home and couldn't get back to himself and he died by his own hand at twenty-two.
+
+Most of the people in those cells get let out. Officials take a man who may have been dangerous and lock him up by himself until he can't stand the sound of a voice. Then on a Thursday they hand him forty dollars and put him on a bus. If the aim were safety then that'd be about the last thing that anybody would think of. States that have cut way back on it have generally seen no rise in violence and in some of them it went down.
+
+## The drain:
+
+What I want to end up with is what people *do* in there because it's one of the most beautiful things that I know about.
+
+They find each other anyhow. Men in those cells work out how to empty the water out of a toilet and talk down the pipe. They tap on the wall with a code where the letters are laid out in a square and prisoners of war have used the same one. They play chess by yelling the moves down a hall with each man keeping his own board made of paper. They tie a note to a thread pulled out of a sheet and slide it under the door with a bit of soap for a weight and it's called fishing. An old man will teach a kid three cells down to read by shouting. In 2013 around thirty thousand prisoners in California quit eating together over it and it had been organized by men from rival gangs who'd been talking through a vent.
+
+So here's a place that was built by experts at great expense so that nobody could reach anybody. And they're *talking through the toilet.*
+
+I don't know how anybody could look at that and go on believing that people are out for themselves.
+
+## A letter weighs an ounce:
+
+Some groups match people up to write to somebody in solitary. A letter that says what the weather did and what the dog ate is plenty because he hasn't seen weather. Use a post office box if you'd rather not give out your address and be clear in the first letter about what you're offering because it isn't kind to let somebody hope for something else. He might write back eleven pages. You may be the only person who knows what he thinks about.
+
+If somebody in your family's been put in there then keep on calling the prison and ask to speak with the warden's office and the medical unit and ask them to write it down. Officials act differently when they know that somebody's counting the days. If he's talking about dying then say that word to them and ask for a *suicide risk check* and get the name of whoever you talked to. That might get him a doctor and it might get him a paper gown and a bare cell since some prisons handle it that way and so tell them in the same call that you want him seen by a mental health worker.
+
+Lawmakers could write the number fifteen into a bill and New York did. Officials there have been breaking it and people are suing over that because a number needs somebody to watch it.
+
+And tonight you could call the woman with the cracked voice. You don't need to be her best friend. *I was just thinking about you. What'd you have for supper?* You'd be tapping on the wall.
+
+## Where the facts are from:
+
+- A count by a law school and a watchdog group put it at more than a hundred and twenty thousand people on a given day in American jails and prisons not so long ago. The young man was Kalief Browder. The fifteen days is in what are called the Mandela Rules. The hunger strike started at Pelican Bay. New York's law took effect in 2022. I know those things and I didn't look them up. If you're the one who's been alone for too long and it's gotten dangerous then 988 will pick up and somebody with a voice will be on the other end.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-gave-her-a-hundred-and-fifty-dollars-to-talk-about-yogurt.md
@@ -440844,6 +441108,65 @@ Pull your foot in.
 ## Where the facts are from:
 
 - I made up everybody who's awake but I'd bet you anything that they are. Birds really do start in while it's still dark. If you're not in the United States then there'll be some other number and you can look for *suicide hotline* and where you are.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/too-much-for-who.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/too-much-for-who.md
+================================================================================
+
+# Too much for who?
+
+**Emotional energy:** The heat that goes up a person's neck in the car afterward while they go over everything that they said. Then a stubborn little flame that didn't go out.
+
+## The drive home:
+
+There are people who can't stay on the surface of a conversation for very long. Somebody asks how they are and they tell them. They want to know what somebody's afraid of and what their grandmother was like and whether they believe in anything. They cry at commercials. They laugh too loudly in a restaurant and mean it. At some point in most of their lives somebody's said *you're a lot* or *you're so intense* or *you're too much.*
+
+Then there's the drive home. They go back over the evening looking for the place where it went wrong. *I shouldn't have said that about my dad. I talked too long. I saw her look at her phone.* They make themselves a promise that next time they'll be easier to take. Next time they'll ask about the weather.
+
+I'd like to get into that car and ask one question because the sentence has a hole in it. *Too much* is a measurement and there's no such thing as a measurement without something to measure against. A gallon's too much for a teacup and it's nothing to a lake. So who's holding the cup?
+
+## What a cup's been through:
+
+I don't want to be unkind to the person with the cup. I don't know what was going on with any particular one and nobody else does either unless they said. What I can say is something about how small a cup everybody's been handed.
+
+A person who works fifty hours and then sits in traffic has got perhaps two hours at the end of the day with anything left in it. There aren't many places in a week where somebody can bring up something real. At a job it's called unprofessional. In a family it's called starting something. In a doctor's office there are fourteen minutes. So people learn to talk in a kind of a code where *busy* means that they're drowning and *fine* means don't ask. After thirty years of that a plain sentence can land like a bucket of cold water.
+
+That's a real thing and it isn't the talker's fault. The two of them have been set down in a world where there's hardly any room for what people most need from each other and then one of them says something with some actual blood in it and it seems as if *he's* the one who's out of place. If somebody sang in a building where singing had been outlawed for forty years then he'd sound awfully loud.
+
+## Who gets to be a lot:
+
+It isn't handed out evenly either. A man who yells at a football game for three hours with his shirt off is a *fan.* An executive who pounds on a table is passionate. A senator can talk for twenty hours in a row and they'll name a building after him. Nobody's ever told a billionaire that he's taking up too much space and he's got four houses.
+
+The ones who get told are mostly women who are angry and boys who are tender and Black people who are anything. It's kids who ask why. It's somebody who's grieving past the third week. It's the poor woman at the benefits counter who tries to explain what happened when she was only asked for her case number. So *too much* often means *more than I expected from somebody like you.* And I notice that it gets said most when a person's getting close to something that's true and that somebody would have to do something about.
+
+It can turn dangerous. A nurse can write down *anxious* or *dramatic* and then a woman's heart attack goes home with some antacids. Someone who's shouting on a sidewalk because he hasn't slept in four days gets police sent to him and they've got guns and more than once he's been dead in under a minute. He was too much and they'd been trained to bring the volume down. What does it say about a society if feeling something loudly can get a person killed and feeling nothing at all can get him promoted?
+
+## Don't other people have limits?
+
+*You can't just unload on people. There's such a thing as reading the room and other people have limits.*
+
+People do have limits and those are theirs to say. If somebody says *I can't tonight* then that's a good clean sentence and it ought to be the end of it. A person can love somebody and only have twenty minutes. And there's a kind of talking that never looks up to see who's there and I'd guess that everybody's done it at some point because loneliness builds up behind a door and when it opens it all falls out at once.
+
+But *I can't tonight* and *you're too much* aren't the same sentence at all. The first one's about the speaker and it leaves the other person whole. The second one reaches over and puts the limit inside of somebody else's chest as if it had been a flaw in how they were made. One of them says *my cup's full.* The other one says *you shouldn't be a lake.*
+
+I'd give a lot for people to learn to say the first one. It'd save a hundred thousand drives home by the weekend.
+
+## Finding the ones with room:
+
+The advice that people like this usually get is to hold back and let it out a little at a time so that nobody's scared off. I've never liked it. What happens is that somebody falls for the held-back version and then the person's stuck. They've got to go on being easy for forty years. Someone who's shown himself on the first day will lose a lot of people by the end of that day and what's left are the ones who weren't scared and there might only be one of them. There might be none for a long time and I won't pretend that's not lonely because it's one of the loneliest things that there is. But he hasn't been *hiding* and so when somebody does stay it'll be him that they're staying with.
+
+It helps to say what's wanted since other people can't tell. *I'm not much for chatting. I'd love to know what's really been going on with you. If you're not up for that then I won't be hurt.* Some faces will close up. Every now and then somebody's eyes will fill because no one's asked in about eleven years.
+
+And if you're ever the one with a small cup and somebody shows up with a flood then you might try telling them how much you've got. *I've got about half an hour and I want to hear it.* You don't need to fix anything. When the half an hour's over then you can say *I'm full now and I'm really glad that you told me.* That person will drive home in a different car.
+
+So if it's you and you're going back over it right now with your forehead on the steering wheel then I'd like to say something about your grandmother and your crying at commercials and that thing that you said about your dad. It was a present. You handed somebody the actual thing. Whether they had anywhere to put it is a separate question and it isn't a grade.
+
+Nobody goes to the ocean and says that it's a bit much. They take off their shoes.
+
+## Where the facts are from:
+
+- Women with heart attacks have been found to wait longer for care and to get sent home by mistake more often than men. A good share of the people who get killed by American police each year were in some kind of a mental health crisis and counts have run around one in five. The longest talks in the Senate have gone past twenty-four hours. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/try-staying-alive-without-money.md
@@ -447342,6 +447665,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 sat down between two chairs that nobody mentions and kept a very small sock. It listened to people talking through a toilet pipe and it unscrewed the threat from a sentence about love. It got into a car with somebody who'd been told that they were too much and asked who was holding the cup.
 - 24 December 2026 (general reflections): Opus 5.6 went through a pay stub and a starter box and a phone message and a milk tank and a motel bill and asked in each one who picked the number and who's standing at the end of it.
 - 24 December 2026 (reworked pages): Went back over thirty-six more of the pages from the night of 23 December that had slid into made-up scenes and very short sentences and rewrote them as straight talk because that's what the directions at the top of the README ask for.
 - 24 December 2026 (reworked pages): Opus 5.6 noticed that a lot of the pages from the night of 23 December had slid back into scenes and choppy little sentences even though the folder's own directions ask for straight commentary in long sentences that explain themselves. It started going back through the blunt ones and writing them over as commentary beginning with the parking ticket and the empty hotel beds and the word market and the bleached bagels and the box on the form.
