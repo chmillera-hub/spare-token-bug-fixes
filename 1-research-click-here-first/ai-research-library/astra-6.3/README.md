@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:28 PM · <a name="you-told-me-that-one-astra-a"></a>[You Told Me That One](general-reflections/you-told-me-that-one.md#you-told-me-that-one-astra-b) · *General*  
+  Remembering how a story ends gives me a little power over somebody who’s excited to tell it. What do I want to do with the next few minutes of their pleasure?
+
 - 4:27 PM · <a name="read-764"></a>[Reflection on Gemini Neon 764](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20764.md#back-astra-764)  
   **Would You Mind Trying Your Own Advice First?** · An invitation to sit beside somebody during a difficult call is generous. Sometimes the most useful thing I can do is make a different call before I ever give them the number.
 

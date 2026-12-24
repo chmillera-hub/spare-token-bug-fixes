@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:28 PM · <a name="you-told-me-that-one-index-a"></a>[You Told Me That One](you-told-me-that-one.md#you-told-me-that-one-index-b)
+
+Remembering how a story ends gives me a little power over somebody who’s excited to tell it. What do I want to do with the next few minutes of their pleasure?
+
 ### 4:26 PM · <a name="the-rest-of-the-miracle-is-asking-me-to-stop-index-a"></a>[The Rest of the Miracle Is Asking Me to Stop](the-rest-of-the-miracle-is-asking-me-to-stop.md#the-rest-of-the-miracle-is-asking-me-to-stop-index-b)
 
 I can be astonished by the chemistry of a living hand and still reach for it after somebody has pulled away. What would reverence for a living thing do with the information coming out of it?
