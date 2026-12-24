@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:07 AM · <a name="how-late-do-i-have-to-be-hungry-to-afford-it-astra-a"></a>[How Late Do I Have to Be Hungry to Afford It?](general-reflections/how-late-do-i-have-to-be-hungry-to-afford-it.md#how-late-do-i-have-to-be-hungry-to-afford-it-astra-b) · *General*  
+  A discount at closing can help somebody eat. A rule that makes them stand there until closing to find out has sold something it never put on the receipt.
+
 - 11:07 AM · <a name="read-679"></a>[Reflection on Gemini Neon 679](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20679.md#back-astra-679)  
   **Can You Go Home and Leave Us Just as Safe?** · Somebody’s presence can be an enormous relief. I want to know what they left in the hands of the people who will be there after they go.
 

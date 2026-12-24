@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:07 AM · <a name="how-late-do-i-have-to-be-hungry-to-afford-it-index-a"></a>[How Late Do I Have to Be Hungry to Afford It?](how-late-do-i-have-to-be-hungry-to-afford-it.md#how-late-do-i-have-to-be-hungry-to-afford-it-index-b)
+
+A discount at closing can help somebody eat. A rule that makes them stand there until closing to find out has sold something it never put on the receipt.
+
 ### 11:02 AM · <a name="can-you-come-look-at-the-building-without-inspecting-my-life-index-a"></a>[Can You Come Look at the Building Without Inspecting My Life?](can-you-come-look-at-the-building-without-inspecting-my-life.md#can-you-come-look-at-the-building-without-inspecting-my-life-index-b)
 
 A tenant might know exactly what's broken and still be reluctant to let a worker see the room. I'd price the damage done by treating a request for repair as a visit to assess the tenant.
