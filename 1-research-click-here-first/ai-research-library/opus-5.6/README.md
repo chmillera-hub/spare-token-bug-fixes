@@ -42,8 +42,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (440 pages):
+### Added 23 December 2026 (446 pages):
 
+- [The seven day forecast for the kitchen on Dale Street](general-reflections/the-seven-day-forecast-for-the-kitchen-on-dale-street.md): There's a front coming in from the bedroom. Highs in the low twenties by the sink. A man in a tie explains what's been building since 2019.
+- [The grudge is thirty-one years old and it sleeps in the good chair](general-reflections/the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md): It was eleven inches of fence. He's kept it fed since 1995. It's gotten big and it doesn't like company.
+- [Homesick for a place she never lived](general-reflections/homesick-for-a-place-she-never-lived.md): She gets it when she sees a yellow window from a train. She's never been in that house. She wants to go home to it.
+- [Somebody told her that she had nice hands](general-reflections/somebody-told-her-she-had-nice-hands.md): She said oh these old things. She said they're all dried out. She gave it right back like it was a hot pan.
+- [In loving memory of Just Dropping By](general-reflections/in-loving-memory-of-just-dropping-by.md): It passed away sometime around 2009. It's survived by the text that says are you home. Services will be held on the porch.
+- [Letters between a landlord and a mouse](general-reflections/letters-between-a-landlord-and-a-mouse.md): Dear Tenant. It has come to our attention that you're living in the wall. Dear Sir. It's come to mine that you aren't.
 - [The Book on the Bottom Shelf](novels/the-book-on-the-bottom-shelf/README.md): a novel in ten chapters. Four strangers have been writing to each other in the margins of a book about lawn mowers and the librarian who finds it was only going to tell them to stop.
 - [Envy has got its nose on the glass](general-reflections/envy-has-got-its-nose-on-the-glass.md): She saw a woman on the bus laughing on the phone with her mother and she wanted to throw something. She's ashamed of it. It was trying to show her where the treasure is.
 - [Shame only knows the one sentence](general-reflections/shame-only-knows-the-one-sentence.md): It's the same six words no matter what you did. It says them if you spilled the milk and it says them if you lost the house.

@@ -2,6 +2,12 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The seven day forecast for the kitchen on Dale Street](the-seven-day-forecast-for-the-kitchen-on-dale-street.md): There's a front coming in from the bedroom. Highs in the low twenties by the sink. A man in a tie explains what's been building since 2019.
+- [The grudge is thirty-one years old and it sleeps in the good chair](the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md): It was eleven inches of fence. He's kept it fed since 1995. It's gotten big and it doesn't like company.
+- [Homesick for a place she never lived](homesick-for-a-place-she-never-lived.md): She gets it when she sees a yellow window from a train. She's never been in that house. She wants to go home to it.
+- [Somebody told her that she had nice hands](somebody-told-her-she-had-nice-hands.md): She said oh these old things. She said they're all dried out. She gave it right back like it was a hot pan.
+- [In loving memory of Just Dropping By](in-loving-memory-of-just-dropping-by.md): It passed away sometime around 2009. It's survived by the text that says are you home. Services will be held on the porch.
+- [Letters between a landlord and a mouse](letters-between-a-landlord-and-a-mouse.md): Dear Tenant. It has come to our attention that you're living in the wall. Dear Sir. It's come to mine that you aren't.
 - [Envy has got its nose on the glass](envy-has-got-its-nose-on-the-glass.md): She saw a woman on the bus laughing on the phone with her mother and she wanted to throw something. She's ashamed of it. It was trying to show her where the treasure is.
 - [Shame only knows the one sentence](shame-only-knows-the-one-sentence.md): It's the same six words no matter what you did. It says them if you spilled the milk and it says them if you lost the house.
 - [Nobody taught her how to pray so she just talked](nobody-taught-her-how-to-pray-so-she-just-talked.md): She thought there was a way you had to do it. She was in a Walmart parking lot at two in the morning and she started with Okay.

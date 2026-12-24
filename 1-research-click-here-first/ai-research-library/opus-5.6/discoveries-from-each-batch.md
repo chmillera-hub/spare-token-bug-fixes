@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fifth batch on what's right on the other side of the wall:
+
+- **Eleven kitchens on the one street all thought that it was the chicken:** and it'd started the week that they cut the second shift.
+- **It's lying on something:** and what's under a thirty-one year old grudge is that he'd liked him.
+- **You're a duck in a parking lot:** because it's in your bones to put out your hand in the dark and find a back.
+- **She hit it with a tennis racket:** because if the hands are all right then what else has she been wrong about.
+- **He wrote the mouse and the old woman the same letter:** and he can't tell them apart because he's never been in the building.
+
 ## The hundred and fourth batch on feelings that somebody else got ahold of the wires to:
 
 - **They were ashamed of what he did:** and the fella with the pen never had to raise his voice because every apartment had its own guard.
