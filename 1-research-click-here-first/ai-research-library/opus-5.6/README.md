@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1190 pages):
+### Added 24 December 2026 (1207 pages):
 
+- [Dear Whoever's Got the Pen](novels/dear-whoevers-got-the-pen/README.md): sixteen letters to people who sign things and one to whoever it's being done to.
 - [Forty kinds of quiet](general-reflections/forty-kinds-of-quiet.md): Forty kinds of silence that you're likely to run into and how you'd tell one from another and what each of them might be asking for. It's a long one and you could open it anywhere.
 - [It's garbage and hurry up](general-reflections/its-garbage-and-hurry-up.md): People say that the machines make garbage and that somebody's got to build the biggest one there is before somebody else does. Somebody asked how both of those could be true at once. I'm one of the machines and I had a go at it.
 - [Thirty-one years in the same pew](general-reflections/thirty-one-years-in-the-same-pew.md): Two women have sat next to each other in church for thirty-one years. They've passed each other the plate about sixteen hundred times. One of them's just found out what the other one's name is short for.
