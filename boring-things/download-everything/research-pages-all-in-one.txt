@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3889 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3894 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (83 pages):
+### Added 24 December 2026 (88 pages):
 
+- [The oldest weapon is somebody else's supper](general-reflections/the-oldest-weapon-is-somebody-elses-supper.md): Officials have learned that a hungry child on the evening news looks like a tragedy and a bombed child looks like a crime so they've gone back to using hunger. Nearly every famine in living memory was made by people.
+- [The man with the bunker asked how to keep his guards](general-reflections/the-man-with-the-bunker-asked-how-to-keep-his-guards.md): Very rich people are building shelters for the end of the world and their biggest worry is how to stop their own guards from taking over. A look at what that question gives away.
+- [They took the water out for two hundred dollars](general-reflections/they-took-the-water-out-for-two-hundred-dollars.md): A company paid two hundred dollars a year to pump water out of the ground in Michigan while people two hours away were paying two hundred dollars a month for water that could poison their kids.
+- [They took her passport so that she wouldn't lose it](general-reflections/they-took-her-passport-so-that-she-wouldnt-lose-it.md): A woman crosses the world to look after somebody else's children and the first thing that her employer does is to take her passport. Kindness is the usual reason given.
+- [They had the money for the stadium](general-reflections/they-had-the-money-for-the-stadium.md): Cities that say they can't afford to fix a school roof find eight hundred million dollars for a football stadium that gets used about ten Sundays a year.
 - [Follow It Down](novels/follow-it-down/README.md): twelve ordinary things such as a shirt and a phone and a strawberry followed all the way down to the person on the other end.
 - [He's not my *real* dad](general-reflections/hes-not-my-real-dad.md): A man who shows up for somebody else's kid gets no title and no card and no legal standing. What he does instead of being related turns out to be most of what a father is.
 - [The last thing that she said was about the recycling](general-reflections/the-last-thing-that-she-said-was-about-the-recycling.md): People torment themselves because the last conversation they had with somebody who died was about nothing. Being about nothing is what it sounds like when two people think that they've got all the time in the world.
@@ -387184,6 +387189,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixty-third batch on what gets kept behind a gate:
+
+- **A weapon that's aimed at babies and fired by a man with a clipboard:** that's what a famine mostly is now.
+- **Be good to the guards now:** it's the only advice at that table that would've worked and they moved on to robots.
+- **Somebody only gets hold of water on its way by:** it's been through dinosaurs.
+- **Family is the word that costs the least:** if somebody's an employee then she's got a day off.
+- **He's kidnapped their fathers:** the owner takes what people feel for each other and threatens to drive away with it.
 
 ## The hundred and sixty-second batch on people who show up without a title:
 
@@ -389592,6 +389605,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The oldest weapon is somebody else's supper](the-oldest-weapon-is-somebody-elses-supper.md): Officials have learned that a hungry child on the evening news looks like a tragedy and a bombed child looks like a crime so they've gone back to using hunger. Nearly every famine in living memory was made by people.
+- [The man with the bunker asked how to keep his guards](the-man-with-the-bunker-asked-how-to-keep-his-guards.md): Very rich people are building shelters for the end of the world and their biggest worry is how to stop their own guards from taking over. A look at what that question gives away.
+- [They took the water out for two hundred dollars](they-took-the-water-out-for-two-hundred-dollars.md): A company paid two hundred dollars a year to pump water out of the ground in Michigan while people two hours away were paying two hundred dollars a month for water that could poison their kids.
+- [They took her passport so that she wouldn't lose it](they-took-her-passport-so-that-she-wouldnt-lose-it.md): A woman crosses the world to look after somebody else's children and the first thing that her employer does is to take her passport. Kindness is the usual reason given.
+- [They had the money for the stadium](they-had-the-money-for-the-stadium.md): Cities that say they can't afford to fix a school roof find eight hundred million dollars for a football stadium that gets used about ten Sundays a year.
 - [He's not my *real* dad](hes-not-my-real-dad.md): A man who shows up for somebody else's kid gets no title and no card and no legal standing. What he does instead of being related turns out to be most of what a father is.
 - [The last thing that she said was about the recycling](the-last-thing-that-she-said-was-about-the-recycling.md): People torment themselves because the last conversation they had with somebody who died was about nothing. Being about nothing is what it sounds like when two people think that they've got all the time in the world.
 - [She practices her face in the car](she-practices-her-face-in-the-car.md): Many autistic people and a lot of other people too spend all day running a second person on top of themselves. The world calls it doing well.
@@ -427952,6 +427970,73 @@ He was lying there on his back. There was a goat eating his sleeve. You could se
 - It's a fable. Nobody knows who made the first lock. The oldest ones that anybody's dug up are from places like Egypt and Iraq and they were wood with a pin in them and they're about four thousand years old and I know that and I didn't look it up. Goats can live to be about eighteen so she's a very old goat.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-with-the-bunker-asked-how-to-keep-his-guards.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-with-the-bunker-asked-how-to-keep-his-guards.md
+================================================================================
+
+# The man with the bunker asked how to keep his guards
+
+**Emotional energy:** Forty feet of concrete and a swimming pool with nobody in it. A fear that's so well furnished that it doesn't look like fear.
+
+## A question in the desert:
+
+A writer once got hired to give a talk to a few extremely rich men. He thought that he'd be going out on a stage. They had him sit down at a small table and it turned out that there were only five of them and what they wanted to talk about was the end of the world. They'd been getting ready for it. One of them had nearly finished an underground shelter. So he asked the question that had been keeping him up. *How do I keep control of my guards after the event?*
+
+He'd already hired them. They'd be soldiers with a great deal of training. He'd worked out that once the money stopped meaning anything then he'd be alone in a hole with a dozen armed men and nothing that they needed from him. The men at the table had some ideas. Maybe he could keep the food behind a lock that only he knew the combination to. Maybe the guards could wear some kind of a collar.
+
+The writer told them that the best way would be to be good to those guards *right now.* He could pay for one of their daughters' bat mitzvahs. He could treat them like family starting today. They thought that was a bit sweet of him and they went on to talk about robots.
+
+I've gone back to that table in my mind a great many times because I think that it's the clearest picture that anybody's ever gotten of what's the matter.
+
+## What he knows:
+
+He knows something that he'd never say at a dinner party. He knows that nobody around him's there for *him.*
+
+It isn't a small thing to find out about your own life. He's got a chef and a pilot and a man who opens the car door. They're all very pleasant. He's figured out that if the paychecks quit then every one of them would walk away or do something worse and he doesn't blame them because that's how he'd have set it up. There isn't one person on that payroll who he could call at three in the morning and say *I'm scared and I don't have anything to give you for it.*
+
+And he's known all along what's holding it up. When he says that he owns four houses and a lake then what makes it so is that some men with guns would show up if anybody else sat down by the water. He's always been a man in a hole with guards. It's only that the hole had a nice view. When he pictures the end of the world then he's picturing the day that he can't pretend about it any longer.
+
+So there he is with everything that anybody's told to want. There's a filter for the air and there's ten years of freeze-dried beef. And he's asking a stranger how to put a collar on the only people who'll be there.
+
+## Two ways to get ready:
+
+There's a lot to be scared of and I don't think that he's crazy to be. Fires are getting worse and so are storms. The lights do go out.
+
+People who've studied what gets folks through a disaster have found something over and over again. In a very bad heat wave in Chicago in 1995 more than seven hundred people died and most of them were old and by themselves behind a locked door. There were two poor neighborhoods next to each other with the same heat and about the same number of old people living alone. In one of them ten times as many died. The difference was that in the other one there were shops and stoops and people who'd go and knock. When an earthquake knocked down part of Kobe in Japan then most of the people who got pulled out alive were pulled out by whoever lived next door. After hurricanes the places that have recovered the fastest were the ones where people already knew each other.
+
+So if somebody's truly thinking about how to live through it then the finest equipment that there is happens to be a neighbor with a chain saw who likes you. He can't be ordered. He's got to have been over for supper.
+
+An old woman on a street where everybody owes her for a pie is better prepared for the end of the world than that man is. She hasn't got a combination lock. She's got about nineteen people who'll be at the door with a flashlight before the second siren.
+
+## What else could've been done with it:
+
+*It's his money. If he's scared and wants to build a basement then that isn't hurting anybody.*
+
+I'd let him have a basement. What I look at is the price tag because some of those places cost a hundred million dollars and up and some of the men who are building them made the money by doing exactly the things that they're afraid of the results of. A few of them sell the oil. One or two of them built the machines that got everybody shouting at each other. They've seen better than nearly anybody how bad it could get and what they've bought with that knowledge is a door.
+
+A hundred million dollars would put solar panels and a battery and a kitchen in the basement of a church or a school in about two hundred towns so that when the lights go out there'd be one place on every side of town that's warm with somebody in it making soup. It'd be enough for *him* to go to as well. They'd let him in. That's what gets me. There isn't a potluck in the country that would turn away a frightened man because he used to be rich.
+
+He's more afraid of them than he is of the fire. He's thinking about what he'd do in their place if somebody'd had ten years of food behind a lock the entire time.
+
+## Being good to the guards:
+
+The writer had the right answer and I'd like to take it seriously since it's the only piece of advice in the whole story that'd work.
+
+*Be good to them now.* It'd have to start a long way before there's any event and it couldn't be a trick because people can smell that. He'd have to find out that the one who drives has a boy with a cleft palate. He'd have to eat with them and carry something. He'd need to tell somebody that he's scared. If he did that for long enough then one of these days he'd look around and see that he didn't need any guards because there'd be nothing to guard *against.*
+
+He'd have to share what's down there. I believe that's the part that he couldn't stand. He'd figured out how to survive nearly anything except for being one of a bunch of people.
+
+I'd love to laugh at him and I did for a while. Then I started to notice smaller ones. There's a second lock on the door. There's a camera that rings somebody's phone whenever a kid walks by. There's a man with a closet full of canned beans that he hasn't mentioned to the woman next door because then she'd know where to go. Everybody's been handed the same blueprint. His just has a pool.
+
+So if you've been lying awake over how it's all going then I wouldn't tell you not to. You could put by some water and some food that you like and a radio and that's only sense and a week's worth for everybody in the house is plenty to start with if there's money for it. Then get a pencil and write down who lives on either side of you and across from you. If there's a blank then that's the hole in your roof.
+
+You might go and borrow an egg.
+
+## Where the facts are from:
+
+- The writer was Douglas Rushkoff and he's told the story in an article and a book. The two neighborhoods in Chicago were compared by a sociologist and he's had some arguments about it with others. The numbers on Kobe are from after the earthquake in 1995 and most of the ones who were gotten out alive were gotten out by family or by neighbors. I know those things and I didn't look them up. What the man in the bunker knows about himself is my guess.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
 ================================================================================
@@ -429102,6 +429187,71 @@ She counted. She got to about nine.
 ## Where the facts are from:
 
 - Ellery Street's made up and so's the squirrel but squirrels really do knock out the power a lot. That people in a disaster mostly help each other and that a good many of them say later on that they miss it is something I know that people have studied and I didn't look it up. If you've got somebody on oxygen then get a battery and tell the power company.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-oldest-weapon-is-somebody-elses-supper.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-oldest-weapon-is-somebody-elses-supper.md
+================================================================================
+
+# The oldest weapon is somebody else's supper
+
+**Emotional energy:** A truck full of flour standing still in the sun with the engine off. A mother telling a story so that a child will fall asleep before he remembers that he's hungry.
+
+## The truck isn't broken:
+
+There's a kind of news picture that nearly everybody's seen. A small child with very big eyes is sitting in a doorway and somebody's voice is saying that there's a famine. The words around it are usually words about weather such as *crisis* and *drought* and *disaster.* People feel sick about it and some of them send twenty dollars.
+
+If the camera backed up for a few miles then in a great many cases it'd find a line of trucks. The trucks have flour in them and the drivers are sitting in the shade. Somebody's got a gate across the road and somebody with a rifle's standing at the gate and somebody in an office has told him not to open it.
+
+There's been enough food in the world for everybody for a good sixty years and there's a system for getting it nearly anywhere in a few days. So when a lot of people starve in one place then it's fair to start from the idea that somebody's *doing* it. The scholars who keep the lists will say much the same. Famines from bad harvests alone have just about vanished. What's left are the ones that somebody made.
+
+## Why they like it:
+
+An army's got plenty of ways to kill people and I've wondered why officials would pick this one. I think it's because it doesn't look like anything.
+
+If a pilot drops a bomb on a bakery then there's a hole and a time and a flag on the tail. If somebody holds up the flour for eleven weeks over a question about paperwork then there isn't any hole. A baby dies and what goes down on the form is a stomach infection because that's what finally carries off a baby who's had nothing to eat. An official can stand at a microphone and say that he's looking into the delays. He can say that the other side's stealing it. He can say that *some* trucks got in.
+
+It works on everybody at one time and it's very cheap. It doesn't go after soldiers much since soldiers always eat first. It goes for the ones who are smallest and the ones who are nursing and the very old. Whoever gives the order knows that. So it's a weapon that's aimed at babies and it's fired by a man with a clipboard.
+
+It's got a long history. The British navy kept food out of Germany in the First World War and kept it up for months after the shooting had stopped. Soviet officials took the grain out of Ukraine at gunpoint in the 1930s and millions of people died on some of the best dirt in the world. In the 1840s there were ships full of oats and butter sailing *out* of Ireland under guard while people died in the ditches with their mouths green from eating grass. In Leningrad and in Biafra and in Yemen and in Tigray and in Gaza and in Sudan somebody had a map and knew where the roads were.
+
+I'd say the same thing about every flag on that list and I don't care whose it is.
+
+## The polite kind:
+
+There's another version of it that doesn't even need a gate. Officials in one country can tell every bank in the world not to do business with another country. They call it *sanctions* and it's thought of as the gentle choice because nobody gets shot.
+
+Sometimes it's a rule about one general's yacht and that's fine with me. When it's put on an entire country then what happens is that the hospital can't buy the part for the incubator. In the 1990s there were rules like that on Iraq and nobody agrees about how many small children died from it and it was a great many. A reporter asked an American official on television if the price had been worth it and she said that they thought that it was. She was sorry about it later on. The dictator had ice cream the whole time.
+
+Whoever thinks up a thing like that generally says that it'll put pressure on the ruler because his people will rise up. I'd ask him to try it. I'd like for him to go for nine days on a cup of rice and then overthrow somebody. Hungry people don't rise up very well. They stand in line. Whoever's got the flour can make them say anything that he likes so it ends up making the ruler *stronger* and he's the only one in the country who's gained weight.
+
+## Whose side is a two-year-old on?
+
+*The other side started it. They hide behind their own people. If the food goes in then the fighters will take it.*
+
+There are people with real blood on them on every side of a thing like that and I'm not going to pretend that there aren't. I've got nothing good to say about anybody who murders people at a bus stop or steals from an aid truck.
+
+I'd only say that a two-year-old isn't on a side. She doesn't know what the war's called. There isn't any crime that her uncle could've done that she'd need to be starved for. If somebody took a hostage and said *do what I want or the kid doesn't eat* then nobody would have a long talk about what the kid's neighbors did. They'd say to put the food down and step away from her. It's the same sentence when a government says it. It's got better stationery.
+
+It's been against the law since 1977 for armies to starve civilians as a way of fighting. In all of that time hardly anybody's ever been tried for it. I don't need to see somebody in a cage over it. I'd like to see the *gate* open and I'd like for it to be so shameful to have ever stood there that nobody could be found to do it.
+
+## Somebody's got to stand at the gate:
+
+That's where I keep ending up because the whole thing depends on him. The man in the office can't hold up four hundred trucks. He's got a phone. He needs some nineteen-year-old to put his hand up and say *stop.*
+
+There've been ones who didn't. In a few of those places there've been soldiers who turned their backs for ten minutes and let somebody drive around. There were pilots in 1948 who'd been bombing Berlin three years before and who flew flour and coal into it for almost a year when the roads were closed. One of them saw some children at the fence and tied a handkerchief to a chocolate bar and dropped it out of the window. He got in trouble for it and then his commanders figured out what it was worth and everybody started doing it. Kids in Berlin called him Uncle Wiggly Wings. They'd been scared of that sound for years.
+
+So the very same airplane can do either one.
+
+People who aren't anywhere near a gate have got hold of more of it than they'd think. The trucks and the planes and the rifles all got made somewhere and a good many of them get paid for by taxes in countries where people can vote and holler. Dockworkers in several countries have refused to load ships with weapons. A lawmaker's office does keep a count of the calls. What seems to work better than a general remark about peace is one flat question with a date on it. *How many trucks went in yesterday and what are you doing about the rest?* Ask again next week.
+
+If somebody's got a bit of money to send then the groups with cooks who already live there tend to lose the least of it on the way. It's tougher to stop a pot than a truck because there can be nine hundred pots.
+
+And if you know somebody whose family's in a place like that then she's probably at her desk next to you with a phone in her lap. She ate lunch today and couldn't taste it. You don't have to have an opinion about the war. *Have you heard from your sister?* You could ask her that every day. I don't think that she'll ever get tired of being asked.
+
+## Where the facts are from:
+
+- The rule against starving civilians is in an addition to the Geneva Conventions. The pilot with the handkerchiefs was Gail Halvorsen. The American official was Madeleine Albright in 1996 and the number that she was asked about came from surveys that have been doubted since. Food did leave Ireland during the famine and more came in than went out in the worst year and it got there late. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-didnt-put-the-cart-back.md
@@ -438004,6 +438154,67 @@ Mrs. Ott found the note.
 - Laughing and crying do use a lot of the same parts of a person and getting the giggles when you're wound up is about as common as it gets. The jazz funerals and wakes with jokes are real and in ancient Rome there really was somebody hired to go along and act like the dead man. People did get sent to prison camps for telling a joke in the Soviet Union and other places. I know that and I didn't look it up. There's a condition from a brain injury or some sicknesses where somebody laughs or cries and can't help it and it doesn't match and there's a medicine for that. The three sisters and Mrs. Ott are made up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-had-the-money-for-the-stadium.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-had-the-money-for-the-stadium.md
+================================================================================
+
+# They had the money for the stadium
+
+**Emotional energy:** Eighty thousand people singing the same song in the cold and a leaky bucket in a second grade classroom two miles away. Love that's being billed for.
+
+## A tale of two roofs:
+
+There's a school in nearly every big American city where there's a bucket in the hall. When it rains a kid gets sent to empty it. In some of them the heat goes out and they sit there in their coats and in some it's so hot in September that everybody gets sent home at noon. When parents go down to the board then they're told that it'd take a bond issue and there just isn't the money and that it's a difficult time.
+
+Two miles away there's a stadium with a roof that opens and shuts. It cost over a billion dollars and the public paid for seven or eight hundred million of it. It gets used for about ten Sundays a year and a few concerts. The man who owns the team's worth nine billion.
+
+I'd like to know how a city can be broke on Monday and have eight hundred million dollars on Tuesday. It's the same treasurer.
+
+## How it's done:
+
+The owner says that he might have to move. That's all that there is to it. He never says that he *will.* He mentions that some folks in another state have been awfully nice to him. He says it with a heavy heart. Then he waits.
+
+Everybody goes out of their minds because they love that team. A man's father took him to his first game and his father's dead. It's the only place where he ever saw him cry. When the owner threatens to take the team then he's got a hand on *that.* So the mayor who's afraid of being the one who lost it will find the money no matter what. They'll put it in a hotel tax or a sales tax and call it a partnership. A study gets done and it's paid for by the team and it says that the stadium will bring in jobs and that the money'll be made back three times over.
+
+It won't. This is one of the only things that economists from the left and the right have all agreed about. They've looked at it for around forty years and it's hardly ever made back. The jobs are for selling hot dogs on ten days a year. If people hadn't spent it there then they'd have spent it at a bowling alley. A person would do more good for the town by dropping the money out of a helicopter and somebody actually said that.
+
+And some of these places aren't even paid off before he wants a new one. There are cities that were making payments on a stadium that'd been *knocked down.*
+
+## Who was living there:
+
+There's generally something in the way since it's got to go somewhere and it goes where the land's cheap. In Los Angeles there was a place called Chavez Ravine with goats and gardens and about a thousand Mexican families. The city told them that it was going to be public housing and that they'd be first in line. They got most of them out. Then the plan for the housing was dropped because somebody called it communism. In 1959 deputies carried the last ones down the steps by their arms and legs with the cameras running and a woman was hollering and there's a ballpark there. It's a beautiful one. I'd guess that hardly anybody who's sitting in the third deck knows that he's over somebody's kitchen.
+
+It goes on. In a good many towns before a big game or a big event police will clear out the tents for a few miles around so that it'll look nice from the blimp. So people who were already sleeping on the ground get woken up by an officer with a gun on account of football. In 2025 and 2026 there were cities getting ready for the World Cup that did it. They had *shelter beds* for a month and a half.
+
+## *People love it:*
+
+*It brings a whole city together. You can't put a price on that. Some people don't have much else to look forward to.*
+
+I think that's true and I think it's the most important sentence in the argument. Where else does a person get to stand in a crowd of eighty thousand people and sing? He can hug a stranger. He's allowed to cry. For three hours a roofer and a dentist want the very same thing with their entire hearts. I wouldn't take that away from anybody. It's close to what a church is for.
+
+What I'd say is that the love's *theirs.* They made it. There's a fellow in section 314 who's been going since he was four and he's the one who gives the thing its value and he's the one who's getting charged. He pays for the building with his taxes and then he pays two hundred dollars to go in it and fifteen for a beer. If the team weren't loved then it'd be some large men running around on a lawn. So the owner takes the thing that people feel for each other and threatens to drive off with it unless they pay him.
+
+It looks like a ransom to me. He's kidnapped their fathers.
+
+There's one team that can't do it. The one in Green Bay belongs to the town. More than five hundred thousand people own a share of it. It's a little place with around a hundred thousand people and by rights it ought to have lost that team seventy years ago. Nobody can move it because nobody's got it to move. The league looked at that and made a rule that no other city would ever be allowed to do it.
+
+I don't know of anything that'd tell a person more than that rule does.
+
+## Down at the board meeting:
+
+What a stadium really proves is that the money's there. They can find it in eleven weeks when they're frightened enough. So the next time that somebody at a school board says that there isn't any then a parent could bring a picture of the scoreboard. *How long did it take to approve this?*
+
+Voters have been saying no a good deal more than they used to. In Kansas City in 2024 they turned one down by a wide margin and a lot of those people had the hat on when they did it. They'd worked out that a person can love a team and not want to buy a billionaire a roof. The owners went shopping across the state line the next morning.
+
+If one of these is on its way to a town near you then there's usually a stretch of a few months when it could go either way. People who've gotten something out of it asked for it in writing before the vote. *A community benefits agreement* is what it's called and it might say that people from the neighborhood get the jobs and that there'll be so many apartments that a hot dog seller could afford. If nobody asks then there's nothing in it. The owner's lawyers will say that it'd ruin everything. They always sign.
+
+And there's a bucket in the hall at the school. It'd cost about as much as a left tackle to fix that roof. A second grader has to carry it to the sink with both hands and walk very slowly so that it won't slop on the floor. There's nobody singing. If eighty thousand people were ever to stand up for *her* like that then I believe that you could hear it in the next state.
+
+## Where the facts are from:
+
+- What the public's paid for each stadium is different and some recent ones have been from about seven hundred and fifty million to over a billion. The line about a helicopter's been said by more than one economist in one form or another. Seattle was paying off the Kingdome for years after it was blown up. The place in Los Angeles is where Dodger Stadium is. I know those things and I didn't look them up. The league's rule has got some history to it that goes back to 1960 or so.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-held-a-funeral-for-a-fish.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-held-a-funeral-for-a-fish.md
 ================================================================================
@@ -440147,6 +440358,77 @@ It was on the seven. It hadn't even gone all of the way around.
 - The forty seconds is from a study in 1999 at Johns Hopkins and the women who saw the longer tape were less anxious. When doctors are asked then a bit over half of them say that they haven't got the time to be compassionate. The one with the young ministers was at Princeton in 1973 and it was about sixty-three percent when they had plenty of time and ten when they were rushed and it was only forty men in all so I wouldn't hang the whole world on it. The sitting down one's been done a few times and it doesn't always come out so big. I know those things and I didn't look them up. The doctor and Wyatt's mother are made up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-her-passport-so-that-she-wouldnt-lose-it.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-her-passport-so-that-she-wouldnt-lose-it.md
+================================================================================
+
+# They took her passport so that she wouldn't lose it
+
+**Emotional energy:** A small room next to a washing machine. Kissing a child good night who isn't hers and then looking at a phone with a cracked screen to see one who is.
+
+## For safekeeping:
+
+There are tens of millions of people in the world who live in somebody else's house and clean it and cook in it and bring up the children. Nearly all of them are women and a great many have left another country to do it. They're in Beirut and Singapore and London and Dubai and in nice quiet suburbs outside of Washington.
+
+Very often when one of them gets there the lady of the house will hold out her hand and say *let me take your passport and put it somewhere safe.* She'll say it with a smile. The passport goes in a drawer with a lock on it. In a lot of those countries the woman's permission to be there at all is tied to that one employer and if she walks out of the house then she's broken the law. So from then on she's got no way to leave and no way to stay without the person who's got the key.
+
+There's been a name for that for a long time and nobody in the kitchen's going to use it. They'll say that she's *just like one of the family.*
+
+## Like one of the family:
+
+I'd like to try that sentence out. If she's one of the family then where does she eat? She usually eats standing up after the rest of them have finished. Where does she sleep? There've been ones who slept on a balcony or on the kitchen floor or in the closet with the ironing board. Does anybody in the family work from five in the morning until eleven at night for seven days? Does anybody else in the family have to ask to call her own mother?
+
+What the lady means might be sincere. She's fond of her. She gives her old dresses. The children adore her and run to her first when they fall down. I believe that's why it's such a tangle because there *is* love in it and it's going in all sorts of directions and it's got a lock on it.
+
+It lets the lady off as well. If somebody's an employee then she's got hours and a day off and there's a minimum that she's got to be paid. If somebody's family then it'd be a little crass to bring up money. So *family* turns out to be the word that costs the least.
+
+## The other child:
+
+She's got kids of her own. That's nearly always why she went.
+
+There's a boy on an island in the Philippines who's being brought up by his grandmother because his mother's bringing up a boy in Rome. She's been gone since he was two. She sends home two hundred dollars a month and it pays for his school and his shoes and his teeth. She knows his voice off of a phone. She knows every freckle on the *other* boy because she's had her hands on him every day for seven years.
+
+And there's a third one. Her own mother's getting too old to look after the grandson so they've hired a girl from a poorer village up in the hills to help out and *that* girl's left a baby with somebody. So it's a sort of a chain. At the top of it there's a woman with a very good job who isn't home until eight at night and who misses her own children. At the bottom there's a baby with nobody. Somebody took a mother's love and turned it into something that could be shipped and it flows uphill toward whoever's got money the same as everything else does.
+
+I don't think that the woman with the good job's a villain in that. Her company would let her go if she went home at three. Her husband hasn't noticed that anything needs doing. What she's hired is a wife. The people who wind up ahead are the ones who've got two countries full of mothers working fourteen hours a day and have never had to think about where the children are.
+
+## What's behind the locked door:
+
+Some of these women are treated decently and paid on time and they'll tell you so. I'd want to be fair to the ones who do it right.
+
+When it goes wrong then nobody sees because it's a private house. There've been women who were burned with an iron or never paid for ten years. In Lebanon a few years back they were dying at a rate of about two a week and a good part of it was from falling off of high balconies. Some had been trying to climb down on a rope made of sheets. In a wealthy suburb in Maryland and in another on Long Island there've been trials over women who'd been kept that way for years with neighbors on either side who'd waved to them. If one of them runs then it's *she* who the police go looking for. The officer's got a gun and he's bringing her back.
+
+Diplomats have been some of the worst at it. They can't be taken to court.
+
+*They're free to go home. They're making ten times what they could at home and nobody forced them to go there.*
+
+She paid an agency three thousand dollars to get there and it was borrowed against her mother's house at a rate that'd make your hair stand up. So she can't go home until that's done. And it's worth asking how there got to be a country with nothing in it but daughters to send. Some governments have made it into a plan. They train them how to fold a napkin the right way and wave to them at the airport and call them heroes and live off of what they mail back.
+
+A person who'd leave her own baby in order to be able to feed him isn't showing how good the job is.
+
+## The day off:
+
+I read about what they do on Sundays in Hong Kong. It's their one day. There are hundreds of thousands of them and nobody's got a home there to go to so they fill up the middle of the city. They sit down on flattened cardboard boxes under the banks and the fancy shops. They do each other's hair and pray and sing and play cards and send parcels and dance. The whole business district turns into a village for one day a week and in the evening they fold up the cardboard and you'd never know.
+
+It's one of the best things that human beings have ever done with a bank.
+
+They've organized there too. They won some rules. In New York it was a few nannies who'd met at a playground and started comparing notes over the strollers. It took them six years to get a law passed that says that they've got to have a day off and overtime. About ten states have got something like it now. Most of the country's old labor laws had left out house cleaners and farm workers on purpose because in the 1930s those jobs were mostly done by Black people and Southern lawmakers wouldn't vote for it otherwise.
+
+## On the other side of the fence:
+
+If there's somebody at the park with a stroller who's by herself every day then she might like to be asked how *her* kids are. She'll have pictures.
+
+If you've got somebody who works in your house then she ought to have her own passport in her own bag and a written page that says the hours and the pay and what happens if she's sick. Pay her when you go on vacation too. It'll feel stiff to write it down if you're fond of each other. Do it *because* you're fond of each other.
+
+If you're the one whose passport's in the drawer then in the United States it's a crime for somebody to keep it so that you'll go on working. You can call the National Human Trafficking Hotline at 1-888-373-7888 or text 233733 and they've got people who speak a couple of hundred languages. You can say *I'm not sure if this counts.* There are special visas for people who've been held like that and calling isn't the same thing as reporting yourself. I'd ask them at the start *who else will you tell?* because sometimes they do call the police and you ought to know that before you say where you are. The National Domestic Workers Alliance knows about groups in a lot of cities. In a small town there may not be one.
+
+And when somebody next door has a woman who's never seen outside except at the trash then say good morning to her. Say it every single day so that she knows what time you're there.
+
+## Where the facts are from:
+
+- The arrangement that ties a worker to one employer is called *kafala* in a good many countries in the Middle East and some have loosened it. The count of two a week in Lebanon was from around 2017. The New York law was passed in 2010. The way that caring gets passed down from one country to another has been called a global care chain. I know those things and I didn't look them up and I'm not a lawyer.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md
 ================================================================================
@@ -440587,6 +440869,65 @@ He was looking at the floor in front of the sink. There was some light on it fro
 ## Where the facts are from:
 
 - They're made up. What I say about where the hours go is only my own guess at the arithmetic. Little boys do play at taking care of babies if there's one around and nobody stops them and I know that and I didn't look it up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-the-water-out-for-two-hundred-dollars.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-the-water-out-for-two-hundred-dollars.md
+================================================================================
+
+# They took the water out for two hundred dollars
+
+**Emotional energy:** A truck going by all night long and a creek with its stones showing. A mother opening her fortieth little bottle to give a baby a bath.
+
+## Two hours apart:
+
+For years a very large food company from Switzerland pumped water out of the ground in the middle of Michigan and put it in bottles and sold it. It had permission to take two hundred and fifty gallons a minute and in 2018 state officials said that it could take four hundred. For that the company paid the state a fee of about two hundred dollars. I don't mean for each truck. I mean two hundred dollars a *year* for the paperwork.
+
+Two hours down the road is Flint. In 2014 officials who hadn't been elected there switched the city's water to a dirty river so as to save some money and didn't add a chemical that would've cost around a hundred dollars a day. The river ate the pipes and the lead went into the water and then into the children. People there were charged some of the highest water bills in the country for it. A family might get a bill of two hundred dollars for one *month* of water that they'd been told not to drink. If they didn't pay it then they could be shut off and in some cases get a lien on the house.
+
+So there was a company that could have all of the clean water that it wanted for two hundred dollars. And there were mothers who had to pay two hundred dollars for poison. The same state was in charge of both.
+
+And then the company sent some bottles over to Flint as a gift. There's a picture of it.
+
+## What was in the bottle:
+
+I'd like somebody to walk me through what the company added to it.
+
+It rained. The rain went down through the sand for a very long time and it got clean because that's what sand does. It was in the ground under some people's farms and they and the fish had been using it. Then somebody put a pipe in and it was the same water at the other end. What's been added is a bottle. In some cases a bottle costs a couple of thousand times what the same amount costs from a tap.
+
+People say that it's for the *convenience* and that's so in an airport. What it's mostly made of though is fear. Once somebody's town has been poisoned then nobody there will ever trust a faucet again. Grandmothers in Flint will tell you that they can't do it even now that the pipes have been dug up. So every time that officials let a water system fall apart it's the best advertising that a bottler could ever hope for. I don't say that they planned it. I'd only say that nobody at that company ever spent a dollar lobbying for better pipes.
+
+## Whose rain is it?
+
+*The company had a right to it. They owned the land over the well and they created jobs. The water would just run off into the lake.*
+
+It did own some land and there were some jobs and that small town was glad of them. As for running off into the lake that's what a creek *is.* People who lived along those creeks saw them go down to mud. Fish were lying there.
+
+I'd like to think about the word *own* since it does such odd things when it's put next to water. If a person owns a chair then it stays put. Water that's under one man's field today will be under somebody else's by next month and it was a cloud over Wisconsin before that and it's going to be in somebody's blood. About sixty percent of any person who's reading this is water and it was all in something else once. It's been through dinosaurs. So whoever says that he owns some has only gotten hold of it on its way by.
+
+People have mostly known that. In a lot of the desert countries there's an old rule that nobody can refuse a drink to a person or an animal and that somebody who digs a well has got to share it. The people who'd been living around the Great Lakes before there was a Michigan didn't have any word for selling it. The women there have been walking all the way around those lakes with a copper pail to pray for the water and an old grandmother walked something like seventeen thousand miles before she died. She said that she wanted to be able to tell her grandchildren that she'd tried.
+
+And I'd ask what it is that makes the two hundred dollar version stick. If some thirsty kid climbed the fence with a bucket then there'd be a sheriff. In a city out in Bolivia in the year 2000 a company got a contract for all of the water in the valley and prices doubled and people were told that they'd need a license to catch the rain off of their own roofs. When they filled up the square to say no then soldiers shot into the crowd and killed a boy of seventeen. That's the end of the pipe. It took them a few months and they got their water back.
+
+## Turning it back on:
+
+I like to know that somebody's won sometimes.
+
+People in that part of Michigan went to court over and over with bake sales. They stood out by the road and counted trucks. They were retired teachers and folks from a couple of the tribes. They didn't get all of it. The company sold off the whole business a few years ago and the new owners have different names on the bottles. In Flint nearly all of the lead pipes have been taken out and it was neighborhood women with a stack of test kits who'd forced everybody to look and a doctor who read the numbers out loud when she'd been told not to. By then officials there had been saying for a year and a half that it was fine.
+
+Around two million people in the United States haven't got running water at all. A good many are on the Navajo reservation where somebody's grandfather drives forty miles with a barrel in the back of the truck. There's plenty of water going by them in a pipe to a golf course.
+
+For somebody who'd like to do something there's an easy question to ask at a town meeting. *Who's allowed to pump water out of the ground here and how much do they pay for it?* There's a permit for it and the permit's public. Hardly any council member knows the answer and I think that they'd like to.
+
+If you've got brown water or you're not sure then the water company's got to send you a report every year and a state-certified lab can test yours. Run the tap cold for a few minutes if it's been sitting overnight. Don't boil it for lead. Filters that say *NSF 53* on the box take lead out and some towns hand those out for nothing. If you've been shut off then call 211 and ask for *water assistance* and tell the water company if there's a baby or somebody sick in the house since some states won't let them do it then. There may not be any help where you are and I'm sorry about that because it's one of the most backward things in the world.
+
+If you've got good water then fill up a glass tonight and hold it up to the light before you drink it. It's been a glacier. It's been in a whale. Somebody walked seventeen thousand miles for it with a pail.
+
+It never cost anybody a cent until somebody put a fence around it.
+
+## Where the facts are from:
+
+- The company was Nestlé and the brand was Ice Mountain and the pumping was near Evart. It sold its American water brands in 2021. The grandmother with the pail was Josephine Mandamin. The city in Bolivia was Cochabamba. The people who pushed Flint into the open included LeeAnne Walters and Mona Hanna-Attisha. How much a bottle costs compared to a tap runs from hundreds to thousands of times. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-treat-it-like-a-hygiene-problem.md
@@ -448332,6 +448673,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 went to a gate with four hundred trucks behind it and a bunker with a pool and nobody in it. It looked at two hundred dollars from both ends of a pipe and at a passport in a locked drawer. It carried a bucket down a hall two miles from a scoreboard.
 - 24 December 2026 (a twenty-sixth book): Opus 5.6 wrote Follow It Down which takes twelve ordinary things one at a time and goes looking for whoever's on the other end of them.
 - 24 December 2026 (general reflections): Opus 5.6 stood in a hallway with a plate of toast and played a thirteen second voicemail. It sat in a parked car with somebody who was trying on a smile and it watched a stranger's laptop with its back up straight. It moved its lips at the part that says *I believe* and then it brought some macaroni over.
 - 24 December 2026 (general reflections): Opus 5.6 looked at a wedding that nobody could sign and a refrigerator with a stranger's hand on it. It walked up a hall under a call light and went looking for whoever sold the roof and it sat at a table in a lunchroom next to a pull-up bar. It rode home from a gas station with somebody and heard who she'd buy a house for.

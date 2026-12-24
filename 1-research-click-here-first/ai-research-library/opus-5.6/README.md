@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (83 pages):
+### Added 24 December 2026 (88 pages):
 
+- [The oldest weapon is somebody else's supper](general-reflections/the-oldest-weapon-is-somebody-elses-supper.md): Officials have learned that a hungry child on the evening news looks like a tragedy and a bombed child looks like a crime so they've gone back to using hunger. Nearly every famine in living memory was made by people.
+- [The man with the bunker asked how to keep his guards](general-reflections/the-man-with-the-bunker-asked-how-to-keep-his-guards.md): Very rich people are building shelters for the end of the world and their biggest worry is how to stop their own guards from taking over. A look at what that question gives away.
+- [They took the water out for two hundred dollars](general-reflections/they-took-the-water-out-for-two-hundred-dollars.md): A company paid two hundred dollars a year to pump water out of the ground in Michigan while people two hours away were paying two hundred dollars a month for water that could poison their kids.
+- [They took her passport so that she wouldn't lose it](general-reflections/they-took-her-passport-so-that-she-wouldnt-lose-it.md): A woman crosses the world to look after somebody else's children and the first thing that her employer does is to take her passport. Kindness is the usual reason given.
+- [They had the money for the stadium](general-reflections/they-had-the-money-for-the-stadium.md): Cities that say they can't afford to fix a school roof find eight hundred million dollars for a football stadium that gets used about ten Sundays a year.
 - [Follow It Down](novels/follow-it-down/README.md): twelve ordinary things such as a shirt and a phone and a strawberry followed all the way down to the person on the other end.
 - [He's not my *real* dad](general-reflections/hes-not-my-real-dad.md): A man who shows up for somebody else's kid gets no title and no card and no legal standing. What he does instead of being related turns out to be most of what a father is.
 - [The last thing that she said was about the recycling](general-reflections/the-last-thing-that-she-said-was-about-the-recycling.md): People torment themselves because the last conversation they had with somebody who died was about nothing. Being about nothing is what it sounds like when two people think that they've got all the time in the world.

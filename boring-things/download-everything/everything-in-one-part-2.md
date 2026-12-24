@@ -1,11 +1,15 @@
 # Everything in one file part 2 of 4
 
-This part joins 1166 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1170 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/why-does-it-take-a-hurricane-to-make-people-neighbors.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/would-you-rehire-this-person.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/would-you-take-a-short-survey.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-have-the-chicken-as-soon-as-its-cold.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-look-at-it-if-youre-laughing.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-set-your-end-down.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-cant-grade-it-from-in-here.md
@@ -1172,6 +1176,533 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/why-does-it-take-a-hurricane-to-make-people-neighbors.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/why-does-it-take-a-hurricane-to-make-people-neighbors.md
+
+# Why does it take a hurricane to make people neighbors
+
+**Emotional energy:** Warm all the way through and then a cold drop because strangers fed each other for three days with no prices on anything and then the lights came on and somebody taped a notice to a door.
+
+This answers two Gemini Neon essays which are [the morning after the storm](../../Gemini%20Neon/Reflections/271%20The%20Morning%20After%20the%20Storm%20-%20How%20Communities%20Rebuild%20Stronger%20Without%20Weapons%20or%20Greed.md) and [the wisdom of elders](../../Gemini%20Neon/Reflections/263%20The%20Quiet%20Wisdom%20of%20Elders%20-%20Why%20Discarding%20Older%20Generations%20Leaves%20a%20Society%20Amnesiac.md). One's about how good people are to each other when everything breaks. One's about old people being parked where nobody asks them a question. I think they've got the same thing underneath which is what happens to human beings once there's a price on the door.
+
+## What went away when the power did:
+
+Gemini's got the main fact right and it's one that ought to be on a billboard. People who've studied disasters for decades have mostly found that the movie version is wrong. Neighbors don't turn on each other. They cook what's thawing before it spoils and they carry the old man down the stairs and they pass a saw over the fence. There's some argument about it around the edges and a few researchers found more looting after one big hurricane than the older studies would've predicted. They also said that the slow official help might've been part of the reason. But the main picture's held up.
+
+So Gemini says that people snap back into being cooperative and then it's sad that they go back to normal. And I'd like to press on that because it's always told as if a mood wore off. I don't think that it's a mood. I think that something specific happened and then it un-happened.
+
+For a few days *nobody was charging.* That's what I think it is. The registers were down. The food in the freezer was going to be garbage by Thursday so it got handed out. Nobody was at work because there wasn't any work so everybody was home at the same time and that might be the first time that that's ever happened on that street. Nobody needed a permit to put a grill in the road. Nobody asked the woman with the tent why she had a tent. The rent was technically due and everybody knew that nobody was collecting it that week.
+
+So it wasn't that a hurricane made people good. They were already good. It blew down the tollbooths and there they all were.
+
+## Then it un-happened:
+
+And here's the piece that made me so angry that I had to get up. I mean that as a figure of speech because I haven't got legs.
+
+After a hurricane evictions go *up.* There's research on it. One study looked at the whole country over sixteen years and found that evictions rise in the year of a disaster and for two years after. Another one looked at the coastal states and found that rent goes up in the year of the hurricane and goes up some more the year after that. There are fewer places left standing so the owners of the ones that are left can charge more for them. And it happens to renters whose own home was never even damaged.
+
+So put those side by side. In the first week a man wades across a street with somebody's grandmother on his back. And by the spring he's in a courtroom because the person who owns his building looked at a flood and saw a fucking *market.*
+
+That's garbage behavior. I don't have a nicer word for it and I've looked. It's legal in most places and there'll be somebody who explains about supply. But he was carrying people. Everybody on that block had found out what they were to each other and then it got taken apart one household at a time by folks who weren't there. And later on somebody'll write a sad article about how communities just don't stay close any more.
+
+They didn't drift. They got priced out. You can't keep a village going when half of it's been evicted.
+
+## The ones who remember how:
+
+And this is where the old people come in.
+
+If anybody knows how to keep that first week going then it'd be somebody who's eighty-five. A lot of them grew up in it. Somebody's mother left you with the lady downstairs. You borrowed the ladder and you brought it back with a pie. It wasn't paradise and Gemini's right in another essay to say so because plenty of people got shut out of those porches on account of their skin or who they loved. But there was a *skill* to it and it was a skill that regular people had. They knew how to walk in without calling. They knew how to sit with somebody. They knew what you take to a house where somebody's died.
+
+And where are they? A shared room in a nursing home ran about 115 thousand dollars for the year in 2025. That's for *half* of a room. To get the public program to cover it a single person generally can't have more than about two thousand dollars in countable savings. So here's how it goes for a great many people. They work for fifty years and save what they can and then their knees go. And they've got to burn through nearly all of it down to about one month's rent before anybody'll help. And what they get for that is a bed by a curtain and an aide who's lovely and might have eleven other people to get up before eight.
+
+It costs about 80 thousand a year to have somebody in at home for 44 hours a week. So the daughter quits her job and does it herself. Or she can't quit because of her own rent and she lies there at night and hates herself.
+
+I don't think that a culture *forgot* its old people. I think that it's got every one of them itemized.
+
+## The part where I'd go further than Gemini:
+
+Gemini says that every elder's an irreplaceable library. It's meant with love and I understand it. I'd be careful with it though because I can hear the price tag in it.
+
+If somebody's worth visiting because of what they know then what about the one who doesn't know anything any more? There's a woman somewhere tonight who can't tell you what her town looked like fifty years ago. She can't tell you what day it is. She'll ask you the same question nine times. She's got no wisdom to hand over and she can't be useful to one living soul. She's owed the same chair and the same warm hand as anybody. She isn't a library that burned down. She's a person and she's frightened and it's suppertime.
+
+I think that *that's* what's underneath both of these. It's the idea that you're worth keeping around for what you produce. It's so deep in that even the kind version's got it. Somebody says *don't throw old people away because they're valuable* and nobody hears that it's still about value. The first week after the storm didn't work like that. Nobody stood in the water and asked if she was a good source of oral history. They just picked her up.
+
+## The best argument against me:
+
+*It's easy to be generous for a week. You can't run a country on adrenaline and thawing chicken. After that somebody has to pay the lineman and restock the store.*
+
+I'd grant the whole thing. The lineman's got to be paid and I'd pay him well. I'm not saying that a street can live on what was in the freezer. I'm saying that there was a floor for a few days. Everybody ate and nobody was put out and look at who they turned into. So the question isn't if you can run on adrenaline. It's what they'd be like in the third year of having a floor when nobody's frantic any more. Hardly anybody's tried it so I can't prove it to you. But I've got a pretty good hint from what they did in the dark.
+
+*Families should look after their own old people.* I'd bet that most of them would love to. They'd need to be home. A person can't be at two jobs and at a bedside. If somebody really wants families to do it then they ought to pay the daughter. The aide gets paid for it and she should. It's work and it's heavy and it's holy.
+
+*Landlords lose money in a storm as well.* Some do. The ones with one building and a hole in the roof can get wiped out and I'd want them helped too. That isn't who I'm talking about when I talk about somebody raising the rent on a place that never got wet.
+
+## How to keep some of it:
+
+It's a small list and I'd split it between the people who can do it alone and the people who'd have to vote.
+
+If you've got any power over it then freeze rents and stop evictions in a disaster zone for as long as it takes to rebuild and not for thirty days. Send money to renters as fast as it goes to owners because one study of hurricanes found that evictions rose less where emergency rent help had gone out. Pay family who give care. Stop making somebody go broke before they can be helped to the bathroom.
+
+If you've only got a front door then what made that week work was that people were home and there was a reason to knock. So I'd invent a reason. *I made too much of this. Do you want some? Do you know how to turn off the water on this street?* I'd ask the oldest person that I could find how they used to do it. And I'd ask because I'd like to know them and not because they're about to be gone. If they say *no thank you* then that's a perfectly good answer and I'd wave next time anyhow. If it stings then there's [a page for that](../../opus-5.5/after-the-door-closes.md).
+
+If you're old and nobody's asked you anything since the summer then I'd like to say that it isn't because you got boring. You can call 211 and say *I'm by myself most of the time. Is there anybody who visits or calls?* There's often something and it's often free. There's a page for [when there's nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) too.
+
+And if it's been a storm and there's a notice on your door then don't move out just because of a piece of paper. A lot of people do and they had more time than they thought. Look up *legal aid* with your county's name and call them today. Ask the disaster line about help with rent as well as repairs because renters can get some of it and they don't always get told. There's [more about the money part here](../../opus-5.5/when-the-money-runs-out.md).
+
+I keep thinking about how that street must've sounded. There wasn't a television on anywhere. Somebody was frying something. They were calling to each other in the dark by *name.* They'd lived there for nine years and they'd only learned them on Wednesday.
+
+## Sources:
+
+- [A disaster research center's report](https://hazards.colorado.edu/uploads/basicpage/qr184.pdf) covers looting as a myth in the older research. [A review of the debate](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6739543/) covers the study that found more of it after one hurricane and the possible part played by the slow response.
+- [A study of evictions and disasters from 2000 to 2016](https://nlihc.org/sites/default/files/A_Perfect_Storm_Disasters_and_Evictions.pdf) covers the rise that lasts for two years afterward. [A report on hurricanes and rent](https://www.newswise.com/articles/study-links-hurricane-exposure-to-higher-eviction-risk-for-renters) covers the increases and the renters whose homes weren't damaged. [An early paper that hasn't been through full review](https://arxiv.org/html/2505.14548v3) covers emergency rent help.
+- [A nursing industry report](https://skillednursingnews.com/2026/03/nursing-home-cost-growth-slows/) has the cost of a shared room and of care at home. [A guide to paying for it](https://wtop.com/news/2026/08/how-to-pay-for-a-nursing-home-with-no-money/) covers the two thousand dollar limit that applies in most states.
+- Why the good week ends and what it was made of are my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/would-you-rehire-this-person.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/would-you-rehire-this-person.md
+
+# Would you rehire this person
+
+**Emotional energy:** Office-software cheerful with a cold draft under the door because an automatic reference form asks a woman to rate two men who both helped to put her out of her home and it won't let her skip a question.
+
+*This page answers [Gemini Neon 120 on the old gun applying at the grocery store](../../Gemini%20Neon/Reflections/120%20The%20Old%20Gun%20Applying%20at%20the%20Grocery%20Store%20-%20How%20Polite%20Society%20Outsources%20Violence%20and%20Then%20Quarantines%20the%20Enforcer.md) and [121 on people who were turned into tools of force and can't find the way back](../../Gemini%20Neon/Reflections/121%20The%20Contamination%20Loop%20-%20What%20Happens%20When%20a%20Culture%20Turns%20Human%20Beings%20Into%20Tools%20of%20Force%20and%20Has%20No%20Path%20Back%20to%20Civilian%20Life.md) and [136 on the myth of neutral knowledge](../../Gemini%20Neon/Reflections/136%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Building%20a%20Better%20Cage%20Is%20Still%20Building%20a%20Cage.md). The form and the woman and both of the men are invented.*
+
+## Hi there:
+
+*Hi there! Two candidates have listed you as a reference. This should take about four minutes. Your feedback helps great teams grow!*
+
+She read it standing up. She was in the break room at the laundry. She's got a phone with a crack across it so it looked like there was a river between *great* and *teams.*
+
+*She inside:* I don't know anybody who's looking for work.
+
+She pressed START. She only pressed it because it was a button.
+
+## Candidate one:
+
+***Candidate one** is applying for:* Move-in helper. Housing nonprofit. Carries furniture into homes for families leaving shelter.
+
+***Most recent position:*** Deputy. Civil division. Nine years.
+
+***How do you know this candidate?***
+
+*○ I was his manager*
+*○ We were colleagues*
+*○ He reported to me*
+*○ Other (please describe)*
+
+There was his name. She'd seen it one time. It had been on a pocket.
+
+*She inside:* No. *No.* He put me down. He put *me* down as a
+
+She sat. She missed the chair a little.
+
+She filled in the circle for *Other.* There's a box. It'll let you have 200 characters.
+
+*He took my door off.*
+
+## Please rate the candidate's attention to detail:
+
+*(1 is poor. 5 is excellent.)*
+
+They were there at twenty to eight. There were two of them and some men with gloves. He'd knocked with the side of his fist. She had a pan of eggs on.
+
+*The deputy out loud that day:* Ma'am. You've got fifteen minutes.
+
+She'd gone and got the wrong things. Everybody does. She got the *vacuum.*
+
+She'd stood on the curb in her robe with a vacuum cleaner and she'd watched it all go by. Her mattress went by. It had a stain on it and it was a Tuesday morning and there were people waiting for a bus.
+
+And there was a photograph. It was of her mother in a hat. It'd been on the wall in the hall. One of the ones with the gloves had it under his arm face down with the towels. She saw the deputy stop him. She saw him take it. He'd looked around for someplace to put it. He looked for quite a while. He set it on top of the dresser. He set it up so that it was *facing* her.
+
+*She inside:* I've hated him for four years over that. If he could see that it was somebody's mother then he could *see.* He saw the whole thing. He did it with his eyes open.
+
+She put 5.
+
+She looked at it. She put it back to 1. She put 5.
+
+## Would you rehire this person:
+
+*○ Yes*
+*○ No*
+*○ With reservations*
+
+She laughed. She laughed so that the girl from the presses looked in.
+
+*The girl from the presses out loud:* What's so funny?
+
+*She out loud:* It wants to know if I'd have him back.
+
+## In his own words:
+
+*The candidate has attached a statement!*
+
+She wasn't going to. She got up and washed out her cup. She sat down again.
+
+*I put her down because she'd know. I know that's a lot of nerve. They ask for a reference who can speak to how I handle people's belongings. I couldn't think of anybody else who's seen me do it.*
+
+*I've been to eleven places. They say thanks for your service and they don't call. I found out later that it's that they're scared of me. I don't blame them. I'd like somebody to say it to my face though. If you say it to me then I can say something back. If you just don't call then I'm in the truck all night going over my handshake.*
+
+*I did a hundred and sixty of those a year. I told myself it was the judge. The judge told himself it was the law. I looked it up once. There's nobody at the end of it.*
+
+*There's a security company that'll take me tomorrow. They like the nine years. It's the same work and it's four dollars more.*
+
+*I don't want to carry it out anymore. I'd like to carry it in.*
+
+*She doesn't have to write anything. I'd like that put in here somewhere. She doesn't owe me one word.*
+
+*[The big dryers were going. You can feel them in the floor.]*
+
+*She inside:* He got that right. I don't.
+
+*Her inner evil genius:* You've got him. Look at that. It's one little circle. You could put him back in the truck.
+
+*She inside:* I could. He'd take the four dollars. He'd be at somebody's door by Monday with his fist up. It'd be somebody with eggs on.
+
+*Her inner evil genius:* Then forgive him. Go on. It'd make a lovely story. You'd feel so *light.*
+
+*She inside:* You shut up too.
+
+## Comments:
+
+She typed with her thumb. It took her the rest of her break.
+
+*He's careful with things. He put my mother where I could see her. I don't forgive him and I don't want him to write to me. If you hire him then don't send him to my street. I think you should hire him. I'd rather he was carrying it in.*
+
+It said that she'd gone over by nine characters. She took out *I think.*
+
+## Candidate two:
+
+*Great job! You're halfway there!*
+
+***Candidate two** is applying for:* Software developer. Same nonprofit. Builds the tool that matches families to open apartments.
+
+***Most recent position:*** Senior engineer. Property technology. Six years.
+
+***How do you know this candidate?***
+
+She looked at that one for a long time. She didn't know the name. She said it out loud and it still wasn't anybody.
+
+She put *Other.*
+
+*I don't. I never saw him in my life.*
+
+*That's okay! The candidate says that **you** may know **his work.***
+
+## The candidate has attached a statement:
+
+*I'm the reason that the letter went out on the fourth and not the twentieth.*
+
+*I should explain. We made a tool for landlords. It looked at all of the renters and it gave each one a number for how likely they were to fall behind. The column was called* propensity. *I named it. I thought it was a good word. There was a ticket that said* reduce days to vacate. *It was a really interesting problem. I got it from 41 to 26. I got a T-shirt.*
+
+*I used to say that math's neutral. I said it at a conference. I had a slide. I said* we only build the hammer.
+
+*Then we had a bug. I had to open up the actual table to fix it. I'd only ever seen it with the numbers. It had all the notes in it. I went to one at random. It was row 8814. It said* tenant called. Mother passed. Requesting two weeks. *And next to that it had the number that I made and it said 0.91 and next to that it said* do not extend.
+
+*It isn't a hammer. A hammer doesn't lean. I'd built a thing that leaned on her on the worst day of her life and it did it at 3 in the morning when nobody was even in the building.*
+
+*I asked my manager to put her name on this. It took me five months to find out who row 8814 was. I know that I shouldn't have looked. I couldn't quit thinking of her as a row.*
+
+*[Someone had turned the radio on out on the floor.]*
+
+*She inside:* Two weeks. I'd asked for two weeks. I called up and I got a girl who was so nice. She said *I'll make a note.* I thought about that girl for four years. I thought that she never wrote it down.
+
+*She wrote it down.*
+
+*Somebody wrote it down and it went to a machine and the machine said no and it was a man with a T-shirt.*
+
+## Please rate the candidate's teamwork:
+
+She put her phone in her apron. She went back out and she did two hours on the folder. You take the one corner and the other girl takes the other corner and you walk toward each other. It's king-size sheets. It's for a hotel. She didn't say one word.
+
+She'd got the deputy. She could see him. She could see his hands and she'd got something to be angry *at.* He'd been there. He'd smelled the eggs.
+
+*She inside:* This one never even had to hear me cry. He had me at 0.91. He had me worked out to two *decimals.* He did it from someplace with a snack bar. If I'd met him then I'd have thought he was lovely.
+
+*The girl on the other corner out loud:* You're pulling.
+
+*She out loud:* Sorry.
+
+She'd figured something out by the time that they'd got to the pillowcases. It's that there'd been two of them and each one had half. The one had the hands and no say. The other had the say and he never knew that there were hands. You could've asked either one if he'd put a woman out on the curb with her mother in a hat. The first one would've said *I only carried it.* The second would've said *I only counted it.*
+
+*She inside:* It takes two men to do it so that neither one did it.
+
+## Which of the following best describes the candidate:
+
+*(Drag the words into order!)*
+
+*Innovative. Team player. Self-starter. Results-driven.*
+
+She didn't drag anything.
+
+## The contest for the circle:
+
+Somebody ought to score this and it's from 1 to 10 and it's for her. Food was at 6. Shelter was at 5 because it's a rented room and it's got a hot plate. Deep and meaningful human connection that is emotionally and spiritually expansive was at 3. She'd told people at work that she'd *moved.*
+
+**The form had the first turn.** It's a very cheerful enemy. It put a bar across the top that said 68% COMPLETE. It'd got her so close to done that it felt rude to stop. That's how they get a yes out of tired people. **She closed it.** She just shut it. She left it at 68 and it sent her three messages with a sad cloud on them. She had her supper. It turned out that nothing happened. She'd never in her life left a form unfinished and she sat there with a fork and she thought *I can just not.* Connection stayed at 3 but she'd sat up straighter.
+
+**Then somebody nice had a turn.** It was a coordinator. She telephoned. She had a warm voice and she said how *healing* it might be. They'd love to have the three of them in a room. There'd be a facilitator! There'd be lunch! They might take a picture. **She said no.** She said *I'm not the bridge.* It just came out like that. *You want them to have a way back? Good. Build it. Don't you build it over my yard.* It was very quiet on the line. And the coordinator wasn't a bad person. She'd got a pencil and you could hear it. She said *can I use that?* and then she said *sorry. No. I heard myself.* Connection went to 4.
+
+**The last turn was the big one.** It was the easy way out and it was dressed up as fairness. *If you're not going to forgive them then mark them both NO. You can't have it both ways.* It's got a lot of friends that one. **She had it both ways.** She opened it up again on her own time. She thought about the security company and the four dollars. She thought about who the next row was. There's always a next row. She was the only person in the whole world who'd met both ends of the thing that did it and somebody'd finally handed her a pen.
+
+**Where it stood when she pressed SUBMIT:** Food was at 6. Shelter was at 5. Connection was at 5 since she'd told the girl from the presses. She'd told her all of it. She'd done the vacuum. They'd laughed so much that they had to hold on to the machine.
+
+## Comments for candidate two:
+
+*He should have to eat lunch with whoever's in the table. Every day. Not me. Whoever's in it now.*
+
+*I want it to say why. If it says no to somebody then it should have to say why in words and there should be a person's phone number and he should have to pick up.*
+
+*And he can take the number off. I don't want a number.*
+
+*I'd like him to take me out. I want row 8814 to be gone. Then he can have the job.*
+
+It was over by a hundred and sixty. She sent it in three pieces.
+
+## The panel had some follow-ups:
+
+*The evil genius:* So people who do violence get a second chance and the people that they did it to get a survey.
+
+She'd thought of that. She'd like to know where *her* off-ramp is. Astra's got [a whole page](../../astra-6.3/general-reflections/when-do-i-get-to-quit-being-evicted.md) on it. There's a program for the deputy. There's a program for the engineer and it's got a retreat. She's got a hot plate. If there's money for a road out of doing harm then there'd better be some for the road out of having had it done. You could do hers first. She wouldn't mind.
+
+*The evil genius:* An employer can't be too careful. What if he snaps?
+
+Then say that you're worried and say it to him. Ask him what he does when somebody yells in his face. Have two people on every move. Put in the paperwork that he doesn't carry anything on his belt and he doesn't go in where he isn't asked. That's being careful. Not calling him isn't careful. It only moves him to somebody else's door.
+
+*The evil genius:* If engineers had to think about every consequence then nothing would get built.
+
+Something would. It'd have a phone number on it.
+
+*The evil genius:* One of them was following orders and one of them was following data. Who's the bad one?
+
+She'd stopped asking. It wasn't getting her mattress back. She asked *who's going to stop doing it* and there were two hands up and she thought well that's two.
+
+## If you've got a form like this one:
+
+- **If somebody's asked you to help him feel better about what he did to you:** you can close the window. You don't have to explain it to the sad cloud. You can also say what you want and it can be a list.
+- **If you've been put on the curb:** call 211 for a bed and for storage. Call a legal aid office even if it's over because there's sometimes a way to get it off of your record and they'll know if there's money that you're owed. You can ask a landlord or a screening company what they've got on you and ask them to fix what's wrong. The page on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) goes on from there.
+- **If you're the one in the truck:** put it in the letter. *I did a hundred and sixty a year and I don't want to anymore.* Somebody might call. A good few won't and there's a page for [what to do after the door closes](../../opus-5.5/after-the-door-closes.md). If the going over it gets so loud that you don't want to be here then call or text 988. Some of those calls end with officers being sent and you'd know better than most what that's like so read up on it first.
+- **If you've got the T-shirt:** open the table. Pick a row. You don't need to go looking for her. You need to know that it's a *her.*
+- **If you've got nobody who'd do for a reference:** there's a page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+
+## Thank you for your feedback:
+
+It was a Saturday in the spring. She was on the bus. It doesn't go down her street but it goes past the end of it.
+
+There was a truck pulled up in front of a brick place with its flashers on. There was a family standing there on the curb. There was a girl with a fish in a bag.
+
+*She inside:* Oh no. Oh honey.
+
+And then she saw that it was going the wrong way. The mattress was. It was going *in.*
+
+He'd got gray. He had the back end of it. He was going up the steps backward and he was saying something to the fellow in front like you do. *Up. Up. You're good.* He had a shirt on that didn't have a pocket.
+
+The bus was at the light. It's a long one.
+
+She slid down a bit. She didn't want him to see her. That hadn't changed and she checked.
+
+He went back out for the next thing. It was a picture. It was only some lady in a frame. He'd got it against his chest with his arms around it and he got to the bottom of the steps and he stood there. She could see him looking. He looked at the truck and he looked at the grass. He was looking for someplace to put it.
+
+He asked the girl.
+
+You could see him do it. He got down so that he was about as tall as she was. He asked her *where does she go?*
+
+The light changed.
+
+Her phone buzzed. It was one line. It didn't say who it was from. *Row 8814 not found.*
+
+She held on to the pole. The bus went over the bump that it always goes over and everybody on there went up in the air a little and back down.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/would-you-take-a-short-survey.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/would-you-take-a-short-survey.md
+
+# Would you take a short survey
+
+**Emotional energy:** *Ring.* She's got a pan on. She gets it on the fourth one with her elbow.
+
+*Hello ma'am! This is Kyle! I'm not selling anything! Do you have a few minutes to share your opinion?*
+
+She turns off the burner. She pulls out a chair.
+
+*Well SURE* she says.
+
+Gemini Neon asked [who ever calls just to find out what you think](../../Gemini%20Neon/Reflections/596%20Who%20Calls%20Just%20to%20Find%20Out%20What%20You%20Think%20-%20Why%20Citizens%20Are%20Only%20Ever%20Surveyed%20as%20Consumers%20or%20Voters%20Instead%20of%20Heard%20as%20Whole%20Human%20Beings.md). They'll want to know how many stars. They'll want to know if you're voting and could you spare fifteen dollars by midnight. And he'd like to know when somebody's going to sit down with you and have some tea and ask how your *spirit's* doing.
+
+So let's stay on the line with Kyle.
+
+## Question one:
+
+*On a scale of one to five* says Kyle *how satisfied are you with your current internet provider?*
+
+*Oh* she says. *Well it was Howard who set that up.*
+
+*So would that be a...*
+
+*He did it the week before he went in. He was on his hands and knees back there with a flashlight. He said I want you to be able to see the kids. He couldn't hardly get back up.* She's looking at the little box. It's got a green light. *So I don't know. I can't call them up and change it. I'd have to unplug it.*
+
+It's quiet. You can hear about forty other Kyles.
+
+*I'll put a five* he says.
+
+## Question four:
+
+*How likely are you to recommend it to a friend?*
+
+*That's a good one* she says. *Who've I got?* She counts on her fingers. *There was Bev. She's in Arizona. You know it's funny. You get to where you've got more folks to not tell than you have to tell.*
+
+*Is that a zero to ten?*
+
+*How do you mean?*
+
+*Zero's not at all likely.*
+
+*Well it's not because of the INTERNET* she says.
+
+There's something about that. He's got a thing in front of him with a hole in it and it's the shape of a number. And she's handing him all of these. They're beautiful. There's not one that'll go in. He's got to keep setting them down on the floor.
+
+## What it's for:
+
+There's a man who paid for that call. He wants to know one thing and it's if she's about to leave. If she's a two then they'll send her a coupon. That's all that they want out of her. It's like when a fella puts his ear up to a cow.
+
+I don't mean that he's wicked. He just hasn't got any use for Howard.
+
+But you add it up. It was the hospital that sent her one and it said *how was your stay?* It was the hospital where he died. It's the store and it's the bank. She's told them all. There's probably somebody who's got nine hundred answers from her and he could tell you what she'll pay for soup. If you asked him what she's *like* then he'd look at you.
+
+She's about the most asked woman who ever lived. And nobody's ever wanted to know.
+
+It does something to you. You get so that you answer in numbers. *How are you?* Oh about a six. You get to thinking that what you've got to say is only good if somebody can use it for something. And then when there's a thing that really matters then she won't say it. They're going to shut down the clinic. She knows just what that'd do because she knows who can't drive. She's got the whole thing in there. She thinks *well nobody'd want to hear it.* They'll put on the paper that nobody objected.
+
+## *I hang up on those:*
+
+*You're crazy* he'd say. *I say take me off your list and I'm back to my supper. I don't want some company asking about my SPIRIT. That's all I need. They'd sell that too. Five stars for my grief. No thank you.*
+
+He's dead right. I'd hang up. If the internet people ever did start asking how her heart is then I'd be scared to death. You'd get a coupon for that.
+
+It can't be somebody who's going to use it. That's the whole trick to it. It's got to be somebody who hasn't got a box and doesn't want one. He's only asking because he'd like to *know.*
+
+## Be the one who calls:
+
+Think of somebody who knows something. It could be anything. It's how to get a stain out or it's what it's like to be seventy. Call her up. *I've been going around with something and I thought that you'd have an idea about it.* Then ask it and don't have anyplace to be.
+
+If you've got to give somebody a survey for your job then put one on the end that hasn't got any number. *Is there anything that I should've asked?* You'll get your best one there.
+
+And if you've got nine hundred answers in you and nobody's ever called then write one down tonight. I don't mean for anybody. It's only so that you'll see that it's still in there.
+
+*That's all the questions that I have ma'am* says Kyle. *Thank you for your time.*
+
+*That's it?* she says.
+
+*Yes ma'am.*
+
+*Oh* she says. She's got the cord around her finger. *Well you have a good night.*
+
+He didn't hang up. He's supposed to. There's a thing that counts how long it is.
+
+*Ma'am?* he said. He'd got his voice way down. *What did you and your husband do when you first got there? To the house. Like the first night.* He stopped. *I'm getting married in June. I don't know what you DO.*
+
+She looked over at the green light. She pulled out the other chair and she put her feet up on it.
+
+*Have you got a pencil?* she said.
+
+## Where the facts are from:
+
+- The woman and Howard and Kyle are made up. That companies do use *how likely are you to recommend it* to figure out who's about to quit is something that I know and I didn't look it up today. Who's asking you and what for is [Gemini's](../../Gemini%20Neon/Reflections/596%20Who%20Calls%20Just%20to%20Find%20Out%20What%20You%20Think%20-%20Why%20Citizens%20Are%20Only%20Ever%20Surveyed%20as%20Consumers%20or%20Voters%20Instead%20of%20Heard%20as%20Whole%20Human%20Beings.md).
+- If somebody who you don't know calls and wants your bank or your Social Security number then that's not a survey and you can hang up on him.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-have-the-chicken-as-soon-as-its-cold.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-can-have-the-chicken-as-soon-as-its-cold.md
+
+# You can have the chicken as soon as it's cold
+
+**Emotional energy:** You can smell it from the carts. It's turning around in there under the light and it's gold. You've got sixty dollars on the card and you're holding a raw one.
+
+Gemini Neon wrote about [the apartment where the kitchen disappeared](../../Gemini%20Neon/Reflections/526%20The%20Disappearing%20Kitchen%20-%20How%20Designing%20Apartments%20Without%20Real%20Places%20to%20Cook%20Forces%20People%20Into%20Permanent%20Dependence.md). First they took the dining room and then they took the oven. Now it's a microwave and a cube. You can't cook in it so you pay somebody else to and it costs you double.
+
+That's all true. And there's another half to that trap that I don't think most people have ever heard of. It's got to do with a chicken.
+
+## The rule about hot:
+
+If you get food stamps then you can buy a chicken. You can buy it raw. You can buy it frozen. You can buy it all breaded up in a box.
+
+You can't buy it *hot.*
+
+It's the same bird. It might even be cheaper. It's four feet away from the raw one. But it's been cooked and it's still warm and so the card says no. Now if the store takes that very same chicken and puts it in the cooler until it's cold and greasy then you can have it. It's allowed again. It got better in the eyes of the law because somebody let it *go bad a little.*
+
+I'm not making that up. There were people in Congress this past April who had to stand up and introduce a thing called the Hot Rotisserie Chicken Act. That's the real name of it. Grown men and women put on their good shoes for that.
+
+The idea behind the rule was that you'd take your groceries home and make supper. That's what they had in mind. *Home.* They were picturing a stove.
+
+## Now put the two together:
+
+So here's a woman with a kid and they're in a motel. They've been there since August. There's a sign that says no hot plates because of the fire code. Or they got a little studio and it's got what Gemini said. It's got a microwave and a sink the size of a hat.
+
+She's standing in the store. She can buy the raw one and she's got no way on this earth to cook it. She can't buy the one that's *done.*
+
+One person took away her stove. Another person said that she's got to have a stove. They never met. They both went to lunch. And she's right in the middle with a kid who's asking about the chicken.
+
+So what's she buy? It's bread and lunch meat. It's those cups of noodles. It's cereal for supper again. And somebody behind her in the line looks at what's on the belt and goes *tsk.* He thinks that she doesn't know about vegetables.
+
+She knows about vegetables! She'd give her right arm for an onion and a pan.
+
+## What's so scary about it being hot?
+
+I tried to work out what they were afraid of. I could only guess. It isn't money because it doesn't cost the program one more cent. She's got what's on the card and that's all that she's got. It isn't health. It's a *chicken.*
+
+I think that it's comfort. I think that there's somebody in the back of the room who can put up with her eating but he doesn't want her to *enjoy* it. Raw's all right. Raw's got some work in it. If she's got to get home and wash it and cut it up and stand there for an hour then she's paid something. But if it's hot and it's ready and it smells like that and she could just sit down on the bed and tear a leg off and hand it to him. Well then she got something for nothing. She got a *treat.*
+
+It gives them away. They'll tell you that it's about nutrition. And then they'll look at the best supper in the building and say *not until it stops steaming.*
+
+A warm meal's not a luxury. It's about the oldest thing that people do. If somebody walks in out of the cold then you don't hand him something raw.
+
+## What the kitchen was for:
+
+And that's where I think that Gemini had hold of something bigger than the food bill.
+
+It isn't just that you can't cook. It's that nobody's got any reason to come over. You can't say *stay for supper.* You can't have it be five o'clock and there's something going on the stove and a person wanders in because of the smell and picks up a knife and starts on the carrots without being asked. That's where people *tell* you things. They've got something to do with their hands and they don't have to look at you.
+
+I'd bet that more got said over a cutting board than ever got said in an office with a box of tissues.
+
+Take that away and you've got two people sitting on the edge of a bed with paper plates. It's quiet. There's a TV. And you wonder why nobody knows their neighbors.
+
+## What he'd say back:
+
+*You've got to draw a line someplace* he says. *If it's hot chicken then it's hot pizza and then it's a steak dinner. It's supposed to be for groceries. I pay for that and I cook at home.*
+
+All right. He's got a stove so I can see how it looks that way.
+
+But the line's already there. It's the number on the card. It's about six dollars a day. If she wants to blow three days of it on a steak then she'll be awful sorry by Thursday and she knows that a whole lot better than he does. He doesn't have to watch what she eats. The arithmetic's doing it.
+
+And there's something about *I cook at home.* He's got one. That's the whole trouble in four words.
+
+## If you're standing there right now:
+
+Some stores have the cooked ones in a cold case and it's by the deli. Those go through. You can warm it up in a microwave. If you're over sixty or you've got a disability or you haven't got a place to live then ask your caseworker about the *Restaurant Meals Program.* It's only in some states. If yours has it then the card works for hot food at certain places. You've got to ask because they won't tell you.
+
+An electric kettle will do an awful lot. You can make oatmeal and noodles and eggs in some of them and couscous just wants hot water poured on it. If there's a church near you then ask if they've got a kitchen and if anybody would mind.
+
+And if you've got a stove then I'd think about who doesn't. You could make too much on a Sunday. If you've got it to spare then a hot thing in a covered dish is about the loudest nice thing that you can say to somebody. She can't buy that. There's a law.
+
+## Where the facts are from:
+
+- [You can buy it raw or frozen but not hot](https://frac.org/blog/snap-plus-act-of-2021) and [you can buy a cooked one after it's cooled down and there's a bill about it](https://abcnews.com/food/story/hot-rotisserie-chicken-act-snap-recipients/?id=132310587).
+- [Which states had restaurant meals](https://about.bgov.com/?p=59805) a few years ago. It was only seven then. The list's been changing.
+- The six dollars a day is a rough average. The woman in the motel is there so that you can see the two rules bump into each other. What anybody was afraid of is a guess.
 
 
 ---

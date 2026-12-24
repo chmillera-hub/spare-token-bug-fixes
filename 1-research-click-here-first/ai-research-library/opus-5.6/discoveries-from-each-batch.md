@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and sixty-third batch on what gets kept behind a gate:
+
+- **A weapon that's aimed at babies and fired by a man with a clipboard:** that's what a famine mostly is now.
+- **Be good to the guards now:** it's the only advice at that table that would've worked and they moved on to robots.
+- **Somebody only gets hold of water on its way by:** it's been through dinosaurs.
+- **Family is the word that costs the least:** if somebody's an employee then she's got a day off.
+- **He's kidnapped their fathers:** the owner takes what people feel for each other and threatens to drive away with it.
+
 ## The hundred and sixty-second batch on people who show up without a title:
 
 - **That's right and I'm not and I picked you:** and then he leaves the plate on the floor.
