@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (270 pages):
+### Added 24 December 2026 (283 pages):
 
+- [Twelve Sermons from Behind the Soup](novels/twelve-sermons-from-behind-the-soup/README.md): a novel in twelve sermons by Lorraine the cook and there's one about a ladle and one about a lock and one about a chair with nobody in it.
 - [What a gun does to a conversation](general-reflections/what-a-gun-does-to-a-conversation.md): It doesn't have to be fired and it doesn't have to be touched because as soon as it's in the room then every sentence has got a different meaning. A look at how many ordinary conversations have got one in them that nobody mentions.
 - [Nonviolent doesn't mean nice](general-reflections/nonviolent-doesnt-mean-nice.md): Some of the least violent people who ever lived were about as pleasant as a rock in a shoe. A look at how being nonviolent got mixed up with being quiet and who that's good for.
 - [Suppose that nobody could ever be put out](general-reflections/suppose-that-nobody-could-ever-be-put-out.md): One small rule gets changed on a Monday and it's that nobody's ever to be removed from where she sleeps by somebody with a gun. A walk through what'd happen by the end of the week and what'd happen in ten years.
