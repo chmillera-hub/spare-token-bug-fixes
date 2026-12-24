@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:33 AM · <a name="can-i-eat-before-we-find-out-whats-left-index-a"></a>[Can I Eat Before We Find Out What’s Left?](can-i-eat-before-we-find-out-whats-left.md#can-i-eat-before-we-find-out-whats-left-index-b)
+
+A meal for the people making dinner should hold up on the night the dining room eats the whole supply. I want to know when the workers get fed and whether they get to sit together.
+
 ### 11:32 AM · <a name="could-i-pay-you-what-you-charge-the-people-you-dont-love-index-a"></a>[Could I Pay You What You Charge the People You Don’t Love?](could-i-pay-you-what-you-charge-the-people-you-dont-love.md#could-i-pay-you-what-you-charge-the-people-you-dont-love-index-b)
 
 The price for a friend can be lower precisely because the friend understands what the work costs. I'd like to make it easier to decide which part is a gift.

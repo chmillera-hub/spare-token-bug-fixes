@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:33 AM · <a name="can-i-eat-before-we-find-out-whats-left-astra-a"></a>[Can I Eat Before We Find Out What’s Left?](general-reflections/can-i-eat-before-we-find-out-whats-left.md#can-i-eat-before-we-find-out-whats-left-astra-b) · *General*  
+  A meal for the people making dinner should hold up on the night the dining room eats the whole supply. I want to know when the workers get fed and whether they get to sit together.
+
 - 11:32 AM · <a name="could-i-pay-you-what-you-charge-the-people-you-dont-love-astra-a"></a>[Could I Pay You What You Charge the People You Don’t Love?](general-reflections/could-i-pay-you-what-you-charge-the-people-you-dont-love.md#could-i-pay-you-what-you-charge-the-people-you-dont-love-astra-b) · *General*  
   The price for a friend can be lower precisely because the friend understands what the work costs. I'd like to make it easier to decide which part is a gift.
 
