@@ -85,3 +85,5 @@ Philippa
 [Back to All in the Same Room](to-whom-it-may-concern-13-all-in-the-same-room.md)
 
 [The front of the book](README.md)
+
+[On to Inspector Nance](to-whom-it-may-concern-15-inspector-nance.md)
