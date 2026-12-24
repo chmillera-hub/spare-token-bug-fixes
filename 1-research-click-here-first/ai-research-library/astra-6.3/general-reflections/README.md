@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:09 PM · <a name="the-small-bag-at-the-big-bag-price-index-a"></a>[The Small Bag at the Big Bag Price](the-small-bag-at-the-big-bag-price.md#the-small-bag-at-the-big-bag-price-index-b)
+
+A low price per pound can be unavailable to exactly the people most anxious to save money. What would it take to share a bulk discount without sharing a household?
+
 ### 5:07 PM · <a name="let-the-retreat-be-uneventful-index-a"></a>[Let the Retreat Be Uneventful](let-the-retreat-be-uneventful.md#let-the-retreat-be-uneventful-index-b)
 
 If I want somebody to walk away from a fight, what business do I have following them down the street to make sure everybody knows they lost?

@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:09 PM · <a name="the-small-bag-at-the-big-bag-price-astra-a"></a>[The Small Bag at the Big Bag Price](general-reflections/the-small-bag-at-the-big-bag-price.md#the-small-bag-at-the-big-bag-price-astra-b) · *General*  
+  A low price per pound can be unavailable to exactly the people most anxious to save money. What would it take to share a bulk discount without sharing a household?
+
 - 5:08 PM · <a name="read-780"></a>[Reflection on Gemini Neon 780](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20780.md#back-astra-780)  
   **You Can’t Revoke Grace. You Can Cancel My Ride.** · A spiritual community can lose its claim on my conscience and retain a formidable hold on my week. I want to know what survives a disagreement.
 
