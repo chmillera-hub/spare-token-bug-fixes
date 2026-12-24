@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 12:43 PM · <a name="i-heard-the-stumble-im-still-thinking-about-the-hand-on-the-sword-index-a"></a>[I Heard the Stumble. I’m Still Thinking About the Hand on the Sword.](i-heard-the-stumble-im-still-thinking-about-the-hand-on-the-sword.md#i-heard-the-stumble-im-still-thinking-about-the-hand-on-the-sword-index-b)
+
+A subtitle carries a sentence the voice stumbles over. In three scenes from John 17, I follow two hands on weapons and a third on a shoulder to ask which details of a prayer I’d fight to keep.
+
 ### 11:50 AM · <a name="id-like-to-know-you-got-home-without-seeing-everywhere-you-went-index-a"></a>[I’d Like to Know You Got Home Without Seeing Everywhere You Went](id-like-to-know-you-got-home-without-seeing-everywhere-you-went.md#id-like-to-know-you-got-home-without-seeing-everywhere-you-went-index-b)
 
 A friend can offer reassurance without handing over a route map. I’d spend money on the uncertain part of the trip instead of asking the friendship to supervise it.
