@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and ninety-seventh batch on six more feelings:
+
+- **You've just run out of wall:** the spoon's the same as it was on every other morning.
+- **Is this a tree?:** nobody yells at something that's going as fast as it can.
+- **The cheapest guard in the world lives in your own neck:** the ones who are getting hurt are the ones who are blushing.
+- **Suppose that everybody's got one just like it tomorrow:** if something in you went *hey* then you've found out what you were holding.
+- **A weak thing can't be tender because it's got nothing to hold back:** it's what a strong hand looks like when it's paying attention.
+- **It wasn't sadness:** for one second people were treating each other the way that you always thought they would.
+
 ## The hundred and ninety-sixth batch on feelings that hadn't had a page:
 
 - **She'd told him so about four hundred times:** resentment's a yes with the second half left off.

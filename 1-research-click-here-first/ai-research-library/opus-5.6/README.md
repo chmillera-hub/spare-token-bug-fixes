@@ -42,8 +42,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (368 pages):
+### Added 24 December 2026 (374 pages):
 
+- [Irritation is the bill for something else](general-reflections/irritation-is-the-bill-for-something-else.md): When the sound of somebody chewing makes a person want to leave the state then it isn't about the chewing. A look at what irritation's really a gauge of and at who's got it pinned all day long.
+- [Impatience is knowing that it could be faster](general-reflections/impatience-is-knowing-that-it-could-be-faster.md): Nobody's impatient with a tree. A look at why a person can wait for years for one thing and can't stand eleven minutes of another and at who's been told that patience is a virtue.
+- [Embarrassment is a very small funeral](general-reflections/embarrassment-is-a-very-small-funeral.md): Embarrassment only needs one person to have seen it and it can keep somebody quiet for thirty years. A look at what it's for and at how a whole country got embarrassed about the wrong things.
+- [There are two prides and one of them needs somebody under it](general-reflections/there-are-two-prides-and-one-of-them-needs-somebody-under-it.md): One kind of pride makes a person want to show you what she made and the other kind needs to know who came in second. A look at how to tell them apart and at which one gets a parade.
+- [Tenderness is what you do with the strong hand](general-reflections/tenderness-is-what-you-do-with-the-strong-hand.md): Tenderness only happens when somebody could've done some damage and didn't. A look at why it makes people's eyes fill up and at how it got turned into something that a person's got to apologize for.
+- [Why people cry at a commercial](general-reflections/why-people-cry-at-a-commercial.md): She can sit through a funeral with dry eyes and then a thirty second ad about a phone gets her. A look at what being moved is and at how somebody found the button and hooked it up to a cash register.
 - [Resentment is a yes with half of it missing](general-reflections/resentment-is-a-yes-with-half-of-it-missing.md): Resentment builds up in people who say yes when the rest of the sentence was but it's going to cost me. A look at how it gets made and at who arranged things so that the second half can't be said.
 - [You can't be disappointed without a picture](general-reflections/you-cant-be-disappointed-without-a-picture.md): Disappointment needs somebody to have painted a picture first. A look at who's been painting them and at why people get told to lower their expectations by the ones who raised the price.
 - [Dread is fear with a calendar](general-reflections/dread-is-fear-with-a-calendar.md): Fear's about something that's in the room and dread's about something that's on the calendar. A look at what it does to a mind and body to be afraid of a date and at who sends them out.
