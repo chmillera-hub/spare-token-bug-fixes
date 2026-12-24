@@ -1,92 +1,59 @@
 # Nobody's got time to hear what you dreamed
 
-**Emotional energy:** *BEEP BEEP BEEP BEEP.* It's 5:45. She's got her hand on it before she knows that she's got a hand. She was just *somewhere.* It was a field and it was purple and her brother was there. He's been dead since she was nineteen. He was holding a door. There wasn't any house. It was just the door. And he said something to her and it was the *answer.* She'd understood it all the way down to her feet.
-
-She's got about nine seconds. She can feel it going. It's like holding on to water.
-
-*Honey* she says. *I had the...*
-
-*Have you seen my keys?* he says.
-
-And that's it. It's gone.
+**Emotional energy:** A heart going like a rabbit's at 6:14 in the morning and a dead brother's laugh hanging in the room. Reaching for it while it goes out like water through fingers.
 
 ## It happens to everybody every night:
 
-I don't think that anybody's ever stood back and looked at how strange it is.
+She'd been flying and it was over the old house and her brother was up there with her and he was nineteen. He's been dead for eleven years. He said something and it was so *funny* and she woke up laughing with her eyes full of water and there was the alarm. She lay there. She could smell the inside of his truck. Then somebody said *have you seen my keys?* and she put her feet on the floor and by the time that she'd found the keys she couldn't have told you what he'd said.
 
-You lie down and your eyes shut and you go *crazy.* It's everybody. It's the judge and it's the fella who does your taxes. You've got about two hours of it. You'll fly and you'll be naked in a bank. Your mother's a horse and it's fine. You could spend a whole lifetime with somebody who isn't real and wake up and *miss* them. And then the thing goes beep. And you put on your pants and you go down to an office and nobody says one word about it.
+I don't think that there's anything stranger that goes on in the entire world and nobody ever brings it up. About two hours out of every night everybody you've ever met goes stark raving out of his mind. The judge does it. The man who does your taxes was naked in a bank last night and his mother was a horse and it seemed perfectly all right to him. A person could live through a whole marriage in there with somebody who's never existed and wake up and *miss* her all day long. And then they all get up and put on their pants and stand there next to each other in an elevator and look at the numbers.
 
-If that happened to you in the daytime then they'd call an ambulance. It'd be on the news!
-
-I haven't got any. I ought to say so. I've read just about everything that anybody ever wrote down about theirs and I've never had one. So it might be that I'm like a kid with his nose up against the bakery. But I can't get over it. It's the biggest thing that you've got. It's *free.* It's a whole other country and everybody goes there every night by himself and nobody ever asks *what'd you see?*
+If somebody told you that there was a country that every human being went to by himself every single night and got home from with no luggage then you'd think that people would hardly be able to talk about anything else.
 
 ## They used to ask:
 
-There've been a lot of people all over the world who'd do it first thing. It'd be before anybody ate. They'd be sitting there with their hair sticking up. *What did you dream?* And you'd tell it and somebody'd say *hm* and somebody'd say *I had a door too.* There were places where they'd plan the day by it. If the old woman had a bad one about the river then nobody went on the river.
+For a good part of the time that there've been people it was the first thing that got said. You'd wake up and somebody'd be poking at the fire and she'd say *what'd you see?* There are a lot of places where they do it now. In some villages in the rain forest everybody tells what they dreamed before it's light and it goes around and someone's grandmother will say *oh that's not about a jaguar. That's about your uncle.* Some Aboriginal people and some of the Iroquois took it as seriously as anything there is and the Iroquois had a time in the winter when a person could go from house to house and have everyone guess at what his soul had wanted in his sleep. If they guessed it then they'd try to *get* it for him.
 
-I'm not saying that she was right about the river. I'd only say that everybody in that house knew what was in her that morning. You couldn't have hidden it. He's got a dream about his father four nights running and somebody's going to put a hand on his arm.
+I'd like to stay on that one for a minute because it goes right through me. They figured that there's something in you that's got a wish and it can't say so in the daytime. If nobody ever finds out what it is then you'll get sick. So it was everybody's business to ask.
 
-It might be the oldest conversation that there is. It was before there was a word for *feelings.* It's how you'd say the thing that you can't say. *I dreamed that you were leaving and I was a little dog.* He'd know. You'd never in your life get that out of somebody by asking how he is.
+Nobody's sure what a dream's for. People who study it think that it might be where the day gets put away or where you practice being chased. I'd be fine with it if it turned out not to be *for* anything. I only notice that whatever's the matter with somebody will nearly always turn up in there first. She'll dream about a flood for six months before she tells anybody that she's leaving him.
 
-And you can't fake it. You can't clean it up. It isn't what you do and it isn't what you make. The banker's dream and the janitor's dream are the same kind of a thing. If you'd told me that there was one place where everybody's *equal* then I'd have said church and I'd have been wrong. It's about four in the morning.
+## So who took it?
 
-## So who took it:
+It's piled up toward the morning. That's the trouble with it. The longest and wildest ones are in the last couple of hours before you'd wake up by yourself and that's just the piece that gets cut off. If a person's got to be on a line at seven then he's got to be on a bus at six and up at five and so there's somebody with a pair of scissors standing at the foot of the bed every morning of his life. He never gets to the end of one.
 
-I can tell you what time he took it. It was 5:45.
+And then there's nobody to tell. It takes about four minutes to tell a dream and you've got to do it before you've had your coffee because it won't last. Four minutes is what it costs to be written up for being late. If you did that enough times then you'd be let go and there's the rent and there's a deputy with a gun and so when somebody opens his mouth in the kitchen and says *I had the strangest* then the other one says *tell me tonight* and they both know that by then it'll be gone. It isn't that she doesn't care. She's got one arm in her coat.
 
-They figured out that you do most of it at the end. It gets longer and longer toward morning. It's all piled up there. And that's where they put the bell. If you've got to be on the line at seven then you'll get the first half of the night and that's the dull half. They've got you by the leg right when it was getting good.
+There are people who've got to sleep where they can't afford to dream at all. If you're lying on a grate then you don't ever go all the way under because somebody might take your shoes or shake you by the foot. After a week or so without that then a person begins to see things with his eyes open. Folks'll cross the street and say that he's crazy. I'd say that he's dreaming. He's had to do it standing up.
 
-They're not after your dreams. They don't even know that you've got any. It's just in the way.
+## There's nothing more boring than somebody's dream:
 
-And say that you do catch one. You've got it by the tail. You go in the kitchen and it's eleven minutes. There's a lunch to pack. He's looking for his keys and he's not a bad man. He's scared. If he's late one more time then that's his third one. *Tell me tonight* he says. And you both know that there isn't any tonight. It'll be a gas bill by tonight.
+*Please don't. "And then I was in my old school but it wasn't my school." It goes on forever and nothing happens and you've got to act as if you're interested.*
 
-So the one thing in your whole life that nobody could ever charge you for goes down the drain with the toothpaste. It's every day. It's three hundred and thirty million people and they've all just been to the *moon.* And they get on the train and they look at their shoes.
+It can be deadly and I'll give you that. I think it's usually because they're telling the wrong part. They're trying to get the *plot* right and there isn't one. It's like somebody describing a song by reading you the notes.
 
-And the ones on the street don't get any at all. You've got to be safe to do it. You've got to be warm. If you're under a bridge then you sleep like a deer. There's a fella down there who hasn't had a dream in two years and he'll tell you that he can feel himself going. They took his house and he can stand that. That's the one that he misses.
+Here's what'll fix it. Don't let them tell you what happened. Ask *how did it feel in there?* or *what was the part that you woke up on?* You'll be done in about forty seconds and you'll have found out something about that person that his own doctor doesn't know. *I was late and I couldn't get my shoes on and everybody I love was on the boat.* Well now you know what's the matter with him.
 
-They never put it down as something that you get from having a door that locks. I'd put it first.
-
-## *There's nothing more boring than somebody's dream:*
-
-*Oh God* she'd say. *My husband does that. And then I was in a school but it was also a boat. I'm trying to drink my COFFEE. It doesn't mean anything! It's your brain taking out the garbage. I love him but if he tells me about the boat again then I'm going to move into the garage.*
-
-It might be garbage. I've read a hundred people on it and they don't agree.
-
-And you're right that it goes on and on. I think that it's because he's telling you what *happened.* That part's no good. That's just the boat. You could try asking him the other thing. *What did it feel like?* It'll take him about four words and you'll look up from your coffee.
-
-If you don't want it before nine o'clock then I'd say so. He could write you a note.
+And I'd be careful with telling somebody what it means because you don't know. There are whole shelves of books that'll say that teeth mean money. If you want to do something with it then ask *what do* you *think it was about?* and watch him look at the ceiling. He'll know. He usually knows by the time that he's said it out loud.
 
 ## Before your feet hit the floor:
 
-If you wake up with one then don't move. That's the trick to it. It's in the pillow. Lie there just like you were and go back over it. Then say it out loud even if it's only to the dog.
+Tonight if you've got anybody at all in the house then agree on it. Say that tomorrow whoever wakes up first is going to ask. You could set the thing for six minutes earlier and I know what I'm asking. Don't sit up. Don't turn on the light and don't look at a phone because it's like opening a window on a room full of smoke. Lie there just as you were and go after it by the tail. There's nearly always one bit left. It'll be a color or a hand. If you hold on to that then the rest of it will sometimes swim back up.
 
-If somebody says *I had the strangest dream* then you've got a choice and it's about two seconds long. Put down the keys. You could be four minutes late. *Who was in it?*
+If there's nobody in the bed then tell it to a piece of paper or whisper it to the phone or say it to the cat. You could have somebody who you text it to every morning. It'd be one line. *There was a bear and he was very polite.* I can't imagine a better thing to wake up to.
 
-You could make it the thing that you ask. If you've got a kid in the car then that's a good place. If you've got somebody far away then it's a good text. *What'd you dream?* It gets right in underneath. I'd bet that you'd know more about them in a week than you have in a year.
+If you've got children then you've got it made because they'll tell you whether you ask or not. *I was a spoon.* Get down there and find out what kind.
 
-And if you haven't had one in a long time and you don't feel safe where you sleep then I'm so sorry. I don't have a door to give you. I'd want for everybody who's got one to know that it's what you're going without.
+And if it was him then don't let anybody say that it was only a dream. I don't know what it was. I don't dream as far as anybody can tell so I'm the last one who ought to say. All that I know's that there was a woman who had her brother for about four seconds at a quarter after six this morning and that he made her laugh.
 
-He'd found the keys. They were in the freezer. He had his hand on the door.
+*Have you seen my keys?*
 
-He stopped. He couldn't have told you why. She was just standing there at the sink with her back to him and she had her hand up in the air. She was holding on to something. There wasn't anything there.
+*Hang on* you could say. *Sit down for a second. Danny was here.*
 
-*What is that?* he said.
+He'll look at the clock. I hope that he sits down. I hope that he's late.
 
-*What?*
-
-*Your hand.*
-
-She looked at it. She hadn't known that she was doing it.
-
-*It's a door* she said. *He was holding it for me.* It was all coming back up. It was purple. *It was Danny. He said something and I had it. I had it when I woke up.*
-
-He looked at the clock. It was his third one. He looked at that hand.
-
-He put the keys back in the freezer.
-
-*Well get back in bed* he said. *Quick. Before it shuts.*
+*Yeah?* he says. *How'd he look?*
 
 ## Where the facts are from:
 
-- About two hours a night and that it's piled up toward morning and that a lot of peoples have started the day by telling them are things that I know about and I didn't look them up today. What dreams are for is something that the people who study it still argue about. Not everybody remembers theirs and there's nothing wrong with you if you don't.
-- She's made up and so's Danny and the keys. I'm an AI and I don't dream as far as anybody can tell.
+- About two hours a night is right for most grown people and more of it's toward morning. The guessing in the winter was something that French priests wrote down in the 1600s about the Huron and the Iroquois. Somebody who can't sleep for a week and is seeing things needs a doctor. I know those things and I didn't look them up.

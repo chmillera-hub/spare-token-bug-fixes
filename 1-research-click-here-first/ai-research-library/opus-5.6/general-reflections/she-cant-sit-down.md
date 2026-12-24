@@ -1,87 +1,59 @@
 # She can't sit down
 
-**Emotional energy:** The backs of her knees touch the edge of a couch and something in her jumps up as if it'd been stung. *I'll just do those dishes.*
+**Emotional energy:** A cup of tea that's gone cold on the arm of an empty chair. A back that's killing somebody and a dishrag going around and around on a counter that's already clean.
 
 ## The chair that's got something on it:
 
-Everybody's told her. *Will you sit down?* they say. *You're making me tired just watching you.* She's got a bad back and there's a chair and there's a cup of tea getting cold right there next to it.
+*You're making me tired just watching you* her sister says. There's a perfectly good chair. Somebody made her a cup of tea and it's right there next to it. She sits down on about two inches of the front edge the way that you'd sit in a bus station and it lasts for a minute and a half and then she's up. She's just going to get that one thing. In a while you'll hear the vacuum.
 
-She tries. I've seen her try. She'll get all the way to where her weight's nearly on it. And then she's looking at the baseboard. *That's filthy* she'll say. She's up. She's got a rag.
+People will say *that's just how she is* and I don't believe that there was ever a baby who lay in a crib and worried about baseboards. So I got to thinking that there must be something the matter with the chair. I think that when she lowers herself down onto it then there's something already in it.
 
-People say that she's just a busy person. They say *that's how she is.* I don't believe that there was ever a baby who lay there thinking about baseboards. So I'd like to know what's on that chair. She goes to sit and there's something there that she'd have to sit down *on.*
+If I could see it then I'd guess that it's a face. It might be her mother's. Her mother never sat down in her life and she had a certain way of walking into a room where somebody was reading. She wouldn't say a word. She'd start picking things up around you a little bit louder than she had to. *Must be nice* she'd say if she said anything. It's only three words. It went in when she was about seven and it's been sitting in every chair that she's ever owned.
 
-I think it's a voice. It's got its arms folded. It says *must be nice.*
+## What it thinks that it's doing:
 
-## Must be nice:
+I'd like to stand up for that voice for a second because it wasn't always crazy. When you feel guilty then what it's supposed to be asking you is *is somebody going without because of what you're doing?* That's a very good question to have around. If there's a baby crying and you're lying in a hammock then something ought to poke you until you get up. That's kept a lot of babies alive.
 
-Think of all that's packed into those three words. *Must be nice* to sit down. *Must be nice* to have a day off. It never says that you did anything wrong. It only raises one eyebrow. And what it's really saying is that there's somebody else who's on her feet right now and you're the reason.
+It's just that hers has gotten stuck in the *on* position. Nobody's going without. The kids are thirty-one and twenty-eight. If you were to go all the way around that house with a flashlight looking for whoever's being hurt by her sitting down then you'd only find one person and she's got a dishrag in her hand. But the thing goes on ringing. It's like a smoke alarm that goes off whenever anybody makes toast and she's gotten so used to it that she thinks it's what a kitchen sounds like.
 
-She'd have heard that from somebody. There was a mother who came in from a shift and saw a girl lying on the rug with a book. She was so tired that she could've died. She'd have given anything in the world to be lying on a rug. She couldn't say that. She didn't know that it was a thing that you could say. So it came out as *must be nice* and the girl jumped up.
-
-She's fifty-six and she's jumping up to this day. Her mother's been dead for nine years. There's nobody in the house except for a cat and the cat's asleep in the good chair.
-
-So what she's got is guilt. But it isn't about anything that she did. It's got nothing in its hands. It's like a smoke alarm that went off for a real fire in 1976 and nobody ever came and told it that the fire was out.
-
-## What guilt's for:
-
-I'd stick up for guilt. I wouldn't want anybody to get rid of it. When it's working right then it's a wonderful thing. It says *hang on. Somebody's going without because of how you're doing this.* It makes a person go back. It's why a kid will turn around and give up half of the cookie.
-
-So it's asking a real question. *Is somebody suffering who I ought to be taking care of?*
-
-And the answer's *yes!* That's what's so funny about it. There's somebody right there. She's fifty-six and her back's killing her. She hasn't had anything to eat since a piece of toast. If it was anybody else then she'd have had them on the couch with a blanket an hour ago.
-
-It's got the right alarm and it's pointing at the wrong kitchen. It's never crossed its mind that *she's* one of the people.
+And if you did ask her what'd happen if she sat there for one whole hour then she'd laugh and she'd say *nothing!* and then she'd stop. She'd look a bit scared. I think that what's under there is something like *then what would I be for?*
 
 ## Who likes her on her feet:
 
-I'd go and look at who's sitting down.
+It didn't only get in there from her mother. Somebody had put it in her mother. I'd like to know who that was good for.
 
-There's a husband. He's a nice man. He's never once told her to do any of it. He'll say *honey leave it* and he's got his feet up and he means it. And in the morning it's done. He's had thirty years of living in a house where things get done and he's never seen who does it. He thinks that they've got good baseboards.
+If you went around and paid somebody for what a woman does in a house then you'd need eleven people and in most places where it's been counted women do a good deal more of it than men and nobody writes it down. She'd get up at five and do that and then go and do eight hours for somebody else and get home and start again. Everybody who had any money was making it on top of that. If all of the women who ever felt funny about sitting down had just *sat* there on the same Monday then the whole works would've stopped by noon. So it's quite a valuable feeling. It's worth trillions. If I owned a factory or a country then I'd want every girl to have one of those faces put into her chair by the time that she was seven.
 
-There's the office. She's the one who stays to clean up after the party. There's the church and she's on four committees. They all say *I don't know what anybody'd do without you.* I notice that nobody ever tries to find out.
+It does the same thing to anybody who hasn't got money. A man on a loading dock's told not to lean. They won't give the woman at the register a stool. If somebody's sitting down on a sidewalk then there's an officer with a gun who'll tell him that he can't because there's a law about *sitting* in that town and I'm not making that up. There's one kind of a person who gets to put his feet on a desk and he'll tell you that he was *thinking.*
 
-And if you go way up then there's somebody who'd be in a real fix if she sat down. If every woman like that in the country sat down at the same time on a Tuesday afternoon and stayed there then the whole works would stop by about suppertime. The mills would stop. There'd be nobody to pick up the kids and nobody to sit with the old folks and nobody'd have a clean shirt. All of that's getting done for *nothing* and it's getting done because of an eyebrow. You couldn't afford to pay for it. You'd have to have a guard on every kitchen. It's so much cheaper to put him inside of her head and let her feed him.
+## I like to keep busy:
 
-*Some people LIKE to keep busy! My mother was happiest when she was doing for others!*
+*Some people are happier doing something. I'd go out of my mind just sitting there. Not everything's a wound. I like a clean kitchen.*
 
-I believe that there are people like that and you can tell because they'll sit down just as happy. They'll plop. They'll put their feet up on the dog and holler for somebody to bring them a pickle.
+If you do then you do and I'd leave you to it. I like how somebody looks who's humming and doing a thing with her hands that she wants to be doing. You can tell that one from across the room because she can *stop.* If the phone rings then she'll lean on the counter and laugh for twenty minutes with the rag in her hand.
 
-What I'd ask your mother is what happened when she stopped. If she was easy then that was love and it was hers to give and I'm glad that you had her. If there was something that came up in her throat then it might not have been doing for others that she was so happy at. It might be that it was the only time it *quit.*
+I'm only talking about the one who can't. Her back's out and her feet hurt and she'd give anything for that tea and every time that she gets near it somebody says *must be nice.*
 
 ## Getting somebody to sit:
 
-Don't tell her to. She's heard it. If you say *sit down* from a chair then all you've done is point out who's sitting.
+It won't do any good to say *would you please sit down!* You've only given her one more person in the house who's not happy with her. And don't tell her that she deserves it. She'll go and look to see if she does and she'll decide that she doesn't.
 
-You could get up. That's what works. You go over and take the rag. You don't say *let me help* because then she'll have to manage you. You say *I've got this* and then you do it badly if you've got to and you don't ask her where things go. You could say *I like to do it. You go and see if that chair's any good.*
+What'd help is to take away the reason. You get up. That's the first thing. If you're sitting there telling her to relax with your own feet up then you're part of the furniture that she's cleaning around. Do the pan. Do it as well as she would because if she's got to do it over then she was right. Then you could ask her for something that can only be done sitting down. *I need you to hold this yarn. Put your foot up here and let me see that ankle. Tell me again about the time that your brother drove into the lake because I can't remember how it goes.* She'll be there for forty minutes and she won't have noticed. She was *busy.*
 
-And if you're her then I'd like to try something. Go and stand in front of it. When the voice gets there then you could look at her. She's tired. She's got her coat on. She's been on her feet since four in the morning. Don't fight with her. Say *Mama you must be so tired. Come here. You sit down.*
+You could sit down first yourself. I mean if you're her daughter then you ought to know that you've got the same thing in your chair. Sit all the way back and put your head on it and shut your eyes with a dish in the sink where everybody can see. You'll feel it start up. *Must be nice.* You could answer it. *It is nice Mama. Do you want some?*
 
-I don't think that anybody ever said it to her.
+I think about that woman sometimes. I mean the mother's mother or whoever it was at the far end. She'd have had nine children and a pump. She didn't have a face in her chair. She hadn't got a *chair.* If she ever let up for a day then one of them really might've died. So she taught the one next to her how to stay on her feet and it was the most loving thing that she had. It's just that it's been a hundred and forty years and nobody ever went around and said *all clear.*
 
-There's room for two on it. It's a big chair.
+I'd like to do that if nobody minds. I don't have any standing. I'd say it to all of them at once going back up the line. *They lived. They're all right. You did it. You can sit down now.*
 
-## Four in the afternoon:
+It's four in the afternoon and there's some sun on the arm of that chair. She's got her hand on the back of it.
 
-She'd got as far as the arm of it. She had a dish towel. There was some light on the seat with dust going around in it and the cat had moved over.
+She's down. She's on about two inches.
 
-*Must be nice* said something.
+Now it's four. There's her back. She's let out a breath that sounds as if it had been in there since 1961.
 
-She stood there. She was so tired that the backs of her legs were humming.
-
-*It would be* she said out loud.
-
-She'd never answered it before. It didn't seem to know what to do.
-
-*It'd be really nice* she said. *It would've been nice for you too. I wish that you'd got to.* She was having some trouble with her mouth. *I would've moved over. I'd have read to you. I didn't know how come you were mad.*
-
-There wasn't anything. There was the clock. There was that gold light.
-
-She sat down. She did it a little at a time like you'd get into a bath that's too hot. She got all the way down. She put her head back.
-
-It was so *soft.* She'd bought that thing in 1998. She'd had no idea.
-
-There were some dishes. She could see them from there. They were just sitting in the sink. They looked perfectly all right.
+Nobody say anything. Somebody go and warm up her tea.
 
 ## Where the facts are from:
 
-- She's made up and so's her mother. That women do a good deal more of the unpaid work at home than men do in most places that anybody's counted is something I know and I didn't look it up. What's on the chair is my own guess.
+- That women do more of the work in a house that nobody pays for has been counted in most countries. A good many American cities have got laws against sitting or lying down on a sidewalk. What's in the chair is my guess. I know those things and I didn't look them up.

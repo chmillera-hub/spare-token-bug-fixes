@@ -1,97 +1,59 @@
 # The day that she quit being brave
 
-**Emotional energy:** A scarf on a bald head and a big smile and a thumb that's up. Then an empty kitchen and what the thumb does when there's nobody there.
+**Emotional energy:** A foil balloon with FIGHTER on it bumping against a ceiling. A smile held up for forty minutes at a time by somebody who's got a bucket next to the bed.
 
 ## You're so brave:
 
-They all say it. They've got it on a balloon. *You're such a FIGHTER! You've got this! You're an INSPIRATION!* She's fifty-two and she's got something in her that's about the size of a lemon and she's had six rounds of it with the drip.
+Everybody tells her so. They lean in and take both of her hands and their eyes are shining. *You're so brave. You're a fighter. You're such an inspiration.* She says *oh thank you* and she asks about their kids. When they've gone out to the car she puts her head back and shuts her eyes and she's as tired as if she'd moved a piano.
 
-She smiles. She's got a thumb and she puts it up. Somebody takes her picture.
+She'd like to know what it was that she did. If a piano falls out of a window on somebody then nobody says *look at how bravely he's lying there.* She goes in on Tuesdays because it's Tuesday. They put a needle in her chest and she sits there for four hours next to a man who's asleep with his mouth open. It isn't a charge up a hill. There wasn't any other door. If somebody'd offered her one then she'd have run through it with her gown flapping.
 
-I'd like to say that it's meant with so much love. I believe that every one of them went home and cried in the car. But I got to wondering about what it's like to be on the inside of it.
-
-She isn't brave. She'd tell you. She didn't sign up. Somebody handed her a paper. If a piano falls out of a window on to a man then nobody says *look at how bravely he's lying there.* She goes in on Tuesdays because it's Tuesday. She throws up in a bucket and it isn't courageous. It's just wet.
-
-And there's something about *brave* that's got a little hook in it. Once they've told you that you are then you've got to go on being it. You can't very well call up and say *I'm scared out of my mind and I hate this and I don't want to do it anymore.* It says *FIGHTER* on the balloon.
-
-So now she's got two jobs. She's got the lemon. And she's got everybody.
+And there's a hook in that word. Once they've told you that you're brave then you've got to go on being it. It's a job. You can't very well call up somebody who's just said that you're an inspiration and tell her *I'm scared out of my mind and I threw up in my purse and I don't want to do this any longer.* You'd be letting everybody down. So there's the thing that's trying to kill her and then on top of that she's got to do the show.
 
 ## Who it's for:
 
-I think that it's for them. I don't say it to be unkind.
+I don't think that they mean to do that to her. I think that when somebody walks into that room then something in him takes one look and says *that could be me* and he's got to grab hold of something. If she's a *fighter* then it's a fight. If it's a fight then you can win it if you try. He can go home and think that if it ever happened to him then he'd fight it too. It's got the lid back on.
 
-They're looking at her and they're so frightened. They've got a lump in their own throat and it's going *what if it was me? What if she dies?* and they can't stand it. If she's *brave* then it isn't so bad. It's a story. It's got music. They can come in there with a balloon and say something that's got an exclamation point on it and get back out to the parking lot before it catches up.
+But look at where that leaves her if she doesn't get better. They'll say that she *lost her battle.* I've never been able to stand that. It makes it sound as though there was a woman someplace with the same thing who wanted it more. People have studied whether a sunny attitude makes anybody with cancer live longer and it doesn't seem to. A person can be as cheerful as a bird and die in March and there's some terrible old grouch down the hall who's going to see ninety. It was never up to her smile. She can put it down.
 
-And *she* knows that. She's no fool. She can see it in their eyes when they come in. So she'll put the thumb up. She's lying there with a tube in her chest and she's taking care of her brother-in-law.
-
-And there's *fight.* I'd like to take that one out in back. *She's going to beat this! She's a fighter!* What happens if she doesn't? They'll put it in the paper. *She lost her battle.* So she's a *loser.* She should've fought more. Nobody ever says that somebody lost their battle with a bus.
-
-It's cells. They don't know that there's a fight on. She could have the sunniest attitude in the state of Ohio and it doesn't care. I think that it's a dirty trick to tell a person who's lying there with her hair in a bag that it's up to her *spirit.*
+And I'd like to say who else that word's very handy for. She's been brave with the insurance company for eleven months. They turned her down twice for something that her doctor said she needed. She's been on hold with a bucket in her lap. There've been people who had to raise money with a picture of themselves bald and smiling because nobody gives to one who's scowling. She used up her leave and so she's not being paid and there's the rent and there's a deputy with a gun at the end of that who won't care that she's in the middle of a course of something. When everybody says how *strong* she is then nobody's got to ask how come she has to be.
 
 ## What's in the kitchen:
 
-When they've all gone home then she goes in the kitchen. She leaves the light off.
+I'd say that she's been saving something. It's in there behind the *I'm doing great.* It's got no manners. *I'm so angry. I did everything right. I ate the stupid kale. I'm scared that he'll marry somebody and she'll be nice. I'm sick of everybody's face when they look at me. I hate the woman at church who's ninety. I don't want to miss it. I'm going to miss all of it.* She's been walking around with that in her mouth since October and she's looking at each person who walks in the door to see if it's him.
 
-It comes up. It's so *big.* She holds on to the counter. She's so mad that she could bite it. She did everything right! She ate the *kale!* She wants to break every dish that there is. And then it turns over and it's something else and it's got her mother's voice in it. She's thinking *who's going to do Katie's hair for the wedding?*
+It never is. They've each got a balloon.
 
-And there's something down underneath of that and it's so quiet. *I don't want to go* it says. That's all it's got. *I like it here. I don't want to go.*
+She doesn't want to be fixed. I think that she'd just like for it to be in the room. It's so lonely to be the only one who knows what's going on in there while everybody tells you how wonderful you look.
 
-She's never told that to a soul. They'd be so upset.
+## Doesn't she need people to be positive?
 
-*But you've got to stay POSITIVE! You've got to give them hope! What are you supposed to say? "You look terrible"?*
+*If I went in there crying then she'd have to take care of me. I'm trying to keep her spirits up. Somebody's got to have hope.*
 
-She'd love it if you did. She owns a mirror.
+You're right that she shouldn't have to hold you up and if you're going to go to pieces all over her then do that part with somebody else first. And there are people who *like* a balloon. If your aunt loves it when you do the cheer then do the cheer. You could ask her.
 
-I don't think that hope and *positive* are the same thing at all. Hope's something that you've got when you know just how bad it is. *Positive's* what you say so that nobody'll find out. And you can hope with somebody and hold the bucket at the same time. You can say *I hope to God that it works. Is this as awful as it looks?*
+I'd only say that hope doesn't need to have a smile on it. You can hope like anything and say *this is awful* in the same breath. It might be the only sort that's any good to her because if you can only hope by not looking then what you've really told her is that it's too terrible to look at.
 
-And if she's somebody who *likes* it and she's got a pair of boxing gloves hanging up and she wants for you to holler *KNOCK IT OUT* then holler. It's hers. If she picked it up then it's a flag. It's only if somebody else hung it on her that it's a sign that she's got to hold up all day.
+## What you could bring:
 
-## What you could bring that isn't a balloon:
+Bring a sandwich and nothing with writing on it. Go in and sit down where she doesn't have to turn her head. Don't tell her how she looks. Then I'd say something like *you don't have to be brave for me. I'm not here for the show. How bad is it?* You might have to say it twice because she'll go into the act without thinking. *Oh I'm hanging in there!* *All right. And how is it when you're not hanging in there?*
 
-You could bring something for a person who's got a bad taste in her mouth. You could bring your own mouth and keep it shut.
+Then wait. She's going to look at your hands to see if you've got anything in them.
 
-You could say *you don't have to do the thumb for me.*
+If she says the one about his marrying somebody then don't say *oh don't talk like that.* You could say *tell me about her. What's the worst thing that she could be?* She might laugh so suddenly that it hurts. *She'd be a* listener she'll say. *She'd be so understanding I could kill her.* If she wants to throw something then hand her something. If she says that she doesn't want to do any more of it then don't jump. *Tell me about that* you could say. It might be that she only wants somebody to have heard it. It might be that she means it and it's hers and she's been trying to find one person who'd let her say so.
 
-I think that'd be about the best thing that anybody ever carried up those stairs. *I'm not going to fall apart and if I do then I'll do it in here with you. You can say whatever you want. You can be a total jerk.* See what she does. It could be that she's got nothing just then and she'd like to watch the show about the baking. That's fine. You've told her where the door is.
+Do something about the phone. That's a real present. *Give me the number and your card. I'll sit on hold.* I'd rank that about forty places above a balloon.
 
-You could ask her what she's scared of and then not fix it. If she says *I don't want to go* then don't you dare say *you're not going anywhere.* You don't know that. You could say *I don't want you to either.* And then you could both of you just sit there in it. It's only water. It'll hold you up.
+If it's you in the bed then I'd like to let you off. You can be a terrible patient. You can scowl. You don't have to be anybody's inspiration and if one more person says it then you could say *I'm not brave. I'm just next.* Pick somebody who you think could take it and it might not be who you'd expect. It's often some odd one. It's the brother-in-law who never knows what to say. *I need you to stop by and I'm not going to be nice.*
 
-If you're her then you could fire some folks. I mean it. You don't have to be anybody's inspiration. You've only got so much juice and you could spend it on somebody who'll hold the bucket. You could put a sign up. *NO BALLOONS. COME IN IF YOU CAN STAND IT.*
+He'll be there Thursday. He'll stand in the door with his hat in his hands and there won't be anything shining in his eyes at all because he's scared to death. He looks at the bucket. He looks at the balloon.
 
-You're going to find out who can. It's hardly ever who you'd think.
+*Well* he'll say. *This is a load of crap.*
 
-## Thursday:
+She's going to stare at him. Her whole face will go.
 
-It was her niece. She's nineteen and she's got a ring in her nose and nobody in the family knows quite what to do with her. She'd come to bring back a pan.
-
-*Hey* she said. She'd come in through the back. The light was off.
-
-Her aunt was at the counter. She'd got both of her hands flat on it and her head down between her arms. She didn't have the scarf. There was a sort of a noise going on.
-
-She heard the door. You should have seen how fast it was. She'd turned around and there was the smile and her hand was coming up and the thumb was already out.
-
-*I'm good! I'm good honey! I'm just* —
-
-*You look like shit* said the girl.
-
-It hung there. It was about as quiet as it's ever been in there. The girl had put her hand up over her mouth. *Oh my God. I'm so* —
-
-The thumb was up there all by itself. It'd started to shake. She looked at it as though somebody had left it on the end of her arm.
-
-*I do* said her aunt. *I do. I look like* shit. She was laughing. She was crying so that she couldn't stand up and she'd slid right down the front of the cabinets till she was sitting on the floor with her legs out. *I look like a* thumb. *Nobody'll* say *so! They all keep telling me that I'm* glowing!
-
-The girl came around the counter. She'd got the pan with her. She got down on the linoleum. She thought about it for a minute and then she put the pan on her aunt's head.
-
-*There* she said. *Now you're brave.*
-
-Something went *clang.* It was both of them.
-
-*I don't want to go* said her aunt after a while. She'd said it to the oven.
-
-The girl had put her head down on her shoulder. She'd got snot on her nose ring. She wasn't in any hurry to get to the parking lot.
-
-*That* sucks she said.
+*Oh thank God* she'll say.
 
 ## Where the facts are from:
 
-- They're made up. That a sunny attitude hasn't been shown to change how long a person lives with cancer is something I know and I didn't look it up. If your aunt loves a balloon then bring the balloon.
+- That a good attitude hasn't been shown to change how long somebody lives with cancer is from several large studies. A person can always say no to more treatment and there are people called palliative care who help with pain and being scared whether or not she goes on with it. I know those things and I didn't look them up.

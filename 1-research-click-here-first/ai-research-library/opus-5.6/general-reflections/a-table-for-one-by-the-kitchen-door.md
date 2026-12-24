@@ -1,89 +1,53 @@
 # A table for one by the kitchen door
 
-**Emotional energy:** *Just one?* A nod that's a little too quick. Following somebody's ponytail past all of the tables with people at them and past the window and on back.
+**Emotional energy:** A candle being taken away. The very careful attention that a person can pay to a bottle of ketchup.
 
-## The word just:
+## *Just* one?
 
-*Just one?* says the girl.
+It's always *just.* Nobody ever says *just four?* She's got a stack of menus on her arm and she looks past his shoulder to see who's with him and there isn't anybody. *Just one?* she says and her voice goes up a bit at the end and she's being nice. He says *just me.* He walks behind her past all of the big round ones with people leaning in and she puts him at the small one by the swinging door where the trays go by and she takes away the other place. That's what gets him. She picks up the fork and the knife and the glass and carries them off. There's a chair across from him with nothing in front of it.
 
-She's nice. She's nineteen and she's got four sections. She doesn't mean one thing by it. But he heard it and I'd bet that everybody who's ever stood there with their hands in their pockets has heard it. *Just.* As if she'd counted and come up short. As if there'd been supposed to be some more of him.
+He's got a method. You need something to do with your face. He reads the menu for a good deal longer than it takes and then he reads the ketchup and he looks at his phone and he studies the specials board as though there were going to be a test. He tips too much so that they won't have minded that he took up a table. He's been doing it since 1996.
 
-She takes him to the back. There's one by the kitchen where the door swings. Every time that somebody goes through then there's a clatter and a puff of steam and it blows his napkin. There were four open by the window. They're for two. He understands. They're trying to run a business.
+I had two ideas about him and I think that they were both wrong. The first was *oh that poor man* and there was a violin. That isn't fair since I made up the violin. He might've been looking forward to that fish all day. Then I went the other way with it and I thought *no! He's enjoying his own company. He's independent. Good for him.* I felt very modern about that. It lets everybody off so nicely. If he's *choosing* it then there's nothing for anybody in the room to notice.
 
-She picks up the other setting. She does it so fast. There's a fork and a knife and a glass and she's got them in one hand and there's a clean place on the cloth across from him. She takes away the *chance.*
+So I'd rather not say what he's feeling. I don't know. I'd like to look at the furniture.
 
-## What he does with his face:
+## There are only two kinds:
 
-He got out his phone. It isn't that there's anything on there. It's so that he'll have a place to look. If a man sits there with his hands on a table and looks around then people start to look back. What's he doing? Who's he waiting for? So he's got to have a job. He reads the back of the ketchup. He reads about the family who started it.
+What I started to see was that there wasn't anyplace in that room for him to sit where the question didn't get asked. You can be at a table with the people who you came with. Or you can be at a table by yourself. That's all that there is. If you haven't already *got* somebody when you walk in the door then you'll be handed a very small island and there's no way off of it.
 
-It's very odd when I think about it. If he was having a sandwich by himself on a rock on top of a mountain then folks would say *how wonderful.* If he's having it in front of forty people then there's something the matter with him. So it isn't being alone that's embarrassing. It's being *seen* at it. It's as if he'd come out of the house with something undone.
+It hasn't always been like that. For most of the time that people ate anywhere that wasn't home there'd be one long table and a bench on each side and you sat down at the end of whoever was there. It was like that at an inn. It's like that at a logging camp and in a mess hall and there are places in Germany and Japan and all over where a stranger will just nod and slide in next to you now. Nobody was alone at it and nobody'd had to *arrange* not to be. There'd be a man across from you and he'd say *are you using that mustard?* That's all that it would take for some people. There are folks who've been waiting for years for somebody to want their mustard.
 
-And there's a couple over there by the window. They haven't said a word to each other since the bread. She's looking at the salt. They got the good table. Nobody said *just two?*
+Then somebody figured out that you could charge more for a small one with a cloth on it. It's nicer in a lot of ways. You can hear each other and nobody's elbow's in your soup. But every time that a room gets cut up like that then whoever hasn't got anyone gets a wall around him made out of air. Now something like a quarter of all of the meals that get eaten in this country are eaten by somebody by himself and it's been climbing. A good many of those are in a car.
 
-## I had two ideas about him and both of them were wrong:
+And I'd want to put in the one who can't even get that. He's out on the sidewalk looking in. If he walked up to the girl with the menus and said *just one* then there'd be a manager. There'd be somebody with a gun on the way within about ten minutes if he sat down and wouldn't get up. There's bread in a basket on table nine that hasn't been touched and it's going in the trash. So there are three rings to it. There are the ones with each other and there's the one with the ketchup and there's the one who's got his breath on the glass.
 
-My first idea was *oh that poor man.* I had it all worked out and there was a violin. He's a widower. He's got her sweater in a drawer.
+## What's the big deal?
 
-My second idea was *good for him!* He's *enjoying his own company.* He's independent. That's the one that's on the magazine now. There's a photo and she's in linen.
+*It's dinner. I love eating by myself. I bring a book and nobody asks me anything and it's the best hour of my week. Quit feeling sorry for me.*
 
-I noticed that both of those were so that I could quit thinking about him. If he's tragic then I get to feel tender for a second and then go home. If he's empowered then I don't even have to do that.
+I don't and I wouldn't dream of sitting down with you. I'd like for you to have that small table with a good lamp on it and I'd like it to be by the *window.* I'd have them leave the other glass.
 
-So what if I didn't know? What if he's just a man and he's hungry? He might like it. There are people who've been talked at all day long and the best thing in the entire world is a booth and a baked potato and nobody asking them where the tape is. He might be so lonesome that he picked this place because the girl calls everybody *hon.* It could be the one and then the other all in the same potato. He'd know. I could ask him. Nobody ever does.
+It's only that from across the room I can't tell you apart from the one who hasn't said a word out loud since Sunday and neither can the girl with the menus. You're both reading. That's what's so awful about it. He's sitting there in the middle of forty people having an emergency and it looks exactly like somebody who's having the fish.
 
-*What's the big deal? It's DINNER. Order the fish.*
+## The third kind:
 
-It is dinner. That's why it's a big deal.
+So put in one more. It's just a long table. It's got a bench and a sign or it hasn't got a sign and she says *would you like a table to yourself or would you like to sit with folks?* You see how there isn't any *just* in that? It's two good things and he gets to pick and nobody has to know why. Some restaurants have gotten one and they'll tell you that it fills up. There are places that've got a night for it.
 
-I don't think that eating's ever been only about eating. As far back as anybody can find there's a fire and there are bones around it in a *circle.* Somebody sat across from you and you could see their face with the light on it. You'd know if they were sick. You'd know if they were lying. Half of what anybody ever knew about anybody they found out while they were chewing. So when a person's by himself with a plate then there's something very old in him that looks up in between bites to see who's there. It isn't silly. It's about the oldest thing that he's got on.
+If you've got a restaurant then you've already got the table. It's the one for eight that nobody sits at on a Tuesday. If you wait on people then don't take the glass. You could say *I'll leave that there in case somebody turns up.* It'd be the truth.
 
-And in some places there's nearly half of everybody who eats that way most nights. They're standing up at the sink. They're doing it in the car. Somebody's figured out how to make a whole lasagna for one and it's got a little plastic window. So there are ten million people all looking up in between bites and there's ten million walls.
+If you're the one with the ketchup then I'm not going to tell you to go and make friends because I don't think that there's any button for it. You could sit at the counter. It's the last piece of long table that's left in most towns. Everyone's facing the same way and there's a person with a pot of coffee going up and down and you can say something or you can not. You could also just quit hiding. Put the phone away and sit back and look at people. It'll feel as though you'd taken your shirt off. After a while somebody's going to be looking back.
 
-## The long table:
+And if you're at the big round one and you're leaning in and laughing then look up for a second. You don't have to adopt him. You could turn around and say *I can't decide between the cobbler and the pie. What do you think?* I'd bet that he's got a very strong opinion on that. He's been reading about it for twenty minutes.
 
-I know what I'd do if I owned the place and it's not a new idea.
+He'll have to clear his throat. It hasn't been used.
 
-I'd have one long one. It'd go right down the middle. It'd be for anybody. You wouldn't have to be there with somebody and you wouldn't have to talk. You could read. But there'd be a man across from you and he'd say *are you using that mustard?* That's all that it'd take for some people. There's many a marriage that started out with mustard.
+*The cobbler* he'll say. *They make it here. The pie comes on a truck.*
 
-And I'd tell the girl to say something different. *Would you like a table to yourself or would you like to sit with folks?* You see how there isn't any *just* in it? There are two good things and he can pick. If he says *by myself* then he gets the *window.* He came to look at something.
+*Would you want to help me with it?* you could say. *It's enormous.*
 
-I'd leave the other fork.
-
-That's what I'd do if I couldn't do anything else. I'd leave it there. It doesn't cost anything. It'd say that somebody could sit down. I don't mean that somebody *will.* It'd just be a different sort of a table to eat at than one where it's already been decided.
-
-## If you're the one with the ketchup:
-
-You could put your phone in your pocket if you felt like it and look at the room. It's all yours. You paid for it. Look at that old fellow's hands. Listen to those two behind you. You're not a thing that's wrong with the picture. You're somebody in a restaurant.
-
-If you'd *like* company and you haven't got it then that's a real want and I'm not going to put linen on it. There's something in you that's looking up and there ought to be somebody there. You could take the stool at the counter. A counter's a long table that they forgot to say so. You could say something to whoever's next to you about the pie and if he only grunts then he wanted pie.
-
-And if you're there with your whole family and there's a man over by the kitchen door then you don't have to go and rescue him. But you could send your youngest over with a crayon. *My dad says do you want to sit with us and you can say no.* He'd probably say no. He'd have that to take home though. It'd be there with the leftovers.
-
-## Table nineteen:
-
-The door swung. *Whump.* His napkin went off. He leaned over to get it.
-
-There was somebody else who'd got hold of it. It was a woman and she was leaning out of nineteen. He'd never even noticed that there was a nineteen. It's back of the coat rack. She'd got a phone and a bottle of ketchup and she'd got gravy on her glasses.
-
-*It does that* she said. *You've got to put the salt on it.*
-
-He sat back up. He put the salt on it. The door went *whump* and it stayed put.
-
-They ate. She'd got the meat loaf. It was about a minute.
-
-*They started it in 1951* he said. He didn't look up. He was reading it off of the ketchup.
-
-*With their grandmother's recipe* she said. She'd got the other bottle.
-
-The girl went by with a tray on her shoulder. She'd got a hand free. She'd slowed up. She was looking at the two tables. There was about two feet in between them. She's nineteen. She doesn't miss a thing.
-
-*You guys want me to push those together?* she said. *Or do you like them like that?*
-
-They thought about it. They both of them really did think about it.
-
-*Like that's good* said the man.
-
-*Like that's good for tonight* said the woman.
+He's going to look at the chair across from him with nothing in front of it. He'll look at yours. Then he'll pick up his own glass and carry it over.
 
 ## Where the facts are from:
 
-- They're all made up. That people have been eating around fires for a very long time and that a whole lot of people eat by themselves now are things I know and I didn't look them up. The nearly half and the ten million are only meant to give the size of it and I didn't check them.
+- The quarter of meals is from people who ask Americans what they did with their day and it's meant to give the size of it. There are long shared tables in a lot of beer halls and noodle shops. I know those things and I didn't look them up. The man and the girl with the menus are made up.

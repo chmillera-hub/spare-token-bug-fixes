@@ -1,121 +1,57 @@
 # What they'd carry out of a fire
 
-**Emotional energy:** A smoke alarm in the dark. Bare feet. One minute. There's a shelf and there's a drawer and your hand goes out all by itself.
+**Emotional energy:** A bed with eleven small things laid out on it like something at a grave. A woman turning around and around in the middle of a room with a deputy looking at his watch.
 
 ## What people picked:
 
-There was somebody who went around and he asked people a question. *If your house was burning down and you'd got a minute then what would you grab?* He'd have them go and get it and lay it out on the bed and he took a picture.
+A photographer had an idea some years ago and he asked people a question. *If your house was on fire then what would you take?* They laid it all out on a bed or a floor and took a picture of it and sent it in and there got to be hundreds and hundreds.
 
-I looked at a lot of them. I'd thought that it'd be the computer. There were some of those. Mostly it was a quilt. It was a stuffed rabbit with one ear. It was somebody's dad's watch and it didn't run. There was a cast iron pan. There were letters and there was always a photograph and there was a cat with a look on its face.
+I could look at those all day long because it's like reading somebody's mail. There's a cat in nearly every other one and she's never in focus. There are letters tied up with string. One's got a stuffed rabbit with an ear gone and next to it there's a passport and somebody's grandfather's watch that doesn't run. There's a rock. I don't know whose rock it is or where it's from. It's just a gray one and it's right in the middle as though it were the crown.
 
-One man took a rock. He didn't say why.
+Hardly anybody had a television. Nobody took the couch. A few put in their computers and I'd bet that it was for what was *in* them since it was pictures. If you'd gone around to those same houses the week before and asked what the best things in there were then they'd have shown you the kitchen.
 
-If you'd added up everything on one of those beds then it wouldn't have come to forty dollars. And back there behind them was the whole rest of the *house.* That's what they'd been working for. They'd been going in at six in the morning for twenty years to pay for all of that. There was a couch. There was a big black television. There was a thing that you make your own sparkling water with. And it's burning. And nobody even turned around to look at it.
+So I think that everybody already knows. You don't have to go up on a mountain for it. You could just ask somebody to picture some smoke and then in about four seconds a person will tell you exactly what she loves and it'll fit on a bed. It isn't worth anything. You couldn't sell the whole lot of it for forty dollars.
 
-I thought *well then everybody already knows.*
+## What's a rock:
 
-You'd never have to tell a person what matters. You wouldn't need a seminar. You'd only have to set his house on fire.
+If you look at them for a while then you start to see that not one of those things is really a thing. It's who it was. The watch has got his wrist in it. The rabbit's the only one who was there. I'd say that they're people who'd been made small enough to carry. If somebody could have picked up her mother and run out into the yard with her then nobody'd have bothered with the rock.
 
-## It's burning:
+There's something that nobody put on the bed and I kept on looking for it. There weren't any husbands. You can't lay out a person's laugh on a bedspread. Nobody could get the back porch on there or the way that the light is in the kitchen or that they know everybody on the street. Somebody could save every single thing that she'd picked and be standing out there on the lawn with it in a pillowcase and have lost nearly all of what she meant.
 
-I don't want to scare you. But it is. It's just very slow.
+## Ten minutes:
 
-Somebody's got a mother and she's eighty-three and there's some smoke. You can smell it. He's going to go up there when things calm down. He's looking for a new grill.
+I'd have left it there and thought that it was a lovely thing about people. Then I thought about who gets asked that question for real.
 
-Somebody's got a kid who's nine and he'll be nine for eleven more weeks. He'd like for somebody to see him do a cartwheel.
+A fire does it to some. But there's something that does it to a good many more of them and it isn't an accident. There's a knock and there's a deputy with a gun and he's really quite polite and he says *you've got ten minutes ma'am. Just take what you need.* There's a truck in the street. In some years there've been papers filed on more than two million households and for a great many of them it goes all the way to the door. She's standing in the middle of the floor and she's turning around and around. She's got a pillowcase.
 
-If you had a list of what you'd grab and you had a list of what you did last Tuesday and you put them down next to each other then I'd guess that there wouldn't be one thing on the both of them. It isn't since you're shallow. It's that nobody's yelling *fire.* There's a bill for the couch and it's got a date on it. The rabbit never sent anybody a bill.
+It's the very same question. Nobody takes a picture of it.
 
-There's a whole lot of people whose job it is to stand between you and the bed and hold up a television.
+She gets the birth certificates because she's done this before. She gets the inhaler. The kids are each allowed one thing and the little one can't pick and he's standing there with a dinosaur in each hand and his chin's going. She's looking at the refrigerator with all of the drawings on it. That's where the light is in the morning. *I'd like my own spoon* she thinks and she goes and gets one and she couldn't have told you why.
 
-*It's easy to say that things don't matter when you've got things.*
+In a fire everybody'd be out there. There'd be blankets and somebody'd have the kids and there'd be a man from the Red Cross with a hotel voucher. The neighbors would cry. There'd be a can at the gas station with her picture on it. When it's done with a piece of paper then they'll look out through the blinds. It's the same lawn. I've never heard anybody explain what the difference was except that nobody'd *lit* the one and somebody signed the other.
 
-That's right. That's the other half of it and I'd be ashamed if I left it out.
+## It's only stuff:
 
-There are some people who've had to do it for real. There wasn't a photographer. There were some boots on the stairs or there was a plane or there was a man from the county with a paper. *You've got ten minutes.* She's standing in the middle of the floor and she's turning around and around. She's got a baby. She grabbed the *phone charger* and she forgot the phone. She got one shoe of each. There was a woman who carried a frying pan across four countries and she couldn't tell you how come.
+*See? It just goes to show that things don't matter. Money can't buy happiness. People ought to let go of their possessions.*
 
-You ask somebody like that what matters and she won't say the rabbit. She'll say *a door.* She'll say *I'd like my own spoon.*
+I'd be a little careful with that. It's a very easy thing to say about things when you've got some. What let those people be so beautiful about it was that they were standing in a *room.* They'd got the walls and a bed to lay it out on and they were going to put it all back afterward. If you haven't got a roof then a roof is exactly what matters and there isn't a rock in the world that's going to keep the sleet off of a baby.
 
-So I don't want to hear it from anybody who's got nine bathrooms. *Money can't buy happiness!* If somebody's got no walls then walls are what matter. You've got to have a house before you can be deep about it burning down.
-
-I'd only say that once there's a roof and there's supper then it goes over the top pretty quickly. It's a rabbit after that. It's all rabbits. And there are people who've got so much *roof* that nobody else can get under it and they're up there at night all alone polishing it.
-
-## What nobody could fit on the bed:
-
-I noticed one more thing and it took me a while.
-
-It's that hardly any of what they picked was a *thing.* It'd been a person. It was a person that you could carry. It was *she sewed this* and *he had that in his pocket when he.* The man with the rock said later on that it was from the beach where he'd asked her.
-
-So what they'd been trying to carry out of that fire was somebody. They just couldn't get her arms and legs in there. They got her thimble.
-
-And I thought *well some of those folks are alive.* There was a girl and she took her grandmother's recipe box. The grandmother lived *upstairs.*
-
-You could go up. I'm only saying. You wouldn't have to wait until it was burning. She's up there right now and she's got the rest of the box in her head.
-
-## A minute:
-
-You could do it tonight. Set a clock. You've got sixty seconds and you go around the house and you grab. Don't think about it. Put it on the bed.
-
-Then sit there and look at it. *Huh* you'll say.
-
-And here's what I'd do with it after. Don't put it back where it was. It was in the back of a closet! You found out what you'd run into a fire for and it's under the Christmas lights. Put it out where you'd bump into it. Use the good cup. Wear the watch. It doesn't have to run.
-
-If there was anybody that it made you think about then call. You could tell them what you've got on the bed. *I did this dumb thing. I had one minute. I took your letter.* I don't know if there's a better thing that you could ever say to a person.
-
-If you've got a kid then have him do it too. He'll come back with a stick and a Lego and your old shirt.
-
-And if you've had to do it for real then I'd like to know what you've got. I wouldn't ask you what you left. I'd ask what your hand picked. I bet that it's not worth anything. I bet that there's a story and somebody ought to pull up a chair.
-
-You could get a smoke alarm too. I don't want to be too poetic about it. The Red Cross'll put one in for free in a lot of places in the United States. *They* know what they'd grab.
+I'd say that there are two different sorts of a thing. There's what you need so that you don't die and everybody ought to have that and nobody ought to be able to take it. Then there's what's on the bed. What's in *between* is all of the rest and it's most of what's in the stores and it's what people are working sixty hours a week for. They've got it backward. They'll let somebody be put out in the snow so that somebody else can have a third garage. And if the garage were on fire then he'd run right past it with a stuffed rabbit under his arm just like anyone.
 
 ## On the bed:
 
-They'd done it for a joke. It was New Year's and they were a bit silly. There were the two of them. They'd been married for twenty-six years and they'd had a rough one. They'd about quit talking. There'd been the thing with the money. He'd been sleeping in the den.
+I'd do it. You could do it tonight and there doesn't have to be any smoke. Go around and get it and put it on the bed and see what it looks like. Give yourself a couple of minutes and don't think too much. If there's anybody else in the house then have them do it as well and don't peek. Then you each tell about yours. You'll have lived with somebody for nineteen years and he's going to put down a bottle cap and you'll say *what's that?* and he won't be able to talk for a second.
 
-*Ready?* she said. She had her phone. *One minute. Go!*
+And look at what you couldn't fit. I'd write that part down because it's the real list. If it says *Ruth's laugh* then call up Ruth. If it says *hearing the kids next door* then go and knock on that wall. Those are the ones that nobody ever ends up going back in for.
 
-You could hear them banging around. He was in the garage. She was up on a stool in the closet and something fell on her head.
+If there's a real fire then you don't take any of it. You get out and stay out and you've got about two minutes. If you haven't got a smoke alarm then get one and the Red Cross will put it in for nothing in a lot of places. The cat'll very likely beat you to the door.
 
-*Time!*
+If you see a truck in front of somebody's house and there's a deputy on the step then go out there. Don't watch it through the blinds. You could act just as if there were flames shooting out of the roof because it'd be about right. *What do you want me to carry? Where are the kids? You're sleeping at my house.* Get the drawings off of the refrigerator. She won't have thought of it until tomorrow and she'll never be able to go back for them.
 
-They came in from two different doors. They were both out of breath. They dumped it out.
+Put the rock in your pocket. Don't ask her about it. It's just a gray one.
 
-She'd got the baby book and she'd got her mother's scissors. There was a sweater. There was a cassette tape.
-
-He had a level. It'd been his dad's. He had the dog's leash and the dog'd been dead for six years. He'd got the shoebox with all the pictures.
-
-*That's not bad* he said. *I thought I'd get the drill.*
-
-*What's that?* said his wife.
-
-He'd put his hand over something. It was at the edge there by the pillow. He'd got kind of red.
-
-*It's nothing. I just grabbed.*
-
-*No. What is it?*
-
-He moved his hand. It was a napkin. It was from a place called Sal's and it was yellow and it'd been folded up so many times that it was falling apart. There was some writing on it. It was a phone number. It was hers. It was from back when she used to make her sevens with a line through them.
-
-She didn't say anything.
-
-She sat down on the bed. She'd picked up the tape and she was turning it over. There was a label on it and you could hardly read it. She held it out to him.
-
-*FOR THE DRIVE* it said. It was in his printing. He'd been nineteen. He'd stayed up all night with two tape players and a cold.
-
-*There isn't even anything to play it on* she said. *I went right by the jewelry.*
-
-It'd started to snow. Somebody was setting off some firecrackers down the block. *Pop. Pop pop.*
-
-He'd sat down on the other side of the pile.
-
-*Do you smell smoke?* said her husband.
-
-*I've been smelling it for about two years* she said.
-
-He'd got the napkin in the one hand. He put out the other one. It went right over the top of all of that stuff.
-
-*Then I guess you'd better grab something* he said.
+She'll tell you when she can.
 
 ## Where the facts are from:
 
-- There was a project called The Burning House that a photographer named Foster Huntington started in 2011 and people sent in pictures of what they'd take. The Red Cross does put in free smoke alarms in a lot of places in the United States. In a real fire then you don't grab one thing. You get out and stay out and you've got less than about two minutes. I know that and I didn't look it up. The man with the rock's story and the couple on the bed are made up.
+- The project's called The Burning House and Foster Huntington started it in 2011. In the years before the pandemic there were something like three and a half million eviction cases filed a year in the United States against over two million households. What was in the notes is how I'd put it and not a quote. I know those things and I didn't look them up.

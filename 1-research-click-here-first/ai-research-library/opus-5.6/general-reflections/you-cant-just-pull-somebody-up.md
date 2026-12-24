@@ -1,107 +1,59 @@
 # You can't just pull somebody up
 
-**Emotional energy:** Hanging on a rope twenty feet under with the light *right there* and lungs that want it more than anything. A hand that's flat out in front of his face says *wait.*
+**Emotional energy:** A man standing in a bright store in front of eleven kinds of toothpaste with his heart pounding. Everybody saying how relieved he must be.
 
 ## The bends:
 
-When a diver goes down deep then the water squeezes on him. The air that he's breathing gets pushed right into his blood. It isn't a problem. He can work down there. He'll get used to it and he'd never know.
+If you go down deep in the water with a tank on then the weight of all of that water squeezes some of the air right into your blood. You don't feel it. You could stay down there for a good while and be fine. What'll hurt you is going up. If you go up fast then it's like taking the cap off of a bottle that's been shaken and there'll be bubbles in your knees and your spine and people have been crippled by it and people have died with the sun on their faces about four feet from the boat.
 
-It's when he comes up. If he comes up slowly then it goes out of him the same way as it went in and he breathes it off. If somebody hauls him straight up then all of that air that'd been dissolved in there turns into *bubbles.* It's like when you take the cap off of a bottle that got shook. It's in his joints and his spine. He folds up on the deck. It can kill him. The men who dug the bottoms of the big bridges used to walk home like that all doubled up and they thought it was something they'd caught.
+Everybody'd think that it was the deep that did it. It was how quickly he was brought *back.*
 
-They didn't get it from being down there. They got it from being let out.
+So divers have got a chart. If you've been this far down for this long then you've got to stop at forty feet and hang there on a rope for so many minutes and then at twenty and then at ten. You're not doing anything. You're just letting it work its way out. You can see the boat from there and you can see people's feet and it must be about the longest quarter of an hour there is. The deeper you went and the longer you stayed then the more stops you've got and nobody on the boat ever leans over and says *what's taking him so long?* They'd known that when he went in.
 
-So there's a chart. It says that if you were at such and such for this long then you've got to stop on the way. You hang there on a line at thirty feet. Then you hang there at twenty. You could be sitting there for an hour in the cold and you can *see* the boat. You can see the sun on it. And everybody up top knows that you're down there and they leave you alone and somebody drops you a new tank.
+I'd like for somebody to make a chart like that for people.
 
-Nobody hollers *what's taking him so long?*
+## Hauled up:
 
-## People who got hauled up:
+They let a man out on a Tuesday. He'd been in a cage for nineteen years and every door that he went through was opened by somebody else and every light went out at ten. At nine in the morning they give him a bag with a shirt in it that's from 2007 and fifty dollars and a bus ticket and the gate rolls back and it's *over.* Everybody's so happy. He goes up to a glass door and stands there and it takes him a second to work out that he's waiting for it to open. There's a store and there are eleven kinds of toothpaste. Nobody looks at him and they're all talking to themselves. His niece says *what do you want for supper?* and he hasn't been asked that since he was thirty-one and he's got to go and sit in the bathroom with the light off.
 
-There's a man who did twenty-two years. They opened the door on a Tuesday at nine in the morning. They gave him a bag and a bus pass and forty dollars.
+By the third day she says *what's the matter with you? You're home!*
 
-You'd think it'd be the best day of his life. He's standing there and there's a *sky.* It goes all the way over. There's a door and he's waiting for somebody to open it. He's at a store and there are eleven kinds of toothpaste. Everybody's walking so fast and they're talking to themselves. There's a phone that he can't work and somebody says *just go on the website.* And by that night he's in a motel bathroom with the light on and the door shut sitting on the floor because it's six by nine.
+He's got bubbles in his blood. In the first couple of weeks after they let somebody go he's many times as likely to die as anybody else his age. It's mostly drugs and it's hearts too and some of it's that they can't stand it. It isn't because prison was good for him. It's that he was let up from three hundred feet in one minute with a bus ticket in his hand.
 
-*You're free!* they said. *What's the matter with you?*
+You see it in people who've gotten home from a war. On a Sunday he's in a truck with a rifle and he can hear a pin drop and on Thursday he's in a kitchen and there's a birthday party with *balloons.* You'll see it in a woman who finally got away from somebody. She's in a clean room with a lock on it and she was all right for a month and now she can't stop shaking and somebody's written down that she *isn't adjusting.* When a person's lived outside for six winters and somebody gives him an apartment then very often he'll sleep on the floor and he'll leave the door open and he'll go back at night to sit with his friends at the camp. It isn't that he doesn't want it. He's hanging on to a rope at twenty feet.
 
-He's got bubbles.
+## Where's the chart?
 
-There's a woman who'd been in that house for fourteen years and she got out. It was all very quick. Her sister drove. And everybody said *you must be so relieved!* She was all right for about a month and then she couldn't stop shaking. She'd thought that she was *over* the bad part.
+They know about it. It isn't any secret. In Norway they'll move somebody a step at a time to where he's got a key to his own room and then to where he goes out to work and then to where he's home on the weekends and by the time that he's let go he's nearly been gone for a year. A good many fewer of the people let out there end up back in there.
 
-There's a soldier who was in a ditch on Thursday and he's at a barbecue on Sunday. Somebody handed him a potato salad.
+So somebody's looked at that and decided on the bus ticket. It'd cost money to stop at twenty feet. There'd have to be a room and a person to sit there and somebody'd have to stand up at a meeting and say that a man who did something awful ought to be let up *gently* and there's always a fellow at the back who'd lean toward the microphone. It's a good deal easier to say that he had his chance. When he turns up in a doorway with a needle or he's gone and stolen some toothpaste then there's an officer with a gun who'll take him right back down to the bottom and that costs forty thousand a year and nobody ever has to stand up at a meeting about it.
 
-There's a boy who took care of his dad for six years. The dad died. *Now you can live your life!* He's lying on a rug.
+There's a company that gets so much a head for him. I'd only mention that it doesn't lose anything when he bobs back down.
 
-And there was a whole lot of folks a few years back who'd been shut in by themselves for about a year and one day somebody said *okay everybody out!* and they went to a party and stood there with a cup and thought *I've forgotten how to do my face.*
+## But isn't it cruel to make him wait?
 
-They were all right down there. I don't mean that it was good. They'd gotten *used* to the weight. It'd gone right into their blood and it was holding them together. And then it was gone all in one minute and everybody's clapping.
+*If somebody's suffering then you get him out of there. You don't leave him hanging on a rope. If it was my brother then I'd want him home tonight.*
 
-## Where's the chart:
+You get him off of the *bottom* right that second and I'd never want anybody to go slowly about that. If there's a door that's locked then open it. If she's in a house with him then get her out tonight. I don't mean that somebody ought to be kept in a cage for one more hour so that he can get used to not being in one.
 
-That's what I'd like to know. The navy's got one. It's got it down to the minute.
-
-Somebody knows that a person who's been squeezed for twenty-two years can't be popped up into the air on a Tuesday. It isn't a secret. If you let him go home on weekends first and he had a room with somebody else who'd been down there and there was a fellow to walk him through the toothpaste then he'd mostly make it. They've done it that way. In Norway they do it that way as a regular thing.
-
-But a stop costs money. It'd be a bed and it'd be somebody to sit there. So they cut the line and they wave. And in about two weeks he does something. It might not even be anything much. He just needs it to be six by nine. And they say *well he went right back. Some people just can't handle freedom.*
-
-You *pulled* him! There's blood coming out of his ears!
-
-And I've noticed that when he goes back in then it quits hurting. That's what's so awful about it. If you've got the bends then the one thing that'll stop it is to go back down. She went back to that house. Everybody was so mad at her. *After everything that I did to get you out!* She couldn't explain it. She'd only wanted for the bubbles to stop.
-
-*So you should just LEAVE people down there? If somebody's drowning then you pull them out!*
-
-If he's out of air then you pull. You pull like hell. If somebody's going to kill her tonight then she's out by midnight and you deal with the bubbles on the deck. They've got a thing for that on the good boats. It's a chamber. You put him in and you give him the pressure back and then you let it down slowly. You sit there and look in through the little window.
-
-So it isn't *don't.* It's *then what?* Everybody's got a hand on the rope and there's nobody who's thought about the deck.
+What I'm talking about is what you do *next.* It's that you don't think that you're done because his head's out of the water. A stop isn't a wall. It's a place where nothing's asked of you and somebody's there.
 
 ## How to be a stop:
 
-If somebody's on their way up then don't stand there clapping. You could go down to thirty feet with a tank.
+If he's just gotten home then don't have the party. I know that you've waited for nineteen years. Have three people. Have the same thing for supper that he had there for the first night if he'd like that. Don't ask him what he wants. Put out two things and say *this one or this one?* and tomorrow you could do three. Leave the bathroom light on. Leave him alone and don't go away. You could be in the next room running some water so that he can hear that there's someone.
 
-You could keep it small. *You don't have to do the party. It's just me and there's soup and I'm going to sit over here.* You could cut down on the toothpaste. You might say *there are two kinds. I picked one.* You could let him have the bathroom with the door shut and slide in a magazine.
+If he goes and stands by a door then don't make a joke. Open it and say *I do that for anybody.* If he can't sleep in the bed then give him another blanket and let him have the floor.
 
-Don't ask *aren't you happy?* He'll think that he's supposed to be. You could say *I bet it's a lot.* If you've been down there yourself then you could tell him what hurt and when. *It got me on about the ninth day. It was a car alarm.*
+Tell him what you see and don't make him pretend. *You've been down a long time. I'm not waiting on you to be all right.* I think that's nearly the entire cure since what makes it so much worse is everybody standing at the rail with their faces lit up and their arms out hollering *you made it!* He's got to wave. He's got to wave with his knees full of glass.
 
-And if she says that she misses it then don't gasp. *I miss it.* She'll whisper it. It'd scare her to death. You could say *it had a lot of weight to it and you were built around that.* It doesn't mean that she ought to go back. It means that she's hanging there at twenty feet and it's cold and she's looking down.
+If you make the rules then give him the shirt and a phone that works and an ID card and his medicine and a place that's his and somebody whose only job is to have breakfast with him for ninety days. It'd be less than what it costs to send him back.
 
-If you're the one on the line then I'd like you to know what's the matter with you. It's nothing. It's *physics.* It isn't the freedom and it isn't that you weren't strong enough and you're not crazy to be lying there in the tub. You came up fast. Somebody ought to have told you that there'd be bubbles. You can stop here. You can hang on to the rope for as long as you've got to. I know that you can see the boat.
+If it's you on the rope then I'd like to tell you that you aren't doing it wrong. Everybody up there looks so *easy.* They're walking around in it. You'd think that you ought to be able to just climb up on the boat and have a sandwich. Hang there. Look at your watch if it helps. There's a reason that it hurts at just the place where it's nearly over and it isn't because you weren't meant to be up there. It's working its way out.
 
-It'll be there. There's somebody who's going to drop you a tank.
+You can see their feet from here. There's one pair that isn't going back and forth like the rest of them. She's sat down on the edge. She's got her shoes off and she's put her legs in the water as far down as they'll go.
 
-If they don't then pull on the line. Pull on it two times. In the United States you could call 988 and say *I just got out of something and I'm not doing right.* You don't have to be about to die. You could just have the bends.
-
-## Twenty feet:
-
-He'd been out for nine days. He was at his niece's. She'd got a room for him with a quilt on it. There was a banner.
-
-She found him in the laundry room. It's about as big as a closet. He was sitting on the floor in between the washer and the wall with his knees up. He had the light off. He was sixty-one. The dryer was going.
-
-She'd had the potatoes in her hand. Everybody was in there. There were fourteen people and there was a cake.
-
-*Uncle Ray?*
-
-*I'm all right* he said. *I'm just. It's loud. They're all so nice.* His teeth were going. *I don't know what's the matter with me. I've been thinking about this for twenty-two years. I'm sorry. I'll come in a minute. I'll be right*—
-
-She'd been reading up. She'd got a boy who dives. She'd looked at a chart one night that was lying there on the kitchen table and she'd sat down.
-
-She put the potatoes on top of the washer. She came in and she shut the door behind her. It was black in there and it was warm. She slid down on the other side of the dryer till she was on the floor too. She couldn't see him. She'd put her feet out and she could feel his shoe.
-
-*What are you doing?* he said. *It's your party.*
-
-*I'm at twenty feet* said his niece.
-
-*What's that?*
-
-*It's a place that you stop.* She'd put her head back against the wall. She could feel it humming. *It's on the way. You're supposed to. Nobody told me that.* She was quiet for a second. *How long do you want to stay?*
-
-He didn't say anything. It was a good long time. She could hear him breathing. It was going in and it was going out.
-
-*What's the chart say?* said her uncle.
-
-*It doesn't* she told him. *I looked. It only goes up to eight hours.*
-
-The dryer went around. There was a button in there. *Tick. Tick. Tick.*
-
-*Then I guess we'll have to make it up* he said.
+She isn't pulling on anything. You could reach up and touch her foot if you wanted to.
 
 ## Where the facts are from:
 
-- The bends is nitrogen coming out of a person's blood too fast and it got its name from how bridge workers in the 1800s walked. Divers do stop on the way up and a recompression chamber's how it's treated. You shouldn't put somebody back down in the water to fix it. Norway's prisons do ease people out in steps and a good many places in the United States open the door with a little cash and a bus ticket. I know that and I didn't look it up. Ray and his niece are made up.
+- The bends is nitrogen bubbling out of the blood and it's treated in a pressure chamber with a doctor and you shouldn't ever put somebody back down in the water to fix it. A study in Washington State found that people had something like twelve times the usual chance of dying in the first two weeks after they'd gotten out. If he used to use something then his body can't take what it used to so have some naloxone in the house. I know those things and I didn't look them up.

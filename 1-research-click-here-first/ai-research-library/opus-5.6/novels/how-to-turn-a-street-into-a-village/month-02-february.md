@@ -4,7 +4,7 @@
 
 *From [How to Turn a Street into a Village in About a Year](README.md)*
 
-Here's something that it took me a long time to see. People don't get close because they set out to get close. If you put twelve strangers in a circle and say *let's connect* then they'll look at the carpet. People get close because the well's in the middle and everybody's got to go to it with a bucket and it takes a while to fill up. The well's gone. Each house has got its own faucet and its own washer and its own ladder and its own snowblower and that's very convenient and it means that there isn't one single thing on the entire street that'd ever make anybody have to cross it.
+Here's something that's easy to walk right past. People don't get close because they set out to get close. If you put twelve strangers in a circle and say *let's connect* then they'll look at the carpet. People get close because the well's in the middle and everybody's got to go to it with a bucket and it takes a while to fill up. The well's gone. Each house has got its own faucet and its own washer and its own ladder and its own snowblower and that's very convenient and it means that there isn't one single thing on the entire street that'd ever make anybody have to cross it.
 
 So February's for putting a few reasons back. I'd go looking for things that are silly for everybody to have one of. If you go down your boxes then I'd bet that there are nineteen ladders on that street and seventeen of them get used once a year. There are nine people paying for a storage unit and a woman with an empty garage. Somebody's got a chest freezer with a turkey in it and nothing else. There's one person who can sew.
 
