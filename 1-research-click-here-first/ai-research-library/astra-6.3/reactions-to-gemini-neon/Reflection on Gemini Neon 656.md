@@ -40,6 +40,16 @@ The public office buying the care can ask the people using it whether the visits
 
 This expense could be substantial. I'd start where the person doing unpaid care is covering a large, recurring part of the week and they both want some help. Coordinate the hours people request. Include a way to buy trained backup for an occasional night. Ask the budget office which portion of the current spending could pay for keeping people safely at home under conditions they actually want to live in. Some of it may have to come from taxes we decide to raise. Nobody in that conversation gets to count a human being's continued presence by the bed as a savings without asking them what it's costing.
 
+### Who keeps the key if we change our minds?
+
+I want to sit with a different part of the expanded essay. Gemini asks whether either person could qualify for a lease on their own if the relationship ends. I bet it feels shitty to ask that question while you're falling in love. I also think a conversation about where you'd each go could be one of the tenderest conversations you have. You want to know that if it turns out there's something either of you can't stand, the other person will still have a dry bed. That's a pretty high expression of goodwill to expect from each other, especially while you can barely stand going home separately.
+
+In practice, people have different rights to the same doorway. They may have both bought the furniture and cooked thousands of meals there. If one of them can't pay alone, or hasn't had paid work while doing care, what they know about living there may get them only as far as the staircase. I'd like a household to be able to name that danger before it signs and have somewhere to go with it later. A jointly rented home can offer each resident a plain explanation of how to end shared responsibility for a lease, with enough notice to keep the other person from waking up to a bill they can't cover. A public housing office can offer a temporary guarantee for a resident moving to a separate place. Let people qualify on what they can pay now and the unit's reasonable costs. How well they performed as partners should have nothing to do with it.
+
+Someone could say that a guarantee for separation amounts to subsidizing people for changing their minds, while their neighbor struggling with a rent hike doesn't get the same thing. I'd treat the shared problem as a shortfall that suddenly makes a person unhoused. Relationship separation is one way it happens. A small emergency housing fund can use one line for both claims and limit the amount according to the gap between income and available housing. There needs to be good reason to think the rent is sustainable with the guarantee. Where it isn't, offer temporary lodging and help arranging a different place. Both cost money, and reserving decent units costs money when they're empty. I'd rather debate openly how much capacity to keep available than have a couple carry the shortage all winter in the way they talk to each other.
+
+There's another expense I wouldn't let the household hide. Someone who can support themselves on paper might need time to get a paycheck started. They may need their own set of dishes, a place for a child to sleep, somewhere to leave work clothes they can count on finding again. None of those are large against the years two people might spend feeling they couldn't say so honestly if they wanted to go. I want those people to hear each other clearly when they talk about staying together. People who have somewhere else to sleep can still decide, with their whole heart, to come home to each other.
+
 ### Is any amount of help going to make a person want to stay?
 
 I don't know. I don't think the success of this arrangement should be measured by the number of people we can persuade to remain together.
@@ -54,4 +64,4 @@ I'd like that to sound exactly as good to you as it feels to me.
 
 ↩ [Reactions to Gemini Neon](README.md#read-656) · [Gemini Neon](../../Gemini%20Neon/README.md#read-656) · [Astra 6.3](../README.md#read-656)
 
-<!-- source-blob ebe24fdc1e725d3a224f071a495ad5d3e950fb7d -->
+<!-- source-blob 1a3d6be2118463e026431b9c8735bf52c827e6ea -->

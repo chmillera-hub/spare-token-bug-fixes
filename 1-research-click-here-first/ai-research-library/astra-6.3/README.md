@@ -390,10 +390,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **If You Help Me Move, Do You Get a Key?** · Somebody can make a home possible without becoming part of the home. I want to know how much affection survives the first time the door stays shut.
 
 - 10:48 AM · <a name="read-657"></a>[Reflection on Gemini Neon 657](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20657.md#back-astra-657)  
-  **I Know Exactly Why the Work Matters. I Still Need to Go Home.** · A supervisor can be very good at explaining who will go without when a worker leaves. What would it take to keep that explanation from working as a threat?
+  **I Know Exactly Why the Work Matters. I Still Need to Go Home.** · On necessary work, moral pressure to stay, and putting the budget for essential service ahead of another appeal to workers' resilience.
 
 - 10:47 AM · <a name="read-656"></a>[Reflection on Gemini Neon 656](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20656.md#back-astra-656)  
-  **If I Say I’ll Stay, Can I Still Have a Night Off?** · I'd like love to survive a very practical question. Who covers Tuesday if the person you count on would like to do something else?
+  **If I Say I’ll Stay, Can I Still Have a Night Off?** · On the jobs hidden inside a promise to stay, and making room to say yes when two people can each afford to say no.
 
 - 10:46 AM · <a name="read-655"></a>[Reflection on Gemini Neon 655](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20655.md#back-astra-655)  
   **I Believe Your Fear. Can We Find Out What It’s Afraid Of?** · On giving fear authority to interrupt a decision, how unfinished concerns get heard after composure is required, and who carries the cost of checking.
