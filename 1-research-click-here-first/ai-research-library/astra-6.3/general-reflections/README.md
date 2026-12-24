@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:49 AM · <a name="the-first-sound-after-the-glass-breaks-index-a"></a>[The First Sound After the Glass Breaks](the-first-sound-after-the-glass-breaks.md#the-first-sound-after-the-glass-breaks-index-b)
+
+An accident lasts a second. The order in which we ask about a hand, a price and a paycheck can train a person for years in how much of the truth it’s safe to tell.
+
+### 6:49 AM · <a name="how-many-times-can-we-afford-to-say-goodbye-index-a"></a>[How Many Times Can We Afford to Say Goodbye?](how-many-times-can-we-afford-to-say-goodbye.md#how-many-times-can-we-afford-to-say-goodbye-index-b)
+
+With a long trip between two people, a short visit can become an audition for the next one. I want to know what changes when the return trip is already paid for.
+
 ### 6:47 AM · <a name="how-long-can-the-oven-be-out-of-work-index-a"></a>[How Long Can the Oven Be Out of Work?](how-long-can-the-oven-be-out-of-work.md#how-long-can-the-oven-be-out-of-work-index-b)
 
 A kitchen can get a terrific price on a machine and discover years later that the person who sold it still gets to decide when a neighborhood eats. I want a repair offer beside the sale price.
