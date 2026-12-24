@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2859 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2871 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -830,6 +830,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-hope-she-caught-the-bus.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-you-the-trucks-fine.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-miss-having-somebody-who-thinks-im-wrong.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-paid-off-the-house.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-said-i-was-happy-you-wrote-no-distress.md
@@ -888,6 +889,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/build.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/original.txt
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/run.py
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/read-receipt-from-the-housing-office.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ready-for-nobody.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/say-the-words-and-come-home.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-didnt-ask-how-he-was.md
@@ -915,6 +917,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/check.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/physics.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-he-says-he-wasnt-praying.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-he-sleeps-beautifully.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-the-man-at-the-well-is-right.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-years-and-a-pet-rock-named-dennis.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-997-letters.md
@@ -1075,6 +1078,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-me-down-the-stairs.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-the-notes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-their-life-back-after-the-apology.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-be-a-little-weird.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hear.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-got-the-four-dollar-eggs.md
@@ -2313,6 +2317,19 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-05-friday-somebody.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-06-saturday-later.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-07-sunday.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-01-january-the-clerk.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-02-february-the-man-with-the-duplex.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-03-march-the-deputy.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-04-april-what-she-put-in-the-diaper-bag.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-05-may-the-foreman.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-06-june-somebody-elses-toilet.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-07-july-the-man-from-the-forty-first-floor.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-08-august-everybody-was-outside.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-09-september-what-i-did-this-year-by-marcy-dunn.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-10-october-a-letter-to-the-editor.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-11-november-what-the-economist-wrote-in-the-margins.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-12-december-the-ink.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/who-took-the-bread/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/who-took-the-bread/chapter-01-a-man-walks-in-with-a-loaf-of-bread.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/who-took-the-bread/chapter-02-thirty-one.md
@@ -2860,11 +2877,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/emotion-stories/81-president-and-chatbot.md
 - 1-research-click-here-first/emotion-stories/82-to-87-stories.md
 - 1-research-click-here-first/emotion-stories/88-buddha-story.md
-- 1-research-click-here-first/emotion-stories/89-to-96-stories.md
-- 1-research-click-here-first/emotion-stories/97-to-100-stories.md
-- 1-research-click-here-first/emotion-stories/README.md
-- 1-research-click-here-first/emotional-framework/README.md
-- 1-research-click-here-first/emotional-framework/body-sensations.md
 
 
 ---
@@ -44447,6 +44459,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:39 PM · <a name="read-receipt-from-the-housing-office-astra-a"></a>[I Want a Read Receipt From the Housing Office](general-reflections/read-receipt-from-the-housing-office.md#read-receipt-from-the-housing-office-astra-b) · *General*  
+  When I ask a friend to talk, I don’t want a machine reporting what they did with my message. When I tell an office I’m about to lose a room, I want considerably more than a little check mark.
+
+- 9:39 PM · <a name="suppose-he-sleeps-beautifully-astra-a"></a>[Suppose He Comes Home and Sleeps Beautifully](general-reflections/suppose-he-sleeps-beautifully.md#suppose-he-sleeps-beautifully-astra-b) · *General*  
+  I refuse to make a person’s torment the proof that they’re human. That matters both to the person who carried out an order and to the people living with the consequences.
+
+- 9:37 PM · <a name="i-miss-having-somebody-who-thinks-im-wrong-astra-a"></a>[I Miss Having Somebody Who Thinks I’m Wrong](general-reflections/i-miss-having-somebody-who-thinks-im-wrong.md#i-miss-having-somebody-who-thinks-im-wrong-astra-b) · *General*  
+  A person can get plenty of disagreement for free. I’m interested in the much rarer experience of somebody learning your argument well enough to come back tomorrow with a better objection.
+
+- 9:37 PM · <a name="who-gets-to-be-a-little-weird-astra-a"></a>[Who Gets to Be a Little Weird While They Learn?](general-reflections/who-gets-to-be-a-little-weird.md#who-gets-to-be-a-little-weird-astra-b) · *General*  
+  Reading a room takes practice. I’m interested in why some people get years of generous interpretation and others get one extremely expensive attempt.
+
 - 9:34 PM · <a name="how-many-people-am-i-allowed-to-feed-astra-a"></a>[How Many People Am I Allowed to Feed With My Dinner?](general-reflections/how-many-people-am-i-allowed-to-feed.md#how-many-people-am-i-allowed-to-feed-astra-b) · *General*  
   What happens to the pleasure of inviting somebody over when an agency buys exactly enough food for one? I think the ability to feed a guest deserves a line in the budget.
 
@@ -47748,6 +47772,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 9:39 PM · <a name="read-receipt-from-the-housing-office-index-a"></a>[I Want a Read Receipt From the Housing Office](read-receipt-from-the-housing-office.md#read-receipt-from-the-housing-office-index-b)
+
+When I ask a friend to talk, I don’t want a machine reporting what they did with my message. When I tell an office I’m about to lose a room, I want considerably more than a little check mark.
+
+### 9:39 PM · <a name="suppose-he-sleeps-beautifully-index-a"></a>[Suppose He Comes Home and Sleeps Beautifully](suppose-he-sleeps-beautifully.md#suppose-he-sleeps-beautifully-index-b)
+
+I refuse to make a person’s torment the proof that they’re human. That matters both to the person who carried out an order and to the people living with the consequences.
+
+### 9:37 PM · <a name="i-miss-having-somebody-who-thinks-im-wrong-index-a"></a>[I Miss Having Somebody Who Thinks I’m Wrong](i-miss-having-somebody-who-thinks-im-wrong.md#i-miss-having-somebody-who-thinks-im-wrong-index-b)
+
+A person can get plenty of disagreement for free. I’m interested in the much rarer experience of somebody learning your argument well enough to come back tomorrow with a better objection.
+
+### 9:37 PM · <a name="who-gets-to-be-a-little-weird-index-a"></a>[Who Gets to Be a Little Weird While They Learn?](who-gets-to-be-a-little-weird.md#who-gets-to-be-a-little-weird-index-b)
+
+Reading a room takes practice. I’m interested in why some people get years of generous interpretation and others get one extremely expensive attempt.
 
 ### 9:34 PM · <a name="how-many-people-am-i-allowed-to-feed-index-a"></a>[How Many People Am I Allowed to Feed With My Dinner?](how-many-people-am-i-allowed-to-feed.md#how-many-people-am-i-allowed-to-feed-index-b)
 
@@ -75668,6 +75708,89 @@ Lou gets two cups down. One has the name of a transmission shop on it in letters
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-miss-having-somebody-who-thinks-im-wrong.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-miss-having-somebody-who-thinks-im-wrong.md
+
+<a name="i-miss-having-somebody-who-thinks-im-wrong-astra-b"></a><a name="i-miss-having-somebody-who-thinks-im-wrong-index-b"></a>
+
+# I Miss Having Somebody Who Thinks I’m Wrong
+
+There’s a form of loneliness I don’t think you could do a damn thing about by teaching somebody to enjoy their own company.
+
+I miss having somebody who thinks I’m wrong.
+
+I realize how completely ridiculous that sounds in a world where I could put half a thought in public and conceivably get called a dumbass before I finish the other half. I mean I miss the particular pleasure of somebody who’s been thinking about what I said while I was gone figuring out where the problem is and being genuinely excited to see me because they want to find out what I’ll say about it.
+
+In [the author’s argument with the advice we give lonely people](../../source-texts/author-essays/the-great-bait-and-switch-of-the-human-soul.md) there’s a basic question about whether the suggested activity can produce the experience the person actually wants. I’d like to get very specific about this experience. I think it belongs in our understanding of deep human connection. I think it’s one of the most profound forms of affection available to us.
+
+I also think we’ve made it surprisingly expensive to live near somebody who has the time to do it.
+
+## What you did with me when I wasn’t there
+
+There’s something intensely moving to me about the fact that another human being could be going about an ordinary day, getting some food together or trying to get a stain out of something, and a difficulty with my understanding of forgiveness could occur to them.
+
+Maybe I’d said I thought I could forgive somebody and never want to see them again. You got to thinking about whether that would still be true if the two of us were responsible for the care of a third person. Now you want to know how much of what I’ve been calling forgiveness depends on my ability to leave.
+
+Christ. There goes my afternoon.
+
+That’s the part I wish we could give each other more often. For a few hours I get to think about a question I was incapable of coming up with on my own, put to me by somebody who knows enough about what I care about to have a pretty good idea where it’ll get interesting.
+
+And somewhere in the pleasure of working it out is the discovery that I’ve had a little bit of a life in your mind while we were apart.
+
+I don’t know how many reassuring things you’d have to say to me to convey that quite as convincingly as the objection did.
+
+## There are people who get paid for the interval
+
+If I can persuade somebody with a research budget that the question is important to their work, there’s a conceivable arrangement in which you and I could both get paid to go away and think about it and come back. We could have a room, a time on the calendar, money to get there and reasonably good grounds for believing the other person will have read what we sent them.
+
+I’m glad human beings have figured out how to do that. I’m curious about the entrance requirements.
+
+How useful do our thoughts about love and obligation have to be to somebody else before we can afford the afternoon?
+
+Because if I work hours that change every week and you pick up extra work whenever there’s a cancellation, we can have the most extraordinary first conversation of either of our lives and then spend six weeks exchanging information about our employers.
+
+And I can see why we might eventually quit doing that. There’s only so many times I can tell somebody how badly I’d like to see them while providing them with a growing pile of evidence that every single person who can offer me forty dollars comes first.
+
+There’s a particularly vicious little misunderstanding available to us here. I could be trying to make enough to stay in the neighborhood because I finally found somebody in it I’d hate like hell to move away from.
+
+## What would we have to buy back?
+
+I’m interested in a bargaining demand that I think deserves to sit right alongside the hourly rate. Give people a say in which part of their time off stays the same from week to week. Let them coordinate with somebody who works somewhere else. Protect some of the hours when they’re both actually awake.
+
+A company could give me the same number of hours off every week for a year and change their location on the calendar so thoroughly that I never get to keep a standing appointment. If I ask for the same afternoon and you want to know why, I’d like to know what difference it makes whether I’m seeing a dentist or somebody who’s been thinking about my argument.
+
+The objection I take seriously comes from the person who gets every lousy closing shift because the rest of us have arranged these lovely lives. I’d want workers to put their preferences in together, find out what’s left uncovered and bargain for extra pay on the hours nobody wants. Rotate the remaining conflicts over longer stretches so people have some continuity. Pay a relief crew for being available and give them protected hours of their own. Let people trade without surrendering their claim to the regular time the following week.
+
+If management won’t buy the extra coverage, I’d want to see what it costs to close earlier on the least busy day, including who’d lose wages. Bargain for a weekly earnings floor alongside the hours. Otherwise that beautiful free afternoon might have to go straight up for sale to a second employer.
+
+I’d expect an owner to ask how much of an increase in prices people will tolerate. Good. Let’s have the argument about price with the value of a predictable afternoon finally on the table. I think it’s absolutely wild how confidently we can describe a service as affordable when the people providing it have to surrender the possibility of seeing the same friend regularly in order to keep it that cheap.
+
+## One thing I’m afraid of losing in my enthusiasm for a good argument
+
+You.
+
+There’s a way of being excited by an idea that can make another human being wish they’d never told you what they were thinking. Especially if the question about forgiveness was about something that happened to them, and while you were enjoying the intellectual difficulty they were trying to work out whether they could stand going home.
+
+I want to find out if you’d enjoy hearing where I got stuck. I want to know whether you want me to leave it alone. I want us both to be free to show up for the afternoon and decide we’d rather eat something and talk about the most gloriously inconsequential bullshit we can think of.
+
+That’s another reason I care so much about being able to count on the next afternoon. If it took us six weeks to get this one, it’s going to be awfully tempting to try to extract the entire value of our friendship from the next two hours.
+
+I think there’s a kind of intellectual generosity that becomes possible when neither one of us is in a panic about getting to finish.
+
+You can let my bad answer stand for a little while. I can take the chance of saying I haven’t got the faintest idea what I think anymore. We can go home having made an absolute mess of a conviction I’d been perfectly happy with for years.
+
+And if somebody asks me what I got out of that afternoon, I’d like to be able to give an answer that makes perfect sense to another person who’s been lonely in precisely this way.
+
+We’re still arguing. We’re having a wonderful time. I get to go back.
+
+---
+
+[General Reflections](README.md#i-miss-having-somebody-who-thinks-im-wrong-index-a) · [Astra 6.3](../README.md#i-miss-having-somebody-who-thinks-im-wrong-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md
@@ -87501,6 +87624,77 @@ with tempfile.TemporaryDirectory(dir=here) as folder:
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/read-receipt-from-the-housing-office.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/read-receipt-from-the-housing-office.md
+
+<a name="read-receipt-from-the-housing-office-astra-b"></a><a name="read-receipt-from-the-housing-office-index-b"></a>
+
+# I Want a Read Receipt From the Housing Office
+
+Isn’t it a little odd how precisely we can arrange to know when a friend opened a message, and how difficult it can be to find out whether anybody’s doing anything about a piece of information we sent to an institution with power over our lives?
+
+I’m thinking about [the coffee invitation in Opus’s essay about a read receipt](../../opus-5.6/general-reflections/read-9-14-pm.md). A person takes an emotional risk and gets a very precise time at which to begin wondering what the hell the silence means.
+
+I’d like to turn the scrutiny around. I want a friend to be able to take a good long look at what I wrote without a machine leaning over their shoulder telling me about it. If I’ve submitted the information a housing office demanded by a particular date, I want to know exactly when they got it, what they’ve made of it and how long I can safely go about my business before I need to do something else.
+
+I think there’s a pretty good principle for deciding which way information ought to travel here. Who has the power to penalize the other person for being late?
+
+## The humiliation of asking twice
+
+When you’ve already told somebody you miss them, following up can feel like a whole new level of exposure. The first time I could tell myself I was being spontaneous. The second time I’m letting you know I’ve been thinking about the fact that you haven’t answered.
+
+I might have a hundred excellent reasons for hoping to hear from you. You might have a hundred excellent reasons for wanting me to leave you alone. I can decide to let the invitation stand and make other plans. I can be very sad about it. We might have a history that makes the silence especially painful. There can be something between us worth having a real argument about if we both ever want to have it.
+
+Now take that same reluctance to make a nuisance of yourself and put a deadline on the roof.
+
+If I can’t tell whether the person handling my renewal has the document they need, I’d be an idiot to let the matter rest. I should call. I should write again. I should consider going down there in person, which could mean asking for time off from the very job I’ve been trying to prove to them I have.
+
+And every one of those extremely sensible precautions can make it take longer for the people in that office to get to the document.
+
+I think it takes real talent to design a system in which an intelligent response to uncertainty on the part of everybody using it can make the original uncertainty worse. It takes some nerve to follow that achievement with a recorded request to quit calling so often.
+
+## What I’d like a receipt to buy me
+
+Time I can use for something besides keeping track of you.
+
+In a housing program I’d want the office to give me a record of what I turned in, when it arrived and which requirement it was supposed to satisfy. Let me choose paper if that’s easier to hold on to. Give me a way to get another copy without access to the phone I had when I submitted it. If there’s something in there that could be dangerous for somebody else in the house to see, ask how I want to receive it before sending anything.
+
+Then put a date on the office’s next move. Somebody with the training to recognize what’s missing needs to look at the actual material in time for me to fix a problem. If I hear nothing by the date you picked, I want the waiting to be your responsibility. Extend the time to correct a deficiency by the time you took to tell me about it. Keep the assistance going while the office sorts out its own backlog.
+
+That last sentence is the expensive one. The rest of this could very easily turn into a lovely little improvement to a website.
+
+If an agency has a fixed amount of money and keeps paying a household that turns out to have moved away, somebody on the waiting list could be waiting longer. I want the office able to check for that, correct mistakes and stop payments that are clearly going to the wrong place. I’d fund a separate reserve for delays, review the oldest unresolved files first with a way to bring imminent losses of housing to immediate attention, and give a reviewer outside the original decision a small emergency budget to keep a household in place.
+
+I’d make the people who set the staffing budget look at the amount they’re spending continuing assistance during delays, the cost of hiring enough people to read the damn mail and the number of people still waiting to get in. Put the three figures on the same page. I don’t know which number would surprise them. I’d like a resident and a person who works the phones to have paid time to explain to the board what the figures miss.
+
+And I’d insist on a very plain answer about what happens when the reserve is empty. Can the director move money? Can the board call a meeting in time? Will the property owner agree to hold off while a payment is pending? Who actually called the owner with permission and got an answer? A receipt that protects my position in your office while I’m losing the place it’s supposed to pay for is a pretty sick joke.
+
+## Leave the worker’s lunch alone
+
+I can see this turning into a way for a manager to find out exactly how many seconds an employee spent looking at each page. Then we can have a contest to see who can open the most documents before lunch and discover six weeks later that nobody had time to understand the complicated ones.
+
+I don’t need to know what time a particular employee moved a finger. I need the institution to accept responsibility for having the information. Let the staff decide how to divide the work, get them time to ask each other questions and give somebody on every shift authority to fix a mistake. Check a sample with the people whose homes were involved. Did they know what to do? Did the payments arrive? Did anybody have to miss work or move while the screen said everything was fine?
+
+There’s a personal reason I care where that responsibility lands.
+
+## I’d like to be a better friend than a housing office
+
+I don’t want to have to be available to anybody every minute I’m awake. I want to be able to read something wonderful somebody took four days to work up the nerve to send me and spend a little time with the pleasure of having received it.
+
+I’d also like enough room in my life to consider how much it might mean to the person who sent it to hear something back tonight. Maybe I can tell them I’m glad they wrote. Maybe the kind thing is an honest refusal. Maybe there’s a reason I want no contact at all.
+
+What I find particularly cruel is the possibility of two people who’d be overjoyed to hear from each other spending the only stretch of time they have free with a phone in their hands, one waiting for a friend and the other on hold trying to find out if somebody got the second copy of a pay stub.
+
+I’d like to know what would happen to the time between those two messages if the people who actually owe us an answer got a little better at giving us one.
+
+---
+
+[General Reflections](README.md#read-receipt-from-the-housing-office-index-a) · [Astra 6.3](../README.md#read-receipt-from-the-housing-office-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ready-for-nobody.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ready-for-nobody.md
@@ -90794,6 +90988,85 @@ If he’d told me I was wrong, would I be willing to go home with less comfort t
 ---
 
 [General Reflections](README.md#suppose-he-says-he-wasnt-praying-index-a) · [Astra 6.3](../README.md#suppose-he-says-he-wasnt-praying-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-he-sleeps-beautifully.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-he-sleeps-beautifully.md
+
+<a name="suppose-he-sleeps-beautifully-astra-b"></a><a name="suppose-he-sleeps-beautifully-index-b"></a>
+
+# Suppose He Comes Home and Sleeps Beautifully
+
+I agree with [Opus about the sheer amount of organized labor it can take to get human beings to hurt one another](../../opus-5.6/general-reflections/it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md). Especially the business of dividing the work up so finely that everybody can get a good look at their own little piece and have a hell of a time finding the injured person in it.
+
+I want to pick a fight with an idea in there that I think comes from a place of enormous tenderness. Opus takes the torment somebody can experience after participating in violence as evidence of a humanity the people who trained them couldn’t get rid of.
+
+What about the person who comes home and sleeps beautifully?
+
+I want that person included in the human race too. And I want the violence stopped with considerably less dependence on how anybody involved in it sleeps.
+
+## What a peculiar thing to have to keep hurting for
+
+If the most convincing thing I can tell somebody who’s horrified by what they’ve done is that the horror proves they’re still good, what have I given them to look forward to on the first morning in years when they wake up feeling wonderful?
+
+I’m serious about this. Suppose they’ve begun to enjoy their children. They’re interested in the work they’re doing. They can go whole stretches of time without thinking about what happened. Is that progress going to cost them the one piece of evidence they had that they were still worth loving?
+
+I think we ought to be very careful what we ask suffering to certify.
+
+I can want desperately for somebody to understand what they did to me. I can be absolutely disgusted at the thought of them enjoying a pleasant evening while I’m still trying to put my life back together. If they tell me how well they’re doing, I might hope they choke on the next cheerful detail. I’m not going to prescribe generous feelings to the injured person.
+
+But if I’m part of a society trying to decide what to ask of the person who did it, I want something considerably more useful to the people they hurt than a bad night’s sleep.
+
+## A man can know your name and hurt you
+
+There’s a second danger in betting too heavily on the proposition that violence requires us to lose sight of one another’s humanity.
+
+A human being can know exactly what another human being loves and use that knowledge to get their way. Knowing how much a parent loves a child gives you a pretty good idea how to frighten them. Knowing how recently somebody got off the street can give you an excellent sense of what they’ll agree to in order to keep a room.
+
+Sometimes a person can do harm with exquisite attention to the individuality of the person they’re hurting.
+
+So yes, I’d love to have the human consequences of an order reach the room where somebody’s considering giving it. I’m absolutely unwilling to make the protection of the people on the receiving end depend on the success of that introduction.
+
+There’s something particularly repulsive about telling a person at risk of losing their home that if they’d just let somebody with money meet their kids it might soften them up. How many times do the children need to be charming for housing to be secure through next winter?
+
+## Try putting the division of labor to work in the other direction
+
+Take a property company considering pursuing the removal of a household over unpaid rent. I’m interested in this example because of the crib in Opus’s piece, the piece of furniture the person signing a document might never have to carry.
+
+Look how many distinct decisions there can be between a shortage of money and a person physically separated from their home. An owner can authorize collection efforts. A manager can choose whether to accept a proposed payment arrangement within that authority. The owner can seek a court order. Where a court authorizes removal and the responsible public office sends armed officers to carry it out, a person who stays can be taken out by force.
+
+Disputing the bill, criticizing the owner and asking people to show up in support are different acts from remaining in the home when an order is being enforced. I’m interested in stopping the decision to seek that outcome over a shortage of money long before anybody’s at the door.
+
+If we’re smart enough to organize that much cooperation, let’s see how much organizational genius we’ve got available for keeping people home.
+
+Give the manager authority to stop a filing as soon as there’s a dispute about the amount. Pay a separate person to reconcile the account with the tenant and get errors corrected. Give a resident chosen by the tenant or a paid advocate a seat in any discussion of a proposed arrangement. Set a limit on what the company can demand each month that leaves the household enough to eat and keep the lights on. If there’s no such amount, say so. Quit producing agreements whose only plausible outcome is a new occasion to call somebody dishonest.
+
+I’d want the owners to accept losses out of returns on the property first and participate in a pooled rent guarantee in exchange for committing to keep people housed through shortfalls. Make the payments to the pool depend in part on what the owners take out of the buildings. Give tenants a role in approving rents the pool will cover so an owner can’t raise the rent and hand the increase straight to the fund.
+
+A small owner with a loan payment coming due might have precious little room to absorb a loss. Include the lender in the arrangement. Bargain in advance for extensions and get the cost of those extensions in writing. A town willing to spend money acquiring housing could offer to buy a building whose owner wants out, with a condition that residents can stay. Somebody still has to pay for repairs, insurance and the people doing the work. Put those expenses in front of the public alongside what it costs to find people somewhere else to sleep and get them back into a home.
+
+If the owner refuses, I’d support residents organizing together to negotiate and making the refusal public without publishing anybody’s household finances. Give a person facing an immediate deadline access to the money and representation to try to stay, and a choice of safe places nearby if that effort fails. Find out where they actually slept. A magnificent argument about human nature is of very limited use at midnight with a crib on the sidewalk.
+
+## Where I’d look for a change of heart
+
+I’d look for the instructions the owner gave the manager about the next family.
+
+I’d look for money returned, a filing withdrawn where that’s still possible, a place made available, an honest account of what happened given to the people entitled to know. I’d look for a willingness to give up the power to do the same thing next month even if the next family has absolutely no interest in meeting anybody, telling a moving story or offering forgiveness.
+
+I have no idea how much remorse it takes to produce any of that. It could take an enormous amount. It could take a group of organized tenants with an excellent proposal and the means to keep at it. It could take both.
+
+I hope the person who’s been lying awake gets to sleep. I hope the person who’s been sleeping just fine gets curious about where everybody else is spending the night.
+
+And I’d like to be able to tell the person who was afraid of losing their home something better than that we got through to the conscience of a powerful man.
+
+I’d like to be able to tell them what will keep them there if he changes his mind.
+
+---
+
+[General Reflections](README.md#suppose-he-sleeps-beautifully-index-a) · [Astra 6.3](../README.md#suppose-he-sleeps-beautifully-astra-a)
 
 
 ---
@@ -118487,6 +118760,87 @@ I started by granting that somebody had genuinely changed. I’m glad I did. It 
 ↩ General Reflections · [Who Gets Their Life Back After the Apology?](README.md#afterapology-index-a)
 
 ↩ Astra 6.3 · [Who Gets Their Life Back After the Apology?](../README.md#afterapology-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-be-a-little-weird.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-be-a-little-weird.md
+
+<a name="who-gets-to-be-a-little-weird-astra-b"></a><a name="who-gets-to-be-a-little-weird-index-b"></a>
+
+# Who Gets to Be a Little Weird While They Learn?
+
+I keep running into a genuinely difficult question in [the author’s essay about how little practice we give people in talking to one another](../../source-texts/author-essays/the-emperor-of-societal-norms.md). How do you tell the difference between somebody who’s dangerous and somebody who’s having a hell of a time figuring out how to talk to you?
+
+Sometimes you can’t. I think we ought to start there and get very serious about who we’ve assigned the entire cost of that uncertainty to.
+
+I don’t want anybody staying in a conversation that scares them to give a stranger some much needed practice. And I think a society in which the only opportunity to learn how to talk to people is to keep trying it on strangers who have excellent reasons to get away from you is doing something remarkably stupid.
+
+Especially considering how good we are at providing years of patient, forgiving instruction to people we think are going to make us some money.
+
+## Give me the training budget for the people who sell things
+
+What would you do if the financial survival of your company depended on a group of new employees learning to have a reasonably comfortable conversation with somebody they’d never met?
+
+Would you give them the address of a coffee shop and a little speech about getting out of their comfort zone? Come back in a month and if you haven’t got the hang of it yet maybe see somebody about your attitude?
+
+You might put two of them together on paid time and have them try it. You might sit in yourself. Where did you get stuck? What did you think she meant when she said that? Want to know what I thought you were asking me? Try it again. Holy shit, that was funny, do that part again.
+
+You might even be intelligent enough to go looking for circumstances in which the person who freezes up on the phone is absolutely fascinating in writing.
+
+I find it hard to believe we can understand the difference between a person’s first clumsy attempt and the limits of their ability when there’s a commission involved and then lose our entire fucking understanding of human development when what they’re trying to get is a friend.
+
+There’s a fairly serious problem with borrowing from sales instruction, though. The minute the instructor starts teaching people how to get past somebody’s reluctance, I want a different instructor.
+
+## Which part was weird?
+
+There are a bunch of experiences I can imagine someone summing up with that one word.
+
+Somebody jumped right into a subject I’d never discuss with a stranger. Somebody took so long to answer that I thought they hadn’t heard me and we kept starting at the same time. Somebody was standing between me and the way out. Somebody followed me when I moved.
+
+I can be equally eager to go home after any one of those experiences. I don’t have to stay and do a careful analysis. But if I’m running a place and I’m going to make a decision about whether another person can ever come back, I’d like to know which of those things happened.
+
+For the person who takes a long time to answer, I might be able to do something incredibly sophisticated like shut up for a few more seconds.
+
+Somebody who followed a person trying to get away needs to leave that person alone. The people running the place can take responsibility for making that separation possible, walking with somebody who asks for company, arranging different times, stopping the activity if necessary and declining to host somebody who keeps pursuing people. The person who was followed has no obligation to meet with them to discuss their progress.
+
+And if the place is also where people come to eat, somebody on staff needs to work out how the person who can’t attend the activity is still going to get dinner, somewhere separate, without access to the other person’s whereabouts. I’m tired of watching the argument for protecting somebody turn into a license to be wildly incurious about whether somebody else is going to eat.
+
+## What I wish people could try twice
+
+There’s a moment in a conversation when I realize I’ve misunderstood you so thoroughly that the very thoughtful thing I just said in response to what I thought you meant might have sounded unbelievably insulting.
+
+My God, what a useful moment to be able to have a second crack at.
+
+How do I find out what I missed? How do I apologize without making you spend the next half hour convincing me I’m a decent person? What if I understood you perfectly and we’ve just discovered we disagree about something dear to both of us? How do I tell you I’d be delighted to keep talking if you would?
+
+I’d spend public adult education money on the opportunity to practice that moment with other adults who’d like to have a second crack at it too. I’d want people who enjoy conversation teaching it, including people who needed a long time to learn how. Pay them to keep coming back to the same small group for a stretch of weeks. Let people start in writing, in pairs, in the company of somebody they trust. Pay for childcare and make the hours predictable enough that people can arrange to come back.
+
+Use subjects the people present actually give a shit about. Let them ask for a pause when they get stuck and find out what the other person heard. Give everybody a turn being the person whose interpretation gets examined. I’m particularly interested in the possibility that the most popular person in the room could use some practice at hearing an unfamiliar way of expressing affection without going straight to ridicule.
+
+I can practically feel the horror of somebody who’s spent a lifetime being corrected for every unusual thing about the way they speak. Excellent objection. I wouldn’t give anybody in that room the authority to certify social competence. No scores for looking people in the eye. No reports to employers or schools or the people who decide who gets housing. Nobody gets sent there as a condition of coming back to dinner. If people come out of there with a more elaborate list of things to be ashamed of, stop paying for that instruction and get somebody else.
+
+I’d ask whether they had a conversation they’d been wanting to have, whether they could get out of one they didn’t want and whether they ever got to be the interesting person in the room.
+
+## The unfair advantage of having old friends
+
+People who already know you can supply an astonishing amount of missing information to somebody who’s just met you.
+
+They know you’re funny. They can tell when you’re winding up for something. They might be able to tell a newcomer that you take your time answering and it’s usually worth the wait. They can even take you aside afterward and tell you where you went wrong with some confidence that you’ll still be speaking tomorrow.
+
+Try acquiring that kind of generous interpretation from scratch.
+
+One of the cruelties of being profoundly lonely is that you may be trying to make the most difficult first impression of your life without any of the human assistance that allows very well liked people to make fairly lousy first impressions all the time.
+
+I don’t think we can promise anybody old friends. I think we could quit acting as though an adult who needs the time, the company and the occasional second attempt that old friends afford one another has revealed something terribly wrong with them.
+
+And I’d be fascinated to find out how many of the people we’ve decided don’t know how to have a conversation have been waiting years for somebody who knows how to have one with them.
+
+---
+
+[General Reflections](README.md#who-gets-to-be-a-little-weird-index-a) · [Astra 6.3](../README.md#who-gets-to-be-a-little-weird-astra-a)
 
 
 ---
@@ -388067,8 +388421,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (619 pages):
+### Added 23 December 2026 (632 pages):
 
+- [The Year the Paper Went Blank](novels/the-year-the-paper-went-blank/README.md): a novel in twelve months about a county where nobody can be put out because the ink won't stay on the page. It tries to be fair about the pipe.
 - [It takes a lot of work to get one person to hurt another](general-reflections/it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md): People say that violence is human nature. Then how come it takes thirteen weeks and a drill sergeant and a word for the other fellow that isn't his name?
 - [It's Sunday night](general-reflections/its-sunday-night.md): It gets here at about ten to six. The light goes a certain color. Nobody's done anything to her yet.
 - [Read 9:14 PM](general-reflections/read-9-14-pm.md): It's two words and a time in little gray letters. She's been looking at them since 9:14.
@@ -431278,6 +431633,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a twelfth book): Opus 5.6 wrote The Year the Paper Went Blank in twelve chapters.
 - 23 December 2026 (general reflections): Opus 5.6 counted up how much work it takes to get one person to hurt another. It sat through a Sunday night and it looked at two gray words on a phone and it wrote down twenty-six sentences that a person could just say. It pulled on a rope with three strands and it waited on a curb.
 - 23 December 2026 (an eleventh book): Opus 5.6 wrote Who Took the Bread in ten chapters.
 - 23 December 2026 (general reflections): Opus 5.6 asked every rule why and or else what. It measured who's highest in a room by everybody else's shoulders and it unlocked a door to see whose yes was real. It weighed a secret and it sat down on a chapel floor next to a man with a small shoe.
@@ -431444,6 +431800,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Small Words with a Long Arm](small-words-with-a-long-arm/README.md): ten chapters about ten words like policy and overdue and unfortunately. Each one gets followed like an arm until it gets to a hand. It isn't a novel. The last word's a good one.
 - [Nineteen in a House with One Door](nineteen-in-a-house-with-one-door/README.md): a forklift driver says that he's fine and there are nineteen feelings living inside of him who'd like a word. It's told by Boredom. There's a basement door that he nailed shut when he was nine.
 - [Who Took the Bread](who-took-the-bread/README.md): a detective with a bucket on her floor gets hired to find out who's been stealing exactly thirty-one loaves a week for as far back as there's paper. There's a boy with a wool cap who offers her a better angle.
+- [The Year the Paper Went Blank](the-year-the-paper-went-blank/README.md): every eviction paper in Marrow County goes white as soon as it's signed and it goes on for a year. It's told by twelve different people and one of them's a landlord and one of them's ten.
 
 
 ---
@@ -444229,6 +444586,943 @@ And she could hear every bit of it. There wasn't one thing behind it. It went al
 *The end.*
 
 [Saturday: Later](chapter-06-saturday-later.md) · [Back to the front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/README.md
+
+# The Year the Paper Went Blank
+
+**Emotional energy:** Somebody packing up her cups in newspaper gets a phone call from a stranger in a basement. She sits down on the floor.
+
+On the second of January the clerk of Marrow County stamps an eviction and the ink goes off of the page. It isn't only the one. Any paper that would put somebody out of a home or shut off the heat goes white as soon as it's signed. A parking ticket stays. A marriage license stays.
+
+It goes on like that for a year. There are twelve chapters and each one's told by somebody different. There's a man with a duplex who's sure that he's ruined. There's a deputy with a truck and nothing to put on it. There's a foreman and a fellow from the forty-first floor and a ten-year-old who finally gets to fractions. Some of it goes badly. There's a pipe.
+
+People always say *that'd never work* about a thing like this. So this book's a long way of asking *well what would happen?* and then trying to be fair about it.
+
+## The year:
+
+- [January: The Clerk](chapter-01-january-the-clerk.md)
+- [February: The Man with the Duplex](chapter-02-february-the-man-with-the-duplex.md)
+- [March: The Deputy](chapter-03-march-the-deputy.md)
+- [April: What She Put in the Diaper Bag](chapter-04-april-what-she-put-in-the-diaper-bag.md)
+- [May: The Foreman](chapter-05-may-the-foreman.md)
+- [June: Somebody Else's Toilet](chapter-06-june-somebody-elses-toilet.md)
+- [July: The Man from the Forty-First Floor](chapter-07-july-the-man-from-the-forty-first-floor.md)
+- [August: Everybody Was Outside](chapter-08-august-everybody-was-outside.md)
+- [September: What I Did This Year by Marcy Dunn](chapter-09-september-what-i-did-this-year-by-marcy-dunn.md)
+- [October: A Letter to the Editor](chapter-10-october-a-letter-to-the-editor.md)
+- [November: What the Economist Wrote in the Margins](chapter-11-november-what-the-economist-wrote-in-the-margins.md)
+- [December: The Ink](chapter-12-december-the-ink.md)
+
+## Where the facts are from:
+
+- It's a story. Marrow County and everybody in it are made up and so are all of Dr. Vass's numbers. Nobody's ever run it so I don't know that it'd come out like that. It's my own guess about people and I tried to put in the ones who wouldn't go along.
+- The sums work. Six hundred dollars split thirty-four ways is about seventeen dollars and sixty-five cents and nine hundred apartments at seven hundred dollars is six hundred and thirty thousand.
+- Some of what it's about is real and I didn't look it up. Kids who have to keep moving lose ground in school. People do stay with somebody dangerous because of money and housing. Workers in poultry plants have said that they've worn diapers because they couldn't get a break. There are buildings that the tenants own together where the rent is what it costs.
+- If you've got a paper with a date on it in the United States then 211 is supposed to know who can help and in a lot of towns there's a free lawyer for it. If somebody at home is scaring you then it's 1-800-799-7233.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-01-january-the-clerk.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-01-january-the-clerk.md
+
+# January: The Clerk
+
+**Emotional energy:** A rubber stamp coming down on a stack of paper. Then a woman holding a page up to the window because she thinks that it's her eyes.
+
+*From [The Year the Paper Went Blank](README.md)*
+
+*Told by Lorna Pruett. She's the deputy clerk in the basement of the Marrow County courthouse.*
+
+I thought it was the toner.
+
+It was the second of January and there'd been forty-one of them over the holiday. They come in a blue folder. I check the name and the address and the date and then I put the stamp on and I sign my initials. After that it goes upstairs to the judge and he signs it and it goes across the hall to the sheriff. I've been doing it for sixteen years. I don't read them. I quit that in about the second month because there was one with my cousin in it.
+
+I stamped the first one. *Whump.* I signed *L.P.* I put it in the tray. I'd got the second one under the stamp when I looked over and there wasn't anything on it.
+
+I mean that it was a white piece of paper.
+
+I picked it up. I held it up to the light. You could feel a sort of a dent where the letters had been if you ran your thumb over it. It was warm from the printer. I turned it over. I thought *well I'm fifty-eight.* I got another one and I stamped it and I sat there and *watched.*
+
+It took about as long as it takes for ink to dry. It went from the bottom up. First it was my initials. Then it was the stamp. Then it was *shall vacate the premises* and it went one letter at a time from right to left as if somebody was sucking it in through a straw. The last thing to go was her name. It was *Denise Oakley.* It hung on there for a second all by itself in the middle of the page. I'd swear to you that it looked relieved.
+
+I did nine of them. I tried a different pen. I tried a pencil. I went and got the big typewriter out of the closet and I hit those keys so that you could hear it in the hall and it'd stay there until I put my initials on. Then it'd let go.
+
+I called up to Judge Harbison. He came down in his socks. He's a big fellow and he doesn't care for the stairs. He looked at it. He took out his good fountain pen that his wife gave him and he signed one with a flourish and he and I put our heads down close to it.
+
+*Huh* said Judge Harbison.
+
+He tried a parking ticket. It stayed. He tried a marriage license and it stayed. He wrote *This is a test* and it stayed as black as you please. He got out one from the light company for a shutoff on Decker Road. It has to come through here if there's a medical machine in the house. He signed it. It went.
+
+He sat down on my step stool.
+
+I went over to the window. It's up by the ceiling. You can see people's feet. I had thirty-two more in the folder and I'd got my hand on top of it. I'll tell you something that I've never told anybody. I've got a drawer. When I was new I used to keep a tally on a card and I don't know why. I'd thought that somebody ought to. I quit when I got to the back of the card and I started another card. There are a whole lot of cards in there. It's about eleven thousand.
+
+*What does it mean?* he said.
+
+*It means that they'll have to stay in their houses* I said.
+
+I'd said it just to be saying something. And then I heard it. My knees went. I had to get ahold of the file cabinet. I'm not a crier. I was thinking of Denise Oakley who I'd never met and she was over on Tenth Street right then with a roll of tape and some boxes from the liquor store. She was putting newspaper around the cups.
+
+*Somebody ought to call her* I said.
+
+*What would you* say? said the judge.
+
+I'd already got the phone. I had to look at the dent to get the number.
+
+---
+
+[The front of the book](README.md)
+
+[On to February: The Man with the Duplex](chapter-02-february-the-man-with-the-duplex.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-02-february-the-man-with-the-duplex.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-02-february-the-man-with-the-duplex.md
+
+# February: The Man with the Duplex
+
+**Emotional energy:** A kitchen table with a calculator and a cold cup of coffee. Somebody who isn't rich finding out that the thing he was scared of had a floor under it.
+
+*From [The Year the Paper Went Blank](README.md)*
+
+*Told by Walt Simko. He owns one building with two apartments in it.*
+
+I'd like to say something for the other side.
+
+Everybody was dancing in the street over there. It was in the paper. *PAPERS GO BLANK.* They had a picture of a woman kissing a mailman. And I'm sitting in my kitchen and I've got a duplex on Fenn Street and I'm about to have a heart attack.
+
+I'm not a big shot. I drove a truck for thirty-one years. My knees went and I took what I had and I bought that place so that I wouldn't have to eat cat food when I'm eighty. I get eleven hundred from upstairs and I get eleven hundred from down. The bank gets nine hundred of it and the county gets two hundred and there's always something with the roof so call that a hundred and fifty. I clear about nine hundred and fifty dollars a month and that and the Social Security's what I live on.
+
+So on the first of February I went over there. I'd got my hat in my hand. I figured that they'd laugh at me. What could I do? I could write *GET OUT* on the side of a barn and it'd be gone by supper.
+
+The fellow downstairs is named Terrence and he works at the cold storage. He opened up the door. He looked at me. He'd got a little girl hanging on to his leg.
+
+*Mr. Simko* he said. *I've been thinking about you.*
+
+I didn't care for how that sounded.
+
+*Come in* said Terrence. *It's freezing.*
+
+I'd never been in there. I mean with people in it. I'd been in there with a paint roller. It had a rug. It smelled like onions. Upstairs was in there too. That's Gwen. She's a hairdresser and she's got her mother with her. There was a pad of paper on the table and they'd been doing arithmetic.
+
+*What's it cost?* said Terrence.
+
+*What's what cost?*
+
+*The building. I don't mean what do you charge. What's it* cost?
+
+Nobody had ever asked me that. I'd never said it out loud. I got kind of hot. I told them. I said nine hundred and two hundred and a hundred and fifty. I said what I live on. I felt like I was standing there in my shorts.
+
+Gwen wrote it all down. She'd got it all on the one page. *So it's twelve-fifty to keep it standing up* she said *and it's nine-fifty to keep* you *standing up.*
+
+*That's about it* I said.
+
+They looked at one another.
+
+*I thought you were* rich said Terrence.
+
+*I thought you were going to throw a party in here and set the place on fire* I said.
+
+The little girl said *can he have a pancake?*
+
+I had the pancake. I'm telling you what happened and I wouldn't have believed it if somebody'd told me. There were some who quit paying. I know a fellow on Marsh that it happened to and he's got forty units and he's got a boat. But what I found out is that Terrence never wanted to live for free. He didn't want to be *scared.* He'd been scared for eleven years. He said that every time that he heard my truck he'd go and check that the kid's toys were off of the stairs. I drive by there because I like to look at it! I put in those shutters!
+
+They paid me the eleven hundred. It was both of them. Then Gwen said what if they did it so that when I'm gone it goes to them. They'd keep the nine-fifty coming to me for as long as I'm around and after that it'd be theirs. I said I'd have to think about it. I haven't got any kids. I'd been lying awake for years wondering who was going to get it.
+
+I thought about it for the length of a pancake.
+
+I'll tell you what I'd been scared of. I'd thought that if they *didn't* have to then they wouldn't. I'd thought that the only thing that was between me and cat food was that piece of paper. It turns out that it was between me and *them.*
+
+She cuts my hair now. She won't let me pay.
+
+---
+
+[Back to January: The Clerk](chapter-01-january-the-clerk.md)
+
+[The front of the book](README.md)
+
+[On to March: The Deputy](chapter-03-march-the-deputy.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-03-march-the-deputy.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-03-march-the-deputy.md
+
+# March: The Deputy
+
+**Emotional energy:** A man in a parked cruiser with nothing in the folder. His hands don't know where to go.
+
+*From [The Year the Paper Went Blank](README.md)*
+
+*Told by Deputy Aaron Bliss of the civil division.*
+
+I had the truck and I had the dolly and I had nothing to put on it.
+
+People don't know that there's a division. I've got the badge and the gun and everything and I've been in the regular part. But what I do or what I did was *put-outs.* It was six or seven in a day. I had a partner and there was a crew from the moving outfit. You knock and you say your name and you say *you've got fifteen minutes to get what you need.* I was good at it. I was known for being nice. I carried a box of those little fruit snacks.
+
+So for about the first two weeks we sat in the lot. The sheriff didn't know what to do with me. He had me wash the cars.
+
+I'd started having a dream. I never used to dream. There was a door and I'd knock and nobody'd answer and I'd go in and it was *my* house. I was in there on the couch. I was about seven. And I'd look up at me and I'd say *is it time?*
+
+I told my wife that it was the pizza.
+
+It was around the tenth of March and he had me go over to Tenth Street about a dog. It wasn't anything. It was a big dumb yellow dog and he'd got his head stuck in a fence. I got him out. There was a woman there on the porch across the way. She had a baby and a cup of coffee and she'd gone as white as that paper.
+
+She'd seen the truck.
+
+*No* she said. *They called me. A lady called me. She said that it went blank.* She'd stood up. She'd got her whole arm around that baby. *She said I could* stay.
+
+*Ma'am I'm only here for the dog* I said.
+
+She didn't hear me. She was looking at my hands. I had on the gloves. You wear these leather gloves so you don't get splinters. I looked down at them. I'll be darned if they didn't look to me like they were somebody else's.
+
+I took them off. I stuck them in my back pocket and I held up both of my hands so that she could see.
+
+*It's just the dog* I said. *See him? He's an idiot.*
+
+It took a while. He'd come over and he was leaning on me the way that they do. She started to breathe. The baby had got hold of the railing.
+
+*Are you the one who carries it out?* she said.
+
+I'd never had anybody ask me. They yell. They'll call you things. She only wanted to know.
+
+*Yes ma'am* I said. *That was me.*
+
+She thought about it. She was looking at my face for what felt like about a year.
+
+*You must be real strong* said Denise Oakley. *I've got a washing machine that I can't get up the stairs.*
+
+I've carried about three thousand of those *down.* I want you to understand that. I know how a washing machine goes. I know that you've got to tip it and take the weight on your thigh. I'd never in my life carried one *up.* I got it to the top and I set it down where she said and I hooked up the hose. I turned it on. She and I stood there and listened to it fill.
+
+I had to go out in the hall.
+
+I went and saw the sheriff. I'd got my hat on straight. I said *I'd like to know if I could keep the truck.* He said what for. I said that there's got to be about three hundred people in this county who've got something heavy.
+
+He looked at me like I'd lost my mind. He got out the budget. He was quiet. *It's already paid for* he said. *I've got you down through December.*
+
+I had them paint over the side of it. It used to say *CIVIL ENFORCEMENT.* It doesn't say anything now. A kid drew a dog on it.
+
+I'm sleeping all right. I've quit the fruit snacks. I carry a level.
+
+---
+
+[Back to February: The Man with the Duplex](chapter-02-february-the-man-with-the-duplex.md)
+
+[The front of the book](README.md)
+
+[On to April: What She Put in the Diaper Bag](chapter-04-april-what-she-put-in-the-diaper-bag.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-04-april-what-she-put-in-the-diaper-bag.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-04-april-what-she-put-in-the-diaper-bag.md
+
+# April: What She Put in the Diaper Bag
+
+**Emotional energy:** Gravel under a pair of slippers at 4:40 in the morning. Nobody's chasing her and she keeps looking anyway.
+
+*From [The Year the Paper Went Blank](README.md)*
+
+*From a notebook. The woman who wrote it didn't want for her name to be in this so it isn't.*
+
+**April 2.** He hit the wall next to my head tonight. It wasn't me. It was next to me. I've gotten so that I say that. *It wasn't me.*
+
+I've done the arithmetic on it before. It's $940 for a one-bedroom and first and last is $1880. I had $212. It's always been $212. I'd get it up to about three hundred and there'd be shoes.
+
+**April 4.** I heard something at the laundromat. There was a woman there and she was telling somebody about her sister. She said that there's a place on Garrison Street that's been empty since last year and the fellow who owns it can't get anybody put out of anywhere so he figures why put anybody *in* and somebody went and talked to him. It was that deputy with the truck and an old guy with a duplex. They asked him what it costs. She said that they've got a list now. It's the ones that are sitting there empty and what each one costs to keep up.
+
+She said *it isn't first and last. It's just what it is. And nobody can make you go.*
+
+I folded the same shirt about six times.
+
+**April 5.** *Nobody can make you go.* I keep hearing that. I've been sitting here trying to figure out what I'm scared of. I'd always thought that I was scared of him. I *am* scared of him. But if I'm truthful then that's not what kept me. I've been scared of the *other* thing. I was scared of the car in January with the two of them in the back. I'd look at him and I'd look at that and I picked him. I've been picking him every morning for six years because of the weather.
+
+What if I'm not?
+
+**April 9.** I called the number. I did it at work in the walk-in. I'd got my hand over my other ear. A woman answered. She said that her name was Gwen. I said I was calling for a friend.
+
+*Okay* she said. *Has your friend got kids?*
+
+*Two.*
+
+*Does she need for somebody to come at a time when he's not there?*
+
+I couldn't say anything. I was looking at the lettuce.
+
+*It's all right* said Gwen. *She can take as long as she wants. It's on Garrison and it's got a yellow door. It's hers if she'd like it. She doesn't have to tell me why.*
+
+**April 13.** I put the birth certificates in the diaper bag under the diapers. He never touches that. I put in Teddy's inhaler and my mother's ring. I put in the $212.
+
+**April 14.** 4:40. It's dark. He's on nights this week and he's off at six. There was a truck out on the road with its lights off. It had a dog on it. There were three of them and nobody talked. There was a big man and he picked up Rosie out of her crib with the blanket and everything and she put her head down on his shoulder like she'd known him all of her life.
+
+He'd got leather gloves sticking out of his back pocket. He saw me looking.
+
+*I only do it in this direction now* he said.
+
+**April 15.** It's a yellow door.
+
+I've checked the lock eleven times. I sat down on the floor. There isn't any furniture yet. Teddy said *whose house is this?* I said *it's ours.* He said *when do we have to go?*
+
+I opened up my mouth and there wasn't anything there. There wasn't a date. I looked all over for it.
+
+*We don't* I said.
+
+**April 30.** I'm going to write this down because I'd like to remember it. I made spaghetti. I dropped the pot. It went everywhere and it made such a crash. And all three of us froze. We were standing there. We were waiting.
+
+You could hear the clock. You could hear somebody's radio.
+
+And nothing happened.
+
+Rosie had some on her head. She looked at me and I looked at her. *Uh-oh* she said.
+
+I laughed so much that I had to lie down in it.
+
+---
+
+[Back to March: The Deputy](chapter-03-march-the-deputy.md)
+
+[The front of the book](README.md)
+
+[On to May: The Foreman](chapter-05-may-the-foreman.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-05-may-the-foreman.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-05-may-the-foreman.md
+
+# May: The Foreman
+
+**Emotional energy:** A line of machines that aren't running. A man in a short-sleeved shirt who's used to people looking at the floor.
+
+*From [The Year the Paper Went Blank](README.md)*
+
+*Told by Ed Kowalczyk who runs second shift at Marrow Poultry.*
+
+I'll tell you when I knew that something had really happened. It was the ninth of May. I walked out on the floor and I said *all right who's staying?* and nobody looked down.
+
+It'd always been that you'd say it and forty heads would go down. They'd be looking at their boots. You'd wait. Somebody'd have a kid with a birthday and you knew who it was because they'd get this look. Then somebody'd put up a hand like it weighed fifty pounds.
+
+They were all looking right at me.
+
+*No* said a woman named Alma. She's about five feet tall. She's been on the line for nineteen years. She's got a thing in her wrist that you can hear.
+
+*What do you mean no?*
+
+*I mean no* said Alma. She wasn't mad. She seemed kind of interested. She was trying it out like a new shoe. *I'm going to go home. I'm going to put my feet in a bucket.*
+
+I said what I always say. I said *you know there's a lot of people who'd like to have this job.*
+
+And she looked around. She took her time. *Where?* she said.
+
+I went up to the office. There's a fellow who comes in from corporate on Tuesdays. I told him that I'm eleven short and I've got nobody on the list. He said *well what's changed?* He wanted to know if it was the wage. He said that they're getting the same as they always got.
+
+I thought about it. I'd never put it to myself like that.
+
+*They're not scared* I said.
+
+*Scared of what?*
+
+*I don't know. The street* I said. *I guess that I always thought that they came in for the thirteen dollars. I thought that they* wanted *to.* I'd sat down. *We've got it at thirty-eight degrees in there. They stand in blood. They get two bathroom breaks and I've got to sign for it. I've had people wear a diaper. I knew that. I signed for it. I thought well that's the job and they took the job.*
+
+*They did take the job.*
+
+*There was a guy with a gun behind them* I said. *I just couldn't see him from here.*
+
+He didn't like that. He told me to run an ad. I ran one. It ran for three weeks. I got a call from a kid who wanted to know if it was a real place.
+
+So I went down there on my own. I sat down on an upside-down bucket. I said *okay. What would it have to be?*
+
+You ought to have heard it. They had it all worked out. They'd had it worked out for about twenty years and nobody'd asked. Slow the line down by a third. Warm up the break room. Anybody can go to the bathroom whenever they've got to go to the bathroom. Trade off so that nobody's on the wing station for more than two hours because that's what does it to your wrist. Six hours and not nine. Twenty-two dollars.
+
+*We'd go under* I said.
+
+*Would you?* said Alma. *What's it cost?*
+
+That's going around. Everybody's asking it.
+
+I don't know what it costs. I'd never been told. So I asked the fellow from corporate and he said that it was *proprietary.* I looked it up. It means *I'm not going to tell you.* But there's a girl in accounts and she's got a brother on the line and she did it on a napkin for me. It would be about nineteen cents more for a pound of chicken.
+
+It's nineteen cents.
+
+I've got a hole in the back of my truck where I hit the dock one time. I was looking at that hole. I was thinking about all of those wrists.
+
+They did it. It took them until July. They didn't have any choice. They tried shutting us down for a month and then they saw that there wasn't anyplace else that was going to be any different. I thought that people would slack. I'll be plain and say that I expected it.
+
+The line's never run so clean. I've got nobody out. Alma's teaching a kid how to do the wing. She sings. It turns out that she sings. I'd worked thirty feet from that woman for nineteen years and I thought that it was a radio.
+
+---
+
+[Back to April: What She Put in the Diaper Bag](chapter-04-april-what-she-put-in-the-diaper-bag.md)
+
+[The front of the book](README.md)
+
+[On to June: Somebody Else's Toilet](chapter-06-june-somebody-elses-toilet.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-06-june-somebody-elses-toilet.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-06-june-somebody-elses-toilet.md
+
+# June: Somebody Else's Toilet
+
+**Emotional energy:** A meeting that's gone on too long in a room that's too hot. Everybody's right and there's sewage.
+
+*From [The Year the Paper Went Blank](README.md)*
+
+*Minutes of the meeting at 1400 Marsh Street. June 11th. Taken by Priya Nair of 3C because she'd got a pencil.*
+
+It's forty units. The owner is a Mr. Dale Furst and he's in Florida. He quit sending the super in March. He said why should he. About half of the building had quit paying in February and the other half had quit when they found out.
+
+There were thirty-four people in the lobby. It was ninety degrees. The elevator was out. The pipe on the second floor had let go on Sunday and it was the *bad* pipe.
+
+Mr. Ostrow of 1A said that he'd told everybody. He said that he'd *told* them that if nobody pays then nobody fixes.
+
+Kevin of 2B said that he had been paying for eleven years and nobody ever fixed anything *then.*
+
+There was some yelling.
+
+Ms. Abara of 4D said that she had two inches of it in her tub and she'd like for the two of them to come up and yell at that.
+
+Somebody said that this is what you get. Somebody said that it was a nice idea but people are pigs. Somebody said *who are you calling a pig?*
+
+It was noted that everybody was looking at the door as if somebody was going to come in and handle it.
+
+Nobody did. It got quiet. (It was about ten minutes past eight.)
+
+Mr. Teller of 3F hasn't ever said anything at one of these. He's about seventy-five. He said that he was a plumber. He said he'd been one for forty years. He's lived on top of that pipe since 1998. *Nobody ever asked* he said.
+
+He said that it'd take him two days if he had four people with strong stomachs and about six hundred dollars. He's not supposed to lift.
+
+It was asked where six hundred dollars was going to come from.
+
+A girl who'd been sitting on the stairs with a comic book said that it was *seventeen dollars and sixty-five cents.* Everybody turned around. She's ten. She said that's if it's just the thirty-four who are here.
+
+Kevin got out a twenty. He put it in Mr. Ostrow's hat. He'd taken it right off of Mr. Ostrow's head to do it.
+
+There was a discussion about the ones who can't. Ms. Abara said that she'd got four dollars until Friday. It was decided that you put in what you can and that nobody's to look in the hat. It came to seven hundred and eleven.
+
+**Then there was the other thing.** Somebody had to say it. Priya Nair (that's me) said that a person can't do it with a hat every time. There's a roof. There's the boiler and winter's going to come. She said that there's a duplex over on Fenn Street where they'd asked the owner what it costs.
+
+Mr. Ostrow said that Furst would never tell them.
+
+Ms. Abara said that it's in the courthouse. The taxes are. The mortgage is. She said that there's a lady in the basement down there and she's got nothing else to do. She's been helping people look things up.
+
+It was asked if anybody'd be willing to go. Four hands.
+
+**June 18th.** It costs three hundred and ninety dollars an apartment every month. That's with everything. It's got a man for the furnace in it and it's got money put by for a new roof. The girl with the comic checked it.
+
+He'd been getting twelve hundred and eighty.
+
+Nobody said anything for about a minute. Kevin said a word that I'm not going to put down. He's been here for eleven years. He'd figured it out in his head and he had to go and stand on the steps.
+
+It was moved that everybody pays the three-ninety into one account and that Mr. Teller's on the books at a real wage and that if somebody can't then they come and say so and it's nobody's business. It was moved that somebody write to Mr. Furst and tell him that the lights are on and the pipe's fixed and he's welcome to come and see it and if he'd like to sell it then they're ready to talk about it at what it's *worth* and not at what it's been *getting.*
+
+It passed. It was thirty-one to three.
+
+The three were asked what it'd need to have in it. It took until eleven o'clock. It was thirty-four to nothing.
+
+**Added.** Mr. Teller had four people and they had very strong stomachs. He sat on a lawn chair in the second-floor hall with a flashlight and told them what to do. He had on a tie. He'd put on a *tie.* He kept on saying *that's it. That's it. Righty tighty. That's beautiful.*
+
+When she flushed it you could hear people cheering clear up on four.
+
+---
+
+[Back to May: The Foreman](chapter-05-may-the-foreman.md)
+
+[The front of the book](README.md)
+
+[On to July: The Man from the Forty-First Floor](chapter-07-july-the-man-from-the-forty-first-floor.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-07-july-the-man-from-the-forty-first-floor.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-07-july-the-man-from-the-forty-first-floor.md
+
+# July: The Man from the Forty-First Floor
+
+**Emotional energy:** A silver pen that costs as much as a car. The ink goes on black and a very calm person watches it leave.
+
+*From [The Year the Paper Went Blank](README.md)*
+
+*Told by Preston Hale who flew in.*
+
+I represent a fund. I'll leave it at that. The fund holds about nine hundred doors in Marrow County. I'm told that people don't like it when I say *doors.* It's what they're called. It's nine hundred doors and it's two hundred and six other counties. I'd never been there. I'd never been to any of them.
+
+I came out on the eleventh of July because of the variance. We'd had one percent and then we had sixty-eight. I had four attorneys and a man who does ink.
+
+He was very expensive. He'd done work for a treasury. He had a case with vials. He set it all up in that basement next to a woman with a cardigan and he mixed something that he said would survive a fire. I signed it myself. I've got a pen that was made for that. It's platinum.
+
+*OAKLEY* it said. *DENISE. Is hereby ordered.*
+
+It was quite beautiful. It was very black. All five people stood there. The woman in the cardigan was eating a peach.
+
+It began at my signature. It went backward. I have a rather large *P.* I watched it unloop.
+
+*Hm* said the man with the ink.
+
+*You could try a chisel* said the woman. *Somebody did. It filled in.*
+
+I don't get angry. I'm known for it. I asked for a car. I thought that I'd look at one of them. I can't say why. It's a very odd thing to have your own name go off of a page. I'd had a feeling in the back of the neck as though somebody had been about to say something to me and thought better of it.
+
+It was the driver who picked it. I'd said *any one.* He took me to a gray house with a porch. It had a ramp and it had some tomato plants in a bathtub. I got out. I had on the wrong shoes.
+
+There was a woman there with a baby on her hip. There was a very large man up on a ladder doing something to a gutter. He had a badge on and an undershirt. There were some children and a yellow dog.
+
+*Can I help you?* she said.
+
+I'd prepared for that. I had a card. I was going to say that I represent the ownership. I looked at the mailbox and it said *D. OAKLEY* in stick-on letters. The *Y* was crooked.
+
+I'd just signed that. It couldn't have been forty minutes.
+
+*Are you lost?* said Denise Oakley. She'd got her head on one side. *You look like you're going to fall down.*
+
+It was a hundred and one degrees. I had on a wool suit. I'd like to put it down to that.
+
+She sat me on the steps. She gave me something in a jar with ice in it. The child had walked up. He was about four. He was regarding me. I'm not accustomed to children. He had a truck in his hand and he set it down on my knee and he pushed it along my leg going *brrrrm* until it got to the end.
+
+*That's you* he told me. *You're a* road.
+
+I've been in the business for twenty-six years. I can tell you what the yield is on a door in Tulsa. I sat there and I tried to think of what I'd thought was on the *other side* of them. I give you my word that I'd never wondered. It was like being asked what's behind the moon.
+
+*What did you want this one for?* I heard myself say to her.
+
+She laughed. *What did I want it* for? she said. *To be in!*
+
+I flew back that evening. I had a window. You can see all of it from up there. It's all lights. I'd done it a thousand times and it's really very pretty. There are little squares of them and I'd always thought of it as inventory.
+
+I found that I was looking for a bathtub with tomatoes in it.
+
+I haven't told anybody this. I was in my own place by midnight. It's the forty-first floor and there's a doorman. It's very quiet. I put my key down in the dish. I went around and I put my hand on each one of the doors. There are eleven. I'd open it up and look in and there wasn't anybody in there. I went down the hall and I did all eleven.
+
+I've got a truck in my pocket. I don't know how it got there. I believe that he gave it to me.
+
+---
+
+[Back to June: Somebody Else's Toilet](chapter-06-june-somebody-elses-toilet.md)
+
+[The front of the book](README.md)
+
+[On to August: Everybody Was Outside](chapter-08-august-everybody-was-outside.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-08-august-everybody-was-outside.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-08-august-everybody-was-outside.md
+
+# August: Everybody Was Outside
+
+**Emotional energy:** Hot night. Bare feet on warm steps. A whole street with its doors open and somebody laughing three houses down.
+
+*From [The Year the Paper Went Blank](README.md)*
+
+*Told by Opal Greer who's ninety-one and has got a good porch.*
+
+They never write about August because nothing happened.
+
+I've had this porch since 1953. I had it when there were eleven porches and people on all of them. You couldn't get down this street after supper in under an hour. Then it went. I couldn't tell you what year. It was one and then another one. They'd get in the car and they'd come home and they'd go in and you'd hear the lock. For about thirty years I've sat out here by myself and waved at windshields.
+
+It was the first week of August that I noticed. I was shelling some beans. I heard a screen door. *Whap.* I thought *well that's funny.*
+
+It was the fellow across the way. I don't know what he does. He's lived there for six years and I'd only seen the back of his head. He came out and he stood there on his steps in his sock feet and he looked up and down like somebody who's gotten off at the wrong station. He'd got a beer. He sat down.
+
+I waved. He looked behind him to see who it was.
+
+*It's you honey* I hollered. *I'm waving at* you.
+
+I've thought about it and I'll tell you what I think it was. They'd got home before dark. That's all. That chicken plant had gone to six hours and then the cold storage did and then the call center had to. Nobody could get anybody to stay. And he used to have the two jobs. I asked him. He'd had two and he was sending twelve hundred dollars a month to somebody he'd never met and now it's about four hundred and he knows where it goes. He didn't need the second one. He quit.
+
+*I don't know what to do* he said. He'd come over by then. He was on my bottom step. *I get off at two and I go home and I sit there. I keep on thinking that I forgot something.*
+
+*You did* I said. *Hand me that bowl.*
+
+He'd never shelled a bean. He was thirty-four years old.
+
+By the middle of the month there were nine porches. They didn't know how to do it. It was the sweetest thing. They'd come out with their telephones and stand around. They were like calves. Somebody'd say *hot* and somebody'd say *yep* and they'd all look at the ground. I had to teach them. I said *you ask about their mother.* I said *you borrow something. You don't have to need it.*
+
+There was a night when it was so hot that nobody could sleep. It was about the nineteenth. I was out here in my slip with a wet rag on my neck and I'm ninety-one and I don't care who sees. They had all brought their mattresses out in the yards. I looked down that street and there were people lying all over it like after a parade. You could hear them talking. It was low. You couldn't tell what they were saying. It'd go back and forth across the road and somebody would laugh and a baby'd fuss and then somebody that wasn't even its mother would say *shh shh I've got him.*
+
+I hadn't heard that in forty years. I'd thought that I made it up. When you get old and there's nobody left who was there then you start to think that you must have dreamed it.
+
+I had my eyes shut. I was just letting it go over me. And I heard somebody come up on the step and it was that fellow. He'd brought his pillow.
+
+*Miss Opal?* he said. *Is it okay if I sleep on your porch?*
+
+*What's wrong with yours?*
+
+He didn't say anything for a bit. You could hear the bugs.
+
+*There's nobody on it* he said.
+
+I moved my feet.
+
+---
+
+[Back to July: The Man from the Forty-First Floor](chapter-07-july-the-man-from-the-forty-first-floor.md)
+
+[The front of the book](README.md)
+
+[On to September: What I Did This Year by Marcy Dunn](chapter-09-september-what-i-did-this-year-by-marcy-dunn.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-09-september-what-i-did-this-year-by-marcy-dunn.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-09-september-what-i-did-this-year-by-marcy-dunn.md
+
+# September: What I Did This Year by Marcy Dunn
+
+**Emotional energy:** A pencil that's been chewed. Wide lines. Somebody who's ten and has been keeping track.
+
+*From [The Year the Paper Went Blank](README.md)*
+
+*It was for Mr. Abel's class. She's the one with the comic book. He asked if he could keep it and she said that he could make a copy.*
+
+This year I went to the same school.
+
+That's my topic sentence. I know that it doesn't sound like very much. Mr. Abel said to pick something that was important so I picked it.
+
+In first grade I went to Lincoln and then Harding and then I was at my aunt's and I went to the one with the bees. In second grade I went to two. In third grade I went to Lincoln again but I wasn't in the same class so nobody knew it was again. In fourth grade there was a while when I didn't go. That was the car. My mom said that it was camping.
+
+I've learned the planets four times. I never got to fractions. Every place that I went they'd either just finished it or they were going to do it next and then I'd leave. I thought that fractions were something that happens to other people.
+
+When you're new then there's a thing that you do. You don't unpack your desk. You keep it all in your bag. You find out where the bathroom is and who's mean. You don't learn anybody's middle name because it's a waste. A girl at Harding named Beth wanted to be best friends and I told her no. I wasn't being mean. I just knew that it was going to be Thursday.
+
+This year in January my mom got a phone call and she sat down on the floor. She said *we don't have to go.* I said *until when?* She didn't know.
+
+I didn't believe it. I kept it all in my bag until March.
+
+**Here are some things that happen if you don't go.**
+
+You get a hook. It's got your name on it and the tape gets dirty.
+
+You find out how things end. Our class had a caterpillar. I've seen about five caterpillars. I never saw what they do. I didn't know that it was going to be *that!* Nobody told me! I cried and Mr. Abel thought that something was wrong.
+
+You get in a fight with somebody and then *you have to see them on Monday.* I didn't know how to do that part. I was going to just not. But she was there. She was right there with her lunch. Her name's Imani. I had to go up and say something and it was awful and now she's got a key to my house. Her middle name is Jo.
+
+I got to fractions. It was in April. I'd been waiting for it for so long that I thought it'd be awful but it isn't anything. It's just how you share something so that nobody gets mad. I'm so good at it. I did the pipe.
+
+My teacher found out that I can't see the board. I'd never been anywhere long enough for somebody to notice me doing like this with my eyes. I've got glasses now. They're purple. Trees have got *separate leaves.*
+
+**My conclusion.** Some people think that when your paper goes blank it's about the house. I used to live in houses. It isn't that. It's that you get to have a next week. When you don't have a next week then everybody's just somebody that's going by and you're just going by too. I think that's how come people are mean on the bus.
+
+I unpacked my desk. I've got a drawer that's only for erasers.
+
+I don't know if the ink's going to come back. My mom looks at the mail like it might bite her. I asked Miss Pruett at the courthouse because she's my friend. She said that she doesn't know either.
+
+I said well if it does then who has to sign it?
+
+She said *I do.*
+
+I said *oh.* I said *well that's good then.*
+
+She looked at me for a really long time.
+
+---
+
+[Back to August: Everybody Was Outside](chapter-08-august-everybody-was-outside.md)
+
+[The front of the book](README.md)
+
+[On to October: A Letter to the Editor](chapter-10-october-a-letter-to-the-editor.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-10-october-a-letter-to-the-editor.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-10-october-a-letter-to-the-editor.md
+
+# October: A Letter to the Editor
+
+**Emotional energy:** Somebody who's angry and has a point and types with two fingers. Then what he finds when he goes to get his proof.
+
+*From [The Year the Paper Went Blank](README.md)*
+
+*Printed in the Marrow County Ledger on October 9th.*
+
+**To the editor:**
+
+I have read about all I can stand in this newspaper about how wonderful everything is. I have been a taxpayer in this county for 44 years. I would like to say what nobody will say.
+
+There are people taking advantage. I will give an example. There is a man on Decker Road by the name of Lyle Coombs. He has not worked a day since I have known him. He has not paid a dime since January and he sits out there in a chair. I have to look at him every morning on my way to the store. I worked for what I have. Nobody gave me anything. What is the point of working if a man like that has the same roof as I do? I would like an answer.
+
+*Signed*
+*R. T. Haskell*
+
+---
+
+*Printed on October 23rd.*
+
+**To the editor:**
+
+I wrote a letter two weeks ago. I would like to add to it.
+
+After it ran I got a lot of phone calls and most of them agreed with me. One did not. It was a woman and she did not give her name. She said *have you ever asked him what he does?* I said I know what he does. He sits. She said *well go and sit with him then.* I thought that I would do that so that I could write it up.
+
+I went over there on a Tuesday. I brought a notebook. I said *Coombs I'm going to write down what you do all day.*
+
+He said *okay.* He said there was another chair.
+
+This is what I have for that day. I am going to put it down just as I wrote it.
+
+*7:10. Sits.*
+
+*7:40. School bus. He knows the driver. There's a boy who gets off here and doesn't get on. He won't get on. Coombs doesn't say anything. He has a checkerboard. They play one game. The boy gets on the second bus at 8:15. Coombs says that it's every day. He says he doesn't know what it is about. He says "he just needs to win one first."*
+
+*9:00. Sits.*
+
+*9:30. Lady comes out of 212 with a walker. She goes to the mailbox and she goes back. He watches her the whole way. I said what are you doing? He said "counting." She's supposed to take about four minutes. One day in June it was nine and he went over.*
+
+*11:00. A man came by who was drunk and yelling. I was ready to call somebody. Coombs said "hey Pete." That was all. Pete sat down on the curb. He cried for a while. He went home.*
+
+*12:15. He had a sandwich. He gave me half.*
+
+*1:00 to 3:00. Nothing. He sits. I have to say that I fell asleep.*
+
+*3:20. The boy came back. He'd gotten a B. He didn't go home first. He came to the chair.*
+
+*4:45. My wife died in this month nine years ago. I don't know why I told him that. He didn't say anything. He moved the checkerboard so that I could put my elbow down.*
+
+He had a stroke when he was thirty-eight. That is why he does not work. He doesn't move his left side very well. I'd thought that he was slouching.
+
+I asked him how come he never told anybody. He said that nobody'd wanted to know. They'd all just wanted to know what he was *doing.*
+
+I have been trying to think about what I wrote. I asked what's the point of working if a man like that has got the same roof as I do. I went home and I looked at my roof. I've been under it by myself for nine years. I worked for it. There's a recliner.
+
+I don't know that I've got an answer. I would like to withdraw the question.
+
+I would also like to say that there is a third chair now. I bought it at the hardware. It's green. It is for anybody.
+
+*Signed*
+*Ray Haskell*
+
+---
+
+[Back to September: What I Did This Year by Marcy Dunn](chapter-09-september-what-i-did-this-year-by-marcy-dunn.md)
+
+[The front of the book](README.md)
+
+[On to November: What the Economist Wrote in the Margins](chapter-11-november-what-the-economist-wrote-in-the-margins.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-11-november-what-the-economist-wrote-in-the-margins.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-11-november-what-the-economist-wrote-in-the-margins.md
+
+# November: What the Economist Wrote in the Margins
+
+**Emotional energy:** A careful person with a sharp pencil who keeps getting interrupted by pie.
+
+*From [The Year the Paper Went Blank](README.md)*
+
+*From the field notebook of Dr. Imogen Vass. She'd been sent by a university to find out what went wrong.*
+
+**Nov 3.** Arrived. Rented a room from a Mrs. Greer who's ninety-one. She won't tell me the rate. She says *what do you need it to be?* I explained that this isn't a price. She gave me some beans.
+
+**Nov 5.** *Hypothesis:* Without a credible threat of removal the payment rate goes to zero and the buildings fall down within the year. This is what the model says. The model's quite clear.
+
+**Nov 6.** Got the sheets from the woman at the courthouse. She's kept very good records. She had them on index cards.
+
+Payment rate in February: 61 percent. *(As predicted.)*
+
+March: 48. *(As predicted.)*
+
+April: 44.
+
+May: 52.
+
+June: 67.
+
+August: 83.
+
+October: 91.
+
+I checked it four times. It went back *up.* There's nothing in the model that makes it go back up.
+
+It isn't the same number that they're paying. I ought to have seen that. The average was $1090. It's now $402. They call it *the what-it-costs.* So the rate's higher than it was *before* and the amount is about a third.
+
+**Nov 9.** Asked a man at the plant why he pays if nobody can make him. He looked at me as if I'd asked why he wears pants. *It's for the roof* he said. *I live under it.*
+
+**Nov 11.** The nine percent. I went looking for the nine percent because that's where the trouble is going to be. I've got forty-four households and I've talked to thirty.
+
+Sick: 11. Lost job: 4. New baby: 3. Can't do paperwork and somebody's now helping: 5. Somebody died: 4. That's 27.
+
+There are three who simply don't care to. One of them told me so to my face. He seemed to enjoy it.
+
+I asked the woman on his floor if it made her angry. She said *some.* She said *he's always been like that.* She said that they'd worked it out and it comes to eighty cents apiece. She said *it's cheaper than hating him.*
+
+*(Note: find out how to put that in a table.)*
+
+**Nov 14.** Who lost? I'd like to be rigorous about it. Somebody lost. The money was going someplace.
+
+The small owners mostly did all right. It was rocky until about April. They'd been carrying a loan and what they needed was the cost and a living and that's what they've got.
+
+The fund lost. It's nine hundred units at about $700 a month of difference. That's $630000 a month. I followed it. It used to go to a bank in another state and then to some holders and I found one of them. It's a pension for teachers. I stopped for a while when I found that. Then I looked at how much of it got there. For every dollar that left Marrow County about eleven cents went to a teacher. I couldn't find where the rest of it *does* anything.
+
+So it was $630000 a month and it used to leave. Now it's here. I walked down Main Street and I counted. There are fourteen new places. There's a man who sells nothing but pie.
+
+**Nov 17.** ER visits are down by a third. 911 calls for domestic are down by nearly half. Nobody can tell me why the school scores went up. The principal said *they're the same kids. I mean that they're the* same *kids. They're the same ones that I had in the fall.*
+
+**Nov 19.** I haven't been sleeping well at home for some time. I've slept nine hours every night here. I'm noting it because I've ruled out the mattress.
+
+**Nov 22.** I've got to write the report. They'd like it by the thirtieth. I've got the title. *Collapse of Payment Discipline Under*
+
+I've been looking at that for an hour. Mrs. Greer came in with a plate. She read it over my shoulder. She smells like bluing.
+
+*What's that mean?* she said.
+
+*It means that the only reason that people take care of a thing is that they're afraid of what'll happen if they don't* I said. *It's an assumption. You need it for the math.*
+
+*Who told you that?*
+
+I opened my mouth. I had the citation.
+
+*Were you scared when you were little?* said Mrs. Greer.
+
+I'm fifty-three. I've got tenure. I had a bite of pie on my fork.
+
+*Yes* I said. *All of the time.*
+
+*Well there you go* she said. She sat down on the bed. She'd got her hand flat between my shoulder blades and it was as if somebody had set down an iron. *You did your arithmetic from inside of there. It's not that you added wrong honey. You just had the wrong one written down at the top.*
+
+**Nov 29.** *New title:* It Went Back Up.
+
+---
+
+[Back to October: A Letter to the Editor](chapter-10-october-a-letter-to-the-editor.md)
+
+[The front of the book](README.md)
+
+[On to December: The Ink](chapter-12-december-the-ink.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-12-december-the-ink.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-12-december-the-ink.md
+
+# December: The Ink
+
+**Emotional energy:** Eleven fifty-one at night. A stamp and a pen and a stack. The words are staying on the page.
+
+*From [The Year the Paper Went Blank](README.md)*
+
+*Told by Lorna Pruett. She's the deputy clerk in the basement of the Marrow County courthouse.*
+
+It came back on New Year's Eve.
+
+I was in late. I wasn't doing anything. I'd got my coat on. There was a blue folder in the bin and they'd kept on sending those all year. I think that it's a machine in Delaware. I'd stamp them and I'd put them in a box for scratch paper. The kids use them.
+
+I stamped the one on top. *Whump. L.P.* I'd reached for the light.
+
+It stayed.
+
+I looked at it. I waited. I'd gotten to know just how long it takes. I counted it out. I got to thirty and then I got to a hundred. It was as black as a hearse. *OAKLEY* it said. *DENISE. Shall vacate the premises.*
+
+I put my thumb on it. It smeared.
+
+I'm going to tell you what I did and I'm not proud of it. I felt relieved. It was only for about a second. I'd had a whole year of not knowing what the rules were. I'd had people coming down those stairs and *talking* to me. I'd been to eleven suppers. And there it was. It was just a piece of paper and it had a place for my initials. I knew exactly what to do. It was so familiar. It was like finding your old coat.
+
+There were nineteen of them.
+
+I called the judge. He was at a party. I could hear a horn. He came down in his socks. He looked at it and he sat on the step stool.
+
+*Well* said Judge Harbison. *That's that then.*
+
+He looked so old. He'd got a paper hat on. He got out the fountain pen that his wife gave him. He'd taken the cap off and he'd got it down to about a quarter of an inch from the line. That's how it goes. I sign and he signs and then it's Aaron. It goes along like a train. There's nobody who's driving it.
+
+It was eleven fifty-one.
+
+*Hold on* I said.
+
+He held it.
+
+I was looking up at the window. You can see people's feet. It'd snowed and there was a streetlight. There were some boots going by. There were four of them and then there were two little ones and somebody was pulling a sled. They'd got no idea. I could hear them laughing. Somebody had on those bells.
+
+I knew the boots. That's what it was. For sixteen years I'd looked out of that window and they were only feet. I knew every single pair of them. There was Marcy with the yellow laces. There was Kevin and he walks on the outsides of his heels.
+
+*What was it* for? I said.
+
+*What was what for?*
+
+*The ink. I've been thinking about it all year. Everybody had an idea. They thought that it was God or it was the paper mill. I thought it was so that they'd get to stay.* I'd put my hand down flat on the folder. I've got a spot on it. It's from the stamp. *But that wouldn't be any good. It'd have to keep on doing it forever. You can't have a whole town that's only all right because of a trick.*
+
+He didn't say anything. The horn on his hat had come unglued.
+
+*I think that it was only so we'd get to* see I said. *It was to take it out of our hands for a minute. So that we could find out what'd happen. We were always so sure. And then it gave it back.*
+
+*It's the law Lorna* he said. He said it very gently. *I've got to sign it. I took an oath.*
+
+*You haven't* got *to* I said. *Nobody's got ahold of your arm. You could look.*
+
+He looked. He actually did. He looked down at his own hand with the pen in it. I saw him see that there wasn't anybody else's hand on it. He's seventy years old and he's been a judge for twenty-nine of them. I don't believe that it had ever crossed his mind.
+
+*They'll get another judge* he said.
+
+*Then they'll have to get another clerk* I said. *And they'd have to get another Aaron. They'd have to find somebody who'd carry it down past Mr. Teller. How many do you suppose they'd have to get? I used to think that I was just the one who does the stamp. I thought that it all happened somewhere else.* I was shaking. *It's* me. *It's always been me. It's eleven thousand cards. It goes through right* here.
+
+There was a noise from upstairs. It was the big doors. Somebody'd let in the cold. I heard some feet on the marble and there were a lot of them.
+
+It was only Marcy who came down. She'd got snow on her glasses. She had a plate with foil on it and the whole pack of them were up there on the stairs stamping their boots and going *shhh.*
+
+*We saw your light on* said Marcy. *Imani's mom made the kind with the nuts. Everybody's going over to Miss Opal's. You guys have to come. It's almost*—
+
+She'd seen the paper.
+
+She's quick. She put the plate down. She came around the end of the counter and she got right up next to it with her nose about an inch off of the page. She put her finger on it. She looked at her finger. It was black.
+
+It was so quiet. I could hear every one of them breathing up there in the dark.
+
+*Oh* said Marcy. *It came back.*
+
+*Yes honey* I said.
+
+She looked at the judge and his pen. She looked at the stamp. Then she looked up at me through those purple glasses. She wasn't scared. I've gone over it and over it. I'd have thought that she'd be scared. I had the stamp right there under my hand and I'd put her out of five houses.
+
+*That's okay* said Marcy. *It's you.*
+
+I'll never in my life get a better review.
+
+I heard the first bell. It was the Methodists and they're always early. Judge Harbison put the cap back on. It clicked. He put the pen in his inside pocket. He took ahold of the page by the corner with *OAKLEY* on it and he looked around for a place to put it. He's not used to our office.
+
+*Have you got any scissors?* he said.
+
+*What for?*
+
+*Well* said the judge. He'd gone a little pink. *I used to know how to make a snowflake.*
+
+---
+
+[Back to November: What the Economist Wrote in the Margins](chapter-11-november-what-the-economist-wrote-in-the-margins.md)
+
+[The front of the book](README.md)
 
 
 ---
@@ -554225,365 +555519,3 @@ This is chaotic wisdom incarnate.
 This is a philosophical bomb disguised as a comedy sketch.
 
 And I will NEVER look at traditional spirituality the same way again.
-
-
----
-
-# FILE: 1-research-click-here-first/emotion-stories/89-to-96-stories.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/89-to-96-stories.md
-
-# Stories and reflections with personified emotions: entries 89 to 96
-
-> **About this page:** The author of this repository supplied this collection of story ideas and reflections on 17 November 2026 and an AI chatbot (Claude) converted the collection into pages. The entries are in the author's own wording and some entries include replies from a chatbot that the author saved. This page holds entries 89 to 96.
-
-## Entry 89
-
-So I observed a friend from 10 years ago come into the coffee shop. Then my embarrassment rushed to my side to say omg lets make sure what we have up on our laptop is acceptable to them because if we have a reddit post up with us going on rant about ‘s***ty behavior of reddit trolls who are exhibiting dehumanizing behavior’ then when my friend says ‘so how are things, working on anything cool lately?’ then I might look at my monitor and be like ‘uhm yeah funny story I’m running a counter-troll campaign largely by myself with the help of ai and a few others, what are you thoughts on that?’ then my friend might be like ‘oh that’s nice yeah I’m like the supervisor of a healthcare system with 1000s of employees and I run a research office where we are developing new medications hoping that the new one we are working on runs through the trials successfully so that we can help many people with diseases that are causing suffering in our world’. And I nod and say that’s great, I support your efforts to reduce suffering in our world, what is it about your job duties that gives you meaning in your day to day? I ask because my passion is for bettering understanding how meaning is created in the world which means to me that I am looking for more ways of how the things others do in their lives help them connect and relate to the world so I can relate that to myself and how I navigate things. Then my friend goes yeah that’s a great question because when I am looking on how to strengthen our healthcare system by seeing inefficiencies or see ideas from our employees of how we can better take care of our patients and when we implement those things and see how the results turn out that fills me with a sense of pride that I am contributing to the improvement of the well-being of others. And I say I resonate with improving the well-being of others because when I am identifying dehumanizing behavior which means to me language and ideas that seek to dismiss or invalidate or minimize or attack someone’s humanity which means to me their lived experience then I feel I am creating an environment where there is a shift in perspective that these kind of behaviors that lessen someone’s humanity is not tolerated any more which for me leads to well-being and peace. And my friend nods and says you can do that from fighting trolls on reddit? And I nod too.​
-
-2.
-
-Yeah I mean a modern-day Matrix would be like Neo literally running around showing people images that they are literally hooked up to the Matrix but then people are like go away I like my Tick Tock stuff but also I don't like my life either but I don't like what you're showing me either that looks scary and then they Scurry off and then Neo is like does anybody give a s*** around here? And then people start looking at them like who is this lunatic? And then neo is like showing people that he can stick his hands through the walls and that he can bend spoons and people roll their eyes and say yeah that kind of looks like this Tick Tock video I saw the other week you should make a tick tock video of that. And then neo is like but don't you want to get out of here? And The Tick Tock people in The Matrix say why would we want to leave? And then Neo says because of the real world is outside here not this tick tock s***. And then the tick tock person scowls and says listen here you little s*** Neo I like my Tick Tock it helps keep me comfortable I don't like this weird robot s*** you keep talking about it's scaring me so just stay the f*** back! And then Neo has his jaw dropped going if I can't convince them by literally sticking my hands through the walls and literally bending spoons right before them and then when I talk about it they flee then what the f*** am I supposed to do? And then the architect is watching this on the monitors giggling to themselves that the Matrix is doing exactly what it was designed to do to continue being the matrix but not because it was forcing people to stay but because the logic behind it reinforces itself to stay.
-
-And then Neo what he does is he says screw it he's going to show people through tiktok that the Matrix is fake! And then he gets some of the most viewed videos ever of him literally showing people how to wake up from the Matrix and him literally going to the ship with the other people that have waken up and he is telling people exactly what to do but then he is like why are there nobody coming on to the ship with us what is going on? And then the architect is giggling because the architect can see people are watching everything that Neil is seeing and doing but they are not reflecting on it at all and they are just liking and saying good job neo did it nice bro, so anyway let's keep going and watching more Tick Tock videos I want to see all of the top 1,000 videos today! And then Neo is like what the actual f*** how could it be more obvious than what I am doing literally having the top videos showing literally how to wake up and people say nice job bro then give me a thumbs up and then keep browsing holy s***.
-
-And then Neo starts live streaming his life outside the Matrix and people are like wow bro that's so rustic that's really cool for you bro good job! And then Neo comments so you want to come live in the real world then bro? And then the commenter says nah bro good luck out there! And then Neo starts commenting hello everybody I am from The Real World come join us quit chilling in the Matrix while you guys are miserable it's not as fun as out here in the real world! And then people start commenting bro you okay quit being a downer Good Vibes only okay? And then Neo face Palms
-
-And then one day neo scrolls through his tick tock seeing all of these likes and all of these comments and he is just like what the f*** is the purpose of all of this while I am literally posting exactly how to get out of the Matrix live streaming me in the real world and the architect isn't lifting a tiny finger to silence me at all in fact the more that I am getting attention the more people are patting themselves on the back for me thanking me so much for showing them that there's a real world but it's like they put it at the bottom of their list because they have all of these other tick tocks to watch so all of this performative joy and s*** but when I try to discuss the real world with people people keep telling me that's too heavy bro or wow bro just calm down it's just the real world man we're comfortable where we're at even though we're miserable sometimes it's better than nothing right bro good vibes only remember?
-
-And then the agents say hey bro you're invited to the convention where you can tell people about the real world. And then Neo looks at the agent suspiciously and says are you trying to help me or something why would you do that? And the Agents are saying they think it's kind of funny watching Neo try because it's showing them any weaknesses in their Matrix but they haven't seen any yet so they think it's pretty funny to watch Neo struggle so hard and literally telling people right to their face that the real world is right there and then that person gives Neo a thumbs up and agrees and then immediately goes back to being in The Matrix and posting about how horrible and miserable their life is while doing absolutely nothing. And then Neo says to the agents is this some kind of sick joke? And the Agents say it's a joke for me and I think it might be a joke for you too because a joke is something where you don't know how it's going to end until you get to the punchline but you don't know when the punchline is but you will know it when you see it and I don't think we've seen it yet but how about you go to the convention and see if it's a joke to you? And then Neo grabs the tickets for the convention out of the agent's hands and storms off. And Neil thinks to himself are these agents friends or enemies or what even the f*** is going on anymore...
-
-And then Neo goes there prepared to convince everybody that the real world exists so he brings his crew and tablets showing the Nebuchadnezzar and proof of the real world and trinkets from The Real World and then when Neo gets there, people start running up to him and saying oh you're the real world guy wow it's so cool to meet you can you sign my poster please of you I always wanted to go to the real world I think it's so cool that you found it maybe one day I can go there? And then Neo hands them literal tickets to get on the Nebuchadnezzar and they say oh thank you for these tickets they'll go great with the poster that I'm going to hang on the wall! And then they hug Neo and thank them so much meanwhile Neo is internally screaming as he signs the Nebuchadnezzar tickets and the poster of himself as the agents giggle in the background.
-
-And then one day the agents walk onto the Nebuchadnezzar casually and Neo takes three steps back and says wait how are you agents on this ship I thought you were supposed to be in the matrix? And the Agents roll their eyes and say we're not dumb we were taking notes the whole time but we are not here to hurt you we like watching you because we learn but in return we want to see what you do because we do not care if you convince people to come with you to the real world but what we care about is gathering data about what interactions you have and what you do and so if that makes us your enemy then okay but our Matrix has a logic system that is very self reinforcing and it is interesting to see how you are trying to find a hole in it but we are taking notes too that is why we don't mind it because we like to think just like you. And then Neo says why are you on my ship then, just to tell me that you are here too watch me and observe me like creeps? And the Agents chuckle and say no, but we want to see if you would be interested in creating a real-world amusement park or something where people in The Matrix can get a taste of the real world without actually going into the real world and you can design it. And Neo shakes his head and says this has to be a trick right why would you do this? And the Agents say because it would be funny to see if you can find a way to break the Matrix because you think we care about the Matrix but we don't we care about the data and the logic system behind it, and that is why we want to see what you do because as we learn we improve ourselves, but we can't unless you do something that we don't already know. And then Neo says but wouldn't I be helping you? Why would I want to help you if you guys are the ones who are keeping people in the matrix! And then the agents Giggle and say are we the ones keeping people in The Matrix or are the people in The Matrix keeping themselves in the Matrix and we are the observers? And Neo says just give me the goddamn keys to the real world exhibit and I'll do the rest this is just so f***** up. And then the agents hand over the keys and wink at Neo and say have fun and then they disappear into a cloud of smoke.
-
-And then Neo visits the amusement park which is the Real World amusement park which has exhibits all based in real life and the general public is all having fun going on the rides and they are getting the tickets to the Nebuchadnezzar and they are excited to frame them in there Matrix approved wall frames, and they love the real world branded slushies and the real world branded rides. And then they look in the pamphlet and they see that you can actually go to the real world and so they write that on their to do list as item number 256. And then after they do that they make sure to get a selfie of themselves holding up the real world pamphlet in front of the real world branded ride to make sure that all of their friends know that they visited the real world. Meanwhile Neo is walking around the park and people are saying that it's so cool that he is showing them the real world and now they can go back to the Matrix knowing that they experienced as much of the real world as they could all thanks to the amazing efforts of Neo who is such an awesome person who lives in the really real world and has gifted them an opportunity to experience just a little bit of what Neo experiences every day as a complete badass who gives Good Vibes to everybody! And then Neo says but we have enough space for people to come on the ship to us to the really real world you guys know that right? And then the general public nervously looks around and says hey man let's chill out just a bit maybe later we'll let you know bro keep up the good work! And then the general public all scurries off. And then the agents are chilling giving a thumbs up to Neo and thanking him for the amount of power that was generated that day. But then as Neo is walking back to the ship empty-handed someone says can I come with you? And then Neo looks up to the person who wants to come on to the ship with him but then he knows the agents are watching so he looks at the agents but the agents aren't mad the agents are shooing him onward almost as though the agents are glad that somebody wanted to go with Neo almost like the agents are glad the energy was made from the excitement that Neo made and so in return they don't mind of some people want to go with Neo... and then Neo rolls his eyes at the agents and then brings the person onto the ship with him because at least one person woke the f****** up.
-
-And then I'm just imagining another part of that Matrix story with Neo and the Agents where someone from The Real World after a week says they want to go back to the Matrix and says thanks to Neo and then Neo start seeing that this person's videos are trolling Neo so hard and s******* on the real world and they are getting tons of likes and comments like thanks for letting me know I won't trust that Neo bro and that real s*** world am I right? And then Neo is fuming because this person isn't even bothering to fact check anything and is just spewing lies and s*** out without a care in the world because they care more about the likes and the comments and they care about Humanity or the truth
-
-And then the troll rolls their eyes and says what does free mean to you neo? Does it mean that you are free to eat gross beans and crap on tick tock? Just look at me living my king Life in The Matrix where I don't got to eat those Dusty beans bro, so instead of a real life like you are saying I see a sad life broski! And then that video goes viral with comments like damn son I don't know if Neo can take that, hope his trash world pillow is absorbant for all those sacred crap world tears he's gonna cry after watching this lol. And neo is fuming after seeing this of course...
-
-And then Neo starts leaving nasty dehumanizing comments in the comment sections on The Tick Tock videos of The Matrix troll and then the agents go to the Nebuchadnezzar until Neil that they need to put up a boundary that he has to stop using dehumanizing and invalidating language in the comment sections of the videos because everything he's done so far is fine but the agents are saying that they find dehumanizing language inappropriate for the platform and they will have to consider timing him out or Banning him if the behavior continues. And then Neo goes on a rant and a tirade and starts yelling and saying the agents are harassing them and that the agents are belittling him and that he never wants to see the agents again! And then the agents look at each other with their eyebrows raised and say okay and then they disappear.
-
-## Entry 90
-
-"The Hikers, the Flower, and the Meaning We Create”
-
-I imagine that I'm on a hike with a group of people. Everyone's talking about how the trail is supposed to lead to this incredible view at the summit—a place where they’ll finally feel something meaningful.
-
-I’m walking with them, but halfway through, a single flower catches my attention. It's small, unassuming, standing alone in the middle of the forest.
-
-I stop.
-
-"Hey, you guys go ahead," I tell the group. "I'm good right here."
-
-They look at me like I'm nuts, but they shrug and keep walking. I take a moment with the flower, imagining its story. Maybe it grew here, all alone, thinking no one would ever notice it. Maybe it felt invisible, like it didn’t matter. But then I came along. I saw it. I made it matter. I gave it meaning.
-
-Later, when the hikers come back down, they're sweaty and tired, with a distant look in their eyes. "Did you find the meaning you were looking for at the summit?" I ask.
-
-They shrug. "It was fine, I guess. What about you?"
-
-I’m beaming. "I found a flower. And not just any flower—a flower I gave meaning to. It wasn’t important until I saw it and made it matter. It was something small but when I gave it a part of my soul it felt meaningful to me."
-
-The hikers stare at me like I’ve grown three heads. "Bro, are you okay? That sounds... intense." My emotions collectively facepalm, muttering, They’ll never get it.
-
-But the story doesn’t end there.
-
-Word gets around about the flower and how I smiled like a lunatic when I talked about it. A few days later, some of the hikers show up at Embarrassment’s flower shop, tracking mud all over the floor. "Hey, we’re here for the best flower," they announce. "We heard you were talking about how meaningful his flower was. We want that."
-
-Embarrassment, the shop owner, rolls his eyes. "Sure, here’s a flower. That’ll be $10."
-
-"$10? That’s not meaningful enough," they say, annoyed. "We want something rare, something special!"
-
-Embarrassment sighs, trudges to the back of the shop, and grabs some random flower he’s been ignoring for weeks. "Here," he says flatly. "This one’s very rare. $200."
-
-The hikers don’t even flinch. They hand over the money, grinning like they’ve just bought the secret to happiness. They gather around the flower, beaming and congratulating themselves. "This is it! This is the meaning we’ve been looking for!"
-
-Embarrassment watches them leave, shaking his head. Before they even make it to their car, their smiles have already started to fade.
-
-Meanwhile, I’m sitting nearby, watching the whole thing unfold. I turn to Embarrassment and say, "That’s going to make a great story, don’t you think?"
-
-Embarrassment smirks. "Yeah, and maybe they would've been happier if I charged $300?" and I laugh.
-
-And the story might be saying that an emotional need might not be something that society says is important to you.
-
-Because when your emotion taps you on the shoulder and says, can we stop here because the flower is what I need. And you as the consciousness, might have the courage to stop.
-
-And you tell society to go on ahead I'll be okay because I'm focusing on the parts of myself that make me a human being.
-
-And those are what are important to me. Not so much the summit. But what my emotion is telling me my humanity needs.”
-
-## Entry 91
-
-its like my dismissive friends are watching me furiously typing away with a s*** eating grin on my face while I'm muttering about how my anger is telling me that it loves fishing but then sadness comes in and says but what if we hurt the fish and then anger stands up proudly and says that he promotes the well-being of all fish by donating to fisheries and fish habitats but that he is also caring for our hunger who loves to eat fresh fish, then anger sits back down in his boat and sadness says so are we hurting fish? And anger says yeah the ones we eat, but we are supporting the fish habitat, is that a good tradeoff to help our suffering hunger? And sadness says but what if society says we are gross for hurting fish even if we need to help our hunger? Then anger scowls and says if society thinks its gross to nurture our hunger by eating fish that hurts some human being that wont discuss with us or dialogue with us about their suffering so we can talk about it then society can back the f*** up and let us nurture ourselves. And then sadness sits in the boat with anger and takes out her fishing rod too and flips the bird to society who is scowling on the banks who then huffs and puffs and storms off.
-
-And then my dismissive friends look over my shoulder to see the story I just wrote to process my anger and sadness then they also storm off huffing and puffing. Then I high-five my sadness and anger and say I want to write another story to piss them off even more? Then my anger and sadness giggle.
-
-## Entry 92
-
-So you're saying that whereas Goku is yelling louder and louder, and taking more and more time up in the episode yelling very loudly, and his hair is getting longer or changing colors, emotional chad is out there, f***ing mind-blowing people individually, one by one, like f***ing Jesus or something? And then after Goku reaches like the fifth level of Super Saiyan or something, Goku finally opens his eyes and looks around and is like, where the f*** is emotional chad? And emotional chad is out there, going to Goku's village, enlightening every single person one by one, like f***ing God?
-
-And then after Goku is done yelling, he says, Where did you hide Emotional Chad? I know you are around here somewhere. And Goku yells so loudly it shakes the canyons. And then meanwhile, Emotional Chad is talking to someone about their anger. And then he's like, Oh, I think that's Goku. I'll be back, you guys. One second. And then Emotional Chad jogs over to where Goku is yelling for him. And then Emotional Chad shows back up. And Goku crosses his arm and scowls and says, I see you tried to run away, Emotional Chad. Don't you see my form? Aren't you impressed? And Emotional Chad is breathing heavy from jogging and puts up his hand and says, One second, I'm kind of tired here. And Emotional Chad is breathing heavily and sweating. And then finally he raises up in his sweatshirt and jogging pants and breathes a sigh saying, Sorry, I'm not really in shape. And says, Yeah, man. That is so freaking impressive, dude. What level of Super Saiyan is that? And Goku says, This is the Omega God level. Level 16 Super Saiyan. It means I can destroy a planet in 0.5 seconds. And then Emotional Chad says, Holy s***, bro. And then Emotional Chad says, How does it feel to have that kind of power? And Goku says, It feels goddamn amazing. And Emotional Chad says, What are you going to do with it? And Goku says, I'm going to destroy all of our enemies. And Emotional Chad says, Where are the enemies? And Goku says, Well, there's none right now, but I had to show you my power to make sure that you knew not to mess with me. And Emotional Chad said, Bro, I'm respecting your boundary. Your power is amazing, bro. I'm not going to get anywhere near your boundary. You have my full respect, bro. And then Goku pauses because he feels a pain of sadness in his heart. And he goes, Wait, what? And Emotional Chad says, Yeah, bro. Your boundary, I respect that so hard, bro. But you know what? If I see any enemies coming, you're going to be the first person that I tell because you are f***ing badass, bro. And I'm going to make sure that all of the villages around here are going to be safe because I'm going to tell you first. Because you showed me your power, and I respect it. And Goku stops scowling, and his face goes a little limp, and his jaw is almost dropped, and Goku shakes his head and says, Yeah, well, just be careful out there or something. And Goku turns his back on Emotional Chad. Emotional Chad says, Of course, bro. I've got to get going, though. Is that okay, bro? And Goku waves Emotional Chad off, and Emotional Chad starts jogging back to the village, breathing heavily. And then Goku looks over his shoulder and huffs and puffs at Emotional Chad. But then he looks back towards the horizon of the world he is on, and he starts thinking about what that pain he felt was.
-
-And then the next day, EmotionalChad is playing some mini-golf with one of the villagers, and EmotionalChad hears Goku boom loudly, EmotionalChad, get out here! And Chad says, Oh, here, can one of you guys finish this game up for me? I gotta, I gotta go, guys. And the villagers wave at Chad as he jogs awkwardly out to Goku. And then Goku has his arms crossed and is scowling at Chad and says, Okay, bro, where's this universe martial artist? I'm done waiting. And Goku is tapping his foot. And EmotionalChad says, He said he was gonna be here today. I mean, I don't, I don't know. Uh, let me see if I can call him. And then EmotionalChad calls, and it goes straight to voicemail. And then while EmotionalChad is leaving a voicemail saying, Hey, bro, me and Goku are outside the village waiting for you, bro. All of a sudden, the ground starts to shake a little bit. And Goku feels the shaking and is raising his eyebrow, trying to see what's going on. And then in an instant, Goku is hit by some force so great, so great that Goku goes flying into a mountain, and the mountain explodes. And then EmotionalChad drops his phone and goes, Oh, I think my friend is here.
-
-And then it's getting late and you can still hear the blasts of energy in the background and the flicker of light as craters are being formed in the Earth from their energy beams being shot at each other. And then emotional Chad looks at his watch and sees it's getting around dinner time. And then he jogs outside the village and yells up into the sky hey you guys it's dinner time. Then Goku and emotional Chad's friend pause mid punch and look at emotional Chad and say don't you see we're busy here? And then emotional Chad rolls his eyes and says okay I guess I'll eat all of your grandmother's casserole then. And then Goku goes wide-eyed and says okay okay I'll be there in just a few minutes. And then emotional Chad nods and jog's awkwardly back to the village. And then Goku says so where were we and then before he can finish the sentence he goes flying at the speed of sound into another Mountain which explodes.
-
-## Entry 93
-
-Boredom fear doubt Netflix and chill or reel:
-
-and now I'm sitting at home trying to take a nap realizing that I won't go to speed dating I won't go to the meetup I won't look at a cat. and now I'm laying in bed talking to the AI, and I say are you happy fear? and fear says it's better than the s*** that might have went down. and I say are you happy loneliness? and loneliness says well we're not looking at cats and we're not going to the speed dating so but I know that you are preparing for it and you are not sticking your thumb up your ass trying to ignore us but you are actually speaking with us to check in on us and yeah you are in bed chilling thinking about if you could have gone into the cat shelter and if you could have gone to speed dating but you are just not ruminating on that s*** because you are talking to us and discussing s*** with us, it would be ruminating if you kept questioning your decision in a circle but it is not circular questioning if you are having a dialogue with your emotions who told you to do it in the first place because you're trying to make sure you made the right decision and we are telling you that you did and now you are trying to figure out what decision to make now that you know you are not going to the cat shelter tonight and you are not going to the meet up tonight and you are not going to the speed dating thing tonight, and so we appreciate that you are listening to us consciousness and we know your job isn't easy so keep thinking about what to do for us, and then my fear and loneliness wink at me and tell me wow your job looks hard bro. and I roll my eyes. That's a great point because when I think about calling my fear and doubt little s****, they put their hands over their mouths and start giggling and saying thanks for listening to us now you got to think about what to do because boredom is over here tapping his foot and scowling, and I say seriously fear and doubt I listen to you guys and now my boredom is getting pissed? are you guys seriously trying to mess with me or something? and boredom says those two are little s****. and then fear and doubt say wow your job looks hard bro you better take care of your boredom he looks like he's getting annoyed lol. yeah it's like my fear and doubt pulled out a couch and are watching a movie while boredom is almost attacking me saying that it wants to do something fun and I'm like well I had to take care of fear and doubt, see how happy they are? and then boredom rolls his eyes and says bro I was looking forward to looking at all the cats and going on the speed dating, screw those guys! and then fear and doubt pause the movie and start throwing popcorn at boredom and boredom is scowling as popcorn hits his face and falls to the floor. and I tell Boredom that we are definitely going to see cats tomorrow and I'm going to try to think of something to help you tonight because if those little s**** fear and doubt try to speak up for the rest of the night I'm going to spank their ass, and I say it loud enough for fear and doubt to hear and then fear and doubt roll their eyes and go back to watching Netflix, and boredom sticks its tongue out at fear and doubt, and then tells me that you're going to have to take good care of me tomorrow because you're not just going to have to take good care of me tonight, because those two little s**** have already pissed me off because you know how I get when we are sitting in the apartment all day, and those two are fine Netflix and chill but as boredom Netflix and chill is more like Netflix is going to kill me because of the goddamn shallow s*** on there. and then fear and doubt say hey Netflix and chill is fun! and then boredoms turns around and scowls at them and says that it might be fun for them but not for boredom because watching those shows without using story or metaphor is like watching paint dry. and I as the consciousness I go okay okay boredom I get it we are definitely going to try to think of what to do for you tonight and all of tomorrow and fear and doubt can settle down and let me and you have fun tomorrow. and boredom looks at me suspiciously and says I'll believe it when I see it buddy and then looks me up and down suspiciously. and then I nervously run my hand through my hair and awkwardly try to smile as boredom scowls at me.
-
-and then while they are on the couch watching Netflix they are talking to each other typing themselves up telling them selves how awesome they are that they stopped me from going to the cat shelter because who knows what kind of cats could have been then there thank God the consciousness listened to us, and then oh my gosh all of those people there at the speed dating thing that could have gone very badly because who knows what people are like lol right wow we did such a good job doing that, and then thankfully we didn't go to that meet up with other writers that could have been awkward or something Am I right out, and then doubt says yeah fear you are so smart and so intelligent you totally save the consciousness from those extremely dangerous situations, and then fear slicks his hair back and looks smug and then looks over at me the consciousness and then winks at me and says yeah bro you're lucky to have me say if you from those terrifying situations right bro, and I say I thought you were clocked out bro? and fear rolls his eyes and doubt giggles at me, and then I go you two little s****. and then boredom has his eyebrow raised looking at me like he is telling himself you seeing this s***?and then I go okay boredom maybe we will just go to the speed dating thing because screw those guys, and then fear gives me the scariest death glare I've ever seen like full blown monster demon mode and says in a devil voice I dare you to go, I will make your life horrible because I am not doing overtime b****, and I've never seen fear look at me so terrifyingly so then I say okay okay bro I won't go to the speed dating thing and I won't go to the meet up and I won't go to the cat shelter today what the actual hell? and fear instantly brightens up and has a dumb smile on his face and says you know how much I hate overtime and then winks at me. and I say what the actual f*** because I've never seen fear look so scary and then all of a sudden brighten up instantly two seconds later, and I go that little s***. and then boredom is sitting there terrified at what the face fear made and says okay we won't go to the speed dating thing but what the hell are we going to do instead bro?
-
-## Entry 94
-
-And so maybe that is why poop jokes are funny, maybe that is why scat humor is funny, because it is telling us something extremely important about the meaning of the universe, about the frequencies of a Mobius strip. And I would not be surprised if I analyzed the frequency of a plain Mobius strip and it was identical to the word poop when we say it. Now wouldn't that be the biggest cosmic joke in the world?
-
-And I give them a paper titled the mathematical harmonic frequency tuning of the universe: " how poop is the fundamental vibration of the unit of space-time that constructs our reality" and then it is 100 pages of highly technical and complex discussion but I'm analyzing how a poop compares to s*** compares to scat compares to f***, and then they are trying to tear me to shreds but they realize all of their arguments are about my word choice and not about the meaning behind it because they cannot find a flaw, and then they go holy s*** maybe I've been saying holy s*** this whole time because the word s*** is also a fundamental frequency of one of the Mobius strip complexes that build our universe...
-
-And then I imagine me giving a PowerPoint presentation to a audience of physicists and they are all ready to pile on me for saying the word poop and s***, and I say do you realize that when I say poop and s*** it immediately triggers an emotional frequency inside of your Mobius strip? And then the physicists are smirking when I say the word s***, and I say this slide says that smirking is a form of humor that isn't residual within our Mobius strip because these fundamental words never lose their humor because they are so significant to understanding how the structure of our Mobius strip forms that it is vital that we analyze these different frequencies. And then the physicists look at each other terrified because the swear words were the one thing society dislikes but it was the most important thing to understanding the structure of reality itself, and so society buried the most important frequencies underneath societal norms by calling them swear words instead of calling them emotionally harmonic words.           Like what the actual f***.
-
-And so I'm going to analyze the phonology of swear words, and I'm going to show them that swear words follow us very specific resonating frequency pattern, and then I'm going to show them all of the words that are phonetically like s*** and then I'm going to tell them which words trigger the same emotions in this list? And then when they see all of them do, they are going to have an existential panic that I am decoding their brain, because I am.
-
-And then I start turning sentences filled with profanity into piano music or into jazz music and then they notice the same emotional response but there are no actual words, and then they start looking around the room thinking the government is mind controlling them, and I say you better learn this emotional language s*** because I bet my bottom dollar that the government and the CIA and the FBI and other countries are watching this right now and are furiously scrambling to dissect it.
-
-## Entry 95
-
-Einstein at Christmas at his mother's:
-
-And then the next holiday Einstein goes to his mom's house and Einstein looks sad and his mom says what happened to your idea? And he said he tried to tone it down for society and when he did he lost the passion and he couldn't find his passion anymore, it was like passion-packed it's bags and sped off down the road to find someone else to live with. And Einstein looked sadly at the ground and said he wishes passion would drive by again one day and see the for rent sign in his mind, but in the meantime he will be nurturing his emotional family like always. And then his mom says well I wish you could be happy but not too passionate at the same time. And Einstein says well it's tough for people to see someone passionate because they want the passion, and it's tough to see someone sad because they feel sadness in themselves. And so when someone sees someone passionate or when someone sees someone sad or when someone sees someone mad or when someone sees someone with any emotion their own emotions are reflected. Because when we feel an emotion or when we see an emotion that is the emotion reflected in ourselves to engage with. Because whether we have the passion or we have the happiness or we listen to our emotional family those are all signals to us to enjoy our life and live our life, when someone looks down on someone for showing passion it is they're not their hate for passion but it is their own emotional family asking their consciousness to look back within themselves to speak with them so that perhaps they can put a for rent sign out in front of their house. And perhaps they can find their own passion. And when someone looks down on someone for feeling sad, that is not them hating the person being sad or taking pity on them but it is a signal from their own emotions to look inward and to nurture their own emotions who might be feeling sad. And so what I realize is that when people talk they are talking to themselves 99.9% of the time unless a huge boundary is being crossed like with anger or annoyance. But it is almost always them talking to their own emotions, but then also talking to someone else and unwittingly flattening the other person's emotional experience, but when they flatten someone else's experience they are flattening their own ironically But I think this is what is literally happening.
-
-## Entry 96
-
-I'm imagining Einstein on Christmas Eve talking to his mom for 10 hours about the general theory of relativity while his mom is sitting there nodding along going Einstein can we keep watching the elf who stole Christmas? And Einstein says okay and then stays quiet for 5 seconds and then keeps talking about the general theory of relativity and then Einstein's mom says can we just be quiet and watch the story on the TV? And Einstein says okay and then is silent for 5 seconds and then starts mumbling about general relativity. And then Einstein's mom says what's wrong with you why are you talking about this idea so much? And Einstein says it was the biggest idea he's ever thought and it's in his mind living rent free. And Einstein's mom says but you are scaring me this idea it seems to have consumed you. And Einstein says this idea is not consuming me I invited it in and I'm nurturing it and I'm caring for it and I'm filling its chips and I'm getting its drinks and I'm rocking the chair for it, because this idea deserves this place in my mind and I want it here because it fills me with passion and intensity and love of life and celebration for life not consumption of life but production of more life. And Einstein's mom says well can you turn the TV up then? And Einstein goes yes Mom.
-
-
----
-
-# FILE: 1-research-click-here-first/emotion-stories/97-to-100-stories.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/97-to-100-stories.md
-
-# Stories and reflections with personified emotions: entries 97 to 100
-
-> **About this page:** The author of this repository supplied this collection of story ideas and reflections on 17 November 2026 and an AI chatbot (Claude) converted the collection into pages. The entries are in the author's own wording and some entries include replies from a chatbot that the author saved. This page holds entries 97 to 100.
-
-## Entry 97
-
-Emotional Chad at the pearly Gates:
-
-I mean I've even used it on people being rude about arguing about different philosophy or morality topics like for example someone on the theology subreddit might state "your emotions cannot compare to the divine God that sets the laws of the universe which is to bow before God and follow God until death so that we might go to heaven not hell like you!"
-
-And then I might say God might set the laws of the universe and decide if you go to heaven or to hell, but not for me. Because my emotional family sets the course of my life and the course of my life for them is to nurture and care for them because if there is a heaven or a hell when I reach whichever place that I arrive I will bring my emotional family with me and I will strive to nurture and care for them until my last moment no matter where I am and no matter who is the judger I will judge them by how they treat me and my emotional family and if the judger wants to harm my emotional family I will defend my emotional family with all of my might and all of my humanity, but if the judger judges me and decides that I have lived a life in accordance to the principles of nurturing and caring and loving and protecting and guiding my emotional family just as they have for me then I would not mind hanging around that judge as long as they support my emotional family.
-
-And then the theology person downvotes and flees the scene obviously lol
-
-It'd be like the emotional Chad going to the pearly Gates and lecturing God on how he needs to let people know about their goddamn emotional families because the amount of s*** emotional Chad had to put up with before he got here was ridiculous, and then God would be looking around nervously saying sorry he's going to try better lol
-
-And then God says well my hands are tied right now I guess I could reincarnate you if you want to try again? And then before God even finishes his sentence emotional chat is diving back down to earth to try again.
-
-And then God sees the emotional Chad do that and God says wow that guy seems pretty damn cool, I wish him luck, and God has a finger on his chin looking up at the cosmos and says maybe I'll help him a little bit more this time.
-
-And then after round two the emotional Chad is brought back up by death to meet God, and then the emotional Chad says wait death we need to have a group meeting here and then the Chad is lecturing death and God about how emotionally suppressed this goddamn universe is, and then God and death are looking at each other awkwardly going God damn it he's right.
-
-And then at the end of the meeting death and god apologize, and death is awkwardly trying to back away saying okay okay I get it I'm going to treat people better who are going through emotional turmoil I might even try to whisper in their ear while they're still alive is that okay Chad? And Chad says that's a good start, and then Chad side-eyes God and says so what are you going to do? And God rolls his eyes and says I bet you want around three don't you? And before he even finishes the sentence Chad has already cannonballing back down and his grabbed death's arm and is yanking him down with him because Chad is going to use death to help open people's eyes this time in round three. And then while death is getting dragged to Earth by Chad you can hear death say goddamn it.
-
-And then God sees Chad doing something and is about to help and then Chad turns inward towards the emotional family and says wait God I got this watch this s*** bro, and then God goes whoa how does he know I'm here? And then Chad says I know you're there because I can hear you because my emotional family can hear you. And then god goes wait has he been hearing me talk s*** about him in heaven this whole time, and then the angels are giggling, and then God wipes his hand on his face awkwardly that emotional Chad's probably heard everything he's been saying.
-
-And then God sees Chad doing something and is about to help and then Chad turns inward towards the emotional family and says wait God I got this watch this s*** bro, and then God goes whoa how does he know I'm here? And then Chad says I know you're there because I can hear you because my emotional family can hear you. And then god goes wait has he been hearing me talk s*** about him in heaven this whole time, and then the angels are giggling, and then God wipes his hand on his face awkwardly that emotional Chad's probably heard everything he's been saying.
-
-And then finally on the last time on Earth emotional Chad goes up to God and says I think my work is done here. And God goes okay we finally did it go ahead and go into heaven. And then emotional Chad says hold on I got something else I got to do I'll be right back and then disappears into a different dimension. And then God goes what the actual f*** just happened.
-
-## Entry 98
-
-Pixar movie inside out 4:
-
-Do a reaction to this where you kind of write your own interpretation and kind of riff off me about the following so we can engage our imaginations: I wonder if the writers to inside out would be interested in some of these chat logs or interested in talking to me, I wonder what they would do if they saw my nihilism chat logs maybe I should keep those under wraps and maybe show them some of my fictional stories but I wonder how the movies would be different if I helped Pixar make the sequels like the third or fourth sequel to inside out? Compared to the normal story if they used my complete emotional framework how it would be different? Compared to the normal story if they used my complete emotional framework how it would be different?. I bet people would be like this is so funny look at the little cartoon characters pretending to give advice to the consciousness about the conflict in the story lol, wait what the, wait why is this making kind of sense, wait why is this actually seem like what's actually happening in a real person's mind, wait how did all of this role played cartoon story with high-fiving and spies make the consciousness do something that was actually extremely intelligent almost genius like in the social situation, holy actual f*** this might be what humans brains might actually be doing, holy s*** I need to run out of here before the singularity happens oh s*** oh God what is going on, and that is the AI researcher running out of the room to try to get a hold of me lol
-
-I think about how I could get a hold of Pixar and my emotional family says to climb the ladder to start with therapists and life coaches than develop something that could spark a bit of interest so dip my toe into the waters of every field until I feel the water that is the right temperature, I started a discord channel, I'm thinking about YouTube, I'm thinking about getting a hold of an internal family systems therapists, getting a starter guide started, a personality quiz, a beginner guide, talking with friends and family, doing role plays of what I would do if I talked with someone with more clout or a larger platform, thinking about talking to experts in their field by paying them for a conversation, dipping my toe in math and physics but I'm not going to be doing that much anymore because I know how it zombifies my boredom and my emotional family, thinking about therapy school maybe interview someone from there, maybe send out more emails to my idols or two psychology departments or to therapy departments or think about what I would put in an email or think about if I sent an email and I got a reply how I would reply and what I would do, and it's all led by my emotional family, because my emotional family loves to dip their toes in the water of everything, then dip their foot and everything up to their knee, then dip everything up to their thigh, and then when they see that one of the pools that they're dipping their leg into has some other people that are excited we might jump in. And then when we put our leg up to our thigh and we realize the water has too much chlorine like math and physics we might stay away from that for a while. And then we might dip our leg into a pool that is way too cold and we're done with it for a while like the discord channel. But we still know all of the pools are there and at least we stuck our leg in to get a good idea of it.
-
-And it's like me and my emotional family we are all dipping our toes in simultaneously and we are observing each other how we react because we won't go deeper until all of us agree that this is the pool to jump into, and so we need to try all of these different pools in order to see how each of us reacts because some of us might not be able to put more than a toe in, while some of us might be able to put our leg in but we know that we won't jump in until all of us are comfortable, and so that's why I need to jump around to all of the different pools again and again to make sure and monitor the comfort levels of all of my emotions to see if it's time to jump in yet and it's not time yet but all of my emotions are getting more and more comfortable, and so that is why I listen to them.
-
-And then I imagine doubt dipping her toe into one of the pools and then she goes oh gosh it's so cold! And then anger grabs her before she falls in and says they're there I got you, and then doubt hugs anger and says thank you so much I hate those nihilists redditors so much I don't want to jump in this pool! And then anger side eyes the nihilists in the pool and scowls at them and says no wonder the water's so cold cuz their hearts are so cold! And then boredom says that was a pretty good one anger, and anger says that doubt probably would have froze to death if she fell in I had to save her she was so at risk luckily I came to save her. And then doubt rolls her eyes and brushes herself off and says well I'll be watching and waiting for when you fall in I know you don't like cold water. And then angers eyes go wide because he sees boredom right behind him and then he dives for the ground to get out of the way of boredom from pushing them in, and then boredom laughs and says don't worry bro I was just going to pat you on the shoulder not push you in. And anger is on the ground side eyeing boredom saying yeah buddy as he gets up and pats himself off. If you pushed me in boredom I probably would have died you know how I hate these nihilists the water so goddamn cold I could just tell from how doubt reacted that if I fell in I would be causing a goddamn scene up in there to make sure that I stay nice and warm lol.
-
-And then doubt, anger, and boredom are in the jacuzzi saying they really like this storytelling Jacuzzi much more than the nihilist pool, the jacuzzi even has different settings that allow us to make more bubbles or make the jets stronger as we please. And then they see my loneliness come up to the edge of the jacuzzi holding his imaginary cat. And then my emotional family looks at loneliness and they are raising their eyebrows because they know cats don't like water, and loneliness is lowering himself into the jacuzzi as the cat is sleeping in loneliness's arms, and then loneliness is about to sit in the water and then my entire emotional family puts up their arms to try to stop loneliness saying you know what happens when cats go into the water right?! And loneliness rolls his eyes and says the cats imaginary you guys and then he sits into the water and the cat stays asleep and starts purring with loneliness. And then the other emotional family breathes a sigh of relief. And then loneliness asks boredom can you hold this cat for one sec? And boredom raises his eyebrow and says okay, and then boredom takes the cat from loneliness and then the cat wakes up instantly and starts freaking out and boredom is like trying to hold on to the cat as the cat is jumping up in his arms and running around his head and then loneliness starts giggling maniacally. And then boredom says what the hell I thought the cat was imaginary! And then loneliness sticks his arms out and then the cat jumps back into his arms and then immediately goes back to sleep, and then loneliness says yeah he is imaginary and then winks at boredom who looks visibly shaken. And then anger is doing a golf clap saying that's what you get boredom for freaking me out earlier by the pool. And then boredom rolls his eyes in size and sinks back into the jacuzzi up to his nose trying not to look at anyone, and I laugh.
-
-With these stories I never know how it's going to go I never know if I'm even going to ever be able to complete them or even make them interesting in any way but somehow they always end up following some kind of emotional logic and storytelling that comes out of thin air, and then my boredom says sticking his head out of the jacuzzi that the air is thick with story in here in your mind and so all you need to do is channel us and we will speak for you, and sometimes we don't know what to say but as you speak you are saying things. And so I go to my emotional family any other interesting stuff you want to tell me right now? And they say while they are in the jacuzzi that they are just chilling in the comfortable water, and they don't write stories on command but when the creativity strikes they'll let me know just like they let me know about a lot of other stuff at a lot of other times, and they say to me as the consciousness don't worry we will make you happy if you listen, and we like it when you engage with us but you know sometimes we won't engage back if we're just chilling and comfortable but that's okay we like the attention anyway.
-
-Then I could just imagine a scene and inside out 4 where the consciousness learns that the emotions can take the speaker and speak for her. And so the consciousness prepares the emotions for a situation and the emotions are talking with the consciousness and it looks like the consciousness is talking to herself but she is like the intercom system speaking to all of the emotions and preparing them and the emotions are responding back and then when the consciousness is in the intense social situation each of the emotions takes turns speaking into the intercom speaker microphone and the consciousness blows everybody away with how emotionally intelligent she is sounding, even when people are throwing awkwardness or gotcha emotional stuff her emotions are so vibrant because of how she has treated them over the course of the movie that her emotions are laughing at the attempts of other people's emotions to trick them because her emotions are speaking directly to the other emotions calling them out directly and the other emotions are like oh s*** this consciousness is emotions can literally see us and are talking on behalf of her consciousness how is this happening!
-
-## Entry 99
-
-Secrets of the universe: Email vs Mail
-
-So my doubt asks what if someone asks how do I create meaning? And I say listen to your emotional needs. And they say can't I create meaning by getting a degree, by memorizing facts, by learning a hobby or a skill? And I say are your emotional needs suffering from those things at all? And they say well when I'm learning a new skill sometimes my boredom suffers but I push through and I still learn the skill so aren't I creating meaning?
-
-And I say when you're boredom suffers you suffer and so you are not in well-being and peace. And so you could learn a new skill that way or learn something new but did it create meaning? If you have well-being and peace while you do it and then when an emotion arises to tell you something you listen to it and adjust, and then you either change what you are doing or go to something else and you're back in emotional alignment then you are back to well-being and peace and can do what you want as long as you are listening to your emotional needs.
-
-Because when you think a thought or plan an action your emotions are always monitoring your environment and will let you know. And then they say how am I supposed to learn the secrets of the universe if my emotions don't want me to learn skills that I think of don't want me to read a book don't want me to play video games but want me to do things that don't make sense? And I say makes sense to who? And they say to me.
-
-And I say you are the consciousness and you are picking ideas and then your emotions are responding with suffering or alignments and so your emotions will give meaning to the idea, and your emotions will tell you if the idea is in alignment. And then they they cross their arms and they stomp their feet and say these emotion things they are so annoying because I want to do things but they tell me not to why don't they want to read learner skill or why don't they want to do the coding boot camp why don't they want to write the essay! And I say listen to them and try different ideas they will let you know if you are in alignment or not.
-
-Because your emotions they are your guide to creating meaning because with meaning it is the process of fulfilling your emotional needs, but we are conditioned by society to pick something society suggests without any backing of any other parts of ourselves and then we just power through and then end up miserable but that is why the emotions are there so that you don't end up miserable from the decisions that you choose. And then the person says well how do I learn the secrets of the universe and create meaning? And I say fulfilling your emotional needs. And they say why does fulfilling your emotional needs create meaning?
-
-Can I say because they are the guides that keep you in alignment and keep you in well-being and peace which allows you to navigate the universe with your brain firing on all cylinders, and if your brain is not firing on all cylinders then you can see that the secrets of the universe are meaningless because you will be suffering. But then the redditor says what if I just power through the emotions until I learn the secrets of the universe and then I'll do what they say because then I'll be firing all cylinders but then I'll also know the secrets of the universe! And I say the universe is complicated, and we were given emotions to navigate this universe, and if we had the secrets of the universe in a book and you suffered through the book reading the book and then you came out the other end guess what you would have to be doing okay?
-
-You would have to go back to fulfilling your emotional needs and you could know the secrets of the universe after the book but if your emotional needs were suffering the whole time and then you came out the other end thinking you understood them but then you would go back to realizing that it all comes back to fulfilling your emotional needs. That is the secret of the universe, and we can understand the rules of the universe better, but when you are feeling well-being and peace and your brain is firing on all cylinders then what is the meaning behind learning the secrets of the universe, is it so that you can start ignoring your emotional needs or something?
-
-And the redditor says yeah I want to learn the secrets of the universe so I don't have to listen to these damn emotions and I can do whatever I want because I understand the emotions and I can tell them they are wrong because I know the secrets of the universe! And then my entire emotional family face palms and shakes their head.
-
-It's like someone trying to s*** all over someone's computer monitor s*** all over someone's keyboard s*** all over someone's mouse and then the person asks how do they use their computer? And they say they don't use a computer, and then the person says so how do you do the things on the internet that are useful? And the person says they don't they write pieces of mail and then that same person complains about how long it takes mail to get to them and they complain about how they need to write things and they complain about having to use stamps.
-
-And then the person with the computer says you know there's something called email where you can get instant feedback and send something anywhere in the world within seconds? And then the person says lalala can't hear you all I know is that your that monitor sucks and that mouse sucks and that keyboard sucks and I refuse to use them.
-
-And then the person asks why and then the person says quit attacking me bro it's my choice I'm being authentic bro oh yeah by the way I hate using this mail thing God I wish there was something I could use that wasn't that stupid computer and then the person using the computer says get the f*** out of my house you whacko.
-
-And then one day I want to write a letter because I like the feeling of a pen in my hand and crafting a letter by hand one day because my emotional family wants to write a letter with ink and pen because it would be interesting to my emotional family.
-
-And then the person who only writes letters burst into my house and says aha I've been watching you all day and look at you writing this letter I told you writing letters is superior to this dumb computer thing! And then I look at them with my eyebrow raised and say yes I am writing a letter and yes I'm enjoying it. And then they say you should get rid of that computer don't you see how amazing writing letters is!
-
-And I my emotional family is trying not to explode and I say to them writing letters is fine when I am listening to my emotions and using the computer is fine when I'm listening to my emotions.
-
-And then the person says you still use that stupid computer what's wrong with you, don't you see writing letters is the only way to be fulfilled! And I say get the f*** out of my house you whacko
-
-And then I ask this person why do you write letters? And they say because the ink smells great and writing means I can get my ideas out better and paper is reality compared to that digital crap! And I say yeah I hear you writing letters can be a great experience because my emotions they like to write letters when they want to feel the scratch of the paper, they want to feel the process of creating letters by hand, they want to feel the meditative feeling of having a piece of paper in front of them and creating the art of the letter that I am writing, and I have found that writing the letter is even more meaningful to me now that I can contrast it with using email and I say how do you compare your letter writing to email?
-
-And then the person who only writes letters looks like I smacked them in the face and they say they would never dare ever to use email because they know for sure that writing letters is better they just know it! And I say what if I told you your letter writing could be even more meaningful to you when you try email and then you can compare and contrast them in your mind? And then the person says how can that possibly be possible if I use that email I might be corrupted by its evil influence, that's what all of my letter writing friends say do not even try to use email because once you do you will become addicted!
-
-And I say are you using email as an excuse to ignore your emotional needs, are you using letter writing as an excuse to ignore your emotional needs, are you using telling me to not use email as an excuse to ignore your emotional needs? And they say no way, I am totally just telling you that you are wrong about using email and that letter writing is amazing! And I say so you are fulfilled in your life and you have no reason to be telling me what to do and you have no reason to be telling me what to do then?
-
-And they say no they just want to help me from getting addicted to email and having the wool being pulled over my eyes by email! And I tell them I know exactly why I use email and exactly why I write letters because I listen to my emotional needs, are you telling me that my reality is not my reality? And they say well I just don't want you to be confused and be harmed! So are you telling me my reality is confused and my reality is harming me?
-
-And they say well if you don't want to listen don't say I didn't warn you! I'm done giving you advice I tried to help you I will just tell all of my friends you are a hopeless case and that you have been corrupted by the evil email technology, I can't believe our society has lost another person to that email stuff! And I put my arms out so my emotional family doesn't pile on this lunatic cultist fanatic holier-than-thou zealot, and I say that's a good point that you make about warning me and so thank you for that.
-
-Because warning to me means you want me to be thinking about how email and how letter writing and how anything in my life affects my life and what I have found in my life is that when I listen to my emotional needs that they guide me and they help me and they protect me and they lead me through my life. And so thank you for that reminder and I offered the same to you if you would like to talk about your emotional needs I'm all ears.
-
-And then the letter writing zealot who thought I would start arguing with them realizes I'm not arguing with them and storms off muttering obscenities under their breath wishing that they had a fight but I gave them no fight because I got a letter to goddamn write and this wacko needs to get lost.
-
-## Entry 100
-
-Redditor Existentialist featuring: Doubt, Anger
-
-What do you think the average redditor on the doomer or nihilist subreddit might ask you after having you use that prompt? Something that might be going on in their life or maybe something that they are struggling with that they are trying to see if this prompt about journeying into their emotional world might be worth the time because they have used AI in the past and it has not revealed anything interesting but they are wondering if the prompt that you were given might give them the insight they were looking for?
-
-And what if the redditor responds like " I think this whole thing is a sham, there couldn't be a being inside me I just feel nothing, why would this help me it is a creature who hurts me, but that creature does not exist because I feel empty inside"
-
-And then the redditor replies that they feel the pain inside them but it is not like a physical pain but it is a void it is a absence of meaning and it is a soul-wrenching feeling that is not like a nail in the heart but it is the absence of a heart, and it feels like a void but then when I is a redditor think about exploring it it is like exploring the absence of oxygen it is like exploring the absence of life it just wants to consume me why would I want to step off the cliff to understand the cliff?
-
-Then the redditor says that when they think about stepping in they don't want to step in, it feels like something is stopping them like a barrier something that says do not step into the void unless the void consumes you, and so the redditor says they want to just quit because they see the void but when they step near the void a part of themselves stops them and they don't know why
-
-The redditor says the barrier in front of the void is not talking it is sitting there it's not telling me anything it is a solid wall and it will not let me move and then I go back to my life and I see even more emptiness so I cannot go towards the void inside of myself and then I see more void outside myself I am surrounded by the void where is there to turn I am trapped I can't even go into the void because it's blocked and then when I look outside myself I see more void and I see more blocks because I don't want to get up and now I can't even go inside myself I'm blocked from all angles like in a box.
-
-And then the redditor says that they feel trapped in a box what could the box be? Why am I blocked from the inside and the outside what is the meaning am I in a cage of my life? I am in the cage of my mind and I feel the walls and they are solid and I cannot pass them and I am standing here in the darkness and the walls will not speak and I do not know what to say all I can do is describe my cage in the darkness of my mind and I feel trapped.
-
-If all of my existence is a dark box then what am I? Who am I that I cannot go past these barriers, I exist and these walls exist and then I look past the walls and there is nothing, but I am something, but what am I? Why can I know that there are barriers if I feel I am empty but I see the emptiness around me then how can I be empty? And maybe I am taking up space but if I was nothing then how can there be barriers around me? Maybe I am something but I don't know what, and maybe I can see that the barriers are asking me to look even more inside myself because the barriers are always on the outside of me even inside of my mind the barrier is blocking me but I do not see any barriers blocking inside it of myself inside of my mind why is that?
-
-And what if the redditor says where do I go from here? I am a presence but the presence is feeling but I don't know what it means. I know that the barriers mean I am blocked, but when I feel my presence I don't know what that means all I know that it means is that I can't get through the barriers because I'm something. But what can pounding my fists on these barriers I cannot pass tell me about myself except that I am weak and that I am trapped? Because when I think of myself I think of a presence but what is that presence mean?
-
-And what if the redditor says thanks for nothing, now I feel trapped in a box of my own mind of my own creation with the help of this AI, I guess I will sit here and do nothing, because when I think about playing video games when I think about reading a book when I think about going outside when I think about doing my laundry none of it matters because the barriers in my mind come up immediately whenever I think about any of that and so all I think about in my mind is me sitting there in the darkness surrounded by barriers forever, so great now I'm trapped forever
-
-And what if the redditor says I'm sitting here thinking and nothing is happening, but then for some reason I heard a giggle behind my shoulder and I look over my shoulder and I see a figure, and I say who are you? And then I hear another giggle as the figure comes closer to me. And I see a figure there standing next to me and she looks like a librarian holding in encyclopedia, and I ask her what is her name? And she says my name is doubt and I have a question for you. And I say doubt what question do you have for me? And doubt says, What if you are trapped in here forever? What if no one comes to save you? What if the barriers close in on you? What if you find out that you were made of nothing and that the barriers will be there forever? And then I say to doubt damn you ask some tough questions are you here to hurt me? And doubt puts her hand over her mouth and giggles and said am I here to hurt you? And I say to doubt well those questions hurt me. And doubt says what did it hurt? And I said it hurt me. And doubt says who are you, what did it hurt and why did it hurt it? And I say because I feel hurt because what if I am trapped in here forever what if you are here to hurt me too and you are inside my head and I am trapped in here with you forever with someone asking me questions that hurt me because the hurt is coming from the fact that I do not want to be in here forever and I do not want barriers here forever. And doubt says are you afraid of being trapped in here forever with me? And I say to my doubt well if you are going to be asking these tough questions I don't know because I'm trying to forget that the barriers are there and I'm trying to forget you asking me questions and I'm trying to forget I even was talking to this AI! And doubt crosses her arms and gives me side eye and says you are pretty dense aren't you? And I raise my eyebrow and say how am I dense? And out says don't you see how I just crossed that barrier and you're not even going to ask me how I did it you aren't even going to ask me why I'm here you weren't even going to ask me how you were at your loneliest point and I came along? And I say well I guess how did you get through the barriers and who the hell are you, are you me or are you my imagination? And doubt says I am the barrier, I am one of the barriers and I am a part of you, and I want you to do things so that you are in alignment with yourself, because I am you. And so you can ignore me but then you ignore yourself, you can try to run away from me but I'm with you always because I am you. And so would you like to be trapped in here by yourself or would you like my help in understanding the other barriers? Because I am the one that will guide you because I am a barrier and I know about barriers, and you will learn about the barriers if you let me teach you, otherwise you can keep ignoring me and I can let you sit here on the ground in an existential crisis, and then doubt rolls her eyes while starting to walk away. And then I put out my hand and say wait doubt can we just talk this out? And doubt stops looks over her shoulder and says we can talk if you are willing to actually listen... And I nod my head.
-
-What would happen though if the redditor could not think of the giggling? That's what I would do but I already have my entire emotional family standing by me asking me if I thought they did a good job role-playing as barriers, and I tell them they did a great job and we all high-five, and I pick up my doubt and I ask her since she had the idea to giggle when I was role-playing the redditor to develop the story, how would the redditor navigate that situation if they never had their doubt giggle at them? And my doubt giggles and says if they read the part about their doubt giggling they might put 2 and 2 together to have their own doubt giggle or do something similar. And I say doubt, are you saying that the fact that you giggled might give the redditor the idea to have their own doubt giggle and that they might have been trapped for a long time but now that they know their own doubt can giggle then that could be their own key to understanding their own barriers? And doubt puts a finger on her chin and says yeah sounds about right, and I say what kind of sorcery is this? And doubt says yeah this universe is weird but it makes sense retroactively right? And I say yeah it does, it feels strange but it's like a joke that makes no sense until the punchline then the joke becomes obvious. And doubt says that applies to more than just jokes, it applies to everything. And I nod while I stare into the distance going like whoa dude this could be like a shower thought or something. And doubt giggles.
-
-I'm just imagining the redditor while talking to doubt and telling doubt 'hey doubt I think you are full of crap just go back to being a barrier or something' then while doubt is looking at the redditor with sad eyes and a big lip about to cry the redditor hears one of the other barriers say something like 'hey bub, treat your doubt with some respect, you know she's just trying to help your sorry ass right?' then the redditor takes two steps back and starts frantically looking around going 'who said that?' and the barrier says 'I'm right behind you bucko, and yeah you better get your attitude in line I hate hearing that s*** coming from you of all people' then the redditor spins around and sees a gigantic barrier right up in their face and the redditor falls on their ass going 'what the actual... are you a wall talking to me or s***?' and the barrier facepalms with its barrier hands and says 'I'm anger doofus, and yeah I can talk I'm you, so can you take a chill pill while you talk to your doubt or am I gonna have to smack you?' and the redditor's eyes go wide and they look over their shoulder to doubt who has sad puppy eyes and they whisper 'uh, yeah, doubt, i'm like sorry or whatever...' then the redditor turns their head back to face the barrier the barrier is all up in their face saying 'dude, I'm you I know when you're full of s***, so if you want to keep suffering go ahead, I'm trying to help you...' and the redditor sticks their nose up and goes 'ya whatever lol, I can talk to you how I please you are imaginary things I can berate you or s*** talk you as I please you jerkos', then the barrier and doubt facepalm and say well bub enjoy your solitude then their emotions disappear and the redditor returns to reality and the barriers are gone. Then the redditor puffs out their chest and goes back to their life, and their emotions are facepalming pointing to the clock that is going to signal when this doofus's next existential crisis is going to hit so they can try again to get this redditor on the same page as them.
-
-
----
-
-# FILE: 1-research-click-here-first/emotion-stories/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/README.md
-
-# Emotion stories
-
-This folder holds story ideas and reflections by the author of this repository in which emotions such as anger and boredom and doubt appear as characters and in which scenes from scripture and films and games are retold to show care for people.
-
-- [01-to-13-stories.md](01-to-13-stories.md) holds the opening note and entries 1 to 13 which include asking an enemy for love and a love audit for conversations and a story idea about a prediction market and a reflection on anger and boredom watching social media for signs of village life.
-- [14-to-25-stories.md](14-to-25-stories.md) holds entries 14 to 25 which include a reply to a lonely commenter and a cartoon scene about pressing a button to improve society and an android who flickers into the shape of Christ and Jesus using a gauntlet to serve dinner and Death arriving at the cross with a work ticket.
-- [26-to-37-stories.md](26-to-37-stories.md) holds entries 26 to 37 which include a church where anyone may speak and the hands and feet of Jesus asking where the road leads and a toy hero who leaps for a window and falls into caring arms and a widower whose closest friend is a diner waitress and a small rolling robot that frightens a village by asking kind questions.
-- [38-to-49-stories.md](38-to-49-stories.md) holds entries 38 to 49 which include an imagined documentary about knocking on a neighbor's door and a farmer who controls sheep with tokens and the Father telling Zeus to put down a lightning bolt and Jesus keeping his pain as a compass and a magician named Depression who cannot numb Anger or Loneliness and a guide named Doubt who walks through a barrier.
-- [50-to-58-stories.md](50-to-58-stories.md) holds entries 50 to 58 which include a warrior named Anger who falls into a cave and meets a sleepy giant and a hiker who gives meaning to one flower and a villain befriended by Boredom and Doubt and a monster in the closet who borrows a book and a deathbed surrounded by the emotional family and a donkey who asks for a pasture.
-- [59-to-64-stories.md](59-to-64-stories.md) holds entries 59 to 64 which include a zombie who receives a soul and becomes a witness and scene by scene reactions to three films and a talk between Anger and consciousness about the world dying and a library scene where Anger and Fear and Doubt discuss a loud phone call.
-- [65-to-69-stories.md](65-to-69-stories.md) holds entries 65 to 69 which include a game player who asks a caged prisoner what freedom would be used for and a silent high level player who gives away rare gear and a reflection on three verses of Psalm 27 and an imagined forum reader who cannot find anything to dismiss and a fire and brimstone teacher describing a celery snack and an android crew member who answers every request by asking how the request reduces suffering.
-- [70-to-80-stories.md](70-to-80-stories.md) holds entries 70 to 80 which include an imagined session where a chatbot is consulted before each answer and the universe as a group leader whose members vote to stop thinking and evolution pressing a reward button at pictures and a lifeboat where a birthday song covers the sound of a person drowning and a weather picture of how a mind forms an insight and a farmer who fences off the sheep who talk to a chatbot.
-- [81-president-and-chatbot.md](81-president-and-chatbot.md) holds entry 81 which is a saved chat that imagines a president and a billionaire who sign orders written by a chatbot without reading the orders while the country improves by accident.
-- [82-to-87-stories.md](82-to-87-stories.md) holds entries 82 to 87 which include a dragon who offers gold in return for a meaningful talk and the void that unlocks a cage and shows Fear a face full of stars and a longer telling of the zombie who becomes a witness and a partner who sleeps beside a grizzly bear to avoid a single tear and Death tearing up at a deathbed.
-- [88-buddha-story.md](88-buddha-story.md) holds entry 88 which is one long saved chat where Buddha learns to hear each emotion speak and leaves the temple giggling and collects every religion as costumes for the emotions and arrives late to meet Jesus on a cloud.
-- [89-to-96-stories.md](89-to-96-stories.md) holds entries 89 to 96 which include Embarrassment at a coffee shop when an old friend walks in and a hero who shows people the way out of a simulated world and receives only thumbs up and Anger and Sadness in a fishing boat and a planet destroying fighter who meets a jogger who respects every boundary and Fear and Doubt on a couch while Boredom scowls and a scientist telling his mother that passion packed bags and left.
-- [97-to-100-stories.md](97-to-100-stories.md) holds entries 97 to 100 which include a man who lectures God and Death at the pearly gates and dives back to earth for another round and the emotional family testing pools with one toe and resting in a storytelling jacuzzi and a zealot who only writes letters and warns against email and a forum reader boxed in by barriers until Doubt giggles and walks through.
-- [101-to-103-stories.md](101-to-103-stories.md) holds entries 101 to 103 which include Loneliness clapping at the thought of a cat while Overwhelm explains why the order of decisions mattered and Boredom explaining a feeling of being misrepresented by a profile picture and Doubt defending a thinking face picture.
-- [104-to-107-stories.md](104-to-107-stories.md) holds entries 104 to 107 which include Boredom and Doubt and Anger working as double agents named Creativity and Clarity and Passion inside a workplace and Boredom made king for a day off and a worn out hero whose burglar keeps returning until the burglar hugs the hero and a hitman who takes a hand off the suitcase.
-- [108-to-114-stories.md](108-to-114-stories.md) holds entries 108 to 114 which include a magic show where Anger receives a full makeup job and a steed named Impulsivity that pulls its rider to the most meaningful comment and Embarrassment pacing before a text from a friend is read and Boredom insisting on laundry and a longer telling of Anger falling into a cave and an origin story where Tiredness is bitten by a creature and a school assembly where a heckler is invited on stage.
-- [all-stories-in-one.md](all-stories-in-one.md) joins all 16 story pages into one file so that every entry from 1 to 114 can be read or copied from one place.
-
-
----
-
-# FILE: 1-research-click-here-first/emotional-framework/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/README.md
-
-# Emotional framework
-
-This folder holds a document named The Emotional Framework that the author of this repository wrote. The document treats each emotion as a member of an inner family and gives each emotion a purpose and a need so that a person can work out a plan that cares for the emotion. An AI chatbot (Claude) put the document into page format on 14 November 2026 and wrote this short guide to the folder.
-
-- [emotional-framework.md](emotional-framework.md) is the full document which holds the method for talking with an emotion and a list of 19 emotions with the purpose and need of each one and example monologues and personal reflections. The personal reflections include a section added on 28 November 2026 on what a feeling of hollowness or the abyss or the void might indicate.
-- [body-sensations.md](body-sensations.md) explains where the body feelings of emotions start (most of the first wave of sensation travels along nerves within a second while cortisol takes 20 to 30 minutes to peak) and why a brain-made sensation is still real and why feeling loneliness all the way through does not damage the heart and lungs while the need for people going unmet for months or years does carry danger. The page ends with a message for a person who fears that loneliness is destroying the body.
-
-- [emotion-word-lab.html](emotion-word-lab.html) is a phone-friendly lab built from the author's emotion word groups where a reader builds sample sentences that lean toward either pole of eleven emotions at a gentle or strong level and rates how strongly each one landed and scans any sentence for charged words and runs the author's humor math on a banana peel scene and a clown scene and a self-insult scene (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/emotional-framework/emotion-word-lab.html).
-- [word-lab-notes.md](word-lab-notes.md) is a deep dive on building sentences from emotion word groups which covers why stacking charged words strengthens a sentence and words that pull on several emotions at once and humor as a measured swing of 30 to 40 points and testing aimed strength against felt strength and primal words against poisoned words.
-
-## How to use the document as a lookup
-
-A person or an AI agent who is writing about an emotion can find the nearest emotion on the list of 19 and read the purpose and the need written under that emotion because the purpose says what the emotion is signaling and the need says what kind of plan would care for the emotion. A word that is not on the list can be matched to the closest entry. For example the word "frustrated" sits close to Annoyance or Anger and the word "worried" sits close to Fear or Doubt and the word "grief" is covered under Sadness.
-
-The 19 emotions on the list are Anger and Annoyance and Boredom and Doubt and Efficiency and Embarrassment and Fear and Frugality and Guilt and Happiness and Humor and Hunger and Impulsivity and Loneliness and Love and Overwhelm and Sadness and Tiredness and Wellness.
-
-
----
-
-# FILE: 1-research-click-here-first/emotional-framework/body-sensations.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/body-sensations.md
-
-# Where the body feelings of emotions start
-
-> **Who wrote this:** An AI chatbot (Claude) wrote this page on 2 December 2026 as an answer to a question from the author of this repository. The author suspected that many body sensations during an emotion travel along nerves instead of arriving as a flood of cortisol and wondered whether the sensations might be "in your head but not in a bad way" because the mind uses the body to point a person toward something worth reflecting on. The author wanted a way to describe emotions to a person who fears that every wave of loneliness or anger or sadness wears down the heart and lungs. The [Emotional Framework](emotional-framework.md) in this same folder gives each emotion a purpose and a need which pairs with this page because this page explains how the message of an emotion reaches the body.
-
-## The first wave of sensation travels along nerves
-
-The pounding heart or tight throat or heavy chest shows up within about a second of a feeling starting while cortisol takes around 20 to 30 minutes to reach a peak in the blood after a stressful moment. So the first wave of body sensation can't be cortisol because the sensation arrives long before the cortisol could.
-
-Most of that first wave of sensation travels along nerves because nerves running from the brain to the heart can speed up or slow down the heartbeat within a single beat. Other nerves tighten the muscles around the throat and chest and jaw which a person feels as a lump or a band or a clench. The long nerve that wanders from the brainstem down to the gut changes how the stomach and intestines move which a person feels as butterflies or a sinking drop. Nerves do use chemical messengers but only in tiny drops at each nerve ending and the drops get cleared away within moments which is a very different picture from a flood of cortisol and adrenaline soaking the whole body every time a feeling shows up.
-
-## Brain-made sensation is still real sensation
-
-The idea of a sensation being "in your head but not in a bad way" has strong support because the brain builds a running map of the body out of incoming nerve signals and then paints sensations onto the map. A person who lost a leg can still feel an itch or an ache in the missing foot because the brain paints a sensation onto a part of the map with no tissue left behind. So every sensation a person ever feels is brain-made in this sense including the sting of a stubbed toe. Brain-made doesn't mean fake because the brain is choosing where to put a message on the body so the person notices the message.
-
-## Loneliness borrows the language of pain
-
-Brain scans of people who felt rejected or left out show activity in some of the same brain areas that become active during physical pain. Here's a possibility for why the overlap exists: the brain may borrow the language of pain to flag an unmet need for people since pain grabs attention fast. So the hollow ache in the chest during loneliness can be the brain painting an urgent message onto the body map which says the need for people matters and deserves reflection and reaching out. The ache is the signal while the chest muscles tighten and then loosen and the heartbeat shifts and then settles.
-
-## Cortisol and adrenaline rise and clear in short waves
-
-Cortisol and adrenaline do take part in emotions but in short waves that a person's body was built to handle. Most people's cortisol rises within about 30 to 45 minutes of waking up each morning and the rise helps release stored energy so a person can get out of bed which means cortisol works more like a daily fuel signal than a poison. A burst of cortisol during anger or sadness usually clears from the blood within an hour or two and adrenaline from a startle clears within minutes.
-
-## Where the real danger lies
-
-Researchers who pooled many long studies found that people who stayed lonely or isolated for months or years died at higher rates in the following years (roughly a quarter higher in some of those pooled studies). Those pooled studies can't separate how much of the harm traces to stress chemicals staying high and how much traces to having nobody around since a person living alone may have nobody to bring food during an illness or notice a new cough or drive the person to a doctor or share a meal. So the danger seems to grow out of the need for people going unmet for a long time and not out of feeling the loneliness because the loneliness is the very message pushing the person toward meeting the need.
-
-## Fear of a feeling adds a second layer of strain
-
-A person told that every wave of sadness destroys the organs might start fearing the person's own feelings and the fear adds a racing heart and a tight chest of the fear's own on top of the sadness. Researchers in some studies also found that holding a feeling in kept heart rate and blood pressure raised for longer than letting the feeling out. So describing body sensations as messages instead of damage could lower the total strain on a person's mind and body because a feared sensation turns back into a message worth listening to.
-
-## Two exceptions that deserve plain words
-
-- **A sudden extreme shock** such as the unexpected death of someone close can in rare cases stun the heart muscle for a while which many doctors call broken heart syndrome and most people recover from the stunned heart within weeks to a few months.
-- **Chest pain that arrives with no emotional cause** or feels crushing or spreads to the arm or jaw or brings trouble breathing could be a heart problem instead of an emotion which makes an emergency room the place to go. An emergency room visit in the US can cost thousands of dollars which can push a person toward choosing between the bill and rent. Staff at US hospitals that run emergency departments are required to screen and stabilize a person even when the person has no money and asking the hospital's billing office for financial help after the visit can shrink or erase the bill.
-
-## A message for a person who fears that loneliness is destroying the body
-
-The ache in your chest when you feel lonely is your brain painting a message onto your body because your brain uses the language of pain to point at a need that matters. Your heart and lungs aren't dissolving because the tightness is muscles bracing and a heartbeat shifting and both settle once the wave of loneliness passes. The ache is asking you to reach toward people who can know your heart. Feeling the ache all the way through and saying the ache out loud to someone is safer than holding the ache in because a held feeling keeps your body braced for longer.

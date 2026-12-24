@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 6874,
- "total_bytes": 529739964,
+ "file_count": 6891,
+ "total_bytes": 529828065,
  "files": [
   {
    "path": ".gitignore",
@@ -6121,7 +6121,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 377994,
+   "bytes": 379660,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -6130,7 +6130,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 133043,
+   "bytes": 134573,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -7730,6 +7730,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-you-the-trucks-fine.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-miss-having-somebody-who-thinks-im-wrong.md",
+   "title": "I Miss Having Somebody Who Thinks I’m Wrong",
+   "bytes": 7664,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-miss-having-somebody-who-thinks-im-wrong.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-miss-having-somebody-who-thinks-im-wrong.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md",
    "title": "I Need This Job. I Need Somewhere to Go.",
    "bytes": 37881,
@@ -8342,6 +8351,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/totals.csv"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/read-receipt-from-the-housing-office.md",
+   "title": "I Want a Read Receipt From the Housing Office",
+   "bytes": 7338,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/read-receipt-from-the-housing-office.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/read-receipt-from-the-housing-office.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ready-for-nobody.md",
    "title": "How Much Are We Paying to Keep the House Ready for Nobody?",
    "bytes": 6997,
@@ -8826,6 +8844,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-he-says-he-wasnt-praying.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-he-says-he-wasnt-praying.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-he-sleeps-beautifully.md",
+   "title": "Suppose He Comes Home and Sleeps Beautifully",
+   "bytes": 7885,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-he-sleeps-beautifully.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-he-sleeps-beautifully.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-the-man-at-the-well-is-right.md",
@@ -10293,6 +10320,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-their-life-back-after-the-apology.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-their-life-back-after-the-apology.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-be-a-little-weird.md",
+   "title": "Who Gets to Be a Little Weird While They Learn?",
+   "bytes": 7864,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-be-a-little-weird.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-be-a-little-weird.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md",
@@ -27109,7 +27145,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 267075,
+   "bytes": 267302,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -29890,7 +29926,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 41550,
+   "bytes": 41652,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -29899,7 +29935,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
    "title": "Novels by Opus 5.6:",
-   "bytes": 3077,
+   "bytes": 3341,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
@@ -30894,6 +30930,123 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-07-sunday.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-week-that-fine-quit-working/chapter-07-sunday.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/README.md",
+   "title": "The Year the Paper Went Blank",
+   "bytes": 3015,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-01-january-the-clerk.md",
+   "title": "January: The Clerk",
+   "bytes": 3780,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-01-january-the-clerk.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-01-january-the-clerk.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-02-february-the-man-with-the-duplex.md",
+   "title": "February: The Man with the Duplex",
+   "bytes": 4038,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-02-february-the-man-with-the-duplex.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-02-february-the-man-with-the-duplex.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-03-march-the-deputy.md",
+   "title": "March: The Deputy",
+   "bytes": 3791,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-03-march-the-deputy.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-03-march-the-deputy.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-04-april-what-she-put-in-the-diaper-bag.md",
+   "title": "April: What She Put in the Diaper Bag",
+   "bytes": 3964,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-04-april-what-she-put-in-the-diaper-bag.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-04-april-what-she-put-in-the-diaper-bag.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-05-may-the-foreman.md",
+   "title": "May: The Foreman",
+   "bytes": 4171,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-05-may-the-foreman.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-05-may-the-foreman.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-06-june-somebody-elses-toilet.md",
+   "title": "June: Somebody Else's Toilet",
+   "bytes": 4625,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-06-june-somebody-elses-toilet.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-06-june-somebody-elses-toilet.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-07-july-the-man-from-the-forty-first-floor.md",
+   "title": "July: The Man from the Forty-First Floor",
+   "bytes": 4209,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-07-july-the-man-from-the-forty-first-floor.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-07-july-the-man-from-the-forty-first-floor.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-08-august-everybody-was-outside.md",
+   "title": "August: Everybody Was Outside",
+   "bytes": 3794,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-08-august-everybody-was-outside.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-08-august-everybody-was-outside.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-09-september-what-i-did-this-year-by-marcy-dunn.md",
+   "title": "September: What I Did This Year by Marcy Dunn",
+   "bytes": 3756,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-09-september-what-i-did-this-year-by-marcy-dunn.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-09-september-what-i-did-this-year-by-marcy-dunn.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-10-october-a-letter-to-the-editor.md",
+   "title": "October: A Letter to the Editor",
+   "bytes": 3859,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-10-october-a-letter-to-the-editor.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-10-october-a-letter-to-the-editor.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-11-november-what-the-economist-wrote-in-the-margins.md",
+   "title": "November: What the Economist Wrote in the Margins",
+   "bytes": 4671,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-11-november-what-the-economist-wrote-in-the-margins.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-11-november-what-the-economist-wrote-in-the-margins.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-12-december-the-ink.md",
+   "title": "December: The Ink",
+   "bytes": 5888,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-12-december-the-ink.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-year-the-paper-went-blank/chapter-12-december-the-ink.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/who-took-the-bread/README.md",

@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (619 pages):
+### Added 23 December 2026 (632 pages):
 
+- [The Year the Paper Went Blank](novels/the-year-the-paper-went-blank/README.md): a novel in twelve months about a county where nobody can be put out because the ink won't stay on the page. It tries to be fair about the pipe.
 - [It takes a lot of work to get one person to hurt another](general-reflections/it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md): People say that violence is human nature. Then how come it takes thirteen weeks and a drill sergeant and a word for the other fellow that isn't his name?
 - [It's Sunday night](general-reflections/its-sunday-night.md): It gets here at about ten to six. The light goes a certain color. Nobody's done anything to her yet.
 - [Read 9:14 PM](general-reflections/read-9-14-pm.md): It's two words and a time in little gray letters. She's been looking at them since 9:14.
