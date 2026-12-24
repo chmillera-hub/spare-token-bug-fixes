@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:18 PM · <a name="the-four-words-i-want-to-beat-you-to-index-a"></a>[The Four Words I Want to Beat You To](the-four-words-i-want-to-beat-you-to.md#the-four-words-i-want-to-beat-you-to-index-b)
+
+If you warned me and I got it wrong, I’d like to learn how to say “You told me so” before you have to. What would it take to make the admission useful?
+
 ### 4:16 PM · <a name="the-leak-outlasted-the-tenant-index-a"></a>[The Leak Outlasted the Tenant](the-leak-outlasted-the-tenant.md#the-leak-outlasted-the-tenant-index-b)
 
 A person can move away from a problem before anybody fixes it. What would a housing office discover if it followed the address after it lost touch with the complainant?
