@@ -43,8 +43,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (396 pages):
+### Added 24 December 2026 (401 pages):
 
+- [What's in the price of a house](general-reflections/whats-in-the-price-of-a-house.md): Somebody buys a small house for three hundred thousand dollars and by the time that she's done she's paid about six. A look at where each piece of that went and how much of it was ever a house.
+- [Responsible only means able to answer](general-reflections/responsible-means-able-to-answer.md): It's one of the heaviest words that people get hit with and if you take it apart then all that it says is able to answer. A look at who gets asked and who never has to.
+- [Who says that she deserves it?](general-reflections/who-says-that-she-deserves-it.md): Deserve sounds like something that's in a person the way that her blood is but nobody's ever found it with a microscope. A look at who does the deciding and why it nearly always works out that he deserves his.
+- [Everything good is made out of somebody being able to say no](general-reflections/everything-good-is-made-out-of-somebody-being-able-to-say-no.md): A yes isn't worth anything unless there could've been a no. A look at marriage and work and sex and friendship and prayer with that one rule and at what happens to all of them when the rent's due.
+- [Keeping *who* safe?](general-reflections/keeping-who-safe.md): Public safety's a phrase that everybody's in favor of and it'd be a good idea to ask which public. A look at what really kills people in a year and at what the people with the guns get sent out for.
 - [One town of ten thousand](general-reflections/one-town-of-ten-thousand.md): What it would really take for everybody in one ordinary town to have supper and a door that locks and one person who knows them. It's all worked out with a pencil and it turns out to be smaller than the high school.
 - [The first night outside and it goes hour by hour](general-reflections/the-first-night-outside-hour-by-hour.md): What a person could do between losing the place and the next morning. It goes hour by hour and it says plainly what might go wrong with each thing and what to do about that.
 - [There's a paper on her door and she's got seven days](general-reflections/theres-a-paper-on-her-door-and-shes-got-seven-days.md): Somebody who you know just got an eviction notice and you'd like to help and you don't know a thing about it. Here's what two people can do in a week at a kitchen table.

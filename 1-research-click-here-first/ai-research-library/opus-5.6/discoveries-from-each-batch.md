@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundredth batch on what's inside of some words:
+
+- **She'd wanted to be let stay in one place:** it was three hundred thousand dollars and she paid about nine.
+- **They kept the response and took out the able:** they've looked right at a person with both of her arms tied and told her to catch.
+- **You're Bob:** try saying who's saying it.
+- **The good part was never the yes:** it's that there'd been a no sitting right there and she hadn't picked it up.
+- **You can work out what's really being protected by which direction it won't go:** it's one car and three people on one street.
+
 ## The hundred and ninety-ninth batch on what could really be done:
 
 - **It's a bus:** forty people out of ten thousand and everybody'd been talking as if it was the ocean.
