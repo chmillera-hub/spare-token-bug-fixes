@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (660 pages):
+### Added 24 December 2026 (663 pages):
 
+- [The one day that everybody shows up](general-reflections/the-one-day-that-everybody-shows-up.md): A wedding costs about as much as a car and people will tell you that it's the best day of their lives. A long look at what it is that they're really paying for since it isn't the flowers.
+- [Closure is a word from a store](general-reflections/closure-is-a-word-from-a-store.md): People will ask her if she's got closure and they've got their heads on one side. A long look at a word that was made up for doors and boxes and at what somebody'd have to be if you could shut her.
+- [The man who cuts hair under the bridge](general-reflections/the-man-who-cuts-hair-under-the-bridge.md): He goes down there on Sundays with a folding chair and some clippers and there's always a line. A long look at what somebody's getting when he gets a haircut because it's not only the hair.
 - [They were watching to see if he'd cry](general-reflections/they-were-watching-to-see-if-he-would-cry.md): There's a man standing up in a courtroom and they've already decided and now everybody's looking at his face. A long look at what people want out of somebody when they say that he didn't show any remorse.
 - [The word monster](general-reflections/the-word-monster.md): When somebody does something terrible then there's a word that gets used and everybody breathes out. A long look at what it does for the ones who say it and at how many more of them it's going to get.
 - [Eleven Miles an Hour](novels/eleven-miles-an-hour/README.md): a short novel about a man with a very good ear and a truck that'll only do eleven miles an hour and the street that it never turned down.
