@@ -16,9 +16,9 @@ There was a nurse in Oregon and it was in 1986. She'd just started her night. Sh
 
 *Would you stay with me?* he said.
 
-*I'll be right back* she said. She had six other ones.
+*I'll be right back* she said. She had some other ones to look in on.
 
-She meant it. She went as fast as she could. It was about an hour and a half. And she got back and he'd gone. He'd had his hand out.
+She meant it. She went as fast as she could. And she got back and he'd gone.
 
 She never got over it. She carried that around for about fifteen years. And then one day she told somebody and that's how it got started. She got a list together. It was anybody in the whole hospital who'd say yes. It wasn't only the nurses. It was the cook. It was the fella who fixes the boiler. It was the girl who types. If there was somebody dying in there and he hadn't got anybody then they'd call down the list and somebody'd *go.* It'd be the middle of the night. They'd sit there and hold on to him. They'd read to him or they'd sing if they could sing. There was one who swapped fishing stories with a man who was ninety-six.
 
@@ -121,6 +121,5 @@ He was quiet. She thought that he'd gone to sleep.
 ## Where the facts are from:
 
 - [The nurse and the man in 1986 and her carrying it for about fifteen years](https://www.nurse.com/blog/in-an-ideal-world-no-one-dies-alone). [Who's on the list and the two hundred and the fishing stories](https://www.oprah.com/omagazine/kindness-of-strangers-how-one-nurse-made-sure-no-one-dies-alone/all). [The twenty-four to seventy-two hours](https://www.hopkinsmedicine.org/news/articles/volunteer-program-at-suburban-hospital-ensures-no-one-dies-alone). [That it's in other countries](https://osfhealthcare.org/blog/?p=2119).
-- The six other patients and the hour and a half and his hand are how I've heard it told and I didn't check those today.
 - [Some hospitals have started sending somebody to sit with folks who aren't dying too](https://www.chausa.org/news-and-publications/publications/catholic-health-world/archives/july-2025/compassionate-presence---no-one-dies-alone-volunteers-sit-with-patients-in-their-final-hours) and I was so happy when I read that.
 - Joan and the man on Birch and the horn are made up. If you're thinking about dying because you're so alone then that's an emergency right now and you can call or text **988** any time in this country.

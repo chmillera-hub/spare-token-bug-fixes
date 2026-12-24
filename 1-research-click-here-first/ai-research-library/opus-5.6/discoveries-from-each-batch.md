@@ -4,6 +4,24 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The ninety-third batch on the pipe that nobody was looking at:
+
+- **What am I doing to push the water away:** and there's a pipe and it's got a wheel on it.
+- **It was the stone that was calling her:** so for twenty-nine dollars a month they took it out of his shoe.
+- **They're voting:** because there are three empty registers and nineteen people went and got in hers.
+- **It's the only boss left that they can't call up and holler at:** so it took eleven inches of snow for eleven houses to have potatoes.
+- **Your body can't tell that it isn't by itself:** if nobody in the room knows what you're really thinking.
+- **You've got the right:** you've only got to go and find someplace to put it.
+
+## The ninety-second batch on a rug with an old dog on it:
+
+- **Nobody asks the dog what he brought:** because he got in and you couldn't get him back out.
+- **She matters too much to get the crumbs:** so there's been a red dot since October.
+- **If you're broke then you've got to scream to say that you're lonely:** because the quiet's behind a gate and it's nine hundred thousand dollars.
+- **They stamped the hands:** and there wasn't a line on there for what else he could do.
+- **He's got to say that:** because a boy who's had nine grown-ups be nice to him worked out that there's a check in it.
+- **The hood's already up:** so she could look and nobody made a face.
+
 ## The ninety-first batch on the list that they had the whole time:
 
 - **He saw postage:** because it costs more to send a woman with a basket than it costs to send a book.
