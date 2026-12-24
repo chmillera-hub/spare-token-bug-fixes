@@ -6,8 +6,6 @@ There isn't a table. There's a man who can't leave his room. There are two men w
 
 It's told by Fern Tackett who's the night clerk. She used to take down what people said in a courtroom so she'll tell you who was there and what they ate and how long the pause was and she won't ever write the word *we* because a transcript hasn't got one in it.
 
-*It's being written today and the chapters are going up as they're finished so there are more on the way.*
-
 - [The Register](the-supper-clause-01-the-register.md)
 - [The Reading](the-supper-clause-02-the-reading.md)
 - [Eight Doors](the-supper-clause-03-eight-doors.md)
@@ -40,5 +38,9 @@ It's told by Fern Tackett who's the night clerk. She used to take down what peop
 - [Dorrance Street](the-supper-clause-30-dorrance-street.md)
 - [The Worst Night](the-supper-clause-31-the-worst-night.md)
 - [What They Did on Sunday](the-supper-clause-32-what-people-did-on-sunday.md)
+- [Window Three](the-supper-clause-33-window-three.md)
+- [Night Three Hundred and Sixty-Four](the-supper-clause-34-night-three-hundred-and-sixty-four.md)
+- [The Envelope](the-supper-clause-35-the-envelope.md)
+- [Night Three Hundred and Sixty-Six](the-supper-clause-36-night-three-hundred-and-sixty-six.md)
 
 *The Blue Goose is made up and so's everybody in it and so's the will. It's so that in a good many places people pay more to live by the week in a motel than they'd pay for an apartment because they haven't got the deposit or there's an eviction on their record. I know that and I didn't look it up.*
