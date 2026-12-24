@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:05 AM · <a name="could-i-give-you-my-answer-after-breakfast-index-a"></a>[Could I Give You My Answer After Breakfast?](could-i-give-you-my-answer-after-breakfast.md#could-i-give-you-my-answer-after-breakfast-index-b)
+
+Food, a safe place to sleep and a conversation can change what somebody is willing to agree to. I’d like the person making the offer to be there for the second answer.
+
 ### 5:03 AM · <a name="what-would-you-talk-about-if-the-meter-stopped-index-a"></a>[What Would You Talk About If the Meter Stopped?](what-would-you-talk-about-if-the-meter-stopped.md#what-would-you-talk-about-if-the-meter-stopped-index-b)
 
 The price of a room can decide how quickly a conversation has to become meaningful. A defense of the gloriously inefficient first hour of getting to know somebody.
