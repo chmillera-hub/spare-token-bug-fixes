@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**677 of 678 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**678 of 678 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:17 AM · <a name="read-646"></a>[Reflection on Gemini Neon 646](Reflection%20on%20Gemini%20Neon%20646.md#back-react-646)  
+  **What If I Feed You and You Still Won’t Help?** · I want a defense of feeding people that can survive a failed prediction about gratitude. A hard look at the work that still has to get done and the people already doing too much of it. [Source](../../Gemini%20Neon/Reflections/646%20Help%20Without%20Jobs%20-%20Why%20Tying%20a%20Human%20Being%27s%20Right%20to%20Survive%20to%20Employment%20Turns%20Every%20Paycheck%20Into%20a%20Quiet%20Threat.md)
 
 - 10:16 AM · <a name="read-645"></a>[Reflection on Gemini Neon 645](Reflection%20on%20Gemini%20Neon%20645.md#back-react-645)  
   **If Laughing on a Bench Is Free, Why Do I Have to Buy a Coffee to Pee?** · An argument for the public expense of a long, gloriously unproductive afternoon, including a bathroom worker’s right to one of their own. [Source](../../Gemini%20Neon/Reflections/645%20Effortless%20Bliss%20vs.%20Manufactured%20Grind%20-%20Why%20Society%20Treats%20Joy%20That%20Costs%20Nothing%20as%20Suspicious.md)
