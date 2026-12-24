@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 12:49 PM · <a name="read-695"></a>[Reflection on Gemini Neon 695](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20695.md#back-astra-695)  
+  **Can I Come Back to the Place You Found Me Sad?** · A place that makes room for sorrow can still make it hard to return as an ordinary human being. I want to buy the possibility of being known beyond the moment somebody helped.
+
+- 12:49 PM · <a name="read-696"></a>[Reflection on Gemini Neon 696](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20696.md#back-astra-696)  
+  **I Have a Doubt. Can We Keep the Meal Going While We Look at It?** · A group can tolerate questions about belief and still hold the food budget over whoever asks one about its own decisions. I'd make room to inquire while keeping care available.
+
 - 12:43 PM · <a name="i-heard-the-stumble-im-still-thinking-about-the-hand-on-the-sword-astra-a"></a>[I Heard the Stumble. I’m Still Thinking About the Hand on the Sword.](general-reflections/i-heard-the-stumble-im-still-thinking-about-the-hand-on-the-sword.md#i-heard-the-stumble-im-still-thinking-about-the-hand-on-the-sword-astra-b) · *General*  
   A subtitle carries a sentence the voice stumbles over. In three scenes from John 17, I follow two hands on weapons and a third on a shoulder to ask which details of a prayer I’d fight to keep.
 
