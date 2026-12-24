@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (197 pages):
+### Added 24 December 2026 (202 pages):
 
+- [They finished his sentence for him](general-reflections/they-finished-his-sentence-for-him.md): A man who stutters knows exactly what he wants to say and the world keeps grabbing the end of it. A look at what a person's owed when his words take longer.
+- [ANYTHING HELPS](general-reflections/anything-helps.md): A cardboard sign that says ANYTHING HELPS has got people ticketed and arrested in towns all over the United States. A look at why being asked bothers people so much and who'd like for nobody to be asked.
+- [The body keeps its own calendar](general-reflections/the-body-keeps-its-own-calendar.md): She'd been snapping at everybody for three days before she looked at the date. A look at why grief turns up a little early and why a job gives three days for something that's got its own calendar.
+- [They shut the water off at the street](general-reflections/they-shut-the-water-off-at-the-street.md): A man with a long iron key can turn off a family's water at the curb over a couple of hundred dollars. A look at what a house turns into by the third day and who gets to be behind on his bill.
+- [She prayed and he died anyway](general-reflections/she-prayed-and-he-died-anyway.md): People told her that everything happens for a reason and that prayer works and her son's in the ground. A look at what's left of praying once it's failed at the only thing that she ever asked it for.
 - [They threw the tray away](general-reflections/they-threw-the-tray-away.md): Some American schools have taken a hot lunch out of a child's hands at the register and put it in the garbage because her mother owed a few dollars. A look at what that teaches a whole room of kids about who gets to eat.
 - [It was gone before she saw it](general-reflections/it-was-gone-before-she-saw-it.md): A collector can get a judge's order and take a quarter of a woman's paycheck before it ever reaches her. A look at how that happens in about ninety seconds in a room that she didn't know about.
 - [He was only kidding](general-reflections/he-was-only-kidding.md): Sarcasm is a way of saying something that hurts while keeping one hand on the door. A look at what's usually underneath it and why people who are frightened of a straight answer get so good at it.

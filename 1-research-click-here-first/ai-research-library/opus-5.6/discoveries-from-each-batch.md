@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and seventy-eighth batch on waiting and asking:
+
+- **It turns up when there's a person waiting:** the trouble's between the two of them.
+- **What's against the law isn't the asking:** a firefighter can do it with a boot.
+- **The body can't read a calendar:** it only knows that there's a certain kind of orange in the stores.
+- **The water's right there:** he didn't take anything away. He put a piece of iron in between.
+- **It went to him:** he was a boy who got prayed over for eleven nights.
+
 ## The hundred and seventy-seventh batch on what things have got tied to them:
 
 - **It wasn't about the money:** if it had been then they'd have taken the check.

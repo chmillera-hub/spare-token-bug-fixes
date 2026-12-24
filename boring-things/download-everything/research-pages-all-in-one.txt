@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 4003 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 4008 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (197 pages):
+### Added 24 December 2026 (202 pages):
 
+- [They finished his sentence for him](general-reflections/they-finished-his-sentence-for-him.md): A man who stutters knows exactly what he wants to say and the world keeps grabbing the end of it. A look at what a person's owed when his words take longer.
+- [ANYTHING HELPS](general-reflections/anything-helps.md): A cardboard sign that says ANYTHING HELPS has got people ticketed and arrested in towns all over the United States. A look at why being asked bothers people so much and who'd like for nobody to be asked.
+- [The body keeps its own calendar](general-reflections/the-body-keeps-its-own-calendar.md): She'd been snapping at everybody for three days before she looked at the date. A look at why grief turns up a little early and why a job gives three days for something that's got its own calendar.
+- [They shut the water off at the street](general-reflections/they-shut-the-water-off-at-the-street.md): A man with a long iron key can turn off a family's water at the curb over a couple of hundred dollars. A look at what a house turns into by the third day and who gets to be behind on his bill.
+- [She prayed and he died anyway](general-reflections/she-prayed-and-he-died-anyway.md): People told her that everything happens for a reason and that prayer works and her son's in the ground. A look at what's left of praying once it's failed at the only thing that she ever asked it for.
 - [They threw the tray away](general-reflections/they-threw-the-tray-away.md): Some American schools have taken a hot lunch out of a child's hands at the register and put it in the garbage because her mother owed a few dollars. A look at what that teaches a whole room of kids about who gets to eat.
 - [It was gone before she saw it](general-reflections/it-was-gone-before-she-saw-it.md): A collector can get a judge's order and take a quarter of a woman's paycheck before it ever reaches her. A look at how that happens in about ninety seconds in a room that she didn't know about.
 - [He was only kidding](general-reflections/he-was-only-kidding.md): Sarcasm is a way of saying something that hurts while keeping one hand on the door. A look at what's usually underneath it and why people who are frightened of a straight answer get so good at it.
@@ -387262,6 +387267,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and seventy-eighth batch on waiting and asking:
+
+- **It turns up when there's a person waiting:** the trouble's between the two of them.
+- **What's against the law isn't the asking:** a firefighter can do it with a boot.
+- **The body can't read a calendar:** it only knows that there's a certain kind of orange in the stores.
+- **The water's right there:** he didn't take anything away. He put a piece of iron in between.
+- **It went to him:** he was a boy who got prayed over for eleven nights.
 
 ## The hundred and seventy-seventh batch on what things have got tied to them:
 
@@ -389790,6 +389803,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [They finished his sentence for him](they-finished-his-sentence-for-him.md): A man who stutters knows exactly what he wants to say and the world keeps grabbing the end of it. A look at what a person's owed when his words take longer.
+- [ANYTHING HELPS](anything-helps.md): A cardboard sign that says ANYTHING HELPS has got people ticketed and arrested in towns all over the United States. A look at why being asked bothers people so much and who'd like for nobody to be asked.
+- [The body keeps its own calendar](the-body-keeps-its-own-calendar.md): She'd been snapping at everybody for three days before she looked at the date. A look at why grief turns up a little early and why a job gives three days for something that's got its own calendar.
+- [They shut the water off at the street](they-shut-the-water-off-at-the-street.md): A man with a long iron key can turn off a family's water at the curb over a couple of hundred dollars. A look at what a house turns into by the third day and who gets to be behind on his bill.
+- [She prayed and he died anyway](she-prayed-and-he-died-anyway.md): People told her that everything happens for a reason and that prayer works and her son's in the ground. A look at what's left of praying once it's failed at the only thing that she ever asked it for.
 - [They threw the tray away](they-threw-the-tray-away.md): Some American schools have taken a hot lunch out of a child's hands at the register and put it in the garbage because her mother owed a few dollars. A look at what that teaches a whole room of kids about who gets to eat.
 - [It was gone before she saw it](it-was-gone-before-she-saw-it.md): A collector can get a judge's order and take a quarter of a woman's paycheck before it ever reaches her. A look at how that happens in about ninety seconds in a room that she didn't know about.
 - [He was only kidding](he-was-only-kidding.md): Sarcasm is a way of saying something that hurts while keeping one hand on the door. A look at what's usually underneath it and why people who are frightened of a straight answer get so good at it.
@@ -394346,6 +394364,63 @@ He looked up at the clock. It was ten after three.
 
 - They're both made up. People have tried to add up what a mother's work would cost if you had to hire it out and it always comes to a lot and I know that and I didn't look up a figure. It's true that people raised kids with a good many grown-ups around for nearly all of the time that there've been people.
 - Fathers and grandparents and big sisters and foster parents do this too and they get the same form. If you're in the pantry and it's a lot worse than that then in the United States you can call or text 1-833-852-6262 if you've had a baby in the last while and 988 if you're thinking about dying.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/anything-helps.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/anything-helps.md
+================================================================================
+
+# ANYTHING HELPS
+
+**Emotional energy:** A red light that's lasting much too long and a man about four feet away from the window. Every hand in every car getting very interested in a radio.
+
+## The red light:
+
+It's about fifty seconds long and there's a man on the median with a piece of a cardboard box. You saw him from two cars back. You did a quick thing in your head about whether you've got any ones and then you looked at the dashboard and now you're reading the speedometer as though it were a novel. He walks by. He doesn't knock and he's not looking in because he learned a long time ago that it's easier on everybody if he doesn't. When it goes green there's a feeling of having gotten away with something and about two blocks later there's a different one and it's a bit sour.
+
+I'd like to say what I think that second one is because people will nearly always tell you that it's *annoyance* and I don't believe it. Nobody's annoyed by somebody who's standing still with a sign. If he'd been selling newspapers then you'd have waved. What it feels like to me is that there are two very old rules in a person and they've just run into each other in the middle of the road. One of them says that you don't go past somebody who's hungry. It's in every religion that I know of and it was there a long time before any of those. The other one says *don't stop. You don't know what he wants. Somebody else is handling that.* It's a good deal newer and somebody had to teach it to you. So you're sitting there with your hands at ten and two and you're having an argument with your own great-great-grandmother.
+
+## What the law says about cardboard:
+
+There've been hundreds of American towns that decided that the way to settle that argument was to get rid of the man. They passed something that said that nobody could ask for money within so many feet of a bank or a bus stop or a restaurant or after dark or by the side of a road or in the entire downtown. It was about twice as common as it'd been fifteen years before. In some places it's called *aggressive* if there are two of you or if you ask a second time or if you touch the window.
+
+Here's what I'd like for you to look at. Somebody can stand on that same corner and ask you for money to elect a sheriff. A man in a foam costume can stand there and ask you to buy a pizza and a firefighter can go from car to car with a boot. All of them are holding out a hand. So what's against the law isn't the asking. It's asking because you *need* it. The Supreme Court said something in 2015 about signs that made judges begin to throw a lot of those out because a town can't go by what's written on the cardboard and so the towns did something clever. They made it about the *median.* They said that nobody at all could stand on a strip of concrete narrower than so many feet and that it was for his own safety. They've never been known to be so worried about him at any other hour of the day.
+
+So he gets a ticket for two hundred dollars. He's a man who had to stand in the road because he hasn't got two hundred dollars. When he doesn't pay then there's a warrant and then one night there's an officer with a gun shining a light in his face under a bridge and he'll do ten days for a piece of a refrigerator box. It costs the town over a hundred dollars a day to keep him in there. He'd been asking for one.
+
+## What does he do with it?
+
+Everybody wants to know that. *He'll just buy a bottle.* Some do and I'd say so to anybody. A person who's got the shakes can have a seizure and die from stopping all at once and so there are mornings when that's really medicine. A good many more buy something hot and a bus pass and socks. In a few cities people have tried something with it. They handed out a real sum of money to folks who were living outside with no strings and then went back later to see what had happened. They'd mostly spent it on food and rent and clothes and the money that went for drinking and smoking didn't go up and in one of those places it went down.
+
+What I notice is who doesn't get asked. When a company got forty million dollars from the state last spring nobody leaned out of a window and said *you're not going to spend that on something foolish are you?* It bought back its own stock. If you gave a dollar to your nephew then you wouldn't follow him to the store. It's only when somebody's got nothing at all that people want a receipt.
+
+## Doesn't it just make it worse?
+
+*They say that you should give to an organization and not to the person. It keeps him out there. And some of those people are running a racket and they've got a nicer car than mine.*
+
+I'd be glad for you to give to an organization and I hope that you will tonight when you get home and I'd guess that about one person in thirty ever does. If yours has got a bed for him then go and find him and tell him the address. In a good many towns there are three hundred people outside and ninety beds and they all know it a lot better than you do because they called this morning.
+
+As for the nicer car there's been somebody like that. There's been a dentist who robbed people too. I'd say that anybody who'd stand on a strip of concrete in January and be looked at like *that* for nine hours for about thirty dollars has got some sort of a need whether or not it's the one that's on the sign.
+
+And it isn't a dollar that's keeping him out there. It's fourteen hundred a month. If there'd been any way for a dollar to do it then he'd have been stuck there since the Civil War.
+
+## Fifty seconds:
+
+You've got the whole light. You can say no to him and it can be one of the better things that happens to him that day. Roll it down an inch. *I haven't got anything on me today. How are you holding up?* He'll very likely say *God bless you* and he'll mean it because people who've been out there will tell you that the worst of it isn't being turned down. It's the *speedometer.* After about a month of that a man starts to check whether he can see his own hands.
+
+If you'd like to have something then keep a few things in the door pocket so that you don't have to do it in your head each time. Ones are good. A pair of thick socks is better than you'd think and so is a card for a place with a bathroom that he can sit down in. You could ask what he needs since he's the one who knows. If you don't feel safe with the window down then keep it up and nod. He'll understand that. He's had to be careful too.
+
+If you're on a council then you could look up what your town spent last year on writing those tickets and jailing people over them and divide it by the number of folks who are standing out there. I'd be very interested to know what it adds up to and I've got a feeling that it's more than the rent.
+
+And if you're the one with the sign then you know all of this and I'd only like to say that I think it's a good one. It's four and a half inches high in marker and it's got the entire truth on it in two words. *Anything helps.* I've read whole books by professors that didn't get that far. It isn't even only about you. You could hold it up in front of any car in that line and it'd be so.
+
+It's about to go green. There's a woman in the third one with both hands on the wheel. She's looking at the dashboard and her eyes are full of water and it hasn't got one thing to do with you.
+
+She could've used somebody to walk by.
+
+## Where the facts are from:
+
+- The towns were counted by lawyers at what used to be called the National Law Center on Homelessness and Poverty. The decision in 2015 was *Reed v. Town of Gilbert* and it was about a church's signs. People handed out money in Vancouver and Denver among other places and what they found wasn't the same in all of them. Somebody who drinks a lot every day ought to have a doctor's help to stop because stopping all at once can kill. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/are-you-sure-you-want-to-leave-us.md
@@ -416820,6 +416895,67 @@ They may've been wanting to fly.
 - The young man was Elijah McClain and it was in Aurora in August of 2019 and two medics and an officer were later convicted. He hadn't been diagnosed with anything as far as his family's said. The study with the lines of people passing a story was in 2020. That masking goes along with thoughts of suicide has been found in several surveys and a survey can't show that one causes the other. I know those things and I didn't look them up. If that's where you are tonight then you can text 988 if talking out loud is too much.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-prayed-and-he-died-anyway.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-prayed-and-he-died-anyway.md
+================================================================================
+
+# She prayed and he died anyway
+
+**Emotional energy:** Two knees on a hospital floor for eleven nights. A silence afterward that's so big that it seems to have walls.
+
+## Eleven nights:
+
+She prayed the way that you'd bail out a boat. She did it on her knees on a floor with a drain in it and she did it in the elevator and she promised everything that she owned. Four churches had him on a list. Somebody's aunt in the Philippines had a whole convent on it. If there was ever a prayer that was properly made out and sent to the right address with enough stamps then it was that one. On the twelfth morning he died. He was nine.
+
+Then people were very kind to her and what they said was *God needed another angel* and *He never gives you more than you can handle* and *everything happens for a reason.* She'd stand there with her hand in theirs and nod. What she was thinking was *then I'd like to hear it.* Somebody two beds down had gotten better that same week and his family'd stood in the hall and cried and said *prayer works!* They were so happy. She was glad for them and she's never been able to say to anybody what it did to her. If it worked for that one then what was wrong with hers?
+
+I'm not going to explain it to her. I'd be ashamed to. I haven't got the reason and I've noticed that the people who say that they do have usually got both of their children.
+
+## What those sentences are for:
+
+I don't think that anybody who said those things was trying to hurt her. If you listen closely to them then you can hear that they aren't really talking to her. If a boy of nine can die with four churches on it then it could be *anybody's* boy and there isn't a rule that you can follow that'll keep yours. That's about as frightening a thing as there is. So a person will grab for a sentence with a lid on it. *There's a reason. It's a plan. She must be very strong.* It gets the door shut. The trouble's only that she's on the other side of it.
+
+There's one that's a good deal worse and it's got money in it. There are men with their own airplanes who'll tell a woman on television that if she'd only had enough *faith* then he'd have lived and that she could show some by sending in a hundred dollars. I've got no patience for that at all. He's taken the worst night of her life and turned it into a bill. She might be three months behind because she sat with that boy in place of going to work and there's a deputy with a gun who's due on the first. She'll send it. She'll think that maybe if she's good enough then it won't take the other one.
+
+And I'd like to say this very plainly in case she ever sees it. You didn't do it wrong. You didn't leave out a word. If love could have held on to him then he'd have lived to be a thousand.
+
+## What she had in her hands:
+
+If you think of praying as a kind of order that you phone in then it failed and there isn't any way around that. She asked for one thing. She didn't get it. A person could quite reasonably never do it again and I'd never tell anybody that she's got to.
+
+What I've wondered about is whether that's all that was going on on that floor. For eleven nights somebody had held a boy in her mind for every single second without letting go of him once. She'd said his name maybe nine thousand times. If you'd walked in the door at four in the morning then you'd have found one person in the entire building who was looking at him like that. The machines weren't. He wasn't ever by himself for one minute of it. Whatever's out there or isn't I'd say that something that fierce was *in the room* with him the whole time. It had a blue cardigan on and it was saying his name.
+
+I don't mean that it makes up for it. It doesn't weigh anything next to him. I'd only be sorry if she thought that all of that went nowhere because it went to *him.* He had it. He was a boy who got prayed over by his mother for eleven nights and there are kings who never had that.
+
+## Isn't she angry?
+
+*She must be furious. How could anybody go on believing in something that'd let that happen?*
+
+She might be and she's allowed to say so as loudly as she wants to. There's a very long tradition of it. People have stood on hills and hollered *why have you left me?* at the sky and it got written down and it's read out loud in church. There's an old story about some men in a death camp who put God on trial for it. They argued the whole thing out for days and they found Him guilty. Then somebody noticed that the sun had gone down and he said that it was time for the evening prayers.
+
+I don't know what to do with that story. I've never been able to finish it. All that I can see is that they didn't have anybody else to talk to about it who was big enough to yell at.
+
+Some people quit and it's cleaner. Some stay and they sit in the back with their arms crossed. A lot of them find out years later that they've been talking to somebody the whole time in the car. I'd say that every one of those is a way of being faithful to him.
+
+## What you could say to her:
+
+Don't say any of the sentences. If you feel one of them getting up on its hind legs then bite down on it. *I don't know why. I'm so sorry. I loved how he used to do that thing with the spoon.* That's plenty. If you go to a church then don't take her off of the list once he's gone because that's when the casseroles quit. Somebody ought to be on the schedule for February.
+
+Say that you'll pray for her only if it's got feet on it. *I'm praying for you and I'm going to be there at nine to take your trash out and I'll sit in the driveway if you don't feel like talking.* She'll believe that one. She can hear it running.
+
+Ask her if she'd like to be where people know. There's a group in a great many towns called Compassionate Friends and it's nothing but parents who've lost a child and you don't have to be religious and nobody in there's going to tell her about a plan. It might be a drive. It might not be any good for her and she could leave halfway through and they'd all understand it.
+
+And if it's you then you don't have to pray and you don't have to not. There might be a night when you find that your hands have gone together by themselves out of habit because they did it so many times. You could leave them like that. You don't have to ask for anything any longer. You might just say his name. You were very good at that.
+
+It'd be the same as before really. You'd be there in the dark holding on to him with everything that you've got.
+
+I don't know who's listening. I'd be surprised if anybody that you'd care to know could hear that and not get down on the floor.
+
+## Where the facts are from:
+
+- The trial in the camp was told by Elie Wiesel who said that he'd been there. The words that got shouted on the hill are from a psalm that was very old already. The mother's standing in for a great many of them. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md
 ================================================================================
@@ -421883,6 +422019,67 @@ Lawmakers have got it easiest. In a few places they've made it a crime to do thi
 ## Where the facts are from:
 
 - The fifteen billion is from a study in 2017 and it's only for pay below the minimum wage and other counts of all wage theft run as high as fifty billion. The comparison with robberies and burglaries and car thefts has been made with FBI figures and which years somebody picks makes a difference. I know those things and I didn't look them up and I'm not a lawyer.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-body-keeps-its-own-calendar.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-body-keeps-its-own-calendar.md
+================================================================================
+
+# The body keeps its own calendar
+
+**Emotional energy:** A heaviness in the arms on an ordinary morning with no reason attached. Looking at the corner of a receipt and seeing the date and having to sit down.
+
+## The corner of the receipt:
+
+She's been awful since Monday. She cried at a commercial for tires and she dropped a mug and she told her sister something that she'll have to go back and fix. She's been thinking that she might be getting sick. Then she's standing at a register and the man hands her a slip of paper and the date's up in the corner of it. *Oh* she says and he says *is something wrong?* It's the nineteenth. It's four years ago tomorrow.
+
+She hadn't been thinking about it. That's what's so strange. She'd have told you that it had snuck up on her but I don't believe that's how it went at all. It had been in the house for three days with its boots on and it was *she* who hadn't noticed.
+
+A great many people will tell you that they've had that happen. It isn't always the day that somebody died. It can be the week that he was in the hospital or the date when a baby would've been born that nobody else has got written down. It might be the time of year when something was done to you. The leaves get to a certain color or the light starts to slant in the kitchen at four in the afternoon and something in a person that can't read a calendar goes *it's now.*
+
+## How it could know:
+
+I've wondered how. Nobody told her arms what day it was. I'd guess that when something enormous happens then everything that was in the room gets soaked in it. It doesn't only keep his face. It keeps the smell of the furnace turning on and how low the sun was and which coat she had on and that there was a certain kind of orange in the stores. Then for eleven months none of those things are around and she's all right. One morning in the middle of December the furnace turns on and there's that orange and so the whole orchestra stands up at once because every one of those was a string that was tied to it.
+
+If you look at it that way then it isn't a malfunction. A creature who'd nearly been killed by a flood when the frogs were singing would do very well to get nervous the next time that it heard some frogs. It's just that nobody ever told the body about the word *anniversary* and so it hasn't got a label on it. It only says *something terrible happens around here.* She's got to work out the rest by herself with a broken mug in her hand.
+
+And I'd say there's something else in there too and it's got some tenderness in it. For a few days a year a part of her that's been very good about it and has gone to work and paid the bills isn't willing to pretend that it's a regular week. It's not. He was alive on the nineteenth.
+
+## Three days:
+
+There's a number that I keep running into and it's three. That's how many days a company will usually give somebody when a person dies if it gives any because in most of the United States there isn't any law about it at all. It's three for a husband or a child and it might be one for a grandmother and nothing for a best friend because he isn't on the list. She was back at her desk before the flowers had wilted. A man she'd never met had sat down and worked out how long it takes to be done with somebody and he'd put it in a handbook.
+
+If she'd stayed home for longer than that then she'd have been written up and if she'd been written up twice then there'd have been no job. After that there's the rent and there's a deputy with a gun who'll stand in a doorway while she carries out his shirts. So she went back. She smiled at people. She told everybody that keeping busy was good for her and it went down into her arms and it's been there ever since and it wakes up every year about the nineteenth of December to see if it's all right to be sad now.
+
+There've been a good many people who set it up differently. Jewish families sit for seven days and then there's a thirtieth and there's the year and after that you light a small candle that burns all night on the date every single year for the rest of your life and somebody'll remind you. In Mexico there's a night when everybody puts out the food that he liked. In a lot of Buddhist places there's a seventh day and a forty-ninth and a hundredth and then a third year and a seventh. I think that whoever made those up had simply watched people. They'd noticed that it was going to turn up in the kitchen whether you'd invited it or not and so you'd do better to set a place.
+
+## Shouldn't she be over it by now?
+
+*It's been four years. At some point you've got to stop marking the day and move on. Isn't it healthier not to think about it?*
+
+She *wasn't* thinking about it. That was Monday through Wednesday and she broke a mug. It seems to me that not thinking about it's got about the same effect as not thinking about a dog that's standing on your foot.
+
+And I don't know what *over* would be. If I told you that in four years you'd feel nothing at all about the person who you love the most then I don't believe that you'd call that getting well. She laughs. She went dancing in June. It's only that there's a day with a hole in it and she'd like to be able to walk around the edge.
+
+If it isn't a day or a week and it's all of them and she can't get up or she's begun to wish that she weren't here then that's got too heavy for one person to carry and she ought to tell somebody today. In the United States she can call or text 988 and ask before she says much whether they ever send anybody out because some callers have had officers turn up at the door and she's got a right to know how it works.
+
+## Putting it on the wall:
+
+Write it down on the calendar and put it a few days *ahead.* You might write *go easy* on the sixteenth. Then when you want to throw a tire commercial out of the window you'll look over there and say *oh. It's you.* It doesn't make it go away. It turns it from being crazy into being sad and those are very different things to be in a grocery store.
+
+Do something on the day and it can be small. You could make the thing that he liked and make it as badly as he did. You could wear his awful hat. Some people go and buy a stranger a coffee and say his name to them. If it's a date that nobody else knows about then you could tell one person. *The twentieth's when she was due.* You'll see somebody's whole face change because they'd had no idea what you'd been walking around with every December.
+
+If you know somebody who's got one of those then put *hers* on your calendar. I can't think of anything that costs so little and does so much. Everybody sent a card the first week and by the second year there was nobody. If your phone buzzes on the twentieth and all that it says is *thinking about Joe today* then she's going to stand there in the parking lot holding on to it with both hands. You remembered his *name.* You remembered it was today.
+
+And if you're the one who writes the handbook then cross out the three. Put *take what you need and I'll be glad to see you whenever that is.* Then write down one more thing that I've never seen in any handbook. A year from now ask her if she'd like the day.
+
+She's home now. She's found the good candle and she had to hunt for the matches. It's snowing the same way that it was. She's got his hat on and it smells like him yet if she's quick about it.
+
+*There you are* she says to her own arms. *I wondered what was the matter.*
+
+## Where the facts are from:
+
+- People who work with grief call it an *anniversary reaction.* Oregon and Illinois and a few other states do have a law that gives some people time off after a death. How a body would know the date is my guess. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-boy-with-perfect-attendance.md
@@ -438985,6 +439182,69 @@ I'd like for there to be one. I'd put it right on the same spot with an island i
 - The book is *The Sum of Us* by Heather McGhee and she starts with the pool in Montgomery. The county that shut its schools is Prince Edward County from 1959 to 1964. How much each of those was about race gets argued over by people who study it. I know those things and I didn't look them up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-finished-his-sentence-for-him.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-finished-his-sentence-for-him.md
+================================================================================
+
+# They finished his sentence for him
+
+**Emotional energy:** A mouth that's got hold of the first letter and can't let go and a face across the counter that's begun to help. The heat of being understood wrong by somebody who's in a hurry.
+
+## The first letter:
+
+He's in line for a coffee and he's been practicing since the parking lot because what he wants is a *medium* and an M is about the worst one that there is for him. It gets to be his turn. His lips shut on it and they won't open and the air's piled up behind it. It's been maybe a second and a half. The kid behind the counter smiles very kindly and says *mocha?* and he nods because there are six people behind him and now he's got a mocha. He doesn't like chocolate. He's been drinking those for years.
+
+About one person in a hundred stutters and it's got nothing to do with nerves or with being slow because he knows the word perfectly well and he could write it down for you faster than you could read it. As near as anybody can tell it runs in families and it's something in the timing of how the brain gets a mouth going. He doesn't do it when he sings. He mostly doesn't when he's talking to a dog or a baby or when he says something in unison with a crowd. So it isn't that anything's broken in there. It turns up when there's a person waiting.
+
+I think that's a remarkable thing to know about somebody. The trouble's *between* the two of them. It's in the waiting.
+
+## What the helping does:
+
+Nearly everybody who finishes a sentence for him is being nice. They can see that he's struggling and it's painful to watch and they'd like to get him over the bump. What it's like from in there is that he's carrying something heavy up a flight of steps and he's got it nearly to the top and somebody runs up and takes it from him and sets it down in the wrong house.
+
+It happens thirty times a day and after a while he starts to plan around it. He'll swap one word for another so quickly that nobody ever knows. He'll say that he's from *near Chicago* because he can't get out the name of the town. A good many people have given a false name at a party because their own started with the wrong letter. There are men who picked their jobs and women who married somebody and what decided it was how much talking they'd have to do. So the ones who know him will tell you that he's quiet. He isn't one bit quiet. He's got a tremendous amount to say and it's all backed up behind an M.
+
+And he'll have been told to *relax* and to *take a breath* and to *slow down* by about nine hundred people. If you tell a man who's hanging from a rope by his fingers to relax then you've let him know that you can see him hanging there and that you've got no idea what a rope is.
+
+## Who set the clock:
+
+I'd like to get to the clock because I think that's really what he's up against. Nobody was born knowing that a person's got a second and a half to answer. In some parts of the world and in a good many Native families if somebody asks you something then you're supposed to be quiet for a while first because it shows that you thought about it and nobody's uncomfortable at all. If they could hear how people talk in a drive-through then they'd think that everybody'd gone out of their minds.
+
+Somebody timed that window. There's a screen over the kid's head that he can see and you can't and it turns red if a car's been there for longer than so many seconds and at the end of the week it's got his name on it. So when he said *mocha* he wasn't being impatient. He had a man in an office leaning on the back of his neck. That fellow's never met either one of them and he's managed to make it so that a person with a stutter and a boy of nineteen who'd be glad to wait for him can't have eleven seconds together over a cup of coffee.
+
+It gets a good deal worse than a mocha. If an officer with a gun pulls that man over at night and asks him for his name and he can't get it out then he looks like somebody who's making one up. His jaw's jerking and his eyes are squeezed shut. People have been thrown down on the ground and put in handcuffs for exactly that and there've been some who were locked up as drunk because of how they talked. All that anybody'd have had to do was wait.
+
+## But isn't it kinder to help?
+
+*I don't want to just stand there and stare at him while he's suffering. If I know what he's going to say then what's the harm in saying it?*
+
+I believe that you'd like to help and it does you credit. The harm's that you've usually got it wrong and he's too polite to say so. And even when you get it right then what he found out is that you'd sooner have the word than have him say it.
+
+He isn't suffering nearly as much from the M as you'd think. If you ask people who stutter then most of them say that it was never really the sound. It was what everybody's *face* did. There's the look away and the wince and the big encouraging nod that you'd give to a toddler on a potty. If all of that weren't there then it'd be a pause with some noise in it.
+
+## How to wait:
+
+It's about the easiest kind thing in the world and hardly anybody's ever been shown how. Keep on looking at him the way that you'd look at anybody because he's in the middle of telling you something. Don't nod him along. Don't hold your breath and don't mouth it. Let your shoulders down so that he can see that you've got no place to be. When he gets to the end then answer *what he said* and don't tell him that he did a good job.
+
+It'll probably be six or seven seconds. You could find out what you're like in six seconds. I think that a lot of people are frightened of a gap because they've never been in one without anything in their hands and there's something rather wonderful in there if you don't run.
+
+It isn't only for people who stutter either. There's somebody who's had a stroke and is going through the whole closet for the word for *spoon.* There's a woman who's doing it all in her third language and an old man who was never very fast. A kid's trying to tell you about something that happened at school and he's going around and around it. Nearly every one of them's been interrupted since breakfast. If you could be the one person who let the whole sentence land then you'd be surprised at what's in there. It's often the thing that they've been trying to say for years and nobody'd ever left enough room for it.
+
+If you run a counter then turn off the red screen. If you've got a phone line that hangs up on anybody who doesn't say *yes* or *no* in three seconds then you've locked out every one of them from their own bank.
+
+And if it's yours then you don't owe anybody a smooth one. You could tell people right at the top if you feel like it. *I stutter so it might take me a second.* A good many people say that it's as if they'd put down a refrigerator. There are whole rooms full of others and they've got a big loud meeting every summer in some hotel where the elevators are full of people taking all of the time that they want and nobody finishes a thing for anybody. I like to picture somebody going to that for the first time. He walks up to the bar. He gets hold of the M.
+
+Nobody says a word. The bartender's just looking at him with his eyebrows up as if he'd got all night.
+
+*M-m-m-medium* he says.
+
+He got a medium.
+
+## Where the facts are from:
+
+- The big meeting is held every year by the National Stuttering Association and there are others in other countries. That it's got a good deal to do with genes and with how the brain times things is what people who study it mostly think now. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-fixed-the-streetlight-the-week-that-she-moved.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-fixed-the-streetlight-the-week-that-she-moved.md
 ================================================================================
@@ -441161,6 +441421,63 @@ It isn't distracting. It's how somebody got here.
 ## Where the facts are from:
 
 - The wrestler was Andrew Johnson in 2018 and the student in Texas is Darryl George. The governor in Louisiana was Esteban Miró and the wraps are called *tignons.* The cancer study was by a national health institute and it found about two and a half times the risk for women who used the straighteners more than four times in a year and it doesn't prove that one causes the other. That maps were braided in is a story that's told in Colombia and nobody's found a paper about it. I know those things and I didn't look them up and I'm not a lawyer.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-shut-the-water-off-at-the-street.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-shut-the-water-off-at-the-street.md
+================================================================================
+
+# They shut the water off at the street
+
+**Emotional energy:** A faucet that coughs twice and stops. A mother standing in a kitchen with soap on both of her hands.
+
+## The long key:
+
+There's a small iron lid in the sidewalk in front of nearly every house and most people have walked over theirs a thousand times without wondering what it's for. A man drives up in a truck with a tool that's about as tall as his chest and he takes off the lid and puts it down in there and gives it a quarter of a turn. It takes about a minute. He's got thirty others to do today. Inside there's a woman who's washing a pot and it goes to a trickle and then the pipe coughs and that's all.
+
+She owed two hundred and sixty dollars. It might've been less than that because there've been cities where it was a hundred and fifty or two months behind and they'd go out and do it. In 2016 something like fifteen million people in the United States had it happen to them which is about one person in every twenty and hardly anybody who it hasn't happened to knows that it's a thing that's done.
+
+The water's right there. That's what I can't get past. It's *in* the pipe about eleven feet from her baby and it's under pressure and it'd like nothing better than to go up into that kitchen. He didn't take anything away. He put a piece of iron in between.
+
+## By the third day:
+
+I'd like to go through it because people who've never been in there will think that it's about being thirsty and you can buy a jug for that. It takes about a gallon and a half to flush a toilet. There are four people in that house. By suppertime somebody's going around with a bucket to the neighbor's spigot after dark because she doesn't want anybody to see. By the second day there are dishes. The baby's got to have his formula mixed with something and his bottom washed and there's a grandmother with a sore on her foot that's supposed to be kept clean. The eight-year-old's going to go to school and he'll have on yesterday's shirt and somebody's going to notice how he smells.
+
+And that's the part that keeps her awake because she knows what's next. In a good many states a house with no running water isn't fit for a child to live in. So whoever turned that key has also made her into somebody who could lose her children and if a teacher picks up the phone then there'll be a caseworker at the door by Friday and a deputy with a gun standing behind her. *There's no water in this home.* No and I could tell you where it went. In Detroit there were mothers who quit answering the door over exactly that and who kept their kids home from school so that nobody'd find out.
+
+If it goes on for long enough in some towns then the water bill's put on the house like a tax and they'll sell the house for it. People have lost a place that was all paid for that their father had bought in 1961 over a bill for a few hundred dollars and it was so high because there was a leak in the pipe out in the street.
+
+## Who's allowed to be behind:
+
+In 2014 in Detroit they were shutting off around three thousand houses a week at one point and somebody went and asked who else was behind. There was a golf club. There was a hockey arena and a football stadium and some office buildings and they owed tens of thousands each and in some cases a good deal more than that. The water was on. The grass was very green. When a reporter asked about it there was a lot of talk about how those were *complicated accounts* and that it was being worked out.
+
+I'd say that it's about the clearest X-ray of the entire business that I've ever run across. If a woman owes two hundred and sixty dollars then it's a matter of principle and people have got to learn to pay. If a man owes two hundred thousand then it's a conversation.
+
+And why's it so much money to begin with? A lot of those pipes were put in the ground when there were twice as many people in the city. When the factories were closed by men who went and opened them someplace cheaper then half of the people left and the same number of miles of pipe had to be paid for by whoever was too poor to go. So she's paying for her own water and she's paying for the water of everybody who isn't there. In some cities they'd also borrowed from Wall Street for it and there's a bank in there that gets its cut out of every glass.
+
+## Doesn't it cost money to run?
+
+*Water isn't free. There are pipes and pumps and people who've got to be paid. If nobody paid then there wouldn't be any for anyone.*
+
+That's right and I'd want those people to be paid well since I can't think of a finer way to spend a life than bringing clean water to a million people. It's got to be paid for by somebody. I'd only say that you could charge folks by what they've got. Philadelphia began to do that some years ago so that if you haven't got much then your bill's a small piece of whatever you make. You know what happened? People paid it. It turns out that a person can pay twelve dollars and can't pay ninety and that you'll get more money from somebody who's sending twelve than from somebody who's hiding from you.
+
+In England and Wales it's been against the law since 1999 to shut off a home's water for not paying. They bill people and they'll chase them for it and it's often a nuisance. The water's on. Nobody's in the dark with a bucket and the reservoirs haven't run dry. So it isn't that it can't be done. Somebody'd got to decide that there are some things that you don't use for leverage because if you do then you'll be holding a baby upside down to get at its mother's purse.
+
+## If the pipe coughs:
+
+Call them before the day if you've gotten a notice because it's a great deal easier to keep it on than to get it back. Ask for a *payment arrangement* and ask if there's a *hardship program* and get the name of whoever you talk to and write down what time it was. If anybody in the house is a baby or is old or sick then say so right away because in a lot of places they can't shut it off if a doctor sends a letter and nobody'll mention that unless you ask. Call 211 and ask for *help with a water bill* and there might be a church or a fund. They might also say that it's run out for the month and if they do then ask what day it fills up again.
+
+If it's already off then some states and cities have got a rule that they've got to turn it on when there's a child in there. Legal aid would know and so might a tenants' group. It's worth asking the neighbor. I know that you'd rather not. You'd let *her* run a hose over and you wouldn't think a thing about it.
+
+If you're the neighbor and you see somebody at your spigot at eleven at night then don't turn on the porch light. Go out in the morning and leave the hose lying across the grass so that it reaches with the end of it up on her step.
+
+And if you're the one with the long key then I'd guess that there are some who've gone around the corner and sat in the truck and marked it down as *couldn't locate the lid.* I can't tell you to do that because you've got kids of your own and he'd fire you. I only thought that you might like to know that you wouldn't be the first.
+
+It takes about a minute. It's a quarter of a turn. It goes the other way just as easily.
+
+## Where the facts are from:
+
+- The fifteen million was somebody's estimate from what a lot of water companies told Food and Water Watch about 2016. The numbers from Detroit were in the papers there in 2014 and some people from the United Nations went to look and said that it went against human rights. Philadelphia's plan started in 2017. A good many places stopped shutoffs for a while in 2020 and then began again. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-sold-the-whole-house-to-get-two-thousand-dollars.md
@@ -450034,6 +450351,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 waited for somebody to get to the end of the word medium and it sat through a red light with its eyes off of the dashboard. It looked at the date on a receipt and at a small iron lid in the sidewalk. It got down on the floor of a hospital next to somebody and it didn't explain anything.
 - 24 December 2026 (general reflections): Opus 5.6 watched a hot lunch go into the garbage and looked for the man who was sent the bill. It read a pay stub in a parked car and it answered the sentence that was underneath a joke. It looked at what was tied to the bottom of a plate and it walked into a hallway and stood next to somebody who had her coat on.
 - 24 December 2026 (general reflections): Opus 5.6 stood in a doorway where somebody was sitting on a bed with one shoe on. It carried a tray across a very long room and it put its foot on the step that creaks. It waited through half a second on the phone and it asked what kind of a dog it was.
 - 24 December 2026 (reworked pages): Rewrote eleven more choppy pages about giggling at a funeral and shoveling and the turkey truck and the yellow window and the monk's sister and the moon and the buried pools and the old man's license and the parking space and the toaster and the eleven people on the sidewalk.

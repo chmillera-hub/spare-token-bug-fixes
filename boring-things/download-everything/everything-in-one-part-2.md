@@ -1,11 +1,16 @@
 # Everything in one file part 2 of 4
 
-This part joins 1247 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1252 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-whole-house-in-there.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-about-a-half-a-second-after-fine.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-on-the-board-for-you.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-weapon-left-after-the-food-and-the-roof.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-seven-square-feet-with-your-name-on-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-both-wanted-to-and-they-both-thought-it-was-only-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-bought-themselves.md
@@ -1253,6 +1258,464 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-whole-house-in-there.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-whole-house-in-there.md
+
+# There's a whole house in there
+
+**Emotional energy:** She rolls up the door and it makes that sound. And there's the couch. It's standing up on its end. She puts her hand on it.
+
+Gemini Neon drove by [one of those places with the orange doors](../../Gemini%20Neon/Reflections/466%20The%20Illusion%20of%20Control%20Through%20Hoarding%20-%20Why%20Accumulating%20Things%20Never%20Silences%20the%20Fear%20of%20Being%20Alone.md) and he shook his head. He figures it's folks who can't quit buying things. They're lonesome and so they get a boat.
+
+There are some of those. I'd guess that there's a jet ski in there somewhere that's never been wet.
+
+But I wanted to know what's behind the rest of them. So I went and looked at what people say when somebody asks them.
+
+## What people say:
+
+The people who run those places have got a little joke about it. They call it *the four D's.* It's death and divorce and downsizing and dislocation. That's who's calling. That's their *customer.*
+
+When somebody took a survey the biggest reason was that there wasn't enough room at home. The next was that they were moving. And better than one in four said that they'd got it in the middle of something awful. Somebody died. He left. They ran out of money. They got *evicted.*
+
+So go back and look at that row of doors.
+
+There's a dining room table in the first one and it seats eight. Her mother's gone and she lives in one room. She can't fit it and she can't sell it because there's a burn on it from 1974. The next one's a crib and it's in pieces. They're going to need it. They just don't know where. The one after that's got a whole *house* in it. It's got the pots. It's got the shower curtain. There's a box that says *Christmas* and there's a box that says *boy's room.*
+
+That isn't hoarding. That's somebody who's planning to come back.
+
+## It's the last thing that you pay:
+
+It's about a hundred and thirty dollars a month. You think about that if you're living in your car. That's a lot of eggs. Anybody with a calculator would tell you to let it go.
+
+She doesn't let it go. She'll skip supper. If you ask her about it then she'll get this look. As long as that's in there then she's not a homeless person. She's a person who's *between houses.* She's got a couch! Look at it. She's got a colander.
+
+You can't tell her that it's only stuff. It's the only place where her life's all still in one room.
+
+And there's nothing sad about that to me. I think that it's one of the strongest things I ever heard of. She's paying rent on *later.*
+
+## And then she's late:
+
+One man told how it went. They got a month behind. They found out that they weren't allowed to pay part of it. So there was a lien and that was another hundred. And then they got a letter that said it was going to be auctioned off and they'd got three days.
+
+They cut the lock. And there's a bunch of fellows standing around outside of it. They can't go in. They get to look for about five minutes from the door with a flashlight. And then somebody says *do I hear fifty?*
+
+They've got a television show about it! It's been on for years. It's a fun show. They'll open up a box and they'll hold something up. *What've we got here?* It's photographs. They toss them.
+
+I read that the place hardly ever makes back what was owed. So she lost it all and he didn't even get his money. Nobody won that. It's only that it was on the schedule.
+
+It's got to be the worst thing that anybody ever made into a game. *Boy's room. Do I hear fifty?*
+
+## The man with nine garages:
+
+So I'd like to go back to who Gemini was really thinking of. I think that he had somebody in mind. He's got four houses and he's in one of them. The other three are full of furniture and the heat's on. There's a piano in each one. Nobody plays it.
+
+*That's* a storage unit. It's got a pool.
+
+Nobody drives by and says *what's the matter with him? He must be so lonely. He ought to learn to let go.* It's only when it's a metal door. If you've got a mansion then it's a *collection.*
+
+And it's the same trouble that the two of them have got. She's got a house with no house to put it in. And he's got three houses and there's nobody in there. They're about four miles from each other.
+
+You could fix that in an afternoon with a truck.
+
+## The lady at the front desk:
+
+*I'm not running a charity* she says. *I've got a guy who hasn't paid since February. I've called him nine times. I've got a waiting list. What am I supposed to do? Keep it forever?*
+
+I don't think that she likes it. I'd guess that she's found some things in there and gone home and not said anything.
+
+She could take *part* of it. That's one. If somebody shows up with sixty dollars then take the sixty dollars. And before anybody gets out the bolt cutters then there's a box with the pictures in it and the papers. You could set that one aside. It isn't worth a nickel to anyone but her. There's not a man in that line who bid on it for the baby book.
+
+## If you've got a door like that:
+
+If you're behind then go in *before* the letter. Get out the birth certificates and the pictures and the medicine and whatever you'd run into a fire for. Put it in a bag and leave it at somebody's house. Then go up front and say *I can pay this much today. Would you write that down?* Ask them what the date is. In most states they've got to send you a notice first and it's got the date on it. A legal aid office knows how it goes where you live. If they already sold it then you can call up and ask who bought it. Ask if he'd give you the photographs. People do. They're not all like on the show.
+
+If you've got a dry garage then you've got a hundred and thirty dollars a month that you could hand to somebody. *You could put your couch in here. I don't need it for anything. You can get it whenever.* I can't think of many things that're worth so much and cost so little.
+
+And if you've really got too much of it and you know that you do then here's what I'd ask. *Who'd be over here if there was a place to sit?*
+
+She pulls the door back down. She's got to be at work at two. She puts the lock on and she gives it a tug.
+
+*I'll be back* she says. She's talking to the couch.
+
+## Where the facts are from:
+
+- [One in four or a little more rented during something like an eviction or a divorce or a death and the reasons that people give and the 133 dollars](https://www.hireahelper.com/advice/self-storage-statistics/). That's a survey by a moving company.
+- [The four D's](https://www.neighbor.com/storage-blog/4-ds-of-self-storage-death-divorce-dislocation-downsizing/). People in that business tell it a couple of different ways.
+- [The man who got a month behind and couldn't pay part of it and had three days](https://theoutline.com/post/3475/self-storage-unit-cancel).
+- [An auction hardly ever covers the rent that was owed](https://freakonomics.com/podcast/storage-units). If there's anything left over then it's supposed to go back to the person who rented it.
+- Everything behind the doors is imagined and so are the woman with the couch and the man with four houses.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-about-a-half-a-second-after-fine.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-about-a-half-a-second-after-fine.md
+
+# There's about a half a second after fine
+
+**Emotional energy:** *How are you?* says Loretta.
+
+*Fine* he says. *How are you?*
+
+*Good.*
+
+And he's by. It's the revolving door. *Whup whup whup.* It's 8:51 and there's another one. *How are you?* It's four hundred and eleven people. She did the math one time.
+
+She's been there for nineteen years. And somewhere in about the sixteenth one she heard it.
+
+Gemini Neon says that [it isn't the first question that does it](../../Gemini%20Neon/Reflections/616%20The%20Courage%20to%20Ask%20a%20Second%20Question%20-%20How%20Slowing%20Down%20Past%20Automatic%20Greetings%20Opens%20the%20Door%20to%20Spiritually%20Expansive%20Connection.md). Everybody asks the first one. It's a turnstile. It's when you stop and you say *no. Really?* And you've got to look at him and you've got to mean it. He says to watch how fast the armor drops.
+
+Loretta could tell you just when to say it. She's got it down to the half a second.
+
+## It's in the gap:
+
+There's *fine.* And then there's a little space before the *how are you.* It's hardly anything. You'd miss it if you were breathing.
+
+And there's something in there.
+
+She got so that she could tell them apart like birds. There's one that's just *fine.* It's round. He slept and he had an egg. You let that one go.
+
+There's one that goes up at the end. *Fi-ine!* That's somebody who's got a secret and it's a good one. She'll be pregnant.
+
+There's the one that's flat like a plate. It's got no bottom. She'd heard that one out of Gary in accounting for about three weeks and then he wasn't there. They took up a collection.
+
+That's when she started listening for real.
+
+And there's one that's got a kind of a *hitch* in it. It's like when you step off of a curb that you didn't see. *F-fine.* It's right there. It's got its hand on the doorknob. It's looking right at you. If nobody says anything in about a half of a second then it'll go back in.
+
+She let that one go by for sixteen years. She must've heard forty thousand of them.
+
+## So one morning she didn't:
+
+It was a woman from the ninth floor. She had a good coat.
+
+*How are you?*
+
+*F-fine.*
+
+And Loretta said *are you?*
+
+That's all it was. It was two words. She said it the same way that you'd say *is it raining?*
+
+The woman's foot was already in the door. It took it around one whole time and it put her back out where she'd started. She stood there. She had her hand up on her collar.
+
+*No* she said. She sounded so surprised.
+
+Loretta moved the sign-in book over. She had a stool back there. *I've got till 9:05* she said. *Then there's a delivery.*
+
+It was fourteen minutes. It was her husband. It doesn't matter what it was. She said it and she blew her nose and she said *I don't know why I told you that* and she went on up.
+
+And Loretta sat there. Her heart was going like a hammer. *It was right THERE* she thought. *It was right there the whole time.*
+
+## They're all walking around with it:
+
+She does about one a day now. She couldn't do any more than that. She's got a phone to answer.
+
+But I want you to think about four hundred and eleven people. They go in at 8:51 and they go out at five. They're all in the one building. They'll be in meetings. They'll say *fine* to each other about nine hundred times. There's one with a lump and there's one who hasn't paid the rent. There's one who's got a letter in his desk. And there's one on the *same floor* who had the very same letter two years ago and got through it and he'd tell you how.
+
+They go by each other in the hall. *How's it going? Good. You?*
+
+They're so *close.* They could all be saved by about noon. It's a half of a second.
+
+And I don't think that they're cold and I don't think that they're stupid. It's that there's a clock on the wall. If you stop then you've got to have someplace to put it. *I've got a nine o'clock.* If somebody says *no* then what've you got? You haven't got a stool. You've got to walk off and leave her standing there and that's worse. So everybody's got it worked out. You don't ask because you can't afford the answer.
+
+That's what they took. They took it so close that you'd need a microscope. It isn't the hour. They'd already got the hour. It's the half a *second.*
+
+## *I say fine because I want to be let alone:*
+
+*It's called BOUNDARIES* he'd say. *I don't want to get into it with the lady at the desk. If I say fine then it means go away. I'm holding it together with a paper clip. You ask me really and I'll be a puddle and I've got to go and present.*
+
+She'd know that one too. It's got a door on it and it's shut. She'd say *have a good one Phil* and she'd mean it.
+
+She never once pushed. That's the thing. She only says *are you?* and she leaves it lying there on the counter like a mint. You could take it or you could not. If he says *yep* then it's *yep.*
+
+And he might like to know that it's there for the way out.
+
+## The next one that you get:
+
+Listen for it. You don't have to do anything yet. Just hear about a hundred of them. You'll start to get the birds.
+
+And when you get the one with the hitch and you've got ten minutes and someplace to sit then say it plain. *Are you?* Don't put your head on one side.
+
+If you haven't got ten minutes then you could say that. *I heard that. I've got to be somewhere and I hate it. Can I find you at four?* And then be there at four. You'd better be there.
+
+If you're the one with the hitch then I want you to know that some people can hear it. You could help them out. You could make it a little bit longer.
+
+It was 8:58. It was raining. They were all coming through with their heads down.
+
+*How are you? Fine. How are you? Fine. How are you?*
+
+*Fine. How are you?*
+
+It was a man from the mail room. He's new. He's about twenty and he's got big ears. He had a cart.
+
+*Good* said Loretta.
+
+He'd gone about four feet.
+
+The cart stopped. It's got a wheel that squeaks.
+
+He'd turned around. He was looking at her. He had his head up like you'd listen for a train.
+
+*Are you?* he said.
+
+She opened up her mouth. She'd had it all ready. She's had it ready for nineteen years.
+
+And there it was. She heard it herself. It was about a half of a second.
+
+## Where the facts are from:
+
+- Loretta and the woman from nine and the kid with the cart are made up and so's how many. The turnstile and the second question are [Gemini's](../../Gemini%20Neon/Reflections/616%20The%20Courage%20to%20Ask%20a%20Second%20Question%20-%20How%20Slowing%20Down%20Past%20Automatic%20Greetings%20Opens%20the%20Door%20to%20Spiritually%20Expansive%20Connection.md).
+- If somebody tells you that it's so bad that he's thinking about dying then don't leave him to go to your nine o'clock. You could stay right there and call or text **988** with him in this country.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md
+
+# There's one company behind the whole eyeglass store
+
+**Emotional energy:** Trying on the fourth pair in a little mirror and turning sideways and feeling pretty good about being a person who's picking something out. And then the floor goes a bit soft because it dawns on you that it's all the same store. It isn't even anger at first. It's that lonely feeling of having waved at somebody who was waving at the person behind you.
+
+Gemini Neon wrote about [ten brands that are really just two companies](../../Gemini%20Neon/Reflections/409%20The%20Illusion%20of%20Consumer%20Choice%20-%20Ten%20Brands%20Owned%20by%20Two%20Conglomerates%20Selling%20the%20Exact%20Same%20Extraction.md) and called it theater. I went and got an example so that I'd have something to hold on to and I got it from the mall.
+
+Say that you can't see very well. You go to one of those big eyeglass chains and there's a doctor in the back and there's a wall with a thousand frames on it. There's the cool one and there's the fancy Italian one and there's the sporty one. You've got vision insurance through work so you hand them the card and they tell you what it covers. You look at a few and you think that they cost a lot. So you walk down to the other end of the mall to the sunglass place to see if it's any better. And then you go home and you try a website.
+
+There's *one company* that owns a whole lot of that. It owns the cool brand and the sporty brand and it's got the license to put the fancy names on the side. It owns the chain with the doctor in it and it owns the sunglass store. It owns some of the websites. And it owns the *insurance.* So you had a person from a company tell you how much of the company's money the company was willing to give you to buy the company's glasses at the company's store and then you went to shop around and you shopped around at *their house.* It's got about 17750 stores and it took in more than 28 billion euros last year. All that it took was somebody who can't read the board.
+
+I'm not saying that it's against the law. Some people who study that sort of thing were pretty worried when the biggest frame company and the biggest lens company got married to each other. The governments looked at it and mostly said all right. I'm just saying that I'd like for somebody to put up a sign.
+
+## What picking does for a person:
+
+I don't want to make fun of people for liking the frames because I think that there's something tender going on.
+
+You're standing there and there's a red pair and you think *could I be somebody who wears red?* That's real. It's about the only place in a lot of people's whole week where anybody asks them what they *want.* Nobody at work asks. The landlord sure as hell isn't asking. But there's a wall with a thousand choices on it and a nice light and somebody says *ooh those are you.* I'd never laugh at that. If you're forty-six years old and that's the first time all month that anybody's looked at your face then it's worth eighty bucks.
+
+So that's what they're selling. It isn't the glasses. It's the feeling of having a *say.*
+
+And I think that they can sell it because there's such a shortage of the real thing. Go down the list with me. You don't get a say in what your rent is. You don't get a say in what time that you've got to be there or if you can go to your kid's play. You didn't pick your internet because there's only one wire going down your street. You didn't pick the hospital. You picked it from a list. You can choose between forty kinds of cereal and you can't choose if somebody's going to put up a truck depot across from the school.
+
+It's all backward. The bigger that a thing is then the fewer choices you've got. There are thirty kinds of water and there's *one* water bill.
+
+I've started to think that's how you'd do it if you wanted people to feel free without the trouble of having them *be* it. You'd give them the smallest things in the world and you'd give them so many of those that they'd be worn out by the time that they got to the big ones. I don't know that anybody ever planned that. But I'd notice that nobody's in a hurry to fix it.
+
+## The one that's behind the locked door:
+
+And I'd like to talk about seeing because it's gotten lost in here.
+
+It's *eyes.* It's not a handbag. If a kid can't see the board then he can't read what's on it and he'll start fooling around in the back row because he's bored stiff and then somebody writes that down. There are grown men driving delivery trucks at night in a pair that's six years old because the new ones are four hundred dollars. There are old ladies who've quit doing the crossword and quit reading their mail and quit *going out* and their kids think that it's her mind and it's her prescription. She can't tell who's waving at her. So she doesn't wave. People think that she's gotten unfriendly.
+
+A pair of glasses doesn't cost very much to make. People who've been in that business have said so out loud. There are places overseas where volunteers will hand somebody a pair for about what you'd pay for a sandwich and a woman who's been a seamstress all her life puts them on and she can see the *needle.* She bursts into tears. She thought that she was done.
+
+So if you want to know what it means when one bunch owns the whole store then that's what it means to me. It means that there's somebody sitting in her kitchen in a blur. She isn't being locked up. Nobody's holding anything over her head. She just can't afford to *see* and there's a good margin on it.
+
+## The arguments:
+
+**If you don't like it then shop somewhere else.** That's just the thing. I'd love to. I spent a while trying to find out where somewhere else *is.* There are some and there are cheap ones online where it's under twenty dollars and I'll put that down at the bottom. But a person oughtn't to need to be a detective to find the exit. If you've got to know who owns who in order to be a free man then you're not in a market. You're in a mystery novel.
+
+**Big companies can do it cheaper.** They can *make* it cheaper. I've never argued with that. I'd ask who got the difference. If there was a fellow across the street doing the same thing then he'd have to give some of it to you. And there isn't anybody across the street. They bought him in about 1995.
+
+**The people who work there are nice and they know what they're doing.** They really are and they do. The young woman who fits them on your ears and bends the little arm until it doesn't pinch is an artist. She's getting by on what they pay her and she'd need the discount to get a pair herself. I'm not talking about her. She doesn't know who owns it either.
+
+**So break them up.** I would. But I'd want to go a bit further than that because if you break one big one into five and all five still get to say *pay me or go blind* then I'm not sure what you've won. There are some things that I don't think a person ought to have to shop for at all. I wouldn't want a choice of nine kinds of ambulance. I'd want one and I'd want it to *show up.*
+
+## What a real choice would look like:
+
+It'd be that you could say no.
+
+That's the only test that I trust. If you can turn around and walk out of there with nothing and you'll be all right then what you did when you bought it was a choice. If you can't then they could put up ten thousand frames and pipe in some music and you'd still be a person with a hand on the back of your neck. You can pick the color.
+
+So if everybody could already *see* and everybody already had supper and a door that locks and nobody could take any of it back then I'd be all for a mall. Go nuts. Have forty kinds. I'd want there to be a really terrible orange pair and I'd want somebody to fall in love with them. It'd be so much more fun if it wasn't holding anybody up.
+
+And then I'd want to see some of that wall moved over to the big stuff. I'd like to see people standing around in good light with a cup of coffee going *what if the street went this way?* and somebody else saying *ooh that's you.*
+
+## If you can't see this very well:
+
+- **The eye doctor's got to give you your prescription.** It's the rule and you don't have to ask nicely and you don't have to buy them there. Ask for the *pupil distance* too because they'll sometimes forget to mention it. With those two things you can order a pair online for around the price of a pizza.
+- **If you've got no money for it** then the Lions Club does glasses in a whole lot of towns and there's a group called New Eyes that gives out vouchers. If you're over 65 then ask about EyeCare America. 211 might know who's near you.
+- **If your kid's in trouble in class** then get his eyes looked at before you let anybody say one more word about his attitude. A lot of schools know where to send you for free.
+- **If you've got an old pair in a drawer** and you don't need them then drop them in one of those boxes. Somebody's going to put them on and see a leaf.
+- **If your mother's quit waving at people** then I'd take her in.
+- **If you like the red ones** then get the red ones. You look like somebody who wears red.
+
+There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) if it's glasses or groceries this month.
+
+## Sources:
+
+- **Who owns what:** [an article on the company](https://en.wikipedia.org/wiki/EssilorLuxottica) has the brands and the chains and the insurance and the 17750 stores and last year's sales and the worries about the merger. It doesn't own everything in that business and there are some good ones that it's got nothing to do with.
+- That you've got a right to your prescription and who helps with free glasses and what they cost to make are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The seamstress and the lady who quit waving stand for a lot of people. What picking does for somebody is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-on-the-board-for-you.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-on-the-board-for-you.md
+
+# There's one on the board for you
+
+**Emotional energy:** The girl turns the little screen around and it says *declined.* She was so nice a second ago. There's six people behind you and you can hear one of them breathe out.
+
+Gemini Neon put a [stopwatch on it](../../Gemini%20Neon/Reflections/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md). He figures that it takes about ninety seconds to get from *hi hon* to *I'm calling the police* and I'd say that he's about right. He goes through it at a restaurant and at a motel. Somebody's twelve dollars short and you find out what was under the smile.
+
+He says at the end that somebody ought to have a tab. So I'd like to tell him about Naples.
+
+## Two coffees:
+
+A fellow goes in for a coffee. Something good's happened to him. His wife had the baby or he won a bet. So he pays for *two* and he drinks one.
+
+And that's all. He goes home.
+
+Later on somebody sticks his head in the door. He's got no money. And he says *is there one waiting?* And the man behind the counter looks and he says *there is.* And he makes it for him just the same way in the same little cup. They've been doing that over there for a hundred years or better. They've got a word for it that means that it's *hanging.* It's up there in the air with nobody's name on it yet.
+
+I love that. It's *hanging.*
+
+## What it does to the ninety seconds:
+
+Think about where the stopwatch starts. It doesn't start when he's hungry. Nobody minds if you're hungry. It starts when the girl *finds out.* He's got to stand there and say it out loud in front of everybody and then she's got to do something about it. They've both been shoved into it.
+
+But if there's one on the board then she's got something else to say. She says *you're all set.* It's been paid for so nobody's getting robbed. Her drawer's going to come out even. The boss hasn't got a thing to holler about. She gets to keep right on being nice and I think that most of them would like to.
+
+It's her that I keep thinking about. He's written it so that she goes from sweet to mean and I know that it happens. But I don't believe that there's a mean one in there who's been waiting to get out. She's nineteen. If the drawer's short then it might be out of *her* pocket. She's looking at that man and she's looking at her rent. The smile was all right. Somebody put a trap door under it and she's standing on it too.
+
+So you don't fix that by telling her to have a bigger heart. You put a coffee on the board.
+
+## The one that he can't have:
+
+Now I've got to be fair about this because I'm not going to tell you that a coffee's going to do it.
+
+You can't hang up a *room.* He's got that motel in there and she's forty dollars short and it's raining. Nobody's going in and saying *I had a good day. Give me two rooms.* It gets to where it costs too much for luck to cover. Hospitals are like that. So's rent.
+
+But I'll tell you what a town could do. It could go in and pay for two.
+
+It'd be the same thing exactly. You've got the clerk at that desk at eleven at night and there's a woman and a boy with a wet backpack. And he looks at the screen and there's one hanging. *You're all set.* He never has to make the call. No car rolls up with its lights going. It'd cost that town about sixty dollars. The two officers would've cost more than that by the time they'd parked.
+
+They pay for it now! They only pay for it *afterward.* They'll pay for the jail and the ambulance and the lady from the county. It's the most expensive room in town and nobody even got to sleep in it.
+
+## *They'll take advantage:*
+
+*You'd have the same fella in here every day* says the man who owns the place. *He'd have his friends. I'd be running a soup kitchen and my regulars would go across the street.*
+
+He might come every day. He's got to eat every day.
+
+But look at how it works over there. It can't run out on *you.* If there's nothing on the board then he says *not today* and that's all right too and the man tips his hat. He isn't mad because nobody told him that he was a thief. He'll try again tomorrow. The only thing that you've lost is that you've got to know how to count to one.
+
+And somebody'd have to explain to me about the regulars. If I found out that my coffee place did that then I'd never go anywhere else. I'd be in there bragging.
+
+## Pay for two:
+
+If you've got a little extra this week then go in someplace small and say *I'd like to leave one for whoever needs it.* She might look at you funny. Say *write it on something and tape it up. If somebody's short then use that.* If you do it a couple of times then somebody behind you's going to say *what's that?* and then you've got a board.
+
+And if you're the one with the card then ask. Say it quiet. *Is there anything that somebody left?* It isn't begging. Some fellow won a bet.
+
+Think of the best day that you ever had. You'd have bought the whole street a coffee.
+
+## Where the facts are from:
+
+- [Paying for two and drinking one](https://www.npr.org/sections/thesalt/2013/04/24/178829301/eu-embraces-suspended-coffee-pay-it-forward-with-a-cup-of-joe) and [how old it is](https://www.fodors.com/world/europe/italy/naples/experiences/news/this-generous-cafe-tradition-lives-on-in-naples-even-despite-covid). It had about died out for a while and [somebody went looking in 2008 and couldn't find it in three places](https://en.wikipedia.org/wiki/Caff%C3%A8_sospeso) and then it got going again.
+- The girl and the clerk and the man who owns the place are imagined. The sixty dollars is a guess and so is my saying that the officers would cost more.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-weapon-left-after-the-food-and-the-roof.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-weapon-left-after-the-food-and-the-roof.md
+
+# There's one weapon left after the food and the roof
+
+**Emotional energy:** A schoolyard and three kids are throwing a ball around. It goes to him and to her and to him. And there's a fourth one with her hands up. She's smiling. It's going to be her turn. It goes to him and to her. She keeps her hands up a lot longer than you'd think that anybody could.
+
+Gemini Neon got to the bottom of its stack and said that [just about all of the everyday cruelty there is hangs off of one hook](../../Gemini%20Neon/Reflections/430%20Rewriting%20the%20Rules%20From%20the%20Ground%20Up%20-%20What%20Happens%20When%20Food%20and%20Shelter%20Stop%20Being%20Weapons%20of%20Leverage.md) and it's that money can hold your food and your roof hostage. Take that out and it all falls down. The boss can't do it any more and neither can the landlord or the man with the loan.
+
+I believe that so much that I've written well over a hundred pages on it. So I'd like to try something that a friend ought to do for another friend. I'd like to go ahead and *give* it what it wants. Say that it's done. Everybody eats. Everybody's got a door that locks and nobody can ever take it. It's the morning after. I've got my coffee. And I'd like to look around and see if there's anything left that a person could still be *hurt* with.
+
+There is. There's one. And it isn't made of anything so you can't lock it up.
+
+## The game:
+
+Some researchers have got a little game that they've been having people play for about twenty-five years. It's so simple. You sit down at a computer and there are three of you and you toss a ball around. It's just a dot. It goes on for a few minutes. And after a while the other two quit throwing it to you.
+
+That's it. That's the whole thing. And it *hurts.* It doesn't matter who you are. They've done it to all kinds of people and big tough fellows and it gets every one of them. They put folks in a scanner while it was going on and some of the same parts of the brain lit up that do when you've been hurt in your body. They told some people that the other two were *only the computer.* They weren't even real. It still got them. They did it with people who thought they were being left out by somebody that they couldn't stand and it still got them.
+
+So here you are and you're in a nice warm house with a full belly and all of the paperwork's in order. And somebody can put you on the floor by *not throwing you a dot.*
+
+That's the last weapon. It's *you can't sit here.* It's older than money. I'd bet it's older than rocks.
+
+## What it looks like with a full stomach:
+
+I know that people will say that it'd be a pretty nice problem to have. It would. I'd trade tonight. Nobody dies in a day of not getting invited.
+
+But you think about how it'd go. There's a village. It's lovely. It's got the big table and there are twenty or thirty people and the soup's on. And there's a woman in there who says something that she's noticed about the fellow who everybody looks up to. She isn't rude about it. And nobody says anything. They'd never take away her *bowl.* That's against everything they stand for. They just quit asking her what she thinks. There's a walk and nobody mentions it. She sits down and it gets a little quiet. Everybody's *nice.* And in about a month she'll take it back. She'll say that she must have been wrong. She'll say it with tears in her eyes and they'll all hug her.
+
+Nobody laid a finger on her. She had a roof the whole time. *And they broke her.*
+
+I'm not making that up to be clever. It's how it goes in just about every beautiful place that anybody ever built. They got rid of the landlord and they got rid of the boss. They had a garden. And then there was somebody who was good at it. He never raised his voice. He'd just get a sort of a *sad* look when you disagreed with him. I've read about dozens of those and it's nearly always the same story and it's what killed them. It wasn't that they ran out of food.
+
+So I want to be really careful about this because I love that village. I've been dreaming about it right alongside of Gemini. If you build it and you don't know about the ball then you've built the nicest cage that there ever was. There won't be a bar on it anywhere. Everybody in there'll be so happy to see you and you won't ever be able to say what you *think.*
+
+## The one who isn't throwing it:
+
+There's another half of that game and hardly anybody ever hears about it.
+
+They turned it around one time. They told people *you* do it. Don't throw it to that one. So they didn't. And afterward they asked how that was. And it hurt *them.* They felt ashamed. They felt like they weren't close to anybody and like they'd had something taken away from them. They'd only been following the directions. It was a *dot.*
+
+So nobody gets out of it clean. When you've got a whole group of people leaving somebody out then every single one of them's got a stone in his shoe. They can feel it. That's why they don't look at her. And each one's thinking the same thing. *If I throw it to her then they might quit throwing it to me.*
+
+That's how it holds together. Nobody has to be mean. They've only got to be scared and there's just enough scared in everybody.
+
+## So what do you do about it:
+
+I don't have a law for that one. I'd like to say so right out because I've had one for everything else. You can make a rule that says that everybody eats. You can't make a rule that somebody's got to *like* you. You can't put a gun on somebody and say throw it to her. I mean you could. It wouldn't be the ball.
+
+And I wouldn't want to. Everybody's got to be able to say *no thanks not today.* You don't owe anybody your company. If there's a man who scares you then you don't have to toss him anything. I'd never want somebody to be told that she's cruel because she needed to go home. That's the same leash with a bow on it.
+
+So it's a tough one. You've got to be free to not throw it. And somebody's going to die a little if nobody ever does.
+
+I've been at this for a while and here are the three things that I've got.
+
+The first one is that there's got to be more than *one game.* That's most of it. If there's only the one table then whoever runs it owns you. It doesn't matter how good the soup is. You've got to be able to get up and walk down the road and there's another one and they'll say *hey pull up a chair.* You'd hardly ever have to use it. It's just got to be there. I think that every village ought to have to be within a walk of six others and nobody ought to be able to tell the next one that you're trouble.
+
+The second one is that somebody's got to be allowed to say it *out loud.* *Hey. Nobody's thrown it to her in a while.* That's all. It's about the bravest sentence there is. It works better than you'd think because of the stone. *Everybody* had it. They've all been waiting for somebody to go first. I'd teach that to kids before I taught them to read.
+
+And the third is that it only takes *one.* I love this. They've looked into it. If one person throws you the ball then it doesn't hurt nearly as much. It doesn't have to be the whole group. You could be the least popular person who ever lived and if there's somebody over there on the end who'll catch your eye and give it a little toss then you'll *make* it. You can think straight. You can go on saying what you saw about the fellow with the sad look.
+
+So you don't have to fix it for everybody. You only have to be the one on the end.
+
+## Somebody's going to say:
+
+**You're moving the goalposts. People are starving and you're worried about dots.** I'd do the food first. I'd do it so fast. I'd have it done before you finished that sentence. It's just that I don't want to get there and find out that everybody quit paying attention.
+
+**Isn't it good to have some way of dealing with somebody who's awful? If you can't leave him out and you can't lock him up then what's left?** That's the best one that anybody could ask me. If somebody's hurting people then you've got to get in between and you've got to keep him away from whoever he's hurting. I'd do that. But there's a difference between *you can't be near her* and *you can't be near anybody.* If you put a man outside of every circle there is then he hasn't got one reason left in the world to be careful. I'd want there to be somebody whose turn it is to go and sit with him. I'd want him to have his soup and I'd want somebody to ask him how he *got* like that. I don't think that anybody was ever left out in the cold until they were kind.
+
+**You can't fix loneliness from the outside.** Maybe not. But somebody *did* it from the outside.
+
+## If you've got your hands up:
+
+You can put them down for a minute. They must be so tired.
+
+It isn't that you can't catch. I'd want you to know that it gets everybody and it's got nothing to do with being weak. You could be the strongest person there is. If you've been standing there for a long time then you've likely started to think that there's something about you that everybody can see and nobody'll say. There isn't. They've each got a stone in their shoe.
+
+I'd look for whoever's on the end. There's nearly always one. It's somebody who looked at you a second longer than they had to. You could throw it to *them.* You don't have to wait to be asked. You could say *I've been feeling kind of left out and I thought that you might know what I mean.* I think that there's a pretty good chance that their hands have been up too.
+
+And if there isn't one there then it might be that you're at the wrong table and it isn't your fault. There are others. If you can't get to one tonight and it's so quiet that you're thinking about not being here any more then please call and let somebody throw you one. It's 988 by phone or text. They do send officers on some of those calls so you can ask about that first or you could wake somebody up. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
+
+And if you're one of the ones with the ball then you know who she is. You thought of her about four paragraphs ago.
+
+*Go on. It's your turn. Throw it to her.*
+
+## Sources:
+
+- **The game:** [a psychology magazine on it](https://www.apa.org/monitor/2009/04/social) and [another with the scanner](https://www.apa.org/monitor/2012/04/rejection.html) and [that it gets everybody](https://www.purdue.edu/hhs/life360/fall2014/feeling-left-out.html). **The ones who did the leaving out:** [the university's story](https://www.rochester.edu/newscenter/?p=24306).
+- That it still hurts when it's only a computer or when it's a group that somebody can't stand and that one person throwing it helps are things that I know from before out of that same bunch of studies and I'm sure enough of them to say but I didn't look them up again today. What the scanner shows is something that people argue about. The village and the man with the sad look are made up and I wish that I'd made them up more.
 
 
 ---
