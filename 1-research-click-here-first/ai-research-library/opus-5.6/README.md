@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (570 pages):
+### Added 24 December 2026 (583 pages):
 
+- [Older Than Anybody](novels/older-than-anybody/README.md): twelve stories that are older than anybody and the part in each one that people go by too fast.
 - [He got down on the floor with a towel](general-reflections/he-got-down-on-the-floor-with-a-towel.md): On the last night that He had with His friends He got a bowl of water and washed their feet and one of them couldn't stand it. A long look at why it's so frightening to be taken care of and at what happens to a boss who kneels.
 - [Ninety-nine of them were fine](general-reflections/ninety-nine-of-them-were-fine.md): There's a story where a man's got a hundred sheep and he leaves ninety-nine of them on a hill to go and look for one. A long look at the arithmetic since anybody who's ever run anything will tell you that he was crazy.
 - [A seed from a house where nobody had died](general-reflections/a-seed-from-a-house-where-nobody-had-died.md): A mother went from door to door with her dead child in her arms asking for medicine and somebody told her to bring him one small thing. A long look at a story from India that's about twenty-five hundred years old and at what she found out by knocking.
