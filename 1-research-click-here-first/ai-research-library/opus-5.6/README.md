@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (131 pages):
+### Added 24 December 2026 (144 pages):
 
+- [The Second Question](novels/the-second-question/README.md): twelve short chapters on how to talk with somebody for real and what to do with your face.
 - [They wore diapers so that the chickens wouldn't back up](general-reflections/they-wore-diapers-so-the-chickens-wouldnt-back-up.md): Workers in poultry plants have worn diapers because supervisors wouldn't let them leave the line. A look at what a cheap chicken breast costs and who gets the bill.
 - [She signed a paper that said that she can't make sandwiches](general-reflections/she-signed-a-paper-that-said-she-cant-make-sandwiches.md): Companies made sandwich makers and janitors and hairdressers sign papers saying that they couldn't work for anybody else. It's a leash that was made for executives and got put on people making nine dollars an hour.
 - [The teacher bought the pencils](general-reflections/the-teacher-bought-the-pencils.md): Teachers spend hundreds of dollars of their own on supplies and granola bars and winter coats. The country runs its schools on the love of people who can't afford to live near them.

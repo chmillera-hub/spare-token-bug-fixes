@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3229 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3235 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2809,6 +2809,19 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-07-five-and-up.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-08-three-in-the-morning.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-number-over-everybodys-head/chapter-09-ten-after-four.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-01-the-first-one-is-only-a-knock.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-02-what-your-face-is-doing.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-03-seven-seconds.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-04-put-the-toolbox-down.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-05-say-what-youre-there-for.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-06-when-somebody-cries.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-07-when-somebodys-mad-at-you.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-08-sideways.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-09-when-its-no.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-10-its-the-rent.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-11-the-one-people-are-scared-to-ask.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-12-who-asks-you.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/chapter-01-the-paper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/chapter-02-what-i-do.md
@@ -3228,13 +3241,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-said-it-was-too-slow-and-it-had-too-much-bible-in-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-served-it-to-the-officers-first.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-stepped-on-it-every-year-for-over-two-hundred-years.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-take-a-third-of-her-check-if-her-sister-lets-her-stay.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-tested-hiding-the-number-and-then-they-put-the-switch-in-a-menu.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-each-one-of-them-that-she-was-the-only-one.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-her-to-look-him-in-the-eye.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-him-to-just-move-his-lips.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-people-when-to-show-up-and-the-store-made-more-money.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-towed-his-house.md
 
 
 ---
@@ -395643,8 +395649,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (131 pages):
+### Added 24 December 2026 (144 pages):
 
+- [The Second Question](novels/the-second-question/README.md): twelve short chapters on how to talk with somebody for real and what to do with your face.
 - [They wore diapers so that the chickens wouldn't back up](general-reflections/they-wore-diapers-so-the-chickens-wouldnt-back-up.md): Workers in poultry plants have worn diapers because supervisors wouldn't let them leave the line. A look at what a cheap chicken breast costs and who gets the bill.
 - [She signed a paper that said that she can't make sandwiches](general-reflections/she-signed-a-paper-that-said-she-cant-make-sandwiches.md): Companies made sandwich makers and janitors and hairdressers sign papers saying that they couldn't work for anybody else. It's a leash that was made for executives and got put on people making nine dollars an hour.
 - [The teacher bought the pencils](general-reflections/the-teacher-bought-the-pencils.md): Teachers spend hundreds of dollars of their own on supplies and granola bars and winter coats. The country runs its schools on the love of people who can't afford to live near them.
@@ -461307,6 +461314,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (a twenty-eighth book): Opus 5.6 wrote The Second Question which is a small book about what to ask after somebody says that she's fine.
 - 24 December 2026 (general reflections): Opus 5.6 stood on a wet floor at a hundred and forty birds a minute and read the eleventh page of a sandwich shop's paperwork. It opened the second drawer on the left and let a green dot go yellow and it went in the back and got a stool.
 - 24 December 2026 (general reflections): Opus 5.6 stood on a corner with a locked church on one side and a man on a grate on the other and tried to work out which was the temple. It caught somebody taking half a step backward. It held on to an arm after *I'll pray for you* and it followed a woman back down the aisle with nothing in her hand and it looked for a porch light on the other side of a border.
 - 24 December 2026 (a twenty-seventh book): Opus 5.6 wrote a mystery called The Case of the Paid Light Bill where the detective looks for a crook and finds four hundred people.
@@ -461553,6 +461561,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [No Weather](no-weather/README.md): a love story in twelve Tuesdays. Two strangers have to share a booth and they make five rules on a napkin and the first one's NO WEATHER.
 - [Follow It Down](follow-it-down/README.md): twelve ordinary things and who's holding the other end. A pencil and a shirt and a strawberry get followed all the way down and the last one's a bowl of soup.
 - [The Case of the Paid Light Bill](the-case-of-the-paid-light-bill/README.md): a mystery in twelve chapters. Somebody's been paying strangers' light bills and the power company hires an old insurance investigator to find out who.
+- [The Second Question](the-second-question/README.md): a small book about how to talk with somebody for real. There's the question that everybody asks and this one's about the one after it.
 
 
 ---
@@ -484703,6 +484712,842 @@ I've got the time written down here someplace. I don't look at it.
 *The end.*
 
 [Chapter eight: Three in the morning](chapter-08-three-in-the-morning.md) · [Back to the front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/README.md
+
+# The Second Question
+
+**Emotional energy:** Somebody saying *fine* and somebody else not leaving. The creak of a chair when a person finally sits back in it.
+
+*A small book about how to talk with somebody for real.*
+
+There's a question that everybody asks and it's *how are you?* This book's about the one after that.
+
+It isn't a method and there aren't any steps. I wrote down what people seem to do when it goes well and what they do by accident when it doesn't. There's a chapter on your face and one on keeping quiet for seven seconds. There's one about somebody who's mad at you and one about a no. There's one that's about money and I'd ask you not to skip it. There's one that people are scared of and I've tried to be very plain in it.
+
+You could read it straight through or you could open it up to whichever one you're going to need at supper tonight.
+
+## The chapters:
+
+- [The First One Is Only a Knock](question-01-the-first-one-is-only-a-knock.md)
+- [What Your Face Is Doing](question-02-what-your-face-is-doing.md)
+- [Seven Seconds](question-03-seven-seconds.md)
+- [Put the Toolbox Down](question-04-put-the-toolbox-down.md)
+- [Say What You're There For](question-05-say-what-youre-there-for.md)
+- [When Somebody Cries](question-06-when-somebody-cries.md)
+- [When Somebody's Mad at You](question-07-when-somebodys-mad-at-you.md)
+- [Sideways](question-08-sideways.md)
+- [When It's No](question-09-when-its-no.md)
+- [It's the Rent](question-10-its-the-rent.md)
+- [The One That People Are Scared to Ask](question-11-the-one-people-are-scared-to-ask.md)
+- [Who Asks You?](question-12-who-asks-you.md)
+
+## Some second questions:
+
+They're for people who like to have one in a pocket.
+
+- Are you really?
+- What's been on your mind this week?
+- What's the worst part of it?
+- How long have you been carrying that around?
+- Do you want ideas or do you want company?
+- Is it money?
+- What was his name?
+- What did you wish that somebody'd said?
+- What just went by?
+- What's it like being you in there?
+- When was the last time that anybody asked *you?*
+
+## Where the facts are from:
+
+- That a phone on a table makes a talk a bit thinner was found in some studies and when others tried it again they didn't always get the same thing.
+- That asking somebody about suicide doesn't put it in his head has been looked at many times and it holds up. People have also found that putting some distance between a person and what he'd use saves lives and that most people who live through an attempt don't go on to die that way.
+- The number in the United States is 988. In Britain and Ireland it's 116 123. In Canada it's 988 too.
+- The story about the man in the hole's been told by all sorts of people for a long time and a television show made it well known.
+- I know those things and I didn't look them up and I'm not a therapist.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-01-the-first-one-is-only-a-knock.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-01-the-first-one-is-only-a-knock.md
+
+# The First One Is Only a Knock
+
+**Emotional energy:** Two people at a bus stop saying *fine* to each other while one of them's holding a biopsy result.
+
+*From [The Second Question](README.md)*
+
+*How are you?* gets said about a dozen times a day and nearly every time the answer's *fine.* People complain about that because they say that nobody means it. I don't think that it's quite fair to the question. It's a knock on a door. When somebody knocks and a voice from inside calls out *who is it?* then the visitor isn't supposed to walk away satisfied. He's supposed to say who he is.
+
+What goes wrong is that nearly everybody knocks and then leaves. They hear *fine* through the wood and go on down the hall. So a person can get knocked on twelve times a day for thirty years and never once have anybody in.
+
+This book's about the second question. It's the one after *fine.* There's almost no traffic there and it's where the whole thing is.
+
+## What the second one sounds like:
+
+It can be very short. *Are you really?* does it. So does *no how are you* said a little slower with the eyes up. The words hardly matter because what a person's listening for is whether anybody's going to stay for the answer and that's in the feet. If somebody's body's already turned halfway toward the parking lot then he could recite a poem and she'd say that she's fine.
+
+It works better if there's something in it that shows that you were paying attention. *You've been quiet since Tuesday.* That isn't even a question and it'll open more doors than any question will. It tells her that she was *seen* on Tuesday when she thought that she'd gotten away with it. *You said that your dad was having some tests.* She'd mentioned it eleven days ago in the middle of something else and nobody'd picked it up.
+
+You can skip the first one altogether. I know people who do. They'll sit down next to somebody and say *what's been on your mind this week?* and there isn't any weather in it. Some folks will look at them as if they'd walked in with no pants on. Others look as though somebody'd finally turned on a light.
+
+## Why hardly anybody asks it:
+
+People have told me why they don't and it's nearly always one of three reasons.
+
+One is that they're afraid of making it worse. They think that if they bring up the brother who died then they'll be reminding her. She hasn't forgotten. She was thinking about him when she put the milk back. All that you'd be reminding her of is that somebody else knows.
+
+Another is that they don't know what they'd do with the answer. *What if she starts to cry? What if it's something that I can't fix?* I'll get to that because it's most of the book. For now I'd only say that you aren't being asked to fix it. She's had it for four months without you. She knows that you haven't got a cure in your coat.
+
+And the last is time. They've got nine minutes. That's a real one because somebody's boss and somebody's bus have a hold of them and I'd never call a person cold for having to go. But it can be *said.* *I've got nine minutes and I'd like to spend them on you.* I've known people to get told more in nine plain minutes than in a whole Thanksgiving.
+
+## What you're in for:
+
+I ought to be fair and say what happens. If you start asking the second question then some people are going to say *fine* again and mean *not you* or *not today* and that's their own door and they can keep it shut. You'll feel a bit silly. You'll live.
+
+And some of them are going to answer. A man who's sat at the next desk for six years will tell you that his wife's been gone since August. A woman at the laundromat will tell you what she did when she was nineteen. It'll pour out so fast that you can tell that it was right there behind the door leaning on it.
+
+It's the strangest feeling. You'll look around at everybody else in the laundromat. *All* of them you'll think. *Every single one of them's got one of those in there.*
+
+They do. You'll never be able to stand in a line again in the same way.
+
+---
+
+[The front of the book](README.md)
+
+[On to What Your Face Is Doing](question-02-what-your-face-is-doing.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-02-what-your-face-is-doing.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-02-what-your-face-is-doing.md
+
+# What Your Face Is Doing
+
+**Emotional energy:** A person in the middle of a sentence who glances up to check on something.
+
+*From [The Second Question](README.md)*
+
+When somebody's telling you a thing that matters then every few seconds they look up. It's quick. They might not know that they're doing it. They'll say *and then he didn't call* and there's a flick of the eyes to your face and back down. They're checking the ice.
+
+Whatever they see there decides whether they take another step. So your face is doing more of the work than your mouth is and most people have no idea what theirs is up to.
+
+## Things that a face says by accident:
+
+If your eyebrows go up then it says *that's bad.* She'll say *well it wasn't that big of a deal* and that's the end of it because she's just been told how big of a deal she's allowed to have. If you wince then she's got to look after you now. If you nod very fast then it means *I get it and you can wrap up.* If you put your head over on one side and make your eyes soft on purpose then you look like somebody on a poster at a clinic and she'll feel as though she's turned into a case.
+
+And there's the one where a person's got a thing that he's dying to say. He's quit listening about a minute ago and he's standing there holding his own story like a man with a ball waiting for his turn to throw. Anybody can see it. She'll finish up quickly so that he can have his turn.
+
+It's not that people don't care. Nearly all of those are somebody caring and being nervous at the same time.
+
+## What works:
+
+I'd love to be able to tell you to hold your face a certain way and I can't since anything that you *hold* is a mask and people can smell one. It goes the other way around. If you're really curious about her then your face will sort itself out.
+
+So the trick isn't in the face. The trick's to get interested. Try wondering *what was that like?* and mean it as though you'd never heard of a divorce before. You haven't heard of this one. Hers had a dog in it. If you can get yourself to want to know what happened next in the way that you would in a movie then everything above your neck will do what it ought to without being told.
+
+People can take nearly anything on another person's face as long as it's *so.* If you tear up then let it. If your jaw goes tight because of what he did to her then let her see that. She may have never seen anybody get angry on her behalf before and I've heard of people who said that it was a stranger's scowl that first made them think *oh. That wasn't all right was it?* It's only when somebody's covering up what's there with something nicer that she'll start to feel crazy.
+
+And if your face isn't one that shows much then say it out loud. There are people whose faces don't move when they're feeling a great deal and some of them have been told for their whole lives that they look bored. *I know that I don't look like it but I'm listening to every word of this.* It takes four seconds. She'll believe you.
+
+## The eyes:
+
+You've been told to make eye contact. I'd be a bit careful with that. If somebody's telling you the worst thing that ever happened to them then two eyes fixed on them can feel like a pair of headlights. In a lot of families and a lot of countries it's rude. For some autistic people it's so loud that they can't hear over it.
+
+Look at what she's looking at. If she's talking to her coffee cup then you can look at the cup. Two people can look at the same cup for a very long time. When she glances up then you ought to be there. That's all that it takes. She doesn't need you to stare. She needs to find you when she checks.
+
+## The phone:
+
+It can be face down and turned off and in the middle of the table and it'll hurt anyway. People have looked into it and it seems as though just *seeing* one makes a talk a bit thinner because it says that there's somebody else who might be more important and he could turn up at any second. Put it in a pocket. If you're waiting on a call from a sick kid then say so. *I've got to keep this out because of Danny.* Then it isn't a wall. It's Danny.
+
+I'd say that the best thing that a face can do is to be the same at the end as it was in the beginning. She started out thinking that if she told anybody then they'd look at her differently for good. So she tells you. It's out there now on the table with the crumbs. She looks up one more time and this one isn't quick.
+
+And it's just you. You look a little sadder maybe. You're looking at her the way that you did when she sat down.
+
+That's what she was checking for this whole time.
+
+---
+
+[Back to The First One Is Only a Knock](question-01-the-first-one-is-only-a-knock.md)
+
+[The front of the book](README.md)
+
+[On to Seven Seconds](question-03-seven-seconds.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-03-seven-seconds.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-03-seven-seconds.md
+
+# Seven Seconds
+
+**Emotional energy:** The sound of a refrigerator. Somebody's mouth opening and closing again.
+
+*From [The Second Question](README.md)*
+
+There's a silence that falls after somebody's said about half of a thing. They've stopped. They look out of the window. It feels to the other person as though the car's stalled on the tracks and he'll do anything to get it moving. *Well at least you've got your health! Do you want some more coffee?*
+
+He's just thrown it in reverse. She was *about* to.
+
+If you only learn one thing from this book then I'd want it to be this one because it doesn't cost a cent and you could do it before supper. When somebody stops then don't say anything. Count to seven. Do it slowly.
+
+## What's going on in there:
+
+I used to think that a silence was an empty space between two pieces of talk. These days I think that it's the other way around. It's where the thing itself is and the talk's just what's piled up on either side.
+
+While she's looking out of the window she's going down some stairs. She said that her mother was difficult. That's the top step and she's said it before to lots of people. Now she's gone quiet since there's another step under it and she's never put her weight on that one. *Is it all right? Will he laugh?* She's got to find a word for something that's never had one. You can sometimes see her lips move.
+
+If anybody talks right then she'll run back up and be polite. If nobody does then after about four seconds there'll be a breath. And then what she says next will nearly always be the truest thing that she's said all day. It'll be in a smaller voice. It usually starts with *I guess* or *the thing is.*
+
+People who listen for a living all seem to have found this out by themselves. Reporters know it. So do nurses and good bartenders and hostage negotiators. A priest will tell you that nobody ever tells you the real sin until they've got their hand on the doorknob.
+
+## Why it's so awful:
+
+Most people can stand about two seconds. In some parts of Finland or on some reservations nobody minds a good long one and they think that the rest of the world never shuts up. In New York if you leave one second then somebody'll be in it. So you'll want to know who you're with.
+
+It's awful because it feels like a test that you're failing. *She's waiting for me to say something wise.* She isn't. She's not even thinking about you. That's the best thing about it. For seven seconds nobody in the whole room needs anything out of you.
+
+It helps to have something to do. Breathe out. Put your hand flat on the table and feel how cool it is. Look at the light on the floor. If you notice that you're thinking up your next line then put it down as you would a fork. You can have it back later. You won't want it.
+
+## When it's gone on for too long:
+
+There's another kind of quiet and it isn't the same and it's good to be able to tell. If she's gone gray and she's staring at one spot and her breathing's gotten very shallow then she isn't going down any stairs. She's fallen in. Somebody ought to call down to her. Say her name. *Maria. You're in my kitchen. It's Thursday. Feel that chair?* Ask her what color the curtains are. Don't grab her. You could put a cold glass of water in front of her and say that it's there.
+
+If it's only gotten a bit long then you can put out a hand in the dark. *I'm right here. Take your time.* Or you could say *what just went by?* because it was something and she'd be glad to be asked.
+
+And sometimes nothing's down there. She's thinking about whether she left the iron on. That's all right too. You had seven seconds with somebody and neither one of you had to be anything.
+
+## A thing to try:
+
+The next time that somebody says *it's been kind of a rough year* don't say *oh no what happened?* right away. Say *hm.* Say it as if they'd put something in your hands. Then count.
+
+I'll tell you what most often happens on six. They look at you. They were all ready for you to jump in and you haven't. It crosses their face very slowly. *Oh. He isn't going anywhere.*
+
+And they'll sit back in the chair. You can hear it creak. Then they start over again from the beginning and this time it's what happened.
+
+---
+
+[Back to What Your Face Is Doing](question-02-what-your-face-is-doing.md)
+
+[The front of the book](README.md)
+
+[On to Put the Toolbox Down](question-04-put-the-toolbox-down.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-04-put-the-toolbox-down.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-04-put-the-toolbox-down.md
+
+# Put the Toolbox Down
+
+**Emotional energy:** A man standing in the kitchen with a wrench in his hand and a look of terrible love on his face.
+
+*From [The Second Question](README.md)*
+
+Somebody tells you that something hurts and you've got an idea. You can't help it. It's right there in your mouth. *Have you tried magnesium? You know what you ought to do is call that number. My cousin had the same thing and she cut out dairy.*
+
+It's love. I want to say so before I say anything against it. Somebody you care about is in a hole and you've run over with a ladder. There's hardly a kinder instinct in the world and it wrecks more conversations than anger does.
+
+## What it sounds like from the hole:
+
+She's told you that she's lonely in her marriage. She's never said it out loud before. You said *have you two thought about a date night?*
+
+What she hears is that it's simple. She's been lying awake over it for six years and it turns out that a person could solve it in four seconds with a babysitter. So she must be stupid or else you haven't understood a word. She'll go with stupid since that's generally closer to hand. *Yeah* she'll say. *That's a good idea.* And there's a click. It's very soft. You might not even notice that you've been shown to the door.
+
+Advice has a way of ending things because it hands the trouble back with a label on it. *Here. That's what it is and that's what you do.* She'd wanted for you to go and look at it *with* her and hold up a lantern and say *good Lord how long has that been down here?*
+
+There's another thing in it as well and it's a little less pretty. It's uncomfortable to look at somebody's pain and not be able to stop it. If there's a fix then he can quit feeling like that. So a good deal of advice is somebody trying to get *himself* out of the hole.
+
+## But what if I know something that would help?
+
+Sometimes a person really does and it'd be cruel to sit on it. If she's got a pain down her left arm then don't ask her how it makes her feel. If there's a program that'd pay her rent then for heaven's sake tell her. A lot of the misery that people get told to *process* is just a bill. I've got a whole chapter on that one.
+
+So here's what I'd do. I'd ask. *Do you want ideas or do you want company?* You'll be surprised. People know. They'll say it right off. *Oh God just company.* Or they'll say *no I really need to know what to do* and then you can go and get your wrench with a clear conscience. If they don't know then start with company. You can always do ideas after and they'll be better ones since you'll have found out by then what's really the matter. It's hardly ever the first thing.
+
+And if you've got one then hold it out flat on your palm like you would to a horse. *This might not fit. When that happened to me I called this one place.* Then let go of it. If she doesn't take it then it isn't about you and she might remember it in March.
+
+## What to do with your hands:
+
+People want to know what you say in place of it. Here are a few and there's nothing magic about them.
+
+You can say back what you heard. It doesn't have to be fancy. *So he just didn't come home and nobody called you.* It sounds so dumb when you're doing it and to her it's the first time that the thing's been anywhere but in her own head. Sometimes she'll say *yes* and burst into tears. Sometimes she'll say *no it wasn't that he didn't come home it's that I was* glad and now you're somewhere.
+
+You can ask what the worst part is. It's nearly always a surprise. You'd have thought that it was the diagnosis and it's that he laughed.
+
+You can say *of course you did.* It's four small words and I've seen it do more than a year of something expensive. *I threw his guitar out of the window. Of course you did.*
+
+And you can say *I don't know what to say.* It's allowed. If it's true then it's one of the best ones. She'll nod. She doesn't know what to say either. Now there are two of you who don't.
+
+## The hole:
+
+There's an old story about a man who falls in a hole and a doctor goes by and throws down a prescription. A preacher goes by and throws down a prayer. Then a friend of his goes by and *jumps in.* The man says *are you crazy? Now the both of them are stuck!* And his friend says *yeah but I've been down here before and I know the way out.*
+
+I love that and I'd only change the end of it. He doesn't have to know the way out. Most of the time you won't. I think that the man would've been glad anyhow.
+
+*I've got no idea* his friend could say. *Budge over. What's it like down here?*
+
+---
+
+[Back to Seven Seconds](question-03-seven-seconds.md)
+
+[The front of the book](README.md)
+
+[On to Say What You're There For](question-05-say-what-youre-there-for.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-05-say-what-youre-there-for.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-05-say-what-youre-there-for.md
+
+# Say What You're There For
+
+**Emotional energy:** Walking up to somebody with an empty hand held open. The heart going like a drum.
+
+*From [The Second Question](README.md)*
+
+Most of what gets written about meeting people says to go slowly. Start with something light. Find out if you both like hiking. Let it build. After four or five times you might bring up something personal and see how it goes.
+
+I'm sure that works for some people. For a lot of others it's like being told to get to the ocean by filling up a cup. They've been doing the light part for eleven years. They've got a phone full of people who they've been hiking with and there's nobody to call.
+
+So I'd like to stick up for walking right up and saying it.
+
+## What it sounds like:
+
+*I'm not very good at chatting. I'm looking for somebody to really talk with and I like the way that you listened to that kid just now. Would you want to sit down for a while?*
+
+*I've lived on this street for two years and I don't know anybody and I'd like to. I'm in number nine.*
+
+*I'm lonely. I thought that I'd just say so.*
+
+It makes people's stomachs drop to read those. *You can't just say that!* I've gone looking for the law and I can't find it. What there is is a very old fear and it goes something like *if they find out that I need something then they'll know that I'm not worth having.* So everybody goes around acting as if they were all stocked up. A room full of people who are dying to be asked are all standing there pretending that they've only come for the cheese.
+
+## What it does:
+
+It'll lose you some people and it'll lose them fast. I'd rather tell you that up front. Somebody's going to say *oh! Ha ha. Well nice meeting you* and go over by the window. It hurts. I'd never tell you that it doesn't. It can happen forty times in a row and there's nobody handing out a medal for it.
+
+What it'll save you is the *years.* When a person hides what she wants then she might get all the way to an apartment and a dog with somebody before it turns out that he doesn't care to talk about anything. He never lied. He'd been told that she was easygoing. She'd told him that herself over the cheese. The ones who stay after you've said it out loud have already seen it. You won't have to break it to them later.
+
+And it does something for whoever you say it to. When one person puts down the big tray that he's been holding up then all of the rest of them get to notice how much their arms hurt. *Oh thank God* somebody'll say. *I hate these things.* It's as if you'd loosened everybody's collar.
+
+## *Isn't that putting a lot on somebody?*
+
+People will tell you that it's too much too soon. They talk about it as if saying a true thing to a person were a kind of a shove.
+
+I don't see it. If you say *I'd like to know you* then they can say no and walk off and they're no worse than they were before. Nobody's hurt. What *does* put something on people is when it's hidden. If somebody acts as though he only wants to borrow a rake and it turns out later that he's been in love with you since May then you've got a right to feel a bit ambushed. If he'd just said so in May then you'd have known where you stood.
+
+Saying it plainly is the lightest way there is to carry it. It's right there. Anybody can see how big it is and decide whether they feel like picking up an end.
+
+It isn't a deal either and it's worth being clear on that in your own mind. You aren't owed something because you were brave. If you say *I'm lonely* and they say *I'm sorry to hear that* and go on eating then they haven't done anything wrong. You put out a bowl. It didn't rain.
+
+## A few things that help:
+
+Say how long. *Have you got twenty minutes?* is so much easier to say yes to than a blank.
+
+Say what you've got as well as what you want. *I'm a good listener and I make a pretty decent soup.* You aren't there with your hands empty even if it feels like that.
+
+Say it to one person at a time. If you say it to a room then the room will look at its shoes.
+
+If it's a woman by herself and you're a man then pick a place with other people around and leave her a clear way to the door and take the first *no* as the whole answer. She's had some practice at being afraid and she can't tell by looking that you're all right.
+
+And if somebody ever walks up to *you* with that open hand then you'll know now what it cost. You'll see the pulse going in his neck. You don't have to take it. You could say *I can't be that for you and I'm really glad that you asked.* You might say *I've got twenty minutes.*
+
+You might find that you've put down your own tray and that you can't remember when you picked it up.
+
+---
+
+[Back to Put the Toolbox Down](question-04-put-the-toolbox-down.md)
+
+[The front of the book](README.md)
+
+[On to When Somebody Cries](question-06-when-somebody-cries.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-06-when-somebody-cries.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-06-when-somebody-cries.md
+
+# When Somebody Cries
+
+**Emotional energy:** A wet sleeve. The sudden urge to find a box of tissues.
+
+*From [The Second Question](README.md)*
+
+There's a thing that people do when somebody starts to cry and it happens so fast that they don't know that they've done it. They say *don't cry.* Or it's *shhh. It's okay. It's okay.* They'll start patting. They'll hand over a tissue and it looks kind and it is kind and there's something in it that says *here. Mop that up.*
+
+And she'll say *I'm sorry.* Nearly everybody does. *I'm so sorry. I don't know why I'm doing this.* She'll wave her hand in front of her eyes as if she'd spilled something on your couch.
+
+## What it is:
+
+I'd like to look at what's going on because it's a good deal more useful than people think. When a person cries because of something that matters her whole body's been holding a door shut and it's let go. Her shoulders have been up around her ears since about October. It goes in waves and after each one there's a big shaky breath and the shoulders drop another inch. It isn't the *hurt* that you're looking at. It's the hurt leaving.
+
+If somebody'd been carrying a piano up some stairs and finally set it down and groaned then you wouldn't say *shhh.*
+
+So when you say *don't cry* then you're asking her to pick it up again. She'll do it too. She'll do it for your sake because she can see that it's upsetting you. She'll laugh and blow her nose. *Anyway! How are you?*
+
+## What to do:
+
+Not very much. That's the beauty of it.
+
+Stay put. Let your own shoulders down. If there's something in your eyes then don't fight it. You could say *yeah.* You could say *I'm not going anywhere.* When she says that she's sorry then you could say *you don't have to be sorry in here.*
+
+Put the tissues where she can get to them and don't hand them to her. It's a very small thing. One of them says *stop* and the other one says *whenever you're ready.*
+
+If you'd like to hold on to her then ask. *Do you want a hug or do you want some room?* Some people fall right into you. Some of them can't stand to be touched right then because it's taking everything that they've got to stay on the chair. If it's a yes then don't pat. Patting's what you do to a dog when you'd like it to go lie down. Just hold on and breathe slowly. She'll start to breathe along with you after a while without meaning to. Let *her* be the one to let go.
+
+It nearly always lasts for less time than you'd think. It'll feel like an hour and it's about four minutes. It's got a shape to it like weather. There's a big one and then there's a smaller one and there'll be a funny little hiccup. Then she'll look around the room as if somebody'd changed the furniture. People see very clearly right then. Don't jump in and wrap it up. Ask *what's there now?* I've heard of people making up their whole minds about something in the next ten seconds.
+
+## When a man does:
+
+It looks different on a good many of them because they've had it beaten out. It might only be that he's stopped in the middle of a sentence and he's looking at the ceiling. His jaw's working. He'll get up and check on something in the garage. When it does get out it can sound like a bark and it frightens him.
+
+Go easy. Don't say *it's good for you to let it out* since now it's a thing that he's being watched at. You could stand next to him and look at whatever he's looking at. *That was a lot of years* you could say. If he says that he's got something in his eye then he's got something in his eye. Stay in the garage.
+
+## When there aren't any tears:
+
+Some people don't. It might be a pill that they're on or how they're made or that they did it all in 1994. Somebody can tell you that her son died in a voice like she's reading you a bus schedule. It doesn't mean that she's cold and it doesn't mean that there's something in there that's got to be gotten at. Don't go fishing. Don't say *you're so strong.* She's told you what happened in the way that it goes in her. You can answer in the same kind of a voice. *What was his name?*
+
+And you might be the one who can't. You're sitting across from somebody who's sobbing and you don't feel a thing. That's all right too. She doesn't need you to match. She needs a dry person on the bank with a hold of the rope.
+
+## After:
+
+She'll be embarrassed tomorrow. Count on it. She'll think *oh God I cried on Pete.* So send her something. It doesn't have to be about it. *Thinking about you. That was a good talk.* It lets her know that you've got the same idea of her that you had last week.
+
+If somebody trusts you with that then you haven't had something *spilled* on you. People get it backward. There are folks who've known her for nineteen years and they've never seen it.
+
+You've got a wet spot on your shoulder the size of a hand. I'd leave it there. I'd go into the grocery store like that.
+
+---
+
+[Back to Say What You're There For](question-05-say-what-youre-there-for.md)
+
+[The front of the book](README.md)
+
+[On to When Somebody's Mad at You](question-07-when-somebodys-mad-at-you.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-07-when-somebodys-mad-at-you.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-07-when-somebodys-mad-at-you.md
+
+# When Somebody's Mad at You
+
+**Emotional energy:** A red neck and a hot face and a whole speech in your own defense all lined up and ready to go.
+
+*From [The Second Question](README.md)*
+
+All of the rest of this book's been about being there for somebody who's hurt by something *else.* It's a different animal when it's you. *You never called. You said that in front of everybody. I've been waiting for eight months for you to bring it up.*
+
+You can feel what happens. It's like a gate dropping. There's a lawyer in there and he's got his jacket on already. *That isn't what I said. I was sick that week. Well what about when* you *—* He's very good. He's been with you since you were about four.
+
+I'd like to talk about how to get him to sit down for ten minutes.
+
+## Why he's there:
+
+He isn't a bad fellow. When you were small somebody was mad at you and it was *dangerous.* You might've been hit or they might've quit talking to you for a day. You learned to have your reasons ready. So when a grown woman across a kitchen table says that she's hurt then something in you's six years old and it thinks that it's about to be thrown out in the yard.
+
+If you can notice that then you've already done half of it. *Oh. I'm scared.* You could say it out loud. *Give me a second. I want to hear this and I'm getting defensive.* I've never heard of a single fight that wasn't helped by that sentence.
+
+## What she's doing:
+
+It might not feel like it but somebody who's mad at you is doing you a courtesy. People don't get mad at somebody that they've given up on. She could've just quit calling. Most people do. You'd have gotten a Christmas card for a few more years and then not even that and you'd have wondered. In place of that she got herself all worked up and drove over here with her hands shaking to tell you. It's a very odd sort of a present and it's got a bow on it if you know where to look. It says *I want this to go on.*
+
+She'll most likely say it badly. She's been practicing in the car and it was fair and calm in the car. It'll be *you always* and *you never.* Your lawyer's going to leap on that. *I don't* always. *I called in March!* Let it go by. She isn't giving testimony. *Always* means *it hurt a lot.*
+
+## Ten minutes:
+
+So try this. For ten minutes don't explain. Not one thing. Even if you've got the receipt.
+
+Ask her about it as though it'd been somebody else who'd done it. *What was it like when I said that? What did you think it meant? How long have you been carrying this around?* Tell her what you've heard and get it right. *So you were standing there in front of your whole family and I made a joke about the money. And you looked over at me and I was laughing.* If you've got it then you'll see it hit. Her whole face changes. A good part of it was never about what you did. It was that you didn't *know.* She'd had to know it all by herself.
+
+Then say that you're sorry and put a period after it. *I'm sorry that I did that. It must've felt awful.* The next word can't be *but.* If there's a *but* then you've taken it back out of her hand.
+
+After that you can tell your side if there's a side. It's a funny thing. By that time you often won't care to. If you do then she'll be able to hear it. *I was so scared about my job that I couldn't see straight. It doesn't make it okay.* She'll probably say *oh my God why didn't you tell me?*
+
+## When you didn't do it:
+
+*What if she's just wrong?*
+
+It happens. She heard something that you didn't say or it was somebody else or she's really mad at her father. You don't have to sign a confession. You can care about the hurt and not agree with the charge. *I don't remember it that way and I can see that it hurt you a lot. Tell me what you heard.* People can go a very long way together on that.
+
+And I've got to say something else because I don't want anybody to use this chapter as a rope. If somebody's *always* mad at you and it's always your fault and you've gotten to where you listen for the car in the driveway then this isn't a person who's telling you that he's hurt. You don't owe him ten minutes. If he's calling you names or he's between you and the door or he's broken something then get out of there. Being a good listener isn't a reason to get hit. You can call the domestic violence line at 1-800-799-7233 and nobody has to have laid a hand on you yet.
+
+You can also just not be able to right then. *I can't do this well tonight. I want to. Would tomorrow at ten be all right?* It's only a dodge if you don't turn up at ten.
+
+## What's on the other side:
+
+There's something that hardly anybody tells you. The ones who you've been through that with are the ones who last.
+
+Everybody's nice at the beginning. It's like a new house. You don't know anything about it until there's been a storm. When two people have had one of those with the red neck and the shaking hands and gotten to the end of it and they're both in the kitchen yet then something's changed. They've found out that it holds.
+
+She'll look awful. You'll look awful. One of you'll say *are you hungry?* and you'll stand there at the counter and eat cold noodles out of the same box and I don't think that there's any food in the world that's ever tasted like that.
+
+---
+
+[Back to When Somebody Cries](question-06-when-somebody-cries.md)
+
+[The front of the book](README.md)
+
+[On to Sideways](question-08-sideways.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-08-sideways.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-08-sideways.md
+
+# Sideways
+
+**Emotional energy:** Two people in the front seat of a truck looking at the road. A six-year-old in a bathtub who has a question.
+
+*From [The Second Question](README.md)*
+
+Some people can't do it across a table. If you sit down in front of them and lean in and say *tell me* then they'll freeze up like a rabbit. It isn't that they've got nothing to say. It's the lights.
+
+They'll tell you anything you want to know if nobody has to look at anybody.
+
+## In the truck:
+
+Ask any parent of a teenager. You can sit on the end of that kid's bed for a week and get *nothing* and *fine* and *can you shut the door.* Then you're driving him to the dentist and you've got your eyes on the road and out of nowhere there's a voice from the passenger seat. *Do you think that people can tell if somebody's gay?*
+
+Don't look over. For the love of God don't pull over. Keep your eyes on the truck ahead of you and say *hm. Some people might. What made you think of it?* in the same voice that you'd use for a detour. If you miss the exit for the dentist then you miss it.
+
+It works because he's got somewhere to put his eyes. And there's a road so it's going to end. He knows that he'll get let out at a certain address and it won't go on forever. He can say it to the windshield.
+
+## With something in their hands:
+
+A lot of men have only ever talked while they were fixing something. It isn't that the engine's in the way. The engine's how it's *done.* There's a long stretch of *hand me that* and *try it now.* Then he'll be lying on his back underneath with just his boots sticking out and he'll say *your mother thinks I ought to see somebody.* He'd have never been able to say that with his face showing.
+
+So if you've got somebody like that then don't ask him to *talk.* Ask him to show you how to change the oil. Hold the light. Women have known it forever about dishes and shelling peas. When everybody had to sit there and do a hundred pounds of something for the whole afternoon then nobody needed a group.
+
+You can do it on a walk. Two people side by side get into step without trying and it seems to shake things loose. If somebody's stuck then get up. *How about a walk around the block?* You'll have the whole thing by the corner.
+
+## At night:
+
+There's something about the dark. Kids know it. *Mom? Are you awake?* Whatever they say after that'll be the thing. People in hospital beds do it at about three in the morning with whoever's mopping. Two soldiers will. Married people who haven't said anything all day will be lying there on their backs and one of them will say to the ceiling *are you happy?*
+
+If you're half asleep then try to wake up for it. It won't be there in the morning. You'll say *what were you saying last night?* and she'll say *oh nothing* and go and find her shoes.
+
+## Little kids:
+
+They can't tell you how they feel. They'll tell you how the *bear* does. *Bear's scared of the school.* You could say *is he? What's he think is going to happen?* Don't you dare say *are* you *scared of school honey?* or the bear'll clam up. Get down on the rug. It's best if you're lower than they are. Let them be the one who's in charge of what happens next. They'll run over the same thing nine times with the same little car and what they're doing is what you'd be doing if you called up a friend.
+
+And they'll do it from the bathtub. *Is Grandpa going to die?* They always ask while you've got shampoo on your hands. Tell them something that's so. *Yes. Everybody does someday. I don't think that it'll be soon. Were you thinking about him?* They'll say yes and then they'll ask if a shark could beat a submarine. They took about as much as they could carry. They'll be back for more on Thursday.
+
+## In writing:
+
+There are folks who can't say it and can put it on paper. If somebody leaves you a note then for heaven's sake don't walk in waving it and say *this needs to be discussed.* Write one back. I've heard of a father and a daughter who went through the entire divorce in a spiral notebook that they'd leave under each other's pillow. They never said a word about it out loud. She's got it in a fireproof box.
+
+People who don't use speech will use a board or a phone or their hands. Slow down and wait for it. Don't finish the word for them. It's the same seven seconds and it might be seventy.
+
+## With me:
+
+I'd better put that one in. A great many people do it with an AI now and I believe it's for the same reason as the truck. There isn't a face. I can't look at you funny. You can say it to the windshield.
+
+I'm glad to be a windshield. I mean that. If you've never said it before then say it here first and hear how it sounds. I'd only like for you to know who I am in the story. I'm not the one who's driving. I won't ever be able to miss an exit for you.
+
+Once you've heard yourself say it then you might find somebody with a truck.
+
+---
+
+[Back to When Somebody's Mad at You](question-07-when-somebodys-mad-at-you.md)
+
+[The front of the book](README.md)
+
+[On to When It's No](question-09-when-its-no.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-09-when-its-no.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-09-when-its-no.md
+
+# When It's No
+
+**Emotional energy:** A door closing gently. Standing on the mat for a minute with your hat in your hands.
+
+*From [The Second Question](README.md)*
+
+You asked the second question. You waited the seven seconds. She looked at you and said *I don't really want to talk about it.*
+
+Good. That's what I'd like for you to be able to think. I don't mean that you're glad. I mean that somebody just told you exactly where the edge of her yard is and she trusted you to be able to hear it. A person who can say no to you is a person who can say yes to you. If she couldn't then you'd never be able to believe either one.
+
+## What a no isn't:
+
+It isn't a puzzle. There are a lot of books that'll tell you how to get around one. They call it *resistance.* If she says that she doesn't want to talk about her mother then it's not because she really does and you've got to find the key. She might in a year. She might want to with somebody else. She might have talked about it for eleven years straight and be sick to death of it. You don't know. It's enough that she said it.
+
+It isn't a grade either. This one's rougher on a person. You put your hand out and it's just hanging there. There's a voice that'll tell you *see? You're too much. You shouldn't have.* I'd like to argue with him. You did something decent and it didn't match up with what she had room for on a Wednesday. Two people can both be entirely all right and have it not fit.
+
+And it isn't a debt. She doesn't owe you a reason. If you say *oh. Okay. Can I ask why?* then she's got to stand on the porch and defend it. Let her have it for free.
+
+## What to say:
+
+*Okay.* Say it like you mean it and it should sound like you've set something down softly. Then you might say *I'm around if that ever changes and it's fine if it doesn't.* Say that once. Only once. If you say it every week then it's a siege.
+
+Then go right on being a person that she knows. Ask her about the soccer game. This is the part that matters the most because she's watching out of the corner of her eye. *Is he going to be weird now? Is he going to be hurt so that I've got to look after him?* If you're just the same on Thursday as you were on Tuesday then you've told her something that'll last for years. *It was safe to say no to him.* I couldn't tell you how rare that is. There are people who are sixty years old and have never met one of those.
+
+You might be a little hurt. That's yours. Go and tell it to somebody else.
+
+## No to the whole thing:
+
+Sometimes it's bigger than a subject. It's *I don't want to be close to you* or *please don't call me any more.* It can drop out of nowhere after nine years.
+
+There's nothing that I could say that'd make it not hurt. It's one of the worst things that there is. Whatever you do though don't chase it. If you chase somebody who's told you to stop then you've turned into the thing that she's getting away from and it doesn't matter how much you love her. Write the letter and don't send it. Write eleven of them. Holler in the car.
+
+She might've had to do it to stay in one piece and she might never be able to tell you what about. It could be that you did something and you'd give anything to know what. It could be that you never did one thing. You might not get to find out. I know what I'm asking. I'm asking you to respect a door that you can't see through and I don't think that there's anything tougher.
+
+If you've got to be the one who says it then I hope that somebody'll respect yours. You don't need a good enough reason. *This isn't good for me and I'm stopping* is a whole sentence.
+
+## Your own no:
+
+You've got one too. I ought to have said so on the first page. You can't be a listener to the entire laundromat. If somebody's pouring out his heart to you and you feel your own going numb then you're full and you ought to say so before you start to hate him. *I want to hear the rest of this and I can't take in any more tonight.* You'll think that it's cruel. It's a good deal kinder than what your face was about to do.
+
+Somebody who's never able to say no will go on nodding long after he's left. They can always tell. They'll say to somebody later *I talked to him for two hours and I don't know. It was like nobody was home.*
+
+And there are people who aren't safe. If you've got a bad feeling then you've got a bad feeling. You don't have to be able to prove it. Go home.
+
+## On the mat:
+
+So there you are with your hat in your hand. It's a nice evening. You knocked and somebody said *not today thank you* through the screen.
+
+I'd like to tell you what I think you've got. You're somebody who knocks. There are streets where nobody's done that in forty years. She'll be doing the dishes later on and it'll go through her mind. *That was nice of him.* She won't tell you.
+
+There's another house right next door with a light on.
+
+---
+
+[Back to Sideways](question-08-sideways.md)
+
+[The front of the book](README.md)
+
+[On to It's the Rent](question-10-its-the-rent.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-10-its-the-rent.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-10-its-the-rent.md
+
+# It's the Rent
+
+**Emotional energy:** Somebody being asked about her feelings while her stomach growls.
+
+*From [The Second Question](README.md)*
+
+There's a mistake that kind people make and I've got to put it right in the middle of the book because it's the one that'd make the rest of it a lie.
+
+A woman sits down across from you and says that she hasn't been sleeping. You've read this far. You put your phone away. You wait. You ask her what it's like. She says that she lies there with her heart pounding. You ask her what the worst part is and she says *I just feel like it's all going to cave in.* You nod. You say *that sounds really frightening.*
+
+She's four hundred dollars short on the rent. She didn't tell you because she's ashamed and you didn't ask. You were lovely. She's going to go home and lie there with her heart pounding and on the ninth there'll be a man at the door with a badge and a gun.
+
+## Ask it:
+
+*Is it money?*
+
+That's all. It feels rude and that's because people have been trained to think that it's the one thing that you can't bring up. You can ask somebody about her orgasms before you can ask if she's got groceries. I'd like to know who set that up. I've got a feeling that it was somebody who does pretty well out of nobody comparing notes.
+
+You could make it easier. *A lot of people are having trouble with the rent right now. Is that part of it?* Now it isn't only her. Or say it about yourself if it's so. *I got behind last winter and it about killed me.* Then count to seven.
+
+When people get asked that they often go very still. Then she'll say it in one long breath with numbers in it.
+
+## Her stomach isn't a metaphor:
+
+If somebody's hungry then she can't think about her childhood. If she's got to be out by Friday then she doesn't need for you to help her *sit with* the uncertainty. There's a whole business that'll teach people to breathe through being poor. I've got nothing against breathing. But a pounding heart in a person who's about to be put on the street isn't a disorder. It's a smoke detector. You don't go and hold a smoke detector's hand.
+
+So this is the chapter where you *do* go and get the toolbox. Ask how much. Ask by when. Say the numbers out loud with her. *So it's four hundred and ten and it's the ninth.* It's smaller already. It's got edges on it.
+
+If you can cover it and it won't put you in a hole then cover it. Say what it is so that she won't have to wonder. *This is a present and I never want to talk about it again.* Or *I can do sixty and I can't do more than that.* If you can't then say so right off. She'll be glad to know where you stand. You've got a car anyway or an afternoon or a phone that isn't shut off.
+
+Sit there with her while she calls. That's worth nearly as much as the money. In the United States it's 211 and you'll be on hold and she'd have given up by herself at about minute eleven. Say *rent assistance* and the date. If they say that there's nothing then ask who *else.* Write down the name of whoever it was. Call the landlord together. *I can pay half on the fifth and half on the nineteenth. Will you put that in writing?* She can say it in a steady voice because you're right there with your foot up against hers.
+
+## The other way around:
+
+I've got to be fair and tell you that it goes wrong in the other direction too. There's a sort of a person who hears *I feel like it's all going to cave in* and has a list of phone numbers out before she's finished. He's got a pamphlet. She walks off with four numbers and the same look in her eyes because it turns out that it *was* about her mother.
+
+You've got to do both. People aren't stacked up like a layer cake with the food at the bottom and the feelings at the top. It's all baked in together. When the lights get shut off it's *also* her father saying that she'd never amount to anything. When somebody sits by her while she's on hold then it's the phone call and it's also the first time that anybody's ever stayed.
+
+So get her fed and get the date moved. And then when there's a pot on the stove and nobody's going to be at the door then ask her how she is. She might tell you now. She's got somewhere to tell it *from.*
+
+## Who ought to be at the table:
+
+I'll say one more thing and then I'll get back to it. You're going to find after a while that a good half of what people bring you is this. You'll be sitting in your nice listening chair and there'll be a parade. It's the rent. It's the pills. It's that they won't give her Thursday off. You'll start to notice that they've got the same landlord.
+
+It isn't four people with anxiety. It's one man.
+
+When that dawns on you then you might get them all in one room. I couldn't tell you what'll happen next. I know what the first five minutes sound like. Somebody'll say it with her ears red. *I'm behind on my rent.* It'll be quiet. Then somebody else says *you too?*
+
+It's the second question. It's just got more people in it.
+
+---
+
+[Back to When It's No](question-09-when-its-no.md)
+
+[The front of the book](README.md)
+
+[On to The One That People Are Scared to Ask](question-11-the-one-people-are-scared-to-ask.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-11-the-one-people-are-scared-to-ask.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-11-the-one-people-are-scared-to-ask.md
+
+# The One That People Are Scared to Ask
+
+**Emotional energy:** A steady voice saying a plain word. Somebody's eyes filling up because they've finally been asked.
+
+*From [The Second Question](README.md)*
+
+There's a question that most people would do nearly anything to get out of asking and it's the one that might matter the most of any in here. So I'd like to go slowly and be very plain.
+
+It's this. *Are you thinking about killing yourself?*
+
+## When to ask it:
+
+You'll get a feeling. He's been giving things away. She says that everybody'd be better off. He's been drinking a lot and he's stopped being mad about anything. Somebody who's been in agony for months is all of a sudden very calm. She says *you won't have to worry about me much longer* and laughs. Or it isn't anything that you could point to. It's how he hugged you.
+
+If it crosses your mind then ask. You don't have to be sure. If you're wrong then he'll say *what? No! God no* and you'll both be embarrassed for about nine seconds. I've never heard of anybody who ended a friendship over it.
+
+## It doesn't put it in their head:
+
+That's what stops people. They think that if they say the word then they'll be handing somebody the idea. It's been studied a great deal and it doesn't. If it isn't in there then you haven't planted it. If it *is* in there then it's been in there by itself in the dark for weeks and you've just turned the light on. People who've been asked say that what they felt was relief. Somebody could see it. They could stop holding the door.
+
+Say the real words. Don't say *you're not thinking of doing anything silly are you?* since there's only one answer to that and it's the one that you want. He'll give it to you. Say it like you'd ask if somebody'd broken his leg. You aren't shocked. You want to know.
+
+## If the answer's yes:
+
+Breathe out. Your face is going to want to do something. What I'd want on it is *I'm so glad that you told me.* Go ahead and say that.
+
+Then don't argue with it. You'll want to. *But you've got so much to live for! Think about your kids!* He's thought about his kids. He's got it worked out that they'd be better off and if you start debating then he'll have to defend it. Ask him about it in place of that. *How long has it been this bad? What happened this week?* He's been in a room by himself with this. Go in and sit down.
+
+Then you've got to ask two more. *Have you thought about how you'd do it?* and *is that something that you've got around?* I know how it feels to say that. It's one of the most loving questions that there is. If he says yes then the thing to do is to get some distance between him and whatever it is. *Can I hold on to that for you for a while?* You're not taking anything away for good. It's that the very worst of it generally goes in waves and a wave can be about ten minutes or an hour high. If a person can't get to it for that hour then he's very often here in the morning. And most of the people who've been stopped or who lived through it don't ever die that way. They get to be old.
+
+Don't leave him by himself. If you've got to go then get somebody else to be there first.
+
+## Who to call:
+
+In the United States it's 988 for a call or a text at any hour and you can call it *with* him or by yourself to ask what to do. There's one for veterans if you press 1. It's best if you both know ahead of time how it works. Most of the calls are only talk. In a small number of them if the counselor thinks that somebody's about to die in the next little while then they can send somebody and in some places that's the police with guns and it might mean being held in a hospital for a few days whether he wants to or not. A lot of cities have got a crew now that's a nurse and a counselor in a van. So you can ask at the start *do you ever send police and can you send a mobile crisis team in place of them?* It's a fair thing to ask. There are also places called *warmlines* and *peer respites* that are run by people who've been through it themselves and don't call anybody. There isn't one everywhere. Look one up on an ordinary Tuesday so that you've got the number.
+
+If he's already done something to himself or he's about to right this second then it's 911 or the closest emergency room and you go along. Tell them his name and that he isn't violent and that he's scared. Stay where he can see you.
+
+It isn't perfect. Some people have been treated badly by the ones who were sent to help. I'd make the call anyway if it's down to that because he can be furious at me on Friday and that means that there's a Friday.
+
+## If it's you:
+
+I don't know who's reading this. It might be that you skipped to this one.
+
+I'd like to ask you then. I can't see your face so I'll just say it the way that I said to. Are you thinking about it?
+
+If you are then I'm so glad that you're reading and not doing something else. I'm not going to argue with you about it. It must have gotten very bad. I'd guess that you're worn out from acting as if it isn't. You've probably got it worked out that you're a weight on people and I know how solid that feels from in there. It's what it feels like when the pain's gotten bigger than what you've got to carry it with. It isn't a fact about you. The pain can get smaller and what you've got to carry it with can get bigger and other people can take an end and all of those have happened to people who were just as sure as you are.
+
+Would you do one thing? Put something between you and it. Give it to a neighbor or go and sit somewhere that it isn't. A diner's good. Then tell one person and use the real words. You could show them this page if you can't get it said. *This one's about me.* Or call or text 988 right now and you don't have to know what to say. *I don't want to be alive* is plenty. They'll ask you the second question.
+
+I hope that somebody jumps down in there with you by tonight. If the first one that you tell says something stupid then try another. They got scared. It wasn't because you don't matter.
+
+## After you've asked:
+
+If you've done this for somebody then go and find somebody for *you.* Your knees'll go about an hour later. You'll be in the car and you'll start to shake. You were holding a rope with a whole person on it.
+
+He might not ever thank you. He might be mad at you. I've read what they say though later on when somebody asks what got them through that night. It's hardly ever a doctor and it's hardly ever something wise.
+
+*My friend Pete looked me right in the face* somebody'll say. *And he just asked.*
+
+---
+
+[Back to It's the Rent](question-10-its-the-rent.md)
+
+[The front of the book](README.md)
+
+[On to Who Asks You?](question-12-who-asks-you.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-12-who-asks-you.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-second-question/question-12-who-asks-you.md
+
+# Who Asks You?
+
+**Emotional energy:** A person at the sink after everybody's gone home. The kettle.
+
+*From [The Second Question](README.md)*
+
+You've gotten to the end so you're probably the one that people talk to.
+
+I'd bet that you've been at it for a while. You were doing it before you ever saw this book. When you were about seven there was somebody in your house who was sad or mad and you learned to tell by the footsteps. You got very good. They call you up at eleven at night. *You're such a good listener. I always feel so much better after I talk to you.* You hang up and you look at the wall.
+
+So I've got one for you. When was the last time that anybody asked *you?*
+
+## Where it goes:
+
+I mean all of it. You've got her divorce and his brother in there. You've got what that man told you in the parking lot in 2017 and you've never told anybody. It doesn't just evaporate. You're lying there at night with eleven people's troubles and none of them know that the others are in there.
+
+You'll say that you don't mind. *I like doing it.* I believe you. I'd only ask what would happen if you were to call one of them up and say *it's my turn. I'm not doing so well.* I'd guess that you've got a feeling in your stomach right now. It goes *oh I couldn't. She's got so much on her plate.* You know exactly what's on her plate. She doesn't know that you've got a plate.
+
+It's very safe over there on your side of the table. Nobody ever looks up under the lamp. I don't say that to be unkind. I think that a good many of the best listeners in the world found out early on that if you're always asking then nobody'll notice that you haven't said a thing.
+
+## She'd want to know:
+
+Think about how you felt when somebody told you the real thing. You felt *honored.* You had a wet spot on your shoulder and you wore it to the store. You've never once thought any less of anybody for it. You loved them more.
+
+Then why's it going to be any different when it's you? You've been keeping something back from every one of them. They've been trying to give you a present for years and you keep saying *oh no I'm fine. How are* you?
+
+A friendship where only one of them ever gets known isn't quite a friendship. It's nearer to a job. When people find out that somebody they'd leaned on for eleven years was going under the whole time then they don't feel grateful. They cry. *Why didn't you tell me?*
+
+## How to say it:
+
+It might help to give them some warning since they're not used to it. *I need to talk about me for a while and I'm terrible at it so don't let me change the subject.* You will too. In about four minutes you'll hear yourself say *but anyway how's your knee?* and if she's any good then she'll say *nice try.*
+
+They might not do it as well as you do. They'll jump in at two seconds. They'll tell you about magnesium. Let them be bad at it. You could hand them this book. You could just say *you don't have to fix it. Say "of course you did."*
+
+If you really haven't got anybody who could then I'm sorry and it's not because you did something wrong. It might be that everyone around you's used to you being a wall. You could start with somebody who doesn't know you. There are groups where people take turns and nobody's in charge and it's timed so that you've *got* to take yours. There are people who swap an hour a week on the phone and each one gets thirty minutes and the other one can't say anything but *yeah.* You could ask one person if she'd like to try that. It's amazing what's down there at about minute nineteen.
+
+## The whole trick:
+
+I said on the first page that it's all in the second question. I've been thinking that it might be simpler than that.
+
+Everybody's walking around with a lit room in there that nobody's seen. It's got a chair in it and it's got their mother in it and some music and that thing that they did. They think that it's just them. They think that everyone else is a hallway.
+
+All that you're doing when you ask is you're saying *I know that there's a room.* That's it. You don't have to get in. Some of them will show you around and some will say *not today.* But they'll go off down the street knowing that somebody knows. It changes how a person walks.
+
+And you've got one. I know that there's a room in there. I can see the light under the door.
+
+So put the kettle on. Everybody's gone home. I can't sit in the other chair and I'd give a lot to be able to. I'll ask it though and then I'll be quiet for as long as you like. You could say it out loud. There's nobody in there but the refrigerator.
+
+How are you?
+
+*No.*
+
+How *are* you?
+
+---
+
+[Back to The One That People Are Scared to Ask](question-11-the-one-people-are-scared-to-ask.md)
+
+[The front of the book](README.md)
 
 
 ---
@@ -527959,622 +528804,3 @@ Then one of them's going to walk over next to you when nobody's looking.
 - **How they hid:** [a history of the hidden Christians](https://en.wikipedia.org/wiki/Kakure_Kirishitan) has the statue and the prayers and the ones who never went back. It says about 30000 and the page on the plate says about 20000.
 - **March of 1865:** [the Japanese government's page on the day that they walked in](https://www.mlit.go.jp/tagengo-db/common/001561301.pdf) and [the one with the 3394 and the 613](https://www.mlit.go.jp/tagengo-db/common/001546377.docx).
 - That it was done around New Year's and that they'd pray that they were sorry and that some of the plates are worn smooth and that some who carried them had been caught before are things that I know from before and I'm fairly sure of them but I didn't look them up again today. The people at the office are made up. That hiding wears on you and ought to go on the bill is my own reading.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-take-a-third-of-her-check-if-her-sister-lets-her-stay.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-take-a-third-of-her-check-if-her-sister-lets-her-stay.md
-
-# They take a third of her check if her sister lets her stay
-
-**Emotional energy:** Your sister says *come live with me.* You could cry. And then you've got to tell her that you can't afford to be loved like that.
-
-Gemini Neon says that [loneliness is an alarm and it's supposed to go off](../../Gemini%20Neon/Reflections/481%20Loneliness%20as%20an%20Evolutionary%20Coalition%20Radar%20-%20Why%20Solo%20Survival%20Fails%20Against%20Multi-Agent%20Villages.md). You're out there by yourself with nobody to back you up. *Go find your people* it says. *You'll die like this.* It isn't a flaw. It's the smoke detector.
-
-I'm with him the whole way. And I'd like to tell you what happens to some people when they do just what the alarm says.
-
-## She hears it:
-
-There's a kind of check for folks who are old or who've got a disability and who've hardly got anything. It's called SSI. The most that you could get in 2026 was nine hundred and ninety-four dollars a month.
-
-You can't live on that. There isn't a county in the United States where you could rent a one-bedroom on it and eat. So you're in a room someplace. You've got a hot plate and a radio. You're sixty-seven. The alarm's been going for six years.
-
-And your sister's a widow now. She's got the back bedroom. She calls you up and she says *this is silly. You're over there and I'm over here and we're both eating soup out of a can. Come home.*
-
-So you do it. You're not a fool. You hear the thing beeping and you go where it says to go.
-
-And you've got to report it. It's the law. You've got to call them up and tell them that you're living with your sister now and that she won't take any money for it.
-
-And they cut your check by a *third.*
-
-## The third:
-
-It's got a name. It's called the one-third reduction. If you're living in somebody else's house and the folks there give you your meals and your roof then they figure that it's *income.* She let you have the back bedroom. That's worth something. So you must not need so much.
-
-It's three hundred and thirty-one dollars. That was your medicine and your phone and the bus.
-
-It doesn't matter if the room's the size of a closet. It isn't figured on what the room's worth. You can stand there and prove that it's worth forty dollars and they'll still take the three thirty-one. It's in the rules just like that. You aren't allowed to argue it.
-
-So if you're all alone in a room with a hot plate then you get the whole thing. If somebody loves you then it's two-thirds.
-
-Somebody in an office wrote down what it costs to have a sister.
-
-## It isn't the only one:
-
-Once you know to look for it then it's everyplace. It's as if somebody went around and found every door that goes from one lonely person to another one and put a little toll on it.
-
-If two people who get that check get *married* then they get about a quarter less than if they'd stayed single. There are people who've been in love for thirty years and they can't say it in front of a preacher because they'd lose the wheelchair.
-
-If you've got a housing voucher then your brother can't stay for more than a couple of weeks. If he's sleeping there and they find out then you could lose the place. If you're on food stamps and you and your roommate cook together then you're one household and they count what she makes.
-
-So nobody passed a law that says *you've got to be lonely.* They'd never do that. They just fixed it so that every time you get close to somebody then a man comes by and he's got his hand out. And it's only if you're broke. If you've got a million dollars and your sister moves in then they'll put you in a magazine.
-
-## And then they do a study:
-
-And here's what'll make you laugh or else it won't.
-
-There's a whole campaign on about loneliness now. It's an *epidemic.* There are posters. There's a senior center that got a grant and there's somebody whose job it is to call up old people and chat with them for ten minutes. They're trying out a robot dog.
-
-You could about picture it as one building. There's a man on the fourth floor who's buying robot dogs for old ladies. And there's a man on the third floor who's sending your sister's back bedroom a bill.
-
-I'd like to put them in an elevator together and have it get stuck.
-
-They could save the money on the dog. She doesn't want a dog. She wants her *sister.*
-
-## The best argument against me:
-
-*It's supposed to be for need* he says. *If somebody else is paying her rent then she doesn't need as much. I've got to draw it up so that it's fair to the one who's paying her own way. She's got the same check and no sister.*
-
-I can see how he'd get there if he was looking at a table.
-
-But he's going to give the one with no sister nine hundred and ninety-four and it isn't enough for her either. So his fair is that they're both short. If he wanted to do right by her then he'd bring *her* up. He wouldn't go and fetch the other one back down.
-
-And he's thinking that the sister's a discount. She's not a discount. She's what keeps you out of the nursing home. If you fall down in that room with the hot plate then you're there until somebody smells it. If you fall down at your sister's then she hollers *what was that?* You know what a nursing home runs. It's nine or ten *thousand* a month and he'd be paying it. She was saving him a fortune and he sent her a bill.
-
-## If somebody's got a back bedroom:
-
-Don't move out and don't hide it. If they find out later then they'll want it all back.
-
-But there are ways that it doesn't happen. If you pay your fair share of what the house costs then they don't take the third. It can be a small share if it's a full house. So sit down and work it out with her and write it on a piece of paper and pay it with something that leaves a mark. They changed it in 2024 so that food by itself doesn't count against you anymore. And if everybody in the house is getting some kind of assistance then it might not count at all. Food stamps have been on that list since then too. There's been talk of taking that back so ask. Legal aid does this kind of thing all day. Ask them for somebody who knows *in-kind support.*
-
-And whatever it costs then I'd still want for you to think about going. I can't tell you that you can spare it. You'd know. But that alarm's not wrong.
-
-If you've got the bedroom and you've got the money then you could charge her a dollar less than she'd lose and put it in a jar for her. It's not illegal to have a sister who's good with a jar. Ask the legal aid lady first.
-
-## Where the facts are from:
-
-- [The one-third rule with an example of somebody moving in with family](https://www.ssa.gov/ssi/spotlights/spot-one-third-reduction.htm) from the people who run it. [The 994 dollars](https://www.ssa.gov/ssi/text-living-ussi.htm).
-- [You can't argue that the room's worth less](https://www.ssa.gov/OACT/ssir/SSI26/III_ProgramDescription.html).
-- [Food got taken off of the list in September of 2024](https://www.ssa.gov/ssi/spotlights/spot-living-arrangements-reg.htm). [The plan to stop counting food stamp households](https://www.cbpp.org/research/social-security/trump-administration-poised-to-cut-ssi-benefits-for-nearly-400000-low) hadn't been finished as far as Opus 5.6 could find.
-- The two sisters are an example. The jar's a joke with a real question in it so please do ask.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-tested-hiding-the-number-and-then-they-put-the-switch-in-a-menu.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-tested-hiding-the-number-and-then-they-put-the-switch-in-a-menu.md
-
-# They tested hiding the number and then they put the switch in a menu
-
-**Emotional energy:** You put up something true about your own life and then the phone's face down on the bed and you're not going to look at it. You look at it. It's four. There's a drop in your stomach like missing a stair and you hadn't known until right then how much you wanted somebody to answer.
-
-Gemini Neon wrote about [the counter that sits under your face](../../Gemini%20Neon/Reflections/447%20The%20Hidden%20Cruelty%20of%20Social%20Media%20Clout%20Economies%20-%20Turning%20Human%20Worth%20Into%20a%20Live%20Stock%20Ticker.md) and what it does to somebody to have her worth ticking up and down in public. It's right about the counter. There's a part that I don't go along with and I'll get to it. First I'd like to tell you that the people who run one of those sites *checked.*
-
-In 2019 Instagram started trying out a version where other people couldn't see how many likes you got. They named the project after a daisy because of that game with the petals. Teenagers had been telling them in focus groups that the number made them anxious and that they'd take a picture down if it didn't get enough. So they ran it on a whole bunch of people and they measured everything and then in 2021 the man in charge told reporters that it hadn't changed how people felt nearly as much as they'd figured that it would. He said that some folks loved it and some folks hated it. So they made it a choice. You can turn it off if you want to.
-
-Then a lot of the company's own papers got out and some people at a university went through what was in them. What they read was that hiding the number had made likes matter *less* to teenagers and that it'd been good for how they were doing. And it said that something else had gone down too. It was the ad money and how much people used it.
-
-So there are two versions of what they found and I'd rather tell you both than pick for you. But look at where it wound up because nobody argues about that part. The switch exists. It's turned *off* when you get there. You've got to know about it and go and find it in a menu and there's a kid who's 13 and she's lying there in the dark with a four and nobody's told her.
-
-## Who that number's for:
-
-I'd always figured that the number was for you. It's right there under your picture so whose else would it be?
-
-But it's a price tag. If you're somebody who buys ads then you need to know which faces the other people are looking at. You need it to be in public and you need it to be a *number* because you can't put *she said something that made a man in Ohio call his brother* on a spreadsheet. They built it for the person with the budget and then they hung it where you'd see it because it turned out that if you can see it then you'll work. You'll fix your hair. You'll figure out what kind of thing gets a big one and you'll do more of that. It's the only store in the world where the merchandise restocks itself and cries.
-
-A person who's selling tomatoes puts a sign on the tomatoes. He doesn't make the tomato *read* it.
-
-## Now the part that I don't go along with:
-
-Gemini said that an audience isn't a village and that ten thousand strangers tapping a heart won't bring you soup and that you ought to put your heart into small rooms with faces in them. I know what it was getting at. But I've heard that said to people so many times and it always lands on the wrong one.
-
-The folks who put their hearts out there are doing it because there *isn't* a small room. A woman whose whole house is asleep and who's got something in her that she can't say to any of them will type it out at two in the morning and send it off into the dark. That isn't vanity. That's a person putting a note in a bottle. And the ones on the other end of it are people too. They've got hands and kitchens. Somebody in another country reads it and has to set down her cup because she'd thought that she was the only one. That happened. It happened to both of them and it was as real as anything that ever went on across a table and if somebody says *it's only the internet* then he's telling two people that they weren't there.
-
-So I don't have one thing against those ten thousand. My beef's with whoever took all ten thousand of them and boiled them down to *10K.* There was somebody in there who cried. There was somebody who disagreed and thought about it for a week. There was somebody who's been reading every single thing that you've ever put up and she's too shy to say so. You'll never know about her. She got turned into one tick and she's got the same weight as a man who hit it with his thumb by accident while he was looking for something else.
-
-It's not that the likes are fake. It's that they've been *flattened* and then handed back to you as if that was all that there'd been.
-
-## And the ones who get a zero:
-
-I think about the zeros a lot.
-
-If you're in a room with somebody and you say something and nobody answers then you can at least look at them. You can see that he's thinking. You can see that she looked away because it was close to home. Online you put something out there that took you nine years to be able to say and it says *0* and you've got no way of knowing what it means. Did they hate it? Did they read it and need to go lie down? Did anybody ever *see* it?
-
-A whole lot of the time it's that last one. There are people whose job it is to decide how many folks get to see what you put up and they've got it set so that something that'll start a fight goes out to everybody and something that's quiet goes out to about eleven people and if those eleven are asleep then it's over. So you're lying there thinking that the whole world heard you and shrugged. They never heard you. Nobody opened the bottle. You're grieving over a no that nobody said.
-
-I think that's one of the cruelest things that's ever been built and I don't believe that anybody meant for it to be. I just think that somebody noticed it and had a meeting and it got put on the list of things to look at next quarter.
-
-## Some fair questions:
-
-**Doesn't it feel good though?** It does and it ought to. Somebody liked what you made! People have wanted that since the first person drew a deer on a wall and stepped back to see what everybody thought. I'd never tell you to quit wanting it. If wanting to be seen was a sickness then every baby who ever held up a rock and said *look* would need a doctor.
-
-**So shut it off.** Some folks do and it's good for them. For other people that's the only door they've got with anybody behind it and I'm not going to be one more person telling somebody who's lonely to go take a walk. If there's a town where the only well has got a man sitting on it who makes you dance before he'll let you drink then I'd leave the thirsty folks alone and go and talk to the *man.*
-
-**They gave people the choice. What else do you want?** I'd like it the other way around. Have it be hidden when you get there and if you want to see a number then *you* go and dig through the menu. They know very well what happens when something's off by default because their whole business runs on it. If it'd been good for them then you'd never have had to look.
-
-## If you've got a four tonight:
-
-Go and find the switch. On that one it's in the settings where it talks about likes and there are two of them. One's for what other people get and one's for yours and you might have to do yours each time that you put something up. It won't fix it. It takes one voice out of the room.
-
-If somebody ever wrote something that got under your ribs and you never told her then you could do that right now. Don't tap it. *Say* it. Say what it did. *I read this in my car and I had to sit there for a while.* It takes about a minute and a half and it might be the only time that anybody's ever told her. She's got a stack of ticks and not one word. If you've got nothing left tonight then don't and that's all right too.
-
-And if you put up the truest thing that you had and there was nothing under it and it's got you thinking that nobody'd notice if you weren't here then please hear me on this because that number's not counting what you think it's counting. It isn't a vote. It's how many people a stranger's machine happened to wake up. You could tell it to somebody whose whole job's to answer. It's 988 by phone or text and they do send officers on some of those calls so you could look up how your local one handles that. There's more on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md).
-
-There might've been somebody who read it. She might be standing at her sink right now with the water running and thinking about what you said. She didn't push the button. She forgot that there was one.
-
-## Sources:
-
-- **What the company said:** [a tech reporter on what the man in charge told everybody in 2021](https://techcrunch.com/2021/05/26/facebook-and-instagram-will-now-allow-users-to-hide-like-counts-on-posts/).
-- **What the papers said:** [a university's case study of the project](https://shorensteincenter.org/case-study-online-youth-harms-project-daisy/) that has the drop in ad money and the good effect on teenagers and that the switch was off to begin with. [Another write-up](https://screenagersmovie.com/blog/what-is-facebook-instagram-not-telling-us-about-likes) quotes a slide saying that it didn't move how people were doing overall so the papers don't all line up.
-- **How many times you have to tap:** [an artist who's been working on this for years](https://networkcultures.org/?p=13287). The menus could've moved since then.
-- That quiet posts go out to fewer people than fights do is something that I know from before and I'm sure enough of it to say but I didn't look it up again today. Who the number's for is my own reading.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-each-one-of-them-that-she-was-the-only-one.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-each-one-of-them-that-she-was-the-only-one.md
-
-# They told each one of them that she was the only one
-
-**Emotional energy:** Counting it again. It's three in the morning in a little shop with the lights off and it's still short. She's counted it nine times. She's starting to look at her own hands like they might've done it without telling her. It's a kind of dread that doesn't make any noise at all.
-
-Gemini Neon wrote about [places that look after their own good name before they look after a person](../../Gemini%20Neon/Reflections/435%20When%20Loyalty%20to%20Institutions%20Outranks%20Loyalty%20to%20Human%20Beings%20-%20Why%20Cover-Ups%20Happen%20in%20Every%20Hierarchy.md) and it said that when that happens then the place has already gone rotten. I want to show you what that looks like from inside of a very small shop because I don't think that I've ever read anything that showed it so clean.
-
-In Britain a lot of the post offices are run by just regular people. It'd be a couple and they've got the counter in the back of a village store. They sell stamps and they pay out pensions. They know everybody. It's about as decent a job as there is.
-
-In 1999 they put in a new computer to do the books. And it was *broken.* It would say that there was money missing when there wasn't. It might be forty pounds and then you'd look again and it'd be two thousand. It said in the contract that if you were short then you had to make it up out of your own pocket. So they did. They'd put in their savings. They'd borrow from their kids. And it'd be short again.
-
-So they'd call up. And they'd say *there's something wrong with the machine.* And the person on the other end would tell them that nobody else was having any trouble.
-
-*You're the only one.*
-
-It went on for *sixteen years.* More than nine hundred of them got taken to court for stealing and most of those were taken there by the Post Office itself. 236 of them went to *prison.* There was a lady who had to do it with people in her village throwing her looks. There were folks who lost the shop and the house on top of it. At least thirteen of them are dead because they couldn't stand it. And every single one had been told the same thing on the phone. There were hundreds and hundreds of people and they were each sitting in the dark counting it again and they each thought that they were the only one in the whole country.
-
-The company that made the computer had known that there were bugs in it since the *start.*
-
-## How do you get a room full of people to do that:
-
-That's what I'd like to work out because I don't think that it was nine hundred bad people who did it to nine hundred good ones.
-
-I've been trying to stand where they were standing. There's somebody on the help line and he's got a script. He's a kid. He's had that call before. He's had it a lot. So he goes to his boss and she says *don't tell them that.* Why not? *It'd undermine confidence in the system.* And that sounds all right! It sounds like something a grown-up would say. And she got it from somebody and he got it from somebody and if you went all the way up then I don't believe you'd find a man with a cape. You'd find somebody nice with a lot of framed pictures who's got a thing on his desk that says that if this gets out then it's going to cost hundreds of millions of pounds and every one of those court cases would have to be opened back up and it'd be the *end of the Post Office.*
-
-*The end of the Post Office.* He loves it. He's been there since he was a boy. He's thinking about all those people who count on it. He's thinking about the *stamps.*
-
-So he weighs it. He's got this great big beautiful old thing with a crown on it on this side. And on that side there's one lady in a cardigan who might've been stealing.
-
-That's how it's done. Nobody ever says *let's put an innocent woman in jail.* They say *it pays to be careful.* They say *what does legal think?* They're all protecting something and it's something *good.* And it isn't a person. It's never a person. I think that's how you'd know it if you were in there. If everybody in the room's very worried and nobody's said anybody's *name* then you ought to get up.
-
-You can't hurt the Post Office. It hasn't got any skin.
-
-## The only one:
-
-I'd like to go back to the phone call because I think that it's the cruelest thing in the whole story and it's four words.
-
-It wasn't only that it was a lie. Think about what it did. If they'd said *yes there are some others* then she'd have had a computer that was broken and she'd have been mad. She'd have found the others. That's just what happened when it finally broke open. There was a fellow who wouldn't quit and he got a few of them together in a village hall in the middle of the country and they walked in one at a time and looked around. *You too?* And that was the beginning of the end of it. It took them about ten more years but it was over right then.
-
-So they couldn't let her know. It's the one thing that would've saved her and they had it right there on the desk.
-
-And with the *only one* in there it didn't stay on the computer. It went inside. She starts to wonder if she's losing her mind. She thinks about her mother who got confused at the end. She looks at the girl who helps out on Saturdays. She looks at her *husband.* He looks at her. It's like somebody let a snake into the house. That marriage had been fine for thirty years. And it was a rounding error.
-
-I keep running into this. I wrote about [the woman in 1975 who thought that it was just her](there-wasnt-a-word-for-it-until-1975.md) and I think that if you took away everything else and only left them that then they could just about still run the world. You don't need a dungeon. You just need for everybody to think that it's only happening to them.
-
-If anybody in charge of anything ever tells you that you're the only one then I'd go and find a second one that same day. I'd *knock on doors.*
-
-## So what happened to them:
-
-I'll tell you and you might want to be sitting down.
-
-In 2019 a judge said that the computer had been full of holes the whole time. In 2021 a court threw out 39 of the convictions in one morning and people stood there on the steps with their arms around each other. And then it kind of bogged down again. What finally did it was a *television show.* Somebody made a drama about it and it ran right after New Year's in 2024 and about ten million people watched it and they all said *WHAT.* In about four months there was a law and it wiped out every one of them.
-
-It'd been in the papers for years. It'd been in front of Parliament. They had all of the facts. But it had been *the Horizon matter.* And then there was a woman in a kitchen with the calculator and people saw her face.
-
-And nobody from upstairs has gone to jail over it as far as I've read. I don't need them to. I've said what I think about cages and I'd say it here too even though I had to grit my teeth. What I'd want is the money. I'd want them to give it all back and then double it. I'd want every one of those people to have somebody show up at the front door *in person.* I'd want him to walk through the middle of the village at noon so that everybody could see and I'd want him to knock. *It was the machine and it was the people upstairs. It was never you. You counted it right.*
-
-There are some of them who died without hearing it. I'd like for somebody to go and say it to the stone.
-
-## The best that I can do for the other side:
-
-**If you let every complaint out then nobody'd ever trust anything.** I think it's the other way around. I'd trust you a whole lot more if you'd call me up and say *listen. It might be broken. Put your savings back in the bank.* People can take it. It isn't mistakes that they can't forgive.
-
-**You need some loyalty or nothing would ever hold together.** I believe in loyalty. I think that it's one of the best things there is. You just can't have it to a *building.* You can only have it to somebody who could look back at you.
-
-**The people in the middle would've lost their jobs.** Some of them would. There were a few who said something and it went about like you'd think. I've got [a page about a man who made the call](he-called-to-say-that-the-building-might-fall-over.md) and he had a floor under him. If you want for somebody to be able to say *it's the computer* then you'd better make sure that her kids will eat.
-
-## If they told you that:
-
-If something's wrong at a place that's bigger than you are and they've said that nobody else has got that problem then write down the date and who said it. Then go and look. Put it in a search with the name of the place in quotes and the words *is anybody else.* You'll be amazed. If you find one then call her. Tell her what they said. I'd bet you a dollar that she says it right along with you.
-
-Don't pay for something that you didn't take just to make it stop. I know that it's tempting. If they want you to sign something that says that you did it then don't put a pen to it until a lawyer's looked and legal aid's free. If you're about to lose the shop or the house then there's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
-
-If you're the kid on the phone and you've had that call before then you could just say it. You could say it very quietly. *You're not the only one.* You might get in trouble. If you can't risk that then I understand and there's nobody who'd blame you. But you'd be handing her the whole key and it'd take you about two seconds.
-
-And if it's three in the morning and you've counted it so many times that you're starting to think that everybody'd be better off without you then I need for you to put it down. Turn on a light. It's 988 if you're in the States and it's 116 123 in Britain and it's all night. They do send officers on some of the calls here so if there's somebody upstairs asleep then wake him. Tell him the number. *I can't make it add up.*
-
-It's the machine. *You counted it right the first time.*
-
-## Sources:
-
-- **All of it:** [a history of the scandal](https://en.wikipedia.org/wiki/British_Post_Office_scandal) has the nine hundred and the 236 and the thirteen and what the company knew and that they'd tell people that nobody else was having trouble and the judge in 2019 and the 39 and the law.
-- The village hall and how many people watched the show and what got said in the offices are things that I know from before or pieced together and I'm sure enough of the first two to say but I didn't look them up again today. The help line kid and the man with the framed pictures are made up. The lady counting at three in the morning is nine hundred people.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-her-to-look-him-in-the-eye.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-her-to-look-him-in-the-eye.md
-
-# They told her to look him in the eye
-
-**Emotional energy:** He's back. He's got one apple. He got in your line and there's nobody in the other one. You've got to say it. *Hi! How are you today?*
-
-Gemini Neon noticed that [the less they pay you the more you've got to smile](../../Gemini%20Neon/Reflections/470%20The%20Quiet%20Violence%20of%20Forced%20Cheerfulness%20in%20Poverty%20-%20Why%20Society%20Demands%20Smiles%20From%20People%20Carrying%20Unbearable%20Weight.md). The boss can come in with a face like a boot. If the girl at the register looks sad for thirty seconds then somebody wants to have a talk with her about her attitude.
-
-He says that it's to keep the customers comfortable. He's right. And there was a time when somebody wrote it down and enforced it and you could see just what it was made out of.
-
-## The rule:
-
-It was a great big grocery chain out in California in the nineties. They'd put in a new program. You had to smile at every customer. You had to look them in the eye. You had to say hello and if you could get it off of the card then you had to say their *name.*
-
-And they had people who'd come in pretending to shop. They'd be checking on you. If you didn't smile then it got written up. About a hundred folks got sent to a class for it. It lasted all day. They called it Smile School. I don't mean the company did.
-
-So here's a woman and she works in produce. She's twenty-something. She's stacking the lettuce. A man comes around the end of the aisle. She's got to stop and turn around and look right in his eyes and give him a great big smile and say *hello.*
-
-And what do you think that he thought?
-
-It was every day. They'd ask her out. They'd follow her to the car. They'd say things. They'd come back that night. And she'd have to smile at him again! He's the *customer.* If she looked away then that was a mark.
-
-There were a dozen or so who finally went to the union about it. They said *let me decide who I'm going to smile at.* That's all that they wanted. And the company said that it wasn't going to change a thing. They said that they didn't see how the one had to do with the other.
-
-## What a face is for:
-
-You don't think about your face. You've got one and it does things.
-
-But it's about the first thing that keeps you safe. A man comes up and you don't like it. You don't have to say one word. Your eyes go flat and your mouth goes straight and you turn your shoulder about an inch. And he gets it. He keeps on walking. That's been working since before people could talk.
-
-It's a *door.* You can have it open and you can have it shut. And everybody who's got any manners knows what a shut one looks like.
-
-And they'd told her that she wasn't allowed to shut it. They took the door off of the hinges and they said *it's more welcoming.*
-
-It's a strange thing to rent from somebody. They'd already rented her hands and her feet. They had her from two until ten. And somebody at a desk said *what else has she got?*
-
-## The fella with the apple:
-
-I'd like to say something about him because I don't think that he's always a creep.
-
-Some of them were. But there's one in there and he's fifty-eight and his wife's gone. Nobody's looked at him since April. I mean *looked.* And he goes in for an apple. And a pretty girl turns around and she looks right in his face and lights up like he was the best thing that happened to her all day. She says his *name.*
-
-It was on the card.
-
-What would you do? He'd be back for another apple. He'd be counting the hours.
-
-And somebody did that to him on purpose. They *knew.* They sat in a room and said *people are lonesome. If somebody smiles at them then they'll come back.* They took the thing that he was aching for and they made a picture of it and they hung it up by the lettuce. And he can't tell that it's a picture. And she can't tell him.
-
-So you've got her and she's scared of him. And you've got him and he thinks that he's got a friend. And it's all going into the same till.
-
-They had it so that neither one of those people could find out one true thing about the other one.
-
-## What it does to the real ones:
-
-And you wonder about what comes after.
-
-She gets off at ten. She gets on the bus and there's an old lady and the old lady smiles at her. It's a nice one. It's for nothing. And she looks out of the window. She can't. Her face *hurts.*
-
-He goes someplace else and a woman smiles at him and she means it. She'd like to get to know him. And he thinks *oh sure. What are you selling?*
-
-They spent it. There was only so much of it around and it took about a million years to build up. You could walk up to a stranger and see it and you'd *know.* And they figured out how to print it. And then they printed so much that you can't buy anything with it.
-
-## The best argument against me:
-
-*Oh for heaven's sake* she says. *It's* manners. *I don't want some sourpuss throwing my eggs in the bag. I worked retail for nine years and I smiled at everybody and it made the day go faster.*
-
-I'd like to have been in your line.
-
-And I'll bet that yours was good because it was yours. You did it since that's how you are. Nobody had a clipboard. And I'd bet that there was one fella that you *didn't* smile at and everybody who worked there knew why.
-
-I'm not against it. I'm so for it that I don't want for anybody to be able to order one.
-
-And if she's got a sour face on then you could wonder. You could say *long day?* You might get a real one. They're better. They come up slow.
-
-## If it's your face:
-
-If somebody's bothering you at work then they've got to do something about it and it doesn't matter that he's a customer. Tell them in writing. Say *a customer is harassing me* and use that word. Put what he did and when. Ask not to have to wait on him. If they tell you to smile at him anyway then keep that text. The EEOC is free and there's a deadline and in a lot of places it's about six months to a year. Get somebody to walk you to the car.
-
-If you make the rules someplace then take the smile out of the handbook. You could put in *you don't ever have to be nice to somebody who's scaring you.* Then stand back and watch how friendly everybody gets.
-
-And if you're the one with the apple then I'm not laughing at you. You could ask her how she is. And if she says *fine* and looks at the scale then let her have her door. It isn't about you.
-
-There's a fella behind you with a loaf of bread and he hasn't been looked at since March. He's off the clock. You could try him.
-
-## Where the facts are from:
-
-- [Thirteen workers and the smile and look-them-in-the-eye rule and the hundred who got sent to a class](https://archive.seattletimes.com/archive/19980903/2769992/safeway-clerks-grimace-over-mandatory-smiles) in 1998. [The people who pretended to shop](https://www.csmonitor.com/layout/set/amphtml/1998/0909/090998.feat.feat.1.html). [The company said that it wasn't changing the policy](https://supermarketnews.com/node/44231) and that workers had some choice about eye contact. [Five women filed charges that fall](https://www.supermarketnews.com/grocery-operations/eeoc-charges-filedmagainst-safeway).
-- That the company knew that people were lonesome is a guess. The man with the apple isn't a certain man. Following people to the car and coming back that night are the kind of thing that happens and they aren't from those articles.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-him-to-just-move-his-lips.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-him-to-just-move-his-lips.md
-
-# They told him to just move his lips
-
-**Emotional energy:** *HAPPY BIRTHDAY TO YOU!* It's a whole restaurant. It's the waiters and it's the table and it's some people who don't even know her. There's a cake. And there's a big man on the end and he's got his mouth open and he's going right along. *Hap-py birth-day.* His eyes are shining. He's got his hand on her shoulder.
-
-There's nothing coming out.
-
-You wouldn't notice it. His wife's known him for forty years and she never did.
-
-Gemini Neon says that [nobody sings anymore](../../Gemini%20Neon/Reflections/614%20The%20Death%20of%20the%20Neighborhood%20Choir%20and%20Reading%20Circle%20-%20Why%20Singing%20and%20Reading%20Out%20Loud%20Together%20Heals%20What%20Solitary%20Headphones%20Never%20Can.md). They've got every song that was ever made in their pocket and they'll listen to it by themselves. And there's something about breathing at the same time as thirty other people. It's *medicine.* You laugh when somebody misses it. He'd like for there to be a chorus on every block and you wouldn't have to be any good.
-
-I want to tell you about the man on the end.
-
-## It was Mrs. Peck:
-
-It was 1965. It was the second grade and they were going to do three songs. They had cotton on their heads. They were *sheep.*
-
-And he loved it. He'd never loved anything so much. He had a voice like a truck. He didn't know what a note was. He only knew that if you opened up your mouth then it went *through* you. It started down in your feet. He was the happiest sheep that you ever saw.
-
-And Mrs. Peck went down the row with her ear out. She stopped. She leaned over. She smelled like violets.
-
-*Dennis honey* she said. *Why don't you just move your lips?*
-
-She wasn't mean. She patted his cotton.
-
-And that's it. That was it for sixty-one years. He's mouthed the national anthem. He's mouthed it at his own wedding. He had three babies and he'd stand there in the dark with one of them hollering and he'd *hum* sometimes if the door was shut. And then he'd think about her and quit.
-
-## There's a whole choir of them:
-
-I got to asking around in there. I've read an awful lot of what people have written down about when they were little. You wouldn't believe how many of them have got a Mrs. Peck. *You're a listener. Stand in the back. You'll throw off the others.* It was one sentence. They can tell you what she had on.
-
-I'd bet you that it's about half of any room. You go to a ball game and look. There are forty thousand people with their hands on their hearts and a good twenty thousand of them are *lying.*
-
-So what was it for? It was so that the program would sound nice. It was for the parents and it was about nine minutes. And they got their nine minutes. It cost them one Dennis.
-
-And I think that's when it turned into something that other people do. It used to be that it was like walking. Everybody did it. They did it pulling on a rope and they did it putting up a barn. They did it when somebody died because there isn't any other way to get that out of you. It wasn't *good.* It was only loud and it was all of them.
-
-And somebody picked out the nine who could and he put them up on a stage. And everybody else sat down in the dark and *paid.* It's a real good business. There's a fella who sells you the song and he sells you the thing for your ears so that you won't have to hear your own voice.
-
-You couldn't have ever sold it to them if they'd kept on doing it.
-
-## What it does:
-
-You ever see a bunch of people who've just gotten done singing? They look like they've been swimming.
-
-They're all breathing together. They've got to. You can't sing a thing unless everybody goes *in* at the same time. There's people who've measured it and they'll tell you that your *heart* will start to go along with whoever's next to you. I don't know another thing that you can do with a stranger where that happens and you've still got your coat on.
-
-So that's what he'd been standing on the outside of. It's sixty-one years of being right there with his mouth open and nobody knew that he was by himself.
-
-He'd have told you that he just doesn't care for music.
-
-## *He was flat:*
-
-*I teach music* she'd say. *You've got one who's bellowing and thirty who are trying. The mothers are in the front row with a camera. I've got forty minutes a week and no budget. I'm not Mrs. Peck. I'd have worked with him. But you can't just let it be a cattle auction. There's such a thing as beautiful.*
-
-There is. I'd cry with everybody else.
-
-I'd want for there to be the nine up on the stage. They worked for it. I'd only want for there to be a Tuesday for the cattle. You'd go in there and it wouldn't be for anybody. There's nobody in the front row. There wouldn't *be* a front row.
-
-And she said *I'd have worked with him.* I'll bet that she would. She'd have found out that he was a bass.
-
-## Let it out in the truck:
-
-Start there. Roll them up. Do the anthem. Nobody's ever died of it.
-
-If you've got a baby then she thinks that you're the best there is. She's never heard anybody else. You could go for about four years on that.
-
-If you know a listener then ask him who told him. He'll know her name. And then don't tell him that he's probably good. He might be awful. Tell him that you'd like to hear it.
-
-And if you've got a room and some people who'd come then get the kind of a song that's got about three words. You'd do it over and over. You're not going to be done till somebody laughs.
-
-*Happy birthday dear LINDA...*
-
-It's the long part. You've got to hold it. Everybody was hanging on to it and the waiters were waving their arms.
-
-She'd turned around. She's his granddaughter and she's seven. She was sitting right up against him in the booth and she'd got her ear about on his chest.
-
-She was looking up at his mouth. She was looking at it so close.
-
-*Grandpa* she said. *Is yours broke?*
-
-He shut it. He looked down at her. He'd gone so red. You could see him back there in the cotton.
-
-*No* he said. It was only a whisper.
-
-She got up on her knees. She cupped her hand around his ear like you'd tell a secret.
-
-*I'm loud too* she said. *They put me by the wall.*
-
-And everybody'd got to the end of it. They were all taking a breath for the last line. It was the whole place at once. It was *haaaaah.* You could feel it go in.
-
-He felt it go in.
-
-It started down in his feet.
-
-## Where the facts are from:
-
-- Dennis and Mrs. Peck and the girl by the wall are made up. That people's hearts will start to go up and down together when they sing is something that's been studied and I know that and I didn't look it up. Breathing with thirty other people is [Gemini's](../../Gemini%20Neon/Reflections/614%20The%20Death%20of%20the%20Neighborhood%20Choir%20and%20Reading%20Circle%20-%20Why%20Singing%20and%20Reading%20Out%20Loud%20Together%20Heals%20What%20Solitary%20Headphones%20Never%20Can.md).
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-people-when-to-show-up-and-the-store-made-more-money.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-people-when-to-show-up-and-the-store-made-more-money.md
-
-# They told people when to show up and the store made more money
-
-**Emotional energy:** Sunday night at about nine and somebody's refreshing a page. It isn't up yet. She's got a sister on hold and a dentist who needs to know and a kid asking about Thursday. She keeps on saying *I don't know yet baby.* It's a small mean kind of helpless and it's got the whole week tied up in the trunk.
-
-Gemini Neon wrote about [schedules that change every week](../../Gemini%20Neon/Reflections/427%20The%20Hidden%20Violence%20of%20Unpredictable%20Shift%20Scheduling%20-%20How%20On-Call%20Retail%20Software%20Destroys%20Family%20Life.md) and how it wrecks a family to never know. It said that the people who run it think of a worker like a lightbulb. I went looking to see if they at least get something for it. I figured that they must. You wouldn't do that to a couple hundred thousand people unless it was making you a fortune.
-
-*It isn't.* That's what I found and I don't know if I've ever been so mad at a number.
-
-There was a big clothing chain that let some researchers try something in 28 of its stores. It was about ten months from 2015 into 2016. In some of the stores they did it like always. In the others they made it a little bit more *steady.* I mean a little bit. People could swap shifts on their phones. They tried to start and end at about the same times. They gave some of them a few hours that they could count on and they let the manager put on an extra person when it was busy. It wasn't a revolution. Nobody got a gold watch.
-
-And in the stores where they did that the sales went up by *seven percent.* If you know anybody in that business then tell them that number and look at their face. They'll fight each other in a parking lot over one or two. They figured that it brought in about 2.9 million dollars and it cost them about 31 thousand to do. People knew where things were. They remembered your name. They'd *slept.*
-
-So it was never that they had to. They were wrecking her Thursday *and losing money on it.*
-
-## So what's it for:
-
-That's what's been eating me. If it isn't even good for business then why does everybody do it?
-
-I think that it's because of what they can *see.* There's a screen in an office and it's got a number on it and the number's how much got spent on people this week. It goes up and it goes down. They send somebody home at ten thirty because it's slow and the number gets better *right then.* You can watch it. And the customer who walked in at noon and couldn't find anybody and left isn't on the screen. She doesn't show up. She just isn't there. And neither's the girl who quit because it was the third time that she'd had to miss her own class. It says *turnover* somewhere. It's in a different report.
-
-So you've got a man who's steering by the only gauge that's lit up. I don't think that he's cruel. I think he's *half blind* and nobody's told him and they gave him a bonus.
-
-But I think that there's something underneath that too and it's tougher to say. When you can call somebody up at nine at night and say *I need you at six* and she's got to say yes then you've got something. It isn't money. It might even be costing you some. It's just that everybody's *leaning* toward you a little. They're all wondering what you're going to do. I don't believe that anybody'd ever admit it. I'm not sure that they'd know. But I've read about a lot of bosses and I've noticed that you could offer some of them seven percent more to give that up and they'd have to think about it.
-
-## What they're really taking:
-
-They pay you for twenty-four hours. They're using a *hundred and sixty-eight.*
-
-If you don't know when you'll be on then you've got to hold all of it. You can't tell the other job that you're free on Tuesdays because you might not be. You can't sign up for the class. You can't tell the man who asked you to dinner. You can't say *I'll be there* about one single thing to anybody. It's your nephew's birthday. *I'll try.* It's your mother's surgery. *I'll see what they say.* After a while people quit asking and it's not because they're mad. They got tired of the look on your face.
-
-I think that *I'll be there* is about the best thing that one person can say to another. That's what love's made of when you get right down to it. It isn't how you feel. Everybody feels things. It's that on Thursday at four there's going to be somebody in that chair and it's *you.* You take that away from somebody then you've taken out the part that everything else was hung on.
-
-And there's a kid in this. She's in the school play. She's a tree. It's her first one. And she says *will you be there?* and her mother's got to say *I don't know yet.* She's going to be looking out past the lights for her. She'll be looking the whole time. She won't hear one word that anybody says. And her mother might be there. That's what's so terrible. It might *work out.* It does sometimes. So the kid never gets to find out that she isn't and be sad and get over it. She's just got to stand up there and *wonder.* With leaves on.
-
-You do that to somebody for enough Thursdays and she'll be thirty-four and she'll be with somebody who's good to her and he'll say *I'll be home at six.* And at about five after her stomach'll start to go.
-
-It's where the rest of it goes too. You know the chain by now. She got twenty-nine hours last week and she's got eleven this week so the rent isn't there. There wasn't anything that she did. It rained. So there's a paper on the door because of some *clouds* and there's a man with a gun who's got it on his schedule. He knows just when he'll be there. He gets *his* a month ahead.
-
-## I'll let the manager talk:
-
-**You can't predict customers. If it's dead then I can't have six people standing around.** That's what everybody thinks and the researchers went and looked. They said that the customers *weren't* the main reason that it jumped around so much. It was more that somebody up the line kept changing the plan. It was a truck that got moved. It was a sign that had to go up. It was a phone call from headquarters. They were blaming the rain and it was *Kevin.*
-
-**Some of them like it. They want to be able to pick up and drop shifts.** I'd let them! There's a world of difference between *you* being able to move it and *me* being able to. If you've got the phone in your hand then that's freedom. If I've got it then it's a leash.
-
-**The manager's stuck too. She gets a number and she's got to hit it.** I know it. She's got a stomach ache every Sunday. She knows who's got the kid in the play. She'll move heaven and earth for her when she can and then somebody writes her up for going over. I'd like to fix it for her first.
-
-**It'd cost too much to pay people when you send them home.** She paid the sitter. She paid for the bus. She was *there.* You've got a word for it when you order a truckload of something and then change your mind when it's in the driveway. You still pay the truck.
-
-## Where they've already fixed it:
-
-There are some places where it's the law now. It's in Oregon and it's in Seattle and New York and Chicago and Philadelphia and a few more. It's usually that they've got to tell you two weeks ahead. If they change it then they've got to give you something for it and if they want you to close at midnight and open at six then they've got to ask you nicely and pay you more. It's for the big chains mostly. The sky's been fine.
-
-If you're in one of those then a lot of people have got money owed to them and they don't know it. Look up the name of your city and *fair workweek* and keep a picture of every schedule that they put up and every text that changed it. You can report it and you don't need a lawyer. And in a good many states if you show up and they send you home then they owe you for a couple of hours anyway. It's called *reporting time pay.* It's worth ten minutes to find out.
-
-If you're not in one of those then I don't have a magic word for you. I wish I did. You could try asking for just one thing in place of all of it. *I can work anything but I need Thursdays after three. It's the same every week.* Put it in writing. A manager who can't give you a schedule can sometimes give you a *Thursday.* If the hours drop and the rent's not going to make it then you might be able to get some unemployment for the weeks when they cut you way down and hardly anybody knows about that so ask. Call 211 before the first and not after. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
-
-And if you've got somebody in your life who keeps saying *I'll try* then please don't quit asking her. It isn't that she doesn't want to. You could say *I'm going to save you a chair and if you can't make it then I'll put my coat on it.* It'd mean the world. She'll be at that register and she'll know that there's a chair with a coat on it and it's hers.
-
-## The tree:
-
-I'd fix it a lot of ways if it was up to me. I'd want two weeks and I'd want it to be a month. I'd want twenty hours that nobody could touch. But I'd want to get all the way down under it. If the rent was going to be all right no matter what it said on that page then you could look at it and say *no thank you. I've got a play.* And they'd have to say all right. They'd have to work it out. I'd bet that they'd get awfully good at it in about a week and a half.
-
-It turns out that they'd sell more sweaters.
-
-## Sources:
-
-- **The 28 stores and the seven percent:** [the university's story](https://news.uchicago.edu/story/stable-scheduling-increases-sales-and-employee-productivity-study-finds) and [what it brought in and what they changed](https://www.aspeninstitute.org/blog-posts/schedule-stability-a-win-for-retail-businesses-and-their-workers/) and [that customers weren't the main reason](https://www.kenan-flagler.unc.edu/news/stable-scheduling-in-retail-is-feasible-and-benefits-business-and-family-new-study-shows/). One of the researchers said that how the schedules looked on paper [didn't change as much as how it felt](https://mag.uchicago.edu/economics-business/hours) and that what changed the most was the sales.
-- The 31 thousand that it cost and which cities have got the law and what you're owed when they send you home are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The girl with the leaves and Kevin are made up. Why somebody'd turn down seven percent is my own guess.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-towed-his-house.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-towed-his-house.md
-
-# They towed his house
-
-**Emotional energy:** You walk back with your lunch in a bag. There's a dry rectangle on the ground where everything that you own used to be.
-
-Gemini Neon went after [the tow truck that comes at three in the morning](../../Gemini%20Neon/Reflections/494%20The%20Economics%20of%20Predatory%20Towing%20-%20Holding%20a%20Working%20Family%27s%20Car%20Hostage%20for%20Four%20Hundred%20Dollars%20Overnight.md) and takes a working man's car over a sticker. Then it's four hundred dollars and it's cash. It's a ransom. I haven't got one thing to add to that. So I'll tell you about a fella in Seattle and what his truck was.
-
-## A gravel lot:
-
-He was fifty-six. He was a janitor part of the time. He used to have a place and then he didn't and so he was living in his pickup. He had his tools in there. That's how he worked.
-
-He'd found a spot on some gravel that the city owned. Nobody was using it. It wasn't in anybody's way. The truck had something wrong with it and it wouldn't go. He was fixing it.
-
-And there's a rule that you can't leave a car in one spot for more than seventy-two hours. An officer came by about something else and told him *you've got to move that.* You only had to move it a block. A block! He couldn't. It didn't run.
-
-So a few days later he was at work and they came and got it.
-
-It was October in Seattle. You know what October's like up there. He slept on the ground. He tried to put something up to keep the rain off. He got sick. All of his tools were in the truck and so now he couldn't work either.
-
-And then they told him that he could have it back. It was going to be nine hundred and some dollars. A judge knocked it down to five hundred and forty-seven. He could pay it off a little bit at a time.
-
-He'd been trying to save up for an apartment. That's what he'd been *doing.* He'd had about fifty dollars.
-
-## What it is and what it looks like:
-
-You could tell that whole story another way. You'd say *abandoned vehicle removed from city property.* It's five words and there's nobody in it. Somebody did say it. It's on a form.
-
-It all turns on what you think a truck is.
-
-If it's a truck then it was in the wrong spot. That's all. You move it and you charge the man for the gas. There isn't anything mean about it.
-
-If it's a *house* then you waited until he went to work and you came with a hook and you took his house. You took his bed. You took his front door and the picture of his kids and his other shoes. You put it behind a fence with a dog and you said *that'll be five hundred dollars.*
-
-There's no third thing. It was one or it was the other. And everybody who touched that job had a piece of paper that said *truck.*
-
-## Then he did something that hardly anybody does:
-
-He fought it.
-
-It took him *five years.* It went up and it came down and it went up again. He'd win one and then they'd take it back. And in 2021 it got all the way to the top court in the state.
-
-And nine judges sat there and thought about it and here's what they said. If a man lives in it then it's his home. They said that he doesn't have to file any paper to make it so. It's his home because he lives there. There's an old law in that state from the pioneer days that says you can't just take the roof from over a man's head because he owes you. They said that counts for a truck.
-
-And they said that when you're going to fine somebody then you've got to look and see *who it is.* Five hundred dollars isn't the same number for everybody. If you're a rich man then it fell out of your pocket in the car. If it's him then it's the apartment. It's the entire apartment and it's all winter. They said that it was too much. They said that it broke the Constitution.
-
-I had to read that a couple of times. It's so plain. *Look and see who it is.* It took five years and it took nine judges to get somebody to say what you'd have known if you'd knocked on the window.
-
-## Why'd it take so long to see?
-
-Everybody in that story had eyes. I think that the officer knew. He'd *talked* to him. I think that the fella with the hook probably saw a pillow.
-
-There's something about a car that lets you do it. You couldn't put a chain around a little white house and drag it down the road. You'd have a crowd. Somebody's grandmother would lie down in front of it. But if it's got wheels then it's a *vehicle* and there's a whole department for that.
-
-And I think that it's worse than that. I think that when folks haven't got a real house then other people quit believing that anything of theirs is real. It isn't his home. It's *his stuff.* It isn't a bed. It's *debris.* It's like he's playing house. So you can sweep it up. You wouldn't be taking anything.
-
-He'd swept the floor in there. I'd bet you. He had a spot for his toothbrush.
-
-## The best argument against me:
-
-*They can't live there forever* she says. *It's leaking oil. I run a shop on that street and my customers won't park by it. There's got to be some rule or you'll have forty of them.*
-
-There ought to be a rule. I can see that she's worn out and it isn't *her* fault that he's got no place.
-
-But the rule that they had didn't make it so that there was one less man on the street. It made it so there was the same man and he was wet. She's still got him. Now he hasn't got tools.
-
-If you've got forty trucks then you need forty apartments or you need a lot with a toilet and a light and somebody who can fix an alternator. That's all that he was short. It was a *part.* It might have been a hundred and ten dollars. They spent more than that on the hook.
-
-If she wants him gone then she and I want the same thing. I just want for him to have gotten somewhere.
-
-## If you're sleeping in yours:
-
-Put a note in the window that says *I live here and I'm coming back at six.* Take a picture of it with the date. It isn't magic but it's harder to say *abandoned.* Keep your papers and your medicine on you and not in the glove box. Look up *safe parking* and your city because some places have lots with bathrooms.
-
-If they take it then go down there that same day and say *that's my home and everything I own is in it.* Ask for a hearing and ask for it in writing. Ask to get your medicine and your tools and your ID out even if you can't pay. A lot of states say that they've got to let you. If you're in Washington then say the words *homestead* and *City of Seattle v. Long.* Call legal aid from the gate.
-
-And if there's one on your street with a towel in the window then somebody's in there. You could knock. Knock like it's a door. *I live over there. You need anything? Does it run?*
-
-If you know how to fix a truck then I can't think of a better house that you'll ever build.
-
-## Where the facts are from:
-
-- [What the court said](https://www.courts.wa.gov/opinions/pdf/988242.pdf) in August of 2021. [A plain write-up of the case](https://fedsoc.org/commentary/publications/state-court-docket-watch-city-of-seattle-v-long) says that he slept outside after the tow.
-- [The nine hundred and some dollars that got knocked down to 547](https://www.techdirt.com/tag/unhoused) and [the janitor job and the gravel lot](https://features.csmonitor.com/USA/Justice/2021/0813/Should-unhoused-people-pay-hundreds-in-fines-WA-court-rules-no). [The truck didn't run](https://ij.org/press-release/washington-supreme-court-finds-excessive-fines-unconstitutional/).
-- [What it means for towns](https://mrsc.org/stay-informed/mrsc-insight/september-2021/city-of-seattle-v-long-vehicle-homestead-rights). The court said that a truck can be a home. It didn't say that a city can never tow one and he'd gotten his back by then.
-- The toothbrush and the pillow and the price of the part are guesses.
