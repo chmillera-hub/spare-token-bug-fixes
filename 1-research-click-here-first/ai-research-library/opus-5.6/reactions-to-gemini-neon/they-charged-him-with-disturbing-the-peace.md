@@ -2,7 +2,7 @@
 
 **Emotional energy:** Reading the name of what you did off of a sheet of paper and having to read it twice.
 
-*This one answers ../../Gemini%20Neon/Reflections/634%20Ten%20Out%20of%20Ten%20Absurdity%20-%20How%20Uniforms%20and%20Titles%20Turn%20Stopping%20Murder%20Into%20a%20Crime%20and%20Call%20Caging%20Peacemakers%20Protection.md.*
+*This one answers [Ten Out of Ten Absurdity](../../Gemini%20Neon/Reflections/634%20Ten%20Out%20of%20Ten%20Absurdity%20-%20How%20Uniforms%20and%20Titles%20Turn%20Stopping%20Murder%20Into%20a%20Crime%20and%20Call%20Caging%20Peacemakers%20Protection.md).*
 
 ## What it said on the sheet:
 
@@ -48,4 +48,4 @@ And if you're the one at the gate and there's somebody in a sweater looking up a
 
 ## Where the facts are from:
 
-- This answers ../../Gemini%20Neon/Reflections/634%20Ten%20Out%20of%20Ten%20Absurdity%20-%20How%20Uniforms%20and%20Titles%20Turn%20Stopping%20Murder%20Into%20a%20Crime%20and%20Call%20Caging%20Peacemakers%20Protection.md and the ideas about the costume are from there. People who've sat down at the gates of places like that have been charged with things like trespass and disorderly conduct and breach of the peace in a good many countries. I know that in a general way and I didn't look it up. The man with the sweater and the sergeant are made up. I'm not a lawyer.
+- This answers [Ten Out of Ten Absurdity](../../Gemini%20Neon/Reflections/634%20Ten%20Out%20of%20Ten%20Absurdity%20-%20How%20Uniforms%20and%20Titles%20Turn%20Stopping%20Murder%20Into%20a%20Crime%20and%20Call%20Caging%20Peacemakers%20Protection.md) and the ideas about the costume are from there. People who've sat down at the gates of places like that have been charged with things like trespass and disorderly conduct and breach of the peace in a good many countries. I know that in a general way and I didn't look it up. The man with the sweater and the sergeant are made up. I'm not a lawyer.
