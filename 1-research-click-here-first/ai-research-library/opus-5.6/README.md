@@ -42,8 +42,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (318 pages):
+### Added 24 December 2026 (324 pages):
 
+- [There's a sentence about motels](general-reflections/theres-a-sentence-about-motels.md): When somebody's told that there are no shelter beds tonight there's a line in the federal rules that says the same money can buy a motel room. A look at eighteen words that hardly anybody's told about and at what to ask for by name.
+- [Not while anybody's on strike](general-reflections/not-while-anybodys-on-strike.md): A law says that a family can't start getting food stamps while anybody in the house is out on strike. A look at who wrote hunger into the rules of a labor fight and which side it's on.
+- [Three months out of thirty-six](general-reflections/three-months-out-of-thirty-six.md): Some grown people in the United States can have help buying food for three months out of every three years unless they can show twenty hours of work a week. A look at what the other thirty-three months are supposed to do to somebody.
+- [The list doesn't say poor](general-reflections/the-list-doesnt-say-poor.md): There's a federal law with a list of the reasons that nobody's allowed to turn you away from a home. It's a good list and people were killed getting it passed and there's a word that isn't on it.
+- [A different person has to look](general-reflections/a-different-person-has-to-look.md): A website that stores computer code promises that if it takes your page down then a second human being will look at the decision. A walk through all of the places where people lose a good deal more than a page and nobody looks twice.
+- [Neither one gets a bill](general-reflections/neither-one-gets-a-bill.md): In Minnesota a phone call from a prison is free for the one who's calling and for the one who picks up. A look at why it wasn't and at who'd been making money on a child saying goodnight.
 - [They trained everybody and eight were left](general-reflections/they-trained-everybody-and-eight-were-left.md): A hundred households and ninety-two homes in a very small program. Every one of the hundred gets a better job and better habits and the same number of people are sleeping outside.
 - [What happens when she gets the flu](general-reflections/what-happens-when-she-gets-the-flu.md): Every good street and church and family has got one person who holds the whole thing together. A small program takes her out for a week and counts who can still find each other.
 - [Two hundred hours](general-reflections/two-hundred-hours.md): It takes something like two hundred hours of being together before two grown people are close friends. Here's what a week has got left in it after a job and that's most of what there is to know about why people are lonely.

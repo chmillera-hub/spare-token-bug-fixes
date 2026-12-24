@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and ninety-first batch on more sentences from the law shelf:
+
+- **The shelter's full and the town's about two-thirds empty:** and there's a rule that says a motel room's a room.
+- **It isn't about who's hungry:** it's about how they got hungry and there's one way of getting there that somebody wanted to be sure would hurt.
+- **A door that shuts on a timer:** thirty-three months that the rule's got nothing to say about.
+- **There aren't any songs about being turned away for being broke:** she'll apologize to the man for taking up his time.
+- **The more that it matters the fewer people look at it:** a page of code gets six months and a family gets three minutes.
+- **He's six years old and he's saving her three dollars:** they'd put a meter on the part where nobody's got anything to say.
+
 ## The hundred and ninetieth batch on what the counting showed:
 
 - **Why is it her and why is it eight:** they sound alike and only one of them's about the chairs.
