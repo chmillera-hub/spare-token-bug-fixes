@@ -404,9 +404,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and seventh batch on three more Gemini essays:
 
-- **What does it taste like?** why there wasn't any good bread in a town with no mistakes.
-- **He was falling:** five saints that a company would pick and one that it boarded up.
-- **I knew it was you from the fish:** how to hold on to somebody with one hand and say no with the other.
+- **It'd be the most awful bread that you ever tasted:** why everybody ought to get more than one mistake.
+- **She gave it to a loading dock:** what somebody's been taught to be proud of.
+- **You've got him by the wrist and you're telling him that he's an idiot:** there's a plate for you and I won't say that it's fine.
 
 ## The three hundred and sixth batch on saying what you want and on crying and on the voice that people use at work:
 
@@ -416,9 +416,9 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and fifth batch on three more Gemini essays:
 
-- **It faces north:** why the only people who'd want to be even are the ones who'd like to go.
-- **Nobody's ever hit anyone first:** one shove from 1893 to a parking lot in 2024 and the four seconds when it stopped.
-- **It's an inside job:** a detective finds out where the babies went and it takes her one elevator.
+- **They've both been running at a loss for half a century:** why the books won't balance.
+- **It needs a hand to go to:** where a shove goes and how it's ever stopped.
+- **They were in his pocket the entire time:** it isn't a mystery where the babies went.
 
 ## The three hundred and fourth batch on three more Gemini essays:
 
