@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eighty-seventh batch on small words in big books:
+
+- **It's nearly all sock:** four hours a month takes away the other 726 where nothing's going on.
+- **That isn't the far away that they were trying to fix:** five hundred miles is the near.
+- **The duller that a sentence is then the more money's in it:** nobody riots over the word basis.
+- **Whether or not:** there's one door in the country with those words on it and it's been open since 1986.
+- **They left a foot in it:** the sentence that ended slavery says except.
+- **Bring in a photograph of nobody:** that's what it is to prove that you didn't know.
+
 ## The hundred and eighty-sixth batch on what it says if you go and read it:
 
 - **A campsite's any place where there's bedding:** so the law wasn't against sleeping. It was against being warm.
