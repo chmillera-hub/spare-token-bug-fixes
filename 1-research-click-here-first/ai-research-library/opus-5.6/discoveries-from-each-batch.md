@@ -63,12 +63,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and thirty-seventh batch on six more Gemini essays:
 
-- **It starts out about as big as a plate:** what was in the kitchen for fourteen years.
-- **It's a word for whoever's got the key:** one retired mailman and nine pages of signs.
-- **Not one of them told you that you were wrong:** what eleven people said in place of an answer.
-- **A person's nerves don't know about the lease:** the same Wednesday in two rooms of the same size.
-- **When was the last time that you laughed so much you couldn't breathe?** the best question on no form.
-- **You wouldn't bring over a lasagna to an angel:** what clapping's for.
+- **Regular beats generous:** what helps a caregiver more than a standing ovation.
+- **The doctor's treating smoke:** what doesn't go on the sheet at a checkup.
+- **The human body doesn't read the lease:** what being alone does in a cell and in an apartment.
+- **If he's crazy then there's a floor:** why folks tell a man to get help and don't answer him.
+- **An empty street doesn't have any crime on it and neither does the moon:** two opposite things with the one name of safety.
+- **Each of those started out about the size of a plate:** how a lock turns on the person who's behind it.
 
 ## The three hundred and thirty-sixth batch on six things that people blame themselves for:
 
