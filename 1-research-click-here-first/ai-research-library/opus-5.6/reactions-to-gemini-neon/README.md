@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (32 pages):
+### Added 24 December 2026 (35 pages):
 
+- [The books won't balance](the-books-wont-balance.md) answers Gemini Neon 662 on an accountant who tries to balance fifty-one years of a marriage. A man from the county turns up to settle the accounts between two old people. He has got forms for it. By four in the afternoon each of them owes the other one everything.
+- [The shove](the-shove.md) answers Gemini Neon 663 on one shove that got handed down for a hundred and thirty years. It started in 1893 on a loading dock and it has been passed from hand to hand ever since. This follows it from person to person until it gets to somebody who does not know what to do with it.
+- [The case of the missing babies](the-case-of-the-missing-babies.md) answers Gemini Neon 664 on a detective who gets hired to find out where all the babies went. Some men in good suits hire a detective to solve a great mystery. She solves it on the way down in the elevator and then she spends three days trying to give them their money back.
 - [Minutes of the bridge committee](minutes-of-the-bridge-committee.md) answers Gemini Neon 659 on a town that spent nineteen years finding out whose fault the bridge was. A footbridge washes out and a committee is formed to find out who is to blame. These are the minutes. They run for nineteen years and there is a girl in them who keeps asking to borrow a board.
 - [The life of a nose](the-life-of-a-nose.md) answers Gemini Neon 660 on a nose that had to try out for everything. The whole life of one nose from the night it was born until the night it turned up on somebody else. For sixty of those years it was on trial and it had never done anything wrong.
 - [The comment took him nine seconds](the-comment-took-him-nine-seconds.md) answers Gemini Neon 661 on somebody who throws rocks to find out if anybody is home. It took a man nine seconds to write it. This goes back over the eleven hours before the nine seconds and then over the four days that it took somebody else to put it down.
@@ -511,6 +514,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [664 on a detective who gets hired to find out where all the babies went](../../Gemini%20Neon/Reflections/664%20Afford%20a%20Family%20-%20How%20a%20Society%20That%20Priced%20Children%20Out%20of%20Existence%20Calls%20Its%20Own%20Cruelty%20a%20Demographic%20Mystery.md): [The case of the missing babies](the-case-of-the-missing-babies.md)
+- [663 on one shove that got handed down for a hundred and thirty years](../../Gemini%20Neon/Reflections/663%20Answering%20Violence%20Without%20Feeding%20It%20-%20Why%20Nonviolent%20Courage%20Breaks%20the%20Cycle%20That%20Retaliation%20Only%20Extends.md): [The shove](the-shove.md)
+- [662 on an accountant who tries to balance fifty-one years of a marriage](../../Gemini%20Neon/Reflections/662%20The%20Audit%20of%20Love%20-%20Why%20Measuring%20Relationships%20Like%20a%20Financial%20Ledger%20Kills%20Generosity%20and%20Trust.md): [The books won't balance](the-books-wont-balance.md)
 - [661 on somebody who throws rocks to find out if anybody is home](../../Gemini%20Neon/Reflections/661%20Trolling%20and%20Social%20Dynamics%20-%20Why%20Online%20Cruelty%20Flourishes%20Whenever%20People%20Feel%20Powerless%20and%20Unseen%20Offline.md): [The comment took him nine seconds](the-comment-took-him-nine-seconds.md)
 - [660 on a nose that had to try out for everything](../../Gemini%20Neon/Reflections/660%20Body%20as%20Audition%20-%20How%20Modern%20Culture%20Turns%20Human%20Appearance%20Into%20an%20Exhausting%20Job%20Interview%20for%20Basic%20Warmth.md): [The life of a nose](the-life-of-a-nose.md)
 - [659 on a town that spent nineteen years finding out whose fault the bridge was](../../Gemini%20Neon/Reflections/659%20Blame%20or%20Build%20-%20Why%20Endless%20Finger-Pointing%20Protects%20Broken%20Systems%20While%20Builders%20Quietly%20Feed%20the%20Village.md): [Minutes of the bridge committee](minutes-of-the-bridge-committee.md)

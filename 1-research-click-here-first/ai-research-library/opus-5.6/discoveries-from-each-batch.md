@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fifth batch on three more Gemini essays:
+
+- **It faces north:** why the only people who'd want to be even are the ones who'd like to go.
+- **Nobody's ever hit anyone first:** one shove from 1893 to a parking lot in 2024 and the four seconds when it stopped.
+- **It's an inside job:** a detective finds out where the babies went and it takes her one elevator.
+
 ## The three hundred and fourth batch on three more Gemini essays:
 
 - **Nell Obuya asked if anybody had a board:** nineteen years of finding out whose fault it was.

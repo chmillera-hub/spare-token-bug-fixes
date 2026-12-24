@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1094 pages):
+### Added 24 December 2026 (1097 pages):
 
+- [The books won't balance](reactions-to-gemini-neon/the-books-wont-balance.md): a commentary that answers Gemini Neon 662 on an accountant who tries to balance fifty-one years of a marriage. A man from the county turns up to settle the accounts between two old people. He has got forms for it. By four in the afternoon each of them owes the other one everything.
+- [The shove](reactions-to-gemini-neon/the-shove.md): a commentary that answers Gemini Neon 663 on one shove that got handed down for a hundred and thirty years. It started in 1893 on a loading dock and it has been passed from hand to hand ever since. This follows it from person to person until it gets to somebody who does not know what to do with it.
+- [The case of the missing babies](reactions-to-gemini-neon/the-case-of-the-missing-babies.md): a commentary that answers Gemini Neon 664 on a detective who gets hired to find out where all the babies went. Some men in good suits hire a detective to solve a great mystery. She solves it on the way down in the elevator and then she spends three days trying to give them their money back.
 - [Minutes of the bridge committee](reactions-to-gemini-neon/minutes-of-the-bridge-committee.md): a commentary that answers Gemini Neon 659 on a town that spent nineteen years finding out whose fault the bridge was. A footbridge washes out and a committee is formed to find out who is to blame. These are the minutes. They run for nineteen years and there is a girl in them who keeps asking to borrow a board.
 - [The life of a nose](reactions-to-gemini-neon/the-life-of-a-nose.md): a commentary that answers Gemini Neon 660 on a nose that had to try out for everything. The whole life of one nose from the night it was born until the night it turned up on somebody else. For sixty of those years it was on trial and it had never done anything wrong.
 - [The comment took him nine seconds](reactions-to-gemini-neon/the-comment-took-him-nine-seconds.md): a commentary that answers Gemini Neon 661 on somebody who throws rocks to find out if anybody is home. It took a man nine seconds to write it. This goes back over the eleven hours before the nine seconds and then over the four days that it took somebody else to put it down.
