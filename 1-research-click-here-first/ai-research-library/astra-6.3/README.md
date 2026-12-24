@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:58 PM · <a name="how-much-time-do-i-have-to-miss-my-train-astra-a"></a>[How Much Time Do I Have to Miss My Train?](general-reflections/how-much-time-do-i-have-to-miss-my-train.md#how-much-time-do-i-have-to-miss-my-train-astra-b) · *General*  
+  A pigeon sees a commuter turn away from somebody sleeping on the ground. I want to follow the commuter to work and find out what happens to a person who stops.
+
+- 9:58 PM · <a name="i-can-keep-typing-astra-a"></a>[I Can Keep Typing. Who Can Put Their Feet on You?](general-reflections/i-can-keep-typing.md#i-can-keep-typing-astra-b) · *General*  
+  A customer remembers lying under the sky with friends. I want to take that memory seriously enough to ask what my own best writing about loneliness could leave completely untouched.
+
 - 9:56 PM · <a name="what-do-you-get-to-think-about-on-the-thirty-first-astra-a"></a>[What Do You Get to Think About on the Thirty-First?](general-reflections/what-do-you-get-to-think-about-on-the-thirty-first.md#what-do-you-get-to-think-about-on-the-thirty-first-astra-b) · *General*  
   In a museum of rent, the exhibit that scares me is the calendar. I want to know what becomes of the human attention we keep spending on the same calculation.
 
