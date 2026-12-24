@@ -1,11 +1,19 @@
 # Everything in one file part 2 of 4
 
-This part joins 896 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 904 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/prime-mazes/equation-search-findings.md
+- 1-research-click-here-first/prime-mazes/hallway-walk-findings.md
+- 1-research-click-here-first/prime-mazes/master-challenge-findings.md
+- 1-research-click-here-first/prime-mazes/max-score-points-list.md
+- 1-research-click-here-first/prime-mazes/maze-test-findings.md
+- 1-research-click-here-first/prime-mazes/maze-test-zero-north.md
+- 1-research-click-here-first/prime-mazes/multi-size-score-list.md
+- 1-research-click-here-first/prime-mazes/neat-shapes-findings.md
 - 1-research-click-here-first/prime-mazes/order-test-findings.md
 - 1-research-click-here-first/prime-mazes/patterns-summary.md
 - 1-research-click-here-first/prime-mazes/random-search-findings.md
@@ -902,6 +910,831 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/equation-search-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/equation-search-findings.md
+
+# Equation search: equations whose outputs score high on many grid sizes
+
+> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository asked for the experiments and the chatbot wrote the programs and ran the counts. The program is equation_search.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
+
+## The rule
+
+Each room reads one number and opens one door: 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west. The numbers fill a square grid row by row starting at the top left room. The three part score adds the largest region and the longest walk and the door points and every room on the edge of the grid is assumed to have a door to the outside that a player can open.
+
+In every equation n is the room number counted from 0 in reading order. A number larger than 9 opens the door for its remainder after division by 4.
+
+## An equation that maxes every grid size
+
+This equation uses the number of rooms along one side which is written k.
+
+- r = floor(n / k) which is the row
+- c = n - k * r which is the column
+- p = r mod 2 which is 0 on even rows and 1 on odd rows
+- door = 1 + 2 * p + (1 - 2 * p) * floor((c + p * (k - 1 - 2 * c)) / (k - 1))
+
+In plain words even rows give 1 (east) and end with a 2 (south) while odd rows give 3 (west) and begin with a 2 (south). The outputs draw one hallway that snakes through every room.
+
+- 2 by 2 rooms: 1223 which scores 16 of 16
+- 3 by 3 rooms: 112233112 which scores 30 of 30
+- 4 by 4 rooms: 1112233311122333 which scores 48 of 48
+- 5 by 5 rooms: 1111223333111122333311112 which scores 70 of 70
+
+The program checked every grid from 2 by 2 to 12 by 12 rooms and the equation reached the highest possible score on all 11 sizes.
+
+## Equations that do not use the grid width
+
+The program tested 14589 equations that depend on n alone: quadratics with a remainder and floors of fractions and floors of squares and floors of square roots and powers with a remainder and sums of two floors. Each equation was scored on the nine grids from 2 by 2 to 10 by 10 rooms where the highest possible total is 984.
+
+1. (3*n*n + n + 10) mod 11: total 458 of 984 (47%). Scores: 16 and 10 and 32 and 48 and 65 and 47 and 58 and 60 and 122
+2. (3*n*n + 7*n + 3) mod 11: total 445 of 984 (45%). Scores: 12 and 15 and 35 and 39 and 58 and 50 and 50 and 63 and 123
+3. (8*n*n + 6*n + 9) mod 11: total 430 of 984 (44%). Scores: 16 and 23 and 34 and 49 and 54 and 60 and 58 and 70 and 66
+4. (n*n + 6*n + 0) mod 9: total 426 of 984 (43%). Scores: 12 and 19 and 40 and 29 and 41 and 49 and 85 and 58 and 93
+5. (3*n*n + 6*n + 1) mod 11: total 424 of 984 (43%). Scores: 12 and 24 and 11 and 49 and 36 and 55 and 50 and 70 and 117
+6. (5*n*n + 3*n + 8) mod 9: total 410 of 984 (42%). Scores: 12 and 26 and 35 and 22 and 37 and 60 and 86 and 56 and 76
+7. (8*n*n + 4*n + 4) mod 9: total 408 of 984 (41%). Scores: 16 and 18 and 21 and 39 and 36 and 38 and 73 and 58 and 109
+8. (5*n*n + 2*n + 1) mod 9: total 405 of 984 (41%). Scores: 8 and 15 and 39 and 33 and 36 and 48 and 87 and 67 and 72
+9. (3*n*n + 5*n + 1) mod 11: total 405 of 984 (41%). Scores: 8 and 10 and 41 and 40 and 37 and 58 and 56 and 75 and 80
+10. (8*n*n + 0*n + 1) mod 11: total 405 of 984 (41%). Scores: 16 and 21 and 34 and 50 and 46 and 56 and 52 and 59 and 71
+11. (n*n + 8*n + 7) mod 9: total 400 of 984 (41%). Scores: 16 and 19 and 24 and 33 and 38 and 60 and 79 and 43 and 88
+12. (n*n + 4*n + 4) mod 9: total 397 of 984 (40%). Scores: 6 and 19 and 31 and 21 and 40 and 46 and 87 and 56 and 91
+
+The best equation is (3*n*n + n + 10) mod 11. Its outputs begin 10 and 3 and 2 and 7 and 7 and 2 and 3 and 10 and 1 and 9 and 1 and then repeat every 11 steps.
+
+For comparison the best repeating block of 7 doors or fewer scored 402 and random digits average about 183.
+
+## Maxing out grids with an equation that ignores the width
+
+No equation in the search maxed more than one grid size. Most of the equations that maxed a grid maxed 2 by 2 rooms and a few (such as 9^n mod 43 and 6^n mod 13) maxed 3 by 3 rooms.
+
+A wider grid cuts the same outputs into rows at different places so an equation has to know the row length to keep one hallway whole.
+
+## Weak points
+
+- The search covered six families of simple equations and not every possible equation.
+- The equation that uses the grid width was checked on 11 grid sizes and no proof for all sizes was written out although the snake shape works the same way at any width.
+- The totals add raw scores so the large grids count for more than the small grids.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/hallway-walk-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/hallway-walk-findings.md
+
+# Hallway walks: each number is the length of a hallway
+
+> **About this page:** One AI model (Claude) wrote this page on 25 November 2026 from a back and forth chat with the author of this repository. The author proposed the rule: each number is the length of a hallway and the walker turns after every hallway and a hallway may cross an earlier hallway. The chatbot wrote the program and ran the counts. The counts are measurements from the program hallways.py in the folder boring-things/research-program-files/prime-mazes-scripts. No other person has reviewed the page yet.
+
+## The rule
+
+A walker starts facing north. For each number the walker walks that many steps in a straight hallway and then turns right. A hallway may cross an earlier hallway. Each test below used 2000 hallways except the test with the primes themselves which used 300.
+
+![Eight hallway walks drawn from different number sources](hallway-walks.png)
+
+## Results
+
+- **1 2 3 4 5 6 7 8 9 repeated:** the walk stays inside a box of 17 by 17 steps and 98% of the steps land on a spot already visited because the pattern of hallways repeats every 36 hallways and nearly closes on itself.
+- **1 3 1 3 repeated:** the walk is one rectangle of 1 by 3 steps traced 500 times because four hallways bring the walker back to the start.
+- **Random digits:** the walk wanders with no steady direction because each hallway length is unrelated to the hallway before. Across 200 random walks the average distance from start to end was 120 steps and the largest was 319 steps.
+- **Digits of the primes written in one row:** the walk ends 992 steps from the start and almost all of the distance is eastward (969 steps east). No random walk out of 200 drifted that far.
+- **Last digit of each prime:** the walk ends 127 steps from the start which is ordinary for a random walk.
+- **Gap between neighboring primes:** the walk ends 235 steps from the start inside a box of 540 by 278 steps.
+- **The primes themselves:** the walk is a square spiral that never crosses itself because each hallway is longer than the hallway two turns earlier.
+
+## Why the digits of the primes drift east
+
+The drift is a resonance between primes with 4 digits and the 4 directions. Most of the first 2000 digits in the row belong to primes with 4 digits. A prime with 4 digits uses exactly four hallways which is one full turn. So the first digit of every such prime points the same way and the third digit of every such prime points the opposite way.
+
+The first digit of the primes from 1009 to 1999 is always 1 while the third digit averages about 4.5. So every prime in that stretch pushes the walker about 3 or 4 steps in the direction of the third digit. A few hundred primes in a row add up to the drift of 969 steps.
+
+The same resonance could show up for primes with 8 digits or 12 digits because those lengths are also full turns. Primes with 5 digits should break the resonance because each prime starts one quarter turn later than the prime before.
+
+## What the two rules share
+
+Under the hallway rule and under the door rule on the page [maze-test-findings.md](maze-test-findings.md) the patterns that stand out are caused by the way primes are written (the last digit is 1 or 3 or 7 or 9 and neighbors share leading digits) more than by anything hidden in which numbers are prime. Random-looking inputs such as half of the gap between primes give pictures that look like the pictures from random digits.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/master-challenge-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/master-challenge-findings.md
+
+# Master challenge: sequences scored on the two circle test and the maze test together
+
+> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository asked whether any sequence does well on both tests and the chatbot wrote the programs and ran the counts. The programs are master_challenge.py and master_challenge_digits.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
+
+## The two tests
+
+**The two circle test** is described on the pages in the folder [prime-richness](../prime-richness). A sequence feeds two circles of marks one term at a time. On the cumulative circle each term moves the arrow that many marks so the arrow shows the running total. On the literal circle the arrow lands on the mark with the same number as the term after full turns are removed. Each circle size gets 30 steps for each mark. The score adds the average share of marks reached on each circle so a sequence that fills both circles on every size scores 200.
+
+**The maze test** is described on the other pages in this folder. Each room reads one number and opens one door (0 and 4 and 8 north and 1 and 5 and 9 east and 2 and 6 south and 3 and 7 west) and the three part score adds the largest region and the longest walk and the door points. The maze total on this page adds the scores for the nine grids from 2 by 2 to 10 by 10 rooms where the highest possible total is 984.
+
+## Why one sequence can do well on both
+
+The maze reads the first numbers of a sequence: 16 for a grid of 4 by 4 rooms and 100 for a grid of 10 by 10 rooms. The circle test reads thousands of numbers. So the start of a sequence decides the maze score and the long tail decides the circle score.
+
+## Part 1: sequences of the digits 0 to 9
+
+The circles here use the block rule from the prime-richness pages: a circle reads as many digits at a time as its size is written with. The program tested every circle size from 2 to 1000 marks. The maze reads one digit in each room.
+
+- **Digits of pi alone:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 187 of 984 and the sequence maxes no maze size. The sequence begins 141592653589793238462643383279
+- **Perfect 8 by 8 grid with equal digits and then the digits of pi:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 349 of 984 and the sequence maxes the maze at 8 by 8 rooms. The sequence begins 519611920767476354969203863982
+- **Perfect 6 by 6 grid with equal digits and then the digits of pi:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 305 of 984 and the sequence maxes the maze at 2 by 2 rooms and 6 by 6 rooms. The sequence begins 236737649560299734687120118824
+- **Perfect 10 by 10 grid (random number improved digit by digit) and then the digits of pi:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 377 of 984 and the sequence maxes the maze at 10 by 10 rooms. The sequence begins 277177277725849021285258475828
+- **Perfect 12 by 12 spiral and then the digits of pi:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 310 of 984 and the sequence maxes the maze at 12 by 12 rooms. The sequence begins 111111111112111111111122011111
+- **16 digits that max 3 by 3 and 4 by 4 rooms (2332120331120333) and then the digits of pi:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 293 of 984 and the sequence maxes the maze at 3 by 3 rooms and 4 by 4 rooms. The sequence begins 233212033112033314159265358979
+- **9 digits that max 2 by 2 and 3 by 3 rooms (150492837) and then the digits of pi:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 201 of 984 and the sequence maxes the maze at 2 by 2 rooms and 3 by 3 rooms. The sequence begins 150492837141592653589793238462
+- **Repeating block 1590372648:** circle score 85.7 of 200 (both circles filled on 641 and 8 of 999 sizes) and maze total 383 of 984 and the sequence maxes the maze at 2 by 2 rooms. The sequence begins 159037264815903726481590372648
+- **Counting numbers written in a line (123456789101112):** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 199 of 984 and the sequence maxes no maze size. The sequence begins 123456789101112131415161718192
+
+So a sequence of digits can be perfect on the circles and perfect on the maze at one or two grid sizes. The most maze sizes any one fixed sequence maxed is two which matches the limit on the page [max-score-points-list.md](max-score-points-list.md).
+
+A repeating block does well on the maze total and badly on the circles because a repeating block keeps landing on the same few marks.
+
+## Part 2: sequences of whole numbers
+
+The circles here read each whole number as one term on every circle size from 2 to 200 marks. The maze reads one whole number in each room. Each line gives the circle score out of 200 and the maze total out of 984 and then the average of the two as percents.
+
+### Named sequences
+
+1. 1 + 2 + 3 + 5 + 6 + 7 (numbers with no repeated prime piece): circle 192.4 and maze 294 (29.9%) and average 63.0%
+2. 1 - 2 + 3 - 4 (counting numbers with flipping signs): circle 200.0 and maze 250 (25.4%) and average 62.7%
+3. 4 + 6 + 8 + 9 (composite numbers): circle 200.0 and maze 191 (19.4%) and average 59.7%
+4. 1 + 2 + 5 + 8 + 11 (whole part of n times the root of n): circle 200.0 and maze 185 (18.8%) and average 59.4%
+5. 0 + 1 + 3 + 5 + 8 (whole part of n times the natural logarithm of n): circle 200.0 and maze 175 (17.8%) and average 58.9%
+6. 4 - 6 + 8 - 9 (composite numbers with flipping signs): circle 200.0 and maze 170 (17.3%) and average 58.6%
+7. 1 + 2 + 4 + 5 + 7 (whole part of n times the root of 2): circle 199.9 and maze 148 (15.0%) and average 57.5%
+8. 1 + 3 + 4 + 6 + 8 (whole part of n times the golden ratio): circle 199.8 and maze 134 (13.6%) and average 56.8%
+9. 1 - 3 + 5 - 7 (odd numbers with flipping signs): circle 168.6 and maze 216 (22.0%) and average 53.1%
+10. 1 + 2 + 3 + 4 (counting numbers): circle 145.9 and maze 250 (25.4%) and average 49.2%
+11. 2 - 3 + 5 - 7 (primes with flipping signs): circle 164.5 and maze 140 (14.2%) and average 48.2%
+12. 2 + 3 + 5 + 7 (primes): circle 164.5 and maze 98 (10.0%) and average 46.1%
+13. repeating block 0 3 3 0 1 0 0 (best short block from the maze test): circle 98.9 and maze 402 (40.9%) and average 45.2%
+14. repeating block 1 5 9 0 3 7 2 6 4 8 (best block with equal digits from the maze test): circle 101.7 and maze 383 (38.9%) and average 44.9%
+15. 1 - 4 + 9 - 16 (squares with flipping signs): circle 118.2 and maze 276 (28.0%) and average 43.6%
+16. 1 + 2 + 2 + 3 + 2 + 4 (number of divisors of n): circle 138.0 and maze 171 (17.4%) and average 43.2%
+17. 1 + 1 + 2 + 3 + 5 (Fibonacci numbers): circle 111.6 and maze 260 (26.4%) and average 41.1%
+18. 1 + 4 + 9 + 16 (squares): circle 104.0 and maze 276 (28.0%) and average 40.0%
+19. 1 + 4 + 1 + 5 + 9 (digits of pi after the decimal point): circle 119.3 and maze 187 (19.0%) and average 39.3%
+20. 1 + 8 + 27 + 64 (cubes): circle 87.3 and maze 326 (33.1%) and average 38.4%
+21. 1 + 1 + 1 + 1 (steady 1): circle 102.5 and maze 216 (22.0%) and average 36.6%
+22. 1 + 3 + 6 + 10 (triangular numbers): circle 112.8 and maze 146 (14.8%) and average 35.6%
+23. 2 + 4 + 6 + 8 (even numbers): circle 108.1 and maze 136 (13.8%) and average 33.9%
+24. 1 + 2 + 2 + 4 (gaps between neighboring primes): circle 95.7 and maze 122 (12.4%) and average 30.1%
+25. 1 + 3 + 5 + 7 (odd numbers): circle 112.0 and maze 40 (4.1%) and average 30.0%
+
+### Equations: the best average of the two tests
+
+The program tested 14589 equations where n counts from 0.
+
+1. floor(sqrt(35*n)): circle 200.0 and maze 383 (38.9%) and average 69.5%
+2. floor(17*n / 40): circle 199.9 and maze 380 (38.6%) and average 69.3%
+3. floor(sqrt(30*n)): circle 200.0 and maze 379 (38.5%) and average 69.3%
+4. floor(n/3) + floor(n/10): circle 199.1 and maze 384 (39.0%) and average 69.3%
+5. floor(sqrt(43*n)): circle 200.0 and maze 377 (38.3%) and average 69.2%
+6. floor(sqrt(29*n)): circle 200.0 and maze 376 (38.2%) and average 69.1%
+7. floor(8*n / 19): circle 199.7 and maze 376 (38.2%) and average 69.0%
+8. floor(13*n / 31): circle 200.0 and maze 374 (38.0%) and average 69.0%
+9. floor(11*n / 26): circle 199.8 and maze 374 (38.0%) and average 68.9%
+10. floor(14*n / 33): circle 199.8 and maze 373 (37.9%) and average 68.9%
+11. floor(19*n / 40): circle 200.0 and maze 371 (37.7%) and average 68.8%
+12. floor(16*n / 37): circle 199.8 and maze 367 (37.3%) and average 68.6%
+
+### Equations: the best score on whichever test is weaker
+
+1. (3*n*n + n + 10) mod 11: circle 108.3 and maze 458 (46.5%) and the weaker test is at 46.5%
+2. (3*n*n + 7*n + 3) mod 11: circle 108.3 and maze 445 (45.2%) and the weaker test is at 45.2%
+3. (8*n*n + 6*n + 9) mod 11: circle 108.2 and maze 430 (43.7%) and the weaker test is at 43.7%
+4. (n*n + 6*n + 0) mod 9: circle 94.8 and maze 426 (43.3%) and the weaker test is at 43.3%
+5. (3*n*n + 6*n + 1) mod 11: circle 108.3 and maze 424 (43.1%) and the weaker test is at 43.1%
+6. (5*n*n + 3*n + 8) mod 9: circle 97.5 and maze 410 (41.7%) and the weaker test is at 41.7%
+7. (8*n*n + 4*n + 4) mod 9: circle 99.1 and maze 408 (41.5%) and the weaker test is at 41.5%
+8. (5*n*n + 2*n + 1) mod 9: circle 97.5 and maze 405 (41.2%) and the weaker test is at 41.2%
+
+## What the results show
+
+- The two tests pull in opposite directions for a plain equation. The circles reward a sequence that keeps reaching new remainders and the maze rewards a tight repeating structure of doors.
+- Slow growing equations such as the whole part of the square root of 35 times n do best at both because each value repeats a few times (which helps the maze) while the values still climb through every number (which fills the circles).
+- The circle champion 1 - 2 + 3 - 4 scores 200 on the circles and 25% on the maze. The maze champion (3*n*n + n + 10) mod 11 scores 47% on the maze and 108 on the circles.
+- The primes score 164.5 on the circles and 98 on the maze which is the weakest maze score among the well known sequences.
+
+## Weak points
+
+- The circle runs used fewer sizes than the prime-richness pages which went up to 5000 marks.
+- The digit sequences in Part 1 were built on purpose so they show what is possible and say nothing about primes.
+- Each maze total adds raw scores so the large grids count for more than the small grids.
+- The search did not find a sequence that maxes three maze sizes and did not prove that none exists.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/max-score-points-list.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/max-score-points-list.md
+
+# Points for a perfect grid: sequences ranked by how many grid sizes they max out
+
+> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository proposed the points rule and the chatbot wrote the programs and ran the counts. The programs are max_score_points.py and max_score_points_pairs.py and max_score_points_triples.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
+
+## The points rule
+
+Each room reads one number and opens one door: 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west. The numbers fill a square grid row by row starting at the top left room.
+
+A sequence earns 1 point for each grid size where the sequence reaches the highest possible three part score. The highest possible score needs one line that passes through every room which also joins every room into one region and makes every outside door lead to the opposite side. A sequence that scores one short of the highest score on a grid earns no point for that grid.
+
+One sequence is read on every grid size: the first 4 numbers fill the grid of 2 by 2 rooms and the first 9 numbers fill the grid of 3 by 3 rooms and so on. The grids run from 2 by 2 rooms to 12 by 12 rooms so 11 points are possible. The digits written below are door numbers (0 north and 1 east and 2 south and 3 west).
+
+## The ranking
+
+### 11 points of 11: shapes that are redrawn for each grid size (listed for comparison)
+
+- The spiral earns a point on every grid size.
+- The zigzag earns a point on every grid size.
+
+These two are not one fixed sequence because the numbers are chosen again for each grid size. Every entry below is one fixed sequence.
+
+### 2 points: the most any fixed sequence earned
+
+- Repeating block 110030: maxes 2 by 2 rooms and 3 by 3 rooms.
+- Repeating block 110033: maxes 2 by 2 rooms and 3 by 3 rooms.
+- Repeating block 11100333: maxes 2 by 2 rooms and 4 by 4 rooms.
+- Repeating block 23331112: maxes 2 by 2 rooms and 4 by 4 rooms.
+- Sequence 2332120331120333: maxes 3 by 3 rooms and 4 by 4 rooms.
+- Sequence 2332120333120333: maxes 3 by 3 rooms and 4 by 4 rooms.
+- Sequence 2332120333230330: maxes 3 by 3 rooms and 4 by 4 rooms.
+- Sequence 2332121023031110: maxes 3 by 3 rooms and 4 by 4 rooms.
+- Sequence 2332121123031110: maxes 3 by 3 rooms and 4 by 4 rooms.
+
+Exactly 53 sequences of 9 numbers max both 2 by 2 rooms and 3 by 3 rooms and exactly 6 sequences of 16 numbers max both 3 by 3 rooms and 4 by 4 rooms.
+
+### 1 point
+
+- 15632 repeating blocks of 8 doors or fewer max 2 by 2 rooms and no other size. The shortest is the block 03.
+- 76 repeating blocks max 3 by 3 rooms and no other size. The shortest is the block 033010.
+- 2 repeating blocks max 4 by 4 rooms and no other size. The shortest is the block 03331110.
+- The digits of the primes written in one row: maxes 2 by 2 rooms.
+- The digits of e: maxes 2 by 2 rooms.
+- The digits of the square root of 2: maxes 2 by 2 rooms.
+- The one whole prime in each room: maxes 2 by 2 rooms.
+- The square numbers with one whole number in each room: maxes 2 by 2 rooms.
+
+### 0 points
+
+- The digits of pi.
+- The digits of the counting numbers written in one row.
+- The counting numbers with one whole number in each room.
+- The Fibonacci numbers with one whole number in each room.
+- Every other repeating block of 8 doors or fewer (the program tested all 87380 blocks and 15714 different repeating patterns earned at least 1 point).
+
+## Limits the search found
+
+- **No sequence maxes 2 by 2 and 3 by 3 and 4 by 4 rooms together.** The program checked all 53 sequences that max the first two sizes and none can be continued to max the third.
+- **No sequence maxes 3 by 3 and 4 by 4 and 5 by 5 rooms together.** The program checked all 6 sequences that max the first two of those sizes and none can be continued.
+- **No repeating block of 8 doors or fewer maxes any grid larger than 4 by 4 rooms.**
+- **Perfect grids are rare.** 46 of the 256 door patterns max 2 by 2 rooms (18%) and 504 of the 262144 door patterns max 3 by 3 rooms (0.19%).
+
+The reason fixed sequences do so poorly is that a wider grid cuts the same sequence into rows at different places. A hallway that works for rows of 3 rooms is chopped apart when the rows are 4 rooms long.
+
+## The open question
+
+The chatbot did not find any fixed sequence that earns 3 points and did not prove that 3 points are impossible. Sets of sizes that skip a size (such as 2 by 2 and 4 by 4 and 6 by 6 rooms) were not searched completely because the number of door patterns grows too fast.
+
+## Weak points
+
+- The search for sequences that max 2 by 2 and 4 by 4 rooms ran out of time so the two repeating blocks listed for that pair are examples and not a full count.
+- Repeating blocks longer than 8 doors were not tested.
+- Each well known sequence was read from its first number.
+- The rule gives no credit for a near miss so a sequence that scores 239 of 240 counts the same as a sequence that scores 20.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/maze-test-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/maze-test-findings.md
+
+# The maze test: door grids made from the digits of primes
+
+> **About this page:** One AI model (Claude) wrote this page on 25 November 2026 from a back and forth chat with the author of this repository. The author proposed the rule for the doors and the three scores and the idea of ranking primes by the scores. The chatbot wrote the programs and ran the counts. The counts are measurements from the programs in the folder boring-things/research-program-files/prime-mazes-scripts. A quick web search did not turn up this rule or these counts. The page proves nothing about primes. No other person has reviewed the page yet.
+
+> **A second version of the rule:** This page uses the version where 1 opens north. The page [maze-test-zero-north.md](maze-test-zero-north.md) repeats every count under the version where 0 opens north and compares the two versions.
+
+## The rule
+
+Picture a square grid of rooms where every room starts with four closed doors. Each room reads one number and opens one door.
+
+- The number 1 opens the north door and 2 opens the east door and 3 opens the south door and 4 opens the west door.
+- The cycle then repeats so 5 is north and 6 is east and 7 is south and 8 is west and 9 is north and 0 is west.
+- A door opened from either side joins the two rooms.
+- A door that points outside the grid joins nothing.
+- The numbers fill the rooms row by row starting at the top left room.
+
+A prime with 4 digits fills a grid of 2 by 2 rooms exactly and a prime with 9 digits fills a grid of 3 by 3 rooms and a prime with 16 digits fills a grid of 4 by 4 rooms.
+
+The program [maze-animation.html](maze-animation.html) shows doors opening one room at a time. The program now uses the version of the rule where 0 opens north so the primes on this page draw different shapes in the program than the shapes described here. The program runs in a web browser at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-mazes/maze-animation.html
+
+## The scores
+
+- A region is a group of rooms joined by open doors.
+- A top to bottom crossing is a region that touches both the top row and the bottom row which means a walker can enter at the top and leave at the bottom.
+- A side to side crossing is a region that touches both the left column and the right column.
+- The longest walk is the most rooms a walker can visit without entering a room twice.
+- A "full hallway" on this page means a longest walk that visits every room of the grid.
+- The maze score is the longest walk plus the number of rooms along one side for each crossing. So each crossing is worth one full row of rooms.
+
+## One fact that shapes every picture: odd numbers open north or south and even numbers open east or west
+
+The numbers 1 and 3 and 5 and 7 and 9 open the north door or the south door while 2 and 4 and 6 and 8 and 0 open the east door or the west door. Three results follow from that one fact.
+
+- A grid with one whole prime in each room has hallways that run north and south and no door between columns because every prime above 2 is odd.
+- A grid fed by the gaps between neighboring primes has hallways that run east and west and no door between rows because every gap above the first gap is even.
+- The last digit of a prime is 1 or 3 or 7 or 9 so the bottom right room of a prime grid always opens north or south.
+
+![Six door grids of 40 by 40 rooms fed by different number sources](door-grids.png)
+
+## Every prime with 4 digits on a grid of 2 by 2 rooms
+
+There are 1061 primes with 4 digits.
+
+- 196 of the 1061 primes (18.5%) make a full hallway through all 4 rooms and the first ones are 1019 and 1021 and 1051 and 1061 and 1069 and 1091.
+- 324 of the 1061 primes (30.5%) join the top left room to the bottom right room.
+- 145 primes have two top to bottom crossings (such as 1151 and 3119) while 35 primes have two side to side crossings (such as 1063 and 1423).
+- 70 primes open no door between rooms at all so the longest walk is 1 room.
+- The maze scores are 8 for 196 primes and 7 for 254 primes and 6 for 180 primes and 4 for 361 primes and 1 for 70 primes.
+
+For comparison 19.3% of all 9000 numbers with 4 digits make a full hallway and 32.8% join the two corners. So primes do slightly worse than plain numbers on both counts and the likely reason is the bottom right room which can never open a west door when the number is a prime.
+
+## Every prime with 9 digits on a grid of 3 by 3 rooms
+
+There are 45086079 primes with 9 digits and the program tested every one.
+
+- 80279 primes (0.178%) make a full hallway through all 9 rooms. The smallest is 100101299 and the largest is 988988269.
+- 4244233 primes (9.41%) join the top left room to the bottom right room.
+- The average longest walk is 4.26 rooms.
+- Longest walk of 2 rooms: 1888638 primes. 3 rooms: 10729356. 4 rooms: 15989540. 5 rooms: 9355883. 6 rooms: 5083192. 7 rooms: 1345788. 8 rooms: 613403. 9 rooms: 80279.
+- Top to bottom crossings: 19881671 primes have none and 21988791 have one and 3154593 have two and 61024 have three.
+- Side to side crossings: 26531722 primes have none and 17462655 have one and 1084397 have two and 7305 have three.
+- 9919303 primes (22.0%) have a crossing in both directions.
+
+### Primes against all numbers with 9 digits
+
+The program also scored all 900 million numbers with 9 digits by weighting each door pattern.
+
+- Full hallway: 0.178% of primes against 0.210% of all numbers.
+- Corner to corner: 9.41% of primes against 11.05% of all numbers.
+- At least one top to bottom crossing: 55.9% of primes against 50.0% of all numbers.
+- At least one side to side crossing: 41.2% of primes against 50.0% of all numbers.
+
+So a prime grid of 3 by 3 rooms leans toward top to bottom crossings and away from side to side crossings. The reason is the last digit: the bottom right room of a prime grid opens north half of the time (digits 1 and 9) and never opens west.
+
+### The three kinds of high score
+
+- The highest maze score any prime with 9 digits reached is 15 which is a full hallway (9 rooms) plus one crossing in each direction (3 + 3). All 80279 full hallway primes score 15.
+- A prime with three top to bottom crossings scores 12 because the three hallways are 3 rooms long (3 + 3 × 3). The first ones are 111111199 and 111115919 and 111119551. Every digit of such a prime is odd because an even digit would open a door east or west.
+- The full count for every score is in the file [ranking-list.txt](ranking-list.txt): 613403 primes score 14 and 1345788 score 13 and 3627635 score 12 and 5171615 score 11.
+
+The two goals pull against each other when each room opens one door. A full hallway uses every room for one walk so the grid has one crossing each way. Three separate crossings need three separate hallways so the longest walk stops at 3 rooms.
+
+![Eight primes drawn on door grids with the digits inside the rooms](champion-primes.png)
+
+## Larger grids: random primes with 16 to 400 digits
+
+Each line reports random primes of the size that fills the grid. The second figure in each pair is for plain random numbers of the same length.
+
+- 4 by 4 rooms (20000 primes with 16 digits): 3.2% join the corners (3.9% for plain numbers) and the average longest walk is 5.8 rooms and the best longest walk found is 14 rooms out of 16.
+- 5 by 5 rooms (20000 primes with 25 digits): 1.3% join the corners (1.4%) and the average longest walk is 7.2 rooms and the best found is 19 out of 25.
+- 6 by 6 rooms (8000 primes): 0.5% join the corners and the average longest walk is 8.4 rooms and the best found is 20 out of 36.
+- 8 by 8 rooms (3000 primes): 0.03% join the corners and the average longest walk is 10.5 rooms and the best found is 25 out of 64.
+- 10 by 10 rooms (2000 primes with 100 digits): none join the corners and the average longest walk is 12.2 rooms and the best found is 28 out of 100.
+- 20 by 20 rooms (300 primes with 400 digits): none join the corners and no grid has a crossing and the average longest walk is 17.5 rooms.
+
+Share of primes with at least one crossing:
+
+- 4 by 4 rooms: 37.5% top to bottom and 28.5% side to side.
+- 5 by 5 rooms: 24.2% top to bottom and 19.7% side to side.
+- 6 by 6 rooms: 15.2% top to bottom and 12.3% side to side.
+- 8 by 8 rooms: 4.4% top to bottom and 4.6% side to side.
+- 10 by 10 rooms: 1.2% top to bottom and 1.5% side to side.
+
+So a random prime makes a finishable maze less and less often as the grid grows. The lean toward top to bottom crossings fades by 8 by 8 rooms because the bottom right room is one room out of 64.
+
+### Why large grids break into islands
+
+With one door for each room about 44% of the inner walls end up open. A large random grid needs about half of the inner walls open before one region can stretch from one side to the other (a known result about random grids). So one door for each room lands just short of the level a crossable maze needs.
+
+A grid of 300 by 300 rooms shows the result:
+
+- Random digits: 44.0% of inner walls open and 11774 regions and the largest region has 63 rooms and no crossing exists.
+- Digits of the primes written in one row: 44.9% of inner walls open and 9477 regions and the largest region has 512 rooms and the longest walk is 186 rooms. The north door opens in 39% of rooms because the small primes in the row hold many digits 1 and 9.
+- One whole prime in each room: north 50% and south 50% and the longest hallway is 21 rooms.
+- Gap between neighboring primes: east 57% and west 43% and the longest hallway is 19 rooms.
+- First digit of each prime: 49.9% of inner walls open and the largest region has 10962 rooms and 106 regions cross from side to side. The cause is that thousands of neighboring primes share a first digit so whole rows of rooms open the same door and form bands.
+- Half of the gap between neighboring primes: all four doors appear and the grid looks close to the random grid (the largest region has 66 rooms).
+
+### Two numbers in each room make one crossable maze
+
+When each room reads two numbers and opens two doors about 68% of the inner walls are open. On the grid of 300 by 300 rooms the digits of the primes then put 99.7% of the rooms in one region and the corners are joined and a walker can cross both ways. Three numbers in each room put every room but a handful in one region.
+
+## Primes built on purpose to make one full hallway
+
+A random prime with 100 digits almost never makes one hallway through all 100 rooms. A prime can be built to do so because each door direction can be written with two or three different digits. The program picked a snake path through the grid and then tried digit choices until the whole number was prime.
+
+- 4 by 4 rooms: 6627304862272669
+- 5 by 5 rooms: 2266774088622673884466229
+- 6 by 6 rooms: 626663788808226227788884622223666623
+- 8 by 8 rooms: 2226662730884040626226633080000862222627344808402222666726266269
+- 10 by 10 rooms: 6222626627700440408426222626633880840480266622266370004804882666222627308480040462226222232266666621
+
+Each of these primes passed 30 rounds of a random-witness primality check and makes a longest walk that visits every room.
+
+## Weak points
+
+- The counts for grids of 4 by 4 rooms and larger are from random samples so the "best found" lines are the best of the sample and not the best possible.
+- The maze score is one choice among many and a different weight for crossings would reorder the ranking.
+- The count of crossings counts separate regions. A single region with loops could hold two routes that never touch and the count treats that region as one crossing.
+- The explanation that the bottom right room causes the gap between primes and plain numbers fits the counts and was not tested with a separate experiment.
+
+## Ideas for a next test
+
+- Give each room two digits and count routes that never share a room because grids with two doors in each room have loops and real choices.
+- Score every prime with 16 digits in a narrow range to find the smallest prime with 16 digits that makes a full hallway.
+- Feed the grid with other sequences (digits of pi or square roots) and compare the scores with the prime grids.
+
+## Files
+
+- [maze-animation.html](maze-animation.html) is the program that shows a grid being built one room at a time.
+- [maze-test-zero-north.md](maze-test-zero-north.md) repeats the counts under the version of the rule where 0 opens north and [ranking-list-zero-north.txt](ranking-list-zero-north.txt) is the ranked list for that version.
+- [ranking-list.txt](ranking-list.txt) ranks all 1061 primes with 4 digits by maze score and gives the score counts for primes with 9 digits and the ten best primes found for larger grids.
+- [hallway-walk-findings.md](hallway-walk-findings.md) covers a second rule where each number is the length of a hallway.
+- The programs sit in boring-things/research-program-files/prime-mazes-scripts: door_grid.py (longest walks and corner to corner counts) and maze_test.py (crossings and maze scores and the grid of 300 by 300 rooms and the built primes) and ranking_list.py and draw_grids.py with grid_tools.py holding the shared parts.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/maze-test-zero-north.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/maze-test-zero-north.md
+
+# The maze test with 0 as north: door grids made from the digits of primes
+
+> **About this page:** One AI model (Claude) wrote this page on 25 November 2026 after the author of this repository asked whether 0 or 1 should open the north door. This page repeats every count from the page [maze-test-findings.md](maze-test-findings.md) under a second version of the door rule in which 0 opens north. The author proposed the rule and the chatbot wrote the programs and ran the counts. The counts are measurements from the programs in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
+
+## The two versions of the rule
+
+Each room reads one number and opens one door and the doors go clockwise in the order north then east then south then west.
+
+- **First version (1 opens north):** 1 and 5 and 9 open north. 2 and 6 open east. 3 and 7 open south. 4 and 8 and 0 open west.
+- **Second version (0 opens north) which this page uses:** 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west.
+
+A short way to find the door under the second version is to divide the number by 4 and keep the remainder: remainder 0 is north and 1 is east and 2 is south and 3 is west.
+
+Everything else is the same as on the first page. A door opened from either side joins the two rooms. A door that points outside the grid joins nothing. The numbers fill the rooms row by row starting at the top left room. The scores (regions and crossings and longest walk and maze score) are defined on the first page.
+
+The program [maze-animation.html](maze-animation.html) draws the second version only. The program runs in a web browser at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-mazes/maze-animation.html
+
+## The ranked list
+
+The file [ranking-list-zero-north.txt](ranking-list-zero-north.txt) ranks all 1061 primes with 4 digits by maze score under the second version and gives the score counts for all primes with 9 digits and the ten best primes found for larger grids. The file [ranking-list.txt](ranking-list.txt) is the same list under the first version.
+
+## What changed and what stayed the same
+
+- **The lean of the primes flipped.** Under the first version 55.9% of primes with 9 digits have a top to bottom crossing and 41.2% have a side to side crossing. Under the second version 41.8% have a top to bottom crossing and 58.1% have a side to side crossing.
+- **Odd and even swapped jobs.** Under the second version odd numbers open east or west and even numbers open north or south. So a grid with one whole prime in each room now has hallways that run east and west and a grid fed by the gaps between primes has hallways that run north and south.
+- **Every champion prime changed.** The first prime with 4 digits that makes a full hallway is 1087 (it was 1019) and the smallest prime with 9 digits that makes a full hallway is 102002003 (it was 100101299).
+- **Full hallways became a little more common.** 91720 primes with 9 digits make a full hallway against 80279 under the first version which is 14% more.
+- **The highest score stayed at 15** for primes with 9 digits and the spread of scores kept the same shape.
+- **Large grids still break into islands** because about 44% of the inner walls open under both versions.
+- **Two numbers in each room still join almost every room** into one region.
+
+So the counts depend on the choice of which number is north while the broad behavior does not. A pattern that shows up under both versions is more likely to say something about digits and doors and less likely to be an accident of the labels.
+
+## Every prime with 4 digits on a grid of 2 by 2 rooms
+
+There are 1061 primes with 4 digits.
+
+- 211 of the 1061 primes (19.9%) make a full hallway through all 4 rooms and the first ones are 1087 and 1103 and 1187 and 1201 and 1213 and 1217.
+- 354 of the 1061 primes (33.4%) join the top left room to the bottom right room.
+- 178 primes have two side to side crossings (such as 1013 and 1019) while 27 primes have two top to bottom crossings (such as 2221 and 2239).
+- 49 primes open no door between rooms at all so the longest walk is 1 room.
+- The maze scores are 8 for 211 primes and 7 for 273 primes and 6 for 205 primes and 4 for 323 primes and 1 for 49 primes.
+
+For comparison 19.6% of all 9000 numbers with 4 digits make a full hallway and 32.3% join the two corners. So primes do slightly better than plain numbers on both counts under the second version while primes did slightly worse under the first version.
+
+## Every prime with 9 digits on a grid of 3 by 3 rooms
+
+There are 45086079 primes with 9 digits and the program tested every one.
+
+- 91720 primes (0.203%) make a full hallway through all 9 rooms. The smallest is 102002003 and the largest is 999994837.
+- 4579178 primes (10.16%) join the top left room to the bottom right room.
+- The average longest walk is 4.28 rooms.
+- Longest walk of 2 rooms: 1757646 primes. 3 rooms: 10638791. 4 rooms: 15754190. 5 rooms: 9704493. 6 rooms: 5185237. 7 rooms: 1368945. 8 rooms: 585057. 9 rooms: 91720.
+- Top to bottom crossings: 26222226 primes have none and 17772841 have one and 1084788 have two and 6224 have three.
+- Side to side crossings: 18877285 primes have none and 22575761 have one and 3559532 have two and 73501 have three.
+- 10280296 primes (22.8%) have a crossing in both directions.
+
+### Primes against all numbers with 9 digits
+
+- Full hallway: 0.203% of primes against 0.214% of all numbers.
+- Corner to corner: 10.16% of primes against 10.09% of all numbers.
+- At least one top to bottom crossing: 41.8% of primes against 50.0% of all numbers.
+- At least one side to side crossing: 58.1% of primes against 50.3% of all numbers.
+
+So a prime grid of 3 by 3 rooms leans toward side to side crossings under the second version. The likely reason is the last digit again. The bottom right room of a prime grid reads 1 or 3 or 7 or 9. Under the second version 3 and 7 open west into the room on the left while 1 and 9 open east onto the outer wall so the bottom right room never opens north. That reason fits the counts and was not tested with a separate experiment.
+
+### The three kinds of high score
+
+- The highest maze score any prime with 9 digits reached is 15 which is a full hallway (9 rooms) plus one crossing in each direction (3 + 3). All 91720 full hallway primes score 15.
+- A prime with three side to side crossings scores 12 because the three hallways are 3 rooms long. The first ones are 103111111 and 103111133 and 103111199.
+- A prime with three top to bottom crossings also scores 12. The first ones are 202002001 and 202002401 and 202002481.
+- The full count for every score is in the file [ranking-list-zero-north.txt](ranking-list-zero-north.txt): 585057 primes score 14 and 1368945 score 13 and 3783276 score 12 and 5617583 score 11.
+
+![Eight primes drawn on door grids under the version where 0 opens north](champion-primes-zero-north.png)
+
+## Larger grids: random primes with 16 to 400 digits
+
+The program used the same random primes as on the first page so the two versions can be compared prime for prime. The second figure in each pair is for plain random numbers of the same length.
+
+- 4 by 4 rooms (20000 primes with 16 digits): 3.2% join the corners (3.0% for plain numbers) and the average longest walk is 5.8 rooms and the best longest walk found is 14 rooms out of 16.
+- 5 by 5 rooms (20000 primes with 25 digits): 0.9% join the corners (0.9%) and the average longest walk is 7.2 rooms and the best found is 18 out of 25.
+- 6 by 6 rooms (8000 primes): 0.25% join the corners and the average longest walk is 8.4 rooms and the best found is 22 out of 36.
+- 8 by 8 rooms (3000 primes): none join the corners and the average longest walk is 10.5 rooms and the best found is 28 out of 64.
+- 10 by 10 rooms (2000 primes with 100 digits): none join the corners and the average longest walk is 12.1 rooms and the best found is 28 out of 100.
+- 20 by 20 rooms (300 primes with 400 digits): none join the corners and no grid has a crossing and the average longest walk is 17.5 rooms.
+
+Share of primes with at least one crossing:
+
+- 4 by 4 rooms: 29.8% top to bottom and 39.1% side to side.
+- 5 by 5 rooms: 20.1% top to bottom and 24.9% side to side.
+- 6 by 6 rooms: 13.6% top to bottom and 15.2% side to side.
+- 8 by 8 rooms: 5.2% top to bottom and 5.7% side to side.
+- 10 by 10 rooms: 1.5% top to bottom and 2.5% side to side.
+
+The lean toward side to side crossings shrinks as the grid grows which matches the first page where the lean toward top to bottom crossings also shrank.
+
+### The grid of 300 by 300 rooms
+
+- Random digits: 44.0% of inner walls open and 11803 regions and the largest region has 72 rooms and no crossing exists.
+- Digits of the primes written in one row: 44.4% of inner walls open and 10541 regions and the largest region has 298 rooms and the longest walk is 73 rooms. The east door opens in 39% of rooms because the small primes in the row hold many digits 1 and 9.
+- One whole prime in each room: east 50% and west 50% and the longest hallway is 17 rooms.
+- Gap between neighboring primes: north 43% and south 57% and the longest hallway is 23 rooms.
+- First digit of each prime: 50.0% of inner walls open and the largest region has 8700 rooms and 174 regions cross from side to side.
+- Half of the gap between neighboring primes: the largest region has 68 rooms which is close to the random grid.
+
+![Six door grids of 40 by 40 rooms under the version where 0 opens north](door-grids-zero-north.png)
+
+### Two numbers in each room
+
+When each room reads two numbers and opens two doors about 68% of the inner walls are open. On the grid of 300 by 300 rooms the digits of the primes then put 99.5% of the rooms in one region and a walker can cross both ways. The two corner rooms were not joined in this run although the corners were joined under the first version. Three numbers in each room put every room but a handful in one region and join the corners.
+
+## Primes built on purpose to make one full hallway
+
+The program picked a snake path through the grid and then tried digit choices until the whole number was prime.
+
+- 4 by 4 rooms: 5596677711161513
+- 5 by 5 rooms: 9195623337995122777319117
+- 6 by 6 rooms: 151512233773959512273737155196115191
+- 8 by 8 rooms: 9991119667773377111155966337773355155592633333371515115299915911
+- 10 by 10 rooms: 9999991992673377377711595555126373737777911159515223737733331519555112637337773319551551565191999991
+
+Each of these primes passed 30 rounds of a random-witness primality check and makes a longest walk that visits every room under the second version.
+
+## A check on the first version
+
+The chatbot also ran the programs for the first version a second time on 25 November 2026. Every count on the first page came out the same.
+
+## Weak points
+
+- The counts for grids of 4 by 4 rooms and larger are from random samples so the "best found" lines are the best of the sample and not the best possible.
+- The maze score is one choice among many and a different weight for crossings would reorder the ranking.
+- Two versions of the rule were tested. Two more clockwise versions exist (2 opens north and 3 opens north) and counterclockwise versions exist and none of those were run.
+- The explanation about the bottom right room fits the counts and was not tested with a separate experiment.
+
+## Files
+
+- [three-part-score-ranking-zero-north.md](three-part-score-ranking-zero-north.md) ranks the primes by a second score that adds the largest region and the longest walk and 1 door point for each spot on the outer wall where a player could enter and walk to the opposite side.
+- [ranking-list-zero-north.txt](ranking-list-zero-north.txt) is the ranked list under the version where 0 opens north.
+- [ranking-list.txt](ranking-list.txt) is the ranked list under the version where 1 opens north.
+- [maze-animation.html](maze-animation.html) shows a grid being built one room at a time under the version where 0 opens north and marks the door each room opened and the openings on the outer wall.
+- The programs sit in boring-things/research-program-files/prime-mazes-scripts. Running a program with the setting MAZE_RULE=zero-north uses the second version and writes result files whose names end in zero_north.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/multi-size-score-list.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/multi-size-score-list.md
+
+# One pattern on many grid sizes: total three part scores for grids from 2 by 2 to 10 by 10 rooms
+
+> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository asked for the experiments and the chatbot wrote the programs and ran the counts. The program is multi_size_scores.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
+
+## What this list measures
+
+Each room reads one number and opens one door: 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west. The numbers fill a square grid row by row starting at the top left room.
+
+The three part score adds the largest region (the most rooms joined by open doors) and the longest walk (the most rooms one line can pass through without entering a room twice) and the door points. Every room on the edge of the grid is assumed to have a door to the outside that a player can open and a corner room has two. The player earns 1 door point for each outside door where the player can enter and walk through joined rooms to the opposite side of the grid.
+
+Each entry is one pattern or one sequence scored on nine grids (2 by 2 rooms up to 10 by 10 rooms) and the nine scores are added. The highest possible total is 984 because the highest scores for the nine grids are 16 and 30 and 48 and 70 and 96 and 126 and 160 and 198 and 240.
+
+Each line gives the total and then the nine scores in order from 2 by 2 rooms to 10 by 10 rooms.
+
+## List 1: shapes that are redrawn for each grid size
+
+1. Spiral (one hallway that winds into the center): total 984 of 984 (100%). Scores: 16 and 30 and 48 and 70 and 96 and 126 and 160 and 198 and 240
+2. Zigzag (one hallway that snakes back and forth): total 984 of 984 (100%). Scores: 16 and 30 and 48 and 70 and 96 and 126 and 160 and 198 and 240
+3. Comb (left column opens south and every other room opens west): total 744 of 984 (76%). Scores: 16 and 28 and 42 and 58 and 76 and 96 and 118 and 142 and 168
+4. Nested rings (each layer of rooms is a clockwise loop): total 578 of 984 (59%). Scores: 16 and 30 and 40 and 52 and 64 and 76 and 88 and 100 and 112
+5. Staircases (east then south over and over): total 252 of 984 (26%). Scores: 12 and 16 and 20 and 24 and 28 and 32 and 36 and 40 and 44
+6. Rows (every room opens east): total 216 of 984 (22%). Scores: 8 and 12 and 16 and 20 and 24 and 28 and 32 and 36 and 40
+7. Columns (every room opens south): total 216 of 984 (22%). Scores: 8 and 12 and 16 and 20 and 24 and 28 and 32 and 36 and 40
+8. Bricks (pairs of rooms that open toward each other): total 40 of 984 (4%). Scores: 8 and 4 and 4 and 4 and 4 and 4 and 4 and 4 and 4
+
+The spiral and the zigzag reach the highest possible score on every grid size because each one is a single hallway through every room.
+
+## List 2: one short block of doors repeated over and over
+
+A block is a short run of digits that repeats to fill the grid row by row. The program tested all 21844 blocks of 1 to 7 doors which make 21736 different repeating patterns. The digits here are door numbers (0 north and 1 east and 2 south and 3 west).
+
+1. Block 0330100: total 402 of 984 (41%). Scores: 12 and 30 and 25 and 39 and 58 and 46 and 72 and 48 and 72
+2. Block 2331112: total 402 of 984 (41%). Scores: 12 and 16 and 22 and 33 and 56 and 55 and 77 and 54 and 77
+3. Block 2331122: total 396 of 984 (40%). Scores: 12 and 26 and 14 and 39 and 52 and 46 and 76 and 59 and 72
+4. Block 2333311: total 396 of 984 (40%). Scores: 16 and 15 and 22 and 34 and 60 and 60 and 78 and 58 and 53
+5. Block 233112: total 393 of 984 (40%). Scores: 12 and 30 and 29 and 44 and 40 and 62 and 47 and 72 and 57
+6. Block 1233221: total 391 of 984 (40%). Scores: 16 and 25 and 27 and 30 and 55 and 51 and 73 and 54 and 60
+7. Block 2333331: total 391 of 984 (40%). Scores: 16 and 18 and 18 and 24 and 58 and 71 and 75 and 57 and 54
+8. Block 0333110: total 390 of 984 (40%). Scores: 8 and 10 and 21 and 29 and 59 and 55 and 76 and 55 and 77
+9. Block 2233311: total 390 of 984 (40%). Scores: 16 and 13 and 37 and 30 and 59 and 51 and 74 and 58 and 52
+10. Block 2331121: total 390 of 984 (40%). Scores: 12 and 30 and 14 and 40 and 43 and 44 and 76 and 59 and 72
+11. Block 2332211: total 390 of 984 (40%). Scores: 12 and 26 and 28 and 30 and 58 and 42 and 76 and 57 and 61
+12. Block 2332221: total 390 of 984 (40%). Scores: 12 and 29 and 19 and 31 and 56 and 44 and 77 and 61 and 61
+13. Block 1233121: total 388 of 984 (39%). Scores: 16 and 26 and 27 and 31 and 48 and 51 and 73 and 54 and 62
+14. Block 2233321: total 388 of 984 (39%). Scores: 16 and 13 and 29 and 34 and 56 and 53 and 74 and 60 and 53
+15. Block 0333011: total 387 of 984 (39%). Scores: 8 and 22 and 25 and 30 and 60 and 51 and 77 and 55 and 59
+16. Block 2333111: total 387 of 984 (39%). Scores: 16 and 13 and 25 and 34 and 61 and 49 and 79 and 57 and 53
+17. Block 0330011: total 386 of 984 (39%). Scores: 12 and 25 and 27 and 30 and 58 and 42 and 76 and 56 and 60
+18. Block 0333100: total 386 of 984 (39%). Scores: 8 and 23 and 21 and 33 and 59 and 55 and 72 and 44 and 71
+19. Block 1233222: total 386 of 984 (39%). Scores: 16 and 22 and 28 and 29 and 47 and 53 and 76 and 55 and 60
+20. Block 2332111: total 386 of 984 (39%). Scores: 12 and 25 and 24 and 31 and 60 and 40 and 77 and 56 and 61
+
+The best block for each block length:
+
+- 1 door: block 0 with total 216. Scores: 8 and 12 and 16 and 20 and 24 and 28 and 32 and 36 and 40
+- 2 doors: block 03 with total 276. Scores: 16 and 16 and 22 and 24 and 32 and 32 and 42 and 40 and 52
+- 3 doors: block 031 with total 321. Scores: 16 and 15 and 26 and 31 and 36 and 41 and 46 and 54 and 56
+- 4 doors: block 0310 with total 340. Scores: 16 and 24 and 22 and 34 and 36 and 48 and 42 and 58 and 60
+- 5 doors: block 23331 with total 383. Scores: 16 and 16 and 35 and 39 and 48 and 38 and 37 and 70 and 84
+- 6 doors: block 233112 with total 393. Scores: 12 and 30 and 29 and 44 and 40 and 62 and 47 and 72 and 57
+- 7 doors: block 0330100 with total 402. Scores: 12 and 30 and 25 and 39 and 58 and 46 and 72 and 48 and 72
+
+No repeating block of 7 doors or fewer passes 42% of the highest possible total. A repeating block lines up well with some grid widths and badly with others so the nine scores swing up and down.
+
+## List 3: well known number sequences
+
+The first numbers of each sequence fill each grid (the first 4 numbers for 2 by 2 rooms and the first 100 numbers for 10 by 10 rooms).
+
+1. Square numbers with one whole number in each room (1 4 9 16 ...): total 276 of 984 (28%). Scores: 16 and 16 and 22 and 24 and 32 and 32 and 42 and 40 and 52
+2. Fibonacci numbers with one whole number in each room (1 1 2 3 5 8 ...): total 260 of 984 (26%). Scores: 8 and 15 and 26 and 44 and 46 and 35 and 12 and 11 and 63
+3. Counting numbers with one whole number in each room (1 then 2 then 3 ...): total 250 of 984 (25%). Scores: 12 and 24 and 26 and 26 and 7 and 48 and 50 and 50 and 7
+4. Digits of the counting numbers written in one row (1 2 3 ... 9 1 0 1 1 ...): total 199 of 984 (20%). Scores: 12 and 24 and 16 and 13 and 28 and 15 and 22 and 27 and 42
+5. Digits of the square root of 2 (1 4 1 4 2 1 ...): total 177 of 984 (18%). Scores: 16 and 6 and 8 and 15 and 27 and 25 and 20 and 31 and 29
+6. Digits of pi (3 1 4 1 5 9 ...): total 166 of 984 (17%). Scores: 6 and 8 and 15 and 12 and 15 and 25 and 29 and 33 and 23
+7. Digits of the primes written in one row (2 3 5 7 1 1 1 3 ...): total 160 of 984 (16%). Scores: 16 and 6 and 15 and 23 and 11 and 18 and 21 and 26 and 24
+8. Digits of e (2 7 1 8 2 8 ...): total 134 of 984 (14%). Scores: 16 and 6 and 23 and 8 and 15 and 13 and 19 and 18 and 16
+9. One whole prime in each room (2 then 3 then 5 ...): total 98 of 984 (10%). Scores: 16 and 10 and 6 and 12 and 10 and 12 and 10 and 10 and 12
+
+For comparison 300 sets of random digits averaged a total of 183 and the best of the 300 sets reached 248.
+
+- Square numbers and Fibonacci numbers and counting numbers with one whole number in each room beat the random average.
+- One whole prime in each room scores lowest because every prime above 2 is odd and odd numbers open east or west so no door ever joins two rows.
+- The digits of pi and e and the square root of 2 and the primes land near the random average.
+
+## What the three lists show together
+
+- A shape that is redrawn to fit each grid can reach 100% on every size.
+- A fixed repeating block tops out near 41% of the highest possible total.
+- Well known sequences score between 10% and 28% which is close to random digits (about 19%).
+
+## Weak points
+
+- The totals add raw scores so the large grids count for more than the small grids.
+- Blocks longer than 7 doors were not tested.
+- Each well known sequence was read from its first number and a different starting point would change its scores.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/neat-shapes-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/neat-shapes-findings.md
+
+# Neat shapes: the smallest primes that draw rows and rings and spirals on door grids
+
+> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository asked for the experiments and the chatbot wrote the programs and ran the counts. The programs are neat_shapes.py and grid_tools.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
+
+## The rule
+
+Each room reads one number and opens one door: 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west. The numbers fill a square grid row by row starting at the top left room.
+
+## How the primes were found
+
+The chatbot chose a door for every room so that the open doors draw a shape. Each door can be written with two or three different digits so the program tried the digit choices from smallest to largest until the whole number was prime. So each number below is the smallest prime that draws its shape on its grid. These shapes were built on purpose and did not show up by chance.
+
+To try a number open the program [maze-animation.html](maze-animation.html) and set the box named "Where the numbers are taken from" to "My own number or digits" and paste the number and press Finish.
+
+![Ten primes that draw neat shapes](neat-shapes.png)
+
+## Rows (every room opens east)
+
+Each row becomes its own hallway so the grid looks like stacked stripes.
+
+- 2 by 2 rooms: 1151 (regions 2 and largest region 2 and longest walk 2)
+- 3 by 3 rooms: 111111199 (regions 3 and largest region 3 and longest walk 3)
+- 4 by 4 rooms: 1111111111111999 (regions 4 and largest region 4 and longest walk 4)
+- 5 by 5 rooms: 1111111111111111111115591 (regions 5 and largest region 5 and longest walk 5)
+- 6 by 6 rooms: 111111111111111111111111111111159559 (regions 6 and largest region 6 and longest walk 6)
+
+## Columns (every room opens south and the last room opens east)
+
+The stripes stand upright because every door opens downward. The last room opens east because a prime cannot end in an even digit.
+
+- 2 by 2 rooms: 2221 (regions 2 and largest region 2 and longest walk 2)
+- 3 by 3 rooms: 222226229 (regions 3 and largest region 3 and longest walk 3)
+- 4 by 4 rooms: 2222222222262629 (regions 4 and largest region 4 and longest walk 4)
+- 5 by 5 rooms: 2222222222222222222226221 (regions 5 and largest region 5 and longest walk 5)
+- 6 by 6 rooms: 222222222222222222222222222222226669 (regions 6 and largest region 6 and longest walk 6)
+
+## Nested rings (each layer of rooms is a clockwise loop)
+
+Each layer of rooms is a loop. The 4 by 4 number draws a ring of 12 rooms around a separate block of 4 rooms and the 6 by 6 number draws three separate rings.
+
+- 2 by 2 rooms: 1283 (regions 1 and largest region 4 and longest walk 4)
+- 3 by 3 rooms: 112006073 (regions 1 and largest region 9 and longest walk 9)
+- 4 by 4 rooms: 1112012200320377 (regions 2 and largest region 12 and longest walk 12)
+- 5 by 5 rooms: 1111201122000220033243337 (regions 2 and largest region 16 and longest walk 16)
+- 6 by 6 rooms: 111112011122001222000322003332037337 (regions 3 and largest region 20 and longest walk 20)
+
+## Spiral (one hallway that winds into the center)
+
+Every room is on one hallway that winds into the center so each of these primes earns the highest three part score for its grid.
+
+- 2 by 2 rooms: 1213 (regions 1 and largest region 4 and longest walk 4)
+- 3 by 3 rooms: 112132073 (regions 1 and largest region 9 and longest walk 9)
+- 4 by 4 rooms: 1112112201724333 (regions 1 and largest region 16 and longest walk 16)
+- 5 by 5 rooms: 1111211122013220033287773 (regions 1 and largest region 25 and longest walk 25)
+- 6 by 6 rooms: 111112111122011222001322003332433333 (regions 1 and largest region 36 and longest walk 36)
+
+## Staircases (east then south then east then south)
+
+The regions run diagonally down the grid in steps.
+
+- 2 by 2 rooms: 1229 (regions 2 and largest region 3 and longest walk 3)
+- 3 by 3 rooms: 121212521 (regions 3 and largest region 5 and longest walk 5)
+- 4 by 4 rooms: 1212212112126529 (regions 4 and largest region 7 and longest walk 7)
+- 5 by 5 rooms: 1212121212121212121212961 (regions 5 and largest region 9 and longest walk 9)
+- 6 by 6 rooms: 121212212121121212212121121212252169 (regions 6 and largest region 11 and longest walk 11)
+
+## Comb (left column opens south and every other room opens west)
+
+One spine runs down the left side with a tooth for every row.
+
+- 2 by 2 rooms: 2767 (regions 1 and largest region 4 and longest walk 4)
+- 3 by 3 rooms: 233233673 (regions 1 and largest region 9 and longest walk 7)
+- 4 by 4 rooms: 2333233323336373 (regions 1 and largest region 16 and longest walk 10)
+- 5 by 5 rooms: 2333323333233332333327377 (regions 1 and largest region 25 and longest walk 13)
+- 6 by 6 rooms: 233333233333233333233333233333277737 (regions 1 and largest region 36 and longest walk 16)
+
+## Bricks (pairs of rooms that open toward each other)
+
+Every region is exactly 2 rooms.
+
+- 2 by 2 rooms: 1753 (regions 2 and largest region 2 and longest walk 2)
+- 4 by 4 rooms: 1313131313131357 (regions 8 and largest region 2 and longest walk 2)
+- 6 by 6 rooms: 131313131313131313131313131313131393 (regions 18 and largest region 2 and longest walk 2)
+
+## Zigzag (rows open east then west in turn and the row ends open south)
+
+One hallway snakes back and forth through every room.
+
+- 2 by 2 rooms: 1223 (regions 1 and largest region 4 and longest walk 4)
+- 4 by 4 rooms: 1112233311126337 (regions 1 and largest region 16 and longest walk 16)
+- 6 by 6 rooms: 111112233333111112233333111112233733 (regions 1 and largest region 36 and longest walk 36)
+
+## Three things the search turned up
+
+- **A ring made from a prime can turn clockwise and cannot turn counterclockwise.** A counterclockwise ring needs the bottom right room to open north and north takes an even digit. A prime with more than one digit never ends in an even digit.
+- **The zigzag prime exists on grids with an even number of rooms along one side.** On a grid of 3 by 3 or 5 by 5 rooms the snake needs the last room to open south which again takes an even digit.
+- **The digits themselves look patterned.** The rows prime is almost all 1s and the columns prime is almost all 2s and the spiral and ring primes repeat short runs of 1 and 2 and 0 and 3.
+
+## Weak points
+
+- Eight shapes were tried and many other shapes are possible.
+- Each prime passed 30 rounds of a random-witness primality check which leaves a tiny chance of error for the largest numbers.
 
 
 ---

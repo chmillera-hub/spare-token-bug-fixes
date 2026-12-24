@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fourteenth batch on love that you could take a picture of:
+
+- **It's in there fifteen times:** and they never once put down the word.
+- **It went down the one side and up the other and hit every house but hers:** and the soup's got a door on the end of it.
+- **You can't see it from the same step:** pity's got to be up on something.
+- **You can sleep if you know that somebody isn't:** she's got the lamp on till two and then it's Dave.
+- **She found out who was sitting there:** and she doesn't know that she knows it yet.
+
 ## The hundred and thirteenth batch on having to have a reason:
 
 - **You've got to have a sock:** because you can't just walk in and say that you wanted to be where there's people.

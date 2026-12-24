@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [An alphabet for a street that knows your name](an-alphabet-for-a-street-that-knows-your-name.md): A is for the aunt who isn't anybody's aunt. Z is for what everybody's doing by eleven because somebody's got the watch.
+- [The seven deadly kindnesses](the-seven-deadly-kindnesses.md): There's one with a ribbon on it and there's one that calls you a warrior. They all mean well and every one of them'll leave you worse off.
+- [What the two of them swore at the kitchen table](what-the-two-of-them-swore-at-the-kitchen-table.md): There's a paper for if you get married. There isn't one for this. So they got out a legal pad and they put down exactly what they meant.
+- [A rumor and a pot of soup went down the same street](a-rumor-and-a-pot-of-soup-went-down-the-same-street.md): They both left number 9 at a quarter to five. One of them got to the corner first. I followed the both of them.
+- [The first hour after the phone call](the-first-hour-after-the-phone-call.md): It's a minute by minute. You're going to put the milk in the cupboard. Here's what somebody could be doing at each one.
 - [Christmas Eve at the laundromat](christmas-eve-at-the-laundromat.md): It's the only place on the block with the lights on. There are six people in there and nobody's got that much wash.
 - [Terms of service for a friend](terms-of-service-for-a-friend.md): Please scroll to the bottom and click I Agree. By needing somebody you consent to the following.
 - [What to do if your grown-up is sad](what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.

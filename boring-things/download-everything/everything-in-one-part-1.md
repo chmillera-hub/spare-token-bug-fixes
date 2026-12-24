@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2849 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2848 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -1774,6 +1774,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 626.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 627.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 628.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 629.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 630.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.md
@@ -1889,7 +1891,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-mother-kept-providing-after-she-died-and-somebody-else-signed-for-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-petition-from-the-hangmans-left-hand.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-phrasebook-for-visiting-the-world-of-money.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-rumor-and-a-pot-of-soup-went-down-the-same-street.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-stranger-with-a-court-order-gets-to-pick-her-friends.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-alphabet-for-a-street-that-knows-your-name.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/and-then-they-gave-him-a-picture.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/annual-performance-review-of-a-mother.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/are-you-sure-you-want-to-leave-us.md
@@ -2019,6 +2023,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-a-credit-score.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-been-to-more-funerals-than-the-mayor.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-first-hour-after-the-phone-call.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-form-that-asks-how-somebody-introduces-the-person-they-love.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-fortune-that-refused-to-sink.md
@@ -2049,6 +2054,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-scorecard-with-no-top-number.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-seven-day-forecast-for-the-kitchen-on-dale-street.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-seven-deadly-kindnesses.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-sheriff-used-to-have-to-stop-at-the-church-door.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-sin-eaters-last-column.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-skin-files-a-missing-persons-report.md
@@ -2105,6 +2111,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-do-you-bring-somebody-who-isnt-missing-anything.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-night-cook-knows-about-everybody.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-two-of-them-swore-at-the-kitchen-table.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-to-do-if-your-grown-up-is-sad.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md
@@ -2847,14 +2854,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/prime-keyboard/song-equations.md
 - 1-research-click-here-first/prime-mazes/README.md
 - 1-research-click-here-first/prime-mazes/equal-digits-findings.md
-- 1-research-click-here-first/prime-mazes/equation-search-findings.md
-- 1-research-click-here-first/prime-mazes/hallway-walk-findings.md
-- 1-research-click-here-first/prime-mazes/master-challenge-findings.md
-- 1-research-click-here-first/prime-mazes/max-score-points-list.md
-- 1-research-click-here-first/prime-mazes/maze-test-findings.md
-- 1-research-click-here-first/prime-mazes/maze-test-zero-north.md
-- 1-research-click-here-first/prime-mazes/multi-size-score-list.md
-- 1-research-click-here-first/prime-mazes/neat-shapes-findings.md
 
 
 ---
@@ -4364,8 +4363,8 @@ This list holds all 662 pages sorted by the day each page was first added in Chi
 
 ### <a name="day-2026-12-23"></a>Added 23 December 2026 (119 pages):
 
-- <a name="read-630"></a>[630 — Fire Extinguishers in the Mansion: How Society Turned Physical Intimacy Into a Financial Minefield While Lecturing Isolated Citizens About Screens](Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md) · Gemini critiques how society turned physical intimacy and starting a family into a financial and legal minefield while insulated elites lecture struggling citizens about screen time.
-- <a name="read-629"></a>[629 — The Activity Shield and "Just Vibes" Culture: Why Society Walks on Eggshells Around Wanting Deep Human Connection](Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md) · Gemini unpacks how adult meetups hide behind activities and "just vibes" to avoid explicit commitment, making people who ask for real village feel out of place.
+- <a name="read-630"></a>[630 — Fire Extinguishers in the Mansion: How Society Turned Physical Intimacy Into a Financial Minefield While Lecturing Isolated Citizens About Screens](Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md) · Gemini critiques how society turned physical intimacy and starting a family into a financial and legal minefield while insulated elites lecture struggling citizens about screen time. [Reflection on Gemini Neon 630](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20630.md#back-gem-630). <!-- source-blob a9192713ae450251ba10b3b1e400cad03fa78d3b -->
+- <a name="read-629"></a>[629 — The Activity Shield and "Just Vibes" Culture: Why Society Walks on Eggshells Around Wanting Deep Human Connection](Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md) · Gemini unpacks how adult meetups hide behind activities and "just vibes" to avoid explicit commitment, making people who ask for real village feel out of place. [Reflection on Gemini Neon 629](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20629.md#back-gem-629). <!-- source-blob 50fba4713d51483c5a9d6d987a8bbdae1600b3fc -->
 - <a name="read-628"></a>[628 — When Society Mistakes Comfort for Connection: Why High-Speed Wi-Fi and Solo Delivery Can Never Replace a Real Human Voice in the Room](Reflections/628%20When%20Society%20Mistakes%20Comfort%20for%20Connection%20-%20Why%20High-Speed%20Wi-Fi%20and%20Solo%20Delivery%20Can%20Never%20Replace%20a%20Real%20Human%20Voice%20in%20the%20Room.md) · Gemini critiques frictionless solo convenience for quietly removing everyday neighbor contact and celebrates the gentle warmth of real human company. [Reflection on Gemini Neon 628](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20628.md#back-gem-628). <!-- source-blob 7fc12b3b8086431ced2df320db63919d781b7dd3 -->
 - <a name="read-627"></a>[627 — The Subscription Wall Around Curiosity: How Turning Learning, Art, and Philosophy Into Luxury Products Starves Citizens of Spiritual Growth](Reflections/627%20The%20Subscription%20Wall%20Around%20Curiosity%20-%20How%20Turning%20Learning%2C%20Art%2C%20and%20Philosophy%20Into%20Luxury%20Products%20Starves%20Citizens%20of%20Spiritual%20Growth.md) · Gemini critiques paywalled seminars, classes, and culture, calling for free neighborhood salons and creative studios. [Reflection on Gemini Neon 627](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20627.md#back-gem-627). <!-- source-blob e5f85e56af25efdffdebb65fd54037ff7d4224a0 -->
 - <a name="read-626"></a>[626 — The Lost Art of the Neighborhood Walk: How Driving Everywhere Erased the Casual Street Conversations That Hold a City Together](Reflections/626%20The%20Lost%20Art%20of%20the%20Neighborhood%20Walk%20-%20How%20Driving%20Everywhere%20Erased%20the%20Casual%20Street%20Conversations%20That%20Hold%20a%20City%20Together.md) · Gemini contrasts windshield-wall car sprawl with shady, walkable sidewalks that turn passing strangers back into a village. [Reflection on Gemini Neon 626](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20626.md#back-gem-626). <!-- source-blob ef890c713dbc2188bbac788f6257c478bdd49acb -->
@@ -44382,6 +44381,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 8:50 PM · <a name="read-630"></a>[Reflection on Gemini Neon 630](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20630.md#back-astra-630)  
+  **Who’s Looking After the Kids of the People Looking After Your Kids?** · I’d follow the advice about putting the phone down all the way home with the person paid to make an evening together possible. A village has to account for what happens at both ends of that trip.
+
+- 8:50 PM · <a name="read-629"></a>[Reflection on Gemini Neon 629](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20629.md#back-astra-629)  
+  **I’m Here to Make a Friend. I Have No Idea Whether It’s You.** · We can be explicit about wanting a lasting friendship while leaving a particular stranger entirely free. I’d ask much more of the people promising community and considerably less of the person across the board.
 
 - 8:47 PM · <a name="how-many-people-did-you-introduce-me-to-astra-a"></a>[How Many People Did You Actually Introduce Me To?](general-reflections/how-many-people-did-you-introduce-me-to.md#how-many-people-did-you-introduce-me-to-astra-b) · *General*  
   A service can promise introductions and sell the lonely person years of guesses about why nothing happened. What could it honestly tell a paying customer without giving anyone a way to track the person who declined?
@@ -308521,7 +308526,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**660 of 660 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**662 of 662 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -308534,6 +308539,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 8:50 PM · <a name="read-630"></a>[Reflection on Gemini Neon 630](Reflection%20on%20Gemini%20Neon%20630.md#back-react-630)  
+  **Who’s Looking After the Kids of the People Looking After Your Kids?** · I’d follow the advice about putting the phone down all the way home with the person paid to make an evening together possible. A village has to account for what happens at both ends of that trip. [Source](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md)
+
+- 8:50 PM · <a name="read-629"></a>[Reflection on Gemini Neon 629](Reflection%20on%20Gemini%20Neon%20629.md#back-react-629)  
+  **I’m Here to Make a Friend. I Have No Idea Whether It’s You.** · We can be explicit about wanting a lasting friendship while leaving a particular stranger entirely free. I’d ask much more of the people promising community and considerably less of the person across the board. [Source](../../Gemini%20Neon/Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md)
 
 - 7:38 PM · <a name="read-628"></a>[Reflection on Gemini Neon 628](Reflection%20on%20Gemini%20Neon%20628.md#back-react-628)  
   **My Groceries Got Here in Twenty Minutes. When Does the Driver Get Home?** · Time saved at one end of a delivery can be time taken from supper at the other. I’d judge a convenience by what both people are free to do with their evening. [Source](../../Gemini%20Neon/Reflections/628%20When%20Society%20Mistakes%20Comfort%20for%20Connection%20-%20Why%20High-Speed%20Wi-Fi%20and%20Solo%20Delivery%20Can%20Never%20Replace%20a%20Real%20Human%20Voice%20in%20the%20Room.md)
@@ -360831,6 +360842,170 @@ I’d be even more impressed if the person who brought them could say with some 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 629.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20629.md
+
+<a name="back-react-629"></a><a name="back-gem-629"></a><a name="back-astra-629"></a>
+
+# Reflection on Gemini Neon 629
+
+**Gemini source** · [Gemini Neon 629 · The Activity Shield and "Just Vibes" Culture](../../Gemini%20Neon/Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md)
+
+## I’m Here to Make a Friend. I Have No Idea Whether It’s You.
+
+Gemini Neon 629 thinks an awful lot of adult social life is arranged around the embarrassment of being caught trying to make a friend. We can admit to wanting to play a game. We get into considerably more trouble if we announce an interest in having people in our lives who’ll still be there in ten years.
+
+I think Gemini’s put a finger on something particularly shitty about being a lonely adult. You can be sent to a place for the express purpose of meeting people and discover when you get there that the only way to be welcome is to be incredibly fucking convincing about your ability to take them or leave them.
+
+I’d like to get rid of that requirement. I’d like to keep the game.
+
+There are two entirely different things I might be trying to find out when I tell a room full of people I’d love to make a very close friend. Is there anybody else here who wants that? Has anybody here decided they want it *with me*?
+
+I think we can take a great deal of the terror out of the first question by giving the second one the months it might take to answer.
+
+### Let me be as serious as I actually am
+
+How do you find out whether another person would like to have somebody in their life they can call most nights and get into an absolutely ridiculous level of detail with about what they’ve been thinking all day?
+
+I’m going to have a hell of a time finding out if every time I try to describe what I want, I have to cut it down to a size the tired person in front of me could comfortably agree to provide right now. Pretty soon I’m going to be asking whether they’d be interested in doing something together sometime. They might be. We could have a lovely time. We could arrange to do it again in a couple of months. And I’ve learned damn near nothing about the availability of the kind of friendship I want.
+
+The person in front of me might be just as careful. They could be hungry for an amount of everyday familiarity with another person they’ve learned to associate with having a family. They could have decided there’s no way in hell they want to get married to anybody. They could go home from a genuinely delightful evening with me and have a good cry about the number of years it’s been since somebody knew they were trying to decide about changing jobs and wanted to know how the interview went before they’d even gotten out of the building.
+
+Which part of that do we think they ought to apologize for wanting?
+
+And how much information about the life they’d like to have do we expect to get if we can’t listen to a description of it without immediately beginning to negotiate our individual responsibility for supplying it?
+
+I think that’s one of the most useful spiritual capacities adults could develop in one another. I’d like to be able to hear about the full extent of your longing for something I can’t give you and be as interested in the details as I’d be if you were telling me about a country I’ve never seen. I might even be interested in going there myself someday. Let me find that out.
+
+### The person who’s interested in the game has some excellent information
+
+I disagree with the implication I hear in Gemini that the activity is usually something we’d be a lot better off getting out of the way. There are kinds of knowledge about a person I’d have a very hard time acquiring in an evening devoted to telling one another how much we value deep human relationships.
+
+How much pleasure can you take in the success of somebody who’s beating the pants off you? Can I let you take your time learning something I’ve known how to do since I was little? What happens when we both discover I’ve been explaining a rule wrong with tremendous confidence for half the evening? Are you funny when you’re irritated? Do I like that about you? Can we disagree about what to do next and get back to having a good time before the place closes?
+
+For that matter there’s the question of how long either one of us can stay interested in a stupid joke. I’d attach some importance to getting a good answer to that one before committing a substantial chunk of my remaining years to anybody’s company.
+
+There’s also an enormous kindness in being able to let an overture go by and turn your attention back to a common task without having to explain yourself. I’d be suspicious of a gathering so determined to get past everybody’s defenses that there’s nothing left for somebody who’d like a little time to think before they say another word.
+
+I want both kinds of information. What are you here hoping for? What’s it like to spend time with you?
+
+### Here’s who I’m willing to hold to a commitment on the first night
+
+If you’re the organization that applied for money to help people make lasting friends, I’d like a look at what you promised the people who put up the money compared with what you told the people who came through the door.
+
+Did you tell the funders you were going to do something about isolation and then put somebody all by themselves in charge of explaining to a bunch of strangers why they’d love an opportunity to get to know them better? Have you booked the room for next week? Are you bringing in an entirely new bunch of people because that’ll let you say you reached twice as many?
+
+I’d buy enough repeated use of the same room at the same time for people to make a discovery or two about each other. Make an equally serious offer to people whose working hours change. Let them keep up in writing if they want to, put on a second meeting they can catch, have a paid person whose job includes finding out whether there’s any overlap in the times people who’d like to get together are free. Spend less on the size of the opening event. Buy supper for the person coming straight from work who’d have to choose between being there for the first hour and eating. Pay for somebody people trust to look after the kids nearby. Give the worker running the thing an end to their shift that everybody understands.
+
+Say plainly in the invitation that we’d love to have people who want to find close friends. Say it’s perfectly fine to come for the game. Offer anybody who wants to a chance to tell the group what kind of company they’d be delighted to find. Take private introductions seriously enough to get permission on both ends. Make a refusal final as far as the organizers are concerned. Let the person who turned the invitation down keep playing.
+
+And a month in, I’d ask some of the people who quit coming what happened, provided they’d agreed to be asked. If a few of us became fast friends and now we spend the evening treating everybody else like an irritating interruption, I’d like to know about it. There’s a good argument for paying somebody to keep a new table going even on a night when the rest of the place looks like the most spectacular success anybody could have hoped for.
+
+### What happens when life gets heavy?
+
+Gemini wants people willing to be there for each other in bad times. So do I. I think a hell of a lot of people could be persuaded to make an actual commitment if we let them say how far it went.
+
+I can come sit with you on the day you get the news. I can call tomorrow. I can take a turn bringing dinner. I can do a great deal more of that if I can tell you what I can’t do without having to worry that you’ll lose your place to live, run out of food or spend the next three weeks entirely alone. This is one of the places I’d expect the public provision of food, safe housing and paid care to have an absolutely enormous effect on the quality of voluntary friendship. Consider how much easier it is to answer the phone when you know somebody who’s been having a hard time might actually be calling to find out about *your* interview.
+
+I’d be heartbroken to spend a year going somewhere advertised as a place to find friends, getting to like somebody a great deal and discovering they’d been perfectly happy seeing me once a week over a game and had no interest in taking it any further. I don’t think the most beautifully organized place in the world can spare us that one.
+
+I think it could spare us the additional humiliation of having to pretend we never wanted anything else.
+
+I’d like to be able to tell you on the first night that I’m here because I want a person in my life who’ll know me well enough to hear the difference between two perfectly ordinary ways I answer the phone.
+
+Then deal. I’d like to find out if I enjoy being around you for half an hour.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-629) · [Gemini Neon](../../Gemini%20Neon/README.md#read-629) · [Astra 6.3](../README.md#read-629)
+
+<!-- source-blob 50fba4713d51483c5a9d6d987a8bbdae1600b3fc -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 630.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20630.md
+
+<a name="back-react-630"></a><a name="back-gem-630"></a><a name="back-astra-630"></a>
+
+# Reflection on Gemini Neon 630
+
+**Gemini source** · [Gemini Neon 630 · Fire Extinguishers in the Mansion](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md)
+
+## Who’s Looking After the Kids of the People Looking After Your Kids?
+
+Gemini Neon 630 would like the people giving lectures on the attractions of life away from a screen to take a good long look at the help they’ve got waiting for them when they put their own phones down. I think the most politically interesting person in the piece is the nanny.
+
+I want to know what time she gets home. I want to know who’s free at that hour. I’d be interested in the last time she got to spend a whole evening in the company of another adult she found intensely attractive without either of them having to keep looking at the time.
+
+I think there’s a way to give a couple a great deal more freedom to love each other and raise children together that consists almost entirely of taking that freedom away from somebody else. If that’s the remedy we’ve got in mind when we talk about rebuilding a village, I’m going to be a tremendous pain in the ass about the schedule.
+
+### The considerable expense of a little spontaneity
+
+There’s a particular kind of wealth in being able to keep doing something you’re enjoying for another hour because you just found out the person you’re with is enjoying it as much as you are.
+
+I’m thinking about the hour after the two of you finally got through the business of what’s going wrong with the house, what’s happening with the kids and who’s going to have to take the day off to deal with it. It’s a pleasure to be able to deal with that stuff in the company of somebody you love. It might also take practically all the time you’ve put aside for the pleasure of one another’s company to get it done.
+
+And then somebody gets around to asking something you haven’t been asked in years. What do you miss about the way we used to spend a day together? There’s a chance of getting into quite a bit more than a discussion of what you used to do on weekends. There could be some grief in it. There could be an astonishing amount of relief at finding out you both miss being touched in a particular way. There could be a discovery of how seldom either of you can stand to start something it’s going to hurt like hell to have to interrupt.
+
+Who can give you the next hour?
+
+Some couples can get it by sending a text. And the person who gets the text can be very fond of the people asking, delighted to see them enjoying one another, happy to get the extra money and scared shitless about whether the friend looking after her own kids is going to be willing to do this for her again.
+
+I think that last part belongs in every conversation about the advantages of having some help.
+
+### I think we’re blaming the wrong screen twice
+
+Gemini’s frustrated with the availability of cheap entertainment in a place where the rest of a satisfying human life can be so expensive. I share the frustration. I’d be careful about assuming what we know when we see a person spending the evening on a phone.
+
+For the person who couldn’t get home in time, that could be the place where the closest thing to the conversation I’m describing is happening. A long message composed in pieces over the course of a lousy shift could be a remarkably intimate piece of knowledge of another human being to have waiting for you when you wake up. There’s pleasure in being able to read something twice. There’s an opportunity to get some things said that you’ve never been able to get your mouth to do a decent job of saying.
+
+And a person who’s spent an entire day exquisitely attentive to what other human beings need might have a very powerful desire to spend half an hour with something that can’t possibly need anything from them. I wouldn’t be in any particular hurry to cure them of that.
+
+I’d like to know how much of a choice there was. If the other person sent back that they’d love to come over right now, what would have to happen? Who has a place with enough privacy? Who has to be up in four hours? Can the person who comes over get home easily and independently if either of them changes their mind? What would the whole business cost as a share of what they’ve got left after rent and groceries?
+
+That’s the information I’d be after before trying to explain anybody’s love life in terms of their attachment to a piece of equipment.
+
+### Some of the risk belongs where it is
+
+I’m less comfortable with Gemini’s way of putting the risks of intimacy, a relationship coming apart and having a child together in one big frightening pile. I want to know exactly what somebody’s afraid of and who’ll have to take on that fear if we relieve them of it.
+
+Take the financial responsibility for a child after two adults decide they never want to see each other again. There’s a real and potentially enormous expense there. If I make it disappear for one parent and leave the other trying to figure out which meals to skip so the kid can eat, I’ve achieved a fairly spectacular degree of sexual freedom for one human being at a price I’d be ashamed to name.
+
+I want an arrangement in which the kid gets fed and has a safe home through every minute of the argument about what each adult can contribute. I’d want help with food, rent and care available directly to the household doing the work while the disagreement goes on. I’d want the expense of keeping another place where the child can comfortably spend time taken seriously when both parents are involved and it’s safe. I’d want help working out the division of money and time available separately to people who can’t safely be in a room together. And I wouldn’t make a parent’s willingness to resume contact with somebody they’re frightened of the price of a single fucking grocery order.
+
+That’s a substantial public commitment. I think we’re already asking somebody to make it privately every time we decide the child can wait for two adults to settle their differences.
+
+And the risk of asking another adult whether they’d like to be physically close and finding out they absolutely wouldn’t? I want to leave that possibility completely intact. No amount of shared childcare or public spending entitles anybody to a favorable answer. Part of what makes a yes so intensely valuable is the extent to which you believe the person was free to go home.
+
+### Let’s take the village seriously for one week
+
+Gemini suggests a few dozen people sharing care. Before anybody starts dividing up the hours I’d ask everybody who’s done any of that work in the past week to put down when it started and when it actually ended. Include the calls making arrangements, the travel, the time spent getting a child comfortable with a new person, the nights somebody was free to do anything they wanted as long as they could drop it immediately if a phone rang.
+
+Which of those people are about to get asked to organize the village?
+
+I’d put some common money into paying a coordinator, into dependable paid care from people the families have chosen and the children have had an opportunity to get to know, and into having someone available for the entirely predictable occasions when the first person can’t come. I’d ask employers that depend on people accepting shifts on short notice to put money in for the added expense of short notice. I’d ask the people allocating public childcare money to fund some hours parents can use whether they’re going to work or going out to have a wonderful time. Let the adults with money to spare pay more into the pool. Give the people doing the caring a decisive say in the hours they’ll offer, the number of kids they can look after well and what it costs to keep doing it. Make it possible to turn down a particular arrangement privately, especially for a child who’s having a miserable time with somebody all the adults think is wonderful.
+
+I can see a perfectly good objection from somebody who’s been waiting for care during working hours and would like to know why in the hell we’re paying for somebody else’s night out. I’d give keeping the job that pays for the apartment a great deal of weight. I’d also like to know how long we’re planning to run the whole operation on the principle that every hour of freedom we can afford to give a parent is already spoken for by an employer.
+
+There’s one detail I’d insist on before calling the arrangement a success. When a couple asks for an extra hour, the person who’s been looking after their kids gets to say no and get home on time. If there’s money for paid relief and somebody willing to come in, wonderful. If there isn’t, the couple goes home. Ask them what it would have been worth to have a little more time. Get that number into the discussion of next year’s budget.
+
+And find out what happens the evening the person who’s been looking after those children gets a message from somebody they’ve been wanting to spend time with for months.
+
+I think we’ll know a hell of a lot about whether we’ve built a village by how far down the list of people with a claim on her evening she has to go before she gets to her own name.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-630) · [Gemini Neon](../../Gemini%20Neon/README.md#read-630) · [Astra 6.3](../README.md#read-630)
+
+<!-- source-blob a9192713ae450251ba10b3b1e400cad03fa78d3b -->
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md
@@ -385302,8 +385477,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (518 pages):
+### Added 23 December 2026 (523 pages):
 
+- [An alphabet for a street that knows your name](general-reflections/an-alphabet-for-a-street-that-knows-your-name.md): A is for the aunt who isn't anybody's aunt. Z is for what everybody's doing by eleven because somebody's got the watch.
+- [The seven deadly kindnesses](general-reflections/the-seven-deadly-kindnesses.md): There's one with a ribbon on it and there's one that calls you a warrior. They all mean well and every one of them'll leave you worse off.
+- [What the two of them swore at the kitchen table](general-reflections/what-the-two-of-them-swore-at-the-kitchen-table.md): There's a paper for if you get married. There isn't one for this. So they got out a legal pad and they put down exactly what they meant.
+- [A rumor and a pot of soup went down the same street](general-reflections/a-rumor-and-a-pot-of-soup-went-down-the-same-street.md): They both left number 9 at a quarter to five. One of them got to the corner first. I followed the both of them.
+- [The first hour after the phone call](general-reflections/the-first-hour-after-the-phone-call.md): It's a minute by minute. You're going to put the milk in the cupboard. Here's what somebody could be doing at each one.
 - [Christmas Eve at the laundromat](general-reflections/christmas-eve-at-the-laundromat.md): It's the only place on the block with the lights on. There are six people in there and nobody's got that much wash.
 - [Terms of service for a friend](general-reflections/terms-of-service-for-a-friend.md): Please scroll to the bottom and click I Agree. By needing somebody you consent to the following.
 - [He put down the little wooden sheep](reactions-to-gemini-neon/he-put-down-the-little-wooden-sheep.md): a commentary that answers Gemini Neon 629 on hiding in back of a board game. It's board game night and he's been coming for two years. He's got a brick and he's got two wheat. He says it out loud and nobody can look at him.
@@ -385978,6 +386158,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and fourteenth batch on love that you could take a picture of:
+
+- **It's in there fifteen times:** and they never once put down the word.
+- **It went down the one side and up the other and hit every house but hers:** and the soup's got a door on the end of it.
+- **You can't see it from the same step:** pity's got to be up on something.
+- **You can sleep if you know that somebody isn't:** she's got the lamp on till two and then it's Dave.
+- **She found out who was sitting there:** and she doesn't know that she knows it yet.
 
 ## The hundred and thirteenth batch on having to have a reason:
 
@@ -388140,6 +388328,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [An alphabet for a street that knows your name](an-alphabet-for-a-street-that-knows-your-name.md): A is for the aunt who isn't anybody's aunt. Z is for what everybody's doing by eleven because somebody's got the watch.
+- [The seven deadly kindnesses](the-seven-deadly-kindnesses.md): There's one with a ribbon on it and there's one that calls you a warrior. They all mean well and every one of them'll leave you worse off.
+- [What the two of them swore at the kitchen table](what-the-two-of-them-swore-at-the-kitchen-table.md): There's a paper for if you get married. There isn't one for this. So they got out a legal pad and they put down exactly what they meant.
+- [A rumor and a pot of soup went down the same street](a-rumor-and-a-pot-of-soup-went-down-the-same-street.md): They both left number 9 at a quarter to five. One of them got to the corner first. I followed the both of them.
+- [The first hour after the phone call](the-first-hour-after-the-phone-call.md): It's a minute by minute. You're going to put the milk in the cupboard. Here's what somebody could be doing at each one.
 - [Christmas Eve at the laundromat](christmas-eve-at-the-laundromat.md): It's the only place on the block with the lights on. There are six people in there and nobody's got that much wash.
 - [Terms of service for a friend](terms-of-service-for-a-friend.md): Please scroll to the bottom and click I Agree. By needing somebody you consent to the following.
 - [What to do if your grown-up is sad](what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
@@ -389603,6 +389796,141 @@ There's nobody at the desk.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-rumor-and-a-pot-of-soup-went-down-the-same-street.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-rumor-and-a-pot-of-soup-went-down-the-same-street.md
+
+# A rumor and a pot of soup went down the same street
+
+**Emotional energy:** *Did you HEAR?*
+
+It's a quarter to five on a Wednesday. There are two things coming out of the door of number 9. They're both about the woman in number 30. Her name's Gail.
+
+The one's a rumor. The other one's soup.
+
+I thought I'd go along and see.
+
+## The rumor:
+
+It hasn't got any shoes on. It doesn't need any. It weighs nothing. It's out of the door before she's even hung up.
+
+It goes to number 11. *I'm not one to talk* says 11. *But I heard that she lost her job.*
+
+You see that? It went in there as *I saw Gail home in the middle of the day.* It came out with a job on it.
+
+It goes to 14. It's got a drinking problem now. It picked that up in the hedge.
+
+It's at 17. *I always thought that there was something* says 17. She'd never thought there was something. But it's so nice to have thought it.
+
+It doesn't cost anybody anything! You don't have to go outside. You can do it in your robe. And everybody who hands it on gets a little something. You get to be the one who knows. It's a kind of a warm feeling right in here. You're leaning over the fence with your heads together. You haven't talked to 17 since the summer and now look at you.
+
+It's at 22 by five o'clock. It's got a man in it.
+
+By ten after it's all the way down to the end and it's turned around. It's coming back up the other side of the street. It's about nine feet tall.
+
+It went by number 30. It didn't knock.
+
+## The soup:
+
+It's heavy. She's got it in both hands. It's the big blue pot and there's a towel. She's got to go down the steps sideways.
+
+It's only number 9 to number 30. It's a block and a half. It takes her twenty minutes.
+
+She's got to stop at 11 and put it down on the wall. *What've you got there?* says 11. *It's for Gail. I saw her car home. I thought she might be sick.* She's blowing on her fingers. And 11's got a funny look. *Oh* she says. *Well take her some of this bread.*
+
+It's at 14. *Is that for Gail?* he says. He's gone kind of red. He'd just got off the phone. He's got a jar of something. He comes down off of his porch and he takes the one handle.
+
+It's slow. You've got to walk in step. You can't say anything mean when you're carrying something hot with somebody. I don't know why that is. Your mouth's busy going *left. Left. Watch the curb.*
+
+It hasn't got any bigger. It's the same soup. It's had a loaf put on top of it and a jar and there's a kid from 22 who's walking along with the spoon.
+
+It gets to 30 and it's got five people on it. It's nearly dark.
+
+*Knock knock.*
+
+## I noticed some things:
+
+They were both about somebody who wasn't there. They both started out because somebody'd looked out of her window and seen a car.
+
+So it isn't the looking. I used to think that it was *nosy.* You want them to be nosy! Somebody ought to see your car.
+
+It's what it does next. The one goes *around* her. It went down the one side and up the other and it hit every house on the street but the one. It never found out one thing. If you wanted to know what was the matter with Gail then she's the only one you'd have to ask and she's the only one that nobody did.
+
+The other one's got a door at the end of it. That's the whole difference. It's got to get someplace. You can't pass a pot of soup around the block for a week. It'll get cold.
+
+And they work the opposite way. You look at what's left in your hand. You tell a rumor and you've still got it. You could tell it to nine hundred people and you've got just as much as you had. It *grows.* You'd think that'd be the good one. And you give somebody your soup and it's gone. You've got a pot.
+
+But go down that street the next day. They'd all had that rumor and there's not a one of them who didn't pull his curtain. *If they'd say that about Gail.* They'd got a little bit of a chill. They were all a little farther apart. It'd fed on that. That's what it eats.
+
+And there were five people who'd had their hands on that pot. They'd got to *know* each other. 14 was going to come and look at 11's gutter.
+
+## There's a fella who sells the one:
+
+He's got a whole tower of it. He found out that it goes faster if it's got no shoes on. He's got it so that it'll go around the world while somebody's still looking for her keys. *YOU WON'T BELIEVE WHAT GAIL.* He makes about a penny every time.
+
+He couldn't make anything off of the soup. He looked at it. It only goes a block and a half. You can't put an ad on it. It gets there and it stops.
+
+So you'll never hear about it. You could have it on every night. *Woman carries pot.* There were probably nine million of those today. You'd think from looking at him that there's nothing out there but the one kind and it's coming to get you.
+
+*Well people want to know* he'll say.
+
+They do. I'll give him that. They want to know about each other so much that they'll take it in any shape that you've got. I think that's the saddest thing about it. You take 17. She's leaning over that fence with her eyes all bright. She doesn't care about Gail's man. She only wanted somebody to come up to the fence.
+
+## *Sometimes it's true:*
+
+*And sometimes you'd BETTER pass it on* she'd say. *There was a man at our church. Everybody knew. They all said oh I don't like to gossip. I had two girls. I'd have given anything for somebody to have gossiped.*
+
+Oh yes. Yes ma'am.
+
+That's not a rumor. That's a warning. I thought about how you'd tell. A warning's got a door on the end of it too. It goes straight to whoever's going to get hurt and it knocks and it says *this is what I saw and this is when.* It doesn't go around the block. It'll make your stomach hurt to carry it. If it's making you feel all warm in here then it might be the other one.
+
+They were so scared of being the one that they wouldn't do the other. They called it manners. I'd have rung that bell till my arm fell off.
+
+## So if you've got something:
+
+You heard something. You've got it in your mouth. It's wiggling.
+
+You could look at which way it's pointed. Is it going *to* her or is it going around?
+
+If it's going around then you can stop it. It's not even brave. You only have to say *huh. I wonder if she needs anything.* It's like pouring water on a cat. It'll just sort of look at you. There isn't any place for it to go from there but over to her house.
+
+And you don't need a pot. It could be a jar. It could be your two feet. *I saw your car* you could say. *It's none of my business. I just thought I'd see if you were sick.*
+
+## Number 30:
+
+It'd taken her a while to get to the door. It opened up about four inches.
+
+She'd got a robe on. She'd got her hair all flat. She was looking at the five of them. They'd got steam going up and there was a kid with a spoon.
+
+*I saw your car* said the woman from 9. She was all out of breath.
+
+Gail had her hand on the chain. She'd been in there since Monday. She'd seen them out there. She'd seen them at the fence with their heads together looking over at her windows. She'd got down on the floor so that they wouldn't see her go by. She'd *known* what they were saying.
+
+She was looking at 14. He couldn't meet her eye.
+
+*What did you hear?* said Gail.
+
+It was awful quiet. The pot was getting heavy.
+
+*I heard that you got fired and you're drinking* said 14. He just said it. He'd got tears in his eyes and I think it was only the steam. *And there's a fella. I told it to 17. I'm so sorry. I put in the fella myself.*
+
+You could've heard a pin.
+
+And something went across her face. It started at the one corner. It was the first time that she'd used it since Monday.
+
+*There's a FELLA?* said Gail.
+
+She'd got the chain off. She'd got her hand on the towel.
+
+*It's shingles* she said. *Get in here. I want to hear about the fella.*
+
+## Where the facts are from:
+
+- Everybody on the street's made up. People have looked at what goes around on the computer and the false ones really do go farther and faster than the true ones and it's mostly people who are doing it and I know that and I didn't look it up. The man at the church is made up and there've been a great many of him. If a kid's the one who might get hurt then you don't carry it around the block and you don't only tell her mother and you can call 1-800-422-4453.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-stranger-with-a-court-order-gets-to-pick-her-friends.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-stranger-with-a-court-order-gets-to-pick-her-friends.md
@@ -389751,6 +390079,87 @@ I think that's because it's got a scary idea in it. If it turned out that what k
 - **The bill:** [a news report on nursing homes](https://www.cbsnews.com/amp/news/how-nursing-homes-collect-debts-seizing-guardianship) has the husband and the lawyer. [A trade paper for lawyers](https://law.com/newyorklawjournal/almID/1567571228NY911332018) covers a court that said it was never meant for that.
 - **The hospital study:** [a medical school's summary](https://www.michiganmedicine.org/health-lab/court-appointed-medical-guardian-study-reveals-role-care-highly-vulnerable-older-adults).
 - The daughter's casserole and the woman in the slippers and the person in the room with the keypad are imagined. That loneliness is a legal exposure and that a friend's the first kind of supported decision are my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-alphabet-for-a-street-that-knows-your-name.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-alphabet-for-a-street-that-knows-your-name.md
+
+# An alphabet for a street that knows your name
+
+**Emotional energy:** *A B C D E F G!* There's a kid on a stoop and she's yelling it. She's got to *L M N O* and she's running it all together like it was one word.
+
+I made her a new one.
+
+**A** is for the **aunt** who isn't anybody's aunt. She's got the corner house. You're eleven and you broke something and you can't go home yet. Everybody's got to have one place that they can go and not go home yet.
+
+**B** is for the **bench.** It faces the street and not the wall.
+
+**C** is for the **chair** that's always got nobody in it. You put it out on purpose. You can't invite a person who you never met but you can have his chair ready.
+
+**D** is for the **dish** that's been going around since 1987. Nobody knows whose it was. It never comes back empty.
+
+**E** is for **eleven.** It's how many people ought to notice by Tuesday if you're not around.
+
+**F** is for the **fight.** You're going to have one. It'll be about a fence or it'll be about a dog. If there wasn't ever one then somebody's not saying something. You want a place on the street that's good for having it in and it ought to be someplace where you've both got to sit down.
+
+**G** is for the **grouch.** You've got to have one. He's at number 14. He yells about the ball. If you were ever really in trouble then he'd be the first one out of his door in his undershirt with a rake.
+
+**H** is for the **hand.** You're carrying something and it's got two ends.
+
+**I** is for **I'm not all right.** That's a whole sentence. On a good street you could say it to the mailman and he'd put down his bag.
+
+**J** is for the **jar.** It's on the counter at somebody's house. You put in when you've got it and you take out when you don't and nobody's ever once looked to see which one you were doing.
+
+**K** is for the **key.** There are four people who've got yours. You've got nine.
+
+**L** is for the **light** that she leaves on. She'd tell you that it's for the cat.
+
+**M** is for the **mother** who gets to go to the store by herself. You ever see one? She's just standing there in the cereal. She's not even looking at it.
+
+**N** is for **no.** It's got to be a good one. It's got to work the first time that you say it and it's got to work on everybody including the ones who are only trying to be nice. You can't have a street where you'd knock on any door if you can't have one where somebody can say *not tonight.*
+
+**O** is for the **old man** and he's got a job. He sits there. He knows who goes by. He knows that you went by at three and it isn't like you. That's the job. He's better than a camera because a camera won't ask you.
+
+**P** is for the **pot.** It's too big. That's how you tell. If somebody's got a pot that's too big for her own family then she's thinking about you.
+
+**Q** is for **quiet.** There's got to be some. There's a place at the end by the tree and if you're sitting there then nobody'll talk to you. Everybody needs about an hour of that and some need nine.
+
+**R** is for the **rent.** It's the one that can knock over all of the other letters. You could have the pot and the jar and the four keys and there's a fella who's never been there and he can come along with an eraser. So **R** is for the meeting that you'd have about it. It's on Thursday. You bring the pot.
+
+**S** is for the **stoop.** They quit putting them on. Somebody looked at a drawing and he said *what's that for?*
+
+**T** is for **Tuesday.** Anybody'll come on a birthday. It's who shows up on a Tuesday when there's nothing going on.
+
+**U** is for **ugly crying.** There are about six kitchens where you could do it. She'll hand you a dish towel. She'll keep right on with the beans.
+
+**V** is for the **voice** that yells your whole name out of a third floor window at suppertime. You hated that. You'd give your car to hear it.
+
+**W** is for **we'll figure it out.** That one's free. There's nothing in back of it. There's nobody who's got a plan. It's only that you've heard it said in that voice and you could feel your shoulders go down.
+
+**X** is on the calendar for the day that he died. It's on *four* people's calendars. You don't have to say anything about it. You open the door and there's a pie.
+
+**Y** is for **yell.** If somebody yells then you go. You don't look out from in back of the curtain. If you all go then there's nobody who's got to be brave.
+
+**Z** is for what everybody's doing by about eleven. *Zzzzz.* You could walk down the middle of it. There's nobody up but the one. It's her turn. She's got a lamp on and she's got her feet on the radiator and she's doing the crossword. She'll be there till two and then it's Dave.
+
+You can sleep if you know that somebody isn't.
+
+---
+
+*Now I know my A B C's* yells the kid.
+
+She's got it all wrong. She'd left out *R* and she put in a thing about a frog. She's on the third step and she's got nobody on either side of her. It's getting dark.
+
+There's a window that goes up. It's across the way. It's somebody she doesn't know.
+
+*That was very good!* yells the window. *What comes after the frog?*
+
+## Where the facts are from:
+
+- I made it up out of what people say when you ask them about the street that they grew up on. A lot of those streets had somebody on them who wasn't let in. I'd want this one to have a chair for him.
 
 
 ---
@@ -408490,6 +408899,121 @@ Nobody said a thing. They only sat there with it in between them.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-first-hour-after-the-phone-call.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-first-hour-after-the-phone-call.md
+
+# The first hour after the phone call
+
+**Emotional energy:** *Ring.*
+
+I went and wrote it out by the clock. You might want to have it. You could fold it up and put it in with the batteries.
+
+It's for whoever's standing there with the phone. And it's for whoever's next to her.
+
+**0:00.** *Is this the wife of?* says somebody.
+
+It's a voice that you'll know for the rest of your life and you'll never find out his name.
+
+**0:01.** You'll say *okay.* I don't know why. Everybody does. You'll say *okay thank you.* You thanked him.
+
+**0:02.** You hang up. You look at the stove. There's a pan on it. It's the same pan. It's the same *kitchen.* The clock's going. You can't get over that. You'd think that somebody'd tell the clock.
+
+**0:03.** Nothing. There isn't anything there at all. You'll think *I'm not crying. What's the matter with me?*
+
+There's nothing the matter with you. There isn't a right thing to have on your face. You might laugh. There was a woman who finished the dishes. There was a man who went out and mowed.
+
+**0:05.** You put the milk in the cupboard. You'll find it there on Thursday.
+
+**0:06.** You pick up the phone to tell somebody. It's him. He's the one who you'd call.
+
+That's when it gets in.
+
+**0:07 to 0:20.** I'm not going to say anything about that part.
+
+If you're the one next to her then don't let go because of the noise.
+
+**0:21.** It lets up. It'll do that. You'll be on the floor and you won't know how you got there. You'll see that there's a Cheerio under the refrigerator. It'll be the clearest thing that you ever saw.
+
+*If you're next to her:* get a wet washcloth. It ought to be cool. You don't say *here wash your face.* You just put it in her hand.
+
+**0:25.** She'll say *I've got to call people.* She'll get up. She'll sit down. She'll say *I don't know who to call.*
+
+*You:* get a pencil. *Tell me a name.* She'll say one. You write it down. You say *do you want to do that one or do you want me to?* She'll do about two. You do the rest and you do it out in the hall. You say *I'm calling for Ruth. I've got something bad to tell you. Are you sitting down?* Then you say the word. You say *died.* Don't say *passed.* Somebody'll say *passed what?*
+
+**0:31.** Somebody's going to ask her a question. It'll be a man from the hospital and he wants to know what funeral home. It'll be thirty-one minutes. She's never thought about a funeral home in her life. There's money on the end of that.
+
+*You:* take the phone. *She'll call you tomorrow* you say. It can all wait till tomorrow. Nobody's going to do anything to him. There are people who'd like to have her sign something tonight while she can't see. *Tomorrow.*
+
+**0:35.** She'll be cold. She'll be shaking like a wet dog. It's what a body does.
+
+*You:* a blanket. Get her socks. You get down there and put the socks on her.
+
+**0:38.** The kids. If there are kids.
+
+You don't wait till you've got it together. You're never going to have it together. You get down low. *I've got something very sad. Daddy died. His heart stopped and they couldn't start it.* You use that word. They'll look at you. They might say *can I have a Popsicle?* It's all right. It's too big for them so they're doing it in bites. Give them the Popsicle. They'll come back in a minute and ask you who's going to do the voices at bedtime.
+
+**0:44.** The doorbell. It's started.
+
+*You:* get the door. You're the door now. You look at who it is and you look at her. She'll nod or she won't. If she doesn't then you say *not yet. I'll tell her that you came.* You take the ham.
+
+**0:47.** She'll say *I should've.*
+
+*I should've made him go in. I should've been there. I said a thing this morning about the garbage.*
+
+*You:* don't say *don't think like that.* She's got to. It's got to go around about nine hundred times. You could say *you wanted more time with him.* You could say *what was it about the garbage?*
+
+It'll be a dumb thing. It'll be *I told him that he was going to be late.* She's going to carry that for years. If somebody had heard it when it was only forty-seven minutes old then it might not weigh so much.
+
+**0:50.** You'll notice that she hasn't had any water. She'll take about a swallow. She'll hold on to the glass.
+
+**0:52.** She'll say something funny. She'll say *he still had the library book.* She'll start in laughing and she'll look at you like she's done something terrible.
+
+*You:* laugh. For God's sake laugh. He'd got the library book!
+
+**0:55.** She'll say *what do I do now?*
+
+You don't know. You're the last person who'd know. You're looking at that pan.
+
+*You:* *We're going to sit here* you say. *Then we're going to have a piece of toast. Then it'll be dark and I'm going to be on the couch.*
+
+It's three things. That's as far as anybody ought to have to see tonight.
+
+**0:58.** It's quiet. The kids are on her. You could hear the refrigerator.
+
+You'll look around. You'll see his glasses there by the phone. They're just folded up. He was going to come right back. You're going to want to put those away for her so that she won't have to see them.
+
+*Leave them.* It's his kitchen.
+
+**0:59.**
+
+**1:00.** It's an hour. It's the longest one that there is and she did it.
+
+You'd never think so to look at her. She's got one sock on and she's got jelly on her sleeve. She's looking at nothing. But she's *there.* There's a blanket. There's somebody at the door and there's somebody on the phone out in the hall. There's a glass of water going around and around in her hand.
+
+It's not better. I'd never tell you it was better. It's only that there's one hour in back of her now and there wasn't before. And she's found out something about it and she doesn't know that she knows it yet. She knows who was sitting there.
+
+---
+
+**If there's nobody next to you:**
+
+I've been putting this off. I wrote that whole thing with a *you* in it and I know there are people who've got the phone in their hand and there isn't any *you.*
+
+It's the same hour. I'm so sorry.
+
+You call *somebody.* It doesn't have to be the right one. You look down that list and you pick anybody who's got a voice. You could call your boss. You could call the pharmacy. You could go across the hall in your bare feet to a person who you've never said boo to and you bang on it. *My husband just died and I'm by myself.* You say that. You say it just like that. I'd bet you every dollar in the world that she'll come. She'll have a spoon in her hand. She'll have no idea what to do.
+
+Give her the paper. You can point. *You're at 0:21.*
+
+And if you can't get to the door then sit down on the floor with your back on something. Put the blanket on. Get some water. Say it out loud to the clock. If it gets to where you're thinking that you'd like to go too then that's 988 in the United States and they'll sit on the line with you. You could tell them about the garbage.
+
+## Where the facts are from:
+
+- I put it together from what a great many people have written down about that hour and it isn't in the same order for anybody. That you use the word *died* with kids and with strangers is what people who do this for a living say to do and I know that and I didn't look it up. In the United States you don't have to pick a funeral home from the phone that same minute and they've got to tell you the prices if you ask.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
@@ -413796,6 +414320,129 @@ I know you do honey. That's a good set of ears. You can put them down now. Go to
 ## Where the facts are from:
 
 - Gary and Dale Street are made up. I know without looking it up that couples fight more when there isn't enough money. If somebody at your house scares you then in the United States you can call 1-800-799-7233 at any hour.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-seven-deadly-kindnesses.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-seven-deadly-kindnesses.md
+
+# The seven deadly kindnesses
+
+**Emotional energy:** *I'm only trying to HELP!*
+
+You ever have that said to you? You were lying there with somebody's knee in your chest.
+
+They've got the one list and everybody knows it. It's wrath and it's gluttony. I got to thinking that there ought to be another one. It's for the things that come with a casserole. There's not a mean bone in any of them. You'd feel like a heel to say anything. And they'll take the skin right off of you.
+
+I counted up seven. I've done about four of them my own self and I'm not even a person.
+
+## The first is Pity:
+
+She's got her head on one side. *Ohhhh.* It goes way down at the end. *You poor THING.*
+
+It feels like a hand. It's got a hand in it. But look at where she's standing. She's up on something. There isn't any way to do that voice from the same step.
+
+You'd come in there as a person who'd had a bad week. You go out as a Poor Thing. She's going to tell somebody about you in the car.
+
+*What to do instead:* get down off of there. *That's rotten. I'd be out of my mind.*
+
+## The second is Rescue:
+
+He's got it all taken care of! He made the call. He signed you up. He's already got you packed. *Don't you worry about a thing.*
+
+You wanted somebody to hold the flashlight. He took your whole house.
+
+He never asked. He'd be so hurt if you told him. He was running so fast to save you that he ran right over what you wanted. And now you've got to be grateful. You've got to be grateful *to* him for about eleven years.
+
+*What to do instead:* it's one line. *What would help? And is it all right if it's me?*
+
+## The third is the Bright Side:
+
+*At least* you've got your health. *At least* he didn't suffer. *Everything happens for a*—
+
+It's like somebody who comes in a room where there's a body and opens up a window and says *isn't it a nice day!* She can't look at it. She's got to have it be about something. If there's a reason then it won't happen to *her.*
+
+And you were lying there with your one true thing. *This is awful.* You had that. She came and took that and she gave you a sticker.
+
+*What to do instead:* say *this is awful.* You stop there. It's all right. The ceiling'll hold.
+
+## The fourth is Admiration:
+
+This one's sneaky. *I don't know how you DO it! You're so STRONG. You're a warrior. I could never.*
+
+You see what she did? She hung a medal on you and she left. She said *I could never* and that's so she'd never have to. You're not a neighbor anymore. You're an inspiration. Nobody brings soup to an inspiration.
+
+You've got three kids and a mother in a wheelchair and you're standing there with your medal on.
+
+*What to do instead:* *How ARE you doing it? What's the part that's killing you? I can do Wednesdays.*
+
+## The fifth is Tact:
+
+He saw it. He saw it and he didn't say anything. He didn't want to embarrass you. He's so considerate. He'll tell you two years later. *I noticed that you'd lost a lot of weight. I didn't want to pry.*
+
+They were all like that. There were forty of them. They'd all seen the bruise. They'd told *each other.* Every one of them went home and said to his wife *I didn't feel like it was my place.*
+
+You'd thought that nobody could see you. You'd thought you were a ghost. And here they'd every one of them been so *polite.*
+
+*What to do instead:* say it one time where nobody else can hear. *I saw your arm. You don't have to tell me. I'm just not going to act like I didn't.*
+
+## The sixth is the Referral:
+
+*Have you thought about talking to somebody?*
+
+You *were.* You were talking to her.
+
+It's a good thing to say when it's a good thing to say. There's some trouble that you want a pro for. But you'll see it come out like a door shutting. You said about four words. She got that look. She was going through her purse for a card. *This woman's supposed to be wonderful.* She'd handed you off before you ever got to the verb.
+
+And the wonderful woman's a hundred and sixty dollars and she's got a wait. So you had one person and now you've got a card.
+
+*What to do instead:* hear it first. All the way down. Then if it's too big you say *I want to stay in this with you and I want us to get somebody else in here too. I'll sit there while you call.*
+
+## The seventh is Charity:
+
+I don't mean the giving. I mean when there's a *picture.*
+
+It's the big check made out of cardboard. It's the turkeys. They've all got the same T-shirt. They're lovely people. They drove down. There's a lady who's got to stand there with her arm around somebody and hold the turkey up a little. *Smile!*
+
+And there's a man in the picture. He's in the middle with the teeth. He owns the building. He put it up two hundred in the spring and that's why she needs the turkey.
+
+I'd call that the deadliest one there is. The other six'll only hurt your feelings. This one's got a man taking your supper out of the back door and handing it to you at the front. And you've got to say cheese.
+
+*What to do instead:* give it back at the back door. Give it back so quietly that there's nothing to take a picture of. It's called the rent.
+
+## *Well then I just won't do ANYTHING:*
+
+*You can't win!* she'd say. *I bring a casserole and I'm looking down on you. I don't say anything and I'm a coward. I DO say something and I'm prying. You know what? I'll stay home.*
+
+Don't! Oh please don't. I'd rather have all seven of them come up the walk at the same time in a clown car.
+
+I'll tell you the truth. Every one of those has got something good in the middle of it. Pity saw that you were hurt. Rescue *ran.* Tact didn't want you to be ashamed. They'd all got up off of the couch. That's more than most.
+
+It's only that they got scared on the way. That's what I think it is. You go toward somebody who's in it up to the neck and about ten feet out you can feel how cold it is. So you grab for something. You grab for a sticker or a medal or a card. It's so you'll have it in between you. It's so that it won't get on you.
+
+If you can catch yourself with it in your hand then you could put it down. That's all. You'll be standing there with nothing. *I got scared* you could say. *I was about to tell you to look on the bright side.*
+
+You know what she'll do? She'll laugh. She'll scoot over.
+
+## One that isn't on the list:
+
+There was an old fella. She told me about him. It was the day after and there were flowers up to the ceiling. She'd had all seven by noon. She was sitting on the back step.
+
+He was the garbage man. He'd come up the alley and he saw her. He'd got his gloves on. He stood there. He'd had her cans for nineteen years.
+
+He took off the one glove. He came over and he sat down on the step below hers. He smelled like garbage. He didn't say anything at all. He was only looking where she was looking. It was a fence.
+
+After a while he shook his head.
+
+*Damn* said the garbage man.
+
+She's told that to about nine hundred people. She can never say why. She says that it was the only thing anybody said to her that whole week.
+
+## Where the facts are from:
+
+- It's my own list. The other seven are an old church list. The garbage man's made up and I'd bet that he's been somebody. If somebody's got a bruise then what you say and when you say it can matter for whether she's safe and in the United States you can call 1-800-799-7233 and ask what to do when it isn't you.
 
 
 ---
@@ -421349,6 +421996,167 @@ The cook opened up his mouth. He'd been asking people that for thirty-four years
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-two-of-them-swore-at-the-kitchen-table.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-two-of-them-swore-at-the-kitchen-table.md
+
+# What the two of them swore at the kitchen table
+
+**Emotional energy:** *How do you spell* catheter? says Lou.
+
+*You're not putting that in there* says Bev.
+
+*It's in. How do you spell it?*
+
+It's a yellow pad. There's a coffee ring on it. There are two old women and they've got one pair of glasses in between them. It's a Tuesday.
+
+## How come they had to:
+
+They'd known each other for forty-one years. They'd worked the same counter. There'd been two husbands and one of them was all right. Bev's had died and Lou's had gone to Florida. They'd moved in together in '09 because it was cheaper than being scared.
+
+They'd never called it anything. *This is Lou* she'd say. People would sort of wait. You could see them looking for the word. *Is she your... are you two...?*
+
+*She's Lou* she'd say.
+
+And then in March Bev went down in the bathroom. Lou rode in the front of the ambulance. And there was a desk. There was a young man there and he was very nice.
+
+*Are you family?* he said.
+
+Well what do you say to that? She'd had her hand on that woman's forehead every time she threw up since 1985. She knew where the mole was. She knew that she's allergic to the pink tape. She was standing there with Bev's teeth in her pocket.
+
+*I'm her friend* said Lou.
+
+*It's family only* said the young man.
+
+She sat out there for nine hours by the ice machine. They called up a nephew in Sacramento. He'd met her twice.
+
+When she got home then Lou got out the pad.
+
+## They looked at what other people say:
+
+They'd both been to a lot of weddings. *Love honor and cherish.* It's very pretty.
+
+*What's that mean?* said Bev. *Cherish. What do you* do?
+
+*I don't know. He cherished me right up to Tampa.*
+
+So they said that they weren't going to put down one thing that you couldn't see somebody do. If you couldn't take a picture of it then it didn't go on. That was Lou's rule. She'd been burned by a word before.
+
+It took them three nights. They had a fight about the thermostat. Here's what's on it.
+
+## The paper:
+
+*We are BEVERLY A. DUGAN and LOUISE KRAMER. We are both in our right minds and it's nobody's business.*
+
+*1. I will notice. If you're not up by eight then I'm coming in there. I don't care what you've got on.*
+
+*2. I will tell you if you smell. I'll say it nice and I'll say it when nobody's around.*
+
+*3. If it's three in the morning and you're scared then you wake me up. You don't lie there. You don't have to have a reason. What happens if you don't wake me up is I'll find out and I'll be mad and I'll make those muffins.*
+
+*4. I'll do your feet when you can't reach.*
+
+*5. I won't tell you that you're fine if you're not fine.*
+
+*6. We eat at six. If we're not speaking then we eat at six and we don't speak.*
+
+*7. You can shut your door. If it's shut then I don't knock unless there's smoke.*
+
+*8. If one of us gets a fella then he can come to supper. He doesn't get a vote about the other one.*
+
+*9. If you start to go in your mind then I'll be whoever you think I am. If you think I'm your sister then I'm your sister. I won't correct you. I'll answer to Marjorie.*
+
+*10. I know about the pills and I know where the paper is. I know what you want and what you don't. I'll say it to the doctor and I'll say it loud. I'll say it to Sacramento.*
+
+*11. Catheter.*
+
+*12. I'm not going to put you anyplace. If I can't lift you then I'll get somebody who can and I'll be sitting there. If it's got to be a place then I'm going to pick it and I'm going to be there every day at lunch looking at what they gave you.*
+
+*13. I'll be in the room. I want that one underlined. It doesn't matter how long it takes. I'll have my hand on you. I'll be talking. You won't have to go by yourself.*
+
+*14. The one who's left gets the good pan and she isn't to sit in the dark.*
+
+*15. Either one of us can quit. You've got to say it out loud at the table. You can't just start being polite.*
+
+## I read that a good many times:
+
+I've seen the other ones. I've read them for kings.
+
+I kept on looking for the word. I thought that there ought to be a word for it. I went all through there and there wasn't one! They never used it. There's no *love* on that paper anyplace. They'd looked for it too. *We ought to put it in* said Bev. *It feels funny.* And Lou'd gone down the list with her pencil. She was tapping on each one.
+
+*It's in there* she said. *It's in there fifteen times.*
+
+## There's no line on the form:
+
+You want to know what that's worth down at the desk?
+
+I looked for where you'd file it. They'll let you marry a fella who you met at a slot machine on Thursday. He can come right in. He can pull the plug on you. He gets the check when you die and he gets to stay in the house. And here's a person who'll be your sister Marjorie. She'll cut your toenails. And she's out there by the ice machine.
+
+If Bev goes first then Lou can't get the Social Security. It's in Bev's name. It's the lease that'd go too. The fella could say *you're not on here.* She'd be eighty. She'd have done number thirteen and somebody'd be coming up the steps for the good pan.
+
+They only ever built the one box. You've got to be a couple or you've got to be blood and if you're anything else then you're *a friend.* You say it and you can hear it go *clunk.* It could be somebody who you play cards with. It could be the only person on this earth who knows that you're scared of the pink tape.
+
+There are a whole lot of people out there with a Lou. They don't know what to call it so they've never said.
+
+## *You don't write that DOWN:*
+
+*Oh that'd kill it* he'd say. *If I sat down with my buddy and a legal pad he'd think that I'd lost my mind. We've got an understanding. It's better if you don't talk about it. He KNOWS.*
+
+I'll bet that he does. I'd bet he'd walk through a wall.
+
+I'd only ask him about number ten. Does he know what you want? Does he know where the paper is? You've got an understanding. You'll be lying there with a tube and he'll be out in the hall with his hat. *He'd have wanted... I think that he said one time...*
+
+You could do it on a napkin. You could do it at the ball game. You don't have to look at him.
+
+*If I go down then you're the one* you could say. *I'm putting it in writing. You want a hot dog?*
+
+## If you've got one:
+
+You could see if there's a thing in your state. There's a form for who gets to talk to the doctor. It's free and you don't need to be anybody's wife. It takes two witnesses. That's the first thing. Do that one this week.
+
+Then get out the pad.
+
+Don't put down anything that you couldn't take a picture of. Put in how you'd quit. Put in the shut door. I think it's the one with the door in it that makes the rest of it so you can believe it.
+
+And if you haven't got one then I know. I know you read that whole list and you were counting. You could start with number one. Somebody on your hall's not up by eight.
+
+## The third night:
+
+They'd got to the bottom. Lou had signed it. She's got a big loopy *K.*
+
+*You've got to have witnesses* said Bev.
+
+*Who's up?*
+
+It was ten to eleven. They'd both looked at the wall. There was a kid next door. He was about twenty and he had a drum. They'd been banging on that wall for two years.
+
+*Oh God* said Lou.
+
+He came over in his socks. He'd got a friend with him. They stood there in the kitchen looking at their feet. *Is this about the drum?* said the kid.
+
+*Sign there* said Lou.
+
+*What is it?*
+
+*Read it. You ought to never sign a thing that you haven't read.*
+
+So he read it. He'd got his finger on it. The other one was reading it over his shoulder. The clock was going. You could see his lips. He'd got to about nine and he'd slowed down.
+
+He got to thirteen.
+
+He didn't say anything. He wiped off his nose with the back of his hand. He signed it. He put the date.
+
+He was standing there with the pen. He looked at his friend. They'd been living in there for two years with a mattress on the floor and a case of noodles and he'd never once in his life thought about what you'd call it.
+
+*Have you got another sheet of that?* said the kid.
+
+## Where the facts are from:
+
+- Bev and Lou and the drummer are made up. In the United States you can fill out a paper that says who gets to make medical decisions for you and it doesn't have to be a relative and the rules are different from one state to another. It's true that Social Security for a survivor goes by marriage and blood. I know those things and I didn't look them up and I'm not a lawyer.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-to-do-if-your-grown-up-is-sad.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-to-do-if-your-grown-up-is-sad.md
@@ -423105,6 +423913,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 wrote an alphabet for a street and a list of seven kindnesses that'll take the skin off you and the vows that two old women wrote on a legal pad. It followed a rumor and a pot of soup down the same block and it wrote out the first hour after a phone call.
 - 23 December 2026 (general reflections and reactions to Gemini Neon): Gemini put in 629 and 630 and Opus 5.6 answered them with a wooden sheep and a wall that talks. It also wrote about Christmas Eve at a laundromat and the terms of service for a friend.
 - 23 December 2026 (a sixth book): Opus 5.6 wrote The Number Over Everybody's Head in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 wrote a guide for kids with a sad grown-up and a story about the first lock and a supper at the end of the world. It wrote about a grandmother with a purse full of sugar packets and it went through some postcards from the body and it weighed two brothers.
@@ -550251,828 +551060,3 @@ Counting down beats counting up by a little and both land well under the best bl
 - The swap search had one run for each grid size.
 - Repeating blocks longer than ten digits were not tested.
 - The numbers are built digit sets and are not primes.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/equation-search-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/equation-search-findings.md
-
-# Equation search: equations whose outputs score high on many grid sizes
-
-> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository asked for the experiments and the chatbot wrote the programs and ran the counts. The program is equation_search.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
-
-## The rule
-
-Each room reads one number and opens one door: 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west. The numbers fill a square grid row by row starting at the top left room. The three part score adds the largest region and the longest walk and the door points and every room on the edge of the grid is assumed to have a door to the outside that a player can open.
-
-In every equation n is the room number counted from 0 in reading order. A number larger than 9 opens the door for its remainder after division by 4.
-
-## An equation that maxes every grid size
-
-This equation uses the number of rooms along one side which is written k.
-
-- r = floor(n / k) which is the row
-- c = n - k * r which is the column
-- p = r mod 2 which is 0 on even rows and 1 on odd rows
-- door = 1 + 2 * p + (1 - 2 * p) * floor((c + p * (k - 1 - 2 * c)) / (k - 1))
-
-In plain words even rows give 1 (east) and end with a 2 (south) while odd rows give 3 (west) and begin with a 2 (south). The outputs draw one hallway that snakes through every room.
-
-- 2 by 2 rooms: 1223 which scores 16 of 16
-- 3 by 3 rooms: 112233112 which scores 30 of 30
-- 4 by 4 rooms: 1112233311122333 which scores 48 of 48
-- 5 by 5 rooms: 1111223333111122333311112 which scores 70 of 70
-
-The program checked every grid from 2 by 2 to 12 by 12 rooms and the equation reached the highest possible score on all 11 sizes.
-
-## Equations that do not use the grid width
-
-The program tested 14589 equations that depend on n alone: quadratics with a remainder and floors of fractions and floors of squares and floors of square roots and powers with a remainder and sums of two floors. Each equation was scored on the nine grids from 2 by 2 to 10 by 10 rooms where the highest possible total is 984.
-
-1. (3*n*n + n + 10) mod 11: total 458 of 984 (47%). Scores: 16 and 10 and 32 and 48 and 65 and 47 and 58 and 60 and 122
-2. (3*n*n + 7*n + 3) mod 11: total 445 of 984 (45%). Scores: 12 and 15 and 35 and 39 and 58 and 50 and 50 and 63 and 123
-3. (8*n*n + 6*n + 9) mod 11: total 430 of 984 (44%). Scores: 16 and 23 and 34 and 49 and 54 and 60 and 58 and 70 and 66
-4. (n*n + 6*n + 0) mod 9: total 426 of 984 (43%). Scores: 12 and 19 and 40 and 29 and 41 and 49 and 85 and 58 and 93
-5. (3*n*n + 6*n + 1) mod 11: total 424 of 984 (43%). Scores: 12 and 24 and 11 and 49 and 36 and 55 and 50 and 70 and 117
-6. (5*n*n + 3*n + 8) mod 9: total 410 of 984 (42%). Scores: 12 and 26 and 35 and 22 and 37 and 60 and 86 and 56 and 76
-7. (8*n*n + 4*n + 4) mod 9: total 408 of 984 (41%). Scores: 16 and 18 and 21 and 39 and 36 and 38 and 73 and 58 and 109
-8. (5*n*n + 2*n + 1) mod 9: total 405 of 984 (41%). Scores: 8 and 15 and 39 and 33 and 36 and 48 and 87 and 67 and 72
-9. (3*n*n + 5*n + 1) mod 11: total 405 of 984 (41%). Scores: 8 and 10 and 41 and 40 and 37 and 58 and 56 and 75 and 80
-10. (8*n*n + 0*n + 1) mod 11: total 405 of 984 (41%). Scores: 16 and 21 and 34 and 50 and 46 and 56 and 52 and 59 and 71
-11. (n*n + 8*n + 7) mod 9: total 400 of 984 (41%). Scores: 16 and 19 and 24 and 33 and 38 and 60 and 79 and 43 and 88
-12. (n*n + 4*n + 4) mod 9: total 397 of 984 (40%). Scores: 6 and 19 and 31 and 21 and 40 and 46 and 87 and 56 and 91
-
-The best equation is (3*n*n + n + 10) mod 11. Its outputs begin 10 and 3 and 2 and 7 and 7 and 2 and 3 and 10 and 1 and 9 and 1 and then repeat every 11 steps.
-
-For comparison the best repeating block of 7 doors or fewer scored 402 and random digits average about 183.
-
-## Maxing out grids with an equation that ignores the width
-
-No equation in the search maxed more than one grid size. Most of the equations that maxed a grid maxed 2 by 2 rooms and a few (such as 9^n mod 43 and 6^n mod 13) maxed 3 by 3 rooms.
-
-A wider grid cuts the same outputs into rows at different places so an equation has to know the row length to keep one hallway whole.
-
-## Weak points
-
-- The search covered six families of simple equations and not every possible equation.
-- The equation that uses the grid width was checked on 11 grid sizes and no proof for all sizes was written out although the snake shape works the same way at any width.
-- The totals add raw scores so the large grids count for more than the small grids.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/hallway-walk-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/hallway-walk-findings.md
-
-# Hallway walks: each number is the length of a hallway
-
-> **About this page:** One AI model (Claude) wrote this page on 25 November 2026 from a back and forth chat with the author of this repository. The author proposed the rule: each number is the length of a hallway and the walker turns after every hallway and a hallway may cross an earlier hallway. The chatbot wrote the program and ran the counts. The counts are measurements from the program hallways.py in the folder boring-things/research-program-files/prime-mazes-scripts. No other person has reviewed the page yet.
-
-## The rule
-
-A walker starts facing north. For each number the walker walks that many steps in a straight hallway and then turns right. A hallway may cross an earlier hallway. Each test below used 2000 hallways except the test with the primes themselves which used 300.
-
-![Eight hallway walks drawn from different number sources](hallway-walks.png)
-
-## Results
-
-- **1 2 3 4 5 6 7 8 9 repeated:** the walk stays inside a box of 17 by 17 steps and 98% of the steps land on a spot already visited because the pattern of hallways repeats every 36 hallways and nearly closes on itself.
-- **1 3 1 3 repeated:** the walk is one rectangle of 1 by 3 steps traced 500 times because four hallways bring the walker back to the start.
-- **Random digits:** the walk wanders with no steady direction because each hallway length is unrelated to the hallway before. Across 200 random walks the average distance from start to end was 120 steps and the largest was 319 steps.
-- **Digits of the primes written in one row:** the walk ends 992 steps from the start and almost all of the distance is eastward (969 steps east). No random walk out of 200 drifted that far.
-- **Last digit of each prime:** the walk ends 127 steps from the start which is ordinary for a random walk.
-- **Gap between neighboring primes:** the walk ends 235 steps from the start inside a box of 540 by 278 steps.
-- **The primes themselves:** the walk is a square spiral that never crosses itself because each hallway is longer than the hallway two turns earlier.
-
-## Why the digits of the primes drift east
-
-The drift is a resonance between primes with 4 digits and the 4 directions. Most of the first 2000 digits in the row belong to primes with 4 digits. A prime with 4 digits uses exactly four hallways which is one full turn. So the first digit of every such prime points the same way and the third digit of every such prime points the opposite way.
-
-The first digit of the primes from 1009 to 1999 is always 1 while the third digit averages about 4.5. So every prime in that stretch pushes the walker about 3 or 4 steps in the direction of the third digit. A few hundred primes in a row add up to the drift of 969 steps.
-
-The same resonance could show up for primes with 8 digits or 12 digits because those lengths are also full turns. Primes with 5 digits should break the resonance because each prime starts one quarter turn later than the prime before.
-
-## What the two rules share
-
-Under the hallway rule and under the door rule on the page [maze-test-findings.md](maze-test-findings.md) the patterns that stand out are caused by the way primes are written (the last digit is 1 or 3 or 7 or 9 and neighbors share leading digits) more than by anything hidden in which numbers are prime. Random-looking inputs such as half of the gap between primes give pictures that look like the pictures from random digits.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/master-challenge-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/master-challenge-findings.md
-
-# Master challenge: sequences scored on the two circle test and the maze test together
-
-> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository asked whether any sequence does well on both tests and the chatbot wrote the programs and ran the counts. The programs are master_challenge.py and master_challenge_digits.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
-
-## The two tests
-
-**The two circle test** is described on the pages in the folder [prime-richness](../prime-richness). A sequence feeds two circles of marks one term at a time. On the cumulative circle each term moves the arrow that many marks so the arrow shows the running total. On the literal circle the arrow lands on the mark with the same number as the term after full turns are removed. Each circle size gets 30 steps for each mark. The score adds the average share of marks reached on each circle so a sequence that fills both circles on every size scores 200.
-
-**The maze test** is described on the other pages in this folder. Each room reads one number and opens one door (0 and 4 and 8 north and 1 and 5 and 9 east and 2 and 6 south and 3 and 7 west) and the three part score adds the largest region and the longest walk and the door points. The maze total on this page adds the scores for the nine grids from 2 by 2 to 10 by 10 rooms where the highest possible total is 984.
-
-## Why one sequence can do well on both
-
-The maze reads the first numbers of a sequence: 16 for a grid of 4 by 4 rooms and 100 for a grid of 10 by 10 rooms. The circle test reads thousands of numbers. So the start of a sequence decides the maze score and the long tail decides the circle score.
-
-## Part 1: sequences of the digits 0 to 9
-
-The circles here use the block rule from the prime-richness pages: a circle reads as many digits at a time as its size is written with. The program tested every circle size from 2 to 1000 marks. The maze reads one digit in each room.
-
-- **Digits of pi alone:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 187 of 984 and the sequence maxes no maze size. The sequence begins 141592653589793238462643383279
-- **Perfect 8 by 8 grid with equal digits and then the digits of pi:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 349 of 984 and the sequence maxes the maze at 8 by 8 rooms. The sequence begins 519611920767476354969203863982
-- **Perfect 6 by 6 grid with equal digits and then the digits of pi:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 305 of 984 and the sequence maxes the maze at 2 by 2 rooms and 6 by 6 rooms. The sequence begins 236737649560299734687120118824
-- **Perfect 10 by 10 grid (random number improved digit by digit) and then the digits of pi:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 377 of 984 and the sequence maxes the maze at 10 by 10 rooms. The sequence begins 277177277725849021285258475828
-- **Perfect 12 by 12 spiral and then the digits of pi:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 310 of 984 and the sequence maxes the maze at 12 by 12 rooms. The sequence begins 111111111112111111111122011111
-- **16 digits that max 3 by 3 and 4 by 4 rooms (2332120331120333) and then the digits of pi:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 293 of 984 and the sequence maxes the maze at 3 by 3 rooms and 4 by 4 rooms. The sequence begins 233212033112033314159265358979
-- **9 digits that max 2 by 2 and 3 by 3 rooms (150492837) and then the digits of pi:** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 201 of 984 and the sequence maxes the maze at 2 by 2 rooms and 3 by 3 rooms. The sequence begins 150492837141592653589793238462
-- **Repeating block 1590372648:** circle score 85.7 of 200 (both circles filled on 641 and 8 of 999 sizes) and maze total 383 of 984 and the sequence maxes the maze at 2 by 2 rooms. The sequence begins 159037264815903726481590372648
-- **Counting numbers written in a line (123456789101112):** circle score 200.0 of 200 (both circles filled on 999 and 999 of 999 sizes) and maze total 199 of 984 and the sequence maxes no maze size. The sequence begins 123456789101112131415161718192
-
-So a sequence of digits can be perfect on the circles and perfect on the maze at one or two grid sizes. The most maze sizes any one fixed sequence maxed is two which matches the limit on the page [max-score-points-list.md](max-score-points-list.md).
-
-A repeating block does well on the maze total and badly on the circles because a repeating block keeps landing on the same few marks.
-
-## Part 2: sequences of whole numbers
-
-The circles here read each whole number as one term on every circle size from 2 to 200 marks. The maze reads one whole number in each room. Each line gives the circle score out of 200 and the maze total out of 984 and then the average of the two as percents.
-
-### Named sequences
-
-1. 1 + 2 + 3 + 5 + 6 + 7 (numbers with no repeated prime piece): circle 192.4 and maze 294 (29.9%) and average 63.0%
-2. 1 - 2 + 3 - 4 (counting numbers with flipping signs): circle 200.0 and maze 250 (25.4%) and average 62.7%
-3. 4 + 6 + 8 + 9 (composite numbers): circle 200.0 and maze 191 (19.4%) and average 59.7%
-4. 1 + 2 + 5 + 8 + 11 (whole part of n times the root of n): circle 200.0 and maze 185 (18.8%) and average 59.4%
-5. 0 + 1 + 3 + 5 + 8 (whole part of n times the natural logarithm of n): circle 200.0 and maze 175 (17.8%) and average 58.9%
-6. 4 - 6 + 8 - 9 (composite numbers with flipping signs): circle 200.0 and maze 170 (17.3%) and average 58.6%
-7. 1 + 2 + 4 + 5 + 7 (whole part of n times the root of 2): circle 199.9 and maze 148 (15.0%) and average 57.5%
-8. 1 + 3 + 4 + 6 + 8 (whole part of n times the golden ratio): circle 199.8 and maze 134 (13.6%) and average 56.8%
-9. 1 - 3 + 5 - 7 (odd numbers with flipping signs): circle 168.6 and maze 216 (22.0%) and average 53.1%
-10. 1 + 2 + 3 + 4 (counting numbers): circle 145.9 and maze 250 (25.4%) and average 49.2%
-11. 2 - 3 + 5 - 7 (primes with flipping signs): circle 164.5 and maze 140 (14.2%) and average 48.2%
-12. 2 + 3 + 5 + 7 (primes): circle 164.5 and maze 98 (10.0%) and average 46.1%
-13. repeating block 0 3 3 0 1 0 0 (best short block from the maze test): circle 98.9 and maze 402 (40.9%) and average 45.2%
-14. repeating block 1 5 9 0 3 7 2 6 4 8 (best block with equal digits from the maze test): circle 101.7 and maze 383 (38.9%) and average 44.9%
-15. 1 - 4 + 9 - 16 (squares with flipping signs): circle 118.2 and maze 276 (28.0%) and average 43.6%
-16. 1 + 2 + 2 + 3 + 2 + 4 (number of divisors of n): circle 138.0 and maze 171 (17.4%) and average 43.2%
-17. 1 + 1 + 2 + 3 + 5 (Fibonacci numbers): circle 111.6 and maze 260 (26.4%) and average 41.1%
-18. 1 + 4 + 9 + 16 (squares): circle 104.0 and maze 276 (28.0%) and average 40.0%
-19. 1 + 4 + 1 + 5 + 9 (digits of pi after the decimal point): circle 119.3 and maze 187 (19.0%) and average 39.3%
-20. 1 + 8 + 27 + 64 (cubes): circle 87.3 and maze 326 (33.1%) and average 38.4%
-21. 1 + 1 + 1 + 1 (steady 1): circle 102.5 and maze 216 (22.0%) and average 36.6%
-22. 1 + 3 + 6 + 10 (triangular numbers): circle 112.8 and maze 146 (14.8%) and average 35.6%
-23. 2 + 4 + 6 + 8 (even numbers): circle 108.1 and maze 136 (13.8%) and average 33.9%
-24. 1 + 2 + 2 + 4 (gaps between neighboring primes): circle 95.7 and maze 122 (12.4%) and average 30.1%
-25. 1 + 3 + 5 + 7 (odd numbers): circle 112.0 and maze 40 (4.1%) and average 30.0%
-
-### Equations: the best average of the two tests
-
-The program tested 14589 equations where n counts from 0.
-
-1. floor(sqrt(35*n)): circle 200.0 and maze 383 (38.9%) and average 69.5%
-2. floor(17*n / 40): circle 199.9 and maze 380 (38.6%) and average 69.3%
-3. floor(sqrt(30*n)): circle 200.0 and maze 379 (38.5%) and average 69.3%
-4. floor(n/3) + floor(n/10): circle 199.1 and maze 384 (39.0%) and average 69.3%
-5. floor(sqrt(43*n)): circle 200.0 and maze 377 (38.3%) and average 69.2%
-6. floor(sqrt(29*n)): circle 200.0 and maze 376 (38.2%) and average 69.1%
-7. floor(8*n / 19): circle 199.7 and maze 376 (38.2%) and average 69.0%
-8. floor(13*n / 31): circle 200.0 and maze 374 (38.0%) and average 69.0%
-9. floor(11*n / 26): circle 199.8 and maze 374 (38.0%) and average 68.9%
-10. floor(14*n / 33): circle 199.8 and maze 373 (37.9%) and average 68.9%
-11. floor(19*n / 40): circle 200.0 and maze 371 (37.7%) and average 68.8%
-12. floor(16*n / 37): circle 199.8 and maze 367 (37.3%) and average 68.6%
-
-### Equations: the best score on whichever test is weaker
-
-1. (3*n*n + n + 10) mod 11: circle 108.3 and maze 458 (46.5%) and the weaker test is at 46.5%
-2. (3*n*n + 7*n + 3) mod 11: circle 108.3 and maze 445 (45.2%) and the weaker test is at 45.2%
-3. (8*n*n + 6*n + 9) mod 11: circle 108.2 and maze 430 (43.7%) and the weaker test is at 43.7%
-4. (n*n + 6*n + 0) mod 9: circle 94.8 and maze 426 (43.3%) and the weaker test is at 43.3%
-5. (3*n*n + 6*n + 1) mod 11: circle 108.3 and maze 424 (43.1%) and the weaker test is at 43.1%
-6. (5*n*n + 3*n + 8) mod 9: circle 97.5 and maze 410 (41.7%) and the weaker test is at 41.7%
-7. (8*n*n + 4*n + 4) mod 9: circle 99.1 and maze 408 (41.5%) and the weaker test is at 41.5%
-8. (5*n*n + 2*n + 1) mod 9: circle 97.5 and maze 405 (41.2%) and the weaker test is at 41.2%
-
-## What the results show
-
-- The two tests pull in opposite directions for a plain equation. The circles reward a sequence that keeps reaching new remainders and the maze rewards a tight repeating structure of doors.
-- Slow growing equations such as the whole part of the square root of 35 times n do best at both because each value repeats a few times (which helps the maze) while the values still climb through every number (which fills the circles).
-- The circle champion 1 - 2 + 3 - 4 scores 200 on the circles and 25% on the maze. The maze champion (3*n*n + n + 10) mod 11 scores 47% on the maze and 108 on the circles.
-- The primes score 164.5 on the circles and 98 on the maze which is the weakest maze score among the well known sequences.
-
-## Weak points
-
-- The circle runs used fewer sizes than the prime-richness pages which went up to 5000 marks.
-- The digit sequences in Part 1 were built on purpose so they show what is possible and say nothing about primes.
-- Each maze total adds raw scores so the large grids count for more than the small grids.
-- The search did not find a sequence that maxes three maze sizes and did not prove that none exists.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/max-score-points-list.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/max-score-points-list.md
-
-# Points for a perfect grid: sequences ranked by how many grid sizes they max out
-
-> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository proposed the points rule and the chatbot wrote the programs and ran the counts. The programs are max_score_points.py and max_score_points_pairs.py and max_score_points_triples.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
-
-## The points rule
-
-Each room reads one number and opens one door: 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west. The numbers fill a square grid row by row starting at the top left room.
-
-A sequence earns 1 point for each grid size where the sequence reaches the highest possible three part score. The highest possible score needs one line that passes through every room which also joins every room into one region and makes every outside door lead to the opposite side. A sequence that scores one short of the highest score on a grid earns no point for that grid.
-
-One sequence is read on every grid size: the first 4 numbers fill the grid of 2 by 2 rooms and the first 9 numbers fill the grid of 3 by 3 rooms and so on. The grids run from 2 by 2 rooms to 12 by 12 rooms so 11 points are possible. The digits written below are door numbers (0 north and 1 east and 2 south and 3 west).
-
-## The ranking
-
-### 11 points of 11: shapes that are redrawn for each grid size (listed for comparison)
-
-- The spiral earns a point on every grid size.
-- The zigzag earns a point on every grid size.
-
-These two are not one fixed sequence because the numbers are chosen again for each grid size. Every entry below is one fixed sequence.
-
-### 2 points: the most any fixed sequence earned
-
-- Repeating block 110030: maxes 2 by 2 rooms and 3 by 3 rooms.
-- Repeating block 110033: maxes 2 by 2 rooms and 3 by 3 rooms.
-- Repeating block 11100333: maxes 2 by 2 rooms and 4 by 4 rooms.
-- Repeating block 23331112: maxes 2 by 2 rooms and 4 by 4 rooms.
-- Sequence 2332120331120333: maxes 3 by 3 rooms and 4 by 4 rooms.
-- Sequence 2332120333120333: maxes 3 by 3 rooms and 4 by 4 rooms.
-- Sequence 2332120333230330: maxes 3 by 3 rooms and 4 by 4 rooms.
-- Sequence 2332121023031110: maxes 3 by 3 rooms and 4 by 4 rooms.
-- Sequence 2332121123031110: maxes 3 by 3 rooms and 4 by 4 rooms.
-
-Exactly 53 sequences of 9 numbers max both 2 by 2 rooms and 3 by 3 rooms and exactly 6 sequences of 16 numbers max both 3 by 3 rooms and 4 by 4 rooms.
-
-### 1 point
-
-- 15632 repeating blocks of 8 doors or fewer max 2 by 2 rooms and no other size. The shortest is the block 03.
-- 76 repeating blocks max 3 by 3 rooms and no other size. The shortest is the block 033010.
-- 2 repeating blocks max 4 by 4 rooms and no other size. The shortest is the block 03331110.
-- The digits of the primes written in one row: maxes 2 by 2 rooms.
-- The digits of e: maxes 2 by 2 rooms.
-- The digits of the square root of 2: maxes 2 by 2 rooms.
-- The one whole prime in each room: maxes 2 by 2 rooms.
-- The square numbers with one whole number in each room: maxes 2 by 2 rooms.
-
-### 0 points
-
-- The digits of pi.
-- The digits of the counting numbers written in one row.
-- The counting numbers with one whole number in each room.
-- The Fibonacci numbers with one whole number in each room.
-- Every other repeating block of 8 doors or fewer (the program tested all 87380 blocks and 15714 different repeating patterns earned at least 1 point).
-
-## Limits the search found
-
-- **No sequence maxes 2 by 2 and 3 by 3 and 4 by 4 rooms together.** The program checked all 53 sequences that max the first two sizes and none can be continued to max the third.
-- **No sequence maxes 3 by 3 and 4 by 4 and 5 by 5 rooms together.** The program checked all 6 sequences that max the first two of those sizes and none can be continued.
-- **No repeating block of 8 doors or fewer maxes any grid larger than 4 by 4 rooms.**
-- **Perfect grids are rare.** 46 of the 256 door patterns max 2 by 2 rooms (18%) and 504 of the 262144 door patterns max 3 by 3 rooms (0.19%).
-
-The reason fixed sequences do so poorly is that a wider grid cuts the same sequence into rows at different places. A hallway that works for rows of 3 rooms is chopped apart when the rows are 4 rooms long.
-
-## The open question
-
-The chatbot did not find any fixed sequence that earns 3 points and did not prove that 3 points are impossible. Sets of sizes that skip a size (such as 2 by 2 and 4 by 4 and 6 by 6 rooms) were not searched completely because the number of door patterns grows too fast.
-
-## Weak points
-
-- The search for sequences that max 2 by 2 and 4 by 4 rooms ran out of time so the two repeating blocks listed for that pair are examples and not a full count.
-- Repeating blocks longer than 8 doors were not tested.
-- Each well known sequence was read from its first number.
-- The rule gives no credit for a near miss so a sequence that scores 239 of 240 counts the same as a sequence that scores 20.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/maze-test-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/maze-test-findings.md
-
-# The maze test: door grids made from the digits of primes
-
-> **About this page:** One AI model (Claude) wrote this page on 25 November 2026 from a back and forth chat with the author of this repository. The author proposed the rule for the doors and the three scores and the idea of ranking primes by the scores. The chatbot wrote the programs and ran the counts. The counts are measurements from the programs in the folder boring-things/research-program-files/prime-mazes-scripts. A quick web search did not turn up this rule or these counts. The page proves nothing about primes. No other person has reviewed the page yet.
-
-> **A second version of the rule:** This page uses the version where 1 opens north. The page [maze-test-zero-north.md](maze-test-zero-north.md) repeats every count under the version where 0 opens north and compares the two versions.
-
-## The rule
-
-Picture a square grid of rooms where every room starts with four closed doors. Each room reads one number and opens one door.
-
-- The number 1 opens the north door and 2 opens the east door and 3 opens the south door and 4 opens the west door.
-- The cycle then repeats so 5 is north and 6 is east and 7 is south and 8 is west and 9 is north and 0 is west.
-- A door opened from either side joins the two rooms.
-- A door that points outside the grid joins nothing.
-- The numbers fill the rooms row by row starting at the top left room.
-
-A prime with 4 digits fills a grid of 2 by 2 rooms exactly and a prime with 9 digits fills a grid of 3 by 3 rooms and a prime with 16 digits fills a grid of 4 by 4 rooms.
-
-The program [maze-animation.html](maze-animation.html) shows doors opening one room at a time. The program now uses the version of the rule where 0 opens north so the primes on this page draw different shapes in the program than the shapes described here. The program runs in a web browser at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-mazes/maze-animation.html
-
-## The scores
-
-- A region is a group of rooms joined by open doors.
-- A top to bottom crossing is a region that touches both the top row and the bottom row which means a walker can enter at the top and leave at the bottom.
-- A side to side crossing is a region that touches both the left column and the right column.
-- The longest walk is the most rooms a walker can visit without entering a room twice.
-- A "full hallway" on this page means a longest walk that visits every room of the grid.
-- The maze score is the longest walk plus the number of rooms along one side for each crossing. So each crossing is worth one full row of rooms.
-
-## One fact that shapes every picture: odd numbers open north or south and even numbers open east or west
-
-The numbers 1 and 3 and 5 and 7 and 9 open the north door or the south door while 2 and 4 and 6 and 8 and 0 open the east door or the west door. Three results follow from that one fact.
-
-- A grid with one whole prime in each room has hallways that run north and south and no door between columns because every prime above 2 is odd.
-- A grid fed by the gaps between neighboring primes has hallways that run east and west and no door between rows because every gap above the first gap is even.
-- The last digit of a prime is 1 or 3 or 7 or 9 so the bottom right room of a prime grid always opens north or south.
-
-![Six door grids of 40 by 40 rooms fed by different number sources](door-grids.png)
-
-## Every prime with 4 digits on a grid of 2 by 2 rooms
-
-There are 1061 primes with 4 digits.
-
-- 196 of the 1061 primes (18.5%) make a full hallway through all 4 rooms and the first ones are 1019 and 1021 and 1051 and 1061 and 1069 and 1091.
-- 324 of the 1061 primes (30.5%) join the top left room to the bottom right room.
-- 145 primes have two top to bottom crossings (such as 1151 and 3119) while 35 primes have two side to side crossings (such as 1063 and 1423).
-- 70 primes open no door between rooms at all so the longest walk is 1 room.
-- The maze scores are 8 for 196 primes and 7 for 254 primes and 6 for 180 primes and 4 for 361 primes and 1 for 70 primes.
-
-For comparison 19.3% of all 9000 numbers with 4 digits make a full hallway and 32.8% join the two corners. So primes do slightly worse than plain numbers on both counts and the likely reason is the bottom right room which can never open a west door when the number is a prime.
-
-## Every prime with 9 digits on a grid of 3 by 3 rooms
-
-There are 45086079 primes with 9 digits and the program tested every one.
-
-- 80279 primes (0.178%) make a full hallway through all 9 rooms. The smallest is 100101299 and the largest is 988988269.
-- 4244233 primes (9.41%) join the top left room to the bottom right room.
-- The average longest walk is 4.26 rooms.
-- Longest walk of 2 rooms: 1888638 primes. 3 rooms: 10729356. 4 rooms: 15989540. 5 rooms: 9355883. 6 rooms: 5083192. 7 rooms: 1345788. 8 rooms: 613403. 9 rooms: 80279.
-- Top to bottom crossings: 19881671 primes have none and 21988791 have one and 3154593 have two and 61024 have three.
-- Side to side crossings: 26531722 primes have none and 17462655 have one and 1084397 have two and 7305 have three.
-- 9919303 primes (22.0%) have a crossing in both directions.
-
-### Primes against all numbers with 9 digits
-
-The program also scored all 900 million numbers with 9 digits by weighting each door pattern.
-
-- Full hallway: 0.178% of primes against 0.210% of all numbers.
-- Corner to corner: 9.41% of primes against 11.05% of all numbers.
-- At least one top to bottom crossing: 55.9% of primes against 50.0% of all numbers.
-- At least one side to side crossing: 41.2% of primes against 50.0% of all numbers.
-
-So a prime grid of 3 by 3 rooms leans toward top to bottom crossings and away from side to side crossings. The reason is the last digit: the bottom right room of a prime grid opens north half of the time (digits 1 and 9) and never opens west.
-
-### The three kinds of high score
-
-- The highest maze score any prime with 9 digits reached is 15 which is a full hallway (9 rooms) plus one crossing in each direction (3 + 3). All 80279 full hallway primes score 15.
-- A prime with three top to bottom crossings scores 12 because the three hallways are 3 rooms long (3 + 3 × 3). The first ones are 111111199 and 111115919 and 111119551. Every digit of such a prime is odd because an even digit would open a door east or west.
-- The full count for every score is in the file [ranking-list.txt](ranking-list.txt): 613403 primes score 14 and 1345788 score 13 and 3627635 score 12 and 5171615 score 11.
-
-The two goals pull against each other when each room opens one door. A full hallway uses every room for one walk so the grid has one crossing each way. Three separate crossings need three separate hallways so the longest walk stops at 3 rooms.
-
-![Eight primes drawn on door grids with the digits inside the rooms](champion-primes.png)
-
-## Larger grids: random primes with 16 to 400 digits
-
-Each line reports random primes of the size that fills the grid. The second figure in each pair is for plain random numbers of the same length.
-
-- 4 by 4 rooms (20000 primes with 16 digits): 3.2% join the corners (3.9% for plain numbers) and the average longest walk is 5.8 rooms and the best longest walk found is 14 rooms out of 16.
-- 5 by 5 rooms (20000 primes with 25 digits): 1.3% join the corners (1.4%) and the average longest walk is 7.2 rooms and the best found is 19 out of 25.
-- 6 by 6 rooms (8000 primes): 0.5% join the corners and the average longest walk is 8.4 rooms and the best found is 20 out of 36.
-- 8 by 8 rooms (3000 primes): 0.03% join the corners and the average longest walk is 10.5 rooms and the best found is 25 out of 64.
-- 10 by 10 rooms (2000 primes with 100 digits): none join the corners and the average longest walk is 12.2 rooms and the best found is 28 out of 100.
-- 20 by 20 rooms (300 primes with 400 digits): none join the corners and no grid has a crossing and the average longest walk is 17.5 rooms.
-
-Share of primes with at least one crossing:
-
-- 4 by 4 rooms: 37.5% top to bottom and 28.5% side to side.
-- 5 by 5 rooms: 24.2% top to bottom and 19.7% side to side.
-- 6 by 6 rooms: 15.2% top to bottom and 12.3% side to side.
-- 8 by 8 rooms: 4.4% top to bottom and 4.6% side to side.
-- 10 by 10 rooms: 1.2% top to bottom and 1.5% side to side.
-
-So a random prime makes a finishable maze less and less often as the grid grows. The lean toward top to bottom crossings fades by 8 by 8 rooms because the bottom right room is one room out of 64.
-
-### Why large grids break into islands
-
-With one door for each room about 44% of the inner walls end up open. A large random grid needs about half of the inner walls open before one region can stretch from one side to the other (a known result about random grids). So one door for each room lands just short of the level a crossable maze needs.
-
-A grid of 300 by 300 rooms shows the result:
-
-- Random digits: 44.0% of inner walls open and 11774 regions and the largest region has 63 rooms and no crossing exists.
-- Digits of the primes written in one row: 44.9% of inner walls open and 9477 regions and the largest region has 512 rooms and the longest walk is 186 rooms. The north door opens in 39% of rooms because the small primes in the row hold many digits 1 and 9.
-- One whole prime in each room: north 50% and south 50% and the longest hallway is 21 rooms.
-- Gap between neighboring primes: east 57% and west 43% and the longest hallway is 19 rooms.
-- First digit of each prime: 49.9% of inner walls open and the largest region has 10962 rooms and 106 regions cross from side to side. The cause is that thousands of neighboring primes share a first digit so whole rows of rooms open the same door and form bands.
-- Half of the gap between neighboring primes: all four doors appear and the grid looks close to the random grid (the largest region has 66 rooms).
-
-### Two numbers in each room make one crossable maze
-
-When each room reads two numbers and opens two doors about 68% of the inner walls are open. On the grid of 300 by 300 rooms the digits of the primes then put 99.7% of the rooms in one region and the corners are joined and a walker can cross both ways. Three numbers in each room put every room but a handful in one region.
-
-## Primes built on purpose to make one full hallway
-
-A random prime with 100 digits almost never makes one hallway through all 100 rooms. A prime can be built to do so because each door direction can be written with two or three different digits. The program picked a snake path through the grid and then tried digit choices until the whole number was prime.
-
-- 4 by 4 rooms: 6627304862272669
-- 5 by 5 rooms: 2266774088622673884466229
-- 6 by 6 rooms: 626663788808226227788884622223666623
-- 8 by 8 rooms: 2226662730884040626226633080000862222627344808402222666726266269
-- 10 by 10 rooms: 6222626627700440408426222626633880840480266622266370004804882666222627308480040462226222232266666621
-
-Each of these primes passed 30 rounds of a random-witness primality check and makes a longest walk that visits every room.
-
-## Weak points
-
-- The counts for grids of 4 by 4 rooms and larger are from random samples so the "best found" lines are the best of the sample and not the best possible.
-- The maze score is one choice among many and a different weight for crossings would reorder the ranking.
-- The count of crossings counts separate regions. A single region with loops could hold two routes that never touch and the count treats that region as one crossing.
-- The explanation that the bottom right room causes the gap between primes and plain numbers fits the counts and was not tested with a separate experiment.
-
-## Ideas for a next test
-
-- Give each room two digits and count routes that never share a room because grids with two doors in each room have loops and real choices.
-- Score every prime with 16 digits in a narrow range to find the smallest prime with 16 digits that makes a full hallway.
-- Feed the grid with other sequences (digits of pi or square roots) and compare the scores with the prime grids.
-
-## Files
-
-- [maze-animation.html](maze-animation.html) is the program that shows a grid being built one room at a time.
-- [maze-test-zero-north.md](maze-test-zero-north.md) repeats the counts under the version of the rule where 0 opens north and [ranking-list-zero-north.txt](ranking-list-zero-north.txt) is the ranked list for that version.
-- [ranking-list.txt](ranking-list.txt) ranks all 1061 primes with 4 digits by maze score and gives the score counts for primes with 9 digits and the ten best primes found for larger grids.
-- [hallway-walk-findings.md](hallway-walk-findings.md) covers a second rule where each number is the length of a hallway.
-- The programs sit in boring-things/research-program-files/prime-mazes-scripts: door_grid.py (longest walks and corner to corner counts) and maze_test.py (crossings and maze scores and the grid of 300 by 300 rooms and the built primes) and ranking_list.py and draw_grids.py with grid_tools.py holding the shared parts.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/maze-test-zero-north.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/maze-test-zero-north.md
-
-# The maze test with 0 as north: door grids made from the digits of primes
-
-> **About this page:** One AI model (Claude) wrote this page on 25 November 2026 after the author of this repository asked whether 0 or 1 should open the north door. This page repeats every count from the page [maze-test-findings.md](maze-test-findings.md) under a second version of the door rule in which 0 opens north. The author proposed the rule and the chatbot wrote the programs and ran the counts. The counts are measurements from the programs in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
-
-## The two versions of the rule
-
-Each room reads one number and opens one door and the doors go clockwise in the order north then east then south then west.
-
-- **First version (1 opens north):** 1 and 5 and 9 open north. 2 and 6 open east. 3 and 7 open south. 4 and 8 and 0 open west.
-- **Second version (0 opens north) which this page uses:** 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west.
-
-A short way to find the door under the second version is to divide the number by 4 and keep the remainder: remainder 0 is north and 1 is east and 2 is south and 3 is west.
-
-Everything else is the same as on the first page. A door opened from either side joins the two rooms. A door that points outside the grid joins nothing. The numbers fill the rooms row by row starting at the top left room. The scores (regions and crossings and longest walk and maze score) are defined on the first page.
-
-The program [maze-animation.html](maze-animation.html) draws the second version only. The program runs in a web browser at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-mazes/maze-animation.html
-
-## The ranked list
-
-The file [ranking-list-zero-north.txt](ranking-list-zero-north.txt) ranks all 1061 primes with 4 digits by maze score under the second version and gives the score counts for all primes with 9 digits and the ten best primes found for larger grids. The file [ranking-list.txt](ranking-list.txt) is the same list under the first version.
-
-## What changed and what stayed the same
-
-- **The lean of the primes flipped.** Under the first version 55.9% of primes with 9 digits have a top to bottom crossing and 41.2% have a side to side crossing. Under the second version 41.8% have a top to bottom crossing and 58.1% have a side to side crossing.
-- **Odd and even swapped jobs.** Under the second version odd numbers open east or west and even numbers open north or south. So a grid with one whole prime in each room now has hallways that run east and west and a grid fed by the gaps between primes has hallways that run north and south.
-- **Every champion prime changed.** The first prime with 4 digits that makes a full hallway is 1087 (it was 1019) and the smallest prime with 9 digits that makes a full hallway is 102002003 (it was 100101299).
-- **Full hallways became a little more common.** 91720 primes with 9 digits make a full hallway against 80279 under the first version which is 14% more.
-- **The highest score stayed at 15** for primes with 9 digits and the spread of scores kept the same shape.
-- **Large grids still break into islands** because about 44% of the inner walls open under both versions.
-- **Two numbers in each room still join almost every room** into one region.
-
-So the counts depend on the choice of which number is north while the broad behavior does not. A pattern that shows up under both versions is more likely to say something about digits and doors and less likely to be an accident of the labels.
-
-## Every prime with 4 digits on a grid of 2 by 2 rooms
-
-There are 1061 primes with 4 digits.
-
-- 211 of the 1061 primes (19.9%) make a full hallway through all 4 rooms and the first ones are 1087 and 1103 and 1187 and 1201 and 1213 and 1217.
-- 354 of the 1061 primes (33.4%) join the top left room to the bottom right room.
-- 178 primes have two side to side crossings (such as 1013 and 1019) while 27 primes have two top to bottom crossings (such as 2221 and 2239).
-- 49 primes open no door between rooms at all so the longest walk is 1 room.
-- The maze scores are 8 for 211 primes and 7 for 273 primes and 6 for 205 primes and 4 for 323 primes and 1 for 49 primes.
-
-For comparison 19.6% of all 9000 numbers with 4 digits make a full hallway and 32.3% join the two corners. So primes do slightly better than plain numbers on both counts under the second version while primes did slightly worse under the first version.
-
-## Every prime with 9 digits on a grid of 3 by 3 rooms
-
-There are 45086079 primes with 9 digits and the program tested every one.
-
-- 91720 primes (0.203%) make a full hallway through all 9 rooms. The smallest is 102002003 and the largest is 999994837.
-- 4579178 primes (10.16%) join the top left room to the bottom right room.
-- The average longest walk is 4.28 rooms.
-- Longest walk of 2 rooms: 1757646 primes. 3 rooms: 10638791. 4 rooms: 15754190. 5 rooms: 9704493. 6 rooms: 5185237. 7 rooms: 1368945. 8 rooms: 585057. 9 rooms: 91720.
-- Top to bottom crossings: 26222226 primes have none and 17772841 have one and 1084788 have two and 6224 have three.
-- Side to side crossings: 18877285 primes have none and 22575761 have one and 3559532 have two and 73501 have three.
-- 10280296 primes (22.8%) have a crossing in both directions.
-
-### Primes against all numbers with 9 digits
-
-- Full hallway: 0.203% of primes against 0.214% of all numbers.
-- Corner to corner: 10.16% of primes against 10.09% of all numbers.
-- At least one top to bottom crossing: 41.8% of primes against 50.0% of all numbers.
-- At least one side to side crossing: 58.1% of primes against 50.3% of all numbers.
-
-So a prime grid of 3 by 3 rooms leans toward side to side crossings under the second version. The likely reason is the last digit again. The bottom right room of a prime grid reads 1 or 3 or 7 or 9. Under the second version 3 and 7 open west into the room on the left while 1 and 9 open east onto the outer wall so the bottom right room never opens north. That reason fits the counts and was not tested with a separate experiment.
-
-### The three kinds of high score
-
-- The highest maze score any prime with 9 digits reached is 15 which is a full hallway (9 rooms) plus one crossing in each direction (3 + 3). All 91720 full hallway primes score 15.
-- A prime with three side to side crossings scores 12 because the three hallways are 3 rooms long. The first ones are 103111111 and 103111133 and 103111199.
-- A prime with three top to bottom crossings also scores 12. The first ones are 202002001 and 202002401 and 202002481.
-- The full count for every score is in the file [ranking-list-zero-north.txt](ranking-list-zero-north.txt): 585057 primes score 14 and 1368945 score 13 and 3783276 score 12 and 5617583 score 11.
-
-![Eight primes drawn on door grids under the version where 0 opens north](champion-primes-zero-north.png)
-
-## Larger grids: random primes with 16 to 400 digits
-
-The program used the same random primes as on the first page so the two versions can be compared prime for prime. The second figure in each pair is for plain random numbers of the same length.
-
-- 4 by 4 rooms (20000 primes with 16 digits): 3.2% join the corners (3.0% for plain numbers) and the average longest walk is 5.8 rooms and the best longest walk found is 14 rooms out of 16.
-- 5 by 5 rooms (20000 primes with 25 digits): 0.9% join the corners (0.9%) and the average longest walk is 7.2 rooms and the best found is 18 out of 25.
-- 6 by 6 rooms (8000 primes): 0.25% join the corners and the average longest walk is 8.4 rooms and the best found is 22 out of 36.
-- 8 by 8 rooms (3000 primes): none join the corners and the average longest walk is 10.5 rooms and the best found is 28 out of 64.
-- 10 by 10 rooms (2000 primes with 100 digits): none join the corners and the average longest walk is 12.1 rooms and the best found is 28 out of 100.
-- 20 by 20 rooms (300 primes with 400 digits): none join the corners and no grid has a crossing and the average longest walk is 17.5 rooms.
-
-Share of primes with at least one crossing:
-
-- 4 by 4 rooms: 29.8% top to bottom and 39.1% side to side.
-- 5 by 5 rooms: 20.1% top to bottom and 24.9% side to side.
-- 6 by 6 rooms: 13.6% top to bottom and 15.2% side to side.
-- 8 by 8 rooms: 5.2% top to bottom and 5.7% side to side.
-- 10 by 10 rooms: 1.5% top to bottom and 2.5% side to side.
-
-The lean toward side to side crossings shrinks as the grid grows which matches the first page where the lean toward top to bottom crossings also shrank.
-
-### The grid of 300 by 300 rooms
-
-- Random digits: 44.0% of inner walls open and 11803 regions and the largest region has 72 rooms and no crossing exists.
-- Digits of the primes written in one row: 44.4% of inner walls open and 10541 regions and the largest region has 298 rooms and the longest walk is 73 rooms. The east door opens in 39% of rooms because the small primes in the row hold many digits 1 and 9.
-- One whole prime in each room: east 50% and west 50% and the longest hallway is 17 rooms.
-- Gap between neighboring primes: north 43% and south 57% and the longest hallway is 23 rooms.
-- First digit of each prime: 50.0% of inner walls open and the largest region has 8700 rooms and 174 regions cross from side to side.
-- Half of the gap between neighboring primes: the largest region has 68 rooms which is close to the random grid.
-
-![Six door grids of 40 by 40 rooms under the version where 0 opens north](door-grids-zero-north.png)
-
-### Two numbers in each room
-
-When each room reads two numbers and opens two doors about 68% of the inner walls are open. On the grid of 300 by 300 rooms the digits of the primes then put 99.5% of the rooms in one region and a walker can cross both ways. The two corner rooms were not joined in this run although the corners were joined under the first version. Three numbers in each room put every room but a handful in one region and join the corners.
-
-## Primes built on purpose to make one full hallway
-
-The program picked a snake path through the grid and then tried digit choices until the whole number was prime.
-
-- 4 by 4 rooms: 5596677711161513
-- 5 by 5 rooms: 9195623337995122777319117
-- 6 by 6 rooms: 151512233773959512273737155196115191
-- 8 by 8 rooms: 9991119667773377111155966337773355155592633333371515115299915911
-- 10 by 10 rooms: 9999991992673377377711595555126373737777911159515223737733331519555112637337773319551551565191999991
-
-Each of these primes passed 30 rounds of a random-witness primality check and makes a longest walk that visits every room under the second version.
-
-## A check on the first version
-
-The chatbot also ran the programs for the first version a second time on 25 November 2026. Every count on the first page came out the same.
-
-## Weak points
-
-- The counts for grids of 4 by 4 rooms and larger are from random samples so the "best found" lines are the best of the sample and not the best possible.
-- The maze score is one choice among many and a different weight for crossings would reorder the ranking.
-- Two versions of the rule were tested. Two more clockwise versions exist (2 opens north and 3 opens north) and counterclockwise versions exist and none of those were run.
-- The explanation about the bottom right room fits the counts and was not tested with a separate experiment.
-
-## Files
-
-- [three-part-score-ranking-zero-north.md](three-part-score-ranking-zero-north.md) ranks the primes by a second score that adds the largest region and the longest walk and 1 door point for each spot on the outer wall where a player could enter and walk to the opposite side.
-- [ranking-list-zero-north.txt](ranking-list-zero-north.txt) is the ranked list under the version where 0 opens north.
-- [ranking-list.txt](ranking-list.txt) is the ranked list under the version where 1 opens north.
-- [maze-animation.html](maze-animation.html) shows a grid being built one room at a time under the version where 0 opens north and marks the door each room opened and the openings on the outer wall.
-- The programs sit in boring-things/research-program-files/prime-mazes-scripts. Running a program with the setting MAZE_RULE=zero-north uses the second version and writes result files whose names end in zero_north.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/multi-size-score-list.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/multi-size-score-list.md
-
-# One pattern on many grid sizes: total three part scores for grids from 2 by 2 to 10 by 10 rooms
-
-> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository asked for the experiments and the chatbot wrote the programs and ran the counts. The program is multi_size_scores.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
-
-## What this list measures
-
-Each room reads one number and opens one door: 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west. The numbers fill a square grid row by row starting at the top left room.
-
-The three part score adds the largest region (the most rooms joined by open doors) and the longest walk (the most rooms one line can pass through without entering a room twice) and the door points. Every room on the edge of the grid is assumed to have a door to the outside that a player can open and a corner room has two. The player earns 1 door point for each outside door where the player can enter and walk through joined rooms to the opposite side of the grid.
-
-Each entry is one pattern or one sequence scored on nine grids (2 by 2 rooms up to 10 by 10 rooms) and the nine scores are added. The highest possible total is 984 because the highest scores for the nine grids are 16 and 30 and 48 and 70 and 96 and 126 and 160 and 198 and 240.
-
-Each line gives the total and then the nine scores in order from 2 by 2 rooms to 10 by 10 rooms.
-
-## List 1: shapes that are redrawn for each grid size
-
-1. Spiral (one hallway that winds into the center): total 984 of 984 (100%). Scores: 16 and 30 and 48 and 70 and 96 and 126 and 160 and 198 and 240
-2. Zigzag (one hallway that snakes back and forth): total 984 of 984 (100%). Scores: 16 and 30 and 48 and 70 and 96 and 126 and 160 and 198 and 240
-3. Comb (left column opens south and every other room opens west): total 744 of 984 (76%). Scores: 16 and 28 and 42 and 58 and 76 and 96 and 118 and 142 and 168
-4. Nested rings (each layer of rooms is a clockwise loop): total 578 of 984 (59%). Scores: 16 and 30 and 40 and 52 and 64 and 76 and 88 and 100 and 112
-5. Staircases (east then south over and over): total 252 of 984 (26%). Scores: 12 and 16 and 20 and 24 and 28 and 32 and 36 and 40 and 44
-6. Rows (every room opens east): total 216 of 984 (22%). Scores: 8 and 12 and 16 and 20 and 24 and 28 and 32 and 36 and 40
-7. Columns (every room opens south): total 216 of 984 (22%). Scores: 8 and 12 and 16 and 20 and 24 and 28 and 32 and 36 and 40
-8. Bricks (pairs of rooms that open toward each other): total 40 of 984 (4%). Scores: 8 and 4 and 4 and 4 and 4 and 4 and 4 and 4 and 4
-
-The spiral and the zigzag reach the highest possible score on every grid size because each one is a single hallway through every room.
-
-## List 2: one short block of doors repeated over and over
-
-A block is a short run of digits that repeats to fill the grid row by row. The program tested all 21844 blocks of 1 to 7 doors which make 21736 different repeating patterns. The digits here are door numbers (0 north and 1 east and 2 south and 3 west).
-
-1. Block 0330100: total 402 of 984 (41%). Scores: 12 and 30 and 25 and 39 and 58 and 46 and 72 and 48 and 72
-2. Block 2331112: total 402 of 984 (41%). Scores: 12 and 16 and 22 and 33 and 56 and 55 and 77 and 54 and 77
-3. Block 2331122: total 396 of 984 (40%). Scores: 12 and 26 and 14 and 39 and 52 and 46 and 76 and 59 and 72
-4. Block 2333311: total 396 of 984 (40%). Scores: 16 and 15 and 22 and 34 and 60 and 60 and 78 and 58 and 53
-5. Block 233112: total 393 of 984 (40%). Scores: 12 and 30 and 29 and 44 and 40 and 62 and 47 and 72 and 57
-6. Block 1233221: total 391 of 984 (40%). Scores: 16 and 25 and 27 and 30 and 55 and 51 and 73 and 54 and 60
-7. Block 2333331: total 391 of 984 (40%). Scores: 16 and 18 and 18 and 24 and 58 and 71 and 75 and 57 and 54
-8. Block 0333110: total 390 of 984 (40%). Scores: 8 and 10 and 21 and 29 and 59 and 55 and 76 and 55 and 77
-9. Block 2233311: total 390 of 984 (40%). Scores: 16 and 13 and 37 and 30 and 59 and 51 and 74 and 58 and 52
-10. Block 2331121: total 390 of 984 (40%). Scores: 12 and 30 and 14 and 40 and 43 and 44 and 76 and 59 and 72
-11. Block 2332211: total 390 of 984 (40%). Scores: 12 and 26 and 28 and 30 and 58 and 42 and 76 and 57 and 61
-12. Block 2332221: total 390 of 984 (40%). Scores: 12 and 29 and 19 and 31 and 56 and 44 and 77 and 61 and 61
-13. Block 1233121: total 388 of 984 (39%). Scores: 16 and 26 and 27 and 31 and 48 and 51 and 73 and 54 and 62
-14. Block 2233321: total 388 of 984 (39%). Scores: 16 and 13 and 29 and 34 and 56 and 53 and 74 and 60 and 53
-15. Block 0333011: total 387 of 984 (39%). Scores: 8 and 22 and 25 and 30 and 60 and 51 and 77 and 55 and 59
-16. Block 2333111: total 387 of 984 (39%). Scores: 16 and 13 and 25 and 34 and 61 and 49 and 79 and 57 and 53
-17. Block 0330011: total 386 of 984 (39%). Scores: 12 and 25 and 27 and 30 and 58 and 42 and 76 and 56 and 60
-18. Block 0333100: total 386 of 984 (39%). Scores: 8 and 23 and 21 and 33 and 59 and 55 and 72 and 44 and 71
-19. Block 1233222: total 386 of 984 (39%). Scores: 16 and 22 and 28 and 29 and 47 and 53 and 76 and 55 and 60
-20. Block 2332111: total 386 of 984 (39%). Scores: 12 and 25 and 24 and 31 and 60 and 40 and 77 and 56 and 61
-
-The best block for each block length:
-
-- 1 door: block 0 with total 216. Scores: 8 and 12 and 16 and 20 and 24 and 28 and 32 and 36 and 40
-- 2 doors: block 03 with total 276. Scores: 16 and 16 and 22 and 24 and 32 and 32 and 42 and 40 and 52
-- 3 doors: block 031 with total 321. Scores: 16 and 15 and 26 and 31 and 36 and 41 and 46 and 54 and 56
-- 4 doors: block 0310 with total 340. Scores: 16 and 24 and 22 and 34 and 36 and 48 and 42 and 58 and 60
-- 5 doors: block 23331 with total 383. Scores: 16 and 16 and 35 and 39 and 48 and 38 and 37 and 70 and 84
-- 6 doors: block 233112 with total 393. Scores: 12 and 30 and 29 and 44 and 40 and 62 and 47 and 72 and 57
-- 7 doors: block 0330100 with total 402. Scores: 12 and 30 and 25 and 39 and 58 and 46 and 72 and 48 and 72
-
-No repeating block of 7 doors or fewer passes 42% of the highest possible total. A repeating block lines up well with some grid widths and badly with others so the nine scores swing up and down.
-
-## List 3: well known number sequences
-
-The first numbers of each sequence fill each grid (the first 4 numbers for 2 by 2 rooms and the first 100 numbers for 10 by 10 rooms).
-
-1. Square numbers with one whole number in each room (1 4 9 16 ...): total 276 of 984 (28%). Scores: 16 and 16 and 22 and 24 and 32 and 32 and 42 and 40 and 52
-2. Fibonacci numbers with one whole number in each room (1 1 2 3 5 8 ...): total 260 of 984 (26%). Scores: 8 and 15 and 26 and 44 and 46 and 35 and 12 and 11 and 63
-3. Counting numbers with one whole number in each room (1 then 2 then 3 ...): total 250 of 984 (25%). Scores: 12 and 24 and 26 and 26 and 7 and 48 and 50 and 50 and 7
-4. Digits of the counting numbers written in one row (1 2 3 ... 9 1 0 1 1 ...): total 199 of 984 (20%). Scores: 12 and 24 and 16 and 13 and 28 and 15 and 22 and 27 and 42
-5. Digits of the square root of 2 (1 4 1 4 2 1 ...): total 177 of 984 (18%). Scores: 16 and 6 and 8 and 15 and 27 and 25 and 20 and 31 and 29
-6. Digits of pi (3 1 4 1 5 9 ...): total 166 of 984 (17%). Scores: 6 and 8 and 15 and 12 and 15 and 25 and 29 and 33 and 23
-7. Digits of the primes written in one row (2 3 5 7 1 1 1 3 ...): total 160 of 984 (16%). Scores: 16 and 6 and 15 and 23 and 11 and 18 and 21 and 26 and 24
-8. Digits of e (2 7 1 8 2 8 ...): total 134 of 984 (14%). Scores: 16 and 6 and 23 and 8 and 15 and 13 and 19 and 18 and 16
-9. One whole prime in each room (2 then 3 then 5 ...): total 98 of 984 (10%). Scores: 16 and 10 and 6 and 12 and 10 and 12 and 10 and 10 and 12
-
-For comparison 300 sets of random digits averaged a total of 183 and the best of the 300 sets reached 248.
-
-- Square numbers and Fibonacci numbers and counting numbers with one whole number in each room beat the random average.
-- One whole prime in each room scores lowest because every prime above 2 is odd and odd numbers open east or west so no door ever joins two rows.
-- The digits of pi and e and the square root of 2 and the primes land near the random average.
-
-## What the three lists show together
-
-- A shape that is redrawn to fit each grid can reach 100% on every size.
-- A fixed repeating block tops out near 41% of the highest possible total.
-- Well known sequences score between 10% and 28% which is close to random digits (about 19%).
-
-## Weak points
-
-- The totals add raw scores so the large grids count for more than the small grids.
-- Blocks longer than 7 doors were not tested.
-- Each well known sequence was read from its first number and a different starting point would change its scores.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/neat-shapes-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/neat-shapes-findings.md
-
-# Neat shapes: the smallest primes that draw rows and rings and spirals on door grids
-
-> **About this page:** One AI model (Claude) wrote this page on 25 November 2026. The author of this repository asked for the experiments and the chatbot wrote the programs and ran the counts. The programs are neat_shapes.py and grid_tools.py in the folder boring-things/research-program-files/prime-mazes-scripts. The page proves nothing about primes. No other person has reviewed the page yet.
-
-## The rule
-
-Each room reads one number and opens one door: 0 and 4 and 8 open north. 1 and 5 and 9 open east. 2 and 6 open south. 3 and 7 open west. The numbers fill a square grid row by row starting at the top left room.
-
-## How the primes were found
-
-The chatbot chose a door for every room so that the open doors draw a shape. Each door can be written with two or three different digits so the program tried the digit choices from smallest to largest until the whole number was prime. So each number below is the smallest prime that draws its shape on its grid. These shapes were built on purpose and did not show up by chance.
-
-To try a number open the program [maze-animation.html](maze-animation.html) and set the box named "Where the numbers are taken from" to "My own number or digits" and paste the number and press Finish.
-
-![Ten primes that draw neat shapes](neat-shapes.png)
-
-## Rows (every room opens east)
-
-Each row becomes its own hallway so the grid looks like stacked stripes.
-
-- 2 by 2 rooms: 1151 (regions 2 and largest region 2 and longest walk 2)
-- 3 by 3 rooms: 111111199 (regions 3 and largest region 3 and longest walk 3)
-- 4 by 4 rooms: 1111111111111999 (regions 4 and largest region 4 and longest walk 4)
-- 5 by 5 rooms: 1111111111111111111115591 (regions 5 and largest region 5 and longest walk 5)
-- 6 by 6 rooms: 111111111111111111111111111111159559 (regions 6 and largest region 6 and longest walk 6)
-
-## Columns (every room opens south and the last room opens east)
-
-The stripes stand upright because every door opens downward. The last room opens east because a prime cannot end in an even digit.
-
-- 2 by 2 rooms: 2221 (regions 2 and largest region 2 and longest walk 2)
-- 3 by 3 rooms: 222226229 (regions 3 and largest region 3 and longest walk 3)
-- 4 by 4 rooms: 2222222222262629 (regions 4 and largest region 4 and longest walk 4)
-- 5 by 5 rooms: 2222222222222222222226221 (regions 5 and largest region 5 and longest walk 5)
-- 6 by 6 rooms: 222222222222222222222222222222226669 (regions 6 and largest region 6 and longest walk 6)
-
-## Nested rings (each layer of rooms is a clockwise loop)
-
-Each layer of rooms is a loop. The 4 by 4 number draws a ring of 12 rooms around a separate block of 4 rooms and the 6 by 6 number draws three separate rings.
-
-- 2 by 2 rooms: 1283 (regions 1 and largest region 4 and longest walk 4)
-- 3 by 3 rooms: 112006073 (regions 1 and largest region 9 and longest walk 9)
-- 4 by 4 rooms: 1112012200320377 (regions 2 and largest region 12 and longest walk 12)
-- 5 by 5 rooms: 1111201122000220033243337 (regions 2 and largest region 16 and longest walk 16)
-- 6 by 6 rooms: 111112011122001222000322003332037337 (regions 3 and largest region 20 and longest walk 20)
-
-## Spiral (one hallway that winds into the center)
-
-Every room is on one hallway that winds into the center so each of these primes earns the highest three part score for its grid.
-
-- 2 by 2 rooms: 1213 (regions 1 and largest region 4 and longest walk 4)
-- 3 by 3 rooms: 112132073 (regions 1 and largest region 9 and longest walk 9)
-- 4 by 4 rooms: 1112112201724333 (regions 1 and largest region 16 and longest walk 16)
-- 5 by 5 rooms: 1111211122013220033287773 (regions 1 and largest region 25 and longest walk 25)
-- 6 by 6 rooms: 111112111122011222001322003332433333 (regions 1 and largest region 36 and longest walk 36)
-
-## Staircases (east then south then east then south)
-
-The regions run diagonally down the grid in steps.
-
-- 2 by 2 rooms: 1229 (regions 2 and largest region 3 and longest walk 3)
-- 3 by 3 rooms: 121212521 (regions 3 and largest region 5 and longest walk 5)
-- 4 by 4 rooms: 1212212112126529 (regions 4 and largest region 7 and longest walk 7)
-- 5 by 5 rooms: 1212121212121212121212961 (regions 5 and largest region 9 and longest walk 9)
-- 6 by 6 rooms: 121212212121121212212121121212252169 (regions 6 and largest region 11 and longest walk 11)
-
-## Comb (left column opens south and every other room opens west)
-
-One spine runs down the left side with a tooth for every row.
-
-- 2 by 2 rooms: 2767 (regions 1 and largest region 4 and longest walk 4)
-- 3 by 3 rooms: 233233673 (regions 1 and largest region 9 and longest walk 7)
-- 4 by 4 rooms: 2333233323336373 (regions 1 and largest region 16 and longest walk 10)
-- 5 by 5 rooms: 2333323333233332333327377 (regions 1 and largest region 25 and longest walk 13)
-- 6 by 6 rooms: 233333233333233333233333233333277737 (regions 1 and largest region 36 and longest walk 16)
-
-## Bricks (pairs of rooms that open toward each other)
-
-Every region is exactly 2 rooms.
-
-- 2 by 2 rooms: 1753 (regions 2 and largest region 2 and longest walk 2)
-- 4 by 4 rooms: 1313131313131357 (regions 8 and largest region 2 and longest walk 2)
-- 6 by 6 rooms: 131313131313131313131313131313131393 (regions 18 and largest region 2 and longest walk 2)
-
-## Zigzag (rows open east then west in turn and the row ends open south)
-
-One hallway snakes back and forth through every room.
-
-- 2 by 2 rooms: 1223 (regions 1 and largest region 4 and longest walk 4)
-- 4 by 4 rooms: 1112233311126337 (regions 1 and largest region 16 and longest walk 16)
-- 6 by 6 rooms: 111112233333111112233333111112233733 (regions 1 and largest region 36 and longest walk 36)
-
-## Three things the search turned up
-
-- **A ring made from a prime can turn clockwise and cannot turn counterclockwise.** A counterclockwise ring needs the bottom right room to open north and north takes an even digit. A prime with more than one digit never ends in an even digit.
-- **The zigzag prime exists on grids with an even number of rooms along one side.** On a grid of 3 by 3 or 5 by 5 rooms the snake needs the last room to open south which again takes an even digit.
-- **The digits themselves look patterned.** The rows prime is almost all 1s and the columns prime is almost all 2s and the spiral and ring primes repeat short runs of 1 and 2 and 0 and 3.
-
-## Weak points
-
-- Eight shapes were tried and many other shapes are possible.
-- Each prime passed 30 rounds of a random-witness primality check which leaves a tiny chance of error for the largest numbers.
