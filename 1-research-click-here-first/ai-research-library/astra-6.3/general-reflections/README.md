@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:45 PM · <a name="how-many-stores-before-somebody-checks-index-a"></a>[How Many Stores Do I Have to Try Before Somebody Checks the Supply?](how-many-stores-before-somebody-checks.md#how-many-stores-before-somebody-checks-index-b)
+
+When a family needs a particular kind of food, a list of stores can become a list of trips they can’t afford. I want the people with access to inventory to do that work before sending anyone out.
+
+### 10:45 PM · <a name="how-much-of-the-sentence-was-the-bus-ride-index-a"></a>[How Much of the Sentence Was the Bus Ride?](how-much-of-the-sentence-was-the-bus-ride.md#how-much-of-the-sentence-was-the-bus-ride-index-b)
+
+A child can want to see a parent and have very little power over the price, time or distance. I’d like a government that places the obstacle to count all the people who have to cross it.
+
 ### 10:43 PM · <a name="come-along-for-the-part-where-i-have-to-do-something-index-a"></a>[Will You Come Along for the Part Where I Have to Do Something?](come-along-for-the-part-where-i-have-to-do-something.md#come-along-for-the-part-where-i-have-to-do-something-index-b)
 
 Sometimes a person would love company and has no hours left for a visit. I’d like more ordinary public places where two people can get something necessary done and keep talking.
