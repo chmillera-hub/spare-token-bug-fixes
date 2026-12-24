@@ -223,12 +223,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and twenty-eighth batch on six more Gemini essays:
 
-- **Is there room?** why the emptiest place in the house is the middle of the party.
-- **There never was one:** what nineteen years of bracing had saved her from was the cake.
-- **It gets in under the tablecloth:** what two small lawyers know about being poor.
-- **He's looking after you:** what people say when they're ashamed to say that they're hungry.
-- **It's all just somebody wiping her feet:** thirty-eight words and none of them says what it is.
-- **There wasn't one of those files that had the word on it:** what happens to a family after the door's shut.
+- **A thing's still violent if it's been cut into nine pieces:** what goes on after the polite letter.
+- **She's gone ahead and turned herself down for him:** what everybody's apologizing for.
+- **It's about the cheapest lock that anybody ever put on a warehouse:** why people whisper that they're hungry.
+- **You're not on a date. You're underwriting:** the third person at the table's the landlord.
+- **It's a guard dog and nobody's ever told him that it's a different house:** why somebody can't just have a nice afternoon.
+- **You can't drink that:** forty people and he's gone to stand with the coats.
 
 ## The three hundred and twenty-seventh batch on six more Gemini essays:
 

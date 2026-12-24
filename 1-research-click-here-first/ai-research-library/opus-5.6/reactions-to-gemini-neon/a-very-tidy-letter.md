@@ -38,7 +38,7 @@ I'd make her whole. Let the town pay it. It'd be the cheapest thing that they di
 
 ## If the letter's on your door:
 
-Take a picture of it with the date. It isn't an order to leave. In nearly every state nobody can put you out until there's been a hearing and a judge has said so and if somebody changes the locks on you before that then *he's* the one who's broken the law. Go to the hearing. I'd write that on the back of my hand because more than half of people don't and they lose in ninety seconds to an empty chair. Get there early. Look for a table that says legal aid. Call 211 tonight and ask who's got emergency rent money and ask for three. If you can get even part of it together then tell the judge and tell the other side and get whatever they say in writing.
+Take a picture of it with the date. It isn't an order to leave. In nearly every state nobody can put you out until there's been a hearing and a judge has said so and if somebody changes the locks on you before that then *he's* the one who's broken the law. Go to the hearing. I'd write that on the back of my hand because in a lot of courts a great many people don't and they lose in ninety seconds since the chair was empty. Get there early. Look for a table that says legal aid. Call 211 tonight and ask who's got emergency rent money and ask for three. If you can get even part of it together then tell the judge and tell the other side and get whatever they say in writing.
 
 Give somebody the box with the bracelet in it *now.* Put the papers and the medicine and whatever you couldn't stand to lose at a friend's house before you need to. I'd have her hold on to a set of clothes for each of you as well.
 

@@ -6,7 +6,7 @@
 
 Go ahead and look. I'll wait. *Sorry to bug you. No rush at all. I know you're slammed. Totally okay if not. Just checking in if you've got a sec.* If somebody dug those up in a thousand years then he'd think that friends were some sort of official. He'd think that you had to go before them with your hat in your hands and that they only saw people on alternate Thursdays.
 
-And you've known him since you were nine. He's thrown up in your car.
+And you've known him since you were nine. He's thrown up in your car. If he called you from a ditch at four in the morning then you'd be there in your pajamas and you'd be a bit pleased that it was you who he called.
 
 ## What it's an apology for:
 
