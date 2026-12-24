@@ -1,115 +1,55 @@
 # They timed how long it takes to be kind
 
-**Emotional energy:** A hand on a doorknob. He's got nine more to see. She's on that crackly paper with her feet dangling and she's just said a thing very quietly to the floor.
+**Emotional energy:** A hand on a doorknob and a woman in a paper gown who's just said something very quietly to his back. Forty seconds hanging there in the air.
 
 ## Forty seconds:
 
-There were some people who wanted to know if it does any good for a doctor to be nice. So they got a bunch of women who'd had cancer and they showed them a tape. It was a man telling somebody her choices. There were two of them and they were just the same except that on the one he said a little something extra at the front and at the end. It was only something like *I know that this is a lot to go through. I'll be here with you. You aren't going to be by yourself in it.*
+Some people at a hospital in Baltimore made two videotapes in the 1990s. They were of a doctor telling a woman about a treatment for cancer and everything in them was the same except that in one of them he stopped a couple of times and said a few things. He said that it was a tough thing to go through and that he'd be there with her for all of it. Then they showed them to a couple of hundred women and the ones who'd seen that one were a good deal less frightened afterward. They thought that he was wiser too and that he cared if they lived.
 
-The ones who saw that one were a whole lot less scared after. You could measure it.
+Then somebody timed it. It'd made the tape forty seconds longer.
 
-And somebody'd timed the extra part. It was forty seconds.
+I had to put that down for a while. If you ask doctors then over half of them will tell you that they haven't got the time to be compassionate and I believe that it feels like that to them because I believe that they're drowning. They're thinking *if I ask her then she's going to cry and that's ten minutes.* Everybody thinks that. You think it about your neighbor. You're scared that if you open that door then you'll never get it shut. And here it is with a clock on it and it's about as long as it takes to microwave some coffee.
 
-I've read it to myself with a clock. That's really all that it is. It's less than it takes to microwave a potato. It's a stoplight. I've seen people take longer than that to pick a pen.
+## Everybody's got a hand on the knob:
 
-When they ask doctors how come they don't do it more then over half of them say the same thing. *There isn't time.*
+There's a thing that people do and anyone who sees patients could tell you about it. They'll talk about the knee for fourteen minutes. Then he gets up and he's got his hand on the door and she says to his back *I suppose that everybody gets a little scared.* That's the one. She'd been carrying it since the parking lot and she'd waited until it could go by without anybody having to do anything about it. He says *that's perfectly normal* and *they'll set you up at the front.* It was four seconds. She'll sit there and do up her shoes.
 
-## I believe him:
+It isn't only at the doctor's. Your kid says it from the back seat just as you're pulling up to the school. *Nobody sat with me yesterday.* The cable man says that he's got a daughter who's about that age and he hasn't seen her since the fall and he's got one foot on the step. Somebody at work says *oh you know how it is* in a certain way. If you listened for it then you'd hear about nine of those a day and each one goes by with a small door in it that's open for a second or two. You had your keys out.
 
-I'd like to be fair about it because he isn't lying. He's got eleven minutes for each of them. There's a thing that he's got to type in. It'll beep at him if he doesn't. Somebody up on the ninth floor who's never touched a sick person has got a chart with his name on it and there's a color. He's yellow. He's been told that he doesn't want to be red.
+They tested some young men who were studying to be ministers once. They told each of them to go across to another building and give a talk and for some of them it was to be about the Good Samaritan. They'd put a fellow in a doorway who was slumped over and coughing. If a student had been told that he had plenty of time then about six in ten of them stopped. If he'd been told that he was late then it was one in ten. A few of them stepped right over the man on their way to talk about stopping for him. It was only forty students so I wouldn't hang the whole world on it. What I take from it is that they weren't wicked. Somebody'd told them that they were late.
 
-He got into it to help people. You wouldn't believe how much he used to care. He'd cried in his car over the first one. And he's been going down that hall for sixteen years like a man who's being chased.
+## So who's got the watch?
 
-So he's got his hand on the knob. She said it very low. *I'm sort of frightened.* It was right at the end when he was on his way out. That's when they always do it. He heard her. He felt it go in. And there's this quick little sum that he did and he didn't even know he was doing it.
+That doctor's got twenty-six people to see today at eleven minutes each and he didn't pick that. The practice was his once and it got bought and the men who bought it have got a chart with his name on it and a color. If he spends forty seconds apiece on twenty-six people then that's seventeen minutes. It's about one and a half visits. So there's somebody who can look at his chart at the end of the month and see right there in dollars what it cost for him to have put his hand on the paper next to her and said *of course you are. I would be.*
 
-*If I ask then she'll cry and that's ten minutes.*
+It's the same watch everywhere. A woman who turns old people over in their beds is given so many minutes for each. It's on a call center screen. There's an officer with a gun who does six evictions before lunch and he's got it down to where it takes about a quarter of an hour because there's another one across town. If he'd spent forty seconds on the porch asking *where are you going to go?* then he'd have had to hear it. I'd guess that that's what the watch is really for. If you keep everybody late then nobody'll ever find out what's going on.
 
-*That's perfectly normal* he said. *They'll set you up at the front.*
+You hear people say that the world's gotten colder. I don't believe it has. I think that it's been *hurried.* There's some very warm stuff in there going by at sixty miles an hour.
 
-It wasn't ten. That's what I can't get over. It was forty *seconds.* He could've turned around and put his hand on the paper next to her and said *of course you are. I would be. I'm not going anywhere on this.* He'd have been thirty-nine seconds later to the next one. And there's a woman who drove home with both hands on the wheel seeing double who'd have been able to see.
+## It wouldn't be forty seconds with me:
 
-Nobody told him that. He thought that it was a whole ocean and it was a cup.
+*You've never met my mother-in-law. If I say one nice thing to that man at the bus stop then I'm there until dark. Some people take the whole arm.*
 
-## Everybody's hand's on the knob:
+I know it and you're allowed to get on your bus. It's all right to say how much you've got. *I've got about a minute and I'd like to spend it on you. What's the main thing?* People will do very well with a small piece if you hand it over with both hands and look at them. What makes somebody hold on to your sleeve until dark's usually that he hasn't had a whole minute from anybody since Friday and he's trying to stock up.
 
-I started to think about who else says it.
+If you've got somebody who really does take the arm then it isn't kindness that's run out. It's that there's only one of you. He ought to have nine people and it'd be forty seconds each.
 
-*I'd love to stop but.* *I'll call you when things slow down.* *I just haven't got the bandwidth.* A little boy's got a worm and he's holding it up. *In a minute honey.* There's a cashier who's got somebody's whole sad life on the belt in front of her and there are nine people in the line. There's a man at a desk who's got to tell somebody no.
+## Spending it:
 
-I think it's about the biggest lie that there is and nobody who tells it knows that it is one. It's got to be a lot of time. It'd just have to be. If it was only forty seconds then what's the *matter* with everybody?
+You've got some on you right now. I'd do it like this. When you hear one of those go by then take your hand off of the knob. That's the first five seconds. Turn all of the way around with your feet as well since they can tell by the feet. Sit down if there's anything to sit on because a person who's sitting seems to have stayed about twice as long. Then say back the last thing that she said. *A little scared?* That's about ten.
 
-There's a study about that too and I think of it more than any of the rest. They got some young fellows who were going to be ministers. They told them to go across the yard to another building and give a talk. Some of them were going to talk about the Good Samaritan. That's the one with the man who's lying in the road and everybody goes by. And they'd put a man in the alley. He was slumped over in a doorway coughing.
+Don't say anything for a bit. That's the expensive part and it's where all of it happens. She'll look up. Something's going to go across her face. *My mother had it* she'll say. You don't have to fix that. *Oh. So you know what it looks like. Of course you're scared. I'm going to be here for this and I'm going to call you on Thursday myself.* Put your hand on the paper.
 
-They told some of them that they'd got plenty of time. They told some of them *oh you're late! They're waiting for you!*
+Look at the clock. Go ahead.
 
-If he wasn't in a hurry then more than half of them stopped. If he was then it was one in ten.
+If you run a place then take that column off of the chart. You could tell everybody that they've got a minute per person that's nobody's business. You'll get it back since people who aren't frightened listen to what you tell them and they take the pills right and they don't sue you.
 
-Some of them *stepped over him.* They had the sermon in their hand.
+If you're in the paper gown then don't wait for the doorknob. I know why you do. Say it when he first sits down. *Before we look at the knee I want to tell you that I'm frightened.* You might've written it on your hand. If he says that it's perfectly normal then you could say *I know. I'd like for you to know it anyway.*
 
-It didn't matter how religious they were. They checked. It didn't matter what the talk was about. It was if somebody'd told them that they were late.
+He'll have turned around by then. He hasn't got any idea what to do with his face since nobody's let him use it since school. He's going to be seven minutes behind for the rest of the day. There's a waiting room full of people out there who are looking at a fish.
 
-So when I see a whole country full of people going by a fellow in a doorway I don't think *they've got no hearts.* I think *who told them all that they're late?*
-
-*You try doing it! You try stopping for every single person! You'd never get anything done!*
-
-I know that you couldn't stop for everybody. There's only the one of you. I'd never want for you to have one more thing that you're behind on.
-
-I'm only saying that you've been handed a wrong *price.* Somebody told you that it was going to cost you your whole afternoon. So you keep on walking and you feel lousy and you carry that around too. It weighs something. And it was on sale the entire time for a stoplight.
-
-And I'd be plenty mad at whoever's got the watch. He's cut it down to eleven minutes. He'll go down to nine. It's worth quite a lot of money to him. When somebody dies who'd said at the door *oh one more thing* then he'll never even hear about it. The fellow with his hand on the knob will. He'll hear it in the shower for thirty years.
-
-## How to spend it:
-
-You could just turn all of the way around. That's about four seconds. If your toes are pointing at the door then she'll know. Point them at her.
-
-You could sit. I read that if a doctor sits down for the same number of minutes then people think that he was there about twice as long. You wouldn't have to stay any more. You'd only have to bend your knees.
-
-You could say back what she said. *You're scared.* That's two words.
-
-You could say one thing that's true. *That'd scare me too. I'm going to call you Thursday.* And then you'd call on Thursday. That's another forty.
-
-There's nothing to fix in it. That's what gets people. They think that if they turn around then they've got to have an *answer.* He hasn't got one. She knows that he hasn't. She was only seeing if there was somebody in there.
-
-If you're the one on the paper then you could say it at the front. It isn't fair that you should have to be the one to think of it. But he can't hear so well when he's got his hand on the knob. *Before you start. I'm frightened. I need for you to know that first.* You might see his shoulders let go. He's been wanting for somebody to stop him since about 2009.
-
-And if you've got the watch then I'd like to have about forty seconds of your time.
-
-## The ninth one:
-
-It was ten to five. He'd got his hand on it. It was a silver one that was a bit loose.
-
-*They'll set you up with* he was saying.
-
-*I've got a little boy* she said.
-
-She hadn't said it to him. It was sort of to her own knees. She'd got her socks on and they'd got pumpkins on them. It was only March.
-
-He'd heard that. He was yellow. There was somebody in Four and there was a man in Six who was going to yell. The thing on his belt was buzzing. He'd done the sum. It'd gone by as fast as a fish.
-
-There was a clock over the sink. It'd got a red hand on it that went around. He'd never once looked at it.
-
-*It's on the eleven* he thought.
-
-He let go of the knob. He turned around. He got that little stool with the wheels and he pulled it over and he sat down on it so that he was looking up at her instead.
-
-*What's his name?* said the doctor.
-
-*Wyatt.* It came out all in pieces. *He's five. He thinks that I'm at the dentist.*
-
-*Wyatt* he said. He'd put his hand on the paper next to hers. He hadn't touched her. It was only there. *Okay. That's who this is for. I'm going to do every single thing that I know how to do and there are some people here who know more than I do and I'm going to go and get them. I can't tell you how it's going to come out. I can tell you that you're not going to have to walk in here by yourself.*
-
-She was looking at him. Her chin was all over the place. She'd got her one hand up over her mouth. She was nodding and nodding.
-
-*You like Halloween?* he asked her.
-
-She looked down. She laughed. It was wet and it was about as big as a hiccup but it was one.
-
-*They're his* she said. *He picked them out so that I wouldn't be scared of the drill.*
-
-He'd forgotten to look. He looked up over her head at the wall.
-
-It was on the seven. It hadn't even gone all of the way around.
+I hope he does it to every one of them.
 
 ## Where the facts are from:
 
-- The forty seconds is from a study in 1999 at Johns Hopkins and the women who saw the longer tape were less anxious. When doctors are asked then a bit over half of them say that they haven't got the time to be compassionate. The one with the young ministers was at Princeton in 1973 and it was about sixty-three percent when they had plenty of time and ten when they were rushed and it was only forty men in all so I wouldn't hang the whole world on it. The sitting down one's been done a few times and it doesn't always come out so big. I know those things and I didn't look them up. The doctor and Wyatt's mother are made up.
+- The videotapes were made at Johns Hopkins and it was published in 1999. The young ministers were at Princeton and it was in 1973. The one about sitting down has been tried a few times and it doesn't always turn out so big. I know those things and I didn't look them up.

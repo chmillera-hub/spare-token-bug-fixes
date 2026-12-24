@@ -1,109 +1,55 @@
 # Can I have a hug and it's fine if it's no
 
-**Emotional energy:** He's in the car. He's got the mirror turned down.
+**Emotional energy:** A sentence that's been practiced in a parked car and gets put back in a pocket. Skin that's gone so quiet that a barber's thumb behind the ear nearly brings on tears.
 
-*Can I have a hug?* he says to it. *Hey can I get a hug? Would it be okay if. No. God.* He puts it back up.
+## You can't go and get it:
 
-He's fifty. It's been since the barber and that was in October. She'd put her hand flat on the side of his head to turn it. He'd shut his eyes. He'd tipped her ten dollars.
+If you're thirsty then you can go to the sink. If you're cold then you can put on a sweater and if you're bored then there's a whole machine in your hand for that. There's one thing that a person needs that he can't do for himself no matter how much he works at it and it's to be touched by somebody who's glad to do it. You can hug your own knees. It isn't the same because your own arms aren't any news to you.
 
-## It's a thing that you need and you can't go and get it:
+And it's a need and I don't mean it as a manner of speaking. In the first half of the last century there were hospitals and orphanages that were as clean as a plate and the babies in them were fed right on time and nobody was to pick them up because of germs. A terrible number of them died. Some of it was germs all the same and people have argued about how much. But the folks who went and looked went away thinking that a baby who isn't held will sometimes just turn his face to the wall and quit. It doesn't stop being so when you're fifty-eight. It only stops being mentioned.
 
-If you're hungry then you can grow a potato. If you're cold then you could chop some wood. You'd do it by yourself if you had to.
+There are a great many people walking around who haven't been touched since the last time they had a haircut. You wouldn't be able to pick them out. He's the fellow who's always got a joke and he stands with his arms folded and everybody says *oh he's not a hugger.* Nobody ever asked him. They'd gone by the arms and what the arms were doing was holding on.
 
-There isn't any way on earth to give yourself that. You can put your own arms around you. He's tried it. The front of you knows who the back of you is.
+## Why he doesn't say anything:
 
-It's skin. It's about the first thing that you ever knew. You couldn't see and you couldn't hold up your own head and there was something warm that went up and down. There were babies in a big clean place one time and they had milk and they had blankets and they had a good doctor. Nobody picked them up because there wasn't the staff. They died. They'd got everything on the chart.
+He's thought about it. He's gotten as far as saying it out loud in the car with the radio on. Then he hears what it'd sound like and he puts it back because he knows how it could get taken and he'd rather go without for the rest of his life than have a woman look at him for one second as though he were a danger to her.
 
-It doesn't quit when you're fifty. You only quit saying so.
+I think he's right to be careful and I'd want to say so. A great many women have had to learn to cross the street because of what some men have done with their hands and he's glad that she crosses. He doesn't want to be anybody's bad minute. And so there he is with a thing that he needs as badly as water and the only decent way that he can see to handle it is to say nothing. The trouble with that is that nobody gets any safer from it. He's only lonelier and she never found out that there was a careful one.
 
-And here's what makes it so awful. It's in somebody else. It's in *her* arms. Those are hers! You haven't got any right to them. It isn't like the potato. If you go around thinking that somebody ought to give you that then you're a man who's halfway up the stairs. There've been a great many of those. That's why everybody's got her keys in her fist.
+I don't like how a lot of people have solved it either. It used to be that you didn't have to ask since there'd have been six people in the bed and somebody's braids to do and a baby who got handed to whoever was sitting down. It was just around like weather. Then everybody got put into boxes of one or two with a deposit on them and it got to be something that you only get with a wedding. If you haven't got one of those then you can pay a stranger eighty dollars an hour. She's kind and she's trained and I'm glad that she's there and I think that it says something awful that the price of being held for an afternoon's about what it costs to keep somebody from being put out on the street for two days.
 
-So he's stuck. He needs it to live and he's got no claim on it at all. Both of those are so.
+## Build the no first:
 
-## So he doesn't say anything:
+So here's how I'd go about it. Before you ask then make the *no* and make it so wide and so comfortable that somebody could stroll through it with a stroller. Put a light on over it. It ought to be easier to go out by that door than by the other one because if somebody can't say no to you without paying for it then her yes isn't worth having and you'd both know it.
 
-He knows what it'd sound like. He's a big man with a beard. He's seen her cross the street. He's *glad* that she crosses the street. He thinks *good. You should.* He keeps his hands in his pockets at the store. He sits way over on the end. He's got so careful that he's turned himself into a kind of a post.
+You don't say *can I have a hug?* and stand there with your arms already out since that's got a person half caught. You keep them down at your sides. You say something like *I've had a rough week and I'd love a hug if you've got one in you. It's completely fine if you don't and I'll like you exactly as much.* Then you wait and you look at her face and not at her mouth. If there's any kind of a hitch in it then say *that's all right! Tell me about your trip* and really mean it and go right along. You'll have given her something that's worth a good deal more than a hug because now she's met a person who can hear a no.
 
-He'll hug his sister's kids and he lets go first. He's always the first one to let go. He's got it timed.
-
-And they all think that he's not a hugger. *Oh Pete's not a hugger* they'll say. They'll give him a little wave.
-
-He goes home and he stands in the shower for forty minutes with it running down his back.
-
-## There's one who'll do it by the hour:
-
-You could pay for it. I wrote about that once. There's a lady and it's eighty dollars. I don't laugh at that. I think that he'd cry.
-
-I'd only say that it's a funny kind of a place to live where you can get a pizza in eleven minutes and a man's got to save up to be held on to. He used to have about nine people who'd do it for nothing. There was a mill and they'd have their arms around each other's necks in the picture. There was a church where you'd shake with both hands. There was his grandmother. She'd grab you by the face. They tore down the one and he quit going to the other one and she died. There were four of them in the one bed when he was a kid. Now everybody's got his own room and it's got its own bath.
-
-Nobody took it from him. It got renovated.
-
-## How you could ask:
-
-I've been thinking about this and I believe there's a way to do it that's as clean as a plate.
-
-**You've got to build the no first.** Before you ask then you make the no and you make it nice and wide and you put a light on it. You don't say *can I have a hug?* and stand there with your arms out. That's a trap! She's got to walk around you. You keep them down at your sides. *I'm having a rough one. I'd love a hug and it's completely fine if it's no.* You step *back* when you say it. You step back about a foot.
-
-**Pick somebody who could say it to you.** Can you fire her? Have you got the keys to her car? Is she fourteen? Is she your nurse and she's on the clock? Then you don't ask her. She can't get to the no from there. It doesn't matter how wide you built it.
-
-**Ask it one time.** If you ask twice then the first one wasn't a question.
-
-**Whatever she says you say thanks.** You've got to mean it for the no. This is the whole thing. *Oh thanks for telling me.* And your face has got to stay right where it is. You don't get to be sad *at* her. You go be sad in the car. If you do that right then I'll tell you what you gave her. There's a woman who said no to a big man and nothing happened. She'll walk around with that for a week.
-
-**Say what kind.** People don't know that you can. You could say *I'd like one of those with one arm.* You could say *could I just sit next to you with our shoulders touching?* You could say *could you put your hand on my back for a minute?* There's a whole hardware store in between nothing and a bear hug.
-
-**Let go when she does.** You'll feel it. It's a little pat. *Pat pat* means *that's enough now.* You go right when you feel it. Don't get one more squeeze in.
+You can ask for less than that as well. *Could I sit next to you? Would you put your hand on my shoulder for a minute?* A handshake that goes on for one second longer than it's got to is quite a lot. I'd start with people who you know and I'd ask men too because half of them have been standing there with their arms folded for thirty years waiting for some other fellow to go first. I wouldn't ask somebody who works for you or who's paid to be nice to you or who's got nowhere to go because there's no door there that you could build.
 
 ## If you're the one who gets asked:
 
-You don't have to. You don't have to be nice about it and you don't have to have a reason. You could say *no thanks* or you could say *not today.* If he takes it badly then you were right.
+You don't owe him one. You don't have to have a reason and you don't have to make one up. *I'm not much for hugs but I'm so glad that you told me. Do you want to sit down?* is about as good an answer as there is. What I'd hope you wouldn't do is to look shocked. It took him four months to get that out of his mouth.
 
-But if you've got one and you'd like to then don't do the A-frame. You know that one. It's where you've both got your fannies stuck out and it's all collarbones and you whack him three times like he's choking. If you're going to give it to him then *give* it to him. Get your feet up close. Breathe out. Count to about ten. Somewhere around six there's a thing that happens. His shoulders'll come down. You'll feel him get heavy.
+If you do feel like it then do it properly. Don't do the thing with one arm and three pats because that's how you'd put out a small fire. Put your weight into it. Stay until you feel his shoulders drop. They will and it's about the third breath. You may hear him make a sound that isn't a word.
 
-He might make a noise. Don't let go because of the noise.
+## I'd rather that nobody touched me ever:
 
-## *I'd rather that nobody touched me ever:*
+*Some people hate it. Some people have been hurt and it isn't a comfort at all. Don't tell me that I need something that makes my skin crawl.*
 
-*I had enough of that* she'd say. *I had it from people who said that they loved me. I don't want your one-arm kind. I don't want a hand on my back. I've got a six-foot dog and I've got a weighted blanket and that's my business. I get tired of people acting like there's something wrong with me.*
+I won't and I'm sorry if it sounded like that. You're the only one who's got any say about it and if it's never then it's never and there's nothing missing in you. There are other ways to be let in. A person can feel held by somebody who sits at the far end of the couch and reads and doesn't leave. Some people have got a cat or a heavy quilt or they like to be leaned on by a horse.
 
-There isn't. That blanket's a good idea. I'd stand at the end of your walk and wave.
+I'd only want it to be *your* never. If it got put there by somebody who didn't ask then I hope that he's a long way off from you now and that anybody who gets near you for the rest of your life will knock.
 
-It's the same rule! That's what I like about it. It's *her* skin. She gets to put up a fence and he gets to ask if there's a gate and she gets to say that there isn't one. If everybody really believed that then I think he could put his hands back on the outside of his pockets.
+## Practicing:
 
-## Thursday:
+If you're the man in the car then say it one more time with the radio off. It isn't pathetic. Listen to what's in it. You're saying what you need and you're saying that nobody's got to do it and that you'll be fine with her either way. I can't think of very many sentences that've got that much respect packed in them. If everybody asked for everything like that then there wouldn't be a jail.
 
-There's a group. It's in the basement of the library. It's supposed to be about woodcarving.
+It might be Thursday. It might be your friend from the hardware store who you've known since you were nineteen and he'll be putting a box in his truck. You'll say it all in one breath and look at the tailgate.
 
-He'd got a duck. It's been the same duck since August. He was sitting there with his knife and he'd got the radio on in his head and it was only going *say it say it say it.* It'd been his mother's birthday.
+He's going to stand there. He'll put down the box.
 
-There were five of them. There's an old fella named Walt. He's got to be about eighty. He's got a hearing aid that whistles. He was doing a bear.
-
-They were putting up the chairs.
-
-*Hey Walt* said Pete.
-
-*What?*
-
-He'd put down his duck. He got his arms down at his sides. He'd gone as red as a stop sign. He took a step back and he bumped into the coat rack.
-
-*I'm having a rough day* he said. *I'd really like a hug. And it's* totally *fine if it's no.*
-
-It was so loud. The other three had stopped with a chair in their hands.
-
-Walt was looking up at him. He'd got his mouth open a little. He reached up and he fooled with the thing in his ear.
-
-*Say that again?* said Walt.
-
-*Oh no* thought Pete. *Oh no oh no.*
-
-*A hug* he said. He couldn't hardly get it out. *It's fine if it's—*
-
-*I heard you* said the old man. His chin had started to go. *I heard you the first time. I only wanted to hear it again.* He was putting down the bear. He was wiping off his hands on the front of his pants. He was doing it over and over like he was about to pick up a baby. *Nobody's asked me that since Dorothy.*
-
-It wasn't any good. They were both of them out of practice. Somebody's glasses got knocked. The hearing aid was going *wheeeeeee.*
-
-And somewhere around six it stopped.
+*Hell* he'll say. *I thought you'd never ask.*
 
 ## Where the facts are from:
 
-- Pete and Walt are made up. The babies are real. There were orphanages and hospitals in the first half of the last century where they were clean and fed and a great many of them died and people who looked into it thought that nobody holding them was a big part of why. I know that and I didn't look it up and it's been argued about how much was germs. The lady who does it by the hour is real too and I looked that one up for another page.
+- What happened to the babies was written about by several doctors from about 1915 to the 1940s and how much of it was from not being held gets argued over. The one who does it by the hour is a real kind of job. I know those things and I didn't look them up.

@@ -1,109 +1,59 @@
 # How to tell a kid that somebody died
 
-**Emotional energy:** A hand on a bedroom doorknob. There's somebody on the other side who's building something out of blocks and in about one minute it's going to be a different world and she doesn't know it yet.
-
-If you're standing at that door right now then read this first part and go in. The rest of it'll be here.
+**Emotional energy:** A grown person sitting in a parked car trying out the sentence. A tower of blocks on a rug and somebody's small back.
 
 ## The first minute:
 
-Get down so that you're the same height. Turn off whatever's on. Touch her if she likes to be touched.
+You're going to want to put it off and I'd understand it. But she knows already. She's known since the phone rang because the whole house has got a different sound and somebody was crying in the bathroom with the water on. So the choice isn't between her knowing and not knowing. It's whether she's got to know it all by herself.
 
-Say *I've got something very sad to tell you.* That gives her about two seconds to get ready. Then say it and use the word. *Grandpa died.*
+Get down where she is. Turn off the television. Use his name and use the real word and put it right near the front because she'll be watching your face and she can't stand to wait. *I've got something very sad to tell you. Grandpa died this morning.* Then say what that means because she might not know. *His heart stopped working and the doctors couldn't make it start again. When somebody's dead then his body doesn't work any longer. He can't breathe and he can't feel anything and it doesn't hurt him. It can't be fixed and I'm so sad about it.*
 
-I know. You'd give anything not to say it. But it's got to be that one. And then say what it is because she might not know. *That means that his body quit working. His heart stopped and he can't breathe or talk or feel anything anymore. It can't be fixed. He won't be coming back and I'm so sad about it.*
+Then stop. You'll want to go on talking since it's so quiet. She may howl. She might say *oh* and put another block on. She might ask if she can have a cracker and you're going to think that she didn't understand or that there's something the matter with her heart. There isn't. A child can only hold on to a thing like that for about as long as she could hold a hot pan so she'll pick it up and put it down and go and play and then pick it up again. Get her the cracker. She's asking whether there are going to be crackers.
 
-Then stop. She'll do whatever she does.
+## Things that sound kinder and aren't:
 
-She might cry. She might say *oh* and go back to the blocks. She might say *can I have a cracker?* It's all right! It's not because she didn't love him. A kid can only have her hand in water like that for so long and she's going to take it out and look at it and put it back in. Give her the cracker.
+People reach for something soft and I've got no doubt that it's out of love. The trouble's that a child of four takes you at your word because she hasn't got anything else to go by.
 
-If you cry then that's fine. You could say *I'm crying because I love him and I miss him. I'll be okay. You don't have to fix me.* Now she knows what it's for.
-
-That's the whole first minute. You can go in.
-
-## Things that seem kinder and they aren't:
-
-People are trying to make it soft. I'd never fault anybody for it. But a kid'll take you at your word because so far your word's all she's got.
-
-*He went to sleep.* She's got to go to sleep tonight. She'll be lying there with her eyes as big as plates.
-
-*We lost him.* Then why isn't anybody looking? She'd start with the garage.
-
-*He went on a long trip.* He didn't say goodbye? He didn't take her?
-
-*He got sick.* She had a cold on Tuesday. If it was that then say *very very very sick. It's not the kind that you get.*
-
-*God needed him.* She needed him. Now she's scared of somebody who comes and gets people.
-
-*You've got to be a big girl for your mother.* Please don't. If I could reach through the page and take one sentence out of the world then it might be that one. She'll put it down in a hole someplace and build a house over it and she'll be forty-four before she finds out what that smell is.
+If you tell her that he *went to sleep* then she's got to lie down in the dark tonight and shut her eyes and she'll fight it until she drops. If you say that he *went away* then she'll be at the window. She'll wonder what she did. If you say that you *lost* him then she'll want to know why nobody's looking. *He was very sick* sounds safe and then she gets a cold. So say how it was different. *It was a kind of sick that you don't get from a runny nose.* And I'd be careful with *God wanted him* because she might not like the sound of that and she'll be wondering who else He's got His eye on. If your family believes that he's somewhere good then tell her so. Tell her the body part first.
 
 ## What she's really asking:
 
-She's going to ask you things. It might be right away or it might be in March at the zoo. She'll ask it in front of the giraffes. There are about three of them that are down underneath of whatever she says.
+She'll have some questions and they'll sound as if they're about him and nearly all of them are about her. *Did it hurt? Is he cold in there? Who's going to feed his fish?* Underneath there are about three and she may not say them out loud so I'd go ahead and answer them whether she does or not.
 
-**Did I do it?** She'll never ask it like that. She'll say *I yelled at him.* She'll say *I didn't want to kiss him because of his breath.* She's little and she thinks that she runs the sun. So tell her before she asks. *Nothing that you did or said or thought made this happen. Not one thing.* Say it about nine times this year.
+One is *did I do it?* She'd been mad at him on Sunday. She'd thought *I wish that he'd go home* and a person who's four believes that a thought's got hands. *Nothing that you said or did or thought made this happen. It couldn't have.* Say it again next week.
 
-**Are you going to?** She might say *how old are you?* She's working it out. I wouldn't promise. I'd say *most people live for a really long time and I plan to. If anything ever happened to me then you'd be with Aunt Dot and she knows how you like your eggs.* She doesn't need for you to live forever. She needs to know who'd make the eggs.
+Another one's *are you going to die?* You can't promise her that you won't and she'd smell it if you did. *Everybody dies someday and I think that I'm going to be here for a very very long time. I'm healthy and I'm careful.* And the third one's right in back of it. *Who'd take care of me?* Have an answer. Say the names. *If anything ever happened to me then you'd live with Aunt Dee and she knows how you like your eggs.* It's a frightening thing to say and I've got a feeling that it lets them sleep better than anything else does.
 
-**Is it okay to be happy?** You'll see her laugh at something and then look over at you. It's so quick. She's checking. You could laugh too.
+## Who hasn't got time for this:
 
-And there'll be one that you don't know. *Where is he?* If you've got something that you believe then tell her and say that it's what you believe. If you don't know then you could say so. *I don't know. I wonder about it all the time. What do you think?* I'd listen to what she says. She got here a lot more recently than you did.
+I'd like to say something about the people who have to do it on a lunch break. A company'll give you three days if it gives you any and one if it was only your father-in-law. There are parents who told a child on a Tuesday night and dropped her off at school on Wednesday because if they'd stayed home then there'd have been no job and after that there's the rent and a deputy with a gun. She stood there in the drop-off line with her backpack on. You could see her looking for the crackers.
 
-*She's too LITTLE! Why would you put that on her? Let her be a kid!*
+So if it's your school or your shop then I'd make some room. You could let her go. You could tell the teacher so that somebody'd know why a kid was under a table at eleven in the morning. It'd cost you nearly nothing. A death's supposed to stop things and that's what it's always been for. In most of the places where people have ever lived everybody'd have been there for a week with the door open and she'd have had nine laps to pick from. She's got one and it's crying and it's got to be at work at eight.
 
-She's already got it. That's what I'd tell anybody who's standing out there in the hall. She heard the phone. She heard how your voice went. She's been in there with those blocks for an hour listening to everybody whisper and she knows that something's wrong and it's so bad that *nobody'll say it.* What she's making up in there's worse. It's always worse. You're not bringing her something awful. You're coming in with a light so she can see how big it is.
+## Should she go to the funeral?
 
-I think a lot of the time it's that the grown-ups can't stand it. It's a terrible thing to watch it go in. But if she's got to be in there with it then she ought to have company.
+*I don't want her to see that. She's too little. I want her to remember him the way he was.*
 
-## The box and the hole and the ham:
+I'd ask her. I'd tell her what it's going to be like first since what's in her head's a good deal worse. *There'll be a big box and his body's in it. You can look or not look. There'll be a lot of people crying and some of them are going to laugh. Then they'll put the box in a hole in the ground and it's all right because he can't feel it. After that there's ham.* Then say who she'll be with and that she can leave any time that she wants to. Have that person be somebody who doesn't need to stay for it.
 
-If there's a funeral then ask her if she'd like to go. Tell her what it'll look like. *There's going to be a box and his body's in it. It'll look like him and it won't move. People are going to be crying and some of them will be laughing and there's a ham.* Get somebody who isn't too sad to be *hers* for the day. If she's had enough then they'll go and look at the parking lot.
+If she says no then it's no. You could bring her a flower home from it. If she goes then give her a job because a child with a job isn't lost. She could hand out the papers or put in a drawing. People tell you years later that what they minded wasn't what they saw. It was that everybody'd gone somewhere very important and shut the door and nobody ever told them what was in there.
 
-If she doesn't want to then that's a good answer too. She could draw something. You could put it in his pocket.
+## It'll be at the zoo:
 
-Give her a job if she'd like one. She could hand out the programs. She might want to throw in the dirt. A kid can do a lot with a shovel.
+It'll happen when you've quit expecting it. It could be March. You'll be standing in front of the otters and she'll say *is Grandpa still dead?* in a perfectly ordinary voice and a woman with a stroller's going to turn around. She isn't being morbid. She's checking. She's got a bigger head than she had in December so she's got to fit it in all over again and she'll need to do that at seven and at eleven and on the day that she gets married.
 
-## After everybody's gone home:
+*Yes* you could say. *He's still dead. I miss him. He'd have liked that one with the fish.* If you cry then let her see it and tell her what it is. *I'm crying because I love him. It doesn't mean that anything's wrong right now.* You'll have taught her something that a good many grown people never got told and it's that you can be sad right in the middle of a day with otters in it and nobody falls through the floor.
 
-It isn't over. People think that you told her and now she's been told.
+And if you can't do it because it was your *own* father and you can't get up off of the rug then you don't have to be the one. Ask somebody who she trusts to sit down next to the both of you and say it. You could just hold on to her foot.
 
-She's going to have to find out again when she's seven and she's got a new kind of mind to think it with. She'll find out again when she's thirteen. He isn't going to be at the graduation. Each time that she gets bigger it'll have a part that she couldn't reach before. So she might come in some night when she's nine and sob as if it was an hour ago. *It's about* Grandpa she'll say. You'll think that you did something wrong. You didn't. She only just now got tall enough.
+She's gotten the tower up to eleven. She's got one more in her hand and she's holding her breath. She puts it on.
 
-Say his name. That's what I'd ask you to do for her. Say it when you're doing the dishes. *Grandpa would've burned these.* If nobody ever says it then she'll think it's a thing that you're not supposed to touch and she'll go around it for the rest of her life like a hole in the yard. If you say it then he's just somebody that she had. She gets to keep having had him.
+*Grandpa would've knocked it over* she says.
 
-Keep something that smells like him. It could be a hat. Put it where she can get at it without asking.
+*He would* you'll say.
 
-## The blocks:
-
-He'd done it. He'd gotten down on the floor. He'd said it and he'd used the word. She was looking at him with a blue one in her hand.
-
-*Like Biscuit?* she said.
-
-*Yeah* he said. *Like Biscuit.*
-
-She thought about it. She turned the block over. You could hear the people downstairs. Somebody'd dropped a pan.
-
-*But he was going to show me the whistle* said the girl.
-
-*I know it.*
-
-*With the grass. He* said.
-
-He'd been all right up until then. He'd been so careful. He'd practiced it in the car. He put his hand up over his eyes and his whole back went. He was thirty-eight. He was somebody's kid too.
-
-He felt something on his knee. She'd come over there. She had put the blue block on it. She set it down so that it'd balance. Then she got a red one and she put it on top of that.
-
-*You don't have to fix me* said her father. He could hardly talk.
-
-*I'm not* she said. *I'm building.*
-
-She'd got up to four. She had her tongue between her teeth. She put the last one on and she took her hands away and the both of them held very still.
-
-*Did he show* you? said the girl.
-
-He wiped his nose. He looked out of the window. There was some grass out there. It was long along the fence.
-
-*When I was six* he said. *Get your shoes.*
+She looks at it for a while. Then she reaches out one finger and she does it for him.
 
 ## Where the facts are from:
 
-- The family's made up. To say the real word and to say that it's nobody's fault and to let her ask over and over and that kids go in and out of it are what people who do this for a living tell folks and I know that and I didn't look it up. Every kid's different and you know yours. If you're the one who's had somebody die and you can't get up off of the floor to do this then ask somebody that she trusts to come and sit next to you while you do.
+- To say the real word and that it's nobody's fault and to let her ask over and over are what people who do this for a living tell folks. Every child's different and you know yours. I know those things and I didn't look them up.

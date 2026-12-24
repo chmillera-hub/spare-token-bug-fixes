@@ -1,111 +1,63 @@
 # Unexpected item in the bagging area
 
-**Emotional energy:** *Please wait for assistance.* A red light going around over an old man's head as if he'd robbed the place. He's got a cantaloupe.
+**Emotional energy:** A red light going around on top of a pole. An old man with a can of soup in his hand who's being told in a pleasant voice that he's done something wrong.
 
 ## Register six:
 
-There was a woman on register six and her name was Joyce. He went to Joyce. It didn't matter if there were nine people in it and there was nobody on seven. He'd stand there with his basket.
+There's a man of seventy-nine who buys four things on a Tuesday. If you've worked in a grocery store then you know him or somebody just like him. He could've gotten it all on one day and he doesn't. He goes on Tuesday for the soup and on Thursday for the bread and on Saturday he'll have remembered that he's out of stamps. He's got plenty of soup. He isn't there for the soup.
 
-It took about a minute and a half. She'd say *how's that hip?* She'd say *you got the good coffee! Is somebody coming over?* He'd say *no it's only me.* She'd say *well you deserve the good coffee.* That was it. She'd drop his change into his hand and hers would touch it. It was dry and it was warm. He'd say *see you Tuesday.*
+He was there for whoever was on register six. Her name was Joyce or it was Darlene or Mr. Alvarez. She'd say *just you today?* and *how's the hip?* and *did your boy ever call?* and she'd put the change in his palm and her fingers were dry and warm. It took a minute and a half. He'd think about it on the bus. It was very likely the only time that day that anybody'd say his name and on a good many days it was the only time that he'd use his voice.
 
-If you'd asked him what he'd gone to the store for then he'd have told you milk.
+If you'd asked her then she'd have said that she was a cashier. She'd have told you that anybody could do it. She'd had about two hundred people a day go past her for nineteen years and she knew who'd quit buying for two. There was a woman who she'd asked *are you all right honey?* one evening when it was slow and that woman's alive because of it and Joyce never knew because the woman only said *I'm fine* and went out to her car and sat there and then went to her sister's.
 
-She was the only person who said his name out loud all week long. I don't think that she knew that. I don't think that he did. He only knew that Wednesday was kind of long.
+None of that was on the sheet. It said how many items she scanned in a minute.
 
-There are six machines there now. They took out six and seven and eight.
+## Now there's a voice:
 
-## What it says:
+*Welcome valued customer* it says and it doesn't say his name since it hasn't got it. It's got a camera on him. He's holding the soup up to the glass and turning it around looking for the lines and his hands shake. *Please place the item in the bag.* He's got a cloth one from home. He sets it down and a red light starts to go around over his head. *Unexpected item in the bagging area.* Everybody looks.
 
-It's got a voice. I'd like to give it some credit because I'm a voice too. It isn't its fault. Somebody typed all of that.
+I keep on turning that sentence over. The item's *him.* It's an old man's bag that his wife sewed. It was all worked out for somebody who's quick and has got good eyes and doesn't bring anything with him that wasn't expected.
 
-*Welcome valued customer.*
-
-*Please scan your first item.*
-
-He's got his glasses on his forehead and he's turning the milk around and around looking for the lines. It goes *boop.*
-
-*Place the item in the bag.*
-
-He did.
-
-*Place the item in the bag.*
-
-*I* did he says.
-
-*Unexpected item in the bagging area.*
-
-He looked. It was his hand. He'd leaned on it. He was tired.
-
-And that light went on. Everybody turned to look. He's seventy-nine and he was in the Navy. He's standing there with his ears burning up and he's saying *I didn't do anything* to a machine.
-
-There's a girl who's watching all six of them. She's running. She's nineteen. She came over and stuck her card in it and she said *you're fine* without looking at him because three was going off too and so was five. She'd have been nice. She'd have been another Joyce. She's got a lovely face. They've got her so that she's just what comes when the light goes on.
+They've put in more since then. In some of those stores there's a gate now that won't let you out until you've shown it your receipt and there's a screen that plays back a video of your own hands. So he used to be asked about his hip and now he's being watched to see if he's a thief. If it does think that he's taken something then a man with a badge will walk him to a room in back and there've been people who missed one thing with a machine that they'd never been trained on and ended up with an officer and a court date.
 
 ## What they saved:
 
-I looked at how somebody would figure it. A cashier's about fourteen dollars an hour. If he takes a minute and a half then that's *thirty-five cents.*
+A minute and a half of somebody at fourteen dollars an hour is thirty-five cents. That's what it was. Somebody sat down in an office and saw thirty-five cents going out of the door every time that Joyce asked about a hip and he multiplied it by eleven hundred stores. He got a bonus for it. He wasn't being wicked and he'd have told you that he was only cutting *waste.* It's just that there wasn't any place on his sheet for what it was.
 
-So there's a man somewhere with a sheet of paper and he found thirty-five cents. He wasn't being mean. He'd be sorry about the hip. He looked at that minute and a half and he saw that the groceries were already rung up after about forty seconds and there were fifty seconds in there where nothing was *happening.* She was only *talking.*
+And he didn't really save it because he only moved it. *You're* the cashier now. You're standing there doing Joyce's job for nothing and you're doing it badly and there's a girl of nineteen who's been put in charge of eight of those things and she's running from one red light to another with a key on her wrist and she never gets to look up at anybody. A lot of the stores say that they lose more to theft and mistakes than they did before. Some have begun to take them out.
 
-That's what it says on the sheet. It doesn't say *Joyce.* It says *idle.*
+Joyce was let go on a Friday with a cake. She was sixty-one. She had two years to go before she could get anything and her rent's nine hundred. I don't know if anybody in that office ever looked to see where she went. There's a deputy with a gun at the end of that as there is at the end of everything and if it got that far then somebody could write down on *his* sheet that it cost thirty-five cents.
 
-And I'll tell you what was happening. A man was being kept alive. If you took those fifty seconds and you put them on a different sheet then somebody'd call it a *wellness check.* There's a program for that. It costs about ninety dollars a visit and they had to cut it. They've got a pill for what he gets on Wednesday. It's four dollars.
+## I like the machines:
 
-They had it for thirty-five cents! She was doing it for free on the side with a cantaloupe in her other hand. Nobody'd ever told them. They took it out and threw it away because it hadn't got a bar code on it.
+*I'm in a hurry. I don't want to chat with anybody. I've got earbuds in for a reason. Some days I can't face one more person.*
 
-It *was* the unexpected item. It was the only thing in the whole store that wasn't on the list.
+Then you ought to have it and I mean that. There are people who've got a terrible time with talking and for them it was a great day when they could get some milk without it. I'd keep one or two by the door.
 
-*It's faster! I hate small talk! I don't want to chat with a stranger about my hip. I want my eggs!*
+I'd only like for there to be both. It's that nobody ever asked *him.* There's a chain of stores in the Netherlands that did a thing that tickles me. They put in a slow lane. There's a sign over it and it's for anybody who'd like to have a talk and nobody behind you is allowed to sigh. They'd thought that they'd try it in one place. They put it in a couple of hundred since the line was always full.
 
-That's fine. I believe you. There's nothing wrong with you. You might've been talked at since seven this morning and the quiet's the first nice thing that anybody gave you all day. I'd leave you one of those. I'd leave you two.
+## Being Joyce:
 
-I'd only say that there ought to be a Joyce. It's when they take it so that nobody gets to pick that I'd put up my hand. You get your eggs. He gets his name said. It's the same store and it isn't hurting anybody. I've heard that there's a place in Holland that did it. They put in a register and it's *slow.* It's on purpose. There's a sign. You go there if you'd like to talk. They thought that nobody would use it. There's a line.
+You could do it from either side. If you're standing behind him then you're in no hurry. I know that you think you are. *Those are tricky. The lines are always on the bottom.* You don't have to take it out of his hand. You could say *what kind of soup's that? Is it any good?* and you'd have done about nine-tenths of her job.
 
-I think about that line a good deal. I think about how they'd be standing there with one can of peas.
+If you're that girl with the key on her wrist then you could learn one name a week. It'd be fifty by next Christmas. When the red light's going then get in between it and him and say it so that everybody can hear. *That's my fault. It does that to everybody. It hates me.* It won't take any longer.
 
-## Where Joyce went:
+If you know somebody who used to be on register six at anything then she might like to be told. It'd be a mail carrier or a teller or somebody who ran an elevator. They're sitting at home thinking that they were replaced by something that does the same job. It doesn't. You could say *I went through your line for eleven years and you always asked about my mother.* I'd bet that she could tell you what your mother had.
 
-She's in the parking lot. I mean that she's got a job where she brings it out to people's cars. There's a number on a pole. She puts the bags in the trunk. They don't put the window down.
+And if it's you who goes on Tuesday and Thursday and Saturday then keep on going. Everybody can use more soup. Pick the line that's got a person on it even if it's the long one. It's *better* if it's the long one. Say something to whoever's in front of you. She's got a cart with cat food and a birthday cake in it and somebody ought to ask about that.
 
-She'll knock on it sometimes. *Have a good one!* she says to the glass. There's a hand and it waves. She walks back in with the cart.
+I like to picture him at that machine next week. He's got the can up to the light and the thing's saying *please wait for assistance* and there's a big fellow behind him with a neck tattoo and a case of diapers. The fellow leans over.
 
-She'd been there for twenty-two years. She knew who was pregnant before their husbands did. She knew when somebody'd started buying for one. There was a woman who came through every Friday with a black eye under her makeup and Joyce'd put a card in with her bread and it'd got a phone number on it. She never said a word. One Friday she didn't come. Joyce got a postcard. It's from Oregon. She keeps it in her apron.
+*It's the bag* he says. *It don't like a homemade bag.* He looks at it. *Who made that?*
 
-I'd like to know what line that was on.
+*My wife* he says.
 
-## Little ways to be Joyce:
+*That's nice work.*
 
-If you've got a minute and a half today then you've got what it takes. It doesn't have to be a store. You could learn one name. It's right there on the tag. You could say it and then say one thing that only goes with that person. *You got your hair cut.* That's all it was.
+*She used to sew all of the* he says and he's off. He's got the soup in one hand. The light's going around and around over the both of them. Nobody's sighing.
 
-If you're the one with the sheet then I'd go down there on a Tuesday and stand by the gum. Don't take a stopwatch. Look at people's faces when they get up to her and look at them when they leave. Then go and see if you can find the box for it. If there isn't a box then I'd say it's the *sheet* that's got something wrong with it.
-
-And if you're him then I'm sorry. You didn't do anything. I know that it felt like it. You were leaning. If the girl comes over when the light's on then you could say it to her. *I'm sorry honey I'm slow. I used to go to Joyce.* She's got a grandfather. I'd bet that she looks up.
-
-## Tuesday:
-
-*Unexpected item in the bagging area.*
-
-*Oh for Pete's sake* he said.
-
-The girl was there. She'd got her card out. She'd already reached past him. *You're fine* she said.
-
-*It was my hand* he said. *I just get tired. I had my hip done.*
-
-She'd been about to go. Three was flashing. There was a man on five and he was holding up a pineapple.
-
-She was looking at his hand. It was there next to the bag. It'd got a whole map of blue on the back of it. You could tell that it was somebody's.
-
-*When?* said the girl.
-
-It was like he'd forgotten how it goes. It took him a second.
-
-*March* he said.
-
-*My pop had his in April* she said. *He's mean as a snake about it.* She'd leaned on the counter. She'd leaned right on the scale. *Does yours click? His clicks.*
-
-*Unexpected item in the bagging area* said the machine.
-
-*Oh hush* said the girl. She reached up behind it without looking and she turned off the light.
+It's going to take a good deal more than a minute and a half.
 
 ## Where the facts are from:
 
-- He's made up and so are Joyce and the girl. A minute and a half at fourteen dollars an hour is thirty-five cents. A supermarket chain in the Netherlands really did put in slow registers for people who'd like to talk and it put in a lot of them and I know that and I didn't look it up.
+- The stores in the Netherlands are called Jumbo and the slow lane's called a *Kletskassa* which is a chatting register. That some chains have been taking machines out is something that was in the news for a few years. I know those things and I didn't look them up. Joyce and the man are standing in for a good many.

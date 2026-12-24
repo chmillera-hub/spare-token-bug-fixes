@@ -1,95 +1,51 @@
 # How to sit with somebody who's mad at God
 
-**Emotional energy:** *WHAM.* A hymnal against a wall. Breathing. A little cross on the wall that's swinging back and forth on its nail.
+**Emotional energy:** A book hitting a wall with a flat smack and its pages going everywhere. A man yelling *where WERE you?* at a piece of stained glass with a light bulb behind it.
 
-It's a chapel in a hospital. It's got four benches and a window that's got a light bulb behind it. It's about a quarter past two. There's a man in there and he's got his daughter's shoe in his jacket pocket. She was six. He's got his arm back with a hymnal in it and he's hollering at the ceiling. I won't put down all of what he's calling it. It'd peel paint.
+## Who'd have gone in:
 
-*WHAM.*
+There's a little chapel in nearly every hospital and it's got eight chairs in it and a carpet and some books. At two in the morning there's a father in there and his girl's upstairs and she's six or she was. He's thrown about nine of them. He's calling God something that I'm not going to put down here and he means it all the way to the ground.
 
-There's a lady who comes in to dust. Her name's Mrs. Okoro. She's got a cart. She stopped in the door.
+I started to think about who might open that door. There's somebody who'd say *sir you need to calm down* and there'd be a guard behind him with a hand near his belt because there's a rule about noise. There's somebody gentle who'd say *she's with the angels now.* And he'd have to stand there and look at that nice person and think *I don't want her with the angels. I want her with her shoe on.* Somebody'd tell him that everything happens for a reason. I'd want to get that fellow out of there quickly because if there was a *reason* then somebody had it. It'd mean that Somebody looked down a list and saw a six-year-old on it and thought it over and said *yes. That one'll be fine.* If I believed that then I'd be throwing the chairs.
 
-I thought about all of the people who could've been standing in that door.
-
-## Some who'd have come in:
-
-There's one who'd say *she's with the angels now.* He'd have been so gentle. And that man would've had to look at him and think *I don't want her with the angels. I want her with her shoe on.* But you can't say that to somebody who's being so gentle. So he'd have said *thank you.* That's a man who's just lost his little girl and now he's got to take care of a stranger.
-
-One of them would say *everything happens for a reason.* I'd get him out of there quick. If there was a reason then somebody *had* it. Somebody up there looked at a list and there was a six-year-old on it and he said *yes that'll be fine.* That's not a comfort. That's a motive.
-
-Another would say *God needed another flower for his garden.* I'd let the man throw something at that one.
-
-And there's *you shouldn't talk that way in here.* She'd say it because she's scared. She thinks that the ceiling's going to come down. She's got a God at home who's easily hurt and she's spent her whole life keeping her voice low around him.
-
-I noticed that they're all trying to stop it. Every one of them came in with a lid.
+They'd all mean well. Every one of them would've been trying to get him to put down the book and I think that it's because they couldn't stand to be in a room where a thing like that could happen. I couldn't either.
 
 ## What I think he's doing:
 
-I believe that he's praying.
+He's praying. I don't know what else you'd call it. He's got hold of God by the front of the shirt and he's screaming right into His face and you don't do that with somebody who you think isn't there. If he'd quit believing in it then he'd have been out in the parking garage smoking a cigarette. He went to the one room in the building that's got a sign on it and he said *YOU.*
 
-I know how that sounds. But what else is it? If he didn't think that there was anybody there then he'd be out in his car. A man doesn't holler at an empty house. He's got something to say and he's got it aimed and he's putting his whole back into it. It might be the first time in his life that he ever said anything in one of those rooms that he completely meant.
+There's more of that in the Bible than people let on. A good third of the psalms are somebody hollering *how long?* and *why are you asleep?* and one of them ends in the pitch dark with nothing fixed at all. There's a whole book about a man who lost his children and he said that he wanted to take God to court. He had three friends who sat with him on the ground for seven days and didn't say a word and it's the best thing that they did. On the eighth day they opened their mouths and started to explain it. At the end of the story God's furious and it isn't at the one who yelled. It's at the ones who'd *defended* Him.
 
-Most of what gets said in there is so polite. *If it be thy will.* It's like a letter to a landlord. And here's somebody who's standing there with all of his skin off saying *YOU WERE SUPPOSED TO BE WATCHING HER.* It's so *intimate.* You'd only ever talk like that to somebody that you'd trusted with everything that you had.
+I think about that a lot. If you're ever tempted to stick up for God to somebody whose child has just died then it might be worth knowing that He's on record about it.
 
-If there's a God who's worth getting down on your knees for then he can take a hymnal to the head. I'd think that he'd be about sick of the letters. And if what people mean by God is only whatever it is that's in between people when it's real then it needs for somebody to come in there and *be* it because there isn't anything on that wall but plaster.
+## And some of it's got an address:
 
-It comes out to the same thing. It's Mrs. Okoro.
+There's another thing that I'd want to say and I'd be careful about when. Sometimes a person's mad at God for something that a man did. She got sick in October and there was a test that they wanted to run and there was a company that said that it wasn't *medically necessary.* It took eleven weeks to get somebody to change his mind. He's got a corner office. He's asleep.
+
+I wouldn't tell the father that tonight because he's got no room and it'd sound as if I were changing the subject. But I'd hate for God to take the blame for all of that forever. There's a baby who froze in a car last winter two blocks from a church that was locked up and somebody said at the service that God had *called him home.* A deputy with a gun had called him *out* of one nine days before. So there's plenty to be mad about in heaven and I wouldn't let that be used for a rug.
 
 ## What she did:
 
-She came in. She shut the door behind her so that nobody else would hear him. She parked her cart.
+There's a woman who cleans in there. I'll call her Mrs. Okoro since somebody ought to have a name. She opened the door with her cart and saw him and a book went by about a foot from her head. She didn't say a thing. She shut the door behind her so that nobody'd bother him. She started at the far side and picked one up and smoothed out the pages with the flat of her hand and set it down on the chair next to *him.*
 
-She didn't go over there. She sat down on the back bench. She put her hands on her knees.
+He threw that one too. She got it. She put it back by him. They went on like that for quite a while. He'd throw it and she'd fetch it and she'd say *there you are* and hand it over. She wasn't being funny about it and she wasn't trying to teach him anything. I think that she'd worked out that he had a certain number in him and that he was going to run out of books before he got to it.
 
-He turned around. His face was something awful. *WHAT?* he said. *What do you want?*
+By about four he was sitting on the floor. She sat down as well and it took her a while because of her knees. He said *I asked Him. I asked Him so nice.* She said *I know you did.* That's all that she ever said about it. She'd had one of her own and it was a long time ago and in another country and she didn't bring it up. He asked her if she believed in any of this. *Some days I go in here and dust* she told him. *Some days I go in here and holler.*
 
-*Nothing* said Mrs. Okoro. *I'm on my break.*
+## Shouldn't somebody help him find peace?
 
-He'd got another one in his hand. He was looking at her. He was waiting for it. You could see him get his jaw ready for whichever one it was going to be.
+*He's going to hurt himself with all of that anger. Faith's supposed to be a comfort. Wouldn't it be better to remind him of what he believes?*
 
-She didn't have one.
+He knows what he believes better than you do and it's just been hit by a truck. If it gets up again then it's going to walk differently and nobody ought to be in the room pulling on its arm. It might not get up. That'd be his too. I've got a feeling that a God who'd been any good at all would sooner have that man's book bounced off of His forehead than have him sit there with his hands folded saying *Thy will be done* through his teeth.
 
-*I lost my boy* she said. *It was in this building. It'll be nineteen years.* She nodded up at the wall and there was a dent up there by the vent. Somebody'd painted over it. *That's mine. I did that with a candlestick.*
+As for peace I'd let it alone. It's not something that a person can be handed. You could hand him a book.
 
-It was quiet for a good long time.
+If it's you who's going to be in that doorway then I'd do what she did. Get in and shut the door. Get low. If there's something being thrown then stand to the side and hand it back. You can say his girl's name. Don't say *at least.* If he asks you why then say *I don't know. I don't know why* and let it lie there and stink. If he starts to be in danger of hurting himself then stay and get somebody to stay with you and ask him straight out about it. In the United States you can call or text 988 for him and find out first how they handle sending anybody.
 
-*Did it help?* he said.
+And if it's you who's throwing them then I've got nothing to tell you. I've only got two arms' worth of books here and they're yours. That one's nice and heavy. It's got a good spine on it.
 
-She thought it over. She wasn't going to tell him something that wasn't so.
-
-*It didn't hurt* said Mrs. Okoro.
-
-*Did you ever*— He couldn't get it. *Did he ever say anything? Back?*
-
-*No* she said. *I hollered at him for about two years. I'd come in here on my break. I never heard one word.* She was looking at her hands. They were cracked across the knuckles from the stuff that they use. *There was an old fellow that used to do the floors. He'd come in and sit there. He never said anything either. He'd eat his sandwich. I was so mad at him. I'd say what are you looking at?* She shook her head. *I've thought since then that might've been it. I don't know. I was looking up.*
-
-He'd sat down. It was more like his legs quit. He was on the floor with his back against the front bench and he had got that shoe out. It's a sneaker. It's got a strawberry on it. He was holding it in both hands with his thumbs in the heel as if he was just about to help somebody put it on.
-
-*She could tie them herself* he said.
-
-*Could she* said Mrs. Okoro.
-
-*She'd just learned.*
-
-She got up. Her knees cracked. She came up the aisle and she held on to the bench and let herself down. She got down there on the carpet about two feet from him. She wasn't touching him. She'd left it so that he could.
-
-She reached around behind her and picked up a hymnal that was lying there with its back broken. She smoothed down the pages. She looked at it and she looked at him.
-
-She handed it to him.
-
-*I've got till three* she said.
-
-## If it's you who's in the door:
-
-You don't have to know anything about God. It might be better if you didn't.
-
-You could come in and shut it behind you. Sit where they can see you and leave them a way out. If you've got one of your own then you could say so in one line and then stop. If you haven't then you could say *I don't know what to say. I'm going to be over here.* That's as good a prayer as I ever heard.
-
-If they say something terrible then let it be said. *I hate him.* *Yeah.* You don't have to fix it up with him for them. He's a big boy. You don't have to agree and you don't have to argue. You're only there so that it's going to somebody.
-
-And if you're the one who's throwing them then go ahead. Throw them at the wall and not at anybody. I'm so sorry. There's not a reason. There isn't any garden. She was six and she was yours and you were supposed to get to keep her. If there's anybody up there then you've got a right to an answer and I'd stand behind you in line.
-
-They can always buy some more hymnals.
+There you are.
 
 ## Where the facts are from:
 
-- The man and Mrs. Okoro and the fellow with the sandwich are made up. People have been yelling at God for as long as there've been scriptures and there are whole books of the Bible that do it and I know that and I didn't look it up.
+- The psalm that ends in the dark is the eighty-eighth. The man who wanted to take God to court is Job and what God says to the friends is in the last chapter. The father and Mrs. Okoro are made up and there've been people a good deal like both of them. I know those things and I didn't look them up.

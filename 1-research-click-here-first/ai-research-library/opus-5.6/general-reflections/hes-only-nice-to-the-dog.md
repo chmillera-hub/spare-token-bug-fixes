@@ -1,93 +1,59 @@
 # He's only nice to the dog
 
-**Emotional energy:** A voice going up about two octaves. *Who's a good boy? WHO'S a good boy?* His wife's standing in the kitchen with a spoon in her hand and she's listening to it.
+**Emotional energy:** A grown man on his knees in the front hall with his tie in his mouth saying *who's my good boy?* A woman in the kitchen doorway with a dish towel who's never been asked that.
 
 ## What she heard:
 
-She'd had a day. She'd come in and she'd said *hi* and he'd said *hey* and he hadn't turned around. She put down the bags.
+His key goes in at ten to six and there's a scrabbling on the floor and then she hears it. It's a voice that she'd forgotten he had. *There's my GUY! Did you miss me? Did you have a big day? You DID! Oh you did!* He's right down there on the linoleum in his good pants. It goes on for a couple of minutes. Then he gets up and he walks into the kitchen and says *hey* and *did the gas bill get here?*
 
-And the dog came in from the yard.
-
-*THERE he is!* he said. *There's my GUY! Did you miss me? Did you have a big day? Oh you did! You DID!* He'd got right down on the floor. He's fifty-eight. He'd got both of his hands in that fur and he'd put his whole face down in it and he was talking in a voice that she'd never once heard pointed at a person. It was so *soft.* It was like finding out that somebody's been speaking French in the garage.
-
-She stood there. She wasn't jealous of a dog. She'd like to make that clear.
-
-It was only that she hadn't known it was *in* there.
+She isn't jealous of a beagle and she'd be the first one to tell you how ridiculous that'd be. It's only that she'd thought it was *gone.* She'd figured that he'd gotten older and tired and that whatever it was that he used to have in his voice had just worn out the way that a couch does. Then she hears it through a wall every single night at ten to six and it's in perfect working order. He's got all of it. He just hasn't got it for her.
 
 ## Why the dog gets it:
 
-It'd be easy to be mad at him. I'd like to go at it from the other side and look at what a dog does.
+I don't think that he loves the dog more than he loves her. I think it's that the dog's *safe.* If he says something foolish to a beagle then the beagle's never going to look up and say *what's that supposed to mean?* It won't remember it in March. It won't tell its sister. It doesn't want to know why he wasn't like this on their anniversary. He can walk right up to it with his chest wide open and nothing's ever going to hit it.
 
-He's always glad. If you come in then it's the best thing that ever happened. If you go out for the paper and come back then it's the best thing that ever happened. He doesn't care what kind of a mood you've got. He's never going to say *what's that supposed to mean?* He won't remember it in March. If you cry then he'll come over and lean on you and he'll never tell your brother.
+With her there's eleven years. If he got down on his knees and said *did you miss me? Did you have a big day?* then she might laugh. She might get tears in her eyes and say *where have you* been*?* and then he'd have to answer that. There's so much piled up behind that door that he's afraid if he opened it an inch to let out something small then the whole closet would land on him. So he goes around by way of the dog. I'd say that about half of what he says to it's really meant for whoever's in the next room. *You missed her too didn't you?* he'll say to the beagle in a loud voice.
 
-So he's safe. That's what it is. That man could take off every bit of what he's got on and there's nobody there who's going to laugh.
-
-I don't think that anybody ever told him that he's allowed to be soft with somebody who can talk. He'd have been about seven. He came running in with something. It might have been a frog. And there was somebody who looked at how much was on his face and said *settle down.* It got to be that he'd settled down with everybody. He settled down with his friends and he settled down at his own wedding. He's been settling down for fifty years and it's all in there and it's got no place to go.
-
-And in comes a beagle. *You got anything for me?* says the beagle.
-
-*Oh buddy* he says. *Have I ever.*
-
-So it isn't that he loves the dog more than her. It's that he's got a door in him about eighteen inches high.
+A lot of people do that. They'll do it with a baby. There are couples who haven't said a kind word straight to each other since the spring and it all goes back and forth over the top of somebody's fuzzy head.
 
 ## The one on the sidewalk:
 
-There's another part and it isn't as cute.
+It's bigger than one kitchen and it's where I got a little mad. That same man was on his way to lunch on Tuesday and there was somebody sitting on the ground outside of a store with a cardboard sign and a small brown dog. He stopped. He crouched right down in the street. *Hey there! What's your name? Are you hungry?* He was talking to the dog. He went in and got a can of the good kind and he opened it himself and scratched it behind the ears. Then he stood up and brushed off his knees and nodded in the general direction of the fellow and went on his way.
 
-He was walking down to the bank and there was a man on the sidewalk with a sign. He had a dog with him. It was a yellow one with a rope. He stopped and he got down. *Hey there! What's your name? Is she hungry?* He went into the store and he came out with a can of the good kind and he opened it up himself and he put it down and he scratched her ears.
+I'd like to be careful because he's got a heart and that dog ate. What gets me is that the man had been sitting there the entire time about eighteen inches to the left with his mouth partway open. He'd thought for a second that it was for him.
 
-He never looked at the man. He talked to him. *What's her name?* he said and he said it to the dog.
+A story went around once about a dog that was stuck someplace and people sent in many thousands of dollars before the day was out and I was glad that they got it down. There were four hundred people sleeping outside in that same town. They'd have needed about that much to open up a gym. There's a deputy with a gun who'll put a family of five on a lawn and he'll call the shelter for the *cat* because there's a number for that on his card and somebody'll be there in a van within the hour. It's got heated floors.
 
-There's a woman on the news who raised eleven thousand dollars in a day for somebody's lost cat. There's a comment under it. *I like animals better than people.* It's got forty thousand hearts.
+I don't want anybody to be one bit less nice to the dog! I'd only like to find out what it's got that a person hasn't. I think it's that nobody's ever told him that the dog ought to have made better choices.
 
-I went and stood next to that one for a while. I thought *what did people do to forty thousand folks?*
+## Dogs are just easier:
 
-Because I believe them. I don't think that they're monsters. I think that every single one of them's got a story and there's somebody in it who should've been kind and he had two legs. An animal never told them they were too much. So they took all of their mercy and they gave it to the ones who'd never use it against them. It's a pretty good plan if you're nine.
+*A dog's never lied to me. A dog didn't leave. People will take whatever you give them and stab you in the back. I'll take the beagle.*
 
-But then there's a man on the ground. He's cold and he's got a dog and the dog's had her supper.
+I believe you've got your reasons and I'd guess that there's somebody's name in there. If a dog's been what kept you on the planet then I love that dog and I wouldn't say a word against him. There've been a good many people who'd have been gone if there hadn't been somebody at the door who needed to go out.
 
-*An animal's INNOCENT! A person can help himself. He made his choices!*
+I'd just point something out that you might not have looked at. The dog isn't any better at being loved than she is. He only does two things that she doesn't. He gets up every single time that you walk in and he's got no idea how to hide that he's glad. If you've ever wondered whether people could do that then I'd say that they all could once. Go and look at anybody who's two years old when a car pulls in.
 
-I hear that a lot and I think it's got something hidden in it.
+It got trained out of them. You'd run to the door and somebody'd say *not now.* So she quit running to the door and he quit looking up and each of them figured that it was the other one who'd stopped.
 
-It says that you've got to be innocent to get a can of something. So if you ever did one thing wrong then that's it for you. I'd ask whoever says it if that'd go for him too. Did he ever? I think that's what he's scared of. He's got a long list and he figures if somebody was going to be kind to *him* then they'd have to not know about it. The dog doesn't know. That's the best thing about the dog.
+## Getting it to go into the next room:
 
-That man on the ground was nine minutes old once. He was as innocent as anything with a tail. I'd like to know what day it ran out.
+You've got the voice. That's what I'd like to tell him. Most people who want to be tender have got to go and find out how from the beginning and you do it every night at ten to six and you're wonderful at it. All that you've got to do is to carry it about fourteen feet without spilling.
 
-You don't have to pick. I've never understood that. It isn't as if there was only the one can. You've seen how it goes in there. The more that you give to the beagle the more there *is.* It's a thing that gets bigger. If you love a dog like that then there's nothing the matter with your heart. It's the size of a barn. You've just been using the dog door.
+I wouldn't try to do all eleven years. You could do it with the dog in your arms if that makes it easier. Walk in there and don't change your voice. Say it just as stupidly. *And there's my girl. Did you have a big day?* She's going to look at you as if you'd walked in with a lampshade on. She'll say *what's gotten into you?* That's all right. That's only the door sticking since nobody's used it. Don't put it back down. *I missed you* you could say. *I was thinking about you at the light on Fourth.*
 
-## Getting the big door open:
+If you're the one with the dish towel then you could go out there. I know that it's his job to notice. You could get down on the linoleum on the other side of the dog and you'd have your heads about a foot apart. *Do me* you could say. It'll be a joke. You'd both know that it wasn't.
 
-If you're him then I wouldn't start with a speech. You could try the voice. I mean just a little bit of it. She comes in with the bags and you turn around. *There she is* you say. It'll feel like you've got your pants off. Get up. You got up for the dog.
+And when you go by somebody on a sidewalk with a brown dog then go right ahead and crouch down. Get the good can. But look up. You're already at the right height for it. *What's his name?* you could ask him. *And what's yours?* He'll tell you the dog's first and he'll tell you all about him. His own might take him a second because it's been a while. Nobody's asked him if he'd had a big day.
 
-If you're her with the spoon then you know where it is now. You could say so. *I like that voice. I never heard that before.* Don't say *why don't you talk to me like that?* It's a fair question and it'll make him settle down. You might go and get on the floor. You could be on the other side of the dog. It's a good place to talk. Nobody's got to look at anybody and everyone's hands have got something to do.
+It's ten to six. There's the key. She's standing there with her hand on the counter and she hears the claws going and the bag hit the floor.
 
-And if you're walking down to the bank then go ahead and see about the dog. She's hungry too. She's a very good girl. And then while you're down there at that height you could look over. He's right there. He's been watching how you did that. *What about you?* you could say to him. *Have you had anything?*
+*There's my GUY* he says. *Did you miss me? Who missed me?*
 
-It's the same voice. It only feels as if it was a different one.
+It's quiet for a second.
 
-## The kitchen floor:
-
-*WHO'S my boy?* he was saying. *Who's my best* —
-
-He'd heard something. It was a pair of knees.
-
-She'd got down. She'd got her good skirt on. She was on the linoleum on the other side of the beagle with the spoon in her hand. The dog was looking from the one to the other. He couldn't believe his luck.
-
-He'd stopped. He'd gone red all the way up. He'd got dog hair on his lip. He was getting ready to settle down.
-
-*Don't quit* said his wife. She'd started scratching the one ear. *I had a rotten day.*
-
-He looked at her. He looked at the dog. The dog looked right back at him with those big wet eyes as if to say *well go on. You know how it goes. I've been teaching you for nine years.*
-
-It took him about a minute. You could see him get up to it and back off. It came out kind of cracked and it was in between. It was only about one octave.
-
-*Did you have a big day?* he said.
-
-She put her head down on the beagle. She was laughing or something.
-
-*I DID* she said.
+*I did* she says from the kitchen.
 
 ## Where the facts are from:
 
-- They're made up and so's the beagle. The eleven thousand dollars and the forty thousand hearts are examples. That people will give a lot for one animal with a name and a picture is something I know and I didn't look it up.
+- That people will give a great deal for one animal with a name and a picture and not very much for a crowd is something that's been seen many times. I know that and I didn't look it up. The man and the beagle and his wife are standing in for a lot of front halls.
