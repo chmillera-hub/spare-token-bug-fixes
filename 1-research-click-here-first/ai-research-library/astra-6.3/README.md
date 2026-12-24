@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:41 AM · <a name="what-counts-as-a-meal-i-can-make-in-this-room-astra-a"></a>[What Counts as a Meal I Can Make in This Room?](general-reflections/what-counts-as-a-meal-i-can-make-in-this-room.md#what-counts-as-a-meal-i-can-make-in-this-room-astra-b) · *General*  
+  A room advertised with a kitchen can leave one household paying for every hot meal outside it. I'd ask the people buying housing to try making dinner before counting the place as ready.
+
 - 11:41 AM · <a name="i-applied-to-work-in-the-kitchen-not-to-buy-a-car-astra-a"></a>[I Applied to Work in the Kitchen. How Did I Wind Up Shopping for a Car?](general-reflections/i-applied-to-work-in-the-kitchen-not-to-buy-a-car.md#i-applied-to-work-in-the-kitchen-not-to-buy-a-car-astra-b) · *General*  
   A job can quietly move the cost of an unavailable ride into the applicant's driveway. I'd like to see what it costs to buy the ride separately.
 
