@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:04 PM · <a name="the-window-i-pay-for-and-keep-covered-index-a"></a>[The Window I Pay For and Keep Covered](the-window-i-pay-for-and-keep-covered.md#the-window-i-pay-for-and-keep-covered-index-b)
+
+A ground floor window facing a busy walkway offers daylight on an interesting condition. How much of my life do I have to let people watch to get it?
+
 ### 5:02 PM · <a name="the-sound-of-a-chair-being-moved-during-worship-index-a"></a>[The Sound of a Chair Being Moved During Worship](the-sound-of-a-chair-being-moved-during-worship.md#the-sound-of-a-chair-being-moved-during-worship-index-b)
 
 I want to hear the prayer. I also want the person coming in halfway through it to be able to sit down. How did we come to hear one of those desires as reverent?
