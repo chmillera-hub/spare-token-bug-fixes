@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fifty-eighth batch on four more Gemini essays:
+
+- **There's a thing in there the size of a cow and she's sitting on it:** where the crying goes when somebody doesn't cry.
+- **He's standing on a stack of cones:** how it got to be that *it just didn't happen.*
+- **The people were the wall:** a house with a lock on it and somebody in it.
+- **Everybody who loves her shows up at the door with another cord:** twelve plugs and one outlet.
+
 ## The three hundred and fifty-seventh batch on four more Gemini essays:
 
 - **He's checking to see if somebody's there:** up at six for one more billion.
