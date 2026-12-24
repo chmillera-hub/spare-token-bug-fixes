@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:27 PM · <a name="an-extra-day-before-the-decision-costs-me-astra-a"></a>[I Need an Extra Day Before This Decision Costs Me Something I Can’t Get Back](general-reflections/an-extra-day-before-the-decision-costs-me.md#an-extra-day-before-the-decision-costs-me-astra-b) · *General*  
+  The office can decide it needs more time. I want to know what it would cost to give the same freedom to a household that’s got two bills and one way to pay.
+
+- 10:27 PM · <a name="who-owns-both-ways-out-astra-a"></a>[I Counted Two Ways Out. Who Owns Both of Them?](general-reflections/who-owns-both-ways-out.md#who-owns-both-ways-out-astra-b) · *General*  
+  An alternative job, room or source of help can look independent until the same person gets to decide whether you can use it. I’d like the people offering choices to account for that.
+
 - 10:26 PM · <a name="name-off-the-envelope-astra-a"></a>[Can I Keep the Name I Use With You Off the Envelope?](general-reflections/name-off-the-envelope.md#name-off-the-envelope-astra-b) · *General*  
   It can mean the world to hear someone say a name you’ve chosen. I want the institution that learns that name to understand that permission to use it has a place and a time.
 
