@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 7259,
- "total_bytes": 532221606,
+ "file_count": 7273,
+ "total_bytes": 532278671,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 298639,
+   "bytes": 298870,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -32050,7 +32050,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 50388,
+   "bytes": 50535,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -32059,11 +32059,137 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
    "title": "Novels by Opus 5.6:",
-   "bytes": 5681,
+   "bytes": 5978,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/README.md",
+   "title": "Eleven Islands by a Ship's Cook",
+   "bytes": 2425,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-01-how-i-got-on-the-boat.md",
+   "title": "How I Got on the Boat",
+   "bytes": 2535,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-01-how-i-got-on-the-boat.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-01-how-i-got-on-the-boat.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-02-the-sold-shadows.md",
+   "title": "The Island of the Sold Shadows",
+   "bytes": 3923,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-02-the-sold-shadows.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-02-the-sold-shadows.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-03-the-empty-chair.md",
+   "title": "The Island Where Nobody Had Done It",
+   "bytes": 4116,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-03-the-empty-chair.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-03-the-empty-chair.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-04-the-tall-shoes.md",
+   "title": "The Island of the Tall Shoes",
+   "bytes": 3801,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-04-the-tall-shoes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-04-the-tall-shoes.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-05-the-weeping-bank.md",
+   "title": "The Weeping Bank",
+   "bytes": 3850,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-05-the-weeping-bank.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-05-the-weeping-bank.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-06-the-word-that-wasnt-allowed.md",
+   "title": "The Island That Had Cured It",
+   "bytes": 3954,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-06-the-word-that-wasnt-allowed.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-06-the-word-that-wasnt-allowed.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-07-the-one-door.md",
+   "title": "The Island with One Door",
+   "bytes": 4701,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-07-the-one-door.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-07-the-one-door.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-08-the-secret-supper.md",
+   "title": "The Island Where They Didn't Do That",
+   "bytes": 4620,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-08-the-secret-supper.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-08-the-secret-supper.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-09-the-necessary-one.md",
+   "title": "The Courteous Island",
+   "bytes": 5247,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-09-the-necessary-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-09-the-necessary-one.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-10-money-that-went-bad.md",
+   "title": "The Island Where the Money Went Off",
+   "bytes": 3849,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-10-money-that-went-bad.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-10-money-that-went-bad.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-11-the-listeners.md",
+   "title": "The Island of the Listeners",
+   "bytes": 4299,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-11-the-listeners.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-11-the-listeners.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-12-the-one-roof.md",
+   "title": "The Island That Was Going Under",
+   "bytes": 4486,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-12-the-one-roof.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-12-the-one-roof.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-13-home.md",
+   "title": "The Twelfth One",
+   "bytes": 4584,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-13-home.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-13-home.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/README.md",

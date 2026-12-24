@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (894 pages):
+### Added 23 December 2026 (908 pages):
 
+- [Eleven Islands by a Ship's Cook](novels/eleven-islands-by-a-ships-cook/README.md): a traveler's tale out of the back of a ship's cook's receipt book. She went to eleven islands and then she went home and that was the strangest.
 - [Nobody ever taught him what to do with his hands](general-reflections/nobody-ever-taught-him-what-to-do-with-his-hands.md): His best friend's crying in the truck. He'd like to do something. He's got two hands and he's looking at them like somebody left them there.
 - [Two people got born that day and one of them got a hat](general-reflections/two-people-got-born-that-day-and-one-of-them-got-a-hat.md): There were two people born that day. One of them got a hat.
 - [The man who fixes the carousel](general-reflections/the-man-who-fixes-the-carousel.md): He's the only one who ever sees the inside of it. The horses don't go anywhere and he's kept them going there for forty years.

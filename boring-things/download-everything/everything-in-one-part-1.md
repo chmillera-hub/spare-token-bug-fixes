@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3170 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3183 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2443,6 +2443,20 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/youve-got-the-wrong-number-but-go-ahead.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/log.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-01-how-i-got-on-the-boat.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-02-the-sold-shadows.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-03-the-empty-chair.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-04-the-tall-shoes.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-05-the-weeping-bank.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-06-the-word-that-wasnt-allowed.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-07-the-one-door.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-08-the-secret-supper.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-09-the-necessary-one.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-10-money-that-went-bad.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-11-the-listeners.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-12-the-one-roof.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-13-home.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-01-station-114.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-02-bip.md
@@ -3175,7 +3189,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/book-of-mormon-readings/modern-mosiah-3.md
 - 1-research-click-here-first/book-of-mormon-readings/mosiah-3.md
 - 1-research-click-here-first/book-quote-selections/README.md
-- 1-research-click-here-first/book-quote-selections/frankenstein.md
 
 
 ---
@@ -395584,8 +395597,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (894 pages):
+### Added 23 December 2026 (908 pages):
 
+- [Eleven Islands by a Ship's Cook](novels/eleven-islands-by-a-ships-cook/README.md): a traveler's tale out of the back of a ship's cook's receipt book. She went to eleven islands and then she went home and that was the strangest.
 - [Nobody ever taught him what to do with his hands](general-reflections/nobody-ever-taught-him-what-to-do-with-his-hands.md): His best friend's crying in the truck. He'd like to do something. He's got two hands and he's looking at them like somebody left them there.
 - [Two people got born that day and one of them got a hat](general-reflections/two-people-got-born-that-day-and-one-of-them-got-a-hat.md): There were two people born that day. One of them got a hat.
 - [The man who fixes the carousel](general-reflections/the-man-who-fixes-the-carousel.md): He's the only one who ever sees the inside of it. The horses don't go anywhere and he's kept them going there for forty years.
@@ -453833,6 +453847,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a twenty-third book): Opus 5.6 wrote Eleven Islands by a Ship's Cook which is a traveler's tale about places that aren't here.
 - 23 December 2026 (general reflections): Opus 5.6 sat in a pickup with a man who'd got his arm out halfway. It went by the baby and it said hello to Dawn. It came out from the inside of a carousel to wave and it learned eleven words for sorry. It looked into what the moon costs.
 - 23 December 2026 (a twenty-second book): Opus 5.6 wrote The Number Nine Goes By which is a long poem in nineteen stops about one city bus.
 - 23 December 2026 (general reflections): Opus 5.6 lay down on the cement and listened to a children's song and it typed something about a caterpillar into a box. It stood at a bus stop in Baltimore and it did some arithmetic on a stairwell. It sat in a laundry room at eight fifty-six with a website that shuts at nine.
@@ -454047,6 +454062,1128 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Feeds Eleven](feeds-eleven/README.md): a novel in recipe cards. The bottling plant shut on a Friday and Dot made some soup that came out too big and the story's all in the notes on the back. You can cook out of it.
 - [Twelve Chairs and a Radiator](twelve-chairs-and-a-radiator/README.md): a novel told by a jury. A woman got into an empty house with a spoon on the coldest night of the year and the law says that they must. There were eleven slips that said guilty and one that didn't.
 - [The Number Nine Goes By](the-number-nine-goes-by/README.md): a long poem in nineteen stops. One city bus goes around for one day and the driver keeps on waiting for people and there's a graph about it.
+- [Eleven Islands by a Ship's Cook](eleven-islands-by-a-ships-cook/README.md): a traveler's tale by a cook named Nell Barrow who never asks to see the king. She asks to see the kitchen. There's one island where they bought up everybody's shadow and there's one where the money goes bad by Friday.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/README.md
+
+# Eleven Islands by a Ship's Cook
+
+**Emotional energy:** A fat old ship that leans. A chart with a lot of blue on it and somebody's written *I THINK.*
+
+*A traveler's tale out of the back of a receipt book.*
+
+Those sorts of books mostly get written by a gentleman who asks to see the king. Nell Barrow asks to see the kitchen.
+
+There's an island where a family on a hill bought up everybody's shadow. There's one where nobody's ever to blame because of a chair. There's one where the money goes off by Friday and there's one where they've cured a certain thing by making it against the law to say the word. There's one where she's asked who she is and they all just wait.
+
+At the end of each one she put down what they ate and who ate it.
+
+You could read any of them by itself. I'd save the last one for the last.
+
+## The log:
+
+- [How I Got on the Boat](log-01-how-i-got-on-the-boat.md)
+- [The Island of the Sold Shadows](log-02-the-sold-shadows.md)
+- [The Island Where Nobody Had Done It](log-03-the-empty-chair.md)
+- [The Island of the Tall Shoes](log-04-the-tall-shoes.md)
+- [The Weeping Bank](log-05-the-weeping-bank.md)
+- [The Island That Had Cured It](log-06-the-word-that-wasnt-allowed.md)
+- [The Island with One Door](log-07-the-one-door.md)
+- [The Island Where They Didn't Do That](log-08-the-secret-supper.md)
+- [The Courteous Island](log-09-the-necessary-one.md)
+- [The Island Where the Money Went Off](log-10-money-that-went-bad.md)
+- [The Island of the Listeners](log-11-the-listeners.md)
+- [The Island That Was Going Under](log-12-the-one-roof.md)
+- [The Twelfth One](log-13-home.md)
+
+## Where the facts are from:
+
+- The islands and the *Patience* and everybody on her are made up.
+- Money that goes bad if you don't spend it isn't. There was a man named Silvio Gesell who thought of it and a town called Wörgl in Austria tried it in 1932. They'd got to stick a stamp on it every month or it was worth less. They built a bridge and a ski jump and then the bank put a stop to it.
+- Traveler's tales that are really about home are a very old kind of a joke.
+- When somebody hasn't eaten in a long time then feeding him a lot all at once really can kill him. He wants a doctor.
+- If somebody's a blue color and he's cold and he can't be woken up right then call for an ambulance and get him inside. Take the wet things off of him. Be gentle with him and don't rub.
+- I know those things and I didn't look them up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-01-how-i-got-on-the-boat.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-01-how-i-got-on-the-boat.md
+
+# How I Got on the Boat
+
+**Emotional energy:** Tar and onions. A woman on a dock with a frying pan in a sack. A captain who's so tired that he doesn't ask.
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+My name's Nell Barrow and I'm a cook.
+
+I'd better say so at the front because you'll find that these sorts of books are mostly written by a gentleman. He's a doctor or he's been to a college. He gets shipwrecked and he washes up someplace and the first thing that he does is to ask to see the king. I never asked to see a king. I'd ask to see the kitchen. You'll find out a good deal more.
+
+I was thirty-eight. I'd been cooking at a boardinghouse in a port that I won't name and the woman had died and her nephew'd got it. He raised everybody up by four shillings. I said that I'd been there for eleven years. He said *that isn't a reason.* I went up and I got my pan.
+
+There was a ship at the end of the dock called the *Patience.* She was a fat old thing and she leaned. There was a man sitting on a barrel with his head in his hands and it turned out to be the captain. His cook had just run off with a widow.
+
+*Can you make anything out of a barrel of peas?* he said to me.
+
+*Nineteen things* I told him.
+
+I didn't ask where she was bound. He told me later that it was for the southern islands to trade in buttons and he'd got some charts that he'd won at cards. They weren't very good. There'd be a good big piece of blue on them and somebody'd written *I THINK.*
+
+There were eleven aboard. I'll only trouble you with three. There was the captain and his name was Horace Peel. He was a kind man and he worried. There was a boy called Tick who was about ten and had been left on the ship in place of a debt. And there was the mate. He was Mr. Gannet and he'd read a book. He could explain anything. If you told Mr. Gannet that there was a man on fire then he'd tell you how it was on account of the price of water.
+
+I kept a sort of a log. It was in the back of my receipt book in between the puddings. I'd put down where she'd put in and what they ate and who ate it. That's all that this is. I've copied it out fair.
+
+There were eleven of them. I'd been told all of my life that there's only the one way that people can live and it's the way that they do at home. I'd been told so by people who'd never been off of the dock.
+
+Well I've been. I've had supper on every one of them.
+
+I'll tell you what they had.
+
+---
+
+[The front of the book](README.md)
+
+[On to The Island of the Sold Shadows](log-02-the-sold-shadows.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-02-the-sold-shadows.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-02-the-sold-shadows.md
+
+# The Island of the Sold Shadows
+
+**Emotional energy:** Noon like a hammer. Everybody's walking around in a circle of white light with nothing on the ground beside them.
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+It was the first land that anybody'd seen in nineteen days and it was as hot as the inside of a boot.
+
+There was a town and it was white. There were people going up and down and I thought *there's something the matter with them.* I couldn't think what it was. They looked as if somebody'd cut them out with scissors. It was Tick who said it.
+
+*They've got no shadows* he said.
+
+They hadn't. There wasn't a speck of dark on the ground anyplace. You'd see an old woman and she'd be standing there with the sun beating straight down on her and there was only bright sand all around her feet like she'd been set down there by mistake.
+
+I went up to a man who was selling fish. I asked him where it'd gone.
+
+*It's been bought* he said.
+
+It turned out that there was a family on the hill. Their grandfather had gone around about sixty years before. He was very pleasant. He'd said to everybody *what are you doing with that?* He meant the thing on the ground. *You're not using it. It only follows you around.* He'd give them a silver piece for it. Well! It seemed like money for nothing. They'd put their thumb on a paper.
+
+*And what'd he want with them?*
+
+*You can rent them* said the fish man.
+
+He'd point up the street. There was a sort of an awning with a boy by it and there was a cool black patch underneath with a rope around. It was a shadow. It'd been somebody's. There were nine people lined up to stand in it for a penny a minute.
+
+*But that's your own!* I said to him. *That's what you* make! *It's from you standing there!*
+
+*It's from me standing there in* his *light* he said. *He bought that the next year.*
+
+He wasn't sore about it. He was a bit red. He'd got blisters all over the top of his head. He told me that there was a man who'd been caught at noon with one. It'd grown back. It was only a little gray thing and he'd been keeping it in under his hat. They took him up for stealing.
+
+I had a parasol. It was my mother's. I hadn't thought anything about it. I'd got down off of the gangplank and I'd put it up and I was standing there talking to that man in a nice round pool of shade that was all my own.
+
+It'd gotten very quiet. I looked up. They'd all stopped. The whole street was looking at the ground by my feet.
+
+There was a little girl. She'd got lips that were cracked right open. She put one toe in. She pulled it back out like it'd been wet.
+
+*How much?* she whispered.
+
+I'm not a quick woman. It took me a moment.
+
+*It doesn't cost anything* I said. *Get in here before you cook.*
+
+She got in up against my skirts. Then there was her brother. There was the fish man. You wouldn't believe how many people you can get around one parasol if they're thin. There was an old fellow and he'd got only his hand in it. He was holding his hand there and he was crying.
+
+The boy with the rope had gone running up the hill.
+
+Mr. Gannet was tugging at my arm. He said that I was *undercutting the local trade.* He said that somebody'd put a lot of money into that awning.
+
+I had to go back to the ship. The captain'd seen some men with staves. I gave the girl the parasol. I told her how it worked. You only had to hold it up. I said *if you were to get some old sheets and a stick then you could make about four hundred of them by Sunday.*
+
+She was looking at it as though I'd handed her the sky.
+
+*Isn't it against the law?* she asked me.
+
+I said that I expected so.
+
+**What they ate:** Dried fish. It dries in about four minutes.
+
+**Who ate it:** Everybody but the ones on the hill. They'd had ices.
+
+---
+
+[Back to How I Got on the Boat](log-01-how-i-got-on-the-boat.md)
+
+[The front of the book](README.md)
+
+[On to The Island Where Nobody Had Done It](log-03-the-empty-chair.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-03-the-empty-chair.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-03-the-empty-chair.md
+
+# The Island Where Nobody Had Done It
+
+**Emotional energy:** A great stone hall. Two hundred people on their knees in front of a chair and there isn't anybody in it.
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+They'd all walked down to meet the boat in very good coats. They were so sorry.
+
+That was what I noticed. Everybody on that island was sorry. You'd see a man being put out of his house and there'd be a fellow with a ladder and he'd be patting him on the back. *I'm so sorry* he'd say. *It isn't me. It's the Arrangement.*
+
+I heard about it all morning. A baker'd shut up his shop and there were some people outside with their hands on the glass. He'd got tears in his eyes. *The Arrangement won't allow it.* There was a woman whose boy had been sent off down the mines. *Who sent him?* I asked her. *Nobody* she said. *It's how the Arrangement came out this year.*
+
+Mr. Gannet was delighted. He said that it was the most advanced place that he'd ever been in. It'd got nobody's thumb on the scale.
+
+I said that I'd like to see it.
+
+They took me up to the hall. It was a big stone place and there was a long carpet. There were about two hundred people and they were on their knees and they were bringing up papers and laying them down on a step. There were some men in gray who'd pick up a paper and read it. They'd look up at the top of the steps. They'd wait. They'd write something at the bottom.
+
+And I looked up there and there was a chair.
+
+It was a lovely chair. It had lions on it. There wasn't anybody in it.
+
+*Where is he?* I said to one of the gray ones.
+
+*Who?*
+
+*Whoever sits there.*
+
+He looked at me as though I'd asked him what color Tuesday was. *Nobody* sits *there* he said. *That's what makes it fair.*
+
+*Then how do you know what it says?*
+
+*One gets a feeling* said the man in gray. He'd dropped his voice. *One tries to think what it would want.*
+
+*And what's it generally want?*
+
+He went a bit pink. *It generally wants for things to go on* he told me.
+
+I watched it for the better part of an hour. There was a man who came up with his paper and he was shaking. It was about his roof. The gray fellow read it. He looked up at the chair. I looked at the chair too. It didn't do a thing. *I'm so sorry* he said. He wrote *No.*
+
+I'd been on my feet since four that morning. I'd got a stone in my shoe.
+
+I'll say that I didn't plan it.
+
+I went up the steps and I sat down.
+
+There was a noise like all of the air going out of a cow. Somebody screamed. I'd got my shoe off. I was shaking it.
+
+*It's a bit on the* stony *side* I told them. *You could do with a cushion.*
+
+*You* — said the man in gray. *You're in the* —
+
+*I am* I said. *What was that fellow's name with the roof?*
+
+Nobody could speak. He was right there on the bottom step with his mouth open. *It's Willem* he said.
+
+*Well Willem. What's it need?*
+
+*It's about nine boards.*
+
+*Has anybody got nine boards?*
+
+It was very quiet. There was a man over by the wall and he put up his hand. He did it slowly as if he thought that it might come off. *I've got some* he said. *I've got about forty. I've had them for years. I'd have given him some. I thought that it wasn't* allowed.
+
+*Who said so?* I asked him.
+
+He looked at the gray man. The gray man looked at the chair. I was in it. I'd got my stocking foot up on a lion.
+
+I've never seen two hundred people have the same thought at the same time. It went across that hall like a draft. They were looking at each other. They were looking at all of those papers and there were *hands* on the bottom of every one of them. You could see the ink on their fingers.
+
+*It was* me somebody said. She said it so softly.
+
+And do you know that some of them started to weep and some of them were so angry that they'd have thrown me out of the window? It was about half and half. I put on my shoe.
+
+**What they ate:** The gray ones had veal. They were very sorry about it.
+
+**Who ate it:** See above.
+
+---
+
+[Back to The Island of the Sold Shadows](log-02-the-sold-shadows.md)
+
+[The front of the book](README.md)
+
+[On to The Island of the Tall Shoes](log-04-the-tall-shoes.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-04-the-tall-shoes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-04-the-tall-shoes.md
+
+# The Island of the Tall Shoes
+
+**Emotional energy:** People going by up over your head. A creaking noise. Somebody very small and dusty's holding a man up by the ankle.
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+You heard that place before you could see it. *Clonk. Clonk. Clonk.*
+
+They were all of them up on blocks. It was their shoes. The more that you were thought of then the higher you'd got to have them. A clerk'd have about a foot and a half. A doctor'd have a yard. There was a judge going across the square and he was up on a pair that were as tall as a house and he'd got a look on his face like a man on a ledge.
+
+They couldn't walk. That's what came of it. They couldn't bend over or go up a stair. They couldn't pick up a spoon. If one of them wanted to go to the shop then he'd have to have four people. There'd be one at each ankle and there'd be one in front and one behind with a pole. Those were barefoot. They were about up to your waist from all of that stooping and they were as strong as mules.
+
+I went to see the kitchen.
+
+*What do they do when they fall?* I asked the woman there. She was called Bim. She'd got feet like a pair of flatirons.
+
+*They don't fall* she said. *Somebody's always got them.*
+
+*What if you let go?*
+
+She'd been chopping something. She'd stopped.
+
+*They'd break* said Bim.
+
+I had supper with the great folks. They'd got the table up on stilts so as to reach it. It was a cold sort of a party. There was a wind. They'd all got to talk very loudly since they were so far apart. *HOW IS YOUR SISTER?* *SHE IS UP ANOTHER INCH!* None of them could look at any of the others because if you turned your head too fast then you'd go over.
+
+There was a lady next to me. She was up the highest of anybody. She'd got diamonds on. She'd got ahold of the edge of the table with both hands so that her knuckles were white.
+
+*Is it nice up here?* I hollered to her.
+
+*IT'S AN HONOR* she said.
+
+She leaned over. She'd done it a very little bit at a time. She'd got her lips almost at my ear.
+
+*I haven't touched the ground since I was six* she whispered. *What's it like?*
+
+I didn't know what to say to her. I'd never thought about it.
+
+*It's warm* I said. *It's a bit gritty. It gets up between your toes.*
+
+She shut her eyes. There was a tear going down her nose and she couldn't wipe it because she couldn't let go.
+
+It was later on that night. I couldn't sleep and I'd gone out in back. There was a moon. And there was somebody in the yard by the pump. She was sitting on the edge of a rain barrel and she'd got the straps undone. There were those two great big things lying there on their sides in the dirt like a couple of dead horses.
+
+Bim had her by both hands.
+
+*I'll fall* the lady was saying.
+
+*You'll fall about four inches* said Bim. *I've been holding you up for thirty years my duck. I know what you weigh.*
+
+She put one down. She put her *foot* down. It was as white as a fish. She'd got it on the ground and she made a noise. I won't try to spell it.
+
+She'd put down the other one.
+
+They were just the same height. That's what I remember. They were standing there in the mud and they were looking right at each other. I don't think that either one of them had ever seen the other one's face from there. The lady had put up her hand and she was touching Bim's back. It was all in a knot.
+
+*I didn't know* she was saying. *I couldn't* see *you from up there. I thought that I was walking.*
+
+I went in. I didn't want to be a third.
+
+**What they ate:** Little things on sticks. You couldn't have a fork.
+
+**Who ate it:** Whoever could reach. Bim and the rest had what fell.
+
+---
+
+[Back to The Island Where Nobody Had Done It](log-03-the-empty-chair.md)
+
+[The front of the book](README.md)
+
+[On to The Weeping Bank](log-05-the-weeping-bank.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-05-the-weeping-bank.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-05-the-weeping-bank.md
+
+# The Weeping Bank
+
+**Emotional energy:** Rows of little glass bottles. A clerk's holding one up to the light. There's a child being told a sad story on purpose.
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+I'd got an onion.
+
+I'd better explain it. It was my first day ashore there and I'd got a stall in the market and I was cutting up some onions for a stew. I was going like a fountain. And I looked up and there was a whole crowd and they were staring at me with their mouths open. There was a man in a tall hat pushing his way through. He'd got a bottle.
+
+*Madam* he said *you're* spilling *it!*
+
+That's what they used for money.
+
+They'd weigh it. It had to be real. You'd go down to the bank and there'd be a clerk with a little dropper and he'd put some on his tongue. *That's only hay fever* he'd say or *that's grief. That's the good stuff.* A broken heart'd buy you a horse. You could get a week's bread for a stubbed toe.
+
+You'd think it might make people tender. I did. I thought *well here's a place that'll know what it's worth.*
+
+They'd got a street and it was all rich people's houses. They'd got cellars that were full of it. It was in casks. And you'd never seen such dry folks in your life. They'd got faces like a plate. They hadn't shed one in years. They'd never had to. They *bought* it.
+
+And down in the low part of the town was where it got made.
+
+There was a big shed with some windows up high. I went in there with a pie. There were rows and rows of benches and there were women on them and men and there were a good many children. There was a fellow up in front and he was reading out loud. It was about a dog that waited for its master. He'd got a lovely voice. They all had a cup tied on under their chin.
+
+*Eleven hours* a girl told me. She couldn't have been more than nine. *It's not so bad in the mornings. It's in the afternoon that you run out.*
+
+*And what do they do then?*
+
+*They tell you something about your own mum* she said.
+
+I'd got to sit down.
+
+*Doesn't anybody ever cry for himself?*
+
+*You can't* said the girl. *It'd be a waste.* She was very serious about it. *My brother died and I did it in a jar. It got the roof fixed.*
+
+I asked her if she'd been sad. She'd looked at me like it was a trick.
+
+*I don't know* she said. *They took it before I could see.*
+
+I've been a good many places and I don't know that I've been any that was sadder than that one and there was nobody there who could tell you so.
+
+I'll say what I did and then you can think what you like. I had a pie and I'd got my hands. I took that cup off of her. I untied it. The fellow in the front had quit reading. I got her up on my lap and she was all bones and I put my arms around her and I said *tell me about your brother. What was his name? I won't sell it.*
+
+She was as stiff as a chair.
+
+*It was Dov* she said. *He could whistle with a leaf.*
+
+It started. It was going all down the front of my apron. There was about forty pounds' worth. There was a man over by the door yelling for somebody to bring a basin. And one of the women on the next bench had reached up. She'd got her own cup in her hand. She was looking at it.
+
+She turned it over. It went out onto the floor.
+
+*Mine was Anna* said the woman.
+
+There was a whole row of them doing it. *Mine was Piet.* You could hear it going *pat pat pat* on the boards. You never saw anybody spend so much. They were all as poor as mice when they were done. They'd got wet faces and they'd got their arms around each other and there wasn't a dry thing left in there but the man with the book.
+
+And then he went.
+
+**What they ate:** Bread. It was salty.
+
+**Who ate it:** I gave out the pie.
+
+---
+
+[Back to The Island of the Tall Shoes](log-04-the-tall-shoes.md)
+
+[The front of the book](README.md)
+
+[On to The Island That Had Cured It](log-06-the-word-that-wasnt-allowed.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-06-the-word-that-wasnt-allowed.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-06-the-word-that-wasnt-allowed.md
+
+# The Island That Had Cured It
+
+**Emotional energy:** Bright paint. A brass band. Every window's got a face in it and every face is smiling with all of its teeth.
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+There was a banner over the harbor. *WELCOME TO THE HAPPY ISLE. NOBODY HERE IS* and then somebody'd painted over a word.
+
+There was a band. There was a mayor with a sash. They were so very glad to see somebody. They'd all got the same smile on. It was a good one and it went right back to the ears.
+
+*It used to be a dreadful place* the mayor told the captain. *Oh you've no idea. There was a* great *deal of it. Every other house had it. You couldn't walk down the street without somebody wanting to talk to you about it. And then my grandfather had a stroke of genius.*
+
+*What did he do?* said Captain Peel.
+
+*He made it against the law to say so.*
+
+It'd worked like a charm. They'd kept a record. In the first year there'd been nine thousand complaints of it. The next year there were four. *Four! And now it's been thirty-one years and there hasn't been one single case!* The band played something.
+
+I went to look for the kitchens and I couldn't find one. I mean that I couldn't find a big one. They'd each got their own. It was a little tiny one with one little tiny pot. I went down a whole street of them. You'd look in at the window and there'd be a person at a table with one plate. He'd be smiling at the wall.
+
+I knocked on a door. She opened it up about an inch.
+
+*Good evening* I said. *I'm the cook off of the ship. I was wondering if you'd got any thyme.*
+
+*I'm very well thank you!* said the woman.
+
+*I only wanted some thyme.*
+
+*I've never been better!* She was looking past me up and down the street. She'd got a grip on that door. *I've got so many friends! I'm hardly ever* — and she'd stopped. She'd put her own hand over her own mouth.
+
+She was about seventy. Her eyes were as big as saucers. She hadn't said it. She'd only *nearly* said it.
+
+They'd got a cough. That's how I found out. It was a sort of a small dry one. *Hem.* You'd hear it at night. I was lying in my bunk and the boat was right up against the town. It was as quiet as snow. And from way up on the hill there'd be one. *Hem.* It'd be a minute or two. Then there'd be another one from over by the church. *Hem.* It went on until it got light. It was all over the town. It was from every one of those little houses.
+
+I lay there and I listened to it and I thought *well there's nothing wrong with their throats.*
+
+So I went up in the bow in my nightgown. I'm not a singer. I put my hands around my mouth and I did it back. I did it as loud as I could.
+
+*HEM.*
+
+It was dead still. I don't believe that there was anybody on that whole island who was breathing.
+
+*Hem?* said somebody.
+
+*HEM* I said.
+
+There was a light. It was a candle. It was the woman with the thyme. She was at her window in a cap. There was another one two doors down. They were looking across the street at each other. They'd been neighbors for thirty-one years and I don't think they'd ever once been both of them at the window.
+
+Nobody said the word. You could get six months. But I saw the one of them pick up her chair. She was carrying it out of her front door in the middle of the night with her bare feet on the stones. She put it down in the road. She sat in it. She was holding up a little sprig of something so as to have an excuse.
+
+They were all out there by the time that the anchor was up. The road was full of chairs.
+
+I saw the mayor. He'd got his sash on over his nightshirt. He was standing at the end of the street all alone. He'd got that smile on. It was shaking.
+
+*Hem* said the mayor.
+
+Somebody moved over.
+
+**What they ate:** An egg. It was one each.
+
+**Who ate it:** Nobody that anybody knew of.
+
+---
+
+[Back to The Weeping Bank](log-05-the-weeping-bank.md)
+
+[The front of the book](README.md)
+
+[On to The Island with One Door](log-07-the-one-door.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-07-the-one-door.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-07-the-one-door.md
+
+# The Island with One Door
+
+**Emotional energy:** A wall as high as a cathedral. One door in it. A guard who's so thin that his helmet's come down over his eyes.
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+You could smell it from two miles out. It was bread. It was bread and roast meat and there was something with cinnamon in it. Tick was hanging off of the bowsprit with his nose up like a dog.
+
+It was a gray sort of an island and there was nothing growing. There were some people and they were sitting on the ground. They were sitting in rows. They were facing the same way and they'd got bowls. I've never seen folks so thin. You could've played a tune on them.
+
+There was a wall. It went up and up and it went off as far as you could see both ways. That's where the smell was from. And right in the middle of it there was one door. There was a man in front of it with a spear.
+
+*What's in there?* I asked a woman.
+
+*Everything* she said.
+
+It'd been like that since her grandmother. It was all in there. There were ovens and there were orchards and they'd got a river of milk or something of the kind. It wasn't theirs. It belonged to whoever was on the inside.
+
+*Who's on the inside?*
+
+Nobody knew. Nobody'd ever been.
+
+*And have you* asked?
+
+They'd looked at me as if I was simple. *There's a* guard said the woman.
+
+So I went up to him. I'd got my ladle with me. I don't know why. He was a young man and the armor had been made for somebody with a good deal more on him. It'd got gaps. He put his spear across. He had to use both hands.
+
+*Halt* he said. It was mostly air.
+
+*When did you last have something to eat?* I asked him.
+
+He wasn't supposed to talk to me. I could see that. He was looking straight ahead and swallowing.
+
+*They'll bring me something* said the guard. *When I'm relieved.*
+
+*When's that?*
+
+*I'm not sure. My father had this post. And his father.* His knees were knocking. It made a noise like spoons. *It's a very important post. If I wasn't here then they'd all just* go in.
+
+*And what'd happen then?*
+
+*There'd be nothing left* he said.
+
+I could smell the cinnamon. It was so strong that it was making my eyes run. *Have you ever been in there yourself?*
+
+*Me?* said the guard. *Oh no. I'd have to get past me.*
+
+He was a nice boy. He'd got brown eyes. I looked at him and I looked at that door. It was a big oak one and it had iron on it. It'd got a ring. I looked at the place around the ring where it'd be worn if anybody'd ever used it. It was as good as new.
+
+*Has anybody ever tried it?* I said.
+
+*It's locked.*
+
+*Who told you?*
+
+He'd opened up his mouth. He thought. You could see him going back through his father and his father's father. *Well it'd* have *to be* he said. *Or what would I be here for?*
+
+I'm not a brave woman. I'd only like that understood. But I've got a thing about a kitchen that I'm not allowed in.
+
+I went around him. He didn't stop me. He'd leaned over on that spear and I think that it was all that was holding him up. I took ahold of the ring and I didn't even get to turn it. I'd only leaned.
+
+It swung open. It'd never even been *latched.*
+
+The light poured out. It was yellow. There were tables in there and they went back for about a mile. There was a loaf on the nearest one that was as big as a baby and it was steaming. And there wasn't a soul. There was nobody at all. There was some dust on the chairs.
+
+It was all being made by itself as far as I could tell. It'd be made and it'd get cold and then it'd be made again. There was a heap out in back that was as high as a church.
+
+I turned around. They'd all of them stood up. There were about four thousand people standing there with their bowls and nobody was making any noise. They weren't looking at the bread. They were looking at the *door.* They were looking at how it'd just gone open like that. You could see them all counting back.
+
+There was a mother. She'd got her hand up to her mouth. I don't want to know what she was thinking about. I'm afraid that I do know.
+
+The boy was sitting on the ground. He'd got his helmet off. He was looking at his spear.
+
+*I kept them out* he said. *I kept my* sister *out.*
+
+I got down there with him. I'd got a roll. I tore it in half and I blew on it.
+
+*You didn't build it* I told him. *You only believed them. Eat that. Slowly. And then you'd better get up and help me with the plates.*
+
+**What they ate:** Everything.
+
+**Who ate it:** Everybody. I had to show them how to go slow. It'll kill you if you do it too fast.
+
+---
+
+[Back to The Island That Had Cured It](log-06-the-word-that-wasnt-allowed.md)
+
+[The front of the book](README.md)
+
+[On to The Island Where They Didn't Do That](log-08-the-secret-supper.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-08-the-secret-supper.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-08-the-secret-supper.md
+
+# The Island Where They Didn't Do That
+
+**Emotional energy:** Curtains. A blush. Somebody's hiding a bread roll behind her back as if it was a dead bird.
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+I made a very bad mistake there. I'd asked a lady what was for lunch.
+
+She fainted.
+
+It was a respectable town. There were a lot of gloves. They took me into a little room and an old gentleman explained it to me. He'd got to look out of the window while he did it.
+
+*People don't* he said. *Not here.*
+
+*They don't what?*
+
+He was scarlet. *They don't* eat said the gentleman.
+
+I said that they'd all be dead. He said that he was aware of a certain low sort of person who might be *driven* to it. He supposed that there were sailors. But decent folk didn't have any need of that kind and if they did then they'd have the goodness to keep it to themselves.
+
+And I looked at him. He'd got a crumb on his waistcoat. I didn't say a thing. I only looked at it. He saw where I was looking and he put his hand over it and I thought that he was going to cry.
+
+They *all* did it of course. They'd do it in the closet with the door shut. They'd do it at three in the morning with their hand over their mouth so that nobody'd hear them chew. There was a man and he'd been married for forty years and he thought that his wife didn't. She thought that he didn't. They'd each of them been going down to the same cellar on different nights. He told me that. He'd got me in an alley. He said *are you truly a* cook? *Would you say the word* gravy?
+
+They'd got a kind of a prison and it was for people who'd been hungry in public.
+
+And you know that it wasn't only food. It was anything that you'd need. You couldn't say that you were cold. You couldn't say *I'm tired* or *would you sit with me.* They'd got a school and there was a little fellow about four and he'd fallen down. He was sitting there with his knee all bloody. He was looking around at everybody. He'd got his arms out. And you could see him find out. The teacher'd turned her back. It was all over that child's face. *Oh. People don't.* He put his arms down.
+
+I've never forgotten it.
+
+So they were all going about like that. They'd nod to each other in the street. *How do you do?* *I require nothing!* That's what you'd say. *I require nothing!* And everybody was gray and everybody'd got shadows under their eyes and there was every one of them thinking that he was the only one in the whole town who was so *disgusting.*
+
+I'm not a missionary. I didn't go there to do anybody good. I was only making the crew's supper. I'd got a fire going on the beach because the galley was being tarred. It was a chowder. I'd put in some bacon.
+
+The wind had gone around. It was blowing right up the high street.
+
+I heard a curtain. I heard another one.
+
+It was getting dark. There was somebody standing up at the top of the beach. She'd got gloves on. It was the lady who'd fainted. She had her eyes shut and her nose was going.
+
+I didn't look at her. I've fed enough cats. I just said to the pot *I've made too much of this. It's going to go to waste.* I got a bowl and I set it down on a rock. I turned my back.
+
+There was a very long time when nothing happened. Then there was a spoon.
+
+There were about sixty of them by the time that the moon was up. They'd each got their back to everybody else. They were all hunched over. You never heard such quiet eating. It was like mice in a church.
+
+And there was that man from the alley. He'd got a bowl and he was way over by the boats. He'd put his head up to swallow. He looked straight across the fire.
+
+It was his wife. She'd got chowder on her chin.
+
+They looked at each other for about as long as it takes to say a prayer. She'd gone as red as a coal. She'd started to put it down. She was going to run.
+
+*Mildred* he said. His voice was cracking all over. *Is that* bacon?
+
+*Yes* she said.
+
+*Have you* always?
+
+*Since I was born* said Mildred.
+
+He'd got up. He was walking across the sand in front of everyone. He got to where she was and he sat down next to her. They'd got their knees touching. He had a piece of bread in his hand and he was looking at it. Then he held it out. He held it out right up to her mouth where God and the whole town could see.
+
+*Open* he said.
+
+**What they ate:** Two gallons of chowder and all of the ship's biscuit.
+
+**Who ate it:** *I'm sure that I couldn't say* said the gentleman with the waistcoat. He'd had three bowls.
+
+---
+
+[Back to The Island with One Door](log-07-the-one-door.md)
+
+[The front of the book](README.md)
+
+[On to The Courteous Island](log-09-the-necessary-one.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-09-the-necessary-one.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-09-the-necessary-one.md
+
+# The Courteous Island
+
+**Emotional energy:** White flowers. The best manners that you ever saw. There's a girl in a very beautiful dress and nobody'll look her in the eye.
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+They were the nicest people on the whole voyage. I want you to remember that. I was never so well treated.
+
+They'd stand up when I walked in. They wouldn't start until I'd got my spoon. They'd ask you a thing and then they'd *listen.* The houses were as clean as milk. There were no beggars. There was music at night. Captain Peel said that he'd a good mind to retire there. Even I thought so.
+
+On the third day there was a sort of a holiday. There were white flowers on all of the doors.
+
+*What's it for?* I asked the woman whose house it was. She was called Mrs. Loveday. She was doing a wreath.
+
+*It's for the Necessary* she said.
+
+*What's that?*
+
+*It's once a year.* She'd pricked her finger. *It's very sad. Everybody feels it dreadfully. There's one person. They draw lots for it and it's all quite fair. And then she's taken up to the cliff.*
+
+I said *and what happens on the cliff?*
+
+*Well* said Mrs. Loveday. She was looking for some ribbon. *She's Necessary.*
+
+I felt as if I'd swallowed a stone.
+
+She was so gentle about it. She said that I mustn't think that they were *savages.* There was a committee. There was somebody whose whole job it was to see to it that the family got a very nice letter. There was a fund. They'd put a lot of work in over the years on making the dress softer. And they'd got it down from two.
+
+*But what's it* for? I said.
+
+*Oh it's for the* she said. And she'd stopped with the ribbon in her hand.
+
+I waited.
+
+*It's so that things can be like this* said Mrs. Loveday. *Everybody knows that. If there weren't a Necessary then it would all.* She was looking around at the clean plates. *It would be much worse. There'd be a good many more. It's one! It's only* one. *And you can't think of it like that. You'd never get out of bed.*
+
+*Who was it last year?*
+
+She was a kind woman. I saw her look for it. I saw her go into every room that she had in there.
+
+*I don't recall the name* she said. *I'm sure that it's written down.*
+
+I went out. I went up and down that street. I asked everybody. They were all so polite. *It was a boy I think.* *It was somebody from over by the mill.* *One tries not to dwell.* There'd been a hundred and forty of them and there wasn't a person on that island who could tell me one name.
+
+I found her. She was in a little white room with a bowl of fruit. She was about seventeen. She'd got the dress on. She was sitting up very straight so as not to crush it.
+
+*Everybody's been lovely* said the girl. *They've brought so many flowers.* Her teeth were chattering. *I only wish that somebody would* look *at me. They all look right here.* She pointed to a place next to her ear.
+
+I looked at her. I got down and I took her by the chin and I looked at her right in both of her eyes until I'd got it by heart. They were gray. The left one had a brown fleck.
+
+*What's your name?* I said.
+
+*Isolde Marsh.*
+
+I went back out. It was all lit up with candles. They were making their way up the road and they were singing. It was the prettiest thing. And I'd got a ladle and a big iron pan and I stood there in the middle of the road and I *hit* it.
+
+*BONG.*
+
+They'd stopped. They were very startled. Nobody'd ever made a rude noise there.
+
+*HER NAME'S ISOLDE MARSH* I yelled. *SHE'S GOT GRAY EYES. SHE CAN'T ABIDE PEARS.*
+
+*BONG.*
+
+*Madam* somebody said. *Please. It's difficult enough.*
+
+*IT ISN'T NEARLY* I told him. *That's what's the matter with it! You've got it so soft that you can do it in your* sleep! *I want you to do it with your eyes open! Which one of you's going to push?*
+
+*Nobody* pushes said the man. He was quite shocked. *She's simply. She's encouraged.*
+
+*BONG.*
+
+*ISOLDE MARSH!*
+
+It was Mrs. Loveday. She'd got a candle. It was shaking so that the wax was going all over her glove. She'd gone a terrible color.
+
+*It was Peter* she said. *It was last year. Peter Thwaite. He had a stammer.* She'd got her hand on her chest. *He used to bring me my eggs. I knew. I* knew *his name. I said that I didn't.*
+
+There was a man in back of her and he'd put down his flowers. *Ruth* he said. He could hardly get it out. *Mine was Ruth.*
+
+It went on down the road like that. There were a hundred and forty. It took until morning. Nobody was singing. It was the ugliest noise that you've ever heard and I'd not trade it for all of their music. They were howling. They'd got a hundred and forty years of it.
+
+And the sun rose. I'll tell you what I'd been told would happen. I'd been told that if she wasn't thrown off of there then it'd all fall down. The milk would turn and the sea'd rise up over the town.
+
+It rose just the same as it always does. There was a gull.
+
+She was standing out there in her bare feet. She was eating a peach.
+
+**What they ate:** I couldn't tell you. I'd lost my appetite until about nine o'clock.
+
+**Who ate it:** Isolde Marsh.
+
+---
+
+[Back to The Island Where They Didn't Do That](log-08-the-secret-supper.md)
+
+[The front of the book](README.md)
+
+[On to The Island Where the Money Went Off](log-10-money-that-went-bad.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-10-money-that-went-bad.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-10-money-that-went-bad.md
+
+# The Island Where the Money Went Off
+
+**Emotional energy:** A terrible smell. A man running down a road with a wheelbarrow. *Take it! Please! It's only got till Friday!*
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+Now I'll tell you a funny one because I think you've earned it.
+
+It stank. That was the first thing. Mr. Gannet said that it must be the drains. She was hardly tied up when there was a stout man pelting down the dock with a wheelbarrow and he was purple in the face.
+
+*Have you got room for any of this?* he was shouting. *It's Wednesday's! It's good till Friday! I'll give you the lot!*
+
+It was money. It was a sort of a cheese.
+
+They'd made it out of milk. I asked them how come and they said that there'd been a time when it was gold like anybody's. There'd been one family that'd got nearly all of it and they'd put it in a hole. It was as good down there in a hundred years as it'd been on the first day. So they never let go of it. Nobody else could get any. There was a lot of trouble.
+
+And some old woman had said *well what if it went off?*
+
+So it did now. It'd keep for about a week. It was lovely on a Monday. By Thursday then it'd begun to turn. If you'd got any left on a Sunday then it'd walk out of the house by itself.
+
+You never saw people so anxious to buy each other a drink.
+
+*You're building a boat?* a fellow would say. *Have some money! Have it! I'll be back for it whenever you like. Give it to me fresh!* There was no such thing as rent. I mean that they'd tried it but whoever'd got forty houses had such a pile in his front hall by the weekend that his wife left him. There wasn't one bank. There was a woman who kept a sort of a cold cellar but she'd only take you till Saturday.
+
+*But how does a man* save? said Mr. Gannet. He was holding a handkerchief to his nose. He was nearly in tears. *What do you do when you're* old?
+
+There was a very old man on a bench. He'd got a pipe. *What do you do?* he said.
+
+*One puts something by!*
+
+*In what?*
+
+*In the* bank!
+
+*Oh* said the old man. He was thinking it over. *I put it in him.* He was pointing with his pipe. There was a big young fellow going by with a ladder. *And I put some in her. I paid for her schooling. I'd got a whole bucket and it was a Friday. And I put some in the bridge.* He puffed on it. *They all seem to be holding up pretty well. That one brings me my supper. She's got no choice. She's got to get rid of it.*
+
+Mr. Gannet had to go and lie down.
+
+I'd got nineteen shillings. I'd had it sewn up in my hem since before I left home. I'd never told a soul. I used to touch it at night. I'd think *well Nell whatever happens then you've got that.* I'd got a dress that I couldn't dance in because of the weight on the one side.
+
+I was sitting there on the bench next to him and I was turning it over with my thumb through the cloth. It was cold. It'd never gone off. It'd been just the same for nine years and it hadn't *done* one thing. It hadn't fixed a roof. It'd never even been out in the sun.
+
+*What's that you've got there?* said the old man.
+
+*It's in case* I told him.
+
+*In case of what?*
+
+I thought about it.
+
+*In case there's nobody* I said.
+
+He looked at me for a bit. He'd got the kindest face. He moved over and he patted the wood. There was a girl walking up the road with two bowls. She'd seen that there was a stranger and she'd brought the extra.
+
+I didn't give it away. I'd like to tell you that I did. It's in there yet. But I'll say that I've never felt so foolish in my life as I did eating that soup with nineteen shillings banging on my leg.
+
+**What they ate:** Whatever anybody'd let you buy them.
+
+**Who ate it:** I'd put on eleven pounds.
+
+---
+
+[Back to The Courteous Island](log-09-the-necessary-one.md)
+
+[The front of the book](README.md)
+
+[On to The Island of the Listeners](log-11-the-listeners.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-11-the-listeners.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-11-the-listeners.md
+
+# The Island of the Listeners
+
+**Emotional energy:** A fire. Forty people in a ring. It's dead quiet and they're all turned toward one woman and she wishes that they'd stop.
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+I didn't like it there.
+
+I'm telling you because I said that I'd be truthful. I didn't like it one bit for about four days and I'd have left if the rudder hadn't been broken.
+
+They were brown handsome people and they'd got nothing much. There were some huts. They'd fished and they'd got a garden. They hadn't got a king or a bank or a wall. They'd got a fire that they kept going and every night they'd all sit around it.
+
+On the first night an old man had turned to me. He said *who are you?*
+
+I said that I was Nell Barrow and I was the cook.
+
+He nodded. He didn't say anything. None of them did. They'd just all turned a bit so that they were facing me. They went on looking.
+
+*That's all* I said.
+
+They waited.
+
+It was awful. You don't know what it's like. I'd got forty people *paying attention.* Nobody was thinking about what they'd say next. Nobody'd got a thing in his hand. I could hear the fire. I could hear my own stays creak. I said a joke. They smiled. They waited. I said that it was a nice evening. I said that I ought to see about the peas.
+
+I got up and I left. I about ran.
+
+*Those people are half-witted* said Mr. Gannet.
+
+The second night it was the same. The third night I'd stayed on the boat. I was scrubbing a pot that didn't need it. And I found that I was angry. I was so angry that I'd put a dent in it. *Who do they think that they are?* I was saying. *Sitting there with their faces hanging out! What do they want?*
+
+Tick was in the door.
+
+*They don't want anything* he said. *I went. I told them about my dad.*
+
+I said *you never told me about your dad.*
+
+*You were always doing the peas* said Tick.
+
+I put down the brush.
+
+I'd like to say something about how it is for a woman who cooks. You've always got your back to everybody. It's a very good place to be. People will say *isn't she good?* and nobody'll ever say *turn around.* I'd been doing it for twenty-six years. If you'd asked me I'd have said that nobody'd ever wanted to know. And I sat down on a flour barrel and I went back through it and do you know there'd been some? There'd been a man in Bristol. *Nell* he'd say. *Leave that. Sit down.* And I'd say *in a minute.*
+
+He'd waited for about two years.
+
+I went back up there on the fourth night. I didn't bring my ladle. I didn't know what to do with my hands.
+
+*Who are you?* said the old man. He'd said it as if he'd never asked it before.
+
+I'd opened my mouth to say *the cook.*
+
+*I had a baby* I said.
+
+I hadn't known that I was going to. I'd never said it out loud in my life. It was only the fire. There wasn't one of them who made a noise.
+
+*I was seventeen. She was a girl. They took her out by the back. They said that it was for the best and I was to go down and do the breakfast. I did it. I did forty eggs. Somebody said* these are a bit runny. *I never saw her face. She'd be twenty-two. I think that I've been looking at the back of every girl's head in every port for.* I couldn't see. *That's how come I got on the boat. I tell people that it was the rent.*
+
+They hadn't moved. They didn't pat me. They didn't say that it'd been a long time ago. There wasn't a one of them who told me about something of her own. They just *had* it. They'd got it all together like you'd hold up a sheet. I could feel the weight go off of me and I could feel them take it.
+
+It was a long time.
+
+The old man had put a stick on the fire.
+
+*What do you call her?* he said.
+
+I'd never told that to anybody either. *Lark* I said.
+
+And every one of them said it. They didn't say it to me. They'd turned and they were saying it out over the water where it was dark. They said it very quietly so as not to scare her.
+
+*Lark.*
+
+I've been on eleven islands and I've been in the best kitchens in the world. That's the only time that anybody ever fed me.
+
+**What they ate:** Fish. It was a bit runny.
+
+**Who ate it:** I did. Somebody else had made it.
+
+---
+
+[Back to The Island Where the Money Went Off](log-10-money-that-went-bad.md)
+
+[The front of the book](README.md)
+
+[On to The Island That Was Going Under](log-12-the-one-roof.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-12-the-one-roof.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-12-the-one-roof.md
+
+# The Island That Was Going Under
+
+**Emotional energy:** Green water up to the windowsills. A roof with ninety people on it and a goat. Somebody's laughing.
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+There were two islands and they were side by side with a little channel in between. They were both of them going under.
+
+It'd been creeping up for years. It was about an inch a month. You could see the tops of fence posts.
+
+The *Patience* put in at the first one. There was a big hall on the hill and they were all in it and you could hear it from the harbor. They were having a meeting. They'd been having it for eleven years.
+
+*It's the fault of the west side!* somebody was shouting. *They dug too many wells!*
+
+*It's a* natural *cycle!* said somebody else.
+
+There was a man with a chart. There was a man who'd got a rival chart. There was a very rich fellow and he'd built himself a tower and he was up in it with a telescope and he'd got a boat on the top with room for two. He'd shout down every so often that it would all sort itself out. There was water running in under the door. They'd got their feet up on the chairs.
+
+*If one were to* begin *doing something* said the chairman *then one would first have to establish who's to* pay *for it.*
+
+*Glub* said a chair.
+
+I went to see the kitchen. It was six feet under.
+
+I got Tick to row me across. Mr. Gannet came too. I didn't expect to find anybody on the other one. There was only the one roof sticking up. It was a barn. And there was smoke going up from it.
+
+They were all up there. There were ninety people and there was a goat and there were a lot of hens. They'd got a stove. They'd got a clothesline. There was a baby in a drawer.
+
+*Mind the edge!* a woman called to me. *Give me your hand. Have you had anything?*
+
+There wasn't room to swing a spoon. Everybody was sort of sitting on each other. There was a man who'd used to be the magistrate and he was holding somebody's yarn. There was the fellow who'd used to dig the ditches and he was telling the magistrate where to put his elbow. You couldn't have a quarrel. There was no place to storm off to. I saw two sisters try it. They got about four feet and there was the goat.
+
+*How long have you been up here?* I asked her.
+
+*Since April* she said. She'd given me a cup of something. *It was a terrible thing. I had a lovely house. I'd got a parlor. I never used it. I was keeping it nice.* She was looking over the side. You could see it down there. It was all green and there was a fish going in at the window. *I lived next door to that man there for thirty years and I didn't know that he could play the fiddle. He was* shy *about it. He thought that it'd bother me.*
+
+*And did it?*
+
+*I used to lie there and listen for it* said the woman. *I thought that it was the wind.*
+
+It wasn't a holiday. I don't want you to think so. They'd lost some. There was a mark on the chimney for each of them. They were frightened and there was hardly a thing to eat and the water was rising. Somebody'd cry in the night and it'd wake everybody. But I'll tell you what I noticed. When she did then there were nine people who'd got a hand on her before she'd finished the first breath. They didn't have to get up. They were *there.*
+
+They were building something. That's what all of the banging was. They'd got the barn doors off. They'd got everybody's parlor floor. It was the ugliest boat that you've ever seen in your life. It was about the size of a church.
+
+*Who's in charge of it?* said Mr. Gannet.
+
+They'd looked at each other.
+
+*Whoever's got the hammer* said the ditch man.
+
+*And who's going to be allowed on?*
+
+He'd got some nails in his mouth. He'd got to take them out to answer. He was looking at Mr. Gannet as if he was sorry for him.
+
+*It's a* boat he said.
+
+They'd put in ninety places. And then there was a whole lot more bench. I'd paced it off. I'd say that there was room for about four hundred.
+
+*What's all that for?* I asked her.
+
+She was looking across the channel. You could hear them over there. It carried over the water very faint. *Point of order!* somebody was yelling. *Point of order!*
+
+*Well* said the woman. *They'll be wet.*
+
+**What they ate:** Eggs. There was one for every three.
+
+**Who ate it:** It went around. I saw it go past the magistrate and he only pretended to take a bite.
+
+---
+
+[Back to The Island of the Listeners](log-11-the-listeners.md)
+
+[The front of the book](README.md)
+
+[On to The Twelfth One](log-13-home.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-13-home.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/log-13-home.md
+
+# The Twelfth One
+
+**Emotional energy:** A gray harbor. A lot of chimneys. It's home and it's the strangest place that she's seen yet.
+
+*From [Eleven Islands by a Ship's Cook](README.md)*
+
+I said that there were eleven. There's one more and I hadn't meant to count it.
+
+It was raining. She'd put in on the morning tide. I'd been two years and four months. There was a wall and there was a lot of smoke. There was a man on the dock in a cap and he'd got a book. He was charging people a penny to stand on it.
+
+*What's this one called?* said Tick. He'd got tall.
+
+I'd opened my mouth and I found that I couldn't say.
+
+I went ashore with my pan. I'd got my log in my pocket and I had a pencil. I'd done it so many times by then that I went and did it without thinking. I asked where the kitchens were. I wrote down what I saw.
+
+*They're all wearing a kind of a tall hat. The higher it is the better they're thought of.*
+
+*There's a very large building with bread in it. There's a guard. There are some people sitting outside.*
+
+*A man was being put out of his house. I asked who'd done it. I was told that it was the times.*
+
+*I asked a woman how she was and she said* fine thank you. *She'd got a cough.*
+
+*There's a shed with children in it. I couldn't get near enough to see what they were making. They looked to be about nine.*
+
+I'd got down to the end of the street. There was a church and they were all just leaving it and they'd got lovely manners. There was a boy lying up against the railings. He'd got no shoes. He was a sort of a blue color. There were forty or fifty people who went by him. They were all looking at a place just next to his ear.
+
+I'd stopped writing.
+
+I'd been born there. I'd walked down that street every day until I was thirty-eight. I'd gone around that corner with a basket and I'd gone by a boy. It was that boy or it was some other boy. I'd had it in my head that I was in a hurry. If you'd asked me I'd have told you *it's a town. It's just a town. It's how it is.*
+
+You've got to go to eleven islands and get to it from the water.
+
+I thought about what I'd say to somebody who'd just got off of a boat. *Oh it's quite natural. You'll get used to it.* I was thinking of Mrs. Loveday with the ribbon.
+
+It was bucketing down. I was standing there in the road with a frying pan. I'm forty years old. I'm not anybody. I'm a cook.
+
+I've told you that I'm not brave. I'd only ever done those things since I was a stranger there and I'd be gone by Friday. It's no trouble to sit down in another country's chair. This one was *mine.* I'd got to live there. I knew that man in the third row. He was the nephew.
+
+I got the ladle out.
+
+I'd like you to know that my knees were going like spoons.
+
+*BONG.*
+
+They all turned around. There were a lot of umbrellas.
+
+*WHAT'S HIS NAME?* I hollered.
+
+Nobody said a word. The nephew had gone red. The vicar'd got his hand up.
+
+*Does anybody know what his NAME is?*
+
+It was only the rain. It was going off of the end of my nose. I thought *well that's that then Nell. That's the asylum.*
+
+And I heard this little noise from up on the steps. It was a maid. She was about twenty-three or so. She'd got somebody's prayer book and she'd got a plain sort of a face and she was holding an umbrella over a lady. She'd got a brown bird on her hat. She'd made it out of felt.
+
+*It's Sam* she said. It was hardly anything. *It's Sam. He sweeps. He used to stop by the back and I'd.* She'd gone as white as paper. She'd stepped out from under and she'd left the lady standing there in the wet. She was running down those steps. *I haven't seen him since Tuesday. I thought. I didn't like to ask.*
+
+She'd got down on her knees in the gutter. She'd got her hand on his face.
+
+I couldn't tell you what I thought. I'd been looking at the back of girls' heads for such a long time. I'm not going to say it. There are a lot of girls. It was only a bird.
+
+*He's breathing* she said. She was looking up at me. It was raining right in her eyes. *He's cold. He's so cold. I don't know what to do. What do you do?*
+
+I'd got down there too. I'd got my coat off.
+
+*You get ahold of his feet* I told her *and I'll get his arms. And then somebody's going to open one of these doors.*
+
+I looked around at all of them.
+
+*It's not locked* I said. *I'll tell you that for nothing. They never are. It only wants somebody to lean.*
+
+**What they ate:** I'll let you know. I'm just putting the pan on.
+
+**Who ate it:** I counted. There were some.
+
+---
+
+[Back to The Island That Was Going Under](log-12-the-one-roof.md)
+
+[The front of the book](README.md)
 
 
 ---
@@ -528043,228 +529180,3 @@ This folder holds the author's personal selections of quotes from public domain 
 - [frankenstein.md](frankenstein.md) holds 25 quotes from Mary Shelley's Frankenstein, mostly about the creature the author calls Frankenstein: his plea on the glacier, his shelter in the caves of ice, seeing his reflection in a pool, his visit to the blind old man De Lacey, the son beating him with a stick, the family leaving the cottage, the burning of the empty cottage, saving a drowning girl and being shot for it, plus a father's letter grieving his murdered little son. After the quotes the file holds the author's alternative story in four parts with the author's own words exactly as written, in which the blind old man survives and his son dies by accident and Frankenstein seeks forgiveness and cares for the old man until his death and digs his grave and finally knows in his own heart that he is no monster.
 - [quotes-from-the-story-branch-reflections.md](quotes-from-the-story-branch-reflections.md) holds the quotes, and only the quotes, from the AI research library pages that gained a section predicting what might happen, writing a gentler alternative route and comparing both with what really happened, grouped by book from Much Ado About Nothing and Oliver Twist to Black Beauty and Little Dorrit, with new books added at the bottom as more pages are revisited.
 - [violent-quote-reflections-so-far.md](violent-quote-reflections-so-far.md) keeps track of the AI research library's violent-quote reflections, begun on 16 December 2026, each naming the physical violence, deprivation of food or shelter, or dehumanizing in a book quote, tracing where it grew from and processing it through a radically nonviolent, pro-human approach, with a conversation between an evil genius who uses polite words for the violence and a speaker who stays with the pain, abandonment and isolation underneath, starting with Shylock's wish for his daughter's death and continuing through Heathcliff, Frankenstein's creature, Macbeth, the blinding of Gloucester, Jane Eyre, Fantine, Oliver Twist, Uncle Tom, the convict in the graveyard, the mother at Dracula's gate and Polonius behind the curtain.
-
-
----
-
-# FILE: 1-research-click-here-first/book-quote-selections/frankenstein.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/frankenstein.md
-
-# Frankenstein quotes
-
-Quotes from Mary Shelley's *Frankenstein* (1818), copied word for word from the Project Gutenberg text, ebook 84. In this selection the name Frankenstein means the creature, the one people call the monster.
-
-## Chapter 7:
-
-> "William is dead!—that sweet child, whose smiles delighted and warmed my heart, who was so gentle, yet so gay! Victor, he is murdered!"
-
-> "We returned again, with torches; for I could not rest, when I thought that my sweet boy had lost himself, and was exposed to all the damps and dews of night; Elizabeth also suffered extreme anguish."
-
-## Chapter 10:
-
-> "Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded. I was benevolent and good; misery made me a fiend. Make me happy, and I shall again be virtuous."
-
-> "They spurn and hate me. The desert mountains and dreary glaciers are my refuge. I have wandered here many days; the caves of ice, which I only do not fear, are a dwelling to me, and the only one which man does not grudge. These bleak skies I hail, for they are kinder to me than your fellow beings."
-
-## Chapter 12:
-
-> "I had admired the perfect forms of my cottagers—their grace, beauty, and delicate complexions; but how was I terrified when I viewed myself in a transparent pool! At first I started back, unable to believe that it was indeed I who was reflected in the mirror; and when I became fully convinced that I was in reality the monster that I am, I was filled with the bitterest sensations of despondence and mortification."
-
-## Chapter 15:
-
-> "My heart beat quick; this was the hour and moment of trial, which would decide my hopes or realise my fears. The servants were gone to a neighbouring fair. All was silent in and around the cottage; it was an excellent opportunity; yet, when I proceeded to execute my plan, my limbs failed me and I sank to the ground."
-
-> "I knocked. 'Who is there?' said the old man. 'Come in.'"
-
-> "'Enter,' said De Lacey, 'and I will try in what manner I can to relieve your wants; but, unfortunately, my children are from home, and as I am blind, I am afraid I shall find it difficult to procure food for you.'"
-
-> "'Do not trouble yourself, my kind host; I have food; it is warmth and rest only that I need.'"
-
-> "'I am an unfortunate and deserted creature, I look around and I have no relation or friend upon earth. These amiable people to whom I go have never seen me and know little of me. I am full of fears, for if I fail there, I am an outcast in the world for ever.'"
-
-> "'Do not despair. To be friendless is indeed to be unfortunate, but the hearts of men, when unprejudiced by any obvious self-interest, are full of brotherly love and charity. Rely, therefore, on your hopes; and if these friends are good and amiable, do not despair.'"
-
-> "'They are kind—they are the most excellent creatures in the world; but, unfortunately, they are prejudiced against me. I have good dispositions; my life has been hitherto harmless and in some degree beneficial; but a fatal prejudice clouds their eyes, and where they ought to see a feeling and kind friend, they behold only a detestable monster.'"
-
-> "'If you will unreservedly confide to me the particulars of your tale, I perhaps may be of use in undeceiving them. I am blind and cannot judge of your countenance, but there is something in your words which persuades me that you are sincere. I am poor and an exile, but it will afford me true pleasure to be in any way serviceable to a human creature.'"
-
-> "'I also am unfortunate; I and my family have been condemned, although innocent; judge, therefore, if I do not feel for your misfortunes.'"
-
-> "'How can I thank you, my best and only benefactor? From your lips first have I heard the voice of kindness directed towards me; I shall be for ever grateful; and your present humanity assures me of success with those friends whom I am on the point of meeting.'"
-
-> "I struggled vainly for firmness sufficient to answer him, but the effort destroyed all my remaining strength; I sank on the chair and sobbed aloud. At that moment I heard the steps of my younger protectors."
-
-> "I had not a moment to lose, but seizing the hand of the old man, I cried, 'Now is the time! Save and protect me! You and your family are the friends whom I seek. Do not you desert me in the hour of trial!'"
-
-> "'Great God!' exclaimed the old man. 'Who are you?'"
-
-> "At that instant the cottage door was opened, and Felix, Safie, and Agatha entered. Who can describe their horror and consternation on beholding me? Agatha fainted, and Safie, unable to attend to her friend, rushed out of the cottage. Felix darted forward, and with supernatural force tore me from his father, to whose knees I clung, in a transport of fury, he dashed me to the ground and struck me violently with a stick. I could have torn him limb from limb, as the lion rends the antelope. But my heart sank within me as with bitter sickness, and I refrained."
-
-## Chapter 16:
-
-> "'It is utterly useless,' replied Felix; 'we can never again inhabit your cottage. The life of my father is in the greatest danger, owing to the dreadful circumstance that I have related.'"
-
-> "My protectors had departed and had broken the only link that held me to the world. For the first time the feelings of revenge and hatred filled my bosom, and I did not strive to control them, but allowing myself to be borne away by the stream, I bent my mind towards injury and death."
-
-> "When I thought of my friends, of the mild voice of De Lacey, the gentle eyes of Agatha, and the exquisite beauty of the Arabian, these thoughts vanished and a gush of tears somewhat soothed me. But again when I reflected that they had spurned and deserted me, anger returned, a rage of anger, and unable to injure anything human, I turned my fury towards inanimate objects."
-
-> "I lighted the dry branch of a tree and danced with fury around the devoted cottage, my eyes still fixed on the western horizon, the edge of which the moon nearly touched. A part of its orb was at length hid, and I waved my brand; it sank, and with a loud scream I fired the straw, and heath, and bushes, which I had collected. The wind fanned the fire, and the cottage was quickly enveloped by the flames, which clung to it and licked it with their forked and destroying tongues."
-
-> "She continued her course along the precipitous sides of the river, when suddenly her foot slipped, and she fell into the rapid stream. I rushed from my hiding-place and with extreme labour, from the force of the current, saved her and dragged her to shore. She was senseless, and I endeavoured by every means in my power to restore animation, when I was suddenly interrupted by the approach of a rustic, who was probably the person from whom she had playfully fled. On seeing me, he darted towards me, and tearing the girl from my arms, hastened towards the deeper parts of the wood. I followed speedily, I hardly knew why; but when the man saw me draw near, he aimed a gun, which he carried, at my body and fired."
-
-> "This was then the reward of my benevolence! I had saved a human being from destruction, and as a recompense I now writhed under the miserable pain of a wound which shattered the flesh and bone. The feelings of kindness and gentleness which I had entertained but a few moments before gave place to hellish rage and gnashing of teeth."
-
-## An alternative story: the author's reflections on the blind old man and the creature:
-
-In this alternative story the blind old man De Lacey stays alive while his son dies by accident from Frankenstein's panicked strength. Frankenstein stays near the cottage and seeks the old man's forgiveness. Each part below starts with the author's own words exactly as the author wrote them and then shows the story written from those words.
-
-### Part 1: the giant who asks for forgiveness:
-
-The author's words:
-
-> You know and then I'm imagining scenes where the blind man is kept alive in Frankenstein is looking to have the blind man understand he did not mean to kill his son and he wants his forgiveness and so there's this tension where the blind man is like this dude could just beat the s*** out of me whenever and kill me why is he trying to get my forgiveness he might be serious about that but I also don't want to give him my forgiveness cuz he hurt me badly by hurting my son and killing him you know that tension of this Brute who Could Just Kill the blind man whenever is taking time and attention to try to show the blind man he's not a monster
-
-Emotional energy: grief and terror sharing one small cottage with a giant who keeps his hands flat on his knees because he wants to be known instead of feared.
-
-The tension here is one of the oldest knots in power. The person in the room who could end the conversation with his fists is the same person asking to be let into the other man's heart. The old man knows how strong those arms are because those same arms ended his son's life even without meaning to. So every soft word from Frankenstein reaches the old man's ears with a second sound under the words, which is the memory of how fast a person's mind and body can be broken. A request for forgiveness from someone who could kill you sounds like a toll even when the person asking means the request as a prayer.
-
-Why Frankenstein keeps asking: forgiveness is the one thing Frankenstein's strength cannot take. He could steal food and seize a shelter and force silence with a raised arm. But being known as someone who never chose the son's death can only arrive through the old man's own heart freely. So the weakest person in the story holds the only key the strongest person has ever wanted, which means the giant has to learn to wait at a door he could tear off its hinges.
-
-Why the old man holds back: the old man might feel that forgiving the giant is a betrayal of his son, as if letting the anger go means letting the son go too. He also can't tell whether any forgiveness he offers while afraid would be real or just a survival move, like a trembling man saying yes to a fist. And he might worry that forgiveness is a contract: once he gives the word the giant stays forever and the old man loses the power to send him away.
-
-What Frankenstein can do so the ask stops feeling like a threat:
-
-- Tell the old man where he is: Frankenstein can say out loud where he sits and where his hands rest every time he enters, because a blind man cannot see whether the hands are raised.
-- Give the old man the door: Frankenstein can say that one word from the old man sends him out for the night, which hands the old man the only power that matters in the cottage, the power to decide who stays.
-- Make every gift free: firewood and food stay at the doorstep whether forgiveness arrives or never arrives, so the old man is never cold or hungry as the price of his anger.
-- Accept "not yet" and "never" without rage: each time he hears no and stays gentle, Frankenstein shows the old man a crumb of evidence that his heart is not a monster's heart.
-- Ask about the son: Frankenstein can ask what the son laughed at and what songs he sang, so the old man gets to keep his son alive in words and the giant gets to know the heart of the person he lost.
-
-Imagined scene in the cottage:
-
-*Snow ticks against the shutters. The old man sits by a fire built from wood he did not chop. A heavy tread stops at the threshold and does not cross.*
-
-**Frankenstein:** I am at the door. My hands are empty and I am going to sit on the floor by the far wall so you can hear exactly where I am.
-
-**De Lacey:** You stack my wood. You leave bread on my step. Why do you keep doing these things when you could break this cottage apart with one arm?
-
-**Frankenstein:** I keep doing them because I want you to know my heart and a heart can only be shown slowly. The wood stays at your door whether you ever forgive me or not. Say the word go and I go for the night with no anger.
-
-**De Lacey:** Then why ask me for anything at all? My son is in the ground because of your strength.
-
-**Frankenstein:** Your son is in the ground because I grabbed for him in panic and I was too strong and too afraid to know my own grip. I am asking because you are the only person alive who can tell me if a monster did that or a frightened creature did that.
-
-**De Lacey:** And if I say a monster did that?
-
-**Frankenstein:** Then I will sit with the word monster and I will still leave the wood. I would rather hear your real answer than a soft lie you give me because you fear my hands.
-
-*The old man's fingers tighten on the arm of his chair. A log shifts and sparks.*
-
-**De Lacey:** I do fear your hands. I fear them every night you sit there.
-
-**Frankenstein:** Then tell me what would ease the fear. I can sit farther. I can speak before every move. I can leave the bell by your chair so one ring sends me out into the snow.
-
-**De Lacey:** He used to sing when he split wood. Badly. He never knew a single song all the way through.
-
-**Frankenstein:** Will you tell me which songs? I want to know the person I took from you.
-
-*The old man doesn't forgive. But he begins to hum and the giant on the floor stays perfectly still to hear every note.*
-
-### Part 2: how the book differs from the alternative story:
-
-The author's words:
-
-> And then how does that compare in the book to my interpretation of how I want the book to go for myself personally
-
-Emotional energy: a door slammed shut in the book and the same door held open in the alternative story so the grief and the fear can keep talking.
-
-The biggest difference is about time. In the book the conversation between Frankenstein and the old man lasts a few minutes and is cut off before the old man can give any answer. In the alternative story the conversation keeps going for a whole winter even after the worst harm has already happened.
-
-What happens in the book:
-
-- Nobody in the cottage dies: Felix beats Frankenstein with a stick and Frankenstein refuses to strike back, so the family survives untouched.
-- The old man never gets to answer: De Lacey's last words to Frankenstein are "Great God! Who are you?" and then the children rush in, so the reader never learns what the old man thought of the creature's heart.
-- The family leaves: Felix tells the landlord "we can never again inhabit your cottage" and Frankenstein burns the empty cottage, which starts the chain of exile then rage then a deliberate killing of a child far away.
-- Forgiveness is asked only from a dead man: near the very end Frankenstein stands over the scientist's body and asks "What does it avail that I now ask thee to pardon me?" because the one man he asks for pardon can no longer hear him.
-
-What happens in the alternative story:
-
-- The worst harm happens at the cottage itself: the son dies by accident, so the story starts with a much heavier wound than the book's beating and burned empty house.
-- The old man stays alive and stays present: the one person who listened to Frankenstein stays in the room, so the question the book left hanging, whether this creature is a monster, finally gets space.
-- Frankenstein answers the harm with patience instead of revenge: his energy goes into stacking wood and speaking gently and waiting, which echoes chapter 12 where Frankenstein secretly gathered wood for the family fire at night before anyone knew he existed.
-- Forgiveness is asked from a living man who can say no: the ask moves from a corpse to the living old man, which is braver because a living person can answer "never" to his face.
-
-Why the alternative story might feel better to the author: the book shows harm ending a relationship forever, because the family flees and the creature's exile turns into more harm. The alternative story tests the opposite idea, that a relationship can survive even an unthinkable harm if the person who caused the harm keeps showing up gently and hands over the power to send him away and keeps the food and firewood flowing with no price attached. The alternative story also gives the grieving father power, since in the book De Lacey is swept away by his son's fear and never chooses anything. And the alternative story lets Frankenstein test the claim he makes on the glacier, that misery made him a fiend, by letting a frightened old man hear a giant choose gentleness over and over until the old man can judge the giant's heart for himself.
-
-### Part 3: care until the very end:
-
-The author's words:
-
-> You know maybe de Lacy never forgives them but he will be there to shed a tear to tuck him into bed one last time if he passes away in his sleep or to feed him one last time before he passes away or to dig his grave for him like this energy of so-called monster taking care of someone who might never forgive them until the very end and even after their death 🤔
-
-Emotional energy: a giant's hands that once broke a family now spooning soup into a dying old man's mouth with no word of forgiveness ever asked as payment.
-
-This is love that keeps going after the hope of being forgiven has been set down. In the earlier scenes Frankenstein waited at the door hoping forgiveness would eventually arrive. In this ending he keeps tucking the blanket and lifting the spoon even when the old man may die with the word "forgive" never spoken. The care stops being a path toward forgiveness and turns into the whole point, because Frankenstein feeds the old man since the old man is hungry and tucks him in since the old man is cold.
-
-If the old man never forgives and Frankenstein still digs the grave, then nobody can read the wood and the bread and the blanket as a bill to be paid later. The care was free the whole time, and the only way to prove the care was free is for the care to keep going all the way to a grave that can never thank him.
-
-All three of the deepest needs arrive for the old man through the so-called monster's hands. He has food every day, carried to his lips when his own hands shake too much to hold the spoon. He has shelter, because the fire never goes out and the roof gets patched before the snow drips through. And he has deep connection, because someone sits beside him night after night asking about his son and hearing every memory, even the angry ones.
-
-Imagined scene on the last night:
-
-*The fire is low. The old man's breathing rattles. The giant kneels beside the narrow bed with a bowl of broth that has gone lukewarm because he waited for the coughing to stop.*
-
-**Frankenstein:** I am beside you on your left. The spoon is near your lips. Take only what you want.
-
-**De Lacey:** You still announce yourself. After all these winters.
-
-**Frankenstein:** I will announce myself until the end because your ears deserve to know where my hands are.
-
-*The old man swallows a little broth. Some runs down his chin and the giant wipes the drop away with the corner of the blanket.*
-
-**De Lacey:** I never said the word you wanted.
-
-**Frankenstein:** I know. I am not here for the word. I am here because you are cold and I can make the fire bigger.
-
-**De Lacey:** He would have been thirty this spring.
-
-**Frankenstein:** Tell me what he would have looked like at thirty. I want to carry your picture of him after you are gone.
-
-*The old man describes a beard his son never grew and a laugh he imagines deepening with age. The giant listens without moving. Near dawn the old man's hand drifts across the blanket and rests on the giant's enormous knuckles. The hand stays there. No words of forgiveness arrive with the hand and the giant asks for none. When the breathing stops the giant tucks the blanket up to the old man's chin one last time.*
-
-*In the morning the frozen ground resists the shovel for hours. The giant digs beside the son's grave so father and son lie side by side. He lowers the old man gently and then kneels in the dirt.*
-
-**Frankenstein:** You never forgave me and you never had to. Your hand rested on mine at the end and I will never know what the hand meant. I am grateful for every winter you let me sit by your fire.
-
-Everyone in the book who looks human runs from the cottage or never shows up, while the one called a monster digs the grave. The word monster turns inside out here, since the monster in this story is not the creature with the frightening face but whatever force leaves a blind old man alone in the cold, and the creature spends the rest of the old man's life standing between him and that cold.
-
-### Part 4: no monster to himself:
-
-The author's words:
-
-> And it's like the energy of maybe Frankenstein was never told that he was definitely not a monster but maybe towards the end of the story you see that Frankenstein doesn't feel like one no matter what people say anymore 🤣 like this energy of never heard you are not a monster from anyone but he gave so much care that his heart of hearts told him himself from the deepest part of his soul that you are no monster to me 😇
-
-Emotional energy: a quiet warmth rising in a giant's chest beside a fresh grave, the warmth of a creature who finally stops waiting for the world's verdict because his own heart has already spoken.
-
-Frankenstein spent his whole life begging other people to tell him what he is. He asked the scientist on the glacier and he asked the old man by the fire, because he believed the answer had to arrive from outside him like a stamp of approval. In this ending the stamp never arrives and nobody ever says "you are not a monster." And yet the question goes quiet inside him, because winter after winter of spooning broth and patching roofs and announcing where his hands were gave his own heart thousands of pieces of evidence.
-
-A word from someone else can be doubted, since Frankenstein could always wonder whether the old man said the word out of fear of his strength. But Frankenstein was there for every single act of care himself. He felt the weight of the shovel in the frozen ground and the drop of broth he wiped from the old man's chin, so the voice that finally tells him he is no monster is a voice he can trust completely, his own voice speaking from the deepest part of his soul.
-
-There's something almost funny and freeing about the moment the label stops sticking. Villagers might still scream when they see his face, and he might just think, "You can call me a monster but I just spent nine winters tucking a blind man into bed, so I know who I am." The insult bounces off because the insult has nothing left to grab onto inside him.
-
-Imagined scene a year after the burial:
-
-*Spring rain softens the two graves. The giant kneels and pulls weeds from around both stones with careful fingers.*
-
-**Frankenstein:** The children in the village threw rocks at me again today. They shouted the old word. I used to carry that word home and turn the word over and over all night like a stone in my stomach.
-
-*He presses the soil flat around a wildflower he planted last fall.*
-
-**Frankenstein:** Today I set the word down on the road and walked away from the word. I kept wondering why the word felt so light. Then I remembered your broth bowl and your blanket and your hand resting on my knuckles at the very end. A monster would not remember the weight of your hand that clearly.
-
-*He sits back on his heels and listens to the rain on the leaves.*
-
-**Frankenstein:** Nobody ever told me I am not a monster. You never did and the scientist never did. So I will tell myself. I am no monster to me. I am the one who stayed.
-
-A person's sense of who they are can grow out of what their hands keep choosing day after day. People's verdicts still matter, since the screams and rocks keep hurting a living creature's mind and body. But the verdicts stop being the final authority on his heart, because Frankenstein built a life full of care so dense that his own soul couldn't deny the evidence any longer.
