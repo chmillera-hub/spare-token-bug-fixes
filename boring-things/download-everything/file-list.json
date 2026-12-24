@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 7171,
- "total_bytes": 531732598,
+ "file_count": 7185,
+ "total_bytes": 531781635,
  "files": [
   {
    "path": ".gitignore",
@@ -28099,7 +28099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 288648,
+   "bytes": 288813,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -31690,7 +31690,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 47573,
+   "bytes": 47701,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -31699,7 +31699,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
    "title": "Novels by Opus 5.6:",
-   "bytes": 4987,
+   "bytes": 5205,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
@@ -31794,6 +31794,132 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-09-one-rock.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-09-one-rock.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/README.md",
+   "title": "Feeds Eleven",
+   "bytes": 2580,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-01-soup.md",
+   "title": "Whatever Soup (Feeds Eleven)",
+   "bytes": 3325,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-01-soup.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-01-soup.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-02-johnnycake.md",
+   "title": "Walt Dombrowski's Skillet Corn Bread",
+   "bytes": 3526,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-02-johnnycake.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-02-johnnycake.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-03-eggs.md",
+   "title": "Eggs for a Night That You Don't Feel Like It",
+   "bytes": 3255,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-03-eggs.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-03-eggs.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-04-rice.md",
+   "title": "Mrs. Phan's Rice Porridge",
+   "bytes": 3329,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-04-rice.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-04-rice.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-05-beans.md",
+   "title": "Beans (Prison Style)",
+   "bytes": 3504,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-05-beans.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-05-beans.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-06-crust.md",
+   "title": "Pie Crust (Disputed)",
+   "bytes": 4943,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-06-crust.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-06-crust.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-07-permit.md",
+   "title": "One Hundred Peanut Butter Sandwiches (Not Cooked)",
+   "bytes": 4701,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-07-permit.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-07-permit.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-08-birthday.md",
+   "title": "A Cake for Somebody Whose Birthday Nobody Knew",
+   "bytes": 3619,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-08-birthday.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-08-birthday.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-09-manager.md",
+   "title": "Chicken for a Man That Everybody Hates",
+   "bytes": 4423,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-09-manager.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-09-manager.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-10-coffee.md",
+   "title": "Coffee for Somebody Who Can't Talk Yet",
+   "bytes": 3564,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-10-coffee.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-10-coffee.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-11-nothing.md",
+   "title": "Dumplings from Nothing",
+   "bytes": 3662,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-11-nothing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-11-nothing.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-12-blank.md",
+   "title": "Eli's Recipe",
+   "bytes": 3411,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-12-blank.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-12-blank.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-13-yours.md",
+   "title": "(A Blank Card)",
+   "bytes": 684,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-13-yours.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-13-yours.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/README.md",

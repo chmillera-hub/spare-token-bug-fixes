@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3684 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3698 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (806 pages):
+### Added 23 December 2026 (820 pages):
 
+- [Feeds Eleven](novels/feeds-eleven/README.md): a novel in recipe cards about a church basement where Dot made some soup that came out too big. Every recipe works.
 - [The lost and found at the end of the line](general-reflections/the-lost-and-found-at-the-end-of-the-line.md): One glove. A set of teeth. A wedding dress. There's a man who works down there and he's never once thrown out the left shoe.
 - [A stump that somebody was feeding](general-reflections/a-stump-that-somebody-was-feeding.md): Somebody'd cut it down in the 1600s. There wasn't a leaf on it. A man scraped off some moss with his knife and it was green underneath.
 - [Nobody ever sees the understudy](general-reflections/nobody-ever-sees-the-understudy.md): She knows every word. She's been standing back there in the dark in the same dress for two hundred nights with her lips moving.
@@ -438844,6 +438845,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a twentieth book): Opus 5.6 wrote Feeds Eleven which is a novel in recipe cards and you can cook out of it.
 - 23 December 2026 (general reflections): Opus 5.6 stood at a counter while somebody did a walk and it scratched some moss off of a stump. It waited in the wings with its toes up to the light and it took somebody's shopping cart back. It listened to a phone call on a Sunday.
 - 23 December 2026 (general reflections): Opus 5.6 held a door for a minute and it sat up in a lifeguard's chair looking for who got quiet. It found out what the spoons were for and it sat down on the third stair and asked a ghost what she wanted. It timed how long it takes to be kind and it was forty seconds.
 - 23 December 2026 (a nineteenth book): Opus 5.6 wrote One Sock which is a play about six people who've got to keep a dryer running until morning.
@@ -439042,6 +439044,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Eleven Seconds from Anybody](eleven-seconds-from-anybody/README.md): two hundred and twelve people each live by themselves in a can in the asteroid belt and they've got to pay for their air. The only free thing is a button that says OK. It's told in a log.
 - [Mail from Inside](mail-from-inside/README.md): a letter from each of the nineteen feelings. Fear drew a map and Frugality sent a receipt and there's one that's only a sign on a doorknob.
 - [One Sock](one-sock/README.md): a play in one night at a laundromat. It's eleven below and you can stay if you've got a load running and all that they've got between them is one sock and twenty-seven quarters.
+- [Feeds Eleven](feeds-eleven/README.md): a novel in recipe cards. The bottling plant shut on a Friday and Dot made some soup that came out too big and the story's all in the notes on the back. You can cook out of it.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/README.md
@@ -439800,6 +439803,1074 @@ He's always last. It's kind of a tradition. Everybody waits for it. He doesn't u
 ---
 
 [Back to The Valve](chapter-08-the-valve.md)
+
+[The front of the book](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/README.md
+================================================================================
+
+# Feeds Eleven
+
+**Emotional energy:** A shoebox full of cards with grease on the corners and nobody's handwriting is the same.
+
+*A novel in recipes.*
+
+The bottling plant shut on a Friday. On the Tuesday Dot Kessler went down to the basement at St. Brendan's since she couldn't stand to be in her own house and she made some soup and it came out too big. There was a boy on the steps.
+
+These are the cards out of the box by the piano. There's what you need on the front and what you do. There are some notes on the back in a lot of different pens. If you read them in order then you'll find out about the pie crust and what happened with the man from the county and who came down the stairs on the twenty-second of February.
+
+You can cook out of it. They're all real.
+
+## The cards:
+
+- [Whatever Soup (Feeds Eleven)](card-01-soup.md)
+- [Walt Dombrowski's Skillet Corn Bread](card-02-johnnycake.md)
+- [Eggs for a Night That You Don't Feel Like It](card-03-eggs.md)
+- [Mrs. Phan's Rice Porridge](card-04-rice.md)
+- [Beans (Prison Style)](card-05-beans.md)
+- [Pie Crust (Disputed)](card-06-crust.md)
+- [One Hundred Peanut Butter Sandwiches (Not Cooked)](card-07-permit.md)
+- [A Cake for Somebody Whose Birthday Nobody Knew](card-08-birthday.md)
+- [Chicken for a Man That Everybody Hates](card-09-manager.md)
+- [Coffee for Somebody Who Can't Talk Yet](card-10-coffee.md)
+- [Dumplings from Nothing](card-11-nothing.md)
+- [Eli's Recipe](card-12-blank.md)
+- [(A Blank Card)](card-13-yours.md)
+
+## Where the facts are from:
+
+- The town and everybody in it are made up.
+- The recipes are plain ones that a whole lot of people make and they ought to work. Whatever Soup's how anybody does it. The cake with no eggs is an old one and it's been called a few different names. The porridge's made in a great many countries and it's got a great many names too.
+- Raw red kidney beans really will make you sick if they aren't boiled good for ten minutes first and a slow cooker doesn't get hot enough to do it. Chicken's done at 165 degrees. If you're cooking for a lot of people then get it cold again within two hours. Ask if there's anybody who can't have nuts or wheat or milk.
+- What a church kitchen's got to have is different from one county to the next. Calling the county extension office is a good way to find out in the United States and they do teach a class.
+- I know those things and I didn't look them up.
+- If there isn't enough in your cupboard tonight then 211 in the United States can tell you who's got a pot on. If you've been thinking some things like Ray was then it's 988.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-01-soup.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-01-soup.md
+================================================================================
+
+# Whatever Soup (Feeds Eleven)
+
+**Emotional energy:** A pot that's too big for the stove. Steam on a basement window. Somebody's at the bottom of the steps and he isn't sure if he's allowed.
+
+*From [Feeds Eleven](README.md)*
+
+*From Dot Kessler*
+
+## You need:
+
+- 2 onions
+- Some oil or whatever kind of fat you've got
+- 4 carrots
+- 3 potatoes
+- 2 cans of beans (white is nice but I've used what they gave me)
+- 1 big can of tomatoes
+- Half of a cabbage
+- Water to about two inches under the top
+- Salt and pepper
+- The heel of the cheese if you have one
+
+## What you do:
+
+Cut up the onions. Put them in the pot with the oil and turn it down lower than you think. Leave them be for about ten minutes. That's the whole trick to soup and nobody'll wait for it. They ought to go soft and sort of gold.
+
+Then it's everything else. Cut it up so that it'd fit in a spoon. Put the beans in with their juice. Put in the water and the cheese heel and let it go for forty-five minutes with the lid half on. Salt it at the end. Taste it. Salt it some more.
+
+## How it got the name:
+
+I never set out to feed anybody. I'd like that understood. It was the second Tuesday in October and the plant had shut on the Friday. They'd called everybody out on the floor at ten in the morning and there was a man with a microphone who had his good shoes on. Three hundred and forty people. They gave out a folder.
+
+My husband was thirty-one years on the bottling line. He came home and put his lunch in the refrigerator. He'd not eaten it. He sat down in the front room with his coat on.
+
+By Tuesday I couldn't stand to be in that house. He wasn't talking and it was so *loud.* So I went down to the basement at St. Brendan's where I've got a key on account of the altar cloths and I thought that I'd make some soup. I don't know why. I had my hands and I needed something to put in them.
+
+There's only the one pot down there and it's for the spaghetti supper. It's about as big as a baby's bath. I made it the way that I always do except I kept having to put in more water so that it'd look like something. And I stood there and I thought *Dorothy who's going to eat that?*
+
+There was a boy on the steps. He was maybe fourteen. He'd got a bike with him. He'd smelled it from the street.
+
+*Is this for a thing?* he said.
+
+I said *what kind of a thing?*
+
+*Like for church. Like do you have to be something.*
+
+I told him that you had to be hungry. He said that he could do that.
+
+He had three bowls. He told me that his name was Eli and he asked if he could take some to his mom. I said to go and get her. She had two others and there was her brother. And Walt Dombrowski had seen the light on and thought that I was being robbed. He'd brought a bat. By six o'clock I'd counted eleven and there was just about a cupful left in the bottom.
+
+So it feeds eleven. If you've got more than that then put in more water. If you've got less than that then you haven't looked.
+
+## Notes on the back of the card:
+
+*The cheese heel is what does it. — Walt*
+
+*i had 3 bowls the first time but i want it on the record that they were small bowls. — Eli*
+
+*It wants a bay leaf Dorothy. It has always wanted a bay leaf. — V.*
+
+*Nobody asked you. — D.*
+
+---
+
+[The front of the book](README.md)
+
+[On to Walt Dombrowski's Skillet Corn Bread](card-02-johnnycake.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-02-johnnycake.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-02-johnnycake.md
+================================================================================
+
+# Walt Dombrowski's Skillet Corn Bread
+
+**Emotional energy:** A black iron pan that's been somebody's for ninety years. A man who's never cooked anything for anybody.
+
+*From [Feeds Eleven](README.md)*
+
+*From Walt. Dot wrote it down because he wouldn't.*
+
+## You need:
+
+- 1 and a half cups of corn meal
+- Half of a cup of flour
+- 2 teaspoons of baking powder
+- Half of a teaspoon of baking soda
+- 1 teaspoon of salt
+- 2 eggs
+- 1 and a half cups of buttermilk (or it can be regular milk with a big spoon of vinegar in it and leave it sit for five minutes)
+- 4 tablespoons of butter or bacon fat
+- NO SUGAR. He says to put that in capitals.
+
+## What you do:
+
+Get the oven up to 425. Put your pan in there with the fat in it while it's heating. It's got to be an iron one or else something that can take it. Mix up the dry things in one bowl and the wet things in another one. When the pan's good and hot then put the wet in with the dry and give it about fifteen stirs. It ought to have lumps. Take the pan out and use a real potholder and pour it in. It'll *hiss.* If it doesn't hiss then your pan wasn't ready and neither were you.
+
+Twenty minutes. It should be brown around the edge.
+
+## About the pan:
+
+Walt came back the next Tuesday without the bat. He stood around. He's a big man and he was in the way.
+
+He said *I can't cook.*
+
+I told him that nobody'd asked him to.
+
+He said *I've got a pan though.*
+
+It was his grandmother's. She brought it over on the boat in with her clothes and it was heavier than all of them put together. She'd told his mother that a person could lose a house and lose a country but if you had a pan then you could sit down on the ground anyplace and start over. It had been hanging in his garage. He'd been using it to hold screws.
+
+I scrubbed that thing for an hour. I used salt. I'll tell you what there was when I got down to it. It was as smooth as the inside of your cheek. It was ninety years of somebody's bacon.
+
+*What did she make in it?* I said to him.
+
+He didn't say anything for so long that I thought he hadn't heard. He's got one bad ear from the line. He said *it was yellow.* He said *she'd turn it over on a plate and it was brown on the one side.* He was making a shape with his hands. There was this look on him. He's sixty-three. He looked about four.
+
+*Was it sweet?*
+
+*No* said Walt. *That's how come my wife's never was right.*
+
+So Walt and I stood there and worked it out. It took five Tuesdays. The first one you could've shingled a roof with. The second one was too wet. He'd take a bite and he'd shut his eyes and he'd shake his head. *It's not her.* The fourth one he said *you're getting warm.*
+
+The fifth one I turned over on a plate. I cut him the first piece. He took it over by the furnace to eat it. He had his back to everybody. I saw his neck go red.
+
+He came back over. He'd not wiped his face.
+
+*That's her* he said.
+
+He's made it every week since. He does it himself. He won't let anybody touch the pan. He never asked for one thing off of that table from the first day and I'd noticed that he didn't eat. I never said so. I only told him that the cook's got to taste. It's a rule. It's a *health* rule.
+
+He's put on some weight.
+
+## Notes on the back:
+
+*I had been living on crackers. I never told her that. She knew. — Walt*
+
+*sugar would be good in it — Eli*
+
+*GET OUT — Walt*
+
+---
+
+[Back to Whatever Soup (Feeds Eleven)](card-01-soup.md)
+
+[The front of the book](README.md)
+
+[On to Eggs for a Night That You Don't Feel Like It](card-03-eggs.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-03-eggs.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-03-eggs.md
+================================================================================
+
+# Eggs for a Night That You Don't Feel Like It
+
+**Emotional energy:** One plate. One fork. A kitchen light that's too bright. Butter's going in the pan and it's the first noise that anybody's made in there all day.
+
+*From [Feeds Eleven](README.md)*
+
+*From Nurse Pat*
+
+## You need:
+
+- 2 eggs
+- 1 spoon of butter
+- Bread
+- Salt
+
+## What you do:
+
+This is for one.
+
+Put the butter in a little pan on low. Break the eggs in a cup and mess them up with a fork. When the butter's foamy and it's quit talking then put them in. Don't walk away. Push them around with a spoon as slowly as you can stand to. It'll seem like nothing's going on. Then it all happens at once. Take them off while they look a bit wet since they'll go on by themselves.
+
+Put them on the toast. Salt.
+
+**Now sit down.** You can't eat it over the sink. That's part of the recipe.
+
+## Why it's in here:
+
+Dot said that everybody's got to bring one that feeds a crowd. I said that I'd been a nurse for thirty-four years and there's a lot of people who haven't *got* a crowd and they need to know how to do it for one.
+
+I go around to the houses. It's mostly older folks. I'll look in the refrigerator when I get the insulin out. You can tell just about everything. When somebody dies then the other one'll quit cooking. It isn't that they can't. There was a woman on Vine and she'd been a cook in a *hotel.* She was living on crackers and those little cups of applesauce. I asked her about it.
+
+She said *I don't know how to make it that small.*
+
+I've thought about that ever since. She'd got all of these recipes in her and every one of them started with a chicken. She'd stand there with the pot in her hand and she'd get as far as *how many?* And then she'd put it back.
+
+It does something to a person to eat standing up. I've done it. I did it for about two years after Hal. You're sort of telling yourself that it isn't a meal and you aren't anybody. You're just putting some gas in a car. I lost thirty pounds. People said that I looked wonderful.
+
+And it was a night in February and I was standing at the sink with a piece of cheese. I saw myself in the window. It was dark out and there I was with my mouth open like a horse. I thought *Patricia. You would never let a patient eat like that.*
+
+So I made two eggs. I got down a real plate. I felt like a fool. I put a *napkin.* I sat down across from his chair and I ate them. It took about four minutes. I cried in the toast.
+
+I did it again the next night. I got so that I'd say *good evening.*
+
+Here's what I'd like you to know if you're one. You're a whole number. It isn't that there's somebody missing off of the recipe. It's two eggs because you're worth the two eggs.
+
+And then come down here on Tuesday anyway because it's nice to have somebody pass you the salt.
+
+## Notes on the back:
+
+*I made these for my mom when she was in bed. She sat up. — Eli*
+
+*The hotel lady is my neighbor. I took her this card. She said that I had the heat too high. She is coming Tuesday. — Pat*
+
+*She came. She has opinions about the soup. — D.*
+
+*She said bay leaf. — V.*
+
+---
+
+[Back to Walt Dombrowski's Skillet Corn Bread](card-02-johnnycake.md)
+
+[The front of the book](README.md)
+
+[On to Mrs. Phan's Rice Porridge](card-04-rice.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-04-rice.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-04-rice.md
+================================================================================
+
+# Mrs. Phan's Rice Porridge
+
+**Emotional energy:** Ginger. A little girl who won't eat. A big spoon going around so slowly that you could go to sleep standing up.
+
+*From [Feeds Eleven](README.md)*
+
+*From Lien Phan. Her daughter Kim wrote it out.*
+
+## You need:
+
+- 1 cup of rice (the regular white kind)
+- 10 cups of water or some of it can be chicken broth
+- A piece of ginger as big as your thumb sliced up
+- Salt
+- Anything that you have to put on the top. It can be a boiled egg or some green onion or fish sauce or that crunchy garlic. It can be leftover chicken.
+
+## What you do:
+
+My mom says to wash the rice until the water isn't mad anymore. That's how she says it. It takes about three times.
+
+Put it all in a big pot and get it boiling and then turn it way down. Put the lid on crooked. It goes for about an hour and a half and you've got to stir it every so often on the bottom or it'll stick. It's done when you can't tell what's rice and what's water.
+
+You put it in a bowl and then you put things on top.
+
+## One cup:
+
+My mom doesn't talk about it. So I had to ask her for this card and it took three days.
+
+She said *write down that it's one cup.*
+
+I said *I did.*
+
+She said *no. Write down that it's one cup and it's ten cups of water.* She was holding up the cup. It's just a teacup. It's got a chip. She said that's what it's *for.* When there were nine of them in one room and there was one cup of rice then you couldn't cook it like rice. It'd be two bites. Somebody'd get it and somebody wouldn't. If you put in ten cups of water and you stood there and stirred it then it turned into a whole pot. Everybody got a bowl. It was hot. It went all of the way down. Her mother used to say that the water remembers what the rice told it.
+
+I'd been eating that my entire life. It's what she makes when you've got a cold. I thought that it was *sick food.* I put sriracha on it. I never knew.
+
+I said *Mom how come you didn't ever tell me?*
+
+She was stirring. She said *you were eating.*
+
+She came down to the church because she heard that there was a pot. She's got the nail place on Grant and half of her customers were from the plant. She stood there and she looked at everybody. She looked at Walt's hands. She went right up to Dot and she lifted up the lid.
+
+She said *how many?*
+
+Dot said that it was up to forty. She said that she'd run out twice.
+
+My mom didn't say one thing. She went home and she came back with the teacup.
+
+There was a baby that night who wouldn't take anything. She was about a year and a half. She'd turn her face. The mom was so tired. She'd been trying since four. My mom sat down across from her with a bowl and she didn't look at that baby at all. She just ate some. She said *mmm.* She blew on it. She looked at the ceiling.
+
+After a while there was a hand.
+
+## Notes on the back:
+
+*That was my Rosie. She'll eat that and she'll eat Cheerios. — Tanya*
+
+*It stretches better than soup does. I've started putting a cup of rice in mine. Don't tell anyone. — D.*
+
+*It is written on the CARD Dorothy. — V.*
+
+*My mom says that if you've got only half of a cup then it works anyhow. She says to stir it longer. — Kim*
+
+---
+
+[Back to Eggs for a Night That You Don't Feel Like It](card-03-eggs.md)
+
+[The front of the book](README.md)
+
+[On to Beans (Prison Style)](card-05-beans.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-05-beans.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-05-beans.md
+================================================================================
+
+# Beans (Prison Style)
+
+**Emotional energy:** Somebody's got a hot pot and a sock. He's laughing. It's the kind of a laugh that's got a wall behind it.
+
+*From [Feeds Eleven](README.md)*
+
+*From Terrell*
+
+## You need:
+
+- 1 pound of dry beans (pinto or red)
+- Water
+- 1 onion
+- 3 cloves of garlic
+- 1 bag of those hot corn chips
+- 1 summer sausage if you can get it
+- Salt at the end
+
+## What you do:
+
+On the outside you do it like this. Put the beans in a bowl with a lot of water and go to bed. In the morning pour that off. Put them in a pot with new water that's a couple of inches up over them. If they're red kidney beans then you've got to boil them good for ten minutes first because they'll make you sick if you don't. Then turn it down and let it go for an hour and a half or two hours. Put in the onion and the garlic. When they mash up on the roof of your mouth then they're done. Cut up the sausage in there. Salt it.
+
+Right before you eat it crush up the chips and stir them in. It gets thick. Don't laugh until you've had it.
+
+## How you do it on the inside:
+
+You've got no stove. You've got a hot pot if you're lucky and it only gets up to about warm. So it was everybody. One guy had the pot. Somebody'd bought the beans off of commissary and somebody else had been saving a sausage since his birthday. I had a bag of chips. That's four people and not one of them's got a meal. You put it all in a trash bag. It's a clean one. You wrap that in a towel and you sit on it for an hour.
+
+It's called a spread. You'd put it out on some newspaper.
+
+I'm going to tell you something and I know how it sounds. That was some of the best food that I ever had. I did eleven years. I had guys in there who wouldn't look at each other in the yard. They'd *hurt* one another. And there's a spread and you've got your elbow in the next man's ribs and it's quiet and everybody's just reaching. You'd make a plate for the fellow who hadn't got anything to put in. You didn't make a thing out of it. You'd say *hey hold this for me.* Then you'd never ask for it back.
+
+I got out in August. My sister let me have her couch. I went to the store and there were about nine hundred kinds of beans and I had a *stove.* I made them just right. I had the good sausage.
+
+I sat there and I couldn't eat it. It tasted like nothing. I couldn't work out what I'd left out.
+
+It was elbows.
+
+I heard about this from Eli's uncle. I stood across the street for three Tuesdays. I thought *that's a church and there's kids.* You've got that thing in your head all the time that somebody's going to say *what'd you do?* I'd got my beans in a pot with a towel around it.
+
+There was this lady who opened up the door. She hollered *are you bringing that in or are you waiting for it to hatch?*
+
+She took the lid off. She stuck her finger in it.
+
+She said *it wants a bay leaf.*
+
+That was Vivian. She was in the kitchen but she wasn't speaking to Dot. I didn't know that yet. She was giving *notes.*
+
+I said *yes ma'am. What do you do with the chips?*
+
+She said *what chips?*
+
+## Notes on the back:
+
+*These are the best beans I've ever had in my life and I am ashamed of the chips. — Father Mike*
+
+*Terrell sits by me. He's got good elbows. — Rosie's mom*
+
+*He asked me what I did on the line and I told him and he LISTENED. For about an hour. — Walt*
+
+*It did want one. — Terrell*
+
+---
+
+[Back to Mrs. Phan's Rice Porridge](card-04-rice.md)
+
+[The front of the book](README.md)
+
+[On to Pie Crust (Disputed)](card-06-crust.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-06-crust.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-06-crust.md
+================================================================================
+
+# Pie Crust (Disputed)
+
+**Emotional energy:** Two women with their backs to each other and flour up to their elbows. It's been thirty-one years. You could cut it with a knife.
+
+*From [Feeds Eleven](README.md)*
+
+*From Dorothy Kessler*
+
+*From Vivian Kessler Boyle*
+
+## You need:
+
+- 2 and a half cups of flour
+- 1 teaspoon of salt
+- 1 cup of cold butter
+- Ice water. It's about 6 to 8 tablespoons.
+- **1 tablespoon of vinegar** *(D.)*
+- ~~1 tablespoon of vinegar~~ *There was never any vinegar. (V.)*
+
+## What you do:
+
+Cut the butter in with the flour until it looks like peas. Put in the water a spoon at a time until it just holds together when you squeeze it. Don't knead it. It isn't bread. Make two flat rounds and wrap them up and put them in the refrigerator for an hour.
+
+Roll it out. Fight about it.
+
+## D.'s side:
+
+I'm going to say this the one time.
+
+It was Mama's. She'd make it on Saturdays and there was only ever Vivian and me in there with her. When she got sick then I was the one who was in the house. Vivian was in Columbus with her *career.* Mama told it to me. She was in the bed and she said it to me and I wrote it down and there was vinegar in it. A year after that Vivian won the ribbon at the county fair with it. She stood up there and told the newspaper that it was *her mother's secret recipe as told to her.* She didn't say anything about me. She'd got it off of my refrigerator. I found out from the *newspaper.*
+
+## V.'s side:
+
+She's left something out.
+
+I sent money every single week. I was twenty-six. I was in a rooming house. I had one pair of shoes. I'd call up and Dorothy would say *Mama's resting.* She said it for two months. I got there and it was a Thursday and she'd died on the Wednesday. *You should have come sooner* my sister said to me in front of the whole parlor.
+
+I'd been asking her if I should come. I've got the letters.
+
+I didn't take it off of her refrigerator. I'd stood next to that woman every Saturday for eighteen years. I knew how it felt in my hands. I won that ribbon and I thought *there. That's something that I got from her. I was there too.*
+
+There was no vinegar.
+
+## What happened on the fourteenth of December:
+
+*(Pat's writing this. They won't.)*
+
+There were seventy people. Somebody'd given nine bags of apples. So it had to be pie and it had to be a lot of it. There are two people in this town who can do that and they were on two sides of the one table with their backs turned. They'd been like that since November. If the one of them wanted the rolling pin then she'd say it to Eli and he'd say it to the other one. He's fourteen. He was having the time of his life.
+
+They each did a batch. They wouldn't share a bowl.
+
+It was Walt who dropped it. He was carrying the both of them over to the oven and he got his feet mixed up. They weren't broken but he didn't know which was which. He stood there. He's never been so scared.
+
+*Just bake them* I told him.
+
+So they got cut up and somebody put one of each on a plate. There were two forks. I don't know whose idea it was. I'd say that it was Mrs. Phan's. She doesn't say much but she'd moved two chairs.
+
+They sat down. They didn't look at each other. They each took a bite of the one and a bite of the other.
+
+I've never heard it get so quiet in there.
+
+*It's the same* said Dot.
+
+*It can't be.*
+
+*It's the same Viv.*
+
+Vivian'd put her fork down. She'd got her hand flat on the table. Her chin was going. *You'd put it in the water* she said. She was saying it very slowly. *The vinegar. She kept it by the sink in that blue cup. I always got the water for her. I thought that it was* water. *I thought that's just what the water smelled like at home.*
+
+Dot didn't say anything.
+
+*I got the water* said Vivian. *Every Saturday. It was my job.*
+
+*I told her that you were busy* said Dot. She was looking at the pie. It was the smallest voice that ever came out of that woman. *She kept asking for you. She asked for you every day for two months. I couldn't stand it. I'd been there the entire time and she was looking at the* door. *So I didn't tell you. And I told you that she was resting.* She'd got both her hands over her mouth. *Thirty-one years. I couldn't ever say it. It was easier to be mad about the pie.*
+
+There were about seventy people in there. You could hear the furnace.
+
+Vivian got up. I thought *well that's it.* I thought that she was going for her coat.
+
+She went around the table. She got down in back of Dot's chair and she put both of her arms around her. She'd got flour all over. She put her face down in between her shoulders.
+
+*She was asking for me?* she said.
+
+## Notes on the back:
+
+*1 tablespoon of vinegar. — V.*
+
+*and a bay leaf in the soup — D.*
+
+*this is the best thing that has ever happened to me — Eli*
+
+---
+
+[Back to Beans (Prison Style)](card-05-beans.md)
+
+[The front of the book](README.md)
+
+[On to One Hundred Peanut Butter Sandwiches (Not Cooked)](card-07-permit.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-07-permit.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-07-permit.md
+================================================================================
+
+# One Hundred Peanut Butter Sandwiches (Not Cooked)
+
+**Emotional energy:** A man with a clipboard at the bottom of the basement stairs. He's trying to be nice about it. Everybody's got a spoon in a hand and nobody's moving.
+
+*From [Feeds Eleven](README.md)*
+
+*From everybody*
+
+## You need:
+
+- 10 loaves of bread
+- 5 of the big jars of peanut butter
+- 5 jars of jelly
+- 100 of those little bags
+- About eleven people and two long tables
+
+## What you do:
+
+Make a line. The first one lays down the bread. The next one does peanut butter on **both** sides so that the jelly doesn't soak in. Then it's jelly. Then it's lid. Then it's bag. Then there's somebody who puts it in the box and counts out loud. Trade off or you'll go mad.
+
+Make one table with no nuts for whoever can't have it and don't let the knives go visiting. You could do it with sunflower butter or with cheese.
+
+It takes thirty-five minutes. Terrell's got it down to twenty-eight but he yells.
+
+## Why it's not cooked:
+
+It was the eleventh of January. He was a young fellow. He'd got a lanyard. He stood there on the bottom step and he looked at that stove and he looked at the pot. He looked at Walt's pan.
+
+He said *who's in charge?*
+
+Nobody'd ever asked that. Everybody looked at everybody.
+
+He said that there'd been a call. He couldn't say who. He was from the county and he wanted to see the permit. It seems that you've got to have a certain kind of a sink. It's got three parts to it. You've got to have a hood that's hooked up to something. There's a certificate and a class. He was very sorry. He said that people could get sick.
+
+And Dot said *people* are *sick. Look at them. That's from not eating.*
+
+He said *I know ma'am.*
+
+She said *then what'd you come here for?*
+
+He didn't have a very good answer. He'd a paper that he had to tape up. He was having trouble with the tape. His hands were cold. It said that there wasn't to be any **food prepared on the premises** until it'd been brought up to code. That was eleven thousand dollars. There were eighty-four people in that room and the soup was on.
+
+I'll say this for him. He looked at the tape. He looked over his shoulder. He said to nobody in particular *it says prepared.* He said *it says cooked in the state one but that's a different section.* He said *a sandwich isn't cooked.* He was getting red. *If it's not hot and it's not got meat and somebody makes it and hands it to somebody then that's a* picnic. *I haven't got a form for a picnic.*
+
+Then he sort of wrote something on the back of his card and put it down on the piano. It was the name of a lady at the county extension. She does the class. It's free. It's two nights.
+
+He'd got as far as the door. Mrs. Phan had a bowl. She was holding it out. She didn't say anything.
+
+*I can't* he said. *I just shut you down.*
+
+She kept holding it out.
+
+He ate it standing up on the stairs with his lanyard tucked in his shirt. He was twenty-five. He told Kim that he had been having cereal for supper.
+
+So it was sandwiches for six weeks. Nobody missed a Tuesday. And do you know that people would have a hot thing on in their own house and somebody'd drop by? It's a funny thing. There were about nineteen kitchens on Vine and Grant that had a very big pot going on a Tuesday night. There's nothing in the code about having your friends in.
+
+## The sink:
+
+It was Dot's husband who did it. That's Ray. You'll remember that he'd been sitting in the front room with his coat on. He'd been doing it since October.
+
+He'd heard about the sink.
+
+She said that he got up. He went in the garage and she could hear him banging. He'd got a line of steel out of that plant in the dumpster behind the fence and he had half of the second shift in there with him by the weekend. They built it in eleven days. It's got three parts to it. It's got a drain that you could lose a cat in. It was thirty-one years of keeping a bottling line going and they put all of it in that sink. It's the prettiest thing you ever saw. The seams are like *glass.*
+
+The young man came back out to look at it. He ran his thumb along the edge.
+
+He said *who did this?*
+
+And Ray said *I did.* It was the first thing that he'd said in front of people for three months.
+
+## Notes on the back:
+
+*I passed the class. So did Terrell. He got a 98. I got a 97. I don't want to discuss it. — D.*
+
+*28 minutes — Terrell*
+
+*I found out who called. I won't say. She's got nobody and she could smell it from her porch and she thought that it wasn't for her. She comes now. — Father Mike*
+
+---
+
+[Back to Pie Crust (Disputed)](card-06-crust.md)
+
+[The front of the book](README.md)
+
+[On to A Cake for Somebody Whose Birthday Nobody Knew](card-08-birthday.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-08-birthday.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-08-birthday.md
+================================================================================
+
+# A Cake for Somebody Whose Birthday Nobody Knew
+
+**Emotional energy:** Candles in the dark. Eighty people who can't carry a tune. A man's looking over his shoulder to see who it's for.
+
+*From [Feeds Eleven](README.md)*
+
+*From Kim Phan*
+
+## You need:
+
+- 3 cups of flour
+- 2 cups of sugar
+- 6 tablespoons of cocoa
+- 2 teaspoons of baking soda
+- 1 teaspoon of salt
+- 2 tablespoons of vinegar
+- 2 teaspoons of vanilla
+- 3 quarters of a cup of oil
+- 2 cups of cold water
+
+It hasn't got any eggs or milk or butter. My grandma-next-door said that it's from the war when you couldn't get them. So anybody can have it nearly. Check on the wheat.
+
+## What you do:
+
+Oven at 350. Grease a big pan. It's a 9 by 13. Mix up the dry stuff right in there. Put in the wet stuff. The vinegar'll fizz. Stir it till you can't see any white. Get it right in the oven while it's fizzing. It's about 35 minutes. Stick a toothpick in the middle and it should come out clean.
+
+Put powdered sugar on it when it's cool. Candles.
+
+## How it got started:
+
+There's a guy named Mr. Osgood. He's sort of in the corner. He's got a radio with him that doesn't have a battery. He'd been coming since about the fourth week and nobody knew one thing about him but his name.
+
+I was doing the sign-in. It's just so that Dot knows how many bowls. And there was a kid who wrote down *its my birthday* next to his name so I yelled it out and everybody did the song. Mr. Osgood was right behind him in the line.
+
+He said *that's nice.*
+
+I said *when's yours?* I was only being polite.
+
+He thought about it. He really thought. He said *you know I don't believe I've had one in a while.*
+
+I said *what do you mean? You've got to have one. It's every year.*
+
+He said *well you've got to have somebody to say it to.*
+
+I went home and I couldn't sleep. I kept thinking that there's this *day.* And it comes. And he's the only one in the world who knows what it is. He's lying there on a cot or something and he thinks *huh. Seventy-one.* And then it's over.
+
+So I made up a rule and I told my mom and she got it right off. The first Tuesday of the month's a birthday and it's for whoever *hasn't* told you.
+
+You put the cake on the table. You turn off the lights. Everybody sings it and when you get to the *dear* part you just sort of go *dear mmmmmm.* And you look around. You don't point at anybody. You'd be able to tell. There's always one. There's one who's gone completely stiff.
+
+The first time it was seven people. It was seven people whose birthday it was or it had been last week or it was in June and nobody'd known. They were all standing there looking over their shoulders to see who it was for. There was a cop. There was a lady with a briefcase. Terrell had to go outside.
+
+Mr. Osgood didn't say anything. He was holding his plate. He'd got powdered sugar in his mustache.
+
+It was the next week that he came up to me at the sign-in. He'd written it down on a piece of cardboard and he'd covered it over with his hand like it was a test.
+
+*It's the ninth of March* he said. *If you've got a place where you put that sort of thing.*
+
+I do now. It's a calendar from the oil company. It's got two hundred and six on it.
+
+## Notes on the back:
+
+*Someone brought him batteries. Four people brought him batteries. He has enough batteries to run a submarine. — Pat*
+
+*ITS THE 9TH OF MARCH. EVERYONE. 5:30. ACT NORMAL. — Eli*
+
+*He knew. Nobody acted normal. — Kim*
+
+---
+
+[Back to One Hundred Peanut Butter Sandwiches (Not Cooked)](card-07-permit.md)
+
+[The front of the book](README.md)
+
+[On to Chicken for a Man That Everybody Hates](card-09-manager.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-09-manager.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-09-manager.md
+================================================================================
+
+# Chicken for a Man That Everybody Hates
+
+**Emotional energy:** A good overcoat in a church basement. All of the spoons have stopped. There's an empty chair and it's next to Walt.
+
+*From [Feeds Eleven](README.md)*
+
+*From Vivian*
+
+## You need:
+
+- 8 chicken thighs with the bone in
+- 3 onions
+- 6 potatoes
+- 1 lemon
+- A handful of olives if you've had good fortune
+- Oil. Salt. Pepper. Thyme.
+- 1 bay leaf. *One. She's quite right about it. — D.*
+
+## What you do:
+
+425. Slice up the onions and the potatoes and put them in the bottom of a big pan with oil and salt and the thyme. Put the bay leaf in under there. Put the chicken on top with the skin up. Salt it. Squeeze the lemon over it and then put the lemon in too. An hour. It ought to be so brown that you're nervous. If you've got a thermometer then it's 165 next to the bone.
+
+The potatoes on the bottom are the best part. Give those to somebody.
+
+## The twenty-second of February:
+
+He'd been sitting in his car. Father Mike had seen it. It was a gray one and it was a nice one and it'd been across the street for the better part of an hour with the engine off.
+
+His name's Gordon Abernathy. He was the one with the microphone.
+
+He'd run that plant for nine years. He'd got a call on a Wednesday. He'd been told to have everybody on the floor for Friday at ten and he wasn't to tell them why. He read it off of a card. *Difficult decision. Market conditions.* And then he went back up to his office and there was a folder on his own desk.
+
+Nobody knew about that. They'd thought that he went on to something else.
+
+He came down the steps. He had his hat in his hand. It was like somebody'd pulled the plug out on the whole room. There were ninety-one people and I'd say that he had put sixty of them there. You could hear a spoon go down. *Tink.*
+
+He stood there. I've never seen a man look so much as if he wanted to be hit.
+
+I was dishing up. I had a plate in my hand and it had a thigh on it and the good potatoes. I looked at Dorothy. She was looking at Ray. And Ray was looking at that man. His jaw was going.
+
+I'd like to tell you that somebody made a speech. Nobody did.
+
+*I don't know what to say to anybody* he said. It was in a sort of a whisper. *I only. My wife's gone to her sister's. I've been eating out of the vending machine at the bus station. I've got no business being here. I'll go.* He'd turned around. He couldn't find the bottom step with his foot.
+
+There's just the one chair that's ever free and it's by Walt because he takes up two.
+
+*Thirty-three years* said Walt. He didn't get up. He wasn't loud. *I gave that place my ear. You stood up there and you called it a market condition. You didn't look at me. I was in the front. I was right there in front of you and you looked at the card.*
+
+*I know* said Mr. Abernathy. *I saw you. I couldn't.*
+
+*What's my name?*
+
+It was so quiet.
+
+*Walter* he said. *It's Walter Dombrowski. You're line two. You were Santa at the Christmas party. Your wife's Irene.*
+
+*She died.*
+
+*I know. I sent. I had them send the flowers.* He'd got his hat all crushed up. *I didn't come. I ought to have come.*
+
+I don't know how long it was. The chicken was getting cold.
+
+Walt moved over. It was about eight inches. He did it as if it weighed four hundred pounds.
+
+*I'm not saying that it's all right* he said. *I'm just saying that you're letting the cold in.*
+
+I put the plate down in front of him. He looked at it. He'd got the good potatoes. He couldn't pick up the fork. He was sixty years old and he had both of his hands in his lap and it was just running down off of his chin into the thyme.
+
+Dorothy came by with the bread. I thought she'd go around him. She stopped. She put a piece down by his plate. She's got a tongue on her like a filleting knife and I was braced for it.
+
+*It's a rule* said my sister. *You've got to be hungry. That's all that it ever was.*
+
+## Notes on the back:
+
+*I didn't forgive him. I want that written down. I ate next to him. — Walt*
+
+*He came back and he brought the pension paperwork. He'd kept a copy of everything. He sat with 47 people. Some of them had been shorted. Some of them are getting it back. — Pat*
+
+*It's not nothing. — Walt*
+
+*It isn't everything either. — Ray*
+
+---
+
+[Back to A Cake for Somebody Whose Birthday Nobody Knew](card-08-birthday.md)
+
+[The front of the book](README.md)
+
+[On to Coffee for Somebody Who Can't Talk Yet](card-10-coffee.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-10-coffee.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-10-coffee.md
+================================================================================
+
+# Coffee for Somebody Who Can't Talk Yet
+
+**Emotional energy:** Two cups. A back step. It's so early that the birds haven't got started.
+
+*From [Feeds Eleven](README.md)*
+
+*From Ray Kessler*
+
+## You need:
+
+- Coffee
+- Water
+- 2 cups
+- A place to sit where you're both facing the same way
+
+## What you do:
+
+Make it how you make it. I use a pot that you put on the stove. It's a big spoon for each cup and one for the pot.
+
+Take it out to him.
+
+Don't say anything.
+
+## That's it:
+
+Dot says that I've got to put more.
+
+I'm not much of a writer. I sat in that chair from the second week of October till about the tenth of January. I don't know how to tell you what it was like. It was as though somebody'd turned the sound off. I could see her mouth going. I'd think *I ought to get up.* And then it'd be dark out.
+
+It wasn't the money. It *was* the money. But you walk in there when you're twenty and you've got a locker. There's a sound that it makes when it's running right. You can hear one bottle that's off. I could hear it from the *parking lot.* And they shut it off on a Friday. I'd lie there and I couldn't sleep because it was so quiet.
+
+People came by. They were good about it. They'd say *something'll turn up.* They'd say *you've got to stay positive Ray.* They'd slap me on the leg. I'd nod. I'd want to crawl under the rug.
+
+Then there was the one morning and it was black out yet. It was that Terrell. I hardly knew him. He'd come by with a load of cans for Dot and I was out on the back step with no coat. I don't remember going out there. I'd been thinking some things. I'll leave it at that.
+
+He looked at me. He went right by me in the door and he was gone for a while. I could hear him opening up my cupboards. He came out with two cups. He put the one down next to my foot. Then he sat down on the step. He didn't look at me. He looked at the fence.
+
+He never said a word.
+
+It was about an hour. It got light. There's a cat that goes along that fence.
+
+I said *it's too quiet.*
+
+He said *yeah.*
+
+He said *when I first got home I couldn't sleep either. It was all that* hush. *I'd been hearing eleven hundred men breathe for eleven years.* He drank some of his. He said *I got a fan.*
+
+That's all he said. He got up after a bit and rinsed out his cup.
+
+I don't know how to tell you what that did. He didn't try to get me out. He got *in.* I went and got a fan. I slept for six hours. It was that same week that I heard about the sink.
+
+So I do it now. Somebody'll tell Pat and she'll tell me. *There's a fellow on Birch.* I've got a thermos. I don't know what to say to him. That's all right. I go and sit on his step.
+
+If you've got somebody who's in the chair then that's my recipe. It's got to be two cups. Don't ask him how he's doing. If he's been thinking some things then you could ask him that straight out. Terrell did. It was about the third morning. He said *are you thinking about killing yourself?* like you'd ask a man if he took sugar. I said *I was.* He said *okay. I'm going to come by tomorrow too.*
+
+Then that week he drove me over to see somebody. He sat in the waiting room. He read the whole *Good Housekeeping.*
+
+## Notes on the back:
+
+*I didn't know about the step. I found out from this card. I had to go and sit in the pantry. — D.*
+
+*988 if there isn't a Terrell. They'll sit there with you too. — Pat*
+
+*It was a good article about grout. — Terrell*
+
+---
+
+[Back to Chicken for a Man That Everybody Hates](card-09-manager.md)
+
+[The front of the book](README.md)
+
+[On to Dumplings from Nothing](card-11-nothing.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-11-nothing.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-11-nothing.md
+================================================================================
+
+# Dumplings from Nothing
+
+**Emotional energy:** Rain that hasn't quit for four days. Candles. Somebody's got flour and somebody's got a boat.
+
+*From [Feeds Eleven](README.md)*
+
+*From the hotel lady. Her name's Mrs. Adelaide Voss and she'd like for people to use it.*
+
+## You need:
+
+- 2 cups of flour
+- 1 tablespoon of baking powder
+- 1 teaspoon of salt
+- 1 cup of milk (water will do and you'll live)
+- 4 tablespoons of butter or fat that's been melted
+- A pot of anything that's simmering
+
+## What you do:
+
+Stir up the dry. Stir in the wet with a fork and stop as soon as it's together. It is not a marathon.
+
+Drop it by the spoonful on top of whatever you've got in the pot. It may be soup or stew or beans. It may be a can of tomatoes and some water. **Put on the lid and do not lift it for fifteen minutes.** I will know. They're cooking in the steam and if you look then they'll fall.
+
+That's the whole of it. You have just turned a thin supper into a thick one.
+
+## The eleventh of April:
+
+I cooked at the Marlowe for thirty-eight years. I did a dinner for a vice president. I'd like to say something about the finest service that I was ever a part of.
+
+It had rained for four days. The creek came up over Vine in the night and it took the electric with it. They'd got people out in boats. The school was under. St. Brendan's is on the hill and by six in the morning there were three hundred people in it and it was as cold as a tomb.
+
+Dorothy had a pot. There was some gas. There was the one bag of flour and there were four cans.
+
+I'd like for you to picture that basement. There are three hundred people in wet socks and there are children. Nobody'd slept. Somebody'd lost a dog. And I looked over at that kitchen and I saw *a line.* There was a boy named Eli on the onions. He'd got so that he does it with the claw. There was a very large man with an iron pan. There was a fellow who'd done eleven years and there was a priest. There was a nail woman with a teacup. There were the two sisters and they were working out of the *one bowl.* There was a man in the corner on a radio that had all of the batteries in the world and he was calling out which streets. There was the manager of the plant with his sleeves rolled up and he was washing. He'd been washing since February.
+
+Nobody'd told any of them what to do. Nobody said *who's in charge?*
+
+I've been in kitchens where there were forty people and a man with a whistle and it didn't go half so well. It's because they'd *practiced.* They'd been doing it every Tuesday for six months and they'd thought that it was soup.
+
+*How many?* somebody shouted.
+
+*All of them* said Dorothy.
+
+I hadn't stood at a stove for a crowd since I buried my husband. I'd told that nurse that I didn't know how to make it small. I got up. I took off my coat. I went over there and I put my hand on that boy's shoulder and I moved him about a foot to the left.
+
+*Have you got baking powder?* I said.
+
+I dropped four hundred and eleven dumplings. I counted. I stood over that pot with my hand on the lid and there were children looking at me. *Is it done?* they'd say. *Can you look?*
+
+*No* I told them. *You've got to trust that it's doing it in the dark.*
+
+I lifted it up. I haven't got the words. They'd come up like clouds.
+
+## Notes on the back:
+
+*They found the dog. — Tanya*
+
+*411 — Mrs. V.*
+
+*She let me lift the lid on the last one. — Eli*
+
+*I heard Dot say "all of them" and I've been preaching on it ever since and I haven't got close. — Father Mike*
+
+---
+
+[Back to Coffee for Somebody Who Can't Talk Yet](card-10-coffee.md)
+
+[The front of the book](README.md)
+
+[On to Eli's Recipe](card-12-blank.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-12-blank.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-12-blank.md
+================================================================================
+
+# Eli's Recipe
+
+**Emotional energy:** A pencil that's been chewed. A kid who's about four inches taller than he was at the front of the book.
+
+*From [Feeds Eleven](README.md)*
+
+*From Eli*
+
+## You need:
+
+- a place with a door
+- something hot
+- someone who notices you on the stairs
+
+## What you do:
+
+ok so Dot said everybody has to put one in and i said i dont know how to make anything by myself. i just cut stuff. She said well then write down what you know.
+
+This is what i know.
+
+i was 14. My uncle got laid off and my mom was sick and it was a lot of cereal. The thing about being hungry is you dont tell anybody. You think its like a smell. i used to go to the library and look at cookbooks. i know thats weird. There was one with a picture of a pot pie where you could see the steam. i looked at it so much that the page came out.
+
+i was riding my bike around on a tuesday because i didnt want to go home and i smelled onions.
+
+i want to say something about that. i didnt know that i was following it. i was just all of a sudden on some stairs. And i was going to leave because i thought it was for people. Like it was for actual people who were in something. And she turned around. She had this huge spoon. And she said you have to be hungry.
+
+Nobody ever said it like that before. Like it was the ticket.
+
+i always thought it was the thing thats wrong with you.
+
+So this is my recipe. You leave the door open so that the smell gets out. Thats the first thing. You cant put it in a building with a sign. Nobodys going to read a sign. You do the onions slow because it takes about ten minutes for it to get to the street.
+
+Then when theres a kid on the stairs dont be too nice. If you go OH HI SWEETIE he will bolt. Say something kind of regular. Give him a job by the second week. i got the onions. i got so good at it that Mrs V. says i have hands.
+
+Then you have to let him fix the recipe. i put paprika in the soup in march and nobody died.
+
+i asked Mr Abernathy what happens when somebody buys the plant and he said that he didnt know if anybody would. i asked Dot what happens if you run out of money for the beans. She said that she didnt know. i asked her what happens when shes too old. She hit me with a towel. Then she said thats what the cards are for.
+
+i thought that was just something to say but then i thought about it. Walts grandma is dead and hes got her pan and i know how to do the hiss. Mrs Phans mom is dead and i know that the water remembers. Dot and V's mom had the blue cup. i never met any of them. i could make you supper right now with about nine dead ladies in it.
+
+So somebody's going to get this and i dont know you. You might not have a church. You could do it in a garage.
+
+Its two onions. Its lower than you think.
+
+## Feeds:
+
+I counted wrong the first time. I thought it was eleven.
+
+## Notes on the back:
+
+*He put in the capitals at the end. I saw him go back and do it. — D.*
+
+*The paprika is good. — V.*
+
+*That boy is going to the culinary program at the vocational school in September and I have written the letter and I do not write letters. — Mrs. A. Voss*
+
+*there's sugar in Walt's corn bread. i put in a tablespoon in february. he said it was the best one yet. im telling him tomorrow. — Eli*
+
+*I KNEW IT — Walt*
+
+---
+
+[Back to Dumplings from Nothing](card-11-nothing.md)
+
+[The front of the book](README.md)
+
+[On to (A Blank Card)](card-13-yours.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-13-yours.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/feeds-eleven/card-13-yours.md
+================================================================================
+
+# (A Blank Card)
+
+**Emotional energy:** A pencil on a string.
+
+*From [Feeds Eleven](README.md)*
+
+*From* ________________
+
+## You need:
+
+-
+
+-
+
+-
+
+## What you do:
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+## Who it's from and how you got it:
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+## Feeds:
+
+&nbsp;
+
+---
+
+*You can leave this in the box by the piano. If you don't know how to make anything then write down who made it for you. If nobody did then write down what you wish that it was and somebody'll see if it can be worked out. It took five Tuesdays for the corn bread. — D. K.*
+
+## Notes on the back:
+
+*It wants a bay leaf. — V.*
+
+---
+
+[Back to Eli's Recipe](card-12-blank.md)
 
 [The front of the book](README.md)
 
