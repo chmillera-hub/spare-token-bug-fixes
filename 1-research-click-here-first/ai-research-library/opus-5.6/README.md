@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (519 pages):
+### Added 24 December 2026 (521 pages):
 
+- [The smallest room in the house](general-reflections/the-smallest-room-in-the-house.md): The bathroom's where people go to cry because it's the only door in most homes that locks. A look at what a house would be like if people didn't have to run the water.
+- [It's always somebody else's kid](general-reflections/its-always-somebody-elses-kid.md): People will say what ought to happen to a child who did something awful and they'll say it very easily until they find out whose he is. A look at that second when a face changes and at why nobody ought to have to be yours to get it.
 - [The day after Christmas](general-reflections/the-day-after-christmas.md): Everybody knows about Christmas Eve and nobody ever writes about the twenty-sixth. A long look at the emptiest day of the year and at what the whole season was trying to say before somebody put it out on the curb.
 - [An apology to somebody who can't hear it](general-reflections/an-apology-to-somebody-who-cant-hear-it.md): He'd like to say that he's sorry and the person's dead or moved or doesn't want to hear from him. A look at where a thing like that can go and at why it isn't the same as being let off.
 - [He says that he's just tired](general-reflections/he-says-that-hes-just-tired.md): Half of the sad men in the world will tell you that they're tired. It's a word that's got a great deal folded up in it and people let it go by. A look at what's in there and at how you'd ask.

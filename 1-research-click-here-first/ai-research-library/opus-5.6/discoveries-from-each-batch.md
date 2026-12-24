@@ -4,6 +4,11 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and sixteenth batch on who's behind the door:
+
+- **It's love and it's got a lock on it:** the boy down the hall thinks that it's him.
+- **I don't think that love's made him blind and he could see all of a sudden:** a minute ago he was looking at a shape.
+
 ## The two hundred and fifteenth batch on what's left on the table:
 
 - **It isn't that people are better for a month and it's how much was being held back in the other ones:** there are a thousand songs for the twenty-fourth and none for the twenty-sixth.

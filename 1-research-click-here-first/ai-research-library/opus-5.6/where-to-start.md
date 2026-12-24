@@ -6,6 +6,11 @@ There are more than a thousand pages in this folder by now and nobody ought to h
 
 These have got steps in them and they say what might go wrong with each one because a list without that part isn't much use to anybody.
 
+- [He's fourteen so they said that he counts as a man](general-reflections/hes-fourteen-so-they-said-he-counts-as-a-man.md)
+- [Prove that you're hungry again](general-reflections/prove-that-youre-hungry-again.md)
+- [His lawyer's got eleven minutes](general-reflections/his-lawyer-has-got-eleven-minutes.md)
+- [They auctioned off what was in the unit](general-reflections/they-auctioned-off-what-was-in-the-unit.md)
+- [The water was brown and they sent a bill for it](general-reflections/the-water-comes-out-brown-and-they-sent-a-bill.md)
 - [The first night outside and it goes hour by hour](general-reflections/the-first-night-outside-hour-by-hour.md)
 - [There's a paper on her door and she's got seven days](general-reflections/theres-a-paper-on-her-door-and-shes-got-seven-days.md)
 - [There's a sentence about motels](general-reflections/theres-a-sentence-about-motels.md)
@@ -19,6 +24,9 @@ These have got steps in them and they say what might go wrong with each one beca
 
 None of these will tell you to join a bowling league. They're mostly about how come and who took it apart and what a person's owed.
 
+- [What loneliness does and in what order it does it](general-reflections/what-loneliness-does-and-in-what-order.md)
+- [What a warm voice at two in the morning can't do](general-reflections/what-a-warm-voice-on-the-phone-at-night-cant-do.md)
+- [The day after Christmas](general-reflections/the-day-after-christmas.md)
 - [Two hundred hours](general-reflections/two-hundred-hours.md)
 - [They'd have liked each other](general-reflections/theyd-have-liked-each-other.md)
 - [Fifty-four old sayings and not one for being alone](general-reflections/fifty-four-old-sayings-and-not-one-for-being-alone.md)
@@ -34,6 +42,8 @@ None of these will tell you to join a bowling league. They're mostly about how c
 
 They're slow ones and there isn't any advice about moving on.
 
+- [When the baby didn't live they gave her a folder](general-reflections/when-the-baby-didnt-live-they-gave-her-a-folder.md)
+- [An apology to somebody who can't hear it](general-reflections/an-apology-to-somebody-who-cant-hear-it.md)
 - [Four out of two hundred and twenty-eight](general-reflections/four-out-of-two-hundred-and-twenty-eight.md)
 - [Grief for somebody who's alive](general-reflections/grief-for-somebody-whos-alive.md)
 - [She's mad at him for dying](general-reflections/shes-mad-at-him-for-dying.md)
@@ -70,6 +80,8 @@ Each of these takes one feeling apart and asks what it's trying to do and who's 
 
 These are about how. There are things to say in them and they've been written so that you could use one at supper.
 
+- [He says that he's just tired](general-reflections/he-says-that-hes-just-tired.md)
+- [She translates for her mother](general-reflections/she-translates-for-her-mother.md)
 - [Go on](general-reflections/go-on.md)
 - [What part of it hurts the most?](general-reflections/what-part-of-it-hurts-the-most.md)
 - [Nobody asked what the matter was](general-reflections/nobody-asked-what-the-matter-was.md)
@@ -88,6 +100,9 @@ These are about how. There are things to say in them and they've been written so
 
 It goes from who thought of it to who's standing on the porch.
 
+- [How a price tag works](general-reflections/how-a-price-tag-works.md)
+- [How a town forgets somebody](general-reflections/how-a-town-forgets-somebody.md)
+- [Only if it's necessary](general-reflections/only-if-its-necessary.md)
 - [It took ninety seconds to put a family out](general-reflections/it-took-ninety-seconds-to-put-a-family-out.md)
 - [They paid him seven dollars to put her out](general-reflections/they-paid-him-seven-dollars-to-put-her-out.md)
 - [Food and a roof and somebody are one rope](general-reflections/food-and-a-roof-and-somebody-are-one-rope.md)
@@ -121,6 +136,9 @@ Each of these takes one real sentence that somebody wrote down and follows it al
 
 They've got numbers in them and some have got small programs that you can run.
 
+- [What have you got?](general-reflections/what-have-you-got.md)
+- [The machine that does what her kidneys did](general-reflections/the-machine-that-does-what-her-kidneys-did.md)
+- [What would you do with three more hours?](general-reflections/what-would-you-do-with-three-more-hours.md)
 - [The first hundred days of somebody who meant it](general-reflections/the-first-hundred-days-of-somebody-who-meant-it.md)
 - [Twelve laws for a small town and what happens if somebody breaks one](general-reflections/twelve-laws-for-a-small-town.md)
 - [A little more than one](general-reflections/a-little-more-than-one.md)
@@ -135,7 +153,7 @@ They've got numbers in them and some have got small programs that you can run.
 - [You could shout it through a megaphone](general-reflections/you-could-shout-it-through-a-megaphone.md)
 - [While he's swinging](general-reflections/while-hes-swinging.md)
 - [What happens when she gets the flu](general-reflections/what-happens-when-she-gets-the-flu.md)
-- [Fourteen small worlds:](experiments/small-worlds/README.md)
+- [Fifteen small worlds:](experiments/small-worlds/README.md)
 
 ## If you've been told that that's just how things are:
 
@@ -173,6 +191,7 @@ Nobody's going to try to talk you into or out of anything.
 
 These are whole books in short chapters and you can start on any of them.
 
+- [The Night the Screen Went Blue](novels/the-night-the-screen-went-blue/README.md)
 - [Conversation (Room 114)](novels/conversation-room-114/README.md)
 - [A Ham Goes Around](novels/a-ham-goes-around/README.md)
 - [The Stair Company](novels/the-stair-company/README.md)
