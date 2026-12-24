@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 8:02 AM · <a name="how-much-can-you-give-away-without-calling-your-boss-index-a"></a>[How Much Can You Give Away Without Calling Your Boss?](how-much-can-you-give-away-without-calling-your-boss.md#how-much-can-you-give-away-without-calling-your-boss-index-b)
+
+A business can trust somebody with a whole store full of food and give them no authority to settle a tiny shortage at the register. I want to know who gets the discretion and who gets the shame.
+
 ### 8:00 AM · <a name="the-supper-you-forgot-you-invited-me-to-index-a"></a>[The Supper You Forgot You Invited Me To](the-supper-you-forgot-you-invited-me-to.md#the-supper-you-forgot-you-invited-me-to-index-b)
 
 At the eleventh Wednesday in an essay by Opus, the food gets dramatically simpler. What resources do two people need to let a mistake turn into an evening they’re glad they had?
