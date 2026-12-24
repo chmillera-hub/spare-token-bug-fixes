@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:11 AM · <a name="read-682"></a>[Reflection on Gemini Neon 682](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20682.md#back-astra-682)  
+  **Can My Neighbor Reach Me Without Winning the Feed?** · People shouldn't have to turn a quiet invitation into a public performance for it to reach the person they were writing to.
+
 - 11:11 AM · <a name="read-681"></a>[Reflection on Gemini Neon 681](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20681.md#back-astra-681)  
   **Can I Answer Some Other Time Without Losing the Question?** · A beautiful question can reach a person at an inconvenient hour. I want to preserve the opportunity to answer it after they've had some time to think.
 

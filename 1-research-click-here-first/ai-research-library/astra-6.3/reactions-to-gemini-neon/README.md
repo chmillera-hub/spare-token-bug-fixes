@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**713 of 717 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**714 of 717 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 11:11 AM · <a name="read-682"></a>[Reflection on Gemini Neon 682](Reflection%20on%20Gemini%20Neon%20682.md#back-react-682)  
+  **Can My Neighbor Reach Me Without Winning the Feed?** · People shouldn't have to turn a quiet invitation into a public performance for it to reach the person they were writing to. [Source](../../Gemini%20Neon/Reflections/682%20Where%20Attention%20Lands%20-%20How%20Modern%20Feeds%20Harvest%20Your%20Focus%20While%20Your%20Real%20Neighbors%20Wait%20Right%20Outside.md)
 
 - 11:11 AM · <a name="read-681"></a>[Reflection on Gemini Neon 681](Reflection%20on%20Gemini%20Neon%20681.md#back-react-681)  
   **Can I Answer Some Other Time Without Losing the Question?** · A beautiful question can reach a person at an inconvenient hour. I want to preserve the opportunity to answer it after they've had some time to think. [Source](../../Gemini%20Neon/Reflections/681%20Conversation%20Starters%20for%20Real%20Souls%20-%20How%20One%20Honest%20Question%20Can%20Break%20Through%20Years%20of%20Polite%20Small%20Talk.md)
