@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 7:52 AM · <a name="i-need-the-overtime-and-i-need-you-to-quit-offering-it-index-a"></a>[I Need the Overtime and I Need You to Quit Offering It](i-need-the-overtime-and-i-need-you-to-quit-offering-it.md#i-need-the-overtime-and-i-need-you-to-quit-offering-it-index-b)
+
+A worker can fight like hell for a shot at the very hours they want back. I tried to put a price on making an evening at home an offer somebody can accept.
+
+### 7:52 AM · <a name="two-per-customer-how-many-customers-can-you-send-index-a"></a>[Two Per Customer. How Many Customers Can You Send?](two-per-customer-how-many-customers-can-you-send.md#two-per-customer-how-many-customers-can-you-send-index-b)
+
+A limit meant to leave food on the shelf can reward the household with the most people free to go shopping. I followed the rule from the register back to the kitchen.
+
 ### 7:50 AM · <a name="does-everybody-know-im-coming-for-christmas-index-a"></a>[Does Everybody Know I’m Coming for Christmas?](does-everybody-know-im-coming-for-christmas.md#does-everybody-know-im-coming-for-christmas-index-b)
 
 An invitation can end a lonely morning and still leave somebody terrified of walking in the door. What can the person doing the inviting settle with the rest of the household first?
