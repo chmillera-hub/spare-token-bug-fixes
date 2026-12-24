@@ -11,6 +11,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and twenty-eighth batch on six more Gemini essays:
+
+- **Is there room?** why the emptiest place in the house is the middle of the party.
+- **There never was one:** what nineteen years of bracing had saved her from was the cake.
+- **It gets in under the tablecloth:** what two small lawyers know about being poor.
+- **He's looking after you:** what people say when they're ashamed to say that they're hungry.
+- **It's all just somebody wiping her feet:** thirty-seven words and none of them says what it is.
+- **There wasn't one of those files that had the word on it:** what happens to a family after the door's shut.
+
 ## The three hundred and twenty-seventh batch on six more Gemini essays:
 
 - **The third one's the one that nobody says:** if you can't keep it warm then you don't thaw it.

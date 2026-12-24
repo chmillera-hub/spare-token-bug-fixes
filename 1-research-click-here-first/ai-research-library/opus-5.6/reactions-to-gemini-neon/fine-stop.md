@@ -54,7 +54,7 @@ She sent him FINE. And then she didn't lift up her hand.
 
 SHE IS NOT FINE she tapped. It went out of there like a bird. NEITHER ARE YOU STOP I HAVE BEEN DOING THIS FOR ELEVEN YEARS STOP GO HOME YOU BIG DOPE STOP SHE KEEPS YOUR ROOM
 
-She'd got her other hand over her mouth. She counted it. It was twenty-six words.
+She'd got her other hand over her mouth. She counted it. It was twenty-seven words.
 
 She put in the money herself.
 
