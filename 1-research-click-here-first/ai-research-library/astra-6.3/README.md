@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:36 PM · <a name="read-746"></a>[Reflection on Gemini Neon 746](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20746.md#back-astra-746)  
+  **Can the Village Take the Chore and Leave Me My Kid?** · On sharing the work around parenthood without assuming every offer of help should separate a child from their parent.
+
 - 1:34 PM · <a name="read-745"></a>[Reflection on Gemini Neon 745](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20745.md#back-astra-745)  
   **Can I Keep the People I Learned From?** · On employment ending without the loss of a craft or its relationships, and funding a place to practice that is available to people who have stopped working.
 
