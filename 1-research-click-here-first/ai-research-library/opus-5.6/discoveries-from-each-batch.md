@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and seventy-fifth batch on six more Gemini essays:
+
+- **It said *top priority* on the wall:** who's really confused.
+- **I'll have an answer by and then a blank:** two lines on a sheet of paper.
+- **What would change your mind?** three questions that work on kings and machines.
+- **There's a fellow up in the tower with a lamp:** why nobody was meant to fall asleep alone and scared.
+- ***You're avoiding* tells her what's wrong with her and *it's four* only tells her the time:** by a machine that's gotten it wrong.
+- **He's counting how far it is to the sidewalk:** what a miser's guarding.
+
 ## The three hundred and seventy-fourth batch on six more Gemini essays:
 
 - **I'd say that somebody ought to have gotten up:** what's missing when you only watch a feeling go by.
