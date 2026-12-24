@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [They own the seed](they-own-the-seed.md): He grew it himself. He saved it out of his own field like his grandfather did. Then a man came around to say that it was stealing.
+- [Who's the boss of the word crazy](whos-the-boss-of-the-word-crazy.md): Who gets to say it and what happens to you after? There was a man who ran away and a doctor had a name for that.
+- [They sell you back the porch](they-sell-you-back-the-porch.md): There was a bench out front and people sat on it. They took out the bench. Now it's nineteen dollars a month and it's called a community platform.
+- [No room at the inn and it's got four and a half stars](no-room-at-the-inn-and-its-got-four-and-a-half-stars.md): There's no room at the inn. The inn's got four and a half stars. The host has declined your request.
+- [The most dangerous thing in the building was the grits](the-most-dangerous-thing-in-the-building-was-the-grits.md): There was a government that made a list of what to watch out for. It had bombs on it. Right there next to that was free breakfast for children.
 - [What the river calls itself](what-the-river-calls-itself.md): It's got a name on the map. It hasn't got one drop in it that was there yesterday. So who's that that they're all calling?
 - [He said it to the dentist](he-said-it-to-the-dentist.md): He'd held it together at the hospital and he'd held it together at the funeral. Then a woman he'd never met tipped him back and said open wide.
 - [She's got the whole thing in her head](shes-got-the-whole-thing-in-her-head.md): There's the job that she gets paid for. There's the house. And then there's the one where she remembers that his sister's allergic to walnuts.

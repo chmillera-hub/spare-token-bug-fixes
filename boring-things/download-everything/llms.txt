@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 3732 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 7219 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 3737 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 7224 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - [Guide to nearly all the written text in Markdown parts](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one.md): lists the parts that join the reading pages and data files and public domain books for upload to a chatbot
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
@@ -2135,6 +2135,7 @@
 - [Minutes of the meeting inside a man who said he was okay](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md)
 - [My report on money by Marcus age seven](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/my-report-on-money-by-marcus-age-seven.md)
 - [Never mind](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/never-mind.md)
+- [No room at the inn and it's got four and a half stars](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-room-at-the-inn-and-its-got-four-and-a-half-stars.md)
 - [Nobody ever sees the understudy](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-ever-sees-the-understudy.md)
 - [Nobody invoices you for air yet](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-invoices-you-for-air-yet.md)
 - [Nobody is coming to inspect your house](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-is-coming-to-inspect-your-house.md)
@@ -2254,6 +2255,7 @@
 - [The mayor is a slime mold and everybody ate by Thursday](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md)
 - [The minister hasn't got anybody to tell](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minister-hasnt-got-anybody-to-tell.md)
 - [The minutes that you can hold a door](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minutes-you-can-hold-a-door.md)
+- [The most dangerous thing in the building was the grits](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-most-dangerous-thing-in-the-building-was-the-grits.md)
 - [The Museum of Rent](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md)
 - [The night the power went out on Ellery Street](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-the-power-went-out-on-ellery-street.md)
 - [The one who didn't put the cart back](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-didnt-put-the-cart-back.md)
@@ -2325,6 +2327,7 @@
 - [They let him put out the fire](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-let-him-put-out-the-fire.md)
 - [They made him say what he's grateful for](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-made-him-say-what-hes-grateful-for.md)
 - [They only put up the one with the horse](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-only-put-up-the-one-with-the-horse.md)
+- [They own the seed](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-own-the-seed.md)
 - [They paid him seven dollars to put her out](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-paid-him-seven-dollars-to-put-her-out.md)
 - [They painted curtains on the empty houses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-painted-curtains-on-the-empty-houses.md)
 - [They poured bleach on the bagels](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-poured-bleach-on-the-bagels.md)
@@ -2332,6 +2335,7 @@
 - [They put his teeth in the truck](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-his-teeth-in-the-truck.md)
 - [They raised the standard and nobody got an afternoon to meet it](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-raised-the-standard-and-nobody-got-an-afternoon-to-meet-it.md)
 - [They saved all of it for when he couldn't hear](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-saved-all-of-it-for-when-he-couldnt-hear.md)
+- [They sell you back the porch](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-sell-you-back-the-porch.md)
 - [They sold the whole house to get two thousand dollars](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-sold-the-whole-house-to-get-two-thousand-dollars.md)
 - [They split the check and found out](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-split-the-check-and-found-out.md)
 - [They taught her nose to wrinkle](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-taught-her-nose-to-wrinkle.md)
@@ -2383,6 +2387,7 @@
 - [Who gets to be tired](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-tired.md)
 - [Who is it that gets blessed when they bless a company?](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md)
 - [Who taught the computer to grade somebody's no?](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-taught-the-computer-to-grade-somebodys-no.md)
+- [Who's the boss of the word crazy](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-the-boss-of-the-word-crazy.md)
 - [Whose hand is on the faucet](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md)
 - [You can be terrible at this](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-be-terrible-at-this.md)
 - [You can hear a smile on the telephone](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-hear-a-smile-on-the-telephone.md)

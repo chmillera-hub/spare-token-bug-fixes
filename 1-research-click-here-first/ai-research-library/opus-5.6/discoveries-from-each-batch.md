@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and forty-sixth batch on things that were free until somebody noticed:
+
+- **They put in one and the other thirty thousand came from her:** she had a jar and a baby crying and she put the lid back on.
+- **What were you talking about right before that:** go back and pick it up because it's lying on the rug.
+- **It got broken and then there's a man with a cart:** and I'm on the cart so I'd better say so.
+- **He came to the door and he had a face:** that's how come he went and got a lantern.
+- **What are you going to do about eggs:** you can't scare a person who's had breakfast.
+
 ## The hundred and forty-fifth batch on what nobody rang a bell for:
 
 - **You were never the rock:** you're what's going around it and it's been brand new water every day.

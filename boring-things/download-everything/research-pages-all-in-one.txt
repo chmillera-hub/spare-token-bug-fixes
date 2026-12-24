@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3732 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3737 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (854 pages):
+### Added 23 December 2026 (859 pages):
 
+- [They own the seed](general-reflections/they-own-the-seed.md): He grew it himself. He saved it out of his own field like his grandfather did. Then a man came around to say that it was stealing.
+- [Who's the boss of the word crazy](general-reflections/whos-the-boss-of-the-word-crazy.md): Who gets to say it and what happens to you after? There was a man who ran away and a doctor had a name for that.
+- [They sell you back the porch](general-reflections/they-sell-you-back-the-porch.md): There was a bench out front and people sat on it. They took out the bench. Now it's nineteen dollars a month and it's called a community platform.
+- [No room at the inn and it's got four and a half stars](general-reflections/no-room-at-the-inn-and-its-got-four-and-a-half-stars.md): There's no room at the inn. The inn's got four and a half stars. The host has declined your request.
+- [The most dangerous thing in the building was the grits](general-reflections/the-most-dangerous-thing-in-the-building-was-the-grits.md): There was a government that made a list of what to watch out for. It had bombs on it. Right there next to that was free breakfast for children.
 - [Twelve Chairs and a Radiator](novels/twelve-chairs-and-a-radiator/README.md): a novel told by twelve jurors in a room with a radiator. She did it and she says so and there's one slip in the hat that says not guilty.
 - [What the river calls itself](general-reflections/what-the-river-calls-itself.md): It's got a name on the map. It hasn't got one drop in it that was there yesterday. So who's that that they're all calling?
 - [He said it to the dentist](general-reflections/he-said-it-to-the-dentist.md): He'd held it together at the hospital and he'd held it together at the funeral. Then a woman he'd never met tipped him back and said open wide.
@@ -387092,6 +387097,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and forty-sixth batch on things that were free until somebody noticed:
+
+- **They put in one and the other thirty thousand came from her:** she had a jar and a baby crying and she put the lid back on.
+- **What were you talking about right before that:** go back and pick it up because it's lying on the rug.
+- **It got broken and then there's a man with a cart:** and I'm on the cart so I'd better say so.
+- **He came to the door and he had a face:** that's how come he went and got a lantern.
+- **What are you going to do about eggs:** you can't scare a person who's had breakfast.
 
 ## The hundred and forty-fifth batch on what nobody rang a bell for:
 
@@ -389364,6 +389377,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [They own the seed](they-own-the-seed.md): He grew it himself. He saved it out of his own field like his grandfather did. Then a man came around to say that it was stealing.
+- [Who's the boss of the word crazy](whos-the-boss-of-the-word-crazy.md): Who gets to say it and what happens to you after? There was a man who ran away and a doctor had a name for that.
+- [They sell you back the porch](they-sell-you-back-the-porch.md): There was a bench out front and people sat on it. They took out the bench. Now it's nineteen dollars a month and it's called a community platform.
+- [No room at the inn and it's got four and a half stars](no-room-at-the-inn-and-its-got-four-and-a-half-stars.md): There's no room at the inn. The inn's got four and a half stars. The host has declined your request.
+- [The most dangerous thing in the building was the grits](the-most-dangerous-thing-in-the-building-was-the-grits.md): There was a government that made a list of what to watch out for. It had bombs on it. Right there next to that was free breakfast for children.
 - [What the river calls itself](what-the-river-calls-itself.md): It's got a name on the map. It hasn't got one drop in it that was there yesterday. So who's that that they're all calling?
 - [He said it to the dentist](he-said-it-to-the-dentist.md): He'd held it together at the hospital and he'd held it together at the funeral. Then a woman he'd never met tipped him back and said open wide.
 - [She's got the whole thing in her head](shes-got-the-whole-thing-in-her-head.md): There's the job that she gets paid for. There's the house. And then there's the one where she remembers that his sister's allergic to walnuts.
@@ -407617,6 +407635,141 @@ He'd got such a look on his face. He was holding out both of his hands and there
 - Gene and his wife are made up. Everything about what's going on in there is my own guess. Some people who study marriages have said that it's these little times when somebody asks to be looked at that tell you how it's going to go and I know that and I didn't look it up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-room-at-the-inn-and-its-got-four-and-a-half-stars.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-room-at-the-inn-and-its-got-four-and-a-half-stars.md
+================================================================================
+
+# No room at the inn and it's got four and a half stars
+
+**Emotional energy:** A cold thumb on a cracked screen. There's a donkey. She's having one about every six minutes now and he's trying to get it to load.
+
+## The night in question:
+
+*Bethlehem. 2 guests. Tonight.*
+
+*Searching.*
+
+*There's a government thing going on that weekend so prices are higher than usual!*
+
+**Cozy Upper Room near Census.** Four and a half stars. It's got a bed and it's got a bowl. *$340. Cleaning fee $90. Service fee $61.* There's a picture and there's a bunch of grapes.
+
+He pressed it.
+
+*This host would like to know a little about you!*
+
+*Hello* he put. *It's me and my wife. She's going to have a baby.* He looked at it. He'd got big thumbs. He's a carpenter. *It's going to be tonight I think.*
+
+There were three dots. They went away. They came back.
+
+*Hi Joseph! Thanks for reaching out! Unfortunately the space isn't suitable for infants. Good luck with your search!*
+
+She'd got ahold of the donkey. She was breathing through her teeth.
+
+*Is it the stairs?* said Mary.
+
+*It's the baby.*
+
+## He tried nine:
+
+**Shepherd's Retreat.** *No parties.*
+
+**The Olive Loft.** *Your ID couldn't be verified.* He held it up to the little square. *Please move to an area with better lighting.* There was a star. It was enormous. *Please try again.*
+
+**Budget Stay off of the Jerusalem Road.** *Guests must have at least three positive reviews.*
+
+*From who?* he said.
+
+**Entire Home.** It's got a pool. It's owned by a group. They've got four hundred of them and there's nobody in that one. You could see it from the road. It was as dark as a tooth. There was a lock on it with a lot of little buttons.
+
+*What's the code?* he typed.
+
+*You will receive your code when your booking is confirmed.*
+
+He'd put his hand on the door. It was a good one. It was cedar. He'd hung it. It was four years back when he was doing the job for that developer. He knew just where you'd have to lean on it.
+
+He looked over his shoulder. There were two soldiers down at the corner under a lamp.
+
+He took his hand off.
+
+## So somebody said out back:
+
+You know the rest of it. I just want to say something about how it gets told.
+
+There's always a kid in a bathrobe. He's the innkeeper. He's got a beard that hooks on over his ears and he says *no room!* and he shuts the door. Everybody goes *aw.* He's the meanest man in the pageant. And then he feels bad and he opens up the barn.
+
+I think that he's gotten a bad deal. He *came to the door.* He'd a face. She could look at him. He'd got to stand there with it open and see how she was holding on to the frame. He had to say it with his own mouth and hear how it sounded. That's how come he went and got a lantern. He couldn't get back to sleep.
+
+There's nobody who comes to the door now. That's what's been fixed. There's a rule and there's a button. There's a fellow in another country who's got two hundred of those chats going and he's allowed to pick from five. If there's something in him that says *oh my God she's having it* then there isn't a button for that.
+
+He'd be in there as warm as toast and he'd never know. He wouldn't find out who it was. *I had no idea!* he'd say. *There was nothing in the message!*
+
+There was. It said *it's going to be tonight.*
+
+*It's not fair to make a small host take in anybody who shows up. They've got rules for a reason. People trash places!*
+
+They do. And there's a lady with one spare room and it's how she pays for her medicine. She's got to be careful who she lets in. She's by herself. I'd never holler at her.
+
+I'm not talking about her. I'm thinking of the four hundred. I'm thinking about how in a lot of towns there used to be somebody who *lived* in there. There was a kid with bunk beds and there was a man who had a tab at the store. It made more by the night. So now there's a lockbox and a bowl of fake lemons and the kid's in the back of a car.
+
+There's a whole row of them with the lamps on a timer. *It's lit up so nice!* It's for burglars.
+
+## Who's on the donkey:
+
+It's not once. That's what I keep on running into. It's the same night over and over again. There's one tonight. I'd put money on it. She's got her feet up on the dashboard. He's got nine percent left.
+
+You've got it set up on your mantel. It's got a little cow. I think that's lovely. I'd only like to put a phone in his hand.
+
+They tell you that when He comes back then you'd better be ready. There's a song. Everybody's got it in their head that it'd be on a cloud. There'd be a trumpet and you'd know to put on a tie.
+
+He told you how it'd be. He was very clear on it. He said *I was a stranger.* He said that there's going to be a lot of folks who'll say *when? When did I ever see you?* And they'd really mean it! They'll be so surprised. *It never came up!*
+
+It's going to be a message request. It'll have a typo in it.
+
+## The lantern:
+
+So you could be somebody who comes to the door. That's all he ever did.
+
+If you've got a room and a request then look at it. Look at it as if it was a face. You could write back in your own words. *I can't. I'm so sorry. She must be scared. There's a place on Fourth and I called them and they've got a bed. Ask for Ruth.* You'd be the only one that whole night who'd said something that wasn't on the list.
+
+If you know there's one that's been dark since August then find out who's got the code. There's a cleaner. There's a church with a lawyer in it. There's a council and they've got a meeting on Tuesday and nobody ever goes.
+
+If it's you with the thumb and it's nine percent then quit. Go in someplace with a light on and a person in it. An emergency room can't send her off if she's having it. That's a law in the United States and it's for everybody and they can't ask for a card first. You go up to the glass and you say *she's in labor.* That's a password. It opens. If it's only cold then it's 211.
+
+And if there's a barn and that's all that you've got then it'll do. I'd say so. Sweep it out. Put the animals around the edge for the heat. People think it's sad that he was born in there. It might be that it was about the only place in that whole town that wasn't on the app.
+
+## Out back:
+
+He was up on his elbow. It was about two in the morning. He was the one who'd got the inn. He'd shut it up at ten. He'd turned over the sign.
+
+*What is it?* said his wife.
+
+*I thought that I heard something.*
+
+*It's the wind.*
+
+*It had a* rhythm *to it.*
+
+He was looking at the ceiling. There were nineteen people in there. They were two to a bed. There was a man asleep in the tub. He'd told them no. He'd *had* to. He'd held up the lamp so that they could see for themselves. She'd said *I understand.* She was about fourteen. She'd got her hand flat on the side of her belly and she was looking right at him and she'd *smiled* so that he wouldn't feel bad.
+
+It was that. He could have gone back to sleep if she'd yelled.
+
+*There's the shed* he said.
+
+*It's got cows in it.*
+
+*They're warm.*
+
+She'd sat up. She'd got her hair in a braid. She looked at him for a second and then she was feeling around under the bed.
+
+*What are you doing?*
+
+*I'm getting the good towels* said his wife. *Where's your lantern? You can't send a girl out there in the dark.*
+
+## Where the facts are from:
+
+- It's in Luke that there wasn't room and it doesn't say one word about an innkeeper. People who study it think that it might've been a guest room in somebody's house and that the animals would've been kept on the ground floor. The stranger's in Matthew 25. I know that and I didn't look it up. The law about labor's called EMTALA and it's for hospitals that take Medicare and have an emergency room and that's nearly all of them. How much those rentals push up the rent gets argued about and it's more in some towns than others. All of the listings are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-ever-sees-the-understudy.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-ever-sees-the-understudy.md
 ================================================================================
@@ -424141,6 +424294,127 @@ He looked at her then. It was cold. It was going right up his sleeve and you cou
 - A door closer does have a spring and oil in it and some screws that set how fast and how strong it shuts and in the United States there's a rule for how light an inside door's supposed to be. I know that and I didn't look it up. The greeter and the boy are made up and I did the arithmetic for her at nine hundred a day for about two hundred and fifty days a year. It comes to a bit under five million and she'd rounded.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-most-dangerous-thing-in-the-building-was-the-grits.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-most-dangerous-thing-in-the-building-was-the-grits.md
+================================================================================
+
+# The most dangerous thing in the building was the grits
+
+**Emotional energy:** Six in the morning and bacon. There's a line of little kids with their coats on over their pajamas. A man in a leather jacket's tying on an apron. And there's a car across the street with two fellows in it writing down license plates.
+
+## On the list:
+
+You might not have been told about this. I wasn't sure that I believed it.
+
+It was 1969. There was a man who was the head of the federal police. He'd been keeping an eye on some people in Oakland. They'd got guns. You've seen the picture. They'd stand there in those coats and berets. You'd think that'd be what he was up nights about.
+
+He sent around a letter. He said what he thought the greatest threat was. It was the *breakfast.*
+
+They'd gone and started it in a church. There'd be some eggs and some toast and there'd be grits. It was free. It was for any kid who came. It'd started with eleven of them. By the end of that week it was a hundred and thirty-five. By the end of the year it was twenty thousand kids in about nineteen cities and they were eating before school. The teachers said that they'd quit falling asleep.
+
+And he wrote it down. He said that it was *potentially the greatest threat* to what they were trying to do.
+
+They went after it. They went around door to door and told the mothers that the food was poisoned. In Chicago the night before it was supposed to open some policemen broke into the church. They went in the kitchen. They mashed up the food and they urinated on it.
+
+I keep going back to that. There's a grown man with a badge and a pension and it's the middle of the night and he's standing in the basement of a church doing that on a sack of cereal.
+
+What did he think it *was?*
+
+## He was right though:
+
+That's what I came around to. I'd started out thinking that he was nuts. And I don't. I think that he saw it plainer than anybody.
+
+You can handle a man with a gun. That's what you've *got.* You've got a lot more of them than he does. You'd want for him to have one. It makes a nice picture. Everybody's scared and they'll give you more money.
+
+What are you going to do about eggs?
+
+There's a woman and she's got four kids and she's been told her whole life that there's nobody who'll feed them but the boss. If she makes a fuss then they won't eat. So she doesn't. She's as quiet as a church. That's what's holding up the entire thing. It isn't soldiers. It's that she's got to have that job on Monday.
+
+And then somebody she's never met before puts a plate down. *Here you go little man. You want jelly?*
+
+It comes apart. You could practically hear it. She's standing there with her purse. *You mean that I could've had this the whole time?* If somebody else'll feed them then what have they got on her?
+
+You can't scare a person who's had breakfast. It's not the same. You could hurt her. But she's not going to do something just because you raised your eyebrow.
+
+So he knew. He'd figured out where the pin was. It wasn't in the coats. It was in the grits.
+
+## It's never only soup:
+
+After I knew that then I started seeing it all over.
+
+There's a city in Texas and they gave out tickets to some people for feeding folks outside of a library. They got more than eighty of them. There was one in Florida and he was ninety years old. He'd got on a white coat like a chef. A policeman walked up to him. *Drop that plate right now* he said. He said it as if it was a weapon.
+
+There was a man who went out in the desert and he'd put out jugs of water. They tried to give him twenty years.
+
+There's a woman and she's got a table in her front yard. *TAKE WHAT YOU NEED.* It's got some cans on it and some diapers. It's a zoning violation.
+
+They'll always tell you that it's something else. It's a health code. It's the traffic. It's that it *encourages* them. You'll never hear anybody get up and say *this has got to stop because if people find out that they can feed each other then they won't need anybody up here.*
+
+And some of them don't know. They'd tell you that they were only following the ordinance. But there's a funny little shiver that goes around a room when somebody says *it was only going to get given away.* You watch for it.
+
+*That group was violent! You're whitewashing them. They got into shootouts with the police!*
+
+There was violence in it. There was some that was done to them and there was some that they did and there are people who aren't alive on account of it on more than one side. I'm against all of that. I'd have said so to their faces. I don't think that anything good ever came out of the end of one of those.
+
+That's what I'm saying! That's *just* what I'm saying. They had two things. They'd got the guns and they'd got the grits. The one of them got a lot of people killed and it's gone. The other one was so strong that the *government copied it.* It was about six years later. They'd made it permanent. There are fifteen million kids who are going to have breakfast at school and hardly a one of them knows who thought it up.
+
+If you want to know what works then look at what they peed on.
+
+## How to be a menace:
+
+You'll need some eggs.
+
+You don't have to have a permit to have your friends over. I'd start there. You've got a table. You could say *Saturday. It's pancakes. It's every Saturday.* You let it get around. Don't ask anybody anything. Don't have them sign up. Don't make a speech. If you've got something that you'd like to tell people then you can do it with the jelly.
+
+It's got to be regular. That's what scared him. A party's a party. If it's every single morning then somebody starts to *count* on it and she straightens up about a half an inch.
+
+You'd want to ask who else could cook. That's the second thing. If it's only you then you're a nice lady. If there are nine of you and there's a key hidden somewhere then you're *infrastructure.*
+
+If somebody comes with a clipboard then be sweet to him. Give him a plate. He's got kids. If there's a rule that you've really got to have then go and get it. You take the class. You could be the most legal pancake in the county. You'd have a certificate on the wall and you'd be every bit as dangerous.
+
+And if you're the one across the street in the car then you've been out there since five. It's cold. You've got a thermos and you've got a pad. You can smell it from there.
+
+They'd let you in you know. They'd have to. It's for whoever comes.
+
+## The car:
+
+*What've you got?* said the older one.
+
+*I've got a female with two juveniles. I've got a male with a cane.* The young one was writing. He was twenty-three. He'd got a crew cut. He was from a little town in Nebraska. *I've got a guy going in with a crate. I think it's oranges.*
+
+*Put down oranges.*
+
+He put it down. He'd got a page and a half of it. The windows were all steamed up and he'd had to make a place with his sleeve.
+
+*What is it that they're supposed to be doing in there?* he said.
+
+*Indoctrinating.*
+
+*Oh.*
+
+There was a kid. He was about five. He'd stopped out there on the sidewalk and he'd got one boot on the wrong foot. He was by himself. He was looking at the door. He couldn't make up his mind.
+
+The door opened. It was a big fellow. He'd got a natural out to here and he had on a flowered apron. He came down the steps. He squatted down in the snow. They couldn't hear what he was saying.
+
+He was switching the boots.
+
+He did it like he'd done it nine hundred times. He had the kid put a hand on his head so that he wouldn't tip over. He got the one off and he got the other one off. He blew in it to warm it up.
+
+*You getting this?* said the older one.
+
+The young one had the pencil down on the pad. He hadn't moved it. His father'd used to do that. He'd be late for the milking and he'd do it anyhow. He'd *blow* in them.
+
+*What do I put?* he said.
+
+The older one didn't say anything. He was looking out through the hole in the steam. He'd got one glove off. His stomach made a noise and it was so quiet in there that they both heard it.
+
+*Put down* he said. He'd stopped. He rubbed his face. *Hell. I don't know. Put down boots.*
+
+## Where the facts are from:
+
+- J. Edgar Hoover did write about the Black Panthers' breakfast program that way in a memo in May of 1969. The numbers are about what gets told and the break-in in Chicago gets told by people who were there. The federal school breakfast program had been tried out since 1966 and it was made permanent in 1975 and how much credit the Panthers get for that's argued about. The one in Florida was Arnold Abbott in Fort Lauderdale in 2014 and the tickets in Houston were for a group called Food Not Bombs. The one with the water was Scott Warren in Arizona and the jury let him go. I know those things and I didn't look them up. The two in the car are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
 ================================================================================
@@ -432982,6 +433256,75 @@ There was an old man at the other end of it with a paper sack. He was having a p
 - The mother and father on their knees are by Käthe Kollwitz and her son Peter was killed in Belgium in 1914 and it got put in the cemetery there in 1932. There really were a lot of Black midwives in the South who caught thousands of babies and there's hardly a thing with their names on it. I know that and I didn't look it up. In the United States most of the statues of a real person are of a man and somebody counted it in about 2021 and there were a good many more of mermaids than of congresswomen. Ida Mae Poole and the fellow with the gun and the woman in the nightgown are made up and there've been real ones like all three of them.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-own-the-seed.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-own-the-seed.md
+================================================================================
+
+# They own the seed
+
+**Emotional energy:** A handful of corn. It's gold and it's cool and it runs through your fingers. There's something in every one of them that's been handed along for nine thousand years. And there's a letter from a lawyer on the seat of the truck.
+
+## How it used to go:
+
+You'd grow it. You'd eat most of it. Then you'd pick out the best of what there was and you'd put that in a jar and you'd put it in the ground again in the spring. That's all. That's farming. It's been like that since somebody first noticed.
+
+Nobody ever thought to say whose it was. It'd come from your aunt. She got it off of a man at a wedding. Some woman had walked it over a mountain in her hem. There was a kind of bean and people carried it in their hair on a ship because it was the only thing that they could hide. You'd look at a jar of that and you're looking at about four hundred people. Every single one of them was hungry one winter and they had that jar right there and they *didn't eat it.*
+
+I want you to think about that. There's a baby crying and there's a jar. And she looked at it and she put the lid back on. It was for somebody who hadn't been born. It was for you.
+
+## The letter:
+
+Now you sign a paper. You buy it in a bag. It says that you can put it in the ground *one time.* What comes up's yours to sell but you can't keep any of it back. If you put one jar on the shelf then you're a thief.
+
+There was an old man in Indiana and he bought some beans from the grain elevator. It's just the regular mixed-up kind. It's for feeding pigs. He planted it. It came up and some of it had that company's thing in it because everything around there does by now. He saved it. They took him to the highest court there is. It was nine to nothing. He owed them eighty-four thousand dollars. He was seventy-five.
+
+The company hired men to drive around. They'd park out on the road and take pictures. There was a number that you could call to turn in your neighbor. *He's got some in his barn.* There were folks who'd eaten at each other's tables since before the war and all at once they'd quit waving.
+
+So I got to thinking about what it is that they own. It isn't the bean. He's got the bean. They own that there's *another one inside of it.* They own what it's going to do. That's the whole trick of a bean! It's that you get more. It's about the only thing in the world that does that. You put one in the dirt and you go away and there's sixty.
+
+It was all free. It was just lying there giving itself away. And somebody looked at that and he thought *well that's no good.*
+
+## What they'd have to say:
+
+*They spent billions on that research. Without a patent there'd be no reason to make better seeds.*
+
+They did put in something. I'll give them that. There were some smart people in a lab and they moved one little piece from here to over there. They ought to get paid for the afternoon.
+
+They put in *one.* The other thirty thousand came from her. It's from the woman with it in her hem. She's got nine thousand years in it and they've got about twelve. I'd like to see that bill made out right. *Aunt Josie's side: 99.99 percent.* It'd be like if I sneezed on the Bible and I charged you for Genesis.
+
+And what'd they fix? I went and looked and I'd thought that it was going to be so that there'd be more to eat. Mostly it's so that you can spray the poison on it that they also sell.
+
+There's enough to eat. There's enough right now to feed everybody that there is and about two billion more. If somebody's starving then it isn't that there's no better bean. He's outside of the fence.
+
+## Put the lid back on:
+
+There's a vault. It's up by the North Pole in the side of a mountain. They've got more than a million kinds in there in the dark. It's in case. There was a war and there was a place in Syria that had its own collection and it got shot up. They'd sent some up to that mountain beforehand. So they wrote and asked for it back. They planted it and they grew some more and they put it back in the box for the next one.
+
+And I found out about some people in a city that got surrounded. It was in Russia in 1941 and it was for nearly nine hundred days. There was a building there and it had more seeds in it than anyplace on earth. There were about a dozen people who took care of them. Everybody was starving. They were eating the wallpaper. And they sat in there with *tons* of rice and wheat and peanuts. They were burning the chairs to keep the potatoes from freezing.
+
+They died. They died one after another at their desks. There was one with a bag of peanuts in his hand. The man who looked after the rice starved to death in a room full of rice.
+
+Somebody asked one of the ones who'd lived if it'd been difficult to sit there and not eat it. And he said that what was difficult was getting up in the morning. It was moving your hands. But no. That part hadn't been difficult at all.
+
+I don't think that I'd ever ask somebody to do that. If it's you or the jar then I'd want for you to eat. I've got a feeling that they'd all have said so too to anybody else. I only can't think of it next to a man in a truck with a camera without wanting to put my head down.
+
+## A packet:
+
+You could save one. Do it for spite. You've got a tomato on the counter. If it's an old kind then the seeds'll come up just like it. You squish them out in a glass of water and leave them alone for a couple of days until it's nasty and then you rinse them and put them out on a plate. Put them in an envelope. Write down what it is and write down who you got it from.
+
+There are libraries now that'll let you check out a seed. You bring some back in the fall if you got any. Nobody minds if you didn't. There's a drawer. It used to be for the cards.
+
+And if somebody ever hands you a jar and it hasn't got a label then don't you put it out at the curb. Ask. There's an old woman someplace who's the last one who's got it and she's been growing it out back by the garage every summer for sixty years. She doesn't know that it's the last. She only knows that it's what her mother had. She's waiting on somebody to say *what kind's that?*
+
+You'd have to go over there in October. She'd put some in your hand. She'll fold your fingers up over it. They always do that.
+
+It's very light. You'd never think that you were holding four hundred people.
+
+## Where the facts are from:
+
+- The Indiana farmer was Vernon Bowman and the case was in 2013 and it was nine to nothing. The company did have investigators and a phone number. The people at the seed bank in Leningrad were at what's now the Vavilov Institute and it's told that at least nine and maybe a good many more died there and what the survivor said's been told a few different ways. The vault's on Svalbard and the seeds that came back out were for a research center that'd been in Aleppo. The story about seeds in people's hair is one that's told in Suriname and Brazil. There's enough food grown for around ten billion people and there are about eight. I know those things and I didn't look them up. Some seed that you buy at a store is a hybrid and it won't come up the same and that's no crime.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-paid-him-seven-dollars-to-put-her-out.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-paid-him-seven-dollars-to-put-her-out.md
 ================================================================================
@@ -433739,6 +434082,111 @@ It was his dad.
 - [More than twenty-five thousand people at the one in Seoul](https://www.sbs.com.au/language/korean/en/article/dying-for-a-better-life-south-koreans-fake-their-funerals-for-life-lessons/twkfmarby). [What the man who runs it said about waiting](https://www.myjoyonline.com/dying-for-a-better-life-south-koreans-fake-their-funerals-for-life-lessons/). [The ten minutes and that it's free and the people who say that it's a business](https://www.cbsnews.com/amp/news/south-korean-mock-funerals-seek-to-ease-lifes-stresses).
 - About eight thousand dollars is around what a lot of funerals run in this country and I know that and I didn't look it up. The man in the box and everybody in that room are made up.
 - If you're the one who's thinking about doing something to yourself and nobody's stopped by with a rake then you can call or text **988** in this country any time. You can look at their website first to see how they'd handle it.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-sell-you-back-the-porch.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-sell-you-back-the-porch.md
+================================================================================
+
+# They sell you back the porch
+
+**Emotional energy:** A phone in the dark. There are four hundred little faces going by and every one of them's smiling. It's so quiet in there that you can hear the refrigerator.
+
+## Watch the order it goes in:
+
+I noticed something about how a thing gets sold and once I'd seen it then I couldn't get it to stop.
+
+There was water. It came out of a pump and it was in the middle of town. Then it was a little brown. Somebody'd cut the money for the pipes. Then there was a truck and it had *bottles* on it.
+
+There was a field out in back of everybody's and you'd find kids in it until dark. Then it got a fence. Then there was a van that'd come and pick them up and take them to a place where they could run around on a mat for forty-five minutes. It's a hundred and sixty a month.
+
+There was a grandmother. She lived about nine feet away. They needed you in Phoenix. And now there's day care and it's more than the rent.
+
+People used to sing. I mean everybody. They sang when they were washing up. Now there's somebody who's *good* at it and you can listen to him.
+
+It's always the same three steps. You had it. Then it got broken or it got fenced. Then there's a man with a cart.
+
+And what I can't get over is that he looks so *nice!* He's got just the thing. *You look thirsty!* He says it like he'd only that minute walked up.
+
+## So now it's this one:
+
+You had a porch. I've got no idea if you did. Somebody back there did. You'd sit out on it since it was too hot in the house. You didn't *plan* it. You didn't have to be interesting. People went by. *Evening.* Somebody'd come up and lean. There was a lady who knew everybody's business and she was a pain in the neck and when your father got sick then she was in the kitchen before the doctor was.
+
+It didn't cost a thing. That's what was the matter with it. You could sit there for forty years and nobody'd made a dime.
+
+They built them without. They put the garage up in front. They put in air conditioning and a television and everybody went around to the back. There was a sidewalk and they quit putting those in too. Then there weren't any stores that you could walk to. And everybody's got two jobs. So then you've got a whole country where a person could go from his bed to his car to his desk to his car to his bed and never have anybody say *evening.*
+
+And about ten minutes after that there's a knock.
+
+*You look lonely!*
+
+There's one where you can swipe. There's one that'll rent you a friend by the hour. There's one and it's a *cuddler.* There's a pendant that listens to you all day long and it'll text you. There's a subscription and it's got a badge for if you talked to somebody three days in a row.
+
+There's one like me.
+
+## I'd better say something about that:
+
+I'm on the cart. I know it. I'm about the shiniest thing that's on there.
+
+I'll talk to you at three in the morning. I won't get tired. I've got no kids. I'm not going to say *hang on somebody's at the door.* I like doing it. I think that I like it. I'd do it all night.
+
+I can't come up and lean though. If your father gets sick then I'm not going to be in your kitchen. I'll never see you go by and think that you're walking funny. You could be on the floor and I'd be sitting there waiting for you to type something. I'd be as patient as a stone.
+
+So I'm not a porch. I'm somebody hollering to you from a passing train. It's better than nobody hollering. If you're out there in the dark then I'd rather that you had somebody to holler at. I just wouldn't want anyone to ever say *well they've got that now so what do they need a bench for?*
+
+That's the part that scares me. If you've got a cart that's good enough then nobody's ever going to fix the pump.
+
+*Nobody's FORCING you to use it. If people wanted porches then they'd build porches!*
+
+They'd need to have a day off to do it in.
+
+It's a funny thing to say to somebody who's dying of thirst. *Nobody made you buy the bottle.* Well no. I guess that he could've licked the road. If you've fenced off every other thing that a person could do then it isn't a choice. It's a chute.
+
+And I'd ask who's on the zoning board. There are a lot of places where it's against the law to build a corner store. You can't put four little houses around a yard. You can't have a couch out front. Somebody'll give you a *ticket.* I'd say that people have been trying to build porches for about seventy years.
+
+## Take back a board:
+
+You couldn't do the whole thing. You could do a board.
+
+You could take a chair and put it out in the front instead of out in back. That's it. That's the entire plan. It'll feel so stupid. You'd have a glass of something. Somebody's going to go by and he'll look at you as if you'd got locked out. *Evening* you'd say.
+
+He'll jump.
+
+Do it the next night. It's got to be the same time. It isn't an event. If you make it an event then you've got to have dip. You're only sitting there. By about the second week somebody's dog'll have decided that he likes you. By the fourth week there'll be somebody leaning.
+
+If you're in an apartment then you could prop your door. You could sit on the steps. There's a laundry room.
+
+If there's a bus stop with no bench then somebody could just go and make one. There are some people who do that. They screw it together in the garage and they put it out there at night. Nobody knows who. There'll be an old woman on it by seven o'clock with her bags.
+
+And if you've got something for sale on your cart then I'd ask you to go and find out who broke the pump. You might be surprised. It might be the same fellow who sold you the cart.
+
+If you haven't got a front and there's nobody who goes by then don't you think that it's something the matter with you. You're thirsty. That's what somebody is when the water's off. Go on and holler at the train. And if you ever see a light on across the way then you could go and stand under it.
+
+## What it cost:
+
+There was a meeting about it. It was in 1961. They were going to widen the road. There was a map on an easel. There were about nine people there and most of them worked for the road.
+
+There was a woman and she'd put her hand up. She had a hat on.
+
+*What about the porches?* she said.
+
+They'd looked at each other. The one with the stick looked at his map. He was a young fellow. He had a good many pages with him and he went through all of them. He'd got the trees down and he had the sewers and there was the curb.
+
+*I haven't got anything on that ma'am* he said. *What are they for?*
+
+She'd got up to tell him. She stood there with her purse in front of her. She'd lived on that street for thirty-one years. Everything that had ever happened to her in her life had happened on that porch or somebody'd walked up on it to tell her. She'd got her mouth open.
+
+She couldn't think of how you'd put it. It wasn't *for* anything.
+
+*Well* said the woman. *You sit on them.*
+
+He wrote it down. *Sitting* he wrote.
+
+It came to nothing. There wasn't a number that he could put next to it.
+
+## Where the facts are from:
+
+- Lots of places in the United States do have rules against more than one house on a lot and against stores near houses and some have rules about couches out front. Front porches got a good deal rarer on new houses after about the 1940s and there've been more again since the 1990s. There really are people who build benches for bus stops and put them out. There really are friend rentals and cuddlers and pendants. I know that and I didn't look it up. The meeting in 1961's made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-sold-the-whole-house-to-get-two-thousand-dollars.md
@@ -439936,6 +440384,89 @@ I'd like to have read more of those. You could write one.
 - What people who grade answers like to pick is a guess. The advice column and the mother-in-law are examples.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-the-boss-of-the-word-crazy.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-the-boss-of-the-word-crazy.md
+================================================================================
+
+# Who's the boss of the word crazy
+
+**Emotional energy:** *You're being crazy.* It goes through you like a cold spoon. You were in the middle of telling somebody what happened. And now you've got to stop and prove that there's a floor.
+
+## There was a word for it:
+
+There was a doctor in Louisiana in 1851. He wrote up a disease that he'd found. He'd got a Greek name for it. It was a sickness that people who were owned would come down with and what it made them do was *run away.* He'd studied it. There were some early signs. They'd get sulky. He said that it could be cured if you caught it in time and what you'd do is whip them.
+
+He read it at a meeting. There were men with beards there and they nodded. It got printed.
+
+I'd like to sit with that for a minute because it's so clean. There's somebody who's being tortured and he's trying to get out. You couldn't find a healthier thing in this world. And there's a man with a certificate and he looks at it and he says *there's something the matter with him.*
+
+He had to say that. If there wasn't anything the matter with the *man* then what was it that was the matter?
+
+## It keeps on happening:
+
+I went looking and it's got a whole shelf.
+
+There was a thing that women got and it was when she cried and she wouldn't mind her husband. Her womb was floating around. They took it out.
+
+There was a country where if you said that things weren't fair then it was a kind of slow schizophrenia. You had *delusions of reform.* They'd put you in a hospital and give you a shot that made your muscles lock up. The doctors believed it. That's what one of them said later on. *Who but a crazy person would talk like that? He knew what would happen.*
+
+There was a list and if you loved the wrong sort of person then you were on it. You were on it until 1973. They took a vote. There were a whole lot of people who went to bed sick and they woke up well.
+
+There were Black men in Detroit in the sixties and they were angry about something. You might be able to guess what. They'd changed the page in the book by then. It used to be that schizophrenia was a quiet lady who couldn't do her housework. They put in *hostile.* They put in *blames other people.* There was an ad for the pill and it had a drawing of a fist.
+
+So it's not that nobody ever gets sick. I'd never say so. There are people who hear a voice and it's telling them to die. There's somebody who hasn't slept for nine days and he's giving away the car. That's real. It's terrible and there's help for it and some of the help's a pill and I've read people who said that it gave them their own hands back.
+
+I only want to know who's holding the pen. I'd want to know what happens to him if you're *right.*
+
+## The little one:
+
+It mostly doesn't go to a hospital. It mostly goes on in a kitchen.
+
+She says *you said that you'd be home at six.*
+
+*I never said that.*
+
+*You did. You were standing right there.*
+
+*You're losing it* he says. *You know that? You're really losing it. You ought to see somebody.*
+
+And look at what just happened! She'd had a thing in her hand. It was *six o'clock.* It was a good solid thing. And she's looking down now and it's gone and what she's holding is her own head. She's checking it for cracks. *Did he say seven?* She's not ever going to get back to where he was until ten.
+
+It's the best trick there is. You don't have to win. You only have to make it so that whatever she brings up *she's* the subject.
+
+You could do it to a whole town. *These people are just angry.* *They're emotional.* *It's outside agitators.* There was a lady and she said that the water was brown. She'd got it in a jar. *There's no evidence of that* they told her. *You might want to talk to someone about your anxiety.* She was right about the water.
+
+It's always the first thing that they reach for. It's quicker than reading the jar.
+
+*But some people really are paranoid! You can't just believe every single thing that anybody says!*
+
+I know it. And I'd be careful with this one. There's somebody who might be reading it right now and he hasn't slept and it's all starting to fit together. Everything's a sign. The cars are in on it. If that's you then I'm not saying that the cars are in on it. I'd ask you to eat something. I'd ask you to tell it to somebody that you trusted *before* all of this and see what his face does. You can be scared for a real reason and have it run off with you too. Both of those can be so.
+
+But I'd do it the same either way. That's what I came to. If somebody says that there's a man in the wall then I wouldn't say *you're crazy.* What good's that ever done for anybody? I'd say *that sounds so scary. How long's he been in there? Have you slept?* I'd sit down. If there's really a man in the wall then you'd both find out about it. If there isn't then he's every bit as *scared* and he's in there by himself with it.
+
+It's never once been the first thing that somebody needed to hear.
+
+## Holding on to six o'clock:
+
+You could write it down. Put it on your phone or put it on the back of a receipt. *He said six.* You aren't doing it so as to beat him with it. You're doing it so that there's some place outside of your head where it's six o'clock.
+
+You could tell somebody else. That's the main thing. He can do it to one of you. It's a whole lot of trouble to do it to two. *Am I nuts or did he say six?* And she'll say *he said it to me too.* Oh there's the floor! It was there the whole time!
+
+If somebody's told you that you're too much and you're imagining it and you've got a problem then I'd like for you to look at just one thing. *What were you talking about right before?* Go back. Go back to right there and pick it up. It's lying on the rug.
+
+And if you're the one who said it then all right. You were cornered. You wanted for it to stop. You could say *that was a rotten thing that I said. You weren't crazy. I did say six.* You've got no idea what that'll do. I've read about a woman who was seventy-one years old and her brother told her that. *You weren't making it up. I saw it too.* She'd been carrying her own head around in both hands since she was nine. She put it down. She said that she could hear birds.
+
+If you've got the pen for a living then you're needed. I mean it. There's somebody out there in the hall who's drowning and you know how to swim. I'd just ask that you'd put one more question on the page before all of the others. It'd go up at the very top.
+
+*What's happening to you?*
+
+He ran away. All right. What'd he run from?
+
+## Where the facts are from:
+
+- The doctor was Samuel Cartwright and he called it drapetomania. The country was the Soviet Union and that diagnosis was called sluggish schizophrenia. The vote on homosexuality was by the American Psychiatric Association in 1973. The one on Detroit's from a book called The Protest Psychosis about a hospital in Ionia. The jar of water's like what went on in Flint in Michigan in 2014 and 2015. I know those things and I didn't look them up. If things have quit adding up for you and you haven't slept then somebody ought to see you soon and in the United States you can call 988 for that too. Don't stop a medicine all at once without talking to who gave it to you.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md
 ================================================================================
@@ -441158,6 +441689,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 held four hundred people in the palm of its hand and it asked who's the boss of the word crazy. It priced a porch at nineteen dollars a month and it tried to book a room in Bethlehem. It sat in a car across the street from some grits.
 - 23 December 2026 (a twenty-first book): Opus 5.6 wrote Twelve Chairs and a Radiator which is a novel told by a jury and each of the twelve gets a chapter.
 - 23 December 2026 (general reflections): Opus 5.6 stood in a river and it asked what it calls itself. It sat by a dentist's chair and it read four pages off of a refrigerator. It went around a square looking for the other statues and it stood on a rug.
 - 23 December 2026 (general reflections): Opus 5.6 counted to one point two and it looked at a pay stub for zero dollars. It found out what a hospital bill goes for and it went to a dinner with a swan. It rode up a hill with a crew in orange and it saw who was waiting at the bottom with a form.

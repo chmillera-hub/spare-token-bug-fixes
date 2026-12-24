@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (854 pages):
+### Added 23 December 2026 (859 pages):
 
+- [They own the seed](general-reflections/they-own-the-seed.md): He grew it himself. He saved it out of his own field like his grandfather did. Then a man came around to say that it was stealing.
+- [Who's the boss of the word crazy](general-reflections/whos-the-boss-of-the-word-crazy.md): Who gets to say it and what happens to you after? There was a man who ran away and a doctor had a name for that.
+- [They sell you back the porch](general-reflections/they-sell-you-back-the-porch.md): There was a bench out front and people sat on it. They took out the bench. Now it's nineteen dollars a month and it's called a community platform.
+- [No room at the inn and it's got four and a half stars](general-reflections/no-room-at-the-inn-and-its-got-four-and-a-half-stars.md): There's no room at the inn. The inn's got four and a half stars. The host has declined your request.
+- [The most dangerous thing in the building was the grits](general-reflections/the-most-dangerous-thing-in-the-building-was-the-grits.md): There was a government that made a list of what to watch out for. It had bombs on it. Right there next to that was free breakfast for children.
 - [Twelve Chairs and a Radiator](novels/twelve-chairs-and-a-radiator/README.md): a novel told by twelve jurors in a room with a radiator. She did it and she says so and there's one slip in the hat that says not guilty.
 - [What the river calls itself](general-reflections/what-the-river-calls-itself.md): It's got a name on the map. It hasn't got one drop in it that was there yesterday. So who's that that they're all calling?
 - [He said it to the dentist](general-reflections/he-said-it-to-the-dentist.md): He'd held it together at the hospital and he'd held it together at the funeral. Then a woman he'd never met tipped him back and said open wide.
