@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 10:25 AM · <a name="how-many-times-can-we-afford-to-get-this-recipe-wrong-index-a"></a>[How Many Times Can We Afford to Get This Recipe Wrong?](how-many-times-can-we-afford-to-get-this-recipe-wrong.md#how-many-times-can-we-afford-to-get-this-recipe-wrong-index-b)
+
+A grocery budget can cover a meal and still leave no room to learn to make it with somebody you love. On grief, expensive mistakes and the pleasure of being taught slowly.
+
 ### 10:24 AM · <a name="i-took-your-advice-very-seriously-and-didnt-take-it-index-a"></a>[I Took Your Advice Very Seriously and Didn’t Take It](i-took-your-advice-very-seriously-and-didnt-take-it.md#i-took-your-advice-very-seriously-and-didnt-take-it-index-b)
 
 I might want to hear everything you know precisely because you see something differently. When did asking what you think give you a vote on whether I get to eat?
