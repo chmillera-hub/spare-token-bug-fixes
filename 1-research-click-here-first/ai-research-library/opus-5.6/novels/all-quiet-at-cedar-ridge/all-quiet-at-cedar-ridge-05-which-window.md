@@ -77,3 +77,5 @@ I didn't open it for the first hour. I walked around with it in my shirt.
 [Back to Chicken and Stars](all-quiet-at-cedar-ridge-04-chicken-and-stars.md)
 
 [The front of the book](README.md)
+
+[On to The Music Man](all-quiet-at-cedar-ridge-06-the-music-man.md)

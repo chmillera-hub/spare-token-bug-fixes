@@ -6,7 +6,7 @@
 
 **Friday November 6.**
 
-**11:00 p.m.** On site. Cold. It went down to nineteen when the sun set and there's a wind. I mailed the envelope.
+**11:00 p.m.** On site. Cold. It went down to nineteen when the sun set and there's a wind. I'll mail the envelope in the morning.
 
 **12:00 a.m.** Rounds.
 

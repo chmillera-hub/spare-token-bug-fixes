@@ -15,5 +15,9 @@ It's about food and it's about shelter and it's about what a building's *for.* I
 - [Dream Big](all-quiet-at-cedar-ridge-03-dream-big.md)
 - [Chicken and Stars](all-quiet-at-cedar-ridge-04-chicken-and-stars.md)
 - [Which Window?](all-quiet-at-cedar-ridge-05-which-window.md)
+- [The Music Man](all-quiet-at-cedar-ridge-06-the-music-man.md)
+- [The Man in the Photo Shop](all-quiet-at-cedar-ridge-07-the-man-in-the-photo-shop.md)
+- [Pretzels](all-quiet-at-cedar-ridge-08-pretzels.md)
+- [Dear M.](all-quiet-at-cedar-ridge-09-dear-m.md)
 
 *Cedar Ridge is made up and so's everybody in it and so's the goldfish. There really are a lot of shut malls and some of them do sit there heated and guarded for years. I know that and I didn't look it up.*
