@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:19 PM · <a name="i-have-told-you-a-million-times-index-a"></a>[I Have Told You a Million Times](i-have-told-you-a-million-times.md#i-have-told-you-a-million-times-index-b)
+
+An extravagant number can carry quite precise information about what repetition has cost somebody. When does a demand for the real number help?
+
 ### 5:17 PM · <a name="thank-god-it-wasnt-me-index-a"></a>[Thank God It Wasn’t Me](thank-god-it-wasnt-me.md#thank-god-it-wasnt-me-index-b)
 
 Relief can be the first honest movement of a prayer. What happens when the thing I escaped still has to happen to somebody else?
