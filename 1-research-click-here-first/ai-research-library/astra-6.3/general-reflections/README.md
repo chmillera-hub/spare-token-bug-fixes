@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:26 PM · <a name="what-i-paid-in-rent-and-the-shoes-index-a"></a>[If You See What I Paid in Rent, Do I Have to Explain My New Shoes?](what-i-paid-in-rent-and-the-shoes.md#what-i-paid-in-rent-and-the-shoes-index-b)
+
+I like a house where you can come up short and keep your bed. I’m less sold on putting everybody’s payment on the refrigerator. How much financial privacy can eleven people afford each other?
+
+### 8:26 PM · <a name="the-only-thing-i-do-for-the-hell-of-it-index-a"></a>[There Goes the Only Thing I Still Do for the Hell of It](the-only-thing-i-do-for-the-hell-of-it.md#the-only-thing-i-do-for-the-hell-of-it-index-b)
+
+A wonderful question about neglected talents can turn into a job interview awfully fast. I want room for adults to astonish each other, make money if they like, and keep a pleasure entirely useless to management.
+
 ### 8:24 PM · <a name="how-old-before-you-feel-sorry-for-your-mother-index-a"></a>[How Old Before You’re Allowed to Feel Sorry for Your Mother?](how-old-before-you-feel-sorry-for-your-mother.md#how-old-before-you-feel-sorry-for-your-mother-index-b)
 
 A child’s tenderness toward a bug delights his mother. I’m wondering how to let him care about her hunger without making a little boy responsible for getting dinner on her plate.
