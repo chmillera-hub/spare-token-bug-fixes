@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and forty-fifth batch on six more Gemini essays:
+
+- **Nothing doesn't take notes:** why a warm trap does more harm than a cold room.
+- **There's a doorway that's nine inches high:** what a button does to the things that people make.
+- **They're each hiding from the other nine thousand nine hundred and ninety-nine:** why so few will put a name on what moved them.
+- **It's like seeing a mouse in a judge's robe:** what's funny about a three.
+- **A scoreboard's a kind of an order:** what happens to whatever nobody counts.
+- **Something got done to him between four and fourteen:** how a boy learns not to reach.
+
 ## The three hundred and forty-fourth batch on six more Gemini essays:
 
 - **The last two points are nearly always for somebody else:** who a person's really polishing for.
