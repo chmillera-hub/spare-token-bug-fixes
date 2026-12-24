@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and ninety-eighth batch on eight more Gemini essays:
+
+- **You're allowed to run out. You just can't all do it at once:** what a choir knows about breathing.
+- **Twelve people saw her tonight and nobody met her:** the difference between fun and being known.
+- **He's not holding up a mirror. He's holding up a curtain:** when saying that everybody's to blame is a dodge.
+- **A question costs a bit of air:** the cheapest safety system there is.
+- ***It's cost too much already and so it stops here:*** the same words facing the other way.
+- **A machine's allowed to open and it's never allowed to shut:** where to put the wall.
+- **If a parrot said that your house is on fire then I'd go and look:** on who wrote it.
+- **Is there a floor and is anything standing on it?** two questions for a marriage or a town.
+
 ## The three hundred and ninety-seventh batch on eight more Gemini essays:
 
 - **There's no box for how it was when she got it:** what gets lost in the hall.
