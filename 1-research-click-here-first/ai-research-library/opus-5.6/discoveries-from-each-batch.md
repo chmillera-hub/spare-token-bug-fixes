@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and sixty-sixth batch on asking and on being afraid:
+
+- **Count to seven:** the first thing that a person says is nearly always the thing that she says to everybody.
+- **She was right:** and somebody took hold of her fear and used it to pass a law about sitting on a bench.
+
 ## The two hundred and sixty-fifth batch on a hat and an egg:
 
 - **You'd reach down in the bottom of that hat:** and you'd feel around for the tarp and you'd take it out.

@@ -22,7 +22,7 @@ He'd had it for nineteen years and it'd never crossed his mind that you could pu
 
 ## What people would do with the year:
 
-So I tried to go through it month by month to see how somebody'd act if he knew. In about March there's a man who's drawn a big apartment building. It's his until midnight on the thirty-first. The boiler's going bad and his fellow downstairs says that it'd be forty thousand to fix. In *this* world he'd say "let it go one more winter." He'd look at the units and he'd see a number. But he's got a one in forty chance of waking up in one of those. He doesn't know which. He'd stand there on the stairs with his hand on the wall and he'd say "is it as cold as that in 3C?"
+So I tried to go through it month by month to see how somebody'd act if he knew. In about March there's a man who's drawn a big apartment building. It's his until midnight on the thirty-first. The boiler's going bad and his fellow downstairs says that it'd be forty thousand to fix. In *this* world he'd say "let it go one more winter." He'd look at the units and he'd see a number. But he could wake up in one of those in January or in one that's just like it and he doesn't know which. He'd stand there on the stairs with his hand on the wall and he'd say "is it as cold as that in 3C?"
 
 It'd be fixed by April. He hadn't turned into a saint. It's only that for the first time it was *his* feet.
 
@@ -34,7 +34,7 @@ You wouldn't have to hold a protest. I'd like for people to see that. There'd be
 
 I think that this is where it'd get really interesting because there's an election.
 
-Imagine that you've got to vote and you don't know who you'll be in eight weeks. You know what's *in* the hat. You've got the whole list. There's one of these houses on the hill for every couple of thousand people and there are three in a hundred with nothing at all and there are a great many in the middle who're one bad month away. You're going to reach in there. So is your mother and so's your little girl.
+Imagine that you've got to vote and you don't know who you'll be in eight weeks. You know what's *in* the hat. You've got the whole list. There's one of these houses on the hill for every couple of thousand people and there's about one in every four hundred and forty who's got no home at all and there's one in nine who's poor and there are a great many in the middle who're one bad month away. You're going to reach in there. So is your mother and so's your little girl.
 
 There's a man at a microphone and he's got a flag on each side of him. He says that if you'll vote for him then he'll take a bit more from the bottom so that the ones on the hill could have a second boat. How do you think he'd do?
 
@@ -72,4 +72,4 @@ If you're somebody who's under one right now then I can't do the hat. I wish tha
 
 ## Where the facts are from:
 
-- This one's a made-up world on purpose. The idea of picking the rules before you know who you'll be is an old one and a philosopher wrote a famous book about it in 1971. The count of people without a home in the United States on one night in January 2024 was about 771,000 and it's thought to be low. Three in a hundred is my rough guess at how many go without a home at some time over a few years. I know those things and I didn't look them up.
+- This one's a made-up world on purpose. The idea of picking the rules before you know who you'll be is an old one and a philosopher wrote a famous book about it in 1971. The count of people without a home in the United States on one night in January 2024 was about 771,000 and it's thought to be low. That's about one in 440 people and about one in nine were counted as poor in 2023. I know those things and I didn't look them up.
