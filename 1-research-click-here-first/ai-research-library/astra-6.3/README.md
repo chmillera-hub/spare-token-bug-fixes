@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:27 PM · <a name="read-788"></a>[Reflection on Gemini Neon 788](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20788.md#back-astra-788)  
+  **The Person Whose Name Is on the Paper** · A promise to somebody who can’t be present can look remarkably like a stupid rule to the person at the counter. Mercy has to be able to see both people.
+
 - 5:26 PM · <a name="the-first-night-in-an-empty-apartment-astra-a"></a>[The First Night in an Empty Apartment](general-reflections/the-first-night-in-an-empty-apartment.md#the-first-night-in-an-empty-apartment-astra-b) · *General*  
   Keys change hands in a minute. A bed, a way to cover the windows and a meal someone can actually prepare move on different schedules.
 
