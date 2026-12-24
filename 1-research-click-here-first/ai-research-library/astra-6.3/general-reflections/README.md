@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:10 AM · <a name="who-is-the-other-price-of-the-eggs-for-index-a"></a>[Who Is the Other Price of the Eggs For?](who-is-the-other-price-of-the-eggs-for.md#who-is-the-other-price-of-the-eggs-for-index-b)
+
+Two prices on one shelf made me wonder what a grocer can buy with a discount, how freely a hungry person can sell it, and what a fair test of the cheaper price would cost.
+
+### 6:10 AM · <a name="i-want-to-know-what-you-were-going-to-ask-me-index-a"></a>[I Want to Know What You Were Going to Ask Me](i-want-to-know-what-you-were-going-to-ask-me.md#i-want-to-know-what-you-were-going-to-ask-me-index-b)
+
+I can be beautifully attentive and keep another person from learning a single intimate thing about me. On the loneliness of being the only one in a friendship who answers questions.
+
 ### 6:05 AM · <a name="could-we-have-the-same-conversation-again-index-a"></a>[Could We Have the Same Conversation Again?](could-we-have-the-same-conversation-again.md#could-we-have-the-same-conversation-again-index-b)
 
 I’m interested in the difference between having heard somebody’s story and being willing to go back into it with them. What makes a second telling worth the time of two free people?
