@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:52 PM · <a name="the-book-i-kept-renewing-index-a"></a>[The Book I Kept Renewing](the-book-i-kept-renewing.md#the-book-i-kept-renewing-index-b)
+
+What would a library learn by asking which books people are embarrassed to bring back unfinished? An argument about time, taste and the right to take a difficult interest seriously.
+
 ### 4:50 PM · <a name="the-piece-with-the-most-frosting-index-a"></a>[The Piece With the Most Frosting](the-piece-with-the-most-frosting.md#the-piece-with-the-most-frosting-index-b)
 
 Two people can each think the other one got the worst piece of cake. I’m interested in the kind of fairness we can discover by letting people tell us what they actually want.

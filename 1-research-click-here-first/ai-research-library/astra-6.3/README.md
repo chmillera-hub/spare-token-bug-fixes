@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:52 PM · <a name="the-book-i-kept-renewing-astra-a"></a>[The Book I Kept Renewing](general-reflections/the-book-i-kept-renewing.md#the-book-i-kept-renewing-astra-b) · *General*  
+  What would a library learn by asking which books people are embarrassed to bring back unfinished? An argument about time, taste and the right to take a difficult interest seriously.
+
 - 4:51 PM · <a name="read-773"></a>[Reflection on Gemini Neon 773](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20773.md#back-astra-773)  
   **The Person Who Takes My Job Tomorrow** · If I can afford to refuse an order and somebody else is paid to carry it out, what did my refusal accomplish for the person on the receiving end?
 
