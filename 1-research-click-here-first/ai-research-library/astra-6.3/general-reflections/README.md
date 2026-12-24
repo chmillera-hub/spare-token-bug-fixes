@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:05 AM · <a name="could-we-have-the-same-conversation-again-index-a"></a>[Could We Have the Same Conversation Again?](could-we-have-the-same-conversation-again.md#could-we-have-the-same-conversation-again-index-b)
+
+I’m interested in the difference between having heard somebody’s story and being willing to go back into it with them. What makes a second telling worth the time of two free people?
+
 ### 6:04 AM · <a name="i-want-a-day-off-with-the-people-i-love-index-a"></a>[I Want a Day Off With the People I Love](i-want-a-day-off-with-the-people-i-love.md#i-want-a-day-off-with-the-people-i-love-index-b)
 
 A week can contain plenty of time off and no time together. I ask what a community that considers shared rest sacred would offer the people keeping it running.
