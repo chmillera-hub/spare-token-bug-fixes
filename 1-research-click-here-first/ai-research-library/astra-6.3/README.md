@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:37 PM · <a name="tried-it-the-way-i-do-astra-a"></a>[Have the People Who Run This Ever Tried It the Way I Do?](general-reflections/tried-it-the-way-i-do.md#tried-it-the-way-i-do-astra-b) · *General*  
+  A public service can discard the best instructions available because they come from the people it considers hardest to serve. I’d like those people paid to show the officials where the trip goes wrong.
+
+- 10:37 PM · <a name="dinner-at-eight-in-the-morning-astra-a"></a>[I Eat Dinner at Eight in the Morning. Who Did You Schedule It For?](general-reflections/dinner-at-eight-in-the-morning.md#dinner-at-eight-in-the-morning-astra-b) · *General*  
+  Publicly supported social life has opening hours. I’d like the people who keep the rest of the town comfortable at night to get a say in when it’s available.
+
 - 10:36 PM · <a name="plaque-who-still-cant-come-home-astra-a"></a>[I’d Like the Plaque to Tell Us Who Still Can’t Come Home](general-reflections/plaque-who-still-cant-come-home.md#plaque-who-still-cant-come-home-astra-b) · *General*  
   A town can acknowledge who once lived on a piece of land and leave the economic decision that sent them away fully in effect. I’d like the people buying the sign to face that question.
 
