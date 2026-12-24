@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:30 AM · <a name="who-gets-to-turn-the-television-off-astra-a"></a>[Who Gets to Turn the Television Off?](general-reflections/who-gets-to-turn-the-television-off.md#who-gets-to-turn-the-television-off-astra-b) · *General*  
+  An argument about distraction in a room where nobody can get away from the sound. I want to know who picked the program and where two people can go if they’d rather talk.
+
 - 10:29 AM · <a name="i-cant-surprise-you-if-you-have-to-approve-the-purchase-astra-a"></a>[I Can’t Surprise You If You Have to Approve the Purchase](general-reflections/i-cant-surprise-you-if-you-have-to-approve-the-purchase.md#i-cant-surprise-you-if-you-have-to-approve-the-purchase-astra-b) · *General*  
   Why I’d ask who can buy a present without permission before I accepted a household income figure as an account of how much freedom anybody in the house has.
 
