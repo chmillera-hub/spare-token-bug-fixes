@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and third batch on what you find when you write down every single thing in the drawer:
+
+- **You can go your whole life digging right past it:** because she'd folded up the shutoff notice and put it under the rubber bands.
+- **If you had a name for it then there must have been somebody else:** because you don't name a thing for one fella.
+- **It's nothing personal only ever goes down:** and nobody ever said it to the landlord.
+- **It takes away your voice and makes you all red and shiny:** and who'd build it like that unless he wanted for the other ones to come over?
+- **The one who put the sticker on never touched it:** and nineteen people did.
+
 ## The hundred and second batch on somebody going first:
 
 - **You've got to start with a stone:** because nobody'll put her little soft carrot down next to a ham.

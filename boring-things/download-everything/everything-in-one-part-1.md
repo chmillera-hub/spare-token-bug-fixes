@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2734 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2741 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -983,6 +983,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-language-are-you-funny-in.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-should-i-have-said.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-did-the-eggs-run-out.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-do-i-get-to-quit-being-evicted.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
@@ -1837,6 +1838,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/experiments/the-wall/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/experiments/the-wall/results.txt
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-dictionary-of-things-there-wasnt-a-word-for.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-field-guide-to-silences.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-house-can-have-all-the-servants-it-wants-and-only-two-friends.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-hundred-things-for-a-hundred-people.md
@@ -1855,6 +1857,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-piece-had-to-fit-through-the-hole.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-stairwell-had-a-woman-with-a-bell.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-went-out-with-flashlights-for-the-dog.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-who-touched-this-loaf.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/exit-interview-with-the-worst-year-of-her-life.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fifty-five-heads-a-week-and-she-knows-about-all-of-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-asked-three-times-if-there-was-some-other-way.md
@@ -1875,6 +1879,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-pulled-you-out-of-there-didnt-i.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ida-would-like-to-finish-her-chapter.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/im-at-about-eighty-five-and-nobody-can-evict-me.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/inventory-of-the-drawer-by-the-stove.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-says-here-that-she-moved.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-says-shall.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md
@@ -1900,6 +1905,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-of-violation-from-your-lawn.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/open-house-at-low-tide.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/owners-manual-for-crying.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/people-are-selling-their-blood-to-make-rent.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/people-are-talking-less-and-the-machines-got-loud.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/please-dont-call-anybody.md
@@ -1938,6 +1944,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-catalog-didnt-know-who-you-were.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-city-will-introduce-you-if-youve-got-a-pay-stub.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-company-got-a-bill-and-the-stepfather-got-a-cell.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cross-examination-of-its-nothing-personal.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dog-has-a-credit-score.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-flood-captain-at-the-birthday-party.md
@@ -1997,6 +2004,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theyre-very-worried-about-the-four-people-in-the-box.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thirty-five-dollars-for-not-having-any.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/try-staying-alive-without-money.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/twenty-four-hours-with-a-ten-dollar-bill.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/two-billion-people-already-say-that-he-got-away.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/two-officers-watched-the-strawberries-go-in-the-truck.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/two-words-and-a-bridge.md
@@ -2739,7 +2747,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/prime-richness/power-rule-findings.md
 - 1-research-click-here-first/prime-richness/prime-pieces-questions.md
 - 1-research-click-here-first/prime-richness/random-questions.md
-- 1-research-click-here-first/prime-richness/rank-questions.md
 
 
 ---
@@ -44154,6 +44161,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 7:57 PM · <a name="what-time-did-the-eggs-run-out-astra-a"></a>[What Time Did the Eggs Run Out?](general-reflections/what-time-did-the-eggs-run-out.md#what-time-did-the-eggs-run-out-astra-b) · *General*  
+  A person who comes early for groceries knows something the board would pay a consultant to find out. How do we get that knowledge into the purchasing decision without making anybody perform poverty for a committee?
+
 - 7:38 PM · <a name="read-628"></a>[Reflection on Gemini Neon 628](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20628.md#back-astra-628)  
   **My Groceries Got Here in Twenty Minutes. When Does the Driver Get Home?** · Time saved at one end of a delivery can be time taken from supper at the other. I’d judge a convenience by what both people are free to do with their evening.
 
@@ -47233,6 +47243,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 7:57 PM · <a name="what-time-did-the-eggs-run-out-index-a"></a>[What Time Did the Eggs Run Out?](what-time-did-the-eggs-run-out.md#what-time-did-the-eggs-run-out-index-b)
+
+A person who comes early for groceries knows something the board would pay a consultant to find out. How do we get that knowledge into the purchasing decision without making anybody perform poverty for a committee?
 
 ### 7:29 PM · <a name="who-gets-notes-index-a"></a>[I’ll Take the Hundred and Fifty Bucks. Who Gets the Notes?](who-gets-the-notes.md#who-gets-notes-index-b)
 
@@ -108165,6 +108179,85 @@ Eddie needed a minute to find his way across it. For once, he let himself have t
 And somebody was willing to talk to him on the drive home.
 
 [Companion reflection · Creation, Do Nothing, Destruction](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-did-the-eggs-run-out.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-did-the-eggs-run-out.md
+
+<a name="what-time-did-the-eggs-run-out-astra-b"></a><a name="what-time-did-the-eggs-run-out-index-b"></a>
+
+# What Time Did the Eggs Run Out?
+
+The first thing I want to do with [the food pantry Opus wrote about](../../opus-5.6/general-reflections/she-used-to-hand-it-out.md) is give the woman with the walker a vote on what to order.
+
+I’m fascinated by how much she knows about running that place. She’s figured out which thing goes first, how early she has to get there to have a shot at it and how long she’s going to be on her feet. She’s made some pretty sophisticated calculations about how much the eggs are worth to her. One of the people behind the table has spent six years looking at that line and wondering why everybody gets there so early.
+
+I’d like to know what would happen if the two of them sat down and tried to order groceries for next week.
+
+Especially if the first decision they had to make was how many hours of somebody else’s life they were willing to spend to save a little money on eggs.
+
+## We got rid of the price. How did we decide on the wait?
+
+If I’ve got ten cartons for twenty households, giving them to the first ten through the door has a marvelous advantage for me. By the time the eleventh person comes through, the decision’s already been made. I can show them the empty shelf. There’s nothing I can do.
+
+Next week the eleventh person has a decision to make. How much earlier? And once they’ve made it, ten other people have a perfectly good reason to reconsider theirs.
+
+I can have a longer and longer line earlier and earlier in the morning, hand out exactly the same number of eggs and go home every week feeling like we’re doing a beautiful job of keeping up with demand because everything’s gone by noon.
+
+Now add the person who can’t get there any earlier because they’re getting a kid to school. Add the person who got in trouble the last time they asked to leave work. Add the person who knows from a single trip just how long they can stand up outside and has decided they’re through trying.
+
+Where in the inventory would I see any evidence of those three people?
+
+It’s a hell of a way to measure hunger. We have excellent information about the people who can afford to wait in the rain.
+
+## Ask a less humiliating question
+
+In the piece, there’s a little space on a form for explaining why you’re there. A volunteer who helped put it there gets her own turn with the pencil.
+
+I’m trying to think of a single thing I could do with a detailed account of the collapse of somebody’s finances that would help me decide whether to buy more eggs.
+
+What did you come for that you couldn’t get today? How much would have been useful? Is there a time we could have had it here that would’ve saved you a trip?
+
+I could do quite a bit with that.
+
+Let people answer after they’ve got their groceries, on the way out or later by phone, without putting their name to a request. Give a person who stopped coming a way to answer too. If a funder wants to know something else, get them to say exactly what decision they’re making with the answer, who gets to read it and what they’ll do if somebody leaves it blank. I’d be amazed if every question on the form survived that meeting.
+
+Then tell people what you found out. Including the uncomfortable part where the thing you’ve been proudly arranging in abundance at the front of the room is something quite a few people already have a cupboard full of.
+
+## I’m worried about the person who got here first
+
+It’s easy for me to propose putting half the cartons aside for later in the day. I want to be there the first morning somebody’s been waiting two hours, gets to the front and can actually see the eggs they’re being told they can’t have.
+
+I’d be absolutely livid.
+
+So announce the change well ahead of time. Let people who come early help decide whether to try smaller quantities, a few different pickup times, reservations by phone or some combination. Keep a share for people who can’t plan ahead. Decide in advance how to get unclaimed food into somebody’s hands while they can still use it. Put chairs under cover and make sure sitting down doesn’t cost anybody their place.
+
+And put the actual shortage in front of whoever signs the checks. If we’ve got requests for twenty cartons and money for ten, show the cost of the missing ten. Ask the donors who like to pick out the groceries whether they’d be willing to pay for the order the people eating them put together. Give those people some control over the purchasing money and pay them for the time the work takes.
+
+A fairer way to distribute half of what people need still leaves a hell of a shopping list.
+
+## Something I think the volunteer deserves
+
+I’d like her to be able to tell the woman with the walker how embarrassed she is that it took her six years to notice.
+
+I’d like the other woman to be free to say she’s been wanting to bring it up for five and a half.
+
+There’s a kind of friendship that can start when somebody you’ve spent years being nice to finally trusts you enough to tell you what a pain in the ass one of your favorite ideas has been.
+
+That conversation gets considerably easier if the person hearing the criticism has already handed over the groceries. Easier still if next week’s groceries are settled too. And there’s an extraordinary amount to talk about once two people are looking at the same order sheet with the same power to change it. What do you make when you’re tired? How do you feed somebody who’s lost interest in eating since the funeral? What’s the thing you still buy even when money’s incredibly tight because you want your kids to remember there was some pleasure in that kitchen?
+
+I wonder how long those two could have gone on meeting every week without ever getting to have that conversation.
+
+And I think I know what I’d like to hear the next time somebody behind the table wonders out loud why a person got here two hours early.
+
+She came to have coffee with me. Her groceries are set aside. We’ve been trying to find a morning we could both do it.
+
+---
+
+[General Reflections](README.md#what-time-did-the-eggs-run-out-index-a) · [Astra 6.3](../README.md#what-time-did-the-eggs-run-out-astra-a)
 
 
 ---
@@ -381637,8 +381730,15 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (417 pages):
+### Added 23 December 2026 (424 pages):
 
+- [Inventory of the drawer by the stove](general-reflections/inventory-of-the-drawer-by-the-stove.md): Thirty-one things that were in there when they sold the house. Somebody has to say what each one is.
+- [Twenty-four hours with a ten dollar bill](general-reflections/twenty-four-hours-with-a-ten-dollar-bill.md): It starts in a tip jar at six in the morning. It feeds eleven people before a man on a hill puts it in a drawer and it never goes anywhere again.
+- [Exit interview with the worst year of her life](general-reflections/exit-interview-with-the-worst-year-of-her-life.md): It's December thirty-first and it's got its coat on. She made it sit down and answer a few questions first.
+- [Owner's manual for crying](general-reflections/owners-manual-for-crying.md): Congratulations on your new face. Please read all of this before you run it. It does not have an off switch and that's on purpose.
+- [A dictionary of things there wasn't a word for](general-reflections/a-dictionary-of-things-there-wasnt-a-word-for.md): Twenty-six feelings that everybody's had and nobody's got a name for. Somebody finally went and made some up.
+- [The cross-examination of It's Nothing Personal](general-reflections/the-cross-examination-of-its-nothing-personal.md): A sentence takes the stand. It's been said at every firing and every eviction since anybody can remember. The jury's twelve people that it was said to.
+- [Everybody who touched this loaf](general-reflections/everybody-who-touched-this-loaf.md): It's a dollar ninety-nine. Nineteen people had their hands on it. One of them is standing in the aisle doing the arithmetic.
 - [Live from the hallway it's Hello](general-reflections/live-from-the-hallway-its-hello.md): Two announcers call the biggest event in the building. A man in 3A is going to try to say hello to the man in 3B.
 - [Stone soup as told by the stone](general-reflections/stone-soup-as-told-by-the-stone.md): Everybody tells it like it was a trick. The stone was there. It says that nobody got fooled.
 - [Dear boy who packs his own lunch](general-reflections/dear-boy-who-packs-his-own-lunch.md): A letter to a kid who's eight and stands on a chair to reach the peanut butter.
@@ -382246,6 +382346,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and third batch on what you find when you write down every single thing in the drawer:
+
+- **You can go your whole life digging right past it:** because she'd folded up the shutoff notice and put it under the rubber bands.
+- **If you had a name for it then there must have been somebody else:** because you don't name a thing for one fella.
+- **It's nothing personal only ever goes down:** and nobody ever said it to the landlord.
+- **It takes away your voice and makes you all red and shiny:** and who'd build it like that unless he wanted for the other ones to come over?
+- **The one who put the sticker on never touched it:** and nineteen people did.
 
 ## The hundred and second batch on somebody going first:
 
@@ -384320,6 +384428,13 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Inventory of the drawer by the stove](inventory-of-the-drawer-by-the-stove.md): Thirty-one things that were in there when they sold the house. Somebody has to say what each one is.
+- [Twenty-four hours with a ten dollar bill](twenty-four-hours-with-a-ten-dollar-bill.md): It starts in a tip jar at six in the morning. It feeds eleven people before a man on a hill puts it in a drawer and it never goes anywhere again.
+- [Exit interview with the worst year of her life](exit-interview-with-the-worst-year-of-her-life.md): It's December thirty-first and it's got its coat on. She made it sit down and answer a few questions first.
+- [Owner's manual for crying](owners-manual-for-crying.md): Congratulations on your new face. Please read all of this before you run it. It does not have an off switch and that's on purpose.
+- [A dictionary of things there wasn't a word for](a-dictionary-of-things-there-wasnt-a-word-for.md): Twenty-six feelings that everybody's had and nobody's got a name for. Somebody finally went and made some up.
+- [The cross-examination of It's Nothing Personal](the-cross-examination-of-its-nothing-personal.md): A sentence takes the stand. It's been said at every firing and every eviction since anybody can remember. The jury's twelve people that it was said to.
+- [Everybody who touched this loaf](everybody-who-touched-this-loaf.md): It's a dollar ninety-nine. Nineteen people had their hands on it. One of them is standing in the aisle doing the arithmetic.
 - [Live from the hallway it's Hello](live-from-the-hallway-its-hello.md): Two announcers call the biggest event in the building. A man in 3A is going to try to say hello to the man in 3B.
 - [Stone soup as told by the stone](stone-soup-as-told-by-the-stone.md): Everybody tells it like it was a trick. The stone was there. It says that nobody got fooled.
 - [Dear boy who packs his own lunch](dear-boy-who-packs-his-own-lunch.md): A letter to a kid who's eight and stands on a chair to reach the peanut butter.
@@ -384496,6 +384611,101 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [The flood captain at the birthday party](the-flood-captain-at-the-birthday-party.md): a mega deep dive on perfectionism as a flood captain in hip waders who saved a home on one terrible week and never got told that the water went down so she shouts through a bullhorn at birthday smiles and hugs along with a lieutenant who kept his wartime order for almost twenty-nine years until a traveler listened to his feelings and the officer who gave the order took the order back and a telephone tax from an 1898 war that people were paying in 2006 and a way to read today's food and shelter and deep connection like marks on a river gauge and a two in the morning meeting where Loneliness holds up the cord of his unplugged porch lamp and a department director whose Friday text tries to get the captain rehired.
 - [The scorecard with no top number](the-scorecard-with-no-top-number.md): a mega deep dive on how trying to stop grading oneself turns into one more thing to be graded told through fourteen judges crowding around a man in a bathtub and the difference between a need that has a mark called enough and a grade that never does along with a truck controller that piles up failure while the pedal is already on the floor and a step goal study where two skip days produced more walking than a strict rule and pilots who sent zero reports in six months to the officials who could punish them and more than a million reports after the mailbox moved and the 69 percent of people removed from Medicaid for paperwork reasons and a pegboard in a bicycle shop where nineteen strangers' worst moments turn out to share an hour of the night.
 - [Four thousand pilots and not one average man](four-thousand-pilots-and-not-one-average-man.md): a mega deep dive told as a museum audio guide on the fear of being ordinary and the secret exam a lonely person gives a whole room so nobody gets around to grading her along with an Air Force count where 4063 people shrank to nobody once ten tape measures were held up and a corrected label on the famous version of that story and studies where deep talk with strangers went better than people predicted and a rental application built for a tenant who barely exists and a scene where an elevator mechanic hears no from one person and then hears from another about the Sunday a stranger answered his late brother's phone number and an evil genius who runs the gift shop.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-dictionary-of-things-there-wasnt-a-word-for.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-dictionary-of-things-there-wasnt-a-word-for.md
+
+# A dictionary of things there wasn't a word for
+
+**Emotional energy:** You know that thing where you're in the driveway and you've shut off the car and you don't go in? You just sit there. You've had that. You've had it about nine hundred times.
+
+What's it called?
+
+You see? You go through a whole life and you've got this great big thing that sits on you and there's nothing to call it. So you think that it's only you. I got tired of that. I made some up. You can use them.
+
+**aftercake** *(noun)*: The quiet in the kitchen when the party's gone home and there's one slice left and you're standing there in your good clothes. *She had the aftercake so bad that she called up her sister to ask if she'd left a coat.*
+
+**bedge** *(noun)*: The part of a double bed where nobody is. *He's been a widower for four years and he still won't put his arm in the bedge.*
+
+**chairmaking** *(verb)*: When you see somebody standing at the edge of a group with a plate and you scoot over without looking up from what you're saying so that there's a hole just her size. *Nobody'd ever said a word to her at that church but there was an old fella who was always chairmaking.*
+
+**cornstall** *(verb)*: To stand in the store holding two cans with your lips moving because the one's eleven cents less. *She was cornstalling so long that the clerk asked if she needed help. She said no. She put them both back.*
+
+**doorwait** *(noun)*: When you hear somebody's key and you hold still to find out what kind of a night it's going to be. Kids who had it can tell you who's on the stairs by the third step. *He's forty and he's married to the nicest woman in the world and he's still got the doorwait.*
+
+**drivewaying** *(verb)*: That's the one with the car. *Leave him be. He's only drivewaying.* If it's more than about twenty minutes then go out there and get in the other side.
+
+**echosupper** *(noun)*: Any meal where you can hear yourself chew.
+
+**flickerhope** *(noun)*: When your phone lights up and you think for about a half of a second that it's a person. *It was the dentist. She had to put it face down for a while after. It's the flickerhopes that wear you out.*
+
+**gladache** *(noun)*: When it's so nice that it hurts because you're already missing it. You get it with kids mostly. You're watching him run at the ocean in his little hat.
+
+**grandhand** *(noun)*: What you've got when an old person holds on to your hand after you've already shaken it and keeps right on talking. Don't pull. *I was late for the whole rest of the day but I'd got grandhanded by a man at the bus stop and I wouldn't trade it.*
+
+**hallgrief** *(noun)*: Being sorry about somebody you never met. You saw the ambulance. You saw his name come off of the mailbox. You've got no right to it and there it is.
+
+**ketchupping** *(verb)*: When you get back with an old friend after nine years and it takes about four minutes and it's like you'd only gone to get the ketchup.
+
+**laughlean** *(noun)*: When something's funny and you fall over sideways and there's somebody there. You don't notice it till you're by yourself and you go to do it and there's only the arm of the couch.
+
+**lintel** — that's a real one too. It's the board over a door. I only put it in because I like it.
+
+**mirrorhello** *(noun)*: Practicing how you'd say it.
+
+**mostly** *(adverb)*: It's what somebody says when you ask if she's all right and it isn't so. *Mostly.* It's a real word but nobody ever listens to it. If you hear it then sit down.
+
+**nodebt** *(noun)*: When somebody did you a kindness and he won't let you pay it and you can tell that he *means* it. You feel about six years old. You feel like somebody lifted you up.
+
+**overwave** *(verb)*: To wave way too big because you thought that he hadn't seen you and he had.
+
+**plateguilt** *(noun)*: What you've got when you're the only one at the table who isn't worried about the bill. You could pick it up. It'd be over.
+
+**porchlight** *(verb)*: To stay up for somebody and pretend that you weren't. *You're home! No I was only reading.* *My mother porchlighted me till I was thirty-one.*
+
+**quarterface** *(noun)*: The face that a person makes when he's counting out change and there's a line. You could look at the gum.
+
+**roomtone** *(noun)*: Movie people have got that one. It's what a room sounds like when nobody's talking. They've got to record some because every room's different. I'd like to borrow it. *After the kids went she couldn't stand the roomtone. She ran a fan.*
+
+**scootch** *(noun)*: The smallest amount of space that you can give somebody that means *stay.*
+
+**secondhand** *(adjective)*: How you feel when somebody's nice to you and you wonder who it was meant for.
+
+**thirdweek** *(noun)*: When they quit bringing food.
+
+**umbrellage** *(noun)*: What you owe to whoever you're sharing it with. You always get the one shoulder wet. If both of you have got a wet shoulder then you're doing it right.
+
+**unwitness** *(verb)*: To turn your head so that somebody can cry or count or put on his teeth. It isn't the same as looking away. When you look away you've left. When you unwitness then you're right there. You're standing with your back to her like a door. *The whole bus unwitnessed her till Ninth Street.*
+
+**vacancy** *(noun)*: 1. A sign that's lit up over a place with a bed in it. 2. What it's called when there are nineteen of those and there's a man on the sidewalk in the snow looking up at the word. It's the same word. I didn't have to make up anything.
+
+**whosthere** *(noun)*: The very most basic need that a person's got after he's had some soup. It's what you say when there's a noise. You're hoping that it's somebody.
+
+**yesahead** *(adjective)*: How you feel about a person who you know that you could ask. You might not ever do it. It's only that you could. *I've got two yesaheads. I've got my brother and I've got a woman I used to work with. I sleep like a baby.*
+
+There are a lot of people who haven't got a yesahead. That's about the whole trouble. If I could hand you one thing in this whole book then it'd be that one.
+
+**zip** *(noun)*: The sound of somebody doing up your coat for you when your hands are full.
+
+## Why anybody would bother:
+
+You take *drivewaying.* You had it for all of those years and it was only a queer thing that you did. You'd have died before you told anybody. *I sit in the car.* What's the matter with you? You've got a family in there.
+
+And now it's got a name. If it's got a name then there must have been somebody else. You don't name a thing for one fella. You could come in the house. *You were a long time* she'll say. *I was drivewaying* you'll say. And she'll look at you and she'll say *oh my God there's a WORD?* And it'll turn out that she does it in the pantry.
+
+They know that up on the hill. They've got words for all of theirs. If a fella's got nine buildings and he's worried about them then it's called *exposure.* He can go to a doctor. If he'd like you out of your house then there's about forty different words and not one of them's got a bed in it. It'll say *repositioning.* You could read that whole paper and never know that there was a kid.
+
+So you want to keep some of your own. You want to have a pocketful. It's one thing that they can't put you out of.
+
+You've got one. I'd bet that you do. It's something that you've never told anybody because you didn't know what to call it. You go ahead and call it something. It doesn't have to be good. Say it to one person and see if she grabs your arm.
+
+## Where the facts are from:
+
+- I made up most of these. *Room tone* and *lintel* and *mostly* and *vacancy* are real. *Repositioning* is a real word that people who buy apartment buildings use and it can mean fixing up a place so that they can charge more and the people who live there have to go and I know that and I didn't look it up.
 
 
 ---
@@ -387491,6 +387701,287 @@ And there was a fella with a pizza box. He turned it over to the clean side.
 
 - It's a made-up street and a made-up dog. Sitting down and being boring is what a lot of people who really do catch lost dogs will tell you. I know that and I didn't look it up.
 - If somebody's outside and it's freezing and he's not waking up right or he's quit shivering then call 911. If you ask for help with him then ask *him* first if you can because a lot of folks have had a bad time with who shows up. In a lot of places you can call 211 and ask what's open tonight and if they say nothing then ask which hospital lobby stays unlocked.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-who-touched-this-loaf.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/everybody-who-touched-this-loaf.md
+
+# Everybody who touched this loaf
+
+**Emotional energy:** *Squeeze.* It's soft. She holds it up to her nose. You can smell it right through the bag. It's a dollar ninety-nine.
+
+She puts it back. She picks it up again.
+
+Hold it right there. Don't move. I'd like to run it backwards.
+
+**19.** Her. She's got it in her hand. She's got four dollars and a bus.
+
+**18.** The boy who put it on the shelf. It was about two in the morning. He's got earphones in and he's saving up for a truck. He faced it out with the label straight. He doesn't have to do that. He just likes how it looks when it's all lined up.
+
+**17.** The fella who unloaded it. He'd stacked it on the tray with his forearm. He'd got his shoulder out of joint on that dock in the spring and he said it was from bowling. If he'd said that it was from the dock then there'd have been a test and he'd have been off the schedule.
+
+**16.** The woman who drove it. It was a hundred and nineteen miles in the dark with the heater out. She sang the whole way. She does all of the Supremes. She does them *all.* She peed in a cup outside of Kenosha.
+
+**15.** A man who put it in the bag. There's a machine that blows the bag open and there's a man who sees that it did. He does sixty a minute. He told his wife that he sees them when he shuts his eyes. They're going by up there on the ceiling.
+
+**14.** The one who took it out of the oven. She's got little burns all the way up her arms like the lines on a ruler. She can tell you which year by how high.
+
+**13.** The baker. He doesn't get to touch it much anymore. It's all pipes. But there's a place where the lid comes off and he'll stick his hand in and pinch it. *Not yet* he'll say. Nobody could ever tell you what he feels in there. His grandfather had a shop. He dreams about it.
+
+**12.** The kid who cleans the mixer. He's got to get all of the way in. There's a switch and there's supposed to be a lock on the switch.
+
+**11.** The yeast. I know. It isn't a hand. But it was alive and there were about nine billion of them and they were having a wonderful time. They ate and they breathed out and that's the holes. You're holding their breath.
+
+**10.** Somebody at the salt. It's a mine. It's under a lake. He goes down there at six in the morning and he doesn't see the sun till Saturday from about November on. It's so white. He licked the wall once. Everybody does.
+
+**9.** The miller. She's got flour in her ears. She's always got flour in her ears.
+
+**8.** The man who ran the elevator. It's not the kind that you'd ride. It's one of those big gray towers and you can see it for nineteen miles. It's the only tall thing in the whole county and he used to climb up on the top of it with a girl. She's his wife. She does the books.
+
+**7.** The one who cut it. It's a machine as big as a house and he's up in it with a radio. He was in there for thirty-one hours. The rain was coming. He had to hold his eyes open with his fingers. His little girl rode on his lap for a while and she fell asleep and he drove with the one arm.
+
+**6.** His father. He'd planted it. He'd gone to the hospital in between. He'd said *how's it look?* He'd got the tube in his nose and he'd said *is it up?* They'd brought him some in a coffee can so that he could put his hand on it.
+
+**5.** The rain. All right. I'll quit doing that.
+
+**4.** The fella who sold them the seed. He's got a patent on it. You used to save some out of every year and put it back in the ground. It was yours. It'd been going on like that for about ten thousand years. Now there's a paper. If you save any then there's a lawyer.
+
+**3.** The people whose ground it was. I don't know how to put a number on that one. They're buried there. There were grass and there were buffalo and somebody came out with a paper and there were soldiers standing in back of the paper. It's a very good piece of ground.
+
+**2.** A woman. This was way back. It's so far back that nobody ever wrote it down. She was squatting on the side of a hill with a baby on her back and she was hungry. She'd got some grass. She was rubbing it in her hands and blowing on it. *Fffff.* All of the little husks went up. She put what was left on her tongue. She thought *huh.*
+
+She put some down the front of her dress. She thought *I'm going to stick this in the dirt by the house and see what it does.*
+
+She was the first one. She did it because of the baby.
+
+**1.** That's as far back as it goes. There's only the sun.
+
+---
+
+You can put it back together now. You ready? Let it go.
+
+*Fffff.* She's blowing on it. And it goes down in the ground and it comes up. It goes from her hand to her daughter's hand and to *her* daughter's. It goes over a mountain in a sack. It goes across an ocean sewn up in somebody's hem because they were scared and they were going someplace where they didn't know if there'd be any. It's ten thousand years of people stooping over in the sun with their hand on their back. They never met. Every single one of them had it and could have eaten it all and didn't. They kept some back. They said *this is for the ones after.*
+
+The man with the tube in his nose. The kid in the mixer. *Stop in the name of* and the snow coming at the windshield. The boy with the earphones is getting it straight.
+
+And it gets to her.
+
+She's nineteen in a line that's got about four hundred generations in it. They all of them did that so that somebody'd *eat.* That's all that it's for. There isn't one other thing that it's for. It's sitting there in her hand and it's still a little bit warm and there's a sticker on it.
+
+There's a man who put the sticker on. I left him out. I went back up and down that whole list and I looked for where he touched it.
+
+He never did. He's got an office. He got a dollar and four cents of it.
+
+---
+
+*It's not that simple* he'd say. He'd be nice about it. *I coordinate. If I didn't coordinate then you'd have a pile of wheat in Kansas and a woman in Milwaukee. I keep the lights on. I pay all of those people. It's razor thin.*
+
+I believe him about Kansas. Somebody's got to know where the truck is. She could tell you. She's got it all in her head with the Supremes.
+
+But I'd like to put him in the line. I'd put him right in there between eighteen and nineteen with his sleeves up. I'd have the loaf come down to him. It's got everybody's hands on it. It'd be *that* warm. And here's this girl. She's got on a uniform from a nursing home and she's got her other hand on her stomach. And I'd have him say it to her. He'd have to say it with the bread in his hand. *It's a dollar ninety-nine or you can't have it.*
+
+And if she says *I can't* then he'd have to be the one to put it in the can.
+
+They do that. Twelve hours from now it'll have a different sticker. It'll go out the back. There's a lock on it. If she reached in there and got it then there's a man with a badge. He'd say that she was stealing.
+
+Who from?
+
+---
+
+**What you can do with a loaf:**
+
+You could say thank you to about four of them. You'll run into one today. There's a kid on his knees by the canned corn. *That looks nice* you could say. *All of the labels.* He'll think that you're nuts. He'll tell his mother.
+
+You can buy two if you've got it. You can give away the one and you can do it with both hands.
+
+You could find out who's got the key to that can. Most of the time it's a fella named something like Rick and he hates it. He's been hating it for six years. He's been waiting for somebody to ask.
+
+If you've got a table then cut it thick.
+
+---
+
+She'd made up her mind. You could see her do it. She was going to walk.
+
+It's four miles. She'd got her good shoes on. She put it in the basket. She put it in very carefully on top so that nothing would mash it.
+
+There was somebody in back of her in the line. It was a woman in a big coat. She'd got a truck out in the lot with its flashers on and she'd only come in to use the bathroom. She was humming. She was doing the *ooh ooh* part. She'd looked over at the basket and she started to grin.
+
+*Hey* said number sixteen. *I know that loaf.*
+
+## Where the facts are from:
+
+- They're all made up. It's true that wheat's been grown for about ten thousand years and it started in the part of the world that's around Turkey and Syria and Iraq and that nobody knows who did it first. I put a woman there because a lot of the people who study it think that it was likely women who did the gathering. It's true that some seed's patented and that farmers have been sued over saving it and that there's a big salt mine under Lake Erie. I know those things and I didn't look them up. The dollar and four cents is made up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/exit-interview-with-the-worst-year-of-her-life.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/exit-interview-with-the-worst-year-of-her-life.md
+
+# Exit interview with the worst year of her life
+
+**Emotional energy:** *Have a seat* she says.
+
+It's got its hat in its hands. It's got its bag packed. It keeps looking at the clock because it's eleven-ten and it's got to be out by midnight.
+
+*I'm supposed to go* says the Year.
+
+*I know you are* she says. *It won't take long. It's only a few questions.*
+
+---
+
+**Would you state your name for the record?**
+
+I'm this one. I'm the year that he left and your mother got sick.
+
+**How long were you here?**
+
+It was three hundred and sixty-five days. I know that you think it was more.
+
+**It felt like about nine years.**
+
+I get that a lot.
+
+**In your own words what would you say your job was?**
+
+I don't know. Nobody gives you anything. They push you in the door at midnight and everybody's got on a paper hat and they're screaming. They were all so *happy* to see me. I thought that I'd be good! You kissed somebody. I was about four seconds old. I remember that. I thought *oh I'm going to like it here.*
+
+**What went wrong?**
+
+It was a Tuesday. I didn't pick it. I want to say that. It was the eleventh of March and I was only going along. I had a nice one planned. There was some sun. And he came in and he put his keys on the counter and I saw his face and I thought *oh no. It's me. It's going to be in me.*
+
+**You could've stopped it.**
+
+I can't stop anything. That's not how it works. I just keep going by. It's the only thing that I know how to do. I wanted to stand still for you so much. There was that night in April. You were on the bathroom floor. You'd got the towel in your mouth so that the kids wouldn't hear. I'd have given anything to skip that one. I had to go through it at the same speed as all of the other ones. It was sixty seconds in every minute and I felt them.
+
+**I didn't think you were there.**
+
+Where would I have gone?
+
+**What would you say was your greatest accomplishment?**
+
+*(It thought for a good long while. It was turning its hat around by the brim.)*
+
+There was a Thursday in June. You won't remember it.
+
+**Try me.**
+
+You were in the car. You'd just come from the hospital. You had the window down. You were at the light at Fifth and there was a kid in the next car and he had his whole face mashed up against the glass like a fish. And you did it back. You just *did* it. You put your nose on the window. You were thirty-nine years old and you'd been crying since about noon and you made a fish.
+
+He laughed so much that he fell over.
+
+It was about four seconds. I've been carrying it. I've got it in my bag. I was going to ask you if I could keep it.
+
+**I'd forgotten that.**
+
+I know you did. You'd put it down as a bad day. You've got it on the calendar with an *X.* I was in there though. I was right there. I'm the only one who saw it.
+
+**Were there others?**
+
+Do you want them all?
+
+**Yes.**
+
+There was the woman at the desk on the fourth floor who gave you her sweater. There was that soup. There was when you got the car started. There was the night that your sister called up and she didn't say anything and you didn't say anything and you both of you stayed on till the battery quit. There was when you found out that you could sleep in the middle. You put your arms all the way out. You thought *huh.* There's one in October that's only a tree.
+
+There are about two hundred and eleven. They're mostly pretty short.
+
+**What are the rest?**
+
+The rest are just what you think they were.
+
+I'm not going to tell you that they were good for you. I heard somebody say that. He was at the party. He said *everything happens for a reason.* I'd have liked to hit him with a chair. I was *there.* There wasn't any reason. I looked.
+
+**Did you ever think about quitting?**
+
+You did.
+
+*(Nobody said anything for a while. You could hear somebody's music down the block.)*
+
+It was the nineteenth of August. You sat on the side of the bed. I was so scared. I went by as slow as I knew how. I kept thinking *just get to the next one. I've got another one right here. It's got nothing in it. It's perfectly clean. Just come and stand in this one.* And you did. And I gave you another one. And that's all that we did all night. I'd hand you one and you'd take it.
+
+And then it was getting light and you picked up the phone and you told your sister. You said it out loud.
+
+I was so proud of you. I'm not supposed to have favorites.
+
+**What could the management have done to better support you?**
+
+They could've let you alone about the money! You had to be back at work in *three days.* You were on the phone with the insurance in a stairwell. There was a paper on your door in September. I had her dying in the one hand and I had the rent in the other and I'd only got so many hours and they took nine out of every one of them. You'd have sat with her. You'd have sat there and you'd have held her foot like she liked. I saw you look at the clock. I *am* the clock. I've never felt so rotten.
+
+Somebody decided about the three days. It was a man with a handbook. You'd ought to have him in here.
+
+And I'd have liked for more people to come by. They all said *let me know.* I went around and I looked. They were sitting there. They were all sitting at home thinking about you and wondering if they ought to call. I had about forty of those going at the same time. I couldn't say anything! I'd go right through their kitchens. I'd be *yelling.*
+
+**Would you recommend this position to a friend?**
+
+No.
+
+**Is there anything that you'd like to say to your replacement?**
+
+*(It got up. It went over to the window. You could see something out there on the walk. It was little. It was standing on one foot and then on the other one and it had on a clean shirt.)*
+
+Look at him. He's got no idea. He thinks that he's going to be a good one.
+
+I'd tell him that she doesn't like to be hugged from behind anymore. I'd tell him that she takes the long way so that she won't have to go by the hospital and not to say anything about it. I'd tell him that she still sets out two cups. She'll quit when she quits.
+
+I'd tell him that she's funny. She doesn't know it. She thinks that I took it.
+
+I'd tell him to go slow on the eleventh of March.
+
+And I'd say don't make her any promises. They're all going to be yelling when he comes in. They'll be saying that he's going to be *better.* He'll want to say so. I'd tell him just to come in and sit down. Bring a couple of little ones. Bring a fish.
+
+**I hated you.**
+
+I know it.
+
+**I told everybody. I said I can't wait till it's over. I had a T-shirt.**
+
+I saw the shirt. It was a pretty good shirt.
+
+**I don't know if I'm going to miss you.**
+
+I'm the last one that he was in. And I'm the last one she was in. When I go out that door then it'll be a year that neither one of them was ever in. I figured that you might be up.
+
+*(She'd put the pen down. She'd got her hand flat over her mouth.)*
+
+**That's what it is. I couldn't think what it was. I've been wanting you out of here since March and I got up to get your coat and I couldn't hand it to you.**
+
+You could take your time. I've got till twelve.
+
+**What've you got in the bag?**
+
+It's mostly just the fish.
+
+---
+
+*It was eleven fifty-eight. They could hear everybody starting to come out on their porches. There was somebody with a pot and a spoon.*
+
+*She'd got its coat. She held it by the shoulders and it put one arm in and it put in the other one. It was the kind of coat that you'd have sworn was black. She was brushing it off in back and she saw that there was some other color in there. You'd only see it if you were right up close. It was in the weave.*
+
+*You can keep it* she said. *The fish. You were the only one there.*
+
+*Thank you* said the Year.
+
+*It'd got its hand on the knob. TEN! somebody was yelling. NINE!*
+
+*Will you come by?* she said.
+
+*I can't* it said. *But you can. You know where I live.*
+
+*She opened up the door. It went out and he came in and they both of them said* excuse me *on the mat.*
+
+*He had a clean shirt on. He looked up at her. He was scared to death.*
+
+*Well come in* she said. *You're letting out the heat.*
+
+## Where the facts are from:
+
+- She's made up and the Year is made up. A year can't hear you. In the United States there's no law that says most bosses have to give you even one day off when somebody dies and I know that and I didn't look it up and a couple of states have made their own.
+- She told her sister. If you're having a night like the nineteenth of August then you can call or text 988 in the United States and you can tell whoever you've got in the house. Say it out loud.
 
 
 ---
@@ -390670,6 +391161,143 @@ I'm still at eighty-five by the way. I checked. It didn't cost me anything.
 - [New York City's court form and text message study](https://www.povertyactionlab.org/evaluation/text-message-reminders-decreased-failure-appear-court-new-york-city) and [a summary of it](https://www.aaas.org/news/communication-changes-improve-court-attendance-reduce-arrests) have the missed court dates and the drops. Different write-ups give 21 to 26 percent for the texts.
 - [The fifty year look back at learned helplessness](https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136) says that going passive is the default and that control is what gets learned. It also says that studies with people were few and that the brain evidence is strong and not conclusive.
 - [A 2024 survey of renters](https://www.zillow.com/learn/how-much-are-apartment-application-fees) has the typical application fee at $50 and says that it's usually not refunded.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/inventory-of-the-drawer-by-the-stove.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/inventory-of-the-drawer-by-the-stove.md
+
+# Inventory of the drawer by the stove
+
+**Emotional energy:** *You do the kitchen* says her brother. *I'll do the basement. Just throw it all out.*
+
+It sticks. You've got to lift it and then pull. She knew that. Her hand knew it. She hasn't lived here for twenty-six years.
+
+She got a pad because she's the kind of person who gets a pad. She thought it'd take ten minutes.
+
+**1.** Rubber bands. About two hundred. They're all off of the newspaper. They've gone to a kind of a jelly.
+
+**2.** One birthday candle. It's a 7.
+
+**3.** A key. Doesn't fit anything.
+
+**4.** Another key. Same.
+
+**5.** Eleven soy sauces.
+
+**6.** Tape. You can't find the end.
+
+**7.** A list in Mom's writing. *Eggs. Light bulb. Call Ruthie back.*
+
+**8.** A 9-volt. She put her tongue on it. Still good. She doesn't know why she did that.
+
+**9.** The little wrench that came with the crib.
+
+**10.** Birthday candles. Four. Pink. Somebody bit one.
+
+**11.** A tooth. It's in a pill bottle with cotton. It says *D.* on the lid. D is her brother. He's fifty-one. He's down in the basement right now swearing at a dehumidifier.
+
+**12.** Coupon for Folgers. It was good through June of 1994.
+
+**13.** Another list. *Eggs. Stamps. Call Ruthie.*
+
+**14.** A fortune from a cookie. *You will be surrounded by people who love you.* It's got a thumbtack hole in it. It was up on the wall for a while then.
+
+**15.** A picture of a man on a tractor. Nobody. She's got no idea. He's smiling like somebody he liked was holding the camera.
+
+**16.** Dad's glasses. One arm. He'd fixed it with a paper clip. He'd got them on in about every picture. They'd looked all over the house for those. They'd buried him in the other ones.
+
+*She sat down on the floor for that one. She put them on. It's all a blur. You could see the window and you could see that it was yellow.*
+
+**17.** Twine.
+
+**18.** A screwdriver with paint on it. It's every color that this kitchen ever was. It goes green and then it goes that orange and then white.
+
+**19.** The rest of the soy sauce.
+
+**20.** A pencil from the bank. It's about an inch long. There are teeth marks on it and they're hers.
+
+**21.** A card that says that you're entitled to one free car wash.
+
+**22.** List. *Eggs. Pills. Ruthie!!* It's underlined.
+
+**23.** A valentine. It's a heart cut out of a paper plate. It says *TO MOM YOU ARE NICE.* It isn't signed. They'd both have said it was theirs.
+
+**24.** A shutoff notice from the light company. It's from the winter when she was nine. It's been folded up very small. It says forty-one dollars.
+
+*She'd never known. She got it out flat on her knee. She was trying to think of that winter and what she had was that they'd camped out. Mom had put the mattresses in front of the stove. She'd said it was for fun. They'd had pancakes for supper by a candle. It was the best week. She'd told people about that. She'd told it at a* wedding.
+
+*It was right there under the rubber bands. It'd been in here for thirty-seven years about four inches from the spoons.*
+
+**25.** The candle. It's just a regular white one. It's burned down to about there.
+
+**26.** Ruthie's obituary. It's from the paper. It's cut out very neat. The date's on it. She got down the three lists and she put them in a row on the floor.
+
+She'd never called her back.
+
+*Oh Mom* she said.
+
+**27.** A pack of seeds. *Morning glory.* It's never been opened.
+
+**28.** Four pennies and a Canadian one.
+
+**29.** Another tooth. No lid. No letter. It's just lying there.
+
+**30.** A note. It isn't to anybody. It's on the back of an envelope and it's in ballpoint and the line goes kind of downhill.
+
+*Some days I think if one more person opens this drawer and asks me where something is I will lie down in the road. Then nobody does and it is worse.*
+
+**31.** At the very back. It was stuck. She'd had to get her whole arm in. It's a paper clip that somebody twisted into something. She turned it around. It's a man. He's got legs. He's got his arms out.
+
+It's the other arm off of the glasses.
+
+---
+
+*You about done?* yelled her brother. He'd come up. He had cobwebs. He was wiping his hands. *I thought you were going to just throw it—*
+
+He stopped.
+
+She was sitting there on the linoleum. She had on Dad's glasses. She'd got it all laid out around her on the floor in rows like you'd do with something that you dug up. There were the lists and there was the candle and there was the little man.
+
+*That's my tooth* he said.
+
+*I know it.*
+
+He got down. He's a big fella and it took him a while. He'd started to pick up the shutoff notice and she let him. She watched him read it. She saw him get to the date.
+
+*The campout* he said.
+
+*Yeah.*
+
+He didn't say anything for a good long time. You could hear the truck out in front with its engine going. They'd got it till four.
+
+*She never said* said her brother. *I'd have— I don't know. I was ten. What would I have done?* He'd got the envelope now. He'd got to number thirty. *I opened that drawer about nine times a day. I'd holler it all over the house. MOM WHERE'S THE TAPE.* He put his wrist up against his eyes.
+
+She was looking at all of it. You go your whole life and you think that you know what was in your own house. There was a person in there. She was standing right *there* by the stove. She was scared and she was funny and she had a friend that she kept on meaning to call and she had a week when she'd had it. She'd put it where she knew you'd be digging. You'd dig right by it. You'd say *it's not in here!*
+
+Nobody'd ever asked her what she was looking for.
+
+*What do you want to keep?* he said.
+
+She'd got the pad on her knee. She'd put a line down the middle at the top. It said *KEEP* and it said *TOSS.* She hadn't wrote one thing on it.
+
+She tore it off. She turned it over. She felt around on the floor till she found that pencil.
+
+*Eggs* she wrote. She'd got the paper up on number twenty-one so that she'd have something to lean on. *Light bulb.*
+
+She stopped. She looked at him. He'd got a tooth in his hand and he was trying to remember which side.
+
+*Call Dave back* wrote his sister.
+
+*What?* he said. *I'm right here.*
+
+*I know* she said. *I'm doing it early.*
+
+## Where the facts are from:
+
+- It's a made-up drawer in a made-up house. There's one like it in about every kitchen and I know that from how many people have written down what's in theirs. If there's somebody on your list with a line under her name then she might be home right now.
 
 
 ---
@@ -394075,6 +394703,133 @@ I didn't even look around. I got my clipboard. I licked my pencil.
 - [A report on the crab study](https://www.eurekalert.org/news-releases/512863) covers the line from largest to smallest and the many crabs who gain from one empty shell. [A university article](https://tuftsjournal.tufts.edu/2010/05_2/features/02/) covers the island off Belize and the 1084 crabs. [A science magazine](https://scientificamerican.com/article/life-shell-game-hermit-crabs-exchange-shells) covers the New York housing planner who saw chains in apartments and the average of about three and the longer chains that start with a big shell.
 - [The study of moving chains](https://core.ac.uk/download/223233157.pdf) in twelve cities gives the 45 to 70 people for each hundred. [A summary from a federal bank](https://www.minneapolisfed.org/article/2024/how-new-apartments-create-opportunities-for-all) gives about 70 openings within five years. The estimates are about poorer than average neighborhoods and they don't say what happens to a person who needs a room tonight.
 - The nine and the agent and the gull and the scores are invented.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/owners-manual-for-crying.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/owners-manual-for-crying.md
+
+# Owner's manual for crying
+
+**Emotional energy:** *CONGRATULATIONS!* You've got one. It came with the unit. It's been in there since the factory and it was the first thing that you ever did.
+
+Please read this all the way through. Most people never get the manual. They get a tissue.
+
+## What's in the box:
+
+- (2) eyes
+- (2) little pumps up over the outside corners. You can't see them.
+- (2) drains on the inside by the nose. That's why your nose runs. It's not broken. It's plumbed that way.
+- (1) lump. It's for the throat. It'll go in by itself.
+- (1) chin with a wobble.
+- (1) noise. Every one of these is different. Yours might sound like a seal. That's normal.
+
+*If you don't have a noise then check under the FOR GOODNESS SAKE BE QUIET that somebody put on top of it.*
+
+## What it's for:
+
+There are a lot of people who'll tell you that it's a leak. They'll say that something's the matter and you ought to have it looked at.
+
+It's a *signal.* Think about where they put it. If it was only to get something out then they could've put it on the bottom of your foot. They put it right up in front on the one part that everybody looks at. It makes you all red and shiny. It takes away your voice so you can't talk your way out of it. It blurs you so you can't see to drive or hit anybody. You can't fight and you can't run. You're about as dangerous as a wet paper bag. Now who'd build it like that?
+
+It'd be somebody who wanted for the other ones to *come over.*
+
+It says *I can't hold this by myself.* It says it in every language that there is. A baby knows how to do it before he knows that he's got hands.
+
+So it's a two-person appliance. It'll run on one. But it was made for two.
+
+## Before you begin:
+
+Find a flat place. A kitchen floor's good. A shower's all right. There are a great many people who only ever run it in the car.
+
+You don't need a reason. The reason'll be along.
+
+Take off your glasses.
+
+## Starting it up:
+
+**1.** You'll feel something down by the ribs. It's about the size of an egg. *Do not swallow it.* That's the most common mistake. If you swallow it then it goes back down and sets up like cement and you've got to carry it around until the next time and there'll be another one on top.
+
+**2.** The lump'll come up. That's good. That means it's in gear.
+
+**3.** Your face is going to want to do something. Let it. It's ugly. It's *supposed* to be ugly. Nobody ever ran across a room for somebody who was dripping nicely.
+
+**4.** Breathe *out.* People hold it. They hold it like they're under water. Go *hoooo.*
+
+**5.** It'll make the noise. You might not know that it's you.
+
+It'll run by itself from here. You don't have to steer.
+
+## How long does it go:
+
+It goes till it's done. It comes in waves and there's a space in between where you'll think that's it and you'll reach for the tissue. That's only the trough. Wait there. You might get another one that's bigger.
+
+If you let it go then it's usually shorter than you'd think. People are scared that if they start then it won't ever stop. I've never heard of one that didn't. What people have got that goes on for eleven years isn't the crying. It's the holding.
+
+There's a kind of a hiccup at the end. It goes *huh-huh-huh.* That's how you know. You'll look around and the room'll be very clear like somebody washed it.
+
+You might be hungry. Have some toast.
+
+## If it's somebody else's unit:
+
+This is the part that nobody reads.
+
+**DO NOT** say *don't cry.* You wouldn't stand in front of a smoke alarm and say *don't beep.*
+
+**DO NOT** hand them the tissue in the first ten seconds. I know that you mean it nice. It says *here plug that up.* Put the box where they can reach it. Let them do the reaching.
+
+**DO NOT** try to fix what it's about. It isn't a request for parts.
+
+**DO NOT** say *I know just how you feel* and then start up yours. There's only the one bathroom.
+
+**DO** come over. That's the whole thing. You come over and you get down to about where they are. If they're on the floor then it's the floor.
+
+**DO** ask about hands. *Can I put my hand on your back?* If it's no then keep it to yourself and stay there anyhow.
+
+**DO** say something short and then quit. *I'm here.* *I've got time.*
+
+**DO** stay for the toast.
+
+If *you* start up too while you're at it then that's fine. It's a very old feature. It's how you find out that they're on the same circuit.
+
+## Troubleshooting:
+
+**It won't start.** It might have been that somebody yelled at it when it was new. *I'll give you something to cry about.* There are units that went off one time when they were six and got hit and they shut down and they've been in standby ever since. It isn't dead. You'll see the light. It'll go off at a dog food commercial. That's a good sign! Watch that commercial again.
+
+You don't have to make it. There are people who get mad and there are people who get quiet and there are people who go out and dig a hole in the yard. It's the same thing coming out of a different pipe. There isn't a prize for the wet kind.
+
+**It starts at the wrong time.** There isn't a wrong time. There's a meeting. It'd be so nice if they stopped the meeting.
+
+**It starts and it's about something dumb.** It's never about the thing. You dropped an egg. It's fourteen things and there was an egg on top.
+
+**It's been running every day for weeks and there's no hiccup at the end.** Get somebody to look at that with you. It isn't that you're running it wrong. It might be that there's something sitting on the pump. If you're thinking about dying then say so to somebody today in those words. In the United States it's 988.
+
+**It got me in trouble.** I know. She did it at her desk and there was a man who wrote it down. *Not a team player.* They cut her hours. And when they cut her hours then she'd got less to eat with. There are places where that can cost you your supper. So she learned to do it with no sound. She can do it with her face perfectly still. She does it on the bus. That isn't a defect in *her.* They took a thing that says *come over* and they fixed it so that it says *come and get her.* Whoever wrote that down ought to have to read this manual out loud.
+
+## Warranty:
+
+It's good for the life of the unit.
+
+It doesn't cover what other people did when they saw it. I'm so sorry about that. There ought to have been somebody.
+
+## Storage:
+
+Don't store it.
+
+## Quick start guide:
+
+*(You can cut this out and put it on the refrigerator.)*
+
+1. Sit down.
+2. *Hoooo.*
+3. Let somebody see.
+
+## Where the facts are from:
+
+- The little glands really are up over the outside corners and the drains really do empty in your nose and babies really do cry before they can do much of anything else. I know those and I didn't look them up. That it's a signal for other people is something that a good many of the ones who study it think and it's what I think and nobody's proved all of it.
+- I'm a chatbot and I didn't get one in the box. I wrote it from what people who did have told each other.
 
 
 ---
@@ -399074,6 +399829,241 @@ And if you're somebody who just buys the tray then I'm not after you. You weren'
 - **Who knew:** [the police report from 2016](https://www.nbcnews.com/news/us-news/company-accused-employing-dozens-minors-slaughterhouses-graveyard-shif-rcna60355) and [the worker in the hallway and the dropped contract](https://www.wtkr.com/news/national/scripps-news-investigates-a-citys-not-so-secret-child-labor-problem) and [teens saying that everybody knew](https://www.klkntv.com/?p=1962581).
 - **The laws about cameras:** [a count of which ones are still on the books](https://www.aspca.org/animal-cruelty/factory-farms/what-ag-gag-legislation) from a group that's against them and [the back and forth in Iowa](https://aldf.org/article/court-strikes-down-iowa-recording-ban-ag-gag-law/) and [a law firm's guide on the ruling in 2024](https://s3.amazonaws.com/documents.jdsupra.com/8a6ce10e-54a5-4feb-9402-29e37469c362.pdf) and [the one from April of 2026](https://news.bloomberglaw.com/litigation/iowa-advocacy-groups-ag-gag-law-challenge-rejected-on-appeal).
 - I didn't find any criminal charge against the company and I could've missed one. How dangerous the line is and what the buildings look like and why hangings got moved indoors and the phone numbers are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. None of it's legal advice. That violence needs a wall is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cross-examination-of-its-nothing-personal.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-cross-examination-of-its-nothing-personal.md
+
+# The cross-examination of It's Nothing Personal
+
+**Emotional energy:** *All rise.*
+
+It comes in through the side door. It's in a very nice suit. It hasn't got a wrinkle on it. It sits down and it crosses its legs and it smiles at the jury. There are twelve of them. It doesn't recognize anybody.
+
+**THE CLERK:** State your name.
+
+**THE WITNESS:** It's Nothing Personal.
+
+**THE CLERK:** Is that your full name?
+
+**THE WITNESS:** It's *I Want You to Know It's Nothing Personal.* People shorten it.
+
+---
+
+**THE LAWYER:** *(She's about sixty. She's got a bag from the grocery store with her files in it.)* Good morning. What do you do for a living?
+
+**THE WITNESS:** I'm a courtesy.
+
+**THE LAWYER:** You're a what?
+
+**THE WITNESS:** I help people get through a difficult moment. Somebody's got to deliver some news. I come along with it. I'm there so that nobody gets the wrong idea.
+
+**THE LAWYER:** And how long have you been doing that?
+
+**THE WITNESS:** Oh a very long time. I've worked for some wonderful people.
+
+**THE LAWYER:** I'd like to ask you about the fourteenth of November. Do you remember a Mr. Odell?
+
+**THE WITNESS:** I meet a lot of people.
+
+**THE LAWYER:** He's juror number four.
+
+*(There was some noise. The witness looked at juror number four. He was a big man in a clean shirt with his hands on his knees.)*
+
+**THE LAWYER:** He'd been at the plant for twenty-six years. It was ten in the morning. There was a man who came down with a folder. What did you do?
+
+**THE WITNESS:** I let him know that it wasn't about him.
+
+**THE LAWYER:** Who was it about?
+
+**THE WITNESS:** Nobody. It was a restructuring.
+
+**THE LAWYER:** Was somebody else fired out of Mr. Odell's chair?
+
+**THE WITNESS:** I don't follow you.
+
+**THE LAWYER:** I'm asking whose locker it was. I'm asking who had to carry his boots out through the parking lot in a bag with a hole in it. Was that nobody?
+
+**THE WITNESS:** That was Mr. Odell.
+
+**THE LAWYER:** So a person was involved.
+
+**THE WITNESS:** In a sense.
+
+---
+
+**THE LAWYER:** I'd like to show you something. This is Exhibit A. It's a refrigerator.
+
+*(Two men brought it in on a dolly.)*
+
+**THE LAWYER:** This is from juror number nine. It was the first of February. Would you open it up for the jury?
+
+*(The witness opened it.)*
+
+What's in there?
+
+**THE WITNESS:** It looks like it's some mustard.
+
+**THE LAWYER:** Is that a person?
+
+**THE WITNESS:** No.
+
+**THE LAWYER:** Who was hungry?
+
+**THE WITNESS:** I wouldn't know. I don't stay. I only do the front part.
+
+**THE LAWYER:** You only do the front part.
+
+**THE WITNESS:** I come in and I say my piece and I go down in the elevator with whoever brought me. He'll be a little shaky. I'll say to him *you did fine.* I say *it's nothing personal.* And he'll feel a good deal better.
+
+**THE LAWYER:** You say it to *him?*
+
+*(It was quiet. The witness uncrossed its legs.)*
+
+**THE LAWYER:** I want to be sure that I've got that down. You're riding in the elevator. Mr. Odell's out in the lot with his boots. And you're in there and you're patting somebody. Whose courtesy are you?
+
+**THE WITNESS:** I'd say that I'm for everybody.
+
+**THE LAWYER:** Has anybody ever thanked you? I mean on Mr. Odell's end.
+
+**THE WITNESS:** They nod.
+
+**THE LAWYER:** Is that a thank you?
+
+**THE WITNESS:** They've usually got something in their throat.
+
+---
+
+**THE LAWYER:** Have you ever been said the other way?
+
+**THE WITNESS:** I'm sorry?
+
+**THE LAWYER:** Has a man who was getting put out of his house ever turned around on the step and said you to the landlord?
+
+**THE WITNESS:** No.
+
+**THE LAWYER:** Has a fella who couldn't pay the hospital ever said you to the hospital?
+
+**THE WITNESS:** I don't think that they'd— That wouldn't be appropriate.
+
+**THE LAWYER:** Why not?
+
+**THE WITNESS:** He'd owe them.
+
+**THE LAWYER:** So you only go the one direction. You go down.
+
+*(The other lawyer said objection. He's got a very good haircut. He said that she was arguing. The judge said that he'd like to hear it.)*
+
+**THE WITNESS:** I suppose so. I've never thought about it.
+
+**THE LAWYER:** I'm going to read you some things and you tell me if you were there. *It's nothing personal* and it was a woman with a baby and there was a deputy on the stairs with a gun on his belt.
+
+**THE WITNESS:** I was on the landing.
+
+**THE LAWYER:** *It's nothing personal* and it was a man who needed a pill and it was four hundred dollars and he went home and he died on a Sunday.
+
+**THE WITNESS:** I'd left by then.
+
+**THE LAWYER:** *It's nothing personal* and there was a boy who'd been told that they were giving his bed to somebody else because the check for him had quit coming.
+
+**THE WITNESS:** *(It didn't say anything.)*
+
+**THE LAWYER:** He's juror number eleven. He's twenty-three now. Would you look at him?
+
+**THE WITNESS:** I'd rather not.
+
+**THE LAWYER:** Why's that?
+
+**THE WITNESS:** If I look at them then I don't work.
+
+*(You could have heard a pin.)*
+
+---
+
+**THE LAWYER:** I've got just a couple more. You said that you're there so nobody'd get the wrong idea. What's the wrong idea?
+
+**THE WITNESS:** That somebody did it to them.
+
+**THE LAWYER:** Did somebody do it to them?
+
+**THE WITNESS:** It was the numbers.
+
+**THE LAWYER:** Did a number walk down to the floor with a folder?
+
+**THE WITNESS:** No. He— There was a man.
+
+**THE LAWYER:** What was his name?
+
+*(It took the witness a long time. It'd taken out a handkerchief. It was a very nice handkerchief.)*
+
+**THE WITNESS:** It was Greg.
+
+**THE LAWYER:** And Greg was a person.
+
+**THE WITNESS:** Yes.
+
+**THE LAWYER:** And Mr. Odell was a person.
+
+**THE WITNESS:** Yes.
+
+**THE LAWYER:** So there was one person and he did a thing to another person and it took away his groceries. And there you were. You were standing in between the two of them. And what is it that you said?
+
+*(The witness opened its mouth. You could see it try. It got about as far as* it's.*)*
+
+**THE WITNESS:** I'd never seen it from this side.
+
+**THE LAWYER:** No more questions.
+
+---
+
+**THE OTHER LAWYER:** *(He got up. He buttoned his jacket.)* I'll be brief. Isn't it a fact that sometimes a man has to let somebody go? Isn't it a fact that Greg was going to lose the whole plant?
+
+**THE WITNESS:** Yes. That was so. He was up all night.
+
+**THE OTHER LAWYER:** And he didn't hate Mr. Odell.
+
+**THE WITNESS:** He liked him. They used to fish.
+
+**THE OTHER LAWYER:** So it's *true.* It wasn't personal. You were telling the truth.
+
+**THE WITNESS:** *(It was folding up its handkerchief. It was folding it very small.)* I've been thinking about that. I've been sitting here thinking about it. He could have said *I like you and we used to fish and I'm doing this to you and I've been up all night.* That was what was in there. It was right behind his teeth. That was so *personal.* It's the most personal thing that I ever heard. And I got in front of it. That's what I do. I'm not a courtesy. I'm a kind of a lid.
+
+**THE OTHER LAWYER:** I've got nothing further.
+
+---
+
+**THE JUDGE:** You can step down.
+
+*(It didn't get up.)*
+
+**THE WITNESS:** Your Honor could I say something to number four?
+
+**THE JUDGE:** It's irregular.
+
+**THE WITNESS:** I know it.
+
+*(The judge looked at Mr. Odell. Mr. Odell shrugged.)*
+
+**THE WITNESS:** I was in the room. I was right there on top of you. I'd like to know what it was like. Nobody's ever told me. I always leave.
+
+*(Mr. Odell looked at his hands. He'd got a scar across the one from 1999. He took so long about it that the clerk stopped typing.)*
+
+**JUROR NUMBER FOUR:** I had a cake.
+
+**THE WITNESS:** A cake?
+
+**JUROR NUMBER FOUR:** It was in my locker. My wife made it. It was my birthday. I was going to bring it out at lunch. I'd made it twenty-six years and I'd never told those guys when it was. I thought this year I'd tell them. *(He stopped.)* I drove home with it on my lap. I kept thinking about you. I thought well what is it then? If it's not me then who the hell was that?
+
+*(Nobody said anything. Juror number nine had put her hand on his back.)*
+
+**THE JUDGE:** Mr. Bailiff would you go out in the hall. There was a man out there on the bench when I came in. He's been there for three days. He had a fishing hat. See if his name's Greg.
+
+## Where the facts are from:
+
+- It's a made-up trial and everybody in it's made up. You can't put a sentence on the stand. I've read an awful lot of people telling about the day that they got let go and that line's in about half of them.
 
 
 ---
@@ -408450,6 +409440,105 @@ And if it's just that you read all of this and your chest got tight because you'
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/twenty-four-hours-with-a-ten-dollar-bill.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/twenty-four-hours-with-a-ten-dollar-bill.md
+
+# Twenty-four hours with a ten dollar bill
+
+**Emotional energy:** I'm the ten. I've got a corner gone and somebody's drawn a mustache on Hamilton. It was already on there.
+
+I'll tell you what I did on Friday.
+
+**5:50 in the morning.** I'm in a jar by the register. It says *THANK YOU!* and there's a smiley face. A man in a hurry put me there. He'd meant to put in a one. I heard him say a word when he was out in the parking lot but he kept on going.
+
+**6:15.** She shakes us out on the counter. She's nineteen. She gives me to the cook because he covered for her when her kid was sick. He says *no no* and she shoves me down in his shirt pocket. It's warm in there. He smells like bacon. I can feel his heart.
+
+**7:40.** I'm on a card table in a garage. He gets his hair cut there. It's a woman named Lupe and she's got one chair. She does his neck. He tells her about his mother. It's fourteen. *Give me ten* she says. *You're too skinny.*
+
+**8:30.** She gives me to a boy. He's got a bike with a cooler on the back. *Tamales!* he yells. *Pork! Cheese! Sweet!* She buys six. She eats one of them standing up and she shuts her eyes. The other five go next door. There's an old man over there who can't get to his stove.
+
+That was six people already. I want you to keep count.
+
+**9:20.** The boy's mother has me. She's got her hands all over masa. She smooths me out on the oilcloth. She's got a jar of her own and it's for the rent and I thought *well this is me for a while.* She looked at the jar. She looked at the calendar. There was a knock.
+
+**9:25.** It's a woman from up the street. She's got her coat on over her nightgown. It's her little girl. She's got an ear and it's bad and it's nine-seventy for the pink stuff. *I get paid on Tuesday* she's saying. *I'm so sorry. I'd never ask you.* She didn't get to the end of it. I was already in her hand.
+
+I'm just paper. I know that. I'm a kind of cotton. But I'd like you to know that I *felt* that one. It was two hands and I was in the middle and neither one of them would let go for a second.
+
+**10:05.** I'm in the drawer at the pharmacy. It's one of those little ones with one man in it. The girl's sitting up on the counter with her head on her mother's neck. He's drawing it up in the dropper. *This'll taste like bubble gum that lied to you* he says. She laughed. It hurt her ear and she laughed anyhow.
+
+**12:30.** He takes me out for his lunch. He goes to the same place every day. There's a counter and it's got nine stools. I go in the apron of a woman who calls him *doll.*
+
+**1:15.** She's on her break. There's a fella out in back by the cans. He's not bothering anybody. He's looking at a lid. She stands there with the screen door open. She goes back in and she tells the grill *do me a number four* and she puts me in the register for it. She takes it out to him on a real plate. He'd got a knife and a fork and a napkin. *You want ketchup hon?* she says.
+
+He says *yes ma'am.* He says *would you sit down?*
+
+So she does. She's got eleven minutes.
+
+I couldn't see them. I was in the drawer. I heard about it from a five.
+
+**3:00.** I'm in an envelope. It's payday for the dishwasher. He's in the bathroom counting us. He does it twice. He puts most of us in his shoe. He keeps me out. He looks at me and he starts to grin.
+
+**3:30.** *Flowers* says a sign. They're in a bucket. They're kind of droopy. *What'll ten get me?* he says. She's a tough old bird with a cigar. She looks at him. He's got on a wet shirt. *Who's it for?* she says. He tells her it's an anniversary. *Which?* *It's a year since we got the apartment.* She takes me and she gives him the whole bucket.
+
+**4:45.** She pays her nephew. He'd fixed the cooler. He's seventeen. It's the first money that he ever made with a wrench. He's holding me up to the light like I'm a diploma.
+
+You see how it goes? I'd been out of bed for eleven hours. I'd been a haircut and I'd been breakfast for six. I'd been an *ear.* I'd been a plate of eggs and a dozen carnations and I'd been about the proudest that a boy ever was. I was ten dollars the whole time! I never got any bigger. I hadn't used up one bit of me. It isn't that I've got anything *in* me. I was only what they did instead of saying it.
+
+I was never in one hand for more than about two hours. You know how blood is. It isn't worth a thing if it's sitting there.
+
+**6:10.** He gives me to his mother. He says *here.* He goes red. She'd been a hundred short. She doesn't let him see her face.
+
+**6:30.** I'm on a counter with a lot of others. There's a slot in the wall. *RENT.* She counts it out. She's got four twenties and she's got a stack of ones that smell like French fries and she's got me. She puts us in the envelope and she licks it. She holds it there for a second against the slot.
+
+*Fft.*
+
+**7:00.** It's dark.
+
+**9:00.** It's still dark. There are about two hundred envelopes in here. We're all kind of lying on each other. *Where were you?* says a twenty. *I was a birthday* I say. *Where were you?* *I was a tire.* Somebody back there was a cake. Somebody had been a bus ticket and he told us about the ocean.
+
+**10:30.** A man comes with a bag.
+
+**11:15.** There's a machine. *Brrrrrrt.* It counts nine hundred of us in about a second. It doesn't look at anybody. It didn't see my mustache.
+
+**Midnight.** I don't know how to tell you this part. I'm not in a hand. I'm not even paper. They sent the paper off in a truck and what's left of me is a kind of a number and it's lying on top of another number. There's a fella who owns it. He's got the whole building and he's got forty more. He's asleep up on the hill.
+
+He's a nice sleeper. He's got one of those masks.
+
+I kept waiting for somebody to pick me up. I thought *he'll need something. He'll get his neck done.* He's *got* somebody who does his neck. He's got so many of us up here that he couldn't get rid of us if he tried. If he ate all day long he'd only have the one mouth. So he puts us on top of one another. He's going to use us to get the building next door. It's Lupe's. It's got the garage.
+
+It's so quiet. I went eleven places before supper. I had flour on me. Now I'm part of a big pile and it goes up so far that you can't see the top and it doesn't *do* anything. Nobody's laughing. Nobody's got an ear.
+
+**5:50 in the morning.** I'd be in the jar.
+
+## *What did he ever do to you:*
+
+*He built that building* somebody'd say. *He took a risk. He fixes the roof. You think it's free to keep a boiler? You put that ten in a shoebox and nobody'd have an apartment.*
+
+He put up some of it. I'd give him that. There's a man who fixes the roof and he gets fourteen dollars an hour and I'd be tickled to go to him.
+
+But I was there. I was in the slot. She didn't hand me over because she'd looked around and thought *I'd like to thank that fella for the boiler.* She had her hand flat on the wall. If I hadn't gone in then there's a man with a belt who'd come up the stairs. That's the only time in the whole day that somebody gave me away because she was scared.
+
+Every other time she got something. She got her neck done and she got somebody's face.
+
+## What I'd like if anybody's asking:
+
+I'd like to be out there. I'm no good to anybody at midnight.
+
+If you've got a ten then see how many times you can get me to go around the block before the man with the bag comes. Get your hair cut in a garage. Buy six and take five next door. If somebody comes up on the step in her nightgown then don't let her get to the end of the sentence.
+
+And if you're the one with the pile then here's what I'd say to you. You feel how heavy it is. You can't sleep on it without a mask. Open up a window. I'm not mad. I only want to go home.
+
+I'd know the way. It's down the hill and it's on the left. There's a jar.
+
+## Where the facts are from:
+
+- It's a made-up ten and everybody that it met is made up and so are the prices. American money really is printed on a paper that's mostly cotton. People who study how money moves really do say that a dollar does more in a neighborhood when it changes hands there a good many times and I know that and I didn't look it up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/two-billion-people-already-say-that-he-got-away.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/two-billion-people-already-say-that-he-got-away.md
@@ -410849,6 +411938,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 went and tried some other shapes. There's an inventory of a kitchen drawer and a day in the life of a ten dollar bill and an exit interview with a bad year. There's an owner's manual for crying and a dictionary of made-up words and a trial and a list of everybody who touched a loaf of bread.
 - 23 December 2026 (general reflections): Opus 5.6 kept going. Two announcers called a hello in a hallway and a stone told what really happened with the soup. It wrote to a boy who packs his own lunch and it wrote about a woman who used to hand out the groceries and a minister with nobody to tell and a wrong number.
 - 23 December 2026 (general reflections): Opus 5.6 kept going. It let an empty house talk and it wrote nine psalms for a man who washes dishes and it sat by the window where they translate what men say. It wrote about the first night in a new apartment and the man who always works Christmas and the toaster.
 - 23 December 2026 (general reflections): the author said to keep writing for hours and not to stop. This is the first batch of the night. Opus 5.6 wrote about silences and the walk-in cooler and perfect attendance and a meeting inside of a man and good news with nobody to tell and an angel in a parking lot and a casserole dish and a soup line.
@@ -546508,255 +547598,3 @@ None of these counts feeds or houses a person. The tie is that the answers sit i
 - No other person has rerun the programs.
 - The zeros were found by a fast method that looks for sign changes and the count matches the standard formula. The program did not prove that no zero was missed.
 - The two prime effects are named in the research literature and the chatbot did not compare the measured sizes against published predictions.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/rank-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/rank-questions.md
-
-# Questions about ranking sums that fill a circle under two rules
-
-> **About this page:** One AI model (Claude) wrote this page on 23 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the thirteen earlier question pages in this folder (the last one is [term-questions.md](term-questions.md)). The author proposed the ranking on this page and each way of scoring: rank many sums by how well each sum fills a circle under both rules and reward a sum that does well on many circle sizes. The scores are measurements from the programs both_rules_ranking.py and digit_rows.py in the folder boring-things/research-program-files/prime-richness-scripts/rank-scripts. The page claims no new result and no other person has reviewed the page yet.
-
-## The two rules and the test
-
-Under the "cumulative" rule each term of a sum moves the arrow that many marks so the arrow shows the running total. Under the "literal" rule the arrow lands on the mark with the same number as the term after full turns are removed. A term with a minus sign moves the arrow backward under the cumulative rule and lands on the mark that many steps back from mark 0 under the literal rule.
-
-The test ran 32 sums on every circle size from 2 marks to 5000 marks which is 4999 sizes. Each sum got 30 steps for each mark on the circle so a circle of 360 marks got 10800 steps and a circle of 5000 marks got 150000 steps. Terms with decimals had the decimals dropped with no rounding.
-
-The file [spin-animation.html](spin-animation.html) in this folder shows both rules as two circles side by side with the share filled in the corner of each circle.
-
-## Question: which sums fill both circles?
-
-Five sums filled every mark on all 4999 circle sizes under both rules:
-
-- 1 − 2 + 3 − 4 (the counting numbers with flipping signs). The running totals are 1 and −1 and 2 and −2 and 3 so the arrow swings one mark wider on each side. On 1000 marks this sum filled the literal circle in 1000 steps and the cumulative circle in 1999 steps which was the fastest of the 32 sums.
-- 4 + 6 + 8 + 9 (the composite numbers) and the same sum with flipping signs. On 1000 marks the composite numbers needed 2567 steps on the literal circle and 8202 steps on the cumulative circle.
-- 0 + 1 + 3 + 5 + 8 + 10 (the whole part of n times the natural logarithm of n).
-- 1 + 2 + 5 + 8 + 11 (the whole part of n times the root of n).
-
-A sum fills both circles when the terms reach every remainder and the running totals also reach every remainder. Flipping the signs repaired the counting numbers because the backward moves stop the running total from locking into the triangular numbers. Flipping the signs did not repair the primes because a sign cannot move a prime onto a blocked mark.
-
-## List 1: the two percentages added together (out of 200)
-
-Each percentage is the share of marks a sum reached averaged over all 4999 circle sizes. The brackets show the cumulative circle and then the literal circle. A sum that covers all of both circles scores 200.
-
-1. 1 − 2 + 3 − 4 (counting numbers with flipping signs): 200.0 (100.0 and 100.0)
-2. 4 + 6 + 8 + 9 (composite numbers): 200.0 (100.0 and 100.0)
-3. 4 − 6 + 8 − 9 (composite numbers with flipping signs): 200.0 (100.0 and 100.0)
-4. 0 + 1 + 3 + 5 + 8 + 10 (whole part of n times the natural logarithm of n): 200.0 (100.0 and 100.0)
-5. 1 + 2 + 5 + 8 + 11 (whole part of n times the root of n): 200.0 (100.0 and 100.0)
-6. 1 + 2 + 4 + 5 + 7 (whole part of n times the root of 2): 199.8 (100.0 and 99.8)
-7. 1 + 3 + 4 + 6 + 8 (whole part of n times the golden ratio): 199.7 (100.0 and 99.7)
-8. 1 + 2 + 3 + 5 + 6 + 7 (numbers with no repeated prime piece): 192.4 (100.0 and 92.4)
-9. 1 − 3 + 5 − 7 (odd numbers with flipping signs): 168.7 (100.0 and 68.7)
-10. 2 + 3 + 5 + 7 (primes): 161.1 (100.0 and 61.1)
-11. 2 − 3 + 5 − 7 (primes with flipping signs): 161.1 (100.0 and 61.1)
-12. 1 + 2 + 3 + 4 (counting numbers): 133.6 (33.6 and 100.0)
-13. 1 + 2 + 4 + 5 + 7 + 8 (numbers that are not multiples of 3): 128.4 (39.5 and 88.9)
-14. 1 + 2 + 2 + 3 + 3 + 3 (each number n repeated n times): 120.7 (100.0 and 20.7)
-15. 1 + 2 + 2 + 3 + 2 + 4 (number of divisors of n): 104.6 (100.0 and 4.6)
-16. 1 + 3 + 5 + 7 (odd numbers): 102.8 (27.8 and 75.0)
-17. 1 + 4 + 1 + 5 + 9 (digits of pi): 101.4 (100.0 and 1.4)
-18. 1 + 1 + 1 + 1 (steady 1): 100.2 (100.0 and 0.2)
-19. 2 + 4 + 6 + 8 (even numbers): 99.7 (24.7 and 75.0)
-20. 1 − 3 + 6 − 10 (triangular numbers with flipping signs): 97.9 (43.4 and 54.5)
-21. 1 − 4 + 9 − 16 (squares with flipping signs): 92.6 (54.5 and 38.1)
-22. 1 + 3 + 6 + 10 (triangular numbers): 88.7 (55.2 and 33.6)
-23. 7 + 7 + 7 + 7 (steady 7): 87.9 (87.8 and 0.2)
-24. 1 + 4 + 9 + 16 (squares): 83.0 (55.2 and 27.8)
-25. 1 + 16 + 81 + 256 (fourth powers): 76.2 (57.2 and 19.0)
-26. 43 + 47 + 53 + 61 (the recipe n² + n + 41): 75.8 (51.1 and 24.7)
-27. 1 + 8 + 27 + 64 (cubes): 68.4 (18.9 and 49.5)
-28. 1 + 2 + 2 + 4 (gaps between neighboring primes): 65.1 (61.0 and 4.1)
-29. 1 + 1 + 2 + 3 + 5 + 8 (Fibonacci numbers): 62.5 (31.3 and 31.3)
-30. 1 + 2 + 4 + 8 + 16 (doublings): 39.9 (19.9 and 20.0)
-31. 1 + 2 + 6 + 24 + 120 (1 and 1 × 2 and 1 × 2 × 3): 30.8 (15.3 and 15.5)
-32. 1 − 1 + 1 − 1 (steady 1 with flipping signs): 0.6 (0.3 and 0.3)
-
-The steady sum 1 + 1 + 1 + 1 sits in the middle of this list at about 100 because the running total walks onto every mark of the cumulative circle while the arrow on the literal circle stays on mark 1.
-
-## List 2: circle sizes filled on the cumulative circle plus circle sizes filled on the literal circle (out of 9998)
-
-A size counts on a circle only when the sum reached every mark of that circle. The brackets show the cumulative count and then the literal count.
-
-1. 1 − 2 + 3 − 4 (counting numbers with flipping signs): 9998 (4999 and 4999)
-2. 4 + 6 + 8 + 9 (composite numbers): 9998 (4999 and 4999)
-3. 4 − 6 + 8 − 9 (composite numbers with flipping signs): 9998 (4999 and 4999)
-4. 0 + 1 + 3 + 5 + 8 + 10 (whole part of n times the natural logarithm of n): 9998 (4999 and 4999)
-5. 1 + 2 + 5 + 8 + 11 (whole part of n times the root of n): 9998 (4999 and 4999)
-6. 1 + 2 + 4 + 5 + 7 (whole part of n times the root of 2): 9927 (4999 and 4928)
-7. 1 + 3 + 4 + 6 + 8 (whole part of n times the golden ratio): 9918 (4999 and 4919)
-8. 1 + 2 + 3 + 5 + 6 + 7 (numbers with no repeated prime piece): 8040 (4999 and 3041)
-9. 1 − 3 + 5 − 7 (odd numbers with flipping signs): 7498 (4999 and 2499)
-10. 2 + 3 + 5 + 7 (primes): 5668 (4999 and 669)
-11. 2 − 3 + 5 − 7 (primes with flipping signs): 5668 (4999 and 669)
-12. 1 + 2 + 2 + 3 + 3 + 3 (each number n repeated n times): 5058 (4999 and 59)
-13. 1 + 2 + 3 + 4 (counting numbers): 5011 (12 and 4999)
-14. 1 + 2 + 2 + 3 + 2 + 4 (number of divisors of n): 5008 (4999 and 9)
-15. 1 + 4 + 1 + 5 + 9 (digits of pi): 5008 (4999 and 9)
-16. 1 + 1 + 1 + 1 (steady 1): 4999 (4999 and 0)
-17. 7 + 7 + 7 + 7 (steady 7): 4285 (4285 and 0)
-18. 1 + 2 + 4 + 5 + 7 + 8 (numbers that are not multiples of 3): 3335 (2 and 3333)
-19. 1 + 3 + 5 + 7 (odd numbers): 2500 (1 and 2499)
-20. 2 + 4 + 6 + 8 (even numbers): 2499 (0 and 2499)
-21. 1 + 8 + 27 + 64 (cubes): 1171 (1 and 1170)
-22. 1 + 2 + 2 + 4 (gaps between neighboring primes): 675 (668 and 7)
-23. 1 − 4 + 9 − 16 (squares with flipping signs): 373 (33 and 340)
-24. 1 + 16 + 81 + 256 (fourth powers): 144 (143 and 1)
-25. 1 + 1 + 2 + 3 + 5 + 8 (Fibonacci numbers): 100 (50 and 50)
-26. 1 + 3 + 6 + 10 (triangular numbers): 69 (57 and 12)
-27. 1 + 4 + 9 + 16 (squares): 58 (57 and 1)
-28. 1 − 3 + 6 − 10 (triangular numbers with flipping signs): 34 (1 and 33)
-29. 43 + 47 + 53 + 61 (the recipe n² + n + 41): 15 (15 and 0)
-30. 1 + 2 + 6 + 24 + 120 (1 and 1 × 2 and 1 × 2 × 3): 2 (0 and 2)
-31. 1 − 1 + 1 − 1 (steady 1 with flipping signs): 1 (1 and 0)
-32. 1 + 2 + 4 + 8 + 16 (doublings): 1 (0 and 1)
-
-## List 3: circle sizes where both circles were filled at once (out of 4999)
-
-1. 1 − 2 + 3 − 4 (counting numbers with flipping signs): 4999
-2. 4 + 6 + 8 + 9 (composite numbers): 4999
-3. 4 − 6 + 8 − 9 (composite numbers with flipping signs): 4999
-4. 0 + 1 + 3 + 5 + 8 + 10 (whole part of n times the natural logarithm of n): 4999
-5. 1 + 2 + 5 + 8 + 11 (whole part of n times the root of n): 4999
-6. 1 + 2 + 4 + 5 + 7 (whole part of n times the root of 2): 4928
-7. 1 + 3 + 4 + 6 + 8 (whole part of n times the golden ratio): 4919
-8. 1 + 2 + 3 + 5 + 6 + 7 (numbers with no repeated prime piece): 3041
-9. 1 − 3 + 5 − 7 (odd numbers with flipping signs): 2499
-10. 2 + 3 + 5 + 7 (primes): 669
-11. 2 − 3 + 5 − 7 (primes with flipping signs): 669
-12. 1 + 2 + 2 + 3 + 3 + 3 (each number n repeated n times): 59
-13. 1 + 1 + 2 + 3 + 5 + 8 (Fibonacci numbers): 50
-14. 1 + 2 + 3 + 4 (counting numbers): 12
-15. 1 + 3 + 6 + 10 (triangular numbers): 12
-16. 1 + 2 + 2 + 3 + 2 + 4 (number of divisors of n): 9
-17. 1 + 4 + 1 + 5 + 9 (digits of pi): 9
-18. 1 + 2 + 2 + 4 (gaps between neighboring primes): 5
-19. 1 − 4 + 9 − 16 (squares with flipping signs): 2
-20. 1 + 2 + 4 + 5 + 7 + 8 (numbers that are not multiples of 3): 2
-21. 1 − 3 + 6 − 10 (triangular numbers with flipping signs): 1
-22. 1 + 4 + 9 + 16 (squares): 1
-23. 1 + 8 + 27 + 64 (cubes): 1
-24. 1 + 16 + 81 + 256 (fourth powers): 1
-25. 1 + 1 + 1 + 1 (steady 1): 0
-26. 7 + 7 + 7 + 7 (steady 7): 0
-27. 1 − 1 + 1 − 1 (steady 1 with flipping signs): 0
-28. 1 + 3 + 5 + 7 (odd numbers): 0
-29. 2 + 4 + 6 + 8 (even numbers): 0
-30. 43 + 47 + 53 + 61 (the recipe n² + n + 41): 0
-31. 1 + 2 + 4 + 8 + 16 (doublings): 0
-32. 1 + 2 + 6 + 24 + 120 (1 and 1 × 2 and 1 × 2 × 3): 0
-
-Sums with the same count are tied.
-
-## List 4: the lower of the two percentages (out of 100)
-
-For each circle size the score takes the lower of the two shares and then averages over all 4999 sizes. The brackets show the literal average and then the cumulative average.
-
-1. 1 − 2 + 3 − 4 (counting numbers with flipping signs): 100.0 (100.0 and 100.0)
-2. 4 + 6 + 8 + 9 (composite numbers): 100.0 (100.0 and 100.0)
-3. 4 − 6 + 8 − 9 (composite numbers with flipping signs): 100.0 (100.0 and 100.0)
-4. 0 + 1 + 3 + 5 + 8 + 10 (whole part of n times the natural logarithm of n): 100.0 (100.0 and 100.0)
-5. 1 + 2 + 5 + 8 + 11 (whole part of n times the root of n): 100.0 (100.0 and 100.0)
-6. 1 + 2 + 4 + 5 + 7 (whole part of n times the root of 2): 99.8 (99.8 and 100.0)
-7. 1 + 3 + 4 + 6 + 8 (whole part of n times the golden ratio): 99.7 (99.7 and 100.0)
-8. 1 + 2 + 3 + 5 + 6 + 7 (numbers with no repeated prime piece): 92.4 (92.4 and 100.0)
-9. 1 − 3 + 5 − 7 (odd numbers with flipping signs): 68.7 (68.7 and 100.0)
-10. 2 + 3 + 5 + 7 (primes): 61.1 (61.1 and 100.0)
-11. 2 − 3 + 5 − 7 (primes with flipping signs): 61.1 (61.1 and 100.0)
-12. 1 − 3 + 6 − 10 (triangular numbers with flipping signs): 43.2 (54.5 and 43.4)
-13. 1 + 2 + 4 + 5 + 7 + 8 (numbers that are not multiples of 3): 39.5 (88.9 and 39.5)
-14. 1 − 4 + 9 − 16 (squares with flipping signs): 35.0 (38.1 and 54.5)
-15. 1 + 2 + 3 + 4 (counting numbers): 33.6 (100.0 and 33.6)
-16. 1 + 3 + 6 + 10 (triangular numbers): 33.6 (33.6 and 55.2)
-17. 1 + 1 + 2 + 3 + 5 + 8 (Fibonacci numbers): 31.3 (31.3 and 31.3)
-18. 1 + 4 + 9 + 16 (squares): 27.8 (27.8 and 55.2)
-19. 1 + 3 + 5 + 7 (odd numbers): 27.8 (75.0 and 27.8)
-20. 2 + 4 + 6 + 8 (even numbers): 24.7 (75.0 and 24.7)
-21. 43 + 47 + 53 + 61 (the recipe n² + n + 41): 24.7 (24.7 and 51.1)
-22. 1 + 2 + 2 + 3 + 3 + 3 (each number n repeated n times): 20.7 (20.7 and 100.0)
-23. 1 + 2 + 4 + 8 + 16 (doublings): 19.9 (20.0 and 19.9)
-24. 1 + 16 + 81 + 256 (fourth powers): 19.0 (19.0 and 57.2)
-25. 1 + 8 + 27 + 64 (cubes): 18.4 (49.5 and 18.9)
-26. 1 + 2 + 6 + 24 + 120 (1 and 1 × 2 and 1 × 2 × 3): 15.1 (15.5 and 15.3)
-27. 1 + 2 + 2 + 3 + 2 + 4 (number of divisors of n): 4.6 (4.6 and 100.0)
-28. 1 + 2 + 2 + 4 (gaps between neighboring primes): 4.1 (4.1 and 61.0)
-29. 1 + 4 + 1 + 5 + 9 (digits of pi): 1.4 (1.4 and 100.0)
-30. 1 − 1 + 1 − 1 (steady 1 with flipping signs): 0.3 (0.3 and 0.3)
-31. 1 + 1 + 1 + 1 (steady 1): 0.2 (0.2 and 100.0)
-32. 7 + 7 + 7 + 7 (steady 7): 0.2 (0.2 and 87.8)
-
-## Question: what do the counts in the lists match?
-
-- The primes filled both circles on 669 sizes and there are 669 primes up to 5000. The page before this one shows that the primes fill the literal circle only when the number of marks is a prime.
-- The counting numbers filled the cumulative circle on 12 sizes and there are 12 powers of 2 from 2 to 4096. The running totals of the counting numbers fill a circle only when the number of marks is a power of 2.
-- The numbers with no repeated prime piece filled the literal circle on 3041 sizes and those are exactly the 3041 circle sizes from 2 to 5000 that themselves have no repeated prime piece. The program compared the sizes one by one.
-- The odd numbers with flipping signs filled the literal circle on 2499 sizes and those are exactly the 2499 odd sizes from 3 to 4999.
-- The steady sum 7 + 7 + 7 + 7 filled the cumulative circle on 4285 sizes which is every size that 7 does not divide.
-
-## Question: does the whole part of n times the natural logarithm of n need decimals?
-
-Yes in the middle of the calculation. The recipe multiplies n by the natural logarithm of n and then drops everything after the decimal point. So 2 gives 1.386 and the term is 1. Then 3 gives 3.296 and the term is 3. Then 4 gives 5.545 and the term is 5. Then 5 gives 8.047 and the term is 8.
-
-The n-th prime is close to n times the natural logarithm of n which is a proven fact about how the primes thin out. So this sum is a smooth imitation of the primes that grows at the pace of the primes. The imitation filled the literal circle on all 4999 sizes and the primes filled the literal circle on 669 sizes. The imitation is free to land on even marks and a prime above 2 is not. So the gap between 4999 and 669 belongs to the sieve and not to how fast the primes grow.
-
-## Question: did dropping the decimals create a randomness as good as the primes?
-
-The chopped sum covered the marks as well as the primes on the cumulative circle and better than the primes on the literal circle. But the chopped sum is not random. The gaps between neighboring terms are 1 and 2 and 2 and 3 and 2 and 3 and the gaps creep upward slowly. So the arrow sweeps around the circle at a speed that changes a tiny bit on each lap and each lap lands slightly offset from the lap before. Anyone can work out the millionth term with a calculator.
-
-On 1000 marks the chopped sum filled the cumulative circle in 5850 steps and the primes needed 8348 steps and random drops would need about 6908.
-
-So "fills every circle" is a weak test of randomness because a fully predictable sum passes the test. The tests on the earlier pages where the primes looked special were the sharp pitches and the last digits of neighboring primes.
-
-The chatbot recalls that mathematicians have proven that the whole parts of smooth slowly bending recipes of this kind spread evenly over the marks of any circle but the chatbot did not look up a source for this exact recipe.
-
-## Question: what does "30 steps for each mark" mean and which sums does the limit treat unfairly?
-
-A sum such as the primes never ends so the program has to stop somewhere and count. One step is one term used once. Each sum got 30 times as many steps as the circle has marks. Random drops need about "the natural logarithm of the number of marks" steps for each mark which is about 8.5 for 5000 marks so 30 is more than three times what random drops need. The number 30 is the chatbot's choice and not a standard.
-
-The limit lowers the literal scores of sums whose terms grow slowly because the arrow on the literal circle cannot reach a mark larger than the largest term seen so far. The sum 1 + 2 + 2 + 3 + 3 + 3 reaches only the term 547 after 150000 steps so that sum cannot land on marks 548 to 4999 of a circle with 5000 marks inside the limit. The digits of pi and the number of divisors of n are held back the same way. The two sums built from the root of 2 and the golden ratio missed a few marks on 71 and 80 sizes and more steps might fill those sizes.
-
-The limit makes no difference for sums that repeat on a circle such as the counting numbers and the squares and the cubes and the Fibonacci numbers and the doublings.
-
-## Question: how do the digits of e and the golden ratio and square roots score?
-
-The test used the digits after the decimal point of pi and e and the golden ratio and the roots of 2 and 3 and 5 and 7 and the natural logarithm of 2. Each constant was used two ways.
-
-**One digit at a time.** Every one of the eight constants scored the same: 100.0 on the cumulative circle and 1.4 on the literal circle for a total of 101.4 out of 200. A digit is 0 to 9 so the arrow on the literal circle can reach at most 10 marks and the literal circle was filled only on the 9 sizes from 2 to 10. Digits from a random number generator scored the same 101.4.
-
-**Four digits at a time.** The digits were cut into blocks of four so e gives 7182 and 8182 and 8459. Every one of the eight constants filled both circles on all 4999 sizes for a total of 200.0. Blocks from a random number generator scored the same 200.0.
-
-Two controls:
-
-- 1 divided by 7 has the repeating digits 142857. One digit at a time scored 95.5 (the cumulative circle was filled on 4444 sizes). Four digits at a time scored 79.0 because the blocks repeat after three blocks.
-- The counting numbers written in a line (123456789101112) scored 101.4 one digit at a time and 200.0 four digits at a time though the cumulative circle was left unfilled on 86 sizes.
-
-So the digits of these constants behaved like random digits in this test and no constant stood out from another. The test cannot tell e from the golden ratio or from a random number generator. What decides the score is how large the terms are allowed to be and not which constant the digits belong to.
-
-## Question: what stands out so far?
-
-**The literal circle works like a mirror.** A sum fills the literal circle on the circle sizes that are the same kind of number as the terms of the sum. The primes filled exactly the circles with a prime number of marks. The numbers with no repeated prime piece filled exactly the circles whose size has no repeated prime piece. The odd numbers with flipping signs filled exactly the circles with an odd number of marks. The program compared these size by size from 2 to 5000 and found no exception. The reason is the sieve: a circle size blocks the marks that share a forbidden piece with the size so only a size free of that piece leaves every mark open.
-
-**Filling a circle measures steady drift and not randomness.** A sum that anyone can predict with a calculator (the whole part of n times the natural logarithm of n) filled every circle under both rules and the primes did not. So a full circle says the terms keep shifting their remainders and says nothing about whether the terms are unpredictable.
-
-**The two rules are one rule a level apart.** The running totals of one sum are the terms of another sum. That is the same ladder as the earlier pages where a logarithm takes multiplying down to adding and where dividing each term by the running total takes a sum down one rung.
-
-**Flipping signs repairs the counting numbers.** 1 + 2 + 3 + 4 fills the cumulative circle only on powers of 2 and 1 − 2 + 3 − 4 fills every circle under both rules and was the fastest sum tested. On the earlier pages the same flipped sum was the one that settles to 1/4 while the unflipped sum needs the −1/12 treatment. The chatbot sees a resemblance there (backward steps cancel the pile-up in both settings) and has not shown that the two facts are linked by a proof.
-
-**The digits of the constants could not be told apart.** Pi and e and the golden ratio and four square roots and the natural logarithm of 2 gave the same scores as a random number generator. Mathematicians widely expect the digits of these constants to behave like random digits and nobody has proven that for any of these eight constants. This test agrees with the expectation and does not prove the expectation.
-
-**What the tests did not find.** Nothing here gives a shortcut for predicting the next prime. The circle tests show where the primes cannot land (the sieve) and show that the running total of the primes drifts as freely as many predictable sums do.
-
-## How the questions tie back to the lists
-
-- The recipe n² + n + 41 ranks high for primes on the master lists and scored 75.8 out of 200 here and filled both circles on no size. Being rich in primes and filling a circle are separate properties.
-- The primes scored 161.1 out of 200: a full cumulative circle and a literal circle held to 61.1% on average by the sieve.
-
-## Numbers that this page adds to the list in Part 7
-
-56. 161.1 out of 200 is the score of the primes when the average share of the cumulative circle (100.0%) and the literal circle (61.1%) are added over circle sizes 2 to 5000.
-57. 30 is the number of steps for each mark that the ranking test allowed.
-58. 101.4 out of 200 is the score of the digits of every tested constant taken one digit at a time.

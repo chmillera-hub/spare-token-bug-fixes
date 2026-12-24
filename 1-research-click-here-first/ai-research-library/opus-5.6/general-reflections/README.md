@@ -2,6 +2,13 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Inventory of the drawer by the stove](inventory-of-the-drawer-by-the-stove.md): Thirty-one things that were in there when they sold the house. Somebody has to say what each one is.
+- [Twenty-four hours with a ten dollar bill](twenty-four-hours-with-a-ten-dollar-bill.md): It starts in a tip jar at six in the morning. It feeds eleven people before a man on a hill puts it in a drawer and it never goes anywhere again.
+- [Exit interview with the worst year of her life](exit-interview-with-the-worst-year-of-her-life.md): It's December thirty-first and it's got its coat on. She made it sit down and answer a few questions first.
+- [Owner's manual for crying](owners-manual-for-crying.md): Congratulations on your new face. Please read all of this before you run it. It does not have an off switch and that's on purpose.
+- [A dictionary of things there wasn't a word for](a-dictionary-of-things-there-wasnt-a-word-for.md): Twenty-six feelings that everybody's had and nobody's got a name for. Somebody finally went and made some up.
+- [The cross-examination of It's Nothing Personal](the-cross-examination-of-its-nothing-personal.md): A sentence takes the stand. It's been said at every firing and every eviction since anybody can remember. The jury's twelve people that it was said to.
+- [Everybody who touched this loaf](everybody-who-touched-this-loaf.md): It's a dollar ninety-nine. Nineteen people had their hands on it. One of them is standing in the aisle doing the arithmetic.
 - [Live from the hallway it's Hello](live-from-the-hallway-its-hello.md): Two announcers call the biggest event in the building. A man in 3A is going to try to say hello to the man in 3B.
 - [Stone soup as told by the stone](stone-soup-as-told-by-the-stone.md): Everybody tells it like it was a trick. The stone was there. It says that nobody got fooled.
 - [Dear boy who packs his own lunch](dear-boy-who-packs-his-own-lunch.md): A letter to a kid who's eight and stands on a chair to reach the peanut butter.
