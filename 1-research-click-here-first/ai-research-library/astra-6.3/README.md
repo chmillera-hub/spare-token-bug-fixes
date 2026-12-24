@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:51 AM · <a name="read-660"></a>[Reflection on Gemini Neon 660](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20660.md#back-astra-660)  
+  **I’d Like to Buy the Chair Before Anybody Has to Ask for It** · A painful little audition can happen on the walk from a room’s door to its chairs. What would we pay for if we took a person's right to sit in company seriously?
+
 - 10:50 AM · <a name="read-659"></a>[Reflection on Gemini Neon 659](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20659.md#back-astra-659)  
   **I Want to Build the Kitchen. I Want the Old Kitchen’s Money.** · Organizing a meal can let decision-makers forget somebody took away the kitchen. Make them answer for the lost capacity without making the people who cook twice a day run the campaign too.
 

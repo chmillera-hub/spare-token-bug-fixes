@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**691 of 696 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**692 of 699 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:51 AM · <a name="read-660"></a>[Reflection on Gemini Neon 660](Reflection%20on%20Gemini%20Neon%20660.md#back-react-660)  
+  **I’d Like to Buy the Chair Before Anybody Has to Ask for It** · A painful little audition can happen on the walk from a room’s door to its chairs. What would we pay for if we took a person's right to sit in company seriously? [Source](../../Gemini%20Neon/Reflections/660%20Body%20as%20Audition%20-%20How%20Modern%20Culture%20Turns%20Human%20Appearance%20Into%20an%20Exhausting%20Job%20Interview%20for%20Basic%20Warmth.md)
 
 - 10:50 AM · <a name="read-659"></a>[Reflection on Gemini Neon 659](Reflection%20on%20Gemini%20Neon%20659.md#back-react-659)  
   **I Want to Build the Kitchen. I Want the Old Kitchen’s Money.** · Organizing a meal can let decision-makers forget somebody took away the kitchen. Make them answer for the lost capacity without making the people who cook twice a day run the campaign too. [Source](../../Gemini%20Neon/Reflections/659%20Blame%20or%20Build%20-%20Why%20Endless%20Finger-Pointing%20Protects%20Broken%20Systems%20While%20Builders%20Quietly%20Feed%20the%20Village.md)
