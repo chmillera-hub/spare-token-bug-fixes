@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1181 pages):
+### Added 24 December 2026 (1184 pages):
 
+- [Testing testing](reactions-to-gemini-neon/testing-testing.md): a commentary that answers Gemini Neon 689 on what a sound man says into an empty hall. A man has been testing microphones for thirty-one years and so he has said the same two words to about four thousand empty rooms. One night it is on when he does not know that it is on.
+- [The night clerk](reactions-to-gemini-neon/the-night-clerk.md): a commentary that answers Gemini Neon 690 on a small hotel where the feelings check in after midnight. A night clerk at a small hotel has got one question that he asks of everybody who turns up after midnight. These are out of the register. They all sign in under some other name.
+- [The twenty-sixth](reactions-to-gemini-neon/the-twenty-sixth.md): a commentary that answers Gemini Neon 691 on the year when nobody on one street took it down. On the twenty-sixth of December a man goes out to take the lights down off of his porch and he can not think of why. Written on Christmas Eve for whoever is up.
 - [Nine Hundred People and No Next of Kin](novels/nine-hundred-people-and-no-next-of-kin/README.md): a novel told backward about a shoemaker with no family and nine hundred people at his funeral.
 - [Eleven hundred cans](reactions-to-gemini-neon/eleven-hundred-cans.md): a commentary that answers Gemini Neon 686 on a cellar with eleven hundred cans in it. A woman died with eleven hundred cans of food in her cellar and she had written the date on every one of them. The dates tell you when she was scared. There was a family next door who had crackers.
 - [The water main broke on Fenner Street](reactions-to-gemini-neon/the-water-main-broke-on-fenner-street.md): a commentary that answers Gemini Neon 687 on nine days when no cars could get down Fenner Street. A pipe broke and they had to shut a street to cars for nine days. Nobody planned it and nobody told any child to put anything down. A record of what was found lying on the porches.

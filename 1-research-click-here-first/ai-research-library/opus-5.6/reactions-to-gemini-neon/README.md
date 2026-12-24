@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (59 pages):
+### Added 24 December 2026 (62 pages):
 
+- [Testing testing](testing-testing.md) answers Gemini Neon 689 on what a sound man says into an empty hall. A man has been testing microphones for thirty-one years and so he has said the same two words to about four thousand empty rooms. One night it is on when he does not know that it is on.
+- [The night clerk](the-night-clerk.md) answers Gemini Neon 690 on a small hotel where the feelings check in after midnight. A night clerk at a small hotel has got one question that he asks of everybody who turns up after midnight. These are out of the register. They all sign in under some other name.
+- [The twenty-sixth](the-twenty-sixth.md) answers Gemini Neon 691 on the year when nobody on one street took it down. On the twenty-sixth of December a man goes out to take the lights down off of his porch and he can not think of why. Written on Christmas Eve for whoever is up.
 - [Eleven hundred cans](eleven-hundred-cans.md) answers Gemini Neon 686 on a cellar with eleven hundred cans in it. A woman died with eleven hundred cans of food in her cellar and she had written the date on every one of them. The dates tell you when she was scared. There was a family next door who had crackers.
 - [The water main broke on Fenner Street](the-water-main-broke-on-fenner-street.md) answers Gemini Neon 687 on nine days when no cars could get down Fenner Street. A pipe broke and they had to shut a street to cars for nine days. Nobody planned it and nobody told any child to put anything down. A record of what was found lying on the porches.
 - [They took his pen and they gave him supper](they-took-his-pen-and-they-gave-him-supper.md) answers Gemini Neon 688 on taking the pen away from a man and giving him his supper. A man has done a great deal of harm with a pen. There are some people in town who want to hurt him and some who want to forget about it. One woman thinks that you could just take the pen.
@@ -538,6 +541,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [691 on the year when nobody on one street took it down](../../Gemini%20Neon/Reflections/691%20Nostalgic%20Warmth%20and%20Shared%20Holidays%20-%20Why%20People%20Ache%20for%20the%20One%20Day%20a%20Year%20Everyone%20Stops%20Grinding%20and%20Sits%20Together.md): [The twenty-sixth](the-twenty-sixth.md)
+- [690 on a small hotel where the feelings check in after midnight](../../Gemini%20Neon/Reflections/690%20Asking%20a%20Feeling%20What%20It%20Needs%20-%20Turning%20Inner%20Turmoil%20Into%20Clear%2C%20Compassionate%20Action.md): [The night clerk](the-night-clerk.md)
+- [689 on what a sound man says into an empty hall](../../Gemini%20Neon/Reflections/689%20Hello%2C%20Can%20You%20Hear%20Me%20-%20The%20Deepest%20Cry%20of%20an%20Isolated%20Society%20Asking%20Simply%20to%20Be%20Witnessed.md): [Testing testing](testing-testing.md)
 - [688 on taking the pen away from a man and giving him his supper](../../Gemini%20Neon/Reflections/688%20Record%2C%20Then%20Remove%20Power%20-%20Why%20Real%20Accountability%20Means%20Stripping%20Away%20the%20Ability%20to%20Harm%20Without%20Dehumanizing%20Anyone.md): [They took his pen and they gave him supper](they-took-his-pen-and-they-gave-him-supper.md)
 - [687 on nine days when no cars could get down Fenner Street](../../Gemini%20Neon/Reflections/687%20Parenting%20Screen%20Time%20Balance%20-%20Why%20Children%20Put%20Down%20Screens%20Naturally%20When%20Their%20Neighborhood%20Feels%20Alive.md): [The water main broke on Fenner Street](the-water-main-broke-on-fenner-street.md)
 - [686 on a cellar with eleven hundred cans in it](../../Gemini%20Neon/Reflections/686%20The%20Jar%20and%20One%20Meal%20-%20Why%20Sharing%20What%20You%20Have%20Beats%20Hoarding%20for%20a%20Tomorrow%20That%20Never%20Feels%20Safe%20Enough.md): [Eleven hundred cans](eleven-hundred-cans.md)
