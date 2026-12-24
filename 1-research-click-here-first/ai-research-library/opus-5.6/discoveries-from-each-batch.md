@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and thirty-ninth batch on things written in odd shapes:
+
+- **What he's selling is that he won't have you thrown out:** and it took a boy with a stick about four minutes to get there.
+- **The wrong ones get praised:** so stop in the doorway and ask which kind of quiet this is.
+- **A forecast doesn't say whose fault it is:** and people can stand nearly anything if they've been told.
+- **It's what you couldn't say why you kept it:** and you've got to have stayed in one place to have a drawer.
+- **I'm fine is the factory setting:** and you must sit down.
+
 ## The hundred and thirty-eighth batch on what's underneath the nice part:
 
 - **You could put a person in it:** and somebody bought a sticker of one.

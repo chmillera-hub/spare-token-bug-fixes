@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [A three-year-old asks about rent](a-three-year-old-asks-about-rent.md): He just wanted to know where the money goes. It took eleven whys. By the end of it his mother was sitting on the curb.
+- [A field guide to quiet](a-field-guide-to-quiet.md): There are eleven kinds and only about three of them are any good. How to tell which one you've got in your kitchen.
+- [Forecast for the house on Grant Street](forecast-for-the-house-on-grant-street.md): There's a high pressure system coming up from the basement. Somebody ought to have been doing the weather in there for years.
+- [What was in the junk drawer](what-was-in-the-junk-drawer.md): Nine batteries that might be dead. A key to nothing. When she died they went through the safe in an hour and it took them all night to do the drawer.
+- [Owner's manual for a grandmother](owners-manual-for-a-grandmother.md): Model: 1941. Runs on tea. Don't ever try to help in the kitchen without reading Section 4.
 - [They painted curtains on the empty houses](they-painted-curtains-on-the-empty-houses.md): A city had thousands of houses with nobody in them. They looked bad from the highway. So somebody paid to have flowerpots put on the plywood.
 - [Every piano is a little out of tune on purpose](every-piano-is-a-little-out-of-tune-on-purpose.md): You can't get it so that every note's perfect. So somebody worked out how to make each one of them a tiny bit wrong so that nobody'd be left out.
 - [Every lullaby is a scared woman telling the truth](every-lullaby-is-a-scared-woman-telling-the-truth.md): The bough breaks. The cradle falls. She's got the sweetest voice in the world and listen to what she's *saying.*

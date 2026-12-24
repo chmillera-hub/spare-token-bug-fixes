@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (777 pages):
+### Added 23 December 2026 (782 pages):
 
+- [A three-year-old asks about rent](general-reflections/a-three-year-old-asks-about-rent.md): He just wanted to know where the money goes. It took eleven whys. By the end of it his mother was sitting on the curb.
+- [A field guide to quiet](general-reflections/a-field-guide-to-quiet.md): There are eleven kinds and only about three of them are any good. How to tell which one you've got in your kitchen.
+- [Forecast for the house on Grant Street](general-reflections/forecast-for-the-house-on-grant-street.md): There's a high pressure system coming up from the basement. Somebody ought to have been doing the weather in there for years.
+- [What was in the junk drawer](general-reflections/what-was-in-the-junk-drawer.md): Nine batteries that might be dead. A key to nothing. When she died they went through the safe in an hour and it took them all night to do the drawer.
+- [Owner's manual for a grandmother](general-reflections/owners-manual-for-a-grandmother.md): Model: 1941. Runs on tea. Don't ever try to help in the kitchen without reading Section 4.
 - [They painted curtains on the empty houses](general-reflections/they-painted-curtains-on-the-empty-houses.md): A city had thousands of houses with nobody in them. They looked bad from the highway. So somebody paid to have flowerpots put on the plywood.
 - [Every piano is a little out of tune on purpose](general-reflections/every-piano-is-a-little-out-of-tune-on-purpose.md): You can't get it so that every note's perfect. So somebody worked out how to make each one of them a tiny bit wrong so that nobody'd be left out.
 - [Every lullaby is a scared woman telling the truth](general-reflections/every-lullaby-is-a-scared-woman-telling-the-truth.md): The bough breaks. The cradle falls. She's got the sweetest voice in the world and listen to what she's *saying.*

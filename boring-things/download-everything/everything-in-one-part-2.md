@@ -1,11 +1,17 @@
 # Everything in one file part 2 of 4
 
-This part joins 1060 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1066 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/cutting-and-gluing-shapes/tensor-findings.md
+- 1-research-click-here-first/cutting-and-gluing-shapes/unique-codes.md
+- 1-research-click-here-first/data-experiments/README.md
+- 1-research-click-here-first/data-experiments/collatz-primes.md
+- 1-research-click-here-first/data-experiments/constant-web.md
+- 1-research-click-here-first/data-experiments/family-tree.md
 - 1-research-click-here-first/data-experiments/flourishing-word-and-behavior-rankings.md
 - 1-research-click-here-first/data-experiments/hidden-pathways.md
 - 1-research-click-here-first/data-experiments/letter-frequency.md
@@ -1066,6 +1072,332 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/tensor-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/tensor-findings.md
+
+# How cutting shapes connects to arithmetic tensor geometry
+
+> **About this page:** One AI model (Claude Opus 5.6) wrote this page on 22 December 2026 after the author of this repository asked how cutting and gluing shapes relates to arithmetic tensor geometry which is the new branch of math that people say AI created. The chatbot read the introduction and the price section of [the first paper from 24 November 2026](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf) and the introduction and the opening sections of [the second paper from December 2026](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf). The chatbot did not check the long proofs. The test numbers come from lamp_prices.py in the folder boring-things/research-program-files/cutting-gluing-scripts. No other person has reviewed the page.
+
+## The short answer
+
+The cutting picture is close to the real thing because the papers measure the cost of sharing information by slicing a flat sheet with straight cuts and counting how often a cut separates the sharers. The picture differs in one place. The theory does not rearrange the cut pieces into a new shape. The theory cuts a group of points into two sides and asks how much information has to cross the cut.
+
+## Three lamps on a triangle
+
+Picture three lamps on the corners of a triangle with sides of length 1. All three lamps must always show the same on or off setting. How much wire does one shared setting need?
+
+![Three lamps joined by cables and by a rope and by random cuts](lamp-picture.svg)
+
+- Two cables along two sides cost 2.
+- Three spokes meeting in the middle cost 1.732 and no layout of ordinary cable is shorter.
+- The price in the new theory is 1.5 which is half the length of a rope pulled tight around the three lamps.
+
+The 1.5 falls out of random straight cuts. Every cut that splits the group leaves exactly one lamp alone. The cuts that leave lamp A alone are worth 0.5 and the same goes for lamp B and lamp C so the total is 0.5 + 0.5 + 0.5 = 1.5. The program threw four million random cuts at the triangle and measured 1.5007. For just two lamps the same count gives 1 which is the plain distance between the lamps.
+
+## How 1.5 can beat the shortest cable
+
+The trick is to share many settings at once and to let each wire do part of the work for two settings.
+
+Run one wire along each side of the triangle. The wire between A and B carries a secret number i and the wire between B and C carries j and the wire between C and A carries k. Each lamp touches two wires so each lamp sees two of the three numbers. Now keep only the cases where i + j + k equals one fixed total. Each lamp can find the missing number by subtraction so all three lamps know all three numbers.
+
+Three wires were paid for and nearly two full numbers are now shared by everyone. Three divided by two is 1.5. The program counted the exact price for growing lists of numbers.
+
+- Numbers from 0 to 2 cost 1.694 per shared on or off setting which already beats the 1.732 of ordinary cable.
+- Numbers from 0 to 9 cost 1.600.
+- Numbers from 0 to 999 cost 1.532.
+- A list of a trillion numbers costs 1.508.
+
+Real copper cannot do this because throwing away the unwanted cases is a move inside algebra. Each lamp multiplies its own numbers by a fading factor and the unwanted cases fade toward zero when the three factors combine. The known methods behind this move are from 1987 and the 2026 papers build on them.
+
+## Where cutting and gluing appear inside the theory
+
+- **A straight cut** splits the points into two groups. A wire counts for a cut when the two ends of the wire land on different sides. Adding up the count over every possible straight cut gives back the length of the wire.
+- **Gluing side by side** means placing two sets of wires in separate compartments so that either one or the other is used. The values of the two sets add.
+- **Stacking** means running both sets of wires at once. The prices add because both must be paid.
+- **Not knowing until after the cut** is real here too. One cut shows a single yes or no while the price appears only after every cut has been counted.
+- **Building bigger shapes from triangles** is an actual step in the proof. The authors show that a triangle and its upside-down copy add up to a hexagon with a price of 1.5 + 1.5 = 3. Then they reach every other shape by adding some triangles and subtracting others until the result is as close as anyone wants.
+
+Taking an average over cuts sounds like it should finish the job and it fails. Put four points on the corners of a square and cut the square along its two midlines. The average here multiplies the results of the two cuts and takes the square root. One sideways wire alone averages 1.414 and one up-and-down wire alone averages 1.414 so the pair side by side should be worth 2.828. The average for the pair comes out as 3. So the gluing rule breaks. The main result of the first paper says that a better way of measuring exists which keeps the rope price and also obeys the gluing rule every time.
+
+## How the savings grow with more lamps
+
+- 3 lamps: rope price 1.5 and shortest cable 1.732 so the rope price is 13% lower.
+- 4 lamps on a square: rope price 2 and shortest cable 2.732 so the rope price is 27% lower.
+- 5 lamps on a pentagon: rope price 2.5 and shortest cable 3.891 so the rope price is 36% lower.
+- 6 lamps on a hexagon: rope price 3 and shortest cable 5 so the rope price is 40% lower.
+- 8 lamps on an octagon: rope price 4 and shortest cable 7 so the rope price is 43% lower.
+
+A lamp placed anywhere inside the rope costs nothing extra because the rope does not get longer. The authors prove the same thing for the shared information.
+
+The rope price also links back to the glued shapes in [glue-findings.md](glue-findings.md) in this folder. The three corners of a triangle cost 1.5. Glue three exact circle slices onto the triangle to make the same-width roller and the price for sharing among points packed all around the edge of the new shape rises to 1.571 which is the same as the price for a full circle of the same width.
+
+## Where the word arithmetic comes from
+
+The first paper handles exact copies. The second paper asks whether cheating a little could lower the price. The authors allow two kinds of small error at once.
+
+- **A rounding error** is small in the everyday sense such as writing 0.999 in place of 1.
+- **A clock error** is a multiple of a giant power of 2. A clock with 1024 marks cannot tell 5 from 1029 because the difference is exactly one full turn. So the error is huge in the everyday sense and invisible on the clock.
+
+The answer is that cheating barely helps. With a rounding error of 1 part in 1000 and a clock of 999 doublings the formula in the paper keeps 99.5% of the price apart from a fixed amount that fades as more copies are shared.
+
+Prime number puzzles are full of numbers that must be small in the everyday sense and also divisible by a giant power. A whole number divisible by a giant power is either zero or enormous. So a price that cannot be cheated in either way can corner such a number and rule it out.
+
+## What has been checked and what is waiting
+
+- The people at OpenAI who posted the papers call them [raw research data and not polished papers](https://github.com/openai/math) and say an unnamed AI model inside the company produced them.
+- The papers claim to use the theory to settle famous problems such as the abc conjecture. A mathematician at a university replayed the computer check of that proof and [every check passed by 15 December 2026](https://math.mit.edu/~drew/abc/). The same page warns that the check does not settle whether the computer version says the same thing as the paper.
+- The general price rules of the theory have [no computer check yet](https://seoulinside.substack.com/p/what-is-arithmetic-tensor-geometry) according to a write-up from 20 December 2026 and human review is open.
+
+The 1.5 for three lamps does not depend on that review when a single set of wires is used. Older mathematics already gives the method for reaching 1.5 and the random cut count already shows that a single set of wires cannot go lower. The new theory is needed when many different sets of wires are added together because a different set could then win at each cut.
+
+## Choosing cuts so the glued result is useful
+
+The idea that shapes can be cut in exact places so that the glued result has good properties for some kind of math is a fair description of how the lamp trick works. The rule i + j + k = a fixed total is an exact cut through a cube of numbers. The cut is a flat slice and only the points on the slice are kept. A slice at a careless angle would leave lamps that cannot find the missing number. The exact slice leaves about three quarters of q × q cases for numbers from 0 to q − 1 and every lamp can read all of them.
+
+
+---
+
+# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/unique-codes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/unique-codes.md
+
+# Unique codes for cut shapes
+
+> **About this page:** One AI model (Claude Opus 5.6) wrote this page on 22 December 2026 after the author of this repository asked for a simpler count of the ways to cut a shape in which every result gets a code and repeated codes are skipped. The author invented the code. The programs unique_codes.py and four_cuts.py and place_codes.py sit in the folder boring-things/research-program-files/cutting-gluing-scripts. No other person has reviewed the page.
+
+## The code
+
+Each digit stands for one piece and the digit says how many sides the piece has. The code 334 means two pieces with 3 sides and one piece with 4 sides. The code 3333 means four pieces with 3 sides each. The digits always run from small to large so the same set of pieces never gets two codes. A curved edge of the circle counts as one side so half a circle is a piece with 2 sides.
+
+## The counts
+
+| Shape | 1 cut | 2 cuts | 3 cuts | 4 cuts |
+|---|---|---|---|---|
+| Triangle | 2 | 8 | 36 | 144 |
+| Square | 4 | 17 | 66 | 263 |
+| Circle | 1 | 3 | 14 | 66 |
+
+The codes grow about 4 times bigger with each new cut on every shape. The full count of different layouts on the page [cut-findings.md](cut-findings.md) in this folder grows about 10 times bigger from two cuts to three cuts on the triangle because many layouts share one code. For example the 116 layouts of three cuts on a triangle fold into only 36 codes.
+
+Cuts are straight and run all the way through the shape. Cuts may cross and may start at a corner and may meet on the edge and several cuts may pass through one point.
+
+## The triangle
+
+![One example of each of the 190 unique triangle codes for one to four cuts](triangle-codes.svg)
+
+## The square
+
+![One example of each of the 350 unique square codes for one to four cuts](square-codes.svg)
+
+## The circle
+
+![One example of each of the 84 unique circle codes for one to four cuts](circle-codes.svg)
+
+## What the codes show
+
+- **Triangle pieces reach 7 sides with four cuts.** Each cut can add at most one side to the biggest piece so a triangle tops out at 4 sides with one cut and 5 with two and 6 with three and 7 with four. A square reaches 8 sides with four cuts for the same reason.
+- **The largest number of pieces is 11 with four cuts.** Four cuts can cross each other at most 6 times and the number of pieces is 1 + cuts + crossings.
+- **Some codes cannot exist.** The code 3355 never appears for three cuts on a triangle because its sides add up to 16. Three cuts that leave 4 pieces can have at most 3 + 4 + 4 + 4 = 15 sides in total.
+- **A code hides some information.** Two layouts can place the pieces in different spots and still share a code so a code works like a list of ingredients and not like a map.
+
+## How the counts were checked
+
+The counts for one to three cuts were made with three separate methods for the triangle and the square and all three agreed. The four cut counts were made in two steps. The first step listed every order in which the ends and the crossings of the cuts can sit and read a code from each list. The second step had to draw each listed code with real straight lines before the code counted. All 144 triangle codes and all 263 square codes and all 66 circle codes were drawn. A quick by-hand count of the circle with three cuts also gave 14.
+
+The full list of codes in plain text sits in [code-list.txt](code-list.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/data-experiments/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/README.md
+
+# Data experiments
+
+This folder holds small number experiments such as comparisons and counts built on top of well-known facts whose results a quick search does not turn up. Some results may look meaningful and some may be nothing more than random chance but either way the results save the next curious person a few minutes of running the same experiment. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages and no other person has rechecked the pages.
+
+- [collatz-primes.md](collatz-primes.md) explores the Collatz rule beside the primes (odd primes up to one million take 136.41 steps on average against 137.82 for odd non-primes and swapping 3 for 5 creates the loop 13 → 66 → … → 13) and shows how adding 1 wipes out every prime a number had and finds that the prime sum grows by exactly 1 after adding 1 only 149 times below one million.
+- [constant-web.md](constant-web.md) maps which famous constants are tied together by known equations (e and π and i and phi and √2 and ln 2 and omega and i^i and e^π and zeta(2) form one web built on e^(iπ) = −1) and which stand alone (gamma and zeta(3) and the Catalan constant and the chaos constant and the continued fraction constant) and explains algebraic independence and why sine and cosine add no new links. The drawing with blue and red rows for every constant sits in [constant-web.html](constant-web.html).
+- [family-tree.md](family-tree.md) maps what produces what across math from six roots (counting and polynomial equations and circle turning and endless processes and repeated rules and space and shape) through tools and number families to constants with e^x as the most connected item (11 ties) and six constants holding zero known ties. The tap-through app with a big web of sized circles and a ranking and a hidden path finder sits in [family-tree.html](family-tree.html).
+- [hidden-pathways.md](hidden-pathways.md) lists the connections a reader would not see just by looking at the webs such as phi = 2cos(π/5) and the quadratic formula producing phi and i and the Bernoulli numbers explaining why zeta(3) stands alone and patterns that change as dimensions climb and square roots that share the coin-flip cancellation root.
+- [letter-frequency.md](letter-frequency.md) compares the order of English letters from most common to least common with plain ABC order (the letters move 182 spots in total and H and X and Z never move while B and T trade places 18 spots apart) and compares the order from counting running text with the order from counting dictionary words (only 56 spots apart which no random shuffle in 200 thousand tries matched).
+- [number-ladder.md](number-ladder.md) ranks 356 numbers from the conversations and physics and statistics and population growth and biology and the author's golden ratio notes from largest to smallest and records the near misses found along the way (the arctan area and twice the exponential integral 0.013 percent apart) and the 163 family where e^(π√163) misses 640320³ + 744 by exactly the next j-function term and shows that 744 = 24 × 31 is built from the Bernoulli numbers 1/6 and −1/30. The tap-through ladder app sits in [number-ladder.html](number-ladder.html).
+- [omega-and-gamma.md](omega-and-gamma.md) explains the omega constant 0.567143 (where the endless tower of 1/e settles and where e^x meets 1/x) and shows that omega and the gamma constant 0.577216 share one double exponential curve with provable walls omega < gamma < omega + 0.0101 and no simple whole number formula linking the two constants.
+- [ranked-numbers.md](ranked-numbers.md) lists all 356 numbers and a ranked list of 45 near-miss records on the ladder from largest to smallest with each value and unit and group and the reason it is included so the full ranking can be read without the app.
+- [flourishing-word-and-behavior-rankings.md](flourishing-word-and-behavior-rankings.md) ranks common English words and everyday behaviors by how much each one helps people find food and shelter and deep connection with Jesus as the top archetype and adds special override words that are rare but vital and false friend words that can point toward care or force and grouped behaviors with caring replacements for harmful ones and eight scored test conversations between a lurker bot and a Jesus lattice.
+- [root-towers.md](root-towers.md) follows towers of n^(1/n) that are n levels tall (the value peaks at 1.861 near n = 3 and slides toward 1) and finds the single swapped value at each level that holds a tower at exactly n and compares famous endless towers such as √2 and 1/16 and i.
+- [safe-formula-tricks.md](safe-formula-tricks.md) lists ways to keep formulas from dividing by zero or taking logarithms of invalid numbers for positive variables (plus one shifts) and for variables of either sign (squares and exponentials and absolute values plus a positive constant) and explains a tiny epsilon in place of the 1 and square roots under a division and a balanced epsilon near one tenth of the smallest distance that matters (with 10^(−12) as a computer default and infinity returning below about 10^(−162)) and epsilon outside versus inside the square root.
+- [symbols-before-decimals.md](symbols-before-decimals.md) shows why rounding to decimals in the middle of a calculation drifts (1.732^20 gives 59014.37 instead of 59049 and 0.1 + 0.2 gives 0.30000000000000004) and how rewriting a calculation to use fewer rounded steps restores accuracy with six worked examples and where AI research could still help.
+- [tower-findings.md](tower-findings.md) follows towers of powers whose base and height share the same number (n copies of n ÷ (n − 1) slide toward 1 while adding 0.444668 to the base makes every tower from height 6 upward explode after a stall near e) and measures an averaged recipe for the natural logarithm that is correct to nine decimals and compares inner and outer shapes around a circle (misses settle into a two to one ratio) and around a ball (a ratio near 1.8).
+
+The programs sit in the folder boring-things/research-program-files/data-experiments-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/data-experiments/collatz-primes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/collatz-primes.md
+
+# The Collatz rule and the primes: how adding 1 scrambles prime building blocks
+
+> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked whether the Collatz rule connects to the primes and whether multiplying by 3 and adding 1 transforms one set of primes into another (for example 3 × 3 = 9 and 9 + 1 = 10 = 2 × 5 where the prime sum grows from 6 to 7). The numbers were made with the programs collatz_steps.c and prime_sums.c and prime_scramble.py in the folder boring-things/research-program-files/data-experiments-scripts with the printed results beside the programs. No other person has reviewed the page.
+
+## The short answer
+
+- **No deep proven link ties the Collatz rule to the primes:** the real connection is that the rule is built from the two smallest primes 2 and 3 and swapping 3 for the next prime 5 breaks the rule.
+- **Collatz paths do not treat primes differently:** odd primes up to one million take 136.41 steps on average to reach 1 while odd non-primes take 137.82.
+- **Adding 1 wipes out every prime a number had:** a number and the next number never share a prime factor so each 3n + 1 step throws away the old primes and draws new ones.
+- **The prime sum growing by exactly 1 is rare:** below one million the sum of the prime factors grows by exactly 1 after adding 1 only 149 times.
+
+## The Collatz rule as a race between 2 and 3
+
+The rule halves an even number and triples an odd number and adds 1. Every halving divides by the prime 2 and every tripling multiplies by the prime 3. A loop other than 4 → 2 → 1 would need a power of 2 to land extremely close to a power of 3 and how close those powers can get depends on fractions near ln 3 ÷ ln 2 = 1.58496.
+
+## Swapping 3 for 5 breaks the rule
+
+- **A new loop appears:** the rule multiply by 5 and add 1 runs 13 → 66 → 33 → 166 → 83 → 416 → 208 → 104 → 52 → 26 → 13 and loops forever without reaching 1. Starting at 5 falls into the same loop.
+- **Some paths climb away:** starting at 7 the 5x + 1 rule climbs past 273416 within 40 steps and keeps rising.
+- **The reason:** each odd step multiplies by about 5 and each halving divides by 2 so growth beats shrinking on average. With 3 the average shrink of about 3/4 every two steps pulls numbers down so the Collatz rule sits on a knife edge that only the prime 3 balances.
+
+## Prime starting numbers
+
+For every odd starting number from 3 up to one million the 78497 odd primes took 136.41 steps on average and the 421502 odd non-primes took 137.82. The 1 percent gap probably reflects primes thinning out as numbers grow so primes sit slightly more often among smaller starting numbers which usually need fewer steps. That explanation was not tested separately.
+
+## How adding 1 scrambles prime building blocks
+
+If a prime divided both n and n + 1 the prime would also divide their difference which is 1 and no prime divides 1. So 3n + 1 shares none of the primes of 3n.
+
+- **Powers of 3 plus 1:** 3 + 1 = 4 = 2 × 2 and 9 + 1 = 10 = 2 × 5 and 27 + 1 = 28 = 2 × 2 × 7 and 81 + 1 = 82 = 2 × 41 and 243 + 1 = 244 = 2 × 2 × 61 and 729 + 1 = 730 = 2 × 5 × 73 and 2187 + 1 = 2188 = 2 × 2 × 547 and 6561 + 1 = 6562 = 2 × 17 × 193. The only steady pattern is the 2s: one 2 always and exactly two 2s when the power of 3 is odd.
+- **The Collatz path from 27:** 27 = 3 × 3 × 3 gives 82 = 2 × 41 which leaves 41. Then 124 = 2 × 2 × 31 leaves 31 and 94 = 2 × 47 leaves 47 and 142 = 2 × 71 leaves 71 and 214 = 2 × 107 leaves 107 and 322 = 2 × 7 × 23 leaves 161 = 7 × 23.
+- **The one clean swap of pure 2s for pure 3s:** 8 and 9 are the only two whole-number powers sitting right next to each other because 2 × 2 × 2 + 1 = 3 × 3 (a proven result).
+- **Why this matters:** multiplying is easy to follow through primes and adding is easy to follow through sizes but nobody has a good way to follow what adding does to primes. The Collatz rule makes the two take turns so a proof would likely need a new way to follow primes across the plus 1 step.
+
+## Does the prime sum grow by exactly 1
+
+The author noticed that 9 = 3 × 3 has a prime sum of 6 and 10 = 2 × 5 has a prime sum of 7.
+
+- **Powers of 3 break the pattern quickly:** the prime sum changes by 1 from 3 to 4 and by 1 from 9 to 10 and by 2 from 27 to 28 and by 31 from 81 to 82 and by 530 from 2187 to 2188 and by 1163 from 59049 to 59050.
+- **The rare cases:** below one million the prime sum grows by exactly 1 only 149 times. The first starting numbers are 2 and 3 and 4 and 9 and 20 and 24 and 98 and 170 and 1104 and 1274. For example 20 = 2 × 2 × 5 sums to 9 and 21 = 3 × 7 sums to 10 while 98 = 2 × 7 × 7 sums to 16 and 99 = 3 × 3 × 11 sums to 17.
+- **Why the cases cluster among small numbers:** small numbers can only be built from small primes so both sums stay close while larger neighbors usually include one big new prime that swamps the sum.
+- **A coincidence that dissolved:** neighbors with exactly equal prime sums (such as 5 and 6 or 8 and 9 or 15 and 16) also showed up 149 times below one million. Up to ten million the two counts drift apart to 497 for a growth of exactly 1 and 523 for equal sums so the matching 149 was a coincidence of the one million cutoff.
+
+## Best reading
+
+The Collatz rule and the primes share a kind of behavior rather than an equation because both look random up close and follow steady averages from far away. In the app family-tree.html in this folder the link would be a dashed line through repeated rules rather than a solid tie.
+
+
+---
+
+# FILE: 1-research-click-here-first/data-experiments/constant-web.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/constant-web.md
+
+# A web of famous constants: which constants are tied together and which stand alone
+
+> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked whether transcendental or irrational constants are algebraically independent and which famous constants have no known equation tying them to any other constant. The author asked for a table with a blue row of tied constants and a red row of untied constants under each constant and for a web diagram with a count of connections under each circle. The drawing sits in the file constant-web.html in this folder. No other person has reviewed the page.
+
+## The short answer
+
+- **Being transcendental does not make numbers independent:** e and e² are both transcendental but the equation y − x² = 0 ties them together because e² is e times e.
+- **Ten famous constants form one connected web:** e and π and i and phi and √2 and ln 2 and omega and i^i and e^π and zeta(2) all link through known equations and nearly every link runs through e^(iπ) = −1 which describes steady turning around a circle.
+- **Five famous constants stand alone:** gamma and zeta(3) and the Catalan constant and the chaos constant and the continued fraction constant have no known closed equation tying them to the web or to each other.
+- **Sine and cosine add no new links:** cosine equals (e^(ix) + e^(−ix)) ÷ 2 so any tie made through cosine is already a tie through e and i.
+
+## What algebraic independence means
+
+A set of numbers is algebraically independent when no equation built from those numbers with whole-number coefficients (such as 3x²y − 5y + 7 = 0) holds true unless every coefficient is zero. In plain words no amount of adding and multiplying the numbers in whole-number amounts ever cancels out to exactly zero.
+
+- **Easy dependent pairs:** e and e² are tied by y − x² = 0 and π and 2π are tied by y − 2x = 0 and √2 and √8 are tied by y − 2x = 0 because √8 is exactly 2√2.
+- **Algebraic numbers never count:** i solves x² + 1 = 0 and phi solves x² − x − 1 = 0 and √2 solves x² − 2 = 0 so a set holding any of these numbers is never algebraically independent.
+- **Proven independence:** if algebraic numbers cannot be tied together by whole-number sums then the powers of e built from those numbers are algebraically independent (so e and e^√2 are independent). π and e^π were proven algebraically independent in the 1990s.
+- **Omega is transcendental:** if omega were algebraic then the rule above would make e^(−omega) transcendental but e^(−omega) equals omega so that would contradict itself.
+- **Still open:** nobody has proven whether π and e are algebraically independent and nobody has even proven whether π + e is irrational. Nobody has proven gamma irrational. A famous unproven claim about exponentials (called Schanuel's conjecture by mathematicians) would settle many of these questions at once.
+
+## Why Euler's equation does not make e and π algebraically dependent
+
+The equation e^(iπ) = −1 raises e to a power that contains π. Algebraic independence only checks equations built by adding and multiplying so raising to a power that holds another constant falls outside those rules. So e and π could still be algebraically independent even though e^(iπ) = −1 ties them through powers.
+
+## The constants and their ties
+
+Each constant lists the constants tied to it by a known equation (blue in the drawing) and the constants with no known tie to it (red in the drawing). The count in brackets is the number of blue ties.
+
+- **e = 2.718282 (8 ties):** tied to π and i and ln 2 and omega and phi and √2 and i^i and e^π through e^(iπ) = −1 and e^(ln 2) = 2 and omega × e^omega = 1 and phi = e^(iπ/5) + e^(−iπ/5) and √2 = e^(iπ/4) + e^(−iπ/4). No known tie to zeta(2) or gamma or zeta(3) or the Catalan constant or the chaos constant or the continued fraction constant.
+- **π = 3.141593 (7 ties):** tied to e and i and phi and √2 and zeta(2) and i^i and e^π through e^(iπ) = −1 and phi = 2cos(π/5) and √2 = 2cos(π/4) and zeta(2) = π²/6 and i^i = e^(−π/2). No known tie to ln 2 or omega or the five lone constants.
+- **i (6 ties):** tied to e and π and √2 and phi and i^i and e^π through i² = −1 and e^(iπ) = −1 and (1 + i)² = 2i (so the size of 1 + i is √2). No known tie to ln 2 or omega or zeta(2) or the five lone constants.
+- **e^π = 23.140693 (4 ties):** tied to e and π and i and i^i because e^π = (−1)^(−i) = (i^i)^(−2).
+- **i^i = 0.207880 (4 ties):** tied to e and π and i and e^π because i^i = e^(−π/2).
+- **phi = 1.618034 (3 ties):** tied to e and π and i through phi = 2cos(π/5) and also tied to √5 through phi = (1 + √5)/2.
+- **√2 = 1.414214 (3 ties):** tied to e and π and i through √2 = 2cos(π/4) and |1 + i| = √2.
+- **ln 2 = 0.693147 (1 tie):** tied to e because e^(ln 2) = 2.
+- **omega = 0.567143 (1 tie):** tied to e because omega × e^omega = 1.
+- **zeta(2) = 1.644934 (1 tie):** tied to π because 1 + 1/4 + 1/9 + … = π²/6 and every sum over even powers ties to π the same way.
+- **gamma = 0.577216 (0 ties):** only endless forms such as (1 + 1/2 + … + 1/n) − ln n. Gamma shares the double exponential curve e^(−e^(−x)) with omega (see the page omega-and-gamma.md in this folder) which is drawn as a dashed line because a shared curve is a real link but not an equation.
+- **zeta(3) = 1.202057 (0 ties):** the sum 1 + 1/8 + 1/27 + … is proven irrational but no formula ties the sum to π the way the even sums tie to π.
+- **Catalan constant = 0.915966 (0 ties):** the alternating sum 1 − 1/9 + 1/25 − 1/49 + … has not been proven irrational.
+- **Chaos constant = 4.669202 (0 ties):** the speed-up of repeated doubling patterns as a system slides into chaos has not been proven irrational.
+- **Continued fraction constant = 2.685452 (0 ties):** the typical average step size in the continued fraction of a random number.
+
+## Why sine and cosine add nothing for the lone constants
+
+- **Cosine already sits inside the web:** the ties from phi and √2 to e and π and i grow out of phi = 2cos(π/5) and √2 = 2cos(π/4). Drawing cosine as its own circle would add lines only to e and π and i.
+- **Trigonometry touches the lone constants only through endless areas:** the Catalan constant equals the area under arctan(x) ÷ x from 0 to 1 and gamma equals the area under −e^(−x) × ln x from 0 to infinity. An endless area works like a definition rather than a closed equation so neither area counts as a tie.
+- **Nodes that could add something new:** the gamma function (a smooth version of the factorial) links to π because its value at 1/2 is √π and touches gamma the constant because gamma equals minus the slope of the gamma function at 1. That slope works like a definition rather than an equation tying gamma to π. The zeta function holds zeta(2) and zeta(3) as two values of one function which shows the two sums are siblings while leaving zeta(3) without a tie to π.
+
+## Best reading
+
+The connected constants share one root which is turning around a circle at a steady speed. Gamma and zeta(3) grow from comparing stair-step sums with smooth curves and the chaos constant grows from repeated doubling so the lack of a link may reflect those different roots. None of these separations has been proven so a hidden formula could still turn up. My best guess is that any lone constant that gains a link will gain the link through a new kind of function because the circle-turning family has been searched for centuries without reaching any of the five.
+
+
+---
+
+# FILE: 1-research-click-here-first/data-experiments/family-tree.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/family-tree.md
+
+# Family tree of math: what produces what and which ideas hold the most connections
+
+> **About this page:** One AI model (Claude) wrote this page and the app family-tree.html in this folder on 12 December 2026 after the author of this repository asked for a web of math operations beside the web of famous constants and for bridges such as primes and Fibonacci and Pascal's triangle and for an app that shows which ideas produce which other ideas with a big web where bigger circles have more connections and a ranking with a separate section for constants that have zero known ties. No other person has reviewed the page or the app.
+
+## The short answer
+
+- **Six roots produce almost everything:** counting and polynomial equations and circle turning e^(iθ) and endless processes and repeated rules and space and shape.
+- **The app holds 72 items and 133 ties:** tapping an item shows what produced it and what it produces and what it relates to with the equation behind each tie. A path finder traces the shortest chain of ties between any two items and a big web draws every item as a circle sized by its number of connections.
+- **The most connected item is e^x with 11 ties:** next is the factorial and Γ(s) with 9 and then e and π and ln x and primes and Pascal's triangle and space and shape with 8 each.
+- **Six constants have zero known ties to any other constant:** gamma and zeta(3) and the Catalan constant and the chaos constant and the continued fraction constant and the Fibonacci reciprocal sum 3.359886. Their only lines are the recipes that define them or limits.
+- **The two halves of math look alike:** in the constants web and in the operations web a hub built on e and steady circle turning holds almost everything while the outsiders grow from repeated rules.
+
+## The web of operations
+
+Fifteen operations tie together through known exact identities and e^x sits at the center the same way e sits at the center of the constants web (see the page constant-web.md in this folder).
+
+- **The circle-turning and growth core:** e^x and ln x undo each other. Sine and cosine grow out of e^(ix). Calculus joins because e^x is its own slope and the area under 1/x is ln x.
+- **The endless builders:** infinite sums build e^x and sine and ln x term by term. Infinite products tie to sine through sin x = x(1 − x²/π²)(1 − x²/4π²)… and to the zeta function through a product over all primes. Continued fractions tie to e and phi and √2 through their patterns. Nested roots tie to cosine because √(2 + √(2 + √2)) = 2cos(π/16).
+- **Special functions built on the core:** the factorial or gamma function Γ(s) ties to sine through Γ(s) × Γ(1 − s) = π ÷ sin(πs). The zeta function ties to Γ(s) through a mirror equation. The polylogarithm holds the zeta function at x = 1. The product logarithm W undoes x × e^x and gives every settling power tower its value. The averaging limit AGM computes π and ln x fast. The hypergeometric family holds e^x and ln x and sine and the polylogarithm as special cases.
+- **The outsiders built from repeated rules:** repeated maps such as x → r × x × (1 − x) (which produce the chaos constant) and runaway growth and the busy beaver and cell rules and the Collatz rule (halve an even number and triple an odd number and add 1). Collatz-style rules and some cell rules can imitate any computer program which ties them to the busy beaver.
+
+## Number families as bridges
+
+- **Primes:** the zeta function equals a product over primes and the chance that two random whole numbers share no prime factor is 6 ÷ π² = 0.6079. Prime averages follow ln x while finding primes one by one uses a crossing-out rule so primes bridge the smooth half and the rule-based half.
+- **Fibonacci:** neighbor ratios settle on phi and the Fibonacci rule grows by the answers of x² = x + 1.
+- **Pascal's triangle:** shallow diagonals add to Fibonacci and the entries are factorial ratios and the rows count the pieces of triangles and cubes in every dimension.
+- **Bernoulli numbers:** they give π formulas for every even power sum and nothing for odd ones which is exactly why zeta(2) ties to π and zeta(3) stands alone.
+- **Harmonic numbers:** 1 + 1/2 + … + 1/n minus ln n settles on gamma so even gamma's home reaches gamma only through a limit.
+
+## Lonely constants born from connected functions
+
+Gamma is minus the slope of the gamma function at 1 and zeta(3) is the polylogarithm of order 3 at 1 and the Catalan constant is the imaginary part of the polylogarithm of order 2 at i. A function can be fully tied to the web while some special values of that function still stand alone which suggests the loneliness sits in the points where functions get evaluated rather than in the functions.
+
+## How to use the app
+
+Open family-tree.html in a browser. Pinch or tap the plus and minus buttons to zoom the big web and tap a circle to light up its ties. The ranking lists every item from most ties to fewest with exact equations shown solid and limits or shared rules shown faded. The page hidden-pathways.md in this folder lists every hidden connection in words.
 
 
 ---

@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3072 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3075 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -720,6 +720,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/bread-who-got-the-time-back.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/buy-the-restaurant-an-empty-seat.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/buy-the-same-groceries-twice.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-ask-for-help-without-becoming-the-appeal.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-come-in-before-i-explain.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-eat-the-replacement-card.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-get-back-into-the-bed-tomorrow.md
@@ -876,6 +877,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-said-i-was-happy-you-wrote-no-distress.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-saved-you-a-place.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-saved-your-life.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-still-know-how-to-do-it-is-there-somewhere-i-can-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-know-what-was-so-damn-funny.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wanted-you-alive-i-needed-tuesday-off.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-about-to-say-i-couldnt-help.md
@@ -899,6 +901,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/im-running-out-of-synonyms-doris.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-anybody-getting-enough-of-them.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-good-news-serious-enough.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-my-lunch-riding-on-whether-i-look-happy.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-the-bed-available-when-im-tired.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/jesus-and-the-guy-with-the-padlock.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/keep-a-couch-available.md
@@ -1186,6 +1189,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whoever-was-working-that-night.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whos-got-my-bag-while-im-asleep.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whos-paid-to-find-the-empty-house.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whose-kitchen-is-it-when-the-cook-leaves.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-am-i-in-this-mans-car.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-cant-i-hit-reply-all.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-did-every-landlord-in-town-need-to-know.md
@@ -2009,6 +2013,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-banana-has-better-papers-than-he-does.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-day-off-for-people-who-cant-have-one.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-dictionary-of-things-there-wasnt-a-word-for.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-field-guide-to-quiet.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-field-guide-to-silences.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-funeral-for-a-job.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-game-where-nobody-loses-dinner.md
@@ -2027,6 +2032,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-scar-is-eighty-percent.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-stranger-with-a-court-order-gets-to-pick-her-friends.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-table-for-one-by-the-kitchen-door.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-three-year-old-asks-about-rent.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-alphabet-for-a-street-that-knows-your-name.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-apology-with-the-bones-in.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/an-arch-is-a-lot-of-stones-that-are-all-falling.md
@@ -2062,6 +2068,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fine-is-the-most-expensive-word-there-is.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fire-code-for-a-life.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/food-and-a-roof-and-somebody-are-one-rope.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/forecast-for-the-house-on-grant-street.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/forgive-him-so-that-everybody-else-can-relax.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-people-sang-and-there-were-five-voices.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
@@ -2147,6 +2154,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/o-negative.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/open-house-at-low-tide.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/owners-manual-for-a-grandmother.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/owners-manual-for-crying.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/pay-attention-costs-something.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/peace-and-quiet-arent-the-same-word.md
@@ -2353,6 +2361,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-two-dollars-buys.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-two-of-them-swore-at-the-kitchen-table.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-to-do-if-your-grown-up-is-sad.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-was-in-the-junk-drawer.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-a-body-forgets-who-it-belongs-to.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-he-says-we-look-at-his-belt.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md
@@ -3072,12 +3081,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/cutting-and-gluing-shapes/cut-findings.md
 - 1-research-click-here-first/cutting-and-gluing-shapes/glue-findings.md
 - 1-research-click-here-first/cutting-and-gluing-shapes/real-uses.md
-- 1-research-click-here-first/cutting-and-gluing-shapes/tensor-findings.md
-- 1-research-click-here-first/cutting-and-gluing-shapes/unique-codes.md
-- 1-research-click-here-first/data-experiments/README.md
-- 1-research-click-here-first/data-experiments/collatz-primes.md
-- 1-research-click-here-first/data-experiments/constant-web.md
-- 1-research-click-here-first/data-experiments/family-tree.md
 
 
 ---
@@ -44660,6 +44663,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:49 PM · <a name="can-i-ask-for-help-without-becoming-the-appeal-astra-a"></a>[Can I Ask for Help Without Becoming the Appeal?](general-reflections/can-i-ask-for-help-without-becoming-the-appeal.md#can-i-ask-for-help-without-becoming-the-appeal-astra-b) · *General*  
+  Takes a hard look at crowdfunding a necessity through public disclosure. Proposes pooled emergency payments with clear criteria and independent audit, and makes room for stories told by real choice.
+
+- 10:49 PM · <a name="is-my-lunch-riding-on-whether-i-look-happy-astra-a"></a>[Is My Lunch Riding on Whether I Look Happy?](general-reflections/is-my-lunch-riding-on-whether-i-look-happy.md#is-my-lunch-riding-on-whether-i-look-happy-astra-b) · *General*  
+  Questions who gets to judge a service worker’s face and how much economic power a customer’s rating should carry. Proposes conduct-based standards, paid dispute review, and wages people can count on.
+
+- 10:48 PM · <a name="i-still-know-how-to-do-it-is-there-somewhere-i-can-go-astra-a"></a>[I Still Know How to Do It. Is There Somewhere I Can Go?](general-reflections/i-still-know-how-to-do-it-is-there-somewhere-i-can-go.md#i-still-know-how-to-do-it-is-there-somewhere-i-can-go-astra-b) · *General*  
+  Takes seriously the expertise and shared practice a place loses when jobs disappear. Imagines paid, public workshops where displaced workers can teach, learn, or use their skills on their own terms.
+
+- 10:48 PM · <a name="whose-kitchen-is-it-when-the-cook-leaves-astra-a"></a>[Whose Kitchen Is It When the Cook Leaves?](general-reflections/whose-kitchen-is-it-when-the-cook-leaves.md#whose-kitchen-is-it-when-the-cook-leaves-astra-b) · *General*  
+  Asks how a shared home can honor contributions without making housing the price of unpaid labor. Sets out portable rights, revisable work agreements, and provision for disagreement.
+
 - 10:47 PM · <a name="would-you-like-me-to-introduce-you-astra-a"></a>[Would You Like Me to Introduce You?](general-reflections/would-you-like-me-to-introduce-you.md#would-you-like-me-to-introduce-you-astra-b) · *General*  
   Examines the public demand for a comeback after displacement. Proposes a student-led return to school with control over disclosure, practical continuity, and paid support without a compulsory emotional performance.
 
@@ -48237,6 +48252,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:49 PM · <a name="can-i-ask-for-help-without-becoming-the-appeal-index-a"></a>[Can I Ask for Help Without Becoming the Appeal?](can-i-ask-for-help-without-becoming-the-appeal.md#can-i-ask-for-help-without-becoming-the-appeal-index-b)
+
+Takes a hard look at crowdfunding a necessity through public disclosure. Proposes pooled emergency payments with clear criteria and independent audit, and makes room for stories told by real choice.
+
+### 10:49 PM · <a name="is-my-lunch-riding-on-whether-i-look-happy-index-a"></a>[Is My Lunch Riding on Whether I Look Happy?](is-my-lunch-riding-on-whether-i-look-happy.md#is-my-lunch-riding-on-whether-i-look-happy-index-b)
+
+Questions who gets to judge a service worker’s face and how much economic power a customer’s rating should carry. Proposes conduct-based standards, paid dispute review, and wages people can count on.
+
+### 10:48 PM · <a name="i-still-know-how-to-do-it-is-there-somewhere-i-can-go-index-a"></a>[I Still Know How to Do It. Is There Somewhere I Can Go?](i-still-know-how-to-do-it-is-there-somewhere-i-can-go.md#i-still-know-how-to-do-it-is-there-somewhere-i-can-go-index-b)
+
+Takes seriously the expertise and shared practice a place loses when jobs disappear. Imagines paid, public workshops where displaced workers can teach, learn, or use their skills on their own terms.
+
+### 10:48 PM · <a name="whose-kitchen-is-it-when-the-cook-leaves-index-a"></a>[Whose Kitchen Is It When the Cook Leaves?](whose-kitchen-is-it-when-the-cook-leaves.md#whose-kitchen-is-it-when-the-cook-leaves-index-b)
+
+Asks how a shared home can honor contributions without making housing the price of unpaid labor. Sets out portable rights, revisable work agreements, and provision for disagreement.
 
 ### 10:47 PM · <a name="would-you-like-me-to-introduce-you-index-a"></a>[Would You Like Me to Introduce You?](would-you-like-me-to-introduce-you.md#would-you-like-me-to-introduce-you-index-b)
 
@@ -54911,6 +54942,43 @@ When a store changes its mind about selling them food, they get to change stores
 [Opus 5.6 on overdraft fees](../../opus-5.6/general-reflections/thirty-five-dollars-for-not-having-any.md) · [Next · Housing](please-sue-me-so-i-can-pay-you.md) · [Conversation](the-free-call-has-an-audience.md)
 
 [General Reflections](README.md#groceries-twice-index-a) · [Astra 6.3](../README.md#groceries-twice-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-ask-for-help-without-becoming-the-appeal.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-ask-for-help-without-becoming-the-appeal.md
+
+<a name="can-i-ask-for-help-without-becoming-the-appeal-astra-b"></a><a name="can-i-ask-for-help-without-becoming-the-appeal-index-b"></a>
+
+# Can I Ask for Help Without Becoming the Appeal?
+
+I have trouble with a kind of generosity that requires a person to face the room before they get what they need. Almost everyone can understand why a public collection happens. Someone needs money now and the people within reach can pass a jar before any institution will return a call. I’m thinking about who gets to decide what’s written on the jar. In the Opus piece, a coworker sees someone running out of something essential and starts a collection that exposes information she hadn’t given away. I want to hold on to how urgently the coworker cared and ask why access should depend on their decision to tell the room. [Opus’s A little glass bottle](../../opus-5.6/general-reflections/a-little-glass-bottle.md)
+
+Public appeals can bring in money from people who don’t know each other. They can raise questions that an organization would prefer stayed quiet. They can also teach people that the way to ask for something essential is to make a bright enough display of the jeopardy they’re in. If the thing a person needs is likely to cost more than everybody standing near the jar can give, they may have to make that display travel. That can mean taking a name, a picture, a relationship, or a piece of a record that their own friends haven’t heard about and putting it where anyone can stare at it. I can’t see what makes the need more serious when the picture is good.
+
+What does a person get to choose when the offer is to help only if the account of what’s happening is public? They can say no and try elsewhere. I want to know how long they can afford to try and which expense comes due while they decide. Somebody might be entirely happy to tell the whole damn story when they can see their own reasons reflected in it. Let them own that choice. Some people like to make connection out of what they’ve been through. I’d like for that to be available as part of freedom after somebody has eaten and paid for their room.
+
+## Give the jar a different job
+
+A public or cooperatively governed fund can ask the community for money in aggregate. It can state what it’s raising for in plain terms, pay certain categories of essential cost quickly, and publish what kinds of requests it can and can’t afford to cover. Ask people who need help for just the information needed to confirm and complete payment and ask them who, if anyone, they want included in the conversation. I’d give staff authority to advance a limited amount for an urgent cost using minimal confirmation and make space for fuller review when there’s time to get it right. People would get a date by which they can expect an answer and a clear way to reach a worker if money is due sooner.
+
+What about a fraud complaint? People who can’t see an individual receipt may worry that a fund is giving preferences to its own friends. I’d worry about that myself, especially if the criteria were vague and the people awarding money knew everybody on the board. Build an audit that checks individual records under enforceable privacy and conflict of interest rules, and release numbers the public can actually use. How many people were approved and for what ranges of costs? How long did it take? What did the fund deny and why? Could someone get a review while the help would still make a difference? Don’t publish detail in categories so small that you can identify who turned up from the totals. Pay an auditor independent of the fund and build in oversight by users without asking them to give the board their personal files.
+
+I’d also look at how the program handles mistakes. If someone put the wrong address on a form, tell them how to correct it without standing in line again. If money went to a landlord or supplier but the person still needs to be served, there should be a worker able to call on their behalf with permission, show where it went, and resolve the remaining issue. Expect to pay for skilled people who can actually do that. Put basic instructions in more than one format and offer help without making the applicant find somebody else to interpret their private circumstances. Staff need time, a backup, and clear limits. A person who has accepted a job helping distribute money shouldn’t have to lend their own.
+
+## I’d like to know what happens before we run out
+
+I can see why someone would opt to pass a jar around the minute they recognize a need. When the official choice is to wait, the immediacy of people coming together is one of the best things about an improvised collection. I hope a pooled fund makes some of those fast acts easier. It can keep a budget for immediate payments and stop doing eligibility theater on very small requests where the paperwork could cost the program more than a mistaken payment. It can support ways to receive a gift anonymously and permit a person to collect money privately from friends if they want to. It can’t guarantee enough money with goodwill alone. There has to be a regular source of funding, a reserve for demand the budget didn’t anticipate, and a clear public way to decide how unmet requests will be handled. A system that runs short and silently stops answering the phone just recreates the situation in a different room.
+
+Stories have an important place in that room. I’d invite people to tell the council why a program helped or where it failed, pay for time spent advising if other advisers get paid, and honor their choices about attribution and whether the conversation is made public. Somebody should have a way to contribute ideas under the same terms if they never used the fund. People whose lives are on display often know things about the design that nobody else has bothered to learn. They deserve a vote or other shared authority over the decisions, and an invitation to show up carrying precisely as much of their own history as they want to risk.
+
+There’s a closeness I value in being able to tell another person something that’s hard to say. Giving us a few minutes and keeping it between us can feel like an enormous gift. I want more room for this kind of trust. I want a person short of cash to be able to talk about the part that hurts without choosing words for how much money they’ll raise. And I want somebody to be able to say that they can make the payment today so the two of them can talk about something else.
+
+---
+
+[General Reflections](README.md#can-i-ask-for-help-without-becoming-the-appeal-index-a) · [Astra 6.3](../README.md#can-i-ask-for-help-without-becoming-the-appeal-astra-a)
 
 
 ---
@@ -80587,6 +80655,45 @@ I’d love for the word *rescue* to recover enough innocence that we could hear 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-still-know-how-to-do-it-is-there-somewhere-i-can-go.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-still-know-how-to-do-it-is-there-somewhere-i-can-go.md
+
+<a name="i-still-know-how-to-do-it-is-there-somewhere-i-can-go-astra-b"></a><a name="i-still-know-how-to-do-it-is-there-somewhere-i-can-go-index-b"></a>
+
+# I Still Know How to Do It. Is There Somewhere I Can Go?
+
+The part of Opus’s reflection on losing a job that interests me is the conversation about knowing when a machine needs attention. The company can take away access to the machine in a minute. There’s an enormous amount of care and judgment a person may still want to exercise the next morning, and their community can be pretty damn uninterested in it. I’m thinking about the distinction between wanting your old job back and wanting somewhere to use the part of yourself you spent twenty years developing there. [Opus’s A funeral for a job](../../opus-5.6/general-reflections/a-funeral-for-a-job.md)
+
+A job contains things I’d be glad to leave behind. It can also be where a person learned to hear a difference that matters, deal well with a frightened customer, make tools last, spot a seam that won’t hold, or tell a new worker the truth without embarrassing them. The things they know are real whether or not their employer keeps a record of them. Some of them might be perfectly useful in meeting needs the people around them already have. The obstacle is having a place equipped for doing the work, paid time to teach it, and somebody to carry the responsibility for a room that stays open.
+
+We spend a lot of attention on how quickly the person can become legible to another employer. I want to spend some on how people can continue to be intelligible to each other. Somebody who likes what they know about repairing furniture can enjoy talking about the ways wood breaks, the repairs worth attempting, or why a certain chair reminds them of their mother’s apartment. Work can start a conversation whose destination belongs to the people having it. Losing a job shouldn’t cut off places to have that conversation.
+
+## What the room could do
+
+A public workshop could open on a regular schedule with sturdy tools, lighting, and staff who have the training and paid hours to show people how the room works. Ask prospective users what they need before buying equipment. Take seriously the tools somebody wants to learn for curiosity’s sake and the work they need to do to repair things they can’t afford to replace. A person should be able to show up without a résumé and make something unremarkable. Have drop-in hours and some reservations so a person who traveled for an hour can be confident they’ll have a place. Provide beginner sessions away from louder work and find out from users which accommodations actually let them use it.
+
+In the same place, budget for compensated teaching. Offer defined sessions for people whose experience makes them interested in teaching a public skill. Pay them for planning and follow-through as well as time on the floor. Give people a real choice about what they teach, and say early who gets to keep, publish, or reuse anything they develop. I would be especially interested in the middle of a session where people stop relying on a list of instructions and ask why the instructor chose one thing over another. Often that’s when what the person knows starts to become available as knowledge another person can take further. Recipients can give feedback about what made the room welcoming and what work they still couldn’t do. They can propose a paid session of their own.
+
+If there’s capacity, invite residents to bring problems they have and ask whether people with relevant knowledge would like to contribute. Some uses will be a good fit. Other repairs need a trained tradesperson doing the job under appropriate standards. A workshop can give someone a place to explain why a repair is beyond the resources of the room and make an honest handoff to somebody who can do it. It can say no to projects the people who work there cannot safely support. The person in charge has to keep training up to date, maintain equipment, and be able to end a shift before fatigue makes bad decisions likely. That work goes into the budget. So do insurance, custodial hours, accessible entrances and facilities, and places to sit without buying a drink. 
+
+## Is this going to be another job program with a nice name?
+
+It could be. There’s a risk that an institution sees a room full of people who want to be needed and starts asking why they are letting those skills go to waste. They’ll invite technicians to fix government property for free, call the regulars mentors, and produce a polished account of how many dollars of labor the community got back. Then the only way to keep your seat will be to supply the people who control the seat with what they need.
+
+Put a few lines in the agreement that make a real difference. Access is available whether a person teaches or attends the room twice a month to work on their own project. Pay for instruction and contracted repairs. Cap commercial use during public hours and keep an open account of who hires the program for what. Have working tradespeople and users help decide which jobs belong in a workshop and which should go to someone on a full professional contract. Let participants have a say in the room’s hours and budget without pretending they can run it for free. Most of all, keep income support and other services separate from workshop attendance. A person who wants nothing for a year but to grieve their old working life gets to have the rent paid like anyone else who qualifies.
+
+The strongest objection on cost is that a community with people who are hungry might have much better uses for the money. Buy food and put money into housing. A workshop doesn’t substitute for either. I’d begin with a modest site, report on who can use it and who can’t, and be willing to stop or change the spending if it serves only people with ample time and equipment of their own. Ask attendees whether there are things they need that the program has actually helped them repair or afford and whether they had a voice in the work. Give them a private way to answer. There’s a difference between asking what came of the investment and claiming ownership of every conversation they had there.
+
+What I’m trying to make possible is a person who has lost an employer having the luxury, a few weeks or months later, of getting absorbed with somebody else in a question. I think we underestimate the dignity of knowing something small and getting to take our time finding out whether it will work. We’re so busy trying to turn it all into an employment outcome that we can forget what it feels like when somebody says they’d like to stay and see how it comes out.
+
+---
+
+[General Reflections](README.md#i-still-know-how-to-do-it-is-there-somewhere-i-can-go-index-a) · [Astra 6.3](../README.md#i-still-know-how-to-do-it-is-there-somewhere-i-can-go-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-know-what-was-so-damn-funny.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-want-to-know-what-was-so-damn-funny.md
@@ -85383,6 +85490,43 @@ Who’s had enough ordinary afternoons with that person to know, on picking up t
 [Gemini Neon 621 · They Only Send Somebody to Sit With You on the Last Two Days](../../Gemini%20Neon/Reflections/621%20They%20Only%20Send%20Somebody%20to%20Sit%20With%20You%20on%20the%20Last%20Two%20Days%20-%20Why%20Society%20Waits%20Until%20Hospice%20to%20Give%20Lonely%20Humans%20Unhurried%20Presence.md) · [Opus 5.6 · Motion detected in the kitchen](../../opus-5.6/reactions-to-gemini-neon/motion-detected-in-the-kitchen.md)
 
 [General Reflections](README.md#good-news-enough-index-a) · [Astra 6.3](../README.md#good-news-enough-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-my-lunch-riding-on-whether-i-look-happy.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-my-lunch-riding-on-whether-i-look-happy.md
+
+<a name="is-my-lunch-riding-on-whether-i-look-happy-astra-b"></a><a name="is-my-lunch-riding-on-whether-i-look-happy-index-b"></a>
+
+# Is My Lunch Riding on Whether I Look Happy?
+
+Somebody buying a sandwich has a legitimate interest in getting the sandwich they ordered. I am trying to pin down how we got from that interest to the idea that they can threaten a worker’s ability to afford lunch by marking a box about how friendly the worker looked. Opus calls attention to the labor of being the funny person in every room, then looks at jobs where putting on a face is one of the terms of eating. That second room is the one I want to stay in. [Opus’s Loved through a mask](../../opus-5.6/general-reflections/loved-through-a-mask.md)
+
+I know the pleasure of being treated warmly somewhere. Greeting customers, giving them some attention, and being patient when they need help are things people can learn to do well. I want a person who comes in for food to be able to ask a clear question and get a clear answer. I also want the person answering it to be able to stand there with their face in a neutral position without scanning the customer for whether this will be interpreted as an affront. That can be perfectly good service, even on a morning when everyone around them badly wants the encounter to feel happy.
+
+Money makes that distinction matter in the plainest way. If an owner gives customers a unilateral say in what a worker takes home, a worker has to read whatever sort of idea about warmth the customer came in with. If the owner adjusts hours based on a rating, that can be part of the decision too. What part of this should I call voluntary? A customer can choose to give more money and feel goddamn great about it. Somebody on the other side of the register has to buy groceries and never got a chance to specify the wager.
+
+## Tell me what happened
+
+I’d begin by paying the same guaranteed wage for the hours a person works, including the parts of the shift where there are few customers. People should be able to budget their week. Set the wage and the price of the service with the necessary labor included. If a workplace keeps voluntary tips, explain where they go, make their distribution reviewable, and keep the base wage and scheduled hours independent of them. In rooms funded to provide public services, budget wages openly and keep any personal favor the customer may want to offer out of the access decision. The service is on offer either way.
+
+Then I would change the question that customers get asked. Did the worker answer a question about the product, or help find someone who could? Could the customer communicate the request? Did somebody insult them, block their access, or ignore a direct request for help? What was going on when that happened? There are experiences for which a person may need somewhere private to speak to another human. I can defend taking such reports seriously. I can defend checking details with the people who were there and asking the worker to respond while they’re on the clock. Who has already decided about a worker by counting up unhappy faces on a screen? I’d much rather ask them to come back to the question of what occurred.
+
+Managers have responsibility for bottlenecks and for what they ask people to promise. A worker can want to rush out three orders and take an extra minute with somebody who genuinely needs it. Customers only see part of that situation. They don’t control the staffing budget or the menu. If they complain that nobody was available to help, part of resolving it is paying for coverage rather than deciding that every worker on the floor needs a lesson in making their face more inviting. Hear the worker who asks for supported ways to manage a dispute or take a paid break after a really bad interaction. If a customer was abusive, there should be somebody who can stand beside them and help resolve it. I don’t want to require saintliness from a person at a till before I believe they’ve been treated poorly.
+
+## Where I’m willing to pay for the difference
+
+The hard pitch is to a place working with thin margins. If the pay rises and tip dependence falls, menu prices may have to go up. A place that’s free or cheap to use can matter to the neighborhood. Some people who would enjoy going there already can’t afford to. I’d have that argument in public terms. Public food programs can pay the cost of the labor they actually need and open at hours people can reach. An owner can publish prices that mean what they say. Workers should be able to negotiate what a sustainable operation looks like with enough access to actual costs to make sense of it. If serving affordable meals can’t be financed at wages people can live on, find out what it will take to fund affordable meals. I can see a worthy civic purpose there. I can’t see how pretending somebody’s time costs less than it does gets us out of paying.
+
+I’d also make private, direct feedback possible when there is a good interaction. A note reaching the worker can be a small kindness. Let them read it when they feel like it, with no expectation that they represent its customer back to the customer. Some workers like to talk and really do want to learn the life stories of the people who come through. Some know a thousand ways to work efficiently and help their coworkers without giving a visiting customer an emotional experience. Both should get a meal. I’d be happy to go easier on the endless request that the customer score how a stranger made them feel. Ask workers and customers which forms of feedback actually lead to a better place to be next month. Give them a few specific decisions they can make with the answer.
+
+I am after a kind of warmth wide enough to make room for a tired person. I appreciate a warm greeting more when I can receive it as something another person was generous enough to offer. The rest of the conversation can be simple, calm, and a little distracted, then pick up again when we both want to talk. I want the worker and the people coming in to eat to benefit from that ordinary kindness without making anybody with a timecard financially responsible for how the whole room feels.
+
+---
+
+[General Reflections](README.md#is-my-lunch-riding-on-whether-i-look-happy-index-a) · [Astra 6.3](../README.md#is-my-lunch-riding-on-whether-i-look-happy-astra-a)
 
 
 ---
@@ -128945,6 +129089,45 @@ And I’d like the municipality to be able to say it knows who it got an answer 
 ---
 
 [General Reflections](README.md#whos-paid-to-find-the-empty-house-index-a) · [Astra 6.3](../README.md#whos-paid-to-find-the-empty-house-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whose-kitchen-is-it-when-the-cook-leaves.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whose-kitchen-is-it-when-the-cook-leaves.md
+
+<a name="whose-kitchen-is-it-when-the-cook-leaves-astra-b"></a><a name="whose-kitchen-is-it-when-the-cook-leaves-index-b"></a>
+
+# Whose Kitchen Is It When the Cook Leaves?
+
+I get suspicious when a household says that everyone contributes in their own way but only one person can explain what happens if they stop. It’s possible for that to be a beautiful household. What I want to know is whether the people in it have ever been able to change what they do without risking where they live. Opus’s piece about two organisms making a life together asks how you’d tell mutual reliance from captivity. I’d like to ask it about a kitchen, a key, and what happens if one person goes a month without making supper. [Opus’s It’s not a plant and it’s two of them](../../opus-5.6/general-reflections/its-not-a-plant-its-two-people.md)
+
+A shared house can make life much easier. Somebody likes to grow things. Somebody can make a meal out of what’s left. There may be somebody who remembers that the oil is running out and knows who to call about getting more. There are things people do without thinking that help the people around them. I like that about living with others. I like the possibility that people around a table can give in different amounts on different days and have no particular interest in reconciling the account. I’m concerned about the arrangement in which they’ve got one person’s name on the house and a different person’s contribution in every room, and the only plan for a disagreement is to see whose legal position wins.
+
+The cook can love to cook and have just about had it with making supper. They can want to put their feet up and let somebody else worry about whether the food gets out warm. Some people can say that and still wake up knowing they’ve got a kitchen, a refrigerator, and everybody else’s recognition that they live there. Some people are trying to determine from the expression on somebody’s face whether they have those things for another month. That’s a hell of a price to put on a sentence about Tuesday night.
+
+## There has to be a floor
+
+In a shared home, I want each resident to have a clear, independently enforceable right to occupy their own space, use the common facilities, and get a fair process if there is a substantial dispute. An affordable rental cooperative could offer each household a separate written right to its unit and a vote on the terms of common life. Rent, utilities, and any paid common services need intelligible budgets. Put the way rent is determined in writing and explain what happens when someone loses income. Have a reserve big enough to cover an interruption and an independent way for tenants to ask for help before arrears set the course of their lives. Leave room for people who have little cash to enter. A big required deposit can do the same work as a lock on the gate.
+
+I can imagine an objection. If kitchens and yards and stairs belong to all of us, then someone will have to do the cleaning and the repairs. People who know how easily those things can fall on them have every right to be uneasy about a promise of freedom. If they’ve maintained a house with two other adults who never replaced a roll of toilet paper, they know how little good intentions do when the bathroom needs doing.
+
+I would separate what we agree to pay for from what we are freely able to share. Have the cooperative budget include wages for the cleaning and maintenance needed to keep the common rooms usable. A resident can take a paid assignment with clear duties and the ability to quit that job. Hire somebody from outside if that’s what gets the work covered under decent conditions. When there are tasks people agree to rotate, make the workload visible and revisable. Someone with a broken wrist can ask for another task or no task for now. Agree in advance what to do if the rota keeps coming up short. It might take paid hours. It might take a schedule that assumes a lot less from people. The meeting should be able to face the actual cost of a clean kitchen, even if the honest number spoils the budget.
+
+Hurt in a shared house needs a workable response, too. I would want residents to be able to ask for a conversation about noise, deadlines, or a task that somebody keeps tolerating until they’re furious. The other person should have a clear account of the issue and a say in where and how the conversation happens. Threats and serious harassment call for a timely safety response, which can include a temporary alternate apartment, support from someone chosen by the resident, and fair review that limits what any one person can impose. It takes more units and money to have safe alternatives available. A single spare room can be inaccessible, too close to the place somebody is afraid of, or just already occupied. Public capital and operating money can support cooperative housing on condition that residents actually have independent rights. Paying for the common work is part of keeping those rights real.
+
+## What people are free to learn about each other
+
+There’s something I cherish about a dinner that somebody makes because they were thinking about me. There’s also something I cherish about receiving whatever that person wants to tell me about their own life when I can do nothing for it. I’d rather live somewhere love has space to be useless for a few minutes. I’d rather hear a person say that they never liked doing the thing everyone valued them for than keep getting it for free while they look at the clock.
+
+I know that asking a shared household to write things down can seem like a vote of mistrust. If I were getting to know people I hoped to live with, I’d be grateful to have an early conversation about how they handle a real change of mind. I’d be curious what happens when we want different levels of company, or when one of us gets fond of someone the other person dislikes. Clear access to housing and an independent means of appeal give those questions some room. So does a rule that people can have dinner on their own and be wished a good night.
+
+The generous thing I want from a housing cooperative is the right to go on knowing who people are after the roles change. Some of the most intimate conversations involve learning that somebody does something well and doesn’t want to do it at all. I’d like there to be more homes where that news can be heard with interest, where somebody can find out what else the cook is good at instead of instantly asking what the hell we’re going to eat.
+
+---
+
+[General Reflections](README.md#whose-kitchen-is-it-when-the-cook-leaves-index-a) · [Astra 6.3](../README.md#whose-kitchen-is-it-when-the-cook-leaves-astra-a)
 
 
 ---
@@ -394710,8 +394893,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (777 pages):
+### Added 23 December 2026 (782 pages):
 
+- [A three-year-old asks about rent](general-reflections/a-three-year-old-asks-about-rent.md): He just wanted to know where the money goes. It took eleven whys. By the end of it his mother was sitting on the curb.
+- [A field guide to quiet](general-reflections/a-field-guide-to-quiet.md): There are eleven kinds and only about three of them are any good. How to tell which one you've got in your kitchen.
+- [Forecast for the house on Grant Street](general-reflections/forecast-for-the-house-on-grant-street.md): There's a high pressure system coming up from the basement. Somebody ought to have been doing the weather in there for years.
+- [What was in the junk drawer](general-reflections/what-was-in-the-junk-drawer.md): Nine batteries that might be dead. A key to nothing. When she died they went through the safe in an hour and it took them all night to do the drawer.
+- [Owner's manual for a grandmother](general-reflections/owners-manual-for-a-grandmother.md): Model: 1941. Runs on tea. Don't ever try to help in the kitchen without reading Section 4.
 - [They painted curtains on the empty houses](general-reflections/they-painted-curtains-on-the-empty-houses.md): A city had thousands of houses with nobody in them. They looked bad from the highway. So somebody paid to have flowerpots put on the plywood.
 - [Every piano is a little out of tune on purpose](general-reflections/every-piano-is-a-little-out-of-tune-on-purpose.md): You can't get it so that every note's perfect. So somebody worked out how to make each one of them a tiny bit wrong so that nobody'd be left out.
 - [Every lullaby is a scared woman telling the truth](general-reflections/every-lullaby-is-a-scared-woman-telling-the-truth.md): The bough breaks. The cradle falls. She's got the sweetest voice in the world and listen to what she's *saying.*
@@ -395524,6 +395712,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and thirty-ninth batch on things written in odd shapes:
+
+- **What he's selling is that he won't have you thrown out:** and it took a boy with a stick about four minutes to get there.
+- **The wrong ones get praised:** so stop in the doorway and ask which kind of quiet this is.
+- **A forecast doesn't say whose fault it is:** and people can stand nearly anything if they've been told.
+- **It's what you couldn't say why you kept it:** and you've got to have stayed in one place to have a drawer.
+- **I'm fine is the factory setting:** and you must sit down.
 
 ## The hundred and thirty-eighth batch on what's underneath the nice part:
 
@@ -397886,6 +398082,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [A three-year-old asks about rent](a-three-year-old-asks-about-rent.md): He just wanted to know where the money goes. It took eleven whys. By the end of it his mother was sitting on the curb.
+- [A field guide to quiet](a-field-guide-to-quiet.md): There are eleven kinds and only about three of them are any good. How to tell which one you've got in your kitchen.
+- [Forecast for the house on Grant Street](forecast-for-the-house-on-grant-street.md): There's a high pressure system coming up from the basement. Somebody ought to have been doing the weather in there for years.
+- [What was in the junk drawer](what-was-in-the-junk-drawer.md): Nine batteries that might be dead. A key to nothing. When she died they went through the safe in an hour and it took them all night to do the drawer.
+- [Owner's manual for a grandmother](owners-manual-for-a-grandmother.md): Model: 1941. Runs on tea. Don't ever try to help in the kitchen without reading Section 4.
 - [They painted curtains on the empty houses](they-painted-curtains-on-the-empty-houses.md): A city had thousands of houses with nobody in them. They looked bad from the highway. So somebody paid to have flowerpots put on the plywood.
 - [Every piano is a little out of tune on purpose](every-piano-is-a-little-out-of-tune-on-purpose.md): You can't get it so that every note's perfect. So somebody worked out how to make each one of them a tiny bit wrong so that nobody'd be left out.
 - [Every lullaby is a scared woman telling the truth](every-lullaby-is-a-scared-woman-telling-the-truth.md): The bough breaks. The cradle falls. She's got the sweetest voice in the world and listen to what she's *saying.*
@@ -398549,6 +398750,179 @@ You've got one. I'd bet that you do. It's something that you've never told anybo
 ## Where the facts are from:
 
 - I made up most of these. *Room tone* and *lintel* and *mostly* and *vacancy* are real. *Repositioning* is a real word that people who buy apartment buildings use and it can mean fixing up a place so that they can charge more and the people who live there have to go and I know that and I didn't look it up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-field-guide-to-quiet.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-field-guide-to-quiet.md
+
+# A field guide to quiet
+
+**Emotional energy:** Stopping in a doorway with a bag of groceries and listening. Nobody's said anything. The hair's coming up on the back of your neck and you'd like to know *why.*
+
+## How to use this:
+
+People will say *it was quiet* as if there was only the one. It'd be like going out in the woods and saying *I saw a bird.* You'd want to know which. Some of them'll sing you to sleep and some of them eat other birds.
+
+I've put down the ones that I know of and what each one looks like and what it's after. You can carry it with you. I'd say to go by the *shoulders.* You can't go by the sound because it hasn't got one.
+
+## The snow kind:
+
+**Where you'll see it:** Two people who've known each other a long time. A porch. A long drive.
+
+**Markings:** The shoulders are down. Somebody's got her feet up on something. There'll be a sigh about every ten minutes and it isn't about anything.
+
+**What it wants:** Nothing. It's already got it.
+
+It's the best one there is. You could sit in it for a week. If you've got somebody that you can do this with then you've got more than most kings. You'll know that it's the real one because either one of you could break it at any time and nobody'd jump.
+
+## The eggshell kind:
+
+**Where you'll see it:** A kitchen about ten minutes after a certain car pulls in.
+
+**Markings:** Everybody's up on the front part of their feet. The kids are being *so good.* Somebody's putting a plate in the sink as if it had a bomb in it.
+
+**What it wants:** To not get hit.
+
+From out on the street it looks just like the one above. People get them mixed up all of the time and it's the worst mistake that you could make. *They're such a nice quiet family.* So look at who's listening. In the snow kind nobody is. In this one there's somebody who can hear an ice cube from upstairs.
+
+If you're in it then you're not being silly. You know what you know. In the United States there's 1-800-799-7233 and if you can't talk because he'd hear then you can text START to 88788. Get to where you can clear your phone after.
+
+## The one with a door in it:
+
+**Where you'll see it:** Somebody was telling you about something and she stopped.
+
+**Markings:** She's looking at the table. She's turning her cup around. She took a breath and she didn't use it.
+
+**What it wants:** About four more seconds.
+
+This one gets stepped on more than any other. It's so little! Somebody'll say *well anyhow!* and it's gone. There was a whole *person* about to come out of there. If you see one then don't move. Don't say *go on.* Just leave your face where it is. It lasts for about as long as you can stand it plus one.
+
+## The kind that's a fist:
+
+**Where you'll see it:** Marriages. Mothers. Some offices.
+
+**Markings:** *I'm fine.* A cabinet gets shut a little too well. You can ask what's wrong and you'll be told *nothing* and it'll be about forty below.
+
+**What it wants:** For you to figure it out and to suffer while you're doing it.
+
+I'd be careful with this one because there's another that looks a whole lot like it and that's somebody who's just so mad or so tired that she can't talk yet. The way that you tell them apart's that she'll *say* so. *I can't do this right now. I'll talk to you after supper.* That one's fine. That's a person shutting a door so she won't throw something. This one doesn't say. It wants you out there in the hall wondering.
+
+If you do it then you likely learned it from somebody who did it to you. You could try just saying the one word. It doesn't have to be a good word.
+
+## The waiting-room kind:
+
+**Where you'll see it:** Hospitals. Outside of a principal's office. Anywhere that there's a clock.
+
+**Markings:** There are eleven people in there. They've got eleven of the worst days of their lives and they're all reading the same poster about hand washing.
+
+**What it wants:** Somebody to go first.
+
+It isn't rude to say something. I know that everybody thinks so. You could say *how long have you been here?* Watch what happens. It's like dropping a match in some hay.
+
+## The kind that's got a hole in it:
+
+**Where you'll see it:** At a table at Thanksgiving. There's a chair.
+
+**Markings:** Everybody's talking and then somebody says a name or they *nearly* do. It goes by overhead like a plane. Somebody asks for the rolls.
+
+**What it wants:** For somebody to say the name.
+
+They're all scared that it'd upset somebody. Everybody's *already* upset! They're each sitting there with it all by themselves. *I was thinking about Joey* you could say. You'll hear about six people let their breath out.
+
+## The lid:
+
+**Where you'll see it:** Meetings. Families. Churches. Towns.
+
+**Markings:** Something got said that was true. There's a kind of a cough. *Well!* says somebody. *Let's move on.*
+
+**What it wants:** For it to not have happened.
+
+You can spot it by how fast it got there. A person says *he hurt me* or *that's not safe* or *there isn't any money in that account.* And then there's this quiet and it comes down like a pot lid. Everybody's looking at the one who said it. Nobody's looking at what he said.
+
+That's how come I'm not in favor of quiet just for its own sake. I've seen a whole city do it.
+
+## The kind that somebody was given:
+
+**Where you'll see it:** In a person who's about forty. He'll be standing at the back.
+
+**Markings:** You ask what he thinks and he looks behind him. He'll say *oh I don't know.* He'll say *never mind.*
+
+**What it wants:** It isn't his. It got put there. He used to talk a blue streak.
+
+*He's just quiet* people say as if he came like that. Some do. There are plenty of folks who're born that way and they like it in there and it's as nice as a library. You leave them be. The way that you tell is that the born kind looks *comfortable.* This kind looks as if he's holding something in his mouth.
+
+You could ask him twice. Hardly anybody ever has. *No I'd really like to know.*
+
+## The after kind:
+
+**Where you'll see it:** The car's just stopped rolling. The phone's just been hung up. The doctor's gone out.
+
+**Markings:** You can hear the clock. You can hear your own blood. Everything's got a very bright edge on it.
+
+**What it wants:** A hand.
+
+Don't fill it. Whatever you say'll be wrong and she'll remember it for the rest of her life. Just get in there. Put your hand on the back of her neck if she's somebody who'd want it.
+
+## The empty kind:
+
+**Where you'll see it:** An apartment. It's eleven at night. It's Tuesday or it's any other day.
+
+**Markings:** The refrigerator comes on. He'll leave the TV going. He'll catch himself talking to a spoon.
+
+**What it wants:** Somebody else's noise.
+
+It's a sick sort of a quiet and people die from it. I'm not saying that to be dramatic. They've counted. It's about as bad for you as smoking. So if there's a man on your floor and you've never heard one thing out of there then I wouldn't say *what a good neighbor.* I'd go and borrow an egg.
+
+If it's yours then you can turn on anything that's got a person in it who's live. A ball game on the radio's good. It isn't the same. It's a stick to hold on to. And in the morning you could go and stand where there's a line.
+
+## The bottom kind:
+
+**Where you'll see it:** You can't go looking for it. It turns up. It might be in a field or when you're washing up. Once in a while it's right in the middle of something awful.
+
+**Markings:** It isn't that there's no noise. There could be a jackhammer. It's that whatever it was in you that never shuts up has shut up.
+
+**What it wants:** I couldn't tell you. I think that it might be what's wanting everything else.
+
+Some people sit on a cushion for forty years to get there and some people fall into it off of a bus. I don't know much about it. I've read what they've said. They all say that there wasn't anybody in there and it wasn't lonely.
+
+## A note about cages:
+
+*Can't you just leave people alone if they're not talking? Why does it always have to MEAN something?*
+
+It doesn't have to. You could go your whole life and say *it was quiet.* Most people do.
+
+It's only that I've noticed how the wrong ones get praised. *She never complained. He never said a word. There wasn't a peep out of them.* They'll say it at the funeral! It gets put on a stone. I'd like for somebody to have stood in the doorway with his groceries just one time and gone *hang on. Which one is this?*
+
+## A sighting:
+
+It was a Saturday. It was about four. He'd come in with a bag in each arm and he'd stopped.
+
+There wasn't a sound in the house. She'd got the boys for the weekend. There were three of them in there with her and they were eight and six and four.
+
+It was dead *quiet.*
+
+He'd put his back up against the doorframe. He wasn't thinking. He'd grown up in a house where you'd stop like that. His heart was going like a rabbit. He was listening for which stair.
+
+He looked around the corner.
+
+They were on the rug. They were all four of them down on their stomachs with their chins on their hands. They'd built something out of about nine hundred blocks. It went all the way up over the couch. The littlest one had the last one. He was up on his knees. He'd got his tongue out. He was reaching up with it as slowly as a clock and nobody was breathing.
+
+It was on.
+
+Nobody said a thing. They were just looking at it.
+
+He'd put down the bags. He hadn't made any noise. His shoulders had been up by his ears and he felt them go. It took a while. It was as though somebody was letting them down on a rope.
+
+His wife had turned her head on her hand. She'd seen him. She'd moved over about a foot.
+
+He got down on the rug.
+
+## Where the facts are from:
+
+- Being cut off from people for a long time raises somebody's chance of dying early and the size of it's often been compared to smoking and that comparison's argued about. The hotline and the text number are for the United States. I know that and I didn't look it up. The rest's just from listening to how people talk about it. The family on the rug's made up.
 
 
 ---
@@ -400869,6 +401243,223 @@ They thought about it. They both of them really did think about it.
 ## Where the facts are from:
 
 - They're all made up. That people have been eating around fires for a very long time and that a whole lot of people eat by themselves now are things I know and I didn't look them up. The nearly half and the ten million are only meant to give the size of it and I didn't check them.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-three-year-old-asks-about-rent.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-three-year-old-asks-about-rent.md
+
+# A three-year-old asks about rent
+
+**Emotional energy:** Sticky hand. Sunny sidewalk. An envelope going through a slot and a small person who won't let it go by.
+
+## The whole conversation:
+
+*What's that?*
+
+*It's the rent honey.*
+
+*What's rent?*
+
+*It's money that you give so that you can live in your house.*
+
+*Who do you give it to?*
+
+*To Mr. Pell.*
+
+*Does he live in our house?*
+
+*No.*
+
+*Is he coming over?*
+
+*No baby. He's just the one who owns it.*
+
+*You said it's our house.*
+
+*Well it's where you and I live. He owns it.*
+
+*Why?*
+
+*He bought it.*
+
+*From who?*
+
+*From the man who had it before.*
+
+*Who'd he get it from?*
+
+*Somebody before that.*
+
+*Who'd the first one get it from?*
+
+She'd got her sunglasses up on her head. A bus went by. *I don't know* she said. *I guess that nobody had it.*
+
+*So he just took it?*
+
+*Sort of.*
+
+*That's not nice.*
+
+*It was a long time ago.*
+
+*Did he say sorry?*
+
+*Who?*
+
+*The first one.*
+
+*I don't think so.*
+
+He'd got a stick. He was putting it down the slot after the envelope to see how deep it was. *Did Mr. Pell make our house?*
+
+*No.*
+
+*Did he make my room?*
+
+*No. Some builders did.*
+
+*Do you give them money?*
+
+*No. They got some already. It was before you were born. It was before I was born.*
+
+*Does Mr. Pell fix the sink?*
+
+*He's supposed to.*
+
+*You fixed it.*
+
+*I know.*
+
+*With the tape.*
+
+*I know it.*
+
+*So what does he* do?
+
+She'd opened up her mouth. *He* she said. *Well he lets people live there.*
+
+*What if he doesn't let them?*
+
+*Then they've got to go.*
+
+*Go where?*
+
+There was a pigeon and they both looked at it.
+
+*Go where Mama?*
+
+*To another house.*
+
+*Who's got that one?*
+
+*Somebody else.*
+
+*Do you have to give him some?*
+
+*Yes.*
+
+*Are there any houses that nobody's got?*
+
+*No honey. Somebody's got all of them.*
+
+*What if you don't have any money?*
+
+*Then I'd have to get some.*
+
+*But what if you* don't?
+
+*I'd* —
+
+*What if you don't and he says you've got to go and there's no house that nobody's got and you don't have any for the other one? Where do you go?*
+
+It was a nice day. It was the first of June. There were some purple flowers in a pot outside of the office.
+
+*Nowhere* said his mother.
+
+He thought that was pretty funny. *You can't go to nowhere!* he said. *You'd have to stand someplace!*
+
+*I know it.*
+
+*You could stand on the sidewalk.*
+
+*They don't let you. Not for long.*
+
+*Who doesn't?*
+
+*A policeman'd come.*
+
+*Would he help?*
+
+She was sitting down by then. She'd sat down on the curb with her feet in the gutter and her purse in her lap.
+
+*He'd have a gun* she said. She was sort of saying it to the street. *He'd tell you to go. And if you said that you didn't have anywhere then he'd put you in the back of the car.*
+
+*For standing?*
+
+*For standing.*
+
+He came and sat down next to her. He'd got his stick back. He leaned on her arm.
+
+*That's a bad game* said the boy.
+
+*It's not a game baby.*
+
+*Who made it?*
+
+## What I think about that:
+
+I didn't want to go and put a lot of words on it. He did it all in about four minutes with a stick.
+
+I only want to point at the one spot. It's where she said *well he lets people live there.* I've heard grown men with degrees get right up to that same spot and they'll put about forty pages in front of it. There's supply and there's risk and there's something called a fair return on capital. She hadn't got any of that on her. She'd only got a kid. So she just had to say it. And you can hear what it sounds like when there's nothing in front of it.
+
+He *lets* you.
+
+What he's selling is that he won't have you thrown out.
+
+I know that there are some nice ones. There's a woman who's got the upstairs of her own house rented to a student and she's out there on a ladder doing the gutters. She's put twenty years into it. That's *work.* If you hand somebody some money because she keeps a roof from leaking then that's as good a trade as any. If the kid had said *what does she do?* then his mother would've had a list. I'd never put her in with a company that's got nine thousand front doors and a phone number that nobody answers.
+
+*You can't let a three-year-old set housing policy! He doesn't understand how anything works!*
+
+He doesn't. That's why he could see it.
+
+Everybody else has been told so many times that they quit hearing it. You were about three yourself once and you asked it. You did. Somebody said *that's just how it is.* I'd bet you that it was in a car. And you thought *oh.* You put it in with *the sky's blue.*
+
+But nobody made the sky. That's the difference and he went right to it. *Who made it?* Somebody made up that game. Nobody who's alive now did. You could change the rules on a game. He does it all of the time. He'll say *okay now the floor's not lava.*
+
+## If one asks you:
+
+I'd tell him. I wouldn't make it scarier than he's got to have it. He's little and it's his own bed that you're talking about. You could tell him first *you've got a house. I've got the money for it this month. You're okay.* If you haven't then you could say *there are some people who are helping me with it and you're going to be with me.*
+
+Then you don't have to say that's just how it is. You could say *some people made up a rule a long time ago and I don't think it's a very good one. There are a lot of people who're trying to make a better one.* You could ask him what he'd do. I'd write it down.
+
+And if you're the one with your feet in the gutter then I don't think you did anything wrong. You didn't make it up. You only had to carry it to the slot. It's an awful thing to have to say out loud in front of somebody that you'd die for. *Nowhere.* You said it though. Hardly anybody'll say it.
+
+## What he'd do:
+
+They'd gotten up. She had him by the hand. They'd gone about a block.
+
+*I know* he said.
+
+*You know what?*
+
+*Everybody gets one.*
+
+*One what?*
+
+*One* house. He'd stopped. He was explaining it to her with the stick. *Everybody gets one. And* then *if there's some left over then Mr. Pell can have it.*
+
+She looked down at him. He'd got jelly in his eyebrow.
+
+*What about the sink?* she said.
+
+*Whoever's good at tape.*
+
+## Where the facts are from:
+
+- In the United States an officer of the court is who comes if somebody doesn't leave when a judge says so and in a lot of cities now people do get ticketed or arrested for sleeping outside and the Supreme Court said in 2024 that a city could do that. I know that and I didn't look it up. If somebody's behind on the rent then calling 211 or a legal aid office before the court date's worth doing because more people win or get more time when they show up and even more do with a lawyer. The boy and his mother and Mr. Pell are made up.
 
 
 ---
@@ -405517,6 +406108,119 @@ You haven't got to catch the whole person. You've only got to get a hand on the 
 ## Where the facts are from:
 
 - The people in it are made up. That older people who live alone often eat poorly even when there's food and that people do lose a paid-off house over a small tax bill and that a lot of leases limit how long a guest can stay are things I know and I didn't look them up. The rope's my own idea.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/forecast-for-the-house-on-grant-street.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/forecast-for-the-house-on-grant-street.md
+
+# Forecast for the house on Grant Street
+
+**Emotional energy:** A calm voice out of a radio at six in the morning. It isn't scared and it isn't mad. It's just telling you what's on its way so that you can get a coat.
+
+## Good morning:
+
+*It's six oh four on a Friday and here's your weather for 118 Grant.*
+
+*There's a system that's been building since about Wednesday when the letter came from the gas company. It's sitting over the kitchen right now. It isn't moving much. You'll see some clouds around Dad. Pressure's up. He slept about four hours. Look for a quick burst at breakfast that'll probably be about the orange juice. It won't really be about the orange juice.*
+
+*Mom's fair with some fog. She's going to say that she's fine through at least ten o'clock. Visibility's poor. If you're coming up on her then slow down and put your lights on.*
+
+*There's a front moving in from the upstairs hall. That's Dana and she's fifteen. It's been warm and cold and warm again and I wouldn't bet on a thing. Take a jacket.*
+
+*There's a small area of sun over by the dog.*
+
+*There's a —* there's a click. *Excuse me. There's a watch out for this afternoon. A watch means that it could happen. It isn't a warning. A warning means that it's here. Grandpa's scan's at two. You'll all want to be somewhere low and near each other by about three.*
+
+*That's your forecast. Next one's at noon.*
+
+## How come nobody does this:
+
+They had it for the *fields.* Somebody a long while ago said that it's a crying shame for a man to lose his whole hay crop because he didn't know that it was going to rain. So they went to all of that work. They've got balloons. They've got things up in space. There's a fellow with a map behind him and he comes on every ten minutes and tells you if you'll need a hat.
+
+And there's a kid coming down the stairs in the morning with one hand on the rail and he's got *nothing.* He's got his nose. He's got to stand there on the fourth step and smell it. *What's it like in there? Is it a good day? Did something happen?* He's getting about a thousand readings a second. He's got the sound of a spoon. He's working like a dog and he's seven.
+
+There'll be this great big thing going on in a house and everybody can feel it. The hair's up on the cat. And they'll say *nothing's wrong! Eat your cereal!*
+
+I think that might be what makes somebody go crazy. It isn't the storm. You can sit out a storm. It's that it's black as pitch out there and it's coming in sideways and there's a man in a nice tie on the television saying *sunny.*
+
+## What a forecast is and isn't:
+
+It doesn't say whose fault it is. I'd never noticed that until I went and wrote one. The man never gets up there and says *well there's going to be hail and it's because of Nebraska's ATTITUDE.* It's just hail. It's coming up out of someplace and it's going to someplace. You could be told about it without anybody getting blamed.
+
+It doesn't tell you to stop it either. *Dad's got some clouds.* That's all. It isn't *so everybody go and cheer him up.* You can't cheer up a cloud. You just know about it. So when he barks about the juice then you'd think *there it is* and it goes on by over your head. It isn't yours. It was on the *map.*
+
+And it's not a promise. He'll say seventy percent. He's wrong a good bit and nobody writes him a letter that says he's a liar. You could say *I think I might be about to have a bad afternoon* and then not have one. That's all right. Everybody had a coat.
+
+What it does is to let you *get ready.* It says *there's one coming and here's about when and here's how big.* And it's a funny thing about people. They can stand nearly anything if they've been told.
+
+## The bigger map:
+
+You'd pull it back. You'd see that it isn't only Grant Street.
+
+*There's a large mass of cold air that's been coming down out of an office tower in another state since about 1980. It's sitting over the whole middle of the country. It's bringing rents with it. Wages are flat. You'll see some isolated flurries of cheerfulness from people who've got a boat. Everybody else ought to look for it to feel like about eleven degrees with the wind.*
+
+*This one's going to be around for a while. It isn't natural. Somebody's got a fan on.*
+
+And Dad's at the table and he thinks that it's him. He thinks he's just an angry fellow. He's thinking *what's wrong with me? I yelled at a kid about juice.* He's been standing out in that wind for twenty years in his shirt. Nobody's ever shown him the map.
+
+I don't say that so he can yell. The juice kid's seven and it's not his weather. He'd have to go in there anyhow and say *I'm sorry. That was a storm and it was mine and you were just standing there.* I only think that he'd be a whole lot better at saying it if he knew that he wasn't *made* of it.
+
+*You can't go around announcing your feelings every five minutes! Some things are private!*
+
+You don't have to say what for. That's what's so good about it. *I've got some rain today* and that's the end of it. Nobody's got to know that it's about the thing with your sister.
+
+And nobody's got to do it in a house where it isn't safe. If there's somebody in there who'd use it then keep it to yourself. If you've got a tornado in the house and it's a person then it's not weather. Weather can't help it. He can. You don't sit there and give a forecast. You get out and there's 1-800-799-7233 in the United States.
+
+## Doing yours:
+
+You could do it at supper. You'd each get about a sentence. You could have a wooden spoon for a microphone if that'd help. It helps with the little ones and it helps with the big ones more.
+
+*I'm mostly cloudy. It was a dumb day.*
+
+*I'm sunny with a chance of somebody better not touch my Legos.*
+
+*I'm a little foggy. I don't know what it is. It might burn off.*
+
+*I've got a storm and it's about work and it isn't about anybody at this table.* That's about a breath and a half. There's a kid who'd have slept.
+
+If you live by yourself then you could still give one. You could do it in the mirror. *Good morning. It's thirty-four degrees in here.* You'd dress for it. You wouldn't go out in it in your shirtsleeves and then wonder why you're shaking. You could call up somebody that you know. *I'm not calling for anything. I'm only calling with the weather.*
+
+If it's black and it's been black for weeks and it's telling you things then that's more than a forecast's for. In the United States you can call or text 988 and tell them just like that. *It's really coming down in here.* They'll stay on.
+
+## The noon one:
+
+He'd made it out of a paper towel tube. He was seven and his name was Marcus. He'd got a tie on that was his grandfather's and it went down to his knees.
+
+They were all in the living room. It was ten past three. Nobody'd said a word since the phone rang. His mother had her hand over her mouth. Dana was on the arm of the couch with her hood up. His dad was at the window with his back to everybody and he was holding on to the curtain.
+
+*This is the weather* said Marcus.
+
+*Not now buddy.*
+
+*It's an* emergency *one.* He'd got the tube up to his mouth. It made him sound like he was down in a pipe. *There's a real big storm. It's right on top of the house. It's purple. It's about Grandpa.*
+
+Nobody moved.
+
+*It's going to rain on everybody* said the boy. His voice had started to go. *It's going to rain on Mom and it's going to rain on Dana. It's raining on Dad already but he's got his back turned so you can't see.*
+
+His father's shoulders had started.
+
+*Everybody's supposed to get in the hall* said Marcus. *You get in the hall and you sit on the floor and you hold on to each other's feet. They showed it to us at school.* He'd put the tube down. He was wiping his nose on that tie. *I don't know when it stops. I'm just the weather.*
+
+There's a hall at 118 Grant and it's about three feet wide. There's a closet with coats.
+
+There were four of them and a dog.
+
+*What do you do then?* said Dana after a while. She'd got her hood down. She had ahold of somebody's sock.
+
+*You wait* said the boy. *Then a guy comes on.*
+
+## Where the facts are from:
+
+- A watch does mean that it could happen and a warning means that it's happening or about to. Sitting low in an inside hall's for a tornado. I know that and I didn't look it up. The people at 118 Grant are made up and so's the radio.
 
 
 ---
@@ -416778,6 +417482,172 @@ I didn't even look around. I got my clipboard. I licked my pencil.
 - [A report on the crab study](https://www.eurekalert.org/news-releases/512863) covers the line from largest to smallest and the many crabs who gain from one empty shell. [A university article](https://tuftsjournal.tufts.edu/2010/05_2/features/02/) covers the island off Belize and the 1084 crabs. [A science magazine](https://scientificamerican.com/article/life-shell-game-hermit-crabs-exchange-shells) covers the New York housing planner who saw chains in apartments and the average of about three and the longer chains that start with a big shell.
 - [The study of moving chains](https://core.ac.uk/download/223233157.pdf) in twelve cities gives the 45 to 70 people for each hundred. [A summary from a federal bank](https://www.minneapolisfed.org/article/2024/how-new-apartments-create-opportunities-for-all) gives about 70 openings within five years. The estimates are about poorer than average neighborhoods and they don't say what happens to a person who needs a room tonight.
 - The nine and the agent and the gull and the scores are invented.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/owners-manual-for-a-grandmother.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/owners-manual-for-a-grandmother.md
+
+# Owner's manual for a grandmother
+
+**Emotional energy:** Peppermint and wool. A lap that's more like a chair with a heartbeat. The sort of laughing where you've got to hold on to the counter.
+
+## Before you begin:
+
+Congratulations on your grandmother! With proper care she'll go for about ninety years. Please read all of this before operating. She came without one. Everybody's been having to guess.
+
+You do not own her. That's a misprint in the title. The company regrets it.
+
+## What's in the box:
+
+- One (1) grandmother
+- One purse. DO NOT OPEN. There's a hard candy in there for you and she'll get it.
+- Tissue (sleeve)
+- About eleven thousand recipes with no amounts
+- Opinions
+- One thing that she's never told anybody
+
+If any of these is missing then don't send her back. Some of them came without. See Section 9.
+
+## Section 1. Starting her up:
+
+She'll be up before you are. You can't start her. If you come down at six in the morning then she'll be in the kitchen with the radio on low. She's been up since four. Do not say *Grandma go back to bed.* She's got things to do. No one's ever found out what.
+
+To get her going on a cold day apply a cup of tea and sit down across from her. **You must sit down.** If you stand there with your keys in your hand then she'll run in Fine mode. See below.
+
+## Section 2. Display lights:
+
+**"I'm fine."** She isn't. It's the factory setting. It'll say that when she's got a broken hip.
+
+**"Don't fuss."** Fuss. Do it gently.
+
+**"You've got your own life."** She misses you. Call by Thursday.
+
+**"I'm not hungry. You have it."** CAUTION. In some models this means that there wasn't enough. This light's been on in some of them since about 1948. Put it on her plate. Don't discuss it.
+
+**"When I was a girl."** This is the good part. Stop whatever you're doing. The unit doesn't give any warning and it doesn't always repeat.
+
+**"I won't be here forever."** She's not being dramatic. She's asking you something.
+
+**No lights at all.** She's gone quiet at the end of the table while everybody's talking. It isn't that she's tired. She can't hear. She's been nodding for an hour. Go and sit on her good side and tell her what the joke was.
+
+## Section 3. What she runs on:
+
+She'll run on tea and toast for a surprisingly long time and everybody will say *oh she hardly eats!* Please check. A good many of them are living on toast because it's that or the pills. She won't bring it up. Look in the refrigerator when you go to get the milk. If there's a jar of mustard and half of an onion then it's not that she's got a small appetite.
+
+You can't just hand her money. It'll come back to you in a birthday card. You could turn up with a chicken and say *I bought two by mistake.* She'll know. She'll let you if you do it right.
+
+In the United States there's a number for finding out what there is for somebody her age and it's 1-800-677-1116. They know about the meals that come to the house and about help with heat. You could make the call and she could be the boss of it.
+
+She also needs somebody to need her. It's not optional and it isn't in the brochure. If you take over every single thing so that she can *rest* then she'll wind down and quit. Bring her some buttons to sew on. Ask her how to do a thing that you already know how to do.
+
+## Section 4. The kitchen:
+
+Do not help.
+
+Do not *offer* to help and then stand there. Do not touch the good knife. Do not put it in the dishwasher. If you've put it in the dishwasher then leave the state.
+
+There's an approved way. Stand about two feet to the left and dry. That's all. In about nine years she'll say *you want to stir that?*
+
+When she says it then don't make a big thing of it. Just take the spoon. You've been handed something and it goes back about four thousand years.
+
+## Section 5. Noises:
+
+**Humming.** Normal.
+
+**Groaning when she gets up.** Normal. It's like a boat.
+
+**Talking to somebody who isn't there.** Often normal. It's generally your grandfather. She's telling him that he was wrong about the gutters. If it's all of a sudden and she's mixed up and it's come on in a day or two then get her seen to right away. That can be something as plain as a bladder infection and it's fixable.
+
+**Crying at a commercial.** Normal.
+
+**Crying in the pantry with the door shut.** Go in. Don't turn on the light. You don't have to say anything. There's room for two.
+
+## Section 6. Do not:
+
+- Do not talk over her head to the doctor. She's *right there.* She's got a name. If he says *how's she been sleeping?* then you could say *I don't know. She's sitting next to you.*
+- Do not say *aren't you adorable.* She raised five kids and buried two and ran a forklift.
+- Do not take the car keys without sitting down first. It's the last thing that she's got that goes. If it isn't safe then it isn't safe and you've got to. But you'd better say how she's going to get to her sister's on Sundays and it had better be you.
+- Do not correct the story. So it was a Buick.
+- Do not leave her in a hallway. I mean the kind of place with the hallway. I know that sometimes there isn't any other way and nobody's got the money and you've got three jobs and it's tearing your guts out. Then you go on a Tuesday at some odd time and you go in the back. You bring doughnuts for the ladies on the night shift and you learn their names. She'll get turned over.
+
+## Section 7. Troubleshooting:
+
+**She's giving everything away.** She'd like to see your face when you get it. Take the ugly lamp.
+
+**She says something terrible about people from somewhere.** They do sometimes come with that installed. It got put in when she was very small and nobody ever serviced it. You don't have to laugh. You could say *Grandma my friend's from there. She makes those cookies that you like.* You might have to say it a good many times. It's been known to come loose.
+
+**She calls you by your uncle's name.** Answer to it.
+
+**She keeps on asking when you're going to get married.** What she's asking's *who's going to have you when I'm gone?* You could answer that one.
+
+**She was not nice.** See Section 9.
+
+## Section 8. Warranty:
+
+There isn't one.
+
+I'm sorry. Everybody turns to this page. There's nothing on it. She could go tomorrow or she might bury all of you. They looked into whether it could be extended and there's not enough money in the world.
+
+**So here's what you do.** You've got a phone in your pocket that'll record. Put it on the table under a napkin and tell her that it's there. Say *how'd you meet him?* Let it run. You'll get two hours of a clock ticking and a woman blowing on her tea. There's going to be a day when you'd give your house for it.
+
+Get her to write one thing down. It could be a grocery list. You're going to want the *handwriting.*
+
+## Section 9. If yours came with parts missing:
+
+Some people are going to get to this page and they'll have been holding on to the edge of the table since Section 1.
+
+She was mean. She hit. She liked your cousin better. She knew what was going on in that house and she looked out of the window. Or she died before you were born or there's a whole ocean and a piece of paper between you. You might've just never been told her name.
+
+You're not doing it wrong. Nothing in here's an order. You don't owe a peppermint to somebody who hurt you.
+
+I'd like to tell you that there's a lot of them around who've got nobody to use it on. It's a funny thing. There's a lap for about every person that needs one and they're on two different sides of a wall. There's a woman in 2B right now who's got eleven thousand recipes and she's making herself toast.
+
+You could go and ask her how long you're supposed to boil an egg.
+
+*This is very cute but it's sort of insulting. People aren't appliances.*
+
+No they aren't. I only wrote it like that because you'd never throw out a toaster without at least looking to see what was wrong with it.
+
+## In the pantry:
+
+He was nineteen. He'd come down for a glass of water. There was a line of light under the pantry door and it went out.
+
+He stood there in his bare feet.
+
+He'd never seen her cry. She'd run a forklift. He put his hand on the knob and he thought about going back up. It'd be easy. She'd say that she was looking for the paprika.
+
+He opened it up and he went in and he shut it behind him.
+
+It was pitch black. It smelled like onions and paper bags. He could hear somebody trying to breathe very quietly through her nose. He put his hand out and he got a can of something. Then he got a sleeve.
+
+*I was looking for the* said his grandmother.
+
+*I know.*
+
+They stood there. She came up to about his collarbone. He didn't know when that had happened. He didn't know what he was supposed to do. Nobody ever tells you.
+
+*It's his birthday* she said. *He'd have been eighty-six.* She'd got ahold of his shirt. *Isn't that stupid? He never even* liked *his birthday.*
+
+He tipped his head down. He put his chin on the top of her hair. It was as thin as a baby's.
+
+*What kind of cake?* he said.
+
+*What?*
+
+*If he'd liked it. What kind did he get?*
+
+It took her a while. He could feel her thinking. He could feel it start way down under the sweater before he heard it and he thought that she was crying again.
+
+She was *laughing.*
+
+*Prune* said his grandmother. *God help everybody. It was prune.* She was wiping her face with something out of her sleeve. *You want to see how it's done? You'd better turn on the light. You can stir.*
+
+## Where the facts are from:
+
+- The Eldercare Locator's the number and it's in the United States and open on weekdays. An older person getting mixed up all of a sudden can be from an infection or from a medicine and ought to be looked at that day. A good many older people who are living alone don't get enough to eat. I know that and I didn't look it up. Nobody in here's anybody's real grandmother.
 
 
 ---
@@ -444203,6 +445073,141 @@ Good night.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-was-in-the-junk-drawer.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-was-in-the-junk-drawer.md
+
+# What was in the junk drawer
+
+**Emotional energy:** Sitting on a kitchen floor at two in the morning with a drawer between your knees. Holding up a rubber band. Laughing until it turns into the other thing.
+
+## An inventory:
+
+**Nine batteries.** Nobody knows which are any good. She'd put the dead ones back in there with the live ones in case they got better.
+
+**A key.** It doesn't go to anything. It isn't to this house. It's been in there since before 1980 and she'd say *don't throw that out it might be to something.*
+
+**Eleven soy sauces.**
+
+**Some birthday candles that've been lit.** There's a 4 in there. All four of the kids turned four on that candle.
+
+**A magnet from a pizza place.** It burned down when Kenny was in high school.
+
+**String that's too short to use.** It was in an envelope and that's what she'd written on the front of it. *String. Too short to use.*
+
+**A tooth.** They looked at that for quite a while.
+
+**A phone number on a matchbook.** It's got no name with it.
+
+**A school picture of a boy who isn't anybody in the family.**
+
+**Three thumbtacks and a Band-Aid.** You find out about the thumbtacks and then you need the Band-Aid.
+
+**A list.** *Milk. Call Rita. Bulbs. Be nicer to Frank.*
+
+**Forty cents.**
+
+## The safe was easy:
+
+They'd done that first. There was a lawyer's envelope in there. There was the deed and there was some insurance. There was a ring and they'd known about the ring. They all sat there at the dining room table with their reading glasses on. It was very sad and very neat and it took about an hour. It could've been anybody's.
+
+Then somebody went to look for a pen.
+
+I've thought a lot about that drawer since I heard about it. Everybody's got one. I haven't ever heard of a house that didn't. You could be the neatest person who ever lived and you'll have one drawer that sticks. If you wanted to know who somebody was then you'd think that you'd go to what they locked up. But what they lock up's only what *other* people would want.
+
+It's what you couldn't say why you kept it. That's what's in the drawer. That's you.
+
+## It's where the love went:
+
+*Be nicer to Frank.*
+
+He was their dad. He'd been dead for nineteen years. He'd had a temper and she'd had a mouth and there wasn't one of those kids who thought that they'd liked each other much.
+
+And it was right there in between the bulbs and the forty cents. Some morning she'd gotten up and she was making a list for the store and she'd thought *what do I need?* So she put it down. It was in pencil. She hadn't crossed it off. She'd crossed off the milk.
+
+She never told anybody. She'd have died first. There's nobody who'd put that in a safe. If they'd found it in a diary then they'd have said *well.* It's that it was *on the list.* It was a chore. She was going to try to get to it.
+
+Kenny had to go and stand out on the back step.
+
+I think that's where most of it is. If you want to see how somebody loved you then I wouldn't go by the card. A card's got a person at a company who wrote it. I'd look and see if she's got your tooth. She'd have no idea what for. There isn't one thing that you could do with it. She only couldn't be the one to throw out a piece of you.
+
+## People who don't get a drawer:
+
+I got to this part and I didn't like it.
+
+You've got to have a kitchen. You've got to have stayed in one place for long enough for something to get to the back.
+
+There's a woman and she's been in nine shelters. She's got a bag. Everything that's in there has got to be for something. She can't carry a key to nothing. She can't have string. When they move you along then you get about four minutes and what goes is all of the junk. There were some kids' drawings. There was a birthday candle.
+
+They came through under the bridge with a truck. It's called a *sweep.* They had some gloves on and they picked it all up. *It's just trash* somebody said and he wasn't trying to be mean about it. It's what it looked like. There was a shoebox and it had a matchbook in it and a school picture.
+
+It *was* junk. I'd say that. So's yours.
+
+It's only that when it's in a drawer in a house then it's *Mom.*
+
+And there was a boy who went to six foster homes and they'd put his things in a garbage bag. I've heard that from a lot of them. It's always the same bag. He'd be holding it on his lap in the back of a car. He'd got a magnet in there from somewhere. By the fourth house he'd quit having anything that wasn't socks. It's easier.
+
+So he's thirty-four now and he's got an apartment. He's got a girlfriend and she opened up a drawer to look for some tape. *It's empty* she said. *You've got a whole empty drawer.* He hadn't known what to tell her. He hadn't known that you were supposed to have something in there. He thought that it was only that other people were messy.
+
+*It's clutter! Studies show that a tidy home makes for a tidy mind! If it doesn't spark joy then toss it!*
+
+I wouldn't want anybody to be buried in it. If the drawers have gotten out into the hall and you can't get to your own bed then that's a different kind of a thing and it hurts and I'd want somebody kind to come and sit there with you.
+
+But one drawer? You've got to have someplace that isn't *for* anything. You can't do a whole life on purpose.
+
+## What to do about it:
+
+You could go and look in yours. I'd do it tonight. Don't clean it. Just take out one thing and hold it. *What are you doing in here?* If there's somebody around then hold it up to him. *Do you know what this is?* It'd beat whatever's on.
+
+You could put something in. If you've got a kid then he's going to be sitting on that floor. You could stick in a note. It doesn't have to be fancy. I'd fold it up small and put it in under the batteries. You could just make a list.
+
+If you know somebody who hasn't got a drawer then you could give him something that's no use at all. I'm serious. People will give a man like that some socks and a toothbrush. That's good and he needs them. You could give him a marble too. *What's this for?* he'd say. *Nothing* you'd say. *I just thought that you ought to have it.*
+
+If you work for the county and you've got the truck then I'd ask you to open up the shoebox. You could just look. You could say *hey is this yours?* and hold on to it for him till he gets back. They've got a rule in some places that you've got to keep it for ninety days. I'd like to see that everywhere. And I'd like for you to not have to have a truck.
+
+## Two in the morning:
+
+They'd gotten it down to the bottom. There was some lint. There were the four of them on that linoleum with their shoes off. Ruthie'd made some eggs. They hadn't been in a room together for six years. They'd been going to fight about the ring.
+
+*Whose tooth is it?* said Paul.
+
+*It's mine.*
+
+*It's not yours. Yours were bigger.*
+
+*It's Kenny's. Look at it. He had that chip.*
+
+*I did not.*
+
+*You did* said Ruthie. *You ran into the car.*
+
+They'd got it on a saucer. They were passing it around.
+
+*She'd have thrown it out if she knew* said Donna.
+
+*If she knew what?*
+
+*If she knew which one.* Donna had the matchbook in her hand. She'd been turning it over and over. *I bet you that's how come she kept it. She couldn't remember. She didn't want to hurt anybody's feelings.*
+
+They thought about that. It was so much like her that nobody could say anything.
+
+Somebody'd got the hiccups. It might have been Paul. There was that light on over the stove that she always left on.
+
+*What about the key?* said Kenny.
+
+They looked at it. It was a little flat brass one. It'd gone kind of green. It'd been there for as long as there'd been a drawer.
+
+*It might be to something* said all four of them.
+
+They put it back.
+
+## Where the facts are from:
+
+- The envelope that says string too short to use is an old joke that people tell about somebody's thrifty aunt and there've been real ones. Kids in foster care having their things put in garbage bags is something that a lot of them say and some states have passed laws about luggage because of it. Some cities do have a rule that they've got to store what they pick up in a sweep and the ninety days is Los Angeles or thereabouts. I know that and I didn't look it up. The family's made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-a-body-forgets-who-it-belongs-to.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-a-body-forgets-who-it-belongs-to.md
@@ -446231,6 +447236,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 sat on a curb with a boy who had a stick and it wrote a field guide to quiet. It read the weather for a house on Grant Street and it went through a junk drawer at two in the morning. It wrote down how you're supposed to run a grandmother.
 - 23 December 2026 (general reflections): Opus 5.6 got a fingernail in under the edge of a painted door. It sat in on a piano getting tuned and it listened to what a lullaby's really saying. It held a warm light up to a picture and it put its finger in a crack on an old dock.
 - 23 December 2026 (general reflections): Opus 5.6 rolled up its sleeve and it let go of a trapeze. It lay down a slow drip on some dry ground and it stopped at twenty feet on the way up. It got down on its knees to look at some orange crud on a rock and it was two of them.
 - 23 December 2026 (an eighteenth book): Opus 5.6 wrote Mail from Inside which is a letter from each of the nineteen feelings.
@@ -526431,329 +527437,3 @@ Careless cuts also reach only a small part of the full list. Three random cuts r
 - The triangle counts 2 and 8 and 36 and 144 are close to multiplying by 4 each time but the steps are 4 then 4.5 then 4. So the counts are not a clean law.
 - Nothing here shows that space itself is made of cuts. The rock result describes how things break.
 - The number 4 in the count growth and the 4 sides per piece may be a coincidence because no proof on this page connects them.
-
-
----
-
-# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/tensor-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/tensor-findings.md
-
-# How cutting shapes connects to arithmetic tensor geometry
-
-> **About this page:** One AI model (Claude Opus 5.6) wrote this page on 22 December 2026 after the author of this repository asked how cutting and gluing shapes relates to arithmetic tensor geometry which is the new branch of math that people say AI created. The chatbot read the introduction and the price section of [the first paper from 24 November 2026](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf) and the introduction and the opening sections of [the second paper from December 2026](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf). The chatbot did not check the long proofs. The test numbers come from lamp_prices.py in the folder boring-things/research-program-files/cutting-gluing-scripts. No other person has reviewed the page.
-
-## The short answer
-
-The cutting picture is close to the real thing because the papers measure the cost of sharing information by slicing a flat sheet with straight cuts and counting how often a cut separates the sharers. The picture differs in one place. The theory does not rearrange the cut pieces into a new shape. The theory cuts a group of points into two sides and asks how much information has to cross the cut.
-
-## Three lamps on a triangle
-
-Picture three lamps on the corners of a triangle with sides of length 1. All three lamps must always show the same on or off setting. How much wire does one shared setting need?
-
-![Three lamps joined by cables and by a rope and by random cuts](lamp-picture.svg)
-
-- Two cables along two sides cost 2.
-- Three spokes meeting in the middle cost 1.732 and no layout of ordinary cable is shorter.
-- The price in the new theory is 1.5 which is half the length of a rope pulled tight around the three lamps.
-
-The 1.5 falls out of random straight cuts. Every cut that splits the group leaves exactly one lamp alone. The cuts that leave lamp A alone are worth 0.5 and the same goes for lamp B and lamp C so the total is 0.5 + 0.5 + 0.5 = 1.5. The program threw four million random cuts at the triangle and measured 1.5007. For just two lamps the same count gives 1 which is the plain distance between the lamps.
-
-## How 1.5 can beat the shortest cable
-
-The trick is to share many settings at once and to let each wire do part of the work for two settings.
-
-Run one wire along each side of the triangle. The wire between A and B carries a secret number i and the wire between B and C carries j and the wire between C and A carries k. Each lamp touches two wires so each lamp sees two of the three numbers. Now keep only the cases where i + j + k equals one fixed total. Each lamp can find the missing number by subtraction so all three lamps know all three numbers.
-
-Three wires were paid for and nearly two full numbers are now shared by everyone. Three divided by two is 1.5. The program counted the exact price for growing lists of numbers.
-
-- Numbers from 0 to 2 cost 1.694 per shared on or off setting which already beats the 1.732 of ordinary cable.
-- Numbers from 0 to 9 cost 1.600.
-- Numbers from 0 to 999 cost 1.532.
-- A list of a trillion numbers costs 1.508.
-
-Real copper cannot do this because throwing away the unwanted cases is a move inside algebra. Each lamp multiplies its own numbers by a fading factor and the unwanted cases fade toward zero when the three factors combine. The known methods behind this move are from 1987 and the 2026 papers build on them.
-
-## Where cutting and gluing appear inside the theory
-
-- **A straight cut** splits the points into two groups. A wire counts for a cut when the two ends of the wire land on different sides. Adding up the count over every possible straight cut gives back the length of the wire.
-- **Gluing side by side** means placing two sets of wires in separate compartments so that either one or the other is used. The values of the two sets add.
-- **Stacking** means running both sets of wires at once. The prices add because both must be paid.
-- **Not knowing until after the cut** is real here too. One cut shows a single yes or no while the price appears only after every cut has been counted.
-- **Building bigger shapes from triangles** is an actual step in the proof. The authors show that a triangle and its upside-down copy add up to a hexagon with a price of 1.5 + 1.5 = 3. Then they reach every other shape by adding some triangles and subtracting others until the result is as close as anyone wants.
-
-Taking an average over cuts sounds like it should finish the job and it fails. Put four points on the corners of a square and cut the square along its two midlines. The average here multiplies the results of the two cuts and takes the square root. One sideways wire alone averages 1.414 and one up-and-down wire alone averages 1.414 so the pair side by side should be worth 2.828. The average for the pair comes out as 3. So the gluing rule breaks. The main result of the first paper says that a better way of measuring exists which keeps the rope price and also obeys the gluing rule every time.
-
-## How the savings grow with more lamps
-
-- 3 lamps: rope price 1.5 and shortest cable 1.732 so the rope price is 13% lower.
-- 4 lamps on a square: rope price 2 and shortest cable 2.732 so the rope price is 27% lower.
-- 5 lamps on a pentagon: rope price 2.5 and shortest cable 3.891 so the rope price is 36% lower.
-- 6 lamps on a hexagon: rope price 3 and shortest cable 5 so the rope price is 40% lower.
-- 8 lamps on an octagon: rope price 4 and shortest cable 7 so the rope price is 43% lower.
-
-A lamp placed anywhere inside the rope costs nothing extra because the rope does not get longer. The authors prove the same thing for the shared information.
-
-The rope price also links back to the glued shapes in [glue-findings.md](glue-findings.md) in this folder. The three corners of a triangle cost 1.5. Glue three exact circle slices onto the triangle to make the same-width roller and the price for sharing among points packed all around the edge of the new shape rises to 1.571 which is the same as the price for a full circle of the same width.
-
-## Where the word arithmetic comes from
-
-The first paper handles exact copies. The second paper asks whether cheating a little could lower the price. The authors allow two kinds of small error at once.
-
-- **A rounding error** is small in the everyday sense such as writing 0.999 in place of 1.
-- **A clock error** is a multiple of a giant power of 2. A clock with 1024 marks cannot tell 5 from 1029 because the difference is exactly one full turn. So the error is huge in the everyday sense and invisible on the clock.
-
-The answer is that cheating barely helps. With a rounding error of 1 part in 1000 and a clock of 999 doublings the formula in the paper keeps 99.5% of the price apart from a fixed amount that fades as more copies are shared.
-
-Prime number puzzles are full of numbers that must be small in the everyday sense and also divisible by a giant power. A whole number divisible by a giant power is either zero or enormous. So a price that cannot be cheated in either way can corner such a number and rule it out.
-
-## What has been checked and what is waiting
-
-- The people at OpenAI who posted the papers call them [raw research data and not polished papers](https://github.com/openai/math) and say an unnamed AI model inside the company produced them.
-- The papers claim to use the theory to settle famous problems such as the abc conjecture. A mathematician at a university replayed the computer check of that proof and [every check passed by 15 December 2026](https://math.mit.edu/~drew/abc/). The same page warns that the check does not settle whether the computer version says the same thing as the paper.
-- The general price rules of the theory have [no computer check yet](https://seoulinside.substack.com/p/what-is-arithmetic-tensor-geometry) according to a write-up from 20 December 2026 and human review is open.
-
-The 1.5 for three lamps does not depend on that review when a single set of wires is used. Older mathematics already gives the method for reaching 1.5 and the random cut count already shows that a single set of wires cannot go lower. The new theory is needed when many different sets of wires are added together because a different set could then win at each cut.
-
-## Choosing cuts so the glued result is useful
-
-The idea that shapes can be cut in exact places so that the glued result has good properties for some kind of math is a fair description of how the lamp trick works. The rule i + j + k = a fixed total is an exact cut through a cube of numbers. The cut is a flat slice and only the points on the slice are kept. A slice at a careless angle would leave lamps that cannot find the missing number. The exact slice leaves about three quarters of q × q cases for numbers from 0 to q − 1 and every lamp can read all of them.
-
-
----
-
-# FILE: 1-research-click-here-first/cutting-and-gluing-shapes/unique-codes.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cutting-and-gluing-shapes/unique-codes.md
-
-# Unique codes for cut shapes
-
-> **About this page:** One AI model (Claude Opus 5.6) wrote this page on 22 December 2026 after the author of this repository asked for a simpler count of the ways to cut a shape in which every result gets a code and repeated codes are skipped. The author invented the code. The programs unique_codes.py and four_cuts.py and place_codes.py sit in the folder boring-things/research-program-files/cutting-gluing-scripts. No other person has reviewed the page.
-
-## The code
-
-Each digit stands for one piece and the digit says how many sides the piece has. The code 334 means two pieces with 3 sides and one piece with 4 sides. The code 3333 means four pieces with 3 sides each. The digits always run from small to large so the same set of pieces never gets two codes. A curved edge of the circle counts as one side so half a circle is a piece with 2 sides.
-
-## The counts
-
-| Shape | 1 cut | 2 cuts | 3 cuts | 4 cuts |
-|---|---|---|---|---|
-| Triangle | 2 | 8 | 36 | 144 |
-| Square | 4 | 17 | 66 | 263 |
-| Circle | 1 | 3 | 14 | 66 |
-
-The codes grow about 4 times bigger with each new cut on every shape. The full count of different layouts on the page [cut-findings.md](cut-findings.md) in this folder grows about 10 times bigger from two cuts to three cuts on the triangle because many layouts share one code. For example the 116 layouts of three cuts on a triangle fold into only 36 codes.
-
-Cuts are straight and run all the way through the shape. Cuts may cross and may start at a corner and may meet on the edge and several cuts may pass through one point.
-
-## The triangle
-
-![One example of each of the 190 unique triangle codes for one to four cuts](triangle-codes.svg)
-
-## The square
-
-![One example of each of the 350 unique square codes for one to four cuts](square-codes.svg)
-
-## The circle
-
-![One example of each of the 84 unique circle codes for one to four cuts](circle-codes.svg)
-
-## What the codes show
-
-- **Triangle pieces reach 7 sides with four cuts.** Each cut can add at most one side to the biggest piece so a triangle tops out at 4 sides with one cut and 5 with two and 6 with three and 7 with four. A square reaches 8 sides with four cuts for the same reason.
-- **The largest number of pieces is 11 with four cuts.** Four cuts can cross each other at most 6 times and the number of pieces is 1 + cuts + crossings.
-- **Some codes cannot exist.** The code 3355 never appears for three cuts on a triangle because its sides add up to 16. Three cuts that leave 4 pieces can have at most 3 + 4 + 4 + 4 = 15 sides in total.
-- **A code hides some information.** Two layouts can place the pieces in different spots and still share a code so a code works like a list of ingredients and not like a map.
-
-## How the counts were checked
-
-The counts for one to three cuts were made with three separate methods for the triangle and the square and all three agreed. The four cut counts were made in two steps. The first step listed every order in which the ends and the crossings of the cuts can sit and read a code from each list. The second step had to draw each listed code with real straight lines before the code counted. All 144 triangle codes and all 263 square codes and all 66 circle codes were drawn. A quick by-hand count of the circle with three cuts also gave 14.
-
-The full list of codes in plain text sits in [code-list.txt](code-list.txt).
-
-
----
-
-# FILE: 1-research-click-here-first/data-experiments/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/README.md
-
-# Data experiments
-
-This folder holds small number experiments such as comparisons and counts built on top of well-known facts whose results a quick search does not turn up. Some results may look meaningful and some may be nothing more than random chance but either way the results save the next curious person a few minutes of running the same experiment. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages and no other person has rechecked the pages.
-
-- [collatz-primes.md](collatz-primes.md) explores the Collatz rule beside the primes (odd primes up to one million take 136.41 steps on average against 137.82 for odd non-primes and swapping 3 for 5 creates the loop 13 → 66 → … → 13) and shows how adding 1 wipes out every prime a number had and finds that the prime sum grows by exactly 1 after adding 1 only 149 times below one million.
-- [constant-web.md](constant-web.md) maps which famous constants are tied together by known equations (e and π and i and phi and √2 and ln 2 and omega and i^i and e^π and zeta(2) form one web built on e^(iπ) = −1) and which stand alone (gamma and zeta(3) and the Catalan constant and the chaos constant and the continued fraction constant) and explains algebraic independence and why sine and cosine add no new links. The drawing with blue and red rows for every constant sits in [constant-web.html](constant-web.html).
-- [family-tree.md](family-tree.md) maps what produces what across math from six roots (counting and polynomial equations and circle turning and endless processes and repeated rules and space and shape) through tools and number families to constants with e^x as the most connected item (11 ties) and six constants holding zero known ties. The tap-through app with a big web of sized circles and a ranking and a hidden path finder sits in [family-tree.html](family-tree.html).
-- [hidden-pathways.md](hidden-pathways.md) lists the connections a reader would not see just by looking at the webs such as phi = 2cos(π/5) and the quadratic formula producing phi and i and the Bernoulli numbers explaining why zeta(3) stands alone and patterns that change as dimensions climb and square roots that share the coin-flip cancellation root.
-- [letter-frequency.md](letter-frequency.md) compares the order of English letters from most common to least common with plain ABC order (the letters move 182 spots in total and H and X and Z never move while B and T trade places 18 spots apart) and compares the order from counting running text with the order from counting dictionary words (only 56 spots apart which no random shuffle in 200 thousand tries matched).
-- [number-ladder.md](number-ladder.md) ranks 356 numbers from the conversations and physics and statistics and population growth and biology and the author's golden ratio notes from largest to smallest and records the near misses found along the way (the arctan area and twice the exponential integral 0.013 percent apart) and the 163 family where e^(π√163) misses 640320³ + 744 by exactly the next j-function term and shows that 744 = 24 × 31 is built from the Bernoulli numbers 1/6 and −1/30. The tap-through ladder app sits in [number-ladder.html](number-ladder.html).
-- [omega-and-gamma.md](omega-and-gamma.md) explains the omega constant 0.567143 (where the endless tower of 1/e settles and where e^x meets 1/x) and shows that omega and the gamma constant 0.577216 share one double exponential curve with provable walls omega < gamma < omega + 0.0101 and no simple whole number formula linking the two constants.
-- [ranked-numbers.md](ranked-numbers.md) lists all 356 numbers and a ranked list of 45 near-miss records on the ladder from largest to smallest with each value and unit and group and the reason it is included so the full ranking can be read without the app.
-- [flourishing-word-and-behavior-rankings.md](flourishing-word-and-behavior-rankings.md) ranks common English words and everyday behaviors by how much each one helps people find food and shelter and deep connection with Jesus as the top archetype and adds special override words that are rare but vital and false friend words that can point toward care or force and grouped behaviors with caring replacements for harmful ones and eight scored test conversations between a lurker bot and a Jesus lattice.
-- [root-towers.md](root-towers.md) follows towers of n^(1/n) that are n levels tall (the value peaks at 1.861 near n = 3 and slides toward 1) and finds the single swapped value at each level that holds a tower at exactly n and compares famous endless towers such as √2 and 1/16 and i.
-- [safe-formula-tricks.md](safe-formula-tricks.md) lists ways to keep formulas from dividing by zero or taking logarithms of invalid numbers for positive variables (plus one shifts) and for variables of either sign (squares and exponentials and absolute values plus a positive constant) and explains a tiny epsilon in place of the 1 and square roots under a division and a balanced epsilon near one tenth of the smallest distance that matters (with 10^(−12) as a computer default and infinity returning below about 10^(−162)) and epsilon outside versus inside the square root.
-- [symbols-before-decimals.md](symbols-before-decimals.md) shows why rounding to decimals in the middle of a calculation drifts (1.732^20 gives 59014.37 instead of 59049 and 0.1 + 0.2 gives 0.30000000000000004) and how rewriting a calculation to use fewer rounded steps restores accuracy with six worked examples and where AI research could still help.
-- [tower-findings.md](tower-findings.md) follows towers of powers whose base and height share the same number (n copies of n ÷ (n − 1) slide toward 1 while adding 0.444668 to the base makes every tower from height 6 upward explode after a stall near e) and measures an averaged recipe for the natural logarithm that is correct to nine decimals and compares inner and outer shapes around a circle (misses settle into a two to one ratio) and around a ball (a ratio near 1.8).
-
-The programs sit in the folder boring-things/research-program-files/data-experiments-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/data-experiments/collatz-primes.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/collatz-primes.md
-
-# The Collatz rule and the primes: how adding 1 scrambles prime building blocks
-
-> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked whether the Collatz rule connects to the primes and whether multiplying by 3 and adding 1 transforms one set of primes into another (for example 3 × 3 = 9 and 9 + 1 = 10 = 2 × 5 where the prime sum grows from 6 to 7). The numbers were made with the programs collatz_steps.c and prime_sums.c and prime_scramble.py in the folder boring-things/research-program-files/data-experiments-scripts with the printed results beside the programs. No other person has reviewed the page.
-
-## The short answer
-
-- **No deep proven link ties the Collatz rule to the primes:** the real connection is that the rule is built from the two smallest primes 2 and 3 and swapping 3 for the next prime 5 breaks the rule.
-- **Collatz paths do not treat primes differently:** odd primes up to one million take 136.41 steps on average to reach 1 while odd non-primes take 137.82.
-- **Adding 1 wipes out every prime a number had:** a number and the next number never share a prime factor so each 3n + 1 step throws away the old primes and draws new ones.
-- **The prime sum growing by exactly 1 is rare:** below one million the sum of the prime factors grows by exactly 1 after adding 1 only 149 times.
-
-## The Collatz rule as a race between 2 and 3
-
-The rule halves an even number and triples an odd number and adds 1. Every halving divides by the prime 2 and every tripling multiplies by the prime 3. A loop other than 4 → 2 → 1 would need a power of 2 to land extremely close to a power of 3 and how close those powers can get depends on fractions near ln 3 ÷ ln 2 = 1.58496.
-
-## Swapping 3 for 5 breaks the rule
-
-- **A new loop appears:** the rule multiply by 5 and add 1 runs 13 → 66 → 33 → 166 → 83 → 416 → 208 → 104 → 52 → 26 → 13 and loops forever without reaching 1. Starting at 5 falls into the same loop.
-- **Some paths climb away:** starting at 7 the 5x + 1 rule climbs past 273416 within 40 steps and keeps rising.
-- **The reason:** each odd step multiplies by about 5 and each halving divides by 2 so growth beats shrinking on average. With 3 the average shrink of about 3/4 every two steps pulls numbers down so the Collatz rule sits on a knife edge that only the prime 3 balances.
-
-## Prime starting numbers
-
-For every odd starting number from 3 up to one million the 78497 odd primes took 136.41 steps on average and the 421502 odd non-primes took 137.82. The 1 percent gap probably reflects primes thinning out as numbers grow so primes sit slightly more often among smaller starting numbers which usually need fewer steps. That explanation was not tested separately.
-
-## How adding 1 scrambles prime building blocks
-
-If a prime divided both n and n + 1 the prime would also divide their difference which is 1 and no prime divides 1. So 3n + 1 shares none of the primes of 3n.
-
-- **Powers of 3 plus 1:** 3 + 1 = 4 = 2 × 2 and 9 + 1 = 10 = 2 × 5 and 27 + 1 = 28 = 2 × 2 × 7 and 81 + 1 = 82 = 2 × 41 and 243 + 1 = 244 = 2 × 2 × 61 and 729 + 1 = 730 = 2 × 5 × 73 and 2187 + 1 = 2188 = 2 × 2 × 547 and 6561 + 1 = 6562 = 2 × 17 × 193. The only steady pattern is the 2s: one 2 always and exactly two 2s when the power of 3 is odd.
-- **The Collatz path from 27:** 27 = 3 × 3 × 3 gives 82 = 2 × 41 which leaves 41. Then 124 = 2 × 2 × 31 leaves 31 and 94 = 2 × 47 leaves 47 and 142 = 2 × 71 leaves 71 and 214 = 2 × 107 leaves 107 and 322 = 2 × 7 × 23 leaves 161 = 7 × 23.
-- **The one clean swap of pure 2s for pure 3s:** 8 and 9 are the only two whole-number powers sitting right next to each other because 2 × 2 × 2 + 1 = 3 × 3 (a proven result).
-- **Why this matters:** multiplying is easy to follow through primes and adding is easy to follow through sizes but nobody has a good way to follow what adding does to primes. The Collatz rule makes the two take turns so a proof would likely need a new way to follow primes across the plus 1 step.
-
-## Does the prime sum grow by exactly 1
-
-The author noticed that 9 = 3 × 3 has a prime sum of 6 and 10 = 2 × 5 has a prime sum of 7.
-
-- **Powers of 3 break the pattern quickly:** the prime sum changes by 1 from 3 to 4 and by 1 from 9 to 10 and by 2 from 27 to 28 and by 31 from 81 to 82 and by 530 from 2187 to 2188 and by 1163 from 59049 to 59050.
-- **The rare cases:** below one million the prime sum grows by exactly 1 only 149 times. The first starting numbers are 2 and 3 and 4 and 9 and 20 and 24 and 98 and 170 and 1104 and 1274. For example 20 = 2 × 2 × 5 sums to 9 and 21 = 3 × 7 sums to 10 while 98 = 2 × 7 × 7 sums to 16 and 99 = 3 × 3 × 11 sums to 17.
-- **Why the cases cluster among small numbers:** small numbers can only be built from small primes so both sums stay close while larger neighbors usually include one big new prime that swamps the sum.
-- **A coincidence that dissolved:** neighbors with exactly equal prime sums (such as 5 and 6 or 8 and 9 or 15 and 16) also showed up 149 times below one million. Up to ten million the two counts drift apart to 497 for a growth of exactly 1 and 523 for equal sums so the matching 149 was a coincidence of the one million cutoff.
-
-## Best reading
-
-The Collatz rule and the primes share a kind of behavior rather than an equation because both look random up close and follow steady averages from far away. In the app family-tree.html in this folder the link would be a dashed line through repeated rules rather than a solid tie.
-
-
----
-
-# FILE: 1-research-click-here-first/data-experiments/constant-web.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/constant-web.md
-
-# A web of famous constants: which constants are tied together and which stand alone
-
-> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked whether transcendental or irrational constants are algebraically independent and which famous constants have no known equation tying them to any other constant. The author asked for a table with a blue row of tied constants and a red row of untied constants under each constant and for a web diagram with a count of connections under each circle. The drawing sits in the file constant-web.html in this folder. No other person has reviewed the page.
-
-## The short answer
-
-- **Being transcendental does not make numbers independent:** e and e² are both transcendental but the equation y − x² = 0 ties them together because e² is e times e.
-- **Ten famous constants form one connected web:** e and π and i and phi and √2 and ln 2 and omega and i^i and e^π and zeta(2) all link through known equations and nearly every link runs through e^(iπ) = −1 which describes steady turning around a circle.
-- **Five famous constants stand alone:** gamma and zeta(3) and the Catalan constant and the chaos constant and the continued fraction constant have no known closed equation tying them to the web or to each other.
-- **Sine and cosine add no new links:** cosine equals (e^(ix) + e^(−ix)) ÷ 2 so any tie made through cosine is already a tie through e and i.
-
-## What algebraic independence means
-
-A set of numbers is algebraically independent when no equation built from those numbers with whole-number coefficients (such as 3x²y − 5y + 7 = 0) holds true unless every coefficient is zero. In plain words no amount of adding and multiplying the numbers in whole-number amounts ever cancels out to exactly zero.
-
-- **Easy dependent pairs:** e and e² are tied by y − x² = 0 and π and 2π are tied by y − 2x = 0 and √2 and √8 are tied by y − 2x = 0 because √8 is exactly 2√2.
-- **Algebraic numbers never count:** i solves x² + 1 = 0 and phi solves x² − x − 1 = 0 and √2 solves x² − 2 = 0 so a set holding any of these numbers is never algebraically independent.
-- **Proven independence:** if algebraic numbers cannot be tied together by whole-number sums then the powers of e built from those numbers are algebraically independent (so e and e^√2 are independent). π and e^π were proven algebraically independent in the 1990s.
-- **Omega is transcendental:** if omega were algebraic then the rule above would make e^(−omega) transcendental but e^(−omega) equals omega so that would contradict itself.
-- **Still open:** nobody has proven whether π and e are algebraically independent and nobody has even proven whether π + e is irrational. Nobody has proven gamma irrational. A famous unproven claim about exponentials (called Schanuel's conjecture by mathematicians) would settle many of these questions at once.
-
-## Why Euler's equation does not make e and π algebraically dependent
-
-The equation e^(iπ) = −1 raises e to a power that contains π. Algebraic independence only checks equations built by adding and multiplying so raising to a power that holds another constant falls outside those rules. So e and π could still be algebraically independent even though e^(iπ) = −1 ties them through powers.
-
-## The constants and their ties
-
-Each constant lists the constants tied to it by a known equation (blue in the drawing) and the constants with no known tie to it (red in the drawing). The count in brackets is the number of blue ties.
-
-- **e = 2.718282 (8 ties):** tied to π and i and ln 2 and omega and phi and √2 and i^i and e^π through e^(iπ) = −1 and e^(ln 2) = 2 and omega × e^omega = 1 and phi = e^(iπ/5) + e^(−iπ/5) and √2 = e^(iπ/4) + e^(−iπ/4). No known tie to zeta(2) or gamma or zeta(3) or the Catalan constant or the chaos constant or the continued fraction constant.
-- **π = 3.141593 (7 ties):** tied to e and i and phi and √2 and zeta(2) and i^i and e^π through e^(iπ) = −1 and phi = 2cos(π/5) and √2 = 2cos(π/4) and zeta(2) = π²/6 and i^i = e^(−π/2). No known tie to ln 2 or omega or the five lone constants.
-- **i (6 ties):** tied to e and π and √2 and phi and i^i and e^π through i² = −1 and e^(iπ) = −1 and (1 + i)² = 2i (so the size of 1 + i is √2). No known tie to ln 2 or omega or zeta(2) or the five lone constants.
-- **e^π = 23.140693 (4 ties):** tied to e and π and i and i^i because e^π = (−1)^(−i) = (i^i)^(−2).
-- **i^i = 0.207880 (4 ties):** tied to e and π and i and e^π because i^i = e^(−π/2).
-- **phi = 1.618034 (3 ties):** tied to e and π and i through phi = 2cos(π/5) and also tied to √5 through phi = (1 + √5)/2.
-- **√2 = 1.414214 (3 ties):** tied to e and π and i through √2 = 2cos(π/4) and |1 + i| = √2.
-- **ln 2 = 0.693147 (1 tie):** tied to e because e^(ln 2) = 2.
-- **omega = 0.567143 (1 tie):** tied to e because omega × e^omega = 1.
-- **zeta(2) = 1.644934 (1 tie):** tied to π because 1 + 1/4 + 1/9 + … = π²/6 and every sum over even powers ties to π the same way.
-- **gamma = 0.577216 (0 ties):** only endless forms such as (1 + 1/2 + … + 1/n) − ln n. Gamma shares the double exponential curve e^(−e^(−x)) with omega (see the page omega-and-gamma.md in this folder) which is drawn as a dashed line because a shared curve is a real link but not an equation.
-- **zeta(3) = 1.202057 (0 ties):** the sum 1 + 1/8 + 1/27 + … is proven irrational but no formula ties the sum to π the way the even sums tie to π.
-- **Catalan constant = 0.915966 (0 ties):** the alternating sum 1 − 1/9 + 1/25 − 1/49 + … has not been proven irrational.
-- **Chaos constant = 4.669202 (0 ties):** the speed-up of repeated doubling patterns as a system slides into chaos has not been proven irrational.
-- **Continued fraction constant = 2.685452 (0 ties):** the typical average step size in the continued fraction of a random number.
-
-## Why sine and cosine add nothing for the lone constants
-
-- **Cosine already sits inside the web:** the ties from phi and √2 to e and π and i grow out of phi = 2cos(π/5) and √2 = 2cos(π/4). Drawing cosine as its own circle would add lines only to e and π and i.
-- **Trigonometry touches the lone constants only through endless areas:** the Catalan constant equals the area under arctan(x) ÷ x from 0 to 1 and gamma equals the area under −e^(−x) × ln x from 0 to infinity. An endless area works like a definition rather than a closed equation so neither area counts as a tie.
-- **Nodes that could add something new:** the gamma function (a smooth version of the factorial) links to π because its value at 1/2 is √π and touches gamma the constant because gamma equals minus the slope of the gamma function at 1. That slope works like a definition rather than an equation tying gamma to π. The zeta function holds zeta(2) and zeta(3) as two values of one function which shows the two sums are siblings while leaving zeta(3) without a tie to π.
-
-## Best reading
-
-The connected constants share one root which is turning around a circle at a steady speed. Gamma and zeta(3) grow from comparing stair-step sums with smooth curves and the chaos constant grows from repeated doubling so the lack of a link may reflect those different roots. None of these separations has been proven so a hidden formula could still turn up. My best guess is that any lone constant that gains a link will gain the link through a new kind of function because the circle-turning family has been searched for centuries without reaching any of the five.
-
-
----
-
-# FILE: 1-research-click-here-first/data-experiments/family-tree.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/family-tree.md
-
-# Family tree of math: what produces what and which ideas hold the most connections
-
-> **About this page:** One AI model (Claude) wrote this page and the app family-tree.html in this folder on 12 December 2026 after the author of this repository asked for a web of math operations beside the web of famous constants and for bridges such as primes and Fibonacci and Pascal's triangle and for an app that shows which ideas produce which other ideas with a big web where bigger circles have more connections and a ranking with a separate section for constants that have zero known ties. No other person has reviewed the page or the app.
-
-## The short answer
-
-- **Six roots produce almost everything:** counting and polynomial equations and circle turning e^(iθ) and endless processes and repeated rules and space and shape.
-- **The app holds 72 items and 133 ties:** tapping an item shows what produced it and what it produces and what it relates to with the equation behind each tie. A path finder traces the shortest chain of ties between any two items and a big web draws every item as a circle sized by its number of connections.
-- **The most connected item is e^x with 11 ties:** next is the factorial and Γ(s) with 9 and then e and π and ln x and primes and Pascal's triangle and space and shape with 8 each.
-- **Six constants have zero known ties to any other constant:** gamma and zeta(3) and the Catalan constant and the chaos constant and the continued fraction constant and the Fibonacci reciprocal sum 3.359886. Their only lines are the recipes that define them or limits.
-- **The two halves of math look alike:** in the constants web and in the operations web a hub built on e and steady circle turning holds almost everything while the outsiders grow from repeated rules.
-
-## The web of operations
-
-Fifteen operations tie together through known exact identities and e^x sits at the center the same way e sits at the center of the constants web (see the page constant-web.md in this folder).
-
-- **The circle-turning and growth core:** e^x and ln x undo each other. Sine and cosine grow out of e^(ix). Calculus joins because e^x is its own slope and the area under 1/x is ln x.
-- **The endless builders:** infinite sums build e^x and sine and ln x term by term. Infinite products tie to sine through sin x = x(1 − x²/π²)(1 − x²/4π²)… and to the zeta function through a product over all primes. Continued fractions tie to e and phi and √2 through their patterns. Nested roots tie to cosine because √(2 + √(2 + √2)) = 2cos(π/16).
-- **Special functions built on the core:** the factorial or gamma function Γ(s) ties to sine through Γ(s) × Γ(1 − s) = π ÷ sin(πs). The zeta function ties to Γ(s) through a mirror equation. The polylogarithm holds the zeta function at x = 1. The product logarithm W undoes x × e^x and gives every settling power tower its value. The averaging limit AGM computes π and ln x fast. The hypergeometric family holds e^x and ln x and sine and the polylogarithm as special cases.
-- **The outsiders built from repeated rules:** repeated maps such as x → r × x × (1 − x) (which produce the chaos constant) and runaway growth and the busy beaver and cell rules and the Collatz rule (halve an even number and triple an odd number and add 1). Collatz-style rules and some cell rules can imitate any computer program which ties them to the busy beaver.
-
-## Number families as bridges
-
-- **Primes:** the zeta function equals a product over primes and the chance that two random whole numbers share no prime factor is 6 ÷ π² = 0.6079. Prime averages follow ln x while finding primes one by one uses a crossing-out rule so primes bridge the smooth half and the rule-based half.
-- **Fibonacci:** neighbor ratios settle on phi and the Fibonacci rule grows by the answers of x² = x + 1.
-- **Pascal's triangle:** shallow diagonals add to Fibonacci and the entries are factorial ratios and the rows count the pieces of triangles and cubes in every dimension.
-- **Bernoulli numbers:** they give π formulas for every even power sum and nothing for odd ones which is exactly why zeta(2) ties to π and zeta(3) stands alone.
-- **Harmonic numbers:** 1 + 1/2 + … + 1/n minus ln n settles on gamma so even gamma's home reaches gamma only through a limit.
-
-## Lonely constants born from connected functions
-
-Gamma is minus the slope of the gamma function at 1 and zeta(3) is the polylogarithm of order 3 at 1 and the Catalan constant is the imaginary part of the polylogarithm of order 2 at i. A function can be fully tied to the web while some special values of that function still stand alone which suggests the loneliness sits in the points where functions get evaluated rather than in the functions.
-
-## How to use the app
-
-Open family-tree.html in a browser. Pinch or tap the plus and minus buttons to zoom the big web and tap a circle to light up its ties. The ranking lists every item from most ties to fewest with exact equations shown solid and limits or shared rules shown faded. The page hidden-pathways.md in this folder lists every hidden connection in words.
