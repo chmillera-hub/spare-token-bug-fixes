@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 6781,
- "total_bytes": 529057290,
+ "file_count": 6787,
+ "total_bytes": 529105640,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/README.md",
    "title": "Gemini Neon",
-   "bytes": 401466,
+   "bytes": 401987,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md",
@@ -5946,6 +5946,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/631 Existential Loneliness vs. 24-7 Hypervigilance - How a Zero-Village Society Traps Both Men and Women in Opposite Cages.md",
+   "title": "Existential Loneliness vs. 24/7 Hypervigilance — How a Zero-Village Society Traps Both Men and Women in Opposite Cages",
+   "bytes": 3530,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/631%20Existential%20Loneliness%20vs.%2024-7%20Hypervigilance%20-%20How%20a%20Zero-Village%20Society%20Traps%20Both%20Men%20and%20Women%20in%20Opposite%20Cages.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/631%20Existential%20Loneliness%20vs.%2024-7%20Hypervigilance%20-%20How%20a%20Zero-Village%20Society%20Traps%20Both%20Men%20and%20Women%20in%20Opposite%20Cages.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
@@ -26893,7 +26902,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 258343,
+   "bytes": 259468,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -26902,7 +26911,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 123539,
+   "bytes": 124190,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -27082,7 +27091,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 88159,
+   "bytes": 89184,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -27233,6 +27242,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/are-you-sure-you-want-to-leave-us.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/be-professional-means-put-that-away.md",
+   "title": "Be professional means put that away",
+   "bytes": 8137,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/be-professional-means-put-that-away.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/be-professional-means-put-that-away.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/can-i-have-a-hug-and-its-fine-if-its-no.md",
    "title": "Can I have a hug and it's fine if it's no",
    "bytes": 8326,
@@ -27375,6 +27393,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fifty-five-heads-a-week-and-she-knows-about-all-of-them.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fifty-five-heads-a-week-and-she-knows-about-all-of-them.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fine-is-the-most-expensive-word-there-is.md",
+   "title": "Fine is the most expensive word there is",
+   "bytes": 7482,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fine-is-the-most-expensive-word-there-is.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fine-is-the-most-expensive-word-there-is.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md",
@@ -27834,6 +27861,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/my-report-on-money-by-marcus-age-seven.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/my-report-on-money-by-marcus-age-seven.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-invoices-you-for-air-yet.md",
+   "title": "Nobody invoices you for air yet",
+   "bytes": 9081,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-invoices-you-for-air-yet.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-invoices-you-for-air-yet.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md",
@@ -28682,6 +28718,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-plate-went-around-the-other-way.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-price-of-lying-down.md",
+   "title": "The price of lying down",
+   "bytes": 7938,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-price-of-lying-down.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-price-of-lying-down.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md",
    "title": "The rules of a house with eleven people in it",
    "bytes": 8992,
@@ -29069,6 +29114,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-out-the-hug-and-put-in-a-card-reader.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-treat-it-like-a-hygiene-problem.md",
+   "title": "They treat it like a hygiene problem",
+   "bytes": 8563,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-treat-it-like-a-hygiene-problem.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-treat-it-like-a-hygiene-problem.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wouldve-rather-had-him-at-supper.md",
    "title": "They would've rather had him at supper",
    "bytes": 26514,
@@ -29359,7 +29413,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 39111,
+   "bytes": 39408,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",

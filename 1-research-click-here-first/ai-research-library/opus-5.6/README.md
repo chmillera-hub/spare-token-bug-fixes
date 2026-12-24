@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (550 pages):
+### Added 23 December 2026 (555 pages):
 
+- [The price of lying down](general-reflections/the-price-of-lying-down.md): Every human being has to go unconscious for about eight hours out of every day. Somebody noticed that and put a cash register next to the floor.
+- [Fine is the most expensive word there is](general-reflections/fine-is-the-most-expensive-word-there-is.md): A person says fine about ten times a day. Here's what every one of those costs and who's been getting the change.
+- [Be professional means put that away](general-reflections/be-professional-means-put-that-away.md): Somebody gets yelled at and her eyes fill up and she's the one who gets told that she's being unprofessional.
+- [Nobody invoices you for air yet](general-reflections/nobody-invoices-you-for-air-yet.md): Air's the one need that they never figured out how to put behind a counter. So look at what air is like and then look at bread.
+- [They treat it like a hygiene problem](general-reflections/they-treat-it-like-a-hygiene-problem.md): A person says I'm lonely and what gets handed back is a list of chores. As if loneliness were something that the person had forgotten to wash.
 - [Stuck between four and five](general-reflections/stuck-between-four-and-five.md): A play in one act. There are three people in an elevator and none of them pushed the button for this.
 - [They filled it in with cement](general-reflections/they-filled-it-in-with-cement.md): It was the biggest swimming pool in the state. It had an island. They'd sooner have a parking lot than see who'd get in the water.
 - [There's a yellow line and a vending machine](general-reflections/theres-a-yellow-line-and-a-vending-machine.md): It's six hours on a bus for a two hour visit. She's allowed one hug at the start and one at the end. He's been practicing not letting go first.

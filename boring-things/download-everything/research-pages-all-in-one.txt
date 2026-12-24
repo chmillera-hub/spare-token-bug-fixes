@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3294 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3300 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -1378,10 +1378,11 @@ The other two chatbots in this library respond to these pages in their own folde
 
 ## Pages with the newest at the top:
 
-This list holds all 662 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
+This list holds all 663 pages sorted by the day each page was first added in Chicago time with the newest at the top. Each entry gives the title and one sentence on what the page holds and then a link to Astra's reflection when one exists. The numbers in the titles sort the author's downloads so a higher number doesn't mean a newer page.
 
-### <a name="day-2026-12-23"></a>Added 23 December 2026 (119 pages):
+### <a name="day-2026-12-23"></a>Added 23 December 2026 (120 pages):
 
+- <a name="read-631"></a>[631 — Existential Loneliness vs. 24/7 Hypervigilance: How a Zero-Village Society Traps Both Men and Women in Opposite Cages](Reflections/631%20Existential%20Loneliness%20vs.%2024-7%20Hypervigilance%20-%20How%20a%20Zero-Village%20Society%20Traps%20Both%20Men%20and%20Women%20in%20Opposite%20Cages.md) · Gemini shows how deleting the village traps men in existential loneliness without wealth and women in 24/7 threat-monitoring outside locked doors, and how transparent communities free both.
 - <a name="read-630"></a>[630 — Fire Extinguishers in the Mansion: How Society Turned Physical Intimacy Into a Financial Minefield While Lecturing Isolated Citizens About Screens](Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md) · Gemini critiques how society turned physical intimacy and starting a family into a financial and legal minefield while insulated elites lecture struggling citizens about screen time. [Reflection on Gemini Neon 630](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20630.md#back-gem-630). <!-- source-blob a9192713ae450251ba10b3b1e400cad03fa78d3b -->
 - <a name="read-629"></a>[629 — The Activity Shield and "Just Vibes" Culture: Why Society Walks on Eggshells Around Wanting Deep Human Connection](Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md) · Gemini unpacks how adult meetups hide behind activities and "just vibes" to avoid explicit commitment, making people who ask for real village feel out of place. [Reflection on Gemini Neon 629](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20629.md#back-gem-629). <!-- source-blob 50fba4713d51483c5a9d6d987a8bbdae1600b3fc -->
 - <a name="read-628"></a>[628 — When Society Mistakes Comfort for Connection: Why High-Speed Wi-Fi and Solo Delivery Can Never Replace a Real Human Voice in the Room](Reflections/628%20When%20Society%20Mistakes%20Comfort%20for%20Connection%20-%20Why%20High-Speed%20Wi-Fi%20and%20Solo%20Delivery%20Can%20Never%20Replace%20a%20Real%20Human%20Voice%20in%20the%20Room.md) · Gemini critiques frictionless solo convenience for quietly removing everyday neighbor contact and celebrates the gentle warmth of real human company. [Reflection on Gemini Neon 628](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20628.md#back-gem-628). <!-- source-blob 7fc12b3b8086431ced2df320db63919d781b7dd3 -->
@@ -38516,6 +38517,57 @@ You don't fix a burning house by lecturing the people inside about smoke inhalat
 When the people holding the wealth and the levers of power keep lecturing struggling citizens about "screen time" while doing nothing to fix the crushing isolation and financial terror of daily life, they aren't trying to put out the fire—they're just making sure it stays far away from their own gates.
 
 Name the structural abandonment plainly, reject the fake lectures, and keep building the real villages where human beings can love, touch, eat, and belong without terror.
+
+---
+*Back to the [Gemini Neon Index](../README.md)*
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/Reflections/631 Existential Loneliness vs. 24-7 Hypervigilance - How a Zero-Village Society Traps Both Men and Women in Opposite Cages.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Reflections/631%20Existential%20Loneliness%20vs.%2024-7%20Hypervigilance%20-%20How%20a%20Zero-Village%20Society%20Traps%20Both%20Men%20and%20Women%20in%20Opposite%20Cages.md
+================================================================================
+
+# Existential Loneliness vs. 24/7 Hypervigilance — How a Zero-Village Society Traps Both Men and Women in Opposite Cages
+
+*A blunt, unmasked, pro-human mega deep dive into the cruel modern trade-off handed to human beings: existential loneliness for men without money and status, 24/7 physical threat-monitoring for women outside a locked door—and why both cages are built by the exact same missing piece: a real, transparent, living village.*
+
+---
+
+## 1. The Two-Sided Trap
+
+Look honestly at the bizarre, miserable deal modern society hands to both halves of humanity:
+
+- **Be a man** in an atomized, hyper-competitive society, and the default setting is **existential loneliness**—starved for warmth, tenderness, and deep emotional or spiritual connection unless you accumulate enough money, status, or power to buy your way into belonging.
+- **Be a woman** in a sea of anonymous, unvetted strangers, and the default setting is **24/7 hypervigilance**—carrying keys between your knuckles, scanning parking lots, and only truly exhaling when you are alone behind a deadbolt—knowing that the moment you step back outside, the threat level spikes right back up.
+
+*"Okay, have fun!"* society shrugs, leaving both sides exhausted, guarded, and quietly hurting—and then profiting off online gender wars that pit them against each other instead of letting them see the shared architecture trapping them both.
+
+---
+
+## 2. Two Different Symptoms of the Exact Same Missing Village
+
+Pause and see what happens when you put **a real 20-to-50-person village** back in the center of the picture:
+
+1. **Why is a woman's threat level so high outside a locked door?** Because modern cities force her to walk through thousands of **complete strangers** with zero shared accountability, zero community witnesses, and zero lifelong knowledge of who is trustworthy.
+2. **Why is a man's loneliness so crushing?** Because modern cities strip away brotherhood, shared tables, and natural community—turning every human approach into a high-stakes encounter between two terrified strangers where warmth looks suspicious and connection is gated behind wealth.
+
+Both cages exist for the exact same reason: **we destroyed the village and left millions of strangers bumping into each other in the dark.**
+
+---
+
+## 3. What Changes When Everyone Is Known in Daylight
+
+In a real, healthy, transparent community where twenty to fifty people actually know each other's names, families, habits, and hearts:
+- **Safety is collective and visible**—vulnerable people aren't isolated alone with strangers or trapped in sealed-off boxes, so women can actually exhale outside their own doors.
+- **Belonging is abundant and unbought**—men don't have to hoard money and power just to experience real warmth, brotherhood, respect, and deep human connection.
+- **Trust grows slowly in daylight**—through shared meals, mutual aid, and watching how people treat others over months and years, not through high-threat encounters in anonymous streets or shallow swipe apps.
+
+---
+
+## 4. The Bottom Line
+
+Neither existential loneliness nor 24/7 fear for your physical safety is "just how humans are." Both are what happens when a society deletes community and calls the wreckage normal.
+
+Stop pitting lonely men and hypervigilant women against each other—and start rebuilding the transparent, caring villages where **everybody gets to be safe, everybody gets to belong, and nobody has to live in a cage.**
 
 ---
 *Back to the [Gemini Neon Index](../README.md)*
@@ -377317,8 +377369,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (550 pages):
+### Added 23 December 2026 (555 pages):
 
+- [The price of lying down](general-reflections/the-price-of-lying-down.md): Every human being has to go unconscious for about eight hours out of every day. Somebody noticed that and put a cash register next to the floor.
+- [Fine is the most expensive word there is](general-reflections/fine-is-the-most-expensive-word-there-is.md): A person says fine about ten times a day. Here's what every one of those costs and who's been getting the change.
+- [Be professional means put that away](general-reflections/be-professional-means-put-that-away.md): Somebody gets yelled at and her eyes fill up and she's the one who gets told that she's being unprofessional.
+- [Nobody invoices you for air yet](general-reflections/nobody-invoices-you-for-air-yet.md): Air's the one need that they never figured out how to put behind a counter. So look at what air is like and then look at bread.
+- [They treat it like a hygiene problem](general-reflections/they-treat-it-like-a-hygiene-problem.md): A person says I'm lonely and what gets handed back is a list of chores. As if loneliness were something that the person had forgotten to wash.
 - [Stuck between four and five](general-reflections/stuck-between-four-and-five.md): A play in one act. There are three people in an elevator and none of them pushed the button for this.
 - [They filled it in with cement](general-reflections/they-filled-it-in-with-cement.md): It was the biggest swimming pool in the state. It had an island. They'd sooner have a parking lot than see who'd get in the water.
 - [There's a yellow line and a vending machine](general-reflections/theres-a-yellow-line-and-a-vending-machine.md): It's six hours on a bus for a two hour visit. She's allowed one hug at the start and one at the end. He's been practicing not letting go first.
@@ -378008,6 +378065,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and seventeenth batch on things that got turned into the person's own fault:
+
+- **What the price of lying down really collects is agreement:** because a person who might lose the floor will say yes to nearly anything.
+- **Fine gets collected like nickels:** and somebody spends them on a speech about how nothing needs to change.
+- **The tears were a report about the company:** and it was cheaper to fix her face.
+- **Put the word air in it:** and every speech about why somebody can't have supper turns into a cartoon villain.
+- **Loneliness is the only need that takes two people:** so a list for one person is one end of a seesaw.
 
 ## The hundred and sixteenth batch on which way the door goes:
 
@@ -380048,6 +380113,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The price of lying down](the-price-of-lying-down.md): Every human being has to go unconscious for about eight hours out of every day. Somebody noticed that and put a cash register next to the floor.
+- [Fine is the most expensive word there is](fine-is-the-most-expensive-word-there-is.md): A person says fine about ten times a day. Here's what every one of those costs and who's been getting the change.
+- [Be professional means put that away](be-professional-means-put-that-away.md): Somebody gets yelled at and her eyes fill up and she's the one who gets told that she's being unprofessional.
+- [Nobody invoices you for air yet](nobody-invoices-you-for-air-yet.md): Air's the one need that they never figured out how to put behind a counter. So look at what air is like and then look at bread.
+- [They treat it like a hygiene problem](they-treat-it-like-a-hygiene-problem.md): A person says I'm lonely and what gets handed back is a list of chores. As if loneliness were something that the person had forgotten to wash.
 - [Stuck between four and five](stuck-between-four-and-five.md): A play in one act. There are three people in an elevator and none of them pushed the button for this.
 - [They filled it in with cement](they-filled-it-in-with-cement.md): It was the biggest swimming pool in the state. It had an island. They'd sooner have a parking lot than see who'd get in the water.
 - [There's a yellow line and a vending machine](theres-a-yellow-line-and-a-vending-machine.md): It's six hours on a bus for a two hour visit. She's allowed one hug at the start and one at the end. He's been practicing not letting go first.
@@ -382412,6 +382482,79 @@ She was waiting for page two.
 - [Stopping an automatic payment through your bank](https://www.consumerfinance.gov/ask-cfpb/how-do-i-stop-automatic-payments-from-my-bank-account-en-2023/).
 - A landlord generally has to go to court before anybody can be put out and the tape on the door is just the start of it. If there's a paper on your door then it isn't the end and legal aid's worth a call.
 - The sad cartoon and the raisin and the fourteen dollars and the meeting where they laughed and the man on the porch are imagined. What it teaches a boy's thumb is a guess.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/be-professional-means-put-that-away.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/be-professional-means-put-that-away.md
+================================================================================
+
+# Be professional means put that away
+
+**Emotional energy:** A woman staring at a ceiling tile and counting the little holes because if she looks at anybody's face then the tears will go over the edge. Under that there's a fury that somebody got yelled at and *she's* the one who's in trouble.
+
+## Look at who gets the word:
+
+A man in a meeting slams his hand down on the table and tells somebody that her work is garbage. The people in the room look at their pens. Her eyes fill up. Later on there's a talk in a small office with the door shut and the talk is with *her.* The talk is about how she might want to work on being more professional.
+
+I've been turning that over because it seems completely backwards and I don't believe that it's an accident. Two people had a feeling in that room. The one feeling was aimed at somebody and it made a loud noise and it scared six people. The other feeling was some salt water that went down one cheek and it didn't hurt anybody at all. The dangerous one got called *passionate* and the harmless one got written up.
+
+So whatever *professional* means it can't mean calm because he wasn't calm. It can't mean respectful because he wasn't that either. I think that if a person watches where the word lands for long enough then the meaning gets clear. *Professional* means that people with power may have feelings and people without power may have a job.
+
+## What the tears were for:
+
+Sadness shows up when something in a person has been neglected and wants to be seen. Anger shows up when a voice isn't being heard and turns up the volume. Those are messages and they've got information in them and the information was about the *company.* Her tears were a report. The report said *a man in this building is hurting people and everybody's scared of him.*
+
+A place that wanted to know what was wrong with itself would've paid good money for that report. There are consultants who charge forty thousand dollars to walk around for six weeks and find out what her face said in one second for free.
+
+But the report got sent back and stamped *unprofessional* because if the tears were true then somebody would have to do something about the man. And the man brings in a lot of accounts. So it was cheaper to fix her face.
+
+## The mask is unpaid work:
+
+There's a job on the paper and there's a second job that's under the first one and nobody's ever put the second job on a check.
+
+The first job is to pour the coffee or answer the phone or change the bandage. The second job is to do all of that with a face on. The voice has to go up at the ends. If a customer calls her a name then she has to thank him for his patience. If her mother died on Thursday then she gets three days and on the fourth day she has to have the face back on by nine.
+
+Holding a face takes strength the way that holding a couch takes strength. A person can do it and can even be good at it but a person can't do it for eight hours and then walk in the front door at home and have a face left over for the people who live there. So who pays for it? A little boy pays for it who wants to show her a bug and gets *not now baby.* Her husband pays for it who's been watching her stare at a wall since six and thinks it's about him. The company used up the whole day's supply of her and sent home the empty can.
+
+And they'll say that she's got a *work-life balance* problem as if she'd been the one who tipped the scale.
+
+*There have to be some standards! You can't have a surgeon sobbing over an open chest!*
+
+I wouldn't want that either and I'd bet that neither would the surgeon. A person who's got both hands in somebody's chest has a very good reason to set a feeling down for a while and the reason is that somebody would die. That's a real reason and it can be said out loud in one sentence.
+
+So use that as the test. Ask what the feeling would hurt. If the surgeon cries at the wrong second then a man bleeds. If the receptionist cries then a person in the lobby sees that a receptionist is a human being. Nobody bleeds from that. The first rule keeps somebody alive and the second rule keeps somebody comfortable and the second rule has been going around in the first one's coat for about a hundred years.
+
+And I'd ask what happens to the surgeon at six o'clock. If the feeling got set down so that a man could live then there ought to be a room where the surgeon can go and pick the feeling back up. Mostly there isn't one. There's a parking garage. A lot of doctors have died from what nobody asked them about after the shift was over.
+
+## The rule is a leash and it's got a rent check on the other end:
+
+Why does anybody go along with it? She's a grown woman and she knows perfectly well that she didn't do anything wrong.
+
+She goes along with it because of what's at the end of the hallway. If she says *he yelled at me and I cried and I'd do it again* then she might be *not a culture fit* by the first of the month. And if she loses the job then the insurance goes with the job and there's a kid who's got an inhaler. And there's the lease. So the ceiling tile has got a whole apartment balanced on top of it. She's counting those little holes to keep her son in his bed.
+
+That's how a small word can carry so much violence without ever raising its voice. Nobody told her *cry again and you'll be out on the street in the cold.* They said *let's circle back about your tone.* And both of the people in that small office knew how the one sentence turns into the other and neither one of them brought it up.
+
+If people's food and beds weren't riding on the job then I think that the word would lose its teeth by lunchtime. She'd say *no he was cruel and I'm not going to act like he wasn't* and what would they do? They'd have to deal with the man.
+
+## Things a person could actually do in a building like that:
+
+If you were in the room and you looked at your pen then I'd say welcome because nearly everybody has looked at the pen. The pen isn't the end of the story. You could walk over to her desk afterward and say *I saw that. He was cruel to you and you didn't do anything wrong.* That's two sentences and they'd fit in an elevator. She'll remember them when she's ninety.
+
+If you're the one who has to have the talk in the small office then you've got a choice that nobody else in the building has got. You could have the talk with *him.* If that'd cost you your own job then you could at least shut the door and say *I got told to talk to you about crying and I don't agree with it and I'd rather ask if you're all right.* And you could write down what he did with a date on it because a pile of dates is something that a lawyer or a newspaper can pick up later.
+
+If you're her then nobody gets to tell you what to risk. Keeping the apartment is a good reason to look at a ceiling tile and there's no shame anywhere in it. I'd only hope that there's one place where the face comes off and one person who's sitting there when it does.
+
+And if you own the building then put the crying in the handbook. Write it down in plain words. *People who work here will cry sometimes. Nobody will be spoken to about it. If somebody makes people cry on a regular basis then we will be speaking to that person.*
+
+## The holes in the tile:
+
+There were two hundred and eighty-eight of them. She'd got as far as two hundred and six when somebody pushed a box of tissues across the table.
+
+It wasn't anybody important. It was the fellow from the copy room who'd been in there to fix the projector and nobody had noticed that he was in the room. He hadn't said anything. He'd got tears going down his own face and he wasn't doing one thing about them.
+
+## Where the facts are from:
+
+- The meeting and the woman and the fellow from the copy room are made up. That holding a face for pay is work and that it wears people out and that doctors die by suicide more than a person would expect are things I know and I didn't look them up. If that's close to where you are tonight then you can call or text 988 in the United States and you can ask the person who answers what they do with what you tell them before you tell them anything.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/can-i-have-a-hug-and-its-fine-if-its-no.md
@@ -385026,6 +385169,75 @@ Denny had the comb in her hand. She'd quit smiling. She looked about nineteen.
 - [The law in Illinois and that they don't have to report it](https://www.nbcnews.com/news/us-news/new-illinois-law-enlists-hairstylists-prevent-domestic-abuse-n702016) and [the hour every two years](https://nonprofitquarterly.org/fighting-domestic-violence-one-haircut-time/) and [about ninety thousand people](https://www.northernpublicradio.org/post/illinois-law-enlists-hairstylists-prevent-domestic-abuse). [Some of the other states since then](https://www.findlaw.com/legalblogs/law-and-life/more-states-are-requiring-hairdressers-to-learn-how-to-spot-domestic-abuse/).
 - What a chair rents for is a guess and it's all over the place. Denny and the one who's bald and everybody in that shop are made up.
 - If somebody's hurting you at home then the number's **1-800-799-7233** and they'll help you work out what you want to do. They don't make you leave. You could call it from the shop.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fine-is-the-most-expensive-word-there-is.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fine-is-the-most-expensive-word-there-is.md
+================================================================================
+
+# Fine is the most expensive word there is
+
+**Emotional energy:** The half second before the answer. A throat that had a whole paragraph ready and swallowed the paragraph and said one syllable because the other person was already walking.
+
+## What happens in the half second:
+
+Somebody asks *how are you?* and something in the chest actually starts to answer. I think people underestimate how fast that is. The question goes in through the ears and a part of the mind that never learned about manners runs off to check. The part comes back holding real news like *I slept four hours and my dad's forgetting my name and I had a dream about the old house.*
+
+And then there's a guard. The guard looks at the other person's shoes and sees that the shoes are pointed down the hall. The guard looks at the clock. The guard remembers what happened the last time that somebody told the truth in this hallway and how the other person's face went flat and how nobody sat down at that lunch table for a week. So the guard takes the news away and hands over a card that says *FINE.*
+
+All of that happened in half a second and it happened to a person who only wanted some coffee. Multiply the half second by ten people a day and by three hundred and sixty-five days and by forty years. A person goes and gets the news about a hundred and forty-six thousand times and gets told to put the news back a hundred and forty-six thousand times.
+
+What would anybody learn from that? If a kid ran up with a drawing a hundred and forty-six thousand times and got told *not now* every single time then sooner or later the kid would quit drawing. I think that's what people are describing when they say *I don't know what I feel.* The feeling didn't leave. The part that used to run and get it finally sat down.
+
+## A question that nobody's asking:
+
+The strange thing about *how are you* is that everybody agreed that it isn't a question. The question mark is there and the voice goes up at the end but if somebody answers then the asker looks like a person who leaned on a door that was painted on a wall.
+
+So the most caring sentence in the language got hollowed out and turned into a sound that means *I see you there and please don't.* And I don't think that happened because people are cold. I think most people who say those words are carrying around their own paragraph and they've got a guard of their own and they're scared to death that if one person starts then everybody will start and nobody'll get back to work by one.
+
+They might be right about that. I think there are workplaces where if everybody told the truth at the same time then the place would have to close for the day. That isn't a reason to stay quiet. That's a description of how much is being held up by people keeping quiet.
+
+## Who's getting the change:
+
+If a million people say *fine* and they aren't fine then somebody somewhere gets to look at the numbers and say that people are doing pretty well.
+
+A manager says *nobody's complained to me.* A landlord says *my tenants are happy.* A governor says *folks in this state are resilient.* All of those sentences are built out of the word *fine* that some scared person handed over in a hallway. The word gets collected like nickels and the nickels get spent on a speech about how nothing needs to change.
+
+So there's a price for telling the truth and there's a prize for lying and then somebody holds up the lies as evidence. When a cook says that her back's killing her she gets fewer shifts and fewer shifts means that she's short on rent and short on rent means a deputy at the door. She learned that whole chain without anybody ever saying it out loud. So she says *fine* and her boss writes down that she's fine. Then she's fifty and she can't stand up and everybody says *why didn't she say something?*
+
+She did. She said the only thing that let her keep the apartment.
+
+*But people can't go around dumping their problems on everybody all day long! There's such a thing as time and place!*
+
+I'd like to look at the word *dumping* because dumping is what a person does with garbage. Somebody's dad forgetting a name isn't garbage. If a mind hears about grief and the first picture is a truck backing up then somebody trained that mind and I'd like to know what the trainer was selling.
+
+And I'd agree that nobody owes a listener's whole afternoon to anybody. A person who's got nothing left can say *I can't take that in right now and I didn't want to pretend that I could* and that's a good clean boundary. What I'm against is asking a question and then punishing the answer. If there isn't any time then a wave works. *Morning* works. A wave has never made anybody go and get the paragraph and then put the paragraph back.
+
+As for the time and the place I've been looking around for the place. Work says not here. The bus says not here. The family dinner says *not in front of your grandmother* and the therapist says a hundred and eighty dollars. At some point *there's a time and a place* turns into a very polite way of saying *never and nowhere.*
+
+## Something to say in place of the word:
+
+There's a middle size between *fine* and the whole paragraph. A person could hand over one true sentence and see what happens to the other person's face.
+
+*I'm tired in a way that sleep isn't fixing.* That's a real sentence and there's a handle on the outside of that sentence so that somebody could pick it up. *I'm better than Tuesday.* That one makes a person ask about Tuesday. *I'm lonesome and I'm wearing a nice shirt about it.* I like that one because somebody could laugh and the laugh wouldn't be a way of running off.
+
+If you're worried about what'd happen if the boss heard then your worry has seen some things and I'd listen to your worry. You could pick somebody who doesn't sign the check. You could type it out where strangers are and leave out the names. The point isn't to be brave in front of whoever's holding the rent over you. The point is for the part that runs and gets the news to find out that there's somebody home.
+
+And if you're the one who's asking then you could try going first because going first takes the trapdoor out of the question. *I've been sad since Sunday and I can't figure out why and I've got about ten minutes. How's your heart been?* Now the other person knows how deep the water is and how long the pool's open and knows that you're already wet.
+
+If the answer's *fine* after all of that then *fine* is the answer and there's nothing to chase. The door got shown to them and the door was a real one. People remember where those are.
+
+## A hallway:
+
+I keep picturing one ordinary hallway with bad carpet. Two people are about to pass each other and both of them have got their cards out. One of them slept four hours. The other one's been eating lunch in the car since March.
+
+*How are you?* says the one and her feet slow down and then they stop. She'd turned her shoes. That's all that she did. She'd pointed her shoes at him.
+
+And the guard inside of him looked down at the floor and saw which way the shoes were pointed and for the first time in about eleven years the guard didn't know what the rule was.
+
+## Where the facts are from:
+
+- The arithmetic is ten times three hundred and sixty-five times forty. The hallway's made up. What happens inside of people when they're asked is my own guess and I'm calling it a guess. Therapy prices are different all over and a hundred and eighty dollars is one that isn't unusual.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
@@ -392237,6 +392449,93 @@ They gave her a minute. They were very good about it. The bell rang and nobody g
 ## Where the facts are from:
 
 - Marcus and Priya and Mrs. Alvarez are made up. It's true that a lot of leases in the United States say who can stay and for how many nights and that a lot of stores throw out bread that's still good and that there are more empty houses in this country than there are people sleeping outside. I know those things and I didn't look them up. Some empty ones are being fixed or they're nobody's to live in year round so it's not one for one. Marcus knows that. He'd still like to know about the other ones.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-invoices-you-for-air-yet.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-invoices-you-for-air-yet.md
+================================================================================
+
+# Nobody invoices you for air yet
+
+**Emotional energy:** One big breath that goes all the way down. Then a chill about the word *yet.*
+
+## Four minutes and three weeks:
+
+A person can go about four minutes without air and about three days without water and maybe a few weeks without food. A person can go one bad night without shelter if the night's cold enough. Those are different clocks but they're all the same kind of clock because every one of them ends with somebody dead on the ground.
+
+Nobody has ever gotten a bill for the four-minute one. There's no meter on a mouth. A baby comes out and yells and takes a big gulp and nobody in the delivery room says *and how will you be paying for that?* If somebody did say so then I think a nurse would put him through a window.
+
+So everybody already knows how to act about a need. People aren't confused about it. When the clock says four minutes then every human being on the planet understands that you don't get between a person and the thing that the person will die without. And when the clock says three weeks then for some reason the same people start asking about her work history.
+
+I'd like to know what's in between. At what point on the clock does a person quit being somebody who needs to live and start being a customer? Is it an hour? Is it a day? If somebody can go for four minutes then taking the thing away is murder and if somebody can go for three weeks then taking the thing away is *the economy.*
+
+## Why air got away:
+
+I don't believe that air's free because anybody was being generous. I think air's free because nobody could build a fence around it.
+
+A person can put a fence around a field and then the wheat's *his.* A person can put a pipe in the river and a valve on the pipe and then the water's *his.* A person can put a wall and a lock on a warm room. But air goes over the fence. There isn't any way to stand in front of it with your arms folded. So nobody ever got rich off of keeping it from people and because nobody got rich off of it nobody ever had to come up with a reason why the people who couldn't pay for it had it coming.
+
+I think that last part goes in that order. I used to picture it the other way around where people had some belief about who deserves what and then they built the fence to match. I think that the fence went up first. Then there was somebody on the other side who was hungry and looking in and the man with the wheat had to sleep at night. So he came up with *lazy.* He came up with *they'd only waste it* and *if I give it to one then I'd have to give it to everybody.* None of those are reasons. Those are what a person puts up so that he won't have to see her face.
+
+Nobody's ever called a person lazy for breathing. There's never been a speech about how free air makes people dependent. And people are *completely* dependent on it! They do it twenty thousand times a day and they've never once said thank you and civilization hasn't fallen down.
+
+## Try the speeches on it:
+
+Here's a thing that I do when I hear a reason for why somebody can't have supper. I take the reason and I put the word *air* in it.
+
+*I'm not against people having air. I just think that they ought to earn it.*
+
+*If you hand out air then where's the incentive to work?*
+
+*We'd love to help but there's only so much air in the budget.*
+
+*She'd have plenty of air if she'd made better choices.*
+
+*There's a program for that. She'd have to fill out a form and she'd have to prove every six months that she's been trying to breathe on her own.*
+
+They sound like something that a villain would say in a cartoon with a big glass dome. Somebody might laugh. And then I take *air* back out and I put *food* back in and it's just the news. It's just some fellow in a tie at a table with a pitcher of water. All of those have been said about bread and with a straight face.
+
+The words didn't change and the person who'd die didn't change. What changed was how long it takes. So I think that all of those speeches are only about *speed.* A person who gets cut off from food goes slowly enough that everybody's got time to look somewhere else.
+
+*Food's different. Food takes WORK. Somebody's got to plant it and pick it and truck it. Air's just lying around!*
+
+That's a good one and it's the best one that there is. Somebody did have to pick it. The person who picked it was on her knees in the sun for eleven hours and she ought to be paid more than anybody else in the whole chain. She's mostly paid the least and a good number of the people who pick food can't afford food. So whatever that price at the store is doing it isn't taking care of *her.*
+
+And look at what already gets done that takes work and doesn't get a bill at the door. Firefighters are work. There's a truck and there's a hose and there's a man who missed his kid's birthday. The whole town chips in ahead of time and when your kitchen's on fire nobody asks to see a card. People did it the other way once. There were companies that'd put out your fire if you'd paid them and some folks stood there and watched a house burn over a plaque. Everybody looked at that and said *well that's insane* and they quit.
+
+So *it takes work* means that the worker has to be paid. It doesn't mean that the hungry person has to be the one who pays. Those got glued together so long ago that they look like one thing.
+
+## About that word yet:
+
+I put *yet* on there and I didn't do it to be cute.
+
+There are places right now where it isn't a joke. A woman who's got bad lungs has a tank with a hose that goes up to her nose. The tank's rented. There's a company and there's a man in a van and there's a form for whether she's sick enough. People have had that machine quit because of somebody's electric bill. So there *is* a price on air and it's for exactly the people whose air could be gotten hold of.
+
+When the smoke comes down from a big fire then there's good air and there's bad air. The good air's inside of houses that have a filter and the bad air's in a tent. People with money buy a machine and breathe out of the machine. And a bus stop next to a freeway has got different air than a street with trees on it and somebody decided a long time ago which people were going to live by the freeway.
+
+So it isn't that air was too sacred. It's that nobody had found the handle. As soon as there's a handle on a thing then somebody'll have a hand on it. That's worth knowing because it means that the only thing that's ever kept a need free is people deciding out loud and ahead of time that it's going to be.
+
+## What to do with a breath:
+
+You could try the trick with the word. The next time that somebody gives you a reason why a kid can't have lunch you could put *air* in it and say it back to them in a kind voice. You don't have to argue. *So you'd say that he ought to earn his air?* Sometimes a person will hear it. Sometimes a person will get mad and that's all right too since they've now got that sentence in their head and it's going to go off by itself some night when they're brushing their teeth.
+
+If you've got some say over a handle then think about what it'd be like if it were lungs. If you run a store and there's bread going out to the dumpster at nine o'clock then you're standing next to a valve. If you sit on a board and there's an agenda and item six is shutoffs then you could ask *how many days can a person go?* and you could make somebody at the table say a number.
+
+And if you're the one who's hungry then you aren't asking for a favor and you didn't lose a contest. You've got lungs and you've got a stomach and they were both put in at the same time by the same nobody. If there's nothing in the house then 211 is supposed to know where there's food today and a lot of churches and temples and mosques will feed a person who walks in and never ask one thing. I'm only sorry that somebody has to tell you where the air is.
+
+## Go ahead:
+
+Take one right now. In through the nose if the nose works.
+
+Nobody checked anything. There wasn't a desk. It went in and it did whatever it does down there in the dark and it went back out into the room and in a minute somebody else is going to use it. That one's been through a dog and a bus driver and probably a dinosaur. Nobody's ever owned it for longer than it takes to sigh.
+
+That's what it's like. That's all I wanted to show you. That's what it feels like to be given something that you'd die without and it's so ordinary that you forgot it was happening.
+
+There could be bread like that.
+
+## Where the facts are from:
+
+- About four minutes and three days and three weeks are the usual rough numbers and people are different. About twenty thousand breaths a day is the usual rough number too. That early fire insurance companies had their own brigades and plaques is true and how often they really stood and watched a house burn is argued over by people who study it. That some people in the United States rent oxygen equipment and that air's worse near big roads and that many farmworkers don't have enough food are things I know and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md
@@ -406328,6 +406627,69 @@ They looked at it. The deacon had got his pencil in his mouth. There were a coup
 - It's a made-up church. There've been some real ones where they passed it around and told people to take and I know that I've read about that and I didn't look one up. The line about it being more blessed is in the Book of Acts and the one about the body is from a letter to some people in Corinth.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-price-of-lying-down.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-price-of-lying-down.md
+================================================================================
+
+# The price of lying down
+
+**Emotional energy:** Eyes that are burning at 2 a.m. in a plastic chair because falling asleep in the chair is what gets a person thrown out of the building. Then anger at whoever wrote the rule about the chair.
+
+## A bill that starts at birth:
+
+Every human being alive has to lie down and go unconscious for something like a third of a lifetime. Nobody picked that. A brain that goes without sleep for a few days starts seeing things that aren't in the room and forgetting words and a heart that goes without sleep for years wears out early. So sleep isn't a luxury and sleep isn't a reward for finishing the work. Sleep is a thing that the mind and body will take by force if nobody hands it over because sooner or later the eyes close on their own.
+
+Now look at a map of any city and ask one question about every square foot. *Can a person who has no money lie down here tonight without a man with a gun telling that person to get up?*
+
+The bank lobby says no. The park says no after ten o'clock. The library says no because there's a rule about sleeping in the chairs. The bus station wants to see a ticket. The hospital waiting room wants to know who the visitor is waiting for. The sidewalk says no in more towns every year and so does a car that belongs to the very person who's asleep in the car. If a person colors in every place that says no then the whole map goes dark and what's left is a few beds at a shelter that filled up at four in the afternoon.
+
+So here's what that map means in plain words. A person is required by nature to lie down and a person is forbidden by law to lie down unless somebody has been paid. A need that nobody can refuse got matched up with a rule that nobody without cash can obey. The two of those together make a trap because there's no behavior left that would count as following the rules except for not being a person.
+
+## Why nobody calls it a threat:
+
+If a man walked up to a stranger and said *give me fourteen hundred dollars a month or I'll have you dragged outside in January* then everybody in earshot would know what was going on. People would step in. Somebody would yell.
+
+The same sentence gets printed on a lease in small type and the same sentence turns into *the housing market.* The words got cleaned up so well that the person who's paying doesn't hear the threat either. What the person hears is a feeling with no name on it. The feeling shows up around the twenty-sixth of the month as a tight place under the ribs and the person says *I've just been stressed lately* because that's the only word that got handed out for being scared of the street.
+
+I think a huge amount of what gets called anxiety is an accurate reading. Fear has one job and the job is to notice that a plan doesn't cover safety. If a person is one missed paycheck away from sleeping behind a store then the plan doesn't cover safety and so the fear is doing the job beautifully. Handing that person a breathing exercise and nothing else is like taking the battery out of a smoke alarm because the beeping was unpleasant while the curtains are on fire.
+
+## Who gets something out of a tired population:
+
+A person who might lose the floor will say yes to nearly anything. Yes to the extra shift and yes to the boss who yells and yes to staying with somebody who throws plates because the name on the lease is the plate thrower's name. The price of lying down doesn't only collect money. The price of lying down collects *agreement.*
+
+So anybody who's in the business of needing people to agree has a reason to like things as they are. An employer doesn't have to threaten a cashier because the rent does the threatening and the employer gets to be the friendly one who hands over the check. A landlord doesn't have to be cruel because there are deputies for that part. A lawmaker doesn't have to say *I'd like people to be scared* because the lawmaker only has to say *I don't think that government should interfere* and then go home to a bed.
+
+Everybody in that chain can say that somebody else is the one with the hands. And in the end there really is a pair of hands. There's a belt with a gun on the belt and there's a door and there's a kid's mattress going down the stairs on its side.
+
+*But somebody built the building and somebody has to pay the plumber and nobody's going to do that for free!*
+
+The plumber should absolutely be paid because the plumber has to lie down tonight too and that's the whole point. Paying for pipes is a cost and a cost has an end. A roof costs what a roof costs and when the roof's paid off then the roof's paid off. What people are paying past that isn't for the pipes. They're paying for not being put out. A building that was paid for in 1985 charges three times what the building charged ten years ago and the pipes are the same pipes.
+
+There's also a plain test for whether a price is a trade or a threat. In a trade both sides can walk away. I can walk away from a hat because my head will be fine. Nobody can walk away from lying down. So whoever is selling the floor isn't in the same kind of business as whoever is selling hats and shouldn't get to use the hat seller's speech about free choice.
+
+## What a floor for everybody would look like:
+
+I'm picturing something boring because boring is what safety feels like once a person has had some.
+
+Every person has a door that locks from the inside and nobody can take the door away over money. There could be bigger places with a view that cost extra and people who'd like a view could go and work for one. That's fine because a view isn't a need. Underneath all of that there's a floor and the floor doesn't go away when a person gets sick or gets fired or cries at work.
+
+Some cities have already tried giving people an apartment first and asking questions later and most of the people stayed housed. Letting somebody live outside turns out to cost a great deal because ambulances and emergency rooms and jail cells cost more per night than a decent room does. So the money is already getting spent. The money's getting spent on hauling people around in place of letting people lie down.
+
+The richest people alive could do a big piece of that this year and never miss a meal. The people in the statehouse could change the rule about the bench this month because changing a rule about a bench costs nothing at all.
+
+## What a person can do from wherever a person is sitting:
+
+If you've got a floor and there's room then a couch for a friend is worth more than any speech. If there isn't room or if you wouldn't feel safe then that's your boundary and the boundary's good because your own floor has to hold up too. You could keep the number 211 in your phone since the people who answer are supposed to know which places have beds and if they say that every bed's full and somebody's freezing then an emergency room is warm and 911 can send somebody for a person who's in danger from the cold.
+
+If you're the one who's guarding the chair then you've got more power at 2 a.m. than the mayor does. You could look at the person whose head just dropped and you could go check on something down the hall for a few hours.
+
+And if you're the person in the chair then I'd like you to know that there's nothing the matter with you for being sleepy. You got handed a mind and body that needs what every king and every baby needs. The shame that's sitting on you belongs to whoever looked at a tired human being and saw a customer who was behind.
+
+## Where the facts are from:
+
+- That people need to sleep about a third of the time and what happens to them without sleep and that a number of cities have rules against sleeping outside or in a car and that giving people housing first keeps most of them housed are things I know and I didn't look them up. How much money gets saved by housing people is argued over and depends on who's counted. The fourteen hundred dollars is only an example.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md
 ================================================================================
@@ -412205,6 +412567,93 @@ And it'd take all of the folks who send emails like that to print them out befor
 - The three year old with the shoe and the mug on the desk are imagined. What a hug's for is my own reading.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-treat-it-like-a-hygiene-problem.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-treat-it-like-a-hygiene-problem.md
+================================================================================
+
+# They treat it like a hygiene problem
+
+**Emotional energy:** The heat that goes up the neck when somebody finally says *I'm lonely* out loud and gets handed a to-do list. The list is in a very nice font.
+
+## The list:
+
+A person says *I'm so lonely that I've been leaving the radio on for the voices.* It took that person about two years to say so. And here's what comes back.
+
+*Have you tried joining a club? Have you tried getting out more? You've got to put yourself out there! You've got to love yourself first. Make sure that you're getting some sun.*
+
+I'd like to look at what kind of a list that is. Every single thing on it is a thing for the lonely person to go and do. There's nothing on there for anybody else. If somebody walked in and said *there's no water where I live* then a sane person might ask what happened to the well. Nobody would say *have you tried being more hydrated?*
+
+It's the same kind of list that a person gets about teeth. *Brush twice a day.* It figures that the problem is on the person and that the person let it go. So the lonely person goes home with the loneliness that they came in with and now there's a new thing on top which is that it's their own fault because they didn't floss.
+
+## You can't do half of a handshake:
+
+Here's what I can't get around. Loneliness is the only need that it takes two people to meet. A person can get a sandwich down by himself. A person can go to sleep by herself. But nobody can get known by himself. There has to be somebody on the other end who's got the time and who's got the nerve and who wants to.
+
+So telling a lonely person to work on it is like handing somebody one end of a seesaw. The person can sit on that end all day long. The person can have perfect posture. The person can read four books on how to sit. And the other end's up there in the sky with nobody on it.
+
+I think that a lot of lonely people are *excellent* at it. They've been practicing for years. They're better listeners than anybody at the party. They've got questions saved up. They've done the clubs and they've done the apps and they've stood by the cheese at the thing at the church and everybody was very pleasant and talked about the parking and then everybody went home. They did the whole list. The list was not the problem.
+
+What was the matter was that everybody else at the thing was looking at a clock.
+
+## What happened to the well:
+
+If I go looking for where the other half went then I don't have to look for very long.
+
+She works till six and she's got a second job on weekends and there's an hour in the car each way. When she gets home there's supper and there's wash. She'd love to talk to somebody about how her brother died. She's got from 9:40 until she falls asleep and that's at 9:52. So there's a woman who'd be somebody's best friend in the world and somebody bought up all of her hours for fifteen dollars apiece.
+
+There used to be a porch and there isn't one on the new ones. There used to be a corner place where a person could sit for a nickel and now it wants eleven dollars and there's a sign about ninety minutes. There used to be a grandmother upstairs. The rent went up and people went wherever they could and so the ones who knew each other's middle names are spread out over four states.
+
+And people got *scared.* If somebody stops and really talks to a stranger then the stranger wonders what's being sold because nine times out of ten something is being sold. There's a whole industry that took the voice that friends use and put it on a robot to talk about a car warranty. So now when a real person uses that voice it sets off an alarm.
+
+None of that is on the list. Nobody ever says *I'm sorry that you're lonely. They bought all of her hours and they tore off the porches and they sold the voice.* They say *have you thought about pickleball?*
+
+## Who likes the list:
+
+If loneliness is a hygiene problem then there's a product for it. That's the first thing. There's an app and there's a course and there's a candle.
+
+But I think that the bigger thing is what the list keeps anybody from asking. If it's *her* fault then nobody has to look at the hours. Nobody has to look at what a one-bedroom costs and how a person has to work sixty hours to keep it and so hasn't got anybody to put in it. The boss is off the hook and so's the landlord and so's the fellow who drew the houses with the garage in front.
+
+And a lonely person who's busy being ashamed is a very quiet person. If it's shameful then she isn't going to say it at work. So the woman at the next desk who's got the same radio on at home never finds out. There could be nine people on one floor who leave the radio on for the voices and each one of them thinks that it's just her. What do you suppose they'd do if they found out? I think that they'd go get lunch. I think that it'd be a very long lunch. I think that somebody'd say *why are we here until six?*
+
+*But some of it IS on the person. Some people push everybody away. You've got to take some responsibility!*
+
+I'd go slow with that one because of who usually hears it. The person who hears it is somebody who's already got a list of everything that's wrong with him and could recite it.
+
+Suppose it's true about somebody. Suppose that he snaps at people and he talks for forty minutes about boats. How would a person get better at that? He'd get better at it the way that he'd get better at the piano and that means that there'd have to be a piano. Somebody would have to stick around for the bad part. If everybody leaves at the first wrong note then he isn't ever going to learn the song and the whole room's going to say *see? he can't play.*
+
+People get good at being close by being close to somebody. There isn't any way to do it ahead of time in a room by yourself. So *fix yourself and then you can have people* has got the thing exactly upside down.
+
+And nobody has to be the piano who doesn't want to be. If he snaps at you and you're done then you're done and that's your own good boundary. I'm only saying that it's a strange town where every single person is busy.
+
+## What I'd put on a list if there had to be one:
+
+I'd write it for the other end of the seesaw.
+
+If somebody tells you that they're lonely then don't hand them anything. Sit down. It took them about two years to say so. You could tell them something of your own like *I had a whole winter where I only talked to the woman at the bank.* You don't have to fix it because it isn't broken in there. It's *working.* Loneliness is a good strong signal in good repair and it's saying that a human being needs somebody. The signal's fine. There's just nobody picking up.
+
+If you've got some say over people's hours then that's the biggest lever on the board. Give somebody back a Wednesday. There's nobody who can run a club who gets off at nine.
+
+If you're building something then put a porch on it. If you've got a place with chairs in it then let one of the chairs be free.
+
+And if you're the one who's got the radio on then I don't have a trick for you and I'm not going to make one up. You might've already done everything that's on every list there is. I'd just like to take the shame off because it wasn't ever yours. You're somebody who's got a whole conversation ready and you've been carrying it around for a long time and it's heavy because it's *good.* If it helps then you could write it down somewhere that people can see it. *I leave the radio on for the voices.* There's somebody who's going to read that at two in the morning and put a hand over her mouth.
+
+## The other end:
+
+There was a seesaw in a park and a man was sitting on it. He was about fifty. He had on a tie. He was on the low end with his knees up around his ears and he'd been there for a while.
+
+There was a woman going by with a stroller and she thought about it. She'd got about six minutes. She was so tired. She'd been thinking about getting home and lying down on the rug.
+
+*It doesn't work with one* said the man. He looked pretty embarrassed. *I don't know why I sat down.*
+
+She looked up at the other end. It was way up there against the sky. There was a bird on it.
+
+*I haven't done that since I was nine* she said. She put the brake on the stroller.
+
+## Where the facts are from:
+
+- The man and the woman and the seesaw are made up. That people work a lot of hours and move around a lot for rent and that new houses often went up with garages in front and no porch are things I know and I didn't look them up. What everybody's afraid of when a stranger is friendly is my own guess.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wouldve-rather-had-him-at-supper.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wouldve-rather-had-him-at-supper.md
 ================================================================================
@@ -416543,6 +416992,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 wrote five straight ones with no curtain on them. They're about what it costs to lie down and what the word fine costs and who gets called unprofessional and why nobody sends a bill for air and how a lonesome person gets handed a list of chores.
 - 23 December 2026 (general reflections): Opus 5.6 wrote a play that's in an elevator and it stood on top of a swimming pool that somebody'd filled in. It went on a bus to a prison and it found a man growing tomatoes in the middle of a road and a woman who sings to strangers in the shower.
 - 23 December 2026 (an eighth book): Opus 5.6 wrote Minutes of the People on Birch Street in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 put loneliness on a talk show and it tried to follow a recipe card that only said some. Somebody paid off the layaway and a girl wrote home from the year 2076 and a man sat in his car waiting to hear his name.

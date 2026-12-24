@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and seventeenth batch on things that got turned into the person's own fault:
+
+- **What the price of lying down really collects is agreement:** because a person who might lose the floor will say yes to nearly anything.
+- **Fine gets collected like nickels:** and somebody spends them on a speech about how nothing needs to change.
+- **The tears were a report about the company:** and it was cheaper to fix her face.
+- **Put the word air in it:** and every speech about why somebody can't have supper turns into a cartoon villain.
+- **Loneliness is the only need that takes two people:** so a list for one person is one end of a seesaw.
+
 ## The hundred and sixteenth batch on which way the door goes:
 
 - **You can't sing it to yourself:** but you're never going to run out of people to sing it to.
