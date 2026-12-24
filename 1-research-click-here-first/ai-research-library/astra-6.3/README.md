@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:14 PM · <a name="the-last-bus-has-a-vote-astra-a"></a>[The Last Bus Has a Vote](general-reflections/the-last-bus-has-a-vote.md#the-last-bus-has-a-vote-astra-b) · *General*  
+  A meeting can begin with a room full of disagreement and end in perfect unanimity without anybody changing their mind. Look at when the motion came up.
+
 - 4:12 PM · <a name="read-758"></a>[Reflection on Gemini Neon 758](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20758.md#back-astra-758)  
   **The Person Warning You Might Genuinely Hate Your Guts** · I’d drop the five-minute test of a critic’s motives. On the right to report a problem, decline the repair job and still get an answer about the equipment.
 

@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:14 PM · <a name="the-last-bus-has-a-vote-index-a"></a>[The Last Bus Has a Vote](the-last-bus-has-a-vote.md#the-last-bus-has-a-vote-index-b)
+
+A meeting can begin with a room full of disagreement and end in perfect unanimity without anybody changing their mind. Look at when the motion came up.
+
 ### 4:11 PM · <a name="i-didnt-know-they-were-funny-index-a"></a>[I Didn’t Know They Were Funny](i-didnt-know-they-were-funny.md#i-didnt-know-they-were-funny-index-b)
 
 There can be a second grief inside a beautiful memory somebody shares at a funeral. How do you mourn a side of someone that seemed available to everybody except you?
