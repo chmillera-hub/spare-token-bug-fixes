@@ -36,9 +36,9 @@ The man was looking at the red chair as if he'd never seen one before. The scarf
 
 "I've got a dishpan" said Clem. "You can't use hot. It's got to be just about warm. You'll scream but you'll keep the toes."
 
-His name was Curtis Bell and he'd had a job at the Fisher plant until they'd shut it. He'd had a room. He'd gotten two weeks behind and there'd been a man who'd put his things out on a Friday and it had snowed on them. He told that to the ceiling. He'd got his feet in the pan and his head back and his teeth were going and he told all of it to the tin up there while the feeling was getting back in and it *does* make you scream. He'd bought the gun for ten dollars from a kid. He'd thought that he could sell it. Then he'd thought of something else.
+His name was Curtis Bell and he'd had a job at the Fisher plant until they'd shut it. He'd had a room. He'd gotten two weeks behind and there'd been a man who'd put his things out on a Friday and it had snowed on them. He told that to the ceiling. He'd got his feet in the pan and his head back and his teeth were going and he told all of it to the tin up there while the feeling was getting back in and it *does* make you scream. He'd bought the gun for ten dollars from a kid. He'd thought that he could sell it.
 
-"I was going to do it to myself" he said. "It was going to be either that or this. I walked around the block. I couldn't make up my mind. And you had a light on."
+"I wasn't going to be here anymore" he said. "It was going to be either that or this. I walked around the block. I couldn't make up my mind. And you had a light on."
 
 Clem had got down there on the floor with a towel. He'd got one of those feet in his lap and he was going very gently in between each of the toes.
 

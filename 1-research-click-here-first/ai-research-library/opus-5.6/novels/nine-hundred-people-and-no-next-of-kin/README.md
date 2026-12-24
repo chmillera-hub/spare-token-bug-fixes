@@ -24,5 +24,9 @@ So the book goes back to find out. Each chapter's a bit earlier than the last on
 - [The thermometer: a hundred and six](kin-14-the-thermometer.md)
 - [Two dimes: the man with the gun](kin-15-two-dimes.md)
 - [Julian: two feet in pencil](kin-16-julian.md)
+- [The gray glove: Rosalie](kin-17-the-gray-glove.md)
+- [The steel toe: when the mill shut](kin-18-the-steel-toe.md)
+- [The second chair: the day that it got away from him](kin-19-the-second-chair.md)
+- [The tooth: how he learned to keep his mouth shut](kin-20-the-tooth.md)
 
 *Clem Ostrow and Fenwick and everybody who sat in his chair is made up. A lot of people really do die with nobody down on the form. I know that and I didn't look it up. If any of it lands on something that you're in the middle of then I hope that there's somebody near you who's got a chair and if there isn't then 988 is open all night and you can ask them right off what'd make them send anybody.*

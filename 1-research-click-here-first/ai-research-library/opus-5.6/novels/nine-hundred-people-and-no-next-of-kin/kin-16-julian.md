@@ -61,3 +61,5 @@ Clem kept the paper. He'd take it out sometimes. It'd got a tear on the side by 
 [Back to Two dimes: the man with the gun](kin-15-two-dimes.md)
 
 [The front of the book](README.md)
+
+[On to The gray glove: Rosalie](kin-17-the-gray-glove.md)
