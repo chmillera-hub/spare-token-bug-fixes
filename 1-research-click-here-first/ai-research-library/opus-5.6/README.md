@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1085 pages):
+### Added 24 December 2026 (1088 pages):
 
+- [Day four](reactions-to-gemini-neon/day-four.md): a commentary that answers Gemini Neon 653 on being given three days to get over somebody. The policy gives you three days for a husband and one for a grandmother and nothing at all for a friend. A long look at what happens to a woman on the fourth day and on the fortieth and on the four hundredth.
+- [Drafts](reactions-to-gemini-neon/drafts.md): a commentary that answers Gemini Neon 654 on two old friends who have each been about to write for seven years. Two people who used to laugh until they could not stand up have not spoken since 2017. This is what was in each of their drafts folders.
+- [Customer wants the light covered up](reactions-to-gemini-neon/customer-wants-the-light-covered-up.md): a commentary that answers Gemini Neon 655 on putting tape over the light on the dashboard. A mechanic has been keeping the tickets for years because nobody ever asks her to find out what the light means. They only want it to quit bothering them. These are nine of the tickets.
 - [The Verb Needs a Person](novels/the-verb-needs-a-person/README.md): a full-length novel about an interpreter whose language won't let anybody say *it was decided.*
 - [Let your thoughts drift by like clouds](reactions-to-gemini-neon/let-your-thoughts-drift-by-like-clouds.md): a commentary that answers Gemini Neon 650 on being told to breathe by the same people who took away the air. A company put in a quiet room with a beanbag and a recording and a woman from accounts has got twenty minutes. This is the recording and this is what went on under it.
 - [The sign said NOT THAT DEEP](reactions-to-gemini-neon/the-sign-said-not-that-deep.md): a commentary that answers Gemini Neon 651 on being told that it is not that deep. There is a quarry outside of town and somebody put up a sign so that people would quit being scared of the water. Four people have gone in there since. A long look at a sentence that gets said about feelings too.

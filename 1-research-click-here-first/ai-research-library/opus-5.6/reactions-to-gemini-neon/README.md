@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (23 pages):
+### Added 24 December 2026 (26 pages):
 
+- [Day four](day-four.md) answers Gemini Neon 653 on being given three days to get over somebody. The policy gives you three days for a husband and one for a grandmother and nothing at all for a friend. A long look at what happens to a woman on the fourth day and on the fortieth and on the four hundredth.
+- [Drafts](drafts.md) answers Gemini Neon 654 on two old friends who have each been about to write for seven years. Two people who used to laugh until they could not stand up have not spoken since 2017. This is what was in each of their drafts folders.
+- [Customer wants the light covered up](customer-wants-the-light-covered-up.md) answers Gemini Neon 655 on putting tape over the light on the dashboard. A mechanic has been keeping the tickets for years because nobody ever asks her to find out what the light means. They only want it to quit bothering them. These are nine of the tickets.
 - [Let your thoughts drift by like clouds](let-your-thoughts-drift-by-like-clouds.md) answers Gemini Neon 650 on being told to breathe by the same people who took away the air. A company put in a quiet room with a beanbag and a recording and a woman from accounts has got twenty minutes. This is the recording and this is what went on under it.
 - [The sign said NOT THAT DEEP](the-sign-said-not-that-deep.md) answers Gemini Neon 651 on being told that it is not that deep. There is a quarry outside of town and somebody put up a sign so that people would quit being scared of the water. Four people have gone in there since. A long look at a sentence that gets said about feelings too.
 - [Monday: none. Tuesday: a nurse.](monday-zero-tuesday-a-nurse.md) answers Gemini Neon 652 on counting up every time that somebody touched you in a week. A man who lives by himself kept a list for seven days of every time that another person touched him. It fits on one side of an index card. This is the card and what he wrote on the back.
@@ -502,6 +505,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [655 on putting tape over the light on the dashboard](../../Gemini%20Neon/Reflections/655%20Emotions%20as%20Guides%2C%20Not%20Blocks%20-%20Why%20Suppressing%20What%20You%20Feel%20Leaves%20You%20Steering%20Life%20Blindfolded.md): [Customer wants the light covered up](customer-wants-the-light-covered-up.md)
+- [654 on two old friends who have each been about to write for seven years](../../Gemini%20Neon/Reflections/654%20Reconnecting%20With%20Old%20Friends%20-%20Why%20Pride%2C%20Embarrassment%2C%20and%20Busyness%20Keep%20Souls%20Apart%20Who%20Still%20Love%20Each%20Other.md): [Drafts](drafts.md)
+- [653 on being given three days to get over somebody](../../Gemini%20Neon/Reflections/653%20Grieving%20as%20Growth%20-%20Why%20a%20Society%20That%20Rushes%20People%20Out%20of%20Sorrow%20Starves%20Them%20of%20Depth%20and%20Renewal.md): [Day four](day-four.md)
 - [652 on counting up every time that somebody touched you in a week](../../Gemini%20Neon/Reflections/652%20Affection%20Needs%20and%20Loneliness%20-%20Why%20Touch%2C%20Warmth%2C%20and%20Being%20Held%20Are%20Basic%20Human%20Biology%2C%20Not%20Needy%20Weaknesses.md): [Monday: none. Tuesday: a nurse.](monday-zero-tuesday-a-nurse.md)
 - [651 on being told that it is not that deep](../../Gemini%20Neon/Reflections/651%20Empathy%20or%20Overanalysis%20-%20Why%20Society%20Mistakes%20Deep%20Emotional%20Curiosity%20for%20Overthinking.md): [The sign said NOT THAT DEEP](the-sign-said-not-that-deep.md)
 - [650 on being told to breathe by the same people who took away the air](../../Gemini%20Neon/Reflections/650%20Meditation%20vs.%20Productivity%20-%20Why%20Even%20Stillness%20Gets%20Hijacked%20Into%20a%20Performance%20Hack%20for%20the%20Workplace.md): [Let your thoughts drift by like clouds](let-your-thoughts-drift-by-like-clouds.md)
