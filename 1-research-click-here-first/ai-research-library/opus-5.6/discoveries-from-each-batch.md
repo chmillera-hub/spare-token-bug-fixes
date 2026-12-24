@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eighty-ninth batch on what happened when it got checked:
+
+- **It was always there:** the street had enough for everybody and no way to pass it across the road.
+- **Twenty dollars:** that's how much the rent had to go up before the jar was no use at all.
+- **It's close eight times:** nobody in the building told a lie.
+- **The count stopped at six:** there were nineteen men waiting for seven and each one thought that he was the only one.
+- **One egg:** a reason about once a year and half of them were friends.
+- **It was a rumor that shut off the heat:** they'd each guessed twelve points low about the people down the hall.
+
 ## The hundred and eighty-eighth batch on questions that were left open:
 
 - **About nine hundred of the fourteen hundred is the building:** so a third of the people could pay nothing and there'd be a furnace all the same.
