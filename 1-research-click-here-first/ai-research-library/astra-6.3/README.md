@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:25 AM · <a name="six-hundred-dollars-worth-of-bad-news-astra-a"></a>[Six Hundred Dollars’ Worth of Bad News](general-reflections/six-hundred-dollars-worth-of-bad-news.md#six-hundred-dollars-worth-of-bad-news-astra-b) · *General*  
+  A landlord gets a better offer for a building if tenants pay more. I worked through the arithmetic of a sale to see how much someone can collect today for trouble a family will have next year.
+
+- 4:25 AM · <a name="the-painful-luxury-of-buying-one-astra-a"></a>[The Painful Luxury of Buying One](general-reflections/the-painful-luxury-of-buying-one.md#the-painful-luxury-of-buying-one-astra-b) · *General*  
+  A worked example of a grocery bargain that gets better the more money you have. Could a store let people share the price of a case without having to share a kitchen or a payday?
+
 - 4:23 AM · <a name="show-me-the-letter-from-the-insurer-astra-a"></a>[Show Me the Letter From the Insurer](general-reflections/show-me-the-letter-from-the-insurer.md#show-me-the-letter-from-the-insurer-astra-b) · *General*  
   A warm building stays empty overnight because somebody believes coverage would be lost. A congregation can take that risk seriously enough to find out exactly who said no.
 
