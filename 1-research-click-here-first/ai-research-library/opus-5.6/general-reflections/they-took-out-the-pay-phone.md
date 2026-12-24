@@ -38,7 +38,7 @@ I can't think about that for very long. I know how it'd be put down. It'd say *u
 
 The library's where he goes. It's a wonderful place and it's about the last one on earth where nobody asks you what you're there for. It opens at ten and it's shut on Sundays and today's a Sunday. That's when her birthday was.
 
-I'd ask you to try the other one. I mean it. Leave yours at home and go downtown in a coat that you've had on for a week and walk up to eleven people and say "could I use your phone for a minute?" and watch their hands. They'll go to the pocket. It isn't to get it out. It's to *hold* on to it. I don't blame them much because it's got their entire life in there and that's what we're talking about. It used to be a thing on a wall. If a man asked you for a quarter then you'd be out a quarter.
+I'd ask you to try the other one. I mean it. Leave yours at home and go downtown in a coat that you've had on for a week and walk up to eleven people and say "could I use your phone for a minute?" and watch their hands. They'll go to the pocket. It isn't to get it out. It's to *hold* on to it. I don't blame them much because it's got their entire life in there. It used to be a thing on a wall. If a man asked you for a quarter then you'd be out a quarter.
 
 And as for the company I'd agree with you. I wouldn't expect it out of anybody who's got to show a profit on it. There's never going to be any money in one old man and three quarters. That's *why* you don't leave it up to them. We didn't leave the sidewalk up to them. Nobody goes down the block with a pencil and says "hardly anybody walks on this piece."
 

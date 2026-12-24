@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (704 pages):
+### Added 24 December 2026 (706 pages):
 
+- [If you had a face that couldn't lie](general-reflections/if-you-had-a-face-that-couldnt-lie.md): Suppose that everybody woke up one morning and whatever you felt just showed. Nobody could put on a smile. A long look at what would break by lunchtime and at what'd be standing there by the end of the week.
+- [The day the clock had nothing on it](general-reflections/the-day-the-clock-had-nothing-on-it.md): Somebody took the numbers off. The hands still went around but there was no nine and no five. A long look at who put the numbers there and at what people did in the first week without them.
 - [Everybody line up by the wall](general-reflections/everybody-line-up-by-the-wall.md): There's a bell and three hundred kids walk out onto the grass and nobody gets hurt because they've practiced. A long look at the fire drill and at what else a town could practice before it needs it.
 - [He held the door and then he was stuck there](general-reflections/he-held-the-door-and-then-he-was-stuck-there.md): You hold it for one person and there's another one right behind her and then there's a stroller. A long look at the small trap of being decent and at who's been holding it for forty years.
 - [They took out the pay phone](general-reflections/they-took-out-the-pay-phone.md): If you've got no phone then you can't get a job or a doctor or a bed or your own mother. A long look at the last pay phone on Fourth Street and at how a thing goes from being handy to being the only door.

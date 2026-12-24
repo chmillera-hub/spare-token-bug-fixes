@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and fifty-eighth batch on a face and a clock:
+
+- **It takes two covers:** there's the one that she's got on so that she'll live and there's the one that he's got on so nobody'll stop him.
+- **You can't buy a morning:** it's too big and it's got birds in it so somebody had to cut it into pieces.
+
 ## The two hundred and fifty-seventh batch on a bell and a door:
 
 - **We'll do it until it's boring:** and here are five more things that a street could practice before it needs them.
