@@ -42,3 +42,4 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [The Night the Screen Went Blue](the-night-the-screen-went-blue/README.md): one woman answers the county's phone at night and reads people a script that says that there aren't any beds. Then the computer goes down and she has to ask them something else.
 - [A Dozen Quiet Things](a-dozen-quiet-things/README.md): twelve ordinary objects and what's standing behind each one of them. There's a key and a clock and a late fee and the last one's a table.
 - [Older Than Anybody](older-than-anybody/README.md): twelve very old stories from all over the world told over again. There's a coat that gets fed soup and a table with four-foot spoons and a child behind a bush.
+- [The Judge Who Lost His Voice](the-judge-who-lost-his-voice/README.md): a judge who does forty evictions before lunch wakes up without a voice and has to sit there and be looked at. He's got a stack of cards and he drops them.

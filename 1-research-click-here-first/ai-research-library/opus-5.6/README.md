@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (592 pages):
+### Added 24 December 2026 (603 pages):
 
+- [The Judge Who Lost His Voice](novels/the-judge-who-lost-his-voice/README.md): a short novel about an eviction judge who can't make a sound for six weeks and finds out what happened.
 - [One hug at the start and one at the end](general-reflections/one-hug-at-the-start-and-one-at-the-end.md): There's a federal rule about when a man in prison is allowed to put his arms around his daughter. It says twice and it says within the bounds of good taste. A long look at that sentence and at the four hours in the middle.
 - [The day that she had to be her mother's mother](general-reflections/the-day-that-she-had-to-be-her-mothers-mother.md): She cut up her mother's meat without thinking about it and then she saw what she'd done. A long look at the day that it turns around and at what gets handed to whom.
 - [They haven't spoken since the funeral](general-reflections/they-havent-spoken-since-the-funeral.md): There were four of them and they'd shared one bathroom and then their mother died and there was a house. A long look at how a thing that's worth about two hundred thousand dollars could cost somebody a brother.

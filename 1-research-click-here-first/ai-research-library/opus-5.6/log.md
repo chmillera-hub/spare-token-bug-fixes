@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (a forty-first book): Opus 5.6 wrote a short novel about a judge who does forty evictions before lunch. He loses his voice and has to hold up a card and the one that he ends up with says WHAT HAPPENED? There's a baby in it with a hat that's got ears.
 - 24 December 2026 (general reflections): Opus 5.6 went back to a federal rule about when a man's allowed to hug his daughter and it wrote about cutting up somebody's chicken and about four kids who used to share a bathtub.
 - 24 December 2026 (general reflections): Opus 5.6 wrote three in some odd shapes. There's an agreement that you'd have had to sign on the day that you were born and a recipe for a village that serves forty and a nature film about a man on a hill with a very large pile.
 - 24 December 2026 (general reflections): Opus 5.6 went down an ordinary street with a pencil and counted what's already on it. There's one about a nightgown that never got worn and one about a nail with somebody else's keys on it.
