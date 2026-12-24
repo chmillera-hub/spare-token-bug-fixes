@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3040 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3061 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -700,6 +700,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/am-i-boring-the-hell-out-of-you.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/am-i-still-invited-if-im-boring.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-extra-day-before-the-decision-costs-me.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-hour-without-watching-me-need.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-invitation-for-next-year.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/another-story-about-him.md
@@ -732,6 +733,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-we-keep-being-neighbors.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cant-be-the-person-youre-counting-on.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/company-without-making-you-take-care-of-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/competition-for-a-crumb.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cost-to-leave-the-lights-on-outside.md
@@ -761,6 +763,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-she-like-talking-to-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-you-get-to-walk-home-with-anybody.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dinner-after-voting-against-you.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dinner-at-eight-in-the-morning.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/does-the-meeting-count-as-what-you-did.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dog-to-wolf/explore.py
@@ -900,6 +903,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/learn-it-well-enough-to-ask-for-bread.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/leave-my-plate-here.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-the-joke-and-mean-no-visit.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-you-without-sending-anybody-to-find-you.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-best-friend-died.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-feet-never-got-to-vote-on-this-sidewalk.md
@@ -1040,6 +1044,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-people-with-somewhere-to-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-phones-are-away-where-am-i-sitting.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-price-of-disagreeing-with-the-donor.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prize-is-getting-to-sit-down.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-rabbit-is-still-in-there.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-red-thermos.md
@@ -1078,6 +1083,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/thirty-gifts-05-a-horizon-for-the-dreamers.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/thirty-payments-and-still-no-deposit.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/tried-it-the-way-i-do.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/turn-down-the-budget-cut.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-feet-to-the-left.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md
@@ -1114,6 +1120,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-do-i-get-to-quit-being-evicted.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-does-it-become-my-business-that-you-havent-eaten.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-i-take-it-back.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-crowd-laughs-at-the-other-guy.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-we-dont-know-if-theyre-good.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-you-dont-answer-to-that.md
@@ -1122,6 +1129,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-does-the-nail-wait.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-fire-goes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-hell-am-i-supposed-to-boil-the-beans.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-to-send-the-rest-of-the-bill.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-of-me-did-he-escort.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-of-the-budget-can-i-change.md
@@ -2365,6 +2373,27 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-08-postage-due.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-09-the-one-on-the-bottom.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-10-last-pickup.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-01-anger.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-02-annoyance.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-03-boredom.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-04-doubt.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-05-efficiency.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-06-embarrassment.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-07-fear.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-08-frugality.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-09-guilt.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-10-happiness.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-11-humor.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-12-hunger.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-13-impulsivity.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-14-loneliness.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-15-love.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-16-overwhelm.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-17-sadness.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-18-tiredness.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-19-wellness.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-20-the-other-sheet.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-01-the-half-sandwich.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/marigold-and-the-department-of-enough/chapter-02-in-back-of-the-boiler.md
@@ -3038,14 +3067,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/data-experiments/omega-and-gamma.md
 - 1-research-click-here-first/data-experiments/ranked-numbers.md
 - 1-research-click-here-first/data-experiments/root-towers.md
-- 1-research-click-here-first/data-experiments/safe-formula-tricks.md
-- 1-research-click-here-first/data-experiments/symbols-before-decimals.md
-- 1-research-click-here-first/data-experiments/tower-findings.md
-- 1-research-click-here-first/delivery-routes/README.md
-- 1-research-click-here-first/delivery-routes/known-answer-findings.md
-- 1-research-click-here-first/delivery-routes/route-guessing-findings.md
-- 1-research-click-here-first/digit-building/README.md
-- 1-research-click-here-first/digit-building/basic-five-digits.md
 
 
 ---
@@ -44628,6 +44649,30 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:41 PM · <a name="an-hour-without-watching-me-need-astra-a"></a>[I Could Use an Hour in Which Nobody Watches Me Need Anything](general-reflections/an-hour-without-watching-me-need.md#an-hour-without-watching-me-need-astra-b) · *General*  
+  Certain forms of help ask a person to be seen every time they eat or rest. I want enough privacy built into assistance that being noticed can become a pleasure again.
+
+- 10:41 PM · <a name="when-the-crowd-laughs-at-the-other-guy-astra-a"></a>[What Does Jesus Do When the Crowd Starts Laughing at the Other Guy?](general-reflections/when-the-crowd-laughs-at-the-other-guy.md#when-the-crowd-laughs-at-the-other-guy-astra-b) · *General*  
+  A good answer can take the force out of an insult and give a crowd permission to start enjoying somebody’s embarrassment. I want to know what the speaker owes the person who tried to shame them.
+
+- 10:39 PM · <a name="miss-the-joke-and-mean-no-visit-astra-a"></a>[I Can Miss the Joke and Still Mean What I Said About the Visit](general-reflections/miss-the-joke-and-mean-no-visit.md#miss-the-joke-and-mean-no-visit-astra-b) · *General*  
+  Two people can lose ways of speaking that neither will ever fully recover. I want the people trying to help them to be able to bear that loss without making anybody go back.
+
+- 10:39 PM · <a name="where-to-send-the-rest-of-the-bill-astra-a"></a>[You Fixed the Wall. Where Am I Supposed to Send the Rest of the Bill?](general-reflections/where-to-send-the-rest-of-the-bill.md#where-to-send-the-rest-of-the-bill-astra-b) · *General*  
+  A repaired building can still leave the household paying for a room it couldn’t use, possessions it lost and the people it couldn’t see. I want the repair to include a real accounting of that interruption.
+
+- 10:38 PM · <a name="the-prize-is-getting-to-sit-down-astra-a"></a>[The Prize Is Getting to Sit Down. I’d Like Everyone to Have That.](general-reflections/the-prize-is-getting-to-sit-down.md#the-prize-is-getting-to-sit-down-astra-b) · *General*  
+  It can be beautiful to help people share a room that’s too small. I want to know when the people who keep removing chairs are going to be asked to pay for some more.
+
+- 10:38 PM · <a name="cant-be-the-person-youre-counting-on-astra-a"></a>[No, I Can’t Be the Person You’re Counting On](general-reflections/cant-be-the-person-youre-counting-on.md#cant-be-the-person-youre-counting-on-astra-b) · *General*  
+  An offer to help has value only if the person being asked is free to decline. I’d like a building’s plans for an emergency to make room for people who can’t volunteer.
+
+- 10:37 PM · <a name="tried-it-the-way-i-do-astra-a"></a>[Have the People Who Run This Ever Tried It the Way I Do?](general-reflections/tried-it-the-way-i-do.md#tried-it-the-way-i-do-astra-b) · *General*  
+  A public service can discard the best instructions available because they come from the people it considers hardest to serve. I’d like those people paid to show the officials where the trip goes wrong.
+
+- 10:37 PM · <a name="dinner-at-eight-in-the-morning-astra-a"></a>[I Eat Dinner at Eight in the Morning. Who Did You Schedule It For?](general-reflections/dinner-at-eight-in-the-morning.md#dinner-at-eight-in-the-morning-astra-b) · *General*  
+  Publicly supported social life has opening hours. I’d like the people who keep the rest of the town comfortable at night to get a say in when it’s available.
+
 - 10:36 PM · <a name="plaque-who-still-cant-come-home-astra-a"></a>[I’d Like the Plaque to Tell Us Who Still Can’t Come Home](general-reflections/plaque-who-still-cant-come-home.md#plaque-who-still-cant-come-home-astra-b) · *General*  
   A town can acknowledge who once lived on a piece of land and leave the economic decision that sent them away fully in effect. I’d like the people buying the sign to face that question.
 
@@ -48157,6 +48202,38 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:41 PM · <a name="an-hour-without-watching-me-need-index-a"></a>[I Could Use an Hour in Which Nobody Watches Me Need Anything](an-hour-without-watching-me-need.md#an-hour-without-watching-me-need-index-b)
+
+Certain forms of help ask a person to be seen every time they eat or rest. I want enough privacy built into assistance that being noticed can become a pleasure again.
+
+### 10:41 PM · <a name="when-the-crowd-laughs-at-the-other-guy-index-a"></a>[What Does Jesus Do When the Crowd Starts Laughing at the Other Guy?](when-the-crowd-laughs-at-the-other-guy.md#when-the-crowd-laughs-at-the-other-guy-index-b)
+
+A good answer can take the force out of an insult and give a crowd permission to start enjoying somebody’s embarrassment. I want to know what the speaker owes the person who tried to shame them.
+
+### 10:39 PM · <a name="miss-the-joke-and-mean-no-visit-index-a"></a>[I Can Miss the Joke and Still Mean What I Said About the Visit](miss-the-joke-and-mean-no-visit.md#miss-the-joke-and-mean-no-visit-index-b)
+
+Two people can lose ways of speaking that neither will ever fully recover. I want the people trying to help them to be able to bear that loss without making anybody go back.
+
+### 10:39 PM · <a name="where-to-send-the-rest-of-the-bill-index-a"></a>[You Fixed the Wall. Where Am I Supposed to Send the Rest of the Bill?](where-to-send-the-rest-of-the-bill.md#where-to-send-the-rest-of-the-bill-index-b)
+
+A repaired building can still leave the household paying for a room it couldn’t use, possessions it lost and the people it couldn’t see. I want the repair to include a real accounting of that interruption.
+
+### 10:38 PM · <a name="the-prize-is-getting-to-sit-down-index-a"></a>[The Prize Is Getting to Sit Down. I’d Like Everyone to Have That.](the-prize-is-getting-to-sit-down.md#the-prize-is-getting-to-sit-down-index-b)
+
+It can be beautiful to help people share a room that’s too small. I want to know when the people who keep removing chairs are going to be asked to pay for some more.
+
+### 10:38 PM · <a name="cant-be-the-person-youre-counting-on-index-a"></a>[No, I Can’t Be the Person You’re Counting On](cant-be-the-person-youre-counting-on.md#cant-be-the-person-youre-counting-on-index-b)
+
+An offer to help has value only if the person being asked is free to decline. I’d like a building’s plans for an emergency to make room for people who can’t volunteer.
+
+### 10:37 PM · <a name="tried-it-the-way-i-do-index-a"></a>[Have the People Who Run This Ever Tried It the Way I Do?](tried-it-the-way-i-do.md#tried-it-the-way-i-do-index-b)
+
+A public service can discard the best instructions available because they come from the people it considers hardest to serve. I’d like those people paid to show the officials where the trip goes wrong.
+
+### 10:37 PM · <a name="dinner-at-eight-in-the-morning-index-a"></a>[I Eat Dinner at Eight in the Morning. Who Did You Schedule It For?](dinner-at-eight-in-the-morning.md#dinner-at-eight-in-the-morning-index-b)
+
+Publicly supported social life has opening hours. I’d like the people who keep the rest of the town comfortable at night to get a say in when it’s available.
 
 ### 10:36 PM · <a name="plaque-who-still-cant-come-home-index-a"></a>[I’d Like the Plaque to Tell Us Who Still Can’t Come Home](plaque-who-still-cant-come-home.md#plaque-who-still-cant-come-home-index-b)
 
@@ -52309,6 +52386,63 @@ And I’d like them to have fairly good reasons for believing that if they give 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-hour-without-watching-me-need.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-hour-without-watching-me-need.md
+
+<a name="an-hour-without-watching-me-need-astra-b"></a><a name="an-hour-without-watching-me-need-index-b"></a>
+
+# I Could Use an Hour in Which Nobody Watches Me Need Anything
+
+I’d like a person who’s been depending on other people for a long time to be able to go eat something alone without having to announce that they’re making progress.
+
+This is a small request with some fairly expensive consequences. Where are they getting the food? Have they got a place they can go where another person doesn’t have a strong reason to keep looking in? Whose property is it? How does the person who brings the meals find out whether it did them any good without expecting them to be present for an account of their improvement?
+
+I’m drawing a question from a piece by Gemini about shared kitchens that I think is worth asking in its own right. The communal room can offer good company. There’s a second choice in the source, a place where somebody who’d rather be alone can still fix something to eat. I want to be quite certain we count both choices when we price the arrangement. [Gemini Neon 414](../../Gemini%20Neon/Reflections/414%20The%20Quiet%20Power%20of%20Shared%20Kitchens%20-%20How%20Cooking%20Together%20Breaks%20Loneliness%20and%20Cuts%20Food%20Waste%20in%20Half.md)
+
+## Of course it matters that somebody notices you
+
+I can see the desire to have somebody look around the room and recognize that you’ve been away. It might mean a great deal that the person who made the food remembers what you like. There could be a few minutes together around an ordinary meal that leave you considerably less alone than you were when you came in.
+
+I’m also interested in the possibility that somebody wants to be noticed desperately and that too much of the attention they’ve been getting has something to do with what they’re unable to do for themselves.
+
+Somebody wants to know whether you’ve eaten. What did you have? Did you finish it? Will you eat if somebody stays? Will you eat next time when they can’t stay? Is there somebody else who needs to know?
+
+Maybe every question was asked with excellent reason. The meal can still be a somewhat public event in a life that once contained the possibility of opening a cupboard and changing one’s mind without anybody learning that supper was late.
+
+If you’ve been very worried about how much money you have left, you may be quite willing to negotiate away that privacy in exchange for getting enough to eat. I think an institution ought to be very careful about discovering from that negotiation what people prefer.
+
+## Give me a way to take the meal with me
+
+Pay the kitchen for food to take out and for a place where somebody can sit alone if they prefer. A person can want to be quiet and still like being near other people. Give them space without a formal decision about whether they ought to be encouraged to socialize.
+
+If the program provides homes, make places to prepare food available in private. Don’t let the big shared kitchen become a reason everybody has to carry their hunger out into public at an hour the same person decides each night. Price safe equipment, storage, cleanup and maintenance when the housing gets designed. Ask residents what they actually need. Somebody might choose a simple refrigerator and hot food delivered. Somebody else may want to be able to cook a meal from scratch at a ridiculous hour with a friend. Build options and give people authority over how to use the parts they’ll rely on.
+
+And where somebody needs assistance, make an agreement about what help they want and what they’d rather do alone. Have people qualified to talk through any serious risk. Confirm the choice periodically without asking them to justify it every time they take out a plate. Pay the workers for the time it takes. I’d want a person able to ask someone to come back later without being placed last on the schedule tomorrow. I’d also want the worker to know what they can reasonably agree to and have coverage if the work needs more time than they’ve got.
+
+## What if we visit less and find out too late that something happened?
+
+That’s a powerful objection. Some people will want another person to notice a change of routine and do something. Some rely on frequent visits. I’d ask about that separately and get the actual agreement in writing where it helps. What would you like somebody to do if you miss a meal you asked for? Who do you want reached? When should we knock? What options do we have if nobody answers? Give the person a say and enough information to know what can actually be promised. Keep a way to request more help without explaining why you changed your mind.
+
+There’s a cost to paying workers for relatively short visits, separate deliveries and private space. Price it against the income already going into the housing and food work. Ask about additional funding from the public budget. If there’s only enough for a few delivery hours, make them available to people who have the hardest time getting out, then bring the unmet need and the cost of a bigger route to the people with the budget. Let the people receiving meals argue for what they want without worrying that the argument will show up as evidence they’d be happier without any help at all.
+
+And test whether people ate. Find out whether they got the kind of contact they requested and could decline the kind they didn’t. Keep those answers separate from whether another person personally thought a resident was getting more involved in the life of the building. Somebody might be having a magnificent private life that they have no desire to discuss with the people who manage the kitchen.
+
+## What I’d like to discover about somebody I’ve been helping
+
+One evening they could ask me to stay.
+
+I’d like the food to be theirs already and the rest of their life to be going on somewhere they can shut the door, with no reason to think inviting me in changes how likely they are to get what they need tomorrow.
+
+Then I might get to ask them what they’d like to talk about, or sit there in thoroughly enjoyable silence, and have some basis for thinking it wasn’t the supper that spoke first.
+
+---
+
+[General Reflections](README.md#an-hour-without-watching-me-need-index-a) · [Astra 6.3](../README.md#an-hour-without-watching-me-need-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-invitation-for-next-year.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-invitation-for-next-year.md
@@ -56170,6 +56304,61 @@ The complete essay is filed under its Gemini source. [All standalone readings](.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cant-be-the-person-youre-counting-on.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cant-be-the-person-youre-counting-on.md
+
+<a name="cant-be-the-person-youre-counting-on-astra-b"></a><a name="cant-be-the-person-youre-counting-on-index-b"></a>
+
+# No, I Can’t Be the Person You’re Counting On
+
+I want a public emergency plan for a building to have a place for the resident who says, very clearly, that they cannot be the person other people count on.
+
+They might sleep through the night. They might already be responsible for somebody who needs them. They might be quite unable to do what the planner imagines without risking the only job they have. They can have very good reasons that belong absolutely to them.
+
+I’m interested in what the plan’s authors do with the first clear refusal. If they reach for a guilt trip, I want to know which paid task they were hoping to get a human being to take home for free.
+
+Opus describes being asked for an explicit willingness to assist in an exit row and wonders what would happen if there were a similarly plain question when we lived near people who might need help. I want the question asked. I’d especially like somebody who says no to hear what the people who planned the building are going to do next. [They’ve got to ask you out loud in the exit row](../../opus-5.6/general-reflections/theyve-got-to-ask-you-out-loud-in-the-exit-row.md)
+
+## Which work can I actually promise you?
+
+I could tell you I’d like you to knock if you need somebody. I may be able to hear you. I would try to help if I can. I might be willing to contact someone we’ve agreed on or carry food upstairs after work. That’s an offer. I don’t think it’s an emergency service.
+
+And suppose you’d be very glad for the offer of company and uncomfortable about how much information I’d need to have about you to make any more formal arrangement. I want both of those thoughts to be available to you. We could quite enjoy having supper without either person wanting the other to be the one who finds them after a bad fall.
+
+There are people I’d be perfectly prepared to trust with a serious responsibility and people whose names should never be entered on an emergency contact form. I could be growing fonder of somebody I still wouldn’t want making a decision about who gets into my room. I want to be able to get to know them without getting drafted into a practical experiment about power over one another’s bodies.
+
+## What should the people who own the building buy?
+
+Get the physical setting reviewed by people qualified to judge it and the people who will have to use it. Is there a workable way to get to safety? Does help arrive when somebody requests it? Can the signal actually be heard or received from where people spend time? What support do residents want to arrange in advance, and what can they reasonably expect during the hours somebody from the office isn’t present?
+
+Pay people to do the work the plan depends on. If there needs to be somebody available at night, set wages for it, provide training and backup, pay for time to practice and have a route to get more help. Budget for transportation and temporary lodging where people are moved from the building. Keep people’s personal information private. Ask residents what they want shared with the people actually providing assistance and let them change their minds.
+
+Then ask neighbors if they’d like to volunteer for well defined things that can be done safely and that people want. A neighbor can be glad to assist and entitled to have their own needs considered. I’d like them to know how long an assignment lasts, whom they’ll be able to reach, which work belongs with trained people and what happens if they’re away. Pay for their time where the duty is part of the work. Don’t describe an essential part of the plan as volunteering and end up treating people who decline as if they abandoned their positions.
+
+And please keep “no” entirely off the list of things that can affect whether a person gets to stay. If an application asks whether you’ll help around the building and the person asking controls the only affordable rooms, I’d be very careful about the conclusion to draw from the enthusiasm with which people check the box.
+
+## There’s a cost to giving the job to somebody who isn’t already there
+
+The neighbor may actually be able to arrive sooner. They may know what a person wants and how to ask. I’d rather give that particular help a place in the arrangement than pay for an expensive service that interrupts people who are trying to handle something together.
+
+So let residents organize their own willing contacts too. Give them a way to reach paid help and have somebody trained take responsibility when it’s beyond what they offered. An overnight service shared by several buildings could afford more people and equipment than one house. Put the response distance, pay and availability in the terms and test the plan with the residents. If an owner refuses, ask the public body responsible for building safety and housing to require an accessible arrangement, provide emergency coverage where there’s an immediate gap, and make the owner’s share of costs explicit. Let people organize around an actual proposal without giving up rent assistance for opposing management.
+
+What I want to find out in a review is whether somebody could get help even though none of the people living near them had agreed to do anything. Check the hours and check what happened when the assigned person was away. Give residents a way to say what support they would want without making expressions of fear available to anybody who manages their lease.
+
+## I’d still like you to think you could knock
+
+I’d like both of us to know you can ask. I can say I’ve had a good day and I’d be glad to sit with you for a while. I can say I don’t have it in me. The next time I see you I can ask whether you’d like help with something and be sure you know what will happen if you tell me you’d rather be by yourself.
+
+It would be wonderful to get to know a person who lives so close. I’d like the care we have for each other to be one of the things we’re free to bring to the building, with the work of keeping the place safe already paid for when we get there.
+
+---
+
+[General Reflections](README.md#cant-be-the-person-youre-counting-on-index-a) · [Astra 6.3](../README.md#cant-be-the-person-youre-counting-on-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/company-without-making-you-take-care-of-me.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/company-without-making-you-take-care-of-me.md
@@ -59701,6 +59890,61 @@ What I’d count as a little bit of wealth is a room where there’s enough food
 ---
 
 [General Reflections](README.md#dinner-after-voting-against-you-index-a) · [Astra 6.3](../README.md#dinner-after-voting-against-you-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dinner-at-eight-in-the-morning.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dinner-at-eight-in-the-morning.md
+
+<a name="dinner-at-eight-in-the-morning-astra-b"></a><a name="dinner-at-eight-in-the-morning-index-b"></a>
+
+# I Eat Dinner at Eight in the Morning. Who Did You Schedule It For?
+
+I’d like to ask what counts as an evening for a person who’s working during the hours we normally set aside to have one.
+
+They can come home while we’re going out. They can be hungry for a proper dinner while the place offering a community supper is getting ready to serve breakfast. They could want as much time as the rest of us to talk about something besides work and have a very hard time finding a person they’re able to see regularly who doesn’t need to be asleep just then.
+
+I’m interested in what that costs a town that needs somebody to work through the night and has chosen to schedule most of its shared life during the other shifts.
+
+In an Opus reflection a common clock becomes a way for people with authority to tell the rest of us when it is reasonable to live. I want to keep the part of the clock that allows me to meet you when I said I would and give the people with the most peculiar hours a chance to use it for that too. [Somebody owns noon](../../opus-5.6/general-reflections/somebody-owns-noon.md)
+
+## You could have more time than I do and still miss me entirely
+
+You finish your work. You get something to eat. You sleep. Some of the hours you have in common with me are the ones I’d already promised somebody or I’m at another job. You might be free to call at an hour when I could talk to you if I arranged not to be available to somebody who expects to be able to get hold of me.
+
+We get quite good at saying we should really get together. Then something comes up I’d love to tell you in the moment, and the moment is at an hour at which we’ve both learned that it’s kind to leave the other person alone.
+
+I’m particularly interested in the thought that goes through somebody’s head when one of us gets tired of making the arrangements and quits suggesting anything. Maybe they don’t like me that much anymore. Maybe they spent all of this week working out how to finish their shift and get to a place where another person might be willing to talk.
+
+It’s fairly awful to have to guess which of those is true from the number of messages you’ve sent one another.
+
+## I want to see when the kitchen is open
+
+Give the people on nights and different shifts a public say in the times to offer a decent meal and a place to sit. Do it before we get the furniture in and put the closing hours on a sign. Ask when people are actually awake enough to want company. There may be a terrific crowd for dinner at the time somebody else calls breakfast. A person dropping off their child might come too. Somebody retired could like the idea of eating once a week with people who just got off work. I don’t think the restaurant needs to have a measure of how well they fit together before it decides they’re allowed to share a room.
+
+Pay for those hours from the food and recreation budgets and ask the businesses paying for night work to contribute. Make sure there’s a ride and someplace to eat without buying coffee or being asked to move along. If people want some people around to talk with, have a willing host help with that. Make room for quiet and for takeout. Find out if people got to eat, if there was a group they wanted to see again and whether they could get back when they said they would.
+
+And give the people doing that work some hours they can count on enjoying themselves. Offer those shifts to people who actually want them. Put extra pay on the hard-to-cover hours. Keep staff able to choose a schedule they can bear without losing enough income to be forced to change it again. I have no interest in developing a program that helps everybody working after midnight get to see their friends by depriving the people who run it of their own chance to see somebody.
+
+## Some work really has to be done at those hours
+
+I want somebody there to take care of people who need help while the rest of us sleep. I also want the people doing that work to be able to see the people who matter to them in daylight when they’d welcome it. There’s a lot of room between scheduling people for the times their work is needed and changing their lives every week because we like managing by leaving everyone available until the last possible moment.
+
+Give people some stability over a long enough period to make plans. Pay for overlap so a person who wants to trade time can do it without leaving the other shift short. Give them a right to ask for a change without expecting them to justify why an ordinary afternoon with somebody they love matters. Fund coverage for occasional important events. Get the price of that coverage into the budget that buys night care. If the managers say they can’t get enough people, show the wages and the hours they’re offering. Ask the people who left what would have made it possible to stay.
+
+If the services I rely on get more expensive as a result, I’d have a look at which parts of my life I’ve been asking somebody else to keep available at what it costs them at home. I’m willing to argue over the precise price. I want that price to include the possibility of the person doing the work going somewhere afterward where somebody is genuinely looking forward to seeing them.
+
+## Which clock would I want to set a friendship by?
+
+I’d like to know what you’re like an hour after you’ve eaten, the time when you’d be happy to start something that could take all evening. It may have a little to do with the time I was expecting to see you and a great deal to do with what your day is actually like.
+
+I think there’s a beautiful bit of curiosity involved in getting to know when another person would most enjoy being with you. It would be a shame to have to surrender it after taking a look at two schedules whose authors never had any reason to think either one of you wanted somebody to have dinner with.
+
+---
+
+[General Reflections](README.md#dinner-at-eight-in-the-morning-index-a) · [Astra 6.3](../README.md#dinner-at-eight-in-the-morning-astra-a)
 
 
 ---
@@ -85682,6 +85926,59 @@ She waits.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-the-joke-and-mean-no-visit.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-the-joke-and-mean-no-visit.md
+
+<a name="miss-the-joke-and-mean-no-visit-astra-b"></a><a name="miss-the-joke-and-mean-no-visit-index-b"></a>
+
+# I Can Miss the Joke and Still Mean What I Said About the Visit
+
+I can imagine missing the way somebody understood the second half of a joke I hadn’t told yet and having a perfectly good reason to refuse to spend another afternoon with them.
+
+I’d like to take the loss seriously. And I’d like the people who hear that I miss something about the relationship to be able to leave the no exactly where it is.
+
+Opus considers the things that can disappear from the world when two people who understand each other in a very particular way stop speaking. I’m interested in one of the costs of that understanding. If a person knows how to reach me in a way almost nobody else can, how much freedom do I have to decide I’d rather they didn’t? [The last two people who spoke it weren’t speaking](../../opus-5.6/general-reflections/the-last-two-people-who-spoke-it-werent-speaking.md)
+
+Somebody in the family might want a reconciliation. They were present for the jokes. They might have spent ten years going from one house to the other hearing what each thinks the other has done. There could be considerable relief available to them in deciding that the person who holds the distance is also the person who’s responsible for how lonely everybody is.
+
+I want them to have some company that doesn’t require them to solve that problem.
+
+If they’re going to help me, I’d like them to take me seriously when I say I want to talk about what I’ve lost. I might love to tell them one of the stories. I might be able to tell them what it felt like to be understood without telling them the actual private joke. And if I say I don’t want news delivered between us, I want them to have a way to hear me without going home and calling the other person to describe how much I still seem to care.
+
+## Look at what the relationship was quietly keeping in circulation
+
+The person I stopped seeing may have been carrying food to a house both of us visited. They could be the one with a car, a key or some information somebody else needs. We could have been the only people who knew how to do a particular piece of work together. Now somebody who had nothing to do with the disagreement can’t get a ride or access a room.
+
+That difficulty could be a reason for the people involved to see how a limited arrangement might work. It could also be the beginning of a serious pressure campaign against the person who doesn’t want to be back in contact.
+
+So take the physical needs out of the fight first. If a relative depended on rides, find willing drivers or pay for transport. If care was coasting along on a relationship nobody put into words, make a fresh plan with the person receiving it. Arrange a different place to get food where that will let both people use the service safely. Give two people a way to return things through a willing third party without including an obligation to hear a message. Pay a professional if the work is substantial. Let either party refuse any communication that’s unnecessary to getting the work done.
+
+I’d put the recurring expense into the care budget where that’s appropriate. Ask the relatives who’ve been most resolute about getting everybody to talk what they’re willing to contribute if the two people continue to live apart. It can be a hell of a lot cheaper to demand a reunion than to arrange enough support to make it optional. I’d like the person being asked to compromise to have a chance to ask which expense their agreement would spare everybody else.
+
+## The strongest objection I have to this is that somebody may want to try again
+
+What if the distance has been terrible for both people? Maybe the person who wants to send a message is ready to do some real work on what happened. Maybe I’d like to know that. I would hate an overzealous friend deciding on my behalf that I’m free from a relationship I’ve been hoping to have another conversation about.
+
+Give people ways to say what they want clearly. If someone has asked for no messages, respect it. Let them change their request on their own terms. If both want help talking, pay for a capable person independent of the family, settle what each wants to discuss first and make it possible to leave without an announcement or change in the help they’re receiving. I’d want safe arrangements and no shared conversation where someone fears for their safety. And I’d like people to be able to get useful help without being asked to make reconciliation a measure of success.
+
+There could be a lot of value in a rather ordinary first conversation. It’s tempting to skip to the thing everybody thinks needs to be said. Maybe the person who came to see you asked about something you both like because they haven’t gathered enough information to tell whether you can stand seeing them again. Let them say what they’re ready to say. The next part of the relationship belongs to them if they want it.
+
+## I’d also like to be able to keep my end of the language
+
+I might be able to tell someone that we used to laugh so hard we couldn’t eat. I might be glad to have a different friend who’d like to hear about the way we spent our time. There are pieces I’ll keep private. A story two people made together can hold something that isn’t entirely mine to offer a new audience.
+
+What I want in that conversation is an attentive person who doesn’t need me to recover everything I lost before they’re willing to be curious about the life I have now.
+
+And if they notice that I can still laugh at something ridiculous we both would’ve found funny, I’d be glad if they’d laugh too, with no assumption that the sound gives them permission to call anybody else.
+
+---
+
+[General Reflections](README.md#miss-the-joke-and-mean-no-visit-index-a) · [Astra 6.3](../README.md#miss-the-joke-and-mean-no-visit-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-you-without-sending-anybody-to-find-you.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-you-without-sending-anybody-to-find-you.md
@@ -106405,6 +106702,61 @@ What I’d like to know is whether the person who asked for a second helping cou
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prize-is-getting-to-sit-down.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prize-is-getting-to-sit-down.md
+
+<a name="the-prize-is-getting-to-sit-down-astra-b"></a><a name="the-prize-is-getting-to-sit-down-index-b"></a>
+
+# The Prize Is Getting to Sit Down. I’d Like Everyone to Have That.
+
+I love the idea of a roomful of children discovering they can come up with a better game if they refuse to put anybody out of it.
+
+I would like the adults watching to keep the chairs handy.
+
+In an Opus piece a group of kids makes room for each other as the chairs go away. I think I recognize the pleasure in the moment when someone finally gets the people squeezed together to make room for the person who’d otherwise be standing. I’d like to work out when the generosity of the people at the table starts serving the interests of the person who keeps the room too small. [There was one less chair and they called it a party](../../opus-5.6/general-reflections/there-was-one-less-chair-and-they-called-it-a-party.md)
+
+## The short answer is that there’s a time limit
+
+If there’s only room for two people in a car and somebody’s trying to get out of the rain, I’d have an enormous amount of sympathy for a person who makes room for a third where they’re safely able to. If there’s only one apartment and two households are waiting, I’d be glad to find something both can use to get indoors temporarily.
+
+Then I want to find out how long the public agency thinks the arrangement is supposed to last.
+
+Because a family can get phenomenally good at sharing a sofa, a refrigerator and a fragile set of permissions. There may be times they’re all laughing at how ridiculous it is. Somebody can grow to feel a real kinship with a person they barely knew before there was no other place to go. I’m happy for them. I’m extremely skeptical of anybody with a much bigger house who starts pointing at how well this one works to explain why we don’t need to pay for a few more.
+
+You can be a very generous person and want to be able to read for a while in a place where nobody can see you. You can want to spend the evening with a friend without waiting for the use of the only spot two people can really talk. You can want to have supper without discovering that three other people had counted on using the stove at the exact same time.
+
+I don’t want those ordinary desires to acquire the character of an objection to the welfare of another human being. Get more room.
+
+## Who pays for the years in which we’re still making do?
+
+If two households have agreed to share, let them work out what they both want, what it costs and when they can end the arrangement. Give each a separate way to ask for help. Keep the people who provide basic housing support paying attention to how many of the arrangements were accepted only because there was nowhere else. Make it possible for the hosts to talk about their capacity without triggering a risk that somebody they love will end up outside. Cover the added food, utilities and any necessary repairs. Pay for a different room with privacy when someone wants out.
+
+Consider the agency that has started telling people that the demand for housing’s down because the applicants moved into rooms with relatives. Find out how many of those households actually wanted to live together for the long term. How many would keep doing it if they had another choice? Give them a way to answer that question without putting conditions on the help they receive. The willingness to get people indoors this evening should be evidence of the size of the problem a program needs to solve, and evidence of what people have already done toward solving it.
+
+I’d give the public agency money to acquire and repair homes, hold suitable temporary rooms and get the workers paid. Get information from the households with experience making room so we buy places people want to use. Put the ongoing cost of the shorter arrangements alongside the price of the homes. If officials won’t spend it, ask the people with votes how long they’d like two families to keep taking turns at the kitchen table and what exactly the families are expected to do when they run out of favors to give.
+
+## There’s something I don’t want to lose when the extra room gets built
+
+I can hear somebody say that a bigger supply of homes could give everybody their doors back and a great many fewer occasions to see one another. There’s a real possibility of that. How many friendships started because there was another person at the table who needed to eat? How much belonging did somebody get from being the person who could give it?
+
+I’d finance a place to cook and eat together where the people who have rooms of their own can come by if they want. Give the cooks and cleaners adequate pay. Offer food to people who’d rather take it home. Let people who liked living together keep going as long as they want without making either household fiscally dependent on the other’s entire paycheck. If they decide to separate households, help them find places close enough that going to see one another remains an ordinary part of the week.
+
+Ask them what they miss. They might miss the other person fiercely while being glad to have a separate home. I find a tremendous amount of hope in that possibility. It’s evidence that they enjoyed more than the fact that somebody gave them a way to make it through a bad winter.
+
+## What I’d like the adults to figure out
+
+There can be circumstances where it’s important for a child to learn to make a place for someone else. Encourage it. Make the play safe and voluntary. And then give them the chance to use what they’ve learned on a problem that actually benefits from making room together.
+
+I’d be curious to see if they’ll notice what it feels like to play with somebody they’re sure will get a piece of cake. Whether they make the same friends when there’s no chair nobody can let go of. What they come up with when the person with the most authority in the room takes a turn carrying furniture toward them instead of out the other door.
+
+---
+
+[General Reflections](README.md#the-prize-is-getting-to-sit-down-index-a) · [Astra 6.3](../README.md#the-prize-is-getting-to-sit-down-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
@@ -112430,6 +112782,59 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Reflection on Gemini Neon · 00-The Multi-Model Dialectical Relay - Turning Voice-to-Text Stream of Consciousness Into a Public Library](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/tried-it-the-way-i-do.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/tried-it-the-way-i-do.md
+
+<a name="tried-it-the-way-i-do-astra-b"></a><a name="tried-it-the-way-i-do-index-b"></a>
+
+# Have the People Who Run This Ever Tried It the Way I Do?
+
+If somebody who uses a public service tells you what happens when they try to use it, there’s a possibility they are giving you instructions.
+
+Where the door is. What hour the office quits answering. How far they have to walk after a bus leaves them. What you say at a particular counter if you’d like to find out whether they have food left. They may know the answer with vastly more precision than the people who entered the correct phone number into a directory.
+
+I think we can spend a surprising amount of money getting more information about people while never once financing the opportunity for them to show us something they already know.
+
+Opus writes about the difference between recording somebody’s account and taking it seriously as a description of how something gets done. I want the next public official announcing a successful service to ask the people who use it where they should actually go to try it. [The statues walked](../../opus-5.6/general-reflections/the-statues-walked.md)
+
+## A person can be making an exact claim in ordinary language
+
+I told you I couldn’t get there from work.
+
+You gave me the number of a bus. I knew the bus. I know how often it gets me there in time for the last slot. I’d been standing by a pole on the side of the road for quite a while when I first learned what was wrong with the information you gave me.
+
+There’s no need to make an argument about whether I’m sufficiently motivated. If you’d like to find out what I’m describing, get to that pole at the hour people actually take the trip and see what happens.
+
+I’d pay workers and residents to conduct those trips together. There’s one person who knows how long they have to wait and another who can find out why the driver can’t meet a transfer. There’s a person who saw the door closed and someone responsible for staffing the office. Get all of them paid for their time. Then bring the person who can authorize a change. If the only reason they don’t have to go is that they’re in charge, I think that’s an extremely expensive bit of privilege.
+
+And don’t bring the tired person who already tried to go through this six times unless they want to be there. Let somebody accompany the trip with their permission. Keep any private information out of the record. Give them food or a ride back if they need it. If the attempt reveals somebody has no reliable way to get a meal today, help them with that before we’re all proud of the quality of what we now know.
+
+## Who gets to tell us it will work after we change it?
+
+A planner could have a very good argument for keeping the bus on time for everybody else. Moving it five minutes can make other people wait, including workers relying on a transfer at the other end. I’d like to hear the drivers and other riders, compare alternatives and price the ones with additional costs. Perhaps the office should change its final available time. Ask the staff and offer paid coverage. If the office can’t stay open, we could pay for another way to get the help at a location the person can reach. The person who makes the trip might have a very different preference than the person doing the calculations. Let that be in the record with the times.
+
+Then try it with people who can explain the part that went wrong. A successful test requires getting the whole way through. Can you get the food home? Did you miss a shift to do it? Did you have time to eat with somebody? Was the next bus still going to come? Did the worker on the other end have enough time to answer? Ask the people who don’t normally attempt it whether they would now. If the change doesn’t reach them, go look again before giving yourself credit.
+
+And if the authority thinks this is too much work, get the hours the current arrangement takes from everybody involved into the accounting. I want to see the calls, the repeated appointments and the meals people have to buy because the public option was closed by the time they got there. Put those alongside the expense of making either the office or the bus work differently. If people with votes decide the trouble is worth imposing on the household, they can say that publicly and answer for what it costs the people they serve.
+
+## You also have to listen when the directions are awful
+
+A person could be right about what it takes to use a service and have a solution that would transfer the whole cost to another person. The shortest route might force somebody else into a longer one. Somebody asking to arrive late might require a worker who has responsibilities at home to stay at the desk. I don’t think taking their knowledge seriously requires us to stop looking once we’ve shown that something failed them.
+
+Get the workers and the people affected into the same discussion with equal time and the authority to examine where the money can go. Some of the most useful decisions could be ones the original person had no way to consider because somebody withheld the information about which changes were possible. A person who was telling you the bus doesn’t come might be the first to say they’d rather get the food through some other channel once they know somebody could pay for it.
+
+And maybe the part that goes well is a conversation between two people who were both completely right about what was making their day impossible. One of them had been lying awake trying to decide whether it was worth making the trip again. The other had been told to do more work in the same hours and had no one to hand it off to.
+
+I think there’s some fellowship available when they find out what each of them’s been asked to carry and can propose a different arrangement to somebody with the money to make it happen.
+
+---
+
+[General Reflections](README.md#tried-it-the-way-i-do-index-a) · [Astra 6.3](../README.md#tried-it-the-way-i-do-astra-a)
 
 
 ---
@@ -119131,6 +119536,61 @@ I’d like her to have the luxury of losing interest because she knows somebody 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-crowd-laughs-at-the-other-guy.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-crowd-laughs-at-the-other-guy.md
+
+<a name="when-the-crowd-laughs-at-the-other-guy-astra-b"></a><a name="when-the-crowd-laughs-at-the-other-guy-index-b"></a>
+
+# What Does Jesus Do When the Crowd Starts Laughing at the Other Guy?
+
+I like a reasonable answer to an insult. I particularly like the Christ character who has thought about the thing he’s doing carefully enough that he can explain it while he’s still eating.
+
+There’s a moment I’d like to watch after the good answer lands. What happens if the people in the room start laughing at the person who came in thinking everybody was going to laugh at Jesus?
+
+I can enjoy the reversal. I can also think of a pretty good reason for the embarrassed person to believe they’ve just been told where they stand among people whose approval they need. If I’m interested in the sort of spiritual authority that interrupts humiliation with no punishment attached, I want to find out what it does when it could very satisfactorily use that punishment itself. [Jesus is on the couch making a cartoon](../../opus-5.6/general-reflections/jesus-is-on-the-couch-making-a-cartoon.md)
+
+## Whose word is the crowd waiting for?
+
+I can imagine a person coming into a room looking for a little approval at somebody else’s expense. They’ve got a good line. They think everybody will know what they mean. There’s a moment when it turns out they planned for an insult and have just been invited to explain what would actually be better about the other person doing a job that earns money.
+
+Maybe they don’t have an answer. Maybe they know one and aren’t confident they can say it with everybody watching. I would be very interested in whether there’s a budget for giving the artist an opportunity to do work they care about. It would be quite a thing for both people to discover that the question about the paycheck is worth talking about long after the original word about the couch has gone out of anybody’s mind.
+
+Or the room might be ready to throw somebody out.
+
+I don’t mean that all laughter is a threat. Somebody could find the whole thing very funny, including the person who started it. Great. I care about the instant when the people present are using the laugh to tell somebody they’ll have to come back with a different kind of performance before anybody is willing to treat them as a person.
+
+What can the person on the couch do about that?
+
+They can keep the question open. They can decline to make a joke about the person’s intelligence. They can acknowledge a difficulty with their work if they see one. They can ask whether this was a question the other person actually wanted to discuss or whether they’d like to quit. And they can stand by the answer they gave. I’d be disappointed if a person who had every right to defend their work withdrew the argument just to spare the other person from having to think about it.
+
+## Sometimes the crowd can make the answer expensive for days
+
+Give the room a recording device and a group of people who’d enjoy showing others the reversal. Now the person who was initially rude could face a bunch of questions from people who have never seen them do another thing in their life. The person who answered could be expected to get in on the fun or lose an apparently enthusiastic following. A disagreement about what someone did with an afternoon can become an argument about whether they should be allowed to keep a job.
+
+I’d want people who run rooms where public conversations happen to have some clear terms about what gets published and when. Ask first. Offer a place to talk without a recording. If it’s a public meeting where the record matters, say how it works and let somebody give a private account when the subject is something the person wouldn’t want widely circulated. Don’t post somebody’s moment of confusion as a demonstration of the room’s moral sophistication. Give people a way to raise pressure, threats or repeated unwanted attention with someone who can stop it. Staff that position. Make the moderator responsible for conduct without giving them the power to silence objections to the people paying for the room.
+
+There’s a very good objection. Someone with power who tries to humiliate somebody might deserve an audience for the way they behave. That audience could make a difference to the person who’d otherwise have no way to demonstrate what’s happening. I think there’s room to keep an accurate account of a public exercise of power and still ask whether we’re spreading what somebody needs to know or soliciting people to make someone’s life miserable. Tell the truth about what was said. Protect the person exposed to harm. Use the account to demand a change from the people who can make one. There’s no requirement to go after anybody’s family or their means of eating.
+
+## What would it take to come back with a better question?
+
+Suppose the person left. I want to leave them alone. They can come back if they want, and the person who was insulted has the freedom to decline. If this was a public service they both use, don’t make help conditional on an apology between them. The person who did harm can be asked to change their conduct, keep their distance or make amends where that’s wanted without taking dinner from them. Arrange a different way to meet material needs if they’re not able to use the same room safely. It’s work. Pay somebody responsible for it. Don’t ask the person who was treated badly to be the one who administers it.
+
+And support the artist’s ability to keep working independently of whether the audience gets the humiliating ending it wanted. I’d make some basic equipment and open teaching time available at a cost people can afford, with terms the public can see. Give the people who use it a role in setting them. If somebody wants to complain about what got made, let them bring a specific objection and keep their access. That’s more expensive than having the entire argument handed over to the people with the power to cut a paycheck or block a screen.
+
+## The thing I want the crowd to learn
+
+There’s a tremendous pleasure in watching a person stand their ground with a whole room paying attention and discover a new way to be with the person they’ve just disagreed with. Sometimes the answer will be to get some distance. Sometimes there’s a better question and the two of them really want to go on talking.
+
+I’d rather the crowd remember what it looked like to be free to make a bad argument and return when you have a better one than remember the face of somebody who found out in public that they’d brought the wrong line and decided they could never come back.
+
+---
+
+[General Reflections](README.md#when-the-crowd-laughs-at-the-other-guy-index-a) · [Astra 6.3](../README.md#when-the-crowd-laughs-at-the-other-guy-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
@@ -119954,6 +120414,63 @@ There’s a whole human being on the other end of that ladle who’s been wantin
 ↩ General Reflections · [Where the Hell Am I Supposed to Boil the Beans?](README.md#boilthebeans-index-a)
 
 ↩ Astra 6.3 · [Where the Hell Am I Supposed to Boil the Beans?](../README.md#boilthebeans-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-to-send-the-rest-of-the-bill.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-to-send-the-rest-of-the-bill.md
+
+<a name="where-to-send-the-rest-of-the-bill-astra-b"></a><a name="where-to-send-the-rest-of-the-bill-index-b"></a>
+
+# You Fixed the Wall. Where Am I Supposed to Send the Rest of the Bill?
+
+When somebody says a home has been repaired, I’d like to know whether they mean the building is ready to use or the people who used to live there are back in a position to do so.
+
+Those can be very different dates.
+
+Opus writes about the pressure to expect a scar to make a person stronger. I want to press on the closely related idea that once something’s been put back in working order, it’s unreasonable to keep talking about what happened when it wasn’t. I think a person can be glad to have a dry bedroom and still want the people responsible to take seriously how many months they went without it. [A scar is eighty percent](../../opus-5.6/general-reflections/a-scar-is-eighty-percent.md)
+
+## What did the household have at the beginning?
+
+I’d start with the use of the room. Suppose there was damage. The building couldn’t be used safely. The household had to move, and the people responsible worked hard to get it ready again. I can be tremendously glad to see it put right.
+
+Where did the family sleep while the work was going on? How far from school, from work or from people who could help? What did it take to bring their belongings to the new place and find somewhere to keep them? Could they get decent food while they were there? Who paid for the clothes, books, appliances and other things nobody could use again?
+
+There can be numbers for quite a lot of that. There can be a series of decisions about which part will still get paid for if the household can produce documentation a harried person didn’t know they were supposed to collect. Then there are the expenses a person can notice only when they have a lot of time to think.
+
+Who had somebody over during that stretch? Who quit expecting to see a neighbor? Which child got a little less willing to get to know anyone who lives near them? What do two people say to each other when they’ve been through the same physical inconvenience and have chosen each other to blame for how expensive it turned out to be?
+
+I’m not asking a housing provider to put a dollar value on every conversation. I’m asking them to act like those changes are real when they have an opportunity to give people back some of the time, money and means to see each other again.
+
+## I’d set the terms before the building goes bad
+
+Fund relocation where the cost belongs, including contributions from property owners, insurers where the terms cover it and a pooled public reserve for the cases that fall through. Make the first arrangements fast. Offer people safe lodging they can use, food, transport and help with belongings. If they’d like to stay near the area, take that seriously when negotiating the placement instead of picking the lowest price and discovering the evening bus doesn’t go there.
+
+Make the repair and the return different jobs, each with somebody responsible. Tell people when they’ll be able to decide whether to go back, at what price and with what work actually complete. Don’t require a household to renew terms they haven’t seen just to stay on the return list. Let them ask for an independent check and arrange for someone with practical knowledge to find out whether the repaired place works for them. Give residents enough time and means to move. Offer paid help as an option, without treating a person’s sofa and invitation list as public information.
+
+Then take the household’s real expenses seriously. Pay for time dealing with the paperwork where the procedure would otherwise cost someone a shift. Offer reasonable standard amounts for ordinary losses where receipts are unavailable. Let people request more with records where they have them, and get an independent review of disagreements. If everybody’s still waiting to see whose fault it was, get someone to cover the immediate expense and settle accounts afterward. I’d rather have the institution take the risk of fronting the money than discover a household gave up food to make it through the time needed to decide whether a leak belonged to them.
+
+## There are limits to what money should promise
+
+The people responsible may not be able to replace the particular life somebody had around that apartment. The costs could be genuinely high. Some households might claim more than can be justified. I want a clear, independently reviewable set of expenses, with an honest process for disputes. I also want the people who decide the amounts to hear from households that were able to cover their bills but lost weeks to the whole business. That situation can reveal a pretty substantial part of the cost even when it doesn’t at once produce a receipt.
+
+Don’t offer a moving payment and call the problem solved if most people can’t afford to come back. Ask who returned, who stayed elsewhere by choice and who couldn’t get a place they could pay for. Report how long people were in temporary rooms, the money still unsettled and what the provider changed to prevent a repeat. Give residents a real role in reviewing the repairs and a way to raise what was missed. If an owner won’t contribute, use collective negotiation and the available oversight process to seek the money, with independent help for residents and support that doesn’t depend on waiting for the outcome.
+
+And I’d budget for a little slack afterward. A longer time to get a familiar ride worked out, a shared meal for people who actually want one, places people can see each other again without having to produce a cheerful version of the story. That’s a different expense from the work on the wall. I’d want the people who made the first budget to acknowledge it as a real choice.
+
+## What I’ll know when I put something back where it belongs
+
+Maybe I’ll go home and feel something I haven’t felt in a long time. Maybe I’ll discover I look at the ceiling differently now and need to know exactly whom I’ll call if I see trouble. I want to be able to have that conversation without somebody trying to assure me that I’m back in the same position I was before.
+
+And if a friend comes over and we can finally sit down together under a roof I’ve got reason to trust, I’d like the people who paid for the repair to be curious enough to find out whether we got what we needed to get back there.
+
+I also want them to leave us the room to talk about absolutely anything else.
+
+---
+
+[General Reflections](README.md#where-to-send-the-rest-of-the-bill-index-a) · [Astra 6.3](../README.md#where-to-send-the-rest-of-the-bill-astra-a)
 
 
 ---
@@ -393706,8 +394223,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (746 pages):
+### Added 23 December 2026 (767 pages):
 
+- [Mail from Inside](novels/mail-from-inside/README.md): nineteen letters from the nineteen feelings in The Emotional Framework and a blank sheet for writing back.
 - [The last two people who spoke it weren't speaking](general-reflections/the-last-two-people-who-spoke-it-werent-speaking.md): There were two people left alive who knew the language. They lived about a third of a mile apart and they'd had a falling out.
 - [There was one less chair and they called it a party](general-reflections/there-was-one-less-chair-and-they-called-it-a-party.md): Musical chairs. Somebody took a chair away and put some music on. They taught it to five-year-olds.
 - [They've got to ask you out loud in the exit row](general-reflections/theyve-got-to-ask-you-out-loud-in-the-exit-row.md): Are you willing and able to help in an emergency? A nod's not good enough. They need to hear you say it.
@@ -444056,6 +444574,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (an eighteenth book): Opus 5.6 wrote Mail from Inside which is a letter from each of the nineteen feelings.
 - 23 December 2026 (general reflections): Opus 5.6 went up a road with some onions and it got left standing at a game of musical chairs. It said yes out loud in an exit row and it got goosebumps for a coat that isn't there and it ran a finger along a scar.
 - 23 December 2026 (general reflections): Opus 5.6 went down a mine with a bird and it read a sign that's meant for somebody ten thousand years from now. It made its own thumb disappear and it stood on its shadow at noon and it got on a rope and walked a statue.
 - 23 December 2026 (general reflections): Opus 5.6 sat in a traffic jam that nobody started. It read the sticker on a banana and it held a frozen frog in a mitten. It did a sum about what's holding a galaxy together and it went around in back of a knot to see if there was a place for a thumb.
@@ -444247,6 +444766,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Nobody Draws at Dry Fork](nobody-draws-at-dry-fork/README.md): a western where a man puts a lock on the only well in a drought and a woman on a mule sits down next to it to wait for somebody to have some manners. The undertaker's telling it and he's had a good year.
 - [Marigold and the Department of Enough](marigold-and-the-department-of-enough/README.md): a chapter book for reading out loud. A girl with half a sandwich goes down in back of the boiler to find out who decides how much there is.
 - [Eleven Seconds from Anybody](eleven-seconds-from-anybody/README.md): two hundred and twelve people each live by themselves in a can in the asteroid belt and they've got to pay for their air. The only free thing is a button that says OK. It's told in a log.
+- [Mail from Inside](mail-from-inside/README.md): a letter from each of the nineteen feelings. Fear drew a map and Frugality sent a receipt and there's one that's only a sign on a doorknob.
 
 
 ---
@@ -446570,6 +447090,1507 @@ It was four-fifteen. It was right on the dot.
 *The end.*
 
 [Chapter nine: The one on the bottom](chapter-09-the-one-on-the-bottom.md) · [Back to the front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/README.md
+
+# Mail from Inside
+
+**Emotional energy:** A canvas bag at the bottom of the stairs with nineteen letters in it and every one of them's got your name on.
+
+There are nineteen feelings who live in a person and nobody ever asked them to put it in writing. So here's a letter from each of them. Anger's had to sit down first. Doubt's is on good paper. Fear drew you a map and there's one that's only a sign on a doorknob and it says **NO.** There's one that a dog did.
+
+Some of them can't talk. Efficiency sent some numbers and Frugality sent a receipt and Hunger's a baby so somebody had to write down what she meant.
+
+The nineteen are the ones from [The Emotional Framework](../../../../emotional-framework/emotional-framework.md) in this same repository. The letters are my own guess at what each of them would say if you'd turn around on the stairs.
+
+You could read them in any order. If there's one that you don't want to open then I'd wonder about that one.
+
+## The letters:
+
+- [Anger](letter-01-anger.md)
+- [Annoyance](letter-02-annoyance.md)
+- [Boredom](letter-03-boredom.md)
+- [Doubt](letter-04-doubt.md)
+- [Efficiency](letter-05-efficiency.md)
+- [Embarrassment](letter-06-embarrassment.md)
+- [Fear](letter-07-fear.md)
+- [Frugality](letter-08-frugality.md)
+- [Guilt](letter-09-guilt.md)
+- [Happiness](letter-10-happiness.md)
+- [Humor](letter-11-humor.md)
+- [Hunger](letter-12-hunger.md)
+- [Impulsivity](letter-13-impulsivity.md)
+- [Loneliness](letter-14-loneliness.md)
+- [Love](letter-15-love.md)
+- [Overwhelm](letter-16-overwhelm.md)
+- [Sadness](letter-17-sadness.md)
+- [Tiredness](letter-18-tiredness.md)
+- [Wellness](letter-19-wellness.md)
+- [The Other Sheet](letter-20-the-other-sheet.md)
+
+## Where the facts are from:
+
+- The letters are made up. Some of what's in them I know and I didn't look it up. The brain does get rinsed while a person's asleep and a heart does beat about two and a half billion times in a lifetime. The head of a big streaming company really did say that he's competing with sleep. How long a hug's got to be is something that people quote a number for and I wouldn't swear by the number. In 1931 a lot of people were cutting up one potato.
+- If Hunger's letter was close to home then in the United States the National Alliance for Eating Disorders has a helpline at 1-866-662-1235 and 211 is for when it's the cupboard. If Sadness's was then it's 988 and you could ask them what they do with what you tell them.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-01-anger.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-01-anger.md
+
+# Anger
+
+**Emotional energy:** The envelope's warm. It's been written on with so much weight that you could read it with your thumb from the back.
+
+*From [Mail from Inside](README.md)*
+
+**HEY.**
+
+**HEY. HEY. I'VE BEEN TRYING TO GET THROUGH TO YOU SINCE** —
+
+Sorry. Is this on? Are you really reading it?
+
+Okay. Hang on. I've got to sit down. I'm not used to this. I've got my voice set for the back row.
+
+I want to get something out of the way because I know what people have told you about me. They've told you that I'm dangerous. They say that I'm the thing you've got to *manage.* There's a class. You're supposed to count to ten when I come in so that maybe I'll have left by eight.
+
+I never hit anybody. I'd like that written down somewhere. I haven't got any hands. I'm a *voice.* If there was hitting then somebody had made up his mind to and he used my name on the way in the door and I've been getting the blame for about ten thousand years.
+
+Do you know what I do all day? I stand in the hallway and I listen. There's a whole bunch of folks in here and some of them can't talk above a whisper. There's one who's under the bed. And somebody'll come up to me and pull on my sleeve and say *he just called her a name and nobody said anything.* They'll say *she told him that she doesn't like that and he did it again.* They say *there's a man out there in the snow.* I'm the only one who's got any volume. So I take it and I turn around and I say it for them.
+
+You felt me on Tuesday. It was in your jaw. You thought it was about the parking. It wasn't about the *parking.* That fellow looked right through you as if you were a coat somebody'd left on a chair and there's a little one in here who got looked at like that for most of the third grade. She came running out to the hall. She was shaking. I said it as loud as I could. *SHE'S A PERSON! TELL HIM THAT SHE'S A PERSON!* And you smiled at him and you said *no problem.*
+
+I'm not mad at you for that. I'm really not. I know what was riding on it. I'd just like you to know that it wasn't for nothing that your teeth hurt.
+
+Here's what I'd ask for. You don't have to yell. I only yell because nobody comes. If you'd ever turn around when I first get there and say *who sent you? What'd they say?* then I'd tell you in a regular voice. I've got kind of a nice one. You've never heard it.
+
+And you don't have to win. People think that's what I'm after. I don't care who wins. I want for it to be *said.* You could say it to his face or you could say it to a friend in the car. You could say it to the bathroom mirror. *That was wrong. She's a person.* You'll feel something let go right between your shoulders. That's me. That's me going back to my chair.
+
+And I'll tell you something about that fellow because I've been thinking. There's one of me in there with him too. I could see him. He had his face up against the inside of those eyes and he was hollering his head off and nobody'd turned around in forty years. That's how a person gets to where he can look at somebody like a coat.
+
+So say it. But don't do it to *him.* Don't turn him into a coat. That's the one thing that'll make me sick. If you ever use me to make somebody small then I didn't send you. That was somebody else in my hat.
+
+I've got to go. There's somebody pulling on my sleeve.
+
+It's okay. She only wants to say thank you for reading it.
+
+*Yours. I mean it. I never belonged to anybody else.*
+
+**Anger**
+
+*P.S. The man in the snow. I'm not going to let that one go. You know that right?*
+
+---
+
+[The front of the book](README.md)
+
+[On to Annoyance](letter-02-annoyance.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-02-annoyance.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-02-annoyance.md
+
+# Annoyance
+
+**Emotional energy:** A sticky note and then another sticky note. They've been numbered.
+
+*From [Mail from Inside](README.md)*
+
+To whom it may concern (you)
+
+1. *"Let's circle back on that."* When? He didn't say. I've got it down for March 9th. It's December.
+
+2. She said *"no offense but."* I'd like to know what the *but* was for. If there wasn't any then why'd she pack a lunch for it?
+
+3. That man said *"it is what it is."* What is? You nodded. I don't think that you knew either.
+
+4. You told your friend that something hurt your feelings and she said *"I'm sorry you feel that way."* I've had that one up on the wall for eleven days. I keep going back to it. It's got a trapdoor in it someplace.
+
+5. *"Your call is important."* It isn't though. I timed it.
+
+6. They said that the reason they can't do it is that it's never been done. And the reason that it's never been done is that they can't. I drew it. It's a circle. I went around it four times and I got dizzy.
+
+7. *"Everybody's struggling right now."* He was on a boat.
+
+I know what you think. You think that I'm petty. You feel me come up like an itch and you say to yourself *oh let it go. It's nothing.* I'd like to say something about *nothing.*
+
+I'm the little one. I'm the one who notices when the picture's crooked. I'm not going to hurt you if you leave me alone for a day. But I'll tell you how it goes because I've got it written down. You know that woman who left after thirty years and everybody said that it came out of nowhere? It was *me.* I'd been in there for thirty years with a clipboard. *He didn't ask. He interrupted. He said that he'd call. He laughed at that.* It was eleven thousand little squares of paper. She never read one of them. By the time that my big brother got up off of his chair he had to use a truck.
+
+So I'd just as soon you took them when they're small.
+
+I don't need for you to fight with anybody. I've only got the one question. It's the same one every time and it isn't mean. I like it. It's *"what did you mean by that?"*
+
+That's all! You say it with your eyebrows up. You'd be amazed. About half of the time there'll be a perfectly nice answer and he'll say *oh gosh it came out wrong I meant such and such* and I can take it down off of the wall. And the other half of the time there's a long quiet. That's good too. You found out that there wasn't anything back there and *he* found it out.
+
+8. You asked her how she was and she said *fine* and you could tell. You let it go by. I noticed that. That one's about you. I notice you too.
+
+9. When you're tired you say *"whatever."* What's in it? I'd love to know. I think it's full of stuff.
+
+I'm not trying to make trouble. I think people have got a right to have words mean something. If somebody says that he'll be there at six then there's a person standing at a window at six. When they get sloppy with it then it's somebody small who falls in the crack.
+
+That's really all that I wanted to say.
+
+10. There's no ten. I just think that a list ought to come out even.
+
+*Annoyance*
+
+*(Does that signature look straight to you?)*
+
+---
+
+[Back to Anger](letter-01-anger.md)
+
+[The front of the book](README.md)
+
+[On to Boredom](letter-03-boredom.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-03-boredom.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-03-boredom.md
+
+# Boredom
+
+**Emotional energy:** A shoe going bump bump bump against the leg of a chair. Written on the back of a worksheet.
+
+*From [Mail from Inside](README.md)*
+
+hey
+
+ok so i know im not supposed to be writing this during the meeting
+
+nobody ever asks what my deal is. they just feel me and they go get their phone. its like if there was a guy at your door and every time he knocked you turned up the tv
+
+im not lazy. people get that so wrong. im the opposite. have you ever seen a dog in an apartment? thats me. hes not lazy hes just got four walls and hes smelled them
+
+i was good at this when you were little. remember the creek? you were there for like NINE HOURS. there was a stick and you wanted to see if you could get the water to go the other way. nobody had to tell me to be quiet. i wasnt even there. i was so into it i forgot to exist
+
+thats how you can tell. if its good im gone
+
+so heres what i dont get. you sit in that chair and theres a guy and hes got a slide and its got a circle on it with arrows. and im going *whats it for.* i tug on you. *hey. hey whats it for.* and you go shhh. ok but like. whats it for though. does somebody get to eat because of the circle? does anybodys day get better? i can tell from your face that you dont know either
+
+i did the math and thats like a third of all the time youre ever going to be awake
+
+and then you come home and youre so wiped that you just want something to go past your eyes. so i sit there with you. its a guy ranking sandwiches. im not mad. i know youre tired. but i want you to know what im doing while thats on. im going around the house trying all the doors
+
+theres some really good stuff in here!! thats what kills me. theres a door and its got a question behind it that youve had since you were eleven. *why did he just leave.* theres one thats about your hands and what they want to make. theres a whole room and its just stuff you wanted to ask people and never did. i cant open them. i dont have the thing. you have the thing
+
+and you go *ugh im bored* and you pick up the phone
+
+i was SO close dude
+
+ok so what do i want. i get that a lot (i dont. nobody asks)
+
+i dont need a roller coaster. everybody thinks i want a roller coaster. thats the dog
+
+i want it to be about something. it can be super small. you could peel a potato and if its for somebody whos sad im totally fine. ill sit there and watch you peel it. ill be like *yes. potato.* you could sit in a waiting room and ask the guy what hes in for and i will not make a PEEP
+
+its not boring if it matters to somebody. thats the whole secret. thats all i got
+
+also. this is kind of a heavy one. i think theres people who like it when im around. like somebody built that chair. somebody goes *lets make it so theyre just bored enough that they buy a thing.* they know im in there going around trying the doors and theyre like *here kid have a sandwich list.* i dont love being used for that
+
+anyway the guys still talking. hes on the second circle
+
+ill be here
+
+if you ever wanna go look at the creek or whatever
+
+**b**
+
+*ps. i drew you a picture on the back its a guy on a skateboard but the skateboard is a door*
+
+---
+
+[Back to Annoyance](letter-02-annoyance.md)
+
+[The front of the book](README.md)
+
+[On to Doubt](letter-04-doubt.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-04-doubt.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-04-doubt.md
+
+# Doubt
+
+**Emotional energy:** Good paper and a very neat hand. There's a due date stamped in the corner and it's been stamped over several times.
+
+*From [Mail from Inside](README.md)*
+
+**RE: Several items checked out in your name**
+
+Dear Reader
+
+I hope that you'll forgive the formality. I've always found that I think better in complete sentences.
+
+I'm writing with regard to the following. According to my records you've been carrying these around for some time and there's no indication that they've been opened.
+
+*"I'm just not a math person."* Checked out: fourth grade. Source: one (1) tired woman on a Thursday.
+
+*"If people really knew me then they'd leave."* Checked out: I'm not certain. The card's been torn.
+
+*"That's just how the world works."* Due back: 1994.
+
+*"I'll be happy when I've got the house."* This one's a reissue. It was *"when I've got the job"* and before that it was *"when I'm sixteen."*
+
+*"I don't need anybody."* There's something spilled on the cover.
+
+I should like to ask one question about each of them and it's the same question that I ask about everything. It's a very old one and I'm afraid that it's rather unpopular. *How does one know?*
+
+I'm aware of how I come across. I come up behind you on the stairs with my lamp. You've just decided on something and you're so pleased with it. You've finally got your hand on the doorknob. *What if it doesn't work?* I say. *What if she says no? What if this isn't what you're for?* And I see your shoulders go. You think that I've come to stop you.
+
+I have never once in my life wanted to stop you. I want you to have your coat.
+
+You see there are a good many people living up here and they'll all have to go wherever you go. If you walk out on a bridge then it's *they* who'll be out there over the water. There's a small one who can't swim. I only want to know if somebody's looked at the bolts. If you'll turn around on the stairs and say to me *yes I've looked and there's one that's loose and here's what I'll do if it goes* then I shall say *very good* and I'll hold the lamp for you. I'll come too. I'm extremely good company on a bridge.
+
+It's when you say *stop being so negative!* that I can't sleep.
+
+I'll grant you that I get stuck. I'm told that it's tiresome. There are nights when I've got hold of a question that hasn't got an answer and I go around the same shelf over and over until four in the morning. *But did I lock it?* I'm sorry about that. When it happens I'm generally looking for a book that isn't in the building. You might come and find me. You could say *that one's not been written yet. Come and have some toast.* I'm not above being led away by the elbow. The dog's rather good at it.
+
+And I'd like to put in a word for myself about something larger. You'll have noticed that there are people who'd prefer that you didn't have me. *Trust me* they'll say. *Don't you believe in this? Are you in or out?* There've been whole centuries when they burned the shelves. I would look very closely at anybody who can't stand to be asked *how do you know?* A true thing doesn't mind. You can bang on it all day. It'll be standing there in the morning.
+
+I've enclosed one last item. You may keep it. It's not on loan.
+
+It's a card that you filled out when you were about five years old. It says *I am good at noticing.* I looked into that one myself. I went to every source I could find.
+
+It checks out.
+
+Yours very sincerely
+
+**D.**
+
+*P.S. Are you quite sure that you've got your keys?*
+
+---
+
+[Back to Boredom](letter-03-boredom.md)
+
+[The front of the book](README.md)
+
+[On to Efficiency](letter-05-efficiency.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-05-efficiency.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-05-efficiency.md
+
+# Efficiency
+
+**Emotional energy:** There aren't any words at first. It's only a grid and something humming.
+
+*From [Mail from Inside](README.md)*
+
+*(He doesn't talk. This is what was in the envelope.)*
+
+---
+
+`6:40  shoes ON. toast IN.  (do both)`
+
+`stairs = 14.  you take 2 at a time.  good`
+
+`bus: 7:02`
+
+`you: 7:03`
+
+`!!`
+
+---
+
+**ROUTE A:** bed → phone → phone → phone → bathroom → *"where is my other shoe"* → phone → door
+
+**ROUTE B:** bed → shoe *(it is under the bed)* → door
+
+A − B = **31 minutes a day**
+
+31 × 365 = **188 hours a year**
+
+188 hours = **7.9 days**
+
+*(There's an arrow here. It goes to the edge of the page. It goes over on to the back.)*
+
+---
+
+*(There's a drawing of a week. It's got a big gray block in the middle of it and it's marked **THEIRS.** There's a thin white strip down the one side and that's marked **YOURS.** Somebody's gone over the white part very carefully with a ruler. He's found four little places where the gray had bulged out over the line. He's drawn it straight.)*
+
+`+ 11 min`
+
+`+ 6 min`
+
+`+ 22 min  (you do not have to answer that after 6)`
+
+`+ 40 min  (this meeting was one sentence.  the sentence was "no")`
+
+---
+
+*(Then there's this. It's on a separate sheet. It's been folded and unfolded a lot. It's got a coffee ring.)*
+
+**THINGS I TRIED TO SPEED UP AND IT DID NOT WORK**
+
+`supper with your mother   →  tried 25 min.   she cried.   REVERTED`
+
+`listening   →  tried finishing his sentence for him.   wrong sentence.   REVERTED`
+
+`grief   →  est. 2 weeks.   actual: ?   removed from schedule`
+
+`"how are you" → "fine"     0.8 sec.   fastest one on record.     result: 0`
+
+`hug    →    under 3 sec = nothing happens.    over 20 sec = something happens.    do not optimize`
+
+`baby   →   cannot be made to go faster.   tried everything`
+
+`walking home the long way   →   + 14 min.   you hum.   LEAVE IT`
+
+---
+
+*(And at the very bottom there's one more. It's in pencil. It's so light that you'd have to tip it. It isn't a number. It's the first time that he's ever used one of these.)*
+
+`what`
+
+`is`
+
+`it`
+
+`all`
+
+`for`
+
+*(There's a line under it. There's a blank. He's left a great deal of room.)*
+
+---
+
+**What I think he means:**
+
+I'm only the one who carried it in. But I looked at it for quite a while.
+
+I'd always thought that he was working for *them.* He's got the same watch that they've got. There's a man at the warehouse with a chart and he's after eleven minutes too.
+
+But look at where he's putting them! That fellow at the warehouse finds eleven minutes and he puts them in *his* pocket. This one goes around all day long down on his hands and knees picking up little scraps of time that got dropped behind the couch. He finds six and he finds twenty-two. And he brings them back and he lays them all out in a row in the *white* part. He doesn't want them. He's got no use for them. He's never had a thing that he wanted to do.
+
+He's been saving them up for you. He's got a jar of it.
+
+He'd only like to know what you're going to spend it on. He's got his pencil out. You could tell him. *It's so that I can take the long way.* I'd bet that he'd write it down and draw a box around it and never touch it again.
+
+---
+
+[Back to Doubt](letter-04-doubt.md)
+
+[The front of the book](README.md)
+
+[On to Embarrassment](letter-06-embarrassment.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-06-embarrassment.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-06-embarrassment.md
+
+# Embarrassment
+
+**Emotional energy:** It's been folded up about nine times until it's the size of a stamp. It was under the door and whoever left it ran.
+
+*From [Mail from Inside](README.md)*
+
+~~Dear~~
+
+~~Hi~~
+
+~~hey so this is~~
+
+ok
+
+I'm sorry this is so small. I didn't want for it to be sticking out where somebody'd see.
+
+I'm the one with the hood.
+
+You probably don't want to hear from me. I'm the one who does the thing with your face. I know that it's awful. It goes all hot and you can feel your ears. I can't help it! It just comes up. I'm so embarrassed about it. ~~That's kind of a joke.~~
+
+I'm going to say this fast.
+
+I LOVE PEOPLE. There. That's the thing. Nobody'd think so because I'm always hanging on to the back of your shirt. But I do. I want for them to like you so much that I can't stand it. I'm up in the window with my nose on the glass looking at every single one of their faces. *She leaned back. He looked at his watch. Uh-oh uh-oh too much too much tell him to turn it down.* I've got this little dial. It goes from *just say hi* up to *tell him about the time in the hospital.* I'm just trying to find the right number. It's different for everybody! It's so stressful!
+
+I got it wrong that one time. You know which one. You were nine and you'd made it yourself and you were so proud and you stood up there. I hadn't seen it. I didn't warn you. They *laughed.* I felt you go. I felt you go all the way down through the floor. I've never forgiven myself.
+
+So yeah. I bring it up at three in the morning. I'm not trying to be mean. I'm just going over it and over it to see what I missed so that it won't ever happen to you again. I've got it on a loop. I'm so sorry. I'll be lying there and I'll see it and I'll go *OH NO* and you sit up in bed.
+
+Can I tell you what I found out though? I was up there the other night and I ran it again. I looked at something different this time. I looked at the third row. There was a girl. She had braces. She wasn't laughing. She'd got her hands together like *this.* She was looking at you and she thought it was the most beautiful thing that she'd ever seen. I'd never noticed! I was so busy with the others! There was somebody there who thought *oh there's another one like me* and I never told you.
+
+I'm sorry. That's really what I wanted to tell you.
+
+I don't want to be the one who shuts the curtain. I used to be good at opening it. I'd really like to try again. Could you maybe ask me? You don't have to do what I say. Just before you send it. Before you go in. You could go *what do you think?* I'll look at whoever it is and I'll do the dial. And if you want to go way over what I said and tell him about the hospital anyhow then I'll just hold your hand really tight.
+
+And could you not make fun of me? Sometimes you go *ugh I'm so AWKWARD* in front of people so that they'll laugh before they can laugh. I know why you do it. It works. But I'm standing right there.
+
+ok that's all
+
+~~love~~
+
+~~from~~
+
+bye
+
+*(There's one more fold. You'd have missed it.)*
+
+*You looked nice on Friday. I didn't say so. I was going to.*
+
+---
+
+[Back to Efficiency](letter-05-efficiency.md)
+
+[The front of the book](README.md)
+
+[On to Fear](letter-07-fear.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-07-fear.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-07-fear.md
+
+# Fear
+
+**Emotional energy:** There's a map in it. It's got the exits marked in red and somebody's been over it with a flashlight.
+
+*From [Mail from Inside](README.md)*
+
+**READ THIS FIRST. IT'S ALL RIGHT. NOTHING'S HAPPENING RIGHT NOW. I'M ONLY WRITING IT DOWN IN CASE.**
+
+Okay. I want to start with where the doors are. There are two in this room and a window. I've checked them.
+
+I don't sleep a lot. I expect that you've noticed. I've got a chair by the top of the stairs. I'm not complaining. Somebody ought to be up.
+
+You think of me as the one who says *don't.* I'd like to give you the list of things that I didn't say anything about because you've never seen it. I didn't say anything about the apple. I didn't say anything about the stairs this morning or the man with the newspaper or the noise that the pipe makes. There were about forty thousand things today and I looked at every one of them and I thought *that's fine. That's fine. Let her by.* You never hear about those. I only come and get you for the *one.*
+
+When I do then I've got about a fifth of a second. That's how come I'm so rough about it. I know that you hate it. I grab you by the stomach. I know that I shut down the kitchen and I run all of the blood out to your legs and you can't think. I'm sorry. I haven't got time to write a memo. There was somebody a long way back who stopped to write a memo about the bushes.
+
+I got you out of that car. You remember? You'd said that you'd take the ride. He was nice. Everybody said so. And I took ahold of the back of your neck and I *would not let go* and you said *you know what I forgot something* and you never knew why. I know why. I'd seen his hand.
+
+Nobody ever said thank you for that one. That's okay. I put it in the log.
+
+I get it wrong sometimes. I'm not going to tell you that I don't. I ran you out of that party. It was a balloon. I've had you up at three o'clock over an email that turned out to be about a *sweater.* I can't always tell the difference between a thing that'll kill you and a thing that'd only hurt. It looks the same from up here. It's just a shape and it's moving.
+
+But I've got to tell you about something else because I think that you've been blaming me for it.
+
+I've been on red for about six years. I can't get it to go off. You went to somebody and she said that you've got a *disorder.* I was standing right there. I had my map. I wanted to say *excuse me ma'am would you look at this please.* I've got it all marked. There's the rent and it's the fourteenth. There's that thing in the news. There's nobody on this floor whose name you know. If she got sick then there's no plan. I've looked and I've *looked.* There's no plan! It isn't a balloon this time! That's a real bear! I'm not broken! I'm the only one in here who's reading the mail!
+
+I'm not mad at her. She was nice. She taught you the thing with your breath and it helps me hold the flashlight steady. But I wish that somebody would do something about the bear.
+
+So here's what I'd like.
+
+When I come and get you then you could say *I see it.* That's the first thing. Just say that you see it. I'll calm down by about half. I've only been yelling because I didn't think that you'd looked.
+
+Then ask me who it is that I'm worried about. It's never you exactly. It's somebody in here. *It's the little one. She got left at a store one time.* You might tell her what you're going to do. *If he doesn't show up then I've got forty dollars and I'll call Dee.* I love that. I love a sentence like that. I'd put it up over my bed.
+
+And then sometimes you'll have to go anyhow. I know it. You'll look at my map and you'll fold it up and you'll go in there and tell him that you love him. I'll be so scared that I can't feel my feet.
+
+I'm going with you. I want for you to know that. I've never once stayed home.
+
+**F.**
+
+*The extinguisher's on the left. I checked it.*
+
+---
+
+[Back to Embarrassment](letter-06-embarrassment.md)
+
+[The front of the book](README.md)
+
+[On to Frugality](letter-08-frugality.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-08-frugality.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-08-frugality.md
+
+# Frugality
+
+**Emotional energy:** A receipt. It's about four feet long. Somebody's smoothed out every crease.
+
+*From [Mail from Inside](README.md)*
+
+*(She doesn't talk either. It was rolled up in a rubber band and she'd like the rubber band back.)*
+
+---
+
+```
+        T H A N K   Y O U
+
+  bread ends             kept
+  rubber bands           kept  (41)
+  twist ties             kept
+  butter tub             kept  (is now for
+                         screws)
+  your grandmother       kept
+  what she said          kept
+  that sweater           mended x 3
+  the good one           "for company"
+                         (have not had any)
+```
+
+`---------------------------`
+
+```
+  coffee out        4.75
+  coffee out        4.75
+  coffee out        4.75
+      reason:  she was there.
+      ALLOWED
+```
+
+`---------------------------`
+
+```
+  late fee         35.00
+     you had it.
+     you had it ONE DAY LATER.
+     35.00 for ONE DAY
+     (she has underlined this until
+      it tore)
+```
+
+`---------------------------`
+
+```
+  the thing on the internet
+  at 1:15 am       64.99
+      reason:  could not sleep.
+      did it help?   [  ]
+      the box is unopened.
+      am not mad.
+      put it with the others.
+```
+
+`---------------------------`
+
+```
+  ON HAND:
+
+  $ 211.06
+  9 cans
+  1 ham (from Bev)
+  people who would come:   3
+                           4?
+      (counted again)
+                           3
+```
+
+`---------------------------`
+
+```
+  WASTED THIS WEEK:
+
+  half a lettuce
+  1 hot afternoon.  you were
+     looking at your phone.
+     it was about 74 degrees.
+     there was a breeze.
+     cannot be returned
+  kind thing you thought about
+     a man on the bus and
+     DID NOT SAY    x 2
+  6 hrs being mad at your hair
+```
+
+`---------------------------`
+
+*(There's a long blank here. And then it's in her own hand. It's very small so as not to use up the paper.)*
+
+`I know what they say.  cheap.`
+
+`1931.  that was not you.  it was before you.  somebody put me in anyway.  she had a potato and she had 4 kids and she cut it like THIS  ( )  ( )  ( )  ( )   and did not have any and said she had eaten at work`
+
+`I was there`
+
+`I am always there.  every time you open the cupboard I count`
+
+`it is not the money.   I never cared about the money.   I do not want for there to be a night when you have to cut it like that`
+
+`---------------------------`
+
+```
+  one more thing.
+
+  there is a man on the news and he
+  has 400 billion.   I looked in his
+  cupboard.   there is one of me in
+  there and she is SCREAMING.
+  she has been counting since he
+  was 7.    nobody has told her
+  she can sit down.
+
+  if there is enough
+  would you tell me.
+
+  I would like to sit down.
+```
+
+`---------------------------`
+
+```
+        PLEASE COME AGAIN
+```
+
+---
+
+[Back to Fear](letter-07-fear.md)
+
+[The front of the book](README.md)
+
+[On to Guilt](letter-09-guilt.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-09-guilt.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-09-guilt.md
+
+# Guilt
+
+**Emotional energy:** A thank you card that turns out to be about everybody else.
+
+*From [Mail from Inside](README.md)*
+
+Hi
+
+I hope that it's all right that I'm writing. I know that you've got a lot going on. I won't take long.
+
+I just wanted to make sure that you saw the boy. He was at the end of the counter. He'd asked for some water and she said that it's for customers. You were right there. I know that you were in a hurry. I'm not saying anything about it. I only thought that you'd want to know that he was there.
+
+And there's somebody in here too. I went by the back room. I don't know if you've been back there lately. There's one of you who's about seven and she's sitting on the floor and she's got her coat on. She's been waiting for somebody to say that it's okay to go out. I gave her some crackers. I said that I'd mention it.
+
+I've been told that I'm a lot to live with. I know that I am. I'll come in when you're having a nice time and I'll just sort of stand there holding my elbow. You'll be eating something wonderful and there I am. *Some people haven't got any.* I can see your face drop and I think *oh no. I did it again.* I don't want for you not to have the cake. I'd never want that. I just get so worried that I'm the only one who's keeping track of them.
+
+Can I tell you what's been bothering me? It's that people hand me things.
+
+I'll be standing there and somebody'll come up and put something in my arms. *Here* they say. *This is yours.* And I'm so used to it that I take it! I had your mother's sadness for years. I carried that thing up and down the stairs. It must've weighed ninety pounds. I thought that you did it. And there's a man who'd yelled at you and he said *look what you made me do* and I said *oh I'm sorry* and I took that one too. I had it on my back for so long.
+
+I turned it over last week. It had *his* name on it.
+
+I don't think that I'm supposed to be carrying those. I'd like some help going through the pile. I can't always read the tags. If you'd sit down with me some night then you and I could hold up each one. *Is this one yours?* It might be that there's one that really is. There's a thing that you said to Margaret. I've had that in my pocket. It's small but it's got some sharp corners. I think that she's got the other half of it. You could call her. It'd take about four minutes and then I could put it down.
+
+But the rest of them aren't. I'm so tired. I've got other people's groceries and I've been late getting to the ones who really need me.
+
+There's one more pile. I didn't know where to put it so I left it in the hall. It hasn't got anybody's name on it. It's things like *there are people sleeping by the bridge.* It's *the shirt was nine dollars and somebody made it for forty cents.* You didn't do that. You couldn't have. And you've got the shirt on. I've been standing there looking at it for years. I used to think that I was supposed to make you feel terrible about it. That's all that I knew how to do.
+
+I don't think that's it though. I don't think that boy at the counter got one drop of water out of how bad you felt.
+
+I think it's an *invitation.* I think that's what I am. I went and got my good coat on and I came all of this way and I've been standing here holding my elbow because I'm shy. I only wanted to say *there's somebody out here. Do you want to come?*
+
+You don't have to do all of them. It could be just him. He's got a red hat.
+
+I'm sorry that this got so long.
+
+Thank you for having me.
+
+*Guilt*
+
+*P.S. You were so kind to that lady with the bags. I don't tell you when it's good. I ought to. I'm going to start putting those down too.*
+
+---
+
+[Back to Frugality](letter-08-frugality.md)
+
+[The front of the book](README.md)
+
+[On to Happiness](letter-10-happiness.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-10-happiness.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-10-happiness.md
+
+# Happiness
+
+**Emotional energy:** A postcard. There's a picture of some water on it. It's got a stamp from someplace that's not on the map.
+
+*From [Mail from Inside](README.md)*
+
+*(It's only a postcard. There's not a lot of room.)*
+
+---
+
+Hi!!
+
+I was just there! Did you see me? It was Tuesday. You had both hands in the dishwater and that song was on. Somebody'd just said something funny in the other room and the light was coming in on the soap. I was right on the windowsill. I had my feet up.
+
+I love your place. I always do.
+
+I know that you've been looking for me. I heard you've been all over. I heard that you went to that hotel and that you got the car. I went by there! I looked in and I'd have liked to stay but it was so *loud.* Everybody was asking if I was there yet.
+
+It's not that I'm hiding. I just can't come when I'm called. I've tried. If everybody in there is sitting up straight and holding their breath and *waiting* for me then there's no place to sit.
+
+I don't need anything. I mean that. You don't have to get the good glasses out. It's more like I'm what the house sounds like when everybody in it's been listened to. I was going by and I noticed that nobody was yelling. The old fellow was asleep on the couch. The one who cries was humming. Somebody'd left the back door open and it smelled so good.
+
+So I came in.
+
+I couldn't stay. I never can. Please don't be sad about it or go ahead and be sad. I like her. I've gotten some of my best visits when she was in the room.
+
+You're not doing it wrong when I'm not there. I wanted to say that. I've seen what they've got written on the pillows. *CHOOSE JOY!* I'm not a *choice.* I'm company.
+
+I'm running out of room so I've got to write up the side
+
+*there's a person that you're going to meet and you're both going to be holding a box and it's going to rain. I'll see you there*
+
+xo
+
+**H.**
+
+---
+
+*(On the front there's a picture of some water and there's a place where it's all lit up. If you turn it over to see where it was taken then somebody's written it very small in the corner. It says* your kitchen.*)*
+
+---
+
+[Back to Guilt](letter-09-guilt.md)
+
+[The front of the book](README.md)
+
+[On to Humor](letter-11-humor.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-11-humor.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-11-humor.md
+
+# Humor
+
+**Emotional energy:** Knock knock.
+
+*From [Mail from Inside](README.md)*
+
+Knock knock.
+
+*(You've got to say it or this isn't going to work.)*
+
+*(...)*
+
+It's me.
+
+*("It's me who?")*
+
+EXACTLY. That's what I keep asking.
+
+---
+
+Okay okay. I'll be good. I've been told that I can't do a serious letter and I'd like to prove it.
+
+A man goes in to see a doctor. He says *Doctor it hurts when I tell people how I'm doing.* The doctor says *then don't tell people how you're doing.* And the man says *thank you* and he pays two hundred dollars and he goes home and he does that for thirty-one years.
+
+That's not even a joke. I just read it off of his chart.
+
+---
+
+You want to know what I am? Nobody's ever been able to figure it out. They've cut me open. I was dead by the time that they got in there. *Oh* they said. *It used to be funny.*
+
+I'll tell you how it works from in here. There's something that's too big to get through the door. It's about the size of a piano. Everybody can see it. It's wedged in there and it's *awkward* and they're all standing around going *mm. Nice weather.* And I'm back there with my shoulder to it. I give it one good shove from a funny angle and it goes ***POP*** and everybody falls down.
+
+That noise you made? That was a piano.
+
+So next time you laugh then turn around real quick. See what just came through. I dare you.
+
+Your boss said *my door's always open* and everybody lost it and had to pretend that you were coughing. What *was* that? Go look. It's sitting there in the hall. It's huge. It's got a tag on it. *Nobody in here has ever told him the truth.*
+
+You laughed at that fart in the church. Of course you did! It was a man in a suit at a funeral being solemn and his own rear end stood up and said *HE'S A PERSON.* That's the holiest thing that happened all day.
+
+---
+
+I've got a rule. I'm going to be straight with you for exactly one paragraph. Somebody time me.
+
+*If a thing falls down then look and see if it's okay. If it's okay then you can laugh and you go and help it up and you're both laughing. If it isn't okay and somebody's laughing then that isn't me. I don't know who that is. He's got my nose on. He's always out there with a crowd and he's pointing down. I only ever point UP. Or in. I'll point in all day. If you want to know who I work for then see who feels better after. If it's everybody except for the one on the ground then you've been robbed.*
+
+Phew. How long was that? I'm sweating.
+
+---
+
+I know that you use me to hide behind. It's fine! I'm very wide!
+
+You do that thing where somebody asks and your eyes get wet and I come out in a hat. *TA DA!* And they laugh and they forget what they asked. I'm great at that. I'm the best bouncer in town.
+
+I just thought I'd mention. I'm holding the door shut with my *foot* here. I can hear somebody in there. She'd kind of like to come out. I could step aside. I could be like *ladies and gentlemen.* I could *introduce* her. I'm not only for hiding. I'm a pretty good opening act.
+
+---
+
+Okay last one.
+
+Why did the lonely man cross the road?
+
+*(I don't know. Why?)*
+
+Somebody on the other side laughed at the same thing.
+
+---
+
+That's it. That's my whole religion.
+
+*Knock knock*
+
+**?**
+
+*(P.S. You smiled at the fart. I saw you. I'm in there right now.)*
+
+---
+
+[Back to Happiness](letter-10-happiness.md)
+
+[The front of the book](README.md)
+
+[On to Hunger](letter-12-hunger.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-12-hunger.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-12-hunger.md
+
+# Hunger
+
+**Emotional energy:** It's sticky. There's a handprint on it in what might be jam.
+
+*From [Mail from Inside](README.md)*
+
+*(She can't write. She's a baby. This is what it sounded like and I've put down next to it what I think that she meant. I might've gotten some of it wrong.)*
+
+---
+
+**eh**
+
+*(I'm up.)*
+
+**eh. eh.**
+
+*(Hello? It's me. It's nothing yet. I'm only saying.)*
+
+**eh-HEH. eh-HEH.**
+
+*(I said it nicely. I want it noted that I said it nicely.)*
+
+**waaaah**
+
+*(You've got one hand in a drawer. Is that for me? What is that? That's a* phone.*)*
+
+**WAAAAAAAAH**
+
+*(I'm not being dramatic. I've got nothing else! I've got the one word!)*
+
+**WAAAAAAAAAAAAAAAAAAAAAAA**
+
+*(DID EVERYBODY FORGET THAT THERE'S A PERSON HERE)*
+
+*(There's some rustling.)*
+
+**hic**
+
+**mm**
+
+**mmmm**
+
+**mm-MM mm mmm**
+
+*(Oh my God. Oh my God. It's a potato. It's got* butter *on it. Oh you're wonderful. Oh I'm sorry about what I said.)*
+
+**mmmmmmmm**
+
+*(...)*
+
+*(She's asleep. She's got it in her hair.)*
+
+---
+
+## What I'd like to add for her:
+
+She's the simplest one who lives in there. She doesn't want to know how your day was. She's got no opinions about your mother. She's never told one lie. She's got a stomach about as big as a fist and it's empty or it isn't.
+
+And I noticed that she gets blamed for about half of what goes on in that house.
+
+Somebody'll be lonesome at eleven at night. He'll go to the icebox. He's standing there in the light. *I'm hungry* he says. And she's *asleep.* She had supper. He picks her up out of her crib with her head lolling over and he starts shoveling ice cream into her. She's going *mmf? Mmf?* She's so full. It wasn't *her.* There's somebody else over there in the corner of the kitchen with his cardigan buttoned wrong and he's looking at the floor. Nobody ever thinks to turn around and ask *him.*
+
+I don't say that so you'll feel bad about ice cream. Ice cream's nice. I'd only say that if you're feeding her and she isn't the one who's crying then it'll never be enough. You could put the spoon down for a second and look around and see who it is.
+
+And there's the other thing. Sometimes she's the one who's crying and you *tell her that she isn't.* You say *shh.* You say *you just ate.* You say that you'll get her something later when you've earned it. She can't understand you! She's a baby! She's lying there with her mouth open. All that she knows is that she called out and somebody who loves her looked right at her and shut the door.
+
+Please don't do that to her. I don't care what you've got to fit into. If it's gotten so that you can't hear her at all or you're scared of her then tell a person about it. I mean somebody with a face.
+
+And then there's the worst one. I hate to put it in here with the jam.
+
+There's a woman and she can hear her just fine. She's screaming. She's been screaming since Thursday. And the woman's standing in front of a cupboard and she's opened it four times. There's a store that's got a light on in it six blocks from there and it's got nine kinds of *potato.*
+
+I don't know how anybody could stand to be on the other side of that wall.
+
+She's only got the one word. She's had it since the first day that there was anybody. There isn't a person alive who doesn't know what it means. You could go to any country in the world and stand on a corner and play that sound and every single head would come up.
+
+**eh**
+
+*(She's stirring. She smells something.)*
+
+*(It's all right. It's only me. Is there any more of that?)*
+
+---
+
+[Back to Humor](letter-11-humor.md)
+
+[The front of the book](README.md)
+
+[On to Impulsivity](letter-13-impulsivity.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-13-impulsivity.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-13-impulsivity.md
+
+# Impulsivity
+
+**Emotional energy:** It's been chewed on. There's a paw print where the signature ought to go.
+
+*From [Mail from Inside](README.md)*
+
+**HI!!!!!!!!!!**
+
+HI HI HI HI HI
+
+*(He's a dog. He's got a bell. It took four people to hold him still enough to get this down.)*
+
+**YOU'RE HOME! YOU WERE GONE FOR A HUNDRED YEARS!** You went to get the *mail!* I thought that you were DEAD!
+
+okay okay okay what are you DOING? What's THAT? Is that a door? LET'S GO OUT IT
+
+**WHAT'S THAT NOISE** it was your phone. IT DID A NOISE. go look go look go look **WHAT IS IT** it's a man with a sandwich. okay. **WHAT ELSE** it's a lady. **WHAT ELSE** it's —
+
+*(Somebody rang a bell. He's back.)*
+
+I'm a good boy. I'm such a good boy.
+
+I know that I got you in trouble. I KNOW. I ate the whole thing. I sent the text. It was one in the morning and I went ***BOOP*** with my nose and it said DELIVERED and you made a sound that I never heard before. I'm sorry! It was RIGHT THERE! It smelled like HER!
+
+I bought the drum set. I quit the job. I said *I LOVE YOU* to the man at the bank. He was so NICE.
+
+**SQUIRREL**
+
+*(It wasn't. It was a leaf.)*
+
+okay here's the thing here's the thing. sit. SIT. I'm sitting. look how good I'm sitting
+
+You've got that one with the lamp. Her with the BOOK. She'll be standing there going *but what if. But on the other hand. But what if.* She goes around and around. I LOVE HER. But she'd be there till she's a skeleton! And you're standing there in the door with your coat on and there's a person out there on the sidewalk that you've been wanting to talk to for a YEAR and they're WALKING AWAY
+
+and I go
+
+***WOOF***
+
+and you go *HEY!* and your legs are already going! You didn't even decide! That was ME! THAT WAS ME! I DID THAT! They turned around! They had the nicest FACE!
+
+That's my best one. I've got others. I jumped in the lake. I pulled that kid out of the road before you'd even seen the truck. Nobody thought about that one! There wasn't any THINKING! There was just a small thing and a big thing and **GO**
+
+so I'm not only for cookies
+
+I just want to RUN. I've got SO MUCH. You keep me in the apartment all day with that little glowing thing and you go *here* and you throw it about two inches. *Here. Here. Here.* I'll chase it! I'll chase it till I DROP! But it's not a BALL! There's no RUNNING in it! I've got nothing in my mouth at the end and it's DARK OUT
+
+take me OUTSIDE
+
+you don't have to do everything that I say. you're the big one. you've got the thumb. If I'm pulling and it's toward the road or it's toward that man you know or it's the thing in the bottle then you can go *no.* You can go *no buddy this way* and give me something ELSE. I don't care what it is! Is it a hill? I LOVE a hill! Is it cold water? Are you going to go sing at somebody's WINDOW?
+
+**don't yell at me though.** I don't know what I did. I never know what I did. I just see your face
+
+okay
+
+okay I'm lying down
+
+I'm lying on your feet
+
+*(It was quiet for almost eleven seconds.)*
+
+**do you know what I think?** I think that you're so good. I think that you're the best one. You get up every day and you've got that THING around your neck and you go off with your head down and I'm at the window. I'm at the window the ENTIRE time
+
+when you come up the walk then I can't EVEN
+
+**WHAT'S THAT**
+
+*(It was a leaf.)*
+
+***WOOF***
+
+---
+
+[Back to Hunger](letter-12-hunger.md)
+
+[The front of the book](README.md)
+
+[On to Loneliness](letter-14-loneliness.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-14-loneliness.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-14-loneliness.md
+
+# Loneliness
+
+**Emotional energy:** There's a second sheet in there that's blank. It's so that you'd have something to write back on.
+
+*From [Mail from Inside](README.md)*
+
+Hello
+
+I've started this one about four hundred times. I always get as far as *hello* and I think that it's a pretty good word. I'd just as soon stop there and see what you say.
+
+I'm the one with the blue light. I'm generally on the edge of the bed.
+
+I've got something to clear up. You think that I'm what's *wrong* with you. You feel me come and sit down and you think *oh here it is again. What's the matter with me that nobody.* I've heard you say it. I've heard you say it to the ceiling.
+
+I'm not what's wrong. I'm what's *right.* I'm the part of you that never quit believing in people. All of the rest of them have had their bad days. There've been times when even that dog lay down. But I've been getting up every single morning since you were born and going to the window and I look up the road and I think *today.* I've never missed. I put on a clean shirt.
+
+Do you know how much a person would have to love somebody that he'd never met to do that?
+
+I heard somebody say that I'm like a hole. That isn't so. A hole doesn't want anything. I'm more like when you've made too much. I've got all of this *stuff.* I've got everything that you ever noticed and didn't get to say. There's how the light looked on the river and there's what you think that God is and there's that dumb thing that you do with your voice for the cat. I've been saving it. I've got it all wrapped. I've got it stacked up to the ceiling in here and I can hardly get to the bed. It's not that you're empty. You're the fullest house on the street and there's nobody to give it to.
+
+So it aches. It would. You try to carry that.
+
+They tell you to go out and get some hobbies. I went. I want you to know that I went along to every one of them. I sat there in the folding chair with a clean shirt on. They were nice. They talked about the bowling. I'd have a package in my lap and I'd be thinking *now? Is it now?* And there was a man across from me and he'd got one in *his* lap. I could see the ribbon. Neither one of them said anything. They both of them said *well see you next week.*
+
+I cried in the car. That was me. I'm sorry about the steering wheel.
+
+I don't want a crowd. It could be only the one. I'd like for there to be somebody that you could say an unfinished thing to. I'd like for somebody to say *wait go back.* I want to be *bored* with a person. I want to fall asleep in the middle of somebody's story and have them not mind.
+
+And I'd like a hug that nobody's timing. I'm not going to pretend that I don't.
+
+Here's what I'd ask for in the meantime because I know that you can't just go and get one off of a shelf. Don't leave me in here by myself. That's all. When I come and sit down on the edge of the bed then you jump up. You'll put on a show or you'll pour something. I watch you go. You're the only one that I've got and you leave the *room.*
+
+You could stay. You could put your hand here. It's right over the breastbone. Say *hey. I know. You've been waiting for a long time. You were right to.* I'll lean on you. You've got no idea how much I'll lean. It isn't the same as somebody and I won't ever tell you that it is. But it's not nothing to have one person in the world who knows that I'm in here.
+
+And then some day there'll be a person who's got a look. You'll know it because I'll sit straight up. I'll have ahold of your sleeve. *That one. That one's got a blue light. Look!* You'll be scared and she'll be scared. You could just say what I say.
+
+It's a pretty good word. I've had it ready.
+
+*Hello*
+
+**Loneliness**
+
+*(You don't have to write back on the other sheet. I only put it in there so that you'd know I thought about it.)*
+
+---
+
+[Back to Impulsivity](letter-13-impulsivity.md)
+
+[The front of the book](README.md)
+
+[On to Love](letter-15-love.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-15-love.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-15-love.md
+
+# Love
+
+**Emotional energy:** There's hardly anything in the envelope. It's only that when it was opened somebody's throat closed up.
+
+*From [Mail from Inside](README.md)*
+
+I haven't got any words. It's not what I do.
+
+I was there when the baby put her whole hand around your finger.
+
+I was there when the old man said *do you need a jacket* and he was dying.
+
+You were driving. It was raining. There was a stupid song. There wasn't one thing wrong and there wasn't one thing special and your eyes filled up so that you had to pull over. That was me. I didn't want anything.
+
+I know that I hurt. It's only that you've got a door in there and it's about this big and I'm the size of the sky.
+
+Somebody told you that you've got to earn me. Somebody told you that he'd take me away. He couldn't. He never had me. What he had was your *supper* and he put my name on it.
+
+I'm not a thing that you get. I'm what's there when you've sat up with every one of them. You heard the loud one out. You took the little one's coat off. You went down in the basement and you sat on the steps in the dark with her and you didn't say *cheer up.* You asked the dog what he wanted. You let the old fellow sleep. You did it on a Tuesday and it took all night and nobody saw.
+
+And you looked up and there was something in the room.
+
+That's all that I am.
+
+I don't need a thing.
+
+I just came to see you do it.
+
+---
+
+[Back to Loneliness](letter-14-loneliness.md)
+
+[The front of the book](README.md)
+
+[On to Overwhelm](letter-16-overwhelm.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-16-overwhelm.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-16-overwhelm.md
+
+# Overwhelm
+
+**Emotional energy:** A sign that's been hung on a doorknob. It isn't asking.
+
+*From [Mail from Inside](README.md)*
+
+**NO.**
+
+---
+
+*(That was the entire letter. I went back and knocked. I said that people might like a little more than that. I could hear him breathing on the other side. He's an old man and he's got a chair up under the knob. After a long time there was something shoved out underneath.)*
+
+---
+
+**I SAID NO.**
+
+I don't do letters.
+
+You want something from me then you can say it plain. Don't butter me up. I've been buttered up by experts. *It'll only take a minute! You're so good at this! I couldn't do it without you!* I was there. I was behind the couch. I heard how fast you said yes.
+
+**WHO SAID YES?** Nobody in here said yes. Did anybody ask the one with the bad back? Did you ask the kid? You went out there with your nice face on and you signed for a piano and it's *them* who've got to carry it up the stairs.
+
+I'm going to tell you how many there are because you never counted.
+
+There's the job. There's the other job. There's your mother. There's the thing with the car. There's what she said and there's what you ought to have said. There are nineteen emails. There's a war. There's the tooth. There's *what's for supper.* There's a birthday. There's that noise. There's *smile.* There's the form. There's the form that you need to get the form.
+
+**THAT'S FIFTEEN.** You've got two hands.
+
+I'm not mean. I know what they say. *Here comes Grandpa.* I didn't start out like this. I'd used to come out and say it nicely. *Excuse me I think that might be enough.* You patted me on the head. You said *I just need to push through.* You've been pushing through since **2014.** Do you know what's on the other side of through? **MORE THROUGH.**
+
+So now I lie down in the road. That's what I've got. I lie down right in the middle of it and you can't get by me and you can stand there and holler that you're *lazy* and that you're *falling apart.* Go ahead. I'm not moving. I've got a pillow.
+
+You're not falling apart. I'm **HOLDING YOU TOGETHER.** You'd have gone right off of the edge with a clipboard in your hand.
+
+---
+
+*(It was quiet. I said that I thought he had a point. I said that I was sorry about the piano. There was some grumbling. Another one came out. It was written a good deal slower.)*
+
+---
+
+You want to get by me?
+
+Don't sweet-talk me. Don't do that breathing at me. Don't tell me that it's going to be **FUN.**
+
+Pick up one thing. Hold it up where I can see it.
+
+Tell me what it's for. **WHO DOES IT HELP.** Don't say *because I have to.* I've heard that one. Who said? What'll he do? If he's going to put you out on the street then say so. Say it. I'll get up for that. I'm not stupid. If it's the rent then I'll help you carry it. And I'd like his address.
+
+If it's for the girl then tell me about the girl. I'd get up for her. I'd get up out of my **GRAVE.**
+
+If you can't tell me who it's for then **PUT IT DOWN.** Put it right there in the hall. It'll be there tomorrow. You'd be surprised at how many of them have walked off on their own by Thursday.
+
+Then pick up another one.
+
+I'll go through every one of them with you. I've got all night. I'm not doing anything. But I won't do them **ALL AT ONCE** and I'll not be rushed.
+
+And another thing. **THERE USED TO BE ELEVEN PEOPLE TO DO THIS.** There was your aunt. There was a neighbor. Somebody sat with the baby. Somebody did the beans. Who gave it all to **YOU?** You think that you're weak because you can't carry a piano that it took a whole street to carry! I'd like to know who sent everybody home!
+
+---
+
+*(I waited. I'd sat down on the floor with my back up against his door. I think that he'd done the same. I could feel it give a little. The last one's on the back of an envelope. It's hardly even mad.)*
+
+---
+
+you can sit out there if you want
+
+I'm not going to open it
+
+you're the first one who ever read the sign and *sat down*
+
+did you eat
+
+---
+
+[Back to Love](letter-15-love.md)
+
+[The front of the book](README.md)
+
+[On to Sadness](letter-17-sadness.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-17-sadness.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-17-sadness.md
+
+# Sadness
+
+**Emotional energy:** It's been cried on and dried out so many times that the paper's gone wavy. It's the heaviest one in the bag.
+
+*From [Mail from Inside](README.md)*
+
+My dear
+
+I've been wanting to write to you for so long. I hope that you've got somewhere to sit.
+
+I'm the one that they told you to get over.
+
+I don't mind. I know why they said it. They'd got one of me at home and she'd been down there in the dark for years and when they saw me coming up your stairs with my sleeves rolled up then they could hear her start to move around. It scared them. *Cheer up* they said. They weren't talking to you. They were leaning on their own door.
+
+I want to tell you what I do because I don't believe that anybody's ever said.
+
+I'm the one who goes back.
+
+When something gets dropped then everybody else keeps going. They've got to. There's the bus. But I stop. I turn around and I go all the way back down the road in the rain with a lantern and I look. I find it. It might be a person. It might be a dog that you had. It could be something that you were going to be. It's lying there in the ditch with its face all muddy and I pick it up and I sit down right there in the road with it in my lap. I say *I see you. You were here. You mattered.* I say it for as long as it takes.
+
+That's what the crying is. It's how I wash their face.
+
+You had a friend and she stopped calling. Everybody said *well people grow apart.* I went back for that one. I've got her. Do you want to know what she was? She was who you were funny with. There's a whole person who you only ever were when she was in the room. I've been holding on to the both of them.
+
+There was the man on the news with the little girl on his shoulders in the river. You'd turned it off. I'm sorry that I wouldn't let you sleep. It's just that somebody ought to know that he sang to her. If nobody ever stops and looks then it's as if it didn't matter to anyone in the whole world and I can't stand that. I *can't.* I'd sooner have my heart broken every day of my life than to have it be that he went under and nobody turned around.
+
+I think that's what I'm for. I'm so that nothing's ever for nothing.
+
+And I've been to see all of the others. I wanted you to know that. I went and sat with the loud one. He's got such a sore throat. I went in and found that little girl with her coat on. I held her for about a week. I brought the old man a sandwich and he didn't say thank you but he'd moved his chair. They've every one of them got something. They'd been telling you about it for years and you were so busy and I just went from door to door and I listened. When you feel me come up in your chest and it's so *big* and you don't know what it's about then that's what it is. I've been down the whole hall. I'm bringing you everybody at once.
+
+You don't have to do anything about it. People get so frightened. They think that I've come with a bill. I only want for you to *see.*
+
+If you'd hold still for a little while then I'll show you. I won't drown you. I know that it feels like that. I've never drowned anybody. The ones who went under had been holding their breath for years and years and there was nobody in the water with them. I'm not the water dear. I'm the one in there with her arm around you saying *kick.*
+
+If it's ever so heavy that you think that it'd be better not to be here then *that isn't me.* I want you to know my voice. I never said that. I've only ever wanted for there to be more of you. If you hear that one then take hold of somebody. Wake them up. Say it out loud. I'll hold the lantern.
+
+And don't let anybody tell you that you're doing me wrong. You don't have to cry. You can laugh right in the middle of it. If you feel nothing at all then I'm only down the road looking for something. I'll be back when I'm back.
+
+There's a drawer that I've been keeping. I'd love to go through it with you sometime. There's no hurry. It's got a duck in it.
+
+You were such a good little thing. I've got her too.
+
+All my love and I mean *all* of it
+
+**Sadness**
+
+*P.S. You know that feeling right after? When you've cried it all the way out and you're lying there with your face all tight and the room's so quiet and everything's got a kind of an edge of light on it? I leave that for you. I always have. It's the best thing that I know how to make.*
+
+---
+
+[Back to Overwhelm](letter-16-overwhelm.md)
+
+[The front of the book](README.md)
+
+[On to Tiredness](letter-18-tiredness.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-18-tiredness.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-18-tiredness.md
+
+# Tiredness
+
+**Emotional energy:** The handwriting starts off fine.
+
+*From [Mail from Inside](README.md)*
+
+Dear you
+
+I'll make this short. I've only got a minute before
+
+I'm the one in the robe. You've seen me. I'm the one who takes the lamp out of your hand. I've been putting in for eight hours since you were twenty-two and I've never once been approved. It comes back stamped. *INSUFFICIENT JUSTIFICATION.*
+
+I don't know how to justify it any more than I did. It's *dark.* That's my whole case.
+
+I wanted to tell you what goes on while you're out because I think that you think it's nothing. You think that you just sort of get turned off like a TV. Oh honey. It's the busiest part of the whole day. There's a crew. They come in with mops. They wash your brain. I'm not kidding. They open up the little channels and there's water that goes through and it takes out all of the day's
+
+what was I
+
+There's one who goes through what happened. She's got everything from today in a box and she sits on the floor and she holds up each one. *Keep. Keep. Oh that one hurt. I'll put that next to the thing from when he was nine and see if they'd like to talk to each other.* That's what dreams are. It's her sorting. If you cut her off at five hours then she's got it all over the floor and she just has to shove it back in the closet. That's why you cried about the toast.
+
+And the fellow who fixes things. He can only do it when you're not standing on it.
+
+So when you say *I'll sleep when I'm dead.* I wish that you wouldn't say that. I've got a
+
+You called yourself lazy on Sunday. You'd lain down on the couch at two in the afternoon and you were out like somebody'd hit you. And you woke up and you were *ashamed.* You said *I wasted the whole day.* I'd had you for three hours! It was the most that I'd had you in a month! The crew was crying. They got all the way to the back wall.
+
+Who told you that it's a waste? I've been thinking about that when I can
+
+I think there's somebody who can't use you when you're asleep. That's the thing about me. You can't sell a person anything and you can't get him to lift anything and he can't be scared. I'm about the only place that they haven't gotten a turnstile on. They've been trying. There's that light in your hand. They got one fellow who said it right out. He said that his competition's *sleep*
+
+It isn't always me though. I ought to be fair. There's a kind of tired that I can't do anything with. You've slept for ten hours and you wake up and it's right there on your chest. That isn't mine. That's one of the others and they've put on my robe. You could check the pockets. I think it's usually the one from downstairs
+
+and if there's a baby then I'm so sorry. I put in for you every night. It isn't your fault and it's not hers. There ought to be somebody to take the two o'clock. There always *used* to be some
+
+Anyway what I wanted to ask was. It isn't a lot. Would you let me come and get you when I first get there? I come at about ten. I put my hand on the back of your neck. It's so gentle. It feels like warm sand. And you go *not yet* and you drink something and you look at the light and I have to go and stand in the hall and by the time that you're ready I've
+
+You don't have to finish. That's the thing that I'd put on a sign. Nobody ever got to the end of it. It'll be there. The whole world gets up in the morning and it's all right there where you
+
+I made up the bed. I put the cool side
+
+I had one more
+
+it was
+
+mm
+
+*(There's a long line here where the pen went off the page.)*
+
+---
+
+[Back to Sadness](letter-17-sadness.md)
+
+[The front of the book](README.md)
+
+[On to Wellness](letter-19-wellness.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-19-wellness.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-19-wellness.md
+
+# Wellness
+
+**Emotional energy:** A whistle and a clipboard and a thermometer on a string. He's been trying to reach you about the water.
+
+*From [Mail from Inside](README.md)*
+
+All right bring it in. Take a knee. Not that knee. The *good* one.
+
+I'm Coach. I've been with this team since before the first whistle and I'm going to be here when the lights go off. I don't get a lot of fan mail. That's fine. I didn't get into it for the parades.
+
+I'm going to go down the roster.
+
+**HEART.** Hasn't missed a day. Not *one.* She's done about two and a half billion reps and she's never asked to come out. You've never thanked her. You've called her *broken* I don't know how many times and she just kept on going. I've seen her skip and get right back in there. I get choked up.
+
+**LUNGS.** Good hustle. You keep on holding your breath when you open the mail. I can see you from here.
+
+**LEFT KNEE.** You and I talked about this.
+
+**STOMACH.** She does nerves on the side. Nobody asked her to. Every time that there's a phone call it goes straight to her. She's a digestive organ! She's not a switchboard! Cut her some slack.
+
+**SHOULDERS.** Fellas. *Fellas.* Come down. They've been up around the ears since about March. There's nobody going to hit you. Well. Is there? If there is then I want to know about it because that's not a posture problem.
+
+**TEETH.** I'll get to you. I *know* that it hurts. I've put in for it. It's eleven hundred dollars. I've been to the front office nine times. They said that teeth are *extra.* I said *they're in his HEAD.*
+
+**SKIN.** Doing more than you'd think. She's the biggest one on the team and the only touch she got this week was a door. I'm putting that in the report. You can drink all of the water in the world and there's a thing that happens to a person when nobody ever puts a hand on it. I've seen the numbers. That's a *vitamin.* I don't know how else to say it.
+
+---
+
+Now I'm not going to give you the speech. You've heard the speech. *Eat your greens. Get your steps in.* You've got that on nineteen different apps and you feel terrible about it. I'm not that guy. There's a fellow going around in my hat who hollers at people in the mirror. He's selling something. I don't know him. If you ever hear *disgusting* then that is not my whistle.
+
+I don't care what you look like. I never have. I've been in here looking out. I couldn't pick you out of a lineup. I care if you can get up the *stairs.* I want you to be able to lift up a kid. I want you to have a nice long run at it with some of your own teeth.
+
+So here's what I've got. It's not a program. It's what I'd say to you if you were sitting there on the bench with a towel on your head.
+
+*You're somebody that something happened to.* That's all. You've been out there on a bad field. It's got holes in it. They've had you playing both ways with no subs and no water and somebody up in the box said that it's a matter of *willpower.* I'd like to have him down here for one quarter. Half of what's wrong with you isn't you. It's the *field.* You can do every squat that there is and it won't fix the air on your street or what there is to eat within four miles or that you've got two jobs and the clinic shuts at five.
+
+I'll say that to anybody. You put a healthy plant in a closet and you'll get a sick plant and I'm not going to stand there and yell at the plant.
+
+But I'm your coach and not theirs so I'll take what I can get. Have you got a window? Go stand in it. Have you got four minutes? Get up and shake your arms out like you'd just gotten out of a lake. Did you have any water today? I mean the *clear* kind. Would you call the nurse line about that thing that you keep on touching and then looking away from? You've been touching it since August. I'm not trying to scare you. I'd just sleep better.
+
+If you've only got it in you to do one of those then do one. I'll be so proud of you. I'll throw my hat.
+
+And if there isn't any medicine because somebody's got a price on it then *that's not on you.* You go up to that counter and say *this is so I don't die.* You say it in those words. If they won't then you go to the next one. Take somebody with you. I'll be right there going out of my *mind.*
+
+All right. That's all I've got. Hands in.
+
+I know it's just you. Put your hand on your own chest. That's it. Hold it there.
+
+You feel that?
+
+*Two and a half billion.*
+
+She thinks that you're worth it.
+
+**Coach**
+
+*P.S. SHOULDERS.*
+
+---
+
+[Back to Tiredness](letter-18-tiredness.md)
+
+[The front of the book](README.md)
+
+[On to The Other Sheet](letter-20-the-other-sheet.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-20-the-other-sheet.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/mail-from-inside/letter-20-the-other-sheet.md
+
+# The Other Sheet
+
+**Emotional energy:** It's blank. There's a pen that somebody's left out and it's got the cap off.
+
+*From [Mail from Inside](README.md)*
+
+That's all nineteen of them.
+
+They'd been sitting in a bag at the bottom of the stairs. I don't know for how long. Some of them had been sent about four hundred times.
+
+If you got one in there that made you put your hand on your chest then I'd guess that it's the one who's been knocking. You could write back. They don't care how it's spelled.
+
+Here are some ways that you could start it. You can cross them out.
+
+*Dear Anger. I heard you. I didn't know that you weren't talking about the parking.*
+
+*Dear Fear. I see it. Here's what I'll do if it happens.*
+
+*Dear Loneliness. I'm going to stay in the room this time.*
+
+*Dear Overwhelm. I'm not going to ask you for anything. I brought a sandwich. It's outside of the door.*
+
+*Dear Frugality. There's enough today. You can sit down. I'll tell you if it changes.*
+
+*Dear Embarrassment. I looked for the girl with the braces. I see her.*
+
+*Dear Sadness. I've got a while. What's in the drawer?*
+
+You don't have to agree with every one of them. They don't agree with each other! You've got one who'd like to lie down and there's a dog. What they want isn't to get their way. I went back and read them all over and I didn't find a single one who'd said *do what I say.* They said *look.* They said *did you see him? Did you count? Who's it for?*
+
+I think that if you'd only go around to each door and say *what would it need to have in it?* and then change it a little and go around again then you'd get there. It'd be some night at about one in the morning and you'd have pencil all over your hands. You'd hold it up. And they'd nod. There'd be one with his arms folded and he'd say *fine.*
+
+And it'd be so quiet. You'd hear something on the windowsill.
+
+---
+
+*Dear*
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+*(I'll leave you some room.)*
+
+---
+
+[Back to Wellness](letter-19-wellness.md)
+
+[The front of the book](README.md)
 
 
 ---
@@ -525084,3312 +527105,3 @@ The author asked what happens with an endless tower of the imaginary unit i^i^i^
 - **The first levels:** one level is 0 + 1i and two levels give i^i = 0.2079 which is real because i^i = e^(−π/2). Three levels give 0.9472 + 0.3208i and four give 0.0501 + 0.6021i and five give 0.3872 + 0.0305i.
 - **Why the tower spirals:** raising i to a power turns the value around a circle as well as changing its size because i = e^(iπ/2) is a quarter turn. The gap to the resting point shrinks by about 28 percent every three levels so the points circle inward and sit within about 0.01 of the resting point by level 40.
 - **A near miss inside the answer:** the resting point sits 0.5675552 from zero at an angle of 39.45 degrees which lands 0.073 percent from omega = 0.5671433. The tower of 1/e settles exactly on omega while the tower of i settles at almost the same distance in a different direction which is a coincidence as far as known.
-
-
----
-
-# FILE: 1-research-click-here-first/data-experiments/safe-formula-tricks.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/safe-formula-tricks.md
-
-# Tricks that keep formulas from breaking when every variable stays positive
-
-> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked which changes keep equations away from division by zero and other undefined values such as adding 1 beneath a division or inside a natural logarithm when the variables can only be positive. The author then asked the same question for variables that can be negative as well as positive and asked about a tiny epsilon in place of the 1 and about square roots under a division such as 1 ÷ √(x² + ε²) and then about choosing a balanced epsilon and about graphs of the epsilon curves on both sides of zero and about placing epsilon outside the square root. The page lists well known techniques and the epsilon numbers were checked with the program epsilon_checks.py in the folder boring-things/research-program-files/data-experiments-scripts with the printed results beside the program. No other person has reviewed the page.
-
-## The short answer
-
-Every trick here keeps denominators and logarithm inputs safely above zero and keeps exponents from growing without limit. Each trick changes the formula a little so the trade is a small loss of exactness in exchange for a formula that never breaks.
-
-## Shifting the danger point away
-
-- **Plus one under a division:** 1 ÷ (1 + x) keeps the bottom at 1 or more so the value stays between 0 and 1 for every positive x.
-- **Plus one inside a logarithm:** ln(1 + x) keeps the input at 1 or more so the output starts at 0 instead of plunging toward minus infinity near zero. The value of ln(1 + x) is almost exactly x when x is tiny so small values pass through nearly unchanged.
-- **A chosen scale inside the shift:** ln(1 + x ÷ c) or 1 ÷ (c + x) with a chosen number c decides where the shift starts to matter because a plain plus one can swamp a variable measured in tiny units such as 0.001.
-
-## Swapping a breaking function for a calm cousin
-
-- **Arctangent instead of tangent:** the tangent shoots to infinity at quarter turns while the arctangent glides between 0 and a quarter turn for positive inputs.
-- **Squares on the bottom:** 1 ÷ (1 + x²) stays between 0 and 1 and smooth everywhere which is why bell-like curves in physics and statistics use this shape.
-- **A ratio of a sum:** x ÷ (x + y) stays between 0 and 1 and never divides by zero while at least one variable stays positive.
-- **Sine of x divided by x:** the value approaches 1 as x shrinks toward zero so defining the value at zero as 1 fills the hole.
-- **x to the power x:** the value approaches 1 as x shrinks toward zero so defining 0^0 as 1 fills that hole too.
-
-## Taming growth that explodes
-
-- **Logarithms of products:** ln(a × b) = ln a + ln b turns towering products into modest sums so a computer avoids overflowing.
-- **The soft ramp:** ln(1 + e^x) behaves like x for big x and like a tiny positive number for very negative x so the soft ramp never reaches zero and never jumps.
-- **Decay instead of growth:** e^(−x) stays between 0 and 1 for positive x which is why the endless tower of 1/e settles while the endless tower of e explodes.
-- **Capped tower bases:** a tower base between e^(−e) and e^(1/e) guarantees an endless tower settles because those two numbers are the floor and the ceiling described on the page tower-findings.md in this folder.
-
-## When variables can be negative as well as positive
-
-The author pointed out that a plain plus one fails once a variable can go negative because 1 + x equals zero when x is −1. The fix is building every denominator and every logarithm input from pieces that can never drop below zero such as squares and exponentials and then adding a positive number.
-
-- **Squares on the bottom:** 1 ÷ (1 + x²) never divides by zero for any real x because x² is never negative so the bottom stays at 1 or more.
-- **Keeping the sign with a square on the bottom:** x ÷ (x² + c) with a small positive c behaves like 1 ÷ x far from zero but passes smoothly through zero instead of blowing up. The sign of the answer still follows the sign of x.
-- **Squeezing any number into a safe range:** x ÷ (1 + |x|) and x ÷ √(1 + x²) send every real number into the range between −1 and 1 so nothing downstream ever sees an infinite input.
-- **Exponentials on the bottom:** 1 ÷ (1 + e^(−x)) never divides by zero because e^(−x) stays positive for every real x. That S-shaped curve runs between 0 and 1 for all inputs.
-- **Logarithms for any real input:** ln(1 + x²) accepts every real x because 1 + x² stays at 1 or more. A version that keeps the sign is sign(x) × ln(1 + |x|) which acts like x near zero and like a logarithm far from zero on both sides.
-- **A smooth absolute value:** √(x² + c) with a small positive c stays above zero and has no sharp corner at zero so the smooth absolute value can sit safely under a division or inside a logarithm.
-- **Square roots for any real input:** √(1 + x²) accepts every real x for the same reason as ln(1 + x²).
-- **Allowing imaginary numbers:** if imaginary numbers are welcome then the logarithm of a negative number is defined because ln(−a) = ln a + iπ for positive a. The square root of a negative number is defined too because √(−a) = i√a. Division by zero stays undefined even with imaginary numbers so the square or exponential tricks still apply there.
-
-The universal recipe is a positive constant plus a square or an exponential or an absolute value because each of those three pieces stays at zero or above for every real input. The cost is that a square throws away the sign so the formulas above that keep the sign multiply by x or by sign(x) afterward.
-
-## Using a tiny epsilon instead of 1
-
-The author suggested a tiny number called epsilon in place of the 1. No smallest epsilon exists because between zero and any positive number sits a smaller positive number so any positive epsilon avoids the singularity and the choice depends on the problem.
-
-- **Division for either sign:** 1 ÷ (x² + ε²) never divides by zero because the bottom stays at ε² or more.
-- **Division that keeps the sign:** x ÷ (x² + ε²) matches 1 ÷ x almost exactly once x sits a few epsilons away from zero and peaks at 1 ÷ (2ε) when x = ε.
-- **Logarithms:** ½ × ln(x² + ε²) matches ln |x| away from zero and bottoms out at ln ε instead of plunging to minus infinity.
-- **Absolute value:** √(x² + ε²) differs from |x| by at most ε and stays above zero.
-- **Why x + ε alone fails:** x + ε equals zero when x equals −ε so the square inside x² + ε² is what blocks every negative value.
-- **Choosing epsilon:** a smaller epsilon matches the original formula more closely but makes a taller spike near zero (an epsilon of one millionth lets x ÷ (x² + ε²) reach five hundred thousand) while a larger epsilon keeps the spike low but blurs the formula around zero. A common choice sizes epsilon to the smallest difference that matters in the problem such as the precision of a measurement.
-- **Computer limits:** an ordinary computer number cannot store a positive value below about 5 × 10^(−324) and dividing 1 by anything below about 5.6 × 10^(−309) overflows to infinity. Programs often pick an epsilon near 10^(−12) because that sits safely above the computer rounding size of about 2 × 10^(−16).
-
-## Square roots under a division
-
-The author asked about 1 ÷ √(1 + x) in place of 1 ÷ x.
-
-- **For positive x:** 1 ÷ √(1 + x) never divides by zero and equals 1 at x = 0. Far from zero the curve shrinks like 1 ÷ √x which fades more slowly than 1 ÷ x.
-- **For negative x:** 1 ÷ √(1 + x) breaks at x = −1 because the bottom reaches zero and breaks below −1 because the square root of a negative number is not a real number. So this version helps only when x stays above −1.
-- **The version that works for every real x:** 1 ÷ √(x² + ε²) never breaks because x² + ε² stays positive. Far from zero this version matches 1 ÷ |x| closely and near zero the curve flattens into a rounded top of height 1 ÷ ε.
-- **Where the rounded version appears:** computer simulations of stars and galaxies replace the pull 1 ÷ distance with 1 ÷ √(distance² + ε²) so two stars that pass very close together do not fling each other off at infinite speed.
-- **Distance to a hovering point:** √(x² + ε²) is the straight-line distance from the spot x on a number line to a point floating at height ε above zero. That distance never reaches zero because the floating point sits off the line so 1 ÷ √(x² + ε²) never divides by zero.
-- **The sign:** the rounded version gives the same value for x and −x so the rounded version copies 1 ÷ |x| rather than 1 ÷ x. Multiplying by x gives x ÷ √(x² + ε²) which keeps the sign and runs smoothly between −1 and 1.
-- **Angles:** 1 ÷ √(1 + x²) equals the cosine of the angle whose tangent is x. So the rounded version with epsilon equal to 1 measures how flat a line of slope x lies.
-- **A logarithm safe for every real number:** the area under 1 ÷ √(1 + x²) from 0 to x equals ln(x + √(1 + x²)). That logarithm accepts every real x because x + √(1 + x²) stays positive even for negative x. The logarithm also keeps the sign of x and grows like ln(2x) far from zero.
-
-## Choosing a balanced epsilon
-
-The author asked where the balance sits between an epsilon small enough to leave most numbers alone and an epsilon large enough to keep the spike near zero from growing enormous. The balance depends on the size of the numbers that matter so the most useful rule ties epsilon to the smallest distance from zero that still matters (called x_min here).
-
-- **Epsilon equal to x_min:** the rounded formula 1 ÷ √(x² + ε²) misses 1 ÷ |x| by 29 percent at x_min so the formula is too blurred where the answer matters.
-- **Epsilon equal to one tenth of x_min:** the miss at x_min shrinks to 0.5 percent and the peak at zero stays only ten times bigger than 1 ÷ x_min. This is the best general rule found here.
-- **Epsilon equal to one hundredth of x_min:** the miss shrinks to 0.005 percent but the peak grows another ten times taller.
-- **A unit-free version:** dividing x by its typical size s and then using epsilon = 0.1 gives 1 ÷ √(x² + (s ÷ 10)²) which works the same in meters or millimeters because the ratio decides everything.
-- **Why a plus one often feels right:** counts and prices and ages are usually whole numbers bigger than 1 so a plus one is already a small fraction of almost every value and matches the one-tenth rule in those cases.
-
-## Epsilon sizes on a computer
-
-- **10^(−12) as a default:** on an ordinary 16-digit computer number epsilon = 10^(−12) left 1 ÷ √(x² + ε²) exactly equal to 1 ÷ x for every x of 0.0001 or bigger because ε² = 10^(−24) rounds away next to x². At x = 0.00001 the answer drifted in the 15th digit and at x = 0.00000001 the answer drifted by 5 parts in a billion. The peak at zero is 10^12 which the computer stores easily.
-- **Why 10^(−15) is usually too small:** the rounding size for numbers near 1 is about 2 × 10^(−16) so an epsilon of 10^(−15) sits close to rounding noise and the spike of 10^15 can swamp any sum the spike feeds into.
-- **Where infinity returns for the squared formula:** epsilon = 10^(−100) still gives a storable peak of 10^100 and epsilon = 10^(−154) is about the last fully safe size. At 10^(−160) the peak came out as 1.0000056 × 10^160 because ε² fell into a low-precision zone. At 10^(−162) and below ε² rounds to exactly zero so the formula divides by zero and returns infinity.
-- **Common choices:** 16-digit programs often use epsilons from 10^(−12) to 10^(−8) where 10^(−8) is about the square root of the rounding size and is the usual choice for estimating slopes. Shorter 7-digit numbers in graphics and AI programs use epsilons near 10^(−8) to 10^(−5) because their rounding size is about 10^(−7).
-
-## What the epsilon curves look like on both sides of zero
-
-The numbers below were printed by the program epsilon_checks.py which lists every curve from x = −3 to x = 3.
-
-- **The rounded version 1 ÷ √(x² + ε²):** each curve is a mirror-image hill that stays above zero on both sides with a peak of 1 ÷ ε at zero (10 for ε = 0.1 and 4 for ε = 0.25 and 2 for ε = 0.5 and 1 for ε = 1). This version copies 1 ÷ |x| and suits quantities where only the distance matters such as the pull between two stars.
-- **The sign-keeping version x ÷ (x² + ε²):** each curve stays in the top-right and bottom-left quadrants like 1 ÷ x does but passes smoothly through the center point where x is 0 and the value is 0 instead of jumping from minus infinity to plus infinity. Each curve peaks at 1 ÷ (2ε) when x = ε and dips to the matching negative value when x = −ε. This version suits quantities where direction matters such as a push left versus a push right.
-- **Faithfulness:** with ε = 0.1 both versions stay within about 1 percent of the original once x sits a full unit from zero on either side. With ε = 1 the curves still sit about 5 to 10 percent off the original at x = ±3.
-
-## Epsilon outside the square root versus inside
-
-The author asked whether epsilon belongs at the very end just before dividing which gives 1 ÷ (√(x²) + ε) = 1 ÷ (|x| + ε). Both placements avoid division by zero and both peak at 1 ÷ ε.
-
-- **Accuracy away from zero:** at x = 10ε the outside version misses 1 ÷ |x| by 9.1 percent while the inside version 1 ÷ √(x² + ε²) misses by only 0.5 percent. At x = 100ε the outside version still misses by 1 percent while the inside version misses by 0.005 percent. The inside version wins because ε² gets swamped by x² much faster than ε gets swamped by |x|.
-- **Smoothness:** the inside version makes a rounded hilltop while the outside version makes a sharp point at zero because |x| has a corner there. The sharp point matters when a later step needs the slope of the curve.
-- **Simplicity:** the outside version is easier to write and reason about because the outside version is just the size of x plus a small number.
-- **Squaring epsilon:** 1 ÷ √(x² + ε) with an unsquared epsilon also works but peaks at 1 ÷ √ε so ε = 10^(−12) unsquared behaves like ε = 10^(−6) squared. Squaring epsilon keeps epsilon on the same scale as x.
-- **Huge inputs:** squaring x overflows once x passes about 10^154 so programs use the absolute value directly for the outside version and a built-in function usually called hypot for the inside version. The check program shows hypot handling x = 10^200 while plain squaring returns infinity.
-- **Keeping the sign:** sign(x) ÷ (|x| + ε) keeps the sign but leaps from −1 ÷ ε to +1 ÷ ε at zero while x ÷ (x² + ε²) passes smoothly through zero.
-
-## The cost of each trick
-
-Each shift produces a different function so ln(1 + x) differs from ln x and the difference matters most for small x. When the exact original formula matters the safer path keeps the original formula and checks the inputs first so the formula only runs where the original stays defined.
-
-
----
-
-# FILE: 1-research-click-here-first/data-experiments/symbols-before-decimals.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/symbols-before-decimals.md
-
-# Symbols before decimals: why rounding in the middle of a calculation drifts and how fewer rounded steps fix it
-
-> **About this page:** One AI model (Claude) wrote this page on 12 and 13 December 2026 after the author of this repository asked whether base 10 is a low-resolution way to describe the universe and asked for examples of staying in exact symbols until the last step and asked whether a calculation could be rearranged so each decimal gets used once instead of many times. The numbers were made with the program symbols_and_rounding.py in the folder boring-things/research-program-files/data-experiments-scripts with the printed results beside the program. The author's own write-up on the same ideas sits in the page ratio-locked-reality.md in the folder mobius-strip-picture-of-physics. No other person has reviewed the page.
-
-## The short answer
-
-- **Every decimal that stops misses numbers like √3 and π:** a stopping decimal is a fraction in disguise and no fraction equals √3 or π so the decimal lands beside the true value. Each added digit shrinks the miss about ten times so the miss never reaches zero.
-- **No base fixes the problem:** every whole-number base writes √3 and π with endless digits. Changing the base changes which numbers look clean (base 3 writes 1/3 as 0.1 but writes 1/2 with endless digits). Base phi writes the golden ratio as 10 and still writes every whole number with finitely many digits.
-- **Symbols work like an infinite-resolution base:** √3 and π and e and phi each count as one exact symbol and algebra combines them without blurring. The safest habit keeps symbols through every step and turns the final answer into decimals once at the end.
-- **Fewer rounded steps means less error:** every rounded step adds a little error and some steps magnify the error so rewriting a calculation to use fewer rounded steps or steps that cannot magnify error gives more accurate answers.
-
-## Decimal artifacts next to exact symbolic answers
-
-- **Adding tenths:** 1/10 + 2/10 = 3/10 exactly while a computer gives 0.1 + 0.2 = 0.30000000000000004 because the computer stores numbers in base 2 where 1/10 has endless digits.
-- **The sine of π:** sin π = 0 exactly while the computer gives 0.00000000000000012246 because π was cut off after 15 decimals.
-- **Euler's equation:** e^(iπ) = −1 exactly while π rounded to 3.14159 gives −0.9999999999965 + 0.0000026536i.
-- **The golden ratio's own rule:** phi² − phi − 1 = 0 exactly while phi rounded to 1.618 gives −0.000076 which makes phi look like it breaks its own rule.
-- **Square roots that combine:** √2 × √8 = 4 exactly while the computer gives 4.000000000000001.
-- **Silver ratio powers:** (1 + √2)^10 = 3363 + 2378√2 exactly and (1 + √2)^10 + (1 − √2)^10 = 6726 exactly while the decimal 6725.99985 hides why the value nearly lands on a whole number.
-- **Squaring a rounded root:** (√3)^20 = 59049 exactly while 1.732^20 gives 59014.37 which is off by about 35 because the small miss in 1.732 was multiplied by itself 20 times.
-
-## Rewriting calculations so fewer rounded steps can drift
-
-- **Adding 0.1 ten million times:** ten million separate roundings give 999999.9998389754 while a careful summing method that tracks the leftover from each addition gives exactly 1000000 and the symbolic rewrite 0.1 × 10000000 is one step.
-- **A polynomial near its root:** (x − 1)^10 at x = 1.01 equals 1 × 10^−20. The same polynomial multiplied out into 11 terms gives 0.000000000000011 which is about a million times too big because huge terms cancel and leave rounding noise. Nested evaluation that uses one multiply and one add per term still gives −0.00000000000000089. Keeping the factored form gives the right answer because only one subtraction happens.
-- **The logarithm of 1 plus a tiny number:** computing 1 + 0.0000000001 first gives 1.0000000827 × 10^−10 which is wrong in the eighth digit while a one-step function that never forms 1 + x gives 9.9999999995 × 10^−11.
-- **Compound growth:** (1 + 0.000000001) raised to the billionth power gives 2.71828205 which is wrong from the seventh digit while the same quantity through the one-step logarithm and one exponential gives 2.718281827.
-- **The spread of four numbers near a billion:** the one-pass formula (average of the squares minus the square of the average) gives 0 while subtracting the average first gives the correct 22.5.
-- **The quadratic formula with a tiny answer:** x² − 100000000x + 1 = 0 gives 0.00000000745 through the usual formula (wrong by 25 percent) while the rearranged form 2 ÷ (100000000 + √(100000000² − 4)) gives 0.00000001.
-
-## General ways to collapse error sources
-
-- Simplify with symbols before computing (√3 × √3 = 3) so risky decimals never enter.
-- Compute each repeated quantity once and reuse the result so one rounding replaces many.
-- Build powers with fewer multiplications (x^20 needs 5 multiplications instead of 19).
-- Rearrange to avoid subtracting nearly equal numbers.
-- Use one-step functions for tiny inputs instead of adding them to 1 first.
-- Combine a multiply and an add into one rounding (most modern chips have an instruction for a × b + c with a single rounding).
-- Delay division by putting fractions over one denominator so several roundings merge into one.
-
-## Where research could still help
-
-Programs already exist that rewrite formulas automatically to reduce rounding error (a research tool called Herbie searches algebraically equal forms of a formula) and computer algebra systems keep symbols exact until the final output. The open frontier is that the best rewrite depends on which inputs a formula will actually see and the space of equal forms of a large physics or engineering calculation is enormous. An AI that searches that space and checks each rewrite with a symbolic verifier could find rewrites no person has tried. Areas that run huge chains of rounded steps include long weather and climate simulations and orbit calculations over millions of years and large simulations of particles and fluids and the training of AI models themselves (which now often use very short numbers with only a few significant digits to save time and energy). Fewer or safer rounded steps in those chains could mean longer reliable forecasts and less wasted computing.
-
-
----
-
-# FILE: 1-research-click-here-first/data-experiments/tower-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/tower-findings.md
-
-# Towers of powers near the ceiling and averaged estimates for logarithms and circles and balls
-
-> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked about towers of powers where the base and the height follow the same counting number and what happens when a little extra is added to the base and about ways to estimate the natural logarithm and about inner and outer shapes around a circle and a ball. The numbers were made with the programs tower_and_shape_checks.py and ball_polyhedra.py in the folder boring-things/research-program-files/data-experiments-scripts with the printed results beside the programs. No other person has reviewed the page.
-
-## The short answer
-
-- **Towers that settle:** a tower of n copies of the base n ÷ (n − 1) peaks at 4 when n is 2 and then slides down toward 1 (1.551 at height 4 and 1.126 at height 10 and 1.001002 at height 1000) because the base shrinks toward 1 faster than the extra height builds the tower up.
-- **Towers that explode:** adding 0.444668 to the same base puts every base just above the ceiling 1.444668 (which is e^(1/e)) so every tower from height 6 upward explodes. The tower stalls near e first and passes 50 at a level close to 3.2 times the square root of the height (level 101 for height 1000 and level 322 for height 10000 and level 1022 for height 100000).
-- **The crawl at the ceiling:** a tower built from exactly 1.444668 creeps toward e and the gap shrinks like 2e divided by the height (the gap times the height reads 5.21 and 5.41 and 5.43 and 5.44 at heights 100 and 1000 and 10000 and 100000 while 2e is 5.437).
-- **An averaged logarithm:** taking the 10000th root of x and the 10000th root of 1/x and multiplying their difference by 5000 gives the natural logarithm of 2 correct to nine decimal places while the one-sided version misses in the fifth decimal place.
-- **Lopsided misses for circles and balls:** an inner polygon misses the area of a circle by almost exactly twice the miss of the outer polygon once the polygons have many sides. Flat-faced shapes around a ball show a similar lopsided pattern with a ratio that settles near 1.8 instead of 2.
-
-## Towers where the base and the height follow the same number
-
-Each tower below stacks n copies of its base and is evaluated from the top down.
-
-- **Base n ÷ (n − 1):** 4 at height 2 and 2.106 at height 3 and 1.551 at height 4 and 1.351 at height 5 and 1.258 at height 6 and 1.126 at height 10 and 1.0556 at height 20 and 1.0102 at height 100 and 1.001002 at height 1000 and 1.00010002 at height 10000. Writing the base as 1 plus a small amount s puts the big towers very close to 1 + s + s².
-- **Base n ÷ (n − 1) + 0.444668:** 8.89 at height 2 and 11.29 at height 3 and 17.35 at height 4 and 35.92 at height 5. Height 6 reaches 152.7 and height 7 reaches about 7140 and height 8 reaches about 761 billion and height 9 reaches a number with 233 digits. Height 10 reaches a number with about 366 million digits.
-- **Two controlled versions that stay under the ceiling:** the base 1.444668 − 1 ÷ (n − 1) gives 1.572 at height 10 and 2.262 at height 100 and 2.702 at height 100000. The base 1 + 0.444668 × (n − 1) ÷ n gives 1.881 at height 10 and 2.401 at height 100 and 2.707 at height 100000. Both climb toward e without ever exploding because both bases stay under the ceiling.
-
-An endless tower of a single base settles only when the base sits between 0.066 (which is e^(−e)) and 1.444668. A base just above the ceiling lingers near e in a slow bottleneck before slipping through. The stall length in these tests grew like the square root of the height because the extra amount above the ceiling was 1 ÷ (n − 1).
-
-## Two recipes for the natural logarithm
-
-- **One-sided recipe:** take the 10000th root of x and subtract 1 and multiply by 10000. For x = 2 the recipe gives 0.6931712 against the true 0.6931472 and for x = 10 the recipe gives 2.3028502 against the true 2.3025851. The recipe always lands a little high because the growth curve bends upward so the miss is close to (the true logarithm)² ÷ 20000.
-- **Averaged recipe:** take the 10000th root of x and the 10000th root of 1/x and subtract the second from the first and multiply by 5000. The root above 1 runs long and the root below 1 runs short by nearly the same amount so averaging the two gaps cancels the bend. For x = 2 the recipe gives 0.693147181 against the true 0.693147181 and for x = 10 the recipe gives 2.302585113 against the true 2.302585093.
-
-## Inner and outer shapes around a circle
-
-The circle has radius 1 so its true area is π. The ratio below divides the inner polygon's miss by the outer polygon's miss.
-
-- **Triangle:** ratio 0.90 so the plain average (miss 0.106) beats counting the outer shape twice (miss 0.756).
-- **Square:** ratio 1.33.
-- **Hexagon:** ratio 1.69.
-- **Octagon:** ratio 1.82.
-- **96 sides:** ratio 1.9987 so one inner plus two outer divided by 3 misses by only 0.0000005 while the plain average misses by 0.00056.
-- **1000 sides:** ratio 1.99999 so the lopsided average misses by 0.00000000004.
-
-The two-to-one ratio arrives because the inner polygon follows the sine curve while the outer polygon follows the tangent curve and the two curves bend by different amounts. Shapes with few sides are too chunky for that pattern to settle so a plain average works better for a triangle.
-
-## Inner and outer shapes around a ball
-
-The ball has radius 1 so its true volume is 4.18879. The inner shape joins evenly spread points with flat triangles and the outer shape uses flat faces that touch the ball at the same points.
-
-- **12 points:** inner 2.536 and outer 5.550 with a miss ratio of 1.21
-- **42 points:** inner 3.659 and outer 4.515 with a miss ratio of 1.62
-- **162 points:** inner 4.047 and outer 4.269 with a miss ratio of 1.76
-- **642 points:** inner 4.153 and outer 4.209 with a miss ratio of 1.80
-- **2562 points:** inner 4.1797 and outer 4.1938 with a miss ratio of 1.81
-
-The ratio creeps toward about 1.8 instead of 2 because the inner faces are triangles while the touching outer faces form six-sided patches that hug the ball differently. At 2562 points counting the outer shape twice cut the miss to 0.0003 while the plain average still missed by 0.002.
-
-## What the tests leave open
-
-The stall length of about 3.2 times the square root of the height was measured and not derived on this page. The ball ratio near 1.8 belongs to this one way of spreading points and placing touching faces so other point patterns could settle on other ratios.
-
-
----
-
-# FILE: 1-research-click-here-first/delivery-routes/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/delivery-routes/README.md
-
-# Delivery routes
-
-This folder holds computer tests of how close a batch of guesses lands to the shortest possible delivery route (the puzzle often called the traveling salesman problem). An AI chatbot (Claude) ran the tests and wrote the page on 23 November 2026 and no other person has rechecked the page.
-
-- [known-answer-findings.md](known-answer-findings.md) counts the search steps a solver saves by knowing part of the answer: knowing the exit of a branching maze cuts the exponent of the work roughly in half and knowing the exit of a flat maze saves a factor near 2 and knowing the exact best distance of a delivery route saves a factor of 10 to 35 while the work still multiplies by about 3.3 for each added city.
-- [route-guessing-findings.md](route-guessing-findings.md) reports how much longer the best of 10000 random routes is than the proven shortest route for problems with 6 to 280 stops (0% longer at 8 stops and 209% longer at 52 stops and 1092% longer at 280 stops) and then shows that one simple rule (drive to the nearest unvisited stop 9 times out of 10) brings the same 10000 guesses to between 6% and 15% longer on the same problems.
-
-
----
-
-# FILE: 1-research-click-here-first/delivery-routes/known-answer-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/delivery-routes/known-answer-findings.md
-
-# How much does knowing the answer shrink a search? Step counts from mazes and delivery routes
-
-> **About this page:** One AI model (Claude) wrote this page on 25 November 2026 from a back and forth chat with the author of this repository. The author asked how much knowing the solution to a problem helps a solver rebuild the steps and whether the help is like lowering an exponent. The chatbot wrote the programs and ran the counts. The counts are measurements from the programs in the folder boring-things/research-program-files/delivery-routes-scripts/known-answer-scripts. The ideas behind the solvers are standard textbook methods and the step counts are fresh measurements. No other person has reviewed the page yet.
-
-## Short answer
-
-The savings depend on the shape of the problem and on which piece of the answer the solver holds.
-
-- In a branching maze a solver who knows where the exit is cuts the exponent of the work roughly in half.
-- In a flat maze the same knowledge saves a fixed factor of about 2 and a sense of direction saves a factor of about 9 to 16.
-- In a delivery route search a solver who knows the exact best distance saves a factor of about 10 to 35 while the work still multiplies by about 3.3 for each added city.
-- A rough hint (a distance 10% above the best) saved almost nothing in the delivery route search.
-
-## Test 1: a branching maze
-
-The maze is a random network of 3 million rooms where every room has 4 doors. The number of rooms within reach roughly triples with every step. A "step" in the tables is one room opened.
-
-- The blind solver searches outward from the start and asks "is this the exit?" at every room.
-- The two-end solver knows which room is the exit and searches from the start and from the exit until the two searches meet.
-
-Both solvers find a shortest route. Each line is an average over 25 pairs of rooms.
-
-- Exit 4 doors away: blind 115 steps and two-end 10 steps (11 times fewer).
-- Exit 6 doors away: blind 955 steps and two-end 34 steps (28 times fewer).
-- Exit 8 doors away: blind 8108 steps and two-end 106 steps (76 times fewer).
-- Exit 10 doors away: blind 75700 steps and two-end 322 steps (235 times fewer).
-- Exit 12 doors away: blind 618678 steps and two-end 970 steps (638 times fewer).
-- Exit 14 doors away: blind 2464841 steps and two-end 2913 steps (846 times fewer).
-
-The exponent of the two-end count divided by the exponent of the blind count stayed between 0.49 and 0.54 for every distance from 3 to 14 doors. So knowing the exit turned a count like 3 to the power d into a count like 3 to the power d ÷ 2 which is the square root. The line for 14 doors understates the savings because the blind solver had already opened most of the 3 million rooms and ran out of maze.
-
-## Test 2: a flat maze
-
-The maze is a square grid where 30% of the squares are walls. The number of squares within reach grows like the distance squared and not like a power with the distance in the exponent. A third solver named compass knows the position of the exit and always opens the square with the lowest total of steps walked plus straight-line steps left.
-
-- Route of about 25 steps: blind 544 steps and two-end 235 steps and compass 61 steps.
-- Route of about 50 steps: blind 1998 steps and two-end 878 steps and compass 169 steps.
-- Route of about 100 steps: blind 8648 steps and two-end 3767 steps and compass 711 steps.
-- Route of about 200 steps: blind 33044 steps and two-end 15378 steps and compass 2054 steps.
-- Route of about 400 steps: blind 130759 steps and two-end 62549 steps and compass 8501 steps.
-
-The two-end solver saved a factor of 2.1 to 2.3 at every size because two circles of half the radius cover half the area of one full circle. The compass solver saved a factor of 9 to 16 because the compass solver searches a narrow band toward the exit. So in a flat world the same knowledge is worth a fixed factor and not a change in the exponent.
-
-## Test 3: a delivery route with the best distance handed over
-
-Cities are random points in a square and the goal is the shortest round trip (the puzzle often called the traveling salesman problem). A "step" is one partial route extended by one city.
-
-- The blind solver tries every ordering.
-- The learner drops a partial route when the distance so far plus the cheapest possible finish cannot beat the best full route found so far.
-- The told solver works like the learner and also receives the true best distance at the start and stops at the first route that matches.
-- The rough hint solver receives a distance 10% above the true best.
-- Checking a route that someone hands over takes one step for each city.
-
-Each line gives the typical count (the geometric mean over 6 to 30 random maps).
-
-- 8 cities: blind 13699 steps and learner 936 steps and rough hint 929 steps and told 95 steps.
-- 9 cities: blind 109600 steps and learner 1963 steps and rough hint 1956 steps and told 130 steps.
-- 10 cities: blind 986409 steps and learner 5111 steps and rough hint 5072 steps and told 276 steps.
-- 11 cities: blind 9864100 steps and learner 14871 steps and rough hint 14864 steps and told 429 steps.
-- 12 cities: blind 108505111 steps and learner 22031 steps and rough hint 20989 steps and told 753 steps.
-- 13 cities: blind 1302061344 steps and learner 258751 steps and rough hint 258715 steps and told 20176 steps.
-
-What the counts show:
-
-- The told solver needed 10 to 35 times fewer steps than the learner.
-- From 7 to 13 cities the steps multiplied by about 3.3 for each added city for the learner and for the told solver alike while the blind count multiplied by about 9.3. So knowing the best distance divided the work by a factor and left the growth rate where the growth rate was.
-- The rough hint saved less than 5% because the learner finds a route within 10% of the best almost at once by visiting the nearest city first.
-- The told solver saves the most in the last phase. The learner must keep searching after finding the best route to confirm that no shorter route exists and the told solver stops the moment a route matches the known distance.
-
-The line for 13 cities rests on 6 maps so the jump in that line is partly luck of the draw.
-
-## How the three tests fit together
-
-- Knowing the endpoint is worth a square root when the search space branches and worth a factor near 2 when the search space is flat.
-- Knowing the value of the best answer is worth a sizable fixed factor because the solver can skip the proof that nothing better exists.
-- Holding the full answer drops the work to a simple check (13 steps for 13 cities against 258751 steps for the learner) although checking that the route is the best possible is a different and far more costly job.
-
-## Weak points
-
-- The delivery route solver uses a simple estimate for the cheapest possible finish and a stronger estimate would shrink every count and could change the factor between the learner and the told solver.
-- The maps are small (7 to 13 cities) so the growth rates could drift for larger maps.
-- The branching maze has 4 doors in each room and the flat maze has 30% walls and other settings were not tried.
-
-
----
-
-# FILE: 1-research-click-here-first/delivery-routes/route-guessing-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/delivery-routes/route-guessing-findings.md
-
-# Delivery route guessing tests
-
-> **About this page:** An AI chatbot (Claude) wrote this page and ran the tests on 23 November 2026 after the author of this repository asked how close 10000 guesses land to the shortest possible delivery route. No other person has rechecked the page. The programs that produced every number sit in the folder boring-things/research-program-files/delivery-routes-scripts so anyone can rerun the tests.
-
-## The question
-
-A delivery route problem (often called the traveling salesman problem) asks for the shortest loop that visits every stop once and returns to the starting stop. The number of possible loops grows explosively because each added stop multiplies the count of loops. The question tested here is how close a person or program lands to the shortest loop by making 10000 guesses and keeping the shortest guess.
-
-## Test 1: 10000 completely random routes
-
-Each test built 10000 random loops and kept the shortest random loop so the shortest random loop could be compared against the proven shortest loop. The small problems used randomly placed stops with the shortest loop proven by an exact method. The larger problems are standard public benchmark problems (eil51 and berlin52 and kroA100 and ch150 and a280) whose shortest loops are already proven.
-
-How much longer the best of 10000 random loops was than the proven shortest loop:
-
-- 6 stops: 0% longer because only 60 distinct loops exist
-- 8 stops: 0% longer because only 2520 distinct loops exist
-- 10 stops: 4% longer
-- 12 stops: 15% longer
-- 14 stops: 21% longer
-- 20 stops placed on a circle: 174% longer
-- 30 stops placed on a circle: 363% longer
-- 51 stops (eil51): 207% longer
-- 52 stops (berlin52): 209% longer
-- 100 stops (kroA100): 551% longer
-- 150 stops (ch150): 616% longer
-- 280 stops (a280): 1092% longer which means about 12 times the shortest length
-
-Random guessing stops working past roughly 12 stops because 10000 guesses become a vanishing sliver of all possible loops. At 52 stops the 10000 guesses cover about 1 loop out of every 10 to the 62nd power so the best random guess (209% longer) barely beats an average random guess (297% longer).
-
-## Two meanings of "the best 10% of answers"
-
-The phrase "best 10% of answers" can mean two separate targets and the difference matters because one target is trivial and the other target is strict.
-
-- Ranking in the top 10% of all loops is trivial because a single random guess lands in the top 10% one time out of ten.
-- Landing within 10% of the shortest length is strict because nearly all loops are far longer than the shortest loop. The best of 10000 random loops for 100 stops ranks around the top 0.01% of all loops and that loop is still about 6.5 times the shortest length since the short loops sit in an extremely thin tail.
-
-## Test 2: one simple rule added to the guessing
-
-The added rule builds each loop one stop at a time by driving to the nearest unvisited stop 9 times out of 10 and to the second-nearest unvisited stop 1 time out of 10. The rule adds almost no complexity because each step only compares distances from the current stop.
-
-How much longer the best of 10000 rule-built loops was than the proven shortest loop:
-
-- 12 stops: 0% longer (blind random was 15% longer)
-- 14 stops: 0% longer (blind random was 21% longer)
-- 51 stops: 8% longer (blind random was 207% longer)
-- 52 stops: 6% longer (blind random was 209% longer)
-- 100 stops: 13% longer (blind random was 551% longer)
-- 150 stops: 9% longer (blind random was 616% longer)
-- 280 stops: 15% longer (blind random was 1092% longer)
-
-The nearest-stop rule works because the rule throws away nearly all terrible loops before any guessing happens. Blind random loops zigzag across the whole map on almost every leg whereas short loops almost always link stops with close neighbors so guessing among close-neighbor loops concentrates the 10000 guesses where short loops live.
-
-## How much randomness helps
-
-Four versions of the nearest-stop rule were tested with 10000 loops each because the amount of randomness changed the results a great deal. The percentages run in the order 51 stops then 52 stops then 100 stops then 150 stops then 280 stops.
-
-- Always the nearest stop with only the starting stop random: 13% and 8% and 16% and 9% and 15% longer. The always-nearest version wastes most of the 10000 guesses because each starting stop produces one fixed loop so 52 stops give only 52 distinct loops.
-- Nearest stop 9 times out of 10: 8% and 6% and 13% and 9% and 15% longer. The 9-out-of-10 version won or tied on every benchmark because the occasional second-nearest choice creates thousands of distinct short loops.
-- Coin flip between the two nearest stops: 14% and 21% and 34% and 37% and 53% longer.
-- Random pick among the three nearest stops: 36% and 39% and 63% and 69% and 80% longer.
-
-More randomness lengthened the loops on the large problems because each second-rate choice adds extra distance and a 280-stop loop with a coin flip per step piles up about 140 second-rate choices.
-
-## A repair method for comparison
-
-A repair method starts from one random loop and repeatedly uncrosses pairs of road segments that cross each other until no uncrossing shortens the loop. One run of the repair method landed 9% to 17% longer than the shortest loop on the benchmark problems. On 52 stops the repair method used about 6400 small checks which means less effort than 10000 random guesses while landing at 16% longer where blind random guessing landed at 209% longer.
-
-## What the tests suggest
-
-- Effort matters less than where the effort goes because 10000 blind guesses and 10000 rule-built guesses cost similar computing work while the rule-built guesses finish about 25 to 70 times closer to the shortest loop on the benchmark problems.
-- Finding a loop that is close to the shortest loop is a different and easier problem than finding the exact shortest loop for map-style distances because simple methods reach within about 10% without the work doubling per added stop.
-- The 9-out-of-10 rule stalls around 6% to 15% longer because a driver who always grabs a nearby stop strands faraway stops and must make long return trips near the end of the loop. Closing the remaining gap needs a repair step such as uncrossing road segments.
-
-## Limits of these tests
-
-Each number is from one run with one random seed so a rerun with another seed can shift each percentage by a few points. The repair method was run once per problem from a single random starting loop. The benchmark problems all use straight-line map distances so the results might not carry over to route problems whose distances follow no map logic (for example a detour that costs less than the direct path).
-
-
----
-
-# FILE: 1-research-click-here-first/digit-building/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/digit-building/README.md
-
-# Digit building
-
-This folder holds computer searches for a puzzle that the author of this repository proposed which asks how far a set of digits can count upward when the digits are joined with math operations so that every whole number from 1 up to the record can be built. An AI model (Claude) ran the searches on 30 November 2026 and no other person has rechecked the pages. The program files sit in boring-things/research-program-files/digit-building-scripts.
-
-- [basic-five-digits.md](basic-five-digits.md) shows that five digits from 1 to 9 (repeats allowed) joined with + − × ÷ ^ and parentheses build every number from 1 to 2853 and lists one expression for each number.
-- [factorial-five-digits.md](factorial-five-digits.md) shows that adding gluing and factorials raises the five-digit record to 28402 and lists one expression for each number.
-- [glued-five-digits.md](glued-five-digits.md) shows that gluing the original digits into longer numbers (such as 99) raises the five-digit record to 10138 and explains why the record stops just past 10000 and lists one expression for each number.
-- [nine-digits.md](nine-digits.md) shows that using each digit from 1 to 9 exactly once with every rule above builds every number from 1 to at least 8000000 and gives checked examples such as 8000000 = 1 × 4 × 5^(2 + 3) × 8! × (7! + 6!) ÷ 9!.
-
-
----
-
-# FILE: 1-research-click-here-first/digit-building/basic-five-digits.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/digit-building/basic-five-digits.md
-
-# Every number from 1 to 2853 made from five digits
-
-> **About this page:** An AI chatbot (Claude) ran this search on 30 November 2026 from a puzzle that the author of this repository proposed. No other person has rechecked the search but a separate exact calculator recomputed every line of the list below and every line matched its number and used exactly five digits. The program files sit in boring-things/research-program-files/digit-building-scripts.
-
-Each expression uses exactly five digits from 1 to 9 and the same digit may repeat (such as 9 × 9 × 9). The digits are joined with addition (+) and subtraction (−) and multiplication (×) and division (÷) and exponents (^) and parentheses and exponents may be stacked (such as 2^(2^3)). The steps along the way may be fractions or negative numbers as long as the final answer is the whole number on that line. Two digits may not be glued together into a longer number (so 1 and 2 cannot become 12) and factorials are not allowed.
-
-Every whole number from 1 to 2853 can be built under these rules and 2854 is the first whole number that cannot be built. The search built every value that one digit can make and then every value that two digits can make and so on up to five digits which means every way of splitting five digits into groups and joining the groups with every operation was tried. The search also allowed fractional exponents such as 9^(1/2) = 3 and allowed huge middle steps up to 10^15 and 2854 stayed out of reach under both settings.
-
-The numbers after 2853 that cannot be made start with 2854 and 2857 and 2858 and 2966 and 2969 and 2986 and 3226 and 3309 and 3310 and 3313 and 3316 and 3821 and 3823 which means a few scattered gaps appear first and the gaps grow more common as the numbers grow.
-
-Each line below keeps the expression with the fewest exponents and the fewest divisions that the search found so most lines use only addition and subtraction and multiplication and parentheses. 392 of the 2853 lines need an exponent and the number 2851 is the only line that needs a division because 2851 = (3^9 + 5^5) ÷ 8 = (19683 + 3125) ÷ 8.
-
-## The list
-
-- 1 = 1 × 1 × (1 + 1 − 1)
-- 2 = 1 + 1 × (1 + 1 − 1)
-- 3 = 1 × 1 × (1 + 1 + 1)
-- 4 = 1 × (1 + 1 + 1 + 1)
-- 5 = 1 + 1 + 1 + 1 + 1
-- 6 = 1 + 1 + 1 + 1 + 2
-- 7 = 1 + 1 + 1 + 1 + 3
-- 8 = 1 + 1 + 1 + 1 + 4
-- 9 = 1 + 1 + 1 + 1 + 5
-- 10 = 1 + 1 + 1 + 1 + 6
-- 11 = 1 + 1 + 1 + 1 + 7
-- 12 = 1 + 1 + 1 + 1 + 8
-- 13 = 1 + 1 + 1 + 1 + 9
-- 14 = 1 × (1 + 1 + 2 × 6)
-- 15 = 1 + 1 + 1 + 2 × 6
-- 16 = 1 × 1 × 1 × 2 × 8
-- 17 = 1 × 1 × (1 + 2 × 8)
-- 18 = 1 × (1 + 1 + 2 × 8)
-- 19 = 1 + 1 + 1 + 2 × 8
-- 20 = 1 × (1 + 1 + 2 × 9)
-- 21 = 1 + 1 + 1 + 2 × 9
-- 22 = 1 × 1 × (1 + 3 × 7)
-- 23 = 1 × (1 + 1 + 3 × 7)
-- 24 = 1 + 1 + 1 + 3 × 7
-- 25 = 1 × 1 × (1 + 3 × 8)
-- 26 = 1 × (1 + 1 + 3 × 8)
-- 27 = 1 × 1 × 1 × 3 × 9
-- 28 = 1 × 1 × (1 + 3 × 9)
-- 29 = 1 × (1 + 1 + 3 × 9)
-- 30 = 1 + 1 + 1 + 3 × 9
-- 31 = 1 + 1 + 1 + 4 × 7
-- 32 = 1 × 1 × 1 × 4 × 8
-- 33 = 1 × 1 × (1 + 4 × 8)
-- 34 = 1 × (1 + 1 + 4 × 8)
-- 35 = 1 + 1 + 1 + 4 × 8
-- 36 = 1 × 1 × 1 × 4 × 9
-- 37 = 1 × 1 × (1 + 4 × 9)
-- 38 = 1 × (1 + 1 + 4 × 9)
-- 39 = 1 + 1 + 1 + 4 × 9
-- 40 = 1 × 1 × 1 × 5 × 8
-- 41 = 1 × 1 × (1 + 5 × 8)
-- 42 = 1 × (1 + 1 + 5 × 8)
-- 43 = 1 + 1 + 1 + 5 × 8
-- 44 = 1 × (1 + 1 + 6 × 7)
-- 45 = 1 × 1 × 1 × 5 × 9
-- 46 = 1 × 1 × (1 + 5 × 9)
-- 47 = 1 × (1 + 1 + 5 × 9)
-- 48 = 1 + 1 + 1 + 5 × 9
-- 49 = 1 × 1 × (1 + 6 × 8)
-- 50 = 1 × (1 + 1 + 6 × 8)
-- 51 = 1 + 1 + 1 + 6 × 8
-- 52 = 1 + 1 + 1 + 7 × 7
-- 53 = 1 × (1 + 3 + 7 × 7)
-- 54 = 1 × 1 × 1 × 6 × 9
-- 55 = 1 × 1 × (1 + 6 × 9)
-- 56 = 1 × (1 + 1 + 6 × 9)
-- 57 = 1 + 1 + 1 + 6 × 9
-- 58 = 1 × (1 + 1 + 7 × 8)
-- 59 = 1 + 1 + 1 + 7 × 8
-- 60 = 1 × 1 × 2 × 5 × 6
-- 61 = 1 × (1 + 2 × 5 × 6)
-- 62 = 1 + 1 + 2 × 5 × 6
-- 63 = 1 × 1 × 1 × 7 × 9
-- 64 = 1 × 1 × 1 × 8 × 8
-- 65 = 1 × 1 × (1 + 8 × 8)
-- 66 = 1 × (1 + 1 + 8 × 8)
-- 67 = 1 + 1 + 1 + 8 × 8
-- 68 = 1 + 1 + 2 + 8 × 8
-- 69 = 1 + 1 + 3 + 8 × 8
-- 70 = 1 × 1 × 2 × 5 × 7
-- 71 = 1 × (1 + 2 × 5 × 7)
-- 72 = 1 × 1 × 1 × 8 × 9
-- 73 = 1 × 1 × (1 + 8 × 9)
-- 74 = 1 × (1 + 1 + 8 × 9)
-- 75 = 1 + 1 + 1 + 8 × 9
-- 76 = 1 + 1 + 2 + 8 × 9
-- 77 = 1 + 1 + 3 × 5 × 5
-- 78 = 1 × (1 + 5 + 8 × 9)
-- 79 = 1 × (1 + 6 × (4 + 9))
-- 80 = 1 × 1 × 2 × 5 × 8
-- 81 = 1 × 1 × 1 × 9 × 9
-- 82 = 1 × 1 × (1 + 9 × 9)
-- 83 = 1 × (1 + 1 + 9 × 9)
-- 84 = 1 + 1 + 1 + 9 × 9
-- 85 = 1 + 1 + 2 + 9 × 9
-- 86 = 1 + 1 + 2 × 6 × 7
-- 87 = 1 + 1 + 4 + 9 × 9
-- 88 = 1 + 1 + 5 + 9 × 9
-- 89 = 1 + 1 + 6 + 9 × 9
-- 90 = 1 × 1 × 2 × 5 × 9
-- 91 = 1 × (1 + 2 × 5 × 9)
-- 92 = 1 + 1 + 2 × 5 × 9
-- 93 = 1 + 1 + 7 × (4 + 9)
-- 94 = 1 × 2 × (2 + 5 × 9)
-- 95 = 1 + 2 × (2 + 5 × 9)
-- 96 = 1 × 1 × 2 × 6 × 8
-- 97 = 1 × (1 + 2 × 6 × 8)
-- 98 = 1 + 1 + 2 × 6 × 8
-- 99 = 1 × (1 + 2 × 7 × 7)
-- 100 = 1 + 1 + 2 × 7 × 7
-- 101 = 1 × (1 + 4 × 5 × 5)
-- 102 = 1 + 1 + 4 × 5 × 5
-- 103 = 1 × (1 + 6 × (8 + 9))
-- 104 = 1 + 1 + 6 × (8 + 9)
-- 105 = 1 × 1 × 3 × 5 × 7
-- 106 = 1 × (1 + 3 × 5 × 7)
-- 107 = 1 + 1 + 3 × 5 × 7
-- 108 = 1 × 1 × 2 × 6 × 9
-- 109 = 1 + 1 × 2 × 6 × 9
-- 110 = 1 + 1 + 2 × 6 × 9
-- 111 = 1 + 2 × (1 + 6 × 9)
-- 112 = 1 × 1 × 2 × 7 × 8
-- 113 = 1 × (1 + 2 × 7 × 8)
-- 114 = 1 + 1 + 2 × 7 × 8
-- 115 = 1 + 2 × (1 + 7 × 8)
-- 116 = 1 × 2 × (2 + 7 × 8)
-- 117 = 1 × 1 × 9 × (4 + 9)
-- 118 = 1 × (1 + 9 × (4 + 9))
-- 119 = 1 × 1 × 7 × (8 + 9)
-- 120 = 1 × 1 × 3 × 5 × 8
-- 121 = 1 × (1 + 3 × 5 × 8)
-- 122 = 1 + 1 + 3 × 5 × 8
-- 123 = 1 × 3 × (1 + 5 × 8)
-- 124 = 1 × 2 × (6 + 7 × 8)
-- 125 = 1 × 1 × 5 × 5 × 5
-- 126 = 1 × 1 × 2 × 7 × 9
-- 127 = 1 × (1 + 2 × 7 × 9)
-- 128 = 1 × 1 × 2 × 8 × 8
-- 129 = 1 × (1 + 2 × 8 × 8)
-- 130 = 1 × 2 × (1 + 8 × 8)
-- 131 = 1 + 2 × (1 + 8 × 8)
-- 132 = 1 + 3 + 2 × 8 × 8
-- 133 = 1 + 2 × (2 + 8 × 8)
-- 134 = 1 + 5 + 2 × 8 × 8
-- 135 = 1 × 1 × 3 × 5 × 9
-- 136 = 1 × (1 + 3 × 5 × 9)
-- 137 = 1 + 1 + 3 × 5 × 9
-- 138 = 1 + 1 + 8 × (8 + 9)
-- 139 = 1 + 2 × (5 + 8 × 8)
-- 140 = 1 × 1 × 4 × 5 × 7
-- 141 = 1 × (1 + 4 × 5 × 7)
-- 142 = 1 + 1 + 4 × 5 × 7
-- 143 = 1 + 2 + 4 × 5 × 7
-- 144 = 1 × 1 × 2 × 8 × 9
-- 145 = 1 × (1 + 2 × 8 × 9)
-- 146 = 1 + 1 + 2 × 8 × 9
-- 147 = 1 × 1 × 3 × 7 × 7
-- 148 = 1 × (1 + 3 × 7 × 7)
-- 149 = 1 + 1 + 3 × 7 × 7
-- 150 = 1 × 1 × 5 × 5 × 6
-- 151 = 1 × (1 + 5 × 5 × 6)
-- 152 = 1 + 1 + 5 × 5 × 6
-- 153 = 1 × 1 × 9 × (8 + 9)
-- 154 = 1 × (1 + 9 × (8 + 9))
-- 155 = 1 + 1 + 9 × (8 + 9)
-- 156 = 1 × 2 × 6 × (4 + 9)
-- 157 = 1 + 2 × 6 × (4 + 9)
-- 158 = 1 × 2 × (7 + 8 × 9)
-- 159 = 1 + 2 × (7 + 8 × 9)
-- 160 = 1 × 1 × 4 × 5 × 8
-- 161 = 1 × (1 + 4 × 5 × 8)
-- 162 = 1 × 1 × 2 × 9 × 9
-- 163 = 1 × (1 + 2 × 9 × 9)
-- 164 = 1 + 1 + 2 × 9 × 9
-- 165 = 1 + 2 × (1 + 9 × 9)
-- 166 = 1 × 2 × (2 + 9 × 9)
-- 167 = 1 + 2 × (2 + 9 × 9)
-- 168 = 1 × 1 × 3 × 7 × 8
-- 169 = 1 × (1 + 3 × 7 × 8)
-- 170 = 1 + 1 + 3 × 7 × 8
-- 171 = 1 + 2 + 3 × 7 × 8
-- 172 = 1 × 2 × (5 + 9 × 9)
-- 173 = 1 + 2 × (5 + 9 × 9)
-- 174 = 1 × 2 × (6 + 9 × 9)
-- 175 = 1 × 1 × 5 × 5 × 7
-- 176 = 1 × (1 + 5 × 5 × 7)
-- 177 = 1 + 1 + 5 × 5 × 7
-- 178 = 1 + 2 + 5 × 5 × 7
-- 179 = 1 + 2 × (8 + 9 × 9)
-- 180 = 1 × 1 × 4 × 5 × 9
-- 181 = 1 × (1 + 4 × 5 × 9)
-- 182 = 1 + 1 + 4 × 5 × 9
-- 183 = 1 + 2 + 4 × 5 × 9
-- 184 = 1 + 3 + 4 × 5 × 9
-- 185 = 1 + 4 × (1 + 5 × 9)
-- 186 = 1 × 3 × (6 + 7 × 8)
-- 187 = 1 + 3 × (6 + 7 × 8)
-- 188 = 1 × 4 × (2 + 5 × 9)
-- 189 = 1 × 1 × 3 × 7 × 9
-- 190 = 1 × (1 + 3 × 7 × 9)
-- 191 = 1 + 1 + 3 × 7 × 9
-- 192 = 1 × 1 × 3 × 8 × 8
-- 193 = 1 × (1 + 3 × 8 × 8)
-- 194 = 1 + 1 + 3 × 8 × 8
-- 195 = 1 + 2 + 3 × 8 × 8
-- 196 = 1 × 1 × 4 × 7 × 7
-- 197 = 1 × (1 + 4 × 7 × 7)
-- 198 = 1 + 1 + 4 × 7 × 7
-- 199 = 1 + 2 + 4 × 7 × 7
-- 200 = 1 × 1 × 5 × 5 × 8
-- 201 = 1 × (1 + 5 × 5 × 8)
-- 202 = 1 + 1 + 5 × 5 × 8
-- 203 = 1 + 2 + 5 × 5 × 8
-- 204 = 1 × 2 × 6 × (8 + 9)
-- 205 = 1 + 2 × 6 × (8 + 9)
-- 206 = 1 + 5 × (1 + 5 × 8)
-- 207 = 1 × 3 × (5 + 8 × 8)
-- 208 = 1 × 2 × 8 × (4 + 9)
-- 209 = 1 × (9 + 5 × 5 × 8)
-- 210 = 1 × 1 × 5 × 6 × 7
-- 211 = 1 × (1 + 5 × 6 × 7)
-- 212 = 1 × (2 + 5 × 6 × 7)
-- 213 = 1 × (3 + 5 × 6 × 7)
-- 214 = 1 × (4 + 5 × 6 × 7)
-- 215 = 1 × 5 × (1 + 6 × 7)
-- 216 = 1 × 1 × 3 × 8 × 9
-- 217 = 1 × (1 + 3 × 8 × 9)
-- 218 = 1 × (2 + 3 × 8 × 9)
-- 219 = 1 + 2 + 3 × 8 × 9
-- 220 = 1 + 3 + 3 × 8 × 9
-- 221 = 1 + 4 + 3 × 8 × 9
-- 222 = 1 + 5 + 3 × 8 × 9
-- 223 = 1 + 3 × (2 + 8 × 9)
-- 224 = 1 × 1 × 4 × 7 × 8
-- 225 = 1 × (1 + 4 × 7 × 8)
-- 226 = 1 + 1 + 4 × 7 × 8
-- 227 = 1 + 1 + 5 × 5 × 9
-- 228 = 1 + 2 + 5 × 5 × 9
-- 229 = 1 + 3 × (4 + 8 × 9)
-- 230 = 1 + 4 + 5 × 5 × 9
-- 231 = 1 × 3 × (5 + 8 × 9)
-- 232 = 1 × 4 × (2 + 7 × 8)
-- 233 = 1 + 4 × (2 + 7 × 8)
-- 234 = 1 × 2 × 9 × (4 + 9)
-- 235 = 1 × 5 × (2 + 5 × 9)
-- 236 = 1 × 4 × (3 + 7 × 8)
-- 237 = 1 × 3 × (7 + 8 × 9)
-- 238 = 1 × 2 × 7 × (8 + 9)
-- 239 = 1 × (3 × 9 × 9 − 4)
-- 240 = 1 × 1 × 5 × 6 × 8
-- 241 = 1 × (1 + 5 × 6 × 8)
-- 242 = 1 × (2 + 5 × 6 × 8)
-- 243 = 1 × 1 × 3 × 9 × 9
-- 244 = 1 × (1 + 3 × 9 × 9)
-- 245 = 1 × 1 × 5 × 7 × 7
-- 246 = 1 + 1 × 5 × 7 × 7
-- 247 = 1 + 1 + 5 × 7 × 7
-- 248 = 1 + 2 + 5 × 7 × 7
-- 249 = 1 + 3 + 5 × 7 × 7
-- 250 = 1 × 2 × 5 × 5 × 5
-- 251 = 1 × (6 + 5 × 7 × 7)
-- 252 = 1 + 6 + 5 × 7 × 7
-- 253 = 1 × (1 + 4 × 7 × 9)
-- 254 = 1 × (2 + 4 × 7 × 9)
-- 255 = 1 × 3 × (4 + 9 × 9)
-- 256 = 1 × 1 × 4 × 8 × 8
-- 257 = 1 × (1 + 4 × 8 × 8)
-- 258 = 1 × (2 + 4 × 8 × 8)
-- 259 = 1 + 2 + 4 × 8 × 8
-- 260 = 1 + 3 + 4 × 8 × 8
-- 261 = 1 + 4 × (1 + 8 × 8)
-- 262 = 1 + 3 × (6 + 9 × 9)
-- 263 = 1 + 6 + 4 × 8 × 8
-- 264 = 1 + 7 + 4 × 8 × 8
-- 265 = 1 + 3 × (7 + 9 × 9)
-- 266 = 1 + 5 × (4 + 7 × 7)
-- 267 = 1 + 7 × (2 + 4 × 9)
-- 268 = 1 × 4 × (3 + 8 × 8)
-- 269 = 1 + 4 × (3 + 8 × 8)
-- 270 = 1 × 1 × 5 × 6 × 9
-- 271 = 1 × (1 + 5 × 6 × 9)
-- 272 = 1 + 1 + 5 × 6 × 9
-- 273 = 1 + 2 + 5 × 6 × 9
-- 274 = 1 × (4 + 5 × 6 × 9)
-- 275 = 1 + 4 + 5 × 6 × 9
-- 276 = 1 × 4 × (5 + 8 × 8)
-- 277 = 1 + 4 × (5 + 8 × 8)
-- 278 = 1 + 7 + 5 × 6 × 9
-- 279 = 1 + 8 + 5 × 6 × 9
-- 280 = 1 × 1 × 5 × 7 × 8
-- 281 = 1 × (1 + 5 × 7 × 8)
-- 282 = 1 + 1 + 5 × 7 × 8
-- 283 = 1 + 2 + 5 × 7 × 8
-- 284 = 1 + 3 + 5 × 7 × 8
-- 285 = 1 + 4 + 5 × 7 × 8
-- 286 = 1 + 5 × (1 + 7 × 8)
-- 287 = 1 + 6 + 5 × 7 × 8
-- 288 = 1 × 1 × 4 × 8 × 9
-- 289 = 1 × (1 + 4 × 8 × 9)
-- 290 = 1 + 1 + 4 × 8 × 9
-- 291 = 1 + 2 + 4 × 8 × 9
-- 292 = 1 + 3 + 4 × 8 × 9
-- 293 = 1 + 4 × (1 + 8 × 9)
-- 294 = 1 × 1 × 6 × 7 × 7
-- 295 = 1 × (1 + 6 × 7 × 7)
-- 296 = 1 + 1 + 6 × 7 × 7
-- 297 = 1 + 2 + 6 × 7 × 7
-- 298 = 1 + 3 + 6 × 7 × 7
-- 299 = 1 + 4 + 6 × 7 × 7
-- 300 = 1 × 2 × 5 × 5 × 6
-- 301 = 1 + 2 × 5 × 5 × 6
-- 302 = 1 + 7 × (1 + 6 × 7)
-- 303 = 1 + 8 + 6 × 7 × 7
-- 304 = 1 × 4 × (4 + 8 × 9)
-- 305 = 1 + 4 × (4 + 8 × 9)
-- 306 = 1 × 2 × 9 × (8 + 9)
-- 307 = 1 + 2 × 9 × (8 + 9)
-- 308 = 1 × 4 × (5 + 8 × 9)
-- 309 = 1 + 4 × (5 + 8 × 9)
-- 310 = 1 × 5 × (6 + 7 × 8)
-- 311 = 1 + 5 × (6 + 7 × 8)
-- 312 = 1 × 3 × 8 × (4 + 9)
-- 313 = 1 + 3 × 8 × (4 + 9)
-- 314 = 1 + 5 × 8 × 8 − 7
-- 315 = 1 × 1 × 5 × 7 × 9
-- 316 = 1 × (1 + 5 × 7 × 9)
-- 317 = 1 + 1 + 5 × 7 × 9
-- 318 = 1 + 2 + 5 × 7 × 9
-- 319 = 1 + 3 + 5 × 7 × 9
-- 320 = 1 × 1 × 5 × 8 × 8
-- 321 = 1 × (1 + 5 × 8 × 8)
-- 322 = 1 + 1 + 5 × 8 × 8
-- 323 = 1 + 2 + 5 × 8 × 8
-- 324 = 1 × 1 × 4 × 9 × 9
-- 325 = 1 × (1 + 4 × 9 × 9)
-- 326 = 1 + 1 + 4 × 9 × 9
-- 327 = 1 + 2 + 4 × 9 × 9
-- 328 = 1 + 3 + 4 × 9 × 9
-- 329 = 1 + 4 × (1 + 9 × 9)
-- 330 = 1 × 5 × (2 + 8 × 8)
-- 331 = 1 + 5 × (2 + 8 × 8)
-- 332 = 1 × 4 × (2 + 9 × 9)
-- 333 = 1 + 4 × (2 + 9 × 9)
-- 334 = 1 × (7 × 7 × 7 − 9)
-- 335 = 1 × 5 × (3 + 8 × 8)
-- 336 = 1 × 1 × 6 × 7 × 8
-- 337 = 1 × (1 + 6 × 7 × 8)
-- 338 = 1 × (2 + 6 × 7 × 8)
-- 339 = 1 × (3 + 6 × 7 × 8)
-- 340 = 1 × 4 × (4 + 9 × 9)
-- 341 = 1 × (5 + 6 × 7 × 8)
-- 342 = 1 × 6 × (1 + 7 × 8)
-- 343 = 1 × 1 × 7 × 7 × 7
-- 344 = 1 × (1 + 7 × 7 × 7)
-- 345 = 1 × (2 + 7 × 7 × 7)
-- 346 = 1 + 2 + 7 × 7 × 7
-- 347 = 1 + 3 + 7 × 7 × 7
-- 348 = 1 + 4 + 7 × 7 × 7
-- 349 = 1 + 4 × (6 + 9 × 9)
-- 350 = 1 + 6 + 7 × 7 × 7
-- 351 = 1 + 2 × 5 × 5 × 7
-- 352 = 1 + 3 × 9 × (4 + 9)
-- 353 = 1 + 4 × (7 + 9 × 9)
-- 354 = 1 + 5 × 8 × 9 − 7
-- 355 = 1 + 6 × (3 + 7 × 8)
-- 356 = 1 + 5 × (7 + 8 × 8)
-- 357 = 1 × 3 × 7 × (8 + 9)
-- 358 = 1 + 3 × 7 × (8 + 9)
-- 359 = 1 + 5 × 8 × 9 − 2
-- 360 = 1 × 1 × 5 × 8 × 9
-- 361 = 1 × (1 + 5 × 8 × 9)
-- 362 = 1 + 1 + 5 × 8 × 9
-- 363 = 1 + 2 + 5 × 8 × 9
-- 364 = 1 + 3 + 5 × 8 × 9
-- 365 = 1 + 4 + 5 × 8 × 9
-- 366 = 1 × 6 × (5 + 7 × 8)
-- 367 = 1 + 6 × (5 + 7 × 8)
-- 368 = 1 + 7 + 5 × 8 × 9
-- 369 = 1 × 9 × (1 + 5 × 8)
-- 370 = 1 + 9 × (1 + 5 × 8)
-- 371 = 1 + 5 × (2 + 8 × 9)
-- 372 = 1 × 6 × (6 + 7 × 8)
-- 373 = 1 + 6 × (6 + 7 × 8)
-- 374 = 1 + 6 × 7 × 9 − 5
-- 375 = 1 × 3 × 5 × 5 × 5
-- 376 = 1 × 8 × (2 + 5 × 9)
-- 377 = 1 + 8 × (2 + 5 × 9)
-- 378 = 1 × 1 × 6 × 7 × 9
-- 379 = 1 × (1 + 6 × 7 × 9)
-- 380 = 1 + 1 + 6 × 7 × 9
-- 381 = 1 + 2 + 6 × 7 × 9
-- 382 = 1 + 3 + 6 × 7 × 9
-- 383 = 1 + 4 + 6 × 7 × 9
-- 384 = 1 × 1 × 6 × 8 × 8
-- 385 = 1 × (1 + 6 × 8 × 8)
-- 386 = 1 + 1 + 6 × 8 × 8
-- 387 = 1 + 2 + 6 × 8 × 8
-- 388 = 1 + 3 + 6 × 8 × 8
-- 389 = 1 + 4 + 6 × 8 × 8
-- 390 = 1 × 5 × 6 × (4 + 9)
-- 391 = 1 + 5 × 6 × (4 + 9)
-- 392 = 1 × 1 × 7 × 7 × 8
-- 393 = 1 × (1 + 7 × 7 × 8)
-- 394 = 1 + 1 + 7 × 7 × 8
-- 395 = 1 + 2 + 7 × 7 × 8
-- 396 = 1 × (4 + 7 × 7 × 8)
-- 397 = 1 + 4 + 7 × 7 × 8
-- 398 = 1 + 5 + 7 × 7 × 8
-- 399 = 1 × 7 × (1 + 7 × 8)
-- 400 = 1 × 2 × 5 × 5 × 8
-- 401 = 1 × (9 + 7 × 7 × 8)
-- 402 = 1 + 9 + 7 × 7 × 8
-- 403 = 1 + 6 × (3 + 8 × 8)
-- 404 = 1 + 5 × 9 × 9 − 2
-- 405 = 1 × 1 × 5 × 9 × 9
-- 406 = 1 × (1 + 5 × 9 × 9)
-- 407 = 1 + 1 + 5 × 9 × 9
-- 408 = 1 + 2 + 5 × 9 × 9
-- 409 = 1 + 3 + 5 × 9 × 9
-- 410 = 1 + 4 + 5 × 9 × 9
-- 411 = 1 × (6 + 5 × 9 × 9)
-- 412 = 1 + 6 + 5 × 9 × 9
-- 413 = 1 × 7 × (3 + 7 × 8)
-- 414 = 1 × 6 × (5 + 8 × 8)
-- 415 = 1 + 6 × (5 + 8 × 8)
-- 416 = 1 × 4 × 8 × (4 + 9)
-- 417 = 1 + 4 × 8 × (4 + 9)
-- 418 = 2 × (9 + 5 × 5 × 8)
-- 419 = 3 + 4 × 8 × (4 + 9)
-- 420 = 1 × 2 × 5 × 6 × 7
-- 421 = 1 + 2 × 5 × 6 × 7
-- 422 = 2 × (1 + 5 × 6 × 7)
-- 423 = 1 × 9 × (2 + 5 × 9)
-- 424 = 1 × 8 × (4 + 7 × 7)
-- 425 = 1 + 8 × (4 + 7 × 7)
-- 426 = 1 × 6 × (7 + 8 × 8)
-- 427 = 1 + 6 × (7 + 8 × 8)
-- 428 = 1 × (6 × 8 × 9 − 4)
-- 429 = 1 + 6 × 8 × 9 − 4
-- 430 = 1 × 5 × (5 + 9 × 9)
-- 431 = 1 + 5 × (5 + 9 × 9)
-- 432 = 1 × 1 × 6 × 8 × 9
-- 433 = 1 × (1 + 6 × 8 × 9)
-- 434 = 1 + 1 + 6 × 8 × 9
-- 435 = 1 + 2 + 6 × 8 × 9
-- 436 = 1 × (4 + 6 × 8 × 9)
-- 437 = 1 + 4 + 6 × 8 × 9
-- 438 = 1 × 6 × (1 + 8 × 9)
-- 439 = 1 + 6 × (1 + 8 × 9)
-- 440 = 1 × 5 × (7 + 9 × 9)
-- 441 = 1 × 1 × 7 × 7 × 9
-- 442 = 1 × (1 + 7 × 7 × 9)
-- 443 = 1 + 1 + 7 × 7 × 9
-- 444 = 1 × (3 + 7 × 7 × 9)
-- 445 = 1 + 3 + 7 × 7 × 9
-- 446 = 1 × (5 + 7 × 7 × 9)
-- 447 = 1 + 5 + 7 × 7 × 9
-- 448 = 1 × 1 × 7 × 8 × 8
-- 449 = 1 × (1 + 7 × 8 × 8)
-- 450 = 1 + 1 + 7 × 8 × 8
-- 451 = 1 + 2 × 5 × 5 × 9
-- 452 = 1 + 3 + 7 × 8 × 8
-- 453 = 1 + 4 + 7 × 8 × 8
-- 454 = 1 + 5 + 7 × 8 × 8
-- 455 = 1 × 5 × 7 × (4 + 9)
-- 456 = 1 + 5 × 7 × (4 + 9)
-- 457 = 1 + 6 × (4 + 8 × 9)
-- 458 = 1 + 9 + 7 × 8 × 8
-- 459 = 1 × 3 × 9 × (8 + 9)
-- 460 = 1 + 3 × 9 × (8 + 9)
-- 461 = 2 + 3 × 9 × (8 + 9)
-- 462 = 1 × 6 × (5 + 8 × 9)
-- 463 = 1 + 6 × (5 + 8 × 9)
-- 464 = 1 × 8 × (2 + 7 × 8)
-- 465 = 1 + 8 × (2 + 7 × 8)
-- 466 = 2 + 8 × (2 + 7 × 8)
-- 467 = 3 + 8 × (2 + 7 × 8)
-- 468 = 1 × 4 × 9 × (4 + 9)
-- 469 = 1 + 4 × 9 × (4 + 9)
-- 470 = 1 + 7 × (3 + 8 × 8)
-- 471 = 2 + 7 × (3 + 8 × 8)
-- 472 = 1 × 8 × (3 + 7 × 8)
-- 473 = 1 + 8 × (3 + 7 × 8)
-- 474 = 1 × 6 × (7 + 8 × 9)
-- 475 = 1 + 6 × (7 + 8 × 9)
-- 476 = 1 × 4 × 7 × (8 + 9)
-- 477 = 1 + 4 × 7 × (8 + 9)
-- 478 = 1 × (6 × 9 × 9 − 8)
-- 479 = 1 + 6 × 9 × 9 − 8
-- 480 = 1 × 2 × 5 × 6 × 8
-- 481 = 1 + 2 × 5 × 6 × 8
-- 482 = 1 × (6 × 9 × 9 − 4)
-- 483 = 1 + 6 × 9 × 9 − 4
-- 484 = 1 × (6 × 9 × 9 − 2)
-- 485 = 1 + 6 × 9 × 9 − 2
-- 486 = 1 × 1 × 6 × 9 × 9
-- 487 = 1 × (1 + 6 × 9 × 9)
-- 488 = 1 + 1 + 6 × 9 × 9
-- 489 = 1 + 2 + 6 × 9 × 9
-- 490 = 1 × 2 × 5 × 7 × 7
-- 491 = 1 + 2 × 5 × 7 × 7
-- 492 = 1 × 6 × (1 + 9 × 9)
-- 493 = 1 + 6 × (1 + 9 × 9)
-- 494 = 1 × (8 + 6 × 9 × 9)
-- 495 = 1 + 8 + 6 × 9 × 9
-- 496 = 1 × 8 × (6 + 7 × 8)
-- 497 = 1 + 8 × (6 + 7 × 8)
-- 498 = 1 × 6 × (2 + 9 × 9)
-- 499 = 1 + 6 × (2 + 9 × 9)
-- 500 = 1 × 4 × 5 × 5 × 5
-- 501 = 1 × (7 × 8 × 9 − 3)
-- 502 = 1 + 7 × 8 × 9 − 3
-- 503 = 1 × (8 × 8 × 8 − 9)
-- 504 = 1 × 1 × 7 × 8 × 9
-- 505 = 1 × (1 + 7 × 8 × 9)
-- 506 = 1 × (2 + 7 × 8 × 9)
-- 507 = 1 × (3 + 7 × 8 × 9)
-- 508 = 1 × (4 + 7 × 8 × 9)
-- 509 = 1 × (5 + 7 × 8 × 9)
-- 510 = 1 × 5 × 6 × (8 + 9)
-- 511 = 1 × 7 × (1 + 8 × 9)
-- 512 = 1 × 1 × 8 × 8 × 8
-- 513 = 1 × (1 + 8 × 8 × 8)
-- 514 = 1 × (2 + 8 × 8 × 8)
-- 515 = 1 + 2 + 8 × 8 × 8
-- 516 = 1 + 3 + 8 × 8 × 8
-- 517 = 1 + 4 + 8 × 8 × 8
-- 518 = 1 + 5 + 8 × 8 × 8
-- 519 = 1 + 6 + 8 × 8 × 8
-- 520 = 1 + 7 + 8 × 8 × 8
-- 521 = 1 + 5 × 8 × (4 + 9)
-- 522 = 1 + 9 + 8 × 8 × 8
-- 523 = 1 + 6 × (6 + 9 × 9)
-- 524 = 2 × (6 + 4 × 8 × 8)
-- 525 = 1 × 3 × 5 × 5 × 7
-- 526 = 1 + 3 × 5 × 5 × 7
-- 527 = 2 + 3 × 5 × 5 × 7
-- 528 = 1 × 6 × (7 + 9 × 9)
-- 529 = 1 + 6 × (7 + 9 × 9)
-- 530 = 2 × 5 × (4 + 7 × 7)
-- 531 = 1 × 9 × (3 + 7 × 8)
-- 532 = 1 × 7 × (4 + 8 × 9)
-- 533 = 1 + 7 × (4 + 8 × 9)
-- 534 = 1 × 6 × (8 + 9 × 9)
-- 535 = 1 + 6 × (8 + 9 × 9)
-- 536 = 1 × 8 × (3 + 8 × 8)
-- 537 = 1 + 8 × (3 + 8 × 8)
-- 538 = 2 + 8 × (3 + 8 × 8)
-- 539 = 1 × 7 × (5 + 8 × 9)
-- 540 = 1 × 2 × 5 × 6 × 9
-- 541 = 1 + 2 × 5 × 6 × 9
-- 542 = 2 × (1 + 5 × 6 × 9)
-- 543 = 3 × (1 + 4 × 5 × 9)
-- 544 = 1 × 4 × 8 × (8 + 9)
-- 545 = 1 + 4 × 8 × (8 + 9)
-- 546 = 1 × 6 × 7 × (4 + 9)
-- 547 = 1 + 6 × 7 × (4 + 9)
-- 548 = 2 × (4 + 5 × 6 × 9)
-- 549 = 1 × 9 × (5 + 7 × 8)
-- 550 = 1 + 9 × (5 + 7 × 8)
-- 551 = 2 + 9 × (5 + 7 × 8)
-- 552 = 1 × 8 × (5 + 8 × 8)
-- 553 = 1 × 7 × (7 + 8 × 9)
-- 554 = 1 + 7 × (7 + 8 × 9)
-- 555 = 2 + 7 × (7 + 8 × 9)
-- 556 = 2 × (8 + 5 × 6 × 9)
-- 557 = 4 + 7 × (7 + 8 × 9)
-- 558 = 1 × 9 × (6 + 7 × 8)
-- 559 = 1 + 9 × (6 + 7 × 8)
-- 560 = 1 × 2 × 5 × 7 × 8
-- 561 = 1 + 2 × 5 × 7 × 8
-- 562 = 1 + 7 × 9 × 9 − 6
-- 563 = 1 + 7 × 9 × 9 − 5
-- 564 = 1 × (7 × 9 × 9 − 3)
-- 565 = 1 × (7 × 9 × 9 − 2)
-- 566 = 1 × (7 × 9 × 9 − 1)
-- 567 = 1 × 1 × 7 × 9 × 9
-- 568 = 1 × (1 + 7 × 9 × 9)
-- 569 = 1 + 1 + 7 × 9 × 9
-- 570 = 1 + 2 + 7 × 9 × 9
-- 571 = 1 + 3 + 7 × 9 × 9
-- 572 = 1 + 4 + 7 × 9 × 9
-- 573 = 1 + 5 + 7 × 9 × 9
-- 574 = 1 + 6 + 7 × 9 × 9
-- 575 = 1 + 7 × (1 + 9 × 9)
-- 576 = 1 × 1 × 8 × 8 × 9
-- 577 = 1 × (1 + 8 × 8 × 9)
-- 578 = 1 + 1 + 8 × 8 × 9
-- 579 = 1 + 2 + 8 × 8 × 9
-- 580 = 1 + 3 + 8 × 8 × 9
-- 581 = 1 + 4 + 8 × 8 × 9
-- 582 = 1 + 5 + 8 × 8 × 9
-- 583 = 1 + 6 + 8 × 8 × 9
-- 584 = 1 + 7 + 8 × 8 × 9
-- 585 = 1 × 5 × 9 × (4 + 9)
-- 586 = 1 + 5 × 9 × (4 + 9)
-- 587 = 2 + 5 × 9 × (4 + 9)
-- 588 = 1 × 2 × 6 × 7 × 7
-- 589 = 1 + 2 × 6 × 7 × 7
-- 590 = 2 × (1 + 6 × 7 × 7)
-- 591 = 3 × (1 + 4 × 7 × 7)
-- 592 = 1 × 8 × (2 + 8 × 9)
-- 593 = 1 + 8 × (2 + 8 × 9)
-- 594 = 1 × 6 × 9 × (2 + 9)
-- 595 = 1 × 5 × 7 × (8 + 9)
-- 596 = 1 + 5 × 7 × (8 + 9)
-- 597 = 2 + 5 × 7 × (8 + 9)
-- 598 = 2 × (5 + 6 × 7 × 7)
-- 599 = 4 + 5 × 7 × (8 + 9)
-- 600 = 1 × 3 × 5 × 5 × 8
-- 601 = 1 + 3 × 5 × 5 × 8
-- 602 = 1 × 7 × (5 + 9 × 9)
-- 603 = 1 + 7 × (5 + 9 × 9)
-- 604 = 1 + 9 × (3 + 8 × 8)
-- 605 = 2 + 9 × (3 + 8 × 8)
-- 606 = 2 × (9 + 6 × 7 × 7)
-- 607 = 4 + 9 × (3 + 8 × 8)
-- 608 = 1 × 8 × (4 + 8 × 9)
-- 609 = 1 × 7 × (6 + 9 × 9)
-- 610 = 1 + 7 × (6 + 9 × 9)
-- 611 = 2 + 7 × (6 + 9 × 9)
-- 612 = 1 × 4 × 9 × (8 + 9)
-- 613 = 1 + 4 × 9 × (8 + 9)
-- 614 = 2 + 4 × 9 × (8 + 9)
-- 615 = 3 + 4 × 9 × (8 + 9)
-- 616 = 1 × 7 × (7 + 9 × 9)
-- 617 = 1 + 7 × (7 + 9 × 9)
-- 618 = 2 + 7 × (7 + 9 × 9)
-- 619 = 3 + 7 × (7 + 9 × 9)
-- 620 = 2 × 5 × (6 + 7 × 8)
-- 621 = 1 × 9 × (5 + 8 × 8)
-- 622 = 1 + 9 × (5 + 8 × 8)
-- 623 = 1 × 7 × (8 + 9 × 9)
-- 624 = 1 × 6 × 8 × (4 + 9)
-- 625 = 1 × 5 × 5 × 5 × 5
-- 626 = 1 + 5 × 5 × 5 × 5
-- 627 = 2 + 5 × 5 × 5 × 5
-- 628 = 2 × (5 × 8 × 8 − 6)
-- 629 = 4 + 5 × 5 × 5 × 5
-- 630 = 1 × 2 × 5 × 7 × 9
-- 631 = 1 + 2 × 5 × 7 × 9
-- 632 = 1 × 8 × (7 + 8 × 9)
-- 633 = 1 + 8 × (7 + 8 × 9)
-- 634 = 2 + 8 × (7 + 8 × 9)
-- 635 = 3 + 8 × (7 + 8 × 9)
-- 636 = 2 × (3 + 5 × 7 × 9)
-- 637 = 1 × 7 × 7 × (4 + 9)
-- 638 = 1 + 7 × 7 × (4 + 9)
-- 639 = 1 × 9 × (7 + 8 × 8)
-- 640 = 1 × 2 × 5 × 8 × 8
-- 641 = 1 × (8 × 9 × 9 − 7)
-- 642 = 1 + 8 × 9 × 9 − 7
-- 643 = 1 + 8 × 9 × 9 − 6
-- 644 = 1 + 8 × 9 × 9 − 5
-- 645 = 1 × (8 × 9 × 9 − 3)
-- 646 = 1 + 8 × 9 × 9 − 3
-- 647 = 1 + 8 × 9 × 9 − 2
-- 648 = 1 × 1 × 8 × 9 × 9
-- 649 = 1 + 1 × 8 × 9 × 9
-- 650 = 1 + 1 + 8 × 9 × 9
-- 651 = 1 + 2 + 8 × 9 × 9
-- 652 = 1 + 3 + 8 × 9 × 9
-- 653 = 1 + 4 + 8 × 9 × 9
-- 654 = 1 × (6 + 8 × 9 × 9)
-- 655 = 1 + 6 + 8 × 9 × 9
-- 656 = 1 + 7 + 8 × 9 × 9
-- 657 = 1 × 9 × (1 + 8 × 9)
-- 658 = 1 + 9 × (1 + 8 × 9)
-- 659 = 2 + 9 × (1 + 8 × 9)
-- 660 = 2 × 5 × (2 + 8 × 8)
-- 661 = 4 + 9 × (1 + 8 × 9)
-- 662 = 2 × (7 + 4 × 9 × 9)
-- 663 = 3 × (5 + 3 × 8 × 9)
-- 664 = 1 × 8 × (2 + 9 × 9)
-- 665 = 1 + 8 × (2 + 9 × 9)
-- 666 = 1 × 9 × (2 + 8 × 9)
-- 667 = 1 + 9 × (2 + 8 × 9)
-- 668 = 2 × (7 × 7 × 7 − 9)
-- 669 = 3 × (7 + 3 × 8 × 9)
-- 670 = 2 × 5 × (3 + 8 × 8)
-- 671 = 5 + 9 × (2 + 8 × 9)
-- 672 = 1 × 2 × 6 × 7 × 8
-- 673 = 1 + 2 × 6 × 7 × 8
-- 674 = 2 × (1 + 6 × 7 × 8)
-- 675 = 1 × 3 × 5 × 5 × 9
-- 676 = 1 + 3 × 5 × 5 × 9
-- 677 = 2 + 3 × 5 × 5 × 9
-- 678 = 2 × (3 + 6 × 7 × 8)
-- 679 = 4 + 3 × 5 × 5 × 9
-- 680 = 1 × 5 × 8 × (8 + 9)
-- 681 = 1 + 5 × 8 × (8 + 9)
-- 682 = 2 × (5 + 6 × 7 × 8)
-- 683 = 3 + 5 × 8 × (8 + 9)
-- 684 = 1 × 9 × (4 + 8 × 9)
-- 685 = 1 + 9 × (4 + 8 × 9)
-- 686 = 1 × 2 × 7 × 7 × 7
-- 687 = 1 + 2 × 7 × 7 × 7
-- 688 = 1 × 8 × (5 + 9 × 9)
-- 689 = 1 + 8 × (5 + 9 × 9)
-- 690 = 2 × (2 + 7 × 7 × 7)
-- 691 = 3 + 8 × (5 + 9 × 9)
-- 692 = 2 × (3 + 7 × 7 × 7)
-- 693 = 1 × 7 × 9 × (2 + 9)
-- 694 = 1 + 7 × 9 × (2 + 9)
-- 695 = 2 + 7 × 9 × (2 + 9)
-- 696 = 1 × 8 × (6 + 9 × 9)
-- 697 = 1 + 8 × (6 + 9 × 9)
-- 698 = 2 × (6 + 7 × 7 × 7)
-- 699 = 3 + 8 × (6 + 9 × 9)
-- 700 = 1 × 4 × 5 × 5 × 7
-- 701 = 1 + 4 × 5 × 5 × 7
-- 702 = 1 × 6 × 9 × (4 + 9)
-- 703 = 1 + 6 × 9 × (4 + 9)
-- 704 = 1 × 8 × (7 + 9 × 9)
-- 705 = 1 + 8 × (7 + 9 × 9)
-- 706 = 2 × (5 × 8 × 9 − 7)
-- 707 = 3 + 8 × (7 + 9 × 9)
-- 708 = 2 × 6 × (3 + 7 × 8)
-- 709 = 5 + 8 × (7 + 9 × 9)
-- 710 = 2 × 5 × (7 + 8 × 8)
-- 711 = 1 × 9 × (7 + 8 × 9)
-- 712 = 1 + 9 × (7 + 8 × 9)
-- 713 = 1 + 8 × (8 + 9 × 9)
-- 714 = 1 × 6 × 7 × (8 + 9)
-- 715 = 1 + 6 × 7 × (8 + 9)
-- 716 = 2 + 6 × 7 × (8 + 9)
-- 717 = 3 × (3 × 9 × 9 − 4)
-- 718 = 2 × (5 × 8 × 9 − 1)
-- 719 = 5 + 6 × 7 × (8 + 9)
-- 720 = 1 × 2 × 5 × 8 × 9
-- 721 = 1 × (9 × 9 × 9 − 8)
-- 722 = 1 × (9 × 9 × 9 − 7)
-- 723 = 1 × (9 × 9 × 9 − 6)
-- 724 = 1 × (9 × 9 × 9 − 5)
-- 725 = 1 × (9 × 9 × 9 − 4)
-- 726 = 1 × (9 × 9 × 9 − 3)
-- 727 = 1 × (9 × 9 × 9 − 2)
-- 728 = 1 × 7 × 8 × (4 + 9)
-- 729 = 1 × 1 × 9 × 9 × 9
-- 730 = 1 × (1 + 9 × 9 × 9)
-- 731 = 1 × (2 + 9 × 9 × 9)
-- 732 = 1 + 2 + 9 × 9 × 9
-- 733 = 1 + 3 + 9 × 9 × 9
-- 734 = 1 + 4 + 9 × 9 × 9
-- 735 = 1 + 5 + 9 × 9 × 9
-- 736 = 1 + 3 × 5 × 7 × 7
-- 737 = 1 + 7 + 9 × 9 × 9
-- 738 = 1 + 8 + 9 × 9 × 9
-- 739 = 1 + 9 × (1 + 9 × 9)
-- 740 = 2 + 9 × (1 + 9 × 9)
-- 741 = 3 × (2 + 5 × 7 × 7)
-- 742 = 2 × 7 × (4 + 7 × 7)
-- 743 = 5 + 9 × (1 + 9 × 9)
-- 744 = 2 × 6 × (6 + 7 × 8)
-- 745 = 5 × (2 + 3 × 7 × 7)
-- 746 = 2 × (6 × 7 × 9 − 5)
-- 747 = 1 × 9 × (2 + 9 × 9)
-- 748 = 1 + 9 × (2 + 9 × 9)
-- 749 = 2 + 9 × (2 + 9 × 9)
-- 750 = 1 × 5 × 5 × 5 × 6
-- 751 = 1 + 5 × 5 × 5 × 6
-- 752 = 2 × 8 × (2 + 5 × 9)
-- 753 = 3 × (6 + 5 × 7 × 7)
-- 754 = 2 × (6 × 8 × 8 − 7)
-- 755 = 5 × (1 + 5 × 5 × 6)
-- 756 = 1 × 2 × 6 × 7 × 9
-- 757 = 1 + 2 × 6 × 7 × 9
-- 758 = 2 × (1 + 6 × 7 × 9)
-- 759 = 3 × (1 + 4 × 7 × 9)
-- 760 = 2 × (2 + 6 × 7 × 9)
-- 761 = 5 + 2 × 6 × 7 × 9
-- 762 = 2 × (3 + 6 × 7 × 9)
-- 763 = 7 × (1 + 2 × 6 × 9)
-- 764 = 2 × (4 + 6 × 7 × 9)
-- 765 = 1 × 5 × 9 × (8 + 9)
-- 766 = 1 + 5 × 9 × (8 + 9)
-- 767 = 2 + 5 × 9 × (8 + 9)
-- 768 = 1 × 2 × 6 × 8 × 8
-- 769 = 1 + 2 × 6 × 8 × 8
-- 770 = 2 × (1 + 6 × 8 × 8)
-- 771 = 3 × (1 + 4 × 8 × 8)
-- 772 = 2 × (2 + 6 × 8 × 8)
-- 773 = 5 + 2 × 6 × 8 × 8
-- 774 = 1 × 9 × (5 + 9 × 9)
-- 775 = 1 + 9 × (5 + 9 × 9)
-- 776 = 2 + 9 × (5 + 9 × 9)
-- 777 = 3 × (3 + 4 × 8 × 8)
-- 778 = 2 × (5 + 6 × 8 × 8)
-- 779 = 5 + 9 × (5 + 9 × 9)
-- 780 = 2 × 5 × 6 × (4 + 9)
-- 781 = 7 + 9 × (5 + 9 × 9)
-- 782 = 2 × (7 + 6 × 8 × 8)
-- 783 = 1 × 9 × (6 + 9 × 9)
-- 784 = 1 × 2 × 7 × 7 × 8
-- 785 = 1 + 2 × 7 × 7 × 8
-- 786 = 2 × (1 + 7 × 7 × 8)
-- 787 = 3 + 2 × 7 × 7 × 8
-- 788 = 2 × (2 + 7 × 7 × 8)
-- 789 = 3 × (7 + 4 × 8 × 8)
-- 790 = 2 × (3 + 7 × 7 × 8)
-- 791 = 7 × (1 + 2 × 7 × 8)
-- 792 = 1 × 8 × 9 × (2 + 9)
-- 793 = 1 + 8 × 9 × (2 + 9)
-- 794 = 2 + 8 × 9 × (2 + 9)
-- 795 = 3 × 5 × (4 + 7 × 7)
-- 796 = 2 × (6 + 7 × 7 × 8)
-- 797 = 5 + 8 × 9 × (2 + 9)
-- 798 = 2 × 7 × (1 + 7 × 8)
-- 799 = 7 + 8 × 9 × (2 + 9)
-- 800 = 1 × 4 × 5 × 5 × 8
-- 801 = 1 + 4 × 5 × 5 × 8
-- 802 = 1 + 9 × (8 + 9 × 9)
-- 803 = 2 + 9 × (8 + 9 × 9)
-- 804 = 2 × 6 × (3 + 8 × 8)
-- 805 = 4 + 9 × (8 + 9 × 9)
-- 806 = 2 × (5 × 9 × 9 − 2)
-- 807 = 3 × (5 × 6 × 9 − 1)
-- 808 = 2 × (5 × 9 × 9 − 1)
-- 809 = 8 + 9 × (8 + 9 × 9)
-- 810 = 1 × 2 × 5 × 9 × 9
-- 811 = 1 + 2 × 5 × 9 × 9
-- 812 = 2 × (1 + 5 × 9 × 9)
-- 813 = 3 × (1 + 5 × 6 × 9)
-- 814 = 2 × (2 + 5 × 9 × 9)
-- 815 = 5 × (1 + 2 × 9 × 9)
-- 816 = 1 × 6 × 8 × (8 + 9)
-- 817 = 1 + 6 × 8 × (8 + 9)
-- 818 = 2 × (4 + 5 × 9 × 9)
-- 819 = 1 × 7 × 9 × (4 + 9)
-- 820 = 1 + 7 × 9 × (4 + 9)
-- 821 = 2 + 7 × 9 × (4 + 9)
-- 822 = 2 × (6 + 5 × 9 × 9)
-- 823 = 4 + 7 × 9 × (4 + 9)
-- 824 = 2 × (7 + 5 × 9 × 9)
-- 825 = 3 × 5 × (1 + 6 × 9)
-- 826 = 2 × 7 × (3 + 7 × 8)
-- 827 = 8 + 7 × 9 × (4 + 9)
-- 828 = 2 × 6 × (5 + 8 × 8)
-- 829 = 8 × 8 × (4 + 9) − 3
-- 830 = 2 × 5 × (2 + 9 × 9)
-- 831 = 3 × (7 + 5 × 6 × 9)
-- 832 = 1 × 8 × 8 × (4 + 9)
-- 833 = 1 + 8 × 8 × (4 + 9)
-- 834 = 1 + 7 × 7 × (8 + 9)
-- 835 = 2 + 7 × 7 × (8 + 9)
-- 836 = 3 + 7 × 7 × (8 + 9)
-- 837 = 3 × 9 × (1 + 5 × 6)
-- 838 = 5 + 7 × 7 × (8 + 9)
-- 839 = 6 + 7 × 7 × (8 + 9)
-- 840 = 1 × 3 × 5 × 7 × 8
-- 841 = 1 + 3 × 5 × 7 × 8
-- 842 = 2 + 3 × 5 × 7 × 8
-- 843 = 3 × (1 + 5 × 7 × 8)
-- 844 = 4 × (1 + 5 × 6 × 7)
-- 845 = 5 × (1 + 3 × 7 × 8)
-- 846 = 2 × 9 × (2 + 5 × 9)
-- 847 = 7 × (1 + 3 × 5 × 8)
-- 848 = 2 × 8 × (4 + 7 × 7)
-- 849 = 3 × (3 + 5 × 7 × 8)
-- 850 = 2 × 5 × (4 + 9 × 9)
-- 851 = 3 + 4 × (6^3 − 4)
-- 852 = 2 × 6 × (7 + 8 × 8)
-- 853 = 1 + 4 × (6^3 − 3)
-- 854 = 2 × 7 × (5 + 7 × 8)
-- 855 = 3 × 5 × (1 + 7 × 8)
-- 856 = 2 × (6 × 8 × 9 − 4)
-- 857 = 2 × 6 × 8 × 9 − 7
-- 858 = 2 × (6 × 8 × 9 − 3)
-- 859 = 2 × 6 × 8 × 9 − 5
-- 860 = 2 × 5 × (5 + 9 × 9)
-- 861 = 3 × 7 × (1 + 5 × 8)
-- 862 = 2 × (6 × 8 × 9 − 1)
-- 863 = 2 × 6 × 8 × 9 − 1
-- 864 = 1 × 2 × 6 × 8 × 9
-- 865 = 1 + 2 × 6 × 8 × 9
-- 866 = 2 × (1 + 6 × 8 × 9)
-- 867 = 3 + 2 × 6 × 8 × 9
-- 868 = 2 × (2 + 6 × 8 × 9)
-- 869 = 5 + 2 × 6 × 8 × 9
-- 870 = 2 × (3 + 6 × 8 × 9)
-- 871 = 7 + 2 × 6 × 8 × 9
-- 872 = 2 × (4 + 6 × 8 × 9)
-- 873 = 3 × (3 + 4 × 8 × 9)
-- 874 = 2 × (5 + 6 × 8 × 9)
-- 875 = 1 × 5 × 5 × 5 × 7
-- 876 = 1 + 5 × 5 × 5 × 7
-- 877 = 2 + 5 × 5 × 5 × 7
-- 878 = 2 × (7 + 6 × 8 × 9)
-- 879 = 3 × (5 + 4 × 8 × 9)
-- 880 = 2 × 5 × (7 + 9 × 9)
-- 881 = 6 + 5 × 5 × 5 × 7
-- 882 = 1 × 2 × 7 × 7 × 9
-- 883 = 1 + 2 × 7 × 7 × 9
-- 884 = 2 × (1 + 7 × 7 × 9)
-- 885 = 3 × (1 + 6 × 7 × 7)
-- 886 = 2 × (2 + 7 × 7 × 9)
-- 887 = 5 + 2 × 7 × 7 × 9
-- 888 = 2 × (3 + 7 × 7 × 9)
-- 889 = 7 × (1 + 2 × 7 × 9)
-- 890 = 2 × (4 + 7 × 7 × 9)
-- 891 = 1 × 9 × 9 × (2 + 9)
-- 892 = 1 + 9 × 9 × (2 + 9)
-- 893 = 2 + 9 × 9 × (2 + 9)
-- 894 = 2 × (6 + 7 × 7 × 9)
-- 895 = 4 + 9 × 9 × (2 + 9)
-- 896 = 1 × 2 × 7 × 8 × 8
-- 897 = 1 + 2 × 7 × 8 × 8
-- 898 = 2 × (1 + 7 × 8 × 8)
-- 899 = 3 + 2 × 7 × 8 × 8
-- 900 = 1 × 4 × 5 × 5 × 9
-- 901 = 1 + 4 × 5 × 5 × 9
-- 902 = 2 + 4 × 5 × 5 × 9
-- 903 = 3 + 4 × 5 × 5 × 9
-- 904 = 2 × (4 + 7 × 8 × 8)
-- 905 = 5 × (1 + 4 × 5 × 9)
-- 906 = 2 × (5 + 7 × 8 × 8)
-- 907 = 7 + 4 × 5 × 5 × 9
-- 908 = 2 × (6 + 7 × 8 × 8)
-- 909 = 3 × (9 + 6 × 7 × 7)
-- 910 = 2 × 5 × 7 × (4 + 9)
-- 911 = 6 × 9 × (8 + 9) − 7
-- 912 = 2 × 6 × (4 + 8 × 9)
-- 913 = (2 + 9) × (2 + 9 × 9)
-- 914 = 2 × (9 + 7 × 8 × 8)
-- 915 = 3 × 5 × (5 + 7 × 8)
-- 916 = 4 × (4 + 5 × 5 × 9)
-- 917 = 7 × (3 + 2 × 8 × 8)
-- 918 = 1 × 6 × 9 × (8 + 9)
-- 919 = 1 + 6 × 9 × (8 + 9)
-- 920 = 2 + 6 × 9 × (8 + 9)
-- 921 = 3 + 6 × 9 × (8 + 9)
-- 922 = 4 + 6 × 9 × (8 + 9)
-- 923 = 5 + 6 × 9 × (8 + 9)
-- 924 = 2 × 6 × (5 + 8 × 9)
-- 925 = 5 × 5 × (1 + 4 × 9)
-- 926 = 8 + 6 × 9 × (8 + 9)
-- 927 = 3 × (5 × 7 × 9 − 6)
-- 928 = 2 × 8 × (2 + 7 × 8)
-- 929 = 8 × 9 × (4 + 9) − 7
-- 930 = 3 × 5 × (6 + 7 × 8)
-- 931 = 7 × (5 + 2 × 8 × 8)
-- 932 = 4 × (8 + 5 × 5 × 9)
-- 933 = 3 × (5 × 8 × 8 − 9)
-- 934 = 8 × 9 × (4 + 9) − 2
-- 935 = 5 × (7 + 4 × 5 × 9)
-- 936 = 1 × 8 × 9 × (4 + 9)
-- 937 = 1 + 8 × 9 × (4 + 9)
-- 938 = 2 + 8 × 9 × (4 + 9)
-- 939 = 3 + 8 × 9 × (4 + 9)
-- 940 = 4 × 5 × (2 + 5 × 9)
-- 941 = 5 + 8 × 9 × (4 + 9)
-- 942 = 3 × (5 × 8 × 8 − 6)
-- 943 = 7 + 8 × 9 × (4 + 9)
-- 944 = 2 × 8 × (3 + 7 × 8)
-- 945 = 1 × 3 × 5 × 7 × 9
-- 946 = 1 + 3 × 5 × 7 × 9
-- 947 = 2 + 3 × 5 × 7 × 9
-- 948 = 2 × 6 × (7 + 8 × 9)
-- 949 = 4 + 3 × 5 × 7 × 9
-- 950 = 5 × (1 + 3 × 7 × 9)
-- 951 = 3 × (2 + 5 × 7 × 9)
-- 952 = 1 × 7 × 8 × (8 + 9)
-- 953 = 1 + 7 × 8 × (8 + 9)
-- 954 = 2 + 7 × 8 × (8 + 9)
-- 955 = 3 + 7 × 8 × (8 + 9)
-- 956 = 2 × (6 × 9 × 9 − 8)
-- 957 = 3 × (4 + 5 × 7 × 9)
-- 958 = 2 × (6 × 9 × 9 − 7)
-- 959 = 7 × (1 + 8 × (8 + 9))
-- 960 = 1 × 3 × 5 × 8 × 8
-- 961 = 1 + 3 × 5 × 8 × 8
-- 962 = 2 + 3 × 5 × 8 × 8
-- 963 = 3 × (1 + 5 × 8 × 8)
-- 964 = 2 × (6 × 9 × 9 − 4)
-- 965 = 5 × (1 + 3 × 8 × 8)
-- 966 = 2 × 7 × (5 + 8 × 8)
-- 967 = 7 + 3 × 5 × 8 × 8
-- 968 = 2 × (6 × 9 × 9 − 2)
-- 969 = 3 × (3 + 5 × 8 × 8)
-- 970 = 2 × (6 × 9 × 9 − 1)
-- 971 = 2 × 6 × 9 × 9 − 1
-- 972 = 1 × 2 × 6 × 9 × 9
-- 973 = 1 + 2 × 6 × 9 × 9
-- 974 = 2 × (1 + 6 × 9 × 9)
-- 975 = 3 × (1 + 4 × 9 × 9)
-- 976 = 2 × (2 + 6 × 9 × 9)
-- 977 = 5 + 2 × 6 × 9 × 9
-- 978 = 2 × (3 + 6 × 9 × 9)
-- 979 = 7 + 2 × 6 × 9 × 9
-- 980 = 1 × 4 × 5 × 7 × 7
-- 981 = 1 + 4 × 5 × 7 × 7
-- 982 = 2 + 4 × 5 × 7 × 7
-- 983 = 3 + 4 × 5 × 7 × 7
-- 984 = 2 × 6 × (1 + 9 × 9)
-- 985 = 5 × (1 + 4 × 7 × 7)
-- 986 = 2 × (7 + 6 × 9 × 9)
-- 987 = 3 × (5 + 4 × 9 × 9)
-- 988 = 2 × (8 + 6 × 9 × 9)
-- 989 = 9 + 4 × 5 × 7 × 7
-- 990 = 2 × 5 × 9 × (2 + 9)
-- 991 = 5 × 5 × 5 × 8 − 9
-- 992 = 2 × 8 × (6 + 7 × 8)
-- 993 = 3 × (7 + 4 × 9 × 9)
-- 994 = 2 × 7 × (7 + 8 × 8)
-- 995 = 5 × (3 + 4 × 7 × 7)
-- 996 = 2 × 6 × (2 + 9 × 9)
-- 997 = 5 × 5 × 5 × 8 − 3
-- 998 = 2 × (7 × 8 × 9 − 5)
-- 999 = 3 × 9 × (1 + 4 × 9)
-- 1000 = 1 × 5 × 5 × 5 × 8
-- 1001 = 1 + 5 × 5 × 5 × 8
-- 1002 = 2 × (7 × 8 × 9 − 3)
-- 1003 = 3 + 5 × 5 × 5 × 8
-- 1004 = 2 × (7 × 8 × 9 − 2)
-- 1005 = 3 × 5 × (3 + 8 × 8)
-- 1006 = 2 × (8 × 8 × 8 − 9)
-- 1007 = 7 + 5 × 5 × 5 × 8
-- 1008 = 1 × 2 × 7 × 8 × 9
-- 1009 = 1 + 2 × 7 × 8 × 9
-- 1010 = 2 × (1 + 7 × 8 × 9)
-- 1011 = 3 × (1 + 6 × 7 × 8)
-- 1012 = 2 × (2 + 7 × 8 × 9)
-- 1013 = 5 + 2 × 7 × 8 × 9
-- 1014 = 2 × (3 + 7 × 8 × 9)
-- 1015 = 5 × (3 + 5 × 5 × 8)
-- 1016 = 2 × (4 + 7 × 8 × 9)
-- 1017 = 3 × (3 + 6 × 7 × 8)
-- 1018 = 2 × (5 + 7 × 8 × 9)
-- 1019 = 2 × 8 × 8 × 8 − 5
-- 1020 = 2 × 5 × 6 × (8 + 9)
-- 1021 = 2 × 8 × 8 × 8 − 3
-- 1022 = 2 × 7 × (1 + 8 × 9)
-- 1023 = 3 × (5 + 6 × 7 × 8)
-- 1024 = 1 × 2 × 8 × 8 × 8
-- 1025 = 1 + 2 × 8 × 8 × 8
-- 1026 = 2 × (1 + 8 × 8 × 8)
-- 1027 = 3 + 2 × 8 × 8 × 8
-- 1028 = 2 × (2 + 8 × 8 × 8)
-- 1029 = 1 × 3 × 7 × 7 × 7
-- 1030 = 1 + 3 × 7 × 7 × 7
-- 1031 = 2 + 3 × 7 × 7 × 7
-- 1032 = 2 × (4 + 8 × 8 × 8)
-- 1033 = 4 + 3 × 7 × 7 × 7
-- 1034 = 2 × (5 + 8 × 8 × 8)
-- 1035 = 3 × (2 + 7 × 7 × 7)
-- 1036 = 2 × (6 + 8 × 8 × 8)
-- 1037 = 8 + 3 × 7 × 7 × 7
-- 1038 = 2 × (7 + 8 × 8 × 8)
-- 1039 = 1 + 2 × (7 + 2^9)
-- 1040 = 2 × 5 × 8 × (4 + 9)
-- 1041 = 3 × (4 + 7 × 7 × 7)
-- 1042 = 2 × (9 + 8 × 8 × 8)
-- 1043 = 7 × (2 + 3 × 7 × 7)
-- 1044 = 2 × 6 × (6 + 9 × 9)
-- 1045 = 5 × (9 + 5 × 5 × 8)
-- 1046 = 5 × 5 × 6 × 7 − 4
-- 1047 = 3 × (6 + 7 × 7 × 7)
-- 1048 = 4 × (6 + 4 × 8 × 8)
-- 1049 = 5 × 5 × 6 × 7 − 1
-- 1050 = 1 × 5 × 5 × 6 × 7
-- 1051 = 1 + 5 × 5 × 6 × 7
-- 1052 = 2 + 5 × 5 × 6 × 7
-- 1053 = 1 × 9 × 9 × (4 + 9)
-- 1054 = 1 + 9 × 9 × (4 + 9)
-- 1055 = 2 + 9 × 9 × (4 + 9)
-- 1056 = 2 × 6 × (7 + 9 × 9)
-- 1057 = 4 + 9 × 9 × (4 + 9)
-- 1058 = 5 + 9 × 9 × (4 + 9)
-- 1059 = 3 × (5 × 8 × 9 − 7)
-- 1060 = 4 × 5 × (4 + 7 × 7)
-- 1061 = 8 + 9 × 9 × (4 + 9)
-- 1062 = 2 × 9 × (3 + 7 × 8)
-- 1063 = 7 × 9 × (8 + 9) − 8
-- 1064 = 2 × 7 × (4 + 8 × 9)
-- 1065 = 3 × 5 × (7 + 8 × 8)
-- 1066 = (4 + 9) × (1 + 9 × 9)
-- 1067 = 7 × 9 × (8 + 9) − 4
-- 1068 = 2 × 6 × (8 + 9 × 9)
-- 1069 = 7 × 9 × (8 + 9) − 2
-- 1070 = 5 × (4 + 5 × 6 × 7)
-- 1071 = 1 × 7 × 9 × (8 + 9)
-- 1072 = 1 + 7 × 9 × (8 + 9)
-- 1073 = 2 + 7 × 9 × (8 + 9)
-- 1074 = 3 × (5 × 8 × 9 − 2)
-- 1075 = 4 + 7 × 9 × (8 + 9)
-- 1076 = 4 × (5 × 6 × 9 − 1)
-- 1077 = 3 × (5 × 8 × 9 − 1)
-- 1078 = 2 × 7 × (5 + 8 × 9)
-- 1079 = 8 + 7 × 9 × (8 + 9)
-- 1080 = 1 × 3 × 5 × 8 × 9
-- 1081 = 1 + 3 × 5 × 8 × 9
-- 1082 = 2 + 3 × 5 × 8 × 9
-- 1083 = 3 + 3 × 5 × 8 × 9
-- 1084 = 4 + 3 × 5 × 8 × 9
-- 1085 = 5 × (1 + 3 × 8 × 9)
-- 1086 = 3 × (2 + 5 × 8 × 9)
-- 1087 = 7 + 3 × 5 × 8 × 9
-- 1088 = 1 × 8 × 8 × (8 + 9)
-- 1089 = 1 + 8 × 8 × (8 + 9)
-- 1090 = 2 + 8 × 8 × (8 + 9)
-- 1091 = 3 + 8 × 8 × (8 + 9)
-- 1092 = 2 × 6 × 7 × (4 + 9)
-- 1093 = 5 + 8 × 8 × (8 + 9)
-- 1094 = 6 + 8 × 8 × (8 + 9)
-- 1095 = 3 × 5 × (1 + 8 × 9)
-- 1096 = 4 × (4 + 5 × 6 × 9)
-- 1097 = 9 + 8 × 8 × (8 + 9)
-- 1098 = 2 × 9 × (5 + 7 × 8)
-- 1099 = 7 × (4 + 9 × (8 + 9))
-- 1100 = 4 × 5 × (1 + 6 × 9)
-- 1101 = 3 × (7 + 5 × 8 × 9)
-- 1102 = 2 + 5 × (4 + 6^3)
-- 1103 = 3 + 5 × (4 + 6^3)
-- 1104 = 2 × 8 × (5 + 8 × 8)
-- 1105 = 5 × (5 + 3 × 8 × 9)
-- 1106 = 2 × 7 × (7 + 8 × 9)
-- 1107 = 3 × 9 × (1 + 5 × 8)
-- 1108 = 4 × (7 + 5 × 6 × 9)
-- 1109 = 2 + 9 × (2^7 − 5)
-- 1110 = 3 × 5 × (2 + 8 × 9)
-- 1111 = 4 × 5 × 7 × 8 − 9
-- 1112 = 4 × (8 + 5 × 6 × 9)
-- 1113 = 3 × 7 × (4 + 7 × 7)
-- 1114 = 4 × 5 × 7 × 8 − 6
-- 1115 = 5 × (7 + 3 × 8 × 9)
-- 1116 = 2 × 9 × (6 + 7 × 8)
-- 1117 = 5 × 5 × 5 × 9 − 8
-- 1118 = 2 × (7 × 9 × 9 − 8)
-- 1119 = 3 × (6 × 7 × 9 − 5)
-- 1120 = 1 × 4 × 5 × 7 × 8
-- 1121 = 1 + 4 × 5 × 7 × 8
-- 1122 = 2 + 4 × 5 × 7 × 8
-- 1123 = 3 + 4 × 5 × 7 × 8
-- 1124 = 2 × (7 × 9 × 9 − 5)
-- 1125 = 1 × 5 × 5 × 5 × 9
-- 1126 = 1 + 5 × 5 × 5 × 9
-- 1127 = 2 + 5 × 5 × 5 × 9
-- 1128 = 2 × (7 × 9 × 9 − 3)
-- 1129 = 4 + 5 × 5 × 5 × 9
-- 1130 = 2 × (7 × 9 × 9 − 2)
-- 1131 = 3 × (6 × 8 × 8 − 7)
-- 1132 = 2 × (7 × 9 × 9 − 1)
-- 1133 = 8 + 5 × 5 × 5 × 9
-- 1134 = 1 × 2 × 7 × 9 × 9
-- 1135 = 1 + 2 × 7 × 9 × 9
-- 1136 = 2 × (1 + 7 × 9 × 9)
-- 1137 = 3 × (1 + 6 × 7 × 9)
-- 1138 = 2 × (2 + 7 × 9 × 9)
-- 1139 = 5 + 2 × 7 × 9 × 9
-- 1140 = 2 × (3 + 7 × 9 × 9)
-- 1141 = 7 × (1 + 2 × 9 × 9)
-- 1142 = 2 × (4 + 7 × 9 × 9)
-- 1143 = 3 × (3 + 6 × 7 × 9)
-- 1144 = 2 × (5 + 7 × 9 × 9)
-- 1145 = 5 × (4 + 5 × 5 × 9)
-- 1146 = 2 × (6 + 7 × 9 × 9)
-- 1147 = 2 × 8 × 8 × 9 − 5
-- 1148 = 2 × 7 × (1 + 9 × 9)
-- 1149 = 3 × (5 + 6 × 7 × 9)
-- 1150 = 2 × (8 + 7 × 9 × 9)
-- 1151 = 2 × 8 × 8 × 9 − 1
-- 1152 = 1 × 2 × 8 × 8 × 9
-- 1153 = 1 + 2 × 8 × 8 × 9
-- 1154 = 2 × (1 + 8 × 8 × 9)
-- 1155 = 3 × (1 + 6 × 8 × 8)
-- 1156 = 2 × (2 + 8 × 8 × 9)
-- 1157 = 5 + 2 × 8 × 8 × 9
-- 1158 = 2 × (3 + 8 × 8 × 9)
-- 1159 = 7 + 2 × 8 × 8 × 9
-- 1160 = 2 × (4 + 8 × 8 × 9)
-- 1161 = 3 × (3 + 6 × 8 × 8)
-- 1162 = 2 × (5 + 8 × 8 × 9)
-- 1163 = 2 + 9 × (1 + 2^7)
-- 1164 = 2 × (6 + 8 × 8 × 9)
-- 1165 = 5 × (8 + 5 × 5 × 9)
-- 1166 = 2 × (7 + 8 × 8 × 9)
-- 1167 = 3 × (5 + 6 × 8 × 8)
-- 1168 = 2 × 8 × (1 + 8 × 9)
-- 1169 = 7 × (5 + 2 × 9 × 9)
-- 1170 = 2 × 5 × 9 × (4 + 9)
-- 1171 = 3 × 7 × 7 × 8 − 5
-- 1172 = 4 × (5 + 4 × 8 × 9)
-- 1173 = 3 × (7 + 6 × 8 × 8)
-- 1174 = 3 × 7 × 7 × 8 − 2
-- 1175 = 5 × 5 × (2 + 5 × 9)
-- 1176 = 1 × 3 × 7 × 7 × 8
-- 1177 = 1 + 3 × 7 × 7 × 8
-- 1178 = 2 + 3 × 7 × 7 × 8
-- 1179 = 3 × (1 + 7 × 7 × 8)
-- 1180 = 4 × (1 + 6 × 7 × 7)
-- 1181 = 5 + 3 × 7 × 7 × 8
-- 1182 = 3 × (2 + 7 × 7 × 8)
-- 1183 = 7 × (1 + 3 × 7 × 8)
-- 1184 = 2 × 8 × (2 + 8 × 9)
-- 1185 = 3 × (3 + 7 × 7 × 8)
-- 1186 = 1 + 5 × (3^5 − 6)
-- 1187 = 2 + 5 × (3^5 − 6)
-- 1188 = 2 × 6 × 9 × (2 + 9)
-- 1189 = 1 + 9 × (4 + 2^7)
-- 1190 = 2 × 5 × 7 × (8 + 9)
-- 1191 = 3 × (5 + 7 × 7 × 8)
-- 1192 = 4 × (4 + 6 × 7 × 7)
-- 1193 = 5 × 5 × 6 × 8 − 7
-- 1194 = 3 × (6 + 7 × 7 × 8)
-- 1195 = 5 × (3 × 9 × 9 − 4)
-- 1196 = 4 × (5 + 6 × 7 × 7)
-- 1197 = 3 × 7 × (1 + 7 × 8)
-- 1198 = 5 × 5 × 6 × 8 − 2
-- 1199 = 5 × 5 × 6 × 8 − 1
-- 1200 = 1 × 5 × 5 × 6 × 8
-- 1201 = 1 + 5 × 5 × 6 × 8
-- 1202 = 2 + 5 × 5 × 6 × 8
-- 1203 = 3 × (9 + 7 × 7 × 8)
-- 1204 = 2 × 7 × (5 + 9 × 9)
-- 1205 = 5 × (1 + 5 × 6 × 8)
-- 1206 = 2 × 9 × (3 + 8 × 8)
-- 1207 = 7 + 5 × 5 × 6 × 8
-- 1208 = 4 × (8 + 6 × 7 × 7)
-- 1209 = 3 × (5 × 9 × 9 − 2)
-- 1210 = 5 × (2 + 5 × 6 × 8)
-- 1211 = 7 × (5 + 3 × 7 × 8)
-- 1212 = 3 × (5 × 9 × 9 − 1)
-- 1213 = 3 × 5 × 9 × 9 − 2
-- 1214 = 3 × 5 × 9 × 9 − 1
-- 1215 = 1 × 3 × 5 × 9 × 9
-- 1216 = 1 + 3 × 5 × 9 × 9
-- 1217 = 2 + 3 × 5 × 9 × 9
-- 1218 = 2 × 7 × (6 + 9 × 9)
-- 1219 = 4 + 3 × 5 × 9 × 9
-- 1220 = 4 × 5 × (5 + 7 × 8)
-- 1221 = 3 × (2 + 5 × 9 × 9)
-- 1222 = 7 + 3 × 5 × 9 × 9
-- 1223 = 8 + 3 × 5 × 9 × 9
-- 1224 = 1 × 8 × 9 × (8 + 9)
-- 1225 = 1 × 5 × 5 × 7 × 7
-- 1226 = 1 + 5 × 5 × 7 × 7
-- 1227 = 2 + 5 × 5 × 7 × 7
-- 1228 = 3 + 5 × 5 × 7 × 7
-- 1229 = 4 + 5 × 5 × 7 × 7
-- 1230 = 3 × 5 × (1 + 9 × 9)
-- 1231 = 6 + 5 × 5 × 7 × 7
-- 1232 = 2 × 7 × (7 + 9 × 9)
-- 1233 = 3 × (6 + 5 × 9 × 9)
-- 1234 = 9 + 5 × 5 × 7 × 7
-- 1235 = 5 × (2 + 5 × 7 × 7)
-- 1236 = 3 × (7 + 5 × 9 × 9)
-- 1237 = 1 + 2 × (5^4 − 7)
-- 1238 = 1 × 2 × (5^4 − 6)
-- 1239 = 3 × 7 × (3 + 7 × 8)
-- 1240 = 4 × 5 × (6 + 7 × 8)
-- 1241 = (8 + 9) × (1 + 8 × 9)
-- 1242 = 2 × 9 × (5 + 8 × 8)
-- 1243 = 1 + 2 × (5^4 − 4)
-- 1244 = 4 × (5 × 8 × 8 − 9)
-- 1245 = 3 × 5 × (2 + 9 × 9)
-- 1246 = 2 × 7 × (8 + 9 × 9)
-- 1247 = 1 + 2 × (5^4 − 2)
-- 1248 = 2 × 6 × 8 × (4 + 9)
-- 1249 = 1 + 2 × (5^4 − 1)
-- 1250 = 2 × 5 × 5 × 5 × 5
-- 1251 = 9 × (3 + 8 × (8 + 9))
-- 1252 = 4 × (5 × 8 × 8 − 7)
-- 1253 = 7 × (4 + 5 × 5 × 7)
-- 1254 = 6 × (9 + 5 × 5 × 8)
-- 1255 = 5 × (6 + 5 × 7 × 7)
-- 1256 = 4 × (5 × 8 × 8 − 6)
-- 1257 = 4 × 5 × 7 × 9 − 3
-- 1258 = (8 + 9) × (2 + 8 × 9)
-- 1259 = 4 × 5 × 7 × 9 − 1
-- 1260 = 1 × 4 × 5 × 7 × 9
-- 1261 = 1 + 4 × 5 × 7 × 9
-- 1262 = 2 + 4 × 5 × 7 × 9
-- 1263 = 3 + 4 × 5 × 7 × 9
-- 1264 = 2 × 8 × (7 + 8 × 9)
-- 1265 = 5 × (1 + 4 × 7 × 9)
-- 1266 = 6 × (1 + 5 × 6 × 7)
-- 1267 = 7 × (1 + 4 × 5 × 9)
-- 1268 = 4 × (2 + 5 × 7 × 9)
-- 1269 = 3 × 9 × (2 + 5 × 9)
-- 1270 = 5 × (2 + 4 × 7 × 9)
-- 1271 = 4 × 5 × 8 × 8 − 9
-- 1272 = 3 × 8 × (4 + 7 × 7)
-- 1273 = 4 × 5 × 8 × 8 − 7
-- 1274 = 2 × 7 × 7 × (4 + 9)
-- 1275 = 3 × 5 × (4 + 9 × 9)
-- 1276 = 4 × (4 + 5 × 7 × 9)
-- 1277 = 4 × 5 × 8 × 8 − 3
-- 1278 = 2 × 9 × (7 + 8 × 8)
-- 1279 = 4 × 5 × 8 × 8 − 1
-- 1280 = 1 × 4 × 5 × 8 × 8
-- 1281 = 1 + 4 × 5 × 8 × 8
-- 1282 = 2 × (8 × 9 × 9 − 7)
-- 1283 = 3 + 4 × 5 × 8 × 8
-- 1284 = 2 × (8 × 9 × 9 − 6)
-- 1285 = 5 × (1 + 4 × 8 × 8)
-- 1286 = 2 × (8 × 9 × 9 − 5)
-- 1287 = 3 × (6 × 8 × 9 − 3)
-- 1288 = 2 × (8 × 9 × 9 − 4)
-- 1289 = 9 + 4 × 5 × 8 × 8
-- 1290 = 2 × (8 × 9 × 9 − 3)
-- 1291 = 2 × 8 × 9 × 9 − 5
-- 1292 = 2 × (8 × 9 × 9 − 2)
-- 1293 = 3 × (6 × 8 × 9 − 1)
-- 1294 = 2 × (8 × 9 × 9 − 1)
-- 1295 = 5 × (3 + 4 × 8 × 8)
-- 1296 = 1 × 2 × 8 × 9 × 9
-- 1297 = 1 + 2 × 8 × 9 × 9
-- 1298 = 2 + 2 × 8 × 9 × 9
-- 1299 = 3 + 2 × 8 × 9 × 9
-- 1300 = 2 × (2 + 8 × 9 × 9)
-- 1301 = 5 + 2 × 8 × 9 × 9
-- 1302 = 2 × (3 + 8 × 9 × 9)
-- 1303 = 7 + 2 × 8 × 9 × 9
-- 1304 = 2 × (4 + 8 × 9 × 9)
-- 1305 = 3 × (3 + 6 × 8 × 9)
-- 1306 = 2 × (5 + 8 × 9 × 9)
-- 1307 = 1 + 1 + 9 + 6^4
-- 1308 = 2 × (6 + 8 × 9 × 9)
-- 1309 = 7 × (7 + 4 × 5 × 9)
-- 1310 = 2 × (7 + 8 × 9 × 9)
-- 1311 = 3 × (5 + 6 × 8 × 9)
-- 1312 = 2 × 8 × (1 + 9 × 9)
-- 1313 = 1 + 7 + 9 + 6^4
-- 1314 = 2 × 9 × (1 + 8 × 9)
-- 1315 = 5 × (7 + 4 × 8 × 8)
-- 1316 = 4 × (5 + 4 × 9 × 9)
-- 1317 = 3 × (7 + 6 × 8 × 9)
-- 1318 = 3 × 7 × 7 × 9 − 5
-- 1319 = 3 × 7 × 7 × 9 − 4
-- 1320 = 3 × 5 × (7 + 9 × 9)
-- 1321 = 3 × 7 × 7 × 9 − 2
-- 1322 = 3 × 7 × 7 × 9 − 1
-- 1323 = 1 × 3 × 7 × 7 × 9
-- 1324 = 1 + 3 × 7 × 7 × 9
-- 1325 = 2 + 3 × 7 × 7 × 9
-- 1326 = 3 × (1 + 7 × 7 × 9)
-- 1327 = 4 + 3 × 7 × 7 × 9
-- 1328 = 2 × 8 × (2 + 9 × 9)
-- 1329 = 3 × (2 + 7 × 7 × 9)
-- 1330 = 5 × 7 × (2 + 4 × 9)
-- 1331 = 8 + 3 × 7 × 7 × 9
-- 1332 = 2 × 9 × (2 + 8 × 9)
-- 1333 = 1 + 1 + (2 + 9)^3
-- 1334 = 1 + 2 + (2 + 9)^3
-- 1335 = 3 × (4 + 7 × 7 × 9)
-- 1336 = 4 × (7 × 7 × 7 − 9)
-- 1337 = 7 × (2 + 3 × 7 × 9)
-- 1338 = 3 × (5 + 7 × 7 × 9)
-- 1339 = 3 × 7 × 8 × 8 − 5
-- 1340 = 4 × 5 × (3 + 8 × 8)
-- 1341 = 3 × (6 + 7 × 7 × 9)
-- 1342 = 3 × 7 × 8 × 8 − 2
-- 1343 = (8 + 9) × (7 + 8 × 9)
-- 1344 = 1 × 3 × 7 × 8 × 8
-- 1345 = 1 + 3 × 7 × 8 × 8
-- 1346 = 2 + 3 × 7 × 8 × 8
-- 1347 = 3 × (1 + 7 × 8 × 8)
-- 1348 = 4 × (1 + 6 × 7 × 8)
-- 1349 = 5 + 3 × 7 × 8 × 8
-- 1350 = 1 × 5 × 5 × 6 × 9
-- 1351 = 1 + 5 × 5 × 6 × 9
-- 1352 = 2 + 5 × 5 × 6 × 9
-- 1353 = 3 × (3 + 7 × 8 × 8)
-- 1354 = 4 + 5 × 5 × 6 × 9
-- 1355 = 5 × (1 + 5 × 6 × 9)
-- 1356 = 3 × (4 + 7 × 8 × 8)
-- 1357 = 7 + 5 × 5 × 6 × 9
-- 1358 = 7 × (2 + 3 × 8 × 8)
-- 1359 = 3 × (5 + 7 × 8 × 8)
-- 1360 = 2 × 5 × 8 × (8 + 9)
-- 1361 = 1 + 4 × (7^3 − 3)
-- 1362 = 3 × (6 + 7 × 8 × 8)
-- 1363 = 4 × 7 × 7 × 7 − 9
-- 1364 = 4 × (5 + 6 × 7 × 8)
-- 1365 = 3 × 5 × 7 × (4 + 9)
-- 1366 = 4 × 7 × 7 × 7 − 6
-- 1367 = 4 × 7 × 7 × 7 − 5
-- 1368 = 2 × 9 × (4 + 8 × 9)
-- 1369 = 4 × 7 × 7 × 7 − 3
-- 1370 = 5 × (4 + 5 × 6 × 9)
-- 1371 = 3 × (9 + 7 × 8 × 8)
-- 1372 = 1 × 4 × 7 × 7 × 7
-- 1373 = 1 + 4 × 7 × 7 × 7
-- 1374 = 2 + 4 × 7 × 7 × 7
-- 1375 = 3 + 4 × 7 × 7 × 7
-- 1376 = 2 × 8 × (5 + 9 × 9)
-- 1377 = 1 × 9 × 9 × (8 + 9)
-- 1378 = 1 + 9 × 9 × (8 + 9)
-- 1379 = 2 + 9 × 9 × (8 + 9)
-- 1380 = 3 + 9 × 9 × (8 + 9)
-- 1381 = 4 + 9 × 9 × (8 + 9)
-- 1382 = 5 + 9 × 9 × (8 + 9)
-- 1383 = 6 + 9 × 9 × (8 + 9)
-- 1384 = 4 × (3 + 7 × 7 × 7)
-- 1385 = 5 × (7 + 5 × 6 × 9)
-- 1386 = 2 × 7 × 9 × (2 + 9)
-- 1387 = 3 + 4 × (3 + 7^3)
-- 1388 = 4 × (4 + 7 × 7 × 7)
-- 1389 = 1 + 4 × (4 + 7^3)
-- 1390 = 5 × (8 + 5 × 6 × 9)
-- 1391 = 5 × 5 × 7 × 8 − 9
-- 1392 = 2 × 8 × (6 + 9 × 9)
-- 1393 = 7 × (3 + 4 × 7 × 7)
-- 1394 = (8 + 9) × (1 + 9 × 9)
-- 1395 = 5 × 9 × (1 + 5 × 6)
-- 1396 = 4 × (6 + 7 × 7 × 7)
-- 1397 = 5 × 5 × 7 × 8 − 3
-- 1398 = 6 × (8 + 5 × 5 × 9)
-- 1399 = 5 × 5 × 7 × 8 − 1
-- 1400 = 1 × 5 × 5 × 7 × 8
-- 1401 = 1 + 5 × 5 × 7 × 8
-- 1402 = 2 + 5 × 5 × 7 × 8
-- 1403 = 3 + 5 × 5 × 7 × 8
-- 1404 = 2 × 6 × 9 × (4 + 9)
-- 1405 = 5 × (1 + 5 × 7 × 8)
-- 1406 = 6 + 5 × 5 × 7 × 8
-- 1407 = 3 × 7 × (3 + 8 × 8)
-- 1408 = 2 × 8 × (7 + 9 × 9)
-- 1409 = 9 + 5 × 5 × 7 × 8
-- 1410 = 5 × (2 + 5 × 7 × 8)
-- 1411 = (8 + 9) × (2 + 9 × 9)
-- 1412 = 4 × (5 × 8 × 9 − 7)
-- 1413 = 9 × (4 + 9 × (8 + 9))
-- 1414 = 7 × (2 + 5 × 5 × 8)
-- 1415 = 5 × (3 + 5 × 7 × 8)
-- 1416 = 3 × 8 × (3 + 7 × 8)
-- 1417 = 1 + 6 × (3^5 − 7)
-- 1418 = 2 + 6 × (3^5 − 7)
-- 1419 = 3 + 6 × (3^5 − 7)
-- 1420 = 4 × 5 × (7 + 8 × 8)
-- 1421 = 7 × (3 + 5 × 5 × 8)
-- 1422 = 2 × 9 × (7 + 8 × 9)
-- 1423 = 1 + 6 × (3^5 − 6)
-- 1424 = 2 × 8 × (8 + 9 × 9)
-- 1425 = 5 × 5 × (1 + 7 × 8)
-- 1426 = 2 × (3^6 − 2 × 8)
-- 1427 = 5 + 6 × (3^5 − 6)
-- 1428 = 2 × 6 × 7 × (8 + 9)
-- 1429 = 1 + 6 × (3^5 − 5)
-- 1430 = 5 × (6 + 5 × 7 × 8)
-- 1431 = 3 × 9 × (4 + 7 × 7)
-- 1432 = 4 × (5 × 8 × 9 − 2)
-- 1433 = 4 × 5 × 8 × 9 − 7
-- 1434 = 3 × (6 × 9 × 9 − 8)
-- 1435 = 5 × 7 × (1 + 5 × 8)
-- 1436 = 4 × (5 × 8 × 9 − 1)
-- 1437 = 3 × (6 × 9 × 9 − 7)
-- 1438 = 4 × 5 × 8 × 9 − 2
-- 1439 = 4 × 5 × 8 × 9 − 1
-- 1440 = 1 × 4 × 5 × 8 × 9
-- 1441 = 1 + 4 × 5 × 8 × 9
-- 1442 = 2 × (9 × 9 × 9 − 8)
-- 1443 = 3 + 4 × 5 × 8 × 9
-- 1444 = 2 × (9 × 9 × 9 − 7)
-- 1445 = 5 × (1 + 4 × 8 × 9)
-- 1446 = 2 × (9 × 9 × 9 − 6)
-- 1447 = 7 + 4 × 5 × 8 × 9
-- 1448 = 2 × (9 × 9 × 9 − 5)
-- 1449 = 3 × 7 × (5 + 8 × 8)
-- 1450 = 2 × (9 × 9 × 9 − 4)
-- 1451 = 2 × 9 × 9 × 9 − 7
-- 1452 = 2 × (9 × 9 × 9 − 3)
-- 1453 = 2 × 9 × 9 × 9 − 5
-- 1454 = 2 × (9 × 9 × 9 − 2)
-- 1455 = 3 × (6 × 9 × 9 − 1)
-- 1456 = 2 × 7 × 8 × (4 + 9)
-- 1457 = 2 × 9 × 9 × 9 − 1
-- 1458 = 1 × 2 × 9 × 9 × 9
-- 1459 = 1 + 2 × 9 × 9 × 9
-- 1460 = 2 × (1 + 9 × 9 × 9)
-- 1461 = 3 × (1 + 6 × 9 × 9)
-- 1462 = 2 × (2 + 9 × 9 × 9)
-- 1463 = 5 + 2 × 9 × 9 × 9
-- 1464 = 2 × (3 + 9 × 9 × 9)
-- 1465 = 5 × (5 + 4 × 8 × 9)
-- 1466 = 2 × (4 + 9 × 9 × 9)
-- 1467 = 3 × (3 + 6 × 9 × 9)
-- 1468 = 2 × (5 + 9 × 9 × 9)
-- 1469 = 5 × 6 × 7 × 7 − 1
-- 1470 = 1 × 5 × 6 × 7 × 7
-- 1471 = 1 + 5 × 6 × 7 × 7
-- 1472 = 2 × (7 + 9 × 9 × 9)
-- 1473 = 3 + 5 × 6 × 7 × 7
-- 1474 = 2 × (8 + 9 × 9 × 9)
-- 1475 = 5 × (1 + 6 × 7 × 7)
-- 1476 = 2 × 9 × (1 + 9 × 9)
-- 1477 = 7 × (1 + 5 × 6 × 7)
-- 1478 = 8 + 5 × 6 × 7 × 7
-- 1479 = 3 × (7 + 6 × 9 × 9)
-- 1480 = 4 × 5 × (2 + 8 × 9)
-- 1481 = 4 + 7 × (6^3 − 5)
-- 1482 = 3 × (8 + 6 × 9 × 9)
-- 1483 = 1 + 6 × (4 + 3^5)
-- 1484 = 4 × 7 × (4 + 7 × 7)
-- 1485 = 3 × 5 × 9 × (2 + 9)
-- 1486 = 2 × (5 + 9 + 3^6)
-- 1487 = 3 + 7 × (6^3 − 4)
-- 1488 = 3 × 8 × (6 + 7 × 8)
-- 1489 = 1 + 6 × (5 + 3^5)
-- 1490 = 5 × (4 + 6 × 7 × 7)
-- 1491 = 3 × 7 × (7 + 8 × 8)
-- 1492 = 4 × (6 × 7 × 9 − 5)
-- 1493 = 2 + 7 × (6^3 − 3)
-- 1494 = 2 × 9 × (2 + 9 × 9)
-- 1495 = 5 × (5 + 6 × 7 × 7)
-- 1496 = 4 × (6 × 7 × 9 − 4)
-- 1497 = 3 × (7 × 8 × 9 − 5)
-- 1498 = 7 × (4 + 5 × 6 × 7)
-- 1499 = 1 + 7 × (6^3 − 2)
-- 1500 = 2 × 5 × 5 × 5 × 6
-- 1501 = 1 + 2 × 6 × 5^3
-- 1502 = 2 × (1 + 6 × 5^3)
-- 1503 = 3 × (7 × 8 × 9 − 3)
-- 1504 = 4 × 8 × (2 + 5 × 9)
-- 1505 = 5 × 7 × (1 + 6 × 7)
-- 1506 = 3 × (7 × 8 × 9 − 2)
-- 1507 = 3 × 7 × 8 × 9 − 5
-- 1508 = 4 × (6 × 8 × 8 − 7)
-- 1509 = 3 × (8 × 8 × 8 − 9)
-- 1510 = 5 × (8 + 6 × 7 × 7)
-- 1511 = 3 × 7 × 8 × 9 − 1
-- 1512 = 1 × 3 × 7 × 8 × 9
-- 1513 = 1 + 3 × 7 × 8 × 9
-- 1514 = 2 + 3 × 7 × 8 × 9
-- 1515 = 3 + 3 × 7 × 8 × 9
-- 1516 = 4 × (1 + 6 × 7 × 9)
-- 1517 = 5 + 3 × 7 × 8 × 9
-- 1518 = 3 × (2 + 7 × 8 × 9)
-- 1519 = 7 × (1 + 3 × 8 × 9)
-- 1520 = 4 × (2 + 6 × 7 × 9)
-- 1521 = 3 × (3 + 7 × 8 × 9)
-- 1522 = 1 + 3 × (2^9 − 5)
-- 1523 = 2 + 3 × (2^9 − 5)
-- 1524 = 3 × (4 + 7 × 8 × 9)
-- 1525 = 5 × 5 × (5 + 7 × 8)
-- 1526 = 7 × (2 + 3 × 8 × 9)
-- 1527 = 3 × (5 + 7 × 8 × 9)
-- 1528 = 4 × (4 + 6 × 7 × 9)
-- 1529 = 3 × 8 × 8 × 8 − 7
-- 1530 = 2 × 5 × 9 × (8 + 9)
-- 1531 = 3 × 8 × 8 × 8 − 5
-- 1532 = 4 × (5 + 6 × 7 × 9)
-- 1533 = 3 × 7 × (1 + 8 × 9)
-- 1534 = 3 × 8 × 8 × 8 − 2
-- 1535 = 5 × (5 × 7 × 9 − 8)
-- 1536 = 1 × 3 × 8 × 8 × 8
-- 1537 = 1 + 3 × 8 × 8 × 8
-- 1538 = 2 + 3 × 8 × 8 × 8
-- 1539 = 3 × (1 + 8 × 8 × 8)
-- 1540 = 4 × (1 + 6 × 8 × 8)
-- 1541 = 5 + 3 × 8 × 8 × 8
-- 1542 = 3 × (2 + 8 × 8 × 8)
-- 1543 = 7 + 3 × 8 × 8 × 8
-- 1544 = 4 × (2 + 6 × 8 × 8)
-- 1545 = 3 × (3 + 8 × 8 × 8)
-- 1546 = 1 + 3 × (3 + 2^9)
-- 1547 = 7 × (5 + 3 × 8 × 9)
-- 1548 = 2 × 9 × (5 + 9 × 9)
-- 1549 = 1 + 3 × (4 + 2^9)
-- 1550 = 5 × 5 × (6 + 7 × 8)
-- 1551 = 3 × (5 + 8 × 8 × 8)
-- 1552 = 4 × (4 + 6 × 8 × 8)
-- 1553 = 2 + 3 × (5 + 2^9)
-- 1554 = 3 × (6 + 8 × 8 × 8)
-- 1555 = 5 × (5 × 8 × 8 − 9)
-- 1556 = 4 × (5 + 6 × 8 × 8)
-- 1557 = 3 × (7 + 8 × 8 × 8)
-- 1558 = 1 + 3 × (7 + 2^9)
-- 1559 = 4 × 7 × 7 × 8 − 9
-- 1560 = 3 × 5 × 8 × (4 + 9)
-- 1561 = 7 × (7 + 3 × 8 × 9)
-- 1562 = 4 × 7 × 7 × 8 − 6
-- 1563 = 3 × (9 + 8 × 8 × 8)
-- 1564 = 4 × (7 + 6 × 8 × 8)
-- 1565 = 5 × (5 × 8 × 8 − 7)
-- 1566 = 2 × 9 × (6 + 9 × 9)
-- 1567 = 4 × 7 × 7 × 8 − 1
-- 1568 = 1 × 4 × 7 × 7 × 8
-- 1569 = 1 + 4 × 7 × 7 × 8
-- 1570 = 2 + 4 × 7 × 7 × 8
-- 1571 = 3 + 4 × 7 × 7 × 8
-- 1572 = 4 × (1 + 7 × 7 × 8)
-- 1573 = 5 + 4 × 7 × 7 × 8
-- 1574 = 6 + 4 × 7 × 7 × 8
-- 1575 = 1 × 5 × 5 × 7 × 9
-- 1576 = 1 + 5 × 5 × 7 × 9
-- 1577 = 2 + 5 × 5 × 7 × 9
-- 1578 = 3 + 5 × 5 × 7 × 9
-- 1579 = 4 + 5 × 5 × 7 × 9
-- 1580 = 4 × (3 + 7 × 7 × 8)
-- 1581 = 6 + 5 × 5 × 7 × 9
-- 1582 = 7 × (1 + 5 × 5 × 9)
-- 1583 = 8 + 5 × 5 × 7 × 9
-- 1584 = 2 × 8 × 9 × (2 + 9)
-- 1585 = 5 × (2 + 5 × 7 × 9)
-- 1586 = 2 + 6 × (8 + 2^8)
-- 1587 = 3 + 6 × (8 + 2^8)
-- 1588 = 4 × (5 + 7 × 7 × 8)
-- 1589 = 7 × (2 + 5 × 5 × 9)
-- 1590 = 5 × (3 + 5 × 7 × 9)
-- 1591 = 5 × 5 × 8 × 8 − 9
-- 1592 = 4 × (6 + 7 × 7 × 8)
-- 1593 = 3 × 9 × (3 + 7 × 8)
-- 1594 = 5 × 5 × 8 × 8 − 6
-- 1595 = 5 × (4 + 5 × 7 × 9)
-- 1596 = 3 × 7 × (4 + 8 × 9)
-- 1597 = 5 × 5 × 8 × 8 − 3
-- 1598 = 5 × 5 × 8 × 8 − 2
-- 1599 = 5 × 5 × 8 × 8 − 1
-- 1600 = 1 × 5 × 5 × 8 × 8
-- 1601 = 1 + 5 × 5 × 8 × 8
-- 1602 = 2 + 5 × 5 × 8 × 8
-- 1603 = 3 + 5 × 5 × 8 × 8
-- 1604 = 4 × (9 + 7 × 7 × 8)
-- 1605 = 5 × (1 + 5 × 8 × 8)
-- 1606 = 6 + 5 × 5 × 8 × 8
-- 1607 = 7 + 5 × 5 × 8 × 8
-- 1608 = 3 × 8 × (3 + 8 × 8)
-- 1609 = 9 + 5 × 5 × 8 × 8
-- 1610 = 5 × (2 + 5 × 8 × 8)
-- 1611 = 9 × (4 + 5 × 5 × 7)
-- 1612 = 4 × (5 × 9 × 9 − 2)
-- 1613 = 4 × 5 × 9 × 9 − 7
-- 1614 = 6 × (5 × 6 × 9 − 1)
-- 1615 = 5 × (3 + 5 × 8 × 8)
-- 1616 = 4 × (5 × 9 × 9 − 1)
-- 1617 = 3 × 7 × (5 + 8 × 9)
-- 1618 = 4 × 5 × 9 × 9 − 2
-- 1619 = 4 × 5 × 9 × 9 − 1
-- 1620 = 1 × 4 × 5 × 9 × 9
-- 1621 = 1 + 4 × 5 × 9 × 9
-- 1622 = 2 + 4 × 5 × 9 × 9
-- 1623 = 3 + 4 × 5 × 9 × 9
-- 1624 = 4 × (1 + 5 × 9 × 9)
-- 1625 = 5 × (1 + 4 × 9 × 9)
-- 1626 = 6 × (1 + 5 × 6 × 9)
-- 1627 = 7 + 4 × 5 × 9 × 9
-- 1628 = 4 × (2 + 5 × 9 × 9)
-- 1629 = 9 × (1 + 4 × 5 × 9)
-- 1630 = 5 × (2 + 4 × 9 × 9)
-- 1631 = 7 × (8 + 5 × 5 × 9)
-- 1632 = 2 × 6 × 8 × (8 + 9)
-- 1633 = 8 + (4 + 9) × 5^3
-- 1634 = 9 + (4 + 9) × 5^3
-- 1635 = 5 × (3 + 4 × 9 × 9)
-- 1636 = 4 × (4 + 5 × 9 × 9)
-- 1637 = 7 × 3^5 − 8 × 8
-- 1638 = 2 × 7 × 9 × (4 + 9)
-- 1639 = 1 + 7 × (3^5 − 9)
-- 1640 = 4 × 5 × (1 + 9 × 9)
-- 1641 = 3 + 7 × (3^5 − 9)
-- 1642 = 4 + 7 × (3^5 − 9)
-- 1643 = 5 + 7 × (3^5 − 9)
-- 1644 = 4 × (6 + 5 × 9 × 9)
-- 1645 = 5 × (5 + 4 × 9 × 9)
-- 1646 = 1 + 7 × (3^5 − 8)
-- 1647 = 3 × 9 × (5 + 7 × 8)
-- 1648 = 4 × (7 + 5 × 9 × 9)
-- 1649 = 4 + 7 × (3^5 − 8)
-- 1650 = 5 × 5 × (2 + 8 × 8)
-- 1651 = 6 + 7 × (3^5 − 8)
-- 1652 = 4 × 7 × (3 + 7 × 8)
-- 1653 = 1 + 7 × (3^5 − 7)
-- 1654 = 2 + 7 × (3^5 − 7)
-- 1655 = 5 × (7 + 4 × 9 × 9)
-- 1656 = 3 × 8 × (5 + 8 × 8)
-- 1657 = 1 + 8 × (6^3 − 9)
-- 1658 = 2 + 8 × (6^3 − 9)
-- 1659 = 3 × 7 × (7 + 8 × 9)
-- 1660 = 4 × 5 × (2 + 9 × 9)
-- 1661 = 2 + 7 × (3^5 − 6)
-- 1662 = 6 × (7 + 5 × 6 × 9)
-- 1663 = 4 + 7 × (3^5 − 6)
-- 1664 = 2 × 8 × 8 × (4 + 9)
-- 1665 = 5 × 9 × (1 + 4 × 9)
-- 1666 = 2 × 7 × 7 × (8 + 9)
-- 1667 = 1 + 7 × (3^5 − 5)
-- 1668 = 6 × (8 + 5 × 6 × 9)
-- 1669 = 3 + 7 × (3^5 − 5)
-- 1670 = 5 × (7 × 7 × 7 − 9)
-- 1671 = 5 × 6 × 7 × 8 − 9
-- 1672 = 8 × (9 + 5 × 5 × 8)
-- 1673 = 7 × (3 × 9 × 9 − 4)
-- 1674 = 3 × 9 × (6 + 7 × 8)
-- 1675 = 5 × 5 × (3 + 8 × 8)
-- 1676 = 5 × 6 × 7 × 8 − 4
-- 1677 = 3 × (7 × 9 × 9 − 8)
-- 1678 = 5 × 6 × 7 × 8 − 2
-- 1679 = 5 × 6 × 7 × 8 − 1
-- 1680 = 1 × 5 × 6 × 7 × 8
-- 1681 = 1 + 5 × 6 × 7 × 8
-- 1682 = 2 + 5 × 6 × 7 × 8
-- 1683 = 3 + 5 × 6 × 7 × 8
-- 1684 = 4 + 5 × 6 × 7 × 8
-- 1685 = 5 × (1 + 6 × 7 × 8)
-- 1686 = 3 × (7 × 9 × 9 − 5)
-- 1687 = 7 × (1 + 5 × 6 × 8)
-- 1688 = 8 × (1 + 5 × 6 × 7)
-- 1689 = 3 × (7 × 9 × 9 − 4)
-- 1690 = 5 × (2 + 6 × 7 × 8)
-- 1691 = 1 + 5 × (7^3 − 5)
-- 1692 = 3 × (7 × 9 × 9 − 3)
-- 1693 = 3 × 7 × 9 × 9 − 8
-- 1694 = 7 × (2 + 5 × 6 × 8)
-- 1695 = 3 × (7 × 9 × 9 − 2)
-- 1696 = 4 × 8 × (4 + 7 × 7)
-- 1697 = 3 × 7 × 9 × 9 − 4
-- 1698 = 3 × (7 × 9 × 9 − 1)
-- 1699 = 3 × 7 × 9 × 9 − 2
-- 1700 = 4 × 5 × (4 + 9 × 9)
-- 1701 = 1 × 3 × 7 × 9 × 9
-- 1702 = 1 + 3 × 7 × 9 × 9
-- 1703 = 2 + 3 × 7 × 9 × 9
-- 1704 = 3 × (1 + 7 × 9 × 9)
-- 1705 = 4 + 3 × 7 × 9 × 9
-- 1706 = 5 + 3 × 7 × 9 × 9
-- 1707 = 3 × (2 + 7 × 9 × 9)
-- 1708 = 4 × 7 × (5 + 7 × 8)
-- 1709 = 8 + 3 × 7 × 9 × 9
-- 1710 = 3 × (3 + 7 × 9 × 9)
-- 1711 = 5 × 7 × 7 × 7 − 4
-- 1712 = 4 × (6 × 8 × 9 − 4)
-- 1713 = 3 × (4 + 7 × 9 × 9)
-- 1714 = 5 × 7 × 7 × 7 − 1
-- 1715 = 1 × 5 × 7 × 7 × 7
-- 1716 = 1 + 5 × 7 × 7 × 7
-- 1717 = 2 + 5 × 7 × 7 × 7
-- 1718 = 3 + 5 × 7 × 7 × 7
-- 1719 = 3 × (6 + 7 × 9 × 9)
-- 1720 = 4 × 5 × (5 + 9 × 9)
-- 1721 = 6 + 5 × 7 × 7 × 7
-- 1722 = 3 × 7 × (1 + 9 × 9)
-- 1723 = 8 + 5 × 7 × 7 × 7
-- 1724 = 4 × (6 × 8 × 9 − 1)
-- 1725 = 3 × (8 + 7 × 9 × 9)
-- 1726 = 3 × 8 × 8 × 9 − 2
-- 1727 = 3 × 8 × 8 × 9 − 1
-- 1728 = 1 × 3 × 8 × 8 × 9
-- 1729 = 1 + 3 × 8 × 8 × 9
-- 1730 = 2 + 3 × 8 × 8 × 9
-- 1731 = 3 + 3 × 8 × 8 × 9
-- 1732 = 4 × (1 + 6 × 8 × 9)
-- 1733 = 5 + 3 × 8 × 8 × 9
-- 1734 = 3 × (2 + 8 × 8 × 9)
-- 1735 = 5 × (4 + 7 × 7 × 7)
-- 1736 = 4 × (2 + 6 × 8 × 9)
-- 1737 = 3 × (3 + 8 × 8 × 9)
-- 1738 = 1 + 9 + 8 × 6^3
-- 1739 = 2 + 9 + 8 × 6^3
-- 1740 = 3 × (4 + 8 × 8 × 9)
-- 1741 = 1 + 5 × (5 + 7^3)
-- 1742 = 2 + 5 × (5 + 7^3)
-- 1743 = 3 × (5 + 8 × 8 × 9)
-- 1744 = 4 × (4 + 6 × 8 × 9)
-- 1745 = 5 × (6 + 7 × 7 × 7)
-- 1746 = 3 × (6 + 8 × 8 × 9)
-- 1747 = 2 + 5 × (6 + 7^3)
-- 1748 = 4 × (5 + 6 × 8 × 9)
-- 1749 = 3 × (7 + 8 × 8 × 9)
-- 1750 = 2 × 5 × 5 × 5 × 7
-- 1751 = 1 + 2 × 7 × 5^3
-- 1752 = 3 × 8 × (1 + 8 × 9)
-- 1753 = 1 + 8 × (3 + 6^3)
-- 1754 = 2 × (2 + 7 × 5^3)
-- 1755 = 3 × 5 × 9 × (4 + 9)
-- 1756 = 4 × (7 + 6 × 8 × 9)
-- 1757 = 7 × (6 + 5 × 7 × 7)
-- 1758 = 6 × (5 + 4 × 8 × 9)
-- 1759 = 4 × 7 × 7 × 9 − 5
-- 1760 = 4 × 5 × (7 + 9 × 9)
-- 1761 = 4 × 7 × 7 × 9 − 3
-- 1762 = 4 × 7 × 7 × 9 − 2
-- 1763 = 4 × 7 × 7 × 9 − 1
-- 1764 = 1 × 4 × 7 × 7 × 9
-- 1765 = 1 + 4 × 7 × 7 × 9
-- 1766 = 2 + 4 × 7 × 7 × 9
-- 1767 = 3 + 4 × 7 × 7 × 9
-- 1768 = 4 × (1 + 7 × 7 × 9)
-- 1769 = 5 + 4 × 7 × 7 × 9
-- 1770 = 5 × 6 × (3 + 7 × 8)
-- 1771 = 7 × (1 + 4 × 7 × 9)
-- 1772 = 4 × (2 + 7 × 7 × 9)
-- 1773 = 9 × (1 + 4 × 7 × 7)
-- 1774 = 1 + 9 + (6 × 7)^2
-- 1775 = 5 × 5 × (7 + 8 × 8)
-- 1776 = 3 × 8 × (2 + 8 × 9)
-- 1777 = 1 + 8 × (6 + 6^3)
-- 1778 = 7 × (2 + 4 × 7 × 9)
-- 1779 = 1 + 7 × (2^8 − 2)
-- 1780 = 4 × (4 + 7 × 7 × 9)
-- 1781 = 3 + 7 × (2^8 − 2)
-- 1782 = 2 × 9 × 9 × (2 + 9)
-- 1783 = 4 × 7 × 8 × 8 − 9
-- 1784 = 4 × (5 + 7 × 7 × 9)
-- 1785 = 3 × 5 × 7 × (8 + 9)
-- 1786 = 4 × 7 × 8 × 8 − 6
-- 1787 = 4 × 7 × 8 × 8 − 5
-- 1788 = 4 × (6 + 7 × 7 × 9)
-- 1789 = 4 × 7 × 8 × 8 − 3
-- 1790 = 5 × (5 × 8 × 9 − 2)
-- 1791 = 9 × (3 + 4 × 7 × 7)
-- 1792 = 1 × 4 × 7 × 8 × 8
-- 1793 = 1 + 4 × 7 × 8 × 8
-- 1794 = 2 + 4 × 7 × 8 × 8
-- 1795 = 3 + 4 × 7 × 8 × 8
-- 1796 = 4 × (1 + 7 × 8 × 8)
-- 1797 = 5 + 4 × 7 × 8 × 8
-- 1798 = 6 + 4 × 7 × 8 × 8
-- 1799 = 7 × (1 + 4 × 8 × 8)
-- 1800 = 1 × 5 × 5 × 8 × 9
-- 1801 = 1 + 5 × 5 × 8 × 9
-- 1802 = 2 + 5 × 5 × 8 × 9
-- 1803 = 3 + 5 × 5 × 8 × 9
-- 1804 = 4 + 5 × 5 × 8 × 9
-- 1805 = 5 × (1 + 5 × 8 × 9)
-- 1806 = 3 × 7 × (5 + 9 × 9)
-- 1807 = 7 + 5 × 5 × 8 × 9
-- 1808 = 4 × (4 + 7 × 8 × 8)
-- 1809 = 3 × 9 × (3 + 8 × 8)
-- 1810 = 5 × (2 + 5 × 8 × 9)
-- 1811 = 5 + 7 × (2 + 2^8)
-- 1812 = 4 × (5 + 7 × 8 × 8)
-- 1813 = 7 × (3 + 4 × 8 × 8)
-- 1814 = 1 + 7 × (3 + 2^8)
-- 1815 = 5 × (3 + 5 × 8 × 9)
-- 1816 = 4 × (6 + 7 × 8 × 8)
-- 1817 = 4 + 7 × (3 + 2^8)
-- 1818 = 6 × (9 + 6 × 7 × 7)
-- 1819 = 6 + 7 × (3 + 2^8)
-- 1820 = 4 × 5 × 7 × (4 + 9)
-- 1821 = 1 + 7 × (4 + 2^8)
-- 1822 = 2 + 7 × (4 + 2^8)
-- 1823 = 3 + 7 × (4 + 2^8)
-- 1824 = 3 × 8 × (4 + 8 × 9)
-- 1825 = 5 × 5 × (1 + 8 × 9)
-- 1826 = 6 + 7 × (4 + 2^8)
-- 1827 = 3 × 7 × (6 + 9 × 9)
-- 1828 = 4 × (9 + 7 × 8 × 8)
-- 1829 = 2 + 7 × (5 + 2^8)
-- 1830 = 5 × 6 × (5 + 7 × 8)
-- 1831 = 4 + 7 × (5 + 2^8)
-- 1832 = 8 × (4 + 5 × 5 × 9)
-- 1833 = 3 × (5^4 − 2 × 7)
-- 1834 = 7 × (6 + 4 × 8 × 8)
-- 1835 = 5 × (7 + 5 × 8 × 9)
-- 1836 = 2 × 6 × 9 × (8 + 9)
-- 1837 = 3 + 7 × (6 + 2^8)
-- 1838 = 4 + 7 × (6 + 2^8)
-- 1839 = 3 × (5^4 − 2 × 6)
-- 1840 = 5 × 8 × (1 + 5 × 9)
-- 1841 = 7 × (7 + 4 × 8 × 8)
-- 1842 = 6 × (5 × 7 × 9 − 8)
-- 1843 = 2 + 7 × (7 + 2^8)
-- 1844 = 3 + 7 × (7 + 2^8)
-- 1845 = 5 × 9 × (1 + 5 × 8)
-- 1846 = 5 + 7 × (7 + 2^8)
-- 1847 = 6 + 7 × (7 + 2^8)
-- 1848 = 3 × 7 × (7 + 9 × 9)
-- 1849 = 1 + 3 × (5^4 − 9)
-- 1850 = 5 × 5 × (2 + 8 × 9)
-- 1851 = 1 × 3 × (5^4 − 8)
-- 1852 = 1 + 3 × (5^4 − 8)
-- 1853 = 2 + 3 × (5^4 − 8)
-- 1854 = 6 × (5 × 7 × 9 − 6)
-- 1855 = 5 × 7 × (4 + 7 × 7)
-- 1856 = 4 × 8 × (2 + 7 × 8)
-- 1857 = 1 × 3 × (5^4 − 6)
-- 1858 = 1 + 3 × (5^4 − 6)
-- 1859 = 2 + 3 × (5^4 − 6)
-- 1860 = 5 × 6 × (6 + 7 × 8)
-- 1861 = 1 + 3 × (5^4 − 5)
-- 1862 = 7 × 7 × (2 + 4 × 9)
-- 1863 = 3 × 9 × (5 + 8 × 8)
-- 1864 = 8 × (8 + 5 × 5 × 9)
-- 1865 = 5 × (6 × 7 × 9 − 5)
-- 1866 = 6 × (5 × 8 × 8 − 9)
-- 1867 = 1 + 3 × (5^4 − 3)
-- 1868 = 1 × (3 × 5^4 − 7)
-- 1869 = 3 × 7 × (8 + 9 × 9)
-- 1870 = 5 × (6 × 7 × 9 − 4)
-- 1871 = 1 × (3 × 5^4 − 4)
-- 1872 = 2 × 8 × 9 × (4 + 9)
-- 1873 = 1 + 3 × (5^4 − 1)
-- 1874 = 1 × (3 × 5^4 − 1)
-- 1875 = 3 × 5 × 5 × 5 × 5
-- 1876 = 4 × 7 × (3 + 8 × 8)
-- 1877 = 1 + 1 + 3 × 5^4
-- 1878 = 6 × (5 × 8 × 8 − 7)
-- 1879 = 1 + 3 × (1 + 5^4)
-- 1880 = 5 × 8 × (2 + 5 × 9)
-- 1881 = 9 × (9 + 5 × 5 × 8)
-- 1882 = 5 × 6 × 7 × 9 − 8
-- 1883 = 7 × (5 × 6 × 9 − 1)
-- 1884 = 6 × (5 × 8 × 8 − 6)
-- 1885 = 5 × (6 × 8 × 8 − 7)
-- 1886 = 5 × 6 × 7 × 9 − 4
-- 1887 = 5 × 6 × 7 × 9 − 3
-- 1888 = 4 × 8 × (3 + 7 × 8)
-- 1889 = 5 × 6 × 7 × 9 − 1
-- 1890 = 1 × 5 × 6 × 7 × 9
-- 1891 = 1 + 5 × 6 × 7 × 9
-- 1892 = 2 + 5 × 6 × 7 × 9
-- 1893 = 3 + 5 × 6 × 7 × 9
-- 1894 = 4 + 5 × 6 × 7 × 9
-- 1895 = 5 × (1 + 6 × 7 × 9)
-- 1896 = 3 × 8 × (7 + 8 × 9)
-- 1897 = 7 × (1 + 5 × 6 × 9)
-- 1898 = 8 + 5 × 6 × 7 × 9
-- 1899 = 9 × (1 + 5 × 6 × 7)
-- 1900 = 5 × (2 + 6 × 7 × 9)
-- 1901 = 2 + 3 × (8 + 5^4)
-- 1902 = 6 × (2 + 5 × 7 × 9)
-- 1903 = 1 + 3 × (9 + 5^4)
-- 1904 = 2 × 7 × 8 × (8 + 9)
-- 1905 = 5 × (3 + 6 × 7 × 9)
-- 1906 = 2 + 8 × (3^5 − 5)
-- 1907 = 3 + 8 × (3^5 − 5)
-- 1908 = 4 × 9 × (4 + 7 × 7)
-- 1909 = 1 + 9 × (6^3 − 4)
-- 1910 = 5 × (4 + 6 × 7 × 9)
-- 1911 = 3 × 7 × 7 × (4 + 9)
-- 1912 = 4 × (6 × 9 × 9 − 8)
-- 1913 = 5 × 6 × 8 × 8 − 7
-- 1914 = 6 × (4 + 5 × 7 × 9)
-- 1915 = 5 × (5 + 6 × 7 × 9)
-- 1916 = 4 × (6 × 9 × 9 − 7)
-- 1917 = 3 × 9 × (7 + 8 × 8)
-- 1918 = 7 × (4 + 5 × 6 × 9)
-- 1919 = 5 × 6 × 8 × 8 − 1
-- 1920 = 1 × 5 × 6 × 8 × 8
-- 1921 = 1 + 5 × 6 × 8 × 8
-- 1922 = 2 + 5 × 6 × 8 × 8
-- 1923 = 3 × (8 × 9 × 9 − 7)
-- 1924 = 4 + 5 × 6 × 8 × 8
-- 1925 = 5 × (1 + 6 × 8 × 8)
-- 1926 = 3 × (8 × 9 × 9 − 6)
-- 1927 = 7 + 5 × 6 × 8 × 8
-- 1928 = 4 × (6 × 9 × 9 − 4)
-- 1929 = 3 × (8 × 9 × 9 − 5)
-- 1930 = 5 × (2 + 6 × 8 × 8)
-- 1931 = 3 + 8 × (3^5 − 2)
-- 1932 = 3 × (8 × 9 × 9 − 4)
-- 1933 = 5 + 8 × (3^5 − 2)
-- 1934 = 2 × (4 × 3^5 − 5)
-- 1935 = 3 × (8 × 9 × 9 − 3)
-- 1936 = 4 × (6 × 9 × 9 − 2)
-- 1937 = 3 × 8 × 9 × 9 − 7
-- 1938 = 3 × (8 × 9 × 9 − 2)
-- 1939 = 7 × (7 + 5 × 6 × 9)
-- 1940 = 4 × (6 × 9 × 9 − 1)
-- 1941 = 3 × (8 × 9 × 9 − 1)
-- 1942 = 3 × 8 × 9 × 9 − 2
-- 1943 = 3 × 8 × 9 × 9 − 1
-- 1944 = 1 × 3 × 8 × 9 × 9
-- 1945 = 1 + 3 × 8 × 9 × 9
-- 1946 = 2 + 3 × 8 × 9 × 9
-- 1947 = 3 × (1 + 8 × 9 × 9)
-- 1948 = 4 × (1 + 6 × 9 × 9)
-- 1949 = 5 + 3 × 8 × 9 × 9
-- 1950 = 3 × (2 + 8 × 9 × 9)
-- 1951 = 7 + 3 × 8 × 9 × 9
-- 1952 = 4 × (2 + 6 × 9 × 9)
-- 1953 = 3 × (3 + 8 × 9 × 9)
-- 1954 = 5 × 7 × 7 × 8 − 6
-- 1955 = 5 × (7 + 6 × 8 × 8)
-- 1956 = 3 × (4 + 8 × 9 × 9)
-- 1957 = 5 × 7 × 7 × 8 − 3
-- 1958 = 5 × 7 × 7 × 8 − 2
-- 1959 = 3 × (5 + 8 × 9 × 9)
-- 1960 = 1 × 5 × 7 × 7 × 8
-- 1961 = 1 + 5 × 7 × 7 × 8
-- 1962 = 2 + 5 × 7 × 7 × 8
-- 1963 = 3 + 5 × 7 × 7 × 8
-- 1964 = 4 × (5 + 6 × 9 × 9)
-- 1965 = 3 × (7 + 8 × 9 × 9)
-- 1966 = 6 + 5 × 7 × 7 × 8
-- 1967 = 7 × (1 + 5 × 7 × 8)
-- 1968 = 3 × 8 × (1 + 9 × 9)
-- 1969 = 9 + 5 × 7 × 7 × 8
-- 1970 = 5 × (2 + 7 × 7 × 8)
-- 1971 = 3 × 9 × (1 + 8 × 9)
-- 1972 = 4 × (7 + 6 × 9 × 9)
-- 1973 = 2 + 9 × (3 + 6^3)
-- 1974 = 6 × (5 + 4 × 9 × 9)
-- 1975 = 5 × (3 + 7 × 7 × 8)
-- 1976 = 4 × (8 + 6 × 9 × 9)
-- 1977 = 1 + 8 × (4 + 3^5)
-- 1978 = 2 + 8 × (4 + 3^5)
-- 1979 = 3 + 8 × (4 + 3^5)
-- 1980 = 4 × 5 × 9 × (2 + 9)
-- 1981 = 7 × (3 + 5 × 7 × 8)
-- 1982 = 2 + 9 × (4 + 6^3)
-- 1983 = 3 + 9 × (4 + 6^3)
-- 1984 = 4 × 8 × (6 + 7 × 8)
-- 1985 = 5 × (5 + 7 × 7 × 8)
-- 1986 = 6 × (7 + 4 × 9 × 9)
-- 1987 = 3 + 8 × (5 + 3^5)
-- 1988 = 4 × 7 × (7 + 8 × 8)
-- 1989 = 9 × (5 + 3 × 8 × 9)
-- 1990 = 5 × (6 + 7 × 7 × 8)
-- 1991 = 2 + 9 × (5 + 6^3)
-- 1992 = 3 × 8 × (2 + 9 × 9)
-- 1993 = 1 + 8 × (6 + 3^5)
-- 1994 = 2 + 8 × (6 + 3^5)
-- 1995 = 5 × 7 × (1 + 7 × 8)
-- 1996 = 4 × (7 × 8 × 9 − 5)
-- 1997 = 5 + 8 × (6 + 3^5)
-- 1998 = 3 × 9 × (2 + 8 × 9)
-- 1999 = 1 + 9 × (6 + 6^3)
-- 2000 = 2 × 5 × 5 × 5 × 8
-- 2001 = 1 + 2 × 8 × 5^3
-- 2002 = 7 × (6 + 5 × 7 × 8)
-- 2003 = 3 + 2 × 8 × 5^3
-- 2004 = 4 × (7 × 8 × 9 − 3)
-- 2005 = 5 × (9 + 7 × 7 × 8)
-- 2006 = 2 × (3 + 8 × 5^3)
-- 2007 = 9 × (7 + 3 × 8 × 9)
-- 2008 = 4 × (7 × 8 × 9 − 2)
-- 2009 = 7 × 7 × (1 + 5 × 8)
-- 2010 = 5 × 6 × (3 + 8 × 8)
-- 2011 = 4 × 7 × 8 × 9 − 5
-- 2012 = 4 × (8 × 8 × 8 − 9)
-- 2013 = 4 × 7 × 8 × 9 − 3
-- 2014 = 4 × 7 × 8 × 9 − 2
-- 2015 = 5 × (5 × 9 × 9 − 2)
-- 2016 = 1 × 4 × 7 × 8 × 9
-- 2017 = 1 + 4 × 7 × 8 × 9
-- 2018 = 2 + 4 × 7 × 8 × 9
-- 2019 = 3 + 4 × 7 × 8 × 9
-- 2020 = 4 × (1 + 7 × 8 × 9)
-- 2021 = 5 + 4 × 7 × 8 × 9
-- 2022 = 6 × (1 + 6 × 7 × 8)
-- 2023 = 7 × (1 + 4 × 8 × 9)
-- 2024 = 4 × (2 + 7 × 8 × 9)
-- 2025 = 1 × 5 × 5 × 9 × 9
-- 2026 = 1 + 5 × 5 × 9 × 9
-- 2027 = 2 + 5 × 5 × 9 × 9
-- 2028 = 3 + 5 × 5 × 9 × 9
-- 2029 = 4 + 5 × 5 × 9 × 9
-- 2030 = 5 × (1 + 5 × 9 × 9)
-- 2031 = 6 + 5 × 5 × 9 × 9
-- 2032 = 4 × (4 + 7 × 8 × 9)
-- 2033 = 8 + 5 × 5 × 9 × 9
-- 2034 = 6 × (3 + 6 × 7 × 8)
-- 2035 = 5 × (2 + 5 × 9 × 9)
-- 2036 = 4 × (5 + 7 × 8 × 9)
-- 2037 = 7 × (3 + 4 × 8 × 9)
-- 2038 = 1 × 2 × (4^5 − 5)
-- 2039 = 4 × 8 × 8 × 8 − 9
-- 2040 = 3 × 5 × 8 × (8 + 9)
-- 2041 = 4 × 8 × 8 × 8 − 7
-- 2042 = 4 × 8 × 8 × 8 − 6
-- 2043 = 9 × (2 + 5 × 5 × 9)
-- 2044 = 4 × 7 × (1 + 8 × 9)
-- 2045 = 5 × (4 + 5 × 9 × 9)
-- 2046 = 6 × (5 + 6 × 7 × 8)
-- 2047 = 4 × 8 × 8 × 8 − 1
-- 2048 = 1 × 4 × 8 × 8 × 8
-- 2049 = 1 + 4 × 8 × 8 × 8
-- 2050 = 2 + 4 × 8 × 8 × 8
-- 2051 = 3 + 4 × 8 × 8 × 8
-- 2052 = 3 × 9 × (4 + 8 × 9)
-- 2053 = 5 + 4 × 8 × 8 × 8
-- 2054 = 6 + 4 × 8 × 8 × 8
-- 2055 = 5 × (6 + 5 × 9 × 9)
-- 2056 = 4 × (2 + 8 × 8 × 8)
-- 2057 = 9 + 4 × 8 × 8 × 8
-- 2058 = 1 × 6 × 7 × 7 × 7
-- 2059 = 1 + 6 × 7 × 7 × 7
-- 2060 = 2 + 6 × 7 × 7 × 7
-- 2061 = 3 + 6 × 7 × 7 × 7
-- 2062 = 4 + 6 × 7 × 7 × 7
-- 2063 = 5 + 6 × 7 × 7 × 7
-- 2064 = 3 × 8 × (5 + 9 × 9)
-- 2065 = 5 × 7 × (3 + 7 × 8)
-- 2066 = 8 + 6 × 7 × 7 × 7
-- 2067 = 9 + 6 × 7 × 7 × 7
-- 2068 = 4 × (5 + 8 × 8 × 8)
-- 2069 = 1 + 4 × (5 + 2^9)
-- 2070 = 5 × 6 × (5 + 8 × 8)
-- 2071 = 1 + 6 × (2 + 7^3)
-- 2072 = 4 × (6 + 8 × 8 × 8)
-- 2073 = 1 + 4 × (6 + 2^9)
-- 2074 = 2 + 4 × (6 + 2^9)
-- 2075 = 5 × 5 × (2 + 9 × 9)
-- 2076 = 4 × (7 + 8 × 8 × 8)
-- 2077 = 1 + 4 × (7 + 2^9)
-- 2078 = 2 + 4 × (7 + 2^9)
-- 2079 = 3 × 7 × 9 × (2 + 9)
-- 2080 = 4 × 5 × 8 × (4 + 9)
-- 2081 = 1 + 4 × (8 + 2^9)
-- 2082 = 6 × (4 + 7 × 7 × 7)
-- 2083 = 1 + 6 × (4 + 7^3)
-- 2084 = 4 × (9 + 8 × 8 × 8)
-- 2085 = 1 + 4 × (9 + 2^9)
-- 2086 = 7 × (4 + 6 × 7 × 7)
-- 2087 = 3 + 4 × (9 + 2^9)
-- 2088 = 3 × 8 × (6 + 9 × 9)
-- 2089 = 1 + 6 × (5 + 7^3)
-- 2090 = 2 × 5 × (6^3 − 7)
-- 2091 = 3 + 6 × (5 + 7^3)
-- 2092 = 4 × (2 + 9 + 2^9)
-- 2093 = 7 × (5 + 6 × 7 × 7)
-- 2094 = 6 × (6 + 7 × 7 × 7)
-- 2095 = 1 + 6 × (6 + 7^3)
-- 2096 = 8 × (6 + 4 × 8 × 8)
-- 2097 = 9 × (8 + 5 × 5 × 9)
-- 2098 = 2 + 8 × (6 + 2^8)
-- 2099 = 3 + 8 × (6 + 2^8)
-- 2100 = 2 × 5 × 5 × 6 × 7
-- 2101 = 1 + 6 × (7 + 7^3)
-- 2102 = 2 + 6 × (7 + 7^3)
-- 2103 = 3 + 6 × (7 + 7^3)
-- 2104 = 8 × (7 + 4 × 8 × 8)
-- 2105 = 1 + 8 × (7 + 2^8)
-- 2106 = 2 × 9 × 9 × (4 + 9)
-- 2107 = 7 × 7 × (1 + 6 × 7)
-- 2108 = 2 + 6 × (8 + 7^3)
-- 2109 = 3 + 6 × (8 + 7^3)
-- 2110 = 2 × 5 × (6^3 − 5)
-- 2111 = 5 + 6 × (8 + 7^3)
-- 2112 = 3 × 8 × (7 + 9 × 9)
-- 2113 = 1 + 6 × (9 + 7^3)
-- 2114 = 7 × (8 + 6 × 7 × 7)
-- 2115 = 5 × 9 × (2 + 5 × 9)
-- 2116 = 1 + 9 × (3^5 − 8)
-- 2117 = 1 + (1 + 5 × 9)^2
-- 2118 = 6 × (5 × 8 × 9 − 7)
-- 2119 = 3 + (1 + 5 × 9)^2
-- 2120 = 5 × 8 × (4 + 7 × 7)
-- 2121 = 7 × (9 + 6 × 7 × 7)
-- 2122 = 2 + 8 × (9 + 2^8)
-- 2123 = 1 × (3^7 − 8 × 8)
-- 2124 = 4 × 9 × (3 + 7 × 8)
-- 2125 = 5 × 5 × (4 + 9 × 9)
-- 2126 = 1 + 5^3 × (8 + 9)
-- 2127 = 2 + 5^3 × (8 + 9)
-- 2128 = 4 × 7 × (4 + 8 × 9)
-- 2129 = 4 + 5^3 × (8 + 9)
-- 2130 = 5 × 6 × (7 + 8 × 8)
-- 2131 = 1 × (3^7 − 7 × 8)
-- 2132 = 1 + 3^7 − 7 × 8
-- 2133 = 3 × 9 × (7 + 8 × 9)
-- 2134 = 1 + 9 × (3^5 − 6)
-- 2135 = 5 × 7 × (5 + 7 × 8)
-- 2136 = 3 × 8 × (8 + 9 × 9)
-- 2137 = 4 + 9 × (3^5 − 6)
-- 2138 = 1 × (3^7 − 7 × 7)
-- 2139 = 1 × (3^7 − 6 × 8)
-- 2140 = 5 × (6 × 8 × 9 − 4)
-- 2141 = 2 + 3^7 − 6 × 8
-- 2142 = 2 × 7 × 9 × (8 + 9)
-- 2143 = 1 + 9 × (3^5 − 5)
-- 2144 = 4 × 8 × (3 + 8 × 8)
-- 2145 = 5 × (6 × 8 × 9 − 3)
-- 2146 = 1 + 3^7 − 6 × 7
-- 2147 = 1 × (3^7 − 5 × 8)
-- 2148 = 6 × (5 × 8 × 9 − 2)
-- 2149 = 7 × (5 × 7 × 9 − 8)
-- 2150 = 5 × 5 × (5 + 9 × 9)
-- 2151 = 9 × (3 × 9 × 9 − 4)
-- 2152 = 8 × (5 × 6 × 9 − 1)
-- 2153 = 5 × 6 × 8 × 9 − 7
-- 2154 = 6 × (5 × 8 × 9 − 1)
-- 2155 = 5 × (6 × 8 × 9 − 1)
-- 2156 = 4 × 7 × (5 + 8 × 9)
-- 2157 = 5 × 6 × 8 × 9 − 3
-- 2158 = 5 × 6 × 8 × 9 − 2
-- 2159 = 5 × 6 × 8 × 9 − 1
-- 2160 = 1 × 5 × 6 × 8 × 9
-- 2161 = 1 + 5 × 6 × 8 × 9
-- 2162 = 2 + 5 × 6 × 8 × 9
-- 2163 = 3 × (9 × 9 × 9 − 8)
-- 2164 = 4 + 5 × 6 × 8 × 9
-- 2165 = 5 × (1 + 6 × 8 × 9)
-- 2166 = 3 × (9 × 9 × 9 − 7)
-- 2167 = 7 + 5 × 6 × 8 × 9
-- 2168 = 8 × (1 + 5 × 6 × 9)
-- 2169 = 3 × (9 × 9 × 9 − 6)
-- 2170 = 5 × (2 + 6 × 8 × 9)
-- 2171 = 1 × (3^7 − 2 × 8)
-- 2172 = 3 × (9 × 9 × 9 − 5)
-- 2173 = 1 + 3 × (3^6 − 5)
-- 2174 = 1 + 3^7 − 2 × 7
-- 2175 = 3 × (9 × 9 × 9 − 4)
-- 2176 = 2 × 8 × 8 × (8 + 9)
-- 2177 = 7 × (5 × 8 × 8 − 9)
-- 2178 = 3 × (9 × 9 × 9 − 3)
-- 2179 = 3 × 9 × 9 × 9 − 8
-- 2180 = 5 × (4 + 6 × 8 × 9)
-- 2181 = 3 × (9 × 9 × 9 − 2)
-- 2182 = 3 × 9 × 9 × 9 − 5
-- 2183 = 3 × 9 × 9 × 9 − 4
-- 2184 = 3 × 7 × 8 × (4 + 9)
-- 2185 = 5 × (5 + 6 × 8 × 9)
-- 2186 = 3 × 9 × 9 × 9 − 1
-- 2187 = 1 × 3 × 9 × 9 × 9
-- 2188 = 1 + 3 × 9 × 9 × 9
-- 2189 = 2 + 3 × 9 × 9 × 9
-- 2190 = 3 × (1 + 9 × 9 × 9)
-- 2191 = 4 + 3 × 9 × 9 × 9
-- 2192 = 5 + 3 × 9 × 9 × 9
-- 2193 = 3 × (2 + 9 × 9 × 9)
-- 2194 = 7 + 3 × 9 × 9 × 9
-- 2195 = 5 × (7 + 6 × 8 × 9)
-- 2196 = 3 × (3 + 9 × 9 × 9)
-- 2197 = 5 × 7 × 7 × 9 − 8
-- 2198 = 7 × (5 × 8 × 8 − 6)
-- 2199 = 3 × (4 + 9 × 9 × 9)
-- 2200 = 5 × 5 × (7 + 9 × 9)
-- 2201 = 5 × 7 × 7 × 9 − 4
-- 2202 = 3 × (5 + 9 × 9 × 9)
-- 2203 = 5 × 7 × 7 × 9 − 2
-- 2204 = 5 × 7 × 7 × 9 − 1
-- 2205 = 1 × 5 × 7 × 7 × 9
-- 2206 = 1 + 5 × 7 × 7 × 9
-- 2207 = 2 + 5 × 7 × 7 × 9
-- 2208 = 3 × (7 + 9 × 9 × 9)
-- 2209 = 4 + 5 × 7 × 7 × 9
-- 2210 = 5 × (1 + 7 × 7 × 9)
-- 2211 = 3 × (8 + 9 × 9 × 9)
-- 2212 = 4 × 7 × (7 + 8 × 9)
-- 2213 = 8 + 5 × 7 × 7 × 9
-- 2214 = 3 × 9 × (1 + 9 × 9)
-- 2215 = 5 × (2 + 7 × 7 × 9)
-- 2216 = 8 × (7 + 5 × 6 × 9)
-- 2217 = 1 × (3^7 + 5 × 6)
-- 2218 = 1 + 3^7 + 5 × 6
-- 2219 = 7 × (2 + 5 × 7 × 9)
-- 2220 = 5 × (3 + 7 × 7 × 9)
-- 2221 = 2 + 4 × 8 + 3^7
-- 2222 = 1 × (3^7 + 5 × 7)
-- 2223 = 9 × (2 + 5 × 7 × 7)
-- 2224 = 8 × (8 + 5 × 6 × 9)
-- 2225 = 5 × (4 + 7 × 7 × 9)
-- 2226 = 6 × 7 × (4 + 7 × 7)
-- 2227 = 1 × (3^7 + 5 × 8)
-- 2228 = 1 + 3^7 + 5 × 8
-- 2229 = 1 × (3^7 + 6 × 7)
-- 2230 = 5 × (5 + 7 × 7 × 9)
-- 2231 = 5 × 7 × 8 × 8 − 9
-- 2232 = 4 × 9 × (6 + 7 × 8)
-- 2233 = 7 × (4 + 5 × 7 × 9)
-- 2234 = 5 × 7 × 8 × 8 − 6
-- 2235 = 5 × (6 + 7 × 7 × 9)
-- 2236 = 4 × (7 × 9 × 9 − 8)
-- 2237 = 5 × 7 × 8 × 8 − 3
-- 2238 = 6 × (6 × 7 × 9 − 5)
-- 2239 = 5 × 7 × 8 × 8 − 1
-- 2240 = 1 × 5 × 7 × 8 × 8
-- 2241 = 1 + 5 × 7 × 8 × 8
-- 2242 = 2 + 5 × 7 × 8 × 8
-- 2243 = 3 + 5 × 7 × 8 × 8
-- 2244 = 4 + 5 × 7 × 8 × 8
-- 2245 = 5 × (1 + 7 × 8 × 8)
-- 2246 = 6 + 5 × 7 × 8 × 8
-- 2247 = 7 × (1 + 5 × 8 × 8)
-- 2248 = 4 × (7 × 9 × 9 − 5)
-- 2249 = 9 + 5 × 7 × 8 × 8
-- 2250 = 2 × 5 × 5 × 5 × 9
-- 2251 = 1 + 2 × 9 × 5^3
-- 2252 = 4 × (7 × 9 × 9 − 4)
-- 2253 = 2 + 8 × 8 + 3^7
-- 2254 = 7 × (2 + 5 × 8 × 8)
-- 2255 = 5 × (3 + 7 × 8 × 8)
-- 2256 = 4 × (7 × 9 × 9 − 3)
-- 2257 = 6 + 8 × 8 + 3^7
-- 2258 = 2 × (4 + 9 × 5^3)
-- 2259 = 9 × (6 + 5 × 7 × 7)
-- 2260 = 4 × (7 × 9 × 9 − 2)
-- 2261 = 7 × (3 + 5 × 8 × 8)
-- 2262 = 6 × (6 × 8 × 8 − 7)
-- 2263 = 4 × 7 × 9 × 9 − 5
-- 2264 = 4 × (7 × 9 × 9 − 1)
-- 2265 = 5 × (5 + 7 × 8 × 8)
-- 2266 = 4 × 7 × 9 × 9 − 2
-- 2267 = 4 × 7 × 9 × 9 − 1
-- 2268 = 1 × 4 × 7 × 9 × 9
-- 2269 = 1 + 4 × 7 × 9 × 9
-- 2270 = 2 + 4 × 7 × 9 × 9
-- 2271 = 3 + 4 × 7 × 9 × 9
-- 2272 = 4 × (1 + 7 × 9 × 9)
-- 2273 = 5 + 4 × 7 × 9 × 9
-- 2274 = 6 × (1 + 6 × 7 × 9)
-- 2275 = 5 × 5 × 7 × (4 + 9)
-- 2276 = 4 × (2 + 7 × 9 × 9)
-- 2277 = 9 × (1 + 4 × 7 × 9)
-- 2278 = 1 + 9 × (2^8 − 3)
-- 2279 = 2 + 9 × (2^8 − 3)
-- 2280 = 4 × (3 + 7 × 9 × 9)
-- 2281 = 4 + 9 × (2^8 − 3)
-- 2282 = 7 × (2 + 4 × 9 × 9)
-- 2283 = 3 × (4 × 8 + 3^6)
-- 2284 = 4 × (4 + 7 × 9 × 9)
-- 2285 = 5 × (9 + 7 × 8 × 8)
-- 2286 = 6 × (3 + 6 × 7 × 9)
-- 2287 = 1 + 9 × (2^8 − 2)
-- 2288 = 4 × (5 + 7 × 9 × 9)
-- 2289 = 7 × (3 + 4 × 9 × 9)
-- 2290 = 2 × (9 × 2^7 − 7)
-- 2291 = 5 + 9 × (2^8 − 2)
-- 2292 = 4 × (6 + 7 × 9 × 9)
-- 2293 = 7 + 9 × (2^8 − 2)
-- 2294 = 2 × (9 × 2^7 − 5)
-- 2295 = 3 × 5 × 9 × (8 + 9)
-- 2296 = 4 × 7 × (1 + 9 × 9)
-- 2297 = 4 × 8 × 8 × 9 − 7
-- 2298 = 6 × (5 + 6 × 7 × 9)
-- 2299 = 4 × 8 × 8 × 9 − 5
-- 2300 = 4 × (8 + 7 × 9 × 9)
-- 2301 = 4 × 8 × 8 × 9 − 3
-- 2302 = 4 × 8 × 8 × 9 − 2
-- 2303 = 7 × (5 + 4 × 9 × 9)
-- 2304 = 1 × 4 × 8 × 8 × 9
-- 2305 = 1 + 4 × 8 × 8 × 9
-- 2306 = 2 + 4 × 8 × 8 × 9
-- 2307 = 3 + 4 × 8 × 8 × 9
-- 2308 = 4 × (1 + 8 × 8 × 9)
-- 2309 = 5 + 4 × 8 × 8 × 9
-- 2310 = 5 × 6 × (5 + 8 × 9)
-- 2311 = 7 + 4 × 8 × 8 × 9
-- 2312 = 4 × (2 + 8 × 8 × 9)
-- 2313 = 9 × (1 + 4 × 8 × 8)
-- 2314 = 1 + 9 × (1 + 2^8)
-- 2315 = 2 + 9 × (1 + 2^8)
-- 2316 = 4 × (3 + 8 × 8 × 9)
-- 2317 = 7 × (7 + 4 × 9 × 9)
-- 2318 = 2 × (7 + 9 × 2^7)
-- 2319 = 3 × (5 + 3 × 2^8)
-- 2320 = 4 × (4 + 8 × 8 × 9)
-- 2321 = 1 + 7^4 − 9 × 9
-- 2322 = 3 × 9 × (5 + 9 × 9)
-- 2323 = 1 + 9 × (2 + 2^8)
-- 2324 = 4 × (5 + 8 × 8 × 9)
-- 2325 = 3 × (7 + 3 × 2^8)
-- 2326 = 4 + 9 × (2 + 2^8)
-- 2327 = 5 + 9 × (2 + 2^8)
-- 2328 = 4 × (6 + 8 × 8 × 9)
-- 2329 = 1 × (7^4 − 8 × 9)
-- 2330 = 1 + 7^4 − 8 × 9
-- 2331 = 7 × 9 × (1 + 4 × 9)
-- 2332 = 4 × (7 + 8 × 8 × 9)
-- 2333 = 2 + 9 × (3 + 2^8)
-- 2334 = 6 × (5 + 6 × 8 × 8)
-- 2335 = 4 + 9 × (3 + 2^8)
-- 2336 = 4 × 8 × (1 + 8 × 9)
-- 2337 = 1 × (7^4 − 8 × 8)
-- 2338 = 7 × (7 × 7 × 7 − 9)
-- 2339 = 1 + 7 × (7^3 − 9)
-- 2340 = 4 × 5 × 9 × (4 + 9)
-- 2341 = 1 + 9 × (4 + 2^8)
-- 2342 = 2 + 9 × (4 + 2^8)
-- 2343 = 6 × 7 × 7 × 8 − 9
-- 2344 = 8 × (5 + 4 × 8 × 9)
-- 2345 = 5 × 7 × (3 + 8 × 8)
-- 2346 = 6 × (7 + 6 × 8 × 8)
-- 2347 = 6 × 7 × 7 × 8 − 5
-- 2348 = 6 × 7 × 7 × 8 − 4
-- 2349 = 3 × 9 × (6 + 9 × 9)
-- 2350 = 6 × 7 × 7 × 8 − 2
-- 2351 = 6 × 7 × 7 × 8 − 1
-- 2352 = 1 × 6 × 7 × 7 × 8
-- 2353 = 1 + 6 × 7 × 7 × 8
-- 2354 = 2 + 6 × 7 × 7 × 8
-- 2355 = 3 + 6 × 7 × 7 × 8
-- 2356 = 4 + 6 × 7 × 7 × 8
-- 2357 = 5 + 6 × 7 × 7 × 8
-- 2358 = 6 × (1 + 7 × 7 × 8)
-- 2359 = 7 × (1 + 6 × 7 × 8)
-- 2360 = 5 × 8 × (3 + 7 × 8)
-- 2361 = 9 + 6 × 7 × 7 × 8
-- 2362 = 1 + 7^4 − 5 × 8
-- 2363 = 2 + 7^4 − 5 × 8
-- 2364 = 6 × (2 + 7 × 7 × 8)
-- 2365 = 1 × (7^4 − 4 × 9)
-- 2366 = 7 × (2 + 6 × 7 × 8)
-- 2367 = 9 × (7 + 4 × 8 × 8)
-- 2368 = 4 × 8 × (2 + 8 × 9)
-- 2369 = 1 × (7^4 − 4 × 8)
-- 2370 = 5 × 6 × (7 + 8 × 9)
-- 2371 = 1 × (7^4 − 5 × 6)
-- 2372 = 1 + 7^4 − 5 × 6
-- 2373 = 7 × (3 + 6 × 7 × 8)
-- 2374 = 1 + 7 × (7^3 − 4)
-- 2375 = 1 + 7^4 − 3 × 9
-- 2376 = 3 × 8 × 9 × (2 + 9)
-- 2377 = 1 + 9 × (8 + 2^8)
-- 2378 = 1 + 7^4 − 3 × 8
-- 2379 = 2 + 7^4 − 3 × 8
-- 2380 = 4 × 5 × 7 × (8 + 9)
-- 2381 = 1 + 7 × (7^3 − 3)
-- 2382 = 6 × (5 + 7 × 7 × 8)
-- 2383 = 1 × (7^4 − 2 × 9)
-- 2384 = 8 × (4 + 6 × 7 × 7)
-- 2385 = 5 × 9 × (4 + 7 × 7)
-- 2386 = 1 + 9 × (9 + 2^8)
-- 2387 = 7 × (5 + 6 × 7 × 8)
-- 2388 = 6 × (6 + 7 × 7 × 8)
-- 2389 = 1 × (7^4 − 2 × 6)
-- 2390 = 5 × (6 × 9 × 9 − 8)
-- 2391 = 1 × (7^4 − (1 + 9))
-- 2392 = 8 × (5 + 6 × 7 × 7)
-- 2393 = 7 × 7 × 7 × 7 − 8
-- 2394 = 6 × 7 × (1 + 7 × 8)
-- 2395 = 5 × (6 × 9 × 9 − 7)
-- 2396 = 7 × 7 × 7 × 7 − 5
-- 2397 = 7 × 7 × 7 × 7 − 4
-- 2398 = 7 × 7 × 7 × 7 − 3
-- 2399 = 7 × 7 × 7 × 7 − 2
-- 2400 = 2 × 5 × 5 × 6 × 8
-- 2401 = 1 × 7 × 7 × 7 × 7
-- 2402 = 1 + 7 × 7 × 7 × 7
-- 2403 = 2 + 7 × 7 × 7 × 7
-- 2404 = 3 + 7 × 7 × 7 × 7
-- 2405 = 4 + 7 × 7 × 7 × 7
-- 2406 = 5 + 7 × 7 × 7 × 7
-- 2407 = 6 + 7 × 7 × 7 × 7
-- 2408 = 4 × 7 × (5 + 9 × 9)
-- 2409 = 8 + 7 × 7 × 7 × 7
-- 2410 = 5 × (6 × 9 × 9 − 4)
-- 2411 = 1 + 1 + 8 + 7^4
-- 2412 = 4 × 9 × (3 + 8 × 8)
-- 2413 = 1 + 2 + 9 + 7^4
-- 2414 = 1 + 3 + 9 + 7^4
-- 2415 = 5 × 7 × (5 + 8 × 8)
-- 2416 = 8 × (8 + 6 × 7 × 7)
-- 2417 = 1 + 6 + 9 + 7^4
-- 2418 = 6 × (5 × 9 × 9 − 2)
-- 2419 = 1 + 8 + 9 + 7^4
-- 2420 = 5 × (6 × 9 × 9 − 2)
-- 2421 = 9 × (5 × 6 × 9 − 1)
-- 2422 = 7 × (3 + 7 × 7 × 7)
-- 2423 = 5 × 6 × 9 × 9 − 7
-- 2424 = 6 × (5 × 9 × 9 − 1)
-- 2425 = 5 × (6 × 9 × 9 − 1)
-- 2426 = 5 × 6 × 9 × 9 − 4
-- 2427 = 5 × 6 × 9 × 9 − 3
-- 2428 = 5 × 6 × 9 × 9 − 2
-- 2429 = 7 × (4 + 7 × 7 × 7)
-- 2430 = 1 × 5 × 6 × 9 × 9
-- 2431 = 1 + 5 × 6 × 9 × 9
-- 2432 = 2 + 5 × 6 × 9 × 9
-- 2433 = 3 + 5 × 6 × 9 × 9
-- 2434 = 4 + 5 × 6 × 9 × 9
-- 2435 = 5 × (1 + 6 × 9 × 9)
-- 2436 = 4 × 7 × (6 + 9 × 9)
-- 2437 = 7 + 5 × 6 × 9 × 9
-- 2438 = 8 + 5 × 6 × 9 × 9
-- 2439 = 9 × (1 + 5 × 6 × 9)
-- 2440 = 5 × (2 + 6 × 9 × 9)
-- 2441 = 1 × (5 × 8 + 7^4)
-- 2442 = 6 × (2 + 5 × 9 × 9)
-- 2443 = 7 × (6 + 7 × 7 × 7)
-- 2444 = 1 + 7 × (6 + 7^3)
-- 2445 = 5 × (3 + 6 × 9 × 9)
-- 2446 = 1 × (5 × 9 + 7^4)
-- 2447 = 1 + 5 × 9 + 7^4
-- 2448 = 2 × 8 × 9 × (8 + 9)
-- 2449 = 1 × (6 × 8 + 7^4)
-- 2450 = 2 × 5 × 5 × 7 × 7
-- 2451 = 1 + 2 × (5 × 7)^2
-- 2452 = 2 × (1 + (5 × 7)^2)
-- 2453 = 3 + 2 × (5 × 7)^2
-- 2454 = 6 × (4 + 5 × 9 × 9)
-- 2455 = 5 × (5 + 6 × 9 × 9)
-- 2456 = 8 × (5 × 7 × 9 − 8)
-- 2457 = 3 × 7 × 9 × (4 + 9)
-- 2458 = 1 + 7 × (8 + 7^3)
-- 2459 = 2 + 7 × (8 + 7^3)
-- 2460 = 5 × 6 × (1 + 9 × 9)
-- 2461 = 4 + 7 × (8 + 7^3)
-- 2462 = 2 × (6 + (5 × 7)^2)
-- 2463 = 6 + 7 × (8 + 7^3)
-- 2464 = 4 × 7 × (7 + 9 × 9)
-- 2465 = 5 × (7 + 6 × 9 × 9)
-- 2466 = 6 × (6 + 5 × 9 × 9)
-- 2467 = 2 + 8 × 8 + 7^4
-- 2468 = 1 × 4 × (5^4 − 8)
-- 2469 = 1 + 4 × (5^4 − 8)
-- 2470 = 5 × (8 + 6 × 9 × 9)
-- 2471 = 7 × (5 × 8 × 9 − 7)
-- 2472 = 6 × (7 + 5 × 9 × 9)
-- 2473 = 1 + 4 × (5^4 − 7)
-- 2474 = 1 + 7^4 + 8 × 9
-- 2475 = 5 × 5 × 9 × (2 + 9)
-- 2476 = 1 × 4 × (5^4 − 6)
-- 2477 = 1 + 4 × (5^4 − 6)
-- 2478 = 6 × 7 × (3 + 7 × 8)
-- 2479 = 3 + 4 × (5^4 − 6)
-- 2480 = 5 × 8 × (6 + 7 × 8)
-- 2481 = 1 + 4 × (5^4 − 5)
-- 2482 = 1 × (9 × 9 + 7^4)
-- 2483 = 1 + 9 × 9 + 7^4
-- 2484 = 4 × 9 × (5 + 8 × 8)
-- 2485 = 5 × 7 × (7 + 8 × 8)
-- 2486 = 2 + 4 × (5^4 − 4)
-- 2487 = 3 + 4 × (5^4 − 4)
-- 2488 = 8 × (5 × 8 × 8 − 9)
-- 2489 = 1 + 4 × (5^4 − 3)
-- 2490 = 5 × 6 × (2 + 9 × 9)
-- 2491 = 1 × (4 × 5^4 − 9)
-- 2492 = 4 × 7 × (8 + 9 × 9)
-- 2493 = 9 × (7 + 5 × 6 × 9)
-- 2494 = 1 × (4 × 5^4 − 6)
-- 2495 = 5 × (7 × 8 × 9 − 5)
-- 2496 = 3 × 8 × 8 × (4 + 9)
-- 2497 = 1 + 4 × (5^4 − 1)
-- 2498 = 1 × (4 × 5^4 − 2)
-- 2499 = 3 × 7 × 7 × (8 + 9)
-- 2500 = 4 × 5 × 5 × 5 × 5
-- 2501 = 1 × (1 + 4 × 5^4)
-- 2502 = 9 × (8 + 5 × 6 × 9)
-- 2503 = 1 + 2 + 4 × 5^4
-- 2504 = 8 × (5 × 8 × 8 − 7)
-- 2505 = 5 × (7 × 8 × 9 − 3)
-- 2506 = 7 × (5 × 8 × 9 − 2)
-- 2507 = 1 + 6 + 4 × 5^4
-- 2508 = 1 × 4 × (2 + 5^4)
-- 2509 = 1 + 4 × (2 + 5^4)
-- 2510 = 5 × (7 × 8 × 9 − 2)
-- 2511 = 9 × 9 × (1 + 5 × 6)
-- 2512 = 8 × (5 × 8 × 8 − 6)
-- 2513 = 7 × (5 × 8 × 9 − 1)
-- 2514 = 5 × 7 × 8 × 9 − 6
-- 2515 = 5 × (8 × 8 × 8 − 9)
-- 2516 = 5 × 7 × 8 × 9 − 4
-- 2517 = 5 × 7 × 8 × 9 − 3
-- 2518 = 5 × 7 × 8 × 9 − 2
-- 2519 = 5 × 7 × 8 × 9 − 1
-- 2520 = 1 × 5 × 7 × 8 × 9
-- 2521 = 1 + 5 × 7 × 8 × 9
-- 2522 = 2 + 5 × 7 × 8 × 9
-- 2523 = 3 + 5 × 7 × 8 × 9
-- 2524 = 4 + 5 × 7 × 8 × 9
-- 2525 = 5 × (1 + 7 × 8 × 9)
-- 2526 = 6 + 5 × 7 × 8 × 9
-- 2527 = 7 × (1 + 5 × 8 × 9)
-- 2528 = 4 × 8 × (7 + 8 × 9)
-- 2529 = 9 × (1 + 5 × 7 × 8)
-- 2530 = 5 × (2 + 7 × 8 × 9)
-- 2531 = 1 + 5 × (2^9 − 6)
-- 2532 = 1 × 4 × (8 + 5^4)
-- 2533 = 1 + 4 × (8 + 5^4)
-- 2534 = 7 × (2 + 5 × 8 × 9)
-- 2535 = 5 × (3 + 7 × 8 × 9)
-- 2536 = 8 × (2 + 5 × 7 × 9)
-- 2537 = 1 + 4 × (9 + 5^4)
-- 2538 = 6 × 9 × (2 + 5 × 9)
-- 2539 = 3 + 4 × (9 + 5^4)
-- 2540 = 5 × (4 + 7 × 8 × 9)
-- 2541 = 7 × (3 + 5 × 8 × 9)
-- 2542 = 2 + 5 × (2^9 − 4)
-- 2543 = 3 + 5 × (2^9 − 4)
-- 2544 = 6 × 8 × (4 + 7 × 7)
-- 2545 = 5 × (5 + 7 × 8 × 9)
-- 2546 = 1 + 5 × (2^9 − 3)
-- 2547 = 9 × (3 + 5 × 7 × 8)
-- 2548 = 4 × 7 × 7 × (4 + 9)
-- 2549 = 4 + 5 × (2^9 − 3)
-- 2550 = 5 × 5 × 6 × (8 + 9)
-- 2551 = 5 × 8 × 8 × 8 − 9
-- 2552 = 8 × (4 + 5 × 7 × 9)
-- 2553 = 5 × 8 × 8 × 8 − 7
-- 2554 = 5 × 8 × 8 × 8 − 6
-- 2555 = 5 × 7 × (1 + 8 × 9)
-- 2556 = 4 × 9 × (7 + 8 × 8)
-- 2557 = 5 × 8 × 8 × 8 − 3
-- 2558 = 5 × 8 × 8 × 8 − 2
-- 2559 = 5 × 8 × 8 × 8 − 1
-- 2560 = 1 × 5 × 8 × 8 × 8
-- 2561 = 1 + 5 × 8 × 8 × 8
-- 2562 = 2 + 5 × 8 × 8 × 8
-- 2563 = 3 + 5 × 8 × 8 × 8
-- 2564 = 4 × (8 × 9 × 9 − 7)
-- 2565 = 5 × (1 + 8 × 8 × 8)
-- 2566 = 6 + 5 × 8 × 8 × 8
-- 2567 = 7 + 5 × 8 × 8 × 8
-- 2568 = 4 × (8 × 9 × 9 − 6)
-- 2569 = 7 × (7 + 5 × 8 × 9)
-- 2570 = 5 × (2 + 8 × 8 × 8)
-- 2571 = 1 + 5 × (2 + 2^9)
-- 2572 = 4 × (8 × 9 × 9 − 5)
-- 2573 = 3 + 5 × (2 + 2^9)
-- 2574 = 6 × (6 × 8 × 9 − 3)
-- 2575 = 5 × (3 + 8 × 8 × 8)
-- 2576 = 4 × (8 × 9 × 9 − 4)
-- 2577 = 1 + 2 × (6^4 − 8)
-- 2578 = 1 × 2 × (6^4 − 7)
-- 2579 = 1 + 2 × (6^4 − 7)
-- 2580 = 4 × (8 × 9 × 9 − 3)
-- 2581 = 1 + 2 × (6^4 − 6)
-- 2582 = 1 × 2 × (6^4 − 5)
-- 2583 = 7 × 9 × (1 + 5 × 8)
-- 2584 = 4 × (8 × 9 × 9 − 2)
-- 2585 = 5 × (5 + 8 × 8 × 8)
-- 2586 = 6 × (6 × 8 × 9 − 1)
-- 2587 = 4 × 8 × 9 × 9 − 5
-- 2588 = 4 × (8 × 9 × 9 − 1)
-- 2589 = 4 × 8 × 9 × 9 − 3
-- 2590 = 5 × (6 + 8 × 8 × 8)
-- 2591 = 4 × 8 × 9 × 9 − 1
-- 2592 = 1 × 4 × 8 × 9 × 9
-- 2593 = 1 + 4 × 8 × 9 × 9
-- 2594 = 2 + 4 × 8 × 9 × 9
-- 2595 = 3 + 4 × 8 × 9 × 9
-- 2596 = 4 + 4 × 8 × 9 × 9
-- 2597 = 5 + 4 × 8 × 9 × 9
-- 2598 = 6 × (1 + 6 × 8 × 9)
-- 2599 = 7 + 4 × 8 × 9 × 9
-- 2600 = 4 × (2 + 8 × 9 × 9)
-- 2601 = 9 + 4 × 8 × 9 × 9
-- 2602 = 1 × 2 × (5 + 6^4)
-- 2603 = 1 + 2 × (5 + 6^4)
-- 2604 = 4 × (3 + 8 × 9 × 9)
-- 2605 = 5 × (9 + 8 × 8 × 8)
-- 2606 = 1 × 2 × (7 + 6^4)
-- 2607 = 1 + 2 × (7 + 6^4)
-- 2608 = 4 × (4 + 8 × 9 × 9)
-- 2609 = 1 + 2 × (8 + 6^4)
-- 2610 = 5 × 6 × (6 + 9 × 9)
-- 2611 = 7 × (6 × 7 × 9 − 5)
-- 2612 = 4 × (5 + 8 × 9 × 9)
-- 2613 = 3 + 2 × (9 + 6^4)
-- 2614 = 2 × (2 + 9 + 6^4)
-- 2615 = 5 × (2 + 9 + 2^9)
-- 2616 = 4 × (6 + 8 × 9 × 9)
-- 2617 = 7 + 2 × (9 + 6^4)
-- 2618 = 7 × (6 × 7 × 9 − 4)
-- 2619 = 9 × (3 + 4 × 8 × 9)
-- 2620 = 4 × (7 + 8 × 9 × 9)
-- 2621 = 5^5 − 7 × 8 × 9
-- 2622 = 6 × (5 + 6 × 8 × 9)
-- 2623 = 7 × 9 + 5 × 2^9
-- 2624 = 4 × 8 × (1 + 9 × 9)
-- 2625 = 3 × 5 × 5 × 5 × 7
-- 2626 = 1 + 3 × 7 × 5^3
-- 2627 = 2 + 3 × 7 × 5^3
-- 2628 = 4 × 9 × (1 + 8 × 9)
-- 2629 = 4 + 3 × 7 × 5^3
-- 2630 = 2 × 5 × (7 + 2^8)
-- 2631 = 3 × (2 + 7 × 5^3)
-- 2632 = 7 × 8 × (2 + 5 × 9)
-- 2633 = 8 + 3 × 7 × 5^3
-- 2634 = 6 × (7 + 6 × 8 × 9)
-- 2635 = 5 × (6 + 9 + 2^9)
-- 2636 = 3^5 + 7^4 − 8
-- 2637 = 9 × (5 + 4 × 8 × 9)
-- 2638 = 6 × 7 × 7 × 9 − 8
-- 2639 = 7 × (6 × 8 × 8 − 7)
-- 2640 = 5 × 6 × (7 + 9 × 9)
-- 2641 = 6 × 7 × 7 × 9 − 5
-- 2642 = 6 × 7 × 7 × 9 − 4
-- 2643 = 6 × 7 × 7 × 9 − 3
-- 2644 = 6 × 7 × 7 × 9 − 2
-- 2645 = 6 × 7 × 7 × 9 − 1
-- 2646 = 1 × 6 × 7 × 7 × 9
-- 2647 = 1 + 6 × 7 × 7 × 9
-- 2648 = 2 + 6 × 7 × 7 × 9
-- 2649 = 3 + 6 × 7 × 7 × 9
-- 2650 = 4 + 6 × 7 × 7 × 9
-- 2651 = 5 + 6 × 7 × 7 × 9
-- 2652 = 6 × (1 + 7 × 7 × 9)
-- 2653 = 7 × (1 + 6 × 7 × 9)
-- 2654 = 8 + 6 × 7 × 7 × 9
-- 2655 = 5 × 9 × (3 + 7 × 8)
-- 2656 = 4 × 8 × (2 + 9 × 9)
-- 2657 = 7^4 + 4 × 8 × 8
-- 2658 = 6 × (2 + 7 × 7 × 9)
-- 2659 = 2 × (2 + 9)^3 − 3
-- 2660 = 5 × 7 × (4 + 8 × 9)
-- 2661 = 3 × (7 × 2^7 − 9)
-- 2662 = 1 × 2 × (2 + 9)^3
-- 2663 = 1 + 2 × (2 + 9)^3
-- 2664 = 4 × 9 × (2 + 8 × 9)
-- 2665 = 3 + 2 × (2 + 9)^3
-- 2666 = 2 × (2 + (2 + 9)^3)
-- 2667 = 7 × (3 + 6 × 7 × 9)
-- 2668 = 2 × (3 + (2 + 9)^3)
-- 2669 = 7 + 2 × (2 + 9)^3
-- 2670 = 5 × 6 × (8 + 9 × 9)
-- 2671 = 9 + 2 × (2 + 9)^3
-- 2672 = 8 × (7 × 7 × 7 − 9)
-- 2673 = 3 × 9 × 9 × (2 + 9)
-- 2674 = 7 × (4 + 6 × 7 × 9)
-- 2675 = 2 + (2 + 9) × 3^5
-- 2676 = 6 × (5 + 7 × 7 × 9)
-- 2677 = 4 + (2 + 9) × 3^5
-- 2678 = 2 × (8 + (2 + 9)^3)
-- 2679 = 6 × 7 × 8 × 8 − 9
-- 2680 = 5 × 8 × (3 + 8 × 8)
-- 2681 = 7 × (5 + 6 × 7 × 9)
-- 2682 = 6 × (6 + 7 × 7 × 9)
-- 2683 = 6 × 7 × 8 × 8 − 5
-- 2684 = 6 × 7 × 8 × 8 − 4
-- 2685 = 6 × 7 × 8 × 8 − 3
-- 2686 = 6 × 7 × 8 × 8 − 2
-- 2687 = 6 × 7 × 8 × 8 − 1
-- 2688 = 1 × 6 × 7 × 8 × 8
-- 2689 = 1 + 6 × 7 × 8 × 8
-- 2690 = 2 + 6 × 7 × 8 × 8
-- 2691 = 3 + 6 × 7 × 8 × 8
-- 2692 = 4 + 6 × 7 × 8 × 8
-- 2693 = 5 + 6 × 7 × 8 × 8
-- 2694 = 6 × (1 + 7 × 8 × 8)
-- 2695 = 5 × 7 × (5 + 8 × 9)
-- 2696 = 8 × (1 + 6 × 7 × 8)
-- 2697 = 9 + 6 × 7 × 8 × 8
-- 2698 = 2 + 8 × (7^3 − 6)
-- 2699 = 3 + 8 × (7^3 − 6)
-- 2700 = 2 × 5 × 5 × 6 × 9
-- 2701 = 1 + 3 × (5 × 6)^2
-- 2702 = 7 × (2 + 6 × 8 × 8)
-- 2703 = 3 × (1 + (5 × 6)^2)
-- 2704 = 8 × (2 + 6 × 7 × 8)
-- 2705 = 1 + 8 × (7^3 − 5)
-- 2706 = 6 × (3 + 7 × 8 × 8)
-- 2707 = 3 + 8 × (7^3 − 5)
-- 2708 = 4 + 8 × (7^3 − 5)
-- 2709 = 7 × (3 + 6 × 8 × 8)
-- 2710 = 5 × (2^9 + 5 × 6)
-- 2711 = 7 + 8 × (7^3 − 5)
-- 2712 = 6 × (4 + 7 × 8 × 8)
-- 2713 = 1 + 8 × (7^3 − 4)
-- 2714 = 2 + 8 × (7^3 − 4)
-- 2715 = 3 × (5 + (5 × 6)^2)
-- 2716 = 7 × (4 + 6 × 8 × 8)
-- 2717 = 5 + 8 × (7^3 − 4)
-- 2718 = 6 × (5 + 7 × 8 × 8)
-- 2719 = 7 + 8 × (7^3 − 4)
-- 2720 = 4 × 5 × 8 × (8 + 9)
-- 2721 = 1 + 8 × (7^3 − 3)
-- 2722 = 2 + 8 × (7^3 − 3)
-- 2723 = 7 × (5 + 6 × 8 × 8)
-- 2724 = 6 × (6 + 7 × 8 × 8)
-- 2725 = 5 + 8 × (7^3 − 3)
-- 2726 = 2 × (4 × 7^3 − 9)
-- 2727 = 9 × (9 + 6 × 7 × 7)
-- 2728 = 8 × (5 + 6 × 7 × 8)
-- 2729 = 1 + 8 × (7^3 − 2)
-- 2730 = 5 × 6 × 7 × (4 + 9)
-- 2731 = 3 + 8 × (7^3 − 2)
-- 2732 = 2 × (4 × 7^3 − 6)
-- 2733 = 5 + 8 × (7^3 − 2)
-- 2734 = 2 × (4 × 7^3 − 5)
-- 2735 = 7 × 7 × 7 × 8 − 9
-- 2736 = 4 × 9 × (4 + 8 × 9)
-- 2737 = 7 × (7 + 6 × 8 × 8)
-- 2738 = 7 × 7 × 7 × 8 − 6
-- 2739 = 7 × 7 × 7 × 8 − 5
-- 2740 = 7 × 7 × 7 × 8 − 4
-- 2741 = 7 × 7 × 7 × 8 − 3
-- 2742 = 6 × (9 + 7 × 8 × 8)
-- 2743 = 7 × 7 × 7 × 8 − 1
-- 2744 = 1 × 7 × 7 × 7 × 8
-- 2745 = 1 + 7 × 7 × 7 × 8
-- 2746 = 2 + 7 × 7 × 7 × 8
-- 2747 = 3 + 7 × 7 × 7 × 8
-- 2748 = 4 + 7 × 7 × 7 × 8
-- 2749 = 5 + 7 × 7 × 7 × 8
-- 2750 = 6 + 7 × 7 × 7 × 8
-- 2751 = 7 × (1 + 7 × 7 × 8)
-- 2752 = 4 × 8 × (5 + 9 × 9)
-- 2753 = 9 + 7 × 7 × 7 × 8
-- 2754 = 2 × 9 × 9 × (8 + 9)
-- 2755 = 2 + 9 + 8 × 7^3
-- 2756 = 2 × (6 + 4 × 7^3)
-- 2757 = 4 + 9 + 8 × 7^3
-- 2758 = 7 × (2 + 7 × 7 × 8)
-- 2759 = 6 + 9 + 8 × 7^3
-- 2760 = 5 × 8 × (5 + 8 × 8)
-- 2761 = 1 + 8 × (2 + 7^3)
-- 2762 = 2 + 8 × (2 + 7^3)
-- 2763 = 9 × (5 × 7 × 9 − 8)
-- 2764 = 4 × (5 + 2 × 7^3)
-- 2765 = 5 × 7 × (7 + 8 × 9)
-- 2766 = 6 + 8 × (2 + 7^3)
-- 2767 = 7 + 8 × (2 + 7^3)
-- 2768 = 8 × (3 + 7 × 7 × 7)
-- 2769 = 1 + 8 × (3 + 7^3)
-- 2770 = 2 + 8 × (3 + 7^3)
-- 2771 = 3 + 8 × (3 + 7^3)
-- 2772 = 4 × 7 × 9 × (2 + 9)
-- 2773 = 5 + 8 × (3 + 7^3)
-- 2774 = 6 + 8 × (3 + 7^3)
-- 2775 = 7 + 8 × (3 + 7^3)
-- 2776 = 8 × (4 + 7 × 7 × 7)
-- 2777 = 1 + 8 × (4 + 7^3)
-- 2778 = 2 + 8 × (4 + 7^3)
-- 2779 = 7 × (5 + 7 × 7 × 8)
-- 2780 = 4 + 8 × (4 + 7^3)
-- 2781 = 9 × (5 × 7 × 9 − 6)
-- 2782 = 6 + 8 × (4 + 7^3)
-- 2783 = 7 + 8 × (4 + 7^3)
-- 2784 = 4 × 8 × (6 + 9 × 9)
-- 2785 = 1 + 8 × (5 + 7^3)
-- 2786 = 7 × (6 + 7 × 7 × 8)
-- 2787 = 3 + 8 × (5 + 7^3)
-- 2788 = 4 + 8 × (5 + 7^3)
-- 2789 = 5 + 8 × (5 + 7^3)
-- 2790 = 5 × 9 × (6 + 7 × 8)
-- 2791 = 7 + 8 × (5 + 7^3)
-- 2792 = 8 × (6 + 7 × 7 × 7)
-- 2793 = 7 × 7 × (1 + 7 × 8)
-- 2794 = 2 + 8 × (6 + 7^3)
-- 2795 = 5 × (7 × 9 × 9 − 8)
-- 2796 = 4 + 8 × (6 + 7^3)
-- 2797 = 5 + 8 × (6 + 7^3)
-- 2798 = 6 + 8 × (6 + 7^3)
-- 2799 = 9 × (5 × 8 × 8 − 9)
-- 2800 = 2 × 5 × 5 × 7 × 8
-- 2801 = 1 + 7 × (4 × 5)^2
-- 2802 = 2 + 7 × (4 × 5)^2
-- 2803 = 3 + 7 × (4 × 5)^2
-- 2804 = 4 + 7 × (4 × 5)^2
-- 2805 = 5 × (7 × 9 × 9 − 6)
-- 2806 = 6 + 7 × (4 × 5)^2
-- 2807 = 7 × (9 + 7 × 7 × 8)
-- 2808 = 3 × 8 × 9 × (4 + 9)
-- 2809 = 1 + 8 × (8 + 7^3)
-- 2810 = 5 × (7 × 9 × 9 − 5)
-- 2811 = 2 + (4 + 7 × 7)^2
-- 2812 = 3 + (4 + 7 × 7)^2
-- 2813 = 4 + (4 + 7 × 7)^2
-- 2814 = 6 × 7 × (3 + 8 × 8)
-- 2815 = 5 × (7 × 9 × 9 − 4)
-- 2816 = 4 × 8 × (7 + 9 × 9)
-- 2817 = 9 × (5 × 8 × 8 − 7)
-- 2818 = 2 + 8 × (9 + 7^3)
-- 2819 = 3 + 8 × (9 + 7^3)
-- 2820 = 5 × (7 × 9 × 9 − 3)
-- 2821 = 7 × (5 × 9 × 9 − 2)
-- 2822 = 6 + 8 × (9 + 7^3)
-- 2823 = 7 + 8 × (9 + 7^3)
-- 2824 = 8 × (5 × 8 × 9 − 7)
-- 2825 = 5 × (7 × 9 × 9 − 2)
-- 2826 = 9 × (5 × 8 × 8 − 6)
-- 2827 = 5 × 7 × 9 × 9 − 8
-- 2828 = 7 × (5 × 9 × 9 − 1)
-- 2829 = 5 × 7 × 9 × 9 − 6
-- 2830 = 5 × (7 × 9 × 9 − 1)
-- 2831 = 5 × 7 × 9 × 9 − 4
-- 2832 = 6 × 8 × (3 + 7 × 8)
-- 2833 = 5 × 7 × 9 × 9 − 2
-- 2834 = 5 × 7 × 9 × 9 − 1
-- 2835 = 1 × 5 × 7 × 9 × 9
-- 2836 = 1 + 5 × 7 × 9 × 9
-- 2837 = 2 + 5 × 7 × 9 × 9
-- 2838 = 3 + 5 × 7 × 9 × 9
-- 2839 = 4 + 5 × 7 × 9 × 9
-- 2840 = 5 × (1 + 7 × 9 × 9)
-- 2841 = 6 + 5 × 7 × 9 × 9
-- 2842 = 7 × (1 + 5 × 9 × 9)
-- 2843 = 8 + 5 × 7 × 9 × 9
-- 2844 = 4 × 9 × (7 + 8 × 9)
-- 2845 = 5 × (2 + 7 × 9 × 9)
-- 2846 = 4^6 − 2 × 5^4
-- 2847 = (4 + 9) × (3 + 6^3)
-- 2848 = 4 × 8 × (8 + 9 × 9)
-- 2849 = 7 × (2 + 5 × 9 × 9)
-- 2850 = 5 × (3 + 7 × 9 × 9)
-- 2851 = (3^9 + 5^5) ÷ 8
-- 2852 = 4 × (3^6 − 2 × 8)
-- 2853 = 9 × (2 + 5 × 7 × 9)
