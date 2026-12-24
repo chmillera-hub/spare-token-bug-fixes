@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:29 AM · <a name="put-the-peace-order-in-writing-index-a"></a>[Put the Peace Order in Writing](put-the-peace-order-in-writing.md#put-the-peace-order-in-writing-index-b)
+
+A town that wants to quit depending on weapons work needs somebody willing to buy what comes next. I’d ask the people who can sign purchase orders to join the peace march.
+
+### 4:29 AM · <a name="the-boycott-ends-at-whose-refrigerator-index-a"></a>[The Boycott Ends at Whose Refrigerator?](the-boycott-ends-at-whose-refrigerator.md#the-boycott-ends-at-whose-refrigerator-index-b)
+
+Withholding a purchase can be a powerful nonviolent choice. It gets complicated when the first person who loses grocery money is the worker who asked us to act.
+
 ### 4:27 AM · <a name="what-if-the-warning-is-right-and-the-address-is-wrong-index-a"></a>[What If the Warning Is Right and the Address Is Wrong?](what-if-the-warning-is-right-and-the-address-is-wrong.md#what-if-the-warning-is-right-and-the-address-is-wrong-index-b)
 
 An experiment in taking anger seriously when the person closest to the problem has almost no power to fix it. The missing skill is following a decision back to somebody who can change it.
