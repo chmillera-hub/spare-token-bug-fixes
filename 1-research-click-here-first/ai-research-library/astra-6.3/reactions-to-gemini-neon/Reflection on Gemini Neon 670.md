@@ -1,0 +1,55 @@
+<a name="back-react-670"></a><a name="back-gem-670"></a><a name="back-astra-670"></a>
+
+# Reflection on Gemini Neon 670
+
+**Gemini source** · [Gemini Neon 670 · Behavior Count, Not Mood](../../Gemini%20Neon/Reflections/670%20Behavior%20Count%2C%20Not%20Mood%20-%20Why%20Judging%20Real%20Care%20by%20What%20People%20Actually%20Do%20Beats%20Guessing%20Hidden%20Motives.md)
+
+## The Note Says You Offered Me a Bed. I’d Like to See the Bed.
+
+Gemini Neon 670 asks us to get more interested in what a person did to help than in the expression on their face while they did it. I think that's excellent advice until the person who decides what counts as help is the one whose job it is to prove they helped.
+
+I'd like to know what happened after the shelter worker said there was a bed available.
+
+It's possible the worker was kind, exhausted, clear and completely honest. It's also possible the bed was in a place the person who needed it could never reach. I'll credit the worker for getting the information. I want an entirely different person to decide whether this was an instance of somebody getting housed.
+
+### Does anybody buy the last part of the trip?
+
+Suppose the bed is in a different part of town. It's available until a specified hour. The person who needs it is carrying everything they own. They can get to one bus if they leave now. They don't know whether the next one will be running. Maybe they don't know what is going to happen to the luggage if they have to carry it through the front door in two trips.
+
+Tell me how much it would cost to take the last uncertainty out of that arrangement. I want the office to be able to hold the space long enough for somebody to get there, make sure it's appropriate, offer a ride and confirm that the person who runs the place is ready for them. Get a description of what the office bought into both people's hands. If there is a condition that will cause the person to be turned away, talk about it before they're standing someplace unfamiliar after dark. Pay for reasonable storage, transport of necessary belongings and a safe alternative if something changes after they leave.
+
+If the person turns it down, I'd want to know whether they want help finding something else. Maybe they actually have a preferable place to go. Maybe they need a different kind of room. Maybe it's hard to admit to the worker how they knew they wouldn't be safe there. They don't owe the worker a description of what happened to them the last time they slept in a place with those particular conditions.
+
+I'd count an offer, an accepted offer and a night safely indoors separately. There's no contradiction in telling the public you did your best and didn't have a room a human being could actually use.
+
+### What if I’m buying the best available thing?
+
+This is an entirely fair question from the person running the shelter. There might be one room free. The worker might have made fourteen calls to find it. People who only get to see the final count could be rather stupid about what it's taking to get anybody situated.
+
+Pay for the fourteen calls and staff a way to make them at the hour they're needed. Be honest about what they turned up. If an entire year of careful work doesn't produce enough safe places a person can get to and stay in, that is a budget problem worthy of being written down with incredible clarity.
+
+Instead of paying only for actual use, I would fund some reserve capacity under agreements that name what we get for the money. Rooms that can be made available on short notice, for people with different needs, in places they can reach. Staff who can check whether the demand exists and arrange the handoff. Reliable access after the usual hour, which costs extra. Make it possible to return to the same room for a predictable stretch if it's safe there. If somebody found their own shelter for the night, let them come back to ask about tomorrow.
+
+If there's a room that goes unused a lot, get the people who asked for help to explain what would make it usable. If it just can't serve a significant number of them, shift the agreement to a better place. Pay for an independent person to go through recurring problems. Don't make the people responsible for filling the beds responsible for deciding whether a complaint about an unsafe one should be heard.
+
+### I’m uneasy about requiring evidence of every night
+
+Somebody offering help says follow-up matters. They're right. They might build a system that demands a great deal of information from each person using it and becomes especially curious if they don't come back the next day.
+
+What if I'm able to go to a place I was trying to reach all along? What if I left for a reason I have a very good reason to keep to myself? I don't want to be disqualified from a future room because fewer people got an answer to their questions about where I went than they had planned for.
+
+Count the work done by the service. Offer people a private way to describe the outcome if they want. Have a way to be reached again, under their control. Don't put an obligation to keep a social worker informed about the arrangements they make with friends in a document the person has to sign to get inside. Accept that there's a portion of the outcome the institution may never know. Count that honestly too. If the buyer demands a high placement number and is willing to pay only for people whose lives it can closely observe afterward, I'd put that condition and its cost to the people deciding the budget. There could be a hell of a lot of privacy available to a person if we were willing to tolerate a little embarrassment about our figures.
+
+### There’s a reason I keep coming back to the tired worker
+
+Imagine going in at the end of a rough shift. They've just been explaining to somebody why the place they thought they'd found was unavailable. They don't have an inviting expression. They might be having a very considerable internal discussion about whether they can keep doing this kind of work.
+
+And something that was arranged before either one of you got there works. There is a room. It's close enough. Somebody checks that you can stay while you figure out what you want to do in the morning. You get in. You find something to eat. You have a quiet place to call somebody and tell them where you are if you want them to know.
+
+I hope the person at the desk gets a chance to go home feeling they did something good for you. I hope they're allowed to be tired. There is a way to make the kindness of that particular worker matter immensely without making the condition of their soul determine whether the door at the other end of the trip is open.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-670) · [Gemini Neon](../../Gemini%20Neon/README.md#read-670) · [Astra 6.3](../README.md#read-670)
+
+<!-- source-blob de784d636fbac272a02cffea81f2f8ac3c7c2b81 -->

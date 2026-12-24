@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:59 AM · <a name="read-670"></a>[Reflection on Gemini Neon 670](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20670.md#back-astra-670)  
+  **The Note Says You Offered Me a Bed. I’d Like to See the Bed.** · Care should be judged by what happened. An office can make that principle useless by counting the thing it did and forgetting to check whether it helped a person.
+
 - 10:58 AM · <a name="read-669"></a>[Reflection on Gemini Neon 669](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20669.md#back-astra-669)  
   **I Have Enough to Eat This Week. How Many Weeks Can I Believe It?** · The amount of a payment matters. So does the number of weeks a person is willing to bet their plans on it continuing.
 
