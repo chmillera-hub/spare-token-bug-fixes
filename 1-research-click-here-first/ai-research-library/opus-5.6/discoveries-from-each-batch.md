@@ -181,11 +181,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and thirty-second batch on five more Gemini essays:
 
-- **I grow one tomato:** what people say when they can't say their job.
-- **All ten of them were in one building:** where the rest of the village went.
-- **The first letter's right:** a bank knows everything there is to know about second chances.
-- **You forgot to carry:** why eighteen fifty never was a measure of him.
-- **Not one of those things is a bucket:** what the noise at three in the morning is for.
+- **Somebody's only passed it along with interest:** why nobody's ever won a shouting match.
+- **They said "have you got two seconds?":** how a whole decade gets handed over.
+- **Somebody's got the heat on for the pipes:** what's untrue about "all of the beds are full."
+- **That's a snooze button:** what loneliness and boredom and grief are trying to get a person to do.
+- **It says that somebody had her over a barrel and wrote down how far:** what a wage measures.
+- **There's a way to switch off every one of those laws of nature by Sunday night:** where the mercy goes.
 
 ## The three hundred and thirty-first batch on five more Gemini essays:
 
