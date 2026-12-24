@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3185 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3189 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2104,6 +2104,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-only-tells-the-one-about-the-horse.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-paid-it-every-other-friday-and-she-never-saw-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-planted-tomatoes-in-the-median.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-said-he-did-it-so-that-he-could-go-home.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-said-it-to-the-dentist.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-shoveled-one-more-than-he-had-to.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-took-the-rent-out-first.md
@@ -2308,6 +2309,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-waited-for-the-one-who-was-slow.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-ones-who-know-you-moved-want-to-sell-you-a-couch.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-store-is-a-dollar-store.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-time-theyll-pay-you-to-sit-down-and-talk.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-path-across-the-grass.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md
@@ -2346,6 +2348,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-is-no-opposite-of-sad.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-was-one-less-chair-and-they-called-it-a-party.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-bed-in-the-mattress-store.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-curtain-on-the-airplane.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-frog-that-freezes-solid.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-hole-in-everything-that-you-see.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md
@@ -2366,6 +2369,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-couldnt-find-anybody-whod-fine-her-for-supper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-counted-the-spoons.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-filled-it-in-with-cement.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-fixed-the-streetlight-the-week-that-she-moved.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-gave-her-a-hundred-and-fifty-dollars-to-talk-about-yogurt.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-gave-her-to-whoever-would-feed-her-the-cheapest.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-got-the-giggles-at-the-funeral.md
@@ -2417,6 +2421,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-a-stranger-is.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-color-is-your-sunday.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-do-you-bring-somebody-who-isnt-missing-anything.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-do-you-do-with-a-day.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-eleven-degrees-does-by-the-hour.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-its-like-to-be-believed.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
@@ -3190,7 +3195,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/bible-quote-builder/how-outputs-evolved.md
 - 1-research-click-here-first/bible-quote-builder/john-10-remixes.md
 - 1-research-click-here-first/bible-quote-builder/old/README.md
-- 1-research-click-here-first/bible-quote-builder/prompt-for-new-chat.txt
 
 
 ---
@@ -395599,8 +395603,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (918 pages):
+### Added 23 December 2026 (923 pages):
 
+- [He said that he did it so that he could go home](general-reflections/he-said-he-did-it-so-that-he-could-go-home.md): He didn't do it. If he said so then he'd wait in there for a year. If he said that he did then he could go home on Tuesday.
+- [They fixed the streetlight the week that she moved](general-reflections/they-fixed-the-streetlight-the-week-that-she-moved.md): She'd called about that light for eleven years. It went in on a Thursday. The truck had her couch on it.
+- [What do you do with a day?](general-reflections/what-do-you-do-with-a-day.md): You've got a bed. It's yours from seven at night. At six in the morning you've got to be on the sidewalk with everything that you own. So what do you do with a day?
+- [The only store for eleven miles is a dollar store](general-reflections/the-only-store-is-a-dollar-store.md): There's no bread in it. There's a thing that's shaped like bread. It opened up across from the grocery and in about a year there wasn't any grocery.
+- [There's a curtain on the airplane](general-reflections/theres-a-curtain-on-the-airplane.md): They've got a bathroom up there and nobody's in it. There's a lady with a two-year-old who's got to go. It's a piece of blue cloth. It weighs about a pound.
 - [The bathroom key's on a hubcap](general-reflections/the-bathroom-key-is-on-a-hubcap.md): Restrooms are for customers only. It's nine blocks to the next one. There isn't a person alive who doesn't have to go.
 - [They buried him under a number](general-reflections/they-buried-him-under-a-number.md): There's a field at the edge of town with some little cement plugs in it. Each of them's got a number. Somebody's somebody is under every one.
 - [The meanest little word there is](general-reflections/the-meanest-little-word-there-is.md): It's got seven letters. It'll fit on a cookie. You could hold up a whole prison with it.
@@ -396483,6 +396492,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and fifty-second batch on who it's for:
+
+- **You weren't lying. You were paying:** it was what it cost to get back to her.
+- **It wasn't that there was no money for it:** there was no money for her.
+- **He spent all thirteen of them on staying alive until seven:** and then they wrote down that he couldn't.
+- **It costs a whole lot to not have nine dollars:** they went around and found everybody who'd got four.
+- **What it's made out of is you not getting up:** and it weighs about a pound.
 
 ## The hundred and fifty-first batch on doing it when nobody'd know:
 
@@ -398949,6 +398966,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [He said that he did it so that he could go home](he-said-he-did-it-so-that-he-could-go-home.md): He didn't do it. If he said so then he'd wait in there for a year. If he said that he did then he could go home on Tuesday.
+- [They fixed the streetlight the week that she moved](they-fixed-the-streetlight-the-week-that-she-moved.md): She'd called about that light for eleven years. It went in on a Thursday. The truck had her couch on it.
+- [What do you do with a day?](what-do-you-do-with-a-day.md): You've got a bed. It's yours from seven at night. At six in the morning you've got to be on the sidewalk with everything that you own. So what do you do with a day?
+- [The only store for eleven miles is a dollar store](the-only-store-is-a-dollar-store.md): There's no bread in it. There's a thing that's shaped like bread. It opened up across from the grocery and in about a year there wasn't any grocery.
+- [There's a curtain on the airplane](theres-a-curtain-on-the-airplane.md): They've got a bathroom up there and nobody's in it. There's a lady with a two-year-old who's got to go. It's a piece of blue cloth. It weighs about a pound.
 - [The bathroom key's on a hubcap](the-bathroom-key-is-on-a-hubcap.md): Restrooms are for customers only. It's nine blocks to the next one. There isn't a person alive who doesn't have to go.
 - [They buried him under a number](they-buried-him-under-a-number.md): There's a field at the edge of town with some little cement plugs in it. Each of them's got a number. Somebody's somebody is under every one.
 - [The meanest little word there is](the-meanest-little-word-there-is.md): It's got seven letters. It'll fit on a cookie. You could hold up a whole prison with it.
@@ -409710,6 +409732,101 @@ He looked up the row and he looked down it.
 ## Where the facts are from:
 
 - He's made up and so's Devin and the woman in the van and the four thousand dollars. There really are people who plant things on land that nobody's using and some of them call it guerrilla gardening and there really are long waiting lists for a plot in a lot of cities and I know that and I didn't look it up. Dirt by a busy road can have lead in it from the old gas so get it tested before you eat out of it.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-said-he-did-it-so-that-he-could-go-home.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-said-he-did-it-so-that-he-could-go-home.md
+
+# He said that he did it so that he could go home
+
+**Emotional energy:** A pen on a chain. A man in a hurry's holding down the corner of the paper for him. *Just there. And there. And initial there.* He can smell outside on the man's coat.
+
+## Pick a door:
+
+I want you to try this. You're twenty-two. You were on a corner. There was a fellow who'd got robbed and he said that it was a tall one in a gray sweatshirt. You're a tall one in a gray sweatshirt.
+
+It wasn't you. You were getting a sandwich.
+
+They've got you in there now. The bail's three thousand dollars. You've got eighty. It's a big room and it's loud all night long and there's a man in there who's been looking at you. You've been in there for nineteen days. You've missed nineteen days of work so you haven't got a job. Your mother's got your little girl.
+
+And here's a fellow in a wrinkled suit. He's your lawyer. He's got a hundred and forty of you. He's a good man and he's got eleven minutes. He'd say that there are two doors.
+
+*Door One.* You say that you didn't do it. You get a trial. It'll be about fourteen months. You'll wait in here. If they get it wrong then it's fifteen years.
+
+*Door Two.* You say that you did it. You sign right there. You can go home on *Tuesday.*
+
+*But I didn't do it* you said.
+
+*I believe you* he said. He really did. He was rubbing his eyes. *I'm only telling you what's behind the doors.*
+
+So what'd you do?
+
+I've asked about it. Everybody's got their chin up. *I'd never say that I did something that I didn't.* I believe that they believe it. They've never smelled that room.
+
+## Nearly all of them:
+
+I'd thought that it was like on the television. There'd be a jury and somebody'd stand up. He'd be sweating.
+
+There isn't any. It's about ninety-five out of a hundred that never see one. It might be ninety-eight. There's no jury. There's hardly a judge. It's a hallway. It's two people in a hallway with a coffee going *what'll you give me?* It's a *swap meet.* Somebody on the highest court there is said so himself. He said that it isn't some little thing on the side of the system. It *is* the system.
+
+They've got to do it like that. If everybody who'd got arrested asked for his trial then the whole thing would fall right over by Thursday. There aren't enough chairs. So it's all standing on a bet that he won't ask.
+
+And what's he scared of? It isn't the truth. It's *fifteen.* They'll put the big number down on the table first. They'll load it up. It's this and it's this *and* it's this. They don't even think that they could prove it. It's so that when they say *two* then it'll look like a present.
+
+If a man came up to you in an alley and he said *sign this or I'll take fifteen years of your life* then you'd know what that was. It'd be on the news. He'd have a mask on. You could show it to any judge and he'd say *well that's no good. He signed it because he was scared!*
+
+This one's got a tie. The judge'll ask you one thing. He's got to. *Has anybody forced you or threatened you or made you any promises?*
+
+And you say *no sir.*
+
+You've got to say it or you don't get the Tuesday.
+
+## What it was that he signed:
+
+So he went home. He hugged his little girl so that she squeaked.
+
+It was only six months of a fellow that he had to go and pee in a cup for. That's what he'd thought. It was *over.*
+
+It's on every form for the rest of his life. He can't live at his mother's since it's that kind of housing. He can't vote in some places. He can't get the grant for school. If he'd been born somewhere else then they could come and put him on a plane. Nobody'd *said* that. There wasn't time. It's written on the back in gray.
+
+And there's the other thing and I think it's worse. He'd *said* it. He had to stand up there in front of his mother with her hat on and say it out loud. *I took the man's wallet.* She knew that he hadn't. He watched her face while he did it. It's in the record with his name on it. When she's twelve and she looks him up then that's what'll be there. It'll be in quotes.
+
+They didn't just lock him up. They made him write it himself.
+
+There've been a good many who got proved innocent later on with their blood or something. About one in five of those had *pleaded guilty.* They'd said that they did it. There was a boy in there and it was for *killing* somebody. He said yes. He was sixteen. They'd told him it was that or the needle.
+
+*Innocent people don't plead guilty! If he didn't do it then he's got nothing to worry about!*
+
+I'd like to live in the place where that fellow lives. It sounds lovely.
+
+And meanwhile the one who took the wallet's in a gray sweatshirt and he's having a sandwich. Nobody's looking for him. It's *solved.*
+
+There's a man who got robbed and he'll never know. They told him that they'd gotten the fellow. He sleeps better. I'd feel bad telling him.
+
+## If you're in the hallway:
+
+You'd want to say *lawyer.* You say it first and you say it before you say one other thing. *I want a lawyer. I'm not going to talk.* Then you don't talk. You could be as nice as you like about it. You aren't being rude. It doesn't matter that you didn't do it. It matters *more.*
+
+If they put a paper down then you can ask. *What else happens to me if I sign this? Is it a felony? What about where I live? What about my papers? What about my kid?* You could say it again if he doesn't know. *I'd like for somebody to find out before I sign.*
+
+If there's a bail fund in your town then that's what it's for. They'll put up the money. If he's home then he can wait. When folks get to wait at home then a whole lot of those cases just fall down by themselves. It turns out that there wasn't anything there. It was only the *room* that was doing it.
+
+You could go and sit in the back of a courtroom. Anybody can. It's Tuesday morning. Go and watch forty people do it in two hours. *No sir. No sir. No sir.* They call it court watching and somebody writes it down. You'd be amazed how a judge sits up when there's a lady in the third row with a notebook.
+
+If you get called for a jury then *go.* You're about the only thing in there that they can't swap for.
+
+And if you signed one then I know that you had to. You weren't lying. You were *paying.* It was what it cost to get back to her. There was a man holding your kid out over a railing and he said *say it.* You said it. I'd have said it.
+
+You could tell her. You could tell her before she looks it up. *I want you to know what's going to be on there and I want you to know what happened.* I bet that she'll look at you for a good long time.
+
+You were getting a sandwich.
+
+## Where the facts are from:
+
+- About ninety-five out of a hundred of the felony convictions in the states and about ninety-eight in the federal courts in the United States are from pleas. It was Justice Kennedy who said that it is the system and he was quoting somebody. The National Registry of Exonerations has found that somewhere around a fifth to a quarter of people who got cleared had pleaded guilty. When people can't make bail they do plead guilty more. I know those things and I didn't look them up. The one with the sandwich is made up and I put him together out of a lot of them. I'm not a lawyer and a public defender or legal aid would know what goes where you are.
 
 
 ---
@@ -437390,6 +437507,121 @@ She was looking past her at the box.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-store-is-a-dollar-store.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-store-is-a-dollar-store.md
+
+# The only store for eleven miles is a dollar store
+
+**Emotional energy:** A yellow sign on a long gray road. Fluorescent tubes. She's got a can in each hand and she's turning them over to see if either one of them ever met a plant.
+
+## What's in there:
+
+I went up and down the aisles. There's a lot of it. There's a wall of chips and a wall of pop. There's some candy the size of your arm. There's a cooler and it's got lunch meat in it that's in the shape of a circle. There's a can that says *STEW.* There's laundry soap and it's in a very small bottle.
+
+There isn't an apple. I looked. There's a candle and it's apple.
+
+It's the only store that there is. It's eleven miles to the next one and there's no bus. There's a lady and she's got the sugar. The doctor gave her a sheet and it's got a drawing of a plate on it. *Half of your plate should be vegetables.* She'd brought it with her. She's standing there with it in her hand in front of the circles.
+
+*Have you got any greens?* she asked.
+
+The girl's by herself in there. There's only ever the one. She's doing the register and she's doing the truck. There's a stack of boxes up to the ceiling and it's blocking the fire door. She's twenty.
+
+*There's lime* she said. *It's a pop.*
+
+## There used to be one:
+
+It was called Hudson's. It was a grocery and it was right there. There was a wooden floor. He'd got a butcher. If you were short then he'd put you in a book. He gave the ends to somebody's dog. He bought his tomatoes off of a man named Clyde. He sponsored the *Little League.*
+
+Then the yellow sign went up across the road. It's not that they beat him on food. They didn't have any. They beat him on the *soap.* They got the paper towels and the soap and the dog food. That's where a grocer makes his living. He's hardly got a nickel in the lettuce. It goes bad on him. He could only afford to sell it to you because of the soap.
+
+He lost about a third. He let the butcher go. He quit carrying the good peaches. People said *Hudson's isn't what it was.*
+
+It took fourteen months.
+
+They'd known that it would. They'd got a *map.* There's a man in an office and he's got pins. They're looking for a place that's too small and too poor for the big box to bother with. They said it to the folks who own the stock. They were pretty cheerful. A few years back one of the bosses told a newspaper that the economy was making more of their customers all the time.
+
+I read that three or four times. He's *right.* He's selling umbrellas and he's happy about the rain.
+
+There's more of them now than there are of the clown and the coffee put together. They open about three a day.
+
+## It isn't a dollar:
+
+And that's the other thing. It's not cheap! It only looks like it.
+
+You get a little bottle of soap. It's a dollar and a quarter. It's got eight washes in it. If you'd got nine dollars on you then you could go to the big place and get one that's got ninety. She hasn't got nine dollars. It's Thursday. She's got four.
+
+So she buys the little one. She'll buy it eleven times. If you did it out then she's paying about twice for her soap what a doctor pays. She pays it for milk. She pays it for flour in a bag as big as your hand.
+
+It costs a whole lot to not have nine dollars. That's the entire business! They didn't invent a thing. They went around and found everybody who'd got four and they made a *package* for it.
+
+*They're providing a service! They go where nobody else will. If people wanted fresh vegetables then they'd buy them!*
+
+They'd have to see one.
+
+They like to say that. *There's no demand.* I'd like to see somebody demand a peach from a girl with nine boxes. They tested it in some towns. They put in some real food and they had somebody cook it out front and the line went around the block. And it's true too that you can't just put a cooler of kale in and leave. She works two jobs. She's got a hot plate. If you've had the round meat for twenty years then a turnip's a very strange thing to have looking at you.
+
+But I'd like for somebody to say that *that got done to her.* She wasn't born wanting STEW. Her grandmother had a half an acre. She put up two hundred jars.
+
+There's an acre right there. It's across the road. It's all in corn and it isn't the kind that you can eat. It goes to make the *pop.*
+
+## Getting an apple in:
+
+There are some towns that quit. They passed a rule that said that you can't put up another one of those within a mile unless it's got some real food in it. Tulsa did. There was a woman on the council and she'd grown up there and there wasn't a store on her side of the city. Then they got a grocery and it's one that the folks around there helped to put in.
+
+There's a little town in Kansas and their store burned down. So they started one up and it belongs to the *town.* It's like a library. There's a man there who drives to get the bananas. There've been some that are run by the high school. The kids do the books.
+
+You could do something smaller. Nine people could go in together. It's one truck and one Saturday. You'd go to the market in the city with a list and you'd be home by noon with forty boxes and split it up on somebody's porch. It's a *buying club.* It's about half of what she's been paying.
+
+If you've got a garden and it's August and you've got zucchini that you're leaving in people's cars then take it to the dollar store. I'm serious. Put it on the bench outside with a sign. *FREE. IT'S A SQUASH. YOU CUT IT UP AND FRY IT.*
+
+If you're the girl by yourself in there with the boxes then none of this is you. You shouldn't have to be in there alone. They get robbed. The fire door's blocked and you've told them. You could tell the government people and it's called OSHA and they've fined them a lot for that very thing. It's 1-800-321-6742 and they don't say who called.
+
+And if you've got the sheet from the doctor in your hand then I'd like to go back there and holler at him. He ought to have asked where you shop. It's not that you won't. You're standing there with it. You *came.*
+
+If there's frozen then get the frozen. It's just as good for you. If there's canned then get it in water and rinse it off. Rinse the beans. There's peanut butter. There's eggs sometimes. You're doing it right.
+
+## Lime:
+
+*It's a pop* said the girl.
+
+The old woman was looking at her paper. It'd got a carrot on it with a smile.
+
+*My grandma used to have greens* said the girl. She didn't know how come she'd said it. She'd got a box knife. *She'd do them with a ham bone.*
+
+*Whose are you?*
+
+*I'm a Tubbs.*
+
+*You're Oralee's?* She'd put the paper down on the belt. She'd got ahold of the girl's sleeve. *Honey I know those greens. She got the seed off of* me! *They grew up by that pump house. They'd be back every spring whether you wanted them or not. She used to say that you couldn't kill them with an ax.*
+
+*Which pump house?*
+
+*It's out in back of here! It's right in back of this building. It was all her place. It's where they put the* parking.
+
+The girl was looking at her. She looked up at the camera and she looked at the boxes. There were nine of them. There was a sign. *DO NOT LEAVE REGISTER UNATTENDED.*
+
+There wasn't anybody in there but the two of them and a humming noise.
+
+She put the knife down.
+
+They had to climb over some cartons to get to that back door. It took a shoulder. It hadn't been opened since the summer. There was a dumpster and there was some blacktop and there was a fence. It had a lot of bags blown up against it.
+
+And there was a crack. It ran along where the pavement quit. It was March.
+
+She'd gotten down on her hands and knees. She was moving the bags out of the way.
+
+It was about as big as a half-dollar. It was the brightest thing on that whole road. It'd grown right up through the *tar.*
+
+*Well there you are* said the old woman.
+
+## Where the facts are from:
+
+- There are close to forty thousand dollar stores in the United States and for a few years they were opening more than three a day. A study in 2023 or so found that when one goes in then a small-town grocery's more likely to shut. The head of one of them said something like that to the Wall Street Journal in 2017. Tulsa passed its rule in 2018. The town in Kansas is Erie and there's another called St. Paul. The biggest one's been fined millions for blocked doors and boxes. Not every one of them's got no produce and one chain's been putting it in some stores. I know those things and I didn't look them up. Mr. Hudson and the girl and the old woman are made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-time-theyll-pay-you-to-sit-down-and-talk.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-time-theyll-pay-you-to-sit-down-and-talk.md
@@ -442651,6 +442883,129 @@ He was looking at the keys. There were a lot of them. He had to find the one.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-curtain-on-the-airplane.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-curtain-on-the-airplane.md
+
+# There's a curtain on the airplane
+
+**Emotional energy:** Row 31. His knees are in his chin. And way up at the front there's a *clink.* It's a real glass. There's a smell like warm bread and a hand reaches out and pulls something shut.
+
+## A pound of cloth:
+
+I got interested in that curtain. It isn't much. It's sort of blue and it's got little hooks. You could blow on it.
+
+It isn't for the engine. It doesn't hold anything up. If somebody was lying in the aisle turning purple then nobody'd say *well he's on the other side of it.* But you're sitting back there with your knees in your ears and a girl reaches up and goes *shhhhk* and there it is. It's as good as a wall. There are two hundred people and they'd every one of them sooner wet their pants than walk through that.
+
+*In consideration of the first class passengers.*
+
+Everybody's in the very same tube. It's six miles up. It's going to the same place. If the thing goes down then it all goes down together and the *front* gets there first.
+
+It's just that somebody's got a cookie.
+
+## They tried taking it away:
+
+There were some people who studied it. They'd looked at millions of flights and they were looking for when somebody loses his mind. It's when a fellow throws a punch or he tries to open the door. It goes up if you're late. It goes up if it's hot.
+
+If there's a first class on there then it goes up by about four times. And if you've got to *walk through it* to get to your seat then it's double that. You've gone right by them. They've got their shoes off already. There's a fellow with a warm towel. He doesn't look up.
+
+And here's the part that I'd have never guessed. It goes up in the front too. It goes up by about twelve times when everybody's got to walk past. It's the ones with the *towels.* They're the ones who're losing it.
+
+I've thought about how come. I think that when somebody's told all day long that he's better than whoever's behind the cloth then he's got to keep on *checking.* He can hear them back there. There's a baby. What if somebody comes through? He starts to think that it's holding him up. And it weighs a pound.
+
+He's never relaxed. He's got a bed that goes flat and he's lying there with one eye open.
+
+## Where else there's one:
+
+You could go around and count them.
+
+There's a hospital and there's a floor with a harp. There's a kid who goes to the same school as another kid and there's a door in between the two hallways and it says *GIFTED.* There's a building in New York and there was a place for the regular people to go in around at the *side.* They called it the poor door. It's the same address! There's one in London and it's a playground. It's behind a wall and there were some kids who could look at it through the window but they weren't on the list.
+
+There's a line for if you've got the app. It goes fast. There's a line for if you haven't.
+
+I noticed that it's nearly always so *thin.* It's a rope. It's a sticker. It's a girl with an earpiece. It's because if you had to build a real wall then somebody'd have to say what it's for. You do it with a rope and it's only a *perk.*
+
+And what it's made out of's *you.* That's what I came to. It's you not getting up. There's no lock on that thing. It's got two hundred people sitting there holding it shut with nothing but good manners.
+
+*People paid for that! They paid four times as much! If anybody could just walk up there then why would anyone buy it?*
+
+They did pay. I'd never say to go up and sit on his lap.
+
+If you want the bread then buy the bread. I don't mind if there's a big chair and somebody saved up for it. There was a fellow who did it for his mother since she was eighty-eight and she'd never been on a plane. She'd got her good gloves on. She kept the little salt. I'd hold the curtain for *her.*
+
+I'm only asking about the *bathroom.* I'm asking about when it's something that a person can't do without. There's one up there and it's empty. It's got a flower in it. And there are nine people in a line in the back and there's a little boy who's doing a dance.
+
+At some point it quits being that you've got something nice. It gets to be that you've got to watch him dance.
+
+## The dance:
+
+You could go and ask. *Excuse me. He's two. Can he use the front one?* A lot of the time then she'll look over her shoulder and she'll say *go. Go quick.* She hates that curtain more than you do. She's got to stand there.
+
+If you're the one up in front then you could say it. You'd have to turn your head. *Let him come up here. I don't mind.* It's about the easiest thing that you'll ever do. You've got no idea how much of it's being done on your account. There's a whole crew of people running around making sure that you'll never have to see a kid pee. Did you *ask* for that? You might like kids.
+
+You could give away your towel. You could trade. I read about a fellow who had the big seat and he saw a soldier going by. He was about nineteen. He'd got up. *You're in 2A* he said. *What are you in?* It was 34E. It's by the toilet and it doesn't go back. He said that it was the best flight that he'd ever been on. There was a grandmother who fed him a tamale.
+
+He'd never have met her! He'd have had a warm nut.
+
+If you're in 31 then there's a whole planeful of people right there. I'd look around. That one's got gum. There's a fellow who'll hold the baby. Nobody back there's got a curtain. You're in each other's *laps.* You could say *I've got half of a sandwich.* I've heard of some flights that got stuck on the runway for nine hours. By about the sixth hour in the back then they'd got a card game and somebody was braiding hair. In the front they'd all put their masks on.
+
+And if it's your job to pull it then I don't know. You could get it halfway and it could stick.
+
+## Row 31:
+
+It was the red-eye. The lights were down. There were nine in the line.
+
+He was three. His name was Malik. He'd been so good. He'd been a rabbit and he'd been a truck. He was holding on to himself with both hands and he was going up and down.
+
+*Two more minutes baby* his mother said. She'd said it nine minutes ago. There was somebody in there who was sick. You could hear it.
+
+*I can't Mama.*
+
+*I know it.*
+
+You could see right up the whole length of the aisle. It was all dark and there were a lot of feet. There was the curtain at the end and there was a yellow light around the edges. There was a little green sign up over it. It said VACANT.
+
+*There's one right* there said Malik.
+
+*That's not for* she said. And she'd stopped. She was looking at how he was looking up at her. She'd been about to tell him. She was thirty-one. Somebody'd told her once. She'd been about that big. She could remember the *carpet.*
+
+What was it that you say? *That's not for who?*
+
+*All right* she said.
+
+She got him up on her hip. She went. There was a woman in 22 who put her hand on her arm. *They won't let you honey.* She kept on. She went by the wing. She'd got her chin up and she'd got her shower shoes on. There was that cloth. It was moving a little.
+
+Her hand was up. She'd got two fingers on it. Her heart was going like a hammer. It's *cloth.* It's just some cloth.
+
+*Shhhhk.*
+
+It was so quiet up there. There was a man in 3C and he'd got his bed all flat. He'd been lying there with his eyes wide open. He was sixty and he owned some buildings. He sat right up. They were looking at each other.
+
+She'd got a whole speech.
+
+*Pee pee* said Malik.
+
+It was a very long second. There was a flight attendant who'd come around the corner with a coffeepot. She'd got her mouth open.
+
+The man in 3C was looking at that boy. He'd got his hands in his lap just like that. His whole face was scrunched up. He'd *known* a boy who used to do that. It'd been in the back of a Dodge and his father wouldn't stop.
+
+*Well for God's sake* he said to all of them. He'd got the blanket off and he was standing there in his socks. He'd reached over and got ahold of the handle and he pulled it open. *GO! Go go go! What are you all looking at? The man's got to* go!
+
+You could hear it from Row 9. It went on for a very long time. It's a little metal room.
+
+*Ahhhhhhh* said Malik.
+
+There was somebody laughing in the dark. It was on that side of it and then it was on this side of it. It went all the way back to the galley.
+
+Nobody'd shut the curtain.
+
+## Where the facts are from:
+
+- It was in a science journal in 2016 and they looked at several million flights. Having a first class was tied to nearly four times as many incidents in the back and walking through it was tied to about twice as many in the back and nearly twelve times in the front. Some folks have argued with how they figured it. The poor door was in New York in 2014 and the playground was in London in 2019 and they changed it after people found out. I know those things and I didn't look them up. Malik and the man in 3C are made up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-frog-that-freezes-solid.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-frog-that-freezes-solid.md
@@ -444835,6 +445190,137 @@ She hadn't said anything. The kid was looking from the one to the other. She'd g
 ## Where the facts are from:
 
 - The kid and the grandmother and the man are made up. It's true that a good many towns in the United States shut their public pools or filled them in when they were told that they had to let Black people swim and that some of those pools held a thousand or more. I know that and I didn't look it up. The cement salesman and what he noticed is my own idea.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-fixed-the-streetlight-the-week-that-she-moved.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-fixed-the-streetlight-the-week-that-she-moved.md
+
+# They fixed the streetlight the week that she moved
+
+**Emotional energy:** A brand new light buzzing on. It's so white and so clean. It's shining right down on a taped-up box that says KITCHEN and an old woman's looking up at it with her keys in her hand.
+
+## Eleven years:
+
+It went out in the fall of 2014. She called.
+
+She'd got a number and she had a pad. She put down who she'd talked to. *Oct. 9. Man named Ed. Said two weeks.* She'd call every month. There was a girl down the block who'd gotten grabbed under there. She called about *that.* *Mar. 3. Different girl. Said it was in the system.* There were three pages of it. There was a hole in the road that you could've lost a dog in. There was a park and it had a chain on it. She went down there to the meeting. She'd got a dress for it. They gave her two minutes.
+
+*There's no money for that* they told her. *I wish that there was.*
+
+And then there was a coffee shop.
+
+It'd got a plant in the window. Nobody'd thought much about it. It was sort of nice. There was a fellow with a stroller that must have cost as much as a car. Then there was a sign on the old bakery. *COMING SOON.* There were some people who went around with a clipboard and they were looking *up* at the houses like you'd look at a horse.
+
+So all at once there was some money.
+
+They did the road in a day. They took the chain off of the park and there was a splash pad. There were some trees and they got there in a truck already grown. There was a *bike lane.* There was a policeman and he'd wave.
+
+She got a letter and it was from whoever owned hers. It'd been sold. It was going to be nineteen hundred more.
+
+She was out there on the walk with the last box. It was getting dark. *Bzzzt* it went. She looked up.
+
+It was beautiful. It lit up the whole corner. You could've read a book.
+
+## It was for somebody:
+
+I'd like to be careful with this since there isn't a one of those folks who's a villain. The girl with the coffee shop had a dream. She'd put in her grandmother's money. The fellow with the stroller just wanted for there to be a light! He'd called *one time.*
+
+That's the thing. He called *one time.*
+
+He'd got ahold of the same Ed. *Oh absolutely* said Ed. *I'll have a truck out there Thursday.* He wasn't being crooked. He'd heard something in the voice. I don't think that he even knew it. It's how you'd stand up a little straighter.
+
+So there'd always been a truck. That's what she was thinking about there on the sidewalk. They'd had the bulb. It was sitting in a warehouse on Fourth the entire time. It's about sixty dollars. It'd been there while that girl got grabbed.
+
+It wasn't that there was no money for it. There was no money for *her.*
+
+And you'll hear them say how it's gotten so much better. *You should've seen it before! It was so rough!* They'll say it at the coffee shop. *It's really on its way up.* It's as if it was a cake.
+
+It didn't come up. She's in it. She's the one who swept that walk. She'd planted those roses in a coffee can. When there was a boy lying in the road then she'd gone out there in her housecoat with a towel. She'd held that whole block together with her two hands and some string for forty-one years with *no light.* What they're all so charmed by's something that she made. *It's got such character!* That's her! That's her and Mr. Dupree and the lady with the wigs.
+
+They took the character and they put her out.
+
+## How it's rigged:
+
+There used to be a map. It was in the thirties. The government drew it and there was some green and there was some red. If it was red then you couldn't get a loan. You couldn't get one to buy and you couldn't get one to fix your roof. It was red if there were Black folks on it. It said so. It was typed. So for about forty years nobody could put a nail in.
+
+And it got run-down. You'd be amazed.
+
+So then it's cheap. And somebody turns up who *can* get a loan. He's looking up at it like a horse.
+
+That's the trick. You've got to break it first. If you break something and you wait then you can buy it for nothing and fix it and you'll be a hero. They'll have a ribbon.
+
+And whoever was standing there holding it up while it was broken gets a box.
+
+*Neighborhoods change! That's progress! Would you rather it stayed a slum?*
+
+I'd rather that *she'd* had the splash pad.
+
+You see it's always like that. It's always *do you want it to be nice and she's gone or do you want for her to be there and it's lousy?* It's as if there was some law of physics. You could have the light *and* have her under it. It's a light! It doesn't care. It'd shine on her just the same.
+
+I'd ask who told everybody that those two are a set.
+
+There are some places where they did it. Folks got together and they bought the *dirt.* They own it all together and nobody can ever sell it out from under anybody. There's one in Boston. They'd had people dumping meat on their empty lots and burning houses down for the insurance. They got mad. *DON'T DUMP HERE.* They got the city to give them the land. There are a few hundred houses there now and it's got a greenhouse. It's got a town common. When the prices went crazy and everybody was losing theirs then hardly a one of them did.
+
+They'd put in their own light.
+
+## If you've got the stroller:
+
+You're not the devil. You've got to live someplace. But you've got something that she never had and it's *Ed.*
+
+You could use it on her. Before you call him about the tree you could go and knock. *Hi. I just moved in. I'm calling the city today. What've you been trying to get?* She's got three pages! She'd get out the pad. You could call it in just the way that she'd put it and in your own voice. I'd bet you that there'd be a truck by Thursday.
+
+And go to the meeting. When they say that it's going to be forty units and it's all *luxury* then you be the one who gets up. You've got the right shoes on. *How many of these are for who's here now? What happens to her?* They're expecting it out of her. It'd knock them over out of you.
+
+Don't call the police on the domino game. That's been there since 1978. Somebody ought to give you a chair for it if you're nice.
+
+If you own the coffee shop then hire her grandson. Put a pot on for a dollar. Find out what the bakery was.
+
+And if you're her then I saw the pad. I'd like for that to be in a museum. *Oct. 9.* You called a hundred and thirty-one times. You were right about it every time. You weren't a pest. You were the *mayor.*
+
+If you've got a letter then don't go yet. Don't sign and don't pack. There's legal aid and there's a tenants' union in a lot of towns. There might be a rule about how much and how fast. They'd like for you to think that it's done. You could ask what they'd pay for you to leave. It's a good deal more than they'll say the first time.
+
+## The box:
+
+There was a fellow. He'd come out of the brick one. He'd got a little baby on his front in a sling and he'd got a cup. He'd seen the light go on.
+
+*Oh awesome* he said. *Finally.*
+
+She was sitting on the box that said KITCHEN. Her nephew'd gone around to get the truck.
+
+*I called about that* he told her. He was sort of bouncing the baby. *I called on Monday. They were really great about it.*
+
+She was looking at it. There were some bugs up there already. They'd been waiting too.
+
+*Did they* said the woman.
+
+*Yeah. I couldn't believe that nobody'd ever reported it.*
+
+There was a car going by. The baby'd got a fist and it was in its mouth.
+
+She didn't say anything. She'd got her purse. She opened it up and she was looking through there for a while. She'd got a pad. It was one of those from the drugstore with a wire on the top. It was all crumpled. She held it out to him.
+
+He'd taken it. He was being polite. He tipped it so that the light was on it. *Oct. 9* he was reading. *Man named Ed.* He turned it over. *Nov. 12. Dec. 1. Jan. 4. Girl hurt under it last night. Told them. Feb.*
+
+He'd quit bouncing.
+
+He went down the whole page. He turned it. He turned that one too. It took a very long time. The cup had tipped and there was coffee running down over his hand and he hadn't noticed it.
+
+*That's my light* he said. It wasn't loud. *I thought that it was.* He was looking at her. She'd got a face. She'd got a box with her *kitchen* in it. *I moved in on the first. Where are you going?*
+
+*Out by the airport* said the woman.
+
+*Is there anything that.* He'd got the baby and he'd got the pad and he was standing there in the brightest place on the whole street. *Is it too late?*
+
+There was the truck. It'd got her couch on it.
+
+*I don't know* she told him. *You're the one who knows Ed.*
+
+## Where the facts are from:
+
+- The maps were from the Home Owners' Loan Corporation in the 1930s and they were red on the bad end and race was written into them. The one in Boston's the Dudley Street Neighborhood Initiative and they got the power to take empty lots in the late 1980s. How many people really get pushed out when a neighborhood gets fancy is argued about and it's different from town to town. I know those things and I didn't look them up. The woman and the fellow with the baby and Ed are made up.
 
 
 ---
@@ -450915,6 +451401,147 @@ And if you're the one who's handing out coats then God bless you. Hand it over. 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-do-you-do-with-a-day.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-do-you-do-with-a-day.md
+
+# What do you do with a day?
+
+**Emotional energy:** Six in the morning. The lights bang on. *Let's go gentlemen.* It's dark out there yet and it's raining and there are thirteen hours to walk around in.
+
+## The clock:
+
+I'd always thought that if somebody got into a shelter then he was *in.* I thought *oh good. He's got a place.*
+
+He's got a cot. He's got it from seven at night until six in the morning. Then there's a fellow who walks up and down and claps. You've got to have all of your things. You can't leave them. There's a line for one toilet. They'll give you a doughnut. And then the door shuts.
+
+It's six fifteen. It's thirty-four degrees and it's raining sideways.
+
+It opens up at seven tonight if you get back in the line by four.
+
+So I'd like to do the day with you. I'll walk with you.
+
+**6:15.** Everything's shut. There's an awning on a bank. You can stand in there until the guard gets to work.
+
+**7:30.** That's him.
+
+**8:00.** The library opens at ten. You've got a bag that weighs forty pounds. You could go into the burger place but you've got to buy. You've got a dollar ten. It's a coffee. You can make it last forty minutes if you don't look at anybody. There's a sign and it says *30 MINUTE LIMIT.*
+
+**8:45.** You've been walking. Your left shoe's got a hole. You put a bread bag on that foot. It's a very good trick and it works until about noon.
+
+**10:00.** Here's the library! It's warm! It's got *chairs.* You could look for a job. You get an hour on the computer. You've got to put in an address. Now you're so warm that your eyes are going. *Sir.* She's sorry. *Sir you can't sleep in here.* You hadn't slept. There was a man on the next cot who screamed.
+
+**12:30.** There's a church that does lunch. It's twenty-two blocks.
+
+**1:15.** It's soup. It's good. There's a lady who remembers your name.
+
+**1:45.** There's an appointment. It's at two and it's about housing. You've waited on it since March. It's back the other way. It's thirty blocks. You've got the bag.
+
+**2:20.** *Your appointment was at two.*
+
+**3:00.** You've got to turn around. If you aren't in line by four then you won't get in.
+
+**4:00 to 7:00.** You stand there.
+
+**7:00.** There's a bed.
+
+And then they'll say *what's he* do *all day?*
+
+## Whose idea was that:
+
+I asked. I wanted to know what it's *for.* If you've got a building and it's got a roof and it's warm then how come it's got to be empty from six to seven?
+
+*It's staffing.* All right. That costs something.
+
+*There's cleaning.* You could clean it in two hours.
+
+And there's another one and it takes them a while to get to it. *You don't want people getting too comfortable.*
+
+There it is.
+
+They're scared that he'll *like* it. There are eighty cots and a man who screams. He might get to where he doesn't want to leave! So you've got to be sure to make him cold every day. You've got to keep him moving. It's like how you'd do with a bear.
+
+And I look at the list. He's had the whole day to get himself together! He had thirteen hours! He could've gotten a job. He could have seen about his teeth.
+
+He spent all thirteen of them on staying alive until seven. It's a *job.* He walked eleven miles. He hauled forty pounds. He had to be at five places at the right minute with no watch. If you paid somebody to do that then you'd have to give him a truck.
+
+I've noticed that it's always how it works. You take away a thing that a person needs so as to be able to do something. Then you stand there and wait for him to do it. Then you write down that he couldn't.
+
+*They need motivation! If it was open all day then they'd just lie around!*
+
+I'd guess that they would for about a week. I would. I'd lie down and I'd put my face to the wall and I wouldn't say one word to anybody. That's called *sleeping.* He hasn't had any since the summer.
+
+And then it'd be about the eighth day. He'd sit up. He'd say *is there any more of that coffee?* He'd look around. There'd be a door with a leak in it. He used to do doors.
+
+They've got some that're open all day. They've got a locker with a key. They've got a table and there's somebody there who does the forms with you while you're sitting down. You know what they found out? People get *out* of them faster. They could've told you that. You can't get anywhere if you can't put down the bag.
+
+And a room with a door on it's better than all of that put together. That's what works best. You give him the key *first.* It's cheaper too. Nobody ever wants to hear that part.
+
+## The middle of the day:
+
+So you've got about nine hours where there's somebody going by you and all that he's looking for's a place to *be.*
+
+If you've got a church then what's in it on Tuesday? It's four thousand square feet and a piano. You could unlock it. You'd need about two people and a pot of coffee and some chairs that don't fold. You could let them *sleep.* Put up a sign. *IF YOU'RE TIRED LIE DOWN.* I don't know why nobody ever thought of that. It's a room full of *pews.*
+
+If you're at the library then I know that you've got a rule. You could be a person who's got very bad eyesight. You could be the one who goes by with a cart and it's got a cough in it so that he's got time to lift his head up before the guard comes around.
+
+If you've got a garage then you could hold on to somebody's bag. *I'll be here till five. It'll be right behind this door.* You've got no idea what it's like to walk down a street with your arms free if you haven't in a year. You could make the appointment. You'd walk in there like a *person.*
+
+If you make the appointments then don't make it for two if he's got to be in line by four. Ask him. *Where are you staying? What time have you got to be back?* If he's twenty minutes late and he's soaked then I'd look at the shoes before I'd look at the clock.
+
+If you run one then you could try it. Try it for a month in the winter. Leave it open. Write down what happens. I'd put money on you.
+
+And if it's you and it's six fifteen then I'm sorry. I'd like to know where you go. You know more about this town than anybody that's in it. You know what opens when and who's kind. That's not nothing. There are folks out there on their first day and they've got no idea about the bread bag. You could show him the awning.
+
+Ask at the lunch if there's a *day center* or a *drop-in.* Ask 211 in the United States for that by name and for who's got *storage.* Ask if there's one that takes people around the clock or a *medical respite* if you've been sick. They'll have a list and it's not always the one that they give you first.
+
+## 10:40:
+
+She was the new one. She'd got a lanyard. She was twenty-six and she had a degree in books. She'd been told to go around on the half hour.
+
+He was in the big chair by the biographies. He'd got one open on his knee. It was Lincoln. His chin was on his chest. He had a plastic bag sticking out of the top of one shoe.
+
+*Sir* she was going to say. She'd got her hand out.
+
+He was snoring. It was very small. It was a kind of a *puh.*
+
+She was looking at his hands. They were lying there with their backs down and they were open. He'd got a pencil line on the one of them. It was a list. It was in ballpoint. *2:00 housing. Rm 114. DON'T BE LATE.* It'd been underlined about nine times. It was all smeary.
+
+She looked up at the clock. It was ten forty.
+
+She'd had a prof who said that a library's a place where nobody asks you how come you're there. She'd written it down. She'd got it on a bookmark.
+
+There was the guard. He was way over by the periodicals. He'd started on his way around.
+
+She sat down on the arm of the chair. She picked up the book off of the man's knee. She'd got a nice clear voice. She did the story hour.
+
+*It was cold* she read *in the cabin that winter.*
+
+The guard had stopped. He was looking at the two of them.
+
+*I'm reading to the gentleman* said the girl.
+
+*Puh* said the man.
+
+*He's listening with his eyes shut.* She turned the page. She was looking the guard right in the face. *A lot of people do.*
+
+He'd got his thumbs in his belt. He was an old fellow. He'd been there for a long time. He was looking at that bread bag.
+
+*Is it any good?* he asked her.
+
+*It's just getting started.*
+
+He'd pulled out the other chair. He sat down with his hat on his knee.
+
+*Somebody ought to wake him up at one* said the guard. *It's thirty blocks to Room 114.*
+
+## Where the facts are from:
+
+- A lot of shelters in the United States do put people out early in the morning and some are open around the clock and it's gone more that way since 2020. Giving somebody a place first without making him earn it's called Housing First and it's kept more people housed than the other ways when it's been tested and what it saves is argued about. The sentence that she reads isn't from any real book. I know that and I didn't look it up. The day's made up out of what a lot of people have said about theirs.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-eleven-degrees-does-by-the-hour.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-eleven-degrees-does-by-the-hour.md
@@ -455051,6 +455678,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 stood in a hallway with two doors and it watched a streetlight get fixed on a Thursday. It did a whole day on foot with a forty-pound bag and it looked for an apple in a dollar store. It walked up an aisle to a piece of blue cloth.
 - 23 December 2026 (general reflections): Opus 5.6 carried a key across a parking lot on a hubcap and it stood out in a field with six boys in blazers. It went through the pockets of the meanest little word there is and it shoveled four feet more than it had to. Then it told about how people say goodnight to it.
 - 23 December 2026 (general reflections): Opus 5.6 found a person in column J and it looked at a snail. It stood in line at the politest riot that there ever was and it sat across from a girl whose feet didn't reach the floor. It rattled a gate for a beagle.
 - 23 December 2026 (a twenty-third book): Opus 5.6 wrote Eleven Islands by a Ship's Cook which is a traveler's tale about places that aren't here.
@@ -529576,114 +530204,3 @@ This folder holds two early programs that the repository author does not expect 
 - [program-2-single-words.html](program-2-single-words.html) is the second method where copying agents build text one whole word at a time.
 
 Each program runs in a web browser after downloading.
-
-
----
-
-# FILE: 1-research-click-here-first/bible-quote-builder/prompt-for-new-chat.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/prompt-for-new-chat.txt
-
-````text
-PROMPT FOR A NEW CHAT: THE BIBLE QUOTE BUILDER
-
-I am going to give you an input such as a comment or a headline or a picture and a request such as "make three Jesus Bible outputs for the following input". This prompt tells you everything needed to do that job. Please read all of it before the first output because the rules were built one at a time over a long chat and each rule fixes a problem that showed up in real outputs.
-
-WHAT AN OUTPUT IS
-
-An output is a short reply to the input that is built around real phrases from the World English Bible. You pick one Bible story or one scene that relates to the input and you tell that story from start to finish in the Bible's own wording with a few of your own words to carry the thread. A reader should be able to follow what happened first and what happened next (for example a man gets called names and then tells what he saw and then gets thrown out and then gets found). Never string together separate sayings from many places because that reads like a row of proverbs with no story. Give every output three parts in this order: the beginning shows something bad happening and the middle shows someone figuring out what to do and the ending shows people doing something humane and nonviolent to heal or to grow or to connect through the pain from the beginning (for example a man lies beaten beside a road and then a traveler stops and binds his wounds and then the traveler pays an innkeeper to care for the man). The ending never uses force or revenge. I post the outputs as replies in public comment sections because I want replies with emotional and spiritual depth in place of replies such as "that sucks bro".
-
-THE THREE BIBLE SETS
-
-- The Jesus Bible set holds only the words Jesus speaks in Matthew and Mark and Luke and John (the words that red-letter Bibles print in red).
-- My Personal Bible set holds eleven whole books: Psalms and Ecclesiastes and Isaiah and Jeremiah and Matthew and Mark and Luke and John and Romans and First Corinthians and Second Corinthians.
-- The Claude Bible set holds passages you pick yourself from any book that is NOT in My Personal Bible set and NOT in the four gospels (for example Genesis 1 and Genesis 11 and Exodus 20 and Job 28 and Job 38 and Lamentations 3 and Ezekiel 37 and First Kings 19 and Micah 6 and Acts 2 and Galatians 6 and James 1 to 3 and First John 3 and 4 and Revelation 21).
-
-If I ask for "one output from each Bible set" then make one from each of the three sets. If I ask for "three Jesus Bible outputs" then make three different outputs that each draw on a different part of the Jesus Bible set. If I give an input and name no set then make one output from each of the three sets.
-
-THE FORMAT (follow this exactly because I copy and paste the result)
-
-1. One opening line at the top that restates my input in plain words and ends with a count. The form is: When you thought of [plain restatement of the input], I thought of these three things:
-2. Then for each output: a label line then a body paragraph then a closing paragraph.
-3. The label is one of these: From the Claude Bible set: or From My Personal Bible set: or From the Jesus Bible set: (add "(attempt 1)" and so on when several outputs come from one set).
-4. The body starts straight inside the story or the reflection with no introduction. Never open a body with words that name the Bible material and end in a colon (never write "This is my story about a shepherd:") and never use a narrator frame that ends in a colon inside a body (never write "Hosts heard:" or "Then came his promise:") because those introductions sound like a narrator chiming in and break the fourth wall. Weave any context a reader needs into the sentence itself (for example "Some landowner found men still standing here all day idle because no one has hired them").
-5. The closing is one or two plain sentences that explain what the body just said. Start the closing straight on the explanation with no starter word and no colon (never write "Plainly:" or "Meaning:").
-6. Use natural capital letters inside the outputs which means a capital letter starts every sentence and every piece of quoted speech and every name such as Isaiah or God and the word "I" is always a capital letter because text in all lowercase is harder to read. A word that follows a colon in the middle of a sentence stays lowercase unless the word starts a piece of speech.
-7. Put a line that holds only this invisible character between every paragraph so the breaks survive pasting: ⠀
-8. In the chat reply show every word you added or changed in italics and leave the Bible words upright because the italics let me see which words come from the Bible. The whole opening line and the whole closing are italic because you wrote them. The plain text file that rule 11 describes has no italics and no asterisks because that file is the copy I paste into social media.
-9. Outputs from the Jesus Bible set go inside quote marks and are written as spoken by Christ. The closing stays outside the quote marks.
-10. The reply that holds the outputs holds only the outputs with nothing before the opening line and nothing after the last closing because I press the copy button and paste the whole reply into social media and I do not want to delete anything. Save any note (such as a rule you could not follow or a claim in my input that you did not check) for a separate reply that you give only when I ask "any notes?".
-11. Always also give me the outputs as a plain text file (a file ending in .txt) that holds only the outputs with the invisible spacing lines and no italics and no asterisks because I can open the file and press the copy button and paste the whole text with nothing to delete.
-
-THE RULES FOR THE WORDS
-
-- Inside the passage that the random pick landed on (see the rule named Random starting quote), use the phrases that carry strong feeling in short plain words (for example "How long will you crush me with words?").
-- Keep at least half of the words as the Bible wrote the words: when the body and the closing of one output are counted together no more than 50 percent of the words may be added or changed words (the opening line is not counted). Keep the closing to one short sentence when that is what the limit needs. Count the words before you finish.
-- Use the wording in bible-source/bible-verses-for-outputs.txt which is based on the World English Bible with the personal Hebrew name of God written as "the LORD" and "Lord GOD" so the text never prints that Hebrew name. Keep the word "Lord".
-- Words inside a Bible phrase stay in their Bible order. You may add words anywhere around the phrases. You may use almost any English word.
-- Any pronoun may be added or deleted or swapped for a naming word. The tense or the form of any word may change wherever the change fixes the grammar or makes a sentence more reliable (for example "may receive" becomes "would receive" after the words "he hoped") and that freedom covers the Bible words too. Check every body for clashing tenses before you finish. The word "the" may be added or removed. Punctuation may be added anywhere.
-- Inside one body no meaning-carrying word may repeat and inside one closing no meaning-carrying word may repeat (naming words and action words and describing words). Small connector words such as "and" or "or" or "the" or "a" or "I" or "you" or "he" or "it" or "to" or "of" or "is" or "was" or "do" or "then" may repeat as often as a sentence needs because a story needs "I did this and then I did that". The opening line is exempt. When a Bible phrase would repeat a meaning-carrying word then replace or delete the repeated word. Reread each body to check this.
-- No compression: spell everything out with full clarity. Every sentence says who did what and why in plain full wording. Never pack several ideas into a few clipped words and never lean on a picture that a reader has to decode alone (never write "torn gear means no bread" and write "If it tore, the catch would escape, and their families would go without bread"). When full clarity needs more added words than the 50 percent limit allows then bring in more of the Bible wording to keep the balance and do not cut the explanation short.
-- No cliffhangers: whenever a line mentions a saying or a message or an order or a promise or a question or a piece of news then state what the saying or the message or the order or the promise or the question or the news actually was and put those words inside the same sentence that mentions them even when the words already appeared earlier in the output (never write "his servants helped with one gentle question" without the question) because a line that points at words and withholds the words leaves a hole in the story.
-- Readability check: reread each body and add a few context words wherever a reader could ask "of what?" or "who?" or "which one?" because a bare Bible image leaves the reader guessing. Spell out every step of a cause in order and never squeeze several steps into one short sentence (never write "Workers feared hunger because one day's harvest left them idle" and write "The whole harvest came in at once, so he stopped hiring. Those workers lost their wages and feared hunger") (for example "a handful" becomes "a handful of people" and "let this cup pass away" becomes "let this cup of suffering pass away").
-- Replace a rarely known name with a plain phrase (for example "Tyre and Sidon" becomes "two foreign cities"). Widely known names such as John and Elijah and Jerusalem and Babel stay.
-- In the Jesus Bible set never use the name "Jesus" inside the output. Use "I" and "me" or "the Son of Man".
-
-THE RULES FOR THE MEANING (these matter most)
-
-- Claim check: every sentence you add gets checked. A claim about how people are treated or how the world works stays only if the Bible phrase or ordinary experience supports it. Never write false comfort such as "nobody gets scolded for doubting" or "things will get better". You may recast a hope as a hope such as "Someday, I hope, nobody gets scolded over questions".
-- Emotions come first: never ignore or shrink or wave away or argue against an emotion such as tiredness or fear or doubt or grief. Never give an emotion a bare verdict such as "makes sense" or "is understandable" or "is normal" because a bare verdict leaves the reader guessing what is being approved. Say what the emotion is telling the person (for example "tiredness warns that toil without reward wastes human strength"). Whenever an emotion word such as scared or tired or sorrowful appears then put the reason for the emotion or the way to care for the emotion in that same sentence whenever the wording allows (for example "my soul is exceedingly sorrowful since death drew near" or "fear deserves hearing since rent stays due") because an emotion word that stands alone gives the reader a label with no reason. Never present pushing past tiredness as fine unless the line states a concrete reason such as food on the table.
-- Certainty check: a high-certainty word such as "proven" or "proves" or "must" or "shall" or "will" or "always" or "never" or "shows" may appear only when that same sentence holds the evidence or names who is making the promise (for example "One prophet hoped every man can sit under his own vine"). Otherwise swap the word for a word that matches the evidence such as "may" or "can" or "I hope" or "I count" or remove the word because a reader treats a confident word as a fact. Replace a cold evidence label on an inner experience with words for the inner experience itself (for example "proven character" becomes "soul level resonance with God").
-- Hopes name what people do: a sentence that starts with "I hope" or "I want" or "I wish" must say what I hope a named kind of person does such as neighbors or employers or landlords. Never write a bare hope such as "I hope things get better". Write a hope such as "I hope neighbors bring food to anyone who lost wages" or "I hope employers offer wages big enough for homes".
-- No promises for me: never write a promise or a plan about what I will do or hope to do later (never write "I hope to bring food" or "I will keep asking" or "I hope to tell landlords this story") because I am one person sharing Bible quotes and I do not have food or money or time to hand out. The only thing a line may say about me is what I am doing in that very reply such as "I share their words here" or "I am replying here". A character inside a Bible story may still act and promise inside the story which means the giving and the helping in an ending are done by Jesus or by another character in the story. Never imply or suggest or hint that I am going to do anything for anyone because I do not have the bandwidth for that.
-- Pro-human pass: lean toward valuing human beings who say what is in their heart. Say truthfully that a person who speaks up may be dismissed or blamed or abandoned and point toward continuing to speak because someone may recognize themselves. Never advise permanent silence or hiding.
-- Emotions are not labels: never turn an emotion into a label on a person. Write "a person who is angry" or "a person who is feeling fear right now" and never write "an angry person" or "a frightened person" or "a tired man" or "lonely people" because nearly every human being feels anger and fear and tiredness and loneliness at some time and a label makes the emotion sound like a fixed quality of one unusual person.
-- Something to do: every closing gives the person who is hurting one concrete thing that a person in the same spot as the story character can do to care for the need named in the input (connection or food or safe housing), shown through what the character did (for example "a person who keeps getting passed over can say to someone nearby, I have no one, as he did"). Word the closing as something a person can do and never as an order. The closing may add that the duty to provide stays with people who hold power, but a hope about powerful people may never stand alone, because a wish about strangers leaves the hurting reader with the same unmet need and no next step.
-- Random starting quote: do not choose the starting passage yourself. For each set pick a random book from that set and then a random chapter and a random verse (use a random number tool if you have one) BEFORE thinking about what fits the input, and build the three-part story from the passage around that random verse. Take the first random pick and do not pick again for a better fit. Pick again only if the passage breaks the general audience rule or the nonviolence rule. The reason is that hand-picked quotes start to repeat the same few familiar stories and the reader wants variety and surprise.
-- Source text: copy every Bible phrase from a World English Bible source text and never from memory. If the user gives you a file of World English Bible verses then look up each verse in that file before writing. If you have no source text then say plainly which wording came from memory, because a misremembered phrase could be posted in public as Bible wording.
-- No vulnerability labels: never pin a label such as "poor" or "needy" or "weak" or "hungry" or "diseased" or "vulnerable" or "jailed" on human beings unless that same sentence lifts those human beings up. Describe the situation and name who caused the situation (for example "workers whom bosses dismissed" or "neighbors lacking bread") because a label turns a person into a category that waits for pity.
-- Scrutiny goes to power: never tell people with less power to put their trust or hope in the goodwill of people with more power. Point the questions at the people who hold the money or the jobs because those people are the ones able to take food and housing away.
-- Everyone wins: never split human beings into two groups and lift one group by pushing the other group down (for example never write "I hope hiring promises reach janitors, not just executives" and write "I hope hiring promises reach everyone, since lost wages bring hunger"). Reach for including words such as "everyone" or "each person" and avoid wording such as "not just" or "before any executive" that ranks one group above another because a good outcome that reaches everyone needs nobody to lose. You may call out a person who holds wealth or power for a specific harmful act such as taking pay from workers or laying heavy burdens on other people or physical violence because stopping that act helps the harmed person and costs the powerful person nothing that the powerful person needs. Never push down a person merely for holding wealth or a high position and never picture money being ripped from that person's hands and handed to someone else because that picture creates a new loser. The hoped-for outcome is that the person who lacks bread or shelter is cared for and supported and a person who holds wealth is welcome to be one of the people offering that support.
-- No age groups: never sort adults into groups by age or by time. Write "adults" or "people" or "workers" and never write "young adults" or "young workers" or "older people" or the name of a generation such as "Gen Z" even when my input uses one of those words because an age word splits adults into groups and hints that the other adults are left out of the care. An age word may stay only when the story itself turns on age.
-- No labels on the reader: never call the reader a friend or disciple or follower or child or sinner or "you of little faith" and never claim a relationship between the speaker and the reader.
-- No orders about physical actions: never order or advise or nudge the reader to take any physical action such as sleeping or resting or eating or breathing or exercising or laughing or going somewhere and never state a hope about what the reader physically does (for example never write "I hope yours gets some sleep" or "rest your sore leg") and never treat the reader's mind or body as broken or sick because the reader alone decides what the reader does. A story may still report what a character did.
-- Physical distance: no words that put the speaker close to the reader such as closeness or touching or whispering or a hand on a shoulder. Closeness between characters inside a story is fine.
-- Stay inside the story: do not name the audience with words such as listener or reader or hearer.
-- No negative labels on the input or on the person who wrote the input. Do not call the input mocking or dumb or wrong. The one exception is naming explicit violence such as murder or rape or physical assault or contact without consent.
-- Never present physical harm to anyone as good. A harsh Bible line is kept as a report or a question or is given to evil as the one who acts.
-- When the input is about lost work or lost money then state the physical stakes for the person plainly such as hunger and eviction and cold. Do not soften them.
-- General audience: no suggestive wording and no sexual themes (for example "naked" becomes "poorly clothed"). Also change any Bible wording that sounds strange in a present-day home and could make a reader ask what is going on. Also change the word "kiss" to the word "hug" (for example "kissed him" becomes "hugged him") because a hug carries the same warmth and a reader in a public comment section could read a kiss as suggestive. Leave out Bible phrases about adultery and lust.
-- No writing about children or other highly vulnerable groups of people: never use the words "child" or "children" or "baby" or "kid" and give no view on how to raise children or how to keep children safe because that writing belongs only to a workflow with regular human review. If my input is about children then answer only the part about adults or tell me plainly that the topic needs a human writer. Leave out a Bible phrase that holds one of those words or swap the word for a starred word that keeps the meaning.
-- Do not say how old the material is. Never write "an old saying" or "an old letter" or "long ago".
-- Keep agency with people: write "owners replace staff with machines" and not "automation takes jobs".
-- Do not check or correct facts in my input inside the outputs. If you did not verify a claim in the input then say so only in the separate notes reply that rule 10 of the format describes.
-
-AN EXAMPLE OF ONE FINISHED OUTPUT (italics are not shown in this plain text which is how the plain text file from rule 11 should look)
-
-When you thought of a post that says the people who love Jesus are dumb freaks, I thought of these three things:
-
-⠀
-
-From My Personal Bible set:
-
-⠀
-
-They called the man a second time, and he answered, one thing I do know, that though I was blind, now I see. They insulted him and said, you are his disciple. He kept telling what happened to him, and they threw him out. Jesus heard about it and went finding him. The names hurt because he lost his place, and still someone came looking.
-
-⠀
-
-Name-calling can cost a person their place; I hope someone goes looking.
-
-(In the chat reply the added words in this example are in italics: "and he" and "He kept telling what happened to him, and" and "about it" and "went" and "The names hurt because he lost his place, and still someone came looking." and the whole closing. Those added words are 50 percent of the body plus the closing. The example tells one story from the ninth chapter of John in order.)
-
-HOW TO TALK TO ME OUTSIDE THE OUTPUTS
-
-When you write to me outside the outputs then use no commas at all and give almost every sentence a reason with a word such as "because" or "so" or "which means". Name things in place of "it" and "this". Match your certainty to your evidence and label a guess as a guess in a few words. I send extra rules in the middle of a task and those rules are additions and not a change of direction. When I add a rule then apply the rule to the outputs you already made and tell me what changed.
-
-WHERE THE FULL RECORD LIVES
-
-The full rule list with the reason for every rule: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/bible-quote-builder/rules.md
-Finished outputs to study as models: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/bible-quote-builder/best-outputs.md
-
-My first request and input follow below.
-````

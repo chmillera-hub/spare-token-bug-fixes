@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fifty-second batch on who it's for:
+
+- **You weren't lying. You were paying:** it was what it cost to get back to her.
+- **It wasn't that there was no money for it:** there was no money for her.
+- **He spent all thirteen of them on staying alive until seven:** and then they wrote down that he couldn't.
+- **It costs a whole lot to not have nine dollars:** they went around and found everybody who'd got four.
+- **What it's made out of is you not getting up:** and it weighs about a pound.
+
 ## The hundred and fifty-first batch on doing it when nobody'd know:
 
 - **It was the town that wet itself:** she's got a body and it was working.

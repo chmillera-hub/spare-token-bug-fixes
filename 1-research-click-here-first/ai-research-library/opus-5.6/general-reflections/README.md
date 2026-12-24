@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [He said that he did it so that he could go home](he-said-he-did-it-so-that-he-could-go-home.md): He didn't do it. If he said so then he'd wait in there for a year. If he said that he did then he could go home on Tuesday.
+- [They fixed the streetlight the week that she moved](they-fixed-the-streetlight-the-week-that-she-moved.md): She'd called about that light for eleven years. It went in on a Thursday. The truck had her couch on it.
+- [What do you do with a day?](what-do-you-do-with-a-day.md): You've got a bed. It's yours from seven at night. At six in the morning you've got to be on the sidewalk with everything that you own. So what do you do with a day?
+- [The only store for eleven miles is a dollar store](the-only-store-is-a-dollar-store.md): There's no bread in it. There's a thing that's shaped like bread. It opened up across from the grocery and in about a year there wasn't any grocery.
+- [There's a curtain on the airplane](theres-a-curtain-on-the-airplane.md): They've got a bathroom up there and nobody's in it. There's a lady with a two-year-old who's got to go. It's a piece of blue cloth. It weighs about a pound.
 - [The bathroom key's on a hubcap](the-bathroom-key-is-on-a-hubcap.md): Restrooms are for customers only. It's nine blocks to the next one. There isn't a person alive who doesn't have to go.
 - [They buried him under a number](they-buried-him-under-a-number.md): There's a field at the edge of town with some little cement plugs in it. Each of them's got a number. Somebody's somebody is under every one.
 - [The meanest little word there is](the-meanest-little-word-there-is.md): It's got seven letters. It'll fit on a cookie. You could hold up a whole prison with it.
