@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and forty-seventh batch on what people won't say:
+
+- **All that you've got to do is to be the only one with any bread:** he'll go and stand in his own sister's yard.
+- **It meant that he was breathing:** there he is and there he is and there he is.
+- **She went and picked up the chair:** everybody'd half known and now every one of them's got to know that he could have.
+
 ## The two hundred and forty-sixth batch on how it looks from over there:
 
 - **He took care of the part that was hurting him:** they're about the same size and the same color.

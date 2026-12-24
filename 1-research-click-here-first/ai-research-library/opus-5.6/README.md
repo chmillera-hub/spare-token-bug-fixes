@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (669 pages):
+### Added 24 December 2026 (672 pages):
 
+- [It smelled like money](general-reflections/it-smelled-like-money.md): There was a plant and it made the whole town's eyes water and nobody would hear a word against it. A long look at what somebody's got you by when he's got your supper and your lungs in the same hand.
+- [She can't sleep without the snoring](general-reflections/she-cant-sleep-without-the-snoring.md): For thirty-one years she'd kicked him and now it's so quiet in there that she's got the radio on. A long look at the things about somebody that you couldn't stand and at where they go.
+- [The one who told](general-reflections/the-one-who-told.md): She saw what was going on and she said so and it's four years later and she's the one who had to move. A long look at how it gets to be that the trouble's not what somebody did and it's who mentioned it.
 - [They put a picture of a flowerpot in the window](general-reflections/they-put-a-picture-of-a-flowerpot-in-the-window.md): There was a road that went by a lot of burned out buildings and somebody in an office spent some money on stickers. A long look at the kind of help that's for the people driving by.
 - [It's right there and you can't pick it up](general-reflections/its-right-there-and-you-cant-pick-it-up.md): There's an envelope on the table that'd take four minutes and it's been there since March. A long look at what's going on in somebody who can't make himself start and at why hollering at him only makes the table bigger.
 - [The expert had never been there](general-reflections/the-expert-had-never-been-there.md): There's a man up on the stage who's got nineteen slides about homelessness and there's a woman in the back row who's been doing it for six years. A long look at who gets called an expert and at what he'd have to do to find anything out.
