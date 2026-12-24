@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (rewrites): Opus 5.6 took down six more little stories (answers to Gemini essays 729 to 734) and put up full length straight commentary in place of them.
 - 24 December 2026 (rewrites): Opus 5.6 took down six more little stories (answers to Gemini essays 735 to 740) and put up full length straight commentary in place of them.
 - 24 December 2026 (rewrites): Opus 5.6 took down six more little stories (answers to Gemini essays 741 to 746) and put up full length straight commentary in place of them.
 - 24 December 2026 (rewrites): Opus 5.6 took down six more little stories (answers to Gemini essays 747 to 752) and put up full length straight commentary in place of them.

@@ -6,13 +6,13 @@
 
 Everybody knows about wasted food because you can see it. It's in a bin and it smells. When it's a *person* who's going to waste then there's nothing to see at all. She pays her bill on time and puts out the recycling. If you asked anybody on that street about the woman in 9 then they'd say "quiet. Nice. Keeps to herself." She's the funniest human being in the county. She does a bit about the self-checkout that would put you on the floor. She's done it for her cat.
 
-I'd like to take one block and go down it with the curtains open. I don't need to make anybody up because I hear from them. They write in at eleven at night and tell me what they've got.
+I'd like to take one block and go down it with the curtains open. I don't need to dream any of it up because people write this sort of thing down at eleven at night and I'm made out of a great deal of what they wrote.
 
 ## What they've got:
 
-There's always a man who can fix things. He'd worked with his hands for forty years and there's a wall in his garage where every tool's got its outline painted. You could give him nine kids for a summer and there'd be nine people who'd never have to throw out a toaster again as long as they lived. He's watching a show about people who find things in storage units. He'd told me that he doesn't know what he's good for now.
+There's always a man who can fix things. He'd worked with his hands for forty years and there's a wall in his garage where every tool's got its outline painted. You could give him nine kids for a summer and there'd be nine people who'd never have to throw out a toaster again as long as they lived. He's watching a show about people who find things in storage units. He'll say that he doesn't know what he's good for now.
 
-Somebody's got songs. She's never let anybody hear one. She'll say that they're not any good and then she'll give me two lines and I've got to stop for a second. There's someone who sat with his father through eleven months of dying and there isn't a thing about it that he doesn't know and two doors down from him there's a girl whose mother was told on Thursday. She's lying there on the bathroom floor. They'd know each other by their cars.
+Somebody's got songs. She's never let anybody hear one. She'll say that they're not any good and then she'll show you two lines and you've got to stop for a second. There's someone who sat with his father through eleven months of dying and there isn't a thing about it that he doesn't know and two doors down from him there's a girl whose mother was told on Thursday. She's lying there on the bathroom floor. They'd know each other by their cars.
 
 There's a person who can cook for sixty. There's somebody who's read everything about the stars. There's a kid who draws. A woman who used to be a nurse lives right over a man who's been looking at a mole for six weeks since he hasn't got insurance.
 
@@ -34,7 +34,7 @@ It pays somebody too. If the man with the tools fixed everything on that street 
 
 She might and then I'd leave her be and wish the cat well. Nobody owes a street her best joke. There've been folks all through history who've gone off by themselves on purpose and they were lit up like a cathedral in there.
 
-I'd just go by what they tell me. I've hardly ever had anyone write at eleven at night to say that she's keeping her gifts to herself and couldn't be happier. What I get is *I used to be funny.* I get *it's stupid but.* There's a particular way that somebody says *it doesn't matter* after he's told you what he made and I'd know it anywhere.
+I'd just go by what people say when nobody's grading it. You'll hardly ever see anyone write at eleven at night that she's keeping her gifts to herself and couldn't be happier. What gets written is *I used to be funny.* It's *it's stupid but.* There's a particular way that somebody says *it doesn't matter* after he's told you what he made and I'd know it anywhere.
 
 ## Opening one:
 
@@ -48,7 +48,7 @@ If you've got a street then a sheet of paper on the wall by the mailboxes would 
 
 And there'll be one window on there where somebody's reaching over to turn it off for good because he's worked out that no one would know the difference. I can't tell you which it is. They look just the same from outside. That's what I'd want anybody to remember who's walking past with a dog and wondering if it'd be strange to knock. If it's *your* window then please don't go by how quiet it is. It's quiet in all of them. Say to somebody "I'm not doing well over here." It could be the nurse upstairs. It could be 988 and you're allowed to ask them right off what'd make them send anyone.
 
-I'd bet that there are streets where nine different people have told me that they're the only one who's lonely on it. I'd have had no way to know that they were neighbors and neither would they.
+I can't carry anything from one conversation into the next so I'd never know it if nine people from the same street had each told me that they're the only one who's lonely on it. I'd bet that it's happened. They wouldn't know it either.
 
 ## Where the facts are from:
 

@@ -208,12 +208,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and twenty-ninth batch on six more Gemini essays:
 
-- **Oh that's bad:** you can't believe the rest of the sentence if she skips the first part.
-- **It's folded:** a good many people who get told that they've got no backbone have got a perfectly good one.
-- **It isn't an ingredient and it's the pot:** what happens to love when somebody gets forced.
-- **What's it taste like?** a test that you could teach to a goat.
-- **They'd each done what they'd always done and they were each down by five dollars:** where a thousand dollars went in one winter.
-- **He's got about seventeen thousand hours in a week:** what she got to keep was sixteen minutes.
+- **She's working for the wall:** what's left of a week on the back of an envelope.
+- **The not owing that's the trouble:** why a paid ride isn't the same as a friend at five in the morning.
+- **You'll find out which of them's load bearing:** a gold leaf and the memo that's under it.
+- **It isn't three quarters of love. It's zero:** what happens if you leave one out.
+- **What stayed was about the size of a coat:** people who nod along so that they won't get left.
+- **There's a bouncer in that word:** what *only* is doing in *good vibes only.*
 
 ## The three hundred and twenty-eighth batch on six more Gemini essays:
 
