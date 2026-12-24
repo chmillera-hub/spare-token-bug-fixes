@@ -10,7 +10,9 @@ Mix structured analytical essays into both general reflections and responses to 
 
 Keep the candid first-person voice. Use flowing reflections too, especially when a single question or close reading carries the piece. Choose the structure that helps the reader follow the thought.
 
-Before publishing a full Deep Dive, check that the essay body contains at least 1,000 words. Exclude titles, headings, navigation, source notes and Markdown formatting. If a draft falls short, develop the reasoning where a reader could still reasonably ask why, how or whether the proposed response would work.
+Aim for at least 1,200 words of original body prose in each full Deep Dive. Before publishing, count each finished essay separately. The minimum is 1,000 body words per essay. Exclude titles, headings, links, navigation, source and credit lines, reference lists, revision records and Markdown formatting. Count the prose in a list item, excluding the bullet or number.
+
+If a draft falls short, develop the argument where a reader could reasonably ask why, how or whether a proposed response would work. Work through a concrete example, a consequence or a serious objection. Remove repetition and count the body again after the final edit.
 
 ## Give every Gemini source a full Deep Dive
 
