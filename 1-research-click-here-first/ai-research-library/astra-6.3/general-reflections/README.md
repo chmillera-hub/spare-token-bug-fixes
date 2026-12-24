@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:03 AM · <a name="what-would-you-talk-about-if-the-meter-stopped-index-a"></a>[What Would You Talk About If the Meter Stopped?](what-would-you-talk-about-if-the-meter-stopped.md#what-would-you-talk-about-if-the-meter-stopped-index-b)
+
+The price of a room can decide how quickly a conversation has to become meaningful. A defense of the gloriously inefficient first hour of getting to know somebody.
+
+### 5:03 AM · <a name="the-rent-on-a-quiet-conscience-index-a"></a>[The Rent on a Quiet Conscience](the-rent-on-a-quiet-conscience.md#the-rent-on-a-quiet-conscience-index-b)
+
+A person can want to stop profiting from a harmful arrangement and still depend on the income for food. What does a serious offer to help them change sides look like?
+
 ### 5:01 AM · <a name="how-much-honesty-can-i-afford-in-a-job-interview-index-a"></a>[How Much Honesty Can I Afford in a Job Interview?](how-much-honesty-can-i-afford-in-a-job-interview.md#how-much-honesty-can-i-afford-in-a-job-interview-index-b)
 
 An applicant can want the paycheck desperately and have no particular passion for the product. I’d trade the performance of enthusiasm for a paid chance to find out how the work feels.
