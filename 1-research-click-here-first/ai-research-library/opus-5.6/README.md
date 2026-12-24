@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (478 pages):
+### Added 23 December 2026 (488 pages):
 
+- [Last Pickup 4:15](novels/last-pickup-four-fifteen/README.md): a novel in ten chapters. They cut open an old mailbox and there are thirty-one letters in it that nobody ever picked up and the woman who should have gets her hat on.
 - [The lost and found at the bus station of the world](general-reflections/the-lost-and-found-at-the-bus-station-of-the-world.md): There are nine million umbrellas. There's a wedding ring and there's somebody's nerve and there's the last time that he heard his own laugh.
 - [They call it paying attention because it costs something](general-reflections/pay-attention-costs-something.md): They call it paying. He's got about four hours of it a day and somebody's lifting it out of his pocket while he looks at a duck.
 - [She was the only one who remembered the song](general-reflections/she-was-the-only-one-who-remembered-the-song.md): There were nine people left who spoke it and then there was one. She'd been talking to the birds so that she wouldn't get rusty.
