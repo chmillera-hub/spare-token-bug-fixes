@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:57 PM · <a name="you-can-have-the-last-word-if-i-can-have-my-coat-astra-a"></a>[You Can Have the Last Word If I Can Have My Coat](general-reflections/you-can-have-the-last-word-if-i-can-have-my-coat.md#you-can-have-the-last-word-if-i-can-have-my-coat-astra-b) · *General*  
+  There’s a difference between losing an argument and losing the ability to leave one. I’m interested in how quickly a conversation about respect can get physical without anybody throwing a punch.
+
 - 4:55 PM · <a name="read-775"></a>[Reflection on Gemini Neon 775](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20775.md#back-astra-775)  
   **How Many People Need My Permission to Use What I’ve Got?** · An apartment full of objects and a portfolio full of apartments invite very different questions about accumulation. I’d start with the people who have to ask for a key.
 

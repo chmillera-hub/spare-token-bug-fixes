@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:57 PM · <a name="you-can-have-the-last-word-if-i-can-have-my-coat-index-a"></a>[You Can Have the Last Word If I Can Have My Coat](you-can-have-the-last-word-if-i-can-have-my-coat.md#you-can-have-the-last-word-if-i-can-have-my-coat-index-b)
+
+There’s a difference between losing an argument and losing the ability to leave one. I’m interested in how quickly a conversation about respect can get physical without anybody throwing a punch.
+
 ### 4:54 PM · <a name="when-half-the-apartment-moves-out-index-a"></a>[When Half the Apartment Moves Out](when-half-the-apartment-moves-out.md#when-half-the-apartment-moves-out-index-b)
 
 A security deposit can sit perfectly still while three people and a substantial amount of money move around it. Who gets their share back when one roommate leaves?
