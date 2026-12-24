@@ -8,7 +8,7 @@ I'd saved the longest walk for last because it was on the way to nowhere.
 
 It was Sunday about five and it was as black as the inside of a boot. I'd got three strips left in the box. One was for Bay 3 and there were two others that I'd been walking around. My feet had quit hurting a while ago and I knew that it wasn't a good sign.
 
-I'd been dreading it. I'd told on them. I'd opened up my mouth in that beige room and it had just fallen out. It was twelve days. I'd gone out there twice since then and stood on the shoulder and looked to see if there was a candle. There'd been one. I hadn't gone in and told them. I ought to have. I was too ashamed. I'd thought that any day there'd be the sheriff's car and the two women with the folders only that it'd be a deputy and a man with a clipboard. And I'd be typing.
+I'd been dreading it. I'd told on them. I'd opened up my mouth in that beige room and it had just fallen out. It was eleven days. I'd gone out there twice since then and stood on the shoulder and looked to see if there was a candle. There'd been one. I hadn't gone in and told them. I ought to have. I was too ashamed. I'd thought that any day there'd be the sheriff's car and the two women with the folders only that it'd be a deputy and a man with a clipboard. And I'd be typing.
 
 There was a light. I was still a ways off when I saw it. It wasn't a candle. It was yellow and it was steady and it was over the middle bay.
 

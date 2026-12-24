@@ -60,7 +60,7 @@ You could've heard the snow.
 
 I turned the thing over. My hand was shaking so that I had to hold it against the stand.
 
-"It was two hundred and ninety-seven" I said.
+"There are two who I haven't gotten to yet" I said. "I've asked two hundred and ninety-five. And it was two hundred and ninety-five."
 
 Nobody moved.
 
@@ -83,3 +83,5 @@ It was twenty past nine. It'd dropped to eleven below.
 [Back to A Door for Bay Three](the-fifteenth-question-30-a-door-for-bay-three.md)
 
 [The front of the book](README.md)
+
+[On to Ten Minutes to Three](the-fifteenth-question-32-ten-minutes-to-three.md)

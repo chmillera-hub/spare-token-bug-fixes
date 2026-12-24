@@ -32,7 +32,7 @@ He'd changed. I ought to say so. He'd stopped sitting in the car. I'd turn up on
 
 "I'm not supposed to say." He'd rubbed his eyes. He looked as if he hadn't been sleeping. "One of them's local" said Curtis.
 
-I'd got three doors left on the list by the Wednesday. One of them was a cabin up past the quarry and there wasn't anybody there and there'd been nobody for years. One was a woman who told me to go to the devil. I'd put *Declined* in the margin.
+I'd got three doors left on the list by Wednesday the ninth. One of them was a cabin up past the quarry and there wasn't anybody there and there'd been nobody for years. One was a woman who told me to go to the devil. I'd put *Declined* in the margin.
 
 The last one was 1A at the Marchand Arms. I'd been putting it off. The name on the card in the slot was T. MARCHAND. I'd always supposed that it was the office.
 

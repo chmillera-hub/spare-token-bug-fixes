@@ -41,5 +41,9 @@ It's about food and heat and who's got the keys and it's about what it'd take fo
 - [Forty-One Strips](the-fifteenth-question-29-forty-one-strips.md)
 - [A Door for Bay Three](the-fifteenth-question-30-a-door-for-bay-three.md)
 - [I Can Add](the-fifteenth-question-31-i-can-add.md)
+- [Ten Minutes to Three](the-fifteenth-question-32-ten-minutes-to-three.md)
+- [What's the Address?](the-fifteenth-question-33-whats-the-address.md)
+- [Who Got Up](the-fifteenth-question-34-who-got-up.md)
+- [Are You Dead?](the-fifteenth-question-35-are-you-dead.md)
 
 *Harlan Gap's made up and so's everybody in it and so's the form. When people have been asked how many others they could call in a crisis a good many of them really have said none. I know that and I didn't look it up.*
