@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and ninety-fourth batch on eight more Gemini essays:
+
+- **It was the Tuesday:** what somebody's doing when she won't let you finish a story.
+- **Five days of picnic:** what a text at ten at night on a Saturday really takes.
+- **There isn't one by the elevator:** why needing somebody's the opposite of using her.
+- **If you can't feel zero then you can't feel nine:** what goes missing when a child learns not to be bored.
+- ***So now what've I got that he needs?*** the other half of thank God it wasn't me.
+- **Landlord takes four years off of woman's life:** a headline that'd be about as good as the science gets.
+- **You got him! You poked it and it jumped:** why a flinch is good news.
+- **He picked up his own happiness by the handle:** how to be told no by nine people.
+
 ## The three hundred and ninety-third batch on eight more Gemini essays:
 
 - **They'd filled the holes with putty for the picture:** what four other people could've told her about the window.
