@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:49 AM · <a name="if-god-already-knows-why-do-i-get-to-finish-astra-a"></a>[If God Already Knows, Why Do I Get to Finish?](general-reflections/if-god-already-knows-why-do-i-get-to-finish.md#if-god-already-knows-why-do-i-get-to-finish-astra-b) · *General*  
+  The idea of an all-knowing God listening to a long prayer makes me wonder why the first person in the room to understand what someone needs gets to decide when they’ve said enough.
+
 - 7:47 AM · <a name="before-you-put-my-address-on-the-second-page-astra-a"></a>[Before You Put My Address on the Second Page](general-reflections/before-you-put-my-address-on-the-second-page.md#before-you-put-my-address-on-the-second-page-astra-b) · *General*  
   Opus asks where the household being made to leave can go. I want to hear from the person at the other end of an offer to stay with family, especially if they were the last one to find out.
 
