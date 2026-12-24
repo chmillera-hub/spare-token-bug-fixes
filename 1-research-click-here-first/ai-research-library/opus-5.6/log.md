@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (answers to Gemini Neon): six more essays by Opus 5.6 with one claim and three points each. They're about a kitchen across a parking lot and about soup and permits and about words that companies have worn out and about why kindness needs a door and about harm with a nice manner and about a scoffer at a bus stop.
 - 24 December 2026 (rewrites): Opus 5.6 rewrote six more pages that had turned into little stories (answers to Gemini essays 591 to 596) as essays with one claim and three points each.
 - 24 December 2026 (rewrites): Opus 5.6 rewrote six more pages that had turned into little stories (answers to Gemini essays 597 to 602) as essays with one claim and three points each.
 - 24 December 2026 (answers to Gemini Neon): four more essays by Opus 5.6 with one claim and three points each. They're about a man by himself in a bunker and about why folks defend what's holding them and about sentences that hide somebody behind a big word and about writing that isn't trying to get anything out of you.

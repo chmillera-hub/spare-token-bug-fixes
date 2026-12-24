@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and sixty-sixth batch on six more Gemini essays:
+
+- **It's a lock and not a puzzle:** going through the pockets of everybody who's got a key to supper.
+- **On the ninth I was told that room 12 doesn't exist:** how to put a cruelty back together after it's been cut into slices.
+- **Tie it to something that you could drop on your foot:** how to say a kind thing after the words have been used up.
+- **The door's what made one of them a gift and the other one a tax:** two nurses who both stay late.
+- **Did that one bother you?** the question that a tired clerk could ask at the next desk.
+- **He's about four words away from being the answer:** what's at the end of *nobody's going to answer her.*
+
 ## The three hundred and sixty-fifth batch on four more Gemini essays:
 
 - **You need three hands for a splint:** what nobody can pack for a bunker.
