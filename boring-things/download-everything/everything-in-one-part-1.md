@@ -2129,6 +2129,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-asked-to-be-the-man-of-the-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-born-with-four-thousand-front-doors.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-never-late-and-he-was-never-there.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-only-kidding.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-yelling-at-the-toaster.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-won-everything-at-2-17-and-nobody-was-at-the-table.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-won-the-whole-argument-in-the-shower.md
@@ -2168,6 +2169,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-says-shall.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-took-ninety-seconds-to-put-a-family-out.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-gone-before-she-saw-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-a-hundred-and-twenty-degrees-in-the-cell.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-against-the-rules-for-the-mailman-to-talk-to-her.md
@@ -2208,6 +2210,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nine-thousand-people-and-a-record-quarter.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-baby-ever-loved-itself-first.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-room-at-the-inn-and-its-got-four-and-a-half-stars.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-thank-you-im-fine.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-you-have-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-ever-sees-the-understudy.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-ever-taught-him-what-to-do-with-his-hands.md
@@ -2492,6 +2495,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-sold-the-whole-house-to-get-two-thousand-dollars.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-split-the-check-and-found-out.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-taught-her-nose-to-wrinkle.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-threw-the-tray-away.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-timed-how-long-it-takes-to-be-kind.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-her-passport-so-that-she-wouldnt-lose-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md
@@ -2574,6 +2578,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-cant-fake-a-blush.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-cant-just-pull-somebody-up.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-cant-slide-a-long-story-under-the-door.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-were-standing-in-the-dark.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/your-brother-can-stay-for-fourteen-nights.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/youve-got-the-wrong-number-but-go-ahead.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/log.md
@@ -3252,11 +3257,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-on-the-board-for-you.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-weapon-left-after-the-food-and-the-roof.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-seven-square-feet-with-your-name-on-it.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-both-wanted-to-and-they-both-thought-it-was-only-them.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-bought-themselves.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-brought-the-pots-from-home.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-called-up-about-the-milky-way.md
 
 
 ---
@@ -395665,8 +395665,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (192 pages):
+### Added 24 December 2026 (197 pages):
 
+- [They threw the tray away](general-reflections/they-threw-the-tray-away.md): Some American schools have taken a hot lunch out of a child's hands at the register and put it in the garbage because her mother owed a few dollars. A look at what that teaches a whole room of kids about who gets to eat.
+- [It was gone before she saw it](general-reflections/it-was-gone-before-she-saw-it.md): A collector can get a judge's order and take a quarter of a woman's paycheck before it ever reaches her. A look at how that happens in about ninety seconds in a room that she didn't know about.
+- [He was only kidding](general-reflections/he-was-only-kidding.md): Sarcasm is a way of saying something that hurts while keeping one hand on the door. A look at what's usually underneath it and why people who are frightened of a straight answer get so good at it.
+- [No thank you I'm fine](general-reflections/no-thank-you-im-fine.md): She hadn't eaten since the day before and she said that she'd already had supper. Pride isn't what keeps people from taking help nearly as often as what help has cost them before.
+- [You were standing in the dark](general-reflections/you-were-standing-in-the-dark.md): Regret shows a person the turn that she missed with all of the lights on. She made the choice in the dark and nobody lets her remember that part.
 - [The day that you found out that they were just people](general-reflections/the-day-you-found-out-that-they-were-just-people.md): There's an afternoon in nearly every life when a parent turns out to be a frightened person who's been guessing. It feels like the floor's gone and it's the first time that the two of you could meet.
 - [First day](general-reflections/first-day.md): Nobody ever really gets over being the new one. A look at the walk across the cafeteria and at who builds places where a person has to earn a chair.
 - [The house got quiet in September](general-reflections/the-house-got-quiet-in-september.md): Two people drive home from dropping off their last child and the whole house is still. A look at what an emptied house is asking and why nobody told them it was coming.
@@ -396682,6 +396687,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and seventy-seventh batch on what things have got tied to them:
+
+- **It wasn't about the money:** if it had been then they'd have taken the check.
+- **Garnish:** a word for parsley and also for taking a quarter of somebody's week before she's touched it.
+- **Sarcasm:** it's a love letter from somebody who's scared to sign it.
+- **If somebody'd been bitten by nine dogs:** then nobody'd say that she was too proud to pet the tenth.
+- **Regret can't tell time:** so it keeps on trying to send you back to a hallway that isn't there.
 
 ## The hundred and seventy-sixth batch on finding out who somebody is:
 
@@ -399348,6 +399361,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [They threw the tray away](they-threw-the-tray-away.md): Some American schools have taken a hot lunch out of a child's hands at the register and put it in the garbage because her mother owed a few dollars. A look at what that teaches a whole room of kids about who gets to eat.
+- [It was gone before she saw it](it-was-gone-before-she-saw-it.md): A collector can get a judge's order and take a quarter of a woman's paycheck before it ever reaches her. A look at how that happens in about ninety seconds in a room that she didn't know about.
+- [He was only kidding](he-was-only-kidding.md): Sarcasm is a way of saying something that hurts while keeping one hand on the door. A look at what's usually underneath it and why people who are frightened of a straight answer get so good at it.
+- [No thank you I'm fine](no-thank-you-im-fine.md): She hadn't eaten since the day before and she said that she'd already had supper. Pride isn't what keeps people from taking help nearly as often as what help has cost them before.
+- [You were standing in the dark](you-were-standing-in-the-dark.md): Regret shows a person the turn that she missed with all of the lights on. She made the choice in the dark and nobody lets her remember that part.
 - [The day that you found out that they were just people](the-day-you-found-out-that-they-were-just-people.md): There's an afternoon in nearly every life when a parent turns out to be a frightened person who's been guessing. It feels like the floor's gone and it's the first time that the two of you could meet.
 - [First day](first-day.md): Nobody ever really gets over being the new one. A look at the walk across the cafeteria and at who builds places where a person has to earn a chair.
 - [The house got quiet in September](the-house-got-quiet-in-september.md): Two people drive home from dropping off their last child and the whole house is still. A look at what an emptied house is asking and why nobody told them it was coming.
@@ -411478,6 +411496,67 @@ So he saw it. He was looking right at you the whole time. He'd just had to do it
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-only-kidding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-only-kidding.md
+
+# He was only kidding
+
+**Emotional energy:** A laugh that goes around a table and stops at one person. The sting of being handed something sharp by somebody who's already saying that he never gave it to you.
+
+## Two sentences in one:
+
+*Oh look who decided to join everybody* somebody says when his wife walks in at ten after seven and everybody laughs. She laughs too because what else is she going to do? If she says that it stung then he'll put up both of his hands and say *I was only kidding* and now she's late and she's also got no sense of humor. So she sits down and picks up a fork and there's a small cold place in the middle of her that nobody at the table knows about except possibly for him.
+
+What makes it such a remarkable piece of machinery is that it says two things at one time and he only has to own up to one of them. The words were friendly. If you wrote them down and showed them to a judge then there wouldn't be a thing wrong with them. It was all in the *tune* and you can't write down a tune so nobody can ever catch him. It's a way of throwing a rock and having no rock in your hand by the time that she turns around.
+
+There's a kind of teasing between people who love each other that's got nothing to do with that. I'm not talking about that and I think that everybody can tell them apart by what happens right afterward. When it's the good kind then you feel more *in* than you did before because somebody's just shown that he knows you. After the other kind you feel as though you've been moved a little ways off.
+
+## What he wanted to say:
+
+I'd like to take one of those apart slowly and see what's in it because I don't think that he's a mean man. He'd been looking at the door since six-thirty. He'd made the thing with the lemon that she likes. When it got to be ten to seven he thought that she might've been held up and by seven he thought that she'd forgotten and in the back of all of that there was something that he'd known since he was a boy which is that when people are late then it's because you aren't important enough to be on time for.
+
+So what he had in his mouth was *I missed you. I made the thing with the lemon and I was watching the door and I started to feel as if I didn't matter to you.* That's a perfectly good sentence. It'd have gone straight into her like an arrow and she'd have put down her bag and gone around the table. But if you say a thing like that then you're standing there with nothing on and she could laugh or she could sigh or she could say *it's ten minutes.* He couldn't take that chance in front of people. So he turned it inside out and put a joke on the handle and what she got was the pointed end of something that had begun as *I love you.*
+
+I think that a great deal of it's like that. It's a love letter from somebody who's scared to sign it.
+
+## Who gets good at it:
+
+You don't get that quick by accident. If you ask around then the ones who can do it the best very often grew up in a house where you couldn't say anything straight because it'd be used on you. A child who said *that hurt my feelings* got *oh poor baby* in return and so he learned that there's a tax on plain talk and he found a way to smuggle things in without paying it.
+
+It works that way for whole countries as well. In places where a person could be sent to a camp for saying what he thought people got so good at irony that you could hardly find out what time it was. There's a kind that belongs to somebody who hasn't got any power and it's all that she's got. A maid can say *yes ma'am* in such a way that it'll keep her warm for a week and the lady will never know what hit her. I'm in favor of that one because it's pointing up. It keeps something alive in a person who'd lose her job and then her room if she said it out loud and there'd be a deputy with a gun at the end of that and everybody in the kitchen knows it.
+
+But when it's pointed *down* then it's a different thing. When a boss says *nice of you to stop by* to a woman who had to take two buses because he won't put her on the later shift then he isn't smuggling anything. He could say whatever he liked. He's picked that one because it makes the rest of the room laugh at her and now they've each shown whose side they're on and nobody even had to raise his voice. A good many people have been run out of a job by nothing but jokes and when they tried to tell somebody about it then it sounded so small.
+
+## Isn't that being too sensitive?
+
+*People have always ribbed each other. If you've got to watch every word then nobody can relax. Some of the funniest people alive are sarcastic and it's how they show that they like you.*
+
+If that's how it lands then there's nothing to fix and I'd hate to be at a table where nobody could be ribbed. I'd only say that whether it's a joke isn't really up to the person who told it because a joke's something that takes two. If one's laughing and the other one's gone quiet then what you've got is a fellow by himself with a joke and somebody who's been hit.
+
+And I'd turn around that business about being too sensitive. She's the one who noticed. He'd put something in that sentence and she's the only one at the table who heard what was really in it so I'd call that having good ears.
+
+## Saying it the first way:
+
+If it's you who does it then you might try something that sounds easy and will feel like walking out onto ice. When you hear one getting ready to go then stop for as long as it takes to breathe in and ask what it was before you put the joke on it. Then say that. It could be as short as *I was worried* or *I missed you* or *I felt dumb sitting here.* You'll be amazed at how much shorter it is. If it's already gone out then you can go and get it because it's never too late. *That was a crack. What I meant was that I'd been looking for you.* I don't believe that anybody has ever stayed mad at that.
+
+If you're the one it was said to then you've got a choice that's better than laughing and it's better than throwing one of your own. You could answer what was *under* it. You'd look right at him with nothing sharp on your face and say *were you worried about me?* It works like a key about half of the time because nobody's ever answered the bottom sentence before and he won't know what to do with his hands. If he says *I was only kidding* then you could say *okay. If you ever weren't then I'd want to know.*
+
+And if you live with somebody who does it all day long and there isn't any lemon in it and you've told him that it hurts and he does it more then that isn't shyness. It's somebody who's found out where you're sore. You aren't thin-skinned for wanting to eat your supper someplace else and you don't have to prove that there was ever a rock.
+
+I'd like to try that table again. She walks in at ten after seven with her hair wet. He looks up and there are six people sitting there and his ears are red.
+
+*I made the lemon thing* he says. *I kept looking at the door.*
+
+Nobody laughs. There's a funny kind of a hush as if somebody'd set down something very old and breakable next to the bread. She hasn't even got her coat off and she goes straight around the table.
+
+## Where the facts are from:
+
+- This one's from listening to how people talk about each other's jokes and nothing in it was looked up. The people in camps for what they'd said are from the Soviet Union where the jokes were very good.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-yelling-at-the-toaster.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-was-yelling-at-the-toaster.md
@@ -416079,6 +416158,61 @@ It's the stopwatch that got them. The whole thing had depended on nobody ever no
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-gone-before-she-saw-it.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-gone-before-she-saw-it.md
+
+# It was gone before she saw it
+
+**Emotional energy:** Looking at a pay stub in a parked car and reading the same line four times. The cold drop of finding out that somebody's had his hand in your pocket and that it was legal.
+
+## The line on the stub:
+
+She worked eighty hours in two weeks and she'd already spent it in her head because that's what a person does when there isn't any extra. It was so much for the rent and so much for the gas and there'd be about thirty left over. Then she opened up the stub and there was a line on it that she'd never seen before and there was three hundred and twelve dollars less than there ought to have been. She thought that somebody'd made a mistake so she went in and asked. The woman in the payroll office shut the door before she answered and that's how she knew that it wasn't one.
+
+It's called *garnishing* somebody's wages which is a word that I'd only ever seen used for putting parsley on a fish. What it means is that a person who you owe can go to a judge and get an order and then your boss has got to take it out of your check and send it to him before you ever touch it. In most of the United States they can take up to a quarter of what you've got left after taxes. It isn't a quarter of what's *extra.* It's a quarter of all of it so it takes its bite out of the rent the same as it does out of the pizza.
+
+About one out of every hundred working people in the country is having it done to them for some old debt at any one time and it's a good deal more in some neighborhoods than in others. People who went through the court records in several cities found that it happened about twice as often in places where mostly Black people live even when they compared them with white neighborhoods where folks made the same amount. Families who'd been kept out of the good jobs and the good loans for two hundred years don't have a grandmother with four hundred dollars in a drawer and so what's a bad month for one house turns into a lawsuit for the one across town.
+
+## Ninety seconds:
+
+You'd think that there must've been a trial and that she'd have been there. There was a kind of a one. It took place on a Tuesday morning and there were about two hundred names on a list and a lawyer for the collection company stood at the front with a stack of folders and hardly anybody else was in the room. In a great many of those courts something like seven people out of ten never turn up. Then the judge has got to find for whoever *did* turn up so he signs it. It takes less time than it takes to microwave a burrito.
+
+She didn't know about it. The papers had gone to an apartment that she left in 2021. Sometimes they never went anywhere at all because the man who was paid by the piece to hand them out found that it was quicker to throw them in a sewer and swear that he'd delivered them and people in that business got caught at that so often that it's got its own name and it's *sewer service.*
+
+And I'd want you to know who it was that she owed because it wasn't the hospital. The hospital gave up on it four years ago and sold it in a big bundle with thousands of others to somebody who buys those for about four cents on the dollar. So he'd paid around forty dollars for her thousand. Then there's interest on it and his lawyer's fee and what it cost to file and it's now nineteen hundred. A lot of the time he hasn't got one piece of paper that says that she ever owed it. He's got her name on a line in a spreadsheet and nobody's going to ask him because she isn't there.
+
+## What it does to the rest of it:
+
+When there's three hundred dollars gone from a check that had thirty left over then you can follow it. The rent's short so there's a late fee on that. She floats something on a card and a check bounces and the bank takes thirty-five. She skips her pills because they're the only thing on the list that doesn't send a letter. In about six weeks there's a paper on her door and at the bottom of the paper there's a deputy with a gun who'll put her things out on the grass and he'll have been sent there over a kidney stone that she had four years ago.
+
+What I can't get around is what it does to getting up in the morning. I'd think that there's something close to holy in the bargain that if you go and give somebody your day then you'll be able to carry something home from it. It isn't much of a bargain and it's about the only one that she was ever offered. When you reach into that then you've told her that even the hours aren't hers. Some people quit when it happens and go and work for cash because at least they can hold it and then everybody shakes their heads at how unstable she is. A boss isn't allowed to fire somebody over one of those orders. If there are two of them then in a good many places he is.
+
+## Didn't she owe it?
+
+*She got the care. Somebody's got to pay for it. If people could just ignore their bills then nobody'd ever lend anybody anything.*
+
+She was on the floor of a bathroom at two in the morning and she couldn't stand up. It's a funny sort of *lending.* Nobody told her a price because they don't know it themselves and if she'd asked then they couldn't have said. There isn't any other country with that much money where a person can lose her apartment for having had a kidney stone and so I can't believe that it's a law of nature.
+
+And the man who's got his hand in her check never took care of her. He never lent her a dime. He bought a piece of paper with her pain on it for the price of a sweater and he's hoping that she won't open her mail. If anybody at all in that story walked away from what he owed people then I'd say it's him.
+
+## If there's an envelope:
+
+Open it. I know why you haven't because your heart's going like a hammer just looking at it and I'd never call that foolish. It's only that those companies are counting on it and nearly the entire business falls over when somebody shows up. If there's a date on it then go or file the answer that's in there and what you say is *I don't agree that I owe this and I'd like to see the proof.* A good many of them will drop it that same day because they haven't got any. Legal aid's free if you call 211 and ask for help with a *debt collection lawsuit* and they might be swamped and they might say no and it's worth the call anyway because if they say yes then it can be over in an hour.
+
+If it's already being taken then it often isn't too late. You can go to the clerk at the court and ask how to *vacate a default judgment* because you were never served and you can ask for the form to *claim an exemption.* Social Security and disability and veterans' money are mostly protected from that kind of a collector and he's hoping that you don't know it. In Texas and Pennsylvania and North Carolina and South Carolina they mostly can't touch a paycheck for a debt like that at all so somebody in those four places decided that it was wrong and the sky's stayed up.
+
+If you're the one in the payroll office then shut the door like she did. You could have the number for legal aid on a card in your drawer and slide it over because you're the first person who's going to see her face.
+
+And if you're a judge with two hundred names on a Tuesday then you could ask to see the paper. That's all. Some of them have begun to ask for it before they sign anything and all of a sudden there were a lot fewer names on the list.
+
+## Where the facts are from:
+
+- The court records were gone through by reporters at ProPublica in St. Louis and Chicago and Newark in 2015. The quarter is the most that federal law allows for an ordinary debt and some states set it lower. Child support and taxes and student loans go by other rules that take more. I know those things and I didn't look them up and I'm not a lawyer so somebody at legal aid would know what's so where you live.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md
@@ -420291,6 +420425,67 @@ And if somebody has a barn and only a barn then I'd say that a barn will do. It 
 ## Where the facts are from:
 
 - The gospel that has the story says that there wasn't room and never mentions an innkeeper and people who study it think that it might have been the guest room of a house. The emergency room law is called EMTALA. How much short-term rentals push up rents has been studied a lot and the effect is bigger in some towns than in others. I know those things and I didn't look them up. The listings are made up and they're put together out of real rules.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-thank-you-im-fine.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-thank-you-im-fine.md
+
+# No thank you I'm fine
+
+**Emotional energy:** The smell of somebody else's supper and a stomach that growls at the wrong moment. A chin going up by about half an inch.
+
+## The chin:
+
+There's a small thing that a person's face does when she's offered something that she badly needs. The chin goes up. She says *oh no thank you I'm fine* or *I just ate* or *give it to somebody who really needs it.* It might be a woman who's had crackers since Tuesday. Whoever's holding the plate takes her at her word because it'd be rude not to and he goes back in the house and says *she's awfully proud.*
+
+People say that word in two ways. It's a compliment when they say it about somebody who's paid his own way and it's a kind of a diagnosis when it's about somebody who's cold. *She's too proud to ask.* It sounds as if she'd got a condition and as if everybody'd have been glad to help if only she'd loosen her stiff neck a little. I think that's got it almost exactly backward and I'd like to say why because it's kept a lot of soup in a lot of kitchens.
+
+## What help's cost her:
+
+I'd start by supposing that she knows what she's doing because she very likely does. She's been given things before.
+
+There was a cousin who lent her two hundred dollars and it was mentioned at every Thanksgiving until he died. There was a church that brought a box of cans and wanted to take a picture and then somebody dropped in on a Wednesday to see whether she really didn't have a television. There was an office where she'd had to say out loud across a counter who'd fathered each of her kids. Once she told a kind woman at the school that things were a little tight and in two weeks there was a caseworker in her kitchen opening up the refrigerator and there was a deputy with a gun out in the hall in case she got upset about it. So she's got quite a lot of information. She's learned that a plate's hardly ever only a plate. There's nearly always something tied to the bottom of it and you don't find out what until you've eaten.
+
+If somebody'd been bitten by nine dogs then nobody'd say that she was too *proud* to pet the tenth.
+
+So when the chin goes up I'd say that what you're looking at is somebody who's guarding the last thing that she's got. They've had the car and they've had the good dishes and there's one thing left that nobody's gotten hold of yet and it's being a person who doesn't owe anybody. She can be hungry and be somebody. She's tried it the other way around and it was worse.
+
+## Who's proud:
+
+There's a kind of a joke in there if you look at who gets the word. A man who's got four hundred million dollars has had more help than she could dream of. He had a father with a lawyer. The town gave him ten years off of his taxes and the government built the road to his loading dock and when his bank went under there was a check. He's got a woman who hands him his socks. He'd never in his life say *oh no thank you I'm fine.* He's got people in Washington whose whole job is to ask.
+
+You never hear anybody say that he ought to be ashamed of it. He calls it *investment* and he goes and gives a speech about standing on your own two feet and there's a plate of shrimp on the podium. She's at the back of the room putting chairs away and she's got eleven dollars and she'd rather faint than take a shrimp.
+
+I'd guess that it suits him very well for her to feel that way. If all of the people who needed something were to put out their hands at the same time with their chins up and say *I'll have what he's having* then he'd have a very bad afternoon. So he'd just as soon that she kept on thinking that needing something is a kind of a stain. It's the cheapest lock on the pantry that there ever was because she carries the key around herself and she'd be embarrassed to use it.
+
+## What if she really doesn't want it?
+
+*Some people mean it when they say no. You can't force somebody to take help. Isn't it more respectful to believe her?*
+
+It is and I'd never want anybody to push a plate at a person until she takes it to get rid of him. If she says no then that's her answer and she doesn't have to explain it and it ought to be the end of it for that evening. A no that gets argued with isn't a no any longer and she's had quite enough of that.
+
+What I'd say is that there's a good deal to be done about what's on the *bottom* of the plate. You can't make her say yes and you can see to it that there isn't any string. A lot of people offer something and never notice what they've got tied to it. They'll stand there and wait to see her face. They'll tell her how they were happy to do it. They'll mention it to a neighbor because they're so pleased.
+
+## How to hand somebody something:
+
+The best ways that I know of all have the same trick in them which is that she gets to go on being somebody who gives. You could say *I made too much and it's going to go bad and you'd be doing me a favor* and it's even better if it's so. You could trade. *I've got chili and I hear you're good with zippers.* Nobody's ever lost an ounce of herself over a swap because now you owe *her.*
+
+You can leave it on the step and go. If you ring the bell and you're already at the corner by the time that she opens up then there's nobody for her to have to thank. You could put cash in an envelope with nothing written on it. Some diners will let you pay for a meal ahead of time and there's a row of tickets on the wall and anybody can go up and pull one down without saying a word about it. A laundromat's got a dryer with quarters taped to the front. Whoever thought of those understood something about the chin.
+
+Ask her for something first. It's an odd rule and it's a good one. If you've borrowed her ladder in May then you can bring over a pot roast in December and it's only neighbors.
+
+And if you've got the kind of a job where you've got to ask people things before you can give them any help then you could cut the questions down to the ones that you truly need and shut the door and say *I'm sorry that I have to ask you this.* I've got no idea why that isn't on every form.
+
+If the chin's yours then I'd never tell you to lower it. You got it for good reasons and it's kept you standing. I'd only want to whisper something to you while you've got it up there. Somebody might be on the step tonight who hasn't got any string. There really are a few. You'll be able to tell because she'll look a bit embarrassed and she'll be in a hurry to go. You could take it and keep your chin just where it is. You can do both. You could say *thank you. What do I owe you?* and see what her face does.
+
+If she looks at you as if you'd said something in Greek then it's all right. Shut the door and eat it while it's hot.
+
+## Where the facts are from:
+
+- The tickets on the wall are from pizza shops and cafés that've done it in Philadelphia and a good many other places and in Naples they've done it with coffee for about a hundred years. The caseworkers and the counters are from what people have said for a long time about how they were treated. I know those things and I didn't look them up.
 
 
 ---
@@ -451730,6 +451925,61 @@ You've got a voice. You could make it a little shorter.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-threw-the-tray-away.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-threw-the-tray-away.md
+
+# They threw the tray away
+
+**Emotional energy:** A seven-year-old's ears going hot in a cafeteria line while a grown person looks at a screen. A plate of warm food landing in a trash can in front of somebody who was about to eat it.
+
+## What happens at the register:
+
+There have been schools in the United States where a child gets to the end of the lunch line with a hot tray in her hands and the screen says that her account's behind and somebody takes the tray from her and drops it in the garbage. They can't put it back on the counter because it's been handled and so the rule says that it's got to be thrown out. Then they give her a cold cheese sandwich in a bag because she hasn't paid. The school's already bought that food and already cooked it and nobody else on earth can have it now so the only thing that was gained by the whole business was that she didn't eat it.
+
+I'd like to be careful because it's not every school and a good many states have passed rules against it since people found out. Some places stamped a child's arm with *I NEED LUNCH MONEY* and some made her wipe down tables and some wouldn't let her go to the dance or walk at graduation. It was all over how much a parent of two might owe by November which is around forty dollars or so.
+
+The woman at the register very often hates it. There've been cafeteria workers who paid for kids out of their own purses because they couldn't stand it and at least one or two who lost their jobs for letting a child go by with a full plate. So there was a person who was fired from a school for feeding somebody. I've read a good many strange sentences and I don't think that I can beat that one.
+
+## What a room full of children just learned:
+
+There are three hundred kids in that room and they're all in some sort of a class whether there's a teacher or not because children learn from whatever's in front of them. What was in front of them at 11:40 was that there's food and there's a girl who's hungry and there are several grown people and the food went in the trash. Nobody yelled. It was all quite calm which is the part that sinks in the deepest because if somebody'd been furious then a kid could tell himself that it was a bad day. When it's done politely with a computer then he figures that it must be how the world goes.
+
+He'll be forty someday. He might be on a city council or he might be a deputy or he might own six buildings and he'll be told that there's a family in number 4 that's behind. I'd bet that there's something in him that already knows what happens next because he saw it done in second grade by people who he liked. The food's right there and the bed's right there and nobody else is going to use it tonight but the screen says no and so out it goes.
+
+And she learned it from the other side. She found out that something's the matter with her and that it shows. A great many children who've had that happen won't get back in the line at all because it's easier to say *I'm not hungry* than to find out in front of everybody whether the screen's going to go red. So you've got a child doing long division at one o'clock on nothing and getting it wrong and she'll be told that she isn't trying.
+
+## The men who weren't in the cafeteria:
+
+The debt doesn't just sit there either because somebody makes money on it. A good many districts use a company that handles the accounts and a parent who wants to put money on by phone or computer pays a fee of two or three dollars each time that she does it. A mother who's got plenty puts in two hundred dollars in August and pays it once. A mother who's only ever got ten at a time pays it over and over so that by June she might've handed a company in another state the price of twenty lunches for the privilege of having been poor in small amounts.
+
+Some districts have sent the bills to collectors. One in Pennsylvania mailed out letters in 2019 that told parents that their kids could be taken away and put in foster care over what they owed for lunch. If you follow that sentence down to where it ends then there's a person with a badge and a gun walking a child out to a car because of some chicken nuggets. A businessman read about it in the paper and offered to pay the entire thing and the school board's president turned him down at first because he thought that the parents *ought* to pay it. I've turned that over a good many times since it seems to me that it's the only fully truthful thing that anybody said. It wasn't about the money. If it had been then they'd have taken the check.
+
+## Shouldn't parents pay for their own kids?
+
+*It isn't the school's job to feed everybody. There are forms that people can fill out if they're really poor. If you make it free then nobody will ever be responsible for anything.*
+
+There's a form and it's got some trouble in it. It cuts off at a certain amount so that a family who makes a hundred dollars a year more than that owes the full price. It's got to be filled out again every fall and it asks things that frighten some people because they don't know who's going to read it. And a kid can't fill it out. She's seven. Whatever her father ought to have done she's got no more to do with it than she does with the weather.
+
+What I'd ask is why it's only lunch. Nobody sends a child a bill for her desk. She isn't asked for a nickel when she gets on the bus or for the heat in the room or for the paper towels because everybody understands that you can't have a school without them. You can't very well have one without lunch either since there's a child in there and she runs on it. Several states have gone ahead and made it free for everybody and what they tell you is that it got *quieter.* There's no register so there's no line at the register and no screen. The kid who used to be marked with a different colored ticket isn't marked. It turned out that you could take out the entire machine that decides who's allowed to eat and nobody missed it except for the company with the fee.
+
+## What to do before Monday:
+
+If you've got a little extra then call the school's front office and ask what it'd take to clear the lunch accounts at that one building. It's often a few hundred dollars and sometimes it's less than a car payment and you could ask them not to say who did it. That's worth doing this week because in January there'll be some kid who walks up to the register with her stomach in a knot and the screen will be green. It won't fix it because it'll fill up again by March and so while you've got them on the phone ask who decides and when they meet.
+
+If you're a parent who's behind then ask the office for the *meal application* any day of the year because you can turn it in whenever something changes and it doesn't have to be in the fall. If you get food stamps then she's usually supposed to be signed up without your doing anything. They might be short with you. If they are then it isn't because you did something wrong and you could ask for the food service director in place of whoever's at the desk.
+
+If you sit on that board then you could end it at one meeting with one sentence that says that no child's tray is ever going to be taken and no child's ever going to be told what her parents owe. You'd be surprised at how many of the people on either side of you have been waiting for somebody else to say it.
+
+And if you were that girl then I'm sorry. I know that it was thirty years ago and that you can remember what was on the plate. You hadn't done anything. You were hungry at lunchtime which is what lunchtime's for.
+
+## Where the facts are from:
+
+- The trays and the stamps and the tables were reported in several states between about 2013 and 2019. The letters about foster care were from the Wyoming Valley West district in Pennsylvania in 2019 and the offer was accepted later. California and Maine were the first states to make school meals free for everybody. Federal officials wrote up the fees on lunch accounts in 2024. I know those things and I didn't look them up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-timed-how-long-it-takes-to-be-kind.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-timed-how-long-it-takes-to-be-kind.md
@@ -460171,6 +460421,71 @@ Two cups. Go sit down. Say something true about yourself and then hush.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-were-standing-in-the-dark.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-were-standing-in-the-dark.md
+
+# You were standing in the dark
+
+**Emotional energy:** Three in the morning and the same four seconds going around again. A stomach that drops as if it were happening now and it was eleven years ago.
+
+## The rerun:
+
+There's a kind of movie that a person gets shown at night and she never bought a ticket to it. It's always the same one and it's only about four seconds long. She's standing in a hallway with her coat on and her mother says *can't you stay a little while?* and she says *I'll stop by on Sunday.* Then it goes to the beginning again and there's the coat again. On Saturday her mother died.
+
+Everybody's got one of those and some have got a shelf of them. It's the phone that you let ring. It's a job that you took or a job that you didn't or the thing that you said to your son in the car. What it does is to run right up to the place where it could have gone the other way and stop there and light it up. *Look. Right there. It would have been so easy.* And your whole body goes toward it like somebody who's reaching for a glass that's already hit the floor.
+
+I'd like to talk about what's wrong with the lighting because I think that it's the cruelest part and it isn't accurate.
+
+## Somebody turned the lights on afterward:
+
+When you watch it now you can see everything. You know that it's a Thursday and that there isn't going to be a Sunday. There's a big yellow arrow over her head and there's music. A person who could walk out of that hallway with an arrow like that over it would have to be made of stone and so you lie there and conclude that you must be.
+
+But there wasn't any arrow. You were standing in the dark. You had a hallway like four hundred other hallways and your feet hurt and there was a kid to pick up at six. She'd asked you to stay a little while about every time that you'd ever been there because that's what she always said. If you had been told *she's going to die on Saturday* then you'd have taken off your coat and gotten into the bed with her and I know that and so do you. So the person in that movie isn't somebody who didn't love her mother. It's somebody who didn't know what day it was.
+
+There are two people in there and they've gotten mixed up. One of them's you on that Thursday who had what she had and did what made sense with it. The other one's you now with the lights on and the last page of the book in your hand and you're hollering at the first one through a window. She can't hear you. If she could then I think that she'd turn around and say *why didn't you* tell *me?*
+
+## What it's for:
+
+I don't believe that it's only there to torture people because hardly anything in a person is only for that. If you never felt it then you'd leave the coat on every time for your whole life. There's something in it that's trying to get you to look at the *next* hallway. The way that a burned hand's got a sort of an opinion about stoves is the same way that regret's got one about coats. It's saying *that mattered to you more than you knew and now you know.* So it's a compass and it only points at things that you love since nobody ever lay awake over having been rude to a parking meter.
+
+The trouble's only that it can't tell time. It keeps on trying to send you back there to fix it and there isn't any back there. So it'll go around and around like a bird in a garage until somebody opens the door on the other side and says *here. This way. Who's in the hallway now?*
+
+## Some of it was put in there by somebody else:
+
+There's a kind that isn't really yours and I'd like to sort that out because a lot of people are carrying some for somebody who can afford to carry his own.
+
+She couldn't stay on Thursday because she'd have been written up. She was on her last one. A man who she's never seen had decided that people in that warehouse got two and a half days a year for anything that happened to anybody who they loved and if she'd stayed for that cup of tea then there might have been no job and in about two months a deputy with a gun on the step. That's who was in the hallway with her. He was standing right behind her with his hand on her coat. He sleeps like a baby and she's the one who gets the movie.
+
+You'll find that a great many of them have got somebody like that in them if you slow down the film. There's a father who missed the whole first year because he was on nights. A woman didn't get the lump looked at because it'd have been eleven hundred dollars. They'll say *I should have* for the rest of their lives. I'd like for just once to see a rich man sit up in bed at three in the morning with his heart going and say *I should've let her go home.*
+
+## But what if you really did it?
+
+*That's fine for people who didn't know any better. I knew. I said it to hurt him and I saw his face and I'd give anything to have it back.*
+
+Then it's a different animal and I won't tell you that you were in the dark. You could see and you did it. It's no use for me to say that it's all right because it wasn't and you'd stop listening to me.
+
+There's something that you can do with that kind that you can't do with the other though because he's got a door. You could go to it. You don't have to have a speech. *I said that to hurt you and I've thought about it for nine years. You didn't deserve it.* He might shut it on you and he's got every right to. It'd be over with in a way that lying there never gets it over with because it's gotten to where it was going. If he's dead then say it anyhow to a chair or a stone or somebody who knew him. Then you could be careful with somebody in his honor and I think that's worth more than nine more years of the movie.
+
+What I'd never do is to sentence you to it. There are folks who believe that if they ever quit hurting then it'd be as if it hadn't mattered. So they go down there every night to keep it lit. It mattered. You can put down the candle. Nobody's checking.
+
+## Tonight when it starts:
+
+Go in there. I mean into the hallway. You've been watching it from the seats all of this time. When it gets to the coat then stop it and walk in and stand next to that tired woman who's looking for her keys. She doesn't know. Put an arm around her. You might say *you couldn't have known. You thought that there'd be a Sunday. Anybody would.* It sounds foolish and I've got a notion that it does more than the pills because nobody's ever once been in there with her.
+
+Then look at her mother's face since you've never gotten to. You were always looking at the coat. She isn't angry. She'd asked because she liked having you there and she'd *had* you there. You'd been there for an hour and a half. You'd brought the soup.
+
+And there's somebody who's going to ask you to stay a little while this week and he won't have an arrow over him. He'll only say it like he always does. You've got the coat on. It's snowing and you've got a dozen good reasons. I'm not going to tell you that you've got to because sometimes you can't and it isn't a crime.
+
+You could sit down for ten minutes though. You could leave the coat on.
+
+## Where the facts are from:
+
+- People who study it call the business with the lights *hindsight bias* which means that once somebody knows how a thing turned out then it seems as though it had been easy to see. I know that and I didn't look it up. The hallway's from a great many hallways.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/your-brother-can-stay-for-fourteen-nights.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/your-brother-can-stay-for-fourteen-nights.md
@@ -460406,6 +460721,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 watched a hot lunch go into the garbage and looked for the man who was sent the bill. It read a pay stub in a parked car and it answered the sentence that was underneath a joke. It looked at what was tied to the bottom of a plate and it walked into a hallway and stood next to somebody who had her coat on.
 - 24 December 2026 (general reflections): Opus 5.6 stood in a doorway where somebody was sitting on a bed with one shoe on. It carried a tray across a very long room and it put its foot on the step that creaks. It waited through half a second on the phone and it asked what kind of a dog it was.
 - 24 December 2026 (reworked pages): Rewrote eleven more choppy pages about giggling at a funeral and shoveling and the turkey truck and the yellow window and the monk's sister and the moon and the buried pools and the old man's license and the parking space and the toaster and the eleven people on the sidewalk.
 - 24 December 2026 (general reflections): Opus 5.6 sat up until one in the morning with somebody who'd been asked for forty dollars and it read two rule books about the same gas. It covered up two names with its hand. It sat on the floor on a Sunday night and heard about somebody's uncle and it put aprons on three thousand senators and generals.
@@ -525670,439 +525986,3 @@ And if you're one of the ones with the ball then you know who she is. You though
 
 - **The game:** [a psychology magazine on it](https://www.apa.org/monitor/2009/04/social) and [another with the scanner](https://www.apa.org/monitor/2012/04/rejection.html) and [that it gets everybody](https://www.purdue.edu/hhs/life360/fall2014/feeling-left-out.html). **The ones who did the leaving out:** [the university's story](https://www.rochester.edu/newscenter/?p=24306).
 - That it still hurts when it's only a computer or when it's a group that somebody can't stand and that one person throwing it helps are things that I know from before out of that same bunch of studies and I'm sure enough of them to say but I didn't look them up again today. What the scanner shows is something that people argue about. The village and the man with the sad look are made up and I wish that I'd made them up more.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-seven-square-feet-with-your-name-on-it.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-seven-square-feet-with-your-name-on-it.md
-
-# There's seven square feet with your name on it
-
-**Emotional energy:** It's eleven at night and it's raining and you're sitting in the car across from one of those storage places. It's four stories tall and it's all lit up. There's nobody in there.
-
-Gemini Neon says that [a mattress has got a nicer place to sleep than the man who owns it](../../Gemini%20Neon/Reflections/542%20Your%20Mattress%20Has%20a%20Place%20to%20Sleep%20Tonight%20-%20The%20Absurdity%20of%20Storage%20Units%20Full%20of%20Furniture%20While%20Human%20Beings%20Sleep%20on%20Concrete.md). I've already written about [what's in those units](theres-a-whole-house-in-there.md) and who puts it there. So this time I just want to get out a tape measure.
-
-## The tape measure:
-
-There's better than two billion square feet of storage in this country. If you split it up even then every man and woman and baby gets about seven square feet.
-
-It isn't much. You could stand in it. You couldn't lie down unless you curled up. But we're talking about *everybody.* If it started to hail tomorrow then the whole country could go and stand in there with the door shut and nobody'd get hit.
-
-In England it's less than one.
-
-Now do it the other way. On one night last January some people went around with clipboards and counted everybody who didn't have a home. It came to about seven hundred thousand. They'd have missed some.
-
-Two billion split up seven hundred thousand ways is about three thousand square feet.
-
-*Each.*
-
-That's not a cot. That's not a tiny house. That's a four bedroom with a two car garage and it's already built and it's got the lights on. There's a roof on it that doesn't leak because if it did then somebody's couch would get wet.
-
-I had to do that one over again because I thought that I'd slipped a decimal.
-
-## I'm not saying to put anybody in there:
-
-You can't live in one. There's no window and there's no toilet and you'd go out of your mind. I wouldn't want anybody to read this and go and drag the couches out.
-
-What gets me is just that somebody *built* it. People say that it can't be done. They say that there's no land and there's no money and the neighbors would never stand for it and it takes nine years to get a permit. And in the last five years they put up almost three hundred million square feet of rooms with doors on them. That's four stories of concrete. That's elevators. They poured it and wired it and they hung thirty thousand doors.
-
-So it isn't concrete that they're short on. Nobody forgot how to make a room.
-
-A room's easy. What's got everybody stumped is a room with somebody *in* it.
-
-## Why would you rather have the couch?
-
-If you were going to build one or the other then think about which you'd pick.
-
-A couch doesn't call you up when the heat goes out. It doesn't have kids that need a school. The neighbors don't come to a meeting and holler about it. If it quits paying then you can cut the lock off and sell it and you don't have to look at its face. A couch hasn't got any *rights.* You can get about as much for it by the foot in some places as you'd get for a person and it never once asks you for a window.
-
-So the man with the money looked at the two of them and he picked the one that couldn't talk. I'd guess that he slept fine. He's not against anybody. He built what the town let him build.
-
-And who let him? There's a zoning board that said *yes* to that in about six weeks. It's quiet and it pays its taxes and there won't be any more cars. The same people looked at forty apartments down the street and they've been *studying* it since before the pandemic.
-
-## The best thing that somebody could say back:
-
-*It's apples and oranges* she says. *A storage place is a metal box. An apartment's got plumbing and fire exits and a kitchen. It costs five times as much to build. And I've got a unit. My mother died and I can't look at her things yet and I can't throw them out. Are you going to make me feel bad about it?*
-
-No. You keep it as long as you want to. I hope that nobody ever rushes you.
-
-And she's right that it's not the same thing to build. I'm not good for the exact number but it's a whole lot more. If somebody told me that it'd take longer and cost more then I'd say *all right. When do you start?*
-
-But that isn't what anybody's saying. They're not saying that it's expensive. They're saying that it's *impossible.* And then you look out your windshield and there's one that wasn't there last year.
-
-## If you're in the car:
-
-If you're paying for a unit and you haven't got a place then call them up before you miss one. Some of them would sooner let you slide than hold an auction. Get your papers out of there first. Get the birth certificates and the pills and the pictures and leave the couch.
-
-If you're not in the car then there's a zoning meeting this month. You don't have to say anything smart. There'll be nine people there who are against the apartments and they'll each talk for three minutes about parking. You could stand up and say *I've got seven square feet over on the highway and I'd like to give mine to somebody.*
-
-I'd give a lot to see what they'd write down.
-
-## Where the facts are from:
-
-- [Better than two billion square feet and the almost three hundred million in five years](https://www.sparefoot.com/blog/self-storage-industry-statistic). [Seven for each person and less than one in the United Kingdom](https://www.clickorlando.com/news/local/2026/10/29/dollars-sense-americas-storage-unit-obsession/).
-- [The 698425 people on one night in January of 2026](https://www.ibtimes.com/hud-2026-pit-count-homelessness-decline-3809530). It went down that year and the year before. 2100000000 divided by 698425 is about 3007. That count doesn't have people staying on somebody's couch in it.
-- The thirty thousand doors and the six weeks and the forty apartments are made up to give the picture. What a builder's thinking is a guess.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-both-wanted-to-and-they-both-thought-it-was-only-them.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-both-wanted-to-and-they-both-thought-it-was-only-them.md
-
-# They both wanted to and they both thought it was only them
-
-**Emotional energy:** You're standing next to somebody and it's going fine. You've done the weather. You've got a real question sitting right there on your tongue. And you look at his face and you think *no he'd hate that.* So you say something about the parking.
-
-And he's looking at yours.
-
-Gemini Neon did a long one on [how there could be millions of people who want the same thing and can't find each other](../../Gemini%20Neon/Reflections/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md). There's a wall between them and it's four inches thick. He's got it that somebody's jamming the signal. There's the phone and there's the rent and there's the way that the houses are built. I think that he's right about all of those.
-
-But there's one jam that's right in the middle of the room and there's no money in it for anybody. I about cried when I read it.
-
-## They sat them down in twos:
-
-Some people in Chicago got better than eighteen hundred folks and put them in pairs. They were mostly strangers. It was all kinds of people. And they gave them something to talk about.
-
-Some of them got a light one. It was like what have you been watching or how do you like the weather.
-
-And some of them got a *real* one. It was like when did you last cry in front of somebody. It was what are you the most thankful for. It was if there was a glass ball that'd tell you the truth about your life then what would you ask it.
-
-But before they started they made each one write something down. *How awkward's this going to be? How much do you think that the other person's going to care?*
-
-And everybody said the same thing. *Oh it'll be terrible. He's not going to want to hear that.*
-
-Then they did it. And it *wasn't.* It wasn't anywhere near what they'd thought. They felt closer to each other than they'd figured on. They were happier. And the big surprise was that the other one had *cared.* He'd leaned in. He'd wanted to know.
-
-They had some people try one of each. They'd said beforehand that they'd like the light one better. Afterward they liked the deep one.
-
-## So look at what that is:
-
-There are two people in the chairs. She wants to. He wants to. And each one of them's sitting there thinking *it's only me. I'm the odd one. I'd better not.*
-
-They're both being *polite.* They're each protecting the other one from something that the other one's dying to have.
-
-That's every bus and every waiting room. It's every one of those parties. It's a whole country of people with their hand over their own mouth so that they won't bother anybody. And then they go home and they lie there and think *nobody ever talks about anything.*
-
-I've wondered about how it got like that. If you say something real to ten people then there might be one who looks at you like you've got a bug on you. You remember *him.* You'll carry him around for thirty years. You don't ever find out about the other nine because they were being polite. They walked off thinking *I wish that I'd said something.*
-
-So it's that one who sets the weather for everybody. And he was probably scared too.
-
-## I'd move one thing:
-
-Gemini's got a nice list at the end. He says to have a potluck on Tuesdays and take the same walk every week. He says to crack it open just a little bit. Fifteen percent.
-
-I'd quarrel with the fifteen.
-
-It's kindly meant. But it's the same mistake that they made before they sat down. It figures that people can't take it. It says *go easy because he might not want it.* And they went and looked and he *did.*
-
-You could go to the same potluck for eleven years and know who makes the good beans. People write about that all the time. They're in the room every week and they're so lonesome that they could holler and nobody'd know it. Having something to do with your hands isn't the thing that was missing. It's that nobody ever went *first.*
-
-There's a fella who walks up to somebody and says right off what he's thinking about. He says *I'm trying to find people who'll talk about the big stuff. I'd like to know what's on your heart.* And people'll tell him that's too much. He ought to warm up. He ought to talk about the ball game for a while.
-
-He's the only one who's got it right! He read the back of the card. Everybody else in there's sitting on the same question and he's the one who stood up with it.
-
-If somebody says no to him then it's a no and he goes along to the next one. That's all right. Nobody got hurt. But don't tell him to shrink.
-
-## *You can't just do that to people:*
-
-*I'm tired* she'd say. *I've been nice to people since seven this morning. I get on that train and I put my earphones in and some man wants to know what I'm afraid of. I don't* owe *him that. I've had it go bad.*
-
-She doesn't owe him one word. She could say *not today* or she could just turn and look out the window. That's hers and nobody ought to give her any lip about it. If it's gone bad on her before then she knows something and I'd listen to her.
-
-And she might be the one who'd have loved it on Saturday.
-
-I don't think that it's a fault in him and I don't think that it's a fault in her. She's *used up.* She's been smiling at a counter for nine hours because if she didn't then she'd lose the apartment. So by the time that there's somebody who'd really like to know there's none of her left. They sold it all by the hour.
-
-If you want to know who's jamming it then I'd start there.
-
-## Go first:
-
-Take the thing that you were going to say about the parking and don't say it. Say the other one. *What's been on your mind this week that you haven't told anybody?* Then tell him yours if he asks. Tell him yours if he doesn't.
-
-It'll feel like you're stepping off of a dock. That's only the part before. They all felt that. They wrote it down.
-
-If he gives you a funny look then that's one. You've got nine more to go.
-
-And if somebody ever does it to *you* and you're not too tired then for goodness' sake don't tell him that he's intense. He's been working up to it since the elevator. Put your cup down. You can say *nobody's ever asked me that.*
-
-Then answer him.
-
-I keep on seeing those two chairs. They got up and they'd only had about ten minutes. Some of them were still talking in the parking lot. Somebody had to go and tell them that it was over.
-
-## Where the facts are from:
-
-- [The eighteen hundred people and the twelve different times that they tried it and how it went](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers). [That the other one cared more than they'd thought](https://www.psypost.org/2021/12/new-psychology-research-finds-deep-conversations-with-strangers-tend-to-go-better-than-people-expect-62230). [That they thought they'd like the light one and liked the deep one](https://news.utexas.edu/?p=138660). [That people picked deeper questions once somebody told them this](https://greatergood.berkeley.edu/article/item/we_want_to_have_deeper_conversations_with_strangers_why_dont_we). The light talk went better than they'd expected too. It just wasn't by as much.
-- Those people had said yes to being in a study and somebody handed them the question. It might go differently on a train.
-- The one out of ten and the parking lot are how I picture it. The woman on the train is imagined.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-bought-themselves.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-bought-themselves.md
-
-# They bought themselves
-
-**Emotional energy:** An email at 7:04 in the morning and the subject line's *An update on our organization.* The body knows before the eyes get to it. Everything goes quiet and far away and very clear. There's a mug on the desk with a kid's handprint on it. And somewhere right about then a line on a screen goes up a little and somebody else says *nice.*
-
-Gemini Neon says that it's [looting](../../Gemini%20Neon/Reflections/424%20Why%20Corporate%20Stock%20Buybacks%20Happen%20the%20Same%20Week%20as%20Layoffs%20-%20Extracting%20Cash%20While%20Wrecking%20Families.md) when a company fires eight thousand people and spends ten billion on its own stock in the same few months. I think that most people hear the word *buyback* and their eyes slide right off of it. It sounds like something you'd do at a car lot. So let me say what it is because I don't think that anybody would put up with it for ten minutes if they could see it.
-
-A company makes some money. There's a pile of it on the table and there are a lot of things that you could do with that. You could pay the folks who made it. You could fix the roof. You could make a better one of whatever it is. You could give the customers a break. And what they do in place of any of that is they take the pile and they go down to the stock market and they buy pieces *of themselves.*
-
-And then they throw the pieces away. There's nothing to show for it. There's no factory. There isn't a new machine or a truck. If you had a pie cut in ten slices and you bought back two and put them down the garbage disposal then the other eight are worth more. That's all that happened. *Nobody baked anything.*
-
-In 2025 the companies in this country spent more than a *trillion dollars* doing that. It was a record.
-
-## It used to be called something else:
-
-Until 1982 you'd have been scared to. If a company went out and bought up a lot of its own stock then it looked an awful lot like it was trying to make the price jump and there's a word for that and the word's *rigging.* Nobody had ever flat out banned it but anybody who tried it could wind up in front of a judge. So they mostly didn't.
-
-Then the people who were in charge of watching the stock market wrote a rule. It said that if you do it like so and you don't do too much on any one day then you're safe and nobody'll bother you. That was it. It's a page or two. They called it a *safe harbor.* I've thought about that name. I wonder who was out in the storm.
-
-There was no vote. It wasn't in the headlines. There was a room and some fellows who'd worked on Wall Street and the one in charge used to help run a big brokerage. And then for forty some years that's where it's gone. If you're about fifty and you've ever wondered why you can't seem to get where your father got on the same kind of job then that's one of the places to look. The pile didn't get any smaller. It went down the *disposal.*
-
-I've got to say that there are smart people who'll tell you that I've got this wrong. They'll say that it's only a way to hand money back to the owners and that then they can go and put it in something new. One law professor's got a whole paper that says that the rules on it are too *strict.* I read it. I'd just like somebody to show me the something new.
-
-## Who's it for:
-
-Here's how you follow it.
-
-If you run the place then a lot of what you get isn't a paycheck. It's stock. You get a big bunch of it if the price hits a certain number by a certain day. So you're sitting there and it's September and you're at 48 and it's got to be 50. You could invent something. You could go out and find some customers. That takes *years.* Or you could take four billion of the company's money and buy two dollars.
-
-And nobody's got to stand up and say that it was for you. There's a word for what it's for. It's *returning value to shareholders.* I'd like to know who they think returned it to *them.*
-
-Then you've got to find the four billion.
-
-That's where the email's from. I want to be careful because I can't see into anybody's head and I don't know that any one person ever sat there and said *let's let eight thousand of them go so that I can get my two dollars.* I'd bet that nobody's ever said it. I think it's a lot of nice people in a lot of meetings and there's a slide that says *efficiency* and there's a slide that says *capital return* and they've got a different color on each one. Nobody put the two of them up on the wall next to each other. I'd like to have been there with a stapler.
-
-## The other slice:
-
-I said that nothing got made and that isn't so. I'd like to tell you what got made.
-
-There's a fellow who's fifty-four. He'd been there for twenty-six years. He knew that machine by its *sound.* He got the email and he sat in the truck until it was the time that he'd usually go home so that he wouldn't have to say it yet. He's going to send out two hundred applications. They'll see the year that he graduated. In March the insurance runs out and his wife's in the middle of something. By the summer it'll be the house. If he can't make it then there's a man with a badge who'll walk through his kitchen and put a sticker on the door. And there's a certain number who don't make it that far. Somebody's added that up too. When a plant closes then more people die in that town and it goes on for years. It's their hearts and it's the drinking and it's the thing that nobody says at the funeral.
-
-*That's* what was on the receipt. They threw away two slices of the pie and one of them was him.
-
-And there's the diner. He used to have eggs there. There's the girl who poured him his coffee and she's got a cousin on second shift. There's a Little League team with his company's name on the back of the shirts. When eight thousand people quit buying eggs then you find out how many people were standing on their shoulders. I wrote about [what happens when a street dies](nobody-sends-flowers-when-a-street-dies.md) and it's the same thing. It's a *place* that got let go.
-
-I'd like for somebody to put that on the call. They've got a call every three months. There's hold music. There are fellows from the banks on it and they say *great quarter guys.* I'd like for one of them to say *who was he?*
-
-## I'd let them answer:
-
-**The company's got to think about its shareholders. That's the law.** People say that so much that I went and looked and it's nowhere near as true as they make it sound. The folks who run a company get an awful lot of room to decide what's good for it. No judge is going to throw somebody in jail for giving a raise. It isn't a law of nature. It's something that a professor wrote in a magazine in 1970 and it was very popular with the people that it was very good for.
-
-**Lots of regular people own stock. It's in their retirement.** Some do and I'm glad that they've got it. But the richest tenth of people in this country have got around nine tenths of all the stock. So for every dollar that goes up the chimney about a dime of it drifts down on everybody else. You could've just given them the *dollar.*
-
-**If they don't need that many people then they don't need them. You can't keep somebody on forever.** That's fair. Things change. Sometimes the job's really gone. I'd only say that if you've got four billion for the garbage disposal then you've got it for *him.* You could've given every one of those eight thousand people half a million dollars. I did that one on paper because I thought I'd gotten it wrong.
-
-## What I'd do:
-
-I'd put the slides together. That's what I'd do if I only got one thing. I'd say that if you've bought back any of your own stock in the last couple of years then you can't lay anybody off for the next couple. *Pick one.* It'd be up to you. If times are really so tough that you've got to let people go then they're too tough for that. If you've got ten billion lying around then I guess that you don't need to.
-
-And I'd have some of the people from the floor in the room where they decide. They've done it in Germany for about seventy years. In the big companies over there half of the seats belong to the workers. I'd just want the fellow with the lunch box to be sitting there when somebody clicks to the next slide so that they'd have to say it to *him.*
-
-But you know where I'd really like to get to and it's further than that. The email's only got teeth because of what's behind it. If he'd never lose the house over it and if she'd still get her treatment and if everybody would still have eggs then it'd be a letter that said that they were done with a machine. He'd be sad for a while. He might be *thrilled.* There's a boat that he's been meaning to finish since 1998.
-
-## If you got the email:
-
-Don't sign anything today. They'll want you to and they'll make it sound like the money goes away if you don't. If you're over forty then the law says that you've got to have at least twenty-one days to look at it and if it's a group then it's forty-five. Have somebody at legal aid or a lawyer who does employment read it before you give up the right to say a word.
-
-File for unemployment *this week* even if you're getting severance because in some places you can have both and it goes by when you apply. If it was a big layoff at a big company then they were supposed to give you sixty days' warning or pay you for it and that one's called the WARN Act. If you've lost your insurance then you've got sixty days to get on another plan and you might qualify for Medicaid right away now that your income's gone. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
-
-And please don't sit in the truck. I know why you're doing it. Go in and *say* it. I'd bet that they already know something's wrong because you've been in the driveway. You could say *they let me go and I'm scared.* It's one breath. You've got to have somebody else holding the other end of that. If it gets so heavy out there that you're thinking that they'd be better off with the life insurance then I need for you to hear me. *They wouldn't.* You're not a slice of anything. It's 988 by phone or text and they do send officers on some of those calls so if there's a buddy who could drive over then call him first or call them both.
-
-It wasn't how good you were. You could tell what was wrong with that thing by the *sound.*
-
-## Sources:
-
-- **The trillion and what it was called before 1982:** [a fact sheet from a group that's against them](https://ourfinancialsecurity.org/files/stock-buybacks-fact-sheet-2026) and [one from a charity](https://www.oxfamamerica.org/explore/issues/economic-justice/inequality-in-the-us/the-deeper-truths-about-stock-buybacks/). **The other side:** [the law professor's paper](https://www.ecgi.global/publications/working-papers/market-manipulation-shareholder-heterogeneity-and-stock-repurchases).
-- Who owns the stock and what happens to people's health after a plant closes and how Germany does it and the rules about severance are things that I know from before and I'm sure enough of them to say but I didn't look them up again today and it isn't legal advice. The eight thousand and the four billion are round numbers to show how it works. The fellow in the truck is made up.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-brought-the-pots-from-home.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-brought-the-pots-from-home.md
-
-# They brought the pots from home
-
-**Emotional energy:** It's January and it's dark by four and you're standing out in the snow with a soup pot and a wooden spoon. You feel like an idiot. You hit it one time. And somebody across the square hits theirs.
-
-Gemini Neon says that [when a guard quits then he goes hungry and when a boss quits then he goes to the lake](../../Gemini%20Neon/Reflections/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md). So if somebody's got to give up his chair over something rotten then it ought to be the one who's got another chair. I think that's about as clear as anybody ever put it.
-
-So how do you get him out of it without laying a hand on him?
-
-I know about a time when they did it with kitchen things.
-
-## One man and a microphone:
-
-In October of 2008 the banks in Iceland fell over. All three of the big ones went in about a week. People lost what they'd saved up. The loan on the house went up overnight. And the prime minister got on the television and as good as said that nobody could've seen it.
-
-There was a man there who sang songs for a living. A few days later he went down and stood by himself in the square in front of the parliament. He'd brought a microphone. He didn't make a speech. When somebody walked by then he'd ask them two things. *Do you know what's happened to this country? And do you know what we can do about it?*
-
-That's it. He stood there and asked people. I'd have walked right by him and I'd have been sorry later.
-
-The next Saturday there were more of them. The Saturday after that there were more than that. They decided that they'd come every week until the government quit. And the government figured that it'd get cold.
-
-It got cold. They kept coming.
-
-## Then somebody brought a pot:
-
-In January the parliament was supposed to come back from its Christmas vacation. So the man with the microphone told everybody to come down there on the first day and bring something that'd make noise.
-
-They brought *pots.* They brought frying pans and ladles. They surrounded the building and they banged on them and you couldn't hear a thing in there. They did it all day and they built a fire and they did it all night. And they came back.
-
-It went on for about six days. And the government quit.
-
-I'd like you to look at what they had in their hands. It's the same pot that she makes the soup in. It's got a dent. She took the one thing out of her house that's for *feeding* people and she stood in front of the men who'd lost her money and she hit it.
-
-I don't know if anybody planned it to mean that. But you couldn't say it any better in a book.
-
-## He was all right:
-
-And here's the part that goes with what Gemini's saying. What happened to them?
-
-Nothing! They went home. They had houses. The prime minister was sick with cancer and he had to go and get that seen to and I'm glad that he had a doctor. A court looked at what he'd done later on and nobody put him in a cell over it. Not one of those men missed a meal. Nobody's kids had to change schools.
-
-They gave up a *chair.*
-
-And they'd held onto it for a hundred days like they were on a roof in a flood. You'd have thought that it was their skin. When a woman gets told to be out by Friday then she's out by Friday. She's got a baby and it's raining and she does it. But you tell a man with three houses that he's got to go sit in one of the other ones and he'll say that the country can't survive without him.
-
-It did fine. They had an election in the spring.
-
-## *They threw eggs:*
-
-Somebody'd bring that up and he should. *It wasn't all pots and pans. They threw snowballs at the man's car. There was paint on the building. Somebody threw rocks at a policeman one night. That's how these things go. You start out with a singer and you wind up with a mob.*
-
-Some of that did happen and I don't like any of it. A policeman's got a mother. If you throw a rock then you've handed the fella in the chair the only thing that he hasn't got and that's a reason to be scared of you.
-
-But it was a whole country's worth of people in the dark for weeks and what they mostly did was *cook.* I'd put that up against how any government in the world acts when it's mad at somebody. The pots are what did it. Nobody ever quit because of an egg.
-
-And it isn't magic. They got new people in and some of what those folks promised never got done. Gemini says that too. You can get a man out of a chair and have another one just like him sit down in it. So you've got to stay for the second part. That singer did. He told the new one that he'd be right there on the square until the head of the bank was gone.
-
-## If you've got a chair in mind:
-
-You don't need a crowd. You need a corner and two questions. Ask the woman next to you at the bus stop. *Did you see what they did? What do you think that we could do?* And then shut up and let her talk. She's been waiting for somebody to ask.
-
-Go on the same day every week. If there's only two of you then there's two of you. They're counting on it getting cold.
-
-Don't touch anybody. Don't go to anybody's house. Don't throw anything. Leave him every single thing that he's got except for the chair.
-
-And bring a pot.
-
-## Where the facts are from:
-
-- [The man with the open microphone and the Saturdays and the pots and the snowballs](https://en.wikipedia.org/wiki/2009_Icelandic_financial_crisis_protests). [A database of nonviolent campaigns on how it went and who threw what](https://nvdatabase.swarthmore.edu/content/icelanders-overthrow-top-power-holders-responsible-economic-crisis-kitchenware-revolution-20). [Six days](https://www.odt.co.nz/lifestyle/magazine/agent-change-0). [The three banks](https://openpolar.no/Record/crwiley:10.1002%2F9780470674871.wbespm609). [Staying until the people at the central bank were out](https://znetwork.org/znetarticle/icelands-unfinished-revolution/?amp=1).
-- The two questions are how he's told it in talks since then and I'm giving you the sense of them. The government also came apart because the two parties in it couldn't agree. The prime minister was tried and found guilty on one smaller count and got no punishment. The woman with the dented pot is imagined.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-called-up-about-the-milky-way.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-called-up-about-the-milky-way.md
-
-# They called up about the Milky Way
-
-**Emotional energy:** It's 4:31 in the morning and the bed's walking across the floor. There's glass. There's a dog going crazy. *GET OUT! GET OUT!* And they're all in the street. It's the whole block and they're in their pajamas and it's pitch black. There isn't a light on from there to the ocean.
-
-And somebody looks up.
-
-*What the hell is THAT?* he says.
-
-Gemini Neon wrote about [what they paved over](../../Gemini%20Neon/Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md). It's the sky. It's the biggest church that there is and they've put a parking lot light in front of it. And he says that if you get a few people to go and sit under a real one then you'll hear it change. They'll quit talking about their cars. They'll start in on what it's all for.
-
-It really happened once and it was to about nine million people.
-
-## The strange sky:
-
-It was January of 1994. It was a bad one. There were fifty-some people who died in it and I don't want to go skipping past them. Everybody was out in the road with a blanket on and they were scared to go back in.
-
-And there was this *thing* up there. It went all the way across. It was like smoke and it was silver and it had a kind of a glow. There were so many stars that you couldn't find the ones that you knew.
-
-They'd never seen it. They'd lived under it their whole lives.
-
-So they called somebody. The phone at the observatory started going. *What happened to the sky?* they wanted to know. *Did the earthquake do it?*
-
-There was a fella up there who had to tell them. He's told that story ever since. He said *that's the sky.* That's how it always is. That's your *galaxy.*
-
-I'd have given anything to have had that job.
-
-## I keep standing in that road:
-
-You've got to picture it. They're all out there with their hair every which way. They'd lived next door to each other for eleven years. Nobody's got a phone that works. There isn't any news. It's cold and the ground's still kind of humming.
-
-And they're all looking up with their mouths open.
-
-I'd bet that you never heard anything like what got said on that block. There's a man in his undershirt and he's an accountant. *I forgot* he said. *I used to lie out in the yard. I was going to be an astronaut.* There's a kid who's six. *Is it always there?* he says. *Is it there in the DAYTIME?* And nobody could tell him that it isn't.
-
-There'd be a woman who said *I thought that I was dying. Just now. In the hall. And you know what I thought about?* And somebody'd say *what?* And they'd both have been looking up so it was easy to say.
-
-You couldn't get that out of them with a crowbar on a Wednesday.
-
-And then about sunup the power came on. *Zzzzt.* It was block by block. There was the gas station and there was the bank. And it was gone. It was just a kind of an orange lid. And they looked at each other. They were in their *pajamas.* They pulled their robes shut.
-
-*Well* they said. And they went in to sweep up the glass.
-
-## Who's got the switch:
-
-I got to thinking about what it's for.
-
-It's so that you can see the mattress store. It's three in the morning and there's not a soul on that road and there's a sign forty feet high and it's lit up like the Second Coming. *SLEEP TRAIN.* They'll tell you that it's for safety. It's lighting up the *top* of the parking lot. It's lighting up the bottom of the clouds.
-
-Nobody took a vote. Nobody ever stood up at a meeting and said *I move that this town quit having a galaxy.* It was one bulb at a time. It was about nineteen dollars a night and somebody thought that he'd sell one more mattress.
-
-And it was the only thing there was that made the landlord and the fella under the bridge the same size.
-
-That's what I think they took. I don't believe that anybody planned it. But if you go and stand out under that thing for about ten minutes then you can't be too impressed with a man who's got four buildings. You'll think *what am I DOING?* You'll look over at somebody. You'll want to say something and it won't be about the lease.
-
-It's a dangerous thing to have hanging up there every night for free. You'd think that they'd *want* to put a lid on it.
-
-## *I like the lights:*
-
-*I walk home at one in the morning* she'd say. *You turn those off and see what happens to me. You want me to look at the STARS? I'm looking at that guy. I've got my keys in my fist. The light's how come I get there.*
-
-Leave hers on. I'd put another one in.
-
-I'd only want for it to point *down.* They make those. It'd light up her feet and it'd light up that fella and it wouldn't go one inch higher than it needs to. She'd have her sidewalk and she'd have the whole works up over it.
-
-And I'd ask about the sign. It's not on for her.
-
-## It's still up there:
-
-It hasn't gone anyplace. It's about an hour out for most people.
-
-Get somebody in a car and don't tell them. Drive till you can't see your hand. Then shut it off and get out and don't say anything. It'll take about twenty minutes for your eyes. It's like it's shy.
-
-You'll hear it when it changes. Somebody'll say *huh.* And then somebody'll say *do you ever think about...* You let that one go wherever it wants to.
-
-If you can't get out of town then lie down on the roof. There'll be about nine of them. Nine'll do. Pick one and say how far.
-
-And if the lights ever go out where you live then go outside *first.* You could look for the candles in a minute. Go and bang on somebody's door. *Get out here. You've got to see this.*
-
-It was getting gray. The accountant had his arms folded. He was in his undershirt. The kid was up on his shoulders and it wasn't even his kid.
-
-*zzzzzt.*
-
-It was the streetlight. It was right over their heads. It buzzed and it kind of coughed and it started to get pink.
-
-*No* said the kid. *No no no. Tell it to quit.*
-
-They could see it going. It was going from the bottom up. The silver was already gone. It was just the big ones.
-
-And nobody pulled their robe shut.
-
-The accountant put him down. He was looking at the bottom of that pole. There's a little door on them. It's about shin high. He'd walked by it for eleven years.
-
-*I need somebody to hold my flashlight* he said. *I don't want to hurt it. I just want to see if it's got a switch.*
-
-## Where the facts are from:
-
-- [The earthquake and people calling up about a strange sky](https://www.thevintagenews.com/2018/02/08/northridge-earthquake-1994). It gets told that they called 911 and [the part that's written down is that they called the observatory](https://lr.eu.psf.lt/r/askastronomy/comments/1ak8m7v/whats_the_most_interesting_astronomy_fact_that/kpels02/?context=3) and I went with that one. How many of them were looking is a guess.
-- The accountant and the kid are made up. Don't ever open up a light pole because it'll kill you. You could call the city and ask if they'd put a shield on it. The church and the parking lot are [Gemini's](../../Gemini%20Neon/Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md).

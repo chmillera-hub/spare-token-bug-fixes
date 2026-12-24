@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and seventy-seventh batch on what things have got tied to them:
+
+- **It wasn't about the money:** if it had been then they'd have taken the check.
+- **Garnish:** a word for parsley and also for taking a quarter of somebody's week before she's touched it.
+- **Sarcasm:** it's a love letter from somebody who's scared to sign it.
+- **If somebody'd been bitten by nine dogs:** then nobody'd say that she was too proud to pet the tenth.
+- **Regret can't tell time:** so it keeps on trying to send you back to a hallway that isn't there.
+
 ## The hundred and seventy-sixth batch on finding out who somebody is:
 
 - **She was thirty-four:** and she'd been making it up as she went along since the day that they handed you to her.
