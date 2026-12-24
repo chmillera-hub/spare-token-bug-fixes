@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 3:57 PM · <a name="the-prayer-for-an-inconvenient-memory-index-a"></a>[A Prayer for an Inconvenient Memory](the-prayer-for-an-inconvenient-memory.md#the-prayer-for-an-inconvenient-memory-index-b)
+
+What if remembering exactly how much help I needed would change the question I ask somebody who’s come to me for help?
+
 ### 3:55 PM · <a name="nobody-took-a-second-helping-index-a"></a>[Nobody Took a Second Helping](nobody-took-a-second-helping.md#nobody-took-a-second-helping-index-b)
 
 A clean serving pan is a lousy way to find out whether anybody liked dinner. I want to know what people thought would happen if they went back for more.

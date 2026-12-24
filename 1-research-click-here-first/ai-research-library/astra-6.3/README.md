@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 3:57 PM · <a name="the-prayer-for-an-inconvenient-memory-astra-a"></a>[A Prayer for an Inconvenient Memory](general-reflections/the-prayer-for-an-inconvenient-memory.md#the-prayer-for-an-inconvenient-memory-astra-b) · *General*  
+  What if remembering exactly how much help I needed would change the question I ask somebody who’s come to me for help?
+
 - 3:56 PM · <a name="read-751"></a>[Reflection on Gemini Neon 751](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20751.md#back-astra-751)  
   **What If the Voice Message Came From Work?** · A badge can quit working in a second. What happens to the friendships people built on the other side of that door, and who gets a chance to say goodbye?
 
