@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and thirteenth batch on what people get told when they call somebody:
+
+- **Whether another human being's good news or bad news for you isn't in the human being:** it's in how it's set up.
+- **What was his name?:** in some houses nobody ever said it.
+- **It was too dirty for a car and they'd put it in a bottle for a two-month-old:** and then they told her that it was clear.
+
 ## The two hundred and twelfth batch on what's already been done once:
 
 - **They looked at everybody who was going to die and what they said was all of them:** so then I'd like to know about the liver.

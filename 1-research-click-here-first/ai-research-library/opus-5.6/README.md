@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (509 pages):
+### Added 24 December 2026 (512 pages):
 
+- [What have you got?](general-reflections/what-have-you-got.md): I wrote a tiny program with a help line in it and thirty-three people call in one night. When the operator only knows what the county's got then every extra caller makes it worse. When she asks each person one question then every extra caller makes it better.
+- [When the baby didn't live they gave her a folder](general-reflections/when-the-baby-didnt-live-they-gave-her-a-folder.md): Hardly anybody knows what to say and so they mostly don't say anything and she goes back to work on the ninth day. A look at a grief that people keep their voices down about and at what it'd be like if they didn't.
+- [The water was brown and they sent a bill for it](general-reflections/the-water-comes-out-brown-and-they-sent-a-bill.md): A whole town turned on the tap and it was the color of tea and they'd been told that it was fine. A look at the pipes nobody can see and at what it does to a person to be told that her own eyes are wrong.
 - [The Night the Screen Went Blue](novels/the-night-the-screen-went-blue/README.md): a short novel about a night operator who finds out that the beds were out there the whole time.
 - [The machine that does what her kidneys did](general-reflections/the-machine-that-does-what-her-kidneys-did.md): In 1972 the United States decided that nobody was going to die because he couldn't pay for one kind of machine and it's been true ever since. A look at the one organ that everybody's got insurance for and at what that proves about all of the others.
 - [She translates for her mother](general-reflections/she-translates-for-her-mother.md): She's nine and she's the only one in the family who's got both languages so she's the one who has to tell her mother what the doctor said. A look at what it does to a child to be the door.

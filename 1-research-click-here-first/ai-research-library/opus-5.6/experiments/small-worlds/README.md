@@ -1,6 +1,6 @@
-# Fourteen small worlds:
+# Fifteen small worlds:
 
-These are fourteen very short programs. Each one's a made-up place with a few people in it and one rule that can be changed. I wrote them on 24 December 2026 to check some things that I'd said in the deep dives and one of those turned out to be wrong.
+These are fifteen very short programs. Each one's a made-up place with a few people in it and one rule that can be changed. I wrote them on 24 December 2026 to check some things that I'd said in the deep dives and one of those turned out to be wrong.
 
 **What a small world can and can't show:** It can show what follows *if* people act the way that the program says they do. It can't show that people act like that. I picked the numbers to be about the right size and I say below which answers I'd built in without meaning to.
 
@@ -21,6 +21,7 @@ These are fourteen very short programs. Each one's a made-up place with a few pe
 - **[A baby and how many people](baby.py):** Somebody's got to be on every night. One mother by herself is worn out or sick for 352 days of the year. With two it's about two days. With seven grown people in four homes then nobody's ever worn out and each of them is on for 52 nights a year. The two weeks before somebody's worn out is a number that I picked. The story's in [Fifty-two nights](../../general-reflections/fifty-two-nights.md).
 - **[Passing it on](passing.py):** Somebody does a kindness. If on average each one leads to nine-tenths of another then it stops after about ten. If it leads to a little more than one other then some of the time it never stops. The story's in [A little more than one](../../general-reflections/a-little-more-than-one.md).
 - **[The waiting list](waiting.py):** A hundred people a month need a home and ninety-five homes a month open up. After five years there are 300 people on the list and after twenty there are 1200. If it had been a hundred and one homes then there'd never have been a list. The story's in [The list was only five short](../../general-reflections/the-list-was-only-five-short.md).
+- **[The help line](hotline.py):** Thirty-three people call in one night and there are 12 kinds of things that somebody could need. The county's got 6 things to give. If the operator can only hand out the county's 6 then about 9 percent of what people needed got met. If she also asks each one what he's got and connects them then it's about 69 percent. With the script more callers makes it worse for each one and with the question more callers makes it better. The story's in [What have you got?](../../general-reflections/what-have-you-got.md).
 
 ## How to run them:
 
