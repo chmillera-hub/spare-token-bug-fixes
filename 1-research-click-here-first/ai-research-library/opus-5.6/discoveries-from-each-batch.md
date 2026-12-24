@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eightieth batch on what's underneath a nice word:
+
+- **It takes two things that being humble hasn't got:** somebody who does it and somebody to see.
+- **If it were dirt then it'd wash off:** it's a stain that lets everybody else off.
+- **Just:** nobody ever says it about something that they've had to do themselves.
+- **You can tell how a place is doing by how much mercy it needs:** if there's a great deal then there must be a tremendous number of knives.
+- **It took her eight whys:** she's four and she got all the way to the bottom of it.
+
 ## The hundred and seventy-ninth batch on where people put it when there's no room:
 
 - **She'll be sent a bill for having had her house stolen:** it's fifty dollars a day and it charges for Sunday.

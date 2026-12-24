@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (232 pages):
+### Added 24 December 2026 (237 pages):
 
+- [Humble and humiliated start with the same dirt](general-reflections/humble-and-humiliated-start-with-the-same-dirt.md): Both words are made out of the ground. One's when a person sits down on it by herself and the other one's when somebody pushes her and a great many people have been told that the push was good for them.
+- [Who said that she was dirty?](general-reflections/who-said-that-she-was-dirty.md): Nearly every people has had somebody who wasn't to be touched. A look at how being unclean gets put on a person from the outside and what it'd take to get a shower.
+- [*Just* get a job](general-reflections/just-get-a-job.md): Three words with a very small one in front. A walk through what it'd take to get a job on Monday morning if somebody'd slept outside on Sunday night.
+- [Mercy means that somebody had a knife](general-reflections/mercy-means-somebody-had-a-knife.md): Everybody loves the word and nobody ever asks how one person got to be in a position to spare another. A look at mercy and at what would be better than it.
+- [She asked *why* four hundred times a day](general-reflections/she-asked-why-four-hundred-times-a-day.md): A child of four asks why about every two minutes and by ten she's mostly quit. A look at what being curious is for and who'd rather that people didn't.
 - [They towed the house](general-reflections/they-towed-the-house.md): When a family's living in a car then a tow truck isn't taking a car. A walk through what's in the trunk and who gets paid by the day to keep it.
 - [She got through all of it and then she fell apart](general-reflections/she-got-through-all-of-it-and-then-she-fell-apart.md): She was a rock for eleven months and when it was finally over she couldn't get up off the kitchen floor. The falling apart isn't weakness showing up late. It's the first time that it was safe to.
 - [What an eye roll says](general-reflections/what-an-eye-roll-says.md): Anger wants something from somebody and contempt's quit wanting anything. A look at why it's the coldest thing that people do to each other and how it gets used before every cruelty.
