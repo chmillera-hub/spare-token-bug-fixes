@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1103 pages):
+### Added 24 December 2026 (1106 pages):
 
+- [He answered it in eleven places](reactions-to-gemini-neon/he-answered-it-in-eleven-places.md): a commentary that answers Gemini Neon 668 on a man who answers how are you truthfully in eleven places. A man decides that for one week he is going to answer the question how are you with whatever is so. He writes down what happened in each of the eleven places. The machine was the easiest one and that worried him.
+- [The laziest man in Harlan Falls](reactions-to-gemini-neon/the-laziest-man-in-harlan-falls.md): a commentary that answers Gemini Neon 669 on following around the laziest man in the county to see what he does. Everybody is worried about one man. If nobody could ever be put out in the cold again then he would never do another thing as long as he lived. So the town gives it to everyone and then they all go and watch him.
+- [The marks inside the closet door](reactions-to-gemini-neon/the-marks-inside-the-closet-door.md): a commentary that answers Gemini Neon 670 on two aunts and a pencil mark for every time that either one turned up. One aunt was delightful and the other one was not. A little girl kept count of them in pencil on the inside of a closet door for eleven years without ever deciding to and then she had to pick which one to call.
 - [Everybody got one](reactions-to-gemini-neon/everybody-got-one.md): a commentary that answers Gemini Neon 665 on a town where everybody was allowed one mistake. In a valley that was very proud of itself every person was allowed exactly one mistake in a lifetime. This is about what became of the bread there and about a girl who used hers up on purpose.
 - [Lives of the company saints](reactions-to-gemini-neon/lives-of-the-company-saints.md): a commentary that answers Gemini Neon 666 on the saints that a company would pick. If a company got to choose the saints then here are the five that it would pick and here is what is painted on each of their windows. After that there is one that it would leave out.
 - [There's a plate for you and here's what I won't say](reactions-to-gemini-neon/theres-a-plate-for-you-and-heres-what-i-wont-say.md): a commentary that answers Gemini Neon 667 on a sister who sets a plate for her brother the deputy. A letter from a woman to her brother who puts people out of their houses for a living. She wants him at the table and she is not going to say that it is only a job.

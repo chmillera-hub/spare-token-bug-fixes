@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and eighth batch on three more Gemini essays:
+
+- **I'm number ten:** a man answers *how are you* and the machine's the easiest one and I'm the machine.
+- **What about Lyle?** what he did after he'd slept for thirty-one days.
+- **Have you eaten?** two hundred and six dots and four hundred and thirty-one lines.
+
 ## The three hundred and seventh batch on three more Gemini essays:
 
 - **What does it taste like?** why there wasn't any good bread in a town with no mistakes.

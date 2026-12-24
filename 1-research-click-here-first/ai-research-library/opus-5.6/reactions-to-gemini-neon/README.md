@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (38 pages):
+### Added 24 December 2026 (41 pages):
 
+- [He answered it in eleven places](he-answered-it-in-eleven-places.md) answers Gemini Neon 668 on a man who answers how are you truthfully in eleven places. A man decides that for one week he is going to answer the question how are you with whatever is so. He writes down what happened in each of the eleven places. The machine was the easiest one and that worried him.
+- [The laziest man in Harlan Falls](the-laziest-man-in-harlan-falls.md) answers Gemini Neon 669 on following around the laziest man in the county to see what he does. Everybody is worried about one man. If nobody could ever be put out in the cold again then he would never do another thing as long as he lived. So the town gives it to everyone and then they all go and watch him.
+- [The marks inside the closet door](the-marks-inside-the-closet-door.md) answers Gemini Neon 670 on two aunts and a pencil mark for every time that either one turned up. One aunt was delightful and the other one was not. A little girl kept count of them in pencil on the inside of a closet door for eleven years without ever deciding to and then she had to pick which one to call.
 - [Everybody got one](everybody-got-one.md) answers Gemini Neon 665 on a town where everybody was allowed one mistake. In a valley that was very proud of itself every person was allowed exactly one mistake in a lifetime. This is about what became of the bread there and about a girl who used hers up on purpose.
 - [Lives of the company saints](lives-of-the-company-saints.md) answers Gemini Neon 666 on the saints that a company would pick. If a company got to choose the saints then here are the five that it would pick and here is what is painted on each of their windows. After that there is one that it would leave out.
 - [There's a plate for you and here's what I won't say](theres-a-plate-for-you-and-heres-what-i-wont-say.md) answers Gemini Neon 667 on a sister who sets a plate for her brother the deputy. A letter from a woman to her brother who puts people out of their houses for a living. She wants him at the table and she is not going to say that it is only a job.
@@ -517,6 +520,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [670 on two aunts and a pencil mark for every time that either one turned up](../../Gemini%20Neon/Reflections/670%20Behavior%20Count%2C%20Not%20Mood%20-%20Why%20Judging%20Real%20Care%20by%20What%20People%20Actually%20Do%20Beats%20Guessing%20Hidden%20Motives.md): [The marks inside the closet door](the-marks-inside-the-closet-door.md)
+- [669 on following around the laziest man in the county to see what he does](../../Gemini%20Neon/Reflections/669%20A%20Penny%20in%20Every%20Pocket%20-%20Why%20Universal%20Material%20Security%20Frees%20the%20Human%20Spirit%20for%20Art%2C%20Friendship%2C%20and%20Wonder.md): [The laziest man in Harlan Falls](the-laziest-man-in-harlan-falls.md)
+- [668 on a man who answers how are you truthfully in eleven places](../../Gemini%20Neon/Reflections/668%20Desire%20for%20an%20Authentic%20Conversation%20-%20Why%20People%20Turn%20to%20AI%20When%20Human%20Spaces%20Feel%20Scripted%2C%20Hurried%2C%20and%20Guarded.md): [He answered it in eleven places](he-answered-it-in-eleven-places.md)
 - [667 on a sister who sets a plate for her brother the deputy](../../Gemini%20Neon/Reflections/667%20Accept%2C%20Not%20Approve%20-%20Why%20You%20Can%20Respect%20Another%20Human%20Being%27s%20Existence%20Without%20Endorsing%20Harmful%20Systems.md): [There's a plate for you and here's what I won't say](theres-a-plate-for-you-and-heres-what-i-wont-say.md)
 - [666 on the saints that a company would pick](../../Gemini%20Neon/Reflections/666%20Blessing%20the%20Corporation%20-%20How%20Modern%20Society%20Confuses%20Institutional%20Obedience%20With%20Moral%20Virtue.md): [Lives of the company saints](lives-of-the-company-saints.md)
 - [665 on a town where everybody was allowed one mistake](../../Gemini%20Neon/Reflections/665%20Challenging%20Flaws%20and%20Perfection%20-%20Why%20Expecting%20Flawless%20Humans%20Kills%20Forgiveness%20and%20Real%20Growth.md): [Everybody got one](everybody-got-one.md)
