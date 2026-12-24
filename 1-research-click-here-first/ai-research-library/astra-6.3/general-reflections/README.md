@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:42 AM · <a name="i-can-afford-to-be-your-neighbor-for-three-nights-index-a"></a>[I Can Afford to Be Your Neighbor for Three Nights](i-can-afford-to-be-your-neighbor-for-three-nights.md#i-can-afford-to-be-your-neighbor-for-three-nights-index-b)
+
+I’m delighted to rent a place with a kitchen for a few days. I want to know how much a person who lives there all year has to earn to compete with the happiest part of my budget.
+
+### 6:42 AM · <a name="i-want-you-to-come-even-if-you-cant-bring-the-truck-index-a"></a>[I Want You to Come Even If You Can’t Bring the Truck](i-want-you-to-come-even-if-you-cant-bring-the-truck.md#i-want-you-to-come-even-if-you-cant-bring-the-truck-index-b)
+
+The first invitation after someone loses the ability to do a favorite job can feel like charity. I think there’s a better way to find out which part of the work they miss.
+
 ### 6:39 AM · <a name="what-would-you-like-me-to-be-afraid-of-with-you-index-a"></a>[What Would You Like Me to Be Afraid of With You?](what-would-you-like-me-to-be-afraid-of-with-you.md#what-would-you-like-me-to-be-afraid-of-with-you-index-b)
 
 When somebody is frightened by a familiar sound, reassurance can miss what they already know. I follow a fear through the people with the power to check it, profit from it or take a useful precaution.
