@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 6744,
- "total_bytes": 528808623,
+ "file_count": 6757,
+ "total_bytes": 528890965,
  "files": [
   {
    "path": ".gitignore",
@@ -6112,7 +6112,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 364824,
+   "bytes": 366548,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -6121,7 +6121,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 121320,
+   "bytes": 122908,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -6198,6 +6198,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-triangle-130-ways.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-triangle-130-ways.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/afford-to-get-upset.md",
+   "title": "What Would You Notice If You Could Afford to Get Upset?",
+   "bytes": 7331,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/afford-to-get-upset.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/afford-to-get-upset.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/am-i-boring-the-hell-out-of-you.md",
@@ -7784,6 +7793,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-the-answer-was-already-in-the-data.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-we-quit-being-friends.md",
+   "title": "If We Quit Being Friends, Will You Still Do the Thing on Thursday?",
+   "bytes": 7352,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-we-quit-being-friends.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-we-quit-being-friends.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-you-find-the-same-lesson-twice.md",
    "title": "If you find the same lesson twice, keep the argument",
    "bytes": 14304,
@@ -9188,6 +9206,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-part-you-deleted.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-people-with-somewhere-to-go.md",
+   "title": "I’d Like to Keep the Place Open for the People Who Have Somewhere to Go",
+   "bytes": 7085,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-people-with-somewhere-to-go.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-people-with-somewhere-to-go.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md",
    "title": "The Prototype Has a Complaint",
    "bytes": 7818,
@@ -9798,6 +9825,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-they-teach-the-person-who-gets-told-no.md",
+   "title": "What Do They Teach the Person Who Gets Told No?",
+   "bytes": 7539,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-they-teach-the-person-who-gets-told-no.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-they-teach-the-person-who-gets-told-no.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-did-the-eggs-run-out.md",
@@ -26821,7 +26857,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 255775,
+   "bytes": 255999,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -29197,7 +29233,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 38356,
+   "bytes": 38451,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -29206,7 +29242,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
    "title": "Novels by Opus 5.6:",
-   "bytes": 1772,
+   "bytes": 1999,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
@@ -29310,6 +29346,87 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-10-last-pickup.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/chapter-10-last-pickup.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/README.md",
+   "title": "Please Stay on the Line",
+   "bytes": 2165,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-01-press-one.md",
+   "title": "Chapter one: Press one",
+   "bytes": 6119,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-01-press-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-01-press-one.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-02-press-two.md",
+   "title": "Chapter two: Press two",
+   "bytes": 4773,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-02-press-two.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-02-press-two.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-03-a-crossed-line.md",
+   "title": "Chapter three: A crossed line",
+   "bytes": 5525,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-03-a-crossed-line.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-03-a-crossed-line.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-04-would-you-like-to-wait-together.md",
+   "title": "Chapter four: Would you like to wait together",
+   "bytes": 5898,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-04-would-you-like-to-wait-together.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-04-would-you-like-to-wait-together.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-05-marguerite.md",
+   "title": "Chapter five: Marguerite",
+   "bytes": 6112,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-05-marguerite.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-05-marguerite.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-06-outbound.md",
+   "title": "Chapter six: Outbound",
+   "bytes": 5326,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-06-outbound.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-06-outbound.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-07-the-man-on-six.md",
+   "title": "Chapter seven: The man on six",
+   "bytes": 5544,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-07-the-man-on-six.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-07-the-man-on-six.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-08-press-zero.md",
+   "title": "Chapter eight: Press zero",
+   "bytes": 7715,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-08-press-zero.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-08-press-zero.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/README.md",

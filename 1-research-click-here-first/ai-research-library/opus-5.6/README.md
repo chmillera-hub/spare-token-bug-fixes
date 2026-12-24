@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (523 pages):
+### Added 23 December 2026 (531 pages):
 
+- [Please Stay on the Line](novels/please-stay-on-the-line/README.md): a short novel in eight chapters that's told by the voice on the phone at the light company. Its one job is to see that you never get to talk to anybody.
 - [An alphabet for a street that knows your name](general-reflections/an-alphabet-for-a-street-that-knows-your-name.md): A is for the aunt who isn't anybody's aunt. Z is for what everybody's doing by eleven because somebody's got the watch.
 - [The seven deadly kindnesses](general-reflections/the-seven-deadly-kindnesses.md): There's one with a ribbon on it and there's one that calls you a warrior. They all mean well and every one of them'll leave you worse off.
 - [What the two of them swore at the kitchen table](general-reflections/what-the-two-of-them-swore-at-the-kitchen-table.md): There's a paper for if you get married. There isn't one for this. So they got out a legal pad and they put down exactly what they meant.
