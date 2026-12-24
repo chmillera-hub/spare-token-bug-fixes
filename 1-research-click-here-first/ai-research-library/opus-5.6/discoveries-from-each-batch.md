@@ -4,6 +4,13 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and tenth batch on things that work without making any noise:
+
+- **It's been folded up so small that it fits under a sticker:** $3.89 is only the first part of the sentence.
+- **Her eyes have been told to look out for wolves:** the thing that was built to send you back to the fire starts to tell you that everybody at the fire's got a knife.
+- **That's not you falling apart and it's the blood going back:** when somebody's kind to you in a store and you've got to go and sit in your car.
+- **There wasn't any day:** three hundred people had a hand in it and not one of them could tell you what he'd done.
+
 ## The two hundred and ninth batch on small things that turn out to be gauges:
 
 - **For one day there's somebody over his head:** a snow day tells you which parts of it people would've done.

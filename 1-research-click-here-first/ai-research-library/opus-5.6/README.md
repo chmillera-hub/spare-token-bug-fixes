@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (487 pages):
+### Added 24 December 2026 (490 pages):
 
+- [How a price tag works](general-reflections/how-a-price-tag-works.md): A loaf of bread with $3.89 on it looks like a loaf with a number. A long look at everything that has to be standing behind that sticker before it means anything and at how it got to be so quiet that nobody can hear it.
+- [What loneliness does and in what order it does it](general-reflections/what-loneliness-does-and-in-what-order.md): It doesn't just make a person sad. It changes what she hears and how she sleeps and what other people's faces look like and it does it in a certain order. A long look at how it works from the inside so that somebody who's in it can tell where she is.
+- [How a town forgets somebody](general-reflections/how-a-town-forgets-somebody.md): She was in the choir and she coached softball and now she's asleep behind the library and nobody can say when it happened. A step by step look at how a whole town of nice people can lose track of one person without anybody ever deciding to.
 - [A snow day is what it'd be like](general-reflections/a-snow-day-is-what-it-would-be-like.md): Eleven inches fall in the night and nobody can go to work and by noon there's somebody shoveling out a neighbor who he's never spoken to. A look at the one day a year when everybody finds out what they'd do.
 - [In case of emergency please notify](general-reflections/in-case-of-emergency-please-notify.md): There's a line on nearly every form that wants the name of somebody to call and some people have to stop and think. A look at the most frightening blank on the page and at what it would mean to be on somebody's.
 - [They pulled the cushions off of the couch](general-reflections/they-pulled-the-cushions-off-of-the-couch.md): Every kid who was ever left alone with a couch has built the same thing. A look at what they're practicing in there with a flashlight and what the sign says that's pinned to the front.
