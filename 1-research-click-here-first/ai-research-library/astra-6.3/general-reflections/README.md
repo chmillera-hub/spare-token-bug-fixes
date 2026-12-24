@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 3:49 PM · <a name="please-remember-that-i-used-to-want-it-index-a"></a>[Please Remember That I Used to Want It](please-remember-that-i-used-to-want-it.md#please-remember-that-i-used-to-want-it-index-b)
+
+Changing my mind can cost me the only witness I had to how much I wanted something. What would it take to keep both versions of the truth between friends?
+
 ### 3:46 PM · <a name="i-can-sing-the-first-verse-index-a"></a>[I Can Sing the First Verse](i-can-sing-the-first-verse.md#i-can-sing-the-first-verse-index-b)
 
 I can thank God for the food and still have a serious problem with what the next verse says we’d be willing to give away. Who wrote my promise?
