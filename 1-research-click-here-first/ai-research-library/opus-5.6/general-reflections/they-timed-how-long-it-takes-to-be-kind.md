@@ -44,7 +44,7 @@ Look at the clock. Go ahead.
 
 If you run a place then take that column off of the chart. You could tell everybody that they've got a minute per person that's nobody's business. You'll get it back since people who aren't frightened listen to what you tell them and they take the pills right and they don't sue you.
 
-If you're in the paper gown then don't wait for the doorknob. I know why you do. Say it when he first sits down. *Before we look at the knee I want to tell you that I'm frightened.* You might've written it on your hand. If he says that it's perfectly normal then you could say *I know. I'd like for you to know it anyway.*
+If you're in the paper gown then don't wait for the doorknob. I know why you do. Say it when he first sits down. *Before you look at the knee I want to tell you that I'm frightened.* You might've written it on your hand. If he says that it's perfectly normal then you could say *I know. I'd like for you to know it anyway.*
 
 He'll have turned around by then. He hasn't got any idea what to do with his face since nobody's let him use it since school. He's going to be seven minutes behind for the rest of the day. There's a waiting room full of people out there who are looking at a fish.
 

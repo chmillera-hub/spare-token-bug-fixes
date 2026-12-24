@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eighty-first batch on what things are worth and who says so:
+
+- **Things are cheap if you've got money:** there's a toll on the stairs and nobody told you since you take the elevator.
+- **Knowingly:** it's been doing the work of about nine lawyers.
+- **What do you think of it:** you're watching somebody use her own instrument.
+- **One's being treated like the boss and one's being treated like a person:** you can die without the second one.
+- **The one who loves them is worth less:** a stranger would've been paid.
+
 ## The hundred and eightieth batch on what's underneath a nice word:
 
 - **It takes two things that being humble hasn't got:** somebody who does it and somebody to see.

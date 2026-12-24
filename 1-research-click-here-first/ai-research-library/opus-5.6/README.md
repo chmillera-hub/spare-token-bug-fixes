@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (237 pages):
+### Added 24 December 2026 (242 pages):
 
+- [The couch that cost four thousand dollars](general-reflections/the-couch-that-cost-four-thousand-dollars.md): A store with a cheerful sign rents a six hundred dollar couch by the week to whoever hasn't got six hundred dollars. A look at how being short costs more than being rich.
+- [There's a child in your pocket](general-reflections/theres-a-child-in-your-pocket.md): Some of what's in the battery of nearly every phone was dug up by hand and some of the hands were nine years old. A look at how something can be that close and nobody can feel it.
+- [The gold star](general-reflections/the-gold-star.md): A small shiny sticker can get a child to do nearly anything and that's the trouble with it. A look at people of fifty who can't tell whether they did well until somebody's face says so.
+- [Respect means two things and they get swapped](general-reflections/respect-means-two-things-and-they-get-swapped.md): One meaning is being treated like a person and the other's being treated like the boss. A look at what happens when somebody slides from one to the other in the middle of a sentence.
+- [She raised hers and now she's raising theirs](general-reflections/she-raised-hers-and-now-shes-raising-theirs.md): Something like two and a half million children in the United States are being brought up by a grandmother or an uncle. A look at what a stranger would be paid to do the same thing.
 - [Humble and humiliated start with the same dirt](general-reflections/humble-and-humiliated-start-with-the-same-dirt.md): Both words are made out of the ground. One's when a person sits down on it by herself and the other one's when somebody pushes her and a great many people have been told that the push was good for them.
 - [Who said that she was dirty?](general-reflections/who-said-that-she-was-dirty.md): Nearly every people has had somebody who wasn't to be touched. A look at how being unclean gets put on a person from the outside and what it'd take to get a shower.
 - [*Just* get a job](general-reflections/just-get-a-job.md): Three words with a very small one in front. A walk through what it'd take to get a job on Monday morning if somebody'd slept outside on Sunday night.
