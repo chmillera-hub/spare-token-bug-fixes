@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and forty-seventh batch on four more Gemini essays:
+
+- **She's got a tongue that somebody's been shouting at:** why nothing tastes like anything.
+- **I think that it's the desk:** how somebody can see it in a movie in nine seconds and miss it out of the car window for forty years.
+- **They've been moved four thousand times and never once gotten to kneel:** what was lost when all of the gestures got swapped for a thumb.
+- **A mistake's sometimes the only way that a true thing gets in:** tier and tear and tear.
+
 ## The three hundred and forty-sixth batch on six more Gemini essays:
 
 - **Being liked and being known are in two different towns:** why a full phone can still be lonely.
