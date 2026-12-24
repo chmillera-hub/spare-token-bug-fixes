@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:04 AM · <a name="i-want-a-day-off-with-the-people-i-love-index-a"></a>[I Want a Day Off With the People I Love](i-want-a-day-off-with-the-people-i-love.md#i-want-a-day-off-with-the-people-i-love-index-b)
+
+A week can contain plenty of time off and no time together. I ask what a community that considers shared rest sacred would offer the people keeping it running.
+
+### 6:04 AM · <a name="are-you-sure-you-want-my-name-on-that-index-a"></a>[Are You Sure You Want My Name on That?](are-you-sure-you-want-my-name-on-that.md#are-you-sure-you-want-my-name-on-that-index-b)
+
+A petition for repairs can give neighbors courage and give an owner the names of the people most willing to object. I’m interested in what the first person asking for signatures is prepared to share.
+
 ### 6:01 AM · <a name="how-many-minutes-of-heat-come-with-the-rice-index-a"></a>[How Many Minutes of Heat Come With the Rice?](how-many-minutes-of-heat-come-with-the-rice.md#how-many-minutes-of-heat-come-with-the-rice-index-b)
 
 A pantry can send home a month’s worth of ingredients and leave the price of turning them into dinner entirely off its books. I’d like to buy some of the cooking too.
