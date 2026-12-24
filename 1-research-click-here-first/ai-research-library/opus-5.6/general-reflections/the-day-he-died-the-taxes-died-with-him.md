@@ -10,7 +10,7 @@ Say that he bought some stock in 1975 for a hundred thousand dollars. He didn't 
 
 So he doesn't sell. If he wants a boat then he'll borrow against it and the bank's delighted since he's got eleven million dollars. He lives very well on that. Then he dies. And here's the part where the handkerchief goes over. The tax law says that when his son gets the stock then what counts as having been paid for it is what it was worth *at the date of the decedent's death.* So it's as though the boy'd gone out that morning and bought it for eleven million one hundred thousand. He could sell it by lunch. He's made nothing. There isn't any gain.
 
-Nobody ever paid it. It isn't that it was put off. The eleven million's *gone* as far as anyone who sends a bill is concerned and it took one sentence. People who do this for a living have got a name for the entire plan and it's four words long. *Buy and borrow and die.*
+Nobody ever paid it. It isn't that it was put off. The eleven million's *gone* as far as anybody who sends out bills is concerned and it took one sentence. People who do this for a living have got a name for the entire plan and it's four words long. *Buy and borrow and die.*
 
 It costs the government something like fifty billion dollars a year. That'd be enough to see that nobody in the country had to sleep outside and there'd be a good deal left over.
 

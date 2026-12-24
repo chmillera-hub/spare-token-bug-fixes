@@ -20,7 +20,7 @@ And what's he suing about? It isn't about the dessert. It's nearly always somebo
 
 ## Why it was done:
 
-In the 1990s some lawmakers went on television and told about a man who'd sued over peanut butter. He'd ordered crunchy and gotten smooth. It got a tremendous laugh and it's still being told. When somebody went and looked it up it turned out that he'd ordered some and it hadn't been any good and he'd sent it back and they'd charged him for it anyway and it was a couple of dollars which is a week's pay. So it was a man who'd been robbed of a week's pay and the way to deal with it was to pass a law that robs him of five years' worth.
+In the 1990s some lawmakers went on television and told about a man who'd sued over peanut butter. He'd ordered crunchy and gotten smooth. It got a tremendous laugh and people go on telling it. When somebody went and looked it up it turned out that he'd ordered some and it hadn't been any good and he'd sent it back and they'd charged him for it anyway and it was a couple of dollars which is a week's pay. So it was a man who'd been robbed of a week's pay and the way to deal with it was to pass a law that robs him of five years' worth.
 
 They said that it would stop the silly ones. It stopped a tremendous number. The cases dropped by about 40 percent in a few years while the number of people locked up went on climbing. If you put a 28 thousand dollar gate in front of the emergency room then fewer people would turn up there with a splinter. There'd be fewer with a heart attack as well and somebody could hold a press conference about how healthy everyone had gotten.
 
@@ -28,7 +28,7 @@ There are other gates behind that one. He's got to fill out all of the prison's 
 
 ## But shouldn't he have thought of that before?
 
-*He's a criminal. Honest people have to pay to go to court too. Why should somebody who broke the law get to clog up the system for nothing?*
+*He's a criminal. Regular people have to pay to go to court too. Why should somebody who broke the law get to clog up the system for nothing?*
 
 Other people who are broke *don't* have to pay it. That's what's so strange. Go back to the top of the page and it says that anybody at all who can't afford it gets let in. A man who's got no money and lives under a bridge can sue the city for free. It's only once you've put him where he can't earn a real wage and can't leave and can't get to a doctor that the price goes back up. They took away every way that he had to pay and *then* they said that he's got to.
 

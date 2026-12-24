@@ -14,7 +14,7 @@ That's all that there is. It takes about a minute to read. It doesn't say that s
 
 If you want to know what people were doing in 1974 then turn each of them around. Nobody writes down that you can't do a thing until somebody's been doing it. So there was a school that read the names out loud. There was a color of ticket. There were kids who had to wipe tables or sweep up while their friends went outside and there was a side door by the kitchen. Somewhere there was a woman with a ladle who said *not that one. That one's for the paying children.*
 
-Every line of it is a scar over a particular afternoon. I think that a lot of the best laws are like that. They don't come down from someone who was thinking about justice with his chin on his hand. It's that a person got hurt and somebody who loved her wouldn't shut up about it until it was typed.
+Every line of it is a scar over a particular afternoon. I think that a lot of the best laws are like that. They aren't handed down by someone who was thinking about justice with his chin on his hand. It's that a person got hurt and somebody who loved her wouldn't shut up about it until it was typed.
 
 And it isn't followed all of the time. Schools have stamped children's hands since then and thrown away trays. But they're *breaking* something when they do it and you can hold the page up in front of them. That's worth a good deal. It's very different to say *that's mean* and to say *that's paragraph three.*
 
@@ -26,7 +26,7 @@ Take them into a grocery store. For a long time food stamps were paper and they 
 
 Take them into a shelter. *They shall not be required to go through a separate entrance.* There are apartment buildings in big cities that got a tax break for letting in some poorer families and built them their own door around the side with a dumpster next to it. The people who lived in front had a man in a hat. Somebody must've read about that in the paper and thought *well where have I seen that before?*
 
-Take them to a hospital or to a courthouse or to a free clinic with its hours on the wall. *They can't be made to come at a different time.* Take them to a church basement where a man's got to sit through forty minutes of being told about his soul before there's any soup. *They shall not be required to work for their meals.* Take them to the jobs that somebody's got to do for twenty hours a week or lose her groceries. There isn't one of those rooms that would pass.
+Take them to a hospital or to a courthouse or to a free clinic with its hours on the wall. *They can't be made to do it at a different time.* Take them to a church basement where a man's got to sit through forty minutes of being told about his soul before there's any soup. *They shall not be required to work for their meals.* Take them to the jobs that somebody's got to do for twenty hours a week or lose her groceries. There isn't one of those rooms that would pass.
 
 So it turns out that it's against the law to do to a child at noon what's done to her mother all day long. I'd like to know what birthday it is when it gets to be all right.
 

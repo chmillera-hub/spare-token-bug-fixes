@@ -12,9 +12,9 @@ And there's something else in the rules about it that I had to read twice. The o
 
 ## Nobody else has got that rule:
 
-I'd ask you to try it on somebody with a nice house. Say that a lawyer up on the hill has got a mortgage. The bank isn't allowed to come and take his house because his nephew got picked up at a concert. If his son's selling pills out of the pool house then there'll be a very good rehab place in Arizona and it'll be kept quiet. Nobody would dream of putting his wife and his little girl out on the lawn for it. It'd seem insane. You'd say *what did they do?*
+I'd ask you to try it on somebody with a nice house. Say that a lawyer up on the hill has got a mortgage. The bank isn't allowed to take his house because his nephew got picked up at a concert. If his son's selling pills out of the pool house then there'll be a very good rehab place in Arizona and it'll be kept quiet. Nobody would dream of putting his wife and his little girl out on the lawn for it. It'd seem insane. You'd say *what did they do?*
 
-He gets a great deal of help from the government with that house too. He's let off of a big piece of his taxes for the interest on it every year and if you add up everybody like him then it's more than what's spent on public housing. There's nothing in there about guests. So it isn't that you've got to behave if you take the public's money. It's that if you're poor then the help comes with a leash and it's long enough to go around everybody who you've ever loved.
+He gets a great deal of help from the government with that house too. He's let off of a big piece of his taxes for the interest on it every year and if you add up everybody like him then it's more than what's spent on public housing. There's nothing in there about guests. So it isn't that you've got to behave if you take the public's money. It's that if you're poor then the help's got a leash on it and it's long enough to go around everybody who you've ever loved.
 
 ## What it does to a door:
 

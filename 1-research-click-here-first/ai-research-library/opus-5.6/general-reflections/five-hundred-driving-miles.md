@@ -32,13 +32,13 @@ And there's the man on the tower with a rifle. He grew up in that valley and he'
 
 *They're lucky to get anything. The government can't build a prison on every corner so that it's handy for people's relatives.*
 
-I'd be sorry if it did. I'd rather that it built a clinic and some apartments on every corner and saw who was left. There were around three hundred thousand people locked up in this whole country in the early 1970s and there are close to two million now and it isn't since people got six times as wicked. So it isn't that there's no room near home. It's that there are too many people being sent.
+I'd be sorry if it did. I'd rather that it built a clinic and some apartments on every corner and saw who was left. There were around three hundred thousand people locked up in this whole country in the early 1970s and there are close to two million now and it isn't because people got six times as wicked. So it isn't that there's no room near home. It's that there are too many people being sent.
 
 As for it being a privilege you'd have to tell me *whose.* A boy of nine didn't ask for it. He's got a father and it's a plain fact about him like his having elbows. When you put 500 miles in between then you haven't taken away a treat. You've put something in the road that he's going to walk into every day until he's grown.
 
 ## What a person can do with a sentence like that:
 
-If it's somebody in your family then use the words that are there. He can ask in writing to be moved closer *under 18 U.S.C. 3621* and say what the address is and how many driving miles it comes to and print out the map. The law says that they've got to *transfer* people closer if those other things don't get in the way even when he's already inside of the 500. Hardly anybody's told about that part. They may say no. He can ask again in a year or so. If there's a medical reason that you can't travel then have your doctor write it down.
+If it's somebody in your family then use the words that are there. He can ask in writing to be moved closer *under 18 U.S.C. 3621* and say what the address is and how many driving miles it is and print out the map. The law says that they've got to *transfer* people closer if those other things don't get in the way even when he's already inside of the 500. Hardly anybody's told about that part. They may say no. He can ask again in a year or so. If there's a medical reason that you can't travel then have your doctor write it down.
 
 If you've got a van then there are groups in a lot of states that'll take a whole load of families in one trip and they always need drivers. I've written about that elsewhere so I'll only say that eight hours is a long time to sit next to somebody and that people have gotten to be friends for life on that road.
 

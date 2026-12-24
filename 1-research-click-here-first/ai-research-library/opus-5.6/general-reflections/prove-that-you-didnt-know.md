@@ -20,7 +20,7 @@ People don't fight it because it doesn't add up. If they took 1300 dollars off o
 
 ## Who gets the car:
 
-You'd think that if somebody's got to decide whether a thing was really mixed up in a crime then you'd want him to have nothing riding on it. I looked at the first of those laws to see where the money goes. It says that what's been taken can be handed over to *any state or local law enforcement agency* that helped out in taking it. It's supposed to go by how much each one of them did. There've been years when the police in this country took in more that way than all of the burglars did.
+You'd think that if somebody's got to decide whether a thing was really mixed up in a crime then you'd want him to have nothing riding on it. I looked at the first of those laws to see where the money goes. It says that what's been taken can be handed over to *any state or local law enforcement agency* that helped out in taking it. It's supposed to go by how much each one of them did. There was a year when the police in this country were figured to have taken in more that way than all of the burglars did.
 
 I don't think that most officers get up in the morning wanting to rob anybody. I'd only like for you to imagine it with any other job. Suppose that the man who inspects restaurants could keep the ovens. Suppose that a doctor got your bicycle whenever he said that you were sick. You'd never know again whether to believe him and he might be a perfectly good doctor. *He* wouldn't know either. He'd find that he was seeing a great deal of sickness on the days when the rent on the clinic was due.
 

@@ -42,7 +42,7 @@ As for a cushion I'd say that they'd had one and it was 36 dollars.
 
 Call your bank and say the words *turn off overdraft coverage on my debit card.* By law it's supposed to be your choice for debit cards and cash machines and a great many people were signed up for it by somebody at a desk who had a number to meet. If it's off then the card will just say no and that's embarrassing and it's free. If you've been hit with one then ask them to take it back because the first person who you talk to can very often do that and won't mention it unless you say *I'd like for that to be refunded.* If they won't then look for a credit union since they've usually got smaller fees or none.
 
-If you've been in a meeting like that one then you know which part of it I'm talking about. There's a second right after somebody says *what'll it be instead?* when it's quiet and people are looking at the slide. Anybody in that room could have said *it's wrong so let's stop it today and work out the rest on Wednesday.* It'd have cost her something to say it. It would have been worth about 130 thousand dollars a day to people who were counting.
+If you've been in a meeting like that one then you know which part of it I'm talking about. There's a second right after somebody says *what'll it be instead?* when it's quiet and people are looking at the slide. Anybody in that room could have said *it's wrong so stop it today and work out the rest on Wednesday.* It'd have cost her something to say it. It would have been worth about 130 thousand dollars a day to people who were counting.
 
 ## Where the facts are from:
 

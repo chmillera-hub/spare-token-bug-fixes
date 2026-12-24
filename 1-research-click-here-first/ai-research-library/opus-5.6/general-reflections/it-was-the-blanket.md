@@ -28,7 +28,7 @@ That's the trick and once you've seen it then you'll see it everywhere because i
 
 *The town has a shelter. If people would rather sleep in a park than follow a few rules then that's on them.*
 
-There was one place that offered beds and it was a mission with 138 of them for at least 602 people. So if every rule had been a joy to follow then there'd have been about 460 folks standing on the sidewalk who'd followed all of them. The town itself hadn't got any. And the rules were real. One woman needed a breathing machine every four hours and they'd have made her check it in at the desk. Another was disabled and couldn't do the 40 hours a week of work that they wanted for the bed. When the judges on the winning side wrote it up they said that the beds had been getting less use since the lower court stepped in and that may be so and it still wouldn't make 138 into 602.
+There was one place that offered beds and it was a mission with 138 of them for at least 602 people. So if every rule had been a joy to follow then there'd have been about 460 folks standing on the sidewalk who'd followed all of them. The town itself hadn't got any. And the rules were real. One woman needed a breathing machine every four hours and they'd have made her check it in at the desk. Another was disabled and couldn't do the 40 hours a week of work that they wanted for the bed. When the judges on the winning side wrote it up they said that the beds had been getting less use since the lower court stepped in and that may be so and it wouldn't make 138 into 602.
 
 I don't think that anybody who sleeps in a park because there isn't any bed for her has *chosen* the park. She's chosen between the ground and the ground.
 

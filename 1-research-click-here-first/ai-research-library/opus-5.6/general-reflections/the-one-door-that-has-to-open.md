@@ -12,7 +12,7 @@ Think about how strange that is. There's no store like that. There's no apartmen
 
 ## How it got there:
 
-You don't get a law like that because somebody was feeling kind. In the 1980s hospitals were *dumping* people. They'd see that a man hadn't got insurance and they'd put him in an ambulance with a knife still in him or send off a woman who was in labor to the county place across town. One big public hospital in Chicago counted how many were being sent over and it had gone from about a hundred and some a month up to around six hundred and a good many of them were in no shape to be moved. Two doctors there wrote it all down and got it printed where other doctors would have to read it. Some of those people had died on the road.
+You don't get a law like that because somebody was feeling kind. In the 1980s hospitals were *dumping* people. They'd see that a man hadn't got insurance and they'd put him in an ambulance with a knife in him or send off a woman who was in labor to the county place across town. One big public hospital in Chicago counted how many were being sent over and it had gone from about a hundred and some a month up to around six hundred and a good many of them were in no shape to be moved. Two doctors there wrote it all down and got it printed where other doctors would have to read it. Some of those people had died on the road.
 
 So it was stopped. I'd like for folks to know that because people will say that you can't legislate decency and there are thousands walking around tonight who'd be dead if somebody hadn't. It only took one page. It took somebody who'd counted.
 

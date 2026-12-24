@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eighty-eighth batch on questions that were left open:
+
+- **About nine hundred of the fourteen hundred is the building:** so a third of the people could pay nothing and there'd be a furnace all the same.
+- **The gap's about two seconds wide:** and it gets used to explain the other nine hundred thousand hours.
+- **You wouldn't need to pay for forty:** one deputy who said no and kept his house would change what's said at lunch.
+- **One of the two mistakes has got a bell on it:** that's how a kind person gets made into a wall.
+- **He'd been charged three days and so had the sweeper:** it might be the first time that they were ever charged the same thing.
+- **It got small:** what gets through to somebody is one pair of boots.
+
 ## The hundred and eighty-seventh batch on small words in big books:
 
 - **It's nearly all sock:** four hours a month takes away the other 726 where nothing's going on.

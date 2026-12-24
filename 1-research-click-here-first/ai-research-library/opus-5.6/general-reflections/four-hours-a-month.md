@@ -8,7 +8,7 @@ The rule for federal prisons says that a warden's got to allow each person who's
 
 If you add it up over a year then it's 48 hours. That's one weekend. Suppose that a man goes in when his daughter's three and he's out when she's thirteen. If they only ever got the minimum and nobody's car broke down then he'd have been with her for twenty days. Twenty days is what he'd have to be her father in. He's got to find out what she's scared of and teach her to whistle and hear about the girl who isn't speaking to her and let her be furious at him and get over it and he's got to do all of that in a chair with a number on it while somebody watches.
 
-I'd ask anybody who's got children to think of how it really goes. Nobody ever gets told anything important in the first three hours. You drive around with them. You're in the same house for a week and they say *fine* and *nothing* and then on a Thursday when you're both looking for a sock it comes out. That's what being close to somebody's made of. It's nearly all sock. So the thing that's been taken from the both of them isn't really the hugs. It's the other 726 hours in which nothing's going on.
+I'd ask anybody who's got children to think of how it really goes. Nobody ever gets told anything important in the first three hours. You drive around with them. You're in the same house for a week and they say *fine* and *nothing* and then on a Thursday when you're both looking for a sock then there it is. That's what being close to somebody's made of. It's nearly all sock. So the thing that's been taken from the both of them isn't really the hugs. It's the other 726 hours in which nothing's going on.
 
 ## Within the bounds of good taste:
 

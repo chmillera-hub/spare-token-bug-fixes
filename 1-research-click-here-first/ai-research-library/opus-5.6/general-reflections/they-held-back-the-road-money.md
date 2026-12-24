@@ -8,7 +8,7 @@ There's a law about highways and it's got something in it that hasn't got anythi
 
 There's a way out and I'd like for you to hear what it is because it's one of the oddest things that I ever read. The governor's got to write a letter to Washington to say that he's *opposed* to it. Then both houses of the legislature have got to vote on a resolution to say that *they're* opposed to it. If they've done that and mailed it in then they can keep their road money and nobody loses a license. So it isn't that you've got to punish people. You've only got to stand up in public and put your name on not doing it.
 
-You can see just how that would go. It's the 1990s and there's an election. There's a man with a camera. Who's going to want to be in the picture where the governor signs something that says *I'm against taking licenses away from drug offenders?* It'd be on every television in the state by six. Whoever wrote it knew that. They didn't make it hard to be decent. They made it *embarrassing.*
+You can see just how that would go. It's the 1990s and there's an election. There's a man with a camera. Who's going to want to be in the picture where the governor signs something that says *I'm against taking licenses away from drug offenders?* It'd be on every television in the state by six. Whoever wrote it knew that. They didn't make it difficult to be decent. They made it *embarrassing.*
 
 ## Follow a license:
 

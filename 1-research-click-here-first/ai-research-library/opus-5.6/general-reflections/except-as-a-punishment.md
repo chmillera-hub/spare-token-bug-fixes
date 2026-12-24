@@ -22,7 +22,7 @@ It went on like that until around the Second World War. There are people alive w
 
 Nobody's taken those words out. There are around two million people behind bars in this country tonight and something like two in three of the ones in prison have got a job in there. They cook and they do the wash and they make license plates and furniture and they fight forest fires. A lot of them will tell you that they'd sooner work than lie there and I'd believe it. What they get for it is mostly somewhere between thirteen and fifty cents an hour and in Alabama and Georgia and Texas and a few more it's *nothing* for most of it. If you say no then you can lose your visits or be put in a cell by yourself or it'll be a mark against you when you're up for parole.
 
-There's a prison in Louisiana that's bigger than Manhattan. It was a plantation. They named it for the part of Africa that the people on it had been taken from and it's still called that. There are men out there in a line in the field with hoes in the heat picking things and most of them are Black and there's a man on a horse with a gun. You could hold up a picture of it next to one from 1855 and I don't know what you'd point to.
+There's a prison in Louisiana that's bigger than Manhattan. It was a plantation. They named it for the part of Africa that the people on it had been taken from and it's called that to this day. There are men out there in a line in the field with hoes in the heat picking things and most of them are Black and there's a man on a horse with a gun. You could hold up a picture of it next to one from 1855 and I don't know what you'd point to.
 
 And the sentence *duly convicted* has got a good deal in it too since better than nine out of ten people never have a trial. They're told that they can plead to three years or take their chances on twenty.
 
@@ -32,7 +32,7 @@ And the sentence *duly convicted* has got a good deal in it too since better tha
 
 I haven't got a thing against anybody's having something to do. If it teaches him a skill then I'd be all for it. There are women who fought fires for a dollar an hour with the state's name on their backs and when they got home they found out that they weren't allowed to be firefighters.
 
-If you'd like for him to earn his keep then *pay* him. Pay him what you'd pay anybody. He could send it home to his kids so that they're not on food stamps and he could pay something back to whoever he hurt and he'd have a bit put by on the day that they open the gate so that he isn't standing there with fifty dollars. Everybody'd come out ahead except for whoever's getting it now for thirteen cents. And that'd be worth asking. If somebody's got a person who has to do what he's told for nothing with a gun nearby then I'd want to know who it is that's so sure that it's for the person's own good.
+If you'd like for him to earn his keep then *pay* him. Pay him what you'd pay anybody. He could send it home to his kids so that they're not on food stamps and he could pay something back to whoever he hurt and he'd have a bit put by on the day that they open the gate so that he isn't standing there with fifty dollars. Everybody'd be ahead except for whoever's getting it now for thirteen cents. And that'd be worth asking. If somebody's got a person who has to do what he's told for nothing with a gun nearby then I'd want to know who it is that's so sure that it's for the person's own good.
 
 It isn't the *work* that was ever the matter with slavery. People have always worked.
 
