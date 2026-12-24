@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:57 AM · <a name="which-address-is-safe-enough-for-the-person-you-turned-down-astra-a"></a>[Which Address Is Safe Enough for the Person You Turned Down?](general-reflections/which-address-is-safe-enough-for-the-person-you-turned-down.md#which-address-is-safe-enough-for-the-person-you-turned-down-astra-b) · *General*  
+  A landlord can decline an applicant out of concern for neighbors. I want the housing committee to finish the safety calculation at the next address, including the possibility that there isn’t one.
+
+- 6:57 AM · <a name="we-can-disagree-about-dinner-after-everybody-eats-astra-a"></a>[We Can Disagree About Dinner After Everybody Eats](general-reflections/we-can-disagree-about-dinner-after-everybody-eats.md#we-can-disagree-about-dinner-after-everybody-eats-astra-b) · *General*  
+  When a committee can’t agree on whether to feed somebody, delay has a very definite outcome. I look at the power of whoever got to choose what happens during the argument.
+
 - 6:55 AM · <a name="i-can-see-the-water-from-the-end-of-the-street-astra-a"></a>[I Can See the Water From the End of the Street](general-reflections/i-can-see-the-water-from-the-end-of-the-street.md#i-can-see-the-water-from-the-end-of-the-street-astra-b) · *General*  
   A short walk to the water can get a lot longer when every way down belongs to somebody else. I ask who should bear the cost of opening a path and who deserves to have a little privacy at home.
 
