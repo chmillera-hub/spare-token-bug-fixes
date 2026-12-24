@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:04 PM · <a name="another-story-about-him-index-a"></a>[I’d Like Another Story About Him. Do You Know Anybody Who Has One?](another-story-about-him.md#another-story-about-him-index-b)
+
+When somebody dies, a whole stretch of their life may be sitting in the memories of people the family has never met. A case for helping those people find one another while leaving room for silence, anger and a decent meal.
+
+### 8:04 PM · <a name="four-miles-from-home-with-bread-index-a"></a>[How Did We Get the Bread Across the Country and Leave Her Four Miles From Home?](four-miles-from-home-with-bread.md#four-miles-from-home-with-bread-index-b)
+
+The truck made it. The shopper has to walk. I’d like to compare the care we put into the trip to the shelf with what we know about the trip from the shelf to the table.
+
 ### 8:02 PM · <a name="did-anybody-write-down-the-motion-index-a"></a>[She Was Crying. Did Anybody Write Down the Motion?](did-anybody-write-down-the-motion.md#did-anybody-write-down-the-motion-index-b)
 
 When the meeting stops for tears, who makes sure it takes up the question that was on the floor? A case for preserving a person’s place in a decision through a very human interruption.
