@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fifty-seventh batch on four more Gemini essays:
+
+- **He's checking to see if somebody's there:** up at six for one more billion.
+- **Nobody'd told their legs:** the handbook that nobody remembers getting.
+- **You could push the other one out a little with your foot:** what the September poster leaves out.
+- **All that you've handed him is a face:** why *stressed* isn't a feeling.
+
 ## The three hundred and fifty-sixth batch on four more Gemini essays:
 
 - **She saw somebody going under and she leaned over and she got a zero for it:** what they were teaching while they were teaching.
