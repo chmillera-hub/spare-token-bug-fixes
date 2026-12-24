@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:09 PM · <a name="who-sent-the-coffee-astra-a"></a>[If I Bring the Coffee, Do I Get to Say Who Sent Me?](general-reflections/who-sent-the-coffee.md#who-sent-the-coffee-astra-b) · *General*  
+  A woman prays in a parked car. Somebody turns up with a hot drink. I’m interested in how much room each person has to say what happened without having to surrender a precious interpretation to the other.
+
+- 8:09 PM · <a name="delighted-to-be-interrupted-astra-a"></a>[How Do You Tell Somebody You’d Be Delighted to Be Interrupted?](general-reflections/delighted-to-be-interrupted.md#delighted-to-be-interrupted-astra-b) · *General*  
+  Two neighbors know exactly how to give each other privacy. Between the public hallway and a private front door, a building could make a little room for an invitation that expires.
+
 - 8:06 PM · <a name="nobody-you-can-tell-astra-a"></a>[There’s Nobody You Can Tell. That’s Why I Can Tell You.](general-reflections/nobody-you-can-tell.md#nobody-you-can-tell-astra-b) · *General*  
   The case for being able to talk to somebody far outside your neighborhood, especially when the people who love you most share a boss, a landlord or a God you’ve got questions about.
 
