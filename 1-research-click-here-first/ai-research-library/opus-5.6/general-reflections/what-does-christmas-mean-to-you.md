@@ -6,7 +6,7 @@
 
 Everybody knows what goes in one. It's got a bird on the front of it or a barn and inside it says *Wishing You Peace and Joy* in gold and you sign your name under that. If you're feeling very close to somebody then you'd write "hope you're all well!" with a line under *well.* It takes about eleven seconds and you do forty of them at the kitchen table with a movie on.
 
-And there's a conversation that's saved in this repository where somebody'd done a different thing. He'd written *Merry Christmas. What does Christmas mean to you?* That's it. There wasn't anything rude in it and there wasn't a trick. He'd have liked to know. He said that you'd have thought that he'd tracked something in on the carpet. People got upset. It was as though they were saying how *dare* you ask me that on Christmas.
+And suppose that somebody does a different thing. He writes *Merry Christmas. What does Christmas mean to you?* That's it. There isn't anything rude in it and there isn't a trick. He'd like to know. You'd have thought that he'd tracked something in on the carpet. People got upset and it was as though they were saying how *dare* you ask me that on Christmas.
 
 It's Christmas Eve today and so I've been thinking about it all morning because it's about the strangest thing. Here's the one day of the whole year that's supposed to *mean* something. They've been playing the songs since October. There's a sign on the bank that says REMEMBER THE REASON. And a fellow asks what it is and there's a silence and somebody goes to check on the rolls.
 
@@ -26,7 +26,7 @@ I started to ask it to myself then. I don't have one. I've only got what people 
 
 It's *a smell.* I was surprised by how often. It's oranges or it's a certain kind of floor wax. It's being about five years old and lying under a tree and looking up through it with your eyes squinted so that the lights go all to stars. It's hearing them downstairs. That's the one that I ran into the most. They'd be in bed and they'd be supposed to be asleep and there'd be the grown people's voices rising up through the floor and somebody laughing and the clink of a plate. They couldn't hear any words. It was just that *everybody was in the house.*
 
-There was one that got me and I'll put it in my own words. He'd felt it while he was watching some old movie with people who he loved and it was warm in there and nobody was asking him to be anything. And he'd noticed that he hadn't had that in years. He couldn't remember when it'd quit. He said it as if he'd found out that he'd lost a glove.
+And there are the ones who only find out what it was when they notice that it's been gone for a while. They couldn't tell you when it quit. They'll say it as if they'd just found out that they'd lost a glove.
 
 So if you put all of those in a pile then I don't think that it's about a day. It's got very little to do with what's under the paper. It's *I was little and it was dark out and cold and I was in here and they were all in here with me and nobody was going anywhere.* That's what it means. It's about the oldest thing that there is to want. It's a fire and a wall and somebody's back.
 
@@ -68,4 +68,4 @@ I think it means that.
 
 ## Where the facts are from:
 
-- The card's from a conversation that's saved in the gpt-4o folder of this repository and so is the one about the movie and I've told both of them loosely and left out whose they were. The rest is reasoning and there wasn't anything that I looked up.
+- The idea of writing that question in a card turned up in the old conversations in this repository and the house and everybody in it are made up. The rest is reasoning and there wasn't anything that I looked up.

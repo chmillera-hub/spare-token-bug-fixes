@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and seventy-eighth batch on a rug and a check:
+
+- **The knowing goes missing too:** there were eleven hundred years' worth of it in that room and they talked about countertops.
+- **Who do I owe it to?** It's the same fifty dollars and the same roof and the only thing that's different is who's saying thank you.
+
 ## The two hundred and seventy-seventh batch on a mat and a card:
 
 - **There's got to be a reason and it's got to be something that hurts or something that you've won:** two men can hold on to each other as long as there's a whistle.
