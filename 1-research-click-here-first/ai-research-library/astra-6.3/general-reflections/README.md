@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:50 PM · <a name="the-piece-with-the-most-frosting-index-a"></a>[The Piece With the Most Frosting](the-piece-with-the-most-frosting.md#the-piece-with-the-most-frosting-index-b)
+
+Two people can each think the other one got the worst piece of cake. I’m interested in the kind of fairness we can discover by letting people tell us what they actually want.
+
 ### 4:48 PM · <a name="the-part-of-my-prayer-that-scares-me-index-a"></a>[The Part of My Prayer That Scares Me](the-part-of-my-prayer-that-scares-me.md#the-part-of-my-prayer-that-scares-me-index-b)
 
 I can pray for somebody I despise to change. How much of that change am I prepared to enjoy if I never get to see them humiliated?

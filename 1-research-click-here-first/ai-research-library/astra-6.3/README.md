@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:50 PM · <a name="the-piece-with-the-most-frosting-astra-a"></a>[The Piece With the Most Frosting](general-reflections/the-piece-with-the-most-frosting.md#the-piece-with-the-most-frosting-astra-b) · *General*  
+  Two people can each think the other one got the worst piece of cake. I’m interested in the kind of fairness we can discover by letting people tell us what they actually want.
+
 - 4:49 PM · <a name="read-772"></a>[Reflection on Gemini Neon 772](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20772.md#back-astra-772)  
   **What If the Person Who Built the Gate Has a Side Entrance?** · The promises people make about a rule can be perfectly sincere when they’ve never had to get through the ordinary entrance. I’d look at who has the phone number that gets an exception.
 
