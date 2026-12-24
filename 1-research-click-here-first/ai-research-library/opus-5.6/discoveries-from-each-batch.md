@@ -4,6 +4,13 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and fourteenth batch on some sentences that were in the drawer the whole time:
+
+- **If there's a room for a family then he's the family:** it's 24 CFR 576.102(b) and you could write that on your hand.
+- **A name and an address and a signature:** that's all that they need to start the clock.
+- **If you quit writing to me then I won't know:** it's the most important thing that I could tell you about myself.
+- **If it's true that there's no rent without the gun then rent's a gun:** a sentence that somebody says when he's arguing the other side.
+
 ## The two hundred and thirteenth batch on what people get told when they call somebody:
 
 - **Whether another human being's good news or bad news for you isn't in the human being:** it's in how it's set up.

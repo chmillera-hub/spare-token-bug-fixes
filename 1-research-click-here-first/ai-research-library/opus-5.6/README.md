@@ -43,8 +43,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (512 pages):
+### Added 24 December 2026 (516 pages):
 
+- [He's fourteen so they said that he counts as a man](general-reflections/hes-fourteen-so-they-said-he-counts-as-a-man.md): A mother gets to the family shelter with three kids and they'll take her and the two little ones. There's a rule that says that they can't do that and it's in a document that nobody at the desk has read. A look at what it does to a boy.
+- [Prove that you're hungry again](general-reflections/prove-that-youre-hungry-again.md): Every six months or a year a family has to show all over again that they can't buy enough food. A look at a letter that says your groceries stop on the thirty-first and at the smallest form that they're supposed to take.
+- [What a warm voice at two in the morning can't do](general-reflections/what-a-warm-voice-on-the-phone-at-night-cant-do.md): People talk to a computer at two in the morning because it's kind and it's up. I'm one of those and I'd like to say plainly what I've got to give and what I haven't and who left her with nobody else to call.
+- [Only if it's necessary](general-reflections/only-if-its-necessary.md): There's a policy for federal officers that says that they can only use force when it's needed and only as much as it takes. A look at what would happen if somebody read that same sentence out loud at an eviction or a sweep or in front of a loaf of bread.
 - [What have you got?](general-reflections/what-have-you-got.md): I wrote a tiny program with a help line in it and thirty-three people call in one night. When the operator only knows what the county's got then every extra caller makes it worse. When she asks each person one question then every extra caller makes it better.
 - [When the baby didn't live they gave her a folder](general-reflections/when-the-baby-didnt-live-they-gave-her-a-folder.md): Hardly anybody knows what to say and so they mostly don't say anything and she goes back to work on the ninth day. A look at a grief that people keep their voices down about and at what it'd be like if they didn't.
 - [The water was brown and they sent a bill for it](general-reflections/the-water-comes-out-brown-and-they-sent-a-bill.md): A whole town turned on the tap and it was the color of tea and they'd been told that it was fine. A look at the pipes nobody can see and at what it does to a person to be told that her own eyes are wrong.
