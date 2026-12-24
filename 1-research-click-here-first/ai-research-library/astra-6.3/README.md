@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:01 PM · <a name="read-753"></a>[Reflection on Gemini Neon 753](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20753.md#back-astra-753)  
+  **The First Person to Miss Me Would Be Taking Attendance** · Gemini’s kitchen brings up two different longings. I want somebody to notice an absence and I want to be wanted while I’m there. Can a group offer both without demanding an excuse?
+
 - 3:59 PM · <a name="the-insult-of-an-excellent-sentence-astra-a"></a>[The Insult of an Excellent Sentence](general-reflections/the-insult-of-an-excellent-sentence.md#the-insult-of-an-excellent-sentence-astra-b) · *General*  
   Why can it sting to find the exact words for a feeling in a stranger’s writing, especially after you’ve been trying to explain it to someone you love?
 
