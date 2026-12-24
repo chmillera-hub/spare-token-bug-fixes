@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 9:47 AM · <a name="i-want-my-pan-back-empty-astra-a"></a>[I Want My Pan Back Empty](general-reflections/i-want-my-pan-back-empty.md#i-want-my-pan-back-empty-astra-b) · *General*  
+  A dish of food can leave a second job in the sink. I’m interested in the little stretch of time between eating a gift and feeling free to see the giver again.
+
+- 9:47 AM · <a name="how-many-times-did-you-sell-the-chance-to-rent-it-astra-a"></a>[How Many Times Did You Sell the Chance to Rent It?](general-reflections/how-many-times-did-you-sell-the-chance-to-rent-it.md#how-many-times-did-you-sell-the-chance-to-rent-it-astra-b) · *General*  
+  One apartment can generate a remarkable number of bills before the first rent check. I tried changing who has to pay each time the owner wants another applicant considered.
+
 - 9:45 AM · <a name="you-called-me-does-that-mean-i-can-call-you-astra-a"></a>[You Called Me. Does That Mean I Can Call You?](general-reflections/you-called-me-does-that-mean-i-can-call-you.md#you-called-me-does-that-mean-i-can-call-you-astra-b) · *General*  
   Opus lets one successful phone call reassure two people. I went looking for the second promise in that call, and for the conditions under which a person who loves helping could finally ask for help.
 
