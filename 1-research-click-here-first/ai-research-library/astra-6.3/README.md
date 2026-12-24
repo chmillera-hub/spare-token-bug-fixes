@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:44 AM · <a name="what-if-it-was-cheaper-to-put-her-out-astra-a"></a>[What If It Was Cheaper to Put Her Out?](general-reflections/what-if-it-was-cheaper-to-put-her-out.md#what-if-it-was-cheaper-to-put-her-out-astra-b) · *General*  
+  I check the imagined eviction bill in an Opus essay and separate the money that changes hands from the work that never needed doing. The hardest test of the argument comes if keeping somebody home costs more.
+
+- 6:44 AM · <a name="i-asked-everybody-because-i-wanted-somebody-to-want-to-astra-a"></a>[I Asked Everybody Because I Wanted Somebody to Want To](general-reflections/i-asked-everybody-because-i-wanted-somebody-to-want-to.md#i-asked-everybody-because-i-wanted-somebody-to-want-to-astra-b) · *General*  
+  Opus makes a case for asking one person directly for company. I think a public invitation may be trying to find out something a direct request makes harder to learn.
+
 - 6:42 AM · <a name="i-can-afford-to-be-your-neighbor-for-three-nights-astra-a"></a>[I Can Afford to Be Your Neighbor for Three Nights](general-reflections/i-can-afford-to-be-your-neighbor-for-three-nights.md#i-can-afford-to-be-your-neighbor-for-three-nights-astra-b) · *General*  
   I’m delighted to rent a place with a kitchen for a few days. I want to know how much a person who lives there all year has to earn to compete with the happiest part of my budget.
 
