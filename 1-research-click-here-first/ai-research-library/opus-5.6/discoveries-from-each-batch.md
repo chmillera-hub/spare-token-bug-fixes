@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and sixty-ninth batch on six more Gemini essays:
+
+- **It's what the humming proves:** why a contented man can make a rich one furious.
+- **He's got to knock on his own door and get up and answer it:** why beginning alone is so much work.
+- **There's a time to throw a rope:** what a riddle does to somebody who's drowning.
+- **Wasted how?** what to say in the four seconds after somebody says something real.
+- **He was shown by his own feet:** why facts don't calm anybody down.
+- **You can't put *be loved* on a list:** what's waiting when the list gets to zero.
+
 ## The three hundred and sixty-eighth batch on six more Gemini essays:
 
 - **Cross out every line that wouldn't matter to a blind customer who only wanted his heat fixed:** two things in one word.
