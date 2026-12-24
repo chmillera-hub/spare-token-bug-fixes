@@ -10,6 +10,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **You don't build a cage for a voice that nobody would listen to:** somebody might hear him and set the thing down.
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 
+## The two hundred and twenty-sixth batch on who said to put it down:
+
+- **The one who was bothering the peace was him:** it means that whatever's going to happen is going to happen without anybody making a scene about it.
+- **What it sounds like from three feet away is yes:** in the hall it's sympathy and at the table it'd have been a hand on somebody's arm.
+
 ## The two hundred and twenty-fifth batch on counting it from the other end:
 
 - **You're bailing out a boat with a bucket that's got a bigger hole than the boat:** if more than one out of the forty who saw it turns against you then you're going backward.

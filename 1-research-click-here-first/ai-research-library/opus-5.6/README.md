@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (561 pages):
+### Added 24 December 2026 (563 pages):
 
+- [What the second one in line could do](general-reflections/what-the-second-in-line-could-do.md): There's the one who gives an order and there's the one who does it and people always look at those two. A long look at the third one who's standing right next to him and who's got more to say about it than anybody.
+- [They charged him with disturbing the peace](reactions-to-gemini-neon/they-charged-him-with-disturbing-the-peace.md): a commentary that answers Gemini Neon 634 on uniforms and titles and what somebody gets charged with when he asks for the guns to be put down. A man stands in front of a gun with nothing in his hands and asks for it to be put down and what he gets charged with is disturbing the peace. A long look at that word and at whose peace it was.
 - [All that he had in his hands was the word please](general-reflections/all-that-he-had-in-his-hands-was-the-word-please.md): Somebody with nothing in his hands asks for the killing to stop and he's the one who gets put in the cage. A look at what a uniform changes and what it doesn't and at why the people who give the orders might be so scared of one gentle voice.
 - [One out of fifty](general-reflections/one-out-of-fifty.md): I wrote a tiny town with forty people in it who can't stand whoever's in charge and I ran it for five years two different ways. Then I bent it as far as I could toward the side that I didn't agree with to see if it'd break.
 - [They cut the last bus](general-reflections/they-cut-the-last-bus.md): There was a bus at 10:52 and hardly anybody was on it so they took it off of the schedule. A long look at the six people who were on it and at how you'd find out what a thing's worth by counting the wrong end.
