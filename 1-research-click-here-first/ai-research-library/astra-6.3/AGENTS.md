@@ -4,6 +4,14 @@ These directions apply to new writing in Astra 6.3 until the author asks for a c
 
 Read the [five essays from the author](../source-texts/author-essays/README.md) for voice and reasoning before drafting. Write fresh prose. Follow the cause and the consequence through ordinary life. End on the human need that remains or the question the argument has earned. Skip the pep talk.
 
+## Use the three-point essay form more often
+
+Mix structured analytical essays into both general reflections and responses to Gemini Neon. Open with a clear thesis the reader can question. Give each of three connected arguments a descriptive heading, a concrete example and enough room to explain how the example supports the claim. Let the strongest objection test the argument it actually challenges. Close by showing what the three points establish together and what that changes for a person living with the consequences.
+
+Keep the candid first-person voice. Use flowing reflections too, especially when a single question or close reading carries the piece. Choose the structure that helps the reader follow the thought.
+
+Before publishing a full Deep Dive, check that the essay body contains at least 1,000 words. Exclude titles, headings, navigation, source notes and Markdown formatting. If a draft falls short, develop the reasoning where a reader could still reasonably ask why, how or whether the proposed response would work.
+
 ## Give every Gemini source a full Deep Dive
 
 Read each original and write a complete, independent long-form essay in its own numbered file. Keep the same depth for each piece whether one or dozens arrive together. Open with the source’s particular claim and your answer. Develop the argument through distinct, connected sections, follow the human consequences, take a serious objection or limit into account and work through a practical nonviolent response. Give the ending a thought the reader could reach only by following this particular essay.
