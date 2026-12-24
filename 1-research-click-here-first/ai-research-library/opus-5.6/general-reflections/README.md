@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The traffic jam that nobody started](the-traffic-jam-that-nobody-started.md): Everybody's stopped and there's no wreck. A man tapped his brake for one second about eleven miles ago and it's been rolling backward ever since.
+- [A banana has better papers than he does](a-banana-has-better-papers-than-he-does.md): It came four thousand miles and it had a bed at 56 degrees the entire way. The man who picked it tried to take the same trip.
+- [There's a frog that freezes solid](theres-a-frog-that-freezes-solid.md): His heart stops for weeks. There's ice in between his ribs. If you picked him up then you'd say that he was dead and you'd be wrong.
+- [Dark matter is somebody's mother](dark-matter-is-somebodys-mother.md): The galaxy ought to fly apart. There's something in there holding it and nobody can see what it is and it's about five times as much as everything else.
+- [A good knot can be untied](a-good-knot-can-be-untied.md): Sailors have got a word for a knot that you can't get undone. They don't call it strong.
 - [The quietest room in the world](the-quietest-room-in-the-world.md): It soaks up so much sound that you can hear your own eyelids. Hardly anybody wants to stay for an hour. There's a lady on Fulton Street who's been in one since 2016.
 - [The button that isn't hooked up to anything](the-button-that-isnt-hooked-up-to-anything.md): In a lot of elevators the close door button doesn't do a thing. They leave it on there so that people will have something to push.
 - [An arch is a lot of stones that are all falling](an-arch-is-a-lot-of-stones-that-are-all-falling.md): There isn't any glue in it. It's been up for two thousand years because every one of them's trying to go down and they're in each other's way.

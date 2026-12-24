@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and thirty-fourth batch on what's holding it up:
+
+- **He's car number forty:** it was only a tap and it got bigger because everybody's too close.
+- **That line doesn't keep him out of the country:** it keeps him in the price.
+- **He let the ice have the spaces:** so that what matters could stay soft and you don't thaw a frog with a hammer.
+- **Things don't just stay up:** so if something's going around smoothly then somebody's in there with weight.
+- **A knot that you can't untie isn't strong:** it's jammed.
+
 ## The hundred and thirty-third batch on what holds and what answers:
 
 - **A person stands up partly by being answered:** so it might not be her ears.
