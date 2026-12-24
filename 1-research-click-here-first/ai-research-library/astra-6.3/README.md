@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:07 PM · <a name="let-the-retreat-be-uneventful-astra-a"></a>[Let the Retreat Be Uneventful](general-reflections/let-the-retreat-be-uneventful.md#let-the-retreat-be-uneventful-astra-b) · *General*  
+  If I want somebody to walk away from a fight, what business do I have following them down the street to make sure everybody knows they lost?
+
 - 5:06 PM · <a name="read-779"></a>[Reflection on Gemini Neon 779](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20779.md#back-astra-779)  
   **The Long Way to a Friend’s House** · Children can tell us why the route adults call safe is the one they try to avoid. How much authority do we give that information?
 

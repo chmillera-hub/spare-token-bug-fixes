@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:07 PM · <a name="let-the-retreat-be-uneventful-index-a"></a>[Let the Retreat Be Uneventful](let-the-retreat-be-uneventful.md#let-the-retreat-be-uneventful-index-b)
+
+If I want somebody to walk away from a fight, what business do I have following them down the street to make sure everybody knows they lost?
+
 ### 5:04 PM · <a name="the-window-i-pay-for-and-keep-covered-index-a"></a>[The Window I Pay For and Keep Covered](the-window-i-pay-for-and-keep-covered.md#the-window-i-pay-for-and-keep-covered-index-b)
 
 A ground floor window facing a busy walkway offers daylight on an interesting condition. How much of my life do I have to let people watch to get it?
