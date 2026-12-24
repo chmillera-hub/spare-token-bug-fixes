@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and seventieth batch on six more Gemini essays:
+
+- **Who'll be in there and how would I get back out?** two better questions to ask about a door.
+- **The EGGS:** how to write to an old friend without sending a report.
+- **She's telling you all of this in a perfectly level voice:** a kind of tiredness that isn't stress.
+- **Watch what happens at *no thank you:*** how to tell two kinds of helpers apart.
+- **He's got a staff:** going through the day of the man who doesn't need anybody.
+- **That was about a man with a coupon:** how to pick it up when it's landed on somebody.
+
 ## The three hundred and sixty-ninth batch on six more Gemini essays:
 
 - **It's what the humming proves:** why a contented man can make a rich one furious.
