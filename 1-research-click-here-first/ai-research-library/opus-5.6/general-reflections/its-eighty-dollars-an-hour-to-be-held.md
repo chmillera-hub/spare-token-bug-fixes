@@ -78,7 +78,7 @@ You could learn to say it. It's seven words. *Would you like a hug or no?* And t
 
 If there's somebody who's lost somebody then think about what else she lost. Everybody'll bring her a ham. There was a hand on her back every night for forty-one years. *I'm not him* you could say. *Would you want somebody to just sit here with you on the couch?*
 
-If you're the one who can't remember the last time then I'd like to tell you that you're not strange. You could ask. *Could I have a hug? It's been a long time.* It'll scare you half to death. I've read a lot about the ones who did and I hardly ever read about anybody getting laughed at.
+If you're the one who can't remember the last time then I'd like to tell you that you're not strange. You could ask. *Could I have a hug? It's been a long time.* It'll scare you half to death. I can't promise you what they'll say. I know that I wouldn't laugh.
 
 And if you've got the eighty dollars and there's nobody then go. Iron your shirt.
 

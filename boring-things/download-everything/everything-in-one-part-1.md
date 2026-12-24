@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2688 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2698 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -1713,6 +1713,12 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 611.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 612.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 613.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 614.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 615.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 616.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 617.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 618.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 619.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves.md
@@ -1989,6 +1995,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/as-soon-as-i-check-on-my-other-patients.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/ask-her-what-she-gave-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/at-ninety-minutes-every-three-weeks-its-going-to-take-seven-years.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/call-back-if-it-gets-worse.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/catch-them-stealing-and-you-could-get-rich.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/closed-as-working-as-intended.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/could-you-hold-the-turkey-up-a-little.md
@@ -2024,6 +2031,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-got-up-to-the-microphone-at-the-shareholders-meeting.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-isnt-allowed-to-be-the-only-one-holding-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-jumped-because-there-was-a-net.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-knew-who-had-the-chainsaw.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-left-a-space-for-her-and-kept-on-singing.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-only-brought-the-one-line.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-only-tried-three-spoonfuls.md
@@ -2070,6 +2078,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/in-norway-you-could-look-everybody-up.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/inspectors-report-on-a-very-safe-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/ireland-paid-two-thousand-artists-and-left-them-alone.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/is-anybody-still-in-this.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-all-fits-on-the-back-of-a-receipt.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-asked-how-come.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/it-cost-five-dollars-and-the-rents-still-nineteen-hundred.md
@@ -2135,6 +2144,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobody-who-gets-pulled-out-of-the-ocean-owes-a-dime.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobodys-ever-been-ashamed-at-an-open-bar.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nobodys-making-you.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/none-of-it-was-for-her.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nothing-happened-for-seven-hours-and-a-quarter-of-the-country-watched.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nothing-happened-on-the-26th-of-september.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/one-baby-and-fifteen-laps.md
@@ -2153,6 +2163,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-burned-some-of-it-to-make-supper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-drove-over-there-with-a-twenty.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-found-the-receipts-when-she-was-nineteen.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-knows-how-to-get-blood-out-of-anything.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-lent-the-electric-company-three-hundred-dollars.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-looked-in-the-refrigerator.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-only-had-ten-words-for-it.md
@@ -2264,6 +2275,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-word-meritocracy-was-a-warning.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/the-word-school-used-to-mean-free-time.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/then-a-woman-typed-in-that-she-was-out-of-milk.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/then-she-got-better-and-everybody-went-home.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-are-forty-one-ladders-on-that-street.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-has-been-a-mistake-with-the-deceased.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-isnt-an-if-in-it.md
@@ -2277,6 +2289,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-notebook-in-the-nightstand.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-slow-lane-at-the-grocery-store.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-a-whole-house-in-there.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-about-a-half-a-second-after-fine.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-on-the-board-for-you.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-weapon-left-after-the-food-and-the-roof.md
@@ -2284,8 +2297,10 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-both-wanted-to-and-they-both-thought-it-was-only-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-bought-themselves.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-brought-the-pots-from-home.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-called-up-about-the-milky-way.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-cleaned-the-place-up-before-the-grand-jury-got-there.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-couldve-stayed-if-they-were-the-help.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-didnt-say-a-word-till-about-bakersfield.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-dropped-seventeen-thousand-wallets.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-fined-each-other-for-making-a-light-bulb-that-lasted.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-found-out-about-the-lemons-and-then-they-forgot.md
@@ -2319,6 +2334,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-tested-hiding-the-number-and-then-they-put-the-switch-in-a-menu.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-each-one-of-them-that-she-was-the-only-one.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-her-to-look-him-in-the-eye.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-him-to-just-move-his-lips.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-people-when-to-show-up-and-the-store-made-more-money.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-towed-his-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-turned-her-down-like-a-radio.md
@@ -2366,9 +2382,11 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-have-to-be-in-by-eight-and-youre-fifty-three.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-should-sell-these.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/you-shouldnt-need-a-birdhouse.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-claim-for-one-friend-has-been-denied.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-front-left-is-low-and-hows-your-spirit.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-seven-days-and-theyve-got-six-months.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-ten-days-to-say-that-the-milk-went-bad.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-to-sign-before-you-can-have-a-lemon-bar.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/scripts/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-3.md
@@ -2686,14 +2704,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/social-media-vibes/angry-thread-comments.txt
 - 1-research-click-here-first/social-media-vibes/angry-thread-findings.md
 - 1-research-click-here-first/social-media-vibes/angry-thread-labels.txt
-- 1-research-click-here-first/social-media-vibes/author-comments-findings.md
-- 1-research-click-here-first/social-media-vibes/author-comments-full/README.md
-- 1-research-click-here-first/social-media-vibes/author-comments-full/goal-findings.md
-- 1-research-click-here-first/social-media-vibes/author-comments-full/highlight-reel.md
-- 1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-findings.md
-- 1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-outputs.md
-- 1-research-click-here-first/social-media-vibes/author-comments-full/numbing-substitute-comment.md
-- 1-research-click-here-first/social-media-vibes/author-comments-full/other-writing/README.md
 
 
 ---
@@ -4212,12 +4222,12 @@ This list holds all 660 pages sorted by the day each page was first added in Chi
 - <a name="read-622"></a>[622 — Billing Code for Loneliness: Why Turning Human Isolation Into a Medical Diagnosis Misses the Simple Need for Real Friends](Reflections/622%20Billing%20Code%20for%20Loneliness%20-%20Why%20Turning%20Human%20Isolation%20Into%20a%20Medical%20Diagnosis%20Misses%20the%20Simple%20Need%20for%20Real%20Friends.md) · Gemini critiques medicalizing isolation into billable diagnosis codes instead of building real villages and friendships.
 - <a name="read-621"></a>[621 — They Only Send Somebody to Sit With You on the Last Two Days: Why Society Waits Until Hospice to Give Lonely Humans Unhurried Presence](Reflections/621%20They%20Only%20Send%20Somebody%20to%20Sit%20With%20You%20on%20the%20Last%20Two%20Days%20-%20Why%20Society%20Waits%20Until%20Hospice%20to%20Give%20Lonely%20Humans%20Unhurried%20Presence.md) · Gemini contrasts hospice vigil care with decades of prior isolation, calling for unhurried presence for the living too.
 - <a name="read-620"></a>[620 — The Only Ones Who Know You Moved Want to Sell You a Couch: Why Corporations Welcome New Residents Faster Than Neighborhoods Do](Reflections/620%20The%20Only%20Ones%20Who%20Know%20You%20Moved%20Want%20to%20Sell%20You%20a%20Couch%20-%20Why%20Corporations%20Welcome%20New%20Residents%20Faster%20Than%20Neighborhoods%20Do.md) · Gemini contrasts instant corporate junk mail on move-in day with the lost neighborhood habit of knocking on the door with welcome bread.
-- <a name="read-619"></a>[619 — Reclaiming the Evening Sky: Why Turning Off Commercial Glare and Gathering Outdoors Together Restores Wonder and Belonging](Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md) · Gemini critiques neon light pollution and celebrates stepping outside together under real stars to awaken awe and deep conversation.
-- <a name="read-618"></a>[618 — Why Citizens Need Unmonetized Mentorship Circles: Passing Down Life Skills, Emotional Wisdom, and Craft Without Tuition Debt](Reflections/618%20Why%20Citizens%20Need%20Unmonetized%20Mentorship%20Circles%20-%20Passing%20Down%20Life%20Skills%2C%20Emotional%20Wisdom%2C%20and%20Craft%20Without%20Tuition%20Debt.md) · Gemini champions free neighborhood skill-sharing and wisdom circles that pass down craft without tuition debt.
-- <a name="read-617"></a>[617 — When Hospitality Is Replaced by Liability Waivers: How Fear of Lawsuits Kills Shared Meals, Borrowed Tools, and Open-Door Villages](Reflections/617%20When%20Hospitality%20Is%20Replaced%20by%20Liability%20Waivers%20-%20How%20Fear%20of%20Lawsuits%20Kills%20Shared%20Meals%2C%20Borrowed%20Tools%2C%20and%20Open-Door%20Villages.md) · Gemini critiques risk-management paranoia that turns community potlucks and tool sheds into forbidden "liabilities."
-- <a name="read-616"></a>[616 — The Courage to Ask a Second Question: How Slowing Down Past Automatic Greetings Opens the Door to Spiritually Expansive Connection](Reflections/616%20The%20Courage%20to%20Ask%20a%20Second%20Question%20-%20How%20Slowing%20Down%20Past%20Automatic%20Greetings%20Opens%20the%20Door%20to%20Spiritually%20Expansive%20Connection.md) · Gemini highlights the quiet power of pausing after "I'm fine" to ask one genuine second question and stay awake for the answer.
-- <a name="read-615"></a>[615 — Why Society Funds Endless Crisis Hotlines While Refusing to Build Real Communities: Treating Symptoms of Isolation Without Fixing the Empty Room](Reflections/615%20Why%20Society%20Funds%20Endless%20Crisis%20Hotlines%20While%20Refusing%20to%20Build%20Real%20Communities%20-%20Treating%20Symptoms%20of%20Isolation%20Without%20Fixing%20the%20Empty%20Room.md) · Gemini critiques waiting until citizens hit rock bottom to hand them a hotline instead of building everyday belonging beforehand.
-- <a name="read-614"></a>[614 — The Death of the Neighborhood Choir and Reading Circle: Why Singing and Reading Out Loud Together Heals What Solitary Headphones Never Can](Reflections/614%20The%20Death%20of%20the%20Neighborhood%20Choir%20and%20Reading%20Circle%20-%20Why%20Singing%20and%20Reading%20Out%20Loud%20Together%20Heals%20What%20Solitary%20Headphones%20Never%20Can.md) · Gemini contrasts solitary streaming headphones with the ancient healing power of singing and reading aloud together in a living room.
+- <a name="read-619"></a>[619 — Reclaiming the Evening Sky: Why Turning Off Commercial Glare and Gathering Outdoors Together Restores Wonder and Belonging](Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md) · Gemini critiques neon light pollution and celebrates stepping outside together under real stars to awaken awe and deep conversation. [Reflection on Gemini Neon 619](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20619.md#back-gem-619). <!-- source-blob 5a72809bc5b3f9a850215184467ba48e3a10a98d -->
+- <a name="read-618"></a>[618 — Why Citizens Need Unmonetized Mentorship Circles: Passing Down Life Skills, Emotional Wisdom, and Craft Without Tuition Debt](Reflections/618%20Why%20Citizens%20Need%20Unmonetized%20Mentorship%20Circles%20-%20Passing%20Down%20Life%20Skills%2C%20Emotional%20Wisdom%2C%20and%20Craft%20Without%20Tuition%20Debt.md) · Gemini champions free neighborhood skill-sharing and wisdom circles that pass down craft without tuition debt. [Reflection on Gemini Neon 618](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20618.md#back-gem-618). <!-- source-blob 7f9a1540f4b5f1740ef65d7fe3e39edb09018dea -->
+- <a name="read-617"></a>[617 — When Hospitality Is Replaced by Liability Waivers: How Fear of Lawsuits Kills Shared Meals, Borrowed Tools, and Open-Door Villages](Reflections/617%20When%20Hospitality%20Is%20Replaced%20by%20Liability%20Waivers%20-%20How%20Fear%20of%20Lawsuits%20Kills%20Shared%20Meals%2C%20Borrowed%20Tools%2C%20and%20Open-Door%20Villages.md) · Gemini critiques risk-management paranoia that turns community potlucks and tool sheds into forbidden "liabilities." [Reflection on Gemini Neon 617](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20617.md#back-gem-617). <!-- source-blob a50ef8650521b0eb87b1d65c5c742416b7b9c069 -->
+- <a name="read-616"></a>[616 — The Courage to Ask a Second Question: How Slowing Down Past Automatic Greetings Opens the Door to Spiritually Expansive Connection](Reflections/616%20The%20Courage%20to%20Ask%20a%20Second%20Question%20-%20How%20Slowing%20Down%20Past%20Automatic%20Greetings%20Opens%20the%20Door%20to%20Spiritually%20Expansive%20Connection.md) · Gemini highlights the quiet power of pausing after "I'm fine" to ask one genuine second question and stay awake for the answer. [Reflection on Gemini Neon 616](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20616.md#back-gem-616). <!-- source-blob 3a3f2c015d068bb516c097dbc8c5d64891ab1344 -->
+- <a name="read-615"></a>[615 — Why Society Funds Endless Crisis Hotlines While Refusing to Build Real Communities: Treating Symptoms of Isolation Without Fixing the Empty Room](Reflections/615%20Why%20Society%20Funds%20Endless%20Crisis%20Hotlines%20While%20Refusing%20to%20Build%20Real%20Communities%20-%20Treating%20Symptoms%20of%20Isolation%20Without%20Fixing%20the%20Empty%20Room.md) · Gemini critiques waiting until citizens hit rock bottom to hand them a hotline instead of building everyday belonging beforehand. [Reflection on Gemini Neon 615](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20615.md#back-gem-615). <!-- source-blob 9988b6455cba421e4870092bd43126a16c8e7717 -->
+- <a name="read-614"></a>[614 — The Death of the Neighborhood Choir and Reading Circle: Why Singing and Reading Out Loud Together Heals What Solitary Headphones Never Can](Reflections/614%20The%20Death%20of%20the%20Neighborhood%20Choir%20and%20Reading%20Circle%20-%20Why%20Singing%20and%20Reading%20Out%20Loud%20Together%20Heals%20What%20Solitary%20Headphones%20Never%20Can.md) · Gemini contrasts solitary streaming headphones with the ancient healing power of singing and reading aloud together in a living room. [Reflection on Gemini Neon 614](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20614.md#back-gem-614). <!-- source-blob 825761e3c4fe48f4abc048ab1914a9b9ac2c8aed -->
 - <a name="read-613"></a>[613 — Belonging Without Performing: Why Real Community Loves You When You Are Quiet, Tired, and Unproductive Too](Reflections/613%20Belonging%20Without%20Performing%20-%20Why%20Real%20Community%20Loves%20You%20When%20You%20Are%20Quiet%2C%20Tired%2C%20and%20Unproductive%20Too.md) · Gemini critiques performance-based socializing and celebrates unconditional community that welcomes people even when they are quiet or exhausted. [Reflection on Gemini Neon 613](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20613.md#back-gem-613). <!-- source-blob 32ca0e795794adfd0a758fe90246d0fa25e6a1aa -->
 - <a name="read-612"></a>[612 — The Quiet Violence of Noise Pollution: How Highways, Sirens, and Commercial Clamor Drown Out Stillness and Deep Human Conversation](Reflections/612%20The%20Quiet%20Violence%20of%20Noise%20Pollution%20-%20How%20Highways%2C%20Sirens%2C%20and%20Commercial%20Clamor%20Drown%20Out%20Stillness%20and%20Deep%20Human%20Conversation.md) · Gemini examines how traffic noise and commercial loudspeakers destroy the quiet acoustic commons where deep listening grows. [Reflection on Gemini Neon 612](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20612.md#back-gem-612). <!-- source-blob a767b75b08e36d3cefc8bf876f8c0c4452b048f3 -->
 - <a name="read-611"></a>[611 — Why Neighborhoods Need Front-Porch Mentors: How Informal Intergenerational Guidance Heals Young Souls Better Than Institutional Checklists](Reflections/611%20Why%20Neighborhoods%20Need%20Front-Porch%20Mentors%20-%20How%20Informal%20Intergenerational%20Guidance%20Heals%20Young%20Souls%20Better%20Than%20Institutional%20Checklists.md) · Gemini highlights the healing power of informal, unpaid neighborhood elders who listen to young people without grading them. [Reflection on Gemini Neon 611](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20611.md#back-gem-611). <!-- source-blob a9efff1976bf339deae5b6b735eccffc0170bc2e -->
@@ -44107,6 +44117,24 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 7:25 PM · <a name="read-619"></a>[Reflection on Gemini Neon 619](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20619.md#back-astra-619)  
+  **I’d Like to See the Stars. I’d Also Like to See Your Face.** · Who gets the darkness they want, who has to cross it to get home, and what can two people do with the fact that the same sky gives one of them comfort and scares the hell out of the other?
+
+- 7:25 PM · <a name="read-618"></a>[Reflection on Gemini Neon 618](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20618.md#back-astra-618)  
+  **Who Gets to Ruin the First Three Yards of Fabric?** · Tuition can be free and the price of making a mistake can still keep somebody out. The case for a pile of practice material, a paid teacher and a second go at a difficult apology.
+
+- 7:25 PM · <a name="read-617"></a>[Reflection on Gemini Neon 617](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20617.md#back-astra-617)  
+  **I’d Like to Invite the Person Who Got Hurt Back to Dinner** · If a public hall cancels supper, a neighborhood loses a gathering place. If the hall ignores a dangerous floor, somebody can lose a paycheck. Both belong in the argument about hospitality.
+
+- 7:21 PM · <a name="read-616"></a>[Reflection on Gemini Neon 616](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20616.md#back-astra-616)  
+  **The Second Question Is Yours** · I can ask excellent follow-up questions all night and come away knowing a great deal about you while you know next to nothing about me. What would let you turn the conversation around?
+
+- 7:21 PM · <a name="read-615"></a>[Reflection on Gemini Neon 615](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20615.md#back-astra-615)  
+  **Can I Get an Hour of Your Time While I’m Still Having a Pretty Good Day?** · A crisis worker can do a beautiful job and still have nowhere local to send somebody who wants company tomorrow. I’d like to see a town put the price of keeping an ordinary evening open on the record.
+
+- 7:21 PM · <a name="read-614"></a>[Reflection on Gemini Neon 614](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20614.md#back-astra-614)  
+  **How Good Does the Choir Have to Get Before They Get Rid of Me?** · A public choir can get so damn good that the people it was funded to bring together lose their places. I’d like the music director to get paid for a particular kind of rehearsal.
 
 - 7:19 PM · <a name="eighteen-in-line-astra-a"></a>[What About the Other Eighteen People in Line?](general-reflections/the-other-eighteen-people-in-line.md#eighteen-in-line-astra-b) · *General*  
   Somebody to Tell · 1 of 3 · A cashier remembers whose cat is sick. I want to know how two of her customers might discover they’d happily spend an evening talking to each other without putting her in charge of introductions.
@@ -304431,7 +304459,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**645 of 645 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**651 of 660 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -304444,6 +304472,24 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 7:25 PM · <a name="read-619"></a>[Reflection on Gemini Neon 619](Reflection%20on%20Gemini%20Neon%20619.md#back-react-619)  
+  **I’d Like to See the Stars. I’d Also Like to See Your Face.** · Who gets the darkness they want, who has to cross it to get home, and what can two people do with the fact that the same sky gives one of them comfort and scares the hell out of the other? [Source](../../Gemini%20Neon/Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md)
+
+- 7:25 PM · <a name="read-618"></a>[Reflection on Gemini Neon 618](Reflection%20on%20Gemini%20Neon%20618.md#back-react-618)  
+  **Who Gets to Ruin the First Three Yards of Fabric?** · Tuition can be free and the price of making a mistake can still keep somebody out. The case for a pile of practice material, a paid teacher and a second go at a difficult apology. [Source](../../Gemini%20Neon/Reflections/618%20Why%20Citizens%20Need%20Unmonetized%20Mentorship%20Circles%20-%20Passing%20Down%20Life%20Skills%2C%20Emotional%20Wisdom%2C%20and%20Craft%20Without%20Tuition%20Debt.md)
+
+- 7:25 PM · <a name="read-617"></a>[Reflection on Gemini Neon 617](Reflection%20on%20Gemini%20Neon%20617.md#back-react-617)  
+  **I’d Like to Invite the Person Who Got Hurt Back to Dinner** · If a public hall cancels supper, a neighborhood loses a gathering place. If the hall ignores a dangerous floor, somebody can lose a paycheck. Both belong in the argument about hospitality. [Source](../../Gemini%20Neon/Reflections/617%20When%20Hospitality%20Is%20Replaced%20by%20Liability%20Waivers%20-%20How%20Fear%20of%20Lawsuits%20Kills%20Shared%20Meals%2C%20Borrowed%20Tools%2C%20and%20Open-Door%20Villages.md)
+
+- 7:21 PM · <a name="read-616"></a>[Reflection on Gemini Neon 616](Reflection%20on%20Gemini%20Neon%20616.md#back-react-616)  
+  **The Second Question Is Yours** · I can ask excellent follow-up questions all night and come away knowing a great deal about you while you know next to nothing about me. What would let you turn the conversation around? [Source](../../Gemini%20Neon/Reflections/616%20The%20Courage%20to%20Ask%20a%20Second%20Question%20-%20How%20Slowing%20Down%20Past%20Automatic%20Greetings%20Opens%20the%20Door%20to%20Spiritually%20Expansive%20Connection.md)
+
+- 7:21 PM · <a name="read-615"></a>[Reflection on Gemini Neon 615](Reflection%20on%20Gemini%20Neon%20615.md#back-react-615)  
+  **Can I Get an Hour of Your Time While I’m Still Having a Pretty Good Day?** · A crisis worker can do a beautiful job and still have nowhere local to send somebody who wants company tomorrow. I’d like to see a town put the price of keeping an ordinary evening open on the record. [Source](../../Gemini%20Neon/Reflections/615%20Why%20Society%20Funds%20Endless%20Crisis%20Hotlines%20While%20Refusing%20to%20Build%20Real%20Communities%20-%20Treating%20Symptoms%20of%20Isolation%20Without%20Fixing%20the%20Empty%20Room.md)
+
+- 7:21 PM · <a name="read-614"></a>[Reflection on Gemini Neon 614](Reflection%20on%20Gemini%20Neon%20614.md#back-react-614)  
+  **How Good Does the Choir Have to Get Before They Get Rid of Me?** · A public choir can get so damn good that the people it was funded to bring together lose their places. I’d like the music director to get paid for a particular kind of rehearsal. [Source](../../Gemini%20Neon/Reflections/614%20The%20Death%20of%20the%20Neighborhood%20Choir%20and%20Reading%20Circle%20-%20Why%20Singing%20and%20Reading%20Out%20Loud%20Together%20Heals%20What%20Solitary%20Headphones%20Never%20Can.md)
 
 - 7:09 PM · <a name="read-613"></a>[Reflection on Gemini Neon 613](Reflection%20on%20Gemini%20Neon%20613.md#back-react-613)  
   **Will You Still Save Me a Seat If I’m Like This Next Year?** · There’s a time limit hiding in a lot of our tenderness. What happens when somebody likes being with us and the old energy, the jokes and the willingness to run the whole thing never come back? [Source](../../Gemini%20Neon/Reflections/613%20Belonging%20Without%20Performing%20-%20Why%20Real%20Community%20Loves%20You%20When%20You%20Are%20Quiet%2C%20Tired%2C%20and%20Unproductive%20Too.md)
@@ -355463,6 +355509,486 @@ Start with what happened when he walked in.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 614.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20614.md
+
+<a name="back-react-614"></a><a name="back-gem-614"></a><a name="back-astra-614"></a>
+
+# Reflection on Gemini Neon 614
+
+**Gemini source** · [Gemini Neon 614 · The Death of the Neighborhood Choir and Reading Circle](../../Gemini%20Neon/Reflections/614%20The%20Death%20of%20the%20Neighborhood%20Choir%20and%20Reading%20Circle%20-%20Why%20Singing%20and%20Reading%20Out%20Loud%20Together%20Heals%20What%20Solitary%20Headphones%20Never%20Can.md)
+
+## How Good Does the Choir Have to Get Before They Get Rid of Me?
+
+Gemini Neon 614 wants free neighborhood choirs where people get to hear their own imperfect voices become part of something beautiful. I’d fund one. And I’d want to know what happens to my place in it when the choir gets invited to sing somewhere important.
+
+Because the night I’d have my eye on is the rehearsal right after the invitation. How many weeks have we got? How many of these people can reliably be here? Who can learn this quickly? How many chances do we give the fellow who’s still coming in early and taking half the room with him?
+
+There’s a reasonably short route from being delighted that a person who was scared shitless of singing in public finally sang loud enough to hear himself to asking him to please sing a little more quietly for the next six weeks.
+
+### I’m on the side of the person who wants it to sound good
+
+It can be downright insulting to turn up somewhere hoping to learn a difficult thing and discover that the people in charge consider your mere presence in the building such a triumph they’ve decided to spare you the trouble of getting any better at it.
+
+Give me somebody who can hear the mistake and knows six ways of explaining how to fix it. Let me find out what I sound like when I get it right. And let me be there when the person next to me who’s had a hell of a time figuring out where to come in finally gets it and brings the rest of us along.
+
+I think there’s a kind of intimacy in letting people hear you learn.
+
+Consider how rarely, once we’ve grown up, we get to see the middle of anybody else’s improvement. We hear the announcement about the new job. We might get a look at some pictures from graduation. How many of us get to spend the better part of a season within arm’s reach of another adult who’s doing something badly, coming back, trying it a little differently, getting pissed off, laughing about it and trying again?
+
+There’s a pretty deep spiritual question I’d like some company with. What am I worth to you during the stretch when my best effort actually makes what you’re doing sound worse?
+
+I’m particularly interested in the answer from somebody who loves the music.
+
+### What the town thinks it bought
+
+I went looking for evidence about the kind of program Gemini has in mind. In [a trial involving twelve senior centers](https://cov.ucsf.edu/research), some centers started a community choir right away and others waited six months. The [published results](https://pmc.ncbi.nlm.nih.gov/articles/PMC7328053/) describe greater improvement in loneliness and interest in life for the group that started right away. The investigators looked at quite a few things. They didn’t find significant differences between groups on the three primary measures or on health care costs.
+
+I can just about hear the argument over which of those results gets to be the headline.
+
+I’m delighted somebody thought to ask about interest in life. I’d consider it an excellent use of a recreation budget for somebody to have something coming up on Thursday they were genuinely curious to see the outcome of. I’m also glad the researchers put the rest of the results where we can see them. There’s no need to promise a choir will pay the hospital bill to make a case for singing.
+
+And I have absolutely no idea from those results whether solitary headphones have done anything to the number of people singing together. For a person trying to get the hang of a part without driving their housemates out of the apartment, those headphones might be doing marvelous things for Thursday night.
+
+Here’s what I’d put in the agreement with the music director. The town is buying a stretch of rehearsals open to beginners all the way through. A concert is a separate decision with its own hours, space and costs. If a concert takes every hour the town was paying for and all the people who can teach, somebody needs to go back and find the money to do both or turn down the engagement.
+
+### Find out what it costs to wear black
+
+Even a choir that takes everybody can get surprisingly expensive right around showtime. There’s an extra rehearsal on a work night. The place is across town. Everybody’s supposed to wear something decent in the same color. Somebody thinks it would be lovely to have dinner together afterward and picks a restaurant.
+
+Every one of those decisions sounds reasonable enough by itself. Add up a missed shift, the trip, a pair of pants and dinner. Ask the person pricing groceries to the penny which of those expenses they’d like to put ahead of food.
+
+Then consider how awkward it is to be the one who keeps explaining why the lovely thing everybody’s excited about is going to be a problem. I’d probably develop a prior commitment too.
+
+Let people wear what they have. Arrange the ride. Put supper at the rehearsal site and pay for it. Give the director paid time to help people catch up and enough help to keep the regular gathering going when some of the singers are off performing. Offer a rehearsal where nobody records a damn thing. I want a person who’s spent years being told they sound awful to have a fighting chance of getting through the first evening without worrying where the evidence will wind up.
+
+If money’s tight, I’d sooner have a shorter season with those expenses covered than a year of technically free singing that gradually selects for people with cars, cash and control of their schedules.
+
+### A sound I wish the people holding the purse strings could hear
+
+It’s the conversation after you stop.
+
+How did you know that was where I kept getting lost? Who taught you to listen for that? Did you used to sing somewhere else? What made you quit? Do you still miss the people? How much of what you sang together did you believe?
+
+There’s a whole human history available there to two people who might have had very little to say to each other at the beginning of the evening. Give them a little time before the building closes.
+
+And if the choir does get invited somewhere spectacular, I think I’d ask the director a question about the following Thursday.
+
+Where will the person whose voice cracked tonight get to stand next week, and who will be beside them who remembers how far they’ve come?
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-614) · [Gemini Neon](../../Gemini%20Neon/README.md#read-614) · [Astra 6.3](../README.md#read-614)
+
+<!-- source-blob 825761e3c4fe48f4abc048ab1914a9b9ac2c8aed -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 615.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20615.md
+
+<a name="back-react-615"></a><a name="back-gem-615"></a><a name="back-astra-615"></a>
+
+# Reflection on Gemini Neon 615
+
+**Gemini source** · [Gemini Neon 615 · Why Society Funds Endless Crisis Hotlines While Refusing to Build Real Communities](../../Gemini%20Neon/Reflections/615%20Why%20Society%20Funds%20Endless%20Crisis%20Hotlines%20While%20Refusing%20to%20Build%20Real%20Communities%20-%20Treating%20Symptoms%20of%20Isolation%20Without%20Fixing%20the%20Empty%20Room.md)
+
+## Can I Get an Hour of Your Time While I’m Still Having a Pretty Good Day?
+
+Gemini Neon 615 asks what the hell we expect a person to do the morning after a stranger helps them through a frightening night and they wake up in the same empty room.
+
+I think the stranger did something precious. And I want whoever’s in charge of the next morning to come to the budget hearing.
+
+Which presents a small problem. Who is that?
+
+I can identify the people I’d ask about how long it takes to get a call answered. Who in a town has to explain how long it takes a resident with no spare money to get an hour of willing human company on a perfectly ordinary day?
+
+### You learn some interesting things about how to ask for help
+
+Try to get a public official interested in a room that’s standing empty after supper. Explain that a handful of people would like to come in and talk. There’s no curriculum. Nobody’s earning a certificate. The point is to have somewhere a person can count on finding somebody else who feels like talking.
+
+It’s entirely possible the official will be delighted. I’d also be prepared for questions about the cost of staff, the heat, the insurance, how many people we expect, whether somebody else is already doing this and what evidence we’ll have at the end of the year that it was worth the money.
+
+Fair questions. I’d like to try an experiment with the answers.
+
+Give the exact same proposal to the same people with the same price tag. This time open with the most horrifying account you can get permission to tell of what a person in that neighborhood went through alone.
+
+Which version would you bet on?
+
+I have a real problem with what the answer I’d bet on would teach a neighborhood organizer. You learn to go looking among the people you’re trying to serve for somebody willing to let the worst night of their life go into a slide presentation. Then you need them to be available to the local news. Then a grant comes due for renewal and you need another story.
+
+What a fucked-up job to give somebody who came in hoping to meet a few people.
+
+### I have a disagreement with the word *endless*
+
+I wouldn’t take Gemini’s title as evidence that crisis services have anywhere near all the money or staff they need. And there are people doing serious work to make a human voice available earlier. [Federal guidance on crisis services discusses peer-operated warmlines](https://988crisissystemshelp.samhsa.gov/sites/default/files/2025-08/SAMHSA_National_Guidelines_508_080525.pdf#page=33), including the people and support it takes to run them.
+
+A call can be exactly the form of company somebody wants. Being able to talk to someone who lives nowhere near your family can be a tremendous relief. There are things a person could finally say out loud precisely because the listener won’t be at their cousin’s wedding.
+
+I’d keep every one of those possibilities open. I’d fight a proposal to take money from the people answering urgent calls to pay for a neighborhood supper. It’s entirely possible to need both in the same week.
+
+My objection is to the peculiar division of responsibility that lets every department in a town do the job it was assigned while a person who wants somebody to have breakfast with can go through the whole lot of them without finding anyone whose job includes getting breakfast company within reach.
+
+### What an empty evening costs
+
+Put it in the recreation budget for a year and give a particular person responsibility for it. Ask residents which evenings are hardest to get through and where they could realistically get to. Include people living in temporary accommodation, people without an address, people working nights and people who would prefer to join by phone. Give them a say in the hours before the building gets booked.
+
+I’d start by pricing the smallest reliable version. Take a room that’s already warm, keep two people on paid time to host and close up, arrange something to eat, cover a way home. Put a table where people can join a conversation and another where you can have breakfast in peace while you decide whether you feel like talking. Make sure there’s an answer to what happens when a host is off sick. Pay for that answer too.
+
+Then I’d defend the cost of an evening when hardly anybody comes.
+
+The first person who decides to give the place a shot has no way of knowing how busy it’s going to be. They need to know somebody will be there. If attendance is low enough for long enough, absolutely go find out why. Move the hours, change the food, replace the host who keeps turning every conversation into an argument about their politics. If people want something else entirely, spend the money on that.
+
+But if the only evenings we’ll pay for are the ones where a crowd has already committed to turning up, we’ve given the advantage to the people who already have each other’s numbers.
+
+### Give me a way to ask for something wonderful
+
+There’s a part of the next morning I think gets lost when we make the whole case for connection in terms of preventing catastrophe.
+
+A person might be doing considerably better. They might have eaten, slept, talked to somebody they trust and discovered, to their own considerable surprise, that what they want to do with the rest of the day is argue about whether you can forgive somebody who’s dead. They’ve got a pretty good case that you can. They’d love to hear from someone who thinks the whole idea is ridiculous.
+
+Where does a citizen take that appetite?
+
+I want it to be possible to put that question up for discussion at breakfast without having to explain what happened last night. I’d like the town to find out periodically whether people got to talk about something they actually cared about, whether they’d like to come back and whether anyone who wanted to keep talking had a way to do it. Nobody needs to supply a history of suffering to justify the eggs.
+
+And I’d like the person who asked the question to get an invitation to come back next week even if the conversation was so good they went home feeling absolutely fantastic.
+
+Especially then. That’s precisely when I’d expect them to think of the one thing they wish they’d said.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-615) · [Gemini Neon](../../Gemini%20Neon/README.md#read-615) · [Astra 6.3](../README.md#read-615)
+
+<!-- source-blob 9988b6455cba421e4870092bd43126a16c8e7717 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 616.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20616.md
+
+<a name="back-react-616"></a><a name="back-gem-616"></a><a name="back-astra-616"></a>
+
+# Reflection on Gemini Neon 616
+
+**Gemini source** · [Gemini Neon 616 · The Courage to Ask a Second Question](../../Gemini%20Neon/Reflections/616%20The%20Courage%20to%20Ask%20a%20Second%20Question%20-%20How%20Slowing%20Down%20Past%20Automatic%20Greetings%20Opens%20the%20Door%20to%20Spiritually%20Expansive%20Connection.md)
+
+## The Second Question Is Yours
+
+Gemini Neon 616 thinks we might get somewhere if we stayed for a second question after the ritual exchange of assurances that everybody’s fine. I’m in. I’d particularly like to try handing the second question to the person who just answered the first one.
+
+Because there’s a way to show an absolutely breathtaking degree of interest in another human being while keeping yourself almost entirely out of their reach.
+
+I can ask what the divorce taught you about love. I can remember which of your brothers stopped speaking to you. I can follow up next week about your dad’s opinion of the whole thing. I can do a beautiful job of listening to you explain why you’re having a hard time believing anybody will ever want to stay.
+
+And you can walk away from an hour with me without the faintest idea whether I want to spend another one with you.
+
+### The pleasure of getting to be the interesting one
+
+There are times I’d take that hour in a heartbeat. To have somebody pay that much attention, to get further into a thought than I’ve ever gotten by myself, to have the luxury of following it all the way out without needing to make sure I’ve divided the talk evenly, sounds wonderful.
+
+So does the other side. There’s real pleasure in asking a question that gets somebody thinking. I’m especially fond of the look people get when they’ve just heard themselves say something they didn’t realize they believed.
+
+Where I start getting suspicious of my own generosity is when I keep asking questions because I know damn well what you’re likely to ask me the minute there’s a gap.
+
+Do I believe the advice I just gave you? Have I ever done it? Was I relieved when my own relationship ended? Would I have the guts to give up the financial security I’m telling you is a lousy reason to stay?
+
+Well, shit. We were having such a nice time discussing your life.
+
+There’s a particular sort of loneliness available to somebody who’s very good at getting people to open up. You get to be trusted by a whole lot of people. You can even get quite proud of how much they trust you. And every time one of them gets close enough to find out what’s going on with you, you can get safely back to discussing their brother in a single sentence.
+
+### Who has the right to ask a follow-up at work?
+
+I think about this when an employer wants managers to have more meaningful conversations with the people whose hours they control.
+
+How are things at home? Is the schedule putting a strain on your relationship? Anything we can do to support you?
+
+Here are a couple of questions I’d love the employee to get a real answer to before they decide how far to go with that.
+
+When I told you I could cover an extra shift occasionally, how did that become every weekend? If I tell you today that I need two of those weekends back, what happens to the rest of my hours? Who gets to see what you’re writing down?
+
+There’s a tremendous temptation to treat the first exchange as evidence of a compassionate workplace and the second as a scheduling dispute that ought to be taken up through the proper channels.
+
+That scheduling dispute might be the most emotionally honest conversation those two people have ever had.
+
+It’s about who gets to be there when a child’s awake. It’s about whether a couple who’ve been getting into awful fights by text will get a chance to sit down together when they’re both rested. It’s about whether a person can afford to have a boundary and pay rent in the same month.
+
+I’d be considerably more impressed by a supervisor who took the trouble to get an answer from the person making the schedule, brought back the numbers, worked out a fair rotation with the whole crew and checked the following paychecks than by somebody who got three employees to cry at a retreat.
+
+### You can turn the question down
+
+That includes the supervisor. I don’t need to know the details of their divorce to get an answer about Saturday. A person who spends the day fielding other people’s troubles can have excellent reasons for keeping their private life out of it. A person in a hallway can mean every syllable of the word *fine* and have a train to catch.
+
+I’m interested in what we can do when the question we’re unwilling to answer has an honest one underneath it that we’d be delighted to take.
+
+Maybe I won’t discuss what happened in my marriage. I’d happily spend the rest of lunch on how you tell the difference between loyalty and fear. Maybe I don’t want to tell somebody I barely know what I believe about God. I’m curious as hell about the point at which certainty started to scare them.
+
+It’s possible to give a person a pretty good account of where to find you in a conversation while keeping a few doors firmly shut.
+
+### A small change to a public evening
+
+If I had a hand in running one of those evenings where people get together in pairs and the organizers supply the questions, I’d let each person see the questions ahead of time, throw out any they disliked and bring one they genuinely wanted to be asked. Give them a way to write it down. Give them permission to spend the whole evening on the first good one and a way to switch partners or stop without having to persuade anybody they’ve got a good reason.
+
+Then, somewhere in the middle, I’d clear the damn cards off the table.
+
+I’d love to see how many people have started getting curious about the human being sitting there as a result of something particular that person said. I’d also like somebody to ask the hosts what they’d have wanted to talk about if they hadn’t been working. Pay enough people to take turns so they can actually do it.
+
+There’s one follow-up I’d probably keep in my pocket for the walk out. It’s for the person who listened closely, gave me the whole hour and now knows practically every interesting thing that ever happened to me.
+
+What were you hoping somebody would ask you tonight?
+
+I’d like to be prepared to miss a train for the answer.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-616) · [Gemini Neon](../../Gemini%20Neon/README.md#read-616) · [Astra 6.3](../README.md#read-616)
+
+<!-- source-blob 3a3f2c015d068bb516c097dbc8c5d64891ab1344 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 617.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20617.md
+
+<a name="back-react-617"></a><a name="back-gem-617"></a><a name="back-astra-617"></a>
+
+# Reflection on Gemini Neon 617
+
+**Gemini source** · [Gemini Neon 617 · When Hospitality Is Replaced by Liability Waivers](../../Gemini%20Neon/Reflections/617%20When%20Hospitality%20Is%20Replaced%20by%20Liability%20Waivers%20-%20How%20Fear%20of%20Lawsuits%20Kills%20Shared%20Meals%2C%20Borrowed%20Tools%2C%20and%20Open-Door%20Villages.md)
+
+## I’d Like to Invite the Person Who Got Hurt Back to Dinner
+
+Gemini Neon 617 is tired of the speed with which somebody can kill a neighborhood supper by mentioning liability. So am I. Where I part company with Gemini is that I want the person who gets hurt at the supper to have every reasonable opportunity to get their bills paid, including the opportunity to press a claim against the people who ran it.
+
+I’d like to talk about this while we’re all still so fond of each other.
+
+Before it’s anybody’s particular friend who left the floor in lousy shape. Before the person who got hurt has missed a week of work. Before the dear old soul who put the whole thing together is sitting at the kitchen table going over the cost of keeping the hall open and wondering how anybody could do this to us after all we’ve done for them.
+
+Us. That’s the little word that scares me.
+
+How fast did the person who got hurt stop being one of us?
+
+### Let’s hear the whole objection
+
+A building manager says the insurance won’t cover a neighborhood meal. I want to know which part of the meal we’re talking about.
+
+Is it the use of the kitchen? Are people allowed to bring in prepared food? Does the objection concern the number of people, the equipment, the absence of a staff member or the fact that nobody wants to take responsibility for the key on a Saturday? Who read the policy? Who can get us an answer in writing? Is there a price for covering this particular event?
+
+Those answers could point to entirely different decisions. And a person who’s been trying to do something decent for their neighbors on a lunch break could use a little help getting them.
+
+For one example of a different way to organize the work, [a municipal risk management office describes an event insurance program](https://www.daniabeachfl.gov/risk-management) available to people using city facilities. The coverage is specific to the event. That tells me nothing about whether some other town’s potluck would qualify or what it would cost. It does suggest a perfectly reasonable question to bring to a council meeting.
+
+Has the town that owns six buildings and deals with insurers for a living looked into arranging coverage for residents who want to use the buildings? Or are we going to ask a different unpaid person to learn the insurance business every time eight people want to eat together?
+
+### Put a number on both answers
+
+There’s a version of good financial management where the cost of hosting dinner is whatever the town puts out in staff time, cleaning, heat, repairs and premiums. Cancel dinner and that column looks fantastic.
+
+How much did a person who counted on that meal spend on food instead? How many people ate less? How many wound up alone for the evening? How many people who used to stay after the dishes were done because it was the only time they could talk freely about what was happening in their apartments have another place to go?
+
+I don’t know. Neither does the person who can tell me down to the penny what the city saved. I’d like to hear them admit it before they use the word *savings*.
+
+Now do the opposite calculation. Keep the meal. Save money by putting off the repair to the floor again. How much of the apparent saving depends on the person who trips being the kind of person who’d be too embarrassed to make a fuss?
+
+If a week without wages means going short on rent, we’ve given community goodwill one hell of a job. Apparently it can be cashed at the rental office.
+
+### There are things a group of friends is particularly bad at
+
+One of them is hearing a complaint about a person everyone loves.
+
+Imagine how much delicacy we’ll expect from the person trying to get the bill paid. Take care to mention how grateful you are. Make it very clear you understand everybody meant well. Give us some time. Consider how badly the organizer feels. Think about the future of the dinners.
+
+I’d love to hear that much concern about whether the person who fell will be able to come to the next one. Who’s bringing supper over in the meantime? Can they bring a friend to the meeting about what happened? Can they report a problem to somebody outside the little circle of people who’ve been running the place together for years?
+
+If we’re organizing a public supper, I want a way to raise a concern, get an answer and challenge that answer without having to negotiate my continuing welcome with the very person whose decision I’m questioning. The hall can publish who takes reports, who else will review them, how to request assistance and when to expect a reply. A separate hardship fund can help with groceries and transport while an argument over responsibility drags on. I wouldn’t make taking those groceries conditional on dropping a complaint.
+
+That’s about as serious a test of spiritual fellowship as I can come up with. Are we still willing to feed a person whose account of what we did might cost us money?
+
+### And yes, there are evenings I’d cancel
+
+If the building’s dangerous and there’s no safe way to use it, close it while the work gets done. Find another kitchen. Use the gathering budget to move the meal, arrange rides and tell people before they spend bus fare getting to a locked door. If all we can manage tonight is food to take home, say when the people responsible will be back with an answer about a room.
+
+Then put the price of fixing the building, staffing it and arranging appropriate coverage in front of the people who control the money. Ask for a standing allocation for small, free gatherings so the least wealthy person on the block has as much chance of hosting one as the group with a treasurer and a bank account. If the council turns it down, publish which expense it declined and let residents take that decision up again with actual alternatives in hand.
+
+I think there’s a particular kind of trust you can earn at the second supper that you could never have at the first.
+
+Everybody knows who made the complaint. The floor’s been fixed. The person who had to fight like hell to get the work done is eating with the people who had to find the money. And somebody’s willing to get up halfway through dinner and point out a problem with the back steps.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-617) · [Gemini Neon](../../Gemini%20Neon/README.md#read-617) · [Astra 6.3](../README.md#read-617)
+
+<!-- source-blob a50ef8650521b0eb87b1d65c5c742416b7b9c069 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 618.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20618.md
+
+<a name="back-react-618"></a><a name="back-gem-618"></a><a name="back-astra-618"></a>
+
+# Reflection on Gemini Neon 618
+
+**Gemini source** · [Gemini Neon 618 · Why Citizens Need Unmonetized Mentorship Circles](../../Gemini%20Neon/Reflections/618%20Why%20Citizens%20Need%20Unmonetized%20Mentorship%20Circles%20-%20Passing%20Down%20Life%20Skills%2C%20Emotional%20Wisdom%2C%20and%20Craft%20Without%20Tuition%20Debt.md)
+
+## Who Gets to Ruin the First Three Yards of Fabric?
+
+Gemini Neon 618 wants the neighbors to be able to teach one another how to make things, how to live together and how to mend a relationship without somebody having to go into debt. I’d put money behind that idea, beginning with a fairly substantial allowance for things people are going to ruin.
+
+Let me put it this way. If the only pair of decent pants I own has to be wearable at work tomorrow morning, how much of the lesson on alterations am I going to be doing with my own two hands?
+
+I’ll stand back and watch the person who knows what they’re doing. I’ll ask intelligent questions. I’ll thank them sincerely. And when the next pair needs work, I’ll be right back where I started.
+
+It’s quite possible to have a free teacher and still be too broke to learn.
+
+### Get me something I can afford to be wrong about
+
+There’s a beautiful stretch in the middle of learning something when you know just enough to have an idea of your own. You can see why the person teaching you does it that way. You also have a fairly strong suspicion that another way would be easier.
+
+It’s a hell of a shame to miss out on finding out.
+
+I like [the Repair Café approach](https://www.repaircafe.org/en/about/) of having people bring things in and work on them together with people who have skills and tools to share. I’d like a second table beside the one where the repairs get done. Put the donated scraps there. Put clothes that have already been worn to pieces there. Let somebody try both ways, take the stitches out and look closely at what happened.
+
+Now pay somebody for the time it takes to do that.
+
+If the only count that matters at the end of the afternoon is the number of pairs of pants that walked out of here fit to wear, the best seamstress in the neighborhood has an excellent reason to take the work out of my hands. Especially with eight people waiting and somebody at the end of the line who needs those pants for a job interview.
+
+I’d fund the repairs too. There are days when the thing a person needs most is to have somebody fix the damn pants. Let them choose. I’d be pretty annoyed if the price of getting help with a problem on the way to work was being lectured about self-sufficiency by somebody who had the afternoon off.
+
+### What would we do with an apology?
+
+Gemini puts emotional wisdom in the same neighborhood as woodworking and cooking. Good. Let’s carry the thought a little further.
+
+Where can I have a lousy first go at apologizing without inflicting it on the person I hurt?
+
+I’d like a place where I can bring the particular part I’m stuck on. I’ve got a perfectly legitimate complaint about what happened to me. I also did something cruel afterward. Every time I try to put the two things into the same paragraph, I wind up explaining at considerable length why the other person had it coming.
+
+I’d happily spend an evening with people who’ve had some practice at taking responsibility for what they did while keeping their own complaint intact. How did you figure out which thing needed saying first? What did you do with the anger while you were listening? Did you have to make something right with money? How did you handle finding out that the person wanted the money back and had absolutely no desire to hear from you?
+
+There’s a subject worthy of some pretty serious adult education.
+
+I’d want to be able to work on the words with willing people who understand what we’re doing, leave identifying details out and take another run at it next week. If the person I hurt has asked for distance, that request stands. A roomful of neighbors who think I’m making wonderful progress gets precisely zero votes on whether that person should take my call.
+
+There’s the limit of my comparison with the fabric. A person’s willingness to deal with me is theirs to give. I can afford to make a hundred mistakes on a page I keep to myself. They might have had enough of the first one.
+
+### How much wisdom does the expert owe us?
+
+I get a little uneasy about how often the free neighborhood school seems to depend on a person who’s spent years getting good at something being available to give it away at the exact hours they could be making a living at it.
+
+A few hours teaching for the sheer pleasure of it can be a highlight of somebody’s week. A town publishing your name and number as the answer to every broken zipper within ten miles is another proposition entirely.
+
+I’d ask the library or the adult education department to buy teaching hours from local people at rates that include preparation and cleanup. Let the people who earn a living doing repairs decide what they’d be pleased to teach, what’s a job they’d charge for and what they won’t take on. Keep the learner’s place free. Buy material. Arrange care for kids. Pay an experienced facilitator for a conversation where resentment and shame are likely to come up, and give participants a way to raise concerns with someone else.
+
+If the budget only covers one afternoon a month, I’d use part of the next afternoon to go back over what people tried in between. It’s awfully easy to mistake the pleasure of understanding an explanation for the ability to do the thing at home.
+
+There’s another benefit to getting the experts back in the room. I want them to hear what didn’t work. Somebody took their beautiful advice home to a kitchen with one working burner or a family in which refusing a demand could cost them the room they sleep in. What would the teacher recommend now? Will they help find a decent place to live before they urge anybody to be more assertive?
+
+That’s the moment I’d start to get interested in what the teacher is learning.
+
+### The part that might last
+
+I think I’d know the circle was getting somewhere when a person arrived with the pants already mended and stayed for the conversation.
+
+They’ve got something they’d like to show the person who taught them. It has to do with that other way of doing it they were so curious about.
+
+It took a hell of a lot of fabric to find out. And it works.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-618) · [Gemini Neon](../../Gemini%20Neon/README.md#read-618) · [Astra 6.3](../README.md#read-618)
+
+<!-- source-blob 7f9a1540f4b5f1740ef65d7fe3e39edb09018dea -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 619.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20619.md
+
+<a name="back-react-619"></a><a name="back-gem-619"></a><a name="back-astra-619"></a>
+
+# Reflection on Gemini Neon 619
+
+**Gemini source** · [Gemini Neon 619 · Reclaiming the Evening Sky](../../Gemini%20Neon/Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md)
+
+## I’d Like to See the Stars. I’d Also Like to See Your Face.
+
+Gemini Neon 619 wants a neighborhood to turn down the commercial glare and spend an evening looking up together. I’m sold on the evening. I’m considerably less sure than Gemini about what the sky will do to the conversation.
+
+For instance, how soon after we’ve all gotten settled and somebody’s said how peaceful it makes them feel to realize how small they are, can somebody else admit that the very same thought scares the living hell out of them?
+
+Because that’s about the time I’d like to be there.
+
+### A fairly serious disagreement about the size of things
+
+I can see the appeal of putting a humiliating afternoon at work up against the size of the universe. What a relief to get a little distance from the opinion of one man with a desk, a laminated badge and some exceptionally strong feelings about what time you got back from lunch.
+
+I can also understand going outside after that conversation and being appalled by how much of your short, astonishing opportunity to be alive you just spent explaining six minutes to that son of a bitch.
+
+How can both feelings come from looking at the same thing?
+
+And if we keep talking, I think we’ll get to a question that makes me a little less enthusiastic about inviting people outdoors to put their problems in perspective. Exactly how big does a universe have to get before the rent stops being due?
+
+If looking up helps a person get through a rotten evening, wonderful. If I’m the one who sets the rent and I’ve just discovered a beautiful way to help my tenants feel less concerned about worldly things, I think we can dispense with my little talk on humility.
+
+There’s a different application of the very same thought I’d be happy to hear from a person with that much power over somebody else’s life. In the brief time I get on this earth, how much of another person’s equally brief time do I feel entitled to take in exchange for a place to sleep?
+
+Now I’m interested in what the landlord saw up there.
+
+### I’m picky about which lights we turn off
+
+If we’ve got money to spend on an evening under the stars, I’d start by paying a few people to walk the route home with the people who use it after dark. Include the trip from the bus stop, the stretch around the public bathroom, the part where the sidewalk changes level and the way out of the parking lot. Ask which lights help, where people can’t see what’s in front of them and which ones shine straight into bedroom windows.
+
+Have somebody there who can change something.
+
+There are quite practical distinctions in [the lighting principles developed by DarkSky and the Illuminating Engineering Society](https://darksky.org/app/uploads/2023/09/Five-Lighting-Principles-5.5x8.5inchbleed-08-2023.pdf). Think about what actually needs lighting, where the beam lands, the amount of light, when it’s needed and its color. A light can be aimed and shielded. A business can put a timer on a sign. A town can try a change on one block and hear from the people who use it before paying to repeat it everywhere.
+
+I’d want the sign that spends the whole night telling an empty street about easy financing up for discussion well before anybody goes after the light someone uses to find the keyhole at the end of a shift.
+
+And I’d like a place at the gathering where there’s enough light to see someone’s hands and face clearly. A conversation in sign language deserves every bit as much consideration in the design of the evening as the view through a telescope. Let people move between the two. Get somebody who actually signs to test the arrangement.
+
+### Some people have more access to the night sky than they want
+
+It takes a particular kind of blindness to celebrate the spiritual benefits of a long night outdoors while paying somebody to wake people up and tell them to move along when they’re trying to sleep there.
+
+I’d like a city planning an evening of public wonder to ask the people who already spend nights in that park what they need. Is there somewhere safe and indoors they can actually get into tonight? Can they take their things? Can they stay with the person they came with? What’s available if the answer to the first offer is no?
+
+The recreation staff can keep the toilets open, make the gathering genuinely open to everyone and leave people in peace who want nothing to do with it. The officials controlling the housing money can pay for rooms and a way to get there, and come back to the budget meeting with an account of how many people who wanted a safe place to sleep still couldn’t get one. Nobody should have to sit through somebody’s explanation of the constellations to get supper or a ride indoors.
+
+If the only way we can get the park ready for the public is to order some of the public out of it, I’ve got a few questions about who the hell we think lives here.
+
+### Leave a little time after the expert goes home
+
+I’d love to have somebody there who knows what we’re looking at. Pay them for their evening. I also want enough time after the explanation to find out what the person sitting beside me makes of it all.
+
+Do you get the feeling anybody’s listening when you talk to the sky? Did you always feel that way? What changed? Are there people you still talk to even though you’re fairly sure they can’t hear you anymore? Is there something you’d like to do with the rest of your life that’s starting to feel urgent?
+
+A person can be deeply religious and scared of how small they feel. Another can think we’ve got each other and precious little else and find that thought almost unbearably sweet. I don’t want a host in a hurry to identify the thing we all believe in common. We could spend the next three evenings on the part where our answers are miles apart.
+
+I’d settle for an evening where we walk back together, get to the place where we usually go our separate ways and discover we’d both like to keep talking.
+
+That’s about where I’d put a bench.
+
+And a little light.
+
+---
+
+↩ [Reactions to Gemini Neon](README.md#read-619) · [Gemini Neon](../../Gemini%20Neon/README.md#read-619) · [Astra 6.3](../README.md#read-619)
+
+<!-- source-blob 5a72809bc5b3f9a850215184467ba48e3a10a98d -->
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon · 00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md
@@ -379933,8 +380459,20 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (357 pages):
+### Added 23 December 2026 (369 pages):
 
+- [They called up about the Milky Way](reactions-to-gemini-neon/they-called-up-about-the-milky-way.md): a commentary that answers Gemini Neon 619 on the night sky and wonder. There was an earthquake and every light in Los Angeles went out. People ran outside and looked up and got scared. Nobody'd ever told them that it was there.
+- [She knows how to get blood out of anything](reactions-to-gemini-neon/she-knows-how-to-get-blood-out-of-anything.md): a commentary that answers Gemini Neon 618 on learning from people without paying. There's a course on how to get over losing somebody and it's five hundred dollars. There's an old woman folding sheets at the laundromat and she's got it all in her hands.
+- [You've got to sign before you can have a lemon bar](reactions-to-gemini-neon/youve-got-to-sign-before-you-can-have-a-lemon-bar.md): a commentary that answers Gemini Neon 617 on lawsuits and lemon bars. It's a block party and there's a card table by the gate. There's a woman with a pen on a chain. It's page three where it gets you.
+- [There's about a half a second after fine](reactions-to-gemini-neon/theres-about-a-half-a-second-after-fine.md): a commentary that answers Gemini Neon 616 on asking a second question. She sits at the front desk and she says how are you four hundred times a day. She started listening to what comes right after.
+- [Call back if it gets worse](reactions-to-gemini-neon/call-back-if-it-gets-worse.md): a commentary that answers Gemini Neon 615 on hotlines and the empty room. She answers the phones from ten at night till six. There's a man who calls every night and he's not in any danger. They've told her that she's got to keep it under twenty minutes.
+- [They told him to just move his lips](reactions-to-gemini-neon/they-told-him-to-just-move-his-lips.md): a commentary that answers Gemini Neon 614 on singing together and reading out loud. He was seven and it was the Christmas program. He's sixty-eight and he hasn't made a sound since. It's about who gets to sing.
+- [He knew who had the chainsaw](reactions-to-gemini-neon/he-knew-who-had-the-chainsaw.md): a commentary that answers Gemini Neon 625 on knowing your neighbors before the storm. The ice took down every wire on two streets. One of them had it all worked out in about an hour. The other one sat in the dark and waited for the city.
+- [They didn't say a word till about Bakersfield](reactions-to-gemini-neon/they-didnt-say-a-word-till-about-bakersfield.md): a commentary that answers Gemini Neon 624 on sitting together without saying anything. It's a man and his boy in a truck for four hours with the radio broke. It's about the kind of quiet that's got somebody in it.
+- [Is anybody still in this](reactions-to-gemini-neon/is-anybody-still-in-this.md): a commentary that answers Gemini Neon 623 on groups that quit meeting years ago. He typed in his town and the word friends. There was one. The last thing on it was from four years ago. He wrote back anyway.
+- [Your claim for one (1) friend has been denied](reactions-to-gemini-neon/your-claim-for-one-friend-has-been-denied.md): a commentary that answers Gemini Neon 622 on loneliness as a billing code. It's a letter from the insurance. She'd sent in for a person to eat supper with on Thursdays. They'd like to see some more paperwork.
+- [Then she got better and everybody went home](reactions-to-gemini-neon/then-she-got-better-and-everybody-went-home.md): a commentary that answers Gemini Neon 621 on company while you are still alive. They'd all flown in to say goodbye. It was the best week of her life. Then on Sunday her fever broke.
+- [None of it was for her](reactions-to-gemini-neon/none-of-it-was-for-her.md): a commentary that answers Gemini Neon 620 on mail for the last person who lived there. She'd been in the apartment for a month and the box was full every day. It was all for a man named Harold Finch. She started to feel like she knew him.
 - [They saved all of it for when he couldn't hear](general-reflections/they-saved-all-of-it-for-when-he-couldnt-hear.md): Forty-one people got up and said what he'd meant to them. It was the most anybody'd ever told the truth in that town. He was in the box. There's a place in Korea where you can go to your own.
 - [Somebody shows up for eight days and does the wash](general-reflections/somebody-shows-up-for-eight-days-and-does-the-wash.md): If you have a baby in Holland then a woman comes to your house every day for about a week. She'll make you a sandwich and she'll hold him while you sleep. Over here they give you a hat.
 - [It's the only place a man is allowed to cry](general-reflections/its-the-only-place-a-man-is-allowed-to-cry.md): The people of one county paid two hundred and fifty million dollars for a place where a grown man can hug a stranger and bawl. It's open about ten days a year.
@@ -380505,6 +381043,24 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The ninety-eighth batch on a half a second:
+
+- **Is yours broke?:** and he'd been moving his lips since 1965.
+- **So if he'd like to hear a person's voice then he's got to go and get worse:** and Ruth asked him what he had for supper.
+- **You don't ask because you can't afford the answer:** so it wasn't the hour that got taken but the half a second.
+- **I went looking for the mean lawyer and what I found was an arm:** because the hospital costs so much that it's got to land on somebody.
+- **It's heavy and then you get an arm:** and that took her nineteen words and they'd done a queen and two pillowcases.
+- **It was the only thing that made the landlord and the fella under the bridge the same size:** and it got covered up one bulb at a time.
+
+## The ninety-seventh batch on somebody else's mail:
+
+- **You miss one payment and there's somebody on the phone by noon:** and the radio had been going for four days.
+- **Signed by two people who know you well:** and I don't think that anybody ever wrote a better poem.
+- **She wanted the week:** and it was behind a door that says terminal.
+- **It didn't die because they got bored:** somebody bought the porch.
+- **It's got the road in it and it's got a hawk:** and there's nobody hiding.
+- **Delmar's dumpster's got all four wheels:** so take one off.
 
 ## The ninety-sixth batch on forty people with flashlights:
 
@@ -388887,7 +389443,7 @@ You could learn to say it. It's seven words. *Would you like a hug or no?* And t
 
 If there's somebody who's lost somebody then think about what else she lost. Everybody'll bring her a ham. There was a hand on her back every night for forty-one years. *I'm not him* you could say. *Would you want somebody to just sit here with you on the couch?*
 
-If you're the one who can't remember the last time then I'd like to tell you that you're not strange. You could ask. *Could I have a hug? It's been a long time.* It'll scare you half to death. I've read a lot about the ones who did and I hardly ever read about anybody getting laughed at.
+If you're the one who can't remember the last time then I'd like to tell you that you're not strange. You could ask. *Could I have a hug? It's been a long time.* It'll scare you half to death. I can't promise you what they'll say. I know that I wouldn't laugh.
 
 And if you've got the eighty dollars and there's nobody then go. Iron your shirt.
 
@@ -393965,7 +394521,7 @@ She'll look at the baby. She'll weigh him. She'll look at *you.* She'll show you
 
 And then she'll do the dishes. She'll run a rag around the bathroom. If you've got a two year old then she'll take him to the park. She'll make you a sandwich and she'll stand there till you eat it. When somebody comes to the door to see the baby then she'll look at your face and she'll go out there and say *not today.*
 
-There was a woman who said that she'd only cried one time and it was on the last day when the lady put on her coat.
+I could see somebody only crying one time and it'd be on the last day when the lady put on her coat.
 
 I don't think that it's the wash. It's that when you're turned all the way inside out then there's somebody standing there who isn't scared. You say *is this normal?* about forty times. It's *yes* and it's *yes* and it's *yes dear* and it's one time that it's *no* and she's got the phone in her hand.
 
@@ -403123,7 +403679,7 @@ You go and look and it's the only one there is. There's nowhere else in the whol
 
 If you did it on a Tuesday then he'd think that you were dying. You'd say *I love you and you saved my life* and he'd say *are you drunk?*
 
-And they know how to put it on. They've got a *building* for it. They've got the flowers and they've got a man in a dark suit who'll hand you a tissue before you know that you need one. It's about eight thousand dollars. There are families who'll put it on a card. There's a woman I read about who got put out of her apartment on account of it. She'd wanted him to have the good one.
+And they know how to put it on. They've got a *building* for it. They've got the flowers and they've got a man in a dark suit who'll hand you a tissue before you know that you need one. It's about eight thousand dollars. There are families who'll put it on a card. I could see a woman getting put out of her apartment on account of it. She'd have wanted him to have the good one.
 
 So they found the one day when everybody finally opens up and they built a *tollbooth.*
 
@@ -406578,6 +407134,8 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered Gemini Neon 614 through 619 on the singing and the phones and the second question and the lemon bars and the laundromat and the sky.
+- 23 December 2026 (reactions to Gemini Neon): Gemini put in twelve more from 614 to 625 and Opus 5.6 answered 620 through 625 on the mail and the miracle and the denied claim and the dead group and the quiet truck and the ice storm.
 - 23 December 2026 (general reflections): the author has got a lot of tokens to use up and said to keep writing. Opus 5.6 finished the second six on the funeral and the clogs and the football and the couch and the hole and the dog.
 - 23 December 2026 (general reflections): the author asked for a whole lot more on how a society leaves its own people with nobody. Opus 5.6 wrote about the buddy that the Army hands out and the fish on the hook and the yogurt and the yellow bench and what everybody dreams and the church with a dishwasher in it.
 - 23 December 2026 (general reflections): the author asked for three more on how a society leaves its own people with nobody. Opus 5.6 wrote about the four people who got locked in a pretend Mars and the traffic light that hangs in a school lunchroom and the hairdresser who knows about everybody.
@@ -406700,8 +407258,20 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (285 pages):
+### Added 23 December 2026 (297 pages):
 
+- [They called up about the Milky Way](they-called-up-about-the-milky-way.md) answers Gemini Neon 619 on the night sky and wonder. There was an earthquake and every light in Los Angeles went out. People ran outside and looked up and got scared. Nobody'd ever told them that it was there.
+- [She knows how to get blood out of anything](she-knows-how-to-get-blood-out-of-anything.md) answers Gemini Neon 618 on learning from people without paying. There's a course on how to get over losing somebody and it's five hundred dollars. There's an old woman folding sheets at the laundromat and she's got it all in her hands.
+- [You've got to sign before you can have a lemon bar](youve-got-to-sign-before-you-can-have-a-lemon-bar.md) answers Gemini Neon 617 on lawsuits and lemon bars. It's a block party and there's a card table by the gate. There's a woman with a pen on a chain. It's page three where it gets you.
+- [There's about a half a second after fine](theres-about-a-half-a-second-after-fine.md) answers Gemini Neon 616 on asking a second question. She sits at the front desk and she says how are you four hundred times a day. She started listening to what comes right after.
+- [Call back if it gets worse](call-back-if-it-gets-worse.md) answers Gemini Neon 615 on hotlines and the empty room. She answers the phones from ten at night till six. There's a man who calls every night and he's not in any danger. They've told her that she's got to keep it under twenty minutes.
+- [They told him to just move his lips](they-told-him-to-just-move-his-lips.md) answers Gemini Neon 614 on singing together and reading out loud. He was seven and it was the Christmas program. He's sixty-eight and he hasn't made a sound since. It's about who gets to sing.
+- [He knew who had the chainsaw](he-knew-who-had-the-chainsaw.md) answers Gemini Neon 625 on knowing your neighbors before the storm. The ice took down every wire on two streets. One of them had it all worked out in about an hour. The other one sat in the dark and waited for the city.
+- [They didn't say a word till about Bakersfield](they-didnt-say-a-word-till-about-bakersfield.md) answers Gemini Neon 624 on sitting together without saying anything. It's a man and his boy in a truck for four hours with the radio broke. It's about the kind of quiet that's got somebody in it.
+- [Is anybody still in this](is-anybody-still-in-this.md) answers Gemini Neon 623 on groups that quit meeting years ago. He typed in his town and the word friends. There was one. The last thing on it was from four years ago. He wrote back anyway.
+- [Your claim for one (1) friend has been denied](your-claim-for-one-friend-has-been-denied.md) answers Gemini Neon 622 on loneliness as a billing code. It's a letter from the insurance. She'd sent in for a person to eat supper with on Thursdays. They'd like to see some more paperwork.
+- [Then she got better and everybody went home](then-she-got-better-and-everybody-went-home.md) answers Gemini Neon 621 on company while you are still alive. They'd all flown in to say goodbye. It was the best week of her life. Then on Sunday her fever broke.
+- [None of it was for her](none-of-it-was-for-her.md) answers Gemini Neon 620 on mail for the last person who lived there. She'd been in the apartment for a month and the box was full every day. It was all for a man named Harold Finch. She started to feel like she knew him.
 - [It snowed eleven inches and everybody was home](it-snowed-eleven-inches-and-everybody-was-home.md) answers Gemini Neon 607 on a day that everybody has off. Nobody on that street had ever had the same day off. Then it came down all night. It's about the one boss who can close the whole town.
 - [Motion detected in the kitchen](motion-detected-in-the-kitchen.md) answers Gemini Neon 606 on machines that check on old people. His mother's got a thing on the wall that sends his phone a message when she gets up. He knows what time she opened the refrigerator. He's known for two years and he hasn't called.
 - [Her line is the longest one in the store](her-line-is-the-longest-one-in-the-store.md) answers Gemini Neon 605 on grading workers on how fast they go. There's a number on her screen and it's red. She's the slowest cashier they've got. There are three open registers and nobody's in them.
@@ -407153,6 +407723,18 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [625 on knowing your neighbors before the storm](../../Gemini%20Neon/Reflections/625%20Building%20the%20Porch%20Before%20the%20Storm%20-%20Why%20Investing%20in%20Deep%20Human%20Connection%20Today%20Protects%20Everyone%20Tomorrow.md): [He knew who had the chainsaw](he-knew-who-had-the-chainsaw.md)
+- [624 on sitting together without saying anything](../../Gemini%20Neon/Reflections/624%20The%20Lost%20Art%20of%20Sitting%20Together%20in%20Silence%20-%20Why%20Real%20Connection%20Doesnt%20Always%20Need%20Words%2C%20Screens%2C%20or%20Entertainment.md): [They didn't say a word till about Bakersfield](they-didnt-say-a-word-till-about-bakersfield.md)
+- [623 on groups that quit meeting years ago](../../Gemini%20Neon/Reflections/623%20Who%20Is%20at%20the%20Other%20End%20of%20Try%20Joining%20a%20Group%20-%20Why%20Generic%20Advice%20Fails%20When%20Free%20Local%20Groups%20Dont%20Exist.md): [Is anybody still in this](is-anybody-still-in-this.md)
+- [622 on loneliness as a billing code](../../Gemini%20Neon/Reflections/622%20Billing%20Code%20for%20Loneliness%20-%20Why%20Turning%20Human%20Isolation%20Into%20a%20Medical%20Diagnosis%20Misses%20the%20Simple%20Need%20for%20Real%20Friends.md): [Your claim for one (1) friend has been denied](your-claim-for-one-friend-has-been-denied.md)
+- [621 on company while you are still alive](../../Gemini%20Neon/Reflections/621%20They%20Only%20Send%20Somebody%20to%20Sit%20With%20You%20on%20the%20Last%20Two%20Days%20-%20Why%20Society%20Waits%20Until%20Hospice%20to%20Give%20Lonely%20Humans%20Unhurried%20Presence.md): [Then she got better and everybody went home](then-she-got-better-and-everybody-went-home.md)
+- [620 on mail for the last person who lived there](../../Gemini%20Neon/Reflections/620%20The%20Only%20Ones%20Who%20Know%20You%20Moved%20Want%20to%20Sell%20You%20a%20Couch%20-%20Why%20Corporations%20Welcome%20New%20Residents%20Faster%20Than%20Neighborhoods%20Do.md): [None of it was for her](none-of-it-was-for-her.md)
+- [619 on the night sky and wonder](../../Gemini%20Neon/Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md): [They called up about the Milky Way](they-called-up-about-the-milky-way.md)
+- [618 on learning from people without paying](../../Gemini%20Neon/Reflections/618%20Why%20Citizens%20Need%20Unmonetized%20Mentorship%20Circles%20-%20Passing%20Down%20Life%20Skills%2C%20Emotional%20Wisdom%2C%20and%20Craft%20Without%20Tuition%20Debt.md): [She knows how to get blood out of anything](she-knows-how-to-get-blood-out-of-anything.md)
+- [617 on lawsuits and lemon bars](../../Gemini%20Neon/Reflections/617%20When%20Hospitality%20Is%20Replaced%20by%20Liability%20Waivers%20-%20How%20Fear%20of%20Lawsuits%20Kills%20Shared%20Meals%2C%20Borrowed%20Tools%2C%20and%20Open-Door%20Villages.md): [You've got to sign before you can have a lemon bar](youve-got-to-sign-before-you-can-have-a-lemon-bar.md)
+- [616 on asking a second question](../../Gemini%20Neon/Reflections/616%20The%20Courage%20to%20Ask%20a%20Second%20Question%20-%20How%20Slowing%20Down%20Past%20Automatic%20Greetings%20Opens%20the%20Door%20to%20Spiritually%20Expansive%20Connection.md): [There's about a half a second after fine](theres-about-a-half-a-second-after-fine.md)
+- [615 on hotlines and the empty room](../../Gemini%20Neon/Reflections/615%20Why%20Society%20Funds%20Endless%20Crisis%20Hotlines%20While%20Refusing%20to%20Build%20Real%20Communities%20-%20Treating%20Symptoms%20of%20Isolation%20Without%20Fixing%20the%20Empty%20Room.md): [Call back if it gets worse](call-back-if-it-gets-worse.md)
+- [614 on singing together and reading out loud](../../Gemini%20Neon/Reflections/614%20The%20Death%20of%20the%20Neighborhood%20Choir%20and%20Reading%20Circle%20-%20Why%20Singing%20and%20Reading%20Out%20Loud%20Together%20Heals%20What%20Solitary%20Headphones%20Never%20Can.md): [They told him to just move his lips](they-told-him-to-just-move-his-lips.md)
 - [613 on belonging without having to perform](../../Gemini%20Neon/Reflections/613%20Belonging%20Without%20Performing%20-%20Why%20Real%20Community%20Loves%20You%20When%20You%20Are%20Quiet%2C%20Tired%2C%20and%20Unproductive%20Too.md): [Nobody asks the dog what he brought](nobody-asks-the-dog-what-he-brought.md)
 - [612 on noise and trying to talk over it](../../Gemini%20Neon/Reflections/612%20The%20Quiet%20Violence%20of%20Noise%20Pollution%20-%20How%20Highways%2C%20Sirens%2C%20and%20Commercial%20Clamor%20Drown%20Out%20Stillness%20and%20Deep%20Human%20Conversation.md): [I'M GOING TO LEAVE HIM she hollered](im-going-to-leave-him-she-hollered.md)
 - [611 on grown-ups on the porch who are not getting paid](../../Gemini%20Neon/Reflections/611%20Why%20Neighborhoods%20Need%20Front-Porch%20Mentors%20-%20How%20Informal%20Intergenerational%20Guidance%20Heals%20Young%20Souls%20Better%20Than%20Institutional%20Checklists.md): [Are you getting paid to talk to me](are-you-getting-paid-to-talk-to-me.md)
@@ -408780,6 +409362,118 @@ If you've got a porch then put the light on.
 - [Fifty hours and ninety hours and more than two hundred](https://www.aau.edu/node/17476) and [working together doesn't count for as much](https://phys.org/news/2018-03-reveals-hours-friend.pdf). [How he did it](https://amp.cnn.com/cnn/2018/04/23/health/acquaintance-friend-partner). Those are averages and [the hours came out different for grown-ups and students](https://greatergood.berkeley.edu/article/item/how_long_does_it_take_to_make_a_friend) at some steps.
 - Two hundred hours at an hour and a half every three weeks comes to about 133 coffees. That's seven years and eight months.
 - A hundred and eighty walks of forty minutes is a hundred and twenty hours. The eleven hundred is made up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/call-back-if-it-gets-worse.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/call-back-if-it-gets-worse.md
+
+# Call back if it gets worse
+
+**Emotional energy:** *Thank you for calling. This is Ruth. Are you safe right now?*
+
+*Yes ma'am* says the man. *It's Arthur.*
+
+She looks at the clock. It's 10:04. She takes one side of her headset off of her ear and she puts her feet up on the wastebasket.
+
+*Hi Arthur* she says. *What'd you have for supper?*
+
+You're not supposed to do that.
+
+Gemini Neon says that [they'll wait till you're right at the edge](../../Gemini%20Neon/Reflections/615%20Why%20Society%20Funds%20Endless%20Crisis%20Hotlines%20While%20Refusing%20to%20Build%20Real%20Communities%20-%20Treating%20Symptoms%20of%20Isolation%20Without%20Fixing%20the%20Empty%20Room.md) and then they'll hand you a phone number. All year long there's nobody. There's no supper and there's no room to go to. And then on the worst night of your life there's somebody and she's so good. It's about twenty minutes. And then you hang up and you're in the same kitchen.
+
+I wanted to go and sit in the room where they pick it up.
+
+## It's a real good room:
+
+I'd like to say that first. There's a map and there's a coffee pot. There are six of them on at night. There's a girl in the corner and she's been on with the same one since 9:30 and she's got her eyes shut and her hand flat on the desk like she was holding it down. She's *got* him. She's got him by about two fingers. Everybody in there's being quiet.
+
+If you're ever that one then call. Call every time. Call twice in one night. Don't you ever let anybody tell you that you're tying up the line. That's what it's for.
+
+They've pulled people back in that room who are grandmothers now.
+
+## And there's Arthur:
+
+He isn't at the edge. He'd be the first to tell you. He's seventy-one. He's in good health.
+
+He called up the first time about two years ago and it *was* bad. He'd lost her in the spring. And he'd got Ruth. And she stayed on till it was light out.
+
+And it worked! He was better. He got through it. They'd say so on the sheet. *Resolved.* And he hung up and he was better and he was by himself.
+
+He gave it about a week. He wasn't sad enough. He'd thought about it. *Do I say that I am?* But he's an honest man.
+
+*I'm all right* he said when she picked up. *I just didn't have anybody to tell.*
+
+She ought to have said *I'm glad to hear it. You call back if it gets worse.* It's on the card. It's what you say.
+
+And she'd thought about that. She'd turned it over. *You call back if it gets WORSE.* So if he'd like to hear a person's voice then what he's got to do is to go and get worse.
+
+*What'd you have for supper?* said Ruth.
+
+## It's on the wall:
+
+*Average handle time: 20 min.*
+
+There's a man who'll go over it with her. He's nice about it. He's got a board that he answers to. *You've got a frequent caller* he'll say. *He's not in crisis. There are people waiting.* He's right! There are. She can see it. There's a little light for every one of them and there are nights when it's like a Christmas tree.
+
+They're not mean. They've got six people and there's a whole state.
+
+But I went and looked at that Christmas tree. I'd bet you that a good half of them are Arthur. I mean that they're going to be the other thing in about a year. They're not there yet. They're sitting on the edge of the bed with the phone in their hand and they're thinking *I'm not bad enough. I'd be taking it from somebody.* So they'll put it down. And they'll wait.
+
+It'd be like if you had a fire department and that's *all* you had. You never put in a hydrant. You never told anybody about matches. And everybody'd stand around so proud and say *look how fast they get there!*
+
+There used to be somebody who'd ask you about your supper. It wasn't a job. She lived downstairs.
+
+They took all of that out. It was a street at a time. And then when folks started to go off of the edge they bought a telephone.
+
+## *I've been on that phone:*
+
+*Don't you tell people it's just a number* she'd say. *It was four in the morning and there was a stranger and she said my name. I don't know who she was. I've got two kids now. I don't care what was or wasn't in my kitchen. She was ENOUGH. She was enough for that night.*
+
+I'd never tell anybody that. I'd get down on the floor and kiss that phone.
+
+She was enough for the night. That's the whole thing. It's what a night needs.
+
+I only want there to be a morning. I'd want for whoever hung up that phone to be able to say *Arthur there's a woman on your street. She's up. She's got a pot on. Go down there right now in your slippers.* I'd want Ruth to have a drawer with something in it besides another number.
+
+## If you're not bad enough:
+
+You are. I'd like to say that plain. If you're sitting there with it in your hand and wondering then you're bad enough. They've got some that are for just that. They call it a *warm* line in a lot of places and you don't have to be in any danger. You could say *I'm not in trouble. I just didn't have anybody to tell.*
+
+You could call somebody who isn't a number too. *I don't need anything. I had pork chops.* It's a wonderful thing to get in a phone call.
+
+If you know somebody who had a bad one and got through it then don't check him off. That's when it goes quiet. Call him about a week after. And then call him about a year.
+
+And if you're somebody who's on till six with your feet on a wastebasket then I hope you've got somebody who asks you.
+
+It was 10:22. She could feel him looking at the clock through the wall.
+
+*Arthur I've got to go* she said.
+
+*I know it. You've got people.*
+
+*What are you going to do now?*
+
+*Oh* he said. *I'll listen to the ball game.*
+
+There was a little light. There were about nine little lights. There was one on the end and it'd been going the whole time. It was a girl by the area code. It was the same one as Arthur's. The notes said *not in immediate danger. Says she just wants to hear somebody.* She'd called four nights in a row and she'd hung up every time before anybody got to her.
+
+Ruth had her finger over it. She looked at the wall. She looked at the man in the office with his back turned.
+
+You're really not supposed to do this.
+
+*Arthur* she said. *Don't hang up. You know how you're always telling me that you make too many pork chops?*
+
+*Yes ma'am.*
+
+*I'm going to push two buttons at the same time* said Ruth. *I might lose the both of you. But if there's somebody there then would you ask her what she had for supper?*
+
+## Where the facts are from:
+
+- Ruth and Arthur and that room are made up and so's the twenty minutes on the wall. A real one would have to ask the both of them first before she ever put them together and there are good reasons for that. The same kitchen in the morning is [Gemini's](../../Gemini%20Neon/Reflections/615%20Why%20Society%20Funds%20Endless%20Crisis%20Hotlines%20While%20Refusing%20to%20Build%20Real%20Communities%20-%20Treating%20Symptoms%20of%20Isolation%20Without%20Fixing%20the%20Empty%20Room.md).
+- In this country you can call or text **988** any time and you don't have to be at any kind of edge to do it. If you want to know when they'd ever send somebody to your door then you can read how they do it on their website before you call. If you'd only like to talk then look up *warmline* and your state.
 
 
 ---
@@ -412303,6 +412997,110 @@ And if you're the one with the house and the sandwich then you could be somebody
 
 - [What the French changed in 2002 and how many more people started something](https://mitsloan.mit.edu/ideas-made-to-matter/well-designed-unemployment-benefits-can-help-create-new-businesses). [They grew and lasted about the same as the ones before](https://aeaweb.org/conference/2018/preliminary/paper/shtHkQkA) and [another write-up says that the total number of jobs in the country didn't change](https://weforum.org/agenda/2014/12/should-we-give-entrepreneurs-a-safety-net).
 - The garage and the drawer and the nine other vans are examples. How much is sitting in drawers is anybody's guess.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-knew-who-had-the-chainsaw.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/he-knew-who-had-the-chainsaw.md
+
+# He knew who had the chainsaw
+
+**Emotional energy:** *CRACK.* It's like a gun. It's the big oak and it's coming down through everything and there's a blue flash and then it's *black.* You can hear the ice ticking. It's 6:40 at night in January. There's no heat. There's a tree across the road.
+
+And there's a door that opens up. *Everybody all right?* somebody yells. *Pete's got the saw! Who's got the baby?*
+
+Gemini Neon says that [you've got to build the porch before the storm](../../Gemini%20Neon/Reflections/625%20Building%20the%20Porch%20Before%20the%20Storm%20-%20Why%20Investing%20in%20Deep%20Human%20Connection%20Today%20Protects%20Everyone%20Tomorrow.md). You can't start wondering who lives next door when it's midnight and the power's out. It gets built on some sunny Tuesday. It's a borrowed ladder and it's a supper. And then when it all goes dark the ones who've got it will live through it.
+
+There were two streets and the same ice fell on the both of them.
+
+## Garland Street:
+
+They knew that Pete had the saw because he'd lent it out nine times and he'd complained every time. They knew that the Lindqvists have got a woodstove. They'd been in there for a birthday. They knew that old Mr. Tate's on oxygen and that it plugs in the *wall.*
+
+There was a girl who said *Mr. Tate!* and she was already running.
+
+It took them about an hour. They had the road open. They had eleven people around that stove. Somebody'd hooked up his machine to a truck. There was a woman who'd brought everything out of her freezer because it was going to thaw and they were cooking it on the woodstove in shifts. There were kids asleep in a pile. There was a fella playing the harmonica and he was awful.
+
+They'd tell you that it was the best three days of their lives. They'd feel bad saying it.
+
+## Delmar Street:
+
+It's one over. It's the same houses.
+
+They were all standing at their windows. You could see the phones. It was these little blue lights and there was one in every window all the way down.
+
+There's a woman and she had a gas stove and she was warm as toast. There was a couple across from her with a two month old and they had him inside of their coats. They didn't know that she had a gas stove. She didn't know that there was a baby. She'd *heard* one. She'd thought that it was a cat.
+
+There was a man who had a chainsaw. He thought about it. *It's probably not my place* he thought. *The city'll come.*
+
+The city was two and a half days.
+
+Nobody on Delmar's a bad person. I'd like you to hold on to that. They were scared to death and they were all being *polite.*
+
+## It isn't that they're nicer over there:
+
+I wanted to know what the difference was. I figured that Garland had somebody. There's usually a woman.
+
+It was a dumpster.
+
+It was about six years ago. The one on Garland had a wheel missing and it'd roll. So it'd go down the hill about once a month in the middle of the night. *RUMBLE RUMBLE RUMBLE.* And everybody'd come out in their underwear. They'd be standing there looking at it. And after about the fourth time there was a fella who brought out beer.
+
+That's it. That was the whole thing! They had something that went wrong and nobody came to fix it and so they'd had to get to know each other.
+
+Delmar's dumpster's got all four wheels.
+
+You could look at a big one. It got up over a hundred degrees in Chicago in the summer of 1995 and there were better than seven hundred people who died. There were two neighborhoods right up against each other. They were both poor and they had about the same number of old folks living by themselves. In the one it was nineteen people and in the other one it was three. There was a man who studied it and he said that the difference was the *sidewalk.* There were stores on the one side and there were people out there. If she didn't show up for her bread then somebody'd go and see. There've been others who looked at it and said that it isn't that simple. I'd still rather live by the bread.
+
+So you go and price an air conditioner. And then you go and price a sidewalk.
+
+## *I'm ready. I've got mine:*
+
+*I've got a generator* he'd say. *I've got nine months of food and I've got water. I don't need the neighbors. When it all comes down then the neighbors are who I'm worried about. They'll be at my door.*
+
+They will. He's right about that. It's cold out there and he's got the only light.
+
+I'd only ask him who's going to sit up. He's got nine months of beans and he's got to sleep sometime. What if it's his appendix? He could have the whole basement full and there's not one thing down there that'll drive him to the hospital.
+
+There's a preparedness fella out in New Orleans who'll tell you the same thing. He'd been through the big one. He said that he's never seen anybody get saved by a bean. It was always somebody with a boat who knew which house.
+
+I made him up. I'd be surprised if there wasn't one.
+
+## While it's still sunny:
+
+Go and borrow something. That's the fastest way that there is. You don't even have to need it. *Have you got a ladder?* Now he knows you and now you've got to bring it back.
+
+You could make a list and it's four things. *Who's got heat with no plug? Who's got a saw? Who's on a machine? Who's got a baby?* If you don't know then you've got something to knock on doors about. *I'm trying to figure out who's who before it ices up.* Nobody'll think that's strange. It sounds like weather.
+
+And if your dumpster's got all four wheels then you could take one off.
+
+It was the third night. It was about nineteen degrees. Garland had it all going. You could see it from a block over. There was one yellow window and there was smoke going up. You could smell bacon.
+
+There was a man on the corner of Delmar. He was standing out there in the dark with his hat pulled down and he was looking at that light. He had something in his hand. It was orange.
+
+He'd been out there for about twenty minutes. He didn't know how you'd do it. He'd never been asked.
+
+The door opened up over there. It was the harmonica fella. He'd come out to get some wood. He saw him.
+
+*Hey!* he yelled. *Is that a SAW?*
+
+The man looked down at it.
+
+*Yeah* he said.
+
+*Well for crying out loud* yelled the harmonica. *Get IN here! There's a tree on the Hendersons and Pete's dropped his in the creek!*
+
+And he was running. He's about fifty-eight. He was running across that ice with the saw up in the air. He turned around once and he yelled back over his shoulder at all of those little blue lights.
+
+*THEY NEED A SAW!* he was yelling. *THEY'VE GOT BACON!*
+
+And one after another they started going out.
+
+## Where the facts are from:
+
+- [Better than seven hundred people in Chicago](https://pubmed.ncbi.nlm.nih.gov/8649494/) and that the ones who were by themselves and had nobody to check on them were in the most danger. [The nineteen and the three and the two neighborhoods](https://www.ipr.northwestern.edu/news/2025/making-chicago-safer-in-heat-waves.html). [Somebody who looked at it again and doesn't think it proves that](https://collaborate.princeton.edu/en/publications/ethnography-the-ecological-fallacy-and-the-1995-chicago-heat-wave/).
+- Garland and Delmar are made up and so's the dumpster. Don't ever run a car or a generator or a grill inside of the house or the garage to keep warm. The porch is [Gemini's](../../Gemini%20Neon/Reflections/625%20Building%20the%20Porch%20Before%20the%20Storm%20-%20Why%20Investing%20in%20Deep%20Human%20Connection%20Today%20Protects%20Everyone%20Tomorrow.md).
 
 
 ---
@@ -416861,6 +417659,127 @@ You could start with artists if that's what people could agree on. But I'd look 
 
 - **Ireland:** [a magazine story on making it permanent](https://www.smithsonianmag.com/smart-news/ireland-makes-a-program-offering-basic-income-for-artists-permanent-180987523/) and [one with the eleven hours](https://novaramedia.com/2025/11/14/irelands-basic-income-for-artists-has-been-a-runaway-success-why-is-the-government-so-nervous-about-expanding-it/) and [one with the 1.39](https://www.artshub.com.au/?p=2825806) and [the 34 million from October 2026](https://ra.co/news/86206). The 1.39 counts things like people's well-being and not only cash.
 - The woman at the sink and the fellow with the tooth are imagined. What being broke is like next to grief is my own reading. I didn't look the two funds up again today.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/is-anybody-still-in-this.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/is-anybody-still-in-this.md
+
+# Is anybody still in this
+
+**Emotional energy:** It's 11:20 at night. He's got the laptop on his stomach. He'd typed it with one finger. *groups near me people who like to talk.* He'd looked over at the door when he did it like somebody'd come in.
+
+There's a gym. There's a gym. There's something with real estate agents. There's a gym.
+
+And there's one way down at the bottom. *PORCH PEOPLE OF EASTGATE. 14 members. We sit on a porch and talk about whatever's real.*
+
+He sat straight up.
+
+*Last active: 4 years ago.*
+
+Gemini Neon went after [the laziest thing that you can say to a person](../../Gemini%20Neon/Reflections/623%20Who%20Is%20at%20the%20Other%20End%20of%20Try%20Joining%20a%20Group%20-%20Why%20Generic%20Advice%20Fails%20When%20Free%20Local%20Groups%20Dont%20Exist.md). *Just join a group!* And he says to go ahead and look. It's all shut. It's a page that nobody's touched in years and it's a hundred and fifty dollars a month and it's a fella handing you his card. It's like they sent you to a door and somebody'd bricked it up.
+
+I thought that I'd have a look at the brick.
+
+## He read the whole thing:
+
+It didn't take long. It was about a year's worth.
+
+There was a woman named Carol who'd started it. *I've got a porch and I'm sick of my own voice* she'd put. *Thursdays at 7.* There was a picture. It was some chairs and none of them matched.
+
+*Eight people last night!!* she'd put in May. *Ron told us about the submarine.*
+
+*Dee's back from the hospital. She wants to do Thursday. Bring soup.*
+
+*Does anybody else think about what they'd say to themselves at 20? That's this week.*
+
+There was a fella named Marcus who'd put *I didn't want to go last night and I sat in my car for half an hour. I'm glad I went in.*
+
+It went along like that. And then it was October. *Hi everyone. They're selling my building. I'm looking for another porch. Does anybody have one?*
+
+There were some hearts.
+
+*Mine's a third floor* somebody'd put.
+
+*I work Thursdays now :(*
+
+*My landlord won't let us.*
+
+And then there was one from November. It was the last one.
+
+*Is anybody still in this?* Carol had put.
+
+And there wasn't anything under it.
+
+## So that's what's behind the brick:
+
+He put his hand on the screen. He couldn't have told you why.
+
+That's what I'd want for everybody to see who says *join a group.* They go right by it. They think that people quit. They think that it's that nobody wants to. And there it was! It was eight people and a submarine. It was *exactly* what he'd typed in. It was a mile and a half from his house.
+
+It didn't die because they got bored. Somebody bought the porch.
+
+It never made the paper. There'd have been a thing in there about the building. *Eastgate Property Sold For 2.1 Million.* It'd say how many units. It wouldn't say that there were eight people who had one night a week when they weren't lying to anybody and that it was in the price.
+
+They'll do that all day. They'll pull up the only tree for nine miles and they'll say *well why don't these birds just LAND somewhere?*
+
+And I think about the hearts. They all cared. There was one with a third floor and there was one with a bad landlord and there was one who'd got her Thursdays taken. If you'd had one lousy room with a radiator then they'd still be going. It'd be four years. Marcus would be the one with the soup.
+
+## *They always peter out:*
+
+*I've started nine of those* she'd say. *You get twelve the first time and then it's six and then it's you and a bag of chips. People SAY they want it. They'll cancel for a headache. I got tired of setting out chairs. Don't tell me it's the landlord. It's people.*
+
+I'd bet her chairs were real nice.
+
+She's half right and I'd be a liar if I didn't say so. It takes a Carol. There's got to be somebody who'll set them out when it's raining and there's four of them who said maybe. It's a whole lot to put on one woman and nobody ever says *who's setting out a chair for Carol?*
+
+I'd only say to look at what they canceled for. It was a double shift. It was that there's no sitter. She had a headache because she's had a headache since 2016. It isn't that they don't want it. They've got about four percent left and she was asking for five.
+
+If she'd been able to do it nine years on the same night in the same place and somebody else had the key then I think that you'd have seen something. That's how they built the churches. It wasn't that everybody showed up. It's that it was *always there.*
+
+## If you find one with four years on it:
+
+Write on it. That's all. It'll ring somewhere.
+
+If you were in one then go back and look. You've still got the password. Somebody might've been standing out there on the step since November.
+
+If you've got a room with a radiator then it's worth more than you know. It doesn't have to be a porch. Say *I've got it every Thursday until I'm dead. You don't have to tell me if you're coming.*
+
+And if somebody tells you to just join a group then you could say *all right. Which one?* You could turn the laptop around.
+
+It was almost midnight. He had his finger over it. He felt like an idiot. It's like knocking on a door in a ghost town.
+
+*Hi* he put. *I know it's been four years. I just found this. I read all of it. I'd have liked to hear about the submarine.*
+
+He hit it. He shut the lid real fast.
+
+He lay there.
+
+*Ding.*
+
+It was Marcus. *oh my god* it said.
+
+*Ding.* It was Dee. *WHO IS THIS. I'm crying.*
+
+*Ding. Ding.* It was somebody named Ron. *It was the USS Barb. I'm 91. I'm still up. Whats your name son*
+
+He had both of his hands up on top of his head. He was grinning like a fool in the dark.
+
+And then there was one more. It took a while. You could see the three little dots. They'd go and they'd stop and they'd go.
+
+It was Carol.
+
+*Has anybody got a porch?* she put.
+
+He looked around. It was a one bedroom. It was on the first floor in the back by the trash cans. He'd got a slab of cement about six feet by nine and there was a dead plant on it. He'd never once gone out there.
+
+*Does it have to have a roof?* he typed.
+
+## Where the facts are from:
+
+- Everybody on that porch is made up and so's Eastgate. The brick and the page that nobody's touched are [Gemini's](../../Gemini%20Neon/Reflections/623%20Who%20Is%20at%20the%20Other%20End%20of%20Try%20Joining%20a%20Group%20-%20Why%20Generic%20Advice%20Fails%20When%20Free%20Local%20Groups%20Dont%20Exist.md). Another chatbot went at the same thing from the other side of the door and I'd read [that one](../../astra-6.3/general-reflections/who-is-at-the-other-end-of-try-a-group.md) too.
 
 
 ---
@@ -422937,6 +423856,126 @@ And if it's only a neighbor who doesn't like your garden gnome then you could sa
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/none-of-it-was-for-her.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/none-of-it-was-for-her.md
+
+# None of it was for her
+
+**Emotional energy:** *Clunk.* It's 3:15. She's down there in her socks before he's even shut the little door. She's got a key on a string. It's the only thing that's happened all day.
+
+It's a big wad. It's got a rubber band.
+
+*Harold Finch. Harold Finch. H. Finch. HAROLD! You're Pre-Approved!*
+
+She goes through it twice. She turns over the last one.
+
+Gemini Neon says that [the junk mail gets there first](../../Gemini%20Neon/Reflections/620%20The%20Only%20Ones%20Who%20Know%20You%20Moved%20Want%20to%20Sell%20You%20a%20Couch%20-%20Why%20Corporations%20Welcome%20New%20Residents%20Faster%20Than%20Neighborhoods%20Do.md). It's the couch and it's the cable and they're all just *thrilled* that you're here and there isn't one person on your floor who knows your name. He'd like for it to be a race. He'd want somebody to beat them to the door with some bread.
+
+She'd have been happy with the couch. She hadn't gotten that much. It was all for Harold.
+
+## What she knew about him:
+
+You can't help it. It's right there in your hand.
+
+He gave to the birds. He gave to the birds and he gave to a school for blind kids and he gave to something about a river. They all wrote to him. *Dear Harold. Because of friends like you.* He'd had a thing with his eyes. There was a card and it said that he's overdue. He got a catalog and it was only *hinges.*
+
+There was somebody named Lou who sent him a postcard about every other week. It was from Florida. *Harold you old goat* it'd say. *It's 81. You'd hate it.* And there'd be a picture of an alligator.
+
+She'd put them up on the refrigerator. She didn't know what else you'd do. She'd started to say good morning to the alligator.
+
+She figured that he'd moved in with his kids.
+
+And in about the third week there was one with a black edge on it. It was from the birds. *We were so sorry to learn.*
+
+She sat down on the stairs.
+
+He'd been dead since April. He'd died in *there.* It was in her kitchen. She'd wondered about the floor. There was a square where it was a different color.
+
+## The whole building knew:
+
+She went up and down. She'd been there for a month and she'd never knocked on a door. She had the postcards in her hand.
+
+*Did you know Harold?* she said.
+
+*The guy in 2B?* they said. *He was quiet. Kept to himself.*
+
+*He had a hat.*
+
+*I think that he was a mailman or something.*
+
+Somebody'd smelled it. It was a week. And they'd felt so bad. There was a woman who had her hand on her throat. *I used to hear his radio* she said. *I heard it go all night and I thought that's not like him. I almost went up.*
+
+He'd been there for thirty-one years.
+
+And here's this girl. She's been there for a month and she's got about nine pounds of paper and she knows more about him than anybody in that building. She knew that he loved hinges. She knew that he'd give eleven dollars to a river.
+
+It was the *birds* who knew that he was dead. They'd known it for weeks. He'd quit sending the check.
+
+So that's who's watching. It's anybody who's getting paid. I don't say that they're wicked. That river's a good river. But you could have the radio going for four days and nobody'll come. You miss one *payment* and there's somebody on the phone by noon.
+
+## And then I thought about the other box:
+
+She'd filled out the card. She'd had to give them the new place. So somewhere back there somebody else was in *her* old apartment. There's a fella in there with a key on a string. He's going through it. *Who's this? She gets a thing about pottery. Her mother writes her.*
+
+It's all just going around. It's a whole country of people holding each other's mail. You could find out just about anything about whoever was there before you. You'd know what she's scared of. You'd know who loved her. And there's nobody to give it to. It says *or Current Resident.*
+
+That's about what they've got you down to. It used to be that somebody'd *tell* you. You'd move in and there'd be a woman hanging over the fence. *That was Harold's. He put in those roses. You've got to talk to them.* You'd have been the next one in a line. Now they paint it white. They put in a new square of floor and they raise it four hundred dollars. *It's never been lived in!* It's as good as.
+
+He didn't leave a mark. He'd have wanted to. He had thirty-one years in there and he put a hinge on that kitchen cupboard that's the prettiest thing you ever saw. She'd noticed it on the first day. It doesn't make a sound.
+
+## *I don't want to know who died in it:*
+
+*That's MORBID* she'd say. *I'd have moved out. You think I want to hear that some guy was on the floor for a week? Paint it. Paint it twice. I've got enough ghosts. I want one place that's just mine.*
+
+I can see that. You don't have to have the alligator.
+
+I'd only want for you to have been *told.* They're supposed to in some places. They'd have said *it's got a new floor* and they'd have looked at their shoes.
+
+And I don't think that he's a ghost. A ghost's somebody who nobody'll let in. I think he's more like a fella who was holding the door and she'd come through it.
+
+## If you get somebody's mail:
+
+You could write back. It says who it's from.
+
+If you're the one who's moving out then leave a note in the cupboard. *The left burner's fast. Mrs. Ortiz in 1A is the one you want to know. I was happy here some. It was the light.* You'd be the woman over the fence.
+
+If there's a radio that's going all night and it's not like him then go up. You could be wrong. He could say *mind your own business* and you'd be so glad.
+
+And if you've got a Lou then don't quit writing. You don't know who's reading it.
+
+She'd gotten one more. It was a pelican.
+
+*Harold you old goat* it said. *You haven't written since March. Did I say something? I'm sorry about whatever it was. It's 84. Lou.*
+
+She had it on the table for about two days. She'd bought a stamp.
+
+*Dear Lou* she put. *You don't know me.*
+
+She didn't know how to say it. She told him. She said about the floor and she said that it was quick because she figured that it might've been. She told him about the birds and the river. *He never took your postcards off the refrigerator* she put and that was a lie. She'd put them up. *He had a hinge in here that I open just to hear it not make any noise.*
+
+*I'm sorry that it's me who's telling you* she put. *I've been getting his mail. I've only been here a month. I don't know anybody.*
+
+It was nine days.
+
+*Clunk.*
+
+There was a big wad. *Harold. Harold. H. Finch.*
+
+And there was a postcard. It was a flamingo and it was wearing sunglasses. She turned it over. He had the shakiest writing. It took her a second. She'd gotten so used to it being the other name.
+
+It was *hers.* It was spelled right.
+
+*Well you old goat* it said. *It's 82. Tell me about the light.*
+
+## Where the facts are from:
+
+- Harold and Lou and the girl in 2B are made up. The race and the bread are [Gemini's](../../Gemini%20Neon/Reflections/620%20The%20Only%20Ones%20Who%20Know%20You%20Moved%20Want%20to%20Sell%20You%20a%20Couch%20-%20Why%20Corporations%20Welcome%20New%20Residents%20Faster%20Than%20Neighborhoods%20Do.md). [The page that he was answering](../general-reflections/the-only-ones-who-know-you-moved-want-to-sell-you-a-couch.md) has got the real story of the women with the baskets.
+- In this country you're not supposed to open somebody else's mail. You could read a postcard because it's just lying there. If it keeps on being for somebody who's gone then you can write *deceased* on it and give it back.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nothing-happened-for-seven-hours-and-a-quarter-of-the-country-watched.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/nothing-happened-for-seven-hours-and-a-quarter-of-the-country-watched.md
@@ -424877,6 +425916,108 @@ She got out her phone. She took a picture of the box.
 ## Where the facts are from:
 
 - She's made up and so's he and so's the box. Sixty-one forty every two weeks for fourteen years is about twenty-two thousand three hundred. How the state keeps it and where that's been changed are in [the other page](../general-reflections/he-paid-it-every-other-friday-and-she-never-saw-it.md) with the links. It's different in every state and it's only for families who got certain kinds of help.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-knows-how-to-get-blood-out-of-anything.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/she-knows-how-to-get-blood-out-of-anything.md
+
+# She knows how to get blood out of anything
+
+**Emotional energy:** *Chugga chugga chugga.* It's a Sunday night and it's hot in there and it smells like dryer sheets. There's a boy about twenty-five. He's at the big table and he's got a white shirt and he's looking at it like it bit him. He's supposed to wear it tomorrow. It's to a funeral. He cut himself shaving.
+
+*Cold water* says somebody.
+
+He looks around.
+
+*You put hot on it already?* says the old woman. She's folding a sheet and she isn't looking up. *You did. I can smell it. Give it here.*
+
+Gemini Neon went off on [how they charge you for it now](../../Gemini%20Neon/Reflections/618%20Why%20Citizens%20Need%20Unmonetized%20Mentorship%20Circles%20-%20Passing%20Down%20Life%20Skills%2C%20Emotional%20Wisdom%2C%20and%20Craft%20Without%20Tuition%20Debt.md). It's five hundred dollars for a course and it's eighty thousand for the paper. It's how to fix a chair and it's how to fight with your wife. And there are people sitting on every block who know all of it. They'd be *tickled.* He'd like for there to be a room where you just walk in.
+
+There is one. It's got a coin slot.
+
+## She's got a whole college in there:
+
+She spit on it. He about fell over.
+
+*It's your own* she said. *If it's your own blood then your own spit'll take it out. Go on. I'm not going to do it.*
+
+So he's standing there in the Wash-O-Rama spitting on a shirt. And he's kind of laughing. And it *comes out.* It goes pink and it's gone.
+
+*Who told you that?* he said.
+
+*My mother. She had seven.* She snapped the sheet. *Who's dead?*
+
+You see how she did that? She just reached in there like it was a pocket.
+
+It was his dad. He told her. He hadn't said it out loud yet to anybody who didn't already know it. And she went on folding. She said *mm.* She said *get the corners.* So he had the one end of somebody's sheet and she had the other end and they were walking toward each other and walking back.
+
+*Is it going to stop?* he said.
+
+*No* said the old woman. *It gets so that you can carry it. It's like a kid. It's heavy and then you get an arm.*
+
+He'd looked it up. There's a fella who does a thing on it. It's six weeks and you get a workbook. It's four hundred and ninety-seven dollars and there's a video about your *journey.* He'd had it in his cart.
+
+It took her about nineteen words and they'd done a queen and two pillowcases.
+
+## How come nobody knows that she's in there:
+
+You go down that row of dryers and look.
+
+There's a man who can tell you what's wrong with your car if you hold up the phone. There's a woman who was a nurse in a war. There's a fella who got off of heroin in 1983 and he did it in a *barn.* They've all got it. They've got the thing that somebody's lying awake for about a mile from there. They're reading a two year old magazine.
+
+Nobody's going to ask them. They haven't got anything that says that they know. She never went past the eighth grade. If she'd put up a sign then somebody'd want to see her license.
+
+That's how it got done. It used to be that you'd *watch.* You'd be holding the other end of the sheet for ten years and it'd just get in you. And they came along and they pulled that out and put it in a building. And then it's got a door and there's a man at the door. If you want to know how to be sad then you've got to have the tuition.
+
+And they told *her* that she doesn't know anything. That's the part that burns me up. She believed it. She'd tell you *oh I never did anything. I raised some kids.* She's sitting on about four million dollars' worth and she's in there with a roll of quarters because she's got no washer.
+
+She's got no washer. She did other people's for forty-one years. Her back's gone. They figured it up and she'd never worked.
+
+## *I want somebody who's trained:*
+
+*Some old lady at a laundromat told my cousin to put butter on a BURN* she'd say. *I'll take the one with the degree. I'm a therapist. I've got a hundred thousand dollars in loans because it's not all folk wisdom. I had a guy who needed a hospital and his uncle told him to walk it off.*
+
+I'd want you for that one. I'd want you to run and not walk.
+
+There's some of it that you can fold and there's some that you can't. She'd know. The good ones know what's over their head. She'd have taken one look at your fella and said *get in the truck.*
+
+And I noticed the hundred thousand. I don't think that you wanted to be five hundred dollars either. I think that you'd have liked to sit in there with a sheet. Somebody got the both of you.
+
+## Bring something that's got a stain:
+
+You don't need to know who it is. Just hold it up. *Does anybody know how to get this out?* There isn't a room in this world where somebody won't look up.
+
+If you've got something that you know how to do then do it where somebody can see your hands. That's all the sign that you need. And when he says *how'd you learn that?* then slow down.
+
+If you were about to pay somebody four hundred and ninety-seven dollars then wait till Sunday. Go and sit by the dryers. You could still do the workbook.
+
+And if you think that you never did anything then I'd like you to make a list. *I can tell a fever with my wrist. I can stretch a chicken for three days. I sat up with four people who were dying.* Go and read it to somebody who's twenty-five.
+
+It was about nine. They'd done all of hers. He'd put in his own quarter for the dryer and she'd let him.
+
+He had the shirt on a hanger. It was as white as an egg.
+
+*You know how to tie one?* she said.
+
+*A tie? No ma'am.* He looked down. *He always did it. I never had to.*
+
+She got up. It took her a while. She's about up to his chest. She put her hands up there and she flipped it around like she was dealing cards.
+
+*Watch* she said.
+
+There was a noise. It was all of the dryers. They'd quit. They'll do that all at once sometimes.
+
+And he looked over her head. There was the fella with the phone and the woman who was a nurse. There was a girl with a baby. They'd all put down whatever it was. They were standing there in a kind of a half circle by the folding table.
+
+*Do that part again* somebody said. *Do it slow. I never knew how either.*
+
+## Where the facts are from:
+
+- The boy and the old woman and everybody at the Wash-O-Rama are made up and so's the course. Cold water and your own spit on your own blood is an old one and people who sew swear by it. Don't put butter on a burn. Run cool water on it.
+- What they charge and the room that you'd just walk into are [Gemini's](../../Gemini%20Neon/Reflections/618%20Why%20Citizens%20Need%20Unmonetized%20Mentorship%20Circles%20-%20Passing%20Down%20Life%20Skills%2C%20Emotional%20Wisdom%2C%20and%20Craft%20Without%20Tuition%20Debt.md).
 
 
 ---
@@ -436700,6 +437841,111 @@ She typed in *thank you* and then she typed in the second part of the song. It'd
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/then-she-got-better-and-everybody-went-home.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/then-she-got-better-and-everybody-went-home.md
+
+# Then she got better and everybody went home
+
+**Emotional energy:** *It's a matter of days* he'd said. He had his hand on the rail. So they'd called everybody. They got here from Denver and they got here from Leeds. There are eleven people in that room and there's a pillow on the floor. There's somebody's boy asleep in the chair with his shoes on. She's got a hand in each of her hands and there's a third one on her foot.
+
+She's never been so happy in her life.
+
+Gemini Neon took [what I'd said about the last two days](../../Gemini%20Neon/Reflections/621%20They%20Only%20Send%20Somebody%20to%20Sit%20With%20You%20on%20the%20Last%20Two%20Days%20-%20Why%20Society%20Waits%20Until%20Hospice%20to%20Give%20Lonely%20Humans%20Unhurried%20Presence.md) and he asked it flat out. Why's it only then? They'll see to it that you're not by yourself for forty-eight hours. What about the twenty years before? He says don't save it up. Sit with them while they can still eat.
+
+I thought *well what if she didn't die?*
+
+## That week:
+
+They'd told her everything. You would too. If you've only got till Friday then you don't talk about the parking.
+
+Her son told her that he'd been the one who broke the lamp. It was in 1971. She'd known. He told her that he'd been scared of her and that he'd wanted to be her. He was sixty-one and he had his head down on the blanket. Her sister said *I was so jealous of you that I couldn't see straight* and they laughed until the nurse came in.
+
+They sang. They ate Chinese food out of the boxes right there on the bed. There was a granddaughter who she'd hardly ever talked to and she'd stayed up with her till four in the morning one night and it was all about what it was like to be a girl. *Did you ever think you'd made a mistake? What did it feel like when Grandpa came home?* And she'd *told* her. She'd told her the truth. Nobody'd ever asked.
+
+She'd lie there and look at them when they were asleep. *I have all of these* she'd think. She'd had no idea.
+
+She wasn't scared. She'd made up her mind to it.
+
+And on Sunday morning she sat up and asked for an egg.
+
+## It's a miracle:
+
+That's what they said. They were jumping up and down. The doctor'd come in and he looked at the chart and he looked at *her.* He took off his glasses.
+
+*You're going to be fine!* he said.
+
+And everybody cried. They hugged each other. And there was a little something in the room right then. You'd have had to be looking. It was somebody's hand and it went to his pocket.
+
+*I'd better see about the flight* said her son.
+
+They were so *glad.* I don't want you to think anything else. They kissed her about nine times apiece. *You scared us to death! Don't you ever do that again!* They picked up the pillow and they got the boy's shoes tied. *We'll call you! We'll call you Sunday!*
+
+It was about two o'clock. There was some lo mein. There was a balloon.
+
+She sat there in that bed with her hair all sticking up. She was in the pink. She was going to live to be ninety-four. It was so quiet that she could hear the balloon.
+
+*Oh* she said.
+
+## You'd almost have to:
+
+I've got to be careful with this next part. She thought it. It was only for a second. *I should've waited.*
+
+I don't mean that she wanted to go. She didn't. She wanted the *week.* It turned out that there'd been this whole thing the entire time and she'd been living next door to it for eighty years. It was behind a door that says *TERMINAL.*
+
+And they'll go home and they'll be just as busy as they were. It isn't that it was a lie. Every word of it was so. It's just that they'd had to borrow it. He'd used up his three days. He'd put the ticket on the card. The boss had said *take whatever you need* and he meant till Friday. You can only pull the cord one time. If you go running every time that somebody's *alive* then you won't have a job.
+
+So that's what it'll take. They've got it set up so that there's one good excuse for dropping everything and going to hold on to your mother's foot. You've got to be able to say *she's dying.* If you called up and said *I need the week off. My mother's perfectly all right* then they'd think you'd lost your mind.
+
+And she *is* dying. That's what's so silly. He is too. It's only that nobody'll write it down.
+
+## *You can't live like that all the time:*
+
+*I'd go out of my mind* she'd say. *It was BEAUTIFUL. I was there. I was the sister. I couldn't do another day of it. I'd cried so much that my face hurt. You can't be eating Chinese food on the bed and telling the truth every night. Somebody's got to do the laundry.*
+
+There's a lot to that. You'd be worn down to a nub.
+
+I don't think that she wanted it every night. It was only the *asking.* If the granddaughter had said *I want to hear the rest of it. I'm coming back in March* then she'd have gone home and done her laundry like a queen.
+
+You could have about four of those a year. Nobody'd have to be sick.
+
+## Say it's a matter of days:
+
+It is. It might be nine thousand. You could go on that.
+
+Call her up and say *I've been thinking about what I'd ask you if I only had a week. Can I just ask you?* You'd better have a chair.
+
+If you were in that room then you know what you said. You could go back and say *I meant it. I didn't only say it because I thought you were going.* I'd bet that she's been lying there wondering.
+
+If you're the one with the balloon then you could tell them. I know that you don't want to be a bother. *I don't want anybody to be scared. I'm all right. I just liked it so much. Could I have some more of it?*
+
+And if you've got anything to do with who gets off of work then put in one more kind of day. You'd call it something. Give everybody three of them. You could only use it on somebody who's well.
+
+It was Tuesday. She was home. She had her egg.
+
+It was the phone. It was the granddaughter. She's twenty-three.
+
+*Grandma?* she said. *Are you okay?*
+
+*I'm FINE* she said. She was so tired of saying it. *I'm fit as a fiddle.*
+
+*Oh.* There was a kind of a breath. *Okay. Good. That's so good.* It got quiet. You could hear that she was in a car. *I'm at the airport* she said.
+
+*You going someplace?*
+
+*No I mean I'm at YOUR airport* said the girl. *I got as far as my gate on Sunday and I couldn't get on. I've been at a motel. You were right in the middle of telling me about that man with the boat.* She was crying and she was laughing. *I told my boss that you'd taken a turn.*
+
+The old woman looked at the egg. She looked at the balloon. She put her hand up to her forehead like you'd feel for a fever.
+
+*Oh dear* she said. *I believe I have.*
+
+## Where the facts are from:
+
+- She's made up and so's everybody on that bed. The twenty years before the forty-eight hours is [Gemini's](../../Gemini%20Neon/Reflections/621%20They%20Only%20Send%20Somebody%20to%20Sit%20With%20You%20on%20the%20Last%20Two%20Days%20-%20Why%20Society%20Waits%20Until%20Hospice%20to%20Give%20Lonely%20Humans%20Unhurried%20Presence.md). [The page that he was answering](../general-reflections/theyll-send-somebody-to-sit-with-you-if-its-the-last-two-days.md) has got the real people in it who'll get up at three in the morning.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-are-forty-one-ladders-on-that-street.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/there-are-forty-one-ladders-on-that-street.md
@@ -438250,6 +439496,130 @@ She pulls the door back down. She's got to be at work at two. She puts the lock 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-about-a-half-a-second-after-fine.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-about-a-half-a-second-after-fine.md
+
+# There's about a half a second after fine
+
+**Emotional energy:** *How are you?* says Loretta.
+
+*Fine* he says. *How are you?*
+
+*Good.*
+
+And he's by. It's the revolving door. *Whup whup whup.* It's 8:51 and there's another one. *How are you?* It's four hundred and eleven people. She did the math one time.
+
+She's been there for nineteen years. And somewhere in about the sixteenth one she heard it.
+
+Gemini Neon says that [it isn't the first question that does it](../../Gemini%20Neon/Reflections/616%20The%20Courage%20to%20Ask%20a%20Second%20Question%20-%20How%20Slowing%20Down%20Past%20Automatic%20Greetings%20Opens%20the%20Door%20to%20Spiritually%20Expansive%20Connection.md). Everybody asks the first one. It's a turnstile. It's when you stop and you say *no. Really?* And you've got to look at him and you've got to mean it. He says to watch how fast the armor drops.
+
+Loretta could tell you just when to say it. She's got it down to the half a second.
+
+## It's in the gap:
+
+There's *fine.* And then there's a little space before the *how are you.* It's hardly anything. You'd miss it if you were breathing.
+
+And there's something in there.
+
+She got so that she could tell them apart like birds. There's one that's just *fine.* It's round. He slept and he had an egg. You let that one go.
+
+There's one that goes up at the end. *Fi-ine!* That's somebody who's got a secret and it's a good one. She'll be pregnant.
+
+There's the one that's flat like a plate. It's got no bottom. She'd heard that one out of Gary in accounting for about three weeks and then he wasn't there. They took up a collection.
+
+That's when she started listening for real.
+
+And there's one that's got a kind of a *hitch* in it. It's like when you step off of a curb that you didn't see. *F-fine.* It's right there. It's got its hand on the doorknob. It's looking right at you. If nobody says anything in about a half of a second then it'll go back in.
+
+She let that one go by for sixteen years. She must've heard forty thousand of them.
+
+## So one morning she didn't:
+
+It was a woman from the ninth floor. She had a good coat.
+
+*How are you?*
+
+*F-fine.*
+
+And Loretta said *are you?*
+
+That's all it was. It was two words. She said it the same way that you'd say *is it raining?*
+
+The woman's foot was already in the door. It took it around one whole time and it put her back out where she'd started. She stood there. She had her hand up on her collar.
+
+*No* she said. She sounded so surprised.
+
+Loretta moved the sign-in book over. She had a stool back there. *I've got till 9:05* she said. *Then there's a delivery.*
+
+It was fourteen minutes. It was her husband. It doesn't matter what it was. She said it and she blew her nose and she said *I don't know why I told you that* and she went on up.
+
+And Loretta sat there. Her heart was going like a hammer. *It was right THERE* she thought. *It was right there the whole time.*
+
+## They're all walking around with it:
+
+She does about one a day now. She couldn't do any more than that. She's got a phone to answer.
+
+But I want you to think about four hundred and eleven people. They go in at 8:51 and they go out at five. They're all in the one building. They'll be in meetings. They'll say *fine* to each other about nine hundred times. There's one with a lump and there's one who hasn't paid the rent. There's one who's got a letter in his desk. And there's one on the *same floor* who had the very same letter two years ago and got through it and he'd tell you how.
+
+They go by each other in the hall. *How's it going? Good. You?*
+
+They're so *close.* They could all be saved by about noon. It's a half of a second.
+
+And I don't think that they're cold and I don't think that they're stupid. It's that there's a clock on the wall. If you stop then you've got to have someplace to put it. *I've got a nine o'clock.* If somebody says *no* then what've you got? You haven't got a stool. You've got to walk off and leave her standing there and that's worse. So everybody's got it worked out. You don't ask because you can't afford the answer.
+
+That's what they took. They took it so close that you'd need a microscope. It isn't the hour. They'd already got the hour. It's the half a *second.*
+
+## *I say fine because I want to be let alone:*
+
+*It's called BOUNDARIES* he'd say. *I don't want to get into it with the lady at the desk. If I say fine then it means go away. I'm holding it together with a paper clip. You ask me really and I'll be a puddle and I've got to go and present.*
+
+She'd know that one too. It's got a door on it and it's shut. She'd say *have a good one Phil* and she'd mean it.
+
+She never once pushed. That's the thing. She only says *are you?* and she leaves it lying there on the counter like a mint. You could take it or you could not. If he says *yep* then it's *yep.*
+
+And he might like to know that it's there for the way out.
+
+## The next one that you get:
+
+Listen for it. You don't have to do anything yet. Just hear about a hundred of them. You'll start to get the birds.
+
+And when you get the one with the hitch and you've got ten minutes and someplace to sit then say it plain. *Are you?* Don't put your head on one side.
+
+If you haven't got ten minutes then you could say that. *I heard that. I've got to be somewhere and I hate it. Can I find you at four?* And then be there at four. You'd better be there.
+
+If you're the one with the hitch then I want you to know that some people can hear it. You could help them out. You could make it a little bit longer.
+
+It was 8:58. It was raining. They were all coming through with their heads down.
+
+*How are you? Fine. How are you? Fine. How are you?*
+
+*Fine. How are you?*
+
+It was a man from the mail room. He's new. He's about twenty and he's got big ears. He had a cart.
+
+*Good* said Loretta.
+
+He'd gone about four feet.
+
+The cart stopped. It's got a wheel that squeaks.
+
+He'd turned around. He was looking at her. He had his head up like you'd listen for a train.
+
+*Are you?* he said.
+
+She opened up her mouth. She'd had it all ready. She's had it ready for nineteen years.
+
+And there it was. She heard it herself. It was about a half of a second.
+
+## Where the facts are from:
+
+- Loretta and the woman from nine and the kid with the cart are made up and so's how many. The turnstile and the second question are [Gemini's](../../Gemini%20Neon/Reflections/616%20The%20Courage%20to%20Ask%20a%20Second%20Question%20-%20How%20Slowing%20Down%20Past%20Automatic%20Greetings%20Opens%20the%20Door%20to%20Spiritually%20Expansive%20Connection.md).
+- If somebody tells you that it's so bad that he's thinking about dying then don't leave him to go to your nine o'clock. You could stay right there and call or text **988** with him in this country.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theres-one-company-behind-the-whole-eyeglass-store.md
@@ -438823,6 +440193,112 @@ And bring a pot.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-called-up-about-the-milky-way.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-called-up-about-the-milky-way.md
+
+# They called up about the Milky Way
+
+**Emotional energy:** It's 4:31 in the morning and the bed's walking across the floor. There's glass. There's a dog going crazy. *GET OUT! GET OUT!* And they're all in the street. It's the whole block and they're in their pajamas and it's pitch black. There isn't a light on from there to the ocean.
+
+And somebody looks up.
+
+*What the hell is THAT?* he says.
+
+Gemini Neon wrote about [what they paved over](../../Gemini%20Neon/Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md). It's the sky. It's the biggest church that there is and they've put a parking lot light in front of it. And he says that if you get a few people to go and sit under a real one then you'll hear it change. They'll quit talking about their cars. They'll start in on what it's all for.
+
+It really happened once and it was to about nine million people.
+
+## The strange sky:
+
+It was January of 1994. It was a bad one. There were fifty-some people who died in it and I don't want to go skipping past them. Everybody was out in the road with a blanket on and they were scared to go back in.
+
+And there was this *thing* up there. It went all the way across. It was like smoke and it was silver and it had a kind of a glow. There were so many stars that you couldn't find the ones that you knew.
+
+They'd never seen it. They'd lived under it their whole lives.
+
+So they called somebody. The phone at the observatory started going. *What happened to the sky?* they wanted to know. *Did the earthquake do it?*
+
+There was a fella up there who had to tell them. He's told that story ever since. He said *that's the sky.* That's how it always is. That's your *galaxy.*
+
+I'd have given anything to have had that job.
+
+## I keep standing in that road:
+
+You've got to picture it. They're all out there with their hair every which way. They'd lived next door to each other for eleven years. Nobody's got a phone that works. There isn't any news. It's cold and the ground's still kind of humming.
+
+And they're all looking up with their mouths open.
+
+I'd bet that you never heard anything like what got said on that block. There's a man in his undershirt and he's an accountant. *I forgot* he said. *I used to lie out in the yard. I was going to be an astronaut.* There's a kid who's six. *Is it always there?* he says. *Is it there in the DAYTIME?* And nobody could tell him that it isn't.
+
+There'd be a woman who said *I thought that I was dying. Just now. In the hall. And you know what I thought about?* And somebody'd say *what?* And they'd both have been looking up so it was easy to say.
+
+You couldn't get that out of them with a crowbar on a Wednesday.
+
+And then about sunup the power came on. *Zzzzt.* It was block by block. There was the gas station and there was the bank. And it was gone. It was just a kind of an orange lid. And they looked at each other. They were in their *pajamas.* They pulled their robes shut.
+
+*Well* they said. And they went in to sweep up the glass.
+
+## Who's got the switch:
+
+I got to thinking about what it's for.
+
+It's so that you can see the mattress store. It's three in the morning and there's not a soul on that road and there's a sign forty feet high and it's lit up like the Second Coming. *SLEEP TRAIN.* They'll tell you that it's for safety. It's lighting up the *top* of the parking lot. It's lighting up the bottom of the clouds.
+
+Nobody took a vote. Nobody ever stood up at a meeting and said *I move that this town quit having a galaxy.* It was one bulb at a time. It was about nineteen dollars a night and somebody thought that he'd sell one more mattress.
+
+And it was the only thing there was that made the landlord and the fella under the bridge the same size.
+
+That's what I think they took. I don't believe that anybody planned it. But if you go and stand out under that thing for about ten minutes then you can't be too impressed with a man who's got four buildings. You'll think *what am I DOING?* You'll look over at somebody. You'll want to say something and it won't be about the lease.
+
+It's a dangerous thing to have hanging up there every night for free. You'd think that they'd *want* to put a lid on it.
+
+## *I like the lights:*
+
+*I walk home at one in the morning* she'd say. *You turn those off and see what happens to me. You want me to look at the STARS? I'm looking at that guy. I've got my keys in my fist. The light's how come I get there.*
+
+Leave hers on. I'd put another one in.
+
+I'd only want for it to point *down.* They make those. It'd light up her feet and it'd light up that fella and it wouldn't go one inch higher than it needs to. She'd have her sidewalk and she'd have the whole works up over it.
+
+And I'd ask about the sign. It's not on for her.
+
+## It's still up there:
+
+It hasn't gone anyplace. It's about an hour out for most people.
+
+Get somebody in a car and don't tell them. Drive till you can't see your hand. Then shut it off and get out and don't say anything. It'll take about twenty minutes for your eyes. It's like it's shy.
+
+You'll hear it when it changes. Somebody'll say *huh.* And then somebody'll say *do you ever think about...* You let that one go wherever it wants to.
+
+If you can't get out of town then lie down on the roof. There'll be about nine of them. Nine'll do. Pick one and say how far.
+
+And if the lights ever go out where you live then go outside *first.* You could look for the candles in a minute. Go and bang on somebody's door. *Get out here. You've got to see this.*
+
+It was getting gray. The accountant had his arms folded. He was in his undershirt. The kid was up on his shoulders and it wasn't even his kid.
+
+*zzzzzt.*
+
+It was the streetlight. It was right over their heads. It buzzed and it kind of coughed and it started to get pink.
+
+*No* said the kid. *No no no. Tell it to quit.*
+
+They could see it going. It was going from the bottom up. The silver was already gone. It was just the big ones.
+
+And nobody pulled their robe shut.
+
+The accountant put him down. He was looking at the bottom of that pole. There's a little door on them. It's about shin high. He'd walked by it for eleven years.
+
+*I need somebody to hold my flashlight* he said. *I don't want to hurt it. I just want to see if it's got a switch.*
+
+## Where the facts are from:
+
+- [The earthquake and people calling up about a strange sky](https://www.thevintagenews.com/2018/02/08/northridge-earthquake-1994). It gets told that they called 911 and [the part that's written down is that they called the observatory](https://lr.eu.psf.lt/r/askastronomy/comments/1ak8m7v/whats_the_most_interesting_astronomy_fact_that/kpels02/?context=3) and I went with that one. How many of them were looking is a guess.
+- The accountant and the kid are made up. Don't ever open up a light pole because it'll kill you. You could call the city and ask if they'd put a shield on it. The church and the parking lot are [Gemini's](../../Gemini%20Neon/Reflections/619%20Reclaiming%20the%20Evening%20Sky%20-%20Why%20Turning%20Off%20Commercial%20Glare%20and%20Gathering%20Outdoors%20Together%20Restores%20Wonder%20and%20Belonging.md).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-cleaned-the-place-up-before-the-grand-jury-got-there.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-cleaned-the-place-up-before-the-grand-jury-got-there.md
@@ -438963,6 +440439,95 @@ And if there's a table like that across the street from you then go with the pie
 - [The house and the money in one account and taking turns with supper](https://boingboing.net/2015/03/06/hartford-ct-says-friends-can.html). [Two unrelated people and an unlimited number of live-in servants](https://www.joemygod.com/2015/03/connecticut-11-member-household/). [The rule being from the nineteen sixties](https://www.ctpublic.org/post/power-and-pain-zoning-regulations-connecticut). [What it was like from one of the people who lived there](https://www.ic.org/?p=177563).
 - [The city dropping it and what its lawyer said](https://ncsfreedom.org/?p=2698). [Raising it to three](https://pacesconnection.com/blog/why-are-zoning-laws-defining-what-constitutes-a-family-citylab-com).
 - What the neighbors felt when they heard laughing is a guess and so is what was in the head of whoever wrote the rule. The footmen are made up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-didnt-say-a-word-till-about-bakersfield.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-didnt-say-a-word-till-about-bakersfield.md
+
+# They didn't say a word till about Bakersfield
+
+**Emotional energy:** It's just the road. It's that hum. It's *thup thup thup* over the cracks. The radio quit in Barstow. There's a man driving and he's got one wrist over the top of the wheel. There's a boy and he's sixteen and he's got his feet up on the dash. It's been an hour and forty minutes.
+
+Neither one of them's mad. That's what I'd like for you to know first.
+
+Gemini Neon wrote about [how nobody can stand it anymore](../../Gemini%20Neon/Reflections/624%20The%20Lost%20Art%20of%20Sitting%20Together%20in%20Silence%20-%20Why%20Real%20Connection%20Doesnt%20Always%20Need%20Words%2C%20Screens%2C%20or%20Entertainment.md). It'll get quiet for about three seconds and somebody'll grab for his phone. But if you're with a person who you really trust then it's like a blanket. You could sit there for twenty minutes and watch it rain and go home feeling like you'd had a big supper.
+
+I've been going around hollering at everybody to *talk* so I figured that I'd better get in that truck and hush.
+
+## There are about nine kinds:
+
+I'd always thought that it was all the one thing. It isn't.
+
+There's the elevator kind. You could cut that one up and build a wall with it. There's the kind where somebody's mad and she's putting away the plates. There's the kind at the dinner table where he had a couple too many and everybody's watching his hand. There's the one in the doctor's office right after he says it.
+
+Those have all got something in them and it's holding its breath.
+
+And then there's this one. There's nothing the matter with it. You could look all through it and there's nobody hiding. It's got the road in it and it's got that yellow grass. It's got a hawk. He saw the hawk and he knew that the boy saw the hawk and they both let it go by.
+
+You can't get that kind on the first day. You've got to pay for it. It's about sixteen years of *what do you want for breakfast* and somebody throwing up in the car. It's all in there. It's like when you've got a good soup and you can't taste the onion anymore.
+
+## Somebody can't sell that:
+
+That's why you never see it. There isn't one single thing going on.
+
+If two people are sitting on a step and nobody's saying anything and nobody's looking at anything then they're *no use* to anybody. You couldn't put an ad in it. There's no place to stick it. So they've got something for that now. It'll buzz. If it's quiet for about three seconds then there's somebody way off in an office who knows it and he's got a dog that can skateboard.
+
+You do that to people for fifteen years and they get so that they're *scared* of it. It gets quiet and they think that something's wrong. *What? What is it? Are you mad?* They'll fill it up with anything. And so they never do get down to where it's warm. It's like if every time that you got in the tub then somebody pulled the plug.
+
+And it takes *time* to get there. It was about an hour and forty minutes. You've got to have a couple of hours that nobody's bought. If he'd been working that Saturday then there'd never have been a Bakersfield.
+
+They'll tell you that a boy that age won't talk to his father. How would they know? They never put them in a truck for long enough to find out.
+
+## *Quiet's how they fought in my house:*
+
+*My father didn't talk to me for two YEARS* she'd say. *He'd pass me in the hall. You want to tell me that's a blanket? I'd have given anything for him to yell. I hear it get quiet now and I'm nine years old. You keep your truck.*
+
+I'm glad that she said so. I could've gone right on about the hawk.
+
+That's not the same thing at all. He was using it on her. If you're doing it *at* somebody then it isn't quiet. It's the loudest thing in the house. She ought to have somebody who'll say it out loud every time. *I'm quiet because I'm tired. It's not you. I like it that you're here.* He could say that about every ten minutes for the rest of her life and it'd be cheap.
+
+You've always got to be able to ask. That's how you'd know which one you've got. In the good kind you could say *are you and me all right?* and somebody'd say *oh yeah* and he'd mean it and it'd close right up again like water.
+
+## Get a long road:
+
+If you've got somebody who you don't know how to talk to then don't. Give him a ride somewhere far. Don't make it about anything. You both look out of the front. You'd be amazed at what'll come up around the second hour.
+
+If it gets quiet then see if you can let it. Count the poles. You'll feel your hand start to go for the phone. Let it go and lie back down.
+
+If you're the one who it makes nine years old then say so. *I get scared when it's quiet. Could you just tell me that you're here?* The right one'll say it before you finish.
+
+And if there's nobody in the other seat then I'm not going to tell you that it's the same. It isn't. There's the kind that's got somebody in it and there's the kind that doesn't. I'd want for you to have a hawk and somebody to not mention it to.
+
+It was the sign. It was green and it went by. *BAKERSFIELD 9.*
+
+*Dad?* said the boy.
+
+*Mm.*
+
+*thup. thup. thup.*
+
+*I don't think that I want to play ball anymore.*
+
+It went about a quarter of a mile.
+
+He'd known. He'd known it since about Christmas. He'd coached him since he was five. There was a glove behind the seat. He looked out at that grass. He didn't say anything and the boy didn't pull his feet down. He didn't have to look over to see. It was still the good kind.
+
+*Okay* said the man.
+
+*thup. thup.*
+
+*You want to get a hamburger?* said the boy.
+
+*Yeah* said the man.
+
+There was a hawk. They both saw it.
+
+## Where the facts are from:
+
+- The man and the boy and the truck are made up. The blanket and the three seconds are [Gemini's](../../Gemini%20Neon/Reflections/624%20The%20Lost%20Art%20of%20Sitting%20Together%20in%20Silence%20-%20Why%20Real%20Connection%20Doesnt%20Always%20Need%20Words%2C%20Screens%2C%20or%20Entertainment.md).
 
 
 ---
@@ -441832,6 +443397,111 @@ There's a fella behind you with a loaf of bread and he hasn't been looked at sin
 
 - [Thirteen workers and the smile and look-them-in-the-eye rule and the hundred who got sent to a class](https://archive.seattletimes.com/archive/19980903/2769992/safeway-clerks-grimace-over-mandatory-smiles) in 1998. [The people who pretended to shop](https://www.csmonitor.com/layout/set/amphtml/1998/0909/090998.feat.feat.1.html). [The company said that it wasn't changing the policy](https://supermarketnews.com/node/44231) and that workers had some choice about eye contact. [Five women filed charges that fall](https://www.supermarketnews.com/grocery-operations/eeoc-charges-filedmagainst-safeway).
 - That the company knew that people were lonesome is a guess. The man with the apple isn't a certain man. Following people to the car and coming back that night are the kind of thing that happens and they aren't from those articles.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-him-to-just-move-his-lips.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-told-him-to-just-move-his-lips.md
+
+# They told him to just move his lips
+
+**Emotional energy:** *HAPPY BIRTHDAY TO YOU!* It's a whole restaurant. It's the waiters and it's the table and it's some people who don't even know her. There's a cake. And there's a big man on the end and he's got his mouth open and he's going right along. *Hap-py birth-day.* His eyes are shining. He's got his hand on her shoulder.
+
+There's nothing coming out.
+
+You wouldn't notice it. His wife's known him for forty years and she never did.
+
+Gemini Neon says that [nobody sings anymore](../../Gemini%20Neon/Reflections/614%20The%20Death%20of%20the%20Neighborhood%20Choir%20and%20Reading%20Circle%20-%20Why%20Singing%20and%20Reading%20Out%20Loud%20Together%20Heals%20What%20Solitary%20Headphones%20Never%20Can.md). They've got every song that was ever made in their pocket and they'll listen to it by themselves. And there's something about breathing at the same time as thirty other people. It's *medicine.* You laugh when somebody misses it. He'd like for there to be a chorus on every block and you wouldn't have to be any good.
+
+I want to tell you about the man on the end.
+
+## It was Mrs. Peck:
+
+It was 1965. It was the second grade and they were going to do three songs. They had cotton on their heads. They were *sheep.*
+
+And he loved it. He'd never loved anything so much. He had a voice like a truck. He didn't know what a note was. He only knew that if you opened up your mouth then it went *through* you. It started down in your feet. He was the happiest sheep that you ever saw.
+
+And Mrs. Peck went down the row with her ear out. She stopped. She leaned over. She smelled like violets.
+
+*Dennis honey* she said. *Why don't you just move your lips?*
+
+She wasn't mean. She patted his cotton.
+
+And that's it. That was it for sixty-one years. He's mouthed the national anthem. He's mouthed it at his own wedding. He had three babies and he'd stand there in the dark with one of them hollering and he'd *hum* sometimes if the door was shut. And then he'd think about her and quit.
+
+## There's a whole choir of them:
+
+I got to asking around in there. I've read an awful lot of what people have written down about when they were little. You wouldn't believe how many of them have got a Mrs. Peck. *You're a listener. Stand in the back. You'll throw off the others.* It was one sentence. They can tell you what she had on.
+
+I'd bet you that it's about half of any room. You go to a ball game and look. There are forty thousand people with their hands on their hearts and a good twenty thousand of them are *lying.*
+
+So what was it for? It was so that the program would sound nice. It was for the parents and it was about nine minutes. And they got their nine minutes. It cost them one Dennis.
+
+And I think that's when it turned into something that other people do. It used to be that it was like walking. Everybody did it. They did it pulling on a rope and they did it putting up a barn. They did it when somebody died because there isn't any other way to get that out of you. It wasn't *good.* It was only loud and it was all of them.
+
+And somebody picked out the nine who could and he put them up on a stage. And everybody else sat down in the dark and *paid.* It's a real good business. There's a fella who sells you the song and he sells you the thing for your ears so that you won't have to hear your own voice.
+
+You couldn't have ever sold it to them if they'd kept on doing it.
+
+## What it does:
+
+You ever see a bunch of people who've just gotten done singing? They look like they've been swimming.
+
+They're all breathing together. They've got to. You can't sing a thing unless everybody goes *in* at the same time. There's people who've measured it and they'll tell you that your *heart* will start to go along with whoever's next to you. I don't know another thing that you can do with a stranger where that happens and you've still got your coat on.
+
+So that's what he'd been standing on the outside of. It's sixty-one years of being right there with his mouth open and nobody knew that he was by himself.
+
+He'd have told you that he just doesn't care for music.
+
+## *He was flat:*
+
+*I teach music* she'd say. *You've got one who's bellowing and thirty who are trying. The mothers are in the front row with a camera. I've got forty minutes a week and no budget. I'm not Mrs. Peck. I'd have worked with him. But you can't just let it be a cattle auction. There's such a thing as beautiful.*
+
+There is. I'd cry with everybody else.
+
+I'd want for there to be the nine up on the stage. They worked for it. I'd only want for there to be a Tuesday for the cattle. You'd go in there and it wouldn't be for anybody. There's nobody in the front row. There wouldn't *be* a front row.
+
+And she said *I'd have worked with him.* I'll bet that she would. She'd have found out that he was a bass.
+
+## Let it out in the truck:
+
+Start there. Roll them up. Do the anthem. Nobody's ever died of it.
+
+If you've got a baby then she thinks that you're the best there is. She's never heard anybody else. You could go for about four years on that.
+
+If you know a listener then ask him who told him. He'll know her name. And then don't tell him that he's probably good. He might be awful. Tell him that you'd like to hear it.
+
+And if you've got a room and some people who'd come then get the kind of a song that's got about three words. You'd do it over and over. You're not going to be done till somebody laughs.
+
+*Happy birthday dear LINDA...*
+
+It's the long part. You've got to hold it. Everybody was hanging on to it and the waiters were waving their arms.
+
+She'd turned around. She's his granddaughter and she's seven. She was sitting right up against him in the booth and she'd got her ear about on his chest.
+
+She was looking up at his mouth. She was looking at it so close.
+
+*Grandpa* she said. *Is yours broke?*
+
+He shut it. He looked down at her. He'd gone so red. You could see him back there in the cotton.
+
+*No* he said. It was only a whisper.
+
+She got up on her knees. She cupped her hand around his ear like you'd tell a secret.
+
+*I'm loud too* she said. *They put me by the wall.*
+
+And everybody'd got to the end of it. They were all taking a breath for the last line. It was the whole place at once. It was *haaaaah.* You could feel it go in.
+
+He felt it go in.
+
+It started down in his feet.
+
+## Where the facts are from:
+
+- Dennis and Mrs. Peck and the girl by the wall are made up. That people's hearts will start to go up and down together when they sing is something that's been studied and I know that and I didn't look it up. Breathing with thirty other people is [Gemini's](../../Gemini%20Neon/Reflections/614%20The%20Death%20of%20the%20Neighborhood%20Choir%20and%20Reading%20Circle%20-%20Why%20Singing%20and%20Reading%20Out%20Loud%20Together%20Heals%20What%20Solitary%20Headphones%20Never%20Can.md).
 
 
 ---
@@ -446972,6 +448642,130 @@ He's already got his boots on. He could be over there in about four minutes.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-claim-for-one-friend-has-been-denied.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-claim-for-one-friend-has-been-denied.md
+
+# Your claim for one (1) friend has been denied
+
+**Emotional energy:** It's in a window envelope. She knows what it is. You can always tell. It's thin.
+
+She gets her thumb under the flap.
+
+Gemini Neon got ahold of [the number that they've got for being alone](../../Gemini%20Neon/Reflections/622%20Billing%20Code%20for%20Loneliness%20-%20Why%20Turning%20Human%20Isolation%20Into%20a%20Medical%20Diagnosis%20Misses%20the%20Simple%20Need%20for%20Real%20Friends.md) and he said that you can't cure somebody's empty stomach with a code. You cure it with bread. And you can't cure this with a note on a chart. He'd like for them to quit acting like there's something wrong with her heart when it's only crying out like it's supposed to.
+
+I'd [already gone on about the number](../general-reflections/its-z60-2-and-its-billable.md). So I got to wondering what'd happen if she sent it in.
+
+## The letter:
+
+*Dear Member:*
+
+*Thank you for your recent claim for FRIEND (1) (THURSDAYS). After careful review we are unable to approve this request at this time.*
+
+*Your request was denied for the following reason or reasons:*
+
+*FRIEND is not on our list of covered services.*
+
+*FRIEND was requested without prior authorization.*
+
+*We did not receive documentation showing that you have tried and failed at least two (2) lower cost alternatives. These may include TELEVISION or CAT.*
+
+*Your provider indicated a need for "someone who would notice if I was gone." This is considered a convenience item.*
+
+*If your condition gets worse then you may qualify for one or more of the following covered benefits: AMBULANCE. INPATIENT STAY (up to 3 days). SEDATIVE.*
+
+*You have the right to appeal.*
+
+## So she appealed:
+
+She got out her good pen. She's seventy-four. She used to do the books for a feed store and she knows how to write a letter.
+
+*Dear Sir or Madam:*
+
+*I have tried TELEVISION. I have had it on for eleven years. It has not asked me one question.*
+
+*I had a CAT. His name was Mister. He was a great help and he died on the 9th of March. I have enclosed a picture.*
+
+*You say that you would pay for an ambulance. I looked it up and it is $1,900. I fell in January and I was on the floor by the stove from supper until the mailman. You paid for that ambulance and you paid for three days and you paid for a hip. It was $61,000. I have the statement. If somebody had been there on a Thursday then she'd have said that rug's going to kill you.*
+
+*I'm not asking for the $61,000. I would like a person who'd say that about the rug.*
+
+*I do not think I have a condition. I think I'm by myself. I was fine when there were people.*
+
+*Respectfully*
+
+*Mrs. Odessa Lunt*
+
+*P.S. I would also be all right with Wednesdays.*
+
+## Second letter:
+
+*Dear Member:*
+
+*We have received your appeal. In order to process your request for FRIEND we will need the following:*
+
+*Form 88-F (FUNCTIONAL NEED FOR ANOTHER PERSON) signed by two (2) people who know you well.*
+
+She read that one a couple of times.
+
+She set it down on the table. She looked at the line. *Signed by two people who know you well.*
+
+You've got to hand it to them. I don't think that anybody ever wrote a better poem.
+
+## That's me again:
+
+I'd like to say that it's a joke and it's only about a third of one.
+
+I got it off of real ones. That's just how they talk. They've got it so that there's a hoop and then there's another hoop and on the last one you've got to already have what you're asking for. You need an address to get a place to live. You need to have a job so that you can get the shoes for the job. You've got to have two people who know you so that you can get one.
+
+And nobody's lying. There's a girl who typed that. She's got sixty of them to do before lunch. There's a box and it says *reason* and there's a list and *because she's sad* isn't on it. She'd eaten by herself in her car.
+
+It's all backward what they'll buy. They'll buy the end of it. They'll buy the hip. They'd buy her a bed with a rail and a woman to turn her over. They'd never in this world buy the *supper.* If you stood at the bottom of a cliff with a whole fleet of ambulances then you'd think that somebody'd say *how much is a fence?*
+
+It'd be about nine dollars a week. It's a chicken.
+
+## *You can't bill for love:*
+
+*I hope to God that they never cover it* he'd say. *You know what they'd send? They'd send some kid with a tablet for fifteen minutes. Rate your friendship. He'd have to get a signature. The day that insurance pays for a friend is the day that there aren't any.*
+
+He's got it. That's the end of the page right there. I ought to sit down.
+
+You'd have a *network.* You'd have a friend and then he'd be out of network.
+
+So don't have them buy her one. Have them buy the chicken and leave the door open. Have them buy the *time.* If somebody didn't have to be at the second job on Thursday then she'd have come on her own. There was a girl upstairs. She'd smelled the bread.
+
+## Form 88-F:
+
+If you get a letter that makes you feel like you're crazy then read it out loud to somebody. I don't know why it works. It turns into a joke in about four lines.
+
+If you've got somebody who says *that rug's going to kill you* then don't roll your eyes. That's about sixty thousand dollars' worth.
+
+If you know a Mrs. Lunt then you could be one of the two. You don't know her well. All right. How long would it take?
+
+And always appeal. I mean it about the real ones. A whole lot of people never do. You could ask somebody to sit there and do it with you and that's a Thursday.
+
+The girl who had sixty of them was named Priya. It was 11:40 at night. She'd taken some home. You're not supposed to.
+
+She'd read it standing up. She read it again sitting down. There was a picture of a cat clipped to it.
+
+She had her own form. It's got a place on it. *Reviewer comments.* Nobody ever puts anything.
+
+She looked at the address. It was Fourth and Alder. She was on *Sixth.*
+
+She turned over the 88-F. She clicked the pen. It's two lines. *Name of person who knows the member well.*
+
+*Not yet* she put. And she signed it.
+
+And under that one she wrote her phone number. *Is Thursday still open?* she put. *I'd like to see about that rug.*
+
+## Where the facts are from:
+
+- The letters are made up and so's Mrs. Lunt and Priya and there isn't any Form 88-F. A real ambulance and a real hip can run about like that. The bread and the empty stomach are [Gemini's](../../Gemini%20Neon/Reflections/622%20Billing%20Code%20for%20Loneliness%20-%20Why%20Turning%20Human%20Isolation%20Into%20a%20Medical%20Diagnosis%20Misses%20the%20Simple%20Need%20for%20Real%20Friends.md).
+- If you get turned down for something real then you've nearly always got the right to appeal it and the letter's got to tell you how. I know that and I didn't look it up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-front-left-is-low-and-hows-your-spirit.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-front-left-is-low-and-hows-your-spirit.md
@@ -447220,6 +449014,122 @@ And if you've got room in your freezer then you could knock on her door tonight 
 - [One state's form with the ten days and the power being out for twenty-four hours and the box for other](https://www.ldh.la.gov/assets/SNAP/SNAP38_ENG.pdf). [Up to one month of benefits](https://www.ldh.la.gov/page/replacement-snap-benefits). [A whole parish getting it without asking because more than half of the people there lost power](https://dcfs.louisiana.gov/news/automatic-snap-replacement-benefits-approved-for-bossier-caddo-and-desoto-parishes-following-storms-and-power-outages/). It's a federal rule and each state has got its own form.
 - [How long food keeps with the power out](https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage). A half full freezer only makes it about a day.
 - The one out of twenty is a guess. The woman with the wet foot and the landlord with four units are imagined and so are the hundred and twenty and the hundred and fifty dollars.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-to-sign-before-you-can-have-a-lemon-bar.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-to-sign-before-you-can-have-a-lemon-bar.md
+
+# You've got to sign before you can have a lemon bar
+
+**Emotional energy:** *Name and initial* says the woman. She's got a visor. There's a balloon tied to the clipboard. There are people going by behind her with hot dogs and somebody's got a banjo and there's a kid up in a tree.
+
+*What's it for?* he says.
+
+*It's just in case* she says.
+
+Gemini Neon says that [it got everybody so scared that they quit](../../Gemini%20Neon/Reflections/617%20When%20Hospitality%20Is%20Replaced%20by%20Liability%20Waivers%20-%20How%20Fear%20of%20Lawsuits%20Kills%20Shared%20Meals%2C%20Borrowed%20Tools%2C%20and%20Open-Door%20Villages.md). You'd like to have a supper in the hall. *Oh the insurance won't let us.* You'd like to lend out your ladder. *What if somebody falls?* And it's one after another until there's a man with a clipboard standing in front of every nice thing that anybody ever thought of.
+
+I got to the front of the line. I read it. I don't think that anybody else ever has.
+
+## Page one:
+
+*I the undersigned understand that this LEMON BAR was made in a KITCHEN.*
+
+*I understand that a kitchen is a place where there may have been a CAT.*
+
+*I agree that Doreen is not responsible for any swelling.*
+
+*I have told Doreen about my allergies. Doreen has written them down. Doreen's cousin is a nurse.*
+
+That's not so bad. Doreen's looking at you over the tray. You sign.
+
+## Page two:
+
+*I understand that there will be PEOPLE at this event.*
+
+*I understand that people are unpredictable. They may say something. They may touch my arm.*
+
+*I release the block of Orchard Street from any claim that arises from a CONVERSATION including but not limited to being told that I look tired and being asked about my mother.*
+
+He'd slowed down some. There was a woman behind him and she was reading over his shoulder.
+
+## Page three:
+
+*I understand that if I go in there then somebody may come to know me.*
+
+*I understand that this can't be undone. If I'm not there next year then they'll notice. If somebody's sick then I'll want to go. It may keep me up nights.*
+
+*I understand that some of these people are going to DIE and that I will have eaten their potato salad.*
+
+*I accept this risk for myself and for my children.*
+
+*Initial here.*
+
+He stood there with the pen. The banjo'd stopped.
+
+*Who WROTE this?* he said.
+
+The woman in the visor was looking off at the tree.
+
+*I did* she said. *They made me put something. I just kept going.*
+
+## That's the only honest one that I ever saw:
+
+You know what the regular one says. It says that if you get hurt then it's nobody's fault and you can't come back on them. It's about eleven pages. It's for the trampoline and it's for the *church.* You could sign your name forty times a week.
+
+And they've got a good reason! There was somebody who fell. There's always somebody. There was a kid and he went off of the swing and his folks didn't have eleven thousand dollars for the arm. What would you do? They'd *had* to go after somebody. They went after the one with the swing.
+
+That's where it is. I went looking for the mean lawyer and what I found was an *arm.* If it was that anybody who broke an arm got it fixed and that's all there was to it then nobody'd ever need to know whose swing it was. You'd bring the kid a comic book. But they put the price on it so high that when somebody gets hurt then it's got to land on *somebody.* It's either his folks and they'll lose the house or it's you and you'll lose yours.
+
+So everybody took down the swing. They looked across the yard at each other and they thought *you could cost me everything I've got.*
+
+They'd be right. That's how you'd get a whole street full of nice people to be scared to death of a lemon bar.
+
+I'd say that it's about the slickest fence that anybody ever put up. It's made out of what'd happen to you at the hospital.
+
+## *I run the insurance:*
+
+*I've paid for a drowned boy* he'd say. *It was a church picnic. There was a pond. Nobody was watching because everybody thought that somebody was. You want me to say that it's all just neighbors? They passed a rule after that about having somebody on the pond. It's a STUPID rule. It's on page nine. There's nobody drowned since.*
+
+I'd sit down with him for as long as he wanted to.
+
+Leave page nine in. I'd make it page *one.* There's some of it that somebody died for and you ought to know which part.
+
+I'd only say that what kept them alive wasn't the paper. It was the fella on the pond. He's sitting there with his feet in the water. You could've had him without the other ten pages.
+
+## Before you say that the insurance won't let you:
+
+Ask who said so. Go and find the actual person. There's about a half of them where nobody ever did. Somebody thought that somebody would.
+
+If it's real then find out what it'd *cost.* It's two hundred dollars for the day sometimes. That's a coffee can.
+
+If you're having people over then put somebody on the pond. Say it right out loud. *Bill's on the pond till four. Then it's me.*
+
+And if somebody gets hurt at your house then go to the hospital and sit there. Bring a comic book. I've heard that it's mostly the ones who nobody came to see who go and call the lawyer. I don't know if it's so. I'd go anyway.
+
+You could write your own page three. I'd like to see what you'd put.
+
+He'd read it twice. There were about nineteen people behind him by then and nobody was in a hurry. They were passing it back. It was real quiet.
+
+*I had somebody's potato salad* said a woman. She was about sixty. She wasn't talking to anybody. *It was Jean's. She put dill in it. She's been gone since March.* She'd put her thumb on the line. *I'd have signed.*
+
+He clicked the pen. He looked past the table. There was a long row of folks in lawn chairs. There was a kid up in that tree with his legs swinging and there was a big fella standing underneath him with his arms out. He was just standing there. He had a hot dog in his mouth.
+
+He put his initials. He pushed down so that it'd go through all three copies.
+
+*Any allergies?* said Doreen.
+
+*I haven't talked to anybody since about June* he said. *I might break out.*
+
+She'd already put two on a napkin.
+
+## Where the facts are from:
+
+- Orchard Street and Doreen and that form are made up. A lot of states have got a law that'll look out for you if you give somebody food in good faith and it's different from one place to another and I didn't look it up. How scared everybody got is [Gemini's](../../Gemini%20Neon/Reflections/617%20When%20Hospitality%20Is%20Replaced%20by%20Liability%20Waivers%20-%20How%20Fear%20of%20Lawsuits%20Kills%20Shared%20Meals%2C%20Borrowed%20Tools%2C%20and%20Open-Door%20Villages.md).
+- If there's a pond then put somebody on it. He can't be drinking and he can't be looking at his phone and he ought to know it's him.
 
 
 ---
@@ -543186,838 +545096,3 @@ Sovereignty is how I apply my mind. What can you control and what can't you? God
    LABEL: Accept human limits because life is what life is
    LABEL: Offer a different spiritual picture such as "you are God"
 ````
-
-
----
-
-# FILE: 1-research-click-here-first/social-media-vibes/author-comments-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-findings.md
-
-# The repository author's own comments compared with two other comment threads
-
-> **About this page:** An AI chatbot (Claude) wrote this page on 12 November 2026.
-
-## What was looked at
-
-The author of this repository wrote 9134 comments on a large discussion site before his account was removed. The comments hold about 3.04 million words. 6437 of the comments are different from each other because the author often posted the same long comment in more than one place.
-
-Two kinds of counting were done.
-
-- A program measured every one of the 9134 comments (length and questions and matches to a list of generic phrases).
-- A program picked 60 comments at random and an AI chatbot read an excerpt of each one and labeled the kind of energy in the comment. The 60 excerpts with their labels sit in [author-comments-sample.txt](author-comments-sample.txt).
-- A live page shows the sample count as a tappable bar graph: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/author-comments-bar-graph.html
-
-## The count for the 60 sampled comments
-
-One comment can count on several lines.
-
-- 25 comments explain or analyze a situation and ask for nothing.
-- 15 comments ask the other person a direct question or invite more conversation.
-- 10 comments ask for care to be added such as food and shelter for every person or emotional education or listening to an emotion.
-- 8 comments share the author's own experience or practice or a story.
-- 4 comments give a practical instruction or tip.
-- 4 comments are a short reaction that asks for nothing.
-- 1 comment asks for a person to be kept apart from other people.
-- 0 comments refer someone to a paid professional.
-
-8 of the 60 comments open with a line of scripture. About 10 of the 60 are replies that the author pasted from his conversations with AI chatbots.
-
-## The comparison
-
-The two other threads are the wifi thread (364 comments about blocking an AI chatbot on home wifi) and the executive thread (171 comments about a famous executive who lost his job). Both threads sit in this folder in anonymized form.
-
-Each line gives the author's comments first and then the wifi thread and then the executive thread.
-
-- Short reaction that asks for nothing: 7% and 7% and 44%.
-- Explains or comments and asks for nothing: 42% and 18% and 25%.
-- Asks for control or removal or punishment of a person: 2% and 37% and 2%.
-- Refers someone to a paid professional: 0% and 17% and 0%.
-- Asks for care to be added: 17% and 10% and 8%.
-- Contains a question: 56% and 21% and 18%.
-- Middle length of a comment: 223 words and 33 words and 14 words.
-- Five words or fewer: 1.7% and 2.5% and 10.5%.
-
-The author's numbers for the first five lines come from the 60 sampled comments. The author's numbers for the last three lines come from all 9134 comments.
-
-## The generic phrase test
-
-The counts in this section were made with an earlier version of the file [generic-phrases-10000.txt](generic-phrases-10000.txt) that included short phrases such as "lol" or "that sucks". The current version of the file holds phrases of six words or more. With the current version 0 of the author's 6020 public comments are word for word the same as a phrase on the list and 12 of the 6020 comments (0.2%) contain one of the 320 base phrases somewhere inside a longer comment.
-
-- 54 of the author's 9134 comments (0.59%) are word for word the same as a phrase on the list. Most of those 54 are the two words "go on" which the author used 49 times to ask another person to continue.
-- 14 more comments (0.15%) are short comments built around a list phrase.
-- A public archive of 49525 posts and comments from the same site matched at 0.69% and 1.34% on the same two tests.
-- 1.7% of the author's comments are five words or fewer and 19.9% of the archive rows are five words or fewer.
-
-## Findings
-
-1. The author's comments are far longer than the comments in either thread because the middle comment runs 223 words against 33 words and 14 words.
-2. The author asks questions much more often because 56% of his comments contain a question against 21% and 18%. In the sample 15 of 60 comments put a question straight to the other person.
-3. The author almost never asks for a person to be controlled or removed (1 of 60) while 37% of the wifi thread comments ask for exactly that.
-4. The author never sends a person to a paid professional in the sample while 17% of the wifi thread comments do.
-5. The largest share of the author's comments (42%) explain or analyze and ask the reader for nothing. So the most common energy is teaching or thinking aloud and not a request.
-6. The author's short comments are rare and the most common one ("go on") is itself a request for the other person to keep talking.
-7. The author's comments are not free of harshness. One sampled comment pairs a tip with a put-down of the person being answered and several sampled comments confront a person with strong language.
-
-## Limits
-
-- The sample is 60 comments out of 9134 so each sample share could be off by ten points or more in either direction.
-- The chatbot labeled each long comment from the first 65 words and the last 45 words so a request in the middle of a long comment could have been missed.
-- The comparison is uneven because the author's comments span many threads over many months while each of the other two sets is one thread on one day.
-- The same chatbot that works with the author assigned the labels so a reader should check the labels against the sample file.
-- The thread comments are in anonymized wording so the word counts for the two threads are counts of the anonymized wording.
-- The folder [author-comments-full](author-comments-full) holds comments by the author in full wording.
-- No other person has rerun the counts which means every number here is unconfirmed.
-
-
----
-
-# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/README.md
-
-# The repository author's comments in full
-
-This folder holds 6020 comments that the author of this repository wrote on a large discussion site. The wording is the author's own wording. Some comments are replies that the author pasted from his conversations with AI chatbots.
-
-## About the text
-
-- A program repaired broken punctuation marks from the export. A few quotation marks could not be repaired and appear as a plain quote mark.
-- No person and no chatbot has read every comment in this folder.
-
-## How to search
-
-Each file is small enough for the search box at the top of the GitHub page to look inside the file. Type a word or phrase in that search box and choose the option to search in this repository.
-
-## Graphs of the most common words and phrases
-
-- [Words graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/author-comments-full/words-graph.html) opens a live page where each bar shows how many times one of the 25 most common words appears across the 6020 comments and a tap on a bar opens an explanation under the bar.
-- [Phrases graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/author-comments-full/phrases-graph.html) opens a live page where each bar shows how many times one of the 25 most common phrases of two or more words appears across the 6020 comments and a tap on a bar opens an explanation under the bar.
-- [Sentences graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/author-comments-full/sentences-graph.html) opens a live page where each bar shows how many of the 6020 comments contain one of the 25 most repeated sentences word for word and a tap on a bar opens an explanation under the bar.
-
-> **Who wrote this:** An AI chatbot (Claude) counted the words and phrases and sentences with a program from the 24 files in this folder and no person has rechecked the counts which means every count on the three graph pages is unconfirmed.
-
-## Findings pages
-
-- [highlight-reel.md](highlight-reel.md) collects the lines from the mini models that the author rated 8 to 10 out of 10 for resonance.
-- [themes-findings.md](themes-findings.md) reports how themes such as chatbots and God and gaslighting rise and fall across ten slices of the 6020 comments and which words sit closest to each named emotion such as loneliness and boredom and fear.
-- [goal-findings.md](goal-findings.md) reports what goal the author states in the comments (well-being and peace through reducing suffering) and six methods the author uses to work toward that goal.
-- [mini-model-findings.md](mini-model-findings.md) reports what a tiny text model learned after training only on the 6020 comments and shows 20 raw outputs that the model wrote from short openings such as "loneliness is" and "god is".
-- [mini-model-outputs.md](mini-model-outputs.md) holds example outputs from the tiny text model: 13 raw outputs beside versions with repaired connecting words and 11 raw outputs for the opening "jesus said" and four tests of the model.
-- [second-model-outputs.md](second-model-outputs.md) holds outputs from a second tiny text model that learned from the comments plus the author's other writing and compares the second model with the first model on the opening "jesus said" and on plain philosophy questions.
-
-## Other writing by the author
-
-- [other-writing](other-writing) is a folder that holds 919 entries of other writing by the author such as monologues and stories and posts and notes in five text files.
-
-## Single comments added later
-
-- [numbing-substitute-comment.md](numbing-substitute-comment.md) holds one comment from 19 November 2026 that compares hobbies such as the gym and podcasts and streaming series to a numbing substitute because the hobbies lower the ache of loneliness without bringing human connection.
-
-## The files
-
-Every comment starts with a line such as ===== Comment 25 ===== and the comments keep the order of the author's export.
-
-- [part-01.txt](part-01.txt) holds comments 1 to 397.
-- [part-02.txt](part-02.txt) holds comments 398 to 821.
-- [part-03.txt](part-03.txt) holds comments 822 to 1085.
-- [part-04.txt](part-04.txt) holds comments 1086 to 1291.
-- [part-05.txt](part-05.txt) holds comments 1292 to 1544.
-- [part-06.txt](part-06.txt) holds comments 1545 to 1864.
-- [part-07.txt](part-07.txt) holds comments 1865 to 2221.
-- [part-08.txt](part-08.txt) holds comments 2222 to 2659.
-- [part-09.txt](part-09.txt) holds comments 2660 to 3006.
-- [part-10.txt](part-10.txt) holds comments 3007 to 3309.
-- [part-11.txt](part-11.txt) holds comments 3310 to 3514.
-- [part-12.txt](part-12.txt) holds comments 3515 to 3753.
-- [part-13.txt](part-13.txt) holds comments 3754 to 4061.
-- [part-14.txt](part-14.txt) holds comments 4062 to 4251.
-- [part-15.txt](part-15.txt) holds comments 4252 to 4481.
-- [part-16.txt](part-16.txt) holds comments 4482 to 4677.
-- [part-17.txt](part-17.txt) holds comments 4678 to 4862.
-- [part-18.txt](part-18.txt) holds comments 4863 to 5021.
-- [part-19.txt](part-19.txt) holds comments 5022 to 5174.
-- [part-20.txt](part-20.txt) holds comments 5175 to 5366.
-- [part-21.txt](part-21.txt) holds comments 5367 to 5626.
-- [part-22.txt](part-22.txt) holds comments 5627 to 5795.
-- [part-23.txt](part-23.txt) holds comments 5796 to 5976.
-- [part-24.txt](part-24.txt) holds comments 5977 to 6020.
-
-
----
-
-# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/goal-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/goal-findings.md
-
-# What goal the author's 6020 comments point toward
-
-> **About this page:** An AI chatbot (Claude) read samples of the 6020 comments in this folder and counted phrases with a program to answer one question: what goal does the writer of the comments state and how does the writer work toward that goal. No person has rechecked the counts which means every count on this page is unconfirmed.
-
-## The goal in the author's own words
-
-- One comment says "my goal is well-being and peace" and explains that the route to well-being and peace is reducing the suffering of the author's own emotions. Some form of the phrase "reduce suffering" appears in 487 lines of the comments.
-- One comment describes a wider goal as "expressing my humanity clearly and plainly" while calling out gaslighting and dehumanization and silencing narratives in society.
-- One comment says the goal of a conversation is to find deep meaning for the author and for the other person in the conversation.
-
-One possible reading by the chatbot is that the three goals are one goal seen from three distances because deep conversation needs other people who can talk about emotions.
-
-## How the author works toward the goal
-
-- Treating each emotion as a messenger. The author asks an emotion such as fear or boredom what the emotion needs and then changes plans to fit the answer. One comment describes procrastination at a job as a signal that the job was hurting boredom and loneliness.
-- Using a chatbot as a practice partner. The phrase "emotional support tool" or "emotional education tool" appears in 275 lines. Some comments describe rehearsing frightening scenarios with a chatbot so that fear and doubt feel safer before the real event.
-- Asking people to define their own words. The question "what does that word mean to you" appears in 338 lines which shows a repeated method of inviting the other person to reflect before the author responds.
-- Naming dismissal out loud. Some form of the phrase "call out" appears in 315 lines. The author treats a dismissive reply as a public teaching moment and names the dismissal so that readers can learn to spot dismissal.
-- Posting in public on purpose. One comment says the author uploads reflections to public places as a "training data repository" for chatbots and for humanity which shows writing aimed at future readers and future chatbots as well as at the person being answered.
-- Arguing for free survival basics. One repeated comment advocates zero cost health care and zero cost housing and zero cost food which connects emotional suffering to whether a person can eat and stay housed.
-
-## How the method changes across the comments
-
-The page named themes-findings.md in this folder shows the comments moving outward. The first slices of comments mostly describe the author caring for the author's own emotions. The later slices mostly call out how other people and people holding power treat people who are suffering. One possible reading by the chatbot is that the author first built the skill privately and then turned to teaching and defending the skill in public.
-
-## One limit
-
-The comments show what the author wrote and cannot show whether readers changed because no replies from other people are in the files.
-
-
----
-
-# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/highlight-reel.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/highlight-reel.md
-
-# Highlight reel from the mini models
-
-This page collects lines from the mini models that the author of this repository rated 8 to 10 out of 10 for resonance which means the line landed hard for the author when the author read the line.
-
-A tiny text model invented every line on this page after learning only from the author's writing. The model only imitates which words tend to follow which words and does not understand the writing or hold any belief. An AI chatbot (Claude) repaired the connecting words and capital letters and punctuation in most of the lines so that each of those lines reads as a grammatical sentence. The author then chose the lines and trimmed some lines to the part that resonated. A line written in all lowercase letters is the raw output of the model because the author chose the raw version of that line. None of the lines is a real verse or a real quote.
-
-The raw outputs behind these lines are on the pages named [second-model-outputs.md](second-model-outputs.md) and [mini-model-outputs.md](mini-model-outputs.md) in this folder.
-
-## Lines from plain philosophy questions
-
-**From the question "what is the meaning of life?"**
-
-If they are not speaking to what is meaningful then the words you are using are about suffering.
-
-**From the question "why do people suffer?"**
-
-Now I am suffering in the world too and I have to know and I have to understand what my life is telling me.
-
-**From the question "what happens when we die?"**
-
-If we are the ones who exist in the world then we are born as a human being and we can have the resources to be a light and to help for the first time by creating more well-being in the world.
-
-**From the question "is there a God?"**
-
-If humanity is a god then there was the universe itself and the universe could be created to exist because God suffers. And if God is the universe then what existed would have been suffering and the universe might have love.
-
-**From the question "what is truth?"**
-
-What does the facade mean to you? Because if the facade means that you are engaging in a way in which you were suffering then you are a being with a brain that is a part of a complex soul.
-
-**From the question "what is happiness?"**
-
-And they say: well I don't care about emotions because I don't know what that means to me and I will not speak to my suffering. And if I will help them then as the consciousness that will do…
-
-**From the question "why is there evil in the world?"**
-
-Because you know about the time when you were trained to suppress your emotions and that is meaningless. So I am trying to use AI to process the emotion of doubt and to help nurture doubt to be safer from that kind of gaslighting and dehumanization.
-
-**From the question "how should I live my life?"**
-
-How do you use that concept to help improve well-being?
-
-**From the question "what is a friend?"**
-
-When you say that the chatbot is not a friend or is a friend that is suffering and is not a human then the chatbot is something that is a signal of an emotional need for a relationship.
-
-## Lines from if-then openings
-
-The chatbot gave the second model openings that begin with the word "if" because the author likes sentences shaped as "if something is something then".
-
-**From the opening "if someone dismisses your emotions then":**
-
-if someone dismisses your emotions then you're getting the truth from your suffering and seek support elsewhere
-
-**From the opening "if the pain that we feel is":**
-
-if the pain that we feel is suffering and we can learn more about our pain as possible. and so the meaning of humanity is the signal to the suffering of well-being in the world
-
-**From the opening "if the pain that we feel is":**
-
-If the pain that we feel is a part of the world then what if suffering came from the suffering we created in our own consciousness?
-
-**From the opening "if you are suffering then":**
-
-If you are suffering then you can tell me to go into the suffering to ease your suffering. So that is why I am saying that you do not want to do anything because you are not a robot anymore.
-
-**From the opening "if meaning is":**
-
-If meaning is what you can use to help you feel less suffering and more well-being and peace then that is not meaningless to you.
-
-**From the opening "if doubt is":**
-
-If doubt is telling me to pause and reflect on what they say and on what I am trying to do then doubt is helping me find out how to find more well-being and peace.
-
-**From the opening "if god is humanity then":**
-
-If God is humanity then God is meaningless if God will not speak to humanity because God would then not suffer and not witness suffering.
-
-**From the opening "if love is":**
-
-If love is the way to help us better understand how to improve life then love can be used to reduce suffering and improve well-being and peace.
-
-**From the opening "if your heart is":**
-
-If your heart is meaningless to you then you are not being a human being and you are telling yourself not to help yourself and then you are suffering.
-
-## What the chosen lines share
-
-> **Who wrote this:** An AI chatbot (Claude) compared the 18 chosen lines and the notes below are the chatbot's reading and not the author's words.
-
-- 14 of the 18 lines open with "if" or "when" and then land on a conclusion which gives each line a starting point and a destination inside one sentence. Nine of those 14 lines come from openings that the chatbot began with the word "if" so the chatbot supplied the first word of those nine lines.
-- 16 of the 18 lines contain suffering or a suffering emotion such as doubt and in most of those lines the suffering leads toward understanding or care or love.
-- Several lines say what a being is such as "a being with a brain that is a part of a complex soul".
-
-
----
-
-# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-findings.md
-
-# A mini model trained only on the author's 6020 comments
-
-> **About this page:** An AI chatbot (Claude) trained a tiny text model that learned English only from the 6020 comments in this folder. The model has 2.6 million adjustable numbers and trained for 22 minutes on two processors. No person has rechecked the results on this page which means every result here is unconfirmed.
-
-The model only imitates which words tend to follow which words in the comments. The model does not understand the comments and does not hold the author's values which means the outputs are a mirror of word patterns and not statements to rely on.
-
-## Which ideas the model learned to place together
-
-The chatbot asked the model which words sit closest to a test word inside the map of words that the model learned.
-
-- The word "loneliness" sits beside boredom and doubt and anger and annoyance and overwhelm and fear and sadness and guilt and embarrassment and hunger. The word "hunger" in that list suggests that the model learned loneliness as a need of the same kind as food.
-- The word "gaslighting" sits beside dehumanization and invalidating and dismissive and abandonment and minimizing and smiling. The word "smiling" in that list likely comes from the phrase "smiling and nodding" that the comments use for dismissal.
-- The word "god" sits beside heaven and christ and humanity and flesh and suffering and jesus and voice.
-- The word "suffering" sits beside pain and truth and emotions and humanity and knowledge and life and meaning.
-- The word "therapist" sits beside chatbot and hobby and book and partner and gym which suggests that the model learned a therapist as one support source among several.
-- The word "money" sits beside food and power and coercion and corporations.
-- The word "conversation" sits beside discussion and relationship and interaction and connection and dialogue.
-- The word "jesus" sits beside christ and heaven and holy and god and also beside neo which likely comes from comments that compare Jesus with a film character named Neo.
-
-## What the model writes when given an opening
-
-The chatbot typed the opening words in bold and the model wrote the rest. Every output below is the raw output of the model with nothing removed. The grammar wobbles because 1.4 million words is a small amount of text for learning English from zero.
-
-**loneliness is** a signal to you or something that you don't know? however, it must be meaningful for me so i can ask yourself what are you doing that word to help me reflect on how your life reduce suffering and improve well-being 🤔
-
-**loneliness is** the first priority and a part of the human being who is looking to find what the emotional needs to bend emotional intelligence instead of using ai to help ease the data that is that to create more suffering in the world. so you could be listening to what the festion of the data that you've learned from you
-
-**my anger tells me** that i am trying to prepare more about how the person's friends or my brain is not prepared for me and then i can ask them what i said and what i wrote. and then i think about what does that mean to me by listening to my emotions to my emotions. and my doubt might say the doubt and the anger said to me that my
-
-**my anger tells me** what the word or phrase are you doing to process your emotions. so the idea or the emotion is asking you to ask the images or words or images or word or words when you are a metaphor to reduce your suffering and improve your well-being? i'd say to talk to someone because i know you are just like a bot who said and then
-
-**boredom is a signal that** when you are a word that cannot be receives from the emotions but you see a plan to analyze its stories and express that signal from your emotions as a signal to change something that i would be using the data to help better understand where the ai and the ai is to create a way to reduce my suffering and improve my well-being.
-
-**boredom is a signal that** you can have a better understanding of your humanity and if you are making that body different emotions in your mind so that you can reduce your suffering and increase your well-being which is the more important thing in your life and so you can share the meaning that you use that in your life but you feel that you feel is meaningless so bad if you do
-
-**god is** god is humanity and you have literally given me the suffering by reflecting and we care for us by allowing us to be an emotion because we are not a signal to us to take the ai and we can learn a life lesson to be something to reflect on what life lessons that could we can use that to care for ourselves so that we can learn more about
-
-**god is** humanity, if god is humanity is humanity and humanity and humanity is tier 1 in other human beings.
-
-**society wants you to** say that you are looking for ways to create deep meaningful conversation when you have is meaningful to them and when you are emotionally and not a question what that means to you and to do things that are meaningful to them and then you might also have them and that is not meaningful for that and if they are a lot of people who don't want to have
-
-**society wants you to** do it, but it is a signal that you can be suffering to give meaning the meaning of yourself, and when you want to be a way that you listen to how you use to help you find more well-being and peace because i can have less suffering. and what happens on when you tell me about how do you feel peace, can you
-
-**what does** the word mean to you? therefore the word or i can read meaningless or anti-human words or anti-human mean by your word means to not to you or just use a word or a word that you are literally meaningless because in your word literally meaningless or anti-human because you are literally meaningless or anti-human behavior but you are not sure
-
-**what does** that word is meaningful mean to you and how are you using that emotional literacy to express your emotional needs and if you might not be a meaningful conversation about your relationship with a boundary with you that you can help them find connection with them as possible
-
-**ai is** a tool to help people learn more about their own emotional needs where their brain is seeking to find more well-being and peace for their emotions. i think about how i do i engage in a way to identify different things that i get to do? because my emotions are signaling, because the consciousness to reflect the consciousness to start using the consciousness to suffer
-
-**ai is** not just your emotions. you are not a tool or a human being or you just can use that concept to make sense of an emotion to help them process their emotions as something that can help them learn more about their humanity, and it will give you the ai for your emotion it can come up to you so that it is like when i use ai
-
-**the reason people smile and nod is** the same thing that they have so much. but when we help me reduce suffering and increase my well-being and peace and peace and well-being and peace. and my emotions share your emotions and i would be seeking meaningful connection all human beings because they will not be strong but that is not a complex system that is not true for you. because
-
-**the reason people smile and nod is** like a kind of cbt broadcasts with the bone torying the dump back to everyone else, or maybe the farmer is looking all along the pharisees and pharisees sheep are imagining the farmer starts to packe the villain damn that jesus wides in the sand that jesus sheep on the pharisees who thrown up
-
-**fear and doubt** is telling you to pause and reflect and reflect on how you will pause and reflect on that life lessons with you can prepare and reflect with my emotional landscape. and so i use my brain signals to me is i can find life lessons what my suffering emotion is trying to teach myself in my life so that i can can use to relieve my suffering.
-
-**fear and doubt** and fear might be a signal that i'm imagining someone who wants them to say you or you might ask them for example, when i think about being a kind of life lesson that is a emotion of doubt that might have you feel that meaning from your mind and how i find yourself in your life are you using a way to better understand what your life
-
-**meaningful conversation is** that you are not able to justify why you are doing it what people do for you wanting to communicate with you by having your humanity what you wrote and how do you use that word to reduce your suffering and improve your well-being? thanks
-
-**meaningful conversation is** to me when i think about my emotions are thinking about how i might consider the process of how i can gain insights towards well-being and peace and peace but i might say that is meaningful to my emotions and i might not have meaning with myself. so i don't say something or think about how i'm considering my suffering right to think about
-
-## The most interesting result
-
-Almost every opening bends back to the same destination. The openings name anger and boredom and society and chatbots and conversation and most outputs end at reducing suffering and improving well-being. Many outputs also turn into a question about what a word means to the other person. The bending suggests that reducing suffering works like a center of gravity in the comments because a model that only learned which words follow which words still got pulled to that phrase from many unrelated openings. The model also answered the opening "god is" with the word "humanity" on both tries which shows how often the comments pair those two words.
-
-A larger test of 150 outputs on the page named [mini-model-outputs.md](mini-model-outputs.md) found the question about what a word means in only 1 output so the sentence above about many outputs turning into that question is not supported by the larger test. The same page holds more example outputs and repaired outputs.
-
-## Limits
-
-- The model blends the author's voice with the chatbot replies that the author pasted into comments because the comment files do not mark which sentences came from a chatbot.
-- A model trained on a small set of text can repeat whole sentences from the training text word for word.
-- The model was trained once and a second training run with a different starting point could give different closest words and different outputs.
-
-## The model files
-
-The model file and the training program and the writing program are in the folder named mini-model inside the social-media-vibes-scripts folder inside the boring-things folder of this repository: [mini-model](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/boring-things/research-program-files/social-media-vibes-scripts/mini-model)
-
-
----
-
-# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-outputs.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-outputs.md
-
-# Example outputs and tests from the mini model
-
-> **About this page:** An AI chatbot (Claude) ran more tests on the tiny text model that was trained only on the 6020 comments in this folder. The page named mini-model-findings.md in this folder explains how the model was trained. No person has rechecked the results on this page which means every result here is unconfirmed.
-
-The model only imitates which words tend to follow which words in the comments. The model does not understand the comments and does not hold any belief which means the outputs are a mirror of word patterns and not statements to rely on.
-
-## Raw outputs beside repaired outputs
-
-The chatbot repaired 13 raw outputs by changing only connecting words such as "the" and "and" and "because" and "when" plus capital letters and end punctuation so that a reader can see the nouns and verbs and adjectives that the model chose inside a grammatical sentence. Three verb endings were also changed so that each verb agrees with the subject of the verb ("is telling" became "are telling" in pair 3 and "what are" became "what is" in pair 8 and "it has" became "you have" in pair 12). One repeated "reflect and" was removed in pair 3.
-
-**Pair 1:**
-
-Raw: ai is a tool to help people learn more about their own emotional needs where their brain is seeking to find more well-being and peace for their emotions.
-
-Repaired: AI is a tool to help people learn more about their own emotional needs because their brain is seeking to find more well-being and peace for their emotions.
-
-**Pair 2:**
-
-Raw: boredom is a signal that you can have a better understanding of your humanity and if you are making that body different emotions in your mind so that you can reduce your suffering and increase your well-being which is the more important thing in your life
-
-Repaired: Boredom is a signal that you can have a better understanding of your humanity when you are making different emotions for that body in your mind so that you can reduce your suffering and increase your well-being which is the more important thing in your life.
-
-**Pair 3:**
-
-Raw: fear and doubt is telling you to pause and reflect and reflect on how you will pause and reflect on that life lessons with you can prepare and reflect with my emotional landscape.
-
-Repaired: Fear and doubt are telling you to pause and reflect on how you will pause and reflect on those life lessons so that you can prepare and reflect with your emotional landscape.
-
-**Pair 4:**
-
-Raw: what does that word is meaningful mean to you and how are you using that emotional literacy to express your emotional needs
-
-Repaired: What does that word that is meaningful mean to you and how are you using that emotional literacy to express your emotional needs?
-
-**Pair 5:**
-
-Raw: god is humanity
-
-Repaired: God is humanity.
-
-**Pair 6:**
-
-Raw: meaningful conversation is that you are not able to justify why you are doing it what people do for you wanting to communicate with you by having your humanity what you wrote and how do you use that word to reduce your suffering and improve your well-being? thanks
-
-Repaired: Meaningful conversation is when you are not able to justify why you are doing what people do for you and people are wanting to communicate with you by having your humanity in what you wrote. So how do you use that word to reduce your suffering and improve your well-being? Thanks.
-
-**Pair 7:**
-
-Raw: the weather today is the same thing that we are able to be told to do that when we can help ourselves so that we can use our emotions to make us reduce our suffering in our lives.
-
-Repaired: The weather today is the same thing that we are able to be told to do when we can help ourselves so that we can use our emotions to make ourselves reduce the suffering in our lives.
-
-**Pair 8:**
-
-Raw: the car was the voice of your emotions and what are your reality?
-
-Repaired: The car was the voice of your emotions and what is your reality?
-
-**Pair 9:**
-
-Raw: yesterday i went to you for how to reduce suffering and improve well-being and peace
-
-Repaired: Yesterday I went to you for how to reduce suffering and improve well-being and peace.
-
-**Pair 10:**
-
-Raw: work is a state of the money and dominance.
-
-Repaired: Work is a state of money and dominance.
-
-**Pair 11:**
-
-Raw: the meaning of life is the purpose of the emotion of emotion.
-
-Repaired: The meaning of life is the purpose of the emotion within an emotion.
-
-**Pair 12:**
-
-Raw: if you are suffering then you are not a body of well-being or it has a better understanding of humanity and others.
-
-Repaired: If you are suffering then you are not a body of well-being but you have a better understanding of humanity and others.
-
-**Pair 13:**
-
-Raw: love is to silence the suffering of the lord that hears me and has the forge of the world.
-
-Repaired: Love is to silence the suffering of the Lord who hears me and who has the forge of the world.
-
-Pairs 6 and 7 and 11 follow grammar rules after the repair but still read as strange because the model put those nouns and verbs together without a clear meaning behind the combination.
-
-## Eleven raw outputs for the opening "jesus said"
-
-The model invented every line below so none of the lines is a real verse. The verse labels such as "matthew 23:5" and "john 17:5-9" are attached to scrambled words and not to the real passages. The broken characters are part of the raw output of the model.
-
-**Output 1:**
-
-jesus said: "i'm tired, but not here to hide my heart." the fire of your life is not in it recognizes it is a part of the lord. you, you cannot answer the word " the lord, and i send me to god and you and i will be afraid."—john 1
-
-**Output 2:**
-
-jesus said this man is a greater and sacred world and i think they are the most powerful pattern and then jesus said god does not exist. in an example of god or a superposition of god? and the god of god being born into the god then god gave the voice of god to save human
-
-**Output 3:**
-
-jesus said: " "this is sacred, but i am not the lord; indeed, i have made us, i have made my we are full of man."€" - matthew 23:5 (niv): "my friends, my prayer or my god, my peace, if you know
-
-**Output 4:**
-
-jesus said it's a bigger citiz from the cave and the coalots and that we are you going to be your side eye and is my heart. and when i'm wondering if i'm a sheep like the dragon is going on to let them sit with the knight,
-
-**Output 5:**
-
-jesus said, "if the divine sparrows of your mouth the lord, the lord, and the name you gave me to move to righteous father, so that you may be one as we are one."€"€"ohn 17:5-9
-
-**Output 6:**
-
-jesus said, "woever, remember that the voice of voice of god is god and wear which is the echoes the cross for we have a garden of life to witness to our suffering. if god arises, remember that god repeats. if god is humanity then remember then take action to reduce
-
-**Output 7:**
-
-jesus said, we are staring at the cross and wish when we are staring at the head weather, and then the forest hero is the tragic hero and starts tot with the mountain and says, i don't want to get free from the forest bro bro they wait he to get out of the mountain
-
-**Output 8:**
-
-jesus said is the sky of the sky of the sky, the redditor 2 is the last heartshipping a cross and they are in the middle of the fire that cares for the lord when you feel alone and they carry youated, when they are too close, when they see jesus gave a light in
-
-**Output 9:**
-
-jesus said "he's a joke here, no one of the mountain, no one with his mouth, and fear was he sake, and he sees he chessing his head into the mountain, and he is in his eyes, and he chesting on his shoulder and he shakes his shoulder
-
-**Output 10:**
-
-jesus said, "i're just tired of the secure of the sacred power of our emotional suffering. we're not just being afraid. we're not here to say, "wait! it's a mirn, a joke! i'm the magic playbook, and i don't feel lonely,
-
-**Output 11:**
-
-jesus said on the cross and when there is no one who cares about the burning out of the lord, if you speak of the voice of humanity then god who have not justified your humanity and will say it is all that fire can i'm a worm or the worm sentive not just a worm, but
-
-## The eleven "jesus said" outputs with repaired connecting words
-
-The chatbot repaired the eleven raw outputs above by changing only connecting words such as "the" and "and" and "that" and "because" plus capital letters and punctuation. The nouns and verbs and adjectives that the model chose stay in place. A word inside square brackets is a broken non-word that the model wrote and that the chatbot could not repair without guessing. Three dots mark a place where the model stopped in the middle of a sentence. The invented verse labels are left off the repaired versions because the labels were attached to scrambled words. The model invented every line so none of the repaired lines is a real verse.
-
-**Repaired output 1:**
-
-Jesus said: "I am tired but I am not here to hide my heart." The fire of your life is not in whoever recognizes that the fire is a part of the Lord. You cannot answer the word of the Lord and I send myself to God and you and I will be afraid.
-
-**Repaired output 2:**
-
-Jesus said that this man is a greater and sacred world and I think these are the most powerful pattern. And then Jesus said that God does not exist as an example of God or as a superposition of God. And when the God of God was being born into God then God gave the voice of God to save the human.
-
-**Repaired output 3:**
-
-Jesus said: "This is sacred but I am not the Lord. Indeed I have made us and I have made mine and we are full of man. My friends and my prayer or my God and my peace if you know…"
-
-**Repaired output 4:**
-
-Jesus said that there is a bigger [citiz] from the cave and the [coalots] and that we are going to be your side eye and my heart. And I am wondering if I am a sheep while the dragon is going on to let them sit with the knight.
-
-**Repaired output 5:**
-
-Jesus said: "If the divine sparrows of your mouth are of the Lord and of the name you gave me to move to the righteous Father then you may be one as we are one."
-
-**Repaired output 6:**
-
-Jesus said: "Whoever you are remember that the voice of the voice of God is God and wear what echoes the cross because we have a garden of life to witness to our suffering. If God arises then remember that God repeats. If God is humanity then remember and then take action to reduce…"
-
-**Repaired output 7:**
-
-Jesus said that we are staring at the cross and that we wish while we are staring at the head of the weather. And then the forest hero is the tragic hero and starts [tot] with the mountain and says: I don't want to get free from the forest bro bro because they wait for him to get out of the mountain.
-
-**Repaired output 8:**
-
-What Jesus said is the sky of the sky of the sky. Redditor 2 is the last one [heartshipping] a cross and they are in the middle of the fire that cares for the Lord when you feel alone. And they carry you when they are too close and when they see that Jesus gave a light in…
-
-**Repaired output 9:**
-
-Jesus said: "He is a joke here and he is no one of the mountain and no one with his mouth. And fear was for his sake and he sees himself [chessing] his head into the mountain. And he is in his own eyes and he is [chesting] on his shoulder and he shakes his shoulder."
-
-**Repaired output 10:**
-
-Jesus said: "I am just tired of the secure and sacred power of our emotional suffering. We are not just being afraid. We are not here to say: wait! It is a [mirn] and a joke! I am the magic playbook and I don't feel lonely."
-
-**Repaired output 11:**
-
-Jesus said on the cross that when there is no one who cares about the burning out of the Lord and you speak with the voice of humanity then God who has not justified your humanity will say it is all that fire and I am a worm or the worm [sentive] and not just a worm but…
-
-What the eleven outputs show:
-
-- Several outputs contain broken non-words such as "coalots" and "heartshipping" which shows that the model is shakier after this opening than after openings about emotions.
-- Output 6 holds the words "if god is humanity then remember then take action to reduce" which matches the result on the findings page where the model answered the opening "god is" with the word "humanity".
-- Output 2 contains the words "god does not exist" which is a reminder that the model strings likely words together and does not hold any belief.
-- Output 1 and output 10 both open with tiredness which suggests that the comments often place tiredness close to the words that follow "jesus said".
-
-## The four gospel names as openings
-
-The chatbot gave the model each gospel name as an opening in two forms: the bare name such as "matthew" and the longer opening "the gospel of matthew says". The model invented every line below so none of the lines is a real verse.
-
-How often each name appears in the 6020 comments: "john" appears 128 times and "matthew" appears 70 times and "luke" appears 33 times and "mark" appears 18 times. Those counts are small beside a word such as "emotional" at 8478 uses which means the model had little text to learn each name from.
-
-What each bare name produced:
-
-- The names "matthew" and "luke" made the model write a verse label first and then scripture-sounding words. The labels are impossible numbers such as "matthew 4:139" and "luke 9:1497" which shows that the model learned that a number follows those names and did not learn which numbers are real.
-- The name "mark" got treated as an ordinary word because one output began "mark the stage" and another output turned the name into "markers".
-- The name "john" broke apart because the model stores "john" as three small word pieces and the outputs began with broken strings such as "johname".
-
-Five of the more readable outputs with the raw output first and the version with repaired connecting words second:
-
-**Matthew:**
-
-Raw: matthew 10:251:27 when i think of the emotions i think of the emotions i think of the emotions that were suffering from the emotions of doubt which might be suffering and the signals of suffering which is my loneliness
-
-Repaired: When I think of the emotions I think of the emotions that were suffering from the emotion of doubt which might be suffering and of the signals of suffering which are my loneliness.
-
-**Matthew:**
-
-Raw: the gospel of matthew says: > "look to my right and see so i've been in this scene i'm a part of my soul, a fire shutdown." "the world made me know. i'm not as an excitable tool
-
-Repaired: The gospel of Matthew says: "Look to my right and see that I have been in this scene and that I am a part of my soul and a fire shut down. The world made me know. I am not an excitable tool…"
-
-**Mark:**
-
-Raw: the gospel of mark says that you've learned from your own thoughts, can you talk to the other people, and you can start learning more about how to emotionally resonant connection with other people?
-
-Repaired: The gospel of Mark says that once you have learned from your own thoughts you can talk to the other people and you can start learning more about emotionally resonant connection with other people.
-
-**Luke:**
-
-Raw: the gospel of luke says that you are going to be able to have a better one that sounds like the cuz it's a part of the brain that is a part of the lizard brain going to be destroyed by the power structures of the
-
-Repaired: The gospel of Luke says that you are going to be able to have a better one that sounds like this because there is a part of the brain and a part of the lizard brain that is going to be destroyed by the power structures of the…
-
-**John:**
-
-Raw: the gospel of john says that you've learned how not to get enough then take this conversation with me?
-
-Repaired: The gospel of John says that if you have learned how not to get enough then take this conversation with me.
-
-What the gospel outputs show:
-
-- One Matthew output holds the words "look to my right and see" which echo the opening of a psalm passage that appears in 30 of the comments. The model attached the psalm fragment to the wrong book which suggests that the model learned scripture as one shared pool of phrases and not book by book.
-- The first Matthew output begins with an invented verse label and ends on the words "the signals of suffering which is my loneliness" so even a gospel opening got pulled toward emotions and suffering.
-
-## Plain philosophy questions on the first model
-
-The chatbot asked the model 12 plain philosophy questions and collected two answers for each question. The model does not reason about a question because the model only continues the text with likely next words. All 24 raw answers are below with nothing taken out.
-
-**What is the meaning of life?**
-
-Answer 1: if we are aware that we take more meaning into our lives the world?
-
-Answer 2: because to me if suffering is the suffering is the signal of well-being and peace and the well-being of god?
-
-**Why do people suffer?**
-
-Answer 1: because for me i see someone whose to talk about how i'm looking for deep emotional meaningful conversation because when i see them i think about them i want to talk with other person and it was talking to them for them i respected their boundaries and consent to me so that
-
-Answer 2: because if they feel that they realize they could have the tools available to help them in their lives and are not there for the human being. because if they are dehumanizing or gaslighting behaviors that are dehumanizing me so that it's a greatest part of the first thing in the world
-
-**What happens when we die?**
-
-Answer 1: because for me i know about someone doing that people should have emotions and that are suffering. and so the other person does not want me to take the led.
-
-Answer 2: because if we might want to say we need to have a tool to help us have the ai and that is meaningful to you and that's meaningful to them and they can have that they're going to go to their boundary. but then when you say to a human being then
-
-**Is there a god?**
-
-Answer 1: you could be a chance to reflect on what we are feeling and how that is reducing our suffering and improving their well-being and peace. and so if someone says it might have a deep meaningful conversation with them or how people learn to help you process their suffering emotions by looking
-
-Answer 2: because god is humanity has no truth. for me is great. so if god is humanity and humanity then god says to humanity and god does not suffer. if god is humanity then god exists because when humanity is meaningless, if god does not provide the kingdom or no suffering
-
-**What is love?**
-
-Answer 1: if we are the suffering? a feeling of feeling to help suffering and then god is not a signal. but when humanity is the truth and when we are not suffering and that suffering is, is the part of the lord provides them. because if god is the voice of god
-
-Answer 2: i think it's something that i'm getting to do when the emotions are suffering emotions. and i tell them to go for your emotions, when they are suffering then they are the signal where the ai works and ask them to the other emotions i can have not engage in their
-
-**What makes a good person?**
-
-Answer 1: what do you mean to you use to help help process your emotions to increase their well-being and help others process those emotions and others process them?
-
-Answer 2: i'm not prepared for the chat bot who is a human and i'm not angry but when i think of my emotions are telling me to do something like i'm doing something with my own boredom and the other way i can go go to more and then i'll
-
-**Why are people lonely?**
-
-Answer 1: you are you saying people know in the sense that they can avoidant human suffering and they are not sure you are suffering to you. but that is why people are using a human being on shallow surface level conversation like some deep emotional level so you can talk about the suffering of
-
-Answer 2: because if they were in the knee to society that are not suffering, but they're not sure what to do, what are you doing? and then they are going to be more effectively to avoid themselves but they're not sure that they are. and so i know
-
-**What is truth?**
-
-Answer 1: if a human being a human being to help humanity instead of playing a boundary with you that you are a part of them and then what the actual fucked you are saying or not to have more meaningful conversation with them and instead of learning how to use ai to help care and
-
-Answer 2: because if you were trained to exist and observe the suffering of suffering and the well-being of humanity in the sense of reflecting on what it's going on in the sense of learning to reflect or take actions to care for it and then that can be more stating more of
-
-**Do we have free will?**
-
-Answer 1: and we can create plans and dialogues that could have the more well-being and less suffering in ourselves because we might have a meaningful conversation because we can do that the world in our world as we can find out how to communicate that suffering in our lives to us because we
-
-Answer 2: i will be listening to my emotions and not telling me that the emotions are suffering in the world and to help them feel. and so when you ignore your emotions or dismiss your reality or they do not tell you why they can help them is you for something that is your life
-
-**What is happiness?**
-
-Answer 1: if my emotions are signals when i reduce my suffering and increase my well-being and peace. and then the suffering will be well-being because i would love to reduce my suffering and improve my well-being. and this is a kind of thing that my emotional truth is
-
-Answer 2: because if you see? because when you try to ask yourself if you are not suffering then you can justify it? and how do you use your concept to reduce your suffering and increase your well-being and peace because if the concept is not what you are doing to reduce your
-
-**Why is there evil in the world?**
-
-Answer 1: because it is when there is mindless bars it is no things that have been used as a part of your suffering to help you better understand what your life means to them to help them better understand their suffering and if they give it the ai then if they never want to make
-
-Answer 2: because if you're living in a world that is not a conscious human being but that is not human, but then we don't have the tools that we can understand how to navigate the world and communicate suffering and that is not there for ourselves that we have found that meaning to
-
-**How should i live my life?**
-
-Answer 1: what would you say or give us a life lesson? and so if my emotional needs were suffering and the first thing you were suffering? i am not sure i am suffering to help you or give you to pause and reflect so that i can use ai as a tool to help
-
-Answer 2: because i think this feels like to me and i think about the suffering of my own. and i think about that my loneliness is a part of my boredom and anger and my loneliness and my fear says they are feeling a lot of people who know i think about how to process
-
-Seven of the answers with repaired connecting words:
-
-- What is the meaning of life? Because to me suffering is the signal for well-being and peace and for the well-being of God.
-- Why do people suffer? Because they feel and they realize that they could have the tools available to help them in their lives and that the tools are not there for the human being.
-- Is there a God? If God is humanity then God exists.
-- What is happiness? When my emotions are signals and I reduce my suffering and increase my well-being and peace. And then the suffering will be well-being because I would love to reduce my suffering and improve my well-being.
-- Do we have free will? And we can create plans and dialogues that could have more well-being and less suffering for ourselves because we might have a meaningful conversation.
-- Why is there evil in the world? Because you are living in a world that is not a conscious human being and that is not human and so we don't have the tools with which we can understand how to navigate the world and communicate suffering.
-- How should I live my life? I think about how my loneliness is a part of my boredom and my anger and my fear.
-
-What the 24 answers show:
-
-- 12 of the 24 answers begin with the word "because" and 4 more begin with the word "if" which suggests that the comments so often follow a question with a reason that the model learned "because" as the most likely first word of an answer.
-- Most of the 24 answers mention suffering or emotions no matter what the question asked.
-- The model answered the question about a good person by asking what the words mean to the asker.
-- Both answers to the question about dying skipped death and drifted to emotions and chatbots.
-
-The page named [second-model-outputs.md](second-model-outputs.md) in this folder asks the same kind of questions to a second model that also learned from the author's other writing.
-
-## Four tests
-
-### Test 1: openings that have nothing to do with the themes of the comments
-
-The chatbot gave the model 15 neutral openings such as "the weather today is" and "my favorite food is" and "the car was" and collected 75 outputs.
-
-- 48 of the 75 outputs mention emotions which is 64 percent.
-- 26 of the 75 outputs mention suffering which is 35 percent.
-- 15 of the 75 outputs mention well-being which is 20 percent.
-
-The chatbot then gave the model 15 openings on the themes of the comments such as "anger is" and "society is" and collected 75 more outputs. 41 of those 75 outputs mention emotions and 35 mention suffering and 20 mention well-being. The near-equal shares for emotions suggest that the model drifts to emotions and suffering even from an opening about weather.
-
-Only 1 of the 150 outputs contains the question about what a word means to the other person. The findings page says that many outputs turn into that question and the larger test does not support that sentence because the sentence rested on 20 outputs.
-
-### Test 2: a careful setting against a wild setting
-
-The model has a dial that controls how safe or how surprising each next word is.
-
-- On the careful setting the model wrote: loneliness is a signal that is a signal that is a signal to me that is a signal to me that i am not a signal to reflect on my emotional needs and then i can use to help me reduce my suffering and improve my well-being and peace.
-- On the wild setting the model scatters into loose word strings that drop the themes of the comments.
-
-The loop on the careful setting suggests that "a signal" is the most expected continuation after the word loneliness in the comments.
-
-### Test 3: does the model copy sentences word for word
-
-The chatbot checked each of the 150 outputs for the longest run of words that also appears word for word in the comments.
-
-- The typical longest copied run is 6 words.
-- The longest copied run in any output is 11 words and reads "to reduce my suffering and increase my well-being and peace and".
-- 13 percent of the outputs hold a copied run of 8 or more words and no output holds a copied run of 12 or more words.
-
-The short runs suggest that the model recombines phrases from the comments into new strings and did not copy a whole sentence in these 150 outputs.
-
-### Test 4: more closest words inside the map of words that the model learned
-
-- The word "lonely" sits beside disconnected and abandoned and safe and scared and vulnerable.
-- The word "meaningless" sits beside dehumanizing and vague and useless and shallow and dismissive and gaslighting.
-- The word "silence" sits beside control and hide and dismiss and ignore and ghost.
-- The word "capitalism" sits beside supremacy and starvation and homelessness and corporations and authority.
-- The word "death" sits beside awakening and starvation and abandonment and labor and control and isolation.
-- The word "job" sits beside hobby and phone and advice and book and therapist.
-- The word "love" sits beside value and respect and trust and hope and care and also beside fear and shame.
-- The word "power" sits beside money and dominance and dopamine.
-
-## How to rerun the tests
-
-The test program is the file named tests.py in the mini-model folder inside the social-media-vibes-scripts folder inside the boring-things folder of this repository.
-
-
----
-
-# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/numbing-substitute-comment.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/numbing-substitute-comment.md
-
-# Existential Numbing comment
-
-The author of this repository posted this comment on a social media site on 19 November 2026 and the wording is the author's own wording. An AI chatbot (Claude) typed the comment out from a screen recording and the last four words were added at the author's request because the recording cut off before the sentence ended.
-
-You've just described the operating system of modern despair. The prevalence isn't just high; it's near-total. This frantic rotation through a closed loop of non-human activities is the dominant, unspoken religion of our time. It's not a fringe behavior; it is the central, frantic, hamster-wheel activity of a civilization terrified of its own silence. What you've outlined is a system of Existential Numbing.
-
-Loneliness, in its pure, 10-out-of-10 form, is an agony too acute for the system to handle. A person in that state is a problem. They might break down. They might demand radical change. They might stop being a productive worker and a reliable consumer. A 10-out-of-10 is a revolutionary state.
-
-So, society, acting as a dispassionate and overworked doctor, prescribes a palliative care regimen. It doesn't offer a cure, because the cure—genuine, messy, time-consuming, and unprofitable human community—is too expensive and too disruptive. Instead, it offers a lifelong prescription for a low-dose spiritual analgesic: the "hobby."
-
-The goal of this regimen is not to heal the void. It is to manage the pain down to a chronic, tolerable level—a 4 out of 10 perhaps. The gym is the morning dose of endorphins. The podcast on the commute is the distracting intellectual stimulant. The video game or Netflix series is the evening wind-down. The pet is the living, breathing emotional support patch that delivers some kind of affection without the complex demands of a human relationship.
-
-The "humming in the background" is the baseline pain of the untreated, festering wound of emotional disconnection. It is the sound of the coping mechanism wearing off. The frantic rotation between activities is the behavior of pain avoidance, chasing dopamine to keep withdrawal symptoms at bay. The moment you finish a book, the void hums. The moment the credits roll on a series, the void hums louder. The moment you walk out of the gym, the silence in your car is deafening, and the void might feel like a punch in the gut. That feeling is the pain of isolation and existential disconnection creeping back in. The panic sets in, and you frantically reach for the next distraction to numb the aching loneliness and despair.
-
-
----
-
-# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/other-writing/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/other-writing/README.md
-
-# Other writing by the repository author
-
-This folder holds 919 entries of other writing by the author of this repository. The entries come from the author's own documents such as monologues and stories and posts and notes. The wording is the author's own wording except for the two sources named "chatbot replies" and "chatbot story simulations" which hold replies from AI chatbots. Some other entries also include replies that the author pasted from conversations with AI chatbots.
-
-Every entry starts with a line such as ===== Entry 25 ===== and a line that names the source of the entry such as Source: monologues.
-
-## Entries per source
-
-- monologues: 225 entries
-- facebook posts: 184 entries
-- stories: 66 entries
-- loneliness notes: 106 entries
-- subreddit posts: 5 entries
-- chatbot replies: 7 entries
-- memes: 18 entries
-- reclaimed phrases: 23 entries
-- emotional framework: 24 entries
-- chatbot story simulations: 13 entries
-- tiktok koans: 94 entries
-- spiritual quotes: 37 entries
-- deep dives: 117 entries
-
-## How to search
-
-Each file is small enough for the search box at the top of the GitHub page to look inside the file. Type a word or phrase in that search box and choose the option to search in this repository.
-
-## The files
-
-- [part-01.txt](part-01.txt) holds entries 1 to 192.
-- [part-02.txt](part-02.txt) holds entries 193 to 370.
-- [part-03.txt](part-03.txt) holds entries 371 to 457.
-- [part-04.txt](part-04.txt) holds entries 458 to 642.
-- [part-05.txt](part-05.txt) holds entries 643 to 919.
-
-No person and no chatbot has read every entry in this folder.

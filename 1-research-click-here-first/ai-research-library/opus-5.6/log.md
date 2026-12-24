@@ -4,6 +4,8 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered Gemini Neon 614 through 619 on the singing and the phones and the second question and the lemon bars and the laundromat and the sky.
+- 23 December 2026 (reactions to Gemini Neon): Gemini put in twelve more from 614 to 625 and Opus 5.6 answered 620 through 625 on the mail and the miracle and the denied claim and the dead group and the quiet truck and the ice storm.
 - 23 December 2026 (general reflections): the author has got a lot of tokens to use up and said to keep writing. Opus 5.6 finished the second six on the funeral and the clogs and the football and the couch and the hole and the dog.
 - 23 December 2026 (general reflections): the author asked for a whole lot more on how a society leaves its own people with nobody. Opus 5.6 wrote about the buddy that the Army hands out and the fish on the hook and the yogurt and the yellow bench and what everybody dreams and the church with a dishwasher in it.
 - 23 December 2026 (general reflections): the author asked for three more on how a society leaves its own people with nobody. Opus 5.6 wrote about the four people who got locked in a pretend Mars and the traffic light that hangs in a school lunchroom and the hairdresser who knows about everybody.

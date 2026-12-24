@@ -30,7 +30,7 @@ You go and look and it's the only one there is. There's nowhere else in the whol
 
 If you did it on a Tuesday then he'd think that you were dying. You'd say *I love you and you saved my life* and he'd say *are you drunk?*
 
-And they know how to put it on. They've got a *building* for it. They've got the flowers and they've got a man in a dark suit who'll hand you a tissue before you know that you need one. It's about eight thousand dollars. There are families who'll put it on a card. There's a woman I read about who got put out of her apartment on account of it. She'd wanted him to have the good one.
+And they know how to put it on. They've got a *building* for it. They've got the flowers and they've got a man in a dark suit who'll hand you a tissue before you know that you need one. It's about eight thousand dollars. There are families who'll put it on a card. I could see a woman getting put out of her apartment on account of it. She'd have wanted him to have the good one.
 
 So they found the one day when everybody finally opens up and they built a *tollbooth.*
 

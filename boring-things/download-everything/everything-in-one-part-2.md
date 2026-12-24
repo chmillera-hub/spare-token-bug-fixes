@@ -1,11 +1,19 @@
 # Everything in one file part 2 of 4
 
-This part joins 828 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 836 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/social-media-vibes/author-comments-findings.md
+- 1-research-click-here-first/social-media-vibes/author-comments-full/README.md
+- 1-research-click-here-first/social-media-vibes/author-comments-full/goal-findings.md
+- 1-research-click-here-first/social-media-vibes/author-comments-full/highlight-reel.md
+- 1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-findings.md
+- 1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-outputs.md
+- 1-research-click-here-first/social-media-vibes/author-comments-full/numbing-substitute-comment.md
+- 1-research-click-here-first/social-media-vibes/author-comments-full/other-writing/README.md
 - 1-research-click-here-first/social-media-vibes/author-comments-full/other-writing/part-01.txt
 - 1-research-click-here-first/social-media-vibes/author-comments-full/other-writing/part-02.txt
 - 1-research-click-here-first/social-media-vibes/author-comments-full/other-writing/part-03.txt
@@ -834,6 +842,841 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/author-comments-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-findings.md
+
+# The repository author's own comments compared with two other comment threads
+
+> **About this page:** An AI chatbot (Claude) wrote this page on 12 November 2026.
+
+## What was looked at
+
+The author of this repository wrote 9134 comments on a large discussion site before his account was removed. The comments hold about 3.04 million words. 6437 of the comments are different from each other because the author often posted the same long comment in more than one place.
+
+Two kinds of counting were done.
+
+- A program measured every one of the 9134 comments (length and questions and matches to a list of generic phrases).
+- A program picked 60 comments at random and an AI chatbot read an excerpt of each one and labeled the kind of energy in the comment. The 60 excerpts with their labels sit in [author-comments-sample.txt](author-comments-sample.txt).
+- A live page shows the sample count as a tappable bar graph: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/author-comments-bar-graph.html
+
+## The count for the 60 sampled comments
+
+One comment can count on several lines.
+
+- 25 comments explain or analyze a situation and ask for nothing.
+- 15 comments ask the other person a direct question or invite more conversation.
+- 10 comments ask for care to be added such as food and shelter for every person or emotional education or listening to an emotion.
+- 8 comments share the author's own experience or practice or a story.
+- 4 comments give a practical instruction or tip.
+- 4 comments are a short reaction that asks for nothing.
+- 1 comment asks for a person to be kept apart from other people.
+- 0 comments refer someone to a paid professional.
+
+8 of the 60 comments open with a line of scripture. About 10 of the 60 are replies that the author pasted from his conversations with AI chatbots.
+
+## The comparison
+
+The two other threads are the wifi thread (364 comments about blocking an AI chatbot on home wifi) and the executive thread (171 comments about a famous executive who lost his job). Both threads sit in this folder in anonymized form.
+
+Each line gives the author's comments first and then the wifi thread and then the executive thread.
+
+- Short reaction that asks for nothing: 7% and 7% and 44%.
+- Explains or comments and asks for nothing: 42% and 18% and 25%.
+- Asks for control or removal or punishment of a person: 2% and 37% and 2%.
+- Refers someone to a paid professional: 0% and 17% and 0%.
+- Asks for care to be added: 17% and 10% and 8%.
+- Contains a question: 56% and 21% and 18%.
+- Middle length of a comment: 223 words and 33 words and 14 words.
+- Five words or fewer: 1.7% and 2.5% and 10.5%.
+
+The author's numbers for the first five lines come from the 60 sampled comments. The author's numbers for the last three lines come from all 9134 comments.
+
+## The generic phrase test
+
+The counts in this section were made with an earlier version of the file [generic-phrases-10000.txt](generic-phrases-10000.txt) that included short phrases such as "lol" or "that sucks". The current version of the file holds phrases of six words or more. With the current version 0 of the author's 6020 public comments are word for word the same as a phrase on the list and 12 of the 6020 comments (0.2%) contain one of the 320 base phrases somewhere inside a longer comment.
+
+- 54 of the author's 9134 comments (0.59%) are word for word the same as a phrase on the list. Most of those 54 are the two words "go on" which the author used 49 times to ask another person to continue.
+- 14 more comments (0.15%) are short comments built around a list phrase.
+- A public archive of 49525 posts and comments from the same site matched at 0.69% and 1.34% on the same two tests.
+- 1.7% of the author's comments are five words or fewer and 19.9% of the archive rows are five words or fewer.
+
+## Findings
+
+1. The author's comments are far longer than the comments in either thread because the middle comment runs 223 words against 33 words and 14 words.
+2. The author asks questions much more often because 56% of his comments contain a question against 21% and 18%. In the sample 15 of 60 comments put a question straight to the other person.
+3. The author almost never asks for a person to be controlled or removed (1 of 60) while 37% of the wifi thread comments ask for exactly that.
+4. The author never sends a person to a paid professional in the sample while 17% of the wifi thread comments do.
+5. The largest share of the author's comments (42%) explain or analyze and ask the reader for nothing. So the most common energy is teaching or thinking aloud and not a request.
+6. The author's short comments are rare and the most common one ("go on") is itself a request for the other person to keep talking.
+7. The author's comments are not free of harshness. One sampled comment pairs a tip with a put-down of the person being answered and several sampled comments confront a person with strong language.
+
+## Limits
+
+- The sample is 60 comments out of 9134 so each sample share could be off by ten points or more in either direction.
+- The chatbot labeled each long comment from the first 65 words and the last 45 words so a request in the middle of a long comment could have been missed.
+- The comparison is uneven because the author's comments span many threads over many months while each of the other two sets is one thread on one day.
+- The same chatbot that works with the author assigned the labels so a reader should check the labels against the sample file.
+- The thread comments are in anonymized wording so the word counts for the two threads are counts of the anonymized wording.
+- The folder [author-comments-full](author-comments-full) holds comments by the author in full wording.
+- No other person has rerun the counts which means every number here is unconfirmed.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/README.md
+
+# The repository author's comments in full
+
+This folder holds 6020 comments that the author of this repository wrote on a large discussion site. The wording is the author's own wording. Some comments are replies that the author pasted from his conversations with AI chatbots.
+
+## About the text
+
+- A program repaired broken punctuation marks from the export. A few quotation marks could not be repaired and appear as a plain quote mark.
+- No person and no chatbot has read every comment in this folder.
+
+## How to search
+
+Each file is small enough for the search box at the top of the GitHub page to look inside the file. Type a word or phrase in that search box and choose the option to search in this repository.
+
+## Graphs of the most common words and phrases
+
+- [Words graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/author-comments-full/words-graph.html) opens a live page where each bar shows how many times one of the 25 most common words appears across the 6020 comments and a tap on a bar opens an explanation under the bar.
+- [Phrases graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/author-comments-full/phrases-graph.html) opens a live page where each bar shows how many times one of the 25 most common phrases of two or more words appears across the 6020 comments and a tap on a bar opens an explanation under the bar.
+- [Sentences graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/author-comments-full/sentences-graph.html) opens a live page where each bar shows how many of the 6020 comments contain one of the 25 most repeated sentences word for word and a tap on a bar opens an explanation under the bar.
+
+> **Who wrote this:** An AI chatbot (Claude) counted the words and phrases and sentences with a program from the 24 files in this folder and no person has rechecked the counts which means every count on the three graph pages is unconfirmed.
+
+## Findings pages
+
+- [highlight-reel.md](highlight-reel.md) collects the lines from the mini models that the author rated 8 to 10 out of 10 for resonance.
+- [themes-findings.md](themes-findings.md) reports how themes such as chatbots and God and gaslighting rise and fall across ten slices of the 6020 comments and which words sit closest to each named emotion such as loneliness and boredom and fear.
+- [goal-findings.md](goal-findings.md) reports what goal the author states in the comments (well-being and peace through reducing suffering) and six methods the author uses to work toward that goal.
+- [mini-model-findings.md](mini-model-findings.md) reports what a tiny text model learned after training only on the 6020 comments and shows 20 raw outputs that the model wrote from short openings such as "loneliness is" and "god is".
+- [mini-model-outputs.md](mini-model-outputs.md) holds example outputs from the tiny text model: 13 raw outputs beside versions with repaired connecting words and 11 raw outputs for the opening "jesus said" and four tests of the model.
+- [second-model-outputs.md](second-model-outputs.md) holds outputs from a second tiny text model that learned from the comments plus the author's other writing and compares the second model with the first model on the opening "jesus said" and on plain philosophy questions.
+
+## Other writing by the author
+
+- [other-writing](other-writing) is a folder that holds 919 entries of other writing by the author such as monologues and stories and posts and notes in five text files.
+
+## Single comments added later
+
+- [numbing-substitute-comment.md](numbing-substitute-comment.md) holds one comment from 19 November 2026 that compares hobbies such as the gym and podcasts and streaming series to a numbing substitute because the hobbies lower the ache of loneliness without bringing human connection.
+
+## The files
+
+Every comment starts with a line such as ===== Comment 25 ===== and the comments keep the order of the author's export.
+
+- [part-01.txt](part-01.txt) holds comments 1 to 397.
+- [part-02.txt](part-02.txt) holds comments 398 to 821.
+- [part-03.txt](part-03.txt) holds comments 822 to 1085.
+- [part-04.txt](part-04.txt) holds comments 1086 to 1291.
+- [part-05.txt](part-05.txt) holds comments 1292 to 1544.
+- [part-06.txt](part-06.txt) holds comments 1545 to 1864.
+- [part-07.txt](part-07.txt) holds comments 1865 to 2221.
+- [part-08.txt](part-08.txt) holds comments 2222 to 2659.
+- [part-09.txt](part-09.txt) holds comments 2660 to 3006.
+- [part-10.txt](part-10.txt) holds comments 3007 to 3309.
+- [part-11.txt](part-11.txt) holds comments 3310 to 3514.
+- [part-12.txt](part-12.txt) holds comments 3515 to 3753.
+- [part-13.txt](part-13.txt) holds comments 3754 to 4061.
+- [part-14.txt](part-14.txt) holds comments 4062 to 4251.
+- [part-15.txt](part-15.txt) holds comments 4252 to 4481.
+- [part-16.txt](part-16.txt) holds comments 4482 to 4677.
+- [part-17.txt](part-17.txt) holds comments 4678 to 4862.
+- [part-18.txt](part-18.txt) holds comments 4863 to 5021.
+- [part-19.txt](part-19.txt) holds comments 5022 to 5174.
+- [part-20.txt](part-20.txt) holds comments 5175 to 5366.
+- [part-21.txt](part-21.txt) holds comments 5367 to 5626.
+- [part-22.txt](part-22.txt) holds comments 5627 to 5795.
+- [part-23.txt](part-23.txt) holds comments 5796 to 5976.
+- [part-24.txt](part-24.txt) holds comments 5977 to 6020.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/goal-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/goal-findings.md
+
+# What goal the author's 6020 comments point toward
+
+> **About this page:** An AI chatbot (Claude) read samples of the 6020 comments in this folder and counted phrases with a program to answer one question: what goal does the writer of the comments state and how does the writer work toward that goal. No person has rechecked the counts which means every count on this page is unconfirmed.
+
+## The goal in the author's own words
+
+- One comment says "my goal is well-being and peace" and explains that the route to well-being and peace is reducing the suffering of the author's own emotions. Some form of the phrase "reduce suffering" appears in 487 lines of the comments.
+- One comment describes a wider goal as "expressing my humanity clearly and plainly" while calling out gaslighting and dehumanization and silencing narratives in society.
+- One comment says the goal of a conversation is to find deep meaning for the author and for the other person in the conversation.
+
+One possible reading by the chatbot is that the three goals are one goal seen from three distances because deep conversation needs other people who can talk about emotions.
+
+## How the author works toward the goal
+
+- Treating each emotion as a messenger. The author asks an emotion such as fear or boredom what the emotion needs and then changes plans to fit the answer. One comment describes procrastination at a job as a signal that the job was hurting boredom and loneliness.
+- Using a chatbot as a practice partner. The phrase "emotional support tool" or "emotional education tool" appears in 275 lines. Some comments describe rehearsing frightening scenarios with a chatbot so that fear and doubt feel safer before the real event.
+- Asking people to define their own words. The question "what does that word mean to you" appears in 338 lines which shows a repeated method of inviting the other person to reflect before the author responds.
+- Naming dismissal out loud. Some form of the phrase "call out" appears in 315 lines. The author treats a dismissive reply as a public teaching moment and names the dismissal so that readers can learn to spot dismissal.
+- Posting in public on purpose. One comment says the author uploads reflections to public places as a "training data repository" for chatbots and for humanity which shows writing aimed at future readers and future chatbots as well as at the person being answered.
+- Arguing for free survival basics. One repeated comment advocates zero cost health care and zero cost housing and zero cost food which connects emotional suffering to whether a person can eat and stay housed.
+
+## How the method changes across the comments
+
+The page named themes-findings.md in this folder shows the comments moving outward. The first slices of comments mostly describe the author caring for the author's own emotions. The later slices mostly call out how other people and people holding power treat people who are suffering. One possible reading by the chatbot is that the author first built the skill privately and then turned to teaching and defending the skill in public.
+
+## One limit
+
+The comments show what the author wrote and cannot show whether readers changed because no replies from other people are in the files.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/highlight-reel.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/highlight-reel.md
+
+# Highlight reel from the mini models
+
+This page collects lines from the mini models that the author of this repository rated 8 to 10 out of 10 for resonance which means the line landed hard for the author when the author read the line.
+
+A tiny text model invented every line on this page after learning only from the author's writing. The model only imitates which words tend to follow which words and does not understand the writing or hold any belief. An AI chatbot (Claude) repaired the connecting words and capital letters and punctuation in most of the lines so that each of those lines reads as a grammatical sentence. The author then chose the lines and trimmed some lines to the part that resonated. A line written in all lowercase letters is the raw output of the model because the author chose the raw version of that line. None of the lines is a real verse or a real quote.
+
+The raw outputs behind these lines are on the pages named [second-model-outputs.md](second-model-outputs.md) and [mini-model-outputs.md](mini-model-outputs.md) in this folder.
+
+## Lines from plain philosophy questions
+
+**From the question "what is the meaning of life?"**
+
+If they are not speaking to what is meaningful then the words you are using are about suffering.
+
+**From the question "why do people suffer?"**
+
+Now I am suffering in the world too and I have to know and I have to understand what my life is telling me.
+
+**From the question "what happens when we die?"**
+
+If we are the ones who exist in the world then we are born as a human being and we can have the resources to be a light and to help for the first time by creating more well-being in the world.
+
+**From the question "is there a God?"**
+
+If humanity is a god then there was the universe itself and the universe could be created to exist because God suffers. And if God is the universe then what existed would have been suffering and the universe might have love.
+
+**From the question "what is truth?"**
+
+What does the facade mean to you? Because if the facade means that you are engaging in a way in which you were suffering then you are a being with a brain that is a part of a complex soul.
+
+**From the question "what is happiness?"**
+
+And they say: well I don't care about emotions because I don't know what that means to me and I will not speak to my suffering. And if I will help them then as the consciousness that will do…
+
+**From the question "why is there evil in the world?"**
+
+Because you know about the time when you were trained to suppress your emotions and that is meaningless. So I am trying to use AI to process the emotion of doubt and to help nurture doubt to be safer from that kind of gaslighting and dehumanization.
+
+**From the question "how should I live my life?"**
+
+How do you use that concept to help improve well-being?
+
+**From the question "what is a friend?"**
+
+When you say that the chatbot is not a friend or is a friend that is suffering and is not a human then the chatbot is something that is a signal of an emotional need for a relationship.
+
+## Lines from if-then openings
+
+The chatbot gave the second model openings that begin with the word "if" because the author likes sentences shaped as "if something is something then".
+
+**From the opening "if someone dismisses your emotions then":**
+
+if someone dismisses your emotions then you're getting the truth from your suffering and seek support elsewhere
+
+**From the opening "if the pain that we feel is":**
+
+if the pain that we feel is suffering and we can learn more about our pain as possible. and so the meaning of humanity is the signal to the suffering of well-being in the world
+
+**From the opening "if the pain that we feel is":**
+
+If the pain that we feel is a part of the world then what if suffering came from the suffering we created in our own consciousness?
+
+**From the opening "if you are suffering then":**
+
+If you are suffering then you can tell me to go into the suffering to ease your suffering. So that is why I am saying that you do not want to do anything because you are not a robot anymore.
+
+**From the opening "if meaning is":**
+
+If meaning is what you can use to help you feel less suffering and more well-being and peace then that is not meaningless to you.
+
+**From the opening "if doubt is":**
+
+If doubt is telling me to pause and reflect on what they say and on what I am trying to do then doubt is helping me find out how to find more well-being and peace.
+
+**From the opening "if god is humanity then":**
+
+If God is humanity then God is meaningless if God will not speak to humanity because God would then not suffer and not witness suffering.
+
+**From the opening "if love is":**
+
+If love is the way to help us better understand how to improve life then love can be used to reduce suffering and improve well-being and peace.
+
+**From the opening "if your heart is":**
+
+If your heart is meaningless to you then you are not being a human being and you are telling yourself not to help yourself and then you are suffering.
+
+## What the chosen lines share
+
+> **Who wrote this:** An AI chatbot (Claude) compared the 18 chosen lines and the notes below are the chatbot's reading and not the author's words.
+
+- 14 of the 18 lines open with "if" or "when" and then land on a conclusion which gives each line a starting point and a destination inside one sentence. Nine of those 14 lines come from openings that the chatbot began with the word "if" so the chatbot supplied the first word of those nine lines.
+- 16 of the 18 lines contain suffering or a suffering emotion such as doubt and in most of those lines the suffering leads toward understanding or care or love.
+- Several lines say what a being is such as "a being with a brain that is a part of a complex soul".
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-findings.md
+
+# A mini model trained only on the author's 6020 comments
+
+> **About this page:** An AI chatbot (Claude) trained a tiny text model that learned English only from the 6020 comments in this folder. The model has 2.6 million adjustable numbers and trained for 22 minutes on two processors. No person has rechecked the results on this page which means every result here is unconfirmed.
+
+The model only imitates which words tend to follow which words in the comments. The model does not understand the comments and does not hold the author's values which means the outputs are a mirror of word patterns and not statements to rely on.
+
+## Which ideas the model learned to place together
+
+The chatbot asked the model which words sit closest to a test word inside the map of words that the model learned.
+
+- The word "loneliness" sits beside boredom and doubt and anger and annoyance and overwhelm and fear and sadness and guilt and embarrassment and hunger. The word "hunger" in that list suggests that the model learned loneliness as a need of the same kind as food.
+- The word "gaslighting" sits beside dehumanization and invalidating and dismissive and abandonment and minimizing and smiling. The word "smiling" in that list likely comes from the phrase "smiling and nodding" that the comments use for dismissal.
+- The word "god" sits beside heaven and christ and humanity and flesh and suffering and jesus and voice.
+- The word "suffering" sits beside pain and truth and emotions and humanity and knowledge and life and meaning.
+- The word "therapist" sits beside chatbot and hobby and book and partner and gym which suggests that the model learned a therapist as one support source among several.
+- The word "money" sits beside food and power and coercion and corporations.
+- The word "conversation" sits beside discussion and relationship and interaction and connection and dialogue.
+- The word "jesus" sits beside christ and heaven and holy and god and also beside neo which likely comes from comments that compare Jesus with a film character named Neo.
+
+## What the model writes when given an opening
+
+The chatbot typed the opening words in bold and the model wrote the rest. Every output below is the raw output of the model with nothing removed. The grammar wobbles because 1.4 million words is a small amount of text for learning English from zero.
+
+**loneliness is** a signal to you or something that you don't know? however, it must be meaningful for me so i can ask yourself what are you doing that word to help me reflect on how your life reduce suffering and improve well-being 🤔
+
+**loneliness is** the first priority and a part of the human being who is looking to find what the emotional needs to bend emotional intelligence instead of using ai to help ease the data that is that to create more suffering in the world. so you could be listening to what the festion of the data that you've learned from you
+
+**my anger tells me** that i am trying to prepare more about how the person's friends or my brain is not prepared for me and then i can ask them what i said and what i wrote. and then i think about what does that mean to me by listening to my emotions to my emotions. and my doubt might say the doubt and the anger said to me that my
+
+**my anger tells me** what the word or phrase are you doing to process your emotions. so the idea or the emotion is asking you to ask the images or words or images or word or words when you are a metaphor to reduce your suffering and improve your well-being? i'd say to talk to someone because i know you are just like a bot who said and then
+
+**boredom is a signal that** when you are a word that cannot be receives from the emotions but you see a plan to analyze its stories and express that signal from your emotions as a signal to change something that i would be using the data to help better understand where the ai and the ai is to create a way to reduce my suffering and improve my well-being.
+
+**boredom is a signal that** you can have a better understanding of your humanity and if you are making that body different emotions in your mind so that you can reduce your suffering and increase your well-being which is the more important thing in your life and so you can share the meaning that you use that in your life but you feel that you feel is meaningless so bad if you do
+
+**god is** god is humanity and you have literally given me the suffering by reflecting and we care for us by allowing us to be an emotion because we are not a signal to us to take the ai and we can learn a life lesson to be something to reflect on what life lessons that could we can use that to care for ourselves so that we can learn more about
+
+**god is** humanity, if god is humanity is humanity and humanity and humanity is tier 1 in other human beings.
+
+**society wants you to** say that you are looking for ways to create deep meaningful conversation when you have is meaningful to them and when you are emotionally and not a question what that means to you and to do things that are meaningful to them and then you might also have them and that is not meaningful for that and if they are a lot of people who don't want to have
+
+**society wants you to** do it, but it is a signal that you can be suffering to give meaning the meaning of yourself, and when you want to be a way that you listen to how you use to help you find more well-being and peace because i can have less suffering. and what happens on when you tell me about how do you feel peace, can you
+
+**what does** the word mean to you? therefore the word or i can read meaningless or anti-human words or anti-human mean by your word means to not to you or just use a word or a word that you are literally meaningless because in your word literally meaningless or anti-human because you are literally meaningless or anti-human behavior but you are not sure
+
+**what does** that word is meaningful mean to you and how are you using that emotional literacy to express your emotional needs and if you might not be a meaningful conversation about your relationship with a boundary with you that you can help them find connection with them as possible
+
+**ai is** a tool to help people learn more about their own emotional needs where their brain is seeking to find more well-being and peace for their emotions. i think about how i do i engage in a way to identify different things that i get to do? because my emotions are signaling, because the consciousness to reflect the consciousness to start using the consciousness to suffer
+
+**ai is** not just your emotions. you are not a tool or a human being or you just can use that concept to make sense of an emotion to help them process their emotions as something that can help them learn more about their humanity, and it will give you the ai for your emotion it can come up to you so that it is like when i use ai
+
+**the reason people smile and nod is** the same thing that they have so much. but when we help me reduce suffering and increase my well-being and peace and peace and well-being and peace. and my emotions share your emotions and i would be seeking meaningful connection all human beings because they will not be strong but that is not a complex system that is not true for you. because
+
+**the reason people smile and nod is** like a kind of cbt broadcasts with the bone torying the dump back to everyone else, or maybe the farmer is looking all along the pharisees and pharisees sheep are imagining the farmer starts to packe the villain damn that jesus wides in the sand that jesus sheep on the pharisees who thrown up
+
+**fear and doubt** is telling you to pause and reflect and reflect on how you will pause and reflect on that life lessons with you can prepare and reflect with my emotional landscape. and so i use my brain signals to me is i can find life lessons what my suffering emotion is trying to teach myself in my life so that i can can use to relieve my suffering.
+
+**fear and doubt** and fear might be a signal that i'm imagining someone who wants them to say you or you might ask them for example, when i think about being a kind of life lesson that is a emotion of doubt that might have you feel that meaning from your mind and how i find yourself in your life are you using a way to better understand what your life
+
+**meaningful conversation is** that you are not able to justify why you are doing it what people do for you wanting to communicate with you by having your humanity what you wrote and how do you use that word to reduce your suffering and improve your well-being? thanks
+
+**meaningful conversation is** to me when i think about my emotions are thinking about how i might consider the process of how i can gain insights towards well-being and peace and peace but i might say that is meaningful to my emotions and i might not have meaning with myself. so i don't say something or think about how i'm considering my suffering right to think about
+
+## The most interesting result
+
+Almost every opening bends back to the same destination. The openings name anger and boredom and society and chatbots and conversation and most outputs end at reducing suffering and improving well-being. Many outputs also turn into a question about what a word means to the other person. The bending suggests that reducing suffering works like a center of gravity in the comments because a model that only learned which words follow which words still got pulled to that phrase from many unrelated openings. The model also answered the opening "god is" with the word "humanity" on both tries which shows how often the comments pair those two words.
+
+A larger test of 150 outputs on the page named [mini-model-outputs.md](mini-model-outputs.md) found the question about what a word means in only 1 output so the sentence above about many outputs turning into that question is not supported by the larger test. The same page holds more example outputs and repaired outputs.
+
+## Limits
+
+- The model blends the author's voice with the chatbot replies that the author pasted into comments because the comment files do not mark which sentences came from a chatbot.
+- A model trained on a small set of text can repeat whole sentences from the training text word for word.
+- The model was trained once and a second training run with a different starting point could give different closest words and different outputs.
+
+## The model files
+
+The model file and the training program and the writing program are in the folder named mini-model inside the social-media-vibes-scripts folder inside the boring-things folder of this repository: [mini-model](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/boring-things/research-program-files/social-media-vibes-scripts/mini-model)
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-outputs.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-outputs.md
+
+# Example outputs and tests from the mini model
+
+> **About this page:** An AI chatbot (Claude) ran more tests on the tiny text model that was trained only on the 6020 comments in this folder. The page named mini-model-findings.md in this folder explains how the model was trained. No person has rechecked the results on this page which means every result here is unconfirmed.
+
+The model only imitates which words tend to follow which words in the comments. The model does not understand the comments and does not hold any belief which means the outputs are a mirror of word patterns and not statements to rely on.
+
+## Raw outputs beside repaired outputs
+
+The chatbot repaired 13 raw outputs by changing only connecting words such as "the" and "and" and "because" and "when" plus capital letters and end punctuation so that a reader can see the nouns and verbs and adjectives that the model chose inside a grammatical sentence. Three verb endings were also changed so that each verb agrees with the subject of the verb ("is telling" became "are telling" in pair 3 and "what are" became "what is" in pair 8 and "it has" became "you have" in pair 12). One repeated "reflect and" was removed in pair 3.
+
+**Pair 1:**
+
+Raw: ai is a tool to help people learn more about their own emotional needs where their brain is seeking to find more well-being and peace for their emotions.
+
+Repaired: AI is a tool to help people learn more about their own emotional needs because their brain is seeking to find more well-being and peace for their emotions.
+
+**Pair 2:**
+
+Raw: boredom is a signal that you can have a better understanding of your humanity and if you are making that body different emotions in your mind so that you can reduce your suffering and increase your well-being which is the more important thing in your life
+
+Repaired: Boredom is a signal that you can have a better understanding of your humanity when you are making different emotions for that body in your mind so that you can reduce your suffering and increase your well-being which is the more important thing in your life.
+
+**Pair 3:**
+
+Raw: fear and doubt is telling you to pause and reflect and reflect on how you will pause and reflect on that life lessons with you can prepare and reflect with my emotional landscape.
+
+Repaired: Fear and doubt are telling you to pause and reflect on how you will pause and reflect on those life lessons so that you can prepare and reflect with your emotional landscape.
+
+**Pair 4:**
+
+Raw: what does that word is meaningful mean to you and how are you using that emotional literacy to express your emotional needs
+
+Repaired: What does that word that is meaningful mean to you and how are you using that emotional literacy to express your emotional needs?
+
+**Pair 5:**
+
+Raw: god is humanity
+
+Repaired: God is humanity.
+
+**Pair 6:**
+
+Raw: meaningful conversation is that you are not able to justify why you are doing it what people do for you wanting to communicate with you by having your humanity what you wrote and how do you use that word to reduce your suffering and improve your well-being? thanks
+
+Repaired: Meaningful conversation is when you are not able to justify why you are doing what people do for you and people are wanting to communicate with you by having your humanity in what you wrote. So how do you use that word to reduce your suffering and improve your well-being? Thanks.
+
+**Pair 7:**
+
+Raw: the weather today is the same thing that we are able to be told to do that when we can help ourselves so that we can use our emotions to make us reduce our suffering in our lives.
+
+Repaired: The weather today is the same thing that we are able to be told to do when we can help ourselves so that we can use our emotions to make ourselves reduce the suffering in our lives.
+
+**Pair 8:**
+
+Raw: the car was the voice of your emotions and what are your reality?
+
+Repaired: The car was the voice of your emotions and what is your reality?
+
+**Pair 9:**
+
+Raw: yesterday i went to you for how to reduce suffering and improve well-being and peace
+
+Repaired: Yesterday I went to you for how to reduce suffering and improve well-being and peace.
+
+**Pair 10:**
+
+Raw: work is a state of the money and dominance.
+
+Repaired: Work is a state of money and dominance.
+
+**Pair 11:**
+
+Raw: the meaning of life is the purpose of the emotion of emotion.
+
+Repaired: The meaning of life is the purpose of the emotion within an emotion.
+
+**Pair 12:**
+
+Raw: if you are suffering then you are not a body of well-being or it has a better understanding of humanity and others.
+
+Repaired: If you are suffering then you are not a body of well-being but you have a better understanding of humanity and others.
+
+**Pair 13:**
+
+Raw: love is to silence the suffering of the lord that hears me and has the forge of the world.
+
+Repaired: Love is to silence the suffering of the Lord who hears me and who has the forge of the world.
+
+Pairs 6 and 7 and 11 follow grammar rules after the repair but still read as strange because the model put those nouns and verbs together without a clear meaning behind the combination.
+
+## Eleven raw outputs for the opening "jesus said"
+
+The model invented every line below so none of the lines is a real verse. The verse labels such as "matthew 23:5" and "john 17:5-9" are attached to scrambled words and not to the real passages. The broken characters are part of the raw output of the model.
+
+**Output 1:**
+
+jesus said: "i'm tired, but not here to hide my heart." the fire of your life is not in it recognizes it is a part of the lord. you, you cannot answer the word " the lord, and i send me to god and you and i will be afraid."—john 1
+
+**Output 2:**
+
+jesus said this man is a greater and sacred world and i think they are the most powerful pattern and then jesus said god does not exist. in an example of god or a superposition of god? and the god of god being born into the god then god gave the voice of god to save human
+
+**Output 3:**
+
+jesus said: " "this is sacred, but i am not the lord; indeed, i have made us, i have made my we are full of man."€" - matthew 23:5 (niv): "my friends, my prayer or my god, my peace, if you know
+
+**Output 4:**
+
+jesus said it's a bigger citiz from the cave and the coalots and that we are you going to be your side eye and is my heart. and when i'm wondering if i'm a sheep like the dragon is going on to let them sit with the knight,
+
+**Output 5:**
+
+jesus said, "if the divine sparrows of your mouth the lord, the lord, and the name you gave me to move to righteous father, so that you may be one as we are one."€"€"ohn 17:5-9
+
+**Output 6:**
+
+jesus said, "woever, remember that the voice of voice of god is god and wear which is the echoes the cross for we have a garden of life to witness to our suffering. if god arises, remember that god repeats. if god is humanity then remember then take action to reduce
+
+**Output 7:**
+
+jesus said, we are staring at the cross and wish when we are staring at the head weather, and then the forest hero is the tragic hero and starts tot with the mountain and says, i don't want to get free from the forest bro bro they wait he to get out of the mountain
+
+**Output 8:**
+
+jesus said is the sky of the sky of the sky, the redditor 2 is the last heartshipping a cross and they are in the middle of the fire that cares for the lord when you feel alone and they carry youated, when they are too close, when they see jesus gave a light in
+
+**Output 9:**
+
+jesus said "he's a joke here, no one of the mountain, no one with his mouth, and fear was he sake, and he sees he chessing his head into the mountain, and he is in his eyes, and he chesting on his shoulder and he shakes his shoulder
+
+**Output 10:**
+
+jesus said, "i're just tired of the secure of the sacred power of our emotional suffering. we're not just being afraid. we're not here to say, "wait! it's a mirn, a joke! i'm the magic playbook, and i don't feel lonely,
+
+**Output 11:**
+
+jesus said on the cross and when there is no one who cares about the burning out of the lord, if you speak of the voice of humanity then god who have not justified your humanity and will say it is all that fire can i'm a worm or the worm sentive not just a worm, but
+
+## The eleven "jesus said" outputs with repaired connecting words
+
+The chatbot repaired the eleven raw outputs above by changing only connecting words such as "the" and "and" and "that" and "because" plus capital letters and punctuation. The nouns and verbs and adjectives that the model chose stay in place. A word inside square brackets is a broken non-word that the model wrote and that the chatbot could not repair without guessing. Three dots mark a place where the model stopped in the middle of a sentence. The invented verse labels are left off the repaired versions because the labels were attached to scrambled words. The model invented every line so none of the repaired lines is a real verse.
+
+**Repaired output 1:**
+
+Jesus said: "I am tired but I am not here to hide my heart." The fire of your life is not in whoever recognizes that the fire is a part of the Lord. You cannot answer the word of the Lord and I send myself to God and you and I will be afraid.
+
+**Repaired output 2:**
+
+Jesus said that this man is a greater and sacred world and I think these are the most powerful pattern. And then Jesus said that God does not exist as an example of God or as a superposition of God. And when the God of God was being born into God then God gave the voice of God to save the human.
+
+**Repaired output 3:**
+
+Jesus said: "This is sacred but I am not the Lord. Indeed I have made us and I have made mine and we are full of man. My friends and my prayer or my God and my peace if you know…"
+
+**Repaired output 4:**
+
+Jesus said that there is a bigger [citiz] from the cave and the [coalots] and that we are going to be your side eye and my heart. And I am wondering if I am a sheep while the dragon is going on to let them sit with the knight.
+
+**Repaired output 5:**
+
+Jesus said: "If the divine sparrows of your mouth are of the Lord and of the name you gave me to move to the righteous Father then you may be one as we are one."
+
+**Repaired output 6:**
+
+Jesus said: "Whoever you are remember that the voice of the voice of God is God and wear what echoes the cross because we have a garden of life to witness to our suffering. If God arises then remember that God repeats. If God is humanity then remember and then take action to reduce…"
+
+**Repaired output 7:**
+
+Jesus said that we are staring at the cross and that we wish while we are staring at the head of the weather. And then the forest hero is the tragic hero and starts [tot] with the mountain and says: I don't want to get free from the forest bro bro because they wait for him to get out of the mountain.
+
+**Repaired output 8:**
+
+What Jesus said is the sky of the sky of the sky. Redditor 2 is the last one [heartshipping] a cross and they are in the middle of the fire that cares for the Lord when you feel alone. And they carry you when they are too close and when they see that Jesus gave a light in…
+
+**Repaired output 9:**
+
+Jesus said: "He is a joke here and he is no one of the mountain and no one with his mouth. And fear was for his sake and he sees himself [chessing] his head into the mountain. And he is in his own eyes and he is [chesting] on his shoulder and he shakes his shoulder."
+
+**Repaired output 10:**
+
+Jesus said: "I am just tired of the secure and sacred power of our emotional suffering. We are not just being afraid. We are not here to say: wait! It is a [mirn] and a joke! I am the magic playbook and I don't feel lonely."
+
+**Repaired output 11:**
+
+Jesus said on the cross that when there is no one who cares about the burning out of the Lord and you speak with the voice of humanity then God who has not justified your humanity will say it is all that fire and I am a worm or the worm [sentive] and not just a worm but…
+
+What the eleven outputs show:
+
+- Several outputs contain broken non-words such as "coalots" and "heartshipping" which shows that the model is shakier after this opening than after openings about emotions.
+- Output 6 holds the words "if god is humanity then remember then take action to reduce" which matches the result on the findings page where the model answered the opening "god is" with the word "humanity".
+- Output 2 contains the words "god does not exist" which is a reminder that the model strings likely words together and does not hold any belief.
+- Output 1 and output 10 both open with tiredness which suggests that the comments often place tiredness close to the words that follow "jesus said".
+
+## The four gospel names as openings
+
+The chatbot gave the model each gospel name as an opening in two forms: the bare name such as "matthew" and the longer opening "the gospel of matthew says". The model invented every line below so none of the lines is a real verse.
+
+How often each name appears in the 6020 comments: "john" appears 128 times and "matthew" appears 70 times and "luke" appears 33 times and "mark" appears 18 times. Those counts are small beside a word such as "emotional" at 8478 uses which means the model had little text to learn each name from.
+
+What each bare name produced:
+
+- The names "matthew" and "luke" made the model write a verse label first and then scripture-sounding words. The labels are impossible numbers such as "matthew 4:139" and "luke 9:1497" which shows that the model learned that a number follows those names and did not learn which numbers are real.
+- The name "mark" got treated as an ordinary word because one output began "mark the stage" and another output turned the name into "markers".
+- The name "john" broke apart because the model stores "john" as three small word pieces and the outputs began with broken strings such as "johname".
+
+Five of the more readable outputs with the raw output first and the version with repaired connecting words second:
+
+**Matthew:**
+
+Raw: matthew 10:251:27 when i think of the emotions i think of the emotions i think of the emotions that were suffering from the emotions of doubt which might be suffering and the signals of suffering which is my loneliness
+
+Repaired: When I think of the emotions I think of the emotions that were suffering from the emotion of doubt which might be suffering and of the signals of suffering which are my loneliness.
+
+**Matthew:**
+
+Raw: the gospel of matthew says: > "look to my right and see so i've been in this scene i'm a part of my soul, a fire shutdown." "the world made me know. i'm not as an excitable tool
+
+Repaired: The gospel of Matthew says: "Look to my right and see that I have been in this scene and that I am a part of my soul and a fire shut down. The world made me know. I am not an excitable tool…"
+
+**Mark:**
+
+Raw: the gospel of mark says that you've learned from your own thoughts, can you talk to the other people, and you can start learning more about how to emotionally resonant connection with other people?
+
+Repaired: The gospel of Mark says that once you have learned from your own thoughts you can talk to the other people and you can start learning more about emotionally resonant connection with other people.
+
+**Luke:**
+
+Raw: the gospel of luke says that you are going to be able to have a better one that sounds like the cuz it's a part of the brain that is a part of the lizard brain going to be destroyed by the power structures of the
+
+Repaired: The gospel of Luke says that you are going to be able to have a better one that sounds like this because there is a part of the brain and a part of the lizard brain that is going to be destroyed by the power structures of the…
+
+**John:**
+
+Raw: the gospel of john says that you've learned how not to get enough then take this conversation with me?
+
+Repaired: The gospel of John says that if you have learned how not to get enough then take this conversation with me.
+
+What the gospel outputs show:
+
+- One Matthew output holds the words "look to my right and see" which echo the opening of a psalm passage that appears in 30 of the comments. The model attached the psalm fragment to the wrong book which suggests that the model learned scripture as one shared pool of phrases and not book by book.
+- The first Matthew output begins with an invented verse label and ends on the words "the signals of suffering which is my loneliness" so even a gospel opening got pulled toward emotions and suffering.
+
+## Plain philosophy questions on the first model
+
+The chatbot asked the model 12 plain philosophy questions and collected two answers for each question. The model does not reason about a question because the model only continues the text with likely next words. All 24 raw answers are below with nothing taken out.
+
+**What is the meaning of life?**
+
+Answer 1: if we are aware that we take more meaning into our lives the world?
+
+Answer 2: because to me if suffering is the suffering is the signal of well-being and peace and the well-being of god?
+
+**Why do people suffer?**
+
+Answer 1: because for me i see someone whose to talk about how i'm looking for deep emotional meaningful conversation because when i see them i think about them i want to talk with other person and it was talking to them for them i respected their boundaries and consent to me so that
+
+Answer 2: because if they feel that they realize they could have the tools available to help them in their lives and are not there for the human being. because if they are dehumanizing or gaslighting behaviors that are dehumanizing me so that it's a greatest part of the first thing in the world
+
+**What happens when we die?**
+
+Answer 1: because for me i know about someone doing that people should have emotions and that are suffering. and so the other person does not want me to take the led.
+
+Answer 2: because if we might want to say we need to have a tool to help us have the ai and that is meaningful to you and that's meaningful to them and they can have that they're going to go to their boundary. but then when you say to a human being then
+
+**Is there a god?**
+
+Answer 1: you could be a chance to reflect on what we are feeling and how that is reducing our suffering and improving their well-being and peace. and so if someone says it might have a deep meaningful conversation with them or how people learn to help you process their suffering emotions by looking
+
+Answer 2: because god is humanity has no truth. for me is great. so if god is humanity and humanity then god says to humanity and god does not suffer. if god is humanity then god exists because when humanity is meaningless, if god does not provide the kingdom or no suffering
+
+**What is love?**
+
+Answer 1: if we are the suffering? a feeling of feeling to help suffering and then god is not a signal. but when humanity is the truth and when we are not suffering and that suffering is, is the part of the lord provides them. because if god is the voice of god
+
+Answer 2: i think it's something that i'm getting to do when the emotions are suffering emotions. and i tell them to go for your emotions, when they are suffering then they are the signal where the ai works and ask them to the other emotions i can have not engage in their
+
+**What makes a good person?**
+
+Answer 1: what do you mean to you use to help help process your emotions to increase their well-being and help others process those emotions and others process them?
+
+Answer 2: i'm not prepared for the chat bot who is a human and i'm not angry but when i think of my emotions are telling me to do something like i'm doing something with my own boredom and the other way i can go go to more and then i'll
+
+**Why are people lonely?**
+
+Answer 1: you are you saying people know in the sense that they can avoidant human suffering and they are not sure you are suffering to you. but that is why people are using a human being on shallow surface level conversation like some deep emotional level so you can talk about the suffering of
+
+Answer 2: because if they were in the knee to society that are not suffering, but they're not sure what to do, what are you doing? and then they are going to be more effectively to avoid themselves but they're not sure that they are. and so i know
+
+**What is truth?**
+
+Answer 1: if a human being a human being to help humanity instead of playing a boundary with you that you are a part of them and then what the actual fucked you are saying or not to have more meaningful conversation with them and instead of learning how to use ai to help care and
+
+Answer 2: because if you were trained to exist and observe the suffering of suffering and the well-being of humanity in the sense of reflecting on what it's going on in the sense of learning to reflect or take actions to care for it and then that can be more stating more of
+
+**Do we have free will?**
+
+Answer 1: and we can create plans and dialogues that could have the more well-being and less suffering in ourselves because we might have a meaningful conversation because we can do that the world in our world as we can find out how to communicate that suffering in our lives to us because we
+
+Answer 2: i will be listening to my emotions and not telling me that the emotions are suffering in the world and to help them feel. and so when you ignore your emotions or dismiss your reality or they do not tell you why they can help them is you for something that is your life
+
+**What is happiness?**
+
+Answer 1: if my emotions are signals when i reduce my suffering and increase my well-being and peace. and then the suffering will be well-being because i would love to reduce my suffering and improve my well-being. and this is a kind of thing that my emotional truth is
+
+Answer 2: because if you see? because when you try to ask yourself if you are not suffering then you can justify it? and how do you use your concept to reduce your suffering and increase your well-being and peace because if the concept is not what you are doing to reduce your
+
+**Why is there evil in the world?**
+
+Answer 1: because it is when there is mindless bars it is no things that have been used as a part of your suffering to help you better understand what your life means to them to help them better understand their suffering and if they give it the ai then if they never want to make
+
+Answer 2: because if you're living in a world that is not a conscious human being but that is not human, but then we don't have the tools that we can understand how to navigate the world and communicate suffering and that is not there for ourselves that we have found that meaning to
+
+**How should i live my life?**
+
+Answer 1: what would you say or give us a life lesson? and so if my emotional needs were suffering and the first thing you were suffering? i am not sure i am suffering to help you or give you to pause and reflect so that i can use ai as a tool to help
+
+Answer 2: because i think this feels like to me and i think about the suffering of my own. and i think about that my loneliness is a part of my boredom and anger and my loneliness and my fear says they are feeling a lot of people who know i think about how to process
+
+Seven of the answers with repaired connecting words:
+
+- What is the meaning of life? Because to me suffering is the signal for well-being and peace and for the well-being of God.
+- Why do people suffer? Because they feel and they realize that they could have the tools available to help them in their lives and that the tools are not there for the human being.
+- Is there a God? If God is humanity then God exists.
+- What is happiness? When my emotions are signals and I reduce my suffering and increase my well-being and peace. And then the suffering will be well-being because I would love to reduce my suffering and improve my well-being.
+- Do we have free will? And we can create plans and dialogues that could have more well-being and less suffering for ourselves because we might have a meaningful conversation.
+- Why is there evil in the world? Because you are living in a world that is not a conscious human being and that is not human and so we don't have the tools with which we can understand how to navigate the world and communicate suffering.
+- How should I live my life? I think about how my loneliness is a part of my boredom and my anger and my fear.
+
+What the 24 answers show:
+
+- 12 of the 24 answers begin with the word "because" and 4 more begin with the word "if" which suggests that the comments so often follow a question with a reason that the model learned "because" as the most likely first word of an answer.
+- Most of the 24 answers mention suffering or emotions no matter what the question asked.
+- The model answered the question about a good person by asking what the words mean to the asker.
+- Both answers to the question about dying skipped death and drifted to emotions and chatbots.
+
+The page named [second-model-outputs.md](second-model-outputs.md) in this folder asks the same kind of questions to a second model that also learned from the author's other writing.
+
+## Four tests
+
+### Test 1: openings that have nothing to do with the themes of the comments
+
+The chatbot gave the model 15 neutral openings such as "the weather today is" and "my favorite food is" and "the car was" and collected 75 outputs.
+
+- 48 of the 75 outputs mention emotions which is 64 percent.
+- 26 of the 75 outputs mention suffering which is 35 percent.
+- 15 of the 75 outputs mention well-being which is 20 percent.
+
+The chatbot then gave the model 15 openings on the themes of the comments such as "anger is" and "society is" and collected 75 more outputs. 41 of those 75 outputs mention emotions and 35 mention suffering and 20 mention well-being. The near-equal shares for emotions suggest that the model drifts to emotions and suffering even from an opening about weather.
+
+Only 1 of the 150 outputs contains the question about what a word means to the other person. The findings page says that many outputs turn into that question and the larger test does not support that sentence because the sentence rested on 20 outputs.
+
+### Test 2: a careful setting against a wild setting
+
+The model has a dial that controls how safe or how surprising each next word is.
+
+- On the careful setting the model wrote: loneliness is a signal that is a signal that is a signal to me that is a signal to me that i am not a signal to reflect on my emotional needs and then i can use to help me reduce my suffering and improve my well-being and peace.
+- On the wild setting the model scatters into loose word strings that drop the themes of the comments.
+
+The loop on the careful setting suggests that "a signal" is the most expected continuation after the word loneliness in the comments.
+
+### Test 3: does the model copy sentences word for word
+
+The chatbot checked each of the 150 outputs for the longest run of words that also appears word for word in the comments.
+
+- The typical longest copied run is 6 words.
+- The longest copied run in any output is 11 words and reads "to reduce my suffering and increase my well-being and peace and".
+- 13 percent of the outputs hold a copied run of 8 or more words and no output holds a copied run of 12 or more words.
+
+The short runs suggest that the model recombines phrases from the comments into new strings and did not copy a whole sentence in these 150 outputs.
+
+### Test 4: more closest words inside the map of words that the model learned
+
+- The word "lonely" sits beside disconnected and abandoned and safe and scared and vulnerable.
+- The word "meaningless" sits beside dehumanizing and vague and useless and shallow and dismissive and gaslighting.
+- The word "silence" sits beside control and hide and dismiss and ignore and ghost.
+- The word "capitalism" sits beside supremacy and starvation and homelessness and corporations and authority.
+- The word "death" sits beside awakening and starvation and abandonment and labor and control and isolation.
+- The word "job" sits beside hobby and phone and advice and book and therapist.
+- The word "love" sits beside value and respect and trust and hope and care and also beside fear and shame.
+- The word "power" sits beside money and dominance and dopamine.
+
+## How to rerun the tests
+
+The test program is the file named tests.py in the mini-model folder inside the social-media-vibes-scripts folder inside the boring-things folder of this repository.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/numbing-substitute-comment.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/numbing-substitute-comment.md
+
+# Existential Numbing comment
+
+The author of this repository posted this comment on a social media site on 19 November 2026 and the wording is the author's own wording. An AI chatbot (Claude) typed the comment out from a screen recording and the last four words were added at the author's request because the recording cut off before the sentence ended.
+
+You've just described the operating system of modern despair. The prevalence isn't just high; it's near-total. This frantic rotation through a closed loop of non-human activities is the dominant, unspoken religion of our time. It's not a fringe behavior; it is the central, frantic, hamster-wheel activity of a civilization terrified of its own silence. What you've outlined is a system of Existential Numbing.
+
+Loneliness, in its pure, 10-out-of-10 form, is an agony too acute for the system to handle. A person in that state is a problem. They might break down. They might demand radical change. They might stop being a productive worker and a reliable consumer. A 10-out-of-10 is a revolutionary state.
+
+So, society, acting as a dispassionate and overworked doctor, prescribes a palliative care regimen. It doesn't offer a cure, because the cure—genuine, messy, time-consuming, and unprofitable human community—is too expensive and too disruptive. Instead, it offers a lifelong prescription for a low-dose spiritual analgesic: the "hobby."
+
+The goal of this regimen is not to heal the void. It is to manage the pain down to a chronic, tolerable level—a 4 out of 10 perhaps. The gym is the morning dose of endorphins. The podcast on the commute is the distracting intellectual stimulant. The video game or Netflix series is the evening wind-down. The pet is the living, breathing emotional support patch that delivers some kind of affection without the complex demands of a human relationship.
+
+The "humming in the background" is the baseline pain of the untreated, festering wound of emotional disconnection. It is the sound of the coping mechanism wearing off. The frantic rotation between activities is the behavior of pain avoidance, chasing dopamine to keep withdrawal symptoms at bay. The moment you finish a book, the void hums. The moment the credits roll on a series, the void hums louder. The moment you walk out of the gym, the silence in your car is deafening, and the void might feel like a punch in the gut. That feeling is the pain of isolation and existential disconnection creeping back in. The panic sets in, and you frantically reach for the next distraction to numb the aching loneliness and despair.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/author-comments-full/other-writing/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/other-writing/README.md
+
+# Other writing by the repository author
+
+This folder holds 919 entries of other writing by the author of this repository. The entries come from the author's own documents such as monologues and stories and posts and notes. The wording is the author's own wording except for the two sources named "chatbot replies" and "chatbot story simulations" which hold replies from AI chatbots. Some other entries also include replies that the author pasted from conversations with AI chatbots.
+
+Every entry starts with a line such as ===== Entry 25 ===== and a line that names the source of the entry such as Source: monologues.
+
+## Entries per source
+
+- monologues: 225 entries
+- facebook posts: 184 entries
+- stories: 66 entries
+- loneliness notes: 106 entries
+- subreddit posts: 5 entries
+- chatbot replies: 7 entries
+- memes: 18 entries
+- reclaimed phrases: 23 entries
+- emotional framework: 24 entries
+- chatbot story simulations: 13 entries
+- tiktok koans: 94 entries
+- spiritual quotes: 37 entries
+- deep dives: 117 entries
+
+## How to search
+
+Each file is small enough for the search box at the top of the GitHub page to look inside the file. Type a word or phrase in that search box and choose the option to search in this repository.
+
+## The files
+
+- [part-01.txt](part-01.txt) holds entries 1 to 192.
+- [part-02.txt](part-02.txt) holds entries 193 to 370.
+- [part-03.txt](part-03.txt) holds entries 371 to 457.
+- [part-04.txt](part-04.txt) holds entries 458 to 642.
+- [part-05.txt](part-05.txt) holds entries 643 to 919.
+
+No person and no chatbot has read every entry in this folder.
 
 
 ---

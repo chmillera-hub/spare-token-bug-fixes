@@ -16,7 +16,7 @@ She'll look at the baby. She'll weigh him. She'll look at *you.* She'll show you
 
 And then she'll do the dishes. She'll run a rag around the bathroom. If you've got a two year old then she'll take him to the park. She'll make you a sandwich and she'll stand there till you eat it. When somebody comes to the door to see the baby then she'll look at your face and she'll go out there and say *not today.*
 
-There was a woman who said that she'd only cried one time and it was on the last day when the lady put on her coat.
+I could see somebody only crying one time and it'd be on the last day when the lady put on her coat.
 
 I don't think that it's the wash. It's that when you're turned all the way inside out then there's somebody standing there who isn't scared. You say *is this normal?* about forty times. It's *yes* and it's *yes* and it's *yes dear* and it's one time that it's *no* and she's got the phone in her hand.
 

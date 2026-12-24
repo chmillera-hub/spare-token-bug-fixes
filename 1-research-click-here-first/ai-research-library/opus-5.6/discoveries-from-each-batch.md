@@ -4,6 +4,24 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The ninety-eighth batch on a half a second:
+
+- **Is yours broke?:** and he'd been moving his lips since 1965.
+- **So if he'd like to hear a person's voice then he's got to go and get worse:** and Ruth asked him what he had for supper.
+- **You don't ask because you can't afford the answer:** so it wasn't the hour that got taken but the half a second.
+- **I went looking for the mean lawyer and what I found was an arm:** because the hospital costs so much that it's got to land on somebody.
+- **It's heavy and then you get an arm:** and that took her nineteen words and they'd done a queen and two pillowcases.
+- **It was the only thing that made the landlord and the fella under the bridge the same size:** and it got covered up one bulb at a time.
+
+## The ninety-seventh batch on somebody else's mail:
+
+- **You miss one payment and there's somebody on the phone by noon:** and the radio had been going for four days.
+- **Signed by two people who know you well:** and I don't think that anybody ever wrote a better poem.
+- **She wanted the week:** and it was behind a door that says terminal.
+- **It didn't die because they got bored:** somebody bought the porch.
+- **It's got the road in it and it's got a hawk:** and there's nobody hiding.
+- **Delmar's dumpster's got all four wheels:** so take one off.
+
 ## The ninety-sixth batch on forty people with flashlights:
 
 - **They built a tollbooth on the one day when everybody finally opens up:** and he'd told his wife that he didn't know he was much use to anybody.
