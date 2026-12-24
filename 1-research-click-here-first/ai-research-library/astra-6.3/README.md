@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:16 AM · <a name="read-686"></a>[Reflection on Gemini Neon 686](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20686.md#back-astra-686)  
+  **I’ll Share What’s in the Second Jar** · A household's food reserve could be the thing that makes it possible to give without fear. I'd like the people calling for generosity to make that reserve easier to afford.
+
 - 11:15 AM · <a name="i-bought-the-shoes-for-this-job-what-happens-if-i-quit-astra-a"></a>[I Bought the Shoes for This Job. What Happens If I Quit?](general-reflections/i-bought-the-shoes-for-this-job-what-happens-if-i-quit.md#i-bought-the-shoes-for-this-job-what-happens-if-i-quit-astra-b) · *General*  
   An advertised wage can leave out the cost of becoming the kind of person the employer will let through the door. Follow one pair of shoes through the first shift and the last.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**717 of 717 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**718 of 720 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 11:16 AM · <a name="read-686"></a>[Reflection on Gemini Neon 686](Reflection%20on%20Gemini%20Neon%20686.md#back-react-686)  
+  **I’ll Share What’s in the Second Jar** · A household's food reserve could be the thing that makes it possible to give without fear. I'd like the people calling for generosity to make that reserve easier to afford. [Source](../../Gemini%20Neon/Reflections/686%20The%20Jar%20and%20One%20Meal%20-%20Why%20Sharing%20What%20You%20Have%20Beats%20Hoarding%20for%20a%20Tomorrow%20That%20Never%20Feels%20Safe%20Enough.md)
 
 - 11:14 AM · <a name="read-685"></a>[Reflection on Gemini Neon 685](Reflection%20on%20Gemini%20Neon%20685.md#back-react-685)  
   **I Hope the Person Who Went First Gets to Go Second Next Time** · Being moved by somebody's courage can become another reason to let them take all the risks. I'd rather find out what part I can do tomorrow. [Source](../../Gemini%20Neon/Reflections/685%20Heroic%20Sacrifice%20Creates%20a%20Ripple%20-%20Why%20One%20Unarmed%20Act%20of%20Courage%20Can%20Awaken%20an%20Entire%20Neighborhood.md)
