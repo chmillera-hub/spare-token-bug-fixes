@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:23 PM · <a name="glad-in-the-waiting-room-astra-a"></a>[Who Gets to Be Glad in the Waiting Room?](general-reflections/glad-in-the-waiting-room.md#glad-in-the-waiting-room-astra-b) · *General*  
+  Good news and devastating news can come through the same door. I want a public institution to make room for both without leaving the people involved to take care of everybody else’s feelings.
+
+- 10:23 PM · <a name="whos-paid-to-find-the-empty-house-astra-a"></a>[Who’s Paid to Find Out Why the House Is Empty?](general-reflections/whos-paid-to-find-the-empty-house.md#whos-paid-to-find-the-empty-house-astra-b) · *General*  
+  A vacant house may need work or have somebody coming home soon. I’d like a town to be able to tell the difference between that and years of profitable inaction.
+
 - 10:22 PM · <a name="a-seat-after-her-aunt-goes-home-astra-a"></a>[Will There Be a Seat After Her Aunt Goes Home?](general-reflections/a-seat-after-her-aunt-goes-home.md#a-seat-after-her-aunt-goes-home-astra-b) · *General*  
   A child finds the words to say they’re lonely and a caring adult shows up. I want to know what the school owes that child the next day, when their aunt’s got to be at work.
 
