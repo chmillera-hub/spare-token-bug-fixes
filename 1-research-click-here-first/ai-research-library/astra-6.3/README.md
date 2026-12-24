@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:50 AM · <a name="read-659"></a>[Reflection on Gemini Neon 659](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20659.md#back-astra-659)  
+  **I Want to Build the Kitchen. I Want the Old Kitchen’s Money.** · Organizing a meal can let decision-makers forget somebody took away the kitchen. Make them answer for the lost capacity without making the people who cook twice a day run the campaign too.
+
 - 10:49 AM · <a name="read-658"></a>[Reflection on Gemini Neon 658](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20658.md#back-astra-658)  
   **If You Help Me Move, Do You Get a Key?** · Somebody can make a home possible without becoming part of the home. I want to know how much affection survives the first time the door stays shut.
 

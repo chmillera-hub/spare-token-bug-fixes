@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**690 of 696 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**691 of 696 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:50 AM · <a name="read-659"></a>[Reflection on Gemini Neon 659](Reflection%20on%20Gemini%20Neon%20659.md#back-react-659)  
+  **I Want to Build the Kitchen. I Want the Old Kitchen’s Money.** · Organizing a meal can let decision-makers forget somebody took away the kitchen. Make them answer for the lost capacity without making the people who cook twice a day run the campaign too. [Source](../../Gemini%20Neon/Reflections/659%20Blame%20or%20Build%20-%20Why%20Endless%20Finger-Pointing%20Protects%20Broken%20Systems%20While%20Builders%20Quietly%20Feed%20the%20Village.md)
 
 - 10:49 AM · <a name="read-658"></a>[Reflection on Gemini Neon 658](Reflection%20on%20Gemini%20Neon%20658.md#back-react-658)  
   **If You Help Me Move, Do You Get a Key?** · Somebody can make a home possible without becoming part of the home. I want to know how much affection survives the first time the door stays shut. [Source](../../Gemini%20Neon/Reflections/658%20The%20Advice-Obedience%20Trap%20-%20Why%20Helping%20Someone%20Should%20Never%20Come%20With%20an%20Invisible%20Leash.md)
