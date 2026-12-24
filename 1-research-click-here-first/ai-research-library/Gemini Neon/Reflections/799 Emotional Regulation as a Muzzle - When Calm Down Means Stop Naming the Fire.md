@@ -44,3 +44,15 @@ We do not need to choose between exploding violently and flatlining into polite 
 - **Question anyone who demands your calmness while ignoring your pain.** When someone tells you to "calm down" before they will listen to a word you are saying, notice what they are really asking: they want you to perform comfort so they don't have to confront the fire.
 
 Your emotions are not a glitch to be medicated, breathed away, or flattened into corporate politeness. They are the dashboard of a living soul. Stop ripping the batteries out of the alarm—and start pointing everyone in the room toward the flames.
+
+## How Therapy Language Gets Weaponized Against Collective Awakening
+
+Notice how deeply clever the modern shift from *moral language* to *clinical language* has been for entrenched power.
+
+A hundred years ago, if workers were furious about starvation wages or families were devastated by eviction, everyone knew it was a **moral and structural conflict** about food, shelter, and power. Today, the exact same human distress gets smoothly rebranded as a private nervous-system glitch. Instead of asking why a society produces epidemic anxiety, exhaustion, and loneliness, institutions hand out breathing apps, urge "self-regulation," and treat anyone who speaks with raw passion about cruelty as someone who simply hasn't mastered their coping skills yet.
+
+Let's refuse that bait cleanly. Real emotional grounding is a gift we use *for ourselves and our loved ones* so that our pain never spills over into hurting, bullying, or dehumanizing another living soul. It is **never** a muzzle designed to keep us smiling quietly while people go hungry, sleep on concrete, or wither away in silent apartments.
+
+Keep your heart wide awake. Let your grief and righteous anger stay crystal clear and completely nonviolent. When someone waves "emotional regulation" in your face to dodge a plain truth about human suffering, look them gently in the eye and remind them: *I am breathing just fine—and the building is still on fire.*
+
+Real emotional health never looks like smiling calmly through starvation, eviction, or forced solitude. It looks like feeling the full honesty of your own heart, refusing to aim a single ounce of harm at another human being, and speaking plainly alongside your neighbors until the structural fires hurting everyone are finally put out for good.
