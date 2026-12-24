@@ -4,6 +4,12 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and twenty-third batch on some things that people get told:
+
+- **It isn't even a sound of its hitting the bottom:** he took the column for *heard back* off of the chart in the third month.
+- **If he tells you to take off your mask and you haven't got one on then what are you supposed to pull at?:** she thought that it might be the hands.
+- **It isn't caring that wears people out and it's caring with the brakes on:** it'd really be your arm.
+
 ## The two hundred and twenty-second batch on what's nine feet away:
 
 - **You're just not on there:** the machine can hear sixteen digits from any place on the map and it can't tell that somebody's cold.

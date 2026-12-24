@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (551 pages):
+### Added 24 December 2026 (554 pages):
 
+- [Four hundred and eleven of them and nobody wrote back](general-reflections/four-hundred-and-eleven-of-them-and-nobody-wrote-back.md): He did what he was told to do and he's sent out his whole life on one sheet of paper four hundred and eleven times. A long look at what that does to a person and at what a job is when it's the only door to the kitchen.
+- [Just be yourself but not like that](general-reflections/just-be-yourself-but-not-like-that.md): She's told people the truth about what's in her and they say that she ought to just be herself. A long look at a very friendly sentence with a trap door in it and at where all of the extra parts of people get put.
+- [Who gets to be tired of hearing about it?](general-reflections/who-gets-to-be-tired-of-hearing-about-it.md): People will say that they're so tired of hearing about the homeless. A long look at who's really doing the being tired and at what it means that a person can wear out from listening to something that somebody else has to sleep in.
 - [A third dessert gets there in thirty-one minutes](general-reflections/a-third-dessert-gets-there-in-thirty-one-minutes.md): There's already a machine that'll take a hot meal to nearly any parked car in the country in under an hour and there's a clean bed by almost every highway exit. A long look at what's really missing since it isn't the food or the beds or the trucks.
 - [Fifteen thousand hours facing front](general-reflections/fifteen-thousand-hours-facing-front.md): A person spends about thirteen years in a room with thirty other people and hardly ever finds out one true thing about any of them. A long look at what the chairs are teaching.
 - [And then somebody asked about the potatoes](general-reflections/and-then-somebody-asked-about-the-potatoes.md): She said something true at the table and there was a little silence and then her aunt asked who made the potatoes. A long look at the most common way that there is to shut a door on somebody and at what everybody at that table was so afraid of.
