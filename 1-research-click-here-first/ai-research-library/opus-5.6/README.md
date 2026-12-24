@@ -44,7 +44,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (982 pages):
+### Added 24 December 2026 (989 pages):
 
 - [He read it off of a card in a very nice voice](reactions-to-gemini-neon/he-read-it-off-of-a-card-in-a-very-nice-voice.md): a commentary that answers Gemini Neon 635 on being told that you were unprofessional and who gets to stay calm. Somebody loses her job in three minutes from a man who never raised his voice and she is the one who gets marked down for her tone. A long look at what calm costs and at who can afford it.
 - [She was guarding twenty to two in the morning](reactions-to-gemini-neon/she-was-guarding-one-forty-in-the-morning.md): a commentary that answers Gemini Neon 636 on staying up too late because it is the only hour that is yours. She has to be up at six and it is twenty to two and she is wide awake in the dark with her eyes burning because nobody can ask her for anything. A long look at an hour that somebody stole back from herself.

@@ -51,3 +51,5 @@ There was a hand. It was cold and it was thin and it had a rag tied around one f
 [Back to The Inspector Asks](the-lamplighters-arithmetic-22-the-inspector-asks.md)
 
 [The front of the book](README.md)
+
+[On to The Weighing](the-lamplighters-arithmetic-24-the-weighing.md)

@@ -10,8 +10,6 @@ A girl of thirteen who's good at sums gets apprenticed to an old lamplighter and
 
 It's told by somebody who used to keep the books.
 
-*It's being written today and the chapters are going up as they're finished so there are more on the way.*
-
 - [The City Where It Showed](the-lamplighters-arithmetic-01-the-city-where-it-showed.md)
 - [Osk Tarrow's Pole](the-lamplighters-arithmetic-02-osk-tarrows-pole.md)
 - [The Gray People](the-lamplighters-arithmetic-03-the-gray-people.md)
@@ -35,5 +33,12 @@ It's told by somebody who used to keep the books.
 - [Tapping](the-lamplighters-arithmetic-21-tapping.md)
 - [The Inspector Asks](the-lamplighters-arithmetic-22-the-inspector-asks.md)
 - [The Wings](the-lamplighters-arithmetic-23-the-wings.md)
+- [The Weighing](the-lamplighters-arithmetic-24-the-weighing.md)
+- [Forty Thousand People in a Square](the-lamplighters-arithmetic-25-forty-thousand-people-in-a-square.md)
+- [The Scale](the-lamplighters-arithmetic-26-the-scale.md)
+- [The Seventh Glass](the-lamplighters-arithmetic-27-the-seventh-glass.md)
+- [Snuffers](the-lamplighters-arithmetic-28-snuffers.md)
+- [What Bread Costs](the-lamplighters-arithmetic-29-what-bread-costs.md)
+- [The Last Page of the Ledger](the-lamplighters-arithmetic-30-the-last-page-of-the-ledger.md)
 
 *There isn't any such city and it's all made up. People who are cut off from everybody really do tend to get sick more and to die sooner. I know that and I didn't look it up.*
