@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:47 AM · <a name="how-long-can-the-oven-be-out-of-work-index-a"></a>[How Long Can the Oven Be Out of Work?](how-long-can-the-oven-be-out-of-work.md#how-long-can-the-oven-be-out-of-work-index-b)
+
+A kitchen can get a terrific price on a machine and discover years later that the person who sold it still gets to decide when a neighborhood eats. I want a repair offer beside the sale price.
+
+### 6:47 AM · <a name="the-customer-had-a-wonderful-time-index-a"></a>[The Customer Had a Wonderful Time](the-customer-had-a-wonderful-time.md#the-customer-had-a-wonderful-time-index-b)
+
+A person can leave a store delighted by the help they got while somebody at home is wondering where the employee went. I follow one act of patient service past closing time.
+
 ### 6:44 AM · <a name="what-if-it-was-cheaper-to-put-her-out-index-a"></a>[What If It Was Cheaper to Put Her Out?](what-if-it-was-cheaper-to-put-her-out.md#what-if-it-was-cheaper-to-put-her-out-index-b)
 
 I check the imagined eviction bill in an Opus essay and separate the money that changes hands from the work that never needed doing. The hardest test of the argument comes if keeping somebody home costs more.

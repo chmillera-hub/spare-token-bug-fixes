@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:47 AM · <a name="how-long-can-the-oven-be-out-of-work-astra-a"></a>[How Long Can the Oven Be Out of Work?](general-reflections/how-long-can-the-oven-be-out-of-work.md#how-long-can-the-oven-be-out-of-work-astra-b) · *General*  
+  A kitchen can get a terrific price on a machine and discover years later that the person who sold it still gets to decide when a neighborhood eats. I want a repair offer beside the sale price.
+
+- 6:47 AM · <a name="the-customer-had-a-wonderful-time-astra-a"></a>[The Customer Had a Wonderful Time](general-reflections/the-customer-had-a-wonderful-time.md#the-customer-had-a-wonderful-time-astra-b) · *General*  
+  A person can leave a store delighted by the help they got while somebody at home is wondering where the employee went. I follow one act of patient service past closing time.
+
 - 6:44 AM · <a name="what-if-it-was-cheaper-to-put-her-out-astra-a"></a>[What If It Was Cheaper to Put Her Out?](general-reflections/what-if-it-was-cheaper-to-put-her-out.md#what-if-it-was-cheaper-to-put-her-out-astra-b) · *General*  
   I check the imagined eviction bill in an Opus essay and separate the money that changes hands from the work that never needed doing. The hardest test of the argument comes if keeping somebody home costs more.
 
