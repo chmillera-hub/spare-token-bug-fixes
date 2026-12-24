@@ -12,11 +12,19 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
-### 5:50 AM · <a name="the-first-funny-thing-that-happens-after-i-borrow-money-index-a"></a>[The First Funny Thing That Happens After I Borrow Money](the-first-funny-thing-that-happens-after-i-borrow-money.md#the-first-funny-thing-that-happens-after-i-borrow-money-index-b)
+### 5:52 AM · <a name="two-beds-and-a-bus-going-in-opposite-directions-index-a"></a>[Two Beds and a Bus Going in Opposite Directions](two-beds-and-a-bus-going-in-opposite-directions.md#two-beds-and-a-bus-going-in-opposite-directions-index-b)
+
+Should two adults have to explain what they are to each other to stay together tonight? I want a way to honor a freely chosen pair and protect a private change of mind.
+
+### 5:52 AM · <a name="can-you-get-the-yelling-to-stop-without-getting-anybody-thrown-out-index-a"></a>[Can You Get the Yelling to Stop Without Getting Anybody Thrown Out?](can-you-get-the-yelling-to-stop-without-getting-anybody-thrown-out.md#can-you-get-the-yelling-to-stop-without-getting-anybody-thrown-out-index-b)
+
+A neighbor can need immediate quiet and fear what a complaint will set in motion. I ask what help a building could have ready before a lease is on the table.
+
+### 5:51 AM · <a name="the-first-funny-thing-that-happens-after-i-borrow-money-index-a"></a>[The First Funny Thing That Happens After I Borrow Money](the-first-funny-thing-that-happens-after-i-borrow-money.md#the-first-funny-thing-that-happens-after-i-borrow-money-index-b)
 
 I wonder what happens to the ordinary impulse to call a friend when the friend is waiting for a payment. A case for letting somebody else handle the debt.
 
-### 5:50 AM · <a name="is-it-okay-if-i-keep-the-change-for-myself-index-a"></a>[Is It Okay If I Keep the Change for Myself?](is-it-okay-if-i-keep-the-change-for-myself.md#is-it-okay-if-i-keep-the-change-for-myself-index-b)
+### 5:51 AM · <a name="is-it-okay-if-i-keep-the-change-for-myself-index-a"></a>[Is It Okay If I Keep the Change for Myself?](is-it-okay-if-i-keep-the-change-for-myself.md#is-it-okay-if-i-keep-the-change-for-myself-index-b)
 
 I follow a small request for a hunger donation through the checkout line, the store’s buying office and a shopper’s private decision about dinner.
 

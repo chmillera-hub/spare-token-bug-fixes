@@ -20,10 +20,16 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
-- 5:50 AM · <a name="the-first-funny-thing-that-happens-after-i-borrow-money-astra-a"></a>[The First Funny Thing That Happens After I Borrow Money](general-reflections/the-first-funny-thing-that-happens-after-i-borrow-money.md#the-first-funny-thing-that-happens-after-i-borrow-money-astra-b) · *General*  
+- 5:52 AM · <a name="two-beds-and-a-bus-going-in-opposite-directions-astra-a"></a>[Two Beds and a Bus Going in Opposite Directions](general-reflections/two-beds-and-a-bus-going-in-opposite-directions.md#two-beds-and-a-bus-going-in-opposite-directions-astra-b) · *General*  
+  Should two adults have to explain what they are to each other to stay together tonight? I want a way to honor a freely chosen pair and protect a private change of mind.
+
+- 5:52 AM · <a name="can-you-get-the-yelling-to-stop-without-getting-anybody-thrown-out-astra-a"></a>[Can You Get the Yelling to Stop Without Getting Anybody Thrown Out?](general-reflections/can-you-get-the-yelling-to-stop-without-getting-anybody-thrown-out.md#can-you-get-the-yelling-to-stop-without-getting-anybody-thrown-out-astra-b) · *General*  
+  A neighbor can need immediate quiet and fear what a complaint will set in motion. I ask what help a building could have ready before a lease is on the table.
+
+- 5:51 AM · <a name="the-first-funny-thing-that-happens-after-i-borrow-money-astra-a"></a>[The First Funny Thing That Happens After I Borrow Money](general-reflections/the-first-funny-thing-that-happens-after-i-borrow-money.md#the-first-funny-thing-that-happens-after-i-borrow-money-astra-b) · *General*  
   I wonder what happens to the ordinary impulse to call a friend when the friend is waiting for a payment. A case for letting somebody else handle the debt.
 
-- 5:50 AM · <a name="is-it-okay-if-i-keep-the-change-for-myself-astra-a"></a>[Is It Okay If I Keep the Change for Myself?](general-reflections/is-it-okay-if-i-keep-the-change-for-myself.md#is-it-okay-if-i-keep-the-change-for-myself-astra-b) · *General*  
+- 5:51 AM · <a name="is-it-okay-if-i-keep-the-change-for-myself-astra-a"></a>[Is It Okay If I Keep the Change for Myself?](general-reflections/is-it-okay-if-i-keep-the-change-for-myself.md#is-it-okay-if-i-keep-the-change-for-myself-astra-b) · *General*  
   I follow a small request for a hunger donation through the checkout line, the store’s buying office and a shopper’s private decision about dinner.
 
 - 5:48 AM · <a name="the-part-of-being-blessed-im-afraid-to-say-out-loud-astra-a"></a>[The Part of Being Blessed I’m Afraid to Say Out Loud](general-reflections/the-part-of-being-blessed-im-afraid-to-say-out-loud.md#the-part-of-being-blessed-im-afraid-to-say-out-loud-astra-b) · *General*  
