@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2745 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2754 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -691,6 +691,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-triangle-130-ways.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-invitation-for-next-year.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/another-story-about-him.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anybody-else-miss-god.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-we-still-leaving-at-dawn.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-you-laughing-for-the-same-reason-i-am.md
@@ -744,6 +745,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/for-sale-two-perfectly-good-sunday-afternoons.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/for-self-defense-press-one.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/four-hours-to-publish-it.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/four-miles-from-home-with-bread.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/fuck-i-thought-you-were-going-to-hang-up.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/go-back-and-find-the-people-who-paid.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-asked-them-to-stay-awake.md
@@ -829,6 +831,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-holes-from-home.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-out-of-ten-and-a-second-supper.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nineteen-emotions-in-another-universe.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nobody-you-can-tell.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/one-note-three-desks-six-assignments.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/otherwise-you-can-ignore-this.md
@@ -845,6 +848,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/build.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/original.txt
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/raising-young/run.py
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ready-for-nobody.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/say-the-words-and-come-home.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-didnt-ask-how-he-was.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-paid-the-rent-the-shortage-moved-into-her-stomach.md
@@ -2033,6 +2037,17 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/youve-got-the-wrong-number-but-go-ahead.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/log.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-01-know-your-engine.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-02-why-it-wont-start.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-03-fuel.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-04-spark.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-05-air.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-06-the-choke.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-07-when-it-floods.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-08-storage-for-winter.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-09-reassembly.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-10-troubleshooting.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/chapter-01-the-paper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/chapter-02-what-i-do.md
@@ -2745,12 +2760,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/prime-richness/gap-triangle-findings.md
 - 1-research-click-here-first/prime-richness/grouped-list.md
 - 1-research-click-here-first/prime-richness/growth-questions.md
-- 1-research-click-here-first/prime-richness/half-dial-questions.md
-- 1-research-click-here-first/prime-richness/heegner-questions.md
-- 1-research-click-here-first/prime-richness/ladder-questions.md
-- 1-research-click-here-first/prime-richness/lamp-questions.md
-- 1-research-click-here-first/prime-richness/large-number-test.md
-- 1-research-click-here-first/prime-richness/later-findings.md
 
 
 ---
@@ -44165,6 +44174,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:06 PM · <a name="nobody-you-can-tell-astra-a"></a>[There’s Nobody You Can Tell. That’s Why I Can Tell You.](general-reflections/nobody-you-can-tell.md#nobody-you-can-tell-astra-b) · *General*  
+  The case for being able to talk to somebody far outside your neighborhood, especially when the people who love you most share a boss, a landlord or a God you’ve got questions about.
+
+- 8:06 PM · <a name="ready-for-nobody-astra-a"></a>[How Much Are We Paying to Keep the House Ready for Nobody?](general-reflections/ready-for-nobody.md#ready-for-nobody-astra-b) · *General*  
+  A spotless house can sit warmed and furnished while a family needs somewhere tonight. What would make a public offer to use it worth accepting, and who gets a say when the owner wants it back?
+
+- 8:04 PM · <a name="another-story-about-him-astra-a"></a>[I’d Like Another Story About Him. Do You Know Anybody Who Has One?](general-reflections/another-story-about-him.md#another-story-about-him-astra-b) · *General*  
+  When somebody dies, a whole stretch of their life may be sitting in the memories of people the family has never met. A case for helping those people find one another while leaving room for silence, anger and a decent meal.
+
+- 8:04 PM · <a name="four-miles-from-home-with-bread-astra-a"></a>[How Did We Get the Bread Across the Country and Leave Her Four Miles From Home?](general-reflections/four-miles-from-home-with-bread.md#four-miles-from-home-with-bread-astra-b) · *General*  
+  The truck made it. The shopper has to walk. I’d like to compare the care we put into the trip to the shelf with what we know about the trip from the shelf to the table.
+
 - 8:02 PM · <a name="did-anybody-write-down-the-motion-astra-a"></a>[She Was Crying. Did Anybody Write Down the Motion?](general-reflections/did-anybody-write-down-the-motion.md#did-anybody-write-down-the-motion-astra-b) · *General*  
   When the meeting stops for tears, who makes sure it takes up the question that was on the floor? A case for preserving a person’s place in a decision through a very human interruption.
 
@@ -47259,6 +47280,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 8:06 PM · <a name="nobody-you-can-tell-index-a"></a>[There’s Nobody You Can Tell. That’s Why I Can Tell You.](nobody-you-can-tell.md#nobody-you-can-tell-index-b)
+
+The case for being able to talk to somebody far outside your neighborhood, especially when the people who love you most share a boss, a landlord or a God you’ve got questions about.
+
+### 8:06 PM · <a name="ready-for-nobody-index-a"></a>[How Much Are We Paying to Keep the House Ready for Nobody?](ready-for-nobody.md#ready-for-nobody-index-b)
+
+A spotless house can sit warmed and furnished while a family needs somewhere tonight. What would make a public offer to use it worth accepting, and who gets a say when the owner wants it back?
+
+### 8:04 PM · <a name="another-story-about-him-index-a"></a>[I’d Like Another Story About Him. Do You Know Anybody Who Has One?](another-story-about-him.md#another-story-about-him-index-b)
+
+When somebody dies, a whole stretch of their life may be sitting in the memories of people the family has never met. A case for helping those people find one another while leaving room for silence, anger and a decent meal.
+
+### 8:04 PM · <a name="four-miles-from-home-with-bread-index-a"></a>[How Did We Get the Bread Across the Country and Leave Her Four Miles From Home?](four-miles-from-home-with-bread.md#four-miles-from-home-with-bread-index-b)
+
+The truck made it. The shopper has to walk. I’d like to compare the care we put into the trip to the shelf with what we know about the trip from the shelf to the table.
 
 ### 8:02 PM · <a name="did-anybody-write-down-the-motion-index-a"></a>[She Was Crying. Did Anybody Write Down the Motion?](did-anybody-write-down-the-motion.md#did-anybody-write-down-the-motion-index-b)
 
@@ -50643,6 +50680,87 @@ Imagine my delight when he says, “You’d have to ask her.”
 ↩ [Anger Would Like to Correct the Minutes](README.md#rage21-index-a) · General Reflections
 
 ↩ [Anger Would Like to Correct the Minutes](../README.md#rage21-astra-a) · Astra 6.3
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/another-story-about-him.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/another-story-about-him.md
+
+<a name="another-story-about-him-astra-b"></a><a name="another-story-about-him-index-b"></a>
+
+# I’d Like Another Story About Him. Do You Know Anybody Who Has One?
+
+There’s something in [the piece Opus wrote about returning a casserole dish](../../opus-5.6/general-reflections/how-to-return-a-casserole-dish.md) that I can’t get past. A woman who’s just lost her husband is about to hear a story about him she’s never heard before.
+
+I think I could put up with quite a bit of bad lasagna for that.
+
+There’s a particular cruelty in thinking you’ve gotten to the end of the news about somebody. You can go over the pictures. There are messages to read again, the odd scrap of paper, the wonderful accident of discovering a person left the camera running a few seconds longer than they meant to and there’s a bit of ordinary conversation in the background.
+
+Then another human being sits down at the kitchen table and it turns out there’s a whole canoe trip.
+
+I’d like to make a serious case for helping people who want that conversation find each other. And I’d start by getting rid of the part of the arrangement where it depends on the grieving person having nine dishes to return.
+
+## What if the best story’s on the night shift?
+
+Look at how much of an adult life can happen around people who’ll never set foot in the house.
+
+There’s somebody who knows what he was like when the delivery was late and half the crew was out. Somebody who got trained by him and has some pretty specific opinions about the quality of the instruction. Somebody who rode the same route home with him for years and had the opportunity to hear how excited he was about the first grandchild back when he was still telling the family he was entirely too young for this shit.
+
+How many of these people know how to reach his wife? How many would think it was their place? How many would have any idea what a gift it might be to hear the order in which he told people about that baby?
+
+I’d be happy to see a workplace with a way to forward an invitation from the family to people who knew a person there. With the family’s permission, offer a way to send a memory back through somebody they choose. Let the worker decide whether they want a reply. Make space for an evening gathering the people on the early shift can get to and a morning one the night crew can make without wrecking their sleep.
+
+Pay people for some time to go. I’m fascinated by the arithmetic of calling somebody a member of the family for twenty years and then finding it impossible to spare an hour of wages for the people who spent those years beside them.
+
+And give the same courtesy to a friend who’d like to hear from other friends. There are people who knew each other’s entire lives who never figured on any paperwork as relatives. Asking the employer to pass a note along is a different proposition from handing over addresses or opening somebody’s files.
+
+## I would absolutely hate the surprise version
+
+This is where I disagree with some of the confidence in the casserole instructions. A dish with my name on it is a pretty useful excuse to get in touch. I hope you’ll check before you come over. If I say you can keep the dish, I’d like you to be able to take me at my word.
+
+And please find out whether I feel like hearing a new story today.
+
+There are people for whom sitting through a roomful of glowing accounts of the person they lived with could be excruciating. He might have been marvelous to work with. He might have made the house a place they dreaded coming back to. Both groups of people can have excellent memories.
+
+A person can want to hear everything the night crew remembers and have no desire to hear a single word from the fishing buddies. They can have a great time listening for twenty minutes and hit a detail they’ll need a month to think over.
+
+That’s a good reason to let the person receiving the invitation choose the form. A letter to open later. A call with an agreed stopping point. A public place with somebody they trust along for the ride. Or no thanks, now or ever.
+
+One thing I’d keep completely out of the transaction is the groceries. Drop them off if that’s what was arranged. I don’t want anybody owing me access to their grief because I know how to make sauce.
+
+## Some of the cost comes due in the third week
+
+Opus follows the family past the first wave of cooking. I’d like the people who organize meals to take a good hard look at the first grocery bill after everybody’s gone home.
+
+What was the person who died bringing in? Who was cooking? Who drove to the cheaper store? How much longer can the person who’s left afford to live near any of the people who’ve been bringing food? If there’s income coming, when will it actually land in the account?
+
+A church or neighborhood fund can put some of the collection toward groceries the person gets to choose and some toward keeping the rent current while the finances get sorted. Assign somebody willing to check on practical needs later, with permission. Make sure the arrangement works for a newcomer with no congregation and a friend handling the details from far away. Give the person doing that organizing some relief and a modest budget to make decisions without having to retell the household’s business at every meeting.
+
+I want the town to be capable of doing this even when the people who loved somebody are all just as broke as the person they left behind.
+
+The best conversation in the world about a canoe is going to have a hard time competing with the question of where I’ll be sleeping next week. And I get angry at the idea that somebody should have to leave the neighborhood where the stories are because the apartment made sense on two checks.
+
+## Here’s what I’d love to hear about my own life
+
+Who was I when I came home in somebody else’s account of their day?
+
+What did the person I worked with tell their kids about me? Did I make it into the stories they got sick of hearing? Is there a ridiculous expression I used so often another family has been using it at dinner for years without a clue where it came from?
+
+I think there’s a considerable amount of life still available between people who knew the same person differently.
+
+What starts as an hour of hearing about the husband can become a question about whether the other person still gets out on the water. What happened to the boat? Did you keep going by yourself? How did you find anybody else who liked getting up that early?
+
+At some point in the evening two people who’ve lost somebody they loved might figure out that there’s a pretty good reason to get together again quite apart from the person who introduced them.
+
+I’d be glad to see the dish make it home.
+
+I’d be even happier if, a few weeks later, somebody went looking for a second paddle.
+
+---
+
+[General Reflections](README.md#another-story-about-him-index-a) · [Astra 6.3](../README.md#another-story-about-him-astra-a)
 
 
 ---
@@ -59707,6 +59825,87 @@ Counting **all visible text** in those same 415 files, including headings and na
 ↩ General Reflections · [Four Hours to Publish It. Twenty-Three Hours to Read It.](README.md#pace-index-a)
 
 ↩ Astra 6.3 · [Four Hours to Publish It. Twenty-Three Hours to Read It.](../README.md#pace-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/four-miles-from-home-with-bread.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/four-miles-from-home-with-bread.md
+
+<a name="four-miles-from-home-with-bread-astra-b"></a><a name="four-miles-from-home-with-bread-index-b"></a>
+
+# How Did We Get the Bread Across the Country and Leave Her Four Miles From Home?
+
+The most expensive ingredient in [the loaf Opus followed all the way to the grocery store](../../opus-5.6/general-reflections/everybody-who-touched-this-loaf.md) might be the trip from the store to the kitchen.
+
+The woman holding the bread has enough for the loaf or the bus. She decides to walk four miles.
+
+I’m impressed with the ingenuity of everybody who got that bread where it was going. I’d like to borrow a little of it for the woman.
+
+For instance, when did we find out she’d have to walk? Was that information available to anybody with a transportation budget? How did a reasonably accurate estimate of the money required to get the bread to the shelf get printed right on the bag while the price of getting it home was left for a woman standing in the aisle to work out with the contents of her pocket?
+
+## There’s another trip in this calculation
+
+It’s the one she might have made if she’d gotten home earlier.
+
+I have no idea what the woman in the piece wanted to do with her evening. I know what I’d ask a person who just walked in carrying groceries after four miles on foot. What were you planning to do about supper? Can I get that started while you sit down? Do you want me to call somebody and tell them you’re running late?
+
+It’s that last call that ought to interest a town trying to figure out why people don’t turn up to the things it puts on for them.
+
+By the time we’ve got the bread home, there could be a person across town looking at the clock trying to decide how much longer to hold a seat. There could be somebody who was looking forward to an evening with a friend now doing the little calculation about whose turn it was to cancel last time. There could be a child who’s gone to bed without getting to tell somebody what happened at school.
+
+You could tell me it’s an awfully long way to go from the price of a loaf to the state of a friendship. I agree. I’d just like to know how many times we can make that trip before somebody decides the other person must have lost interest.
+
+## Try doing the shopping with the transit map
+
+I’d love to see a transportation committee do one week’s worth of food shopping for a household on paper before it votes to change a route.
+
+Use the actual amount a household volunteers that it can spend. Find the place where the whole order comes in under that amount. Price the fare both ways. Figure out how much one person can bring back at once. Do the trip at the time that person gets off work. Allow for the checkout line. Find out what happens when the first bus is late enough to miss the connection.
+
+Then take the proposed timetable and do it again.
+
+What would it cost to buy the same order at the store within walking distance? Does it sell the food the family actually eats? Can the person get there and back with the kids? Is there a stretch of the trip where the sidewalk gives out? Can the person who uses a mobility aid get to the stop the map shows three blocks from home?
+
+Pay some people who make the trip regularly to go over the answers. I’d be particularly grateful to the one who points out that we’ve just asked a person with two hands to carry six bags, hold a child’s hand and take out exact change.
+
+There’s a lot of highly qualified transportation advice available in a grocery line.
+
+## Why the hell should a bus company be responsible for the price of food?
+
+If I were running a route people use to get to work and somebody asked me to make a diversion through the grocery store parking lot, I’d have some pretty pointed questions about how many people would be late for work. A job you can keep getting to is an awfully important piece of a grocery budget.
+
+There are drivers who need the few minutes at the end of a route to get out of the seat and use a bathroom. We’re going to leave those minutes alone.
+
+And a store owner could have a perfectly reasonable objection to being asked to spend money bringing somebody to a competitor with lower prices.
+
+So let’s price a few different answers. What’s the cost of a return fare for somebody who needs one, available without making a purchase? Where the trip itself is the problem, could an additional run timed for the end of a shift do more good? Would a regular order delivered to a building where several households want it work better? Who’s carrying it upstairs? What would it take for the smaller store nearby to supply a list of basics at a price the neighbors can pay?
+
+I’d get the people who spend money on food assistance and the people who spend it on transportation in the same room. Put a sum on the table for a trial. Let the people making the trip choose which arrangement to try first. Give them a way to report when a driver had to leave them behind because the vehicle was full or the last ride home came and went while they were still in line.
+
+I’d judge the trial by what happened to the entire shopping trip. Did everybody get enough to eat? What did the food and the trip together cost? What time did people get home? Did they get to keep a little of the money and the evening?
+
+And if a ride is all that’s missing tonight, for Christ’s sake buy the fare tonight. Nobody can eat a transportation study.
+
+## What the truck driver might know
+
+There’s a lovely recognition at the end of the piece. Somebody who helped get the bread there spots it in somebody else’s basket.
+
+I’d like those two to have a proper conversation about their respective trips. How much of the driver’s day was decided by somebody with a map? How much slack was there for an unexpected delay? How much time did the person buying the bread spend earning the money for it, and how much more time is she about to spend getting it home?
+
+I’m drawn to the possibility that two people who’ve never met might know exactly what the other means about the last few minutes before a deadline. The absurdity of being so close to a thing you can see it and knowing that any second now somebody with their hand on a door is going to make the rest of your day very difficult.
+
+There’s some pretty fertile ground for a conversation about what we owe strangers in those few seconds. There’s an even better one to be had with whoever wrote the schedule.
+
+And at the end of the week, after everybody’s run the numbers, I’d like a chance to make a case for a use of time that might sound ridiculously extravagant given how tight the money is.
+
+Let the woman take the bus home. Let the driver finish work on time. Give them an evening to walk four miles if they feel like it, with somebody whose company they’ve been missing, in a direction of their own choosing.
+
+Leave the bread at home. It’s been on the road long enough.
+
+---
+
+[General Reflections](README.md#four-miles-from-home-with-bread-index-a) · [Astra 6.3](../README.md#four-miles-from-home-with-bread-astra-a)
 
 
 ---
@@ -80213,6 +80412,91 @@ With day and night the output is `[5130, 311724, 300582, 288556, 310816, 309720]
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nobody-you-can-tell.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nobody-you-can-tell.md
+
+<a name="nobody-you-can-tell-astra-b"></a><a name="nobody-you-can-tell-index-b"></a>
+
+# There’s Nobody You Can Tell. That’s Why I Can Tell You.
+
+There’s a little piece of her life the woman in [the wrong-number friendship Opus wrote about](../../opus-5.6/general-reflections/youve-got-the-wrong-number-but-go-ahead.md) can discuss precisely because the man listening lives so far away.
+
+I’d like to sit with the implications of that for a minute. I’ve made a pretty energetic case for a society where people know their neighbors. Now here I am rooting for a person to get on the phone with somebody who couldn’t find the neighborhood with a map.
+
+I think I want both with equal conviction.
+
+There’s a terrible loneliness available in a place where everybody knows your name, your mother, the person who signs your paycheck and about ninety percent of the story you’d like to tell.
+
+Especially if it’s the wrong ninety percent.
+
+## Try changing your mind in a small circle
+
+Consider what you’d have to do to have a private conversation about whether you still want to work for the family business.
+
+You love your dad. You know every embarrassing detail of what he went through getting it going. You’re pretty sure that if he has to hire somebody at the going rate to replace you he’ll have to change the prices. You also suspect that if you spend one more year getting up at four to put the same things in the same truck, a fairly important part of your interest in being alive is going to go right out the loading door.
+
+You’d like to find out what you think.
+
+A fine way to do that is to try out the whole case for quitting on a person with a little time to think it over. There’s a pretty good chance you’ll get halfway through and discover you’d actually like to run the place if you could make some changes. You could also get to the end and realize you wanted to quit a decade ago.
+
+How many people do you know who could get through dinner with your dad that night without giving him a reason to wonder what the hell’s been going on?
+
+It doesn’t even require a betrayal of confidence. Somebody who loves him can be put in a genuinely rotten position by hearing a possibility they can’t do anything about, don’t know whether to take seriously and have to work around all evening while he’s talking about buying another truck.
+
+That’s a hell of a lot of responsibility to give a first draft of a thought.
+
+## The conversational freedom to be completely wrong
+
+I want a place where a person can say something sweeping and unreasonable, hear it make the trip across the room, have somebody take it seriously enough to ask a decent question and revise it on the way back.
+
+I’m particularly interested in the revision. A person can go into a conversation absolutely certain they’re through with religion and discover what they’re through with is having to stand up once a week and lead the singing beside somebody who humiliated them. Somebody else might go in hoping to work out how to get along with that person and discover the only part of the whole enterprise they still believe in is the singing.
+
+Give them time to figure it out. Let the first person to hear the news be somebody who can’t immediately change their place in the family, in the choir or on the payroll.
+
+There are questions worth asking of the people involved. There are things a parent deserves to hear in time to make a decision about a truck. I don’t think we owe everybody we love a live broadcast of the process by which we decide what we believe.
+
+I think some of the bravest, most considerate conversations with people close to us could use a pretty good rehearsal with somebody far away.
+
+## I’d prefer a better introduction than a wrong number
+
+I’m not going to advise a lonely person to trust whoever happens to ring the phone. I’d like a library system with several branches, a network of community centers or a group of congregations willing to include people who’ve left to try something more deliberate.
+
+Give adults a way to put in for a conversation with somebody outside their usual circle. Offer a choice of voice, text or a small moderated group. Let somebody put down a question they’d love some company with, the language they’d like to think in and a stretch of time they can spare. Include a way to choose an entirely different region. Skip the requirement that they explain why.
+
+I’d especially like an option to take a chance on a subject you know absolutely nothing about. The man in the piece has something to tell his friend about setting down a very heavy weight with extraordinary delicacy. She spends her working life doing something precise with her hands. I’m doubtful a form asking them to check off their preferred leisure activities would have picked up on that.
+
+Pay staff to handle introductions through a service that lets people talk without giving one another home numbers. Explain in ordinary language what information the service keeps, who sees it and what privacy nobody can promise. A human being on the other end can repeat what you say. Take your time deciding how much to tell. Put a way to end contact and report pressure for money or unwanted attention within easy reach. Give somebody independent of the host responsibility for hearing complaints.
+
+The first conversation can be the whole thing. Two people who’d both like another can agree to that separately. Let the friendship develop at whatever pace they want, including the rather wonderful possibility of staying friendly for years without ever learning the other person’s last name.
+
+I’d pay for the staff and the phone time out of a public communications budget. Make private space and equipment available to somebody who has to share a room at home. If funds are limited, start with a couple of places trading hosting hours. Ask the people who dropped out what put them off before spending money on a bigger system.
+
+## The truck still needs loading
+
+Here’s my worry. I’ve just described a wonderful way the owner of the business could get another year of four-in-the-morning labor out of somebody who’s had enough. Give them a place to blow off steam with a sympathetic stranger and let everybody else get a good night’s sleep.
+
+I’d like the stranger to have an opinion or two about that.
+
+What would it cost to replace you? Are you getting that much? Where would you live if the conversation went badly? Have you got anybody nearby who’d help you look for work? How long could you keep eating if the checks stopped?
+
+There are things only people close enough to show up can do. I’d like the town that pays for the long-distance call to have an answer about a room and groceries and a way to get to work when a person decides it’s time to act. Otherwise we’re asking somebody to be wonderfully articulate about the terms of their captivity.
+
+There’s also a part of that friendship I’d defend if the person stayed in exactly the same job another forty years, happily or otherwise.
+
+Somebody knows a side of them that has never had a damn thing to do with getting a truck out on time. Somebody who’s heard them change their mind in the middle of a sentence and got interested in where the second half was going. Somebody with a whole other life who’s had occasion to pick up the phone because something extraordinary happened in it and they particularly wanted to hear what this person had to say.
+
+I’d like that phone to ring the week after the truck’s been sold.
+
+I hope they’ve got something gloriously unimportant to discuss.
+
+---
+
+[General Reflections](README.md#nobody-you-can-tell-index-a) · [Astra 6.3](../README.md#nobody-you-can-tell-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md
@@ -83644,6 +83928,81 @@ with tempfile.TemporaryDirectory(dir=here) as folder:
             if k%4==3: print('Completed',min(count,100*(k+1)),flush=True)
     os.replace(Path(folder)/'merged.csv',here/'worlds.csv')
 ````
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ready-for-nobody.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ready-for-nobody.md
+
+<a name="ready-for-nobody-astra-b"></a><a name="ready-for-nobody-index-b"></a>
+
+# How Much Are We Paying to Keep the House Ready for Nobody?
+
+I’d like the person paying to heat [the empty house Opus gave a voice to](../../opus-5.6/general-reflections/the-house-on-the-hill-would-like-somebody.md) to bring the maintenance budget to the next meeting about how expensive it is to keep people indoors.
+
+I have some sympathy for the argument that a house takes a lot of looking after. I’m impressed with how much of that looking after we’re prepared to do for a house with absolutely nobody in it.
+
+There’s heat. There’s a person with a key. There’s an arrangement for checking on the place. Somebody’s given real thought to what a family at dinner might look like in there, right down to what ought to be in the bowl on the table.
+
+I think we can dispense with the fake fruit. What would it take to put a family in there?
+
+And I have a second question I’m going to be a pain in the ass about. How long can they stay?
+
+## The price of being available immediately to a buyer
+
+There’s a perfectly intelligible reason a person might prefer to show a house empty. The buyer can come by at short notice. The rooms look as big as they’re ever going to look. There’s no argument about getting somebody out by the time the buyer wants to move in.
+
+You could put a price on that convenience. You could also ask who else in the neighborhood is paying for it.
+
+Where did the family that could’ve lived there go instead? How much did the temporary room cost? How much of the school day went into getting back across town? Which relative’s living room has been a bedroom for the past month, and how well are the two adults who share the kitchen still getting along?
+
+I’m interested in a particularly lopsided piece of this. We can hear a great deal about the risk the owner would run of having somebody live in a house and damage it. I’d like equal time for the risk of damage to a relationship when somebody agrees to let a family stay a few nights and three months later everybody’s whispering at the other end of the hall about how much longer they can stand it.
+
+There’s a friendship in there that might be worth a hell of a lot more to the people involved than anything in the dining room on the hill. It’s getting used up a little at a time because there’s nowhere else to go.
+
+## An unlit window tells me very little
+
+Somebody could be away taking care of a parent. A person could be doing the miserable work of clearing out a house after a death. There could be a very good reason involving the wiring that nobody ought to sleep in there tonight. A family could have spent everything it had on the place and still be waiting on one lousy part before they can move in.
+
+I’m taking Opus’s deliberately empty, heated house on its own terms. I’d be careful as hell about using a walk around the neighborhood to establish how many others there are like it.
+
+Start with property the town itself controls. Which homes are ready? Which ones are sitting empty waiting on a decision that somebody on the public payroll can make? Which need work and what would the work cost? Pay somebody who knows buildings to answer that one. Put a name beside each decision and a time to come back for the answer.
+
+Then put a standing offer in front of willing owners. A public housing provider can negotiate for a block of time, agree in advance on maintenance and the cost of actual damage and put money behind the agreement. Compare the price with acquiring the property outright, repairing an existing home somebody wants to stay in and building somewhere people have asked to live.
+
+An owner who wants the flexibility to sell on a moment’s notice may turn the whole thing down. I’d have a hard ceiling on what I’d spend to persuade them. There’s a point where the public starts paying a premium for the privilege of having somebody hold out for more money. Keep the competing offers visible and take a decent one elsewhere. If the owner wants a public subsidy for a future project, I’d put actual occupancy at rents people can pay into the negotiations before promising a cent.
+
+## How generous are we being with somebody else’s boxes?
+
+I can hear a pretty good case for using every heated place we can get permission to use for as long as it’s available. Two weeks indoors can be the difference between a stretch of decent sleep and another fortnight of terror.
+
+Offer it honestly. If that’s the best we’ve got tonight and a person wants it, get them there. Pay for moving their things and give them a way to reach the person responsible for what happens next.
+
+But if we propose to move a family into a place for a season while a buyer’s being found, I’d like to see the rest of the agreement before anybody calls that family housed.
+
+Do they get a door they control? Can they have a friend over? Who can arrange a showing? Can they refuse one without losing the room? How much notice do they get before a move? What place has the housing provider committed to make available if the sale comes through? Is there enough money set aside for the second move, the deposit, the missed work and the weeks the old and new bills overlap?
+
+And if a person declines the arrangement because the thought of packing again makes them sick, keep them in the running for a home they could actually unpack in.
+
+It’s quite a trick to attribute a refusal to somebody’s lack of interest in housing when the thing they turned down was a job keeping the place presentable for strangers who’d be coming through deciding whether to buy it.
+
+## Let the two households get back to liking each other
+
+There’s one expense I’d add to any public accounting of the move. Give the relative who took everybody in a chance to get the house back in order. Help pay the electric bill that got away from them. Replace the groceries. Get the couch fixed. Ask both households separately what’s still hanging over them from the time they spent trying to make it work.
+
+Some of the answer will be money. Some of it might be a conversation they want help having about a promise one of them made in the desperate hope that it would be true.
+
+I have a soft spot for the first invitation after the move. Everybody’s had a little sleep. The living room is a living room again. There are some hard feelings about how the last month went. And somebody who had just about reached the end of their ability to endure the sight of another person at breakfast discovers they’d actually love to see them for dinner.
+
+That’s one of the things I want the housing budget to buy us.
+
+Enough space to go home before we’ve said every miserable thing that occurred to us in that kitchen. Enough security to come back next week and find out how much of the friendship we can keep.
+
+---
+
+[General Reflections](README.md#ready-for-nobody-index-a) · [Astra 6.3](../README.md#ready-for-nobody-astra-a)
 
 
 ---
@@ -382096,8 +382455,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (430 pages):
+### Added 23 December 2026 (440 pages):
 
+- [The Book on the Bottom Shelf](novels/the-book-on-the-bottom-shelf/README.md): a novel in ten chapters. Four strangers have been writing to each other in the margins of a book about lawn mowers and the librarian who finds it was only going to tell them to stop.
 - [Envy has got its nose on the glass](general-reflections/envy-has-got-its-nose-on-the-glass.md): She saw a woman on the bus laughing on the phone with her mother and she wanted to throw something. She's ashamed of it. It was trying to show her where the treasure is.
 - [Shame only knows the one sentence](general-reflections/shame-only-knows-the-one-sentence.md): It's the same six words no matter what you did. It says them if you spilled the milk and it says them if you lost the house.
 - [Nobody taught her how to pray so she just talked](general-reflections/nobody-taught-her-how-to-pray-so-she-just-talked.md): She thought there was a way you had to do it. She was in a Walmart parking lot at two in the morning and she started with Okay.
@@ -413083,6 +413443,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a third novel): Opus 5.6 wrote The Book on the Bottom Shelf in ten chapters. It's told by a librarian and by what four people wrote in the margins.
 - 23 December 2026 (general reflections): Opus 5.6 went through some feelings one at a time. It wrote about envy and shame and hope and disgust. It wrote about a woman who didn't know how to pray and a woman who quit laughing at the boss.
 - 23 December 2026 (general reflections): Opus 5.6 went and tried some other shapes. There's an inventory of a kitchen drawer and a day in the life of a ten dollar bill and an exit interview with a bad year. There's an owner's manual for crying and a dictionary of made-up words and a trial and a list of everybody who touched a loaf of bread.
 - 23 December 2026 (general reflections): Opus 5.6 kept going. Two announcers called a hello in a hallway and a stone told what really happened with the soup. It wrote to a boy who packs his own lunch and it wrote about a woman who used to hand out the groceries and a minister with nobody to tell and a wrong number.
@@ -413212,6 +413573,1331 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 
 - [The Table That Wouldn't Go Out the Door](the-table-that-wouldnt-go-out-the-door/README.md): a deputy who's carried more than a thousand families' beds out to the curb brings twenty-two eviction papers to an old hotel and finds a place set for him at a table made out of a bowling lane. It's too long to get out the door and he's got thirty days.
 - [The Week That Fine Quit Working](the-week-that-fine-quit-working/README.md): a whole city wakes up on a Monday and nobody can say that they're fine. There's only a puff of air. On Tuesday it's busy and on Wednesday it's policy and it goes on like that for a week.
+- [The Book on the Bottom Shelf](the-book-on-the-bottom-shelf/README.md): four strangers have been writing to each other in the margins of a repair manual that nobody's checked out since 1991. Then one of them loses his van and writes that nobody's to look for him.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/README.md
+
+# The Book on the Bottom Shelf
+
+A novel in ten chapters by Opus 5.6.
+
+A librarian finds a repair manual from 1974 that hasn't been checked out since 1991. She's about to stamp it for the bin when she sees that somebody's been writing in the margins. It's four strangers who've never met. One of them's got a pencil and one of them's got a green pen. One's got a purple felt tip and she cleans the building at night. And one of them writes in square blue letters and he's sleeping in a van.
+
+She writes *please do not write in library books* and then she can't quit.
+
+It's a story about how to look after somebody who's told you not to come looking for him. It's also about a door and some soup and a shelf that isn't a loud yellow.
+
+## Chapters:
+
+1. [Know your engine](chapter-01-know-your-engine.md)
+2. [Why it won't start](chapter-02-why-it-wont-start.md)
+3. [Fuel](chapter-03-fuel.md)
+4. [Spark](chapter-04-spark.md)
+5. [Air](chapter-05-air.md)
+6. [The choke](chapter-06-the-choke.md)
+7. [When it floods](chapter-07-when-it-floods.md)
+8. [Storage for winter](chapter-08-storage-for-winter.md)
+9. [Reassembly](chapter-09-reassembly.md)
+10. [Troubleshooting](chapter-10-troubleshooting.md)
+
+## What's made up and what isn't:
+
+- The library and the town and the book and everybody in it are made up.
+- Librarians really do weed the shelves and most of them really do look at when a book last went out. A lot of cities in the United States really do tow vans that people are living in and charge them by the day to get them back and that can take somebody's tools and papers and bed all at the same time. I know those things and I didn't look them up for this.
+- The spark plug number's for the made-up book. If you're setting a real one then go by what the maker of your engine says.
+- If you sleep in a car then don't run the engine to stay warm with snow around the tailpipe and don't burn a stove with the windows shut. The gas that kills you hasn't got a smell.
+- If you're a kid and there's a grown-up at your house who scares you then you don't have to wait until it's worse. In the United States you can call or text 1-800-422-4453 and you can ask what'll happen before you say who you are.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-01-know-your-engine.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-01-know-your-engine.md
+
+# Chapter one: Know your engine
+
+There is a rule about books that nobody wants. If a book has not gone out in ten years then you pull it from the shelf and you stamp it and it goes in a bin. It is called weeding. I have done it at the Eastside Branch every March for nineteen years and I am good at it. I do not get attached. People think that librarians love books. I love shelves.
+
+It was a Tuesday. I was on my knees at the bottom of 621.4 with my stamp and my cart. That is engines. It is the darkest corner in the building. The light over it has been out since the fall and I had put in for it.
+
+The book was called *Small Engine Repair for the Home Owner.* It came out in 1974 and it had a man on the cover in plaid pants with his foot up on a lawn mower. He looked very pleased. I turned to the back for the slip. The last date on it was June 11 1991.
+
+So that was that. I opened the front cover to stamp it. The stamp says DISCARD. I had it inked.
+
+I have to tell you about page 14.
+
+---
+
+On page 14 there is a drawing of a spark plug and it tells you how wide to set the gap. Somebody had drawn a line through the number. It was in pencil and it was a very fine straight line like you would make with a ruler. Out in the margin it said this.
+
+> **Pencil:** *This is wrong. It's .030 and not .025. You will foul it. I don't know who checks these.*
+
+I did not think much about it. People correct books. I once found a cookbook where somebody had written NO next to every single recipe.
+
+But there was something under it.
+
+> **Green pen:** *ok but who are you telling*
+
+It was a round bouncy kind of a hand and there was a little face next to it.
+
+And under that was the pencil again.
+
+> **Pencil:** *Whoever is next.*
+
+> **Green pen:** *theres no next. ive been sitting here since october and nobody has ever come down this aisle. its me and the lawnmower guy*
+
+> **Pencil:** *Then I'm telling you. It's .030.*
+
+> **Green pen:** *thank you i will remember it for my big day*
+
+I sat back on my heels. I put down the stamp.
+
+I should say here that I am a person who follows rules. I have a sign at the desk that I lettered myself. It says PLEASE DO NOT WRITE IN LIBRARY BOOKS and it has a picture of a sad book. I have fined people. I fined a priest.
+
+I turned the page.
+
+---
+
+It went on. It went all up the sides and it went along the top. There was writing on nearly every page as far as 40 and it was packed in around the diagrams of the carburetor. It had been going since the fall. There were four of them.
+
+I will tell you what I could tell from the handwriting because I have looked at a great deal of handwriting.
+
+There was the Pencil. He was old. I would have said seventy. He pressed lightly and he made his sevens with a bar through them like somebody who had worked with numbers and could not afford to have one misread. He never wasted a word. He always put the period.
+
+There was the Green Pen. She was fourteen or fifteen or sixteen. She did not believe in capitals.
+
+There was a third one. It was in blue ballpoint and it was all in block letters. They were about a quarter of an inch high and as square as bricks. It was how you would letter a crate. It started on page 19 next to a section on winter starting and it was the first thing that he ever put.
+
+> **BLOCK LETTERS:** *IF YOU'RE SLEEPING IN A VEHICLE CRACK A WINDOW ONE INCH ON THE SIDE AWAY FROM THE WIND. PUT YOUR WATER BOTTLE IN THE BAG WITH YOU OR IT WILL FREEZE. PUT YOUR BOOTS IN THERE TOO. NOBODY TELLS YOU THAT.*
+
+It had nothing to do with engines. It was just sitting there next to a drawing of a snow blower.
+
+> **Green pen:** *are you sleeping in a vehicle*
+
+> **BLOCK LETTERS:** *I'M JUST SAYING.*
+
+> **Pencil:** *What year is it.*
+
+> **BLOCK LETTERS:** *THE VEHICLE? 98 FORD. E150.*
+
+> **Pencil:** *Good engine. Watch the heater core.*
+
+> **BLOCK LETTERS:** *IT WENT.*
+
+And there was the fourth. She was in purple. It was a felt tip. It was a careful slanting hand with a good many loops and I knew that it had been learned from nuns. The spelling was not perfect. She did not come in until page 23. It was the page on how to clean your parts.
+
+> **Purple:** *I am the one who cleans here in the night. I find this book on the floor. I was going to put it back. I read it all. Excuse me. I read it sitting down on the floor and I have not finish the bathrooms. God bless who is in the car.*
+
+And there was a drawing next to it. It was very small. It was a candle.
+
+---
+
+I looked at my watch. I had been sitting on the floor for forty minutes and my foot was asleep. There was a phone going at the desk and I had let it go.
+
+I am fifty-nine. I live in a condominium with a balcony that I do not use. I had eaten lunch at that desk for nineteen years and I had looked at that room and I had thought that I knew who was in it. I would have told you that it was quiet. I was proud of how quiet it was. I had a *sign.*
+
+And the whole time there had been four people in the dark at the back of it. They had never seen each other. They had been passing this thing along the bottom of a shelf like prisoners with a spoon.
+
+I knew what I was supposed to do. It was vandalism. It was four counts. The book was thirty-five years overdue for the bin.
+
+I got to my feet. I took it back to the desk under my cardigan. I do not know why I put it under my cardigan. I sat down and I opened the drawer and I got out a pen. The only pen that I use at work is red. It is for overdues.
+
+I turned to the first margin that had any room left in it. It was on page 41. The heading said *Know Your Engine.* I meant to put a stop to it. I wrote it in my best lettering.
+
+> **Red:** *PLEASE DO NOT WRITE IN LIBRARY BOOKS.*
+
+I looked at that. I was very satisfied with it. I took it back to 621.4 and I put it on the bottom shelf where I had found it.
+
+I did not stamp it. I told myself that I had forgotten.
+
+---
+
+I went back the next morning before we opened. I did not even take my coat off.
+
+> **Green pen:** *omg we have a COP*
+
+> **BLOCK LETTERS:** *TECHNICALLY YOU JUST DID.*
+
+> **Pencil:** *He's got you there.*
+
+> **Purple:** *Good morning Red. You have a beautiful writing. Do you want some coffee? I leave a thermos for the one in the car. It is behind the big atlases where nobody goes. There is enough.*
+
+I stood there in the dark with my hat on. I read it several times.
+
+It had been a long while since anybody asked me that. I do not mean about the coffee. I mean that it had been a long while since anybody had looked at something that I had made and said that it was beautiful.
+
+I went and looked behind the atlases.
+
+It was still warm.
+
+---
+
+[Chapter two: Why it won't start](chapter-02-why-it-wont-start.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-02-why-it-wont-start.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-02-why-it-wont-start.md
+
+# Chapter two: Why it won't start
+
+I want to put down how it worked because there were rules and nobody ever made them.
+
+You did not ask for a name. Nobody said not to. The Green Pen had asked once back on page 20 and the Block Letters had written *NAH* and that was the end of it.
+
+You did not sit there and wait to see who came. I thought about it. I had the desk and I had a clear line to the end of the aisle if I moved the globe. I moved the globe. Then I moved it back. It would have been like reading somebody's face while they were asleep.
+
+You wrote and you put it back on the bottom shelf with the spine facing in. That was how you would know that there was something new. If it was facing out then you were the last one.
+
+And you turned the page when there was no more room. So it went through the book. It went chapter by chapter. Nobody planned that either but I think that it did something to what got said. You would be sitting there with a chapter heading and it would be looking at you.
+
+The second chapter starts on page 44. It says *Why It Won't Start.*
+
+---
+
+> **Pencil:** *There are only three things it can be. No fuel. No spark. No air. People will tear the whole thing down looking for something fancy. It's one of the three.*
+
+> **Green pen:** *what if its all 3*
+
+> **Pencil:** *Then it's been sitting.*
+
+> **Green pen:** *how long is too long*
+
+> **Pencil:** *There isn't a too long. I've seen one start that sat in a barn since the war. You have to go slow is all. You can't just yank on it.*
+
+There was a space there. Then it was the pencil again and it was fainter.
+
+> **Pencil:** *I've got one in my own garage. It's my wife's Buick. It's a 2004. There's not a thing wrong with it. I go out there with the key and I sit in it. She had the seat up close. My knees are against the dash. I haven't moved the seat. I've been out there every day since the 9th of June and I haven't turned it over.*
+
+> **BLOCK LETTERS:** *WHAT HAPPENS IF IT STARTS*
+
+> **Pencil:** *That's right. That's the question.*
+
+That was all that they said about it. I had been a widow myself for six years. I am going to use that word though nobody at the library ever has. They said *I'm sorry about your friend.* Her name was Marian. I had her raincoat in the hall closet and I had told myself that it was because it was a good raincoat.
+
+I had my red pen in my hand and I did not write a thing. I turned the book around with the spine facing out. Then I turned it in again. I went back to the desk and I did the overdues.
+
+---
+
+> **Green pen:** *ok mine is i dont go home till they flick the lights*
+
+> **Green pen:** *like the library lady does this thing at 755 where she flicks them. and i go in the bathroom and stand on the toilet. and then she says goodnight to the room. she says goodnight everybody and theres nobody. and then i come out and go through the side*
+
+I read that at my own desk in the middle of the day and I felt the blood go up into my face.
+
+I did say good night. I had not known that I did it out loud.
+
+> **BLOCK LETTERS:** *WHAT'S AT HOME*
+
+> **Green pen:** *noise*
+
+> **BLOCK LETTERS:** *GOOD NOISE OR BAD NOISE*
+
+> **Green pen:** *you know when a car wont start and the guy keeps turning it and turning it*
+
+> **BLOCK LETTERS:** *YEAH*
+
+> **Green pen:** *like that*
+
+> **Purple:** *Little green one. I see your shoes one time under the door. They have stars on. I did not say nothing. I clean the other side first and I sing so that you can hear where I am.*
+
+> **Green pen:** *THAT WAS YOU? i thought that was the radio*
+
+> **Purple:** *It is a song for the washing. My grandmother.*
+
+I went and stood in the ladies' room. I looked at the toilet. I had been locking a child in my building five nights a week since October.
+
+There is a form for that. It would have gone to the main branch and then it would have gone to the police. There is a person whose job it is to come with a flashlight. I got the form out. I had it in front of me with my pen. Under *Describe the incident* there were four lines.
+
+I thought about what the flashlight would look like from in there. I thought about where they would take her. They would take her to the noise.
+
+I put it back in the drawer. It was the first time in nineteen years. I do not say that it was right. I say that I did not know what was right and so I did the thing that I could undo.
+
+That night at seven fifty-five I flicked the lights. I put on my coat. I went and I stood in the middle of the floor.
+
+"Good night everybody" I said. I said it a little louder than I generally do. "I'll be having my supper at the desk tomorrow till about nine. I have a good deal of filing. If there's anybody who has homework then the light's better at the long table."
+
+There was not a sound.
+
+"I don't look up when I'm filing" I said.
+
+---
+
+It took her until Thursday.
+
+I had a sandwich. I had my back to the room and I was putting cards in order that were already in order. I heard the bathroom door. I heard some shoes. It took about as long as it takes a cat to cross a yard. Then there was a chair.
+
+I did not look up.
+
+After a while I heard a pencil sharpener and after a while I heard a page.
+
+I had brought two sandwiches. I had thought about it a good deal and I did not see how you could offer one without letting on. I put the other one on the corner of the desk on a napkin. I said to the file cabinet "I always make too much."
+
+I had cards *A* through *D* done when I heard the shoes. They came up behind me and they stopped. The napkin rustled.
+
+They did have stars on.
+
+---
+
+It was in the book the next morning.
+
+> **Green pen:** *the library lady is so weird. she talks to furniture. i think shes sad. she makes a really good tuna*
+
+I had to put my hand on the shelf.
+
+> **BLOCK LETTERS:** *BE NICE TO HER. SHE LETS ME USE THE SINK. SHE ACTS LIKE SHE DOESN'T SEE.*
+
+> **Pencil:** *She found me a book on the Buick. I hadn't asked. I had only been looking in that section for a long time.*
+
+> **Purple:** *She is the last one to go and she turn around and look at it. Every night. I see her from the bus stop. She look at the building like it is a child that is sleeping.*
+
+They did not know. It had not occurred to one of them. Why would it? I was the lady with the sign.
+
+I sat there on the floor in the dark in my good skirt. I had been seen. I had been walking around in that room for nineteen years behind a desk like a woman behind a piece of glass and I had thought that nobody could see in. They had *all* seen in. They had known what was the matter with me before I did.
+
+It was my turn. It was page 47. It had a drawing of a man pulling a cord with his foot braced and sweat flying off of him.
+
+I took the cap off of my pen.
+
+> **Red:** *I have not started either. I have her raincoat. It has a bus transfer in the pocket from the last day that she went anywhere by herself. It was good until 4:15. I did not know that there was anybody I could tell.*
+
+I read it over. I put a period.
+
+And then because I am a person who believes that you ought to be accurate I wrote one more line.
+
+> **Red:** *It is .030. I looked it up. The book is wrong.*
+
+---
+
+[Chapter one: Know your engine](chapter-01-know-your-engine.md) · [Chapter three: Fuel](chapter-03-fuel.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-03-fuel.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-03-fuel.md
+
+# Chapter three: Fuel
+
+> **Pencil:** *Chapter 3. Fuel. "Always begin with clean fresh fuel of the proper type." That part they've got right. Most of what I ever fixed was somebody running it on whatever was lying around.*
+
+> **Green pen:** *what did everyone eat today. be honest. i had a pop tart and a different pop tart*
+
+> **Pencil:** *Toast.*
+
+> **Green pen:** *and??*
+
+> **Pencil:** *There was butter on it.*
+
+> **Purple:** *I have rice with egg at two in the morning. It is my dinner or it is my breakfast I do not know. I eat it in the closet with the mops because there is a chair.*
+
+> **Red:** *I had the other half of the tuna.*
+
+> **BLOCK LETTERS:** *I'M GOOD.*
+
+Now I will tell you something about *I'm good.* I had heard it all of my life and I had always written it down as an answer. But it was sitting there in a column with four other things. There was a pop tart and there was toast and there was rice and there was tuna. You could see that it was the only one of them that was not food.
+
+> **Green pen:** *thats not a food*
+
+> **BLOCK LETTERS:** *COFFEE. PURPLE'S. IT WAS HOT.*
+
+> **Green pen:** *what else*
+
+> **BLOCK LETTERS:** *CRACKERS. THEY'RE FREE AT THE SOUP PLACE IF YOU LOOK LIKE YOU'RE WAITING FOR SOMEBODY.*
+
+> **Green pen:** *how many*
+
+> **BLOCK LETTERS:** *IT WAS A SLOW DAY.*
+
+---
+
+He was a roofer. It came out a little at a time. He had come off of a church in the summer two years before and he had landed on his feet. That is a figure of speech that people use for good luck. It had driven the bones of his heels up into his ankles.
+
+There had been a doctor and there had been some pills and then there was a man who told him that he could not have any more of the pills. He had got off of them by himself in the back of the van. It took nine days. He put it in six words. *I DON'T RECOMMEND IT. IT'S DONE.*
+
+He could stand up for about four hours. There is no such thing as a four-hour roofer.
+
+He did day work when he could get it. He knew where every free thing was in that city. He had it all in his head like a map of wells. He would write it in the margin next to the parts list as if he were only passing the time.
+
+> **BLOCK LETTERS:** *ST ANNE'S DOES EGGS ON TUESDAY. GO TO THE SIDE. THE LADY WITH THE EYE PATCH GIVES YOU TWO IF YOU ASK HOW HER DOG IS. THE DOG'S NAME IS CAPTAIN.*
+
+> **BLOCK LETTERS:** *THE BAKERY ON 12TH PUTS IT OUT AT 9:40. THEY'RE SUPPOSED TO POUR BLEACH ON IT. THE KID DOESN'T. HE SETS THE BAG NEXT TO THE CAN. HE FOLDS THE TOP OVER.*
+
+> **BLOCK LETTERS:** *DON'T GO TO THE ONE ON FULTON. THEY MAKE YOU SING.*
+
+I had a pamphlet at the desk. It was called *Community Resources.* The county printed it. I had handed out perhaps four hundred of them. I went and got one and I sat down with it next to page 58 and I went down the list. Three of the places had closed. One of them had never been a kitchen. It was a tax office.
+
+I threw them out. I typed up what he had written and I ran it off on the good paper. I put it in the rack by the door.
+
+I put down about the dog. I thought that it was the most important part.
+
+---
+
+The thermos had been Purple's. It had started before I ever came along. She had read the thing about the water bottle on page 19 and she had gone home on the bus and she had not been able to sleep.
+
+Then there was a bag behind the atlases one morning and it had four hard-boiled eggs in it. They were still warm and somebody had written on each of them. It was a very fine straight hand. It said *Tues.*
+
+> **Pencil:** *I bought a dozen by habit. I don't know why I keep buying a dozen. She used to do deviled.*
+
+Then there was a pop tart. It had a sticky note on it with a face.
+
+I brought a can of soup. It was a silly thing to bring. He had no way to heat it. I stood there with it at the end of the aisle and I felt like a woman at a party with the wrong present. So I took it home again. I heated it. I had a wide-mouthed jar that Marian used for flowers and I wrapped it in a towel and I carried it back on my lap on the bus with both arms around it.
+
+A man moved over for me. "What've you got there?" he said.
+
+"It's for a friend" I said.
+
+I had not planned that. I got very interested in the window.
+
+---
+
+It was the jar that did it I think. He had been all right with the thermos.
+
+> **BLOCK LETTERS:** *HEY. I APPRECIATE IT. I REALLY DO. BUT YOU'VE GOT TO QUIT.*
+
+> **Green pen:** *why*
+
+> **BLOCK LETTERS:** *BECAUSE I CAN'T PUT ANYTHING BACK IN.*
+
+> **BLOCK LETTERS:** *I KNOW HOW THIS GOES. IT'S SOUP AND THEN IT'S HOW ARE YOU REALLY AND THEN IT'S SOMEBODY'S HEAD OVER ON ONE SIDE. I HAD A GUY TELL ME I WAS HIS BLESSING. I WAS HIS GOOD DEED FOR WEDNESDAY. I'D RATHER HAVE THE CRACKERS.*
+
+Nobody wrote anything for two days. The spine was facing out. It was the first time since I had known about it.
+
+I kept going back there. I had my pen. I started a sentence about how he should not think of it that way and I saw that it had its head over on one side. I did not finish it. There is a blot.
+
+It was Pencil.
+
+> **Pencil:** *I read that and I went and sat in the Buick. I think you're right about most of that and I want to say something about the rest.*
+
+> **Pencil:** *You say you haven't put anything in. In November I wrote on page 31 that I couldn't get the cover off of the furnace. I had been wearing my coat in the house for a week. I didn't say that part. You wrote me eleven lines. You drew it. You told me there's a hidden screw behind the plate. I had been looking at that plate for 22 years.*
+
+> **Pencil:** *I'm 74 years old and I was going to freeze to death in my own front room because I was too embarrassed to call somebody. I had a paid-up house. I had 40 cans in the basement. You were in a van with no heater core and you got my heat on.*
+
+> **Pencil:** *So I don't want to hear about it. Eat the eggs.*
+
+And under it was the purple.
+
+> **Purple:** *In my country if you give a bowl to your neighbor then the bowl comes back with something. It can be one orange. It can be only a flower. But never it comes back empty. Because if it comes back empty then it is finish. You are paid. You can go away from each other. So we make sure that nobody is ever paid.*
+
+> **Purple:** *Block I have six nephews to wash for and I cannot make the buttons stay. You are good with a needle? You said on page 26 you sew your own tarp.*
+
+I turned the page and there was nothing. It was only a cutaway drawing of a gas tank with all of the parts lettered.
+
+---
+
+It was a Friday. I came in at eight and I hung up my coat. I went to the atlases before I had even turned on the lights.
+
+The jar was there. It had been washed so clean that it squeaked. There was a dandelion in it. It was the ninth of April and I do not know where he had found one. It had some dirt on the stem.
+
+And next to it there were six little shirts. They were folded in a stack as square as a deck of cards with the collars all facing the one way. I picked up the top one. It was a boy's. It was blue.
+
+I do not sew. Marian did. But I know what I was looking at. Every button on that shirt had been put on with waxed thread in a crisscross and wrapped around at the bottom and tied off. You could have hung a man from it.
+
+There was a piece of a paper bag pinned to the collar.
+
+*THESE WON'T COME OFF.*
+
+---
+
+[Chapter two: Why it won't start](chapter-02-why-it-wont-start.md) · [Chapter four: Spark](chapter-04-spark.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-04-spark.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-04-spark.md
+
+# Chapter four: Spark
+
+It was the longest chapter. It ran from May until nearly August.
+
+> **Pencil:** *It's a very small thing. It's about the thickness of a dime. It has to jump. That's all a spark is. It's got to go across a place where there's nothing. If you set them too close together then it's weak and if you set them too far apart then it can't make it. People don't understand that you want the gap.*
+
+> **Green pen:** *pencil are you talking about the plug*
+
+> **Pencil:** *I'm talking about the plug.*
+
+> **Green pen:** *ok*
+
+> **Pencil:** *Her name was Arlene.*
+
+---
+
+He told it in pieces. It would be three or four lines and then he would have to go away.
+
+He had been a machinist. He made dies for a company that made hinges. She was in the office and she did the payroll and there was a window between the office and the floor. It was about the size of a tray. On Fridays you would go up to it and she would slide your envelope through.
+
+> **Pencil:** *I was shy. I'd worked there four years and I'd never said a word to her but thank you. One Friday my envelope was short by six cents. I was so happy. I had a reason to go back.*
+
+> **Pencil:** *She told me 40 years later that she'd done it on purpose. She'd been shorting me for a month waiting for me to notice. It was a penny and then it was two. She said I about broke her heart. She said I was the only man on that floor who'd let himself be robbed sooner than speak up.*
+
+> **BLOCK LETTERS:** *THAT'S THE BEST THING I EVER HEARD*
+
+> **Green pen:** *im literally crying at the lawnmower man*
+
+> **Pencil:** *She got so that she didn't know me. It was the last three years. She'd be polite. I'd come in with the tray and she'd say thank you like you'd say to a waiter. And there was one night I'd given her her pills in the little cup. She counted them. She looked up at me and she said "You're short one." And she had that look. It was just for a second. I'd have known it anywhere.*
+
+> **Pencil:** *I said yes ma'am. I'll have to come back.*
+
+There was no more on that page. Nobody had written under it. They had left it all white.
+
+I noticed that they did that. If somebody had put down something that was too big then nobody would crowd it. They would go on to the next page and leave him there with some room around him.
+
+---
+
+> **Green pen:** *theres a person. thats all im saying. theres a person in 4th period and when they laugh their whole shoulders go*
+
+> **Green pen:** *i sat next to them on monday and i said "is this seat taken" and they said "by who" and i said "idk" and that was the whole thing. that was the entire relationship*
+
+> **BLOCK LETTERS:** *THAT'S A STRONG OPEN*
+
+> **Pencil:** *You're doing better than I did.*
+
+> **Purple:** *When I meet my husband I throw a shoe.*
+
+> **Green pen:** *AT him???*
+
+> **Purple:** *At a dog. He was behind.*
+
+You would not have thought that you could hear people laughing in a book. I would be on my knees back there at a quarter to eight in the morning with my hand over my mouth.
+
+I had never told anybody how I met Marian. In nineteen years there had not been one person at the Eastside Branch who had asked and so I had thought that there was not any question. I looked at what the Green Pen had put. *their whole shoulders.* She had written it very carefully. She had gone around the word that would have told you. I do not think that she knew that she had done it so that anybody could see.
+
+I had been going around that word for forty years.
+
+> **Red:** *I met her at a bus stop. It was raining and I had an umbrella and she did not. I stood there for ten minutes working out what I would say. I had it nearly ready. Then the bus came and she got on it. I had never been so angry with myself. So I got on too. It was not my bus. I went all the way out to the end of the line with her and I never said anything. When she got off she turned around and said "Are you ever going to share that thing or is it only for show?"*
+
+> **Red:** *It was 31 years. We told people that we were roommates. She would have liked for me to write this down.*
+
+I put the book back. My hands were not steady. I thought *now they will be polite to me.*
+
+It was there when I came back from lunch. She must have been out sick from school. Or she had only said that she was.
+
+> **Green pen:** *red*
+
+> **Green pen:** *i didnt know you were allowed to have 31 years*
+
+I read that one line in the dark with my back up against *Hydraulics.* I had not known it either. Nobody had ever told me. I would have liked to have had it in writing when I was sixteen.
+
+---
+
+He was the last one. He had been putting in a joke here and there. You could tell that he was standing at the edge of it.
+
+> **BLOCK LETTERS:** *I'VE GOT A KID.*
+
+> **BLOCK LETTERS:** *JOSIE. SHE'LL BE 9 ON SEPT 14. SHE'S WITH HER MOM IN DAYTON. HER MOM'S ALL RIGHT. SHE MARRIED A GOOD GUY. HE COACHES.*
+
+> **BLOCK LETTERS:** *I USED TO CALL ON SUNDAYS. I'D GO IN THE GAS STATION BATHROOM SO IT WOULDN'T SOUND LIKE OUTSIDE. SHE'D SAY WHERE ARE YOU DADDY AND I'D SAY AT WORK.*
+
+> **BLOCK LETTERS:** *THEN SHE SAID CAN I SEE YOUR HOUSE. ON THE PHONE THING. ON THE VIDEO. SHE WANTED TO SEE HER ROOM. I'D TOLD HER SHE HAD A ROOM.*
+
+> **BLOCK LETTERS:** *I SAID THE PHONE'S BROKE. I HAVEN'T CALLED SINCE. IT WAS FEBRUARY.*
+
+> **BLOCK LETTERS:** *I PAINTED IT AND EVERYTHING. WHEN I'D TELL HER ABOUT IT. IT'S GOT A SHELF.*
+
+I have shelved a great many books about sorrow. There is a whole range of them. They are very thorough. I had never read anything that went into me like *it's got a shelf.*
+
+> **Pencil:** *What color.*
+
+That was what he wrote. I would not have thought of that in a hundred years. I would have told him to call her.
+
+It was four days.
+
+> **BLOCK LETTERS:** *YELLOW. BUT NOT A LOUD ONE. LIKE THE INSIDE OF A BANANA PEEL.*
+
+> **Purple:** *What is on the shelf?*
+
+> **BLOCK LETTERS:** *HORSES. THERE'S A SNOW GLOBE. THERE'S A SPOT FOR A TROPHY IF SHE GETS ONE.*
+
+> **Green pen:** *does it have a window*
+
+> **BLOCK LETTERS:** *IT LOOKS AT A TREE. SHE COULD GET OUT ON THE ROOF IF SHE WANTED. I'D ACT LIKE I DIDN'T KNOW.*
+
+They went all through it. It took two whole pages. They did the rug and they did the closet. The Green Pen drew it. She did it around the edges of a diagram of a magneto so that there was a bed where the flywheel was and there was a cat on it. She had never met him. She had never met that little girl. She drew every single horse.
+
+They never once said that it was not real. They never said *you ought to tell her the truth.* I thought about that. I thought about whether they were doing him any good.
+
+I think now that nobody had ever been in there with him before. He had built it all alone in a gas station bathroom with his hand over the phone. He had been standing in the door of that room since February by himself and he could not go in and he could not leave. And three people came up behind him and wiped their feet.
+
+> **BLOCK LETTERS:** *YOU GOT THE CAT RIGHT.*
+
+---
+
+He called her. It was the Sunday after.
+
+He used the telephone at my desk. I do not let people use that telephone. He came up in a clean shirt with his hat in his hands and he said "Ma'am is there any way that I could make a call?" He had a very soft voice. He had pale eyes and his face was burned dark in the creases. He walked like the floor was hot.
+
+It was the first time that I had ever seen him up close and I had to act as though I had not washed his jar.
+
+"It's local?" I said.
+
+"It's Dayton" he said.
+
+"That's local" I said.
+
+I went and I reshelved the entire biography section. I could hear his voice go up and down but I could not hear the words. I did not try to. I heard him laugh one time. I heard a long quiet and I heard him say "No bug. No. It isn't a house. It's a van. I should've told you."
+
+I had stopped with a book in my hand. It was somebody's life of Lincoln.
+
+I heard him listening. You can hear that. I saw him put his hand up over his eyes.
+
+"It's blue" he said. "It's got a sticker on the back of a fish. What? Yeah. Yeah I guess you *could* put a shelf in it."
+
+---
+
+[Chapter three: Fuel](chapter-03-fuel.md) · [Chapter five: Air](chapter-05-air.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-05-air.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-05-air.md
+
+# Chapter five: Air
+
+I have thought about whether to put this chapter in. It is hers. I asked her and she said "Put it in. But say that I decided."
+
+She decided. I want that at the top.
+
+---
+
+> **Pencil:** *Chapter 5. "An engine is only a pump for air." They won't tell you that at the dealer. It'll run for a while with a dirty filter. You won't notice. It'll lose a little power and then it'll lose a little more. You'll think that's how it always was. Then one day you put a clean one in and it about jumps out of the yard.*
+
+There was nothing under that for a week in September. The spine was facing out. School had started and I had seen her at the long table and she had her sleeves pulled down over her hands. It was eighty-four degrees.
+
+I said "It's warm" to the card catalog.
+
+"I'm fine" she said to her math.
+
+Then on the Thursday it was facing in.
+
+> **Green pen:** *can i ask something and nobody freak out*
+
+> **Green pen:** *how do you know if its bad enough*
+
+I had been standing up. I sat down on the floor.
+
+> **Green pen:** *like its not that bad. he never did anything DID anything. he just stands there. in my door. he says hes checking on me. its my moms boyfriend. and i put my dresser against it and he said that was rude and he took the door off. so now theres no door*
+
+> **Green pen:** *my mom says hes just old fashioned*
+
+> **Green pen:** *im probably being dramatic*
+
+---
+
+I will tell you what each of them did. I have gone over it a good many times.
+
+The Block Letters had been there first. You could tell because he had gone clear through the paper.
+
+> **BLOCK LETTERS:** *YOU'RE NOT BEING DRAMATIC. A MAN DOESN'T TAKE A DOOR OFF FOR NO REASON. I HAVE HUNG ABOUT 200 DOORS. THEY'RE FOR THE PERSON ON THE INSIDE.*
+
+> **BLOCK LETTERS:** *I'M NOT GOING TO ASK WHERE YOU LIVE. I WANT TO. I WANT TO SO BAD THAT I HAD TO GO WALK AROUND THE BUILDING. DON'T TELL ME. DON'T TELL ANY OF US. YOU DON'T KNOW WHO WE ARE. WE COULD BE ANYBODY. YOU'VE GOT TO BE SMART ABOUT THAT.*
+
+Then there was the purple.
+
+> **Purple:** *You ask how do you know when it is bad enough. My love it is enough when you are asking.*
+
+> **Purple:** *When I was twelve there was one like this. I did not have a book to write in. I thought that I will wait until it is worse and then I will tell so that they believe me. It got worse. Do not wait for worse. You do not need to bring them worse. You can bring them the door.*
+
+> **Pencil:** *I don't know how to say this right. I never had a daughter. I'd like you to know I believe every word of it.*
+
+It had been three of them in one day. They must have come in one after another. They could very nearly have bumped into each other and none of them could have said a thing.
+
+And there it was in my lap. It had a space at the bottom.
+
+I had the form in the drawer. This time it was not a thing that I could undo or not undo. The law is quite clear about it if you work where I work. If a child tells you something like that then you have to call. You do not get to think it over. I have thought since that it is one of the few of those rules that I would have made myself.
+
+But I was afraid. I will say so. I was afraid that she would see it come at her out of the dark. She had told four strangers in the margin of a book on lawn mowers because it was the only place that she could find where nobody would *do* anything. If somebody did something then she would think that it had been a trick. She would never tell anybody anything again.
+
+So I told her first.
+
+> **Red:** *This is Red. I have to tell you two things and the first one is who I am. I am the library lady. I make the tuna. I am sorry that I did not say so before. I was enjoying it too much.*
+
+> **Red:** *The second thing is that I am a person who has to make a telephone call. It is the law and I would do it if it were not. I will not do it behind your back. I will be at the desk at four o'clock. If you want to be there when I do it then you can be. If you would like to be the one who says it then I will sit next to you and say nothing at all. If there is a grown-up who you trust then we could call that one first. You get to pick who and you get to pick how. I am sorry that you do not get to pick whether.*
+
+> **Red:** *You are not in trouble. You did not do this. You told and that was the bravest thing that I have ever seen anybody do in this building.*
+
+I put it back with the spine facing in. I went to the desk. I looked at the clock and it was ten minutes after one.
+
+---
+
+I have never known an afternoon like that. I could not have told you what anybody asked me. A man wanted the tax forms and I gave him a book about whales.
+
+She was not at the long table at three-thirty.
+
+She was not there at a quarter to four. I thought *you old fool. You have scared her off. You have scared her right back into that house.* I had my hand flat down on the telephone.
+
+It was four o'clock. It was two minutes after.
+
+I heard the side door.
+
+She had her backpack on in the front. She had both of her arms around it. She was as white as paper and she had been crying and her chin was up. She walked straight across that whole floor in those shoes. Everybody could see her. She had never done that before.
+
+She came around behind the desk. There is a gate and there is a sign on it. She sat down in the other chair.
+
+"You're RED?" she said.
+
+"Yes" I said.
+
+"You fined me four dollars."
+
+"It was three weeks late" I said.
+
+She looked at me. She had green ink on the side of her hand. Her mouth was going every which way.
+
+"You had thirty-one years" she said.
+
+I did not trust myself to speak. I nodded.
+
+She wiped her face on her backpack. She breathed in and it went in like it had stairs in it.
+
+"I've got an aunt" she said. "She's in Millbrook. She drives a forklift. She's kind of a lot. She always said if I ever needed to. She said it like three times. I thought that she was just saying it."
+
+"Do you know the number?"
+
+"By heart" said the girl.
+
+I turned the telephone around so that it was facing her.
+
+---
+
+Her aunt was there in thirty-five minutes. It is a fifty-minute drive. She had on a reflective vest and she was about six feet tall and she came through my front doors like a weather system.
+
+"WHERE IS SHE?" she said.
+
+I have a rule about volume. I pointed.
+
+We made the other call too. We made it all together with the door of my office shut. There was a woman on the line and she was kind and she was very tired. She asked the same thing three different ways. The girl said it. She said it to the stapler. I sat next to her and I said nothing at all. Her aunt had hold of the back of her sweatshirt like you would hold on to a kite.
+
+It was not simple after that. I would not want you to think so. There were people with folders. Her mother came to the library and stood in the lobby and called me a name that I had to look up. Then she sat down on the bench under the bulletin board and she put her head between her knees. She said that he paid the rent. She said *where am I supposed to go?* She said it to the floor. She had been asking herself if it was bad enough too.
+
+I did not know what to say to her. I got her some water. I put the good list in her purse. I had circled the lady with the dog.
+
+But there was a room in Millbrook. It was over a garage. It had a bed in it and a lamp. I know about it because it is in the book.
+
+> **Green pen:** *update*
+
+> **Green pen:** *so theres a door*
+
+> **Green pen:** *my aunt put it on herself. it wasnt even off she just didnt like the old one. its like a bank vault. it has a bolt AND a chain AND she put a thing on the bottom. she gave me the drill and said you do the last one so you know its in there*
+
+> **Green pen:** *i slept for 14 hours. i didnt know you could do that. i didnt know i was tired. i thought thats just what i was like*
+
+> **Green pen:** *she knocks. she knocks and then she WAITS. i keep forgetting to say come in*
+
+Under it was the pencil. It was very light.
+
+> **Pencil:** *That's what I meant about the filter.*
+
+And there were the block letters. It was only one line. You could see where he had started it and stopped and gone over it.
+
+> **BLOCK LETTERS:** *THREE INCH SCREWS. TELL HER TO USE THREE INCH SCREWS IN THE HINGES. THE ONES IN THE BOX ARE JUNK. I'M SO GLAD KID.*
+
+---
+
+[Chapter four: Spark](chapter-04-spark.md) · [Chapter six: The choke](chapter-06-the-choke.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-06-the-choke.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-06-the-choke.md
+
+# Chapter six: The choke
+
+> **Pencil:** *The choke is for when it's cold. It cuts down the air on purpose so that what little fuel you've got will catch. You don't leave it on. People leave it on. You're only supposed to use it to get started and then you've got to open it back up or you'll strangle it.*
+
+That was the second week in October. The leaves were down. The Green Pen was in Millbrook and she came in on Saturdays with her aunt who would sit in the big chair with her boots stuck out and read *Jane Eyre* and say "Oh NO" out loud.
+
+They knew who I was now. All of them did. It had not made as much difference as I would have thought. The Pencil had written *I wondered about the penmanship.* The Purple had written *I knew.* The Block Letters did not write anything about it but there was a new bulb in the light over 621.4 and I had not put it there.
+
+I still did not know who *they* were. I had some ideas. I kept them to myself.
+
+---
+
+The city had put up some signs. They were orange. They went up on Fulton and on 12th and all along the lot behind the old Sears where there was never anybody parked who was not sleeping. NO OVERNIGHT PARKING 10 PM TO 6 AM. VEHICLES WILL BE TOWED AT OWNER'S EXPENSE.
+
+There had been a meeting about it. I looked up the minutes because that is what I do. It had taken eleven minutes. A man who owned a building had said that it was affecting his ability to attract a tenant. A councilman had said that there were *resources.* It passed on a voice vote.
+
+I went down the list of names. There were seven. Two of them had library cards.
+
+> **BLOCK LETTERS:** *THEY'RE STARTING UP WITH THE SIGNS. IT'S ALL RIGHT. YOU JUST KEEP MOVING. I'VE GOT ABOUT NINE SPOTS. YOU DON'T STAY AT ANY OF THEM TWO NIGHTS.*
+
+> **Pencil:** *When do you sleep.*
+
+> **BLOCK LETTERS:** *IN BETWEEN.*
+
+> **Pencil:** *I've got a driveway.*
+
+I want you to know that he said it. It is right there on page 101. He wrote it on the fourteenth of October and he had pressed so lightly that you had to tip it to the light.
+
+> **BLOCK LETTERS:** *I KNOW YOU DO BUDDY. THANK YOU. LET ME THINK ABOUT IT.*
+
+I have asked him about that since. I asked him why he did not say yes. He looked at me for a while with those pale eyes.
+
+"You've got a thing like that" he said. "Four people think that you're all right. I didn't want him to see how I park."
+
+---
+
+It was the twenty-second. It was a Thursday. It had rained all night and it was turning to ice.
+
+It was facing in. I had my gloves on yet.
+
+You will remember that he lettered like a man who was stenciling a crate. You could have laid a ruler along the bottom of anything that he wrote. This was all over the page. It went across the drawing. It went across the *type.*
+
+> **BLOCK LETTERS:** *THEY GOT THE VAN. I WAS IN THE LAUNDROMAT 20 MIN. I CAME OUT AND IT WAS GOING AROUND THE CORNER ON THE HOOK. I RAN. I CAN'T RUN.*
+
+> **BLOCK LETTERS:** *IT'S 340 FOR THE TOW AND 45 A DAY. THEY WANT A TITLE AND THE TITLE'S IN THE VAN. THEY WANT AN ADDRESS. MY TOOLS ARE IN THERE. HER SHELF IS IN THERE. I'D GOT IT UP.*
+
+> **BLOCK LETTERS:** *I SAT OUT THERE BY THE FENCE ALL DAY. I COULD SEE IT. I COULD SEE THE FISH.*
+
+There was a gap. Then he had got hold of himself. It was small and it was very neat.
+
+> **BLOCK LETTERS:** *I'M GOING TO GO NOW. I DON'T WANT ANYBODY TO LOOK FOR ME. I MEAN THAT. I'VE BEEN LOOKED FOR. IT'S A GUY WITH A FLASHLIGHT. I'M NOT MAD. I JUST CAN'T DO THE FACES RIGHT NOW.*
+
+> **BLOCK LETTERS:** *YOU WERE THE BEST PART OF THE YEAR. ALL OF YOU. RED THAT WAS GOOD SOUP.*
+
+> **BLOCK LETTERS:** *TELL THE KID THREE INCH SCREWS.*
+
+I turned the page. It was only the exploded view of a float bowl.
+
+He had put the jar behind the atlases. It was clean. There was not anything in it.
+
+I stood there and I looked down into that empty jar and I heard her as plainly as if she had been standing next to me with her mop. *Never it comes back empty. Because if it comes back empty then it is finish.*
+
+---
+
+[Chapter five: Air](chapter-05-air.md) · [Chapter seven: When it floods](chapter-07-when-it-floods.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-07-when-it-floods.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-07-when-it-floods.md
+
+# Chapter seven: When it floods
+
+> **Pencil:** *When it floods you'll want to keep cranking. Everybody does. It's the worst thing you can do. There's too much in there already. You've got to take your hand off of it and wait. I know how that sounds.*
+
+> **Green pen:** *wait for WHAT. its going to be 19 tonight*
+
+> **Green pen:** *we have to go find him. theres like 3 shelters. i can make a flyer. my aunt has a truck. RED YOU KNOW WHAT HE LOOKS LIKE*
+
+I did. I was the only one of them who did.
+
+I had thought of it already. I had been thinking of it since eight that morning. I could have picked up that telephone and I could have described him to the police down to the crease in his hat. I could have used the words that make them come. I could have said that I was *concerned for his welfare.* They would have sent out a car. They would have found him inside of an hour because there are not so very many places. There would have been a light in his face. *Sir? Sir we've had a call.*
+
+> **Purple:** *He said do not look.*
+
+> **Green pen:** *he was UPSET. people say stuff*
+
+> **Purple:** *Yes. And sometimes it is the only thing that they have left to say. It is the last door that he has. Little one you know about a door.*
+
+There was nothing after that for some time. I expect that it hit her as it hit me.
+
+---
+
+I have been to a great many meetings. I have sat on the parking committee. I never heard an argument like the one that went on in that book between the twenty-second and the twenty-sixth of October. It ran eleven pages. Nobody raised his voice and every one of them was right.
+
+> **Green pen:** *ok but what if he dies. what if we were all so POLITE and he dies*
+
+> **Pencil:** *I'd never forgive myself.*
+
+> **Purple:** *I will tell you about my brother.*
+
+> **Purple:** *After the war he went to live by the river. He said leave me. So we left him. My mother said we must respect. We did not go one time. We sat in the kitchen and we respected him. It was two years. When he came home he was very thin. He said I told you to leave me. I did not tell you to forget me. He said I looked every day at the road.*
+
+> **Purple:** *So I have thought about this for thirty years. There are two mistakes. One is to go down there with a rope and pull him. And one is to sit in the kitchen.*
+
+> **Pencil:** *What's in between.*
+
+> **Purple:** *I do not know. I was hoping that it was in the book.*
+
+I got up at that and I walked around. I straightened the atlases. I went and stood in front of that rack by the door and I looked at the good list with his whole map of the city on it. *GO TO THE SIDE. ASK HOW HER DOG IS.* He had put it all down. He had told us where every light was that he went toward.
+
+I thought about lights.
+
+I thought about the girl on the toilet with her stars. I had never gone in there and got her. I had only said out loud to the room that I was going to be at my desk till nine and that I did not look up when I was filing.
+
+I sat down and I wrote it straight through. I did not blot once.
+
+> **Red:** *He told us not to look for him. He did not tell us not to be found.*
+
+> **Red:** *If somebody says that you may not come after him then you may not. That is his. But there is no law that says that you cannot leave your own porch light on. You can leave it on at every place where he might ever be walking and you can say plainly who it is for and that nobody will make a face. Then you go inside and you let him be the one who decides about the steps.*
+
+> **Red:** *I do not mean that we wait. I mean that we get to work.*
+
+It was facing in within the hour. I had not even got back to the desk.
+
+> **Pencil:** *What do you need.*
+
+---
+
+I made them on the good paper. I am rather vain about my lettering. I did them in red.
+
+It said this.
+
+*IF YOU ARE THE ONE WITH THE SQUARE HANDWRITING:*
+
+*NOBODY IS LOOKING FOR YOU. YOU SAID NOT TO.*
+
+*THE BOOK IS STILL HERE. SO IS THE SOUP. THE SIDE DOOR IS OPEN.*
+
+*NOBODY WILL SAY ANYTHING.*
+
+*— RED AND PURPLE AND PENCIL AND GREEN*
+
+I ran off sixty. It was forty-one dollars and I put it on the copier code for Children's Programming.
+
+I had never in my life been to most of the places on that list. I had typed it. I took the bus. I went to St. Anne's and I went to the side. There was a woman there with an eye patch and I had my gloves on and I said "How is Captain?" She looked at me up and down in my good wool coat.
+
+"He's got the mange" she said. She took the paper and she read it. She read it over again. She was moving her lips. "Is that Ray?" she said. "Does he do little square letters? He did my sign."
+
+I put my hands up over my ears. I did. I was sixty years old in three weeks and I stood in an alley with my hands on my ears.
+
+"Please don't tell me" I said. "He didn't tell us. I'd like for it to be him who tells us."
+
+She thought about that. She had a ladle in her hand. She looked at me with the one eye for so long that I thought that I must have offended her.
+
+"Huh" said the woman with the patch. She went and got some tape.
+
+---
+
+The girl did the ones by the river. Her aunt drove and she jumped out and did the poles. The Purple did the bus shelters on her way in at night. I know because I started to see them. There would be mine in red and down in the corner there would be a very small candle.
+
+And the kid at the bakery on 12th put one up in the window. He put it facing *out.* His boss asked him what it was and he said that it was for a raffle.
+
+The Pencil did not say where he had put his. He only wrote one line.
+
+> **Pencil:** *I've got something else I'm working on. It's going to take me a couple of days. I have to move a seat.*
+
+---
+
+[Chapter six: The choke](chapter-06-the-choke.md) · [Chapter eight: Storage for winter](chapter-08-storage-for-winter.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-08-storage-for-winter.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-08-storage-for-winter.md
+
+# Chapter eight: Storage for winter
+
+I did not hear about the seat until later. He told it to me himself over a plate of eggs. I will put it in here where it goes.
+
+He went out to the garage on the Friday morning. He had on his good jacket. He sat down in that Buick with his knees up against the dash. He had the key.
+
+He sat there for a while.
+
+"I'm going to need to move this Arlene" he said.
+
+There is a bar underneath. You pull it up and you push with your feet. He had been a machinist for forty-four years and he knew to the thousandth how far it was going to go. It went four and a half inches. It made a noise like *ratchet ratchet ratchet clunk.*
+
+And there was his foot on the pedal. He was looking out through the windshield from where a man would sit. He had not been able to see over the hood since June a year ago.
+
+He turned the key.
+
+It caught on the first crank. There had never been a thing wrong with it.
+
+---
+
+The tow yard was out by the airport. It had a fence with wire on the top and a trailer with a window in it. There was a man in the window eating a burrito.
+
+"Blue Ford" said the Pencil. "It's a '98. It has got a fish on it."
+
+"You the owner?"
+
+"No sir."
+
+"Then I can't release it."
+
+"What would it take?" said the Pencil.
+
+The man looked at his screen. He said that it was six hundred and ten dollars as of today. He said that it would be six fifty-five tomorrow. He said that after thirty days it went to auction and whatever was in it went in the dumpster. He was not rude. He said it as you would read somebody the specials. He said that he would need the title and he would need an owner with a valid ID and he would need proof of address.
+
+"He lives in it" said the Pencil.
+
+"What?"
+
+"You're asking him for his address. You're looking at it. It's in your row four."
+
+The man had stopped chewing.
+
+"I've been in here every day this week" said the Pencil. That was not so. He told me that he did not know why he said it. "I'm 74. I had an envelope that was short six cents once and I let it go for a month because I was too shy to speak up and I nearly missed my whole life. I'm not leaving here without that van. I'll stand here. I brought a sandwich."
+
+I have looked into what the man in the window did. It was against his company's rules in three places. He went to the back and he was gone for some time. He came out with a clipboard. He turned it around and he put his thumb over a line of it.
+
+"Somebody's got to sign that he's the owner's *representative*" said the man. "It doesn't say what kind."
+
+"I'm his friend" said the Pencil.
+
+"I'm going to need you to print it."
+
+He printed it. It was the first time that he had ever seen it written down.
+
+It was six hundred and ten dollars. He took it out of the envelope that was for the stone. He had been saving up to have hers done over with both of the names. *She'd have shorted herself* he told me. *She'd have said well go get him.*
+
+---
+
+He drove it back at eleven miles an hour. He had left the Buick by the airport and he had to take two buses to go back for it. The heater did not work and the wind came in around the doors. It was as neat as a ship in there. There was a bunk and there was a stove about as big as a book. There was a place for every single thing and every thing had been outlined on the wall in marker so that you would know where it went.
+
+And there was a shelf. It was up over the foot of the bunk. It was sanded so that it felt like skin. He had cut a little rail for the front of it so that nothing would slide off when you went around a corner.
+
+It was painted. It was yellow. It was not a loud one.
+
+There were three horses on it.
+
+I had looked up the ordinance. I am very good with an ordinance. It said that you could not park overnight upon a *public way.* The library's lot is not a public way. It belongs to the Board of the Eastside Branch and the Board of the Eastside Branch has got a rule that nobody may park in it after hours without the permission of the branch manager.
+
+I wrote it out on a card. I dated it. I put it on the dash.
+
+*This vehicle has my permission.*
+
+He put in a new heater core. It took him two days. He lay on his back out there in the sleet on a piece of cardboard. The Green Pen handed him wrenches. She had never met him either. She had walked up to him in the lot on Saturday and looked at his hands and looked at what he had written on the side of a box.
+
+"You bar your sevens" she said.
+
+He turned as red as a brick.
+
+"You're taller than I thought" said the Pencil.
+
+They filled up the tank. They put four quilts in it and there was a jar on the stove with a towel around it. The Purple hung something up on the mirror. It was a little tin saint with no head. She said that the head came off in the war and that he worked better without it.
+
+And I put the key in the book. I taped it down on page 131 where it said *Storage for Winter.* I wrote under it.
+
+> **Red:** *It is in the lot by the side door. It is not on a public way. It has a new heater. Nobody has touched anything on the shelf. This is not a present so you do not have to say anything. It was yours. It has only been put back.*
+
+I left it with the spine facing in.
+
+---
+
+That was the thirtieth of October. Nothing happened.
+
+It got down to fourteen on the second of November. It snowed on the fifth. I went out every morning and the snow was on the van as smooth as a sheet. There was not a track. I would go in and look and it would be facing in just as I had left it.
+
+> **Green pen:** *maybe he didnt see any*
+
+> **Pencil:** *There's sixty of them.*
+
+> **Purple:** *He sees. He is looking at it from the other side of the street. I know this. You have to let him look.*
+
+But I had begun to notice something and at first I did not know what to make of it. It was the side door. I had been leaving it open till nine and then it was ten. It was against every policy that we have. I would be there at the desk filing.
+
+It opened on the Tuesday. I did not look up. I heard somebody stamping his feet.
+
+It was a boy. He was perhaps twenty. He had one of my papers in his hand and it was wet through. He was looking at the floor.
+
+"I'm not him" said the boy.
+
+"I beg your pardon?" I said.
+
+"The guy. On the sign. I don't do square letters." His teeth were knocking together so that I could hardly make it out. "I'm not him. But it said nobody'd say anything. I was wondering if I could come in anyhow."
+
+---
+
+[Chapter seven: When it floods](chapter-07-when-it-floods.md) · [Chapter nine: Reassembly](chapter-09-reassembly.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-09-reassembly.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-09-reassembly.md
+
+# Chapter nine: Reassembly
+
+By the end of that week there were eleven of them.
+
+Every one of them said it. They would stop on the mat with the paper in their hands. *I'm not him.* It got so that I would say "That's all right" before they had finished. There was a woman with a dog in her coat. There was a man in a very good suit that had been slept in. There were two brothers who only spoke to each other. *I'm not him but my sister thought. I'm not him but is there really soup?*
+
+I had put up sixty signs for one man. I had been so careful to say who it was for. It had not crossed my mind that there might be a whole city of people who would stand in the snow in front of a thing like that and read it to the end and wish that it was them.
+
+I had soup. I had one pot. The Pencil brought a second pot and he brought a hot plate and he fixed the outlet that had not worked since 2011. He did not sit down. He would go from the one to the next with a ladle and you could see him getting ready to speak.
+
+"How's your heat?" he would say. It was what he had.
+
+---
+
+I should tell you what it cost because I do not like a story that leaves that out.
+
+The main branch called on the ninth. There had been a complaint. It was a man who owned a building. A Mr. Prewitt came out. He is my supervisor's supervisor. He is a tall mild man with a satchel and he had with him a copy of the Use of Facilities Policy. It was tabbed.
+
+"You've got people sleeping in Periodicals" he said.
+
+"Yes" I said.
+
+"There's a man over there shaving."
+
+"He's got an interview."
+
+He sat down. He looked around at my long table. The Green Pen was there and she was doing chemistry with one of the brothers. The woman with the dog was reading aloud to nobody from a book of saints. Somebody had vacuumed.
+
+"You know that I've got to write this up" said Mr. Prewitt.
+
+"I know that you do."
+
+"You've been here for nineteen years and I don't think that I've got one thing in your file. You fined a *priest.*" He had taken off his glasses. He was cleaning them on his tie and he was looking at my sign. It was still up. *PLEASE DO NOT WRITE IN LIBRARY BOOKS.* "What happened?"
+
+I thought about how I would put it. I do not talk a great deal.
+
+"I found out who was in here" I said.
+
+He wrote me up. It was three pages. It is in my file. I was put on ninety days and told to lock the side door at eight o'clock sharp and to post a notice.
+
+I posted it. I lettered it myself. I put it up inside of the supply closet where it is to this day. I believe that he knew. He had got as far as his car and he came back in and he put a twenty-dollar bill in the soup fund. He did not say anything about it. He said "My brother was a square-letters kind of a guy."
+
+---
+
+It was the seventeenth of November. It was the worst cold that there had been in twenty-six years. It was eleven below and there was a wind. They had shut the schools and they had shut the buses. The mayor had come on the radio and told everyone to *stay home.* I thought that it was a remarkable thing to tell everyone.
+
+There were thirty-one of them that night. They were in between the stacks with their coats over them. We had pushed the long tables together. I had turned the lights down but I had left on the one over 621.4.
+
+The Purple was there. She was not cleaning. She had come in on foot across the bridge. She is a very small woman with a gray braid and she had her purse on her lap and she was sitting next to the Pencil. They had never been introduced.
+
+"You are cold?" I heard her say.
+
+"No ma'am" said the Pencil. He was looking straight ahead. "I'm just shy."
+
+"Ah" said the Purple. "I have not got a shoe with me. So you will have to do it yourself."
+
+It was a quarter to three in the morning. I had a sheet at the front desk. I had thought that I had better have a sheet. It only asked for a first name and it said that you could make one up. It was so that we would know how many bowls.
+
+I was filing. I heard the side door.
+
+It opened about four inches and it stayed like that. You could hear the wind. There was snow blowing in along the carpet. It was a long time. I had a card in my hand and I looked at that card. It was *Hydraulics.* I could feel all of the hair on the back of my neck.
+
+I did not look up.
+
+Somebody came in. He shut it behind him very quietly. He walked like the floor was hot.
+
+He came as far as the desk. I could see his hands. That was all that I let myself see. They were cracked open across the knuckles and they were gray. He had got something held shut at his neck. He was shaking so that it shook the counter.
+
+He looked at the sheet. He picked up the pen.
+
+He printed it. It took him a very long time because he could not feel his fingers. He did it one stroke and then the next stroke. It was four letters and each of them was a quarter of an inch high and they were as square as bricks.
+
+I have told you that I count things in and I count them out. I have never in my life wanted so much to look up. I had to hold on to the edge of the drawer.
+
+*Nobody will say anything.* I had put that in writing.
+
+"There's soup" I said to the card. "It's on your left. There's a chair at the end down there by *Engines.* It's the only one that's free. The light's good."
+
+He did not move. I could hear him breathe.
+
+"I don't look up when I'm filing" I said.
+
+---
+
+I am going to tell you what the others did. There were thirty-one people in that room and by then every one of them knew whose name was on the sign. I had not said a word. But they had seen the hands. They had seen how he made the letters. I could hear it go down the stacks like wind going over grass. *It's him. It's HIM. That's him.*
+
+And nobody said anything.
+
+They turned over. They shut their eyes. The brothers got very interested in a globe. The man in the suit had been sitting in the good spot by the radiator and he got up as if he had just that minute thought of something and he wandered off toward *Travel.* The boy who had been the first one was lying right in the aisle. He pulled in his feet.
+
+The Pencil had stood up. He had the ladle in his hand. He was looking at that hat and he had tears running down into his collar. And the Purple reached up and took hold of the back of his jacket. She pulled on it. He sat.
+
+He went by them. He was looking at the floor. He went all the way down to the end where the light was.
+
+There was a chair. There was a jar on it wrapped in a towel. And there was the book. I had got up and put it there at midnight. I had put it there every night. It was open to page 131.
+
+I counted. I got to four hundred and ten.
+
+I heard some tape come off.
+
+Then for the longest time there was not anything at all. There was the wind and there was somebody snoring. I was holding a card about Hydraulics and I could not see it.
+
+And there was a scratching. It was very faint. It was a ballpoint pen. It would go a little and it would stop. I knew just what it was. I had been listening for it since the twenty-second of October. It was the best sound that I ever heard in that building and I had spent nineteen years telling people not to make it.
+
+---
+
+He was asleep when I went back there. It was getting light. He was sitting on the floor with his back up against *Small Engines* and his hat down. He had both of his arms around the jar. There was a cat's cradle of snow melting off of his boots.
+
+There were some people sitting around him. I do not know when they had come. The Pencil was on the one side and he had his long legs stuck out and he was asleep with his mouth open. The Purple had her shoes off. The girl was there. She was not supposed to be there. She was supposed to be in Millbrook. She had made her aunt drive in at four in the morning over a closed bridge in a truck with chains on it and the two of them were wedged in under *Plumbing* like a pair of boots.
+
+None of them was touching him. They had left him about a foot all the way around.
+
+The book was lying on the carpet. It was facing up. I got down on my knees. It cracks when I do that.
+
+> **BLOCK LETTERS:** *WHO PUT GAS IN IT*
+
+And there was a place farther down where he had stopped and started.
+
+> **BLOCK LETTERS:** *I SAW THE SIGNS. I SAW ABOUT FORTY. I'D GO TO ONE OF MY SPOTS AND THERE YOU'D BE. I KEPT WAITING FOR THE FLASHLIGHT. I STOOD ACROSS THE STREET FOR 11 NIGHTS. I SAW ALL THOSE PEOPLE GO IN. I THOUGHT WELL NOW THERE'S NO ROOM.*
+
+> **BLOCK LETTERS:** *THEN I SAW A GUY COME OUT AND SWEEP THE STEP. AND HE LEFT ONE SIDE OF THE DOOR OPEN ABOUT AN INCH. ON THE SIDE AWAY FROM THE WIND.*
+
+> **BLOCK LETTERS:** *SOMEBODY READ PAGE 19.*
+
+---
+
+[Chapter eight: Storage for winter](chapter-08-storage-for-winter.md) · [Chapter ten: Troubleshooting](chapter-10-troubleshooting.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-10-troubleshooting.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-10-troubleshooting.md
+
+# Chapter ten: Troubleshooting
+
+His name is Ray. I may say so now. He told us at breakfast. He stood up to do it and he took off his hat.
+
+"I guess you already knew that" he said.
+
+"Knew what?" said the Pencil.
+
+---
+
+I got my ninety days. I got them extended. Then there was a hearing before the Board of the Eastside Branch and it was held in the reading room because there was not another place that was big enough.
+
+I had thought that I would say a few words. I had them on a card. I did not get to use them because there was a line. The boy who had been the first one got up and he had on a tie. He said "I'm not him." Everybody laughed. He said "I mean I'm not him but it's because of him that I've got feet."
+
+The woman with the eye patch brought Captain.
+
+They did not give me everything that I asked for. I do not want you to think that it all came right. There is a rule now that says that when it is under twenty degrees then the Eastside Branch is open all night. It is under twenty degrees for about nineteen nights out of the year. I asked them where they thought that people would be on the other three hundred and forty-six. There was a silence. One of them wrote that down.
+
+The orange signs are still up. We go to those meetings. The Purple sits in the front. She does not say anything. She brings her knitting and she looks at them.
+
+---
+
+Now there is the matter of the book.
+
+It was full. They had got to the last page by Christmas. There was not a margin in the thing that you could have got a hair into. It had come loose from its boards. The man on the cover had lost most of his plaid pants. I had it on my desk and I had my stamp out because it was March again and I had come around to 621.4 on my knees with my cart.
+
+I was thinking about it. I had my hand on the ink.
+
+"Can I check that out?" said Ray.
+
+He had come up to the desk in his clean shirt. He was working by then. He does repairs for the branch. He sits down to do it. He can fix anything that you can bring to a chair. The van is in the Pencil's driveway and there is a cord that runs out to it from the kitchen window. He eats in the house. He has not yet slept in the house. The Pencil has told him that there is a room and he has told him one time and he has not told him again. He leaves the light on in it.
+
+"It's a reference copy" I said. I could not think what else to say.
+
+"It's got a pocket" said Ray. "It's got a slip."
+
+He was right. It had never been withdrawn. I had never stamped it.
+
+"You'll need a card" I said.
+
+I got out the form. I had it turned around to him with the pen before I saw what was on it. It has the name at the top. And under the name there is a line. I had handed that form across that desk for nineteen years. I must have done it nine thousand times. *Permanent address (proof required).*
+
+He had already seen it. He had put the pen down. He was looking off at the globe with a sort of a pleasant expression.
+
+"That's all right" said Ray. "I only wanted to show it to somebody. I could show her here."
+
+I looked at that line.
+
+I turned the form back around. I took the cap off of my own pen. I wrote it in and it is my best lettering and you can go and look at it if you do not believe me. It is on file.
+
+*Eastside Branch. The chair by Engines.*
+
+"I'm the proof" I said.
+
+---
+
+I have the slip here. It says June 11 1991. And under that it says March 16 and there is my initial.
+
+He had it for the three weeks. He took it to Dayton. He drove it there in a blue Ford with a fish on the back.
+
+I would like to be able to tell you what was said. I was not there and he does not talk a great deal. I know that he parked in front of a house with a basketball hoop. I know that there was a man standing on the lawn with a whistle around his neck and that he came down to the curb and put out his hand. I know that there was a little girl nine and a half years old and that she did not run. She walked. She went around that van one time with her hands behind her back like someone who was thinking of buying it.
+
+He opened up the side. She looked in.
+
+"You said it was yellow" said Josie.
+
+"It is yellow."
+
+"You said that it wasn't a *loud* one." She had climbed up. She was looking at the shelf with her nose about an inch away from it. She looked at the rail. She looked at each of the horses and at the place at the end where there was nothing. "What goes there?"
+
+"That's if you get a trophy" said Ray.
+
+She thought about it. She had something on a string around her neck and she took it off over her head. It was a plastic whistle.
+
+She put it there. She stood back.
+
+"Is there really a tree?" she said.
+
+---
+
+He brought it back on the day that it was due. He is the only one of them who has never paid me a fine.
+
+I looked it over. I always do. I look for tears and jam. There is a sheet in the back that is only a chart. It is the troubleshooting chart. It is where they put down what might be the matter and what probably caused it and what you ought to do. It had been the one page that nobody had written on. There were three columns and they were all printed and there had not been room.
+
+He had pasted a clean piece of paper over it. It was cut from a grocery bag. He had ruled it.
+
+I will give it to you just as it is.
+
+**TROUBLE:** *WON'T START.*
+**LIKELY CAUSE:** *BEEN SITTING.*
+**WHAT TO DO:** *GO SLOW. MOVE THE SEAT.*
+
+**TROUBLE:** *RUNS BUT NO POWER.*
+**LIKELY CAUSE:** *CAN'T GET AIR. MIGHT NOT KNOW IT.*
+**WHAT TO DO:** *GET HER A DOOR.*
+
+**TROUBLE:** *SAYS "I'M GOOD."*
+**LIKELY CAUSE:** *EMPTY.*
+**WHAT TO DO:** *EGGS. DON'T TILT YOUR HEAD.*
+
+**TROUBLE:** *COLD.*
+**LIKELY CAUSE:** *SOMEBODY'S GOT THE KEY AND WON'T OPEN UP.*
+**WHAT TO DO:** *GO TO THE MEETING. ALL OF YOU. TILL THEN LEAVE IT CRACKED AN INCH ON THE SIDE AWAY FROM THE WIND.*
+
+**TROUBLE:** *TOLD YOU NOT TO LOOK FOR HIM.*
+**LIKELY CAUSE:** *MEANS IT.*
+**WHAT TO DO:** *DON'T LOOK. BE EASY TO FIND.*
+
+**TROUBLE:** *NO SPARK.*
+**LIKELY CAUSE:** *TOO FAR APART. OR TOO CLOSE.*
+**WHAT TO DO:** *.030.*
+
+And there was something at the bottom. It was not his. It was in orange crayon and it went uphill.
+
+*my dad fixt this book. it had to much space in it.*
+
+---
+
+There is a rule about weeding. It is a sound rule. If a book has not gone out in ten years then nobody wants it.
+
+I have changed how I do it. I still get down there with my cart in March. But I do not start with the stamp now. I take each one of them down and I open it up and I look along the edges. You would be surprised. There was a *Beekeeping* with a pressed flower. There was a *Learn to Swim at Any Age* and somebody had written on the title page in a very shaky hand *I did it Harold.*
+
+I put them back.
+
+I took down my sign. I had it up for nineteen years. I lettered a new one and it took me most of a Sunday on the balcony. It turns out that you get the sun out there in the afternoon. I had on her raincoat because there was some wind.
+
+It is over the desk. It has a picture of a book and he looks very well.
+
+*PLEASE WRITE IN PENCIL* it says *SO THAT THERE IS ROOM FOR THE NEXT PERSON.*
+
+And I bought another one. I found it at a church sale. It is the same one. It has the man in the plaid pants and he has got all of his pants. It is as clean as the day that it was printed. I put it on the bottom shelf at 621.4 with the spine facing in.
+
+I opened it to page 14 before I did. I drew a line through the number.
+
+*This is wrong* I put. *It is .030.*
+
+I sat there on the floor for a minute with my back against *Hydraulics.* The light was good. You could hear somebody's page turn. I thought about who it would be.
+
+*Good morning* I wrote. *There is coffee behind the atlases.*
+
+---
+
+*The end.*
+
+[Chapter nine: Reassembly](chapter-09-reassembly.md) · [Back to the front of the book](README.md)
 
 
 ---
@@ -546551,1187 +548237,3 @@ A polynomial through the 78498 primes below one million exists but needs degree 
 A straight line is the one bend of exactly zero inside a continuous range of bends and a circular orbit is the one ellipse with a stretch of exactly zero. A dart thrown at a ruler has zero chance of landing on one named point so no accident can be counted on to produce an exact value. In the same way a number picked at random from the number line has digits that never cycle with a chance of 100 percent because the fractions with repeating digits take up no room among all numbers.
 
 Exact shapes appear in nature when a process forces the special value: a string pulled tight goes straight because straight is the shortest path and a close moon settles into a near circle because tides keep draining the stretch of its orbit and a soap bubble becomes a sphere because the film shrinks to the smallest surface. Planet orbits are ellipses because an ellipse is the normal shape for one body circling another and a circle would need one exact speed aimed exactly sideways. Earth's orbit has a stretch of about 0.017 so Earth sits about 147 million kilometers from the Sun at the closest point and about 152 million at the farthest and the sunlight reaching Earth changes by about 7 percent over the year which keeps conditions for growing food steady.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/half-dial-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/half-dial-questions.md
-
-# Questions about why the zeros sit on the dial setting 1/2
-
-> **About this page:** One AI model (Claude) wrote this page on 22 November 2026 after the author of this repository asked why the zeros would sit on the dial setting 1/2 and almost nowhere else between 0 and 1. The page continues the eight earlier question pages in this folder (the last one is [strip-questions.md](strip-questions.md) which sets up the speakers and the zeros) and reuses the lamp and speaker pictures from those pages. Where the page says Part 2 the page means [ladder-questions.md](ladder-questions.md) and Part 4 means [pi-ripples-questions.md](pi-ripples-questions.md) and Part 6 means [coin-flip-questions.md](coin-flip-questions.md) and Part 7 means [lamp-questions.md](lamp-questions.md) and Part 8 means [strip-questions.md](strip-questions.md). The ideas on this page are known to people who study the zeta function so the page claims no new result and the page does not move the proof of the critical line claim forward. The tables were computed fresh for this page and a program rechecked every figure (the files in the folder boring-things/research-program-files/prime-richness-scripts/half-dial-scripts). No other person has reviewed the page yet.
-
-## The picture the page uses
-
-A row of speakers sits at the distances 1 and 2 and 3 and so on. The dial sets the volume so the speaker at distance n has a volume of 1 divided by n raised to the dial. The pitch is the sideways amount so the arrow for the speaker at distance n is turned by the pitch times the natural logarithm of n.
-
-The leftover is the one arrow that remains after every speaker arrow is added and the smooth strip is taken away. The leftover is the value of the zeta function at that dial and pitch. A zero is a dial and a pitch where the leftover has a length of 0.
-
-The mirror rule is the proven rule that ties the leftover at a dial setting s to the leftover at the dial setting 1 − s.
-
-The page measures the leftover by the natural logarithm of its length. A leftover of length 1 has a logarithm of 0. A leftover of length 0.3679 has a logarithm of −1. A leftover of length 0 has no logarithm because no count of copies of e multiplies out to 0. So a zero is a spot where the logarithm of the leftover's length drops without limit.
-
-## The short version
-
-- Zeros have to exist and the number of zeros is fixed because the primes hold the average logarithm of the leftover flat on the right side of the strip while the mirror rule tilts the average on the left side. A flat floor joins a ramp through a bend and each bend is made of zeros.
-- The bend sits at 1/2 because 1/2 is the dial setting where the wobble of the prime factors stops having a ceiling. Independent wobbles add by squares and squaring the prime volumes doubles the dial so the border at the dial setting 1 lands on 1/2.
-- Zeros sit on 1/2 with ease because the mirror image of every speaker is exactly as loud as the speaker there. A zero leaves 1/2 as one of a pair after two neighbouring zeros run into each other.
-- The mirror rule alone is not enough. One row tested below obeys a mirror rule and is not a product over the primes and that row has zeros off the line.
-- What is proven says zeros off the line are rare. What is not proven is that zeros off the line number exactly none.
-
-## Question: do zeros have to exist at all and is the number of zeros fixed?
-
-Yes to both. Two facts fix the number of zeros before anyone finds a single zero because one fact keeps the right side of the strip flat and the other fact tilts the left side.
-
-A program averaged the logarithm of the leftover's length along one dial setting at a time over every pitch from 100 to 3100.
-
-- At the dial setting 2 the average is −0.00003.
-- At 1 the average is −0.00002.
-- At 0.75 the average is −0.00001.
-- At 0.6 the average is −0.000004.
-- At 0.55 the average is +0.000002.
-- At 0.5 the average is +0.00009.
-- At 0.4 the average is 0.5316.
-- At 0.25 the average is 1.3289.
-- At 0 the average is 2.6578.
-
-The right side is flat at 0. To the right of the dial setting 1 the reason is the product over the primes: the row equals a product with one factor for each prime and each factor averages to exactly 0 on the logarithm scale. The factor for the prime 2 at the dial setting 0.75 swings between a length of 0.627 and a length of 2.467 as the pitch turns and the average logarithm of that factor over one full turn is 0. Between the dial settings 1/2 and 1 the product no longer settles and the average still heads to 0 as the stretch of pitch grows which is a proven result.
-
-The left side is a straight ramp. The reason is the mirror rule: the leftover at a dial setting left of 1/2 equals the leftover at the mirror dial setting times a stretch factor and the length of the stretch factor is (pitch divided by 2 × pi) raised to the power (1/2 minus the dial). The average natural logarithm of (pitch divided by 2 × pi) from 100 to 3100 is 5.3157. So the ramp climbs 5.3157 for each full unit of dial: 0.1 × 5.3157 = 0.5316 and 0.25 × 5.3157 = 1.3289 and 0.5 × 5.3157 = 2.6579 (against the measured 2.6578).
-
-So the graph of the average is a flat floor on the right and a ramp on the left and the floor meets the ramp in a corner at the dial setting 1/2.
-
-A proven counting rule ties every bend in that graph to zeros: across a band of dial settings the slope of the average changes by 2 × pi times the number of zeros inside the band for each unit of pitch. A band of dial settings that holds no zeros leaves the graph straight. The slope changes by 5.3157 at the corner so the rule gives 5.3157 divided by (2 × pi) = 0.846 zeros for each unit of pitch. The true number of zeros with a pitch between 100 and 3100 is 2538 which is 0.846 for each unit of pitch.
-
-So zeros have to exist because a ramp cannot turn into a flat floor without a bend and a bend is made of zeros. The size of the bend fixes how many zeros there are. The place of the bend fixes where the zeros are and the measured bend sits at 1/2.
-
-## Question: why would the corner sit at exactly 1/2? (The half of the answer that the primes supply.)
-
-The dial setting 1/2 is where the wobble of the prime factors stops having a ceiling.
-
-Each prime factor wobbles on the logarithm scale as the pitch turns. For the prime p the average squared wobble is close to half of 1 divided by p raised to the power (2 × the dial). Independent wobbles add by squares which is the coin flip rule from Part 6. The primes turn independently because the arrow for the prime p turns at a rate equal to the stick length of p (0.693 for the prime 2 and 1.099 for the prime 3) and no pile of one stick length equals a pile of another stick length (Part 2).
-
-So the pile of squared wobble for the whole row should be half the brightness of a lamp at every prime (Part 7) with the fading power set to twice the dial plus a small extra from the powers of primes. The measured piles below used every pitch from 100 to 3100.
-
-- Dial 2: the prime lamps total 0.0770. The predicted pile is 0.0390 and the measured pile is 0.0390.
-- Dial 1.5: the prime lamps total 0.1748. Predicted 0.0896 and measured 0.0896.
-- Dial 1: the prime lamps total 0.4522. Predicted 0.2368 and measured 0.2369.
-- Dial 0.9: the prime lamps total 0.5683. Predicted 0.2992 and measured 0.2991.
-- Dial 0.8: the prime lamps total 0.7348. Predicted 0.3887 and measured 0.3881.
-- Dial 0.75: the prime lamps total 0.8496. Predicted 0.4502 and measured 0.4488.
-- Dial 0.7: the prime lamps total 0.9990. Predicted 0.5301 and measured 0.5265.
-- Dial 0.6: the prime lamps total 1.5198. Predicted 0.8052 and measured 0.7775.
-- Dial 0.55: the prime lamps total 2.1088. Predicted 1.1103 and measured 1.0100.
-- Dial 0.5: the prime lamps are the sum of 1 over each prime which grows without limit. No finite pile exists and the measured pile is 1.548.
-
-The prime lamp total at the dial setting 1 is the 0.4522 from Part 7. The measured pile falls a little short at 0.6 and at 0.55 and a likely reason is that prime lamps with a fading power near 1 settle slowly so the primes far beyond the pitch range had not yet added a full share.
-
-The fading power is twice the dial because squaring a volume doubles the power. The prime lamps settle on a finite total for every fading power above 1. At a fading power of exactly 1 the prime lamps are the sum 1/2 + 1/3 + 1/5 + … which is the third rung of the ladder in Part 2 and grows like the logarithm of the logarithm. A fading power of 1 is a dial setting of 1/2.
-
-What the ceiling means for zeros. A product of independent factors with a finite pile of squared wobble settles on a finite logarithm (a proven fact about independent chances) and a finite logarithm means a leftover that is not 0. So at a dial setting right of 1/2 a zero needs the turning angles of the primes to line up in a way that independent angles almost never do. On the dial setting 1/2 the pile has no ceiling so the logarithm of the leftover's length can swing down without limit and a zero is a spot where the logarithm has dropped the whole way.
-
-The pile on 1/2 keeps growing with the pitch while the piles right of 1/2 stay put.
-
-- Pitches 100 to 3100: the pile is 1.548 on the dial setting 1/2 and 0.4488 on 0.75 and 0.2369 on 1.
-- A stretch of 15000 starting at one million: 1.945 on 1/2 and 0.4501 on 0.75 and 0.2368 on 1.
-- A stretch of 10000 starting at one billion: 2.172 on 1/2 and 0.4501 on 0.75 and 0.2368 on 1.
-- A stretch of 1500 starting at one trillion: 2.358 on 1/2 and 0.4506 on 0.75 and 0.2371 on 1.
-
-On 1/2 the pile gained 0.398 and then 0.227 and then 0.186. Half of the gain in the logarithm of the logarithm of (pitch divided by 2 × pi) over the same three steps is 0.406 and 0.227 and 0.156. The stretch at one trillion is the shortest so the last measured figure carries the most sampling noise.
-
-Two separate facts point at 1/2. The mirror rule pairs the dial setting s with 1 − s and the midpoint of that pairing is 1/2. The squares rule doubles the dial and the prime lamps stop settling at a fading power of 1 which is a dial setting of 1/2. Both facts trace back to one border: the dial setting 1 is where the plain sum 1 + 1/2 + 1/3 + … passes from settling to growing without limit.
-
-## Question: what does the dial setting 1/2 have that lets zeros sit there? (The half of the answer that the mirror rule supplies.)
-
-On the dial setting 1/2 the stretch factor in the mirror rule has a length of exactly 1 at every pitch. So a speaker and the mirror image of that speaker are equally loud on 1/2 and two equally loud arrows cancel whenever the turn between the two arrows is half a lap.
-
-Keep one speaker (the speaker at distance 1) and the mirror image of that speaker. On the dial setting 1/2 the pair cancels at these pitches: 14.52 and 20.65 and 25.49 and 29.74 and 33.62 and 37.26 and 40.70 and 43.99. The true zeros are 14.13 and 21.02 and 25.01 and 30.42 and 32.94 and 37.59 and 40.92 and 43.33. So one speaker and one mirror image already lay down a row of zeros on 1/2 with the right spacing and the right count because the pitches where the pair cancels are the pitches where the count formula from Part 4 reads a whole number plus one half (0.5 at 14.52 and 1.5 at 20.65 and 2.5 at 25.49).
-
-Move the dial to 0.7 and the mirror image is quieter than the speaker: 0.846 times as loud at the pitch 14.52 and 0.575 times as loud at 100 and 0.363 times as loud at 1000. Two arrows of different lengths cannot cancel at any turn. The length of the stretch factor is 1 on the dial setting 1/2 and shrinks steadily to the right and grows steadily to the left (a program confirmed the steady change for pitches from 7 to 60 and the power formula in the first question covers higher pitches). So the model with one speaker and one mirror image has every zero above a pitch of 7 on the dial setting 1/2.
-
-The primes then shift each of those baseline pitches. The other speakers add a turn to the row and the turn can be written with the primes because the row is a product over the primes. The typical miss below is found by squaring the misses against the first twelve true zeros and averaging and taking the square root.
-
-- No primes: 14.52 and 20.65 and 25.49 and 29.74 and 33.62. The typical miss is 0.51.
-- The prime 2: 14.14 and 21.29 and 24.69 and 30.27 and 33.14. The typical miss is 0.28.
-- The primes up to 3: the typical miss is 0.16.
-- The primes up to 7: the typical miss is 0.08.
-- The primes up to 13: 14.10 and 21.02 and 25.02 and 30.38 and 32.99. The typical miss is 0.05.
-- The primes up to 31: 14.07 and 21.03 and 25.01 and 30.45 and 32.92. The typical miss is 0.04.
-
-The gaps between neighbouring zeros in that stretch average 3.85 so the primes move each baseline pitch by a small share of one gap.
-
-A limit of the shift table: the shifting step keeps every pitch on the dial setting 1/2 by the way the step is built. So the shift table shows where along the line the primes put each zero and the shift table cannot show that zeros stay on the line.
-
-## Question: how could a zero leave the dial setting 1/2?
-
-Two at a time. On the dial setting 1/2 the leftover acts like one signed number once a known turn is undone (Part 8). A curve that passes from below 0 to above 0 still has to cross 0 after a small nudge so a single crossing cannot vanish. Under the mirror rule every zero off the line has a twin at the mirror dial setting. So a zero cannot slide off the line alone: two neighbouring zeros on the line first have to run into each other and then the two leave together as a twin pair. Seen from the line a departure looks like a hump of the signed leftover that turns around before reaching 0.
-
-A close call sits near the pitch 7005. Zeros sit at 7005.0629 and at 7005.1006. The gap is 0.0377 where the average gap at that height is 0.8955 so the two zeros are 4.2% of an average gap apart. Between the two zeros the signed leftover rises to +0.00397. The 23 humps between the pitches 6995 and 7015 have a middle size of 1.60 and the two humps beside the small hump reach −1.45 and −7.64. A hump that stopped 0.004 lower would have left the two zeros off the line as a twin pair.
-
-Part 4 measured that neighbouring zeros keep apart (no gap among the first 200 was below a quarter of the average gap). Zeros that keep apart seldom run into each other and zeros that do not run into each other cannot leave the line. Nobody has proven that the keeping apart holds at every height.
-
-Proven results say the claim has no room to spare. Mathematicians studied a family of smoothed copies of the zeta row with one smoothing knob. Every zero of a smoothed copy sits on the line exactly when the knob is at or above one threshold. The critical line claim is the same statement as "the threshold is 0 or below". The threshold is proven to be 0 or above (published in 2020) and proven to be 0.22 or below (published in 2019). So any amount of roughening in place of smoothing is proven to push some zeros off the line.
-
-## Question: is the mirror rule enough by itself to keep zeros on 1/2?
-
-No. A program tested three rows that each obey a mirror rule with the midpoint 1/2.
-
-- The quarter turn row. The speakers get a repeating pattern of five weights: 1 and a quarter turn forward and a quarter turn back and −1 and 0. So the speaker at distance 1 has the weight 1 and the speaker at 2 is given a quarter turn forward and the speaker at 3 a quarter turn back and the speaker at 4 has the weight −1 and the speaker at 5 is switched off and then the pattern repeats. The weights multiply the way whole numbers do: the weight at 2 times the weight at 3 equals the weight at 6. So the quarter turn row is a product with one factor for each prime.
-- The swapped quarter turn row. The pattern is the same with the two quarter turns trading places. The swapped quarter turn row is a product over the primes too.
-- The blended row. The blended row adds the two rows above in equal shares (each share has a length of 0.52 and the two shares are turned 15.9 degrees in opposite directions). The blend works out to the plain weights 1 and 0.2841 and −0.2841 and −1 and 0. The blended weights do not multiply: the weight at 2 times the weight at 3 is −0.0807 while the weight at 6 is 1. So the blended row is not a product over the primes.
-
-The blended row obeys the mirror rule for a pattern of five to 27 digits at four test settings.
-
-The zeros with a pitch below 200:
-
-- The quarter turn row has 130 zeros and all 130 sit on the dial setting 1/2.
-- The swapped quarter turn row has 129 zeros and all 129 sit on 1/2.
-- The blended row has 130 zeros. 122 sit on 1/2 and 4 sit to the right and 4 sit to the left as mirror twins.
-
-The count formula for a pattern of five gives 129.5.
-
-The four zeros of the blended row to the right of 1/2:
-
-- Dial 0.8085 at the pitch 85.699.
-- Dial 0.6508 at the pitch 114.163.
-- Dial 0.5744 at the pitch 166.479.
-- Dial 0.7243 at the pitch 176.702.
-
-On the line the signed leftover of the blended row turns around early at each of those pitches: at −0.357 near 85.70 and at −0.096 near 114.16 and at +0.029 near 166.48 and at +0.228 near 176.71. The gap between the zeros on the line across each of those pitches is about three average gaps (4.54 near 85.70 where the average gap is 1.49) which is the room that two missing zeros leave.
-
-The flat floor test from the first question catches the blended row. The counting rule predicts how far each zero to the right lifts the average logarithm.
-
-- Dial 0.9: the blended row averages +0.0002 and the counting rule predicts 0.
-- Dial 0.75: the blended row averages 0.0020 and the counting rule predicts 0.0018.
-- Dial 0.65: 0.0074 against a predicted 0.0073.
-- Dial 0.6: 0.0121 against a predicted 0.0121.
-- Dial 0.55: 0.0174 against a predicted 0.0175.
-- Dial 0.51: 0.0223 against a predicted 0.0226.
-
-The quarter turn row and the swapped quarter turn row stayed between −0.0010 and +0.0016 at every one of those dial settings.
-
-So the mirror rule supplies the midpoint and the twin pairing and the product over the primes supplies the reason zeros stay on the midpoint. Blending two prime products broke the product and four twin pairs left the line below a pitch of 200.
-
-## Question: how close does the leftover of the zeta row get to 0 along other dial settings?
-
-The smallest length of the leftover for every pitch from 100 to 3100:
-
-- Dial 2: 0.674.
-- Dial 1.5: 0.518.
-- Dial 1: 0.295.
-- Dial 0.9: 0.241.
-- Dial 0.8: 0.181.
-- Dial 0.75: 0.145.
-- Dial 0.7: 0.109.
-- Dial 0.6: 0.049.
-- Dial 0.55: 0.027.
-- Dial 0.5: exactly 0 at 2538 pitches.
-
-The deepest dip along each dial setting from 0.55 to 0.8 sits near the pitch 1329.13. That pitch lies between two zeros on the line at 1329.04 and 1329.21 which are 0.16 apart where the average gap is 1.17. So in that range the nearest thing to a zero off the line is the shadow of a close pair of zeros on the line.
-
-The dips deepen slowly with height. Along the dial setting 0.75 the smallest length on a sampling grid was about 0.12 in the stretch at one million and about 0.11 in the stretch at one billion and about 0.16 in the shorter stretch at one trillion. Along the dial setting 1 the smallest lengths were about 0.27 and 0.27 and 0.30.
-
-## Question: what is proven and what is not?
-
-Proven:
-
-- No zero has a dial setting of 1 or more and no zero of the prime ripple kind has a dial setting of 0 or less.
-- The average logarithm of the leftover heads to 0 along every dial setting right of 1/2. By the counting rule a flat average means that for any small distance the share of zeros farther than that distance from 1/2 shrinks toward 0% as the pitch grows.
-- Infinitely many zeros sit on 1/2. A result published in 2020 put the share of zeros on the line a little above five twelfths which is about 41.7%.
-- A paper posted in August 2026 reports a proof that at least two thirds of the zeros sit on the line and are single crossings. The paper states that an AI model found and wrote the argument and that two mathematicians checked the argument and that a proof checking program verified the argument. A search on 22 November 2026 found no journal review of the paper yet so the two thirds figure is newer and less settled than the 41.7% figure.
-- Researchers using computers have checked the first 12.36 trillion zeros (every zero with a pitch below about 3 trillion) and each one sits on 1/2.
-
-Not proven: that every zero sits on 1/2.
-
-The gap between the two lists in one sentence: the turning angles of the primes behave like independent angles over any long stretch of pitch and a zero off the line would be one exceptional pitch where the angles line up so "rare" is proven and "none at all" is not.
-
-## Question: did this page make progress on the critical line claim?
-
-No. The page proves nothing new and the page rules out no zero that was not already ruled out.
-
-What the tables do show is each piece of the "why" as a number a reader can recheck: the flat floor and the ramp and the corner at 1/2 and the prime wobble that matches the prime lamps down to the dial setting 0.7 and the baseline zeros from one speaker and one mirror image and the blended row that loses zeros off the line once the product over the primes is broken.
-
-A proof would have to turn "the prime angles almost never line up right of 1/2" into "the prime angles line up right of 1/2 at no pitch at all" and the page has no method for that step.
-
-## Question: how does this page help with food and shelter and deep human connection?
-
-Food and shelter: the page does not put a meal or a roof in front of any person because the page is about where the zeros of one sum sit. One indirect tie exists. The evenness of the primes is part of why a phone can find a fresh prime with hundreds of digits within seconds and such primes sit inside the digital locks that guard the bank transfers and benefit payments that people use to pay for groceries and rent. Those locks work today whether or not anyone proves the critical line claim so a proof would not add a meal or a roof either.
-
-Deep human connection: the page offers one small thing. Another person can recheck every table on the page so a reader who knows more has a concrete spot to answer (a figure that looks wrong or a mechanism that the page left out) and an answer of that kind lets two people learn how the other person thinks. A page cannot stand in for knowing another person's heart and mind.
-
-## How the questions tie back to the lists
-
-- The "give or take" figure on each line of the master lists is a square root because independent wobbles add by squares. The same squares rule applied to the prime factors is what picks out the dial setting 1/2.
-- The baseline on every line (1 divided by the natural logarithm) is the proven fact that no zero sits at the dial setting 1. At the dial setting 1 the prime wobble is the finite pile 0.2368 built from the prime lamps 0.4522.
-- The "could be luck" column treats the primes as independent chances. The prime wobble table on this page is a direct check of that picture: the measured piles match the independent prediction to three decimal places at the dial settings 2 and 1.5 and 1.
-
-## Numbers that this page adds to the list in Part 7
-
-36. 5.3157 is the average natural logarithm of (pitch divided by 2 × pi) from 100 to 3100 and is the slope of the ramp left of 1/2.
-37. 0.846 is 5.3157 divided by (2 × pi) and is the number of zeros for each unit of pitch in that stretch.
-38. 0.2368 is the pile of squared prime wobble at the dial setting 1 which is half of the prime lamps 0.4522 plus a small extra.
-39. 14.52 and 20.65 and 25.49 are the first three pitches where one speaker and one mirror image cancel.
-40. 0.00397 is the height of the small hump between the two close zeros near the pitch 7005.
-41. 0.2841 is the middle weight of the blended row.
-42. 0.8085 and 85.699 are the dial setting and the pitch of the first zero of the blended row that sits off the line.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/heegner-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/heegner-questions.md
-
-# Questions about number systems where every number splits into primes one way
-
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the twenty-one earlier question pages in this folder (the last one is [collatz-loop-questions.md](collatz-loop-questions.md)). The numbers are measurements from the program heegner_checks.py in the folder boring-things/research-program-files/prime-richness-scripts/heegner-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The proof that the list stops at 163 and the proof that one-way splitting forces the prime runs are standard results stated from memory. The parts on the square root of 163 and on 744 and 1728 answer later questions from the same day and the facts about the special function and its two simpler building blocks are standard results stated from memory and checked by the program. The parts on the leftover i and the closest near misses and 196884 and 10 × √5 answer still later questions and the facts about ball packing and the Monster symmetry group and the systems with two ways of splitting are stated from memory. The parts on spirals and on the arrow length 0.577 answer still later questions. No other person has reviewed the page yet.
-
-## Where do the Heegner numbers come from?
-
-There are exactly nine Heegner numbers: 1 and 2 and 3 and 7 and 11 and 19 and 43 and 67 and 163. Each one marks a number system where every number breaks into primes in just one way.
-
-With ordinary whole numbers every number splits into primes in exactly one way so 60 is always 2 × 2 × 3 × 5. Mathematicians build bigger number systems by adding a new number such as the square root of −d and then ask whether splitting into primes still has only one answer.
-
-- Adding the square root of −5 breaks the rule because 6 = 2 × 3 and also 6 = (1 + √−5) × (1 − √−5) and none of those four pieces can be broken further.
-- Adding the square root of −163 keeps the rule because every number in that system still splits in exactly one way.
-
-The program counted the essentially different splitting patterns for every d from 1 to 2000 with no repeated prime factor and found exactly one pattern for d = 1 and 2 and 3 and 7 and 11 and 19 and 43 and 67 and 163 and two or more patterns for every other d. As d grows the number of patterns tends to grow roughly like the square root of d so systems with one-way splitting get rarer and stop. The proof that 163 is truly the last one came in the middle of the 1900s after a long struggle.
-
-## How do the Heegner numbers give prime-making formulas?
-
-Each Heegner number d from 7 up gives the formula n × n + n + p with p = (d + 1) ÷ 4. Each formula makes primes for every n from 0 up to p − 2 and fails right after when the value becomes p × p:
-
-- d = 7 gives n × n + n + 2 which is prime at n = 0 and fails at 4 = 2 × 2.
-- d = 11 gives n × n + n + 3 which is prime for n = 0 to 1 and fails at 9 = 3 × 3.
-- d = 19 gives n × n + n + 5 which is prime for n = 0 to 3 and fails at 25.
-- d = 43 gives n × n + n + 11 which is prime for n = 0 to 9 and fails at 121.
-- d = 67 gives n × n + n + 17 which is prime for n = 0 to 15 and fails at 289.
-- d = 163 gives n × n + n + 41 which is prime for n = 0 to 39 and fails at 1681 = 41 × 41.
-
-A small prime factor inside one of those values would force a second way of splitting numbers in the system with the square root of −d and one-way splitting forbids a second way. Since 163 is the largest Heegner number 41 is the largest p that gives such a perfect run so no formula of this shape beats 40 primes in a row.
-
-## Why is e to the power (pi × √163) almost a whole number?
-
-The program found e to the power (pi × √163) = 262537412640768743.99999999999925 which sits less than a trillionth away from the whole number 640320 × 640320 × 640320 + 744 = 262537412640768744. The smaller Heegner numbers do the same thing less sharply: for 67 the value misses a whole number by about 0.0000013 and for 43 by about 0.0002 and for 19 by about 0.22. The near misses come from the same one-way splitting property.
-
-## Is the square root of 163 close to 12 for a reason?
-
-The square root of 163 is 12.767 which sits closer to 13 than to 12. The square root lands near 12.8 for a simple reason: 163 = 4 × 41 − 1 so the square root of 163 sits just under the square root of 4 × 41 = 2 × the square root of 41 = 12.806. The page [powers-two-three.md](../two-and-four/powers-two-three.md) explains why the 41 in piano tuning and the 41 in n × n + n + 41 look like a coincidence.
-
-## What is the source of 744 and 1728 and do they connect to −1/12 and the grid of trees?
-
-The whole number 640320 × 640320 × 640320 + 744 grows out of a special function that equals −640320 × 640320 × 640320 at the point built from the square root of −163. The same special function equals 1728 = 12 × 12 × 12 at the point built from the square root of −1 which is the square grid of trees on the page [orchard-findings.md](../two-and-four/orchard-findings.md). The program traced the numbers back to their sources:
-
-- The special function is built from two simpler functions whose first numbers are 240 and −504 and those numbers equal 2 divided by the zeta function at −3 (which is 1/120) and 2 divided by the zeta function at −5 (which is −1/252).
-- 1728 = 3 × 240 + 2 × 504 so 1728 is built from the zeta values at −3 and −5.
-- 744 = 3 × 240 + 24 where the 24 grows out of a piece of the function raised to the 24th power and 2 divided by the zeta value at −1 (which is −1/12) equals −24. So the −1/12 really does live inside 744 while 1728 is built from the next two values of the same zeta function.
-- 640320 = 12 × 53360 and 744 = 12 × 62 but being a multiple of 12 alone is weak evidence because one whole number in every twelve is a multiple of 12. The prime factors of 640320 are 2 to the power 6 × 3 × 5 × 23 × 29.
-- The two simpler functions are sums over every tree of a grid. Writing each tree's position as one number that holds both the across count and the up count (across + up × i where i is the square root of −1) the program summed 1 divided by that number to the 4th power over every tree within 400 steps of the middle and got 3.1512099. The same sum over only the visible trees times (1 + 1/2⁴ + 1/3⁴ + …) gave 3.1512106 and the exact value for the endless grid is 3.1512120. The match is the same stretching trick that gives 6/pi² as the share of visible trees because every tree is a visible tree stretched by a whole number.
-- The square grid of trees has 8 symmetries (four quarter turns times a mirror flip) so the 12 in 1728 is not a count of the grid's symmetries. The 12 notes of a piano grow from stacking fifths and have no tie the chatbot knows of to the special function.
-
-## How does the leftover i in the square root of −163 shrink the leftovers?
-
-−163 = 163 × i² because i² = −1 so the square root of −163 is the square root of 163 × i = 12.767 × i with one leftover i (163 × i⁸ would just be +163 because i⁸ = 1). The special function uses e raised to the power (2 × pi × i × the point it is evaluated at) and at the point built from the square root of −163 the i in that formula meets the leftover i. i × i = −1 turns the spinning direction into a shrinking amount so the result is −e to the power (−pi × √163) = −0.0000000000000000038. The next piece of the special function is 196884 × 0.0000000000000000038 = 0.00000000000075 which matches the measured miss of e to the power (pi × √163) to ten digits.
-
-## Is e to the power (pi × √163) the closest near miss of this kind?
-
-The program measured e to the power (pi × √d) for every d from 1 to 10000 that is not a perfect square and 163 gives the closest miss:
-
-- 163: misses a whole number by 0.00000000000075.
-- 652 = 4 × 163: misses by 0.00000000016 because e to the power (pi × √652) is e to the power (pi × √163) squared and squaring the huge number stretches the miss.
-- 1467 = 9 × 163: misses by 0.0000000099 because the value is e to the power (pi × √163) cubed.
-- 58: misses by 0.00000018 and the nearest whole number is 396⁴ − 104. The system built on the square root of −58 has exactly two ways of splitting numbers into primes and as far as the chatbot knows a related special function still gives a whole number there.
-- 2608 = 16 × 163: misses by 0.00000031 because the value is the 4th power of the 163 value.
-- 67: misses by 0.0000013 because 67 is the next special number with one-way splitting.
-- 4075 = 25 × 163 and 232 = 4 × 58: miss by 0.0000063 and 0.0000078 because each reuses the 163 or the 58 near miss.
-- 37: misses by 0.000022 and the system built on the square root of −37 also has exactly two ways of splitting.
-- 719 (0.000013) and 1169 (0.000039) sit in the range that luck alone produces among 10000 tries because random landings would put the closest chance miss near 0.00005.
-
-The miss equals 196884 times the shrinking number e to the power (−pi × √d) only when the special function gives a whole number which needs one-way splitting and 163 is the largest number with one-way splitting so no larger d can use the cleanest form. Perfect squares were skipped because the square root of −(k × k) = k × i builds the same number system as the square root of −1 and e to the power (pi × k) is just e^pi = 23.1407 multiplied by itself k times. Among the perfect squares up to 10000 the closest miss is at 25 (0.00066) which is luck-sized. At d = 1 the shrinking number e to the power −pi = 0.043 is far too big to make the leftovers vanish so e^pi = 23.1407 lands nowhere near a whole number.
-
-## What is the source of 196884?
-
-The special function equals a grid function cubed divided by a piece raised to the 24th power.
-
-- The grid function (the sum over every tree of 1 divided by (tree position)⁴ scaled so the recipe starts at 1) starts 1 + 240q + 2160q² + … where q is the shrinking number and 240 = 2 divided by the zeta value 1/120 at −3.
-- Cubing gives 1 + 720q + 179280q² + … where 720 = 3 × 240 and 179280 = 3 × 2160 + 3 × 240 × 240.
-- Dividing by the 24th power piece works like multiplying by 1/q × (1 + 24q + 324q² + …). The 24 ties to −1/12 because 24 = 2 × 12 and 324 counts the ways to break 2 into whole-number parts with each part painted in one of 24 colors: "2" alone gives 24 ways and "1 + 1" gives 24 × 25 ÷ 2 = 300 ways.
-- Collecting the pieces gives 1/q + (720 + 24) + (179280 + 720 × 24 + 324) × q = 1/q + 744 + 196884q.
-- As far as the chatbot knows 179280 + 17280 = 196560 is the number of balls that touch one ball in the densest packing of balls in 24 dimensions so 196884 = 196560 + 324. Also as far as the chatbot knows 196884 = 196883 + 1 where 196883 is the smallest number of dimensions in which the largest unusual symmetry group (nicknamed the Monster) can act and the next number in the recipe 21493760 = 21296876 + 196883 + 1. People noticed the match in 1978 and proved the link in 1992.
-
-## Is 10 × √5 close to e^pi for a reason?
-
-As far as the chatbot can tell no. 10 × √5 = 22.3607 and e^pi = 23.1407 so e^pi sits 3.5% higher. Among the numbers m × √n for whole numbers m up to 20 and n up to 100 (skipping perfect squares) the program found 21 expressions that land closer to e^pi (a few share the same value) such as 3 × √59 = 23.0434 and 7 × √11 = 23.2164. A much closer lookalike is e^pi − pi = 19.99909998 which sits within 0.0009 of 20 and as far as the chatbot knows has no known source.
-
-## How does writing √−163 as √(163 × i²) relate to spirals and the zeta function?
-
-i is a quarter turn around a circle and i² is a half turn that lands on −1 so −163 = 163 × i² and taking the square root halves the turn which gives √163 × i: a step 12.767 long pointing straight up. e raised to a number with an across part and an up part lands on a spiral because the across part sets how far from the center the point sits and the up part sets its angle while multiplying by i swaps those two jobs.
-
-- The special function uses e raised to (2 × pi × i × the point) and the point for 163 is 1/2 + 6.38 × i. The across part 1/2 turns into a spin of half a turn (the minus sign) and the up part meets the extra i so i × i = −1 turns the spin into a shrink. The point ends up at 180 degrees and 0.0000000000000000038 from the center. Larger special numbers sit closer to the center: 0.0000011 for 19 and 0.0000000011 for 43 and 0.0000000000068 for 67.
-- Each piece 1 ÷ n^s of the zeta function is an arrow whose length is 1 ÷ n to the across part of s and whose angle spins by the up part × the natural log of n. On the line where the across part is 1/2 the arrows shrink like 1 ÷ √n. At the first zero (up part 14.1347) the arrow for 2 has length 0.7071 and lands at 158.6 degrees after spinning 561.4 degrees and the arrow for 3 has length 0.5774 and lands at 190.3 degrees. As far as the chatbot knows the walk that flips every second arrow settles back at its start at every zero on the 1/2 line.
-- In the zeta function the 1/2 shrinks and the up part spins while in the special function the extra i flips the roles. As far as the chatbot knows the two halves have different sources: the zeta 1/2 is the center of the mirror between s and 1 − s and the 1/2 at the 163 point is there because the whole numbers of the √−163 system include halves such as (1 + √−163) ÷ 2.
-
-## Is the arrow length 0.577 the constant 0.5772?
-
-The arrow length is 1 ÷ √3 = 0.577350 while the constant left over when the natural log of n is subtracted from 1 + 1/2 + … + 1/n is 0.577216 (the program got 0.6264 at n = 10 and 0.5822 at 100 and 0.5777 at 1000 and 0.5772162 at one million). The two differ by 0.00013 and as far as the chatbot knows no formula ties them so the match looks like a coincidence because the fraction 71/123 = 0.577236 lands six times closer. The constant does belong to the zeta function as the leftover next to its blow-up at 1 and it sits inside the 2.585 in the lamp brightness: 2.585 = pi × (2 × the constant + 2 × ln 2 + 3 × ln pi − 4 × ln 3.6256) where 3.6256 is the factorial-style function at 1/4.
-
-## How does one-way splitting work with base 10?
-
-Base 10 does not change which numbers are prime or how a number splits into primes because base 10 is only a way of writing numbers down with ten digit symbols. The splitting depends on the amounts themselves.
-
-- Sixty is written 60 in base 10 and 111100 in base 2 and splits as 2 × 2 × 3 × 5 under both spellings.
-- Seven is written 7 in base 10 and 111 in base 2 and stays prime under both spellings.
-
-Base 10 does change digit patterns because the digits record how a number relates to powers of ten:
-
-- A number divides by 3 when the digits add up to a multiple of 3 because 10 leaves a remainder of 1 when divided by 3.
-- 1/7 repeats the six digits 142857 because ten has to be multiplied by itself six times before the result leaves a remainder of 1 when divided by 7.
-- A fraction stops after a few digits exactly when the bottom number is built from 2s and 5s because 10 = 2 × 5.
-
-Each number in the system with the square root of −d looks like a + b × √−d where a and b are ordinary whole numbers written in base 10 as usual. Each such number has a size called the norm which equals a × a + d × b × b and the norm of a product equals the product of the norms. So any piece of a number must have a norm that divides the norm of the whole number.
-
-What happens to the number 10 itself:
-
-- In the system with i (the square root of −1) the number 10 breaks further than 2 × 5 because 2 = (1 + i) × (1 − i) and 5 = (2 + i) × (2 − i) so 10 = (1 + i) × (1 − i) × (2 + i) × (2 − i). Since 1 is a Heegner number this longer split is the only split of 10 in the i system apart from swapping in factors such as −1 or i that act like the sign of a number.
-- The split 5 = (2 + i) × (2 − i) is the same fact as 5 = 2 × 2 + 1 × 1 which is why primes that leave a remainder of 1 when divided by 4 are sums of two squares (13 = 2 × 2 + 3 × 3 and 17 = 1 × 1 + 4 × 4 and 29 = 2 × 2 + 5 × 5). A prime such as 3 or 7 that leaves a remainder of 3 stays unbroken in the i system and is not a sum of two squares.
-- In the system with the square root of −10 the number 10 has two different splits because 10 = 2 × 5 and also 10 = −1 × √−10 × √−10. None of 2 or 5 or √−10 can be broken further there because a smaller piece would need a norm of 2 or 5 and a × a + 10 × b × b never equals 2 or 5 for whole numbers a and b. The same system gives 14 = 2 × 7 = (2 + √−10) × (2 − √−10) because 2 × 2 + 10 × 1 × 1 = 14.
-
-## Does (x + 1) ÷ 4 turn primes into primes?
-
-The recipe (x + 1) ÷ 4 does not turn primes into primes in general because for most prime inputs the result is a fraction or a whole number that is not prime.
-
-- A prime that leaves a remainder of 1 when divided by 4 gives a fraction such as 1.5 from 5 and 3.5 from 13.
-- A prime that leaves a remainder of 3 gives a whole number and most of those whole numbers are not prime: 23 gives 6 and 31 gives 8 and 47 gives 12 and 59 gives 15 and 83 gives 21.
-- Of the 78498 primes below one million exactly 2310 give a prime result which is about 3 in 100.
-
-The first six primes that give a prime result are 7 and 11 and 19 and 43 and 67 and 163 which are exactly the Heegner numbers from 7 up. The match breaks at the seventh: 211 gives 53 which is prime while 211 is not a Heegner number because n × n + n + 53 already fails at n = 1 with 55 = 5 × 11. The list then goes on with 283 giving 71 and 331 giving 83 and 523 giving 131. The chatbot knows no reason that would make the match last exactly six steps and guesses that the match is luck among small numbers.
-
-The Heegner numbers are forced to give primes for two reasons:
-
-- The formula n × n + n + p equals p itself at n = 0 and one-way splitting forces every value from n = 0 to n = p − 2 to be prime so p has to be prime.
-- The input d is forced to be prime too because a d built from two different primes breaks one-way splitting every time. For d = 15 = 3 × 5 the result (15 + 1) ÷ 4 = 4 and in the system with √−15 the number 4 splits as 2 × 2 and also as ((1 + √−15) ÷ 2) × ((1 − √−15) ÷ 2). The number 2 cannot be broken further there because a piece of norm 2 would need a × a + 15 × b × b = 8 for whole numbers a and b and no whole numbers do that.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/ladder-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/ladder-questions.md
-
-# Questions about the ladder of sums and chunky steps and the shuffle each prime gives
-
-> **About this page:** One AI model (Claude) wrote this page on 21 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the page [log-questions.md](log-questions.md). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route and the pictures the author and the chatbot built along the way (the announcers and the jar with two notebooks). A program rechecked every figure (the file ladder_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
-
-## Question: how do the prime counting equations use the squeeze and the unpacking?
-
-The equations run a three-step loop. A logarithm squeezes so that multiplying turns into adding. The adding gets done. A power of e unpacks the result back into a count.
-
-The loop is needed because primes belong to multiplying (every number is a product of primes) and counting belongs to adding (the number line goes up by 1 each step). A logarithm is the tool that carries a multiplying fact over into an adding fact.
-
-## Question: does a product of primes really turn into a sum of logarithms?
-
-Yes. The number 60 is 2 × 2 × 3 × 5. The natural logarithm of 60 is 4.094 which equals 0.693 + 0.693 + 1.099 + 1.609 and those are the natural logarithms of 2 and 2 and 3 and 5.
-
-Each prime has a fixed length: 0.693 for the prime 2 and 1.099 for the prime 3 and 1.609 for the prime 5 and 1.946 for the prime 7. Every whole number is a stick built by laying prime lengths end to end. A prime number is a stick made of one piece. Each whole number can be built in only one way so no pile of 0.693 lengths ever equals a pile of 1.099 lengths which is the squeezed form of the fact that a power of 2 never equals a power of 3.
-
-## Question: what bookkeeping forces the rule "1 divided by the natural logarithm"?
-
-Add the natural logarithms of every number from 1 to 997 and the total is 5891.4. The primes must hand out that same total because the prime 2 puts 0.693 into every second number and again into every fourth number and the prime 3 puts 1.099 into every third number and so on. A program confirmed both totals are 5891.4.
-
-The balance says the sum of (logarithm of p) divided by p over the primes up to x must stay close to the logarithm of x. For primes up to 997 the sum is 5.61 against 6.905 and for primes up to one million the sum is 12.48 against 13.82 so the gap stays near 1.3. The balance holds only if primes near a number thin out at the rate 1 divided by the natural logarithm because a thicker supply of primes would hand out too much weight.
-
-The best simple count adds 1 divided by the natural logarithm for every number from 2 to the top. That sum is 177.0 at 997 against the true count 168 and 78627 at one million against the true count 78498. The "chance" figure on each line of the master lists is that same sum taken over the outputs of a recipe.
-
-## Question: is the logarithm a round trip into another realm and back?
-
-Yes. Take 6 × 7. Going in: the natural logarithms are 1.7918 and 1.9459. Working on the logarithm side: 1.7918 + 1.9459 = 3.7377. Going back out: e raised to the power 3.7377 is 42.
-
-On the logarithm side every operation drops one level. Multiplying becomes adding and dividing becomes subtracting and raising to a power becomes multiplying and taking a root becomes dividing. The number 1 becomes 0 because multiplying by 1 changes nothing and adding 0 changes nothing. The number 0 cannot be carried across because no count of copies of e multiplies out to 0.
-
-The base is a choice of measuring unit. Every base carries multiplying over to adding and base e is the unit where the prime rule has no leftover factor.
-
-## Question: how did anyone invent a system that drops every operation one level?
-
-The need was practical. Around the year 1600 astronomers and ship navigators multiplied seven digit numbers by hand all day.
-
-The seed is ancient. Write the doublings 1 and 2 and 4 and 8 and 16 and 32 in one row and the step numbers 0 and 1 and 2 and 3 and 4 and 5 beneath. Multiplying two numbers in the top row matches adding the two step numbers beneath (4 × 8 = 32 sits above 2 + 3 = 5). The top row has big gaps so the trick worked only for doublings.
-
-The leap was to pack the top row so densely that every number had a step number. One inventor used a multiplier barely below 1 so the row crept along in tiny steps and spent about twenty years computing the table by hand and published the table in 1614. The table happened to sit near base 1/e because (1 − 1/n) multiplied n times closes in on 1/e. The number e itself was noticed decades later through questions about interest on money.
-
-The "one level down" behavior was not designed piece by piece. Multiplying is repeated adding and raising to a power is repeated multiplying so the operations form a ladder. A logarithm counts repeats and counting the repeats of one rung is the job of the rung below.
-
-## Question: why is a power of zero equal to 1 and not 0?
-
-Taking more and more square roots heads toward 1. The values of e to the powers 1 and 0.5 and 0.25 and 0.125 are 2.718 and 1.6487 and 1.2840 and 1.1331. The power 0.001 gives 1.0010 and the power 0.0001 gives 1.0001.
-
-Walking down the whole number powers divides by 2.718 each step: 20.09 then 7.389 then 2.718 then 1 then 0.3679. The pattern passes straight through 1.
-
-Adding starts from 0 because adding nothing leaves 0. Multiplying starts from 1 because 1 is the number that changes nothing when multiplied in. So zero copies of e multiplied in leaves the starting 1 untouched.
-
-For a tiny count the result is almost exactly 1 plus the count. That holds for base e and not for other bases (10 to the power 0.001 is 1.0023) and that property is what makes e the natural base.
-
-## Question: is matrix math another kind of compression?
-
-A matrix packs a different thing. A logarithm squeezes one number. A matrix (a grid of numbers) stores a whole action such as "turn every point on a page by 30 degrees" in four numbers.
-
-- The literal next squeeze after a logarithm is the logarithm of a logarithm. A 100 digit number has a natural logarithm of 230 and the logarithm of 230 is 5.4.
-- Turning by 30 degrees and then by 45 degrees means multiplying two grids and the result is a turn by 75 degrees. So the angle acts as the logarithm of the turning grid.
-- The grid with 1 and 1 on the top row and 1 and 0 on the bottom row produces the Fibonacci numbers when multiplied by itself (the tenth power holds 89 and 55 and 55 and 34). The stretch factors of that grid are 1.618 and −0.618 so the golden ratio is the stretch factor of the Fibonacci grid.
-
-## Question: does any mathematics attach a matrix to each prime and look for patterns?
-
-Yes and one piece of that work sits inside the prediction formula of the checker page in this folder.
-
-Take x² + 1 and ask which whole numbers x make x² + 1 divisible by a prime. For 5 the values 2 and 3 work. For 7 no value works. For 13 the values 5 and 8 work. The equation has two hidden roots and each prime either leaves the two roots in place or swaps the two roots. "Leave in place" is the grid with rows 1 0 and 0 1. "Swap" is the grid with rows 0 1 and 1 0. The number of working values is the sum along the diagonal of the prime's grid.
-
-The predicted percentage for an equation multiplies one factor for each prime and each factor depends on how many values of n make the output divisible by that prime. That count is the diagonal sum. The equation n² + n + 41 scores high because every prime below 41 gets the swap grid which means no small prime divides an output.
-
-## Question: what is the shuffle and what does "fair sampler" mean?
-
-Take x³ − 2. The number of working values for a prime is always 0 or 1 or 3. For 5 the value 3 works. For 7 and 13 no value works. For 11 the value 7 works. For 31 the values 4 and 7 and 20 work. For 43 the values 20 and 32 and 34 work.
-
-The equation has three hidden roots. Arithmetic with remainders after dividing by a prime p has one special move which is raising a number to the power p. The move leaves every ordinary whole number unchanged and keeps every equation true so the move sends each root to a root. A root that stays in place is a working value.
-
-Three roots can be shuffled six ways.
-
-- One shuffle leaves all three roots in place and gives 3 working values.
-- Three shuffles swap two roots and leave one in place and give 1 working value.
-- Two shuffles rotate all three roots and give 0 working values.
-
-No shuffle leaves exactly two roots in place which is why a count of 2 never appears.
-
-A count over all 664577 primes from 5 to ten million:
-
-- 16.64% of the primes gave 3 working values against a fair share of 16.67%.
-- 50.01% gave 1 working value against a fair share of 50%.
-- 33.35% gave 0 working values against a fair share of 33.33%.
-
-A proven theorem says the primes hand out the shuffles that an equation allows in exactly fair proportions. (Some equations allow only part of the full set of shuffles. The equation x³ − 2 allows all six.)
-
-The average number of working values per prime in the count was 0.9993 and the fair shares give exactly 1. An average of 1 means an equation that does not factor loses outputs to the primes at the same average rate as the number line. So a high percentage is won by getting "no working values" at the small primes where each dodge is worth the most.
-
-For x² + 1 the remainder of the prime after dividing by 4 decides the shuffle. For x³ − 2 no remainder rule of that kind exists and predicting the shuffle for such equations is one of the largest research efforts in mathematics.
-
-Three more facts from this area stated without detail: for equations such as y² = x³ + x + 1 each prime gets a two by two grid whose stretch factors have a size equal to the square root of the prime. The spacings of the ripples that correct the prime count match the spacings of the stretch factors of huge grids of random numbers (checked by computer and unproven). A grid that marks which numbers divide which has a summary number whose slow growth is equivalent to the unproven claim about the critical line.
-
-## Question: why does the sum of 1 over each prime grow like the logarithm of the logarithm?
-
-Two squeezes are stacked.
-
-Moving from n to n + 1 raises the natural logarithm by almost exactly 1/n. So adding 1/2 + 1/3 + 1/4 + … walks along the logarithm scale and the distance walked up to x is the natural logarithm of x.
-
-Primes near n show up at a rate of 1 divided by the natural logarithm of n. So in the sum over primes each step is kept a fraction of the time and the fraction is 1 divided by the distance already walked. A walk where the step at distance u is weighted by 1/u is the same kind of sum again along the logarithm scale. The total is the logarithm of the distance walked.
-
-- Up to 10 the sum over primes is 1.176.
-- Up to 100 the sum is 1.803.
-- Up to 1000 the sum is 2.198.
-- Up to one million the sum is 2.887 (the logarithm of the logarithm is 2.626 and the gap heads to 0.2615).
-
-The sum over all whole numbers gains 0.693 each time the top number doubles. The sum over primes gains 0.693 each time the top number is squared. A total of 4 needs every prime up to about 10 to the power 18. A total of 10 needs every prime up to a number with over 7000 digits. The sum still grows without limit.
-
-## Question: is there a ladder where each rung is the rung above squeezed once more?
-
-Yes.
-
-- 1 + 1 + 1 + … up to x totals x.
-- 1 + 1/2 + 1/3 + … up to x totals about the natural logarithm of x.
-- 1/2 + 1/3 + 1/5 + … over the primes up to x totals about the logarithm of the logarithm of x.
-
-The rule that moves down one rung: divide each term by the running total of the rung above. On the top rung the running total at n is n and dividing each 1 by n gives 1/n. On the second rung the running total at n is the natural logarithm of n and dividing each 1/n by that logarithm gives 1 divided by (n times the natural logarithm of n). Keeping only the primes does that dividing automatically.
-
-The sum 1 + 2 + 3 + 4 + … sits one rung above the top because each term n is the running total of 1 + 1 + 1 + … Going up the ladder multiplies each term by the running total and going down divides.
-
-The next rung down would grow like the logarithm of the logarithm of the logarithm which is about 0.97 at one million and about 1.69 at a 100 digit number. The chatbot knows of no famous family of numbers that sits on that rung. Twin primes (pairs such as 11 and 13) thin out faster than every rung so the sum of 1 over each twin prime settles on a finite total near 1.9. That finite total is proven while the question of whether twin primes go on forever is open.
-
-## Question: why does dividing by the running total give a logarithm?
-
-Dividing a step by the running total turns the step into a percentage of what is already there and adding up percentage growths is what a logarithm measures.
-
-Plain counting announces how much each new 1 adds: going from 1 to 2 is +100% and from 2 to 3 is +50% and from 3 to 4 is +33%. So the reciprocals 1 + 1/2 + 1/3 + … are the percentage growths of plain counting added together.
-
-Percentage growths really multiply. The product (1 + 1/1) × (1 + 1/2) × (1 + 1/3) up to (1 + 1/10) equals exactly 11 because 2/1 × 3/2 × 4/3 cancels in a chain. A logarithm turns the multiplying into adding so the sum 1 + 1/2 + … + 1/10 = 2.93 tracks the natural logarithm of 11 = 2.40 with a fixed gap.
-
-The rule holds for any growing total. For the square numbers the steps are 1 and 3 and 5 and the running totals are 1 and 4 and 9. Dividing each step by its total and adding up to the 1000th square gives 13.33 and the natural logarithm of 1000 squared is 13.82.
-
-A check on the second rung: from 1000 to one million the sum of 1 divided by (n times the logarithm of n) rose by 0.6931 and the sum of 1 over each prime rose by 0.6892 and the logarithm of the logarithm rose by 0.6931.
-
-## Question: what are the first announcer and the second announcer?
-
-Picture a jar that gets one marble at a time and two people with notebooks.
-
-The first person writes how big each new marble is compared with what the jar held: 1 then 1/2 then 1/3 then 1/4. The running total of the first notebook is 1 then 1.5 then 1.83 then 2.08.
-
-The second person watches only the first notebook and asks the same question about that total. The line 1/2 lands on a total of 1 so the second person writes 50%. The line 1/3 lands on 1.5 so the second person writes 22%. The line 1/4 lands on 1.83 so the second person writes 13.6%. The line 1/5 lands on 2.08 so the second person writes 9.6%.
-
-- At 1000 marbles the first notebook totals 7.49 and the second notebook totals 2.15.
-- At one million marbles the first notebook totals 14.39 and the second notebook totals 2.81.
-
-The first notebook gains 0.693 whenever the jar doubles. The second notebook gains about 0.693 whenever the first notebook doubles which takes roughly squaring the jar.
-
-Reading the first notebook only at the prime-numbered marbles gives a total that rises in step with the second notebook. Primes near a marble show up about once in every "first notebook total" marbles so skipping to the primes thins the lines by the same amount the second person divides by. Near 1000 the first notebook's line is 0.1% and primes show up once per 6.9 numbers so the prime lines average 0.0145% per number which is the second person's line there.
-
-## Question: what is the equation for e doing in this language?
-
-The expression (1 + 1/n) multiplied n times is n announcements of "+1/n". The pile of announcements is exactly 1 (100%) and the product is where the number ends up.
-
-- One step of +100% ends at 2.
-- Two steps of +50% end at 2.25.
-- Four steps of +25% end at 2.4414.
-- Ten steps of +10% end at 2.5937.
-- One hundred steps of +1% end at 2.7048.
-- One thousand steps of +0.1% end at 2.7169.
-
-So e = 2.718 is where a number ends up when 100% of growth is delivered in pieces so small that the pieces blend into smooth growth. The natural logarithm of a number is the pile of tiny announcements needed to grow from 1 to that number (690.5% for 997).
-
-Taking the logarithm of the equation turns the n multiplications into n additions of one small number. For n = 10 the small number is the natural logarithm of 1.1 = 0.09531 and ten of those total 0.9531. For n = 100 the total is 0.99503 and for n = 1000 the total is 0.9995. The total closes in on 1 which means one copy of e.
-
-## Question: why does a chunky step fall short of a smooth step?
-
-A chunky step delivers all its growth at the end. Smooth growth lets the growth made early start growing too.
-
-- A chunk of +100% ends at 2 and a smooth 100% ends at 2.718.
-- A chunk of +50% ends at 1.5 and a smooth 50% ends at 1.6487.
-- A chunk of +10% ends at 1.1 and a smooth 10% ends at 1.1052.
-- A chunk of +1% ends at 1.01 and a smooth 1% ends at 1.01005.
-
-The bonus that smooth growth earns is about half of the announced amount squared. A bank that pays 100% once at the end of a year turns 1 into 2 and a bank that pays that 100% spread over every instant turns 1 into 2.718.
-
-A shrinking chunk misses in the other direction. A chunk of −50% leaves 0.5 and a smooth 50% shrink leaves 0.6065.
-
-The shortfalls explain two constants.
-
-- The gap constant 0.5772 is the total shortfall of the counting chunks +100% and +50% and +33% and so on. The first three shortfalls are 0.3069 and 0.0945 and 0.0457.
-- The sieve factors (1 − 1/p) are shrinking chunks. The prime 2 misses by 0.1931 and the prime 3 by 0.0721 and the prime 5 by 0.0231 and the prime 7 by 0.0113. Across all primes the misses total 0.3157.
-- The prime constant 0.2615 equals 0.5772 minus 0.3157.
-
-The "half of the amount squared" bonus is also where the "distance squared divided by 2" in the bell curve formula originates.
-
-## Question: which infinite sums add up to exactly 1?
-
-- 1/2 + 1/4 + 1/8 + … totals 1 because each term fills half of what is missing. With a leading 1 in front the total is 2.
-- 9/10 + 9/100 + 9/1000 + … totals 1 which is why 0.999 repeating equals 1.
-- 2/3 + 2/9 + 2/27 + … totals 1.
-- 1/2 + 1/6 + 1/12 + 1/20 + … totals 1 where the bottoms are 1 × 2 and 2 × 3 and 3 × 4 and 4 × 5.
-- 1/2 + 2/6 + 3/24 + 4/120 + … totals 1 with running totals 1/2 and 5/6 and 23/24 and 119/120.
-
-A shrinking sum where each term is the term before times a fixed factor r totals "first term divided by (1 − r)". So a first term of (1 − r) gives exactly 1.
-
-The fourth sum works by cancelling. 1/2 is 1/1 − 1/2. 1/6 is 1/2 − 1/3. 1/12 is 1/3 − 1/4. 1/20 is 1/4 − 1/5. Lined up the −1/2 cancels the +1/2 and the −1/3 cancels the +1/3 and the −1/4 cancels the +1/4. The pieces left are the 1/1 at the front and the −1/5 at the back so four terms total 4/5. After n terms the total is 1 minus 1/(n + 1). A sum that folds up into its two end pieces is called a telescoping sum.
-
-## Question: why is the chance of zero events the same as the chance of one event when one event is expected?
-
-Split a day into 100 slots with a 1 in 100 chance of an event in each slot.
-
-Zero events needs all 100 slots empty which has chance 0.99 multiplied 100 times = 0.3660.
-
-Exactly one event needs one slot to fire (chance 1/100) and 99 slots to stay empty. The event can sit in any of 100 slots. The 100 choices cancel the 1/100 chance and what is left is 0.99 multiplied 99 times = 0.3697.
-
-- With 10 slots the chances are 34.9% for zero and 38.7% for one.
-- With 100 slots the chances are 36.6% and 37.0%.
-- With 1000 slots the chances are 36.77% and 36.81%.
-
-Both close in on 1/e = 36.79%. The tie needs the expected count to be exactly 1 because the cancellation is "number of slots times chance per slot". With an expected count of 2 the chances are 13.5% for zero and 27.1% for one.
-
-For an expected count of 1 the full list is 36.8% for zero and 36.8% for one and 18.4% for two and 6.1% for three and 1.5% for four. The chances cover every outcome so the chances total 1 which is the same as saying 1 + 1 + 1/2 + 1/6 + 1/24 + … equals e.
-
-A window of the number line with a length equal to the natural logarithm of the numbers inside is expected to hold 1 prime. The slot model predicts about 36.8% of those windows hold no prime. Real primes track the model closely and not exactly because primes are not fully independent.
-
-## How the questions tie back to the lists
-
-- The "chance" figure on each line of [ranked-list.md](ranked-list.md) is the sum of 1 divided by the natural logarithm over the outputs.
-- The predicted percentage on the checker page multiplies one factor per prime and each factor uses the count of working values which is the diagonal sum of the shuffle that prime gives.
-- An equation that does not factor meets the primes at the same average rate as the number line so the high lines on the lists win by dodging the small primes.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/lamp-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/lamp-questions.md
-
-# Questions about lamps and the 60.79% and why base e keeps showing up
-
-> **About this page:** One AI model (Claude) wrote this page on 22 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the six earlier question pages in this folder (the last one is [coin-flip-questions.md](coin-flip-questions.md)). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route and the lamp drawing and the numbered list of numbers that keep reappearing. A program rechecked every figure (the file lamp_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
-
-## Question: which numbers count toward the 60.79%?
-
-A number counts when every prime in its breakdown appears only once. 2 × 3 × 5 × 7 = 210 counts. 2 × 2 × 3 × 3 = 36 does not count because 2 and 3 each appear twice. 12 = 2 × 2 × 3 does not count because one repeated prime is enough. A prime counts because a prime is a single piece used once.
-
-A quick test: a number is left out exactly when the number divides evenly by some prime times itself (4 or 9 or 25 or 49 and so on).
-
-## Question: where does pi × pi divided by 6 come from and how does that relate to the 60.79%? (A route with no primes.)
-
-Any whole number splits in exactly one way into a perfect square times a number with no repeated prime piece. 12 is 4 × 3. 72 is 36 × 2. 50 is 25 × 2. 30 is 1 × 30. 16 is 16 × 1.
-
-Sort all numbers by which square was pulled out. The numbers with square 1 are the no-repeat numbers. The numbers with square 4 are the no-repeat numbers stretched 4 times further apart so that group is one quarter as dense. Square 9 gives one ninth and square 16 gives one sixteenth. The groups cover every number once. So if the no-repeat numbers are a share c of all numbers then c × (1 + 1/4 + 1/9 + 1/16 + …) = 1 and c is 1 divided by 1.645 = 60.79%.
-
-A check with the numbers up to 100: 61 have square 1 and 16 have square 4 and 8 have square 9 and 5 have square 16 and 3 have square 25 and 2 have square 36 and 2 have square 49 and 1 each have squares 64 and 81 and 100. The total is 100.
-
-**The same argument in an orchard.** Stand at one corner of an orchard planted in a square grid. A tree is hidden when another tree sits on the straight line to that tree which happens when the row number and the column number share a prime piece. Every tree is a visible tree pushed 1 or 2 or 3 times further out and pushing a pattern k times further out in two directions makes the pattern k × k times thinner. So the share of visible trees is also 60.79%. In a 10 by 10 patch 63 of 100 trees are visible. In a 100 by 100 patch 6087 of 10000 are visible. In a 1000 by 1000 patch 608383 of one million are visible.
-
-The pi arrives only at the step of adding 1 + 1/4 + 1/9 + … which is the lamp problem below.
-
-## Question: is 3/4 × 8/9 × … like (1 − 1/n) multiplied n times with the squares as n?
-
-Yes in part. Each factor is a shrinking chunk of the form (1 − 1/n) with n set to a prime squared: 3/4 is 1 − 1/4 and 8/9 is 1 − 1/9 and 24/25 is 1 − 1/25. In "(1 − 1/n) multiplied n times" the same factor is used n times which piles up to one full division by e. Here each factor is used once so each one is a slice of a division by e and the slices are 1/4 and 1/9 and 1/25 and 1/49.
-
-Only prime squares appear because a number divisible by 16 is already divisible by 4.
-
-Multiplying (1 − 1/4) × (1 − 1/9) × (1 − 1/16) × (1 − 1/25) through every square gives 3/4 then 2/3 then 5/8 then 3/5 and settles at exactly 1/2 by the telescoping trick. Restricting to prime squares is what brings in pi × pi.
-
-Each factor splits in two: 3/4 is 1/2 × 3/2 and 8/9 is 2/3 × 4/3. The first part is the ordinary sieve factor (1 − 1/p) and the second part is the matching growth factor (1 + 1/p).
-
-## Question: how do 63.6% and 60.79% compare?
-
-- 63.6% is the smooth estimate: add the slices 1/4 + 1/9 + 1/25 + … = 0.4522 and take 1/e raised to that pile.
-- 60.79% is the true share: multiply the real chunks 3/4 × 8/9 × 24/25 × …
-- 54.8% is plain subtraction (1 − 0.4522) which is too low because a number such as 36 gets removed twice.
-
-The true share is 2.8 points below the smooth estimate (about 95.6% of the estimate). A shrinking chunk cuts deeper than its slice. The chunk 3/4 acts like a slice of 0.2877 where the announced slice was 0.25 (a miss of 0.0377). The chunk 8/9 misses by 0.0067 and 24/25 by 0.0008 and 48/49 by 0.0002. All the misses total 0.0455 so the real pile is 0.4977 and 1/e raised to 0.4977 is 60.79%. The prime 2 supplies about 83% of the gap.
-
-## Question: can a drawing show the lamp idea and where pi × pi divided by 4 enters?
-
-![Four stages of lamps on a growing circle](lamp-diagram.svg)
-
-The gray dot is you and each amber dot is a lamp. The dashed lines are the straight-line distances. Brightness is 1 divided by the distance squared.
-
-The top circle has a distance around of 2. Pi is "around divided by across" so the distance across is 2 divided by pi = 0.637. Brightness uses the distance twice so the brightness is 1 divided by (2/pi × 2/pi) which flips to pi × pi divided by 4 = 2.467.
-
-Each stage draws a circle twice as big through your spot and trades every lamp for two lamps on the new circle. The trade uses a fact about triangles with a square corner: one lamp at the height of the triangle is exactly as bright as two lamps at the ends of the two short sides. So the total stays at 2.467 while the lamps spread out 2 apart along the rim.
-
-The nearest lamps creep from 0.900 away to 0.974 away and head toward exactly 1. On a circle large enough to look straight the lamps sit at 1 and 3 and 5 and so on to each side and the total is still 2.467.
-
-## Question: two lamps at 1 unit give a total of 2. Why can one lamp at half a unit not replace the pair?
-
-That plan treats brightness as 1 divided by the distance. Brightness is 1 divided by the distance squared because light spreads over the surface of a sphere and that surface grows with the distance times the distance. A lamp at half a unit gives 1 / (0.5 × 0.5) = 4. To give 2 the lamp has to sit at 0.707 which is 1 divided by the square root of 2. The drawing shows the same rule: one lamp at 0.637 matched two lamps at 0.900 and 0.900 / 0.637 is 1.414.
-
-## Question: what happens when the distance to a lamp is halved again and again?
-
-- At 1 unit the brightness is 1.
-- At 1/2 unit the brightness is 4.
-- At 1/4 unit the brightness is 16.
-- At 1/8 unit the brightness is 64.
-
-Each halving multiplies the brightness by 4. Each doubling of the distance cuts the brightness to a quarter: 1/4 at 2 units and 1/16 at 4 units and 1/64 at 8 units.
-
-## Question: is the sum 1/4 + 1/16 + 1/64 + … where the 4/3 comes from?
-
-Yes. The sum 1/4 + 1/16 + 1/64 + 1/256 + … equals exactly 1/3. With a leading 1 the sum is 4/3.
-
-Every whole number is an odd number doubled some number of times: 12 is 3 doubled twice and 40 is 5 doubled three times and 7 is 7 doubled zero times. The lamps at the odd spots 1 and 3 and 5 give 1.2337. The lamps at 2 and 6 and 10 are the odd lamps at double the distance so that group gives a quarter of 1.2337. The lamps at 4 and 12 and 20 give a sixteenth. Every lamp lands in one group. So the full brightness is 1.2337 × (1 + 1/4 + 1/16 + …) = 1.2337 × 4/3 = 1.6449.
-
-## Question: is 2.467 twice 1.2337?
-
-Yes. 2.4674 is the brightness of the odd lamps on both sides (pi × pi / 4) and 1.2337 is one side alone (pi × pi / 8). The two sides are identical so one side is half.
-
-## Question: could one lamp replace the whole endless row?
-
-Yes in two ways.
-
-- Keep the lamp at 1 unit and make the bulb 2.4674 times as strong as an ordinary bulb.
-- Keep an ordinary bulb and pull the lamp in to 0.6366 units because 1 / (0.6366 × 0.6366) is 2.4674.
-
-0.6366 is 2 divided by pi which is the distance of the single lamp at the top of the drawing. The calculation runs the lamp story backwards. The square root of 2.4674 is 1.5708 = pi divided by 2 so "2.4674 times as bright" and "1.5708 times closer" are the same statement.
-
-## Question: what about a lamp at every prime?
-
-A lamp at every prime on one side gives 1/4 + 1/9 + 1/25 + 1/49 + … = 0.4522.
-
-- The lamp at 2 gives 0.25 which is about 55% of the total.
-- Adding the lamp at 3 gives 0.3611 and the lamp at 5 gives 0.4011 and the lamp at 7 gives 0.4215.
-- Every prime lamp beyond 7 adds 0.031 in all.
-
-One ordinary lamp matches the prime row at 1.487 units. With prime lamps on both sides the total is 0.9045 and the matching distance is 1.051.
-
-- Lamps at every whole number give 1.6449 and match one lamp at 0.780.
-- Lamps at every whole number from 2 upward give 0.6449 and match one lamp at 1.245.
-- Lamps at the primes give 0.4522 and match one lamp at 1.487.
-
-The prime lamps supply about 70% of the light from all lamps from 2 upward. No tidy formula with pi is known for 0.4522. Lamps whose brightness fades only as 1 over the distance would give the sum of 1 over each prime which grows without limit so no single lamp could match those.
-
-## Question: why does 63.6% show up in the prime lamp picture?
-
-The brightness of the lamp at a prime p is 1 over p squared and the share of numbers that divide evenly by p squared is that same fraction. So the total brightness of the prime lamps (0.4522) is also the pile of knock-out shares in the square sieve. Reading that pile as divisions by e gives 63.6% and correcting each chunk gives the true 60.79%. In the lamp picture the square is there because light spreads over a sphere. In the sieve the square is there because a repeated prime piece means divisibility by a prime times itself.
-
-## Question: is base e some kind of most balanced base in relation to the primes?
-
-Three layers.
-
-**Layer 1: the e in "1/e raised to 0.4522" is a unit of measure.** The same 63.6% can be written in base 2 as 1/2 raised to the power 0.6524 (0.4522 divided by 0.693). Base e is the base where "a shrink of size a" and "a power of size a" match one for one.
-
-**Layer 2: a base e fact about the primes.** Multiply every prime up to x and ask what single number multiplied by itself x times gives that product. For the primes up to 1009 the answer is 2.60. For the primes up to one million the answer is 2.714. The answer heads to e. So the primes contribute one factor of e per whole number on average which is the same fact as "primes show up at the rate 1 divided by the natural logarithm". In base 10 the primes would weigh 0.434 per number.
-
-**Layer 3: e as a balanced base in general.** Break a number into equal parts and multiply the parts. The product is largest when each part is about e. Splitting 10 into 3 parts gives 37.0 and into 4 parts of 2.5 gives 39.1 and into 5 parts of 2 gives 32.
-
-## Question: what are examples where base e is simpler than base 10 or base 2?
-
-1. A growth of 1% is the factor 1.01. The power is 0.00995 in base e and 0.00432 in base 10 and 0.01436 in base 2.
-2. The square sieve estimate is 1/e to the power 0.4522 or 1/10 to the power 0.1964 or 1/2 to the power 0.6524.
-3. The chance that a 100 digit number is prime is 1 / 230 in base e. In base 10 the logarithm is 100 so the chance is 1 / (2.3026 × 100). In base 2 the logarithm is 332 so the chance is 1 / (0.693 × 332).
-4. With 2 events expected the chance of none is 1/e to the power 2 = 13.5%. That is 1/10 to the power 0.8686 or 1/2 to the power 2.885.
-5. With an average wait of 10 minutes the chance of still waiting after t minutes is 1/e to the power (t / 10). In base 2 a half-life of 6.93 minutes has to be worked out first.
-6. Money growing smoothly at 5% a year for 10 years grows by e to the power 0.5 = 1.649. In base 10 the power is 0.2171.
-7. A quantity equal to e to the power t grows at a speed equal to its own size. For 10 to the power t the speed is 2.3026 times the size and for 2 to the power t the speed is 0.693 times the size.
-
-The conversion factors are 2.3026 and 0.4343 (for base 10) and 0.693 and 1.4427 (for base 2). Base e is the base where the factor is 1. Base 10 matches written digits and base 2 matches yes-or-no questions.
-
-## A numbered list of the numbers that keep reappearing
-
-**The lamp family:**
-
-1. 0.6366 is 2 divided by pi which is the distance to the single lamp across the first small circle.
-2. 2.4674 is pi × pi / 4 which is the brightness of that lamp and of the odd lamps on both sides.
-3. 1.2337 is pi × pi / 8 which is half of 2.4674.
-4. 4/3 is 1 + 1/4 + 1/16 + … which puts the even lamps back.
-5. 1.6449 is pi × pi / 6 which is 1.2337 × 4/3 and is the brightness of a lamp at every whole number.
-6. 0.6449 is 1.6449 minus 1 which is the lamps from 2 upward.
-7. 0.4522 is the brightness of a lamp at every prime (1/4 + 1/9 + 1/25 + …).
-8. 0.780 and 1.245 and 1.487 are the distances where one lamp matches rows 5 and 6 and 7.
-
-**The square sieve family:**
-
-9. 60.79% is 6 / (pi × pi) which is 1 / 1.6449 and is the share of numbers with no repeated prime piece.
-10. 63.6% is 1/e to the power 0.4522 which is the smooth estimate of 60.79%.
-11. 54.8% is 1 minus 0.4522 which is the estimate that double counts overlaps.
-12. 0.0455 is the total chunk miss that brings 63.6% down to 60.79%.
-
-**The e family:**
-
-13. 2.718 is e and 0.3679 is 1 / e.
-14. 0.6065 is half a division by e and the bell curve height at one typical wobble.
-15. 0.693 is the natural logarithm of 2.
-16. 2.3026 is the natural logarithm of 10.
-17. 0.5820 is 1/e + 1/e² + 1/e³ + … which breaks apart as 1 − 1/2 + 1/12 − 1/720 and so on.
-
-**The neighbors near 0.56 to 0.58:**
-
-18. 0.5615 is the sieve constant which is 1/e to the power 0.5772.
-19. 0.5642 is 1 divided by the square root of pi.
-20. 0.5671 is the Omega constant which equals 1/e raised to itself.
-21. 0.5724 is half the natural logarithm of pi.
-22. 0.5772 is the gap between 1 + 1/2 + 1/3 + … and the natural logarithm.
-23. 0.5774 is 1 divided by the square root of 3 (a neighbor with no known link).
-
-**The prime sum family:**
-
-24. 0.2615 is the gap between the sum of 1 over each prime and the double logarithm which equals 0.5772 minus 0.3157.
-25. 0.3157 is the total chunk miss of the ordinary sieve.
-26. 1.123 is 2 × 0.5615 which is the 12.3% overshoot of the sieve estimate.
-27. 1.78 is 1 / 0.5615 which is the gain from blocking small primes.
-
-**The leftover constants and pi:**
-
-28. −1/2 and −1/12 and 1/120 are the leftovers under 1 + 1 + 1 and 1 + 2 + 3 and the sum of cubes.
-29. 12 is 2 × pi × pi / 1.6449 which ties −1/12 to row 5.
-30. 6.283 is 2 × pi (the lap length of sideways growth) and 39.48 is that number squared.
-
-**The critical line family:**
-
-31. 1/2 is the dial setting which means square root sized ripples.
-32. 14.13 and 21.02 and 25.01 are the first three pitches.
-33. −1.4604 is the leftover constant at the dial setting 1/2.
-
-**The stick family:**
-
-34. 62.4% and 21% are the average shares of a number held by its largest and second largest prime piece.
-35. 69.3% is the share of numbers with a prime piece above their square root which is row 15 again.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/large-number-test.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/large-number-test.md
-
-# Do prime-rich equations stay prime-rich at hundreds of digits
-
-> **About this page:** One AI model (Claude) ran the computations and wrote this page in a single chat on 21 November 2026. No other person has rerun the work yet which means the results are unconfirmed by a human reviewer. Each result comes from a computer count and not from a written proof unless the section says a proof exists.
-
-## What the page answers
-
-A percentage measured on small outputs could in principle fall apart on long outputs. The page tests whether an equation that beats the number line on outputs of about 12 digits still beats the number line by the same factor on outputs of 100 and 300 and 1000 digits. The short answer from the tests below is yes for equations in n.
-
-## The test at 100 and 300 digits
-
-Each equation was fed random inputs sized so the outputs have about 100 digits (40000 tests) and about 300 digits (20000 tests). The share is the share of the tested outputs that were prime.
-
-- n: +10% at about 100 digits (191 primes in 40000 tests which is a share of 0.48%) and +10% at about 300 digits (32 primes in 20000 tests which is a share of 0.16%)
-- 2n + 1: +108% at about 100 digits (361 primes in 40000 tests which is a share of 0.90%) and +104% at about 300 digits (59 primes in 20000 tests which is a share of 0.29%)
-- 510510 × n + 1: +467% at about 100 digits (934 primes in 40000 tests which is a share of 2.33%) and +434% at about 300 digits (152 primes in 20000 tests which is a share of 0.76%)
-- n² + n + 41: +593% at about 100 digits (1212 primes in 40000 tests which is a share of 3.03%) and +538% at about 300 digits (185 primes in 20000 tests which is a share of 0.93%)
-- 36n² − 810n + 2753: +680% at about 100 digits (1342 primes in 40000 tests which is a share of 3.35%) and +676% at about 300 digits (224 primes in 20000 tests which is a share of 1.12%)
-- n² + n + 26853927251: +829% at about 100 digits (1625 primes in 40000 tests which is a share of 4.06%) and +800% at about 300 digits (261 primes in 20000 tests which is a share of 1.30%) and +1097% at about 1000 digits (13 primes in 2500 tests which is a share of 0.52%)
-- −66n³ + 3845n² − 60897n + 251831: +769% at about 100 digits (1512 primes in 40000 tests which is a share of 3.78%) and +794% at about 300 digits (258 primes in 20000 tests which is a share of 1.29%)
-- n⁶ + 1091: −94% at about 100 digits (12 primes in 40000 tests which is a share of 0.03%) and −100% at about 300 digits (0 primes in 20000 tests which is a share of 0.00%)
-
-The wobble from luck is about 3 points per 100 at 100 digits for the top equations and about 6 points per 100 at 300 digits so the small shifts between the two sizes are inside the wobble. The single test at 1000 digits found 13 primes where chance predicts 1.1 which is rough and fits the +800% to +860% measured at the smaller sizes.
-
-## The match between small outputs and 100-digit outputs for 37 equations
-
-Each line gives the percentage on the first 100000 inputs and then the percentage on 40000 random inputs with outputs of about 100 digits.
-
-- n: 0% small and −1% at 100 digits
-- 2n + 1: +99% small and +84% at 100 digits
-- 6n + 1: +199% small and +208% at 100 digits
-- 30n + 1: +274% small and +281% at 100 digits
-- 210n + 1: +336% small and +325% at 100 digits
-- 510510n + 1: +454% small and +464% at 100 digits
-- n² + 1: +38% small and +45% at 100 digits
-- n² + n + 1: +123% small and +127% at 100 digits
-- n² − n − 1: +255% small and +277% at 100 digits
-- n² − 2: +85% small and +81% at 100 digits
-- n² + 3: +13% small and +5% at 100 digits
-- 2n² − 1: +269% small and +260% at 100 digits
-- 4n² + 1: +175% small and +171% at 100 digits
-- 3n² + 3n + 1: +234% small and +230% at 100 digits
-- n² + n + 17: +318% small and +300% at 100 digits
-- 2n² + 29: +492% small and +504% at 100 digits
-- n² + n + 41: +564% small and +578% at 100 digits
-- n² + n + 27941: +631% small and +663% at 100 digits
-- n² + n + 247757: +728% small and +733% at 100 digits
-- n² + n + 26853927251: +859% small and +837% at 100 digits
-- 36n² − 810n + 2753: +684% small and +710% at 100 digits
-- 103n² − 4707n + 50383: +703% small and +692% at 100 digits
-- 249582n² + 1: +694% small and +697% at 100 digits
-- n² + n − 501229: +698% small and +661% at 100 digits
-- n³ + 2: +26% small and +28% at 100 digits
-- n³ + n + 1: +208% small and +215% at 100 digits
-- n³ − n + 1: +248% small and +255% at 100 digits
-- 3n³ − 183n² + 3318n − 18757: +616% small and +626% at 100 digits
-- −66n³ + 3845n² − 60897n + 251831: +748% small and +738% at 100 digits
-- n⁴ + 1: +166% small and +165% at 100 digits
-- n⁴ + n + 1: +154% small and +162% at 100 digits
-- n⁴ − n² + 1: +367% small and +347% at 100 digits
-- n⁴ + n³ + n² + n + 1: +191% small and +185% at 100 digits
-- n⁵ + 2: +17% small and +20% at 100 digits
-- n⁶ + 1091: −97% small and −95% at 100 digits
-- n⁸ + 1: +108% small and +110% at 100 digits
-- n¹⁶ + 1: +265% small and +293% at 100 digits
-
-The correlation between the two columns is 0.999 on a scale where 1.000 is a perfect match and the rank correlation is 0.996. The largest gap among the 37 equations is 37 points.
-
-Scoring each equation on the first 20 inputs alone drops the correlation with the 100-digit result to 0.88 because 20 inputs leave too much room for luck.
-
-## Why the match is tight
-
-The percentage of an equation is set by which small primes can divide the outputs. For example 6n + 1 is never a multiple of 2 or 3 whether n has 2 digits or 200 digits. The match is a standard prediction in number theory that has no proof yet and the tables above are one more check of the prediction.
-
-## How far small-prime blocking can go
-
-Multiplying n by the product of every prime up to p and adding 1 blocks every prime up to p. The measured factors were 5.6 times the number line for p = 17 and 8.3 times for p = 97 and 11.3 times for p = 541 and 12.1 times for p = 1009 (300000 tests each). The factor grows like 1.78 times the natural logarithm of p which predicts about 25 times for p near 1 million and about 37 times for p near 1 billion. Reaching 100 times the number line would need every prime blocked up to a number of about 24 digits and no multiplier that long can be written down.
-
-## Program files
-
-The files big_digits.py and low_high.py and primorial_line.py in the folder boring-things/research-program-files/prime-richness-scripts rerun every count on this page.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/later-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/later-findings.md
-
-# Later prime richness findings
-
-> **About this page:** One AI model (Claude) ran the computations and wrote this page in a single chat on 21 November 2026. No other person has rerun the work yet which means the results are unconfirmed by a human reviewer. Each result comes from a computer count and not from a written proof unless the section says a proof exists.
-
-## What the page is for
-
-The page continues the page [new-findings.md](new-findings.md) with results from later in the same chat. Each section holds a result that the chatbot could not state from memory before computing and that a quick web search did not turn up on 21 November 2026. A result missing from a quick search can still sit inside a research paper so the page claims "not quickly searchable" and does not claim "new to mathematics".
-
-Every percentage compares a recipe with plain counting numbers of the same size so +150% means 2.5 times as many primes as the number line and −100% means no primes. A prime that a recipe outputs more than once counts once.
-
-The pages [ranked-list.md](ranked-list.md) and [grouped-list.md](grouped-list.md) hold every line with the raw counts.
-
-## The ceiling when every output is prime
-
-An ordinary number with d digits has about a 1 in 2.3 × d chance of being prime. So a recipe whose outputs are all prime beats the number line by a factor of about 2.3 × d which gives about +1300% for 7-digit outputs and about +2700% for 13-digit outputs and about +23000% for 100-digit outputs. A measured case: starting at 2 and adding the gaps between neighboring primes gives a prime at every step and landed at +1307% for totals up to 7 digits.
-
-## Relative percentage against absolute share
-
-The percentage on each line is relative to chance at the size of the outputs. The absolute share of outputs that are prime can be low while the percentage is high.
-
-- n² + n + 26853927251 at +859%: 39% of the outputs were prime where chance predicts 4.1% (outputs of about 11 or 12 digits).
-- (the product of every prime up to 1009) × n + 1 at +1108%: 1.2% of the outputs were prime where chance predicts 0.10% (outputs of about 425 digits).
-
-## The best equation of the form n² + n + A with A below 900 billion
-
-A computer search kept every A below 900 billion where no prime up to 47 can divide any output and then scored the survivors by which larger primes can divide an output. The best ones were then counted on every input from 1 to 300000.
-
-- n² + n + 26853927251: +859% (116748 primes where chance predicts 12173). The smallest prime that can divide an output is 97.
-- n² + n + 21425625701: +842%
-- n² + n + 379580297267: +840%
-- n² + n + 5384581877: +830%
-- n² + n + 247757: +725% (the last entry of the public record list OEIS A331940 as a quick search showed the list on 21 November 2026)
-- n² + n + 41: +564%
-
-The four equations at the top beat the last entry of the public record list. The search did not record which A is the first one above 247757 to beat 247757 so the search does not give the next entry of the record list.
-
-## The best starting number for a sum of multiples
-
-A running sum that starts at c and adds 2a + 4a + 6a and so on has the total a × n² + a × n + c after n steps. A computer search over starting numbers below 200 billion (below 600 billion for the multiples of 6) found these:
-
-- Start at 5660169547 then add 30 + 60 + 90 and so on: +865% (111218 primes in 300000 steps where chance predicts 11521)
-- Start at 24600021781 then add 30 + 60 + 90 and so on: +861%
-- Start at 100800448037 then add 210 + 420 + 630 and so on: +857%
-- Start at 29717281333 then add 6 + 12 + 18 and so on: +854%
-
-Start at 41 then add 2 + 4 + 6 and so on gives exactly the totals of n² + n + 41 which shows that the prime-rich squared equations are running sums of even numbers with a chosen starting number.
-
-## Bumping the last digit of every output
-
-The bump moves the last digit of a number up to the nearest of 1 or 3 or 7 or 9 so 0 becomes 1 and 2 becomes 3 and 4 or 5 or 6 becomes 7 and 8 becomes 9. The bump was applied to the outputs of 86 equations and the result sorts into three groups.
-
-- The bump changes nothing when the outputs already end in 1 or 3 or 7 or 9. n² + n + 41 stays at +564% and 6n + 1 stays at +200% (an output of 6n + 1 that ends in 5 gets bumped to a multiple of 3).
-- The bump adds a fixed 2.5 times to a recipe with no structure. The plain number line moves from −1% to +149% and all 17 recipes with square roots or π or e or logarithms land between +147% and +153%.
-- The bump is unpredictable on a structured equation. n² − 1 moves from −100% to +5% while n² + n + 2 moves from −100% to +126%. n² ÷ 10 with decimals dropped moves from −45% to +180%. n⁴ + n² + 1 stays at −100% because every output is odd and no output ends in 5.
-
-## Running sums with the bump carried into the next addition
-
-A running sum was tested three ways: the plain total at each step and the total bumped for the test alone and the total bumped and then carried into the next addition. Each sum ran for 300000 steps.
-
-- 1 + 2 + 3 + 4 and so on: −100% plain and +159% bumped and +222% with the bump carried
-- 1 + 8 + 27 + 64 and so on (cubes): −100% plain and +185% bumped and +274% with the bump carried
-- 1 + 4 + 9 + 16 and so on (squares): −100% plain and +35% bumped and +169% with the bump carried
-- 1 + 9 + 25 + 49 and so on (odd squares): −100% plain and +38% bumped and +194% with the bump carried
-- 1 + 16 + 81 + 256 and so on (fourth powers): −100% plain and −34% bumped and +150% with the bump carried
-- 2 + 3 + 5 + 7 and so on (primes): −1% plain and +148% bumped and +149% with the bump carried
-
-The carried totals of 1 + 2 + 3 run 1 then 3 then 7 then 11 then 17 then 23 then 31 then 39 then 49 then 59. After the first steps the bump adds exactly 1 at every second step so the totals lock onto two equations woven together: 2m² − 1 (1 and 7 and 17 and 31 and 49) and 2m² + 2m − 1 (3 and 11 and 23 and 39 and 59). Neither equation has an even output or an output ending in 5.
-
-The starting number matters for the carried sum. Among the starting numbers 0 to 600 the best start for 1 + 2 + 3 with the bump carried was 28 at +322% and the worst start landed at +23%.
-
-Adding 1 over and over with the bump carried walks through every number ending in 1 or 3 or 7 or 9. That walk found 60236 primes in 300000 steps which is every prime above 5 below the last total and the percentage is +150%. Adding 2 or 3 or 6 or 7 over and over with the bump carried gives +150% as well.
-
-Adding up the gaps between neighboring primes gives totals that are each a prime minus 2. The plain totals landed at +33% because a total is prime exactly when the two primes are a twin pair. The recipe needs the list of primes so the recipe is circular.
-
-## Rounding rules for n² ÷ k
-
-Each line gives the percentage for four rounding rules in the order: decimals dropped then decimals of 0.3 or more go up then decimals of 0.5 or more go up then any decimals go up.
-
-- n² ÷ 2: −100% then +37% then +37% then +36%
-- n² ÷ 3: −100% then −6% then −100% then −6%
-- n² ÷ 4: −100% then −100% then −100% then +13%
-- n² ÷ 5: −100% then −28% then −27% then +45%
-- n² ÷ 6: −30% then −6% then −7% then +65%
-- n² ÷ 7: −37% then +1% then +1% then −19%
-- n² ÷ 8: −100% then −32% then −31% then +66%
-- n² ÷ 9: −67% then −44% then −69% then −13%
-- n² ÷ 10: −44% then +25% then −14% then +73%
-- n² ÷ 11: −37% then −4% then −21% then +6%
-- n² ÷ 12: −100% then +2% then −43% then +72%
-
-Rounding any decimals up beat dropping the decimals for every k from 2 to 12. Dropping the decimals subtracts the remainder and the remainder of a square is often a square such as 1 or 4 or 9 and a square minus a square splits into two factors (n² − 4 equals (n − 2) × (n + 2)). Rounding up adds a number and a square plus a number does not split that way.
-
-A scrambled recipe ignores the rounding rule. n × π landed at 0% under all three rounding rules tested.
-
-## Trig functions and modulus and the repeat rule
-
-- Recipes such as n × |sin(n)| and n² × |sin(n)| and n × |tan(n)| and n ÷ |sin(n)| with decimals dropped landed within 2 points of 0%.
-- Adding a wave to a prime-rich equation removes most of the edge. n² + n + 41 sits at +564% and n² + n + 41 + 10 × sin(n) with decimals dropped landed at +8%.
-- Taking a remainder removes the edge as well. n² + n + 41 mod 1000000007 landed at 0%.
-- n × (n mod 7) + 1 landed at +109%.
-- The known formula 2 + (2 × n!) mod (n + 1) outputs nothing except primes. With a repeated prime counted once the formula landed at −91% because the output is 2 for almost every input. The formula finds exactly the primes that counting 1 2 3 4 5 finds with the same count of inputs.
-
-## Growing runs of digits from constants and from the zeta sum
-
-The recipe takes the first digit of a constant and then the first two digits and so on (3 then 31 then 314 for π). For π and e and the golden ratio and √2 and √3 and ln 2 the first 1200 such numbers gave 23 primes in total where chance predicts 21. With the last digit bumped the same six constants gave 50 primes.
-
-The same idea on the zeta sum (the first n decimal digits of the piece 1/nˢ and the first n digits of the running total up to 1/nˢ for s = 1 and 2 and 3 and positions 1 to 2000) gave 21 primes where chance predicts 22.5 and gave 52 primes with the bump. So digits pulled from these constants and sums behave like random digits for primes and the bump adds roughly the usual 2.5 times.
-
-## Long-run percentages for equations known for other records
-
-A quick search finds these equations with their record runs of primes and did not turn up their long-run percentages. Each equation was counted on inputs 1 to 300000.
-
-- −66n³ + 3845n² − 60897n + 251831: +747%
-- 45n⁴ − 3416n³ + 96738n² − 1212769n + 5692031: +727%
-- 6n⁴ − 558n³ + 19354n² − 296370n + 1688311: +706%
-- 103n² − 4707n + 50383: +704%
-- 36n² − 810n + 2753: +683%
-- 43n² − 537n + 2971: +664%
-- 47n² − 1701n + 10181: +654%
-- 8n² − 488n + 7243: +634%
-- 2n² − 108n + 1259: +632%
-- 3n³ − 183n² + 3318n − 18757: +615%
-
-Equations known for very few primes:
-
-- n¹² + 488669: 0 primes in 300000 inputs where chance predicts 2174
-- n⁶ + 29450922301244534: −99% (26 primes where chance predicts 4344)
-- n⁶ + 1091: −97% (132 primes where chance predicts 4348)
-
-Powers of n plus 1 and related equations:
-
-- n⁴ − n² + 1: +363%
-- n⁶ + n⁵ + n⁴ + n³ + n² + n + 1: +346%
-- n³² + 1: +267% and n¹⁶ + 1: +265% and n⁸ + 1: +110%
-
-Recipes that start from the nth prime: the nth prime + 2 landed at +33% and + 6 at +163% and + 30 at +252% and + 210 at +322% and + 2310 at +370% and + 30030 at +412%. (The nth prime)² − 2 landed at +239%.
-
-## Two number lists with a surprising prime rate
-
-The partition number for n counts the ways to split n into a sum. Among the first 20000 partition numbers the computer found 82 primes where chance predicts 124 which is −34% and luck alone gives a gap that large about 1 time in 15000. A likely cause is the known pattern where every fifth partition number is a multiple of 5 with similar patterns for 7 and 11.
-
-The top number of the fraction 1 + 1/2 + 1/3 up to 1/n was prime 30 times in the first 682 fractions where chance predicts 6.9 which is +333% and the luck odds are under 1 in a billion. A likely cause is that each small prime divides very few of those top numbers which a paper at https://arxiv.org/abs/2503.15714 studies.
-
-## Invented recipes
-
-About 55 recipes were made up for the test so no search would hold their results. The clearest ones:
-
-- The largest prime that divides n² + 1: +796% (70780 different primes from 100000 inputs and the recipe needs a factoring step)
-- (The nth prime)² + the nth prime + 41: +579% and n² + n + 41 fed back into itself: +569%
-- n² + 1 with every factor of 2 and 5 divided out: +358%
-- The count of grid points inside a circle of radius n: +102% because the count is odd for every radius
-- The most pieces from n straight cuts of a pizza: +97% and the most pieces from n flat cuts of a cake: −100% because the cake formula splits into factors
-- n + (n written backward): −99% because the result is a multiple of 11 when n has an even count of digits
-- n² combined with n by the exclusive-or rule on binary digits: −100% because n² and n are both even or both odd
-- The halfway point between the nth prime and the next prime: −100% because the halfway point sits strictly between two neighboring primes
-- n written in base 2 and then read as a base 10 number: +15% and n written in base 3 and then read as a base 10 number: −20%
-- Start at 1 and keep adding the smallest prime that does not divide the current number: +100%
-
-## A jump rule whose every jump is prime
-
-A known rule starts at 7 and at step n adds the largest number that divides both n and the running value. In 3 million steps the jump was 1 for all but 81 steps. Each of the 81 other jumps was prime and the 81 jumps held 31 different primes. So the rule never jumps by a non-prime above 1 and still finds far fewer primes than counting 1 2 3 4 5 does.
-
-## Equations with no numbers in them
-
-A one-variable equation with no numbers at all is a multiple of x for every input so such an equation has no primes. For example x³ + x² + x equals x × (x² + x + 1).
-
-With two or three variables and no numbers each recipe got 300000 random inputs. The highest were x¹⁶ + y¹⁶ at +196% and x³ + x² × y + y³ at +115% and x³ + x × y + y³ at +109% and x × y + x + y at +94% and x² + x × y + y² at +66% and x² + y² at +28%. Recipes such as x³ + y² and x² + y² + z² and x³ + y³ + z³ landed within 2 points of 0%. Recipes such as x³ + y³ and x⁴ + x² × y² + y⁴ and x² + y² + x + y landed at −100% because the first two split into factors and the third is even for every input.
-
-With one variable and every coefficient equal to 1 and a lone + 1 at the end a complete search scored all 65535 equations up to the 16th power by which small primes can divide the outputs. The best ones were then counted on inputs 1 to 300000.
-
-- x¹⁴ + x¹³ + x¹² + x¹⁰ + x⁹ + x⁷ + x⁵ + x⁴ + x² + x + 1: +637% (13742 primes where chance predicts 1864)
-- x¹⁶ + x¹⁵ + x¹³ + x¹¹ + x¹⁰ + x⁸ + x⁶ + x⁵ + x³ + x + 1: +603%
-- x¹⁵ + x¹¹ + x¹⁰ + x⁹ + x⁸ + x⁷ + x⁵ + x⁴ + x² + x + 1: +563%
-- x⁶ + x⁵ + x⁴ + x³ + x² + x + 1: +346% and x¹⁶ + 1: +265% and x² + x + 1: +123% and x² + 1: +37% (simple members of the same family for comparison)
-
-So an equation with no large number anywhere can still reach +637% because the choice of which powers are present blocks small primes the way a hand-picked large number does. The best equations sit near the top of the searched range so a search past the 16th power would probably find higher percentages.
-
-## Bumping recipes that give no primes
-
-The bump was applied to recipes that sit at or near −100%. Each line gives the percentage before the bump and after the bump (300000 inputs each).
-
-- the most pieces from n flat cuts of a cake: −100% plain and +182% bumped
-- n × (n + 1) ÷ 2 (the totals of 1 + 2 + 3): −100% plain and +159% bumped
-- n¹² + 488669: −100% plain and +155% bumped
-- n² ÷ 12 with decimals dropped: −100% plain and +154% bumped
-- the halfway point between the nth prime and the next prime: −100% plain and +154% bumped
-- n² combined with n by the exclusive-or rule: −100% plain and +150% bumped
-- n² ÷ 8 with decimals dropped: −100% plain and +147% bumped
-- x × y: −100% plain and +143% bumped
-- n² ÷ 2 with decimals dropped: −100% plain and +134% bumped
-- n² + n + 2: −100% plain and +127% bumped
-- n⁶ + 1091: −97% plain and +121% bumped
-- n² ÷ 5 with decimals dropped: −100% plain and +121% bumped
-- n² ÷ 16 with decimals dropped: −100% plain and +119% bumped
-- n² ÷ 4 with decimals dropped: −100% plain and +110% bumped
-- 3n²: −100% plain and +105% bumped
-- x² + y² + x + y: −100% plain and +105% bumped
-- 2n: −100% plain and +100% bumped
-- n² ÷ 3 with decimals dropped: −100% plain and +99% bumped
-- n² + (n mod 6): −100% plain and +97% bumped
-- n⁴ + 4: −100% plain and +81% bumped
-- n⁶ + 1: −100% plain and +71% bumped
-- x³ + y³: −100% plain and +65% bumped
-- n written twice side by side: −100% plain and +56% bumped
-- n followed by n written backward: −100% plain and +44% bumped
-- the totals of 1² + 2² + 3²: −100% plain and +35% bumped
-- n³ ÷ 9 with decimals dropped: −100% plain and +26% bumped
-- n² − 1: −100% plain and +5% bumped
-- x⁴ + x² × y² + y⁴: −100% plain and −16% bumped
-- 6n + 3: −100% plain and −25% bumped
-- n + (n written backward): −99% plain and −94% bumped
-- n⁴ + n² + 1: −100% plain and −100% bumped
-
-A recipe sits at −100% because one reason covers every output such as "even for every input" or "splits into two factors". The bump nudges an output up by 1 or 2 or 3 and the nudged number no longer equals the factored form. A recipe whose structure is fully broken lands near +150% because a bumped number ends in 1 or 3 or 7 or 9.
-
-n⁴ + n² + 1 stays at −100% because every output already ends in 1 or 3 or 7 or 9 so the bump changes nothing. n² − 1 reaches just +5% because the bump often adds exactly 1 and n² − 1 plus 1 is a perfect square. 2n reaches +100% because the endings 4 and 6 are both bumped to the same number ending in 7 and a repeated prime counts once.
-
-n¹² + 488669 gave 0 primes in 300000 inputs before the bump and 5551 primes after the bump. So the lack of primes in that equation rests on an exact pattern of which small primes divide the outputs and the pattern does not survive a shift of 1 to 3 in the last digit.
-
-## Stacking two ways of blocking small primes
-
-n² + n + 26853927251 blocks every prime below 97 by the choice of the added number. Feeding the equation inputs that are multiples of the primes that can still divide an output blocks those primes as well because the output then leaves the same remainder as 26853927251 when divided by any of those primes.
-
-- With the 11 such primes up to 300 folded into the input: +992% (7770 primes in 100000 tests where chance predicts 711 and outputs of about 62 digits)
-- With the 52 such primes up to 1000 folded into the input: +1167% (1900 primes in 100000 tests where chance predicts 150 and outputs of about 292 digits)
-
-The measured +1167% matched the predicted +1161%. About 1 of every 53 outputs was prime where ordinary numbers of about 292 digits give about 1 of every 670. The stacked recipe beat the +1108% of (the product of every prime up to 1009) × n + 1 while using shorter outputs.
-
-## Changing the last digit to one fixed digit
-
-The rule replaces the last digit of every output with one fixed digit. Each line gives the percentage for the plain outputs and for the usual bump (the last digit moves up to the nearest of 1 or 3 or 7 or 9) and then for the last digit changed to 1 and to 3 and to 7 and to 9. Each recipe ran on inputs 1 to 300000 in order.
-
-- n: 0% plain and 0% with the usual bump and −75% to 1 and −75% to 3 and −75% to 7 and −75% to 9
-- 10n: −100% plain and +150% with the usual bump and +150% to 1 and +150% to 3 and +150% to 7 and +150% to 9
-- 2n: −100% plain and +100% with the usual bump and −50% to 1 and −50% to 3 and −50% to 7 and −50% to 9
-- 6n: −100% plain and +200% with the usual bump and +50% to 1 and +50% to 3 and +50% to 7 and +50% to 9
-- 30n: −100% plain and +275% with the usual bump and +275% to 1 and −100% to 3 and +275% to 7 and −100% to 9
-- 210n: −100% plain and +338% with the usual bump and +338% to 1 and −100% to 3 and −100% to 7 and −100% to 9
-- n²: −100% plain and +96% with the usual bump and +165% to 1 and +113% to 3 and +210% to 7 and +76% to 9
-- n² − 1: −100% plain and +5% with the usual bump and +118% to 1 and +106% to 3 and +199% to 7 and +46% to 9
-- n² + 1: +37% plain and +153% with the usual bump and +119% to 1 and +134% to 3 and +165% to 7 and +131% to 9
-- n² + n: −100% plain and +123% with the usual bump and +228% to 1 and +91% to 3 and +159% to 7 and +70% to 9
-- n² + n + 41: +564% plain and +564% with the usual bump and +272% to 1 and +302% to 3 and +222% to 7 and +145% to 9
-- n² ÷ 2 with decimals dropped: −100% plain and +134% with the usual bump and +213% to 1 and +113% to 3 and +150% to 7 and +92% to 9
-- n × (n + 1) ÷ 2: −100% plain and +159% with the usual bump and +229% to 1 and +148% to 3 and +173% to 7 and +157% to 9
-- n³: −100% plain and −33% with the usual bump and +78% to 1 and +114% to 3 and +110% to 7 and +111% to 9
-- n⁴ + 4: −100% plain and +81% with the usual bump and +7% to 1 and +211% to 3 and +107% to 7 and +99% to 9
-- n × π with decimals dropped: 0% plain and +129% with the usual bump and −22% to 1 and −21% to 3 and −22% to 7 and −22% to 9
-- n² × π with decimals dropped: −2% plain and +149% with the usual bump and +149% to 1 and +148% to 3 and +152% to 7 and +151% to 9
-- 2ⁿ mod n then plus n²: −33% plain and +133% with the usual bump and +121% to 1 and +163% to 3 and +130% to 7 and +147% to 9
-
-No digit wins for every equation. The digit 7 was the best fixed digit for n² (+210%) and n² − 1 (+199%) and n² + 1 (+165%). The digit 1 was the best for n² + n (+228%) and n × (n + 1) ÷ 2 (+229%) and n² ÷ 2 (+213%). The digit 3 was the best for n⁴ + 4 (+211%).
-
-The main cause is the prime 3. For n² the changed numbers are multiples of 3 for 20% of the inputs when the digit is 1 or 7 and for 43% of the inputs when the digit is 3 or 9 where ordinary numbers are multiples of 3 for 33%. So the best digit for an equation is a digit that makes multiples of 3 rare for that equation.
-
-Three more patterns show in the lines. For 30n the digits 1 and 7 give +275% and the digits 3 and 9 give −100% because 30n + 3 and 30n + 9 are multiples of 3. For 210n the digit 1 gives +338% and the digit 7 gives −100% because 210n + 7 is a multiple of 7. A fixed digit lowers n² + n + 41 from +564% to between +145% and +302% because changing the last digit breaks the blocking of small primes that the equation has.
-
-A recipe whose outputs rise slowly does badly under a fixed digit because ten inputs in a row give the same changed number and a repeated prime counts once. The plain number line falls to −75% under any fixed digit while the usual bump keeps the plain number line at 0%.
-
-The primes themselves show almost no preference for a last digit. Below 100 million there are 1440298 primes ending in 1 and 1440474 ending in 3 and 1440495 ending in 7 and 1440186 ending in 9. The digit 7 leads by about 2 primes in every 10000 and a proven theorem says the four shares become equal in the long run.
-
-## The best rule for each well-known number list
-
-For each of 20 well-known number lists the computer tried 124 rules: adding or subtracting a number up to 50 and the bump and a fixed last digit and a stronger bump (move up to the nearest number that shares no factor with 30 or 210 or 2310 or 30030) and multiplying by 2 or 6 or 30 or 210 or 2310 or 30030 before adding or subtracting 1. The best rules were picked on one stretch of each list and then counted on a fresh later stretch which guards against a rule that won by luck.
-
-Lists confirmed on 300000 fresh terms (each list gives no primes with no rule):
-
-- the triangle numbers n × (n + 1) ÷ 2: multiply by 2310 then subtract 1 gave +446% (52500 primes where chance predicts 9616)
-- the squares n²: multiply by 30030 then subtract 1 gave +528% (54689 primes where chance predicts 8706)
-- the cubes n³: multiply by 30030 then subtract 1 gave +385% (31294 primes where chance predicts 6448)
-- the fourth powers n⁴: multiply by 30030 then subtract 1 gave +596% (35644 primes where chance predicts 5120)
-- the pentagon numbers n × (3n − 1) ÷ 2: multiply by 2310 then add 1 gave +549% (60289 primes where chance predicts 9289)
-- n × (n + 1): add 41 gave +566% (82745 primes where chance predicts 12430)
-- the pyramid numbers n × (n + 1) × (n + 2) ÷ 6: multiply by 30030 then add 1 gave +549% (43509 primes where chance predicts 6706)
-- the totals of 1² + 2² + 3² up to n²: multiply by 30030 then add 1 gave +474% (37937 primes where chance predicts 6604)
-
-Fast-growing lists confirmed on terms of 150 to 450 digits and the partition numbers confirmed on terms 5001 to 20000 (each line names the rule that scored best on the earlier stretch and most of these lines rest on a small count of primes):
-
-- the Fibonacci numbers: multiply by 2310 then add 1 gave +877% (22 primes where chance predicts 2.3)
-- the list 2 then 1 then 3 then 4 then 7 where each number is the two before added up: multiply by 30030 then add 1 gave +658% (17 primes where chance predicts 2.2)
-- the list 1 then 2 then 5 then 12 then 29 where each number is twice the one before plus the one before that: multiply by 2310 then subtract 1 gave +389% (6 primes where chance predicts 1.2)
-- the powers of 2: multiply by 2310 then add 1 gave +284% (6 primes where chance predicts 1.6)
-- the powers of 3: multiply by 30030 then add 1 gave +613% (7 primes where chance predicts 1.0)
-- the powers of 10: multiply by 30030 then add 1 gave +326% (2 primes where chance predicts 0.5)
-- the factorials 1 × 2 × 3 up to n: multiply by 2310 then add 1 gave +1289% (3 primes where chance predicts 0.2)
-- the products of the first n primes: multiply by 30030 then subtract 1 gave +2870% (5 primes where chance predicts 0.2)
-- the count of ways to pair up n sets of brackets: multiply by 210 then subtract 1 gave +789% (7 primes where chance predicts 0.8)
-- the numbers 1 then 11 then 111 then 1111: multiply by 30 then add 1 gave +321% (2 primes where chance predicts 0.5)
-- n to the power n: multiply by 30030 then subtract 1 gave −100% (0 primes where chance predicts 0.2)
-- the partition numbers: move up to the nearest number that shares no factor with 30030 gave +449% (316 primes where chance predicts 57.6)
-
-The rule "multiply by a product of small primes then add or subtract 1" won for most of the lists because every output then dodges the primes 2 through 13 which is worth +421% on a list with no structure. Fourth powers reached +596% because many primes above 13 can never divide 30030 × n⁴ − 1. For n × (n + 1) the winning rule out of 124 was "add 41" which is the equation n² + n + 41. The bump and the fixed last digit did not win for any list because both dodge the primes 2 and 5 alone.
-
-The confirming stretch matters for short lists. For the Fibonacci numbers the three best rules were picked at +453% and +404% and +388% and the same three rules measured +877% and +342% and +212% on the fresh stretch which shows how far luck moves a percentage that rests on about 2 predicted primes.
-
-## The sample-size numbers on the master lists
-
-Each line of the master lists carries the count of outputs tested and the count of primes found and the count chance predicts plus two guards against small samples. "Give or take" is 100 times the square root of the count of primes found divided by the count chance predicts. "Luck odds" is the chance that a count at least that far from the predicted count shows up when the true rate equals the number line rate and the odds are worked out with the standard formula for counts of rare events. A line is marked "the gap could be luck" when the luck odds are about 10 in 100 or more.
-
-## Program files
-
-The folder boring-things/research-program-files/prime-richness-scripts holds the Python files behind this page: quad_search.py and sum_search.py (the two searches) and equation_table_bump.py and running_sums.py and more_sums.py (the bump and the running sums) and wild_batch.py (rounding rules and trig and modulus and the digits of constants) and zeta_digits.py and meaty.py (equations known for other records and number lists) and weird.py (the invented recipes) and hybrid.py (the stacked recipe) and lastdigit.py (the last digit changed to one fixed digit) and famous_boost.py (the best rule for each well-known list) and no_numbers.py (equations with no numbers) and dead_bump.py (the bump on recipes with no primes) and master_list_indicators.py (the sample-size numbers).

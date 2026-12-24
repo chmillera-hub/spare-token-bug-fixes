@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (430 pages):
+### Added 23 December 2026 (440 pages):
 
+- [The Book on the Bottom Shelf](novels/the-book-on-the-bottom-shelf/README.md): a novel in ten chapters. Four strangers have been writing to each other in the margins of a book about lawn mowers and the librarian who finds it was only going to tell them to stop.
 - [Envy has got its nose on the glass](general-reflections/envy-has-got-its-nose-on-the-glass.md): She saw a woman on the bus laughing on the phone with her mother and she wanted to throw something. She's ashamed of it. It was trying to show her where the treasure is.
 - [Shame only knows the one sentence](general-reflections/shame-only-knows-the-one-sentence.md): It's the same six words no matter what you did. It says them if you spilled the milk and it says them if you lost the house.
 - [Nobody taught her how to pray so she just talked](general-reflections/nobody-taught-her-how-to-pray-so-she-just-talked.md): She thought there was a way you had to do it. She was in a Walmart parking lot at two in the morning and she started with Okay.

@@ -1,11 +1,17 @@
 # Everything in one file part 2 of 4
 
-This part joins 870 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 876 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/prime-richness/half-dial-questions.md
+- 1-research-click-here-first/prime-richness/heegner-questions.md
+- 1-research-click-here-first/prime-richness/ladder-questions.md
+- 1-research-click-here-first/prime-richness/lamp-questions.md
+- 1-research-click-here-first/prime-richness/large-number-test.md
+- 1-research-click-here-first/prime-richness/later-findings.md
 - 1-research-click-here-first/prime-richness/log-questions.md
 - 1-research-click-here-first/prime-richness/new-findings.md
 - 1-research-click-here-first/prime-richness/pi-ripples-questions.md
@@ -876,6 +882,1190 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/half-dial-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/half-dial-questions.md
+
+# Questions about why the zeros sit on the dial setting 1/2
+
+> **About this page:** One AI model (Claude) wrote this page on 22 November 2026 after the author of this repository asked why the zeros would sit on the dial setting 1/2 and almost nowhere else between 0 and 1. The page continues the eight earlier question pages in this folder (the last one is [strip-questions.md](strip-questions.md) which sets up the speakers and the zeros) and reuses the lamp and speaker pictures from those pages. Where the page says Part 2 the page means [ladder-questions.md](ladder-questions.md) and Part 4 means [pi-ripples-questions.md](pi-ripples-questions.md) and Part 6 means [coin-flip-questions.md](coin-flip-questions.md) and Part 7 means [lamp-questions.md](lamp-questions.md) and Part 8 means [strip-questions.md](strip-questions.md). The ideas on this page are known to people who study the zeta function so the page claims no new result and the page does not move the proof of the critical line claim forward. The tables were computed fresh for this page and a program rechecked every figure (the files in the folder boring-things/research-program-files/prime-richness-scripts/half-dial-scripts). No other person has reviewed the page yet.
+
+## The picture the page uses
+
+A row of speakers sits at the distances 1 and 2 and 3 and so on. The dial sets the volume so the speaker at distance n has a volume of 1 divided by n raised to the dial. The pitch is the sideways amount so the arrow for the speaker at distance n is turned by the pitch times the natural logarithm of n.
+
+The leftover is the one arrow that remains after every speaker arrow is added and the smooth strip is taken away. The leftover is the value of the zeta function at that dial and pitch. A zero is a dial and a pitch where the leftover has a length of 0.
+
+The mirror rule is the proven rule that ties the leftover at a dial setting s to the leftover at the dial setting 1 − s.
+
+The page measures the leftover by the natural logarithm of its length. A leftover of length 1 has a logarithm of 0. A leftover of length 0.3679 has a logarithm of −1. A leftover of length 0 has no logarithm because no count of copies of e multiplies out to 0. So a zero is a spot where the logarithm of the leftover's length drops without limit.
+
+## The short version
+
+- Zeros have to exist and the number of zeros is fixed because the primes hold the average logarithm of the leftover flat on the right side of the strip while the mirror rule tilts the average on the left side. A flat floor joins a ramp through a bend and each bend is made of zeros.
+- The bend sits at 1/2 because 1/2 is the dial setting where the wobble of the prime factors stops having a ceiling. Independent wobbles add by squares and squaring the prime volumes doubles the dial so the border at the dial setting 1 lands on 1/2.
+- Zeros sit on 1/2 with ease because the mirror image of every speaker is exactly as loud as the speaker there. A zero leaves 1/2 as one of a pair after two neighbouring zeros run into each other.
+- The mirror rule alone is not enough. One row tested below obeys a mirror rule and is not a product over the primes and that row has zeros off the line.
+- What is proven says zeros off the line are rare. What is not proven is that zeros off the line number exactly none.
+
+## Question: do zeros have to exist at all and is the number of zeros fixed?
+
+Yes to both. Two facts fix the number of zeros before anyone finds a single zero because one fact keeps the right side of the strip flat and the other fact tilts the left side.
+
+A program averaged the logarithm of the leftover's length along one dial setting at a time over every pitch from 100 to 3100.
+
+- At the dial setting 2 the average is −0.00003.
+- At 1 the average is −0.00002.
+- At 0.75 the average is −0.00001.
+- At 0.6 the average is −0.000004.
+- At 0.55 the average is +0.000002.
+- At 0.5 the average is +0.00009.
+- At 0.4 the average is 0.5316.
+- At 0.25 the average is 1.3289.
+- At 0 the average is 2.6578.
+
+The right side is flat at 0. To the right of the dial setting 1 the reason is the product over the primes: the row equals a product with one factor for each prime and each factor averages to exactly 0 on the logarithm scale. The factor for the prime 2 at the dial setting 0.75 swings between a length of 0.627 and a length of 2.467 as the pitch turns and the average logarithm of that factor over one full turn is 0. Between the dial settings 1/2 and 1 the product no longer settles and the average still heads to 0 as the stretch of pitch grows which is a proven result.
+
+The left side is a straight ramp. The reason is the mirror rule: the leftover at a dial setting left of 1/2 equals the leftover at the mirror dial setting times a stretch factor and the length of the stretch factor is (pitch divided by 2 × pi) raised to the power (1/2 minus the dial). The average natural logarithm of (pitch divided by 2 × pi) from 100 to 3100 is 5.3157. So the ramp climbs 5.3157 for each full unit of dial: 0.1 × 5.3157 = 0.5316 and 0.25 × 5.3157 = 1.3289 and 0.5 × 5.3157 = 2.6579 (against the measured 2.6578).
+
+So the graph of the average is a flat floor on the right and a ramp on the left and the floor meets the ramp in a corner at the dial setting 1/2.
+
+A proven counting rule ties every bend in that graph to zeros: across a band of dial settings the slope of the average changes by 2 × pi times the number of zeros inside the band for each unit of pitch. A band of dial settings that holds no zeros leaves the graph straight. The slope changes by 5.3157 at the corner so the rule gives 5.3157 divided by (2 × pi) = 0.846 zeros for each unit of pitch. The true number of zeros with a pitch between 100 and 3100 is 2538 which is 0.846 for each unit of pitch.
+
+So zeros have to exist because a ramp cannot turn into a flat floor without a bend and a bend is made of zeros. The size of the bend fixes how many zeros there are. The place of the bend fixes where the zeros are and the measured bend sits at 1/2.
+
+## Question: why would the corner sit at exactly 1/2? (The half of the answer that the primes supply.)
+
+The dial setting 1/2 is where the wobble of the prime factors stops having a ceiling.
+
+Each prime factor wobbles on the logarithm scale as the pitch turns. For the prime p the average squared wobble is close to half of 1 divided by p raised to the power (2 × the dial). Independent wobbles add by squares which is the coin flip rule from Part 6. The primes turn independently because the arrow for the prime p turns at a rate equal to the stick length of p (0.693 for the prime 2 and 1.099 for the prime 3) and no pile of one stick length equals a pile of another stick length (Part 2).
+
+So the pile of squared wobble for the whole row should be half the brightness of a lamp at every prime (Part 7) with the fading power set to twice the dial plus a small extra from the powers of primes. The measured piles below used every pitch from 100 to 3100.
+
+- Dial 2: the prime lamps total 0.0770. The predicted pile is 0.0390 and the measured pile is 0.0390.
+- Dial 1.5: the prime lamps total 0.1748. Predicted 0.0896 and measured 0.0896.
+- Dial 1: the prime lamps total 0.4522. Predicted 0.2368 and measured 0.2369.
+- Dial 0.9: the prime lamps total 0.5683. Predicted 0.2992 and measured 0.2991.
+- Dial 0.8: the prime lamps total 0.7348. Predicted 0.3887 and measured 0.3881.
+- Dial 0.75: the prime lamps total 0.8496. Predicted 0.4502 and measured 0.4488.
+- Dial 0.7: the prime lamps total 0.9990. Predicted 0.5301 and measured 0.5265.
+- Dial 0.6: the prime lamps total 1.5198. Predicted 0.8052 and measured 0.7775.
+- Dial 0.55: the prime lamps total 2.1088. Predicted 1.1103 and measured 1.0100.
+- Dial 0.5: the prime lamps are the sum of 1 over each prime which grows without limit. No finite pile exists and the measured pile is 1.548.
+
+The prime lamp total at the dial setting 1 is the 0.4522 from Part 7. The measured pile falls a little short at 0.6 and at 0.55 and a likely reason is that prime lamps with a fading power near 1 settle slowly so the primes far beyond the pitch range had not yet added a full share.
+
+The fading power is twice the dial because squaring a volume doubles the power. The prime lamps settle on a finite total for every fading power above 1. At a fading power of exactly 1 the prime lamps are the sum 1/2 + 1/3 + 1/5 + … which is the third rung of the ladder in Part 2 and grows like the logarithm of the logarithm. A fading power of 1 is a dial setting of 1/2.
+
+What the ceiling means for zeros. A product of independent factors with a finite pile of squared wobble settles on a finite logarithm (a proven fact about independent chances) and a finite logarithm means a leftover that is not 0. So at a dial setting right of 1/2 a zero needs the turning angles of the primes to line up in a way that independent angles almost never do. On the dial setting 1/2 the pile has no ceiling so the logarithm of the leftover's length can swing down without limit and a zero is a spot where the logarithm has dropped the whole way.
+
+The pile on 1/2 keeps growing with the pitch while the piles right of 1/2 stay put.
+
+- Pitches 100 to 3100: the pile is 1.548 on the dial setting 1/2 and 0.4488 on 0.75 and 0.2369 on 1.
+- A stretch of 15000 starting at one million: 1.945 on 1/2 and 0.4501 on 0.75 and 0.2368 on 1.
+- A stretch of 10000 starting at one billion: 2.172 on 1/2 and 0.4501 on 0.75 and 0.2368 on 1.
+- A stretch of 1500 starting at one trillion: 2.358 on 1/2 and 0.4506 on 0.75 and 0.2371 on 1.
+
+On 1/2 the pile gained 0.398 and then 0.227 and then 0.186. Half of the gain in the logarithm of the logarithm of (pitch divided by 2 × pi) over the same three steps is 0.406 and 0.227 and 0.156. The stretch at one trillion is the shortest so the last measured figure carries the most sampling noise.
+
+Two separate facts point at 1/2. The mirror rule pairs the dial setting s with 1 − s and the midpoint of that pairing is 1/2. The squares rule doubles the dial and the prime lamps stop settling at a fading power of 1 which is a dial setting of 1/2. Both facts trace back to one border: the dial setting 1 is where the plain sum 1 + 1/2 + 1/3 + … passes from settling to growing without limit.
+
+## Question: what does the dial setting 1/2 have that lets zeros sit there? (The half of the answer that the mirror rule supplies.)
+
+On the dial setting 1/2 the stretch factor in the mirror rule has a length of exactly 1 at every pitch. So a speaker and the mirror image of that speaker are equally loud on 1/2 and two equally loud arrows cancel whenever the turn between the two arrows is half a lap.
+
+Keep one speaker (the speaker at distance 1) and the mirror image of that speaker. On the dial setting 1/2 the pair cancels at these pitches: 14.52 and 20.65 and 25.49 and 29.74 and 33.62 and 37.26 and 40.70 and 43.99. The true zeros are 14.13 and 21.02 and 25.01 and 30.42 and 32.94 and 37.59 and 40.92 and 43.33. So one speaker and one mirror image already lay down a row of zeros on 1/2 with the right spacing and the right count because the pitches where the pair cancels are the pitches where the count formula from Part 4 reads a whole number plus one half (0.5 at 14.52 and 1.5 at 20.65 and 2.5 at 25.49).
+
+Move the dial to 0.7 and the mirror image is quieter than the speaker: 0.846 times as loud at the pitch 14.52 and 0.575 times as loud at 100 and 0.363 times as loud at 1000. Two arrows of different lengths cannot cancel at any turn. The length of the stretch factor is 1 on the dial setting 1/2 and shrinks steadily to the right and grows steadily to the left (a program confirmed the steady change for pitches from 7 to 60 and the power formula in the first question covers higher pitches). So the model with one speaker and one mirror image has every zero above a pitch of 7 on the dial setting 1/2.
+
+The primes then shift each of those baseline pitches. The other speakers add a turn to the row and the turn can be written with the primes because the row is a product over the primes. The typical miss below is found by squaring the misses against the first twelve true zeros and averaging and taking the square root.
+
+- No primes: 14.52 and 20.65 and 25.49 and 29.74 and 33.62. The typical miss is 0.51.
+- The prime 2: 14.14 and 21.29 and 24.69 and 30.27 and 33.14. The typical miss is 0.28.
+- The primes up to 3: the typical miss is 0.16.
+- The primes up to 7: the typical miss is 0.08.
+- The primes up to 13: 14.10 and 21.02 and 25.02 and 30.38 and 32.99. The typical miss is 0.05.
+- The primes up to 31: 14.07 and 21.03 and 25.01 and 30.45 and 32.92. The typical miss is 0.04.
+
+The gaps between neighbouring zeros in that stretch average 3.85 so the primes move each baseline pitch by a small share of one gap.
+
+A limit of the shift table: the shifting step keeps every pitch on the dial setting 1/2 by the way the step is built. So the shift table shows where along the line the primes put each zero and the shift table cannot show that zeros stay on the line.
+
+## Question: how could a zero leave the dial setting 1/2?
+
+Two at a time. On the dial setting 1/2 the leftover acts like one signed number once a known turn is undone (Part 8). A curve that passes from below 0 to above 0 still has to cross 0 after a small nudge so a single crossing cannot vanish. Under the mirror rule every zero off the line has a twin at the mirror dial setting. So a zero cannot slide off the line alone: two neighbouring zeros on the line first have to run into each other and then the two leave together as a twin pair. Seen from the line a departure looks like a hump of the signed leftover that turns around before reaching 0.
+
+A close call sits near the pitch 7005. Zeros sit at 7005.0629 and at 7005.1006. The gap is 0.0377 where the average gap at that height is 0.8955 so the two zeros are 4.2% of an average gap apart. Between the two zeros the signed leftover rises to +0.00397. The 23 humps between the pitches 6995 and 7015 have a middle size of 1.60 and the two humps beside the small hump reach −1.45 and −7.64. A hump that stopped 0.004 lower would have left the two zeros off the line as a twin pair.
+
+Part 4 measured that neighbouring zeros keep apart (no gap among the first 200 was below a quarter of the average gap). Zeros that keep apart seldom run into each other and zeros that do not run into each other cannot leave the line. Nobody has proven that the keeping apart holds at every height.
+
+Proven results say the claim has no room to spare. Mathematicians studied a family of smoothed copies of the zeta row with one smoothing knob. Every zero of a smoothed copy sits on the line exactly when the knob is at or above one threshold. The critical line claim is the same statement as "the threshold is 0 or below". The threshold is proven to be 0 or above (published in 2020) and proven to be 0.22 or below (published in 2019). So any amount of roughening in place of smoothing is proven to push some zeros off the line.
+
+## Question: is the mirror rule enough by itself to keep zeros on 1/2?
+
+No. A program tested three rows that each obey a mirror rule with the midpoint 1/2.
+
+- The quarter turn row. The speakers get a repeating pattern of five weights: 1 and a quarter turn forward and a quarter turn back and −1 and 0. So the speaker at distance 1 has the weight 1 and the speaker at 2 is given a quarter turn forward and the speaker at 3 a quarter turn back and the speaker at 4 has the weight −1 and the speaker at 5 is switched off and then the pattern repeats. The weights multiply the way whole numbers do: the weight at 2 times the weight at 3 equals the weight at 6. So the quarter turn row is a product with one factor for each prime.
+- The swapped quarter turn row. The pattern is the same with the two quarter turns trading places. The swapped quarter turn row is a product over the primes too.
+- The blended row. The blended row adds the two rows above in equal shares (each share has a length of 0.52 and the two shares are turned 15.9 degrees in opposite directions). The blend works out to the plain weights 1 and 0.2841 and −0.2841 and −1 and 0. The blended weights do not multiply: the weight at 2 times the weight at 3 is −0.0807 while the weight at 6 is 1. So the blended row is not a product over the primes.
+
+The blended row obeys the mirror rule for a pattern of five to 27 digits at four test settings.
+
+The zeros with a pitch below 200:
+
+- The quarter turn row has 130 zeros and all 130 sit on the dial setting 1/2.
+- The swapped quarter turn row has 129 zeros and all 129 sit on 1/2.
+- The blended row has 130 zeros. 122 sit on 1/2 and 4 sit to the right and 4 sit to the left as mirror twins.
+
+The count formula for a pattern of five gives 129.5.
+
+The four zeros of the blended row to the right of 1/2:
+
+- Dial 0.8085 at the pitch 85.699.
+- Dial 0.6508 at the pitch 114.163.
+- Dial 0.5744 at the pitch 166.479.
+- Dial 0.7243 at the pitch 176.702.
+
+On the line the signed leftover of the blended row turns around early at each of those pitches: at −0.357 near 85.70 and at −0.096 near 114.16 and at +0.029 near 166.48 and at +0.228 near 176.71. The gap between the zeros on the line across each of those pitches is about three average gaps (4.54 near 85.70 where the average gap is 1.49) which is the room that two missing zeros leave.
+
+The flat floor test from the first question catches the blended row. The counting rule predicts how far each zero to the right lifts the average logarithm.
+
+- Dial 0.9: the blended row averages +0.0002 and the counting rule predicts 0.
+- Dial 0.75: the blended row averages 0.0020 and the counting rule predicts 0.0018.
+- Dial 0.65: 0.0074 against a predicted 0.0073.
+- Dial 0.6: 0.0121 against a predicted 0.0121.
+- Dial 0.55: 0.0174 against a predicted 0.0175.
+- Dial 0.51: 0.0223 against a predicted 0.0226.
+
+The quarter turn row and the swapped quarter turn row stayed between −0.0010 and +0.0016 at every one of those dial settings.
+
+So the mirror rule supplies the midpoint and the twin pairing and the product over the primes supplies the reason zeros stay on the midpoint. Blending two prime products broke the product and four twin pairs left the line below a pitch of 200.
+
+## Question: how close does the leftover of the zeta row get to 0 along other dial settings?
+
+The smallest length of the leftover for every pitch from 100 to 3100:
+
+- Dial 2: 0.674.
+- Dial 1.5: 0.518.
+- Dial 1: 0.295.
+- Dial 0.9: 0.241.
+- Dial 0.8: 0.181.
+- Dial 0.75: 0.145.
+- Dial 0.7: 0.109.
+- Dial 0.6: 0.049.
+- Dial 0.55: 0.027.
+- Dial 0.5: exactly 0 at 2538 pitches.
+
+The deepest dip along each dial setting from 0.55 to 0.8 sits near the pitch 1329.13. That pitch lies between two zeros on the line at 1329.04 and 1329.21 which are 0.16 apart where the average gap is 1.17. So in that range the nearest thing to a zero off the line is the shadow of a close pair of zeros on the line.
+
+The dips deepen slowly with height. Along the dial setting 0.75 the smallest length on a sampling grid was about 0.12 in the stretch at one million and about 0.11 in the stretch at one billion and about 0.16 in the shorter stretch at one trillion. Along the dial setting 1 the smallest lengths were about 0.27 and 0.27 and 0.30.
+
+## Question: what is proven and what is not?
+
+Proven:
+
+- No zero has a dial setting of 1 or more and no zero of the prime ripple kind has a dial setting of 0 or less.
+- The average logarithm of the leftover heads to 0 along every dial setting right of 1/2. By the counting rule a flat average means that for any small distance the share of zeros farther than that distance from 1/2 shrinks toward 0% as the pitch grows.
+- Infinitely many zeros sit on 1/2. A result published in 2020 put the share of zeros on the line a little above five twelfths which is about 41.7%.
+- A paper posted in August 2026 reports a proof that at least two thirds of the zeros sit on the line and are single crossings. The paper states that an AI model found and wrote the argument and that two mathematicians checked the argument and that a proof checking program verified the argument. A search on 22 November 2026 found no journal review of the paper yet so the two thirds figure is newer and less settled than the 41.7% figure.
+- Researchers using computers have checked the first 12.36 trillion zeros (every zero with a pitch below about 3 trillion) and each one sits on 1/2.
+
+Not proven: that every zero sits on 1/2.
+
+The gap between the two lists in one sentence: the turning angles of the primes behave like independent angles over any long stretch of pitch and a zero off the line would be one exceptional pitch where the angles line up so "rare" is proven and "none at all" is not.
+
+## Question: did this page make progress on the critical line claim?
+
+No. The page proves nothing new and the page rules out no zero that was not already ruled out.
+
+What the tables do show is each piece of the "why" as a number a reader can recheck: the flat floor and the ramp and the corner at 1/2 and the prime wobble that matches the prime lamps down to the dial setting 0.7 and the baseline zeros from one speaker and one mirror image and the blended row that loses zeros off the line once the product over the primes is broken.
+
+A proof would have to turn "the prime angles almost never line up right of 1/2" into "the prime angles line up right of 1/2 at no pitch at all" and the page has no method for that step.
+
+## Question: how does this page help with food and shelter and deep human connection?
+
+Food and shelter: the page does not put a meal or a roof in front of any person because the page is about where the zeros of one sum sit. One indirect tie exists. The evenness of the primes is part of why a phone can find a fresh prime with hundreds of digits within seconds and such primes sit inside the digital locks that guard the bank transfers and benefit payments that people use to pay for groceries and rent. Those locks work today whether or not anyone proves the critical line claim so a proof would not add a meal or a roof either.
+
+Deep human connection: the page offers one small thing. Another person can recheck every table on the page so a reader who knows more has a concrete spot to answer (a figure that looks wrong or a mechanism that the page left out) and an answer of that kind lets two people learn how the other person thinks. A page cannot stand in for knowing another person's heart and mind.
+
+## How the questions tie back to the lists
+
+- The "give or take" figure on each line of the master lists is a square root because independent wobbles add by squares. The same squares rule applied to the prime factors is what picks out the dial setting 1/2.
+- The baseline on every line (1 divided by the natural logarithm) is the proven fact that no zero sits at the dial setting 1. At the dial setting 1 the prime wobble is the finite pile 0.2368 built from the prime lamps 0.4522.
+- The "could be luck" column treats the primes as independent chances. The prime wobble table on this page is a direct check of that picture: the measured piles match the independent prediction to three decimal places at the dial settings 2 and 1.5 and 1.
+
+## Numbers that this page adds to the list in Part 7
+
+36. 5.3157 is the average natural logarithm of (pitch divided by 2 × pi) from 100 to 3100 and is the slope of the ramp left of 1/2.
+37. 0.846 is 5.3157 divided by (2 × pi) and is the number of zeros for each unit of pitch in that stretch.
+38. 0.2368 is the pile of squared prime wobble at the dial setting 1 which is half of the prime lamps 0.4522 plus a small extra.
+39. 14.52 and 20.65 and 25.49 are the first three pitches where one speaker and one mirror image cancel.
+40. 0.00397 is the height of the small hump between the two close zeros near the pitch 7005.
+41. 0.2841 is the middle weight of the blended row.
+42. 0.8085 and 85.699 are the dial setting and the pitch of the first zero of the blended row that sits off the line.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/heegner-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/heegner-questions.md
+
+# Questions about number systems where every number splits into primes one way
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the twenty-one earlier question pages in this folder (the last one is [collatz-loop-questions.md](collatz-loop-questions.md)). The numbers are measurements from the program heegner_checks.py in the folder boring-things/research-program-files/prime-richness-scripts/heegner-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The proof that the list stops at 163 and the proof that one-way splitting forces the prime runs are standard results stated from memory. The parts on the square root of 163 and on 744 and 1728 answer later questions from the same day and the facts about the special function and its two simpler building blocks are standard results stated from memory and checked by the program. The parts on the leftover i and the closest near misses and 196884 and 10 × √5 answer still later questions and the facts about ball packing and the Monster symmetry group and the systems with two ways of splitting are stated from memory. The parts on spirals and on the arrow length 0.577 answer still later questions. No other person has reviewed the page yet.
+
+## Where do the Heegner numbers come from?
+
+There are exactly nine Heegner numbers: 1 and 2 and 3 and 7 and 11 and 19 and 43 and 67 and 163. Each one marks a number system where every number breaks into primes in just one way.
+
+With ordinary whole numbers every number splits into primes in exactly one way so 60 is always 2 × 2 × 3 × 5. Mathematicians build bigger number systems by adding a new number such as the square root of −d and then ask whether splitting into primes still has only one answer.
+
+- Adding the square root of −5 breaks the rule because 6 = 2 × 3 and also 6 = (1 + √−5) × (1 − √−5) and none of those four pieces can be broken further.
+- Adding the square root of −163 keeps the rule because every number in that system still splits in exactly one way.
+
+The program counted the essentially different splitting patterns for every d from 1 to 2000 with no repeated prime factor and found exactly one pattern for d = 1 and 2 and 3 and 7 and 11 and 19 and 43 and 67 and 163 and two or more patterns for every other d. As d grows the number of patterns tends to grow roughly like the square root of d so systems with one-way splitting get rarer and stop. The proof that 163 is truly the last one came in the middle of the 1900s after a long struggle.
+
+## How do the Heegner numbers give prime-making formulas?
+
+Each Heegner number d from 7 up gives the formula n × n + n + p with p = (d + 1) ÷ 4. Each formula makes primes for every n from 0 up to p − 2 and fails right after when the value becomes p × p:
+
+- d = 7 gives n × n + n + 2 which is prime at n = 0 and fails at 4 = 2 × 2.
+- d = 11 gives n × n + n + 3 which is prime for n = 0 to 1 and fails at 9 = 3 × 3.
+- d = 19 gives n × n + n + 5 which is prime for n = 0 to 3 and fails at 25.
+- d = 43 gives n × n + n + 11 which is prime for n = 0 to 9 and fails at 121.
+- d = 67 gives n × n + n + 17 which is prime for n = 0 to 15 and fails at 289.
+- d = 163 gives n × n + n + 41 which is prime for n = 0 to 39 and fails at 1681 = 41 × 41.
+
+A small prime factor inside one of those values would force a second way of splitting numbers in the system with the square root of −d and one-way splitting forbids a second way. Since 163 is the largest Heegner number 41 is the largest p that gives such a perfect run so no formula of this shape beats 40 primes in a row.
+
+## Why is e to the power (pi × √163) almost a whole number?
+
+The program found e to the power (pi × √163) = 262537412640768743.99999999999925 which sits less than a trillionth away from the whole number 640320 × 640320 × 640320 + 744 = 262537412640768744. The smaller Heegner numbers do the same thing less sharply: for 67 the value misses a whole number by about 0.0000013 and for 43 by about 0.0002 and for 19 by about 0.22. The near misses come from the same one-way splitting property.
+
+## Is the square root of 163 close to 12 for a reason?
+
+The square root of 163 is 12.767 which sits closer to 13 than to 12. The square root lands near 12.8 for a simple reason: 163 = 4 × 41 − 1 so the square root of 163 sits just under the square root of 4 × 41 = 2 × the square root of 41 = 12.806. The page [powers-two-three.md](../two-and-four/powers-two-three.md) explains why the 41 in piano tuning and the 41 in n × n + n + 41 look like a coincidence.
+
+## What is the source of 744 and 1728 and do they connect to −1/12 and the grid of trees?
+
+The whole number 640320 × 640320 × 640320 + 744 grows out of a special function that equals −640320 × 640320 × 640320 at the point built from the square root of −163. The same special function equals 1728 = 12 × 12 × 12 at the point built from the square root of −1 which is the square grid of trees on the page [orchard-findings.md](../two-and-four/orchard-findings.md). The program traced the numbers back to their sources:
+
+- The special function is built from two simpler functions whose first numbers are 240 and −504 and those numbers equal 2 divided by the zeta function at −3 (which is 1/120) and 2 divided by the zeta function at −5 (which is −1/252).
+- 1728 = 3 × 240 + 2 × 504 so 1728 is built from the zeta values at −3 and −5.
+- 744 = 3 × 240 + 24 where the 24 grows out of a piece of the function raised to the 24th power and 2 divided by the zeta value at −1 (which is −1/12) equals −24. So the −1/12 really does live inside 744 while 1728 is built from the next two values of the same zeta function.
+- 640320 = 12 × 53360 and 744 = 12 × 62 but being a multiple of 12 alone is weak evidence because one whole number in every twelve is a multiple of 12. The prime factors of 640320 are 2 to the power 6 × 3 × 5 × 23 × 29.
+- The two simpler functions are sums over every tree of a grid. Writing each tree's position as one number that holds both the across count and the up count (across + up × i where i is the square root of −1) the program summed 1 divided by that number to the 4th power over every tree within 400 steps of the middle and got 3.1512099. The same sum over only the visible trees times (1 + 1/2⁴ + 1/3⁴ + …) gave 3.1512106 and the exact value for the endless grid is 3.1512120. The match is the same stretching trick that gives 6/pi² as the share of visible trees because every tree is a visible tree stretched by a whole number.
+- The square grid of trees has 8 symmetries (four quarter turns times a mirror flip) so the 12 in 1728 is not a count of the grid's symmetries. The 12 notes of a piano grow from stacking fifths and have no tie the chatbot knows of to the special function.
+
+## How does the leftover i in the square root of −163 shrink the leftovers?
+
+−163 = 163 × i² because i² = −1 so the square root of −163 is the square root of 163 × i = 12.767 × i with one leftover i (163 × i⁸ would just be +163 because i⁸ = 1). The special function uses e raised to the power (2 × pi × i × the point it is evaluated at) and at the point built from the square root of −163 the i in that formula meets the leftover i. i × i = −1 turns the spinning direction into a shrinking amount so the result is −e to the power (−pi × √163) = −0.0000000000000000038. The next piece of the special function is 196884 × 0.0000000000000000038 = 0.00000000000075 which matches the measured miss of e to the power (pi × √163) to ten digits.
+
+## Is e to the power (pi × √163) the closest near miss of this kind?
+
+The program measured e to the power (pi × √d) for every d from 1 to 10000 that is not a perfect square and 163 gives the closest miss:
+
+- 163: misses a whole number by 0.00000000000075.
+- 652 = 4 × 163: misses by 0.00000000016 because e to the power (pi × √652) is e to the power (pi × √163) squared and squaring the huge number stretches the miss.
+- 1467 = 9 × 163: misses by 0.0000000099 because the value is e to the power (pi × √163) cubed.
+- 58: misses by 0.00000018 and the nearest whole number is 396⁴ − 104. The system built on the square root of −58 has exactly two ways of splitting numbers into primes and as far as the chatbot knows a related special function still gives a whole number there.
+- 2608 = 16 × 163: misses by 0.00000031 because the value is the 4th power of the 163 value.
+- 67: misses by 0.0000013 because 67 is the next special number with one-way splitting.
+- 4075 = 25 × 163 and 232 = 4 × 58: miss by 0.0000063 and 0.0000078 because each reuses the 163 or the 58 near miss.
+- 37: misses by 0.000022 and the system built on the square root of −37 also has exactly two ways of splitting.
+- 719 (0.000013) and 1169 (0.000039) sit in the range that luck alone produces among 10000 tries because random landings would put the closest chance miss near 0.00005.
+
+The miss equals 196884 times the shrinking number e to the power (−pi × √d) only when the special function gives a whole number which needs one-way splitting and 163 is the largest number with one-way splitting so no larger d can use the cleanest form. Perfect squares were skipped because the square root of −(k × k) = k × i builds the same number system as the square root of −1 and e to the power (pi × k) is just e^pi = 23.1407 multiplied by itself k times. Among the perfect squares up to 10000 the closest miss is at 25 (0.00066) which is luck-sized. At d = 1 the shrinking number e to the power −pi = 0.043 is far too big to make the leftovers vanish so e^pi = 23.1407 lands nowhere near a whole number.
+
+## What is the source of 196884?
+
+The special function equals a grid function cubed divided by a piece raised to the 24th power.
+
+- The grid function (the sum over every tree of 1 divided by (tree position)⁴ scaled so the recipe starts at 1) starts 1 + 240q + 2160q² + … where q is the shrinking number and 240 = 2 divided by the zeta value 1/120 at −3.
+- Cubing gives 1 + 720q + 179280q² + … where 720 = 3 × 240 and 179280 = 3 × 2160 + 3 × 240 × 240.
+- Dividing by the 24th power piece works like multiplying by 1/q × (1 + 24q + 324q² + …). The 24 ties to −1/12 because 24 = 2 × 12 and 324 counts the ways to break 2 into whole-number parts with each part painted in one of 24 colors: "2" alone gives 24 ways and "1 + 1" gives 24 × 25 ÷ 2 = 300 ways.
+- Collecting the pieces gives 1/q + (720 + 24) + (179280 + 720 × 24 + 324) × q = 1/q + 744 + 196884q.
+- As far as the chatbot knows 179280 + 17280 = 196560 is the number of balls that touch one ball in the densest packing of balls in 24 dimensions so 196884 = 196560 + 324. Also as far as the chatbot knows 196884 = 196883 + 1 where 196883 is the smallest number of dimensions in which the largest unusual symmetry group (nicknamed the Monster) can act and the next number in the recipe 21493760 = 21296876 + 196883 + 1. People noticed the match in 1978 and proved the link in 1992.
+
+## Is 10 × √5 close to e^pi for a reason?
+
+As far as the chatbot can tell no. 10 × √5 = 22.3607 and e^pi = 23.1407 so e^pi sits 3.5% higher. Among the numbers m × √n for whole numbers m up to 20 and n up to 100 (skipping perfect squares) the program found 21 expressions that land closer to e^pi (a few share the same value) such as 3 × √59 = 23.0434 and 7 × √11 = 23.2164. A much closer lookalike is e^pi − pi = 19.99909998 which sits within 0.0009 of 20 and as far as the chatbot knows has no known source.
+
+## How does writing √−163 as √(163 × i²) relate to spirals and the zeta function?
+
+i is a quarter turn around a circle and i² is a half turn that lands on −1 so −163 = 163 × i² and taking the square root halves the turn which gives √163 × i: a step 12.767 long pointing straight up. e raised to a number with an across part and an up part lands on a spiral because the across part sets how far from the center the point sits and the up part sets its angle while multiplying by i swaps those two jobs.
+
+- The special function uses e raised to (2 × pi × i × the point) and the point for 163 is 1/2 + 6.38 × i. The across part 1/2 turns into a spin of half a turn (the minus sign) and the up part meets the extra i so i × i = −1 turns the spin into a shrink. The point ends up at 180 degrees and 0.0000000000000000038 from the center. Larger special numbers sit closer to the center: 0.0000011 for 19 and 0.0000000011 for 43 and 0.0000000000068 for 67.
+- Each piece 1 ÷ n^s of the zeta function is an arrow whose length is 1 ÷ n to the across part of s and whose angle spins by the up part × the natural log of n. On the line where the across part is 1/2 the arrows shrink like 1 ÷ √n. At the first zero (up part 14.1347) the arrow for 2 has length 0.7071 and lands at 158.6 degrees after spinning 561.4 degrees and the arrow for 3 has length 0.5774 and lands at 190.3 degrees. As far as the chatbot knows the walk that flips every second arrow settles back at its start at every zero on the 1/2 line.
+- In the zeta function the 1/2 shrinks and the up part spins while in the special function the extra i flips the roles. As far as the chatbot knows the two halves have different sources: the zeta 1/2 is the center of the mirror between s and 1 − s and the 1/2 at the 163 point is there because the whole numbers of the √−163 system include halves such as (1 + √−163) ÷ 2.
+
+## Is the arrow length 0.577 the constant 0.5772?
+
+The arrow length is 1 ÷ √3 = 0.577350 while the constant left over when the natural log of n is subtracted from 1 + 1/2 + … + 1/n is 0.577216 (the program got 0.6264 at n = 10 and 0.5822 at 100 and 0.5777 at 1000 and 0.5772162 at one million). The two differ by 0.00013 and as far as the chatbot knows no formula ties them so the match looks like a coincidence because the fraction 71/123 = 0.577236 lands six times closer. The constant does belong to the zeta function as the leftover next to its blow-up at 1 and it sits inside the 2.585 in the lamp brightness: 2.585 = pi × (2 × the constant + 2 × ln 2 + 3 × ln pi − 4 × ln 3.6256) where 3.6256 is the factorial-style function at 1/4.
+
+## How does one-way splitting work with base 10?
+
+Base 10 does not change which numbers are prime or how a number splits into primes because base 10 is only a way of writing numbers down with ten digit symbols. The splitting depends on the amounts themselves.
+
+- Sixty is written 60 in base 10 and 111100 in base 2 and splits as 2 × 2 × 3 × 5 under both spellings.
+- Seven is written 7 in base 10 and 111 in base 2 and stays prime under both spellings.
+
+Base 10 does change digit patterns because the digits record how a number relates to powers of ten:
+
+- A number divides by 3 when the digits add up to a multiple of 3 because 10 leaves a remainder of 1 when divided by 3.
+- 1/7 repeats the six digits 142857 because ten has to be multiplied by itself six times before the result leaves a remainder of 1 when divided by 7.
+- A fraction stops after a few digits exactly when the bottom number is built from 2s and 5s because 10 = 2 × 5.
+
+Each number in the system with the square root of −d looks like a + b × √−d where a and b are ordinary whole numbers written in base 10 as usual. Each such number has a size called the norm which equals a × a + d × b × b and the norm of a product equals the product of the norms. So any piece of a number must have a norm that divides the norm of the whole number.
+
+What happens to the number 10 itself:
+
+- In the system with i (the square root of −1) the number 10 breaks further than 2 × 5 because 2 = (1 + i) × (1 − i) and 5 = (2 + i) × (2 − i) so 10 = (1 + i) × (1 − i) × (2 + i) × (2 − i). Since 1 is a Heegner number this longer split is the only split of 10 in the i system apart from swapping in factors such as −1 or i that act like the sign of a number.
+- The split 5 = (2 + i) × (2 − i) is the same fact as 5 = 2 × 2 + 1 × 1 which is why primes that leave a remainder of 1 when divided by 4 are sums of two squares (13 = 2 × 2 + 3 × 3 and 17 = 1 × 1 + 4 × 4 and 29 = 2 × 2 + 5 × 5). A prime such as 3 or 7 that leaves a remainder of 3 stays unbroken in the i system and is not a sum of two squares.
+- In the system with the square root of −10 the number 10 has two different splits because 10 = 2 × 5 and also 10 = −1 × √−10 × √−10. None of 2 or 5 or √−10 can be broken further there because a smaller piece would need a norm of 2 or 5 and a × a + 10 × b × b never equals 2 or 5 for whole numbers a and b. The same system gives 14 = 2 × 7 = (2 + √−10) × (2 − √−10) because 2 × 2 + 10 × 1 × 1 = 14.
+
+## Does (x + 1) ÷ 4 turn primes into primes?
+
+The recipe (x + 1) ÷ 4 does not turn primes into primes in general because for most prime inputs the result is a fraction or a whole number that is not prime.
+
+- A prime that leaves a remainder of 1 when divided by 4 gives a fraction such as 1.5 from 5 and 3.5 from 13.
+- A prime that leaves a remainder of 3 gives a whole number and most of those whole numbers are not prime: 23 gives 6 and 31 gives 8 and 47 gives 12 and 59 gives 15 and 83 gives 21.
+- Of the 78498 primes below one million exactly 2310 give a prime result which is about 3 in 100.
+
+The first six primes that give a prime result are 7 and 11 and 19 and 43 and 67 and 163 which are exactly the Heegner numbers from 7 up. The match breaks at the seventh: 211 gives 53 which is prime while 211 is not a Heegner number because n × n + n + 53 already fails at n = 1 with 55 = 5 × 11. The list then goes on with 283 giving 71 and 331 giving 83 and 523 giving 131. The chatbot knows no reason that would make the match last exactly six steps and guesses that the match is luck among small numbers.
+
+The Heegner numbers are forced to give primes for two reasons:
+
+- The formula n × n + n + p equals p itself at n = 0 and one-way splitting forces every value from n = 0 to n = p − 2 to be prime so p has to be prime.
+- The input d is forced to be prime too because a d built from two different primes breaks one-way splitting every time. For d = 15 = 3 × 5 the result (15 + 1) ÷ 4 = 4 and in the system with √−15 the number 4 splits as 2 × 2 and also as ((1 + √−15) ÷ 2) × ((1 − √−15) ÷ 2). The number 2 cannot be broken further there because a piece of norm 2 would need a × a + 15 × b × b = 8 for whole numbers a and b and no whole numbers do that.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/ladder-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/ladder-questions.md
+
+# Questions about the ladder of sums and chunky steps and the shuffle each prime gives
+
+> **About this page:** One AI model (Claude) wrote this page on 21 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the page [log-questions.md](log-questions.md). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route and the pictures the author and the chatbot built along the way (the announcers and the jar with two notebooks). A program rechecked every figure (the file ladder_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
+
+## Question: how do the prime counting equations use the squeeze and the unpacking?
+
+The equations run a three-step loop. A logarithm squeezes so that multiplying turns into adding. The adding gets done. A power of e unpacks the result back into a count.
+
+The loop is needed because primes belong to multiplying (every number is a product of primes) and counting belongs to adding (the number line goes up by 1 each step). A logarithm is the tool that carries a multiplying fact over into an adding fact.
+
+## Question: does a product of primes really turn into a sum of logarithms?
+
+Yes. The number 60 is 2 × 2 × 3 × 5. The natural logarithm of 60 is 4.094 which equals 0.693 + 0.693 + 1.099 + 1.609 and those are the natural logarithms of 2 and 2 and 3 and 5.
+
+Each prime has a fixed length: 0.693 for the prime 2 and 1.099 for the prime 3 and 1.609 for the prime 5 and 1.946 for the prime 7. Every whole number is a stick built by laying prime lengths end to end. A prime number is a stick made of one piece. Each whole number can be built in only one way so no pile of 0.693 lengths ever equals a pile of 1.099 lengths which is the squeezed form of the fact that a power of 2 never equals a power of 3.
+
+## Question: what bookkeeping forces the rule "1 divided by the natural logarithm"?
+
+Add the natural logarithms of every number from 1 to 997 and the total is 5891.4. The primes must hand out that same total because the prime 2 puts 0.693 into every second number and again into every fourth number and the prime 3 puts 1.099 into every third number and so on. A program confirmed both totals are 5891.4.
+
+The balance says the sum of (logarithm of p) divided by p over the primes up to x must stay close to the logarithm of x. For primes up to 997 the sum is 5.61 against 6.905 and for primes up to one million the sum is 12.48 against 13.82 so the gap stays near 1.3. The balance holds only if primes near a number thin out at the rate 1 divided by the natural logarithm because a thicker supply of primes would hand out too much weight.
+
+The best simple count adds 1 divided by the natural logarithm for every number from 2 to the top. That sum is 177.0 at 997 against the true count 168 and 78627 at one million against the true count 78498. The "chance" figure on each line of the master lists is that same sum taken over the outputs of a recipe.
+
+## Question: is the logarithm a round trip into another realm and back?
+
+Yes. Take 6 × 7. Going in: the natural logarithms are 1.7918 and 1.9459. Working on the logarithm side: 1.7918 + 1.9459 = 3.7377. Going back out: e raised to the power 3.7377 is 42.
+
+On the logarithm side every operation drops one level. Multiplying becomes adding and dividing becomes subtracting and raising to a power becomes multiplying and taking a root becomes dividing. The number 1 becomes 0 because multiplying by 1 changes nothing and adding 0 changes nothing. The number 0 cannot be carried across because no count of copies of e multiplies out to 0.
+
+The base is a choice of measuring unit. Every base carries multiplying over to adding and base e is the unit where the prime rule has no leftover factor.
+
+## Question: how did anyone invent a system that drops every operation one level?
+
+The need was practical. Around the year 1600 astronomers and ship navigators multiplied seven digit numbers by hand all day.
+
+The seed is ancient. Write the doublings 1 and 2 and 4 and 8 and 16 and 32 in one row and the step numbers 0 and 1 and 2 and 3 and 4 and 5 beneath. Multiplying two numbers in the top row matches adding the two step numbers beneath (4 × 8 = 32 sits above 2 + 3 = 5). The top row has big gaps so the trick worked only for doublings.
+
+The leap was to pack the top row so densely that every number had a step number. One inventor used a multiplier barely below 1 so the row crept along in tiny steps and spent about twenty years computing the table by hand and published the table in 1614. The table happened to sit near base 1/e because (1 − 1/n) multiplied n times closes in on 1/e. The number e itself was noticed decades later through questions about interest on money.
+
+The "one level down" behavior was not designed piece by piece. Multiplying is repeated adding and raising to a power is repeated multiplying so the operations form a ladder. A logarithm counts repeats and counting the repeats of one rung is the job of the rung below.
+
+## Question: why is a power of zero equal to 1 and not 0?
+
+Taking more and more square roots heads toward 1. The values of e to the powers 1 and 0.5 and 0.25 and 0.125 are 2.718 and 1.6487 and 1.2840 and 1.1331. The power 0.001 gives 1.0010 and the power 0.0001 gives 1.0001.
+
+Walking down the whole number powers divides by 2.718 each step: 20.09 then 7.389 then 2.718 then 1 then 0.3679. The pattern passes straight through 1.
+
+Adding starts from 0 because adding nothing leaves 0. Multiplying starts from 1 because 1 is the number that changes nothing when multiplied in. So zero copies of e multiplied in leaves the starting 1 untouched.
+
+For a tiny count the result is almost exactly 1 plus the count. That holds for base e and not for other bases (10 to the power 0.001 is 1.0023) and that property is what makes e the natural base.
+
+## Question: is matrix math another kind of compression?
+
+A matrix packs a different thing. A logarithm squeezes one number. A matrix (a grid of numbers) stores a whole action such as "turn every point on a page by 30 degrees" in four numbers.
+
+- The literal next squeeze after a logarithm is the logarithm of a logarithm. A 100 digit number has a natural logarithm of 230 and the logarithm of 230 is 5.4.
+- Turning by 30 degrees and then by 45 degrees means multiplying two grids and the result is a turn by 75 degrees. So the angle acts as the logarithm of the turning grid.
+- The grid with 1 and 1 on the top row and 1 and 0 on the bottom row produces the Fibonacci numbers when multiplied by itself (the tenth power holds 89 and 55 and 55 and 34). The stretch factors of that grid are 1.618 and −0.618 so the golden ratio is the stretch factor of the Fibonacci grid.
+
+## Question: does any mathematics attach a matrix to each prime and look for patterns?
+
+Yes and one piece of that work sits inside the prediction formula of the checker page in this folder.
+
+Take x² + 1 and ask which whole numbers x make x² + 1 divisible by a prime. For 5 the values 2 and 3 work. For 7 no value works. For 13 the values 5 and 8 work. The equation has two hidden roots and each prime either leaves the two roots in place or swaps the two roots. "Leave in place" is the grid with rows 1 0 and 0 1. "Swap" is the grid with rows 0 1 and 1 0. The number of working values is the sum along the diagonal of the prime's grid.
+
+The predicted percentage for an equation multiplies one factor for each prime and each factor depends on how many values of n make the output divisible by that prime. That count is the diagonal sum. The equation n² + n + 41 scores high because every prime below 41 gets the swap grid which means no small prime divides an output.
+
+## Question: what is the shuffle and what does "fair sampler" mean?
+
+Take x³ − 2. The number of working values for a prime is always 0 or 1 or 3. For 5 the value 3 works. For 7 and 13 no value works. For 11 the value 7 works. For 31 the values 4 and 7 and 20 work. For 43 the values 20 and 32 and 34 work.
+
+The equation has three hidden roots. Arithmetic with remainders after dividing by a prime p has one special move which is raising a number to the power p. The move leaves every ordinary whole number unchanged and keeps every equation true so the move sends each root to a root. A root that stays in place is a working value.
+
+Three roots can be shuffled six ways.
+
+- One shuffle leaves all three roots in place and gives 3 working values.
+- Three shuffles swap two roots and leave one in place and give 1 working value.
+- Two shuffles rotate all three roots and give 0 working values.
+
+No shuffle leaves exactly two roots in place which is why a count of 2 never appears.
+
+A count over all 664577 primes from 5 to ten million:
+
+- 16.64% of the primes gave 3 working values against a fair share of 16.67%.
+- 50.01% gave 1 working value against a fair share of 50%.
+- 33.35% gave 0 working values against a fair share of 33.33%.
+
+A proven theorem says the primes hand out the shuffles that an equation allows in exactly fair proportions. (Some equations allow only part of the full set of shuffles. The equation x³ − 2 allows all six.)
+
+The average number of working values per prime in the count was 0.9993 and the fair shares give exactly 1. An average of 1 means an equation that does not factor loses outputs to the primes at the same average rate as the number line. So a high percentage is won by getting "no working values" at the small primes where each dodge is worth the most.
+
+For x² + 1 the remainder of the prime after dividing by 4 decides the shuffle. For x³ − 2 no remainder rule of that kind exists and predicting the shuffle for such equations is one of the largest research efforts in mathematics.
+
+Three more facts from this area stated without detail: for equations such as y² = x³ + x + 1 each prime gets a two by two grid whose stretch factors have a size equal to the square root of the prime. The spacings of the ripples that correct the prime count match the spacings of the stretch factors of huge grids of random numbers (checked by computer and unproven). A grid that marks which numbers divide which has a summary number whose slow growth is equivalent to the unproven claim about the critical line.
+
+## Question: why does the sum of 1 over each prime grow like the logarithm of the logarithm?
+
+Two squeezes are stacked.
+
+Moving from n to n + 1 raises the natural logarithm by almost exactly 1/n. So adding 1/2 + 1/3 + 1/4 + … walks along the logarithm scale and the distance walked up to x is the natural logarithm of x.
+
+Primes near n show up at a rate of 1 divided by the natural logarithm of n. So in the sum over primes each step is kept a fraction of the time and the fraction is 1 divided by the distance already walked. A walk where the step at distance u is weighted by 1/u is the same kind of sum again along the logarithm scale. The total is the logarithm of the distance walked.
+
+- Up to 10 the sum over primes is 1.176.
+- Up to 100 the sum is 1.803.
+- Up to 1000 the sum is 2.198.
+- Up to one million the sum is 2.887 (the logarithm of the logarithm is 2.626 and the gap heads to 0.2615).
+
+The sum over all whole numbers gains 0.693 each time the top number doubles. The sum over primes gains 0.693 each time the top number is squared. A total of 4 needs every prime up to about 10 to the power 18. A total of 10 needs every prime up to a number with over 7000 digits. The sum still grows without limit.
+
+## Question: is there a ladder where each rung is the rung above squeezed once more?
+
+Yes.
+
+- 1 + 1 + 1 + … up to x totals x.
+- 1 + 1/2 + 1/3 + … up to x totals about the natural logarithm of x.
+- 1/2 + 1/3 + 1/5 + … over the primes up to x totals about the logarithm of the logarithm of x.
+
+The rule that moves down one rung: divide each term by the running total of the rung above. On the top rung the running total at n is n and dividing each 1 by n gives 1/n. On the second rung the running total at n is the natural logarithm of n and dividing each 1/n by that logarithm gives 1 divided by (n times the natural logarithm of n). Keeping only the primes does that dividing automatically.
+
+The sum 1 + 2 + 3 + 4 + … sits one rung above the top because each term n is the running total of 1 + 1 + 1 + … Going up the ladder multiplies each term by the running total and going down divides.
+
+The next rung down would grow like the logarithm of the logarithm of the logarithm which is about 0.97 at one million and about 1.69 at a 100 digit number. The chatbot knows of no famous family of numbers that sits on that rung. Twin primes (pairs such as 11 and 13) thin out faster than every rung so the sum of 1 over each twin prime settles on a finite total near 1.9. That finite total is proven while the question of whether twin primes go on forever is open.
+
+## Question: why does dividing by the running total give a logarithm?
+
+Dividing a step by the running total turns the step into a percentage of what is already there and adding up percentage growths is what a logarithm measures.
+
+Plain counting announces how much each new 1 adds: going from 1 to 2 is +100% and from 2 to 3 is +50% and from 3 to 4 is +33%. So the reciprocals 1 + 1/2 + 1/3 + … are the percentage growths of plain counting added together.
+
+Percentage growths really multiply. The product (1 + 1/1) × (1 + 1/2) × (1 + 1/3) up to (1 + 1/10) equals exactly 11 because 2/1 × 3/2 × 4/3 cancels in a chain. A logarithm turns the multiplying into adding so the sum 1 + 1/2 + … + 1/10 = 2.93 tracks the natural logarithm of 11 = 2.40 with a fixed gap.
+
+The rule holds for any growing total. For the square numbers the steps are 1 and 3 and 5 and the running totals are 1 and 4 and 9. Dividing each step by its total and adding up to the 1000th square gives 13.33 and the natural logarithm of 1000 squared is 13.82.
+
+A check on the second rung: from 1000 to one million the sum of 1 divided by (n times the logarithm of n) rose by 0.6931 and the sum of 1 over each prime rose by 0.6892 and the logarithm of the logarithm rose by 0.6931.
+
+## Question: what are the first announcer and the second announcer?
+
+Picture a jar that gets one marble at a time and two people with notebooks.
+
+The first person writes how big each new marble is compared with what the jar held: 1 then 1/2 then 1/3 then 1/4. The running total of the first notebook is 1 then 1.5 then 1.83 then 2.08.
+
+The second person watches only the first notebook and asks the same question about that total. The line 1/2 lands on a total of 1 so the second person writes 50%. The line 1/3 lands on 1.5 so the second person writes 22%. The line 1/4 lands on 1.83 so the second person writes 13.6%. The line 1/5 lands on 2.08 so the second person writes 9.6%.
+
+- At 1000 marbles the first notebook totals 7.49 and the second notebook totals 2.15.
+- At one million marbles the first notebook totals 14.39 and the second notebook totals 2.81.
+
+The first notebook gains 0.693 whenever the jar doubles. The second notebook gains about 0.693 whenever the first notebook doubles which takes roughly squaring the jar.
+
+Reading the first notebook only at the prime-numbered marbles gives a total that rises in step with the second notebook. Primes near a marble show up about once in every "first notebook total" marbles so skipping to the primes thins the lines by the same amount the second person divides by. Near 1000 the first notebook's line is 0.1% and primes show up once per 6.9 numbers so the prime lines average 0.0145% per number which is the second person's line there.
+
+## Question: what is the equation for e doing in this language?
+
+The expression (1 + 1/n) multiplied n times is n announcements of "+1/n". The pile of announcements is exactly 1 (100%) and the product is where the number ends up.
+
+- One step of +100% ends at 2.
+- Two steps of +50% end at 2.25.
+- Four steps of +25% end at 2.4414.
+- Ten steps of +10% end at 2.5937.
+- One hundred steps of +1% end at 2.7048.
+- One thousand steps of +0.1% end at 2.7169.
+
+So e = 2.718 is where a number ends up when 100% of growth is delivered in pieces so small that the pieces blend into smooth growth. The natural logarithm of a number is the pile of tiny announcements needed to grow from 1 to that number (690.5% for 997).
+
+Taking the logarithm of the equation turns the n multiplications into n additions of one small number. For n = 10 the small number is the natural logarithm of 1.1 = 0.09531 and ten of those total 0.9531. For n = 100 the total is 0.99503 and for n = 1000 the total is 0.9995. The total closes in on 1 which means one copy of e.
+
+## Question: why does a chunky step fall short of a smooth step?
+
+A chunky step delivers all its growth at the end. Smooth growth lets the growth made early start growing too.
+
+- A chunk of +100% ends at 2 and a smooth 100% ends at 2.718.
+- A chunk of +50% ends at 1.5 and a smooth 50% ends at 1.6487.
+- A chunk of +10% ends at 1.1 and a smooth 10% ends at 1.1052.
+- A chunk of +1% ends at 1.01 and a smooth 1% ends at 1.01005.
+
+The bonus that smooth growth earns is about half of the announced amount squared. A bank that pays 100% once at the end of a year turns 1 into 2 and a bank that pays that 100% spread over every instant turns 1 into 2.718.
+
+A shrinking chunk misses in the other direction. A chunk of −50% leaves 0.5 and a smooth 50% shrink leaves 0.6065.
+
+The shortfalls explain two constants.
+
+- The gap constant 0.5772 is the total shortfall of the counting chunks +100% and +50% and +33% and so on. The first three shortfalls are 0.3069 and 0.0945 and 0.0457.
+- The sieve factors (1 − 1/p) are shrinking chunks. The prime 2 misses by 0.1931 and the prime 3 by 0.0721 and the prime 5 by 0.0231 and the prime 7 by 0.0113. Across all primes the misses total 0.3157.
+- The prime constant 0.2615 equals 0.5772 minus 0.3157.
+
+The "half of the amount squared" bonus is also where the "distance squared divided by 2" in the bell curve formula originates.
+
+## Question: which infinite sums add up to exactly 1?
+
+- 1/2 + 1/4 + 1/8 + … totals 1 because each term fills half of what is missing. With a leading 1 in front the total is 2.
+- 9/10 + 9/100 + 9/1000 + … totals 1 which is why 0.999 repeating equals 1.
+- 2/3 + 2/9 + 2/27 + … totals 1.
+- 1/2 + 1/6 + 1/12 + 1/20 + … totals 1 where the bottoms are 1 × 2 and 2 × 3 and 3 × 4 and 4 × 5.
+- 1/2 + 2/6 + 3/24 + 4/120 + … totals 1 with running totals 1/2 and 5/6 and 23/24 and 119/120.
+
+A shrinking sum where each term is the term before times a fixed factor r totals "first term divided by (1 − r)". So a first term of (1 − r) gives exactly 1.
+
+The fourth sum works by cancelling. 1/2 is 1/1 − 1/2. 1/6 is 1/2 − 1/3. 1/12 is 1/3 − 1/4. 1/20 is 1/4 − 1/5. Lined up the −1/2 cancels the +1/2 and the −1/3 cancels the +1/3 and the −1/4 cancels the +1/4. The pieces left are the 1/1 at the front and the −1/5 at the back so four terms total 4/5. After n terms the total is 1 minus 1/(n + 1). A sum that folds up into its two end pieces is called a telescoping sum.
+
+## Question: why is the chance of zero events the same as the chance of one event when one event is expected?
+
+Split a day into 100 slots with a 1 in 100 chance of an event in each slot.
+
+Zero events needs all 100 slots empty which has chance 0.99 multiplied 100 times = 0.3660.
+
+Exactly one event needs one slot to fire (chance 1/100) and 99 slots to stay empty. The event can sit in any of 100 slots. The 100 choices cancel the 1/100 chance and what is left is 0.99 multiplied 99 times = 0.3697.
+
+- With 10 slots the chances are 34.9% for zero and 38.7% for one.
+- With 100 slots the chances are 36.6% and 37.0%.
+- With 1000 slots the chances are 36.77% and 36.81%.
+
+Both close in on 1/e = 36.79%. The tie needs the expected count to be exactly 1 because the cancellation is "number of slots times chance per slot". With an expected count of 2 the chances are 13.5% for zero and 27.1% for one.
+
+For an expected count of 1 the full list is 36.8% for zero and 36.8% for one and 18.4% for two and 6.1% for three and 1.5% for four. The chances cover every outcome so the chances total 1 which is the same as saying 1 + 1 + 1/2 + 1/6 + 1/24 + … equals e.
+
+A window of the number line with a length equal to the natural logarithm of the numbers inside is expected to hold 1 prime. The slot model predicts about 36.8% of those windows hold no prime. Real primes track the model closely and not exactly because primes are not fully independent.
+
+## How the questions tie back to the lists
+
+- The "chance" figure on each line of [ranked-list.md](ranked-list.md) is the sum of 1 divided by the natural logarithm over the outputs.
+- The predicted percentage on the checker page multiplies one factor per prime and each factor uses the count of working values which is the diagonal sum of the shuffle that prime gives.
+- An equation that does not factor meets the primes at the same average rate as the number line so the high lines on the lists win by dodging the small primes.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/lamp-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/lamp-questions.md
+
+# Questions about lamps and the 60.79% and why base e keeps showing up
+
+> **About this page:** One AI model (Claude) wrote this page on 22 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the six earlier question pages in this folder (the last one is [coin-flip-questions.md](coin-flip-questions.md)). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route and the lamp drawing and the numbered list of numbers that keep reappearing. A program rechecked every figure (the file lamp_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
+
+## Question: which numbers count toward the 60.79%?
+
+A number counts when every prime in its breakdown appears only once. 2 × 3 × 5 × 7 = 210 counts. 2 × 2 × 3 × 3 = 36 does not count because 2 and 3 each appear twice. 12 = 2 × 2 × 3 does not count because one repeated prime is enough. A prime counts because a prime is a single piece used once.
+
+A quick test: a number is left out exactly when the number divides evenly by some prime times itself (4 or 9 or 25 or 49 and so on).
+
+## Question: where does pi × pi divided by 6 come from and how does that relate to the 60.79%? (A route with no primes.)
+
+Any whole number splits in exactly one way into a perfect square times a number with no repeated prime piece. 12 is 4 × 3. 72 is 36 × 2. 50 is 25 × 2. 30 is 1 × 30. 16 is 16 × 1.
+
+Sort all numbers by which square was pulled out. The numbers with square 1 are the no-repeat numbers. The numbers with square 4 are the no-repeat numbers stretched 4 times further apart so that group is one quarter as dense. Square 9 gives one ninth and square 16 gives one sixteenth. The groups cover every number once. So if the no-repeat numbers are a share c of all numbers then c × (1 + 1/4 + 1/9 + 1/16 + …) = 1 and c is 1 divided by 1.645 = 60.79%.
+
+A check with the numbers up to 100: 61 have square 1 and 16 have square 4 and 8 have square 9 and 5 have square 16 and 3 have square 25 and 2 have square 36 and 2 have square 49 and 1 each have squares 64 and 81 and 100. The total is 100.
+
+**The same argument in an orchard.** Stand at one corner of an orchard planted in a square grid. A tree is hidden when another tree sits on the straight line to that tree which happens when the row number and the column number share a prime piece. Every tree is a visible tree pushed 1 or 2 or 3 times further out and pushing a pattern k times further out in two directions makes the pattern k × k times thinner. So the share of visible trees is also 60.79%. In a 10 by 10 patch 63 of 100 trees are visible. In a 100 by 100 patch 6087 of 10000 are visible. In a 1000 by 1000 patch 608383 of one million are visible.
+
+The pi arrives only at the step of adding 1 + 1/4 + 1/9 + … which is the lamp problem below.
+
+## Question: is 3/4 × 8/9 × … like (1 − 1/n) multiplied n times with the squares as n?
+
+Yes in part. Each factor is a shrinking chunk of the form (1 − 1/n) with n set to a prime squared: 3/4 is 1 − 1/4 and 8/9 is 1 − 1/9 and 24/25 is 1 − 1/25. In "(1 − 1/n) multiplied n times" the same factor is used n times which piles up to one full division by e. Here each factor is used once so each one is a slice of a division by e and the slices are 1/4 and 1/9 and 1/25 and 1/49.
+
+Only prime squares appear because a number divisible by 16 is already divisible by 4.
+
+Multiplying (1 − 1/4) × (1 − 1/9) × (1 − 1/16) × (1 − 1/25) through every square gives 3/4 then 2/3 then 5/8 then 3/5 and settles at exactly 1/2 by the telescoping trick. Restricting to prime squares is what brings in pi × pi.
+
+Each factor splits in two: 3/4 is 1/2 × 3/2 and 8/9 is 2/3 × 4/3. The first part is the ordinary sieve factor (1 − 1/p) and the second part is the matching growth factor (1 + 1/p).
+
+## Question: how do 63.6% and 60.79% compare?
+
+- 63.6% is the smooth estimate: add the slices 1/4 + 1/9 + 1/25 + … = 0.4522 and take 1/e raised to that pile.
+- 60.79% is the true share: multiply the real chunks 3/4 × 8/9 × 24/25 × …
+- 54.8% is plain subtraction (1 − 0.4522) which is too low because a number such as 36 gets removed twice.
+
+The true share is 2.8 points below the smooth estimate (about 95.6% of the estimate). A shrinking chunk cuts deeper than its slice. The chunk 3/4 acts like a slice of 0.2877 where the announced slice was 0.25 (a miss of 0.0377). The chunk 8/9 misses by 0.0067 and 24/25 by 0.0008 and 48/49 by 0.0002. All the misses total 0.0455 so the real pile is 0.4977 and 1/e raised to 0.4977 is 60.79%. The prime 2 supplies about 83% of the gap.
+
+## Question: can a drawing show the lamp idea and where pi × pi divided by 4 enters?
+
+![Four stages of lamps on a growing circle](lamp-diagram.svg)
+
+The gray dot is you and each amber dot is a lamp. The dashed lines are the straight-line distances. Brightness is 1 divided by the distance squared.
+
+The top circle has a distance around of 2. Pi is "around divided by across" so the distance across is 2 divided by pi = 0.637. Brightness uses the distance twice so the brightness is 1 divided by (2/pi × 2/pi) which flips to pi × pi divided by 4 = 2.467.
+
+Each stage draws a circle twice as big through your spot and trades every lamp for two lamps on the new circle. The trade uses a fact about triangles with a square corner: one lamp at the height of the triangle is exactly as bright as two lamps at the ends of the two short sides. So the total stays at 2.467 while the lamps spread out 2 apart along the rim.
+
+The nearest lamps creep from 0.900 away to 0.974 away and head toward exactly 1. On a circle large enough to look straight the lamps sit at 1 and 3 and 5 and so on to each side and the total is still 2.467.
+
+## Question: two lamps at 1 unit give a total of 2. Why can one lamp at half a unit not replace the pair?
+
+That plan treats brightness as 1 divided by the distance. Brightness is 1 divided by the distance squared because light spreads over the surface of a sphere and that surface grows with the distance times the distance. A lamp at half a unit gives 1 / (0.5 × 0.5) = 4. To give 2 the lamp has to sit at 0.707 which is 1 divided by the square root of 2. The drawing shows the same rule: one lamp at 0.637 matched two lamps at 0.900 and 0.900 / 0.637 is 1.414.
+
+## Question: what happens when the distance to a lamp is halved again and again?
+
+- At 1 unit the brightness is 1.
+- At 1/2 unit the brightness is 4.
+- At 1/4 unit the brightness is 16.
+- At 1/8 unit the brightness is 64.
+
+Each halving multiplies the brightness by 4. Each doubling of the distance cuts the brightness to a quarter: 1/4 at 2 units and 1/16 at 4 units and 1/64 at 8 units.
+
+## Question: is the sum 1/4 + 1/16 + 1/64 + … where the 4/3 comes from?
+
+Yes. The sum 1/4 + 1/16 + 1/64 + 1/256 + … equals exactly 1/3. With a leading 1 the sum is 4/3.
+
+Every whole number is an odd number doubled some number of times: 12 is 3 doubled twice and 40 is 5 doubled three times and 7 is 7 doubled zero times. The lamps at the odd spots 1 and 3 and 5 give 1.2337. The lamps at 2 and 6 and 10 are the odd lamps at double the distance so that group gives a quarter of 1.2337. The lamps at 4 and 12 and 20 give a sixteenth. Every lamp lands in one group. So the full brightness is 1.2337 × (1 + 1/4 + 1/16 + …) = 1.2337 × 4/3 = 1.6449.
+
+## Question: is 2.467 twice 1.2337?
+
+Yes. 2.4674 is the brightness of the odd lamps on both sides (pi × pi / 4) and 1.2337 is one side alone (pi × pi / 8). The two sides are identical so one side is half.
+
+## Question: could one lamp replace the whole endless row?
+
+Yes in two ways.
+
+- Keep the lamp at 1 unit and make the bulb 2.4674 times as strong as an ordinary bulb.
+- Keep an ordinary bulb and pull the lamp in to 0.6366 units because 1 / (0.6366 × 0.6366) is 2.4674.
+
+0.6366 is 2 divided by pi which is the distance of the single lamp at the top of the drawing. The calculation runs the lamp story backwards. The square root of 2.4674 is 1.5708 = pi divided by 2 so "2.4674 times as bright" and "1.5708 times closer" are the same statement.
+
+## Question: what about a lamp at every prime?
+
+A lamp at every prime on one side gives 1/4 + 1/9 + 1/25 + 1/49 + … = 0.4522.
+
+- The lamp at 2 gives 0.25 which is about 55% of the total.
+- Adding the lamp at 3 gives 0.3611 and the lamp at 5 gives 0.4011 and the lamp at 7 gives 0.4215.
+- Every prime lamp beyond 7 adds 0.031 in all.
+
+One ordinary lamp matches the prime row at 1.487 units. With prime lamps on both sides the total is 0.9045 and the matching distance is 1.051.
+
+- Lamps at every whole number give 1.6449 and match one lamp at 0.780.
+- Lamps at every whole number from 2 upward give 0.6449 and match one lamp at 1.245.
+- Lamps at the primes give 0.4522 and match one lamp at 1.487.
+
+The prime lamps supply about 70% of the light from all lamps from 2 upward. No tidy formula with pi is known for 0.4522. Lamps whose brightness fades only as 1 over the distance would give the sum of 1 over each prime which grows without limit so no single lamp could match those.
+
+## Question: why does 63.6% show up in the prime lamp picture?
+
+The brightness of the lamp at a prime p is 1 over p squared and the share of numbers that divide evenly by p squared is that same fraction. So the total brightness of the prime lamps (0.4522) is also the pile of knock-out shares in the square sieve. Reading that pile as divisions by e gives 63.6% and correcting each chunk gives the true 60.79%. In the lamp picture the square is there because light spreads over a sphere. In the sieve the square is there because a repeated prime piece means divisibility by a prime times itself.
+
+## Question: is base e some kind of most balanced base in relation to the primes?
+
+Three layers.
+
+**Layer 1: the e in "1/e raised to 0.4522" is a unit of measure.** The same 63.6% can be written in base 2 as 1/2 raised to the power 0.6524 (0.4522 divided by 0.693). Base e is the base where "a shrink of size a" and "a power of size a" match one for one.
+
+**Layer 2: a base e fact about the primes.** Multiply every prime up to x and ask what single number multiplied by itself x times gives that product. For the primes up to 1009 the answer is 2.60. For the primes up to one million the answer is 2.714. The answer heads to e. So the primes contribute one factor of e per whole number on average which is the same fact as "primes show up at the rate 1 divided by the natural logarithm". In base 10 the primes would weigh 0.434 per number.
+
+**Layer 3: e as a balanced base in general.** Break a number into equal parts and multiply the parts. The product is largest when each part is about e. Splitting 10 into 3 parts gives 37.0 and into 4 parts of 2.5 gives 39.1 and into 5 parts of 2 gives 32.
+
+## Question: what are examples where base e is simpler than base 10 or base 2?
+
+1. A growth of 1% is the factor 1.01. The power is 0.00995 in base e and 0.00432 in base 10 and 0.01436 in base 2.
+2. The square sieve estimate is 1/e to the power 0.4522 or 1/10 to the power 0.1964 or 1/2 to the power 0.6524.
+3. The chance that a 100 digit number is prime is 1 / 230 in base e. In base 10 the logarithm is 100 so the chance is 1 / (2.3026 × 100). In base 2 the logarithm is 332 so the chance is 1 / (0.693 × 332).
+4. With 2 events expected the chance of none is 1/e to the power 2 = 13.5%. That is 1/10 to the power 0.8686 or 1/2 to the power 2.885.
+5. With an average wait of 10 minutes the chance of still waiting after t minutes is 1/e to the power (t / 10). In base 2 a half-life of 6.93 minutes has to be worked out first.
+6. Money growing smoothly at 5% a year for 10 years grows by e to the power 0.5 = 1.649. In base 10 the power is 0.2171.
+7. A quantity equal to e to the power t grows at a speed equal to its own size. For 10 to the power t the speed is 2.3026 times the size and for 2 to the power t the speed is 0.693 times the size.
+
+The conversion factors are 2.3026 and 0.4343 (for base 10) and 0.693 and 1.4427 (for base 2). Base e is the base where the factor is 1. Base 10 matches written digits and base 2 matches yes-or-no questions.
+
+## A numbered list of the numbers that keep reappearing
+
+**The lamp family:**
+
+1. 0.6366 is 2 divided by pi which is the distance to the single lamp across the first small circle.
+2. 2.4674 is pi × pi / 4 which is the brightness of that lamp and of the odd lamps on both sides.
+3. 1.2337 is pi × pi / 8 which is half of 2.4674.
+4. 4/3 is 1 + 1/4 + 1/16 + … which puts the even lamps back.
+5. 1.6449 is pi × pi / 6 which is 1.2337 × 4/3 and is the brightness of a lamp at every whole number.
+6. 0.6449 is 1.6449 minus 1 which is the lamps from 2 upward.
+7. 0.4522 is the brightness of a lamp at every prime (1/4 + 1/9 + 1/25 + …).
+8. 0.780 and 1.245 and 1.487 are the distances where one lamp matches rows 5 and 6 and 7.
+
+**The square sieve family:**
+
+9. 60.79% is 6 / (pi × pi) which is 1 / 1.6449 and is the share of numbers with no repeated prime piece.
+10. 63.6% is 1/e to the power 0.4522 which is the smooth estimate of 60.79%.
+11. 54.8% is 1 minus 0.4522 which is the estimate that double counts overlaps.
+12. 0.0455 is the total chunk miss that brings 63.6% down to 60.79%.
+
+**The e family:**
+
+13. 2.718 is e and 0.3679 is 1 / e.
+14. 0.6065 is half a division by e and the bell curve height at one typical wobble.
+15. 0.693 is the natural logarithm of 2.
+16. 2.3026 is the natural logarithm of 10.
+17. 0.5820 is 1/e + 1/e² + 1/e³ + … which breaks apart as 1 − 1/2 + 1/12 − 1/720 and so on.
+
+**The neighbors near 0.56 to 0.58:**
+
+18. 0.5615 is the sieve constant which is 1/e to the power 0.5772.
+19. 0.5642 is 1 divided by the square root of pi.
+20. 0.5671 is the Omega constant which equals 1/e raised to itself.
+21. 0.5724 is half the natural logarithm of pi.
+22. 0.5772 is the gap between 1 + 1/2 + 1/3 + … and the natural logarithm.
+23. 0.5774 is 1 divided by the square root of 3 (a neighbor with no known link).
+
+**The prime sum family:**
+
+24. 0.2615 is the gap between the sum of 1 over each prime and the double logarithm which equals 0.5772 minus 0.3157.
+25. 0.3157 is the total chunk miss of the ordinary sieve.
+26. 1.123 is 2 × 0.5615 which is the 12.3% overshoot of the sieve estimate.
+27. 1.78 is 1 / 0.5615 which is the gain from blocking small primes.
+
+**The leftover constants and pi:**
+
+28. −1/2 and −1/12 and 1/120 are the leftovers under 1 + 1 + 1 and 1 + 2 + 3 and the sum of cubes.
+29. 12 is 2 × pi × pi / 1.6449 which ties −1/12 to row 5.
+30. 6.283 is 2 × pi (the lap length of sideways growth) and 39.48 is that number squared.
+
+**The critical line family:**
+
+31. 1/2 is the dial setting which means square root sized ripples.
+32. 14.13 and 21.02 and 25.01 are the first three pitches.
+33. −1.4604 is the leftover constant at the dial setting 1/2.
+
+**The stick family:**
+
+34. 62.4% and 21% are the average shares of a number held by its largest and second largest prime piece.
+35. 69.3% is the share of numbers with a prime piece above their square root which is row 15 again.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/large-number-test.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/large-number-test.md
+
+# Do prime-rich equations stay prime-rich at hundreds of digits
+
+> **About this page:** One AI model (Claude) ran the computations and wrote this page in a single chat on 21 November 2026. No other person has rerun the work yet which means the results are unconfirmed by a human reviewer. Each result comes from a computer count and not from a written proof unless the section says a proof exists.
+
+## What the page answers
+
+A percentage measured on small outputs could in principle fall apart on long outputs. The page tests whether an equation that beats the number line on outputs of about 12 digits still beats the number line by the same factor on outputs of 100 and 300 and 1000 digits. The short answer from the tests below is yes for equations in n.
+
+## The test at 100 and 300 digits
+
+Each equation was fed random inputs sized so the outputs have about 100 digits (40000 tests) and about 300 digits (20000 tests). The share is the share of the tested outputs that were prime.
+
+- n: +10% at about 100 digits (191 primes in 40000 tests which is a share of 0.48%) and +10% at about 300 digits (32 primes in 20000 tests which is a share of 0.16%)
+- 2n + 1: +108% at about 100 digits (361 primes in 40000 tests which is a share of 0.90%) and +104% at about 300 digits (59 primes in 20000 tests which is a share of 0.29%)
+- 510510 × n + 1: +467% at about 100 digits (934 primes in 40000 tests which is a share of 2.33%) and +434% at about 300 digits (152 primes in 20000 tests which is a share of 0.76%)
+- n² + n + 41: +593% at about 100 digits (1212 primes in 40000 tests which is a share of 3.03%) and +538% at about 300 digits (185 primes in 20000 tests which is a share of 0.93%)
+- 36n² − 810n + 2753: +680% at about 100 digits (1342 primes in 40000 tests which is a share of 3.35%) and +676% at about 300 digits (224 primes in 20000 tests which is a share of 1.12%)
+- n² + n + 26853927251: +829% at about 100 digits (1625 primes in 40000 tests which is a share of 4.06%) and +800% at about 300 digits (261 primes in 20000 tests which is a share of 1.30%) and +1097% at about 1000 digits (13 primes in 2500 tests which is a share of 0.52%)
+- −66n³ + 3845n² − 60897n + 251831: +769% at about 100 digits (1512 primes in 40000 tests which is a share of 3.78%) and +794% at about 300 digits (258 primes in 20000 tests which is a share of 1.29%)
+- n⁶ + 1091: −94% at about 100 digits (12 primes in 40000 tests which is a share of 0.03%) and −100% at about 300 digits (0 primes in 20000 tests which is a share of 0.00%)
+
+The wobble from luck is about 3 points per 100 at 100 digits for the top equations and about 6 points per 100 at 300 digits so the small shifts between the two sizes are inside the wobble. The single test at 1000 digits found 13 primes where chance predicts 1.1 which is rough and fits the +800% to +860% measured at the smaller sizes.
+
+## The match between small outputs and 100-digit outputs for 37 equations
+
+Each line gives the percentage on the first 100000 inputs and then the percentage on 40000 random inputs with outputs of about 100 digits.
+
+- n: 0% small and −1% at 100 digits
+- 2n + 1: +99% small and +84% at 100 digits
+- 6n + 1: +199% small and +208% at 100 digits
+- 30n + 1: +274% small and +281% at 100 digits
+- 210n + 1: +336% small and +325% at 100 digits
+- 510510n + 1: +454% small and +464% at 100 digits
+- n² + 1: +38% small and +45% at 100 digits
+- n² + n + 1: +123% small and +127% at 100 digits
+- n² − n − 1: +255% small and +277% at 100 digits
+- n² − 2: +85% small and +81% at 100 digits
+- n² + 3: +13% small and +5% at 100 digits
+- 2n² − 1: +269% small and +260% at 100 digits
+- 4n² + 1: +175% small and +171% at 100 digits
+- 3n² + 3n + 1: +234% small and +230% at 100 digits
+- n² + n + 17: +318% small and +300% at 100 digits
+- 2n² + 29: +492% small and +504% at 100 digits
+- n² + n + 41: +564% small and +578% at 100 digits
+- n² + n + 27941: +631% small and +663% at 100 digits
+- n² + n + 247757: +728% small and +733% at 100 digits
+- n² + n + 26853927251: +859% small and +837% at 100 digits
+- 36n² − 810n + 2753: +684% small and +710% at 100 digits
+- 103n² − 4707n + 50383: +703% small and +692% at 100 digits
+- 249582n² + 1: +694% small and +697% at 100 digits
+- n² + n − 501229: +698% small and +661% at 100 digits
+- n³ + 2: +26% small and +28% at 100 digits
+- n³ + n + 1: +208% small and +215% at 100 digits
+- n³ − n + 1: +248% small and +255% at 100 digits
+- 3n³ − 183n² + 3318n − 18757: +616% small and +626% at 100 digits
+- −66n³ + 3845n² − 60897n + 251831: +748% small and +738% at 100 digits
+- n⁴ + 1: +166% small and +165% at 100 digits
+- n⁴ + n + 1: +154% small and +162% at 100 digits
+- n⁴ − n² + 1: +367% small and +347% at 100 digits
+- n⁴ + n³ + n² + n + 1: +191% small and +185% at 100 digits
+- n⁵ + 2: +17% small and +20% at 100 digits
+- n⁶ + 1091: −97% small and −95% at 100 digits
+- n⁸ + 1: +108% small and +110% at 100 digits
+- n¹⁶ + 1: +265% small and +293% at 100 digits
+
+The correlation between the two columns is 0.999 on a scale where 1.000 is a perfect match and the rank correlation is 0.996. The largest gap among the 37 equations is 37 points.
+
+Scoring each equation on the first 20 inputs alone drops the correlation with the 100-digit result to 0.88 because 20 inputs leave too much room for luck.
+
+## Why the match is tight
+
+The percentage of an equation is set by which small primes can divide the outputs. For example 6n + 1 is never a multiple of 2 or 3 whether n has 2 digits or 200 digits. The match is a standard prediction in number theory that has no proof yet and the tables above are one more check of the prediction.
+
+## How far small-prime blocking can go
+
+Multiplying n by the product of every prime up to p and adding 1 blocks every prime up to p. The measured factors were 5.6 times the number line for p = 17 and 8.3 times for p = 97 and 11.3 times for p = 541 and 12.1 times for p = 1009 (300000 tests each). The factor grows like 1.78 times the natural logarithm of p which predicts about 25 times for p near 1 million and about 37 times for p near 1 billion. Reaching 100 times the number line would need every prime blocked up to a number of about 24 digits and no multiplier that long can be written down.
+
+## Program files
+
+The files big_digits.py and low_high.py and primorial_line.py in the folder boring-things/research-program-files/prime-richness-scripts rerun every count on this page.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/later-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/later-findings.md
+
+# Later prime richness findings
+
+> **About this page:** One AI model (Claude) ran the computations and wrote this page in a single chat on 21 November 2026. No other person has rerun the work yet which means the results are unconfirmed by a human reviewer. Each result comes from a computer count and not from a written proof unless the section says a proof exists.
+
+## What the page is for
+
+The page continues the page [new-findings.md](new-findings.md) with results from later in the same chat. Each section holds a result that the chatbot could not state from memory before computing and that a quick web search did not turn up on 21 November 2026. A result missing from a quick search can still sit inside a research paper so the page claims "not quickly searchable" and does not claim "new to mathematics".
+
+Every percentage compares a recipe with plain counting numbers of the same size so +150% means 2.5 times as many primes as the number line and −100% means no primes. A prime that a recipe outputs more than once counts once.
+
+The pages [ranked-list.md](ranked-list.md) and [grouped-list.md](grouped-list.md) hold every line with the raw counts.
+
+## The ceiling when every output is prime
+
+An ordinary number with d digits has about a 1 in 2.3 × d chance of being prime. So a recipe whose outputs are all prime beats the number line by a factor of about 2.3 × d which gives about +1300% for 7-digit outputs and about +2700% for 13-digit outputs and about +23000% for 100-digit outputs. A measured case: starting at 2 and adding the gaps between neighboring primes gives a prime at every step and landed at +1307% for totals up to 7 digits.
+
+## Relative percentage against absolute share
+
+The percentage on each line is relative to chance at the size of the outputs. The absolute share of outputs that are prime can be low while the percentage is high.
+
+- n² + n + 26853927251 at +859%: 39% of the outputs were prime where chance predicts 4.1% (outputs of about 11 or 12 digits).
+- (the product of every prime up to 1009) × n + 1 at +1108%: 1.2% of the outputs were prime where chance predicts 0.10% (outputs of about 425 digits).
+
+## The best equation of the form n² + n + A with A below 900 billion
+
+A computer search kept every A below 900 billion where no prime up to 47 can divide any output and then scored the survivors by which larger primes can divide an output. The best ones were then counted on every input from 1 to 300000.
+
+- n² + n + 26853927251: +859% (116748 primes where chance predicts 12173). The smallest prime that can divide an output is 97.
+- n² + n + 21425625701: +842%
+- n² + n + 379580297267: +840%
+- n² + n + 5384581877: +830%
+- n² + n + 247757: +725% (the last entry of the public record list OEIS A331940 as a quick search showed the list on 21 November 2026)
+- n² + n + 41: +564%
+
+The four equations at the top beat the last entry of the public record list. The search did not record which A is the first one above 247757 to beat 247757 so the search does not give the next entry of the record list.
+
+## The best starting number for a sum of multiples
+
+A running sum that starts at c and adds 2a + 4a + 6a and so on has the total a × n² + a × n + c after n steps. A computer search over starting numbers below 200 billion (below 600 billion for the multiples of 6) found these:
+
+- Start at 5660169547 then add 30 + 60 + 90 and so on: +865% (111218 primes in 300000 steps where chance predicts 11521)
+- Start at 24600021781 then add 30 + 60 + 90 and so on: +861%
+- Start at 100800448037 then add 210 + 420 + 630 and so on: +857%
+- Start at 29717281333 then add 6 + 12 + 18 and so on: +854%
+
+Start at 41 then add 2 + 4 + 6 and so on gives exactly the totals of n² + n + 41 which shows that the prime-rich squared equations are running sums of even numbers with a chosen starting number.
+
+## Bumping the last digit of every output
+
+The bump moves the last digit of a number up to the nearest of 1 or 3 or 7 or 9 so 0 becomes 1 and 2 becomes 3 and 4 or 5 or 6 becomes 7 and 8 becomes 9. The bump was applied to the outputs of 86 equations and the result sorts into three groups.
+
+- The bump changes nothing when the outputs already end in 1 or 3 or 7 or 9. n² + n + 41 stays at +564% and 6n + 1 stays at +200% (an output of 6n + 1 that ends in 5 gets bumped to a multiple of 3).
+- The bump adds a fixed 2.5 times to a recipe with no structure. The plain number line moves from −1% to +149% and all 17 recipes with square roots or π or e or logarithms land between +147% and +153%.
+- The bump is unpredictable on a structured equation. n² − 1 moves from −100% to +5% while n² + n + 2 moves from −100% to +126%. n² ÷ 10 with decimals dropped moves from −45% to +180%. n⁴ + n² + 1 stays at −100% because every output is odd and no output ends in 5.
+
+## Running sums with the bump carried into the next addition
+
+A running sum was tested three ways: the plain total at each step and the total bumped for the test alone and the total bumped and then carried into the next addition. Each sum ran for 300000 steps.
+
+- 1 + 2 + 3 + 4 and so on: −100% plain and +159% bumped and +222% with the bump carried
+- 1 + 8 + 27 + 64 and so on (cubes): −100% plain and +185% bumped and +274% with the bump carried
+- 1 + 4 + 9 + 16 and so on (squares): −100% plain and +35% bumped and +169% with the bump carried
+- 1 + 9 + 25 + 49 and so on (odd squares): −100% plain and +38% bumped and +194% with the bump carried
+- 1 + 16 + 81 + 256 and so on (fourth powers): −100% plain and −34% bumped and +150% with the bump carried
+- 2 + 3 + 5 + 7 and so on (primes): −1% plain and +148% bumped and +149% with the bump carried
+
+The carried totals of 1 + 2 + 3 run 1 then 3 then 7 then 11 then 17 then 23 then 31 then 39 then 49 then 59. After the first steps the bump adds exactly 1 at every second step so the totals lock onto two equations woven together: 2m² − 1 (1 and 7 and 17 and 31 and 49) and 2m² + 2m − 1 (3 and 11 and 23 and 39 and 59). Neither equation has an even output or an output ending in 5.
+
+The starting number matters for the carried sum. Among the starting numbers 0 to 600 the best start for 1 + 2 + 3 with the bump carried was 28 at +322% and the worst start landed at +23%.
+
+Adding 1 over and over with the bump carried walks through every number ending in 1 or 3 or 7 or 9. That walk found 60236 primes in 300000 steps which is every prime above 5 below the last total and the percentage is +150%. Adding 2 or 3 or 6 or 7 over and over with the bump carried gives +150% as well.
+
+Adding up the gaps between neighboring primes gives totals that are each a prime minus 2. The plain totals landed at +33% because a total is prime exactly when the two primes are a twin pair. The recipe needs the list of primes so the recipe is circular.
+
+## Rounding rules for n² ÷ k
+
+Each line gives the percentage for four rounding rules in the order: decimals dropped then decimals of 0.3 or more go up then decimals of 0.5 or more go up then any decimals go up.
+
+- n² ÷ 2: −100% then +37% then +37% then +36%
+- n² ÷ 3: −100% then −6% then −100% then −6%
+- n² ÷ 4: −100% then −100% then −100% then +13%
+- n² ÷ 5: −100% then −28% then −27% then +45%
+- n² ÷ 6: −30% then −6% then −7% then +65%
+- n² ÷ 7: −37% then +1% then +1% then −19%
+- n² ÷ 8: −100% then −32% then −31% then +66%
+- n² ÷ 9: −67% then −44% then −69% then −13%
+- n² ÷ 10: −44% then +25% then −14% then +73%
+- n² ÷ 11: −37% then −4% then −21% then +6%
+- n² ÷ 12: −100% then +2% then −43% then +72%
+
+Rounding any decimals up beat dropping the decimals for every k from 2 to 12. Dropping the decimals subtracts the remainder and the remainder of a square is often a square such as 1 or 4 or 9 and a square minus a square splits into two factors (n² − 4 equals (n − 2) × (n + 2)). Rounding up adds a number and a square plus a number does not split that way.
+
+A scrambled recipe ignores the rounding rule. n × π landed at 0% under all three rounding rules tested.
+
+## Trig functions and modulus and the repeat rule
+
+- Recipes such as n × |sin(n)| and n² × |sin(n)| and n × |tan(n)| and n ÷ |sin(n)| with decimals dropped landed within 2 points of 0%.
+- Adding a wave to a prime-rich equation removes most of the edge. n² + n + 41 sits at +564% and n² + n + 41 + 10 × sin(n) with decimals dropped landed at +8%.
+- Taking a remainder removes the edge as well. n² + n + 41 mod 1000000007 landed at 0%.
+- n × (n mod 7) + 1 landed at +109%.
+- The known formula 2 + (2 × n!) mod (n + 1) outputs nothing except primes. With a repeated prime counted once the formula landed at −91% because the output is 2 for almost every input. The formula finds exactly the primes that counting 1 2 3 4 5 finds with the same count of inputs.
+
+## Growing runs of digits from constants and from the zeta sum
+
+The recipe takes the first digit of a constant and then the first two digits and so on (3 then 31 then 314 for π). For π and e and the golden ratio and √2 and √3 and ln 2 the first 1200 such numbers gave 23 primes in total where chance predicts 21. With the last digit bumped the same six constants gave 50 primes.
+
+The same idea on the zeta sum (the first n decimal digits of the piece 1/nˢ and the first n digits of the running total up to 1/nˢ for s = 1 and 2 and 3 and positions 1 to 2000) gave 21 primes where chance predicts 22.5 and gave 52 primes with the bump. So digits pulled from these constants and sums behave like random digits for primes and the bump adds roughly the usual 2.5 times.
+
+## Long-run percentages for equations known for other records
+
+A quick search finds these equations with their record runs of primes and did not turn up their long-run percentages. Each equation was counted on inputs 1 to 300000.
+
+- −66n³ + 3845n² − 60897n + 251831: +747%
+- 45n⁴ − 3416n³ + 96738n² − 1212769n + 5692031: +727%
+- 6n⁴ − 558n³ + 19354n² − 296370n + 1688311: +706%
+- 103n² − 4707n + 50383: +704%
+- 36n² − 810n + 2753: +683%
+- 43n² − 537n + 2971: +664%
+- 47n² − 1701n + 10181: +654%
+- 8n² − 488n + 7243: +634%
+- 2n² − 108n + 1259: +632%
+- 3n³ − 183n² + 3318n − 18757: +615%
+
+Equations known for very few primes:
+
+- n¹² + 488669: 0 primes in 300000 inputs where chance predicts 2174
+- n⁶ + 29450922301244534: −99% (26 primes where chance predicts 4344)
+- n⁶ + 1091: −97% (132 primes where chance predicts 4348)
+
+Powers of n plus 1 and related equations:
+
+- n⁴ − n² + 1: +363%
+- n⁶ + n⁵ + n⁴ + n³ + n² + n + 1: +346%
+- n³² + 1: +267% and n¹⁶ + 1: +265% and n⁸ + 1: +110%
+
+Recipes that start from the nth prime: the nth prime + 2 landed at +33% and + 6 at +163% and + 30 at +252% and + 210 at +322% and + 2310 at +370% and + 30030 at +412%. (The nth prime)² − 2 landed at +239%.
+
+## Two number lists with a surprising prime rate
+
+The partition number for n counts the ways to split n into a sum. Among the first 20000 partition numbers the computer found 82 primes where chance predicts 124 which is −34% and luck alone gives a gap that large about 1 time in 15000. A likely cause is the known pattern where every fifth partition number is a multiple of 5 with similar patterns for 7 and 11.
+
+The top number of the fraction 1 + 1/2 + 1/3 up to 1/n was prime 30 times in the first 682 fractions where chance predicts 6.9 which is +333% and the luck odds are under 1 in a billion. A likely cause is that each small prime divides very few of those top numbers which a paper at https://arxiv.org/abs/2503.15714 studies.
+
+## Invented recipes
+
+About 55 recipes were made up for the test so no search would hold their results. The clearest ones:
+
+- The largest prime that divides n² + 1: +796% (70780 different primes from 100000 inputs and the recipe needs a factoring step)
+- (The nth prime)² + the nth prime + 41: +579% and n² + n + 41 fed back into itself: +569%
+- n² + 1 with every factor of 2 and 5 divided out: +358%
+- The count of grid points inside a circle of radius n: +102% because the count is odd for every radius
+- The most pieces from n straight cuts of a pizza: +97% and the most pieces from n flat cuts of a cake: −100% because the cake formula splits into factors
+- n + (n written backward): −99% because the result is a multiple of 11 when n has an even count of digits
+- n² combined with n by the exclusive-or rule on binary digits: −100% because n² and n are both even or both odd
+- The halfway point between the nth prime and the next prime: −100% because the halfway point sits strictly between two neighboring primes
+- n written in base 2 and then read as a base 10 number: +15% and n written in base 3 and then read as a base 10 number: −20%
+- Start at 1 and keep adding the smallest prime that does not divide the current number: +100%
+
+## A jump rule whose every jump is prime
+
+A known rule starts at 7 and at step n adds the largest number that divides both n and the running value. In 3 million steps the jump was 1 for all but 81 steps. Each of the 81 other jumps was prime and the 81 jumps held 31 different primes. So the rule never jumps by a non-prime above 1 and still finds far fewer primes than counting 1 2 3 4 5 does.
+
+## Equations with no numbers in them
+
+A one-variable equation with no numbers at all is a multiple of x for every input so such an equation has no primes. For example x³ + x² + x equals x × (x² + x + 1).
+
+With two or three variables and no numbers each recipe got 300000 random inputs. The highest were x¹⁶ + y¹⁶ at +196% and x³ + x² × y + y³ at +115% and x³ + x × y + y³ at +109% and x × y + x + y at +94% and x² + x × y + y² at +66% and x² + y² at +28%. Recipes such as x³ + y² and x² + y² + z² and x³ + y³ + z³ landed within 2 points of 0%. Recipes such as x³ + y³ and x⁴ + x² × y² + y⁴ and x² + y² + x + y landed at −100% because the first two split into factors and the third is even for every input.
+
+With one variable and every coefficient equal to 1 and a lone + 1 at the end a complete search scored all 65535 equations up to the 16th power by which small primes can divide the outputs. The best ones were then counted on inputs 1 to 300000.
+
+- x¹⁴ + x¹³ + x¹² + x¹⁰ + x⁹ + x⁷ + x⁵ + x⁴ + x² + x + 1: +637% (13742 primes where chance predicts 1864)
+- x¹⁶ + x¹⁵ + x¹³ + x¹¹ + x¹⁰ + x⁸ + x⁶ + x⁵ + x³ + x + 1: +603%
+- x¹⁵ + x¹¹ + x¹⁰ + x⁹ + x⁸ + x⁷ + x⁵ + x⁴ + x² + x + 1: +563%
+- x⁶ + x⁵ + x⁴ + x³ + x² + x + 1: +346% and x¹⁶ + 1: +265% and x² + x + 1: +123% and x² + 1: +37% (simple members of the same family for comparison)
+
+So an equation with no large number anywhere can still reach +637% because the choice of which powers are present blocks small primes the way a hand-picked large number does. The best equations sit near the top of the searched range so a search past the 16th power would probably find higher percentages.
+
+## Bumping recipes that give no primes
+
+The bump was applied to recipes that sit at or near −100%. Each line gives the percentage before the bump and after the bump (300000 inputs each).
+
+- the most pieces from n flat cuts of a cake: −100% plain and +182% bumped
+- n × (n + 1) ÷ 2 (the totals of 1 + 2 + 3): −100% plain and +159% bumped
+- n¹² + 488669: −100% plain and +155% bumped
+- n² ÷ 12 with decimals dropped: −100% plain and +154% bumped
+- the halfway point between the nth prime and the next prime: −100% plain and +154% bumped
+- n² combined with n by the exclusive-or rule: −100% plain and +150% bumped
+- n² ÷ 8 with decimals dropped: −100% plain and +147% bumped
+- x × y: −100% plain and +143% bumped
+- n² ÷ 2 with decimals dropped: −100% plain and +134% bumped
+- n² + n + 2: −100% plain and +127% bumped
+- n⁶ + 1091: −97% plain and +121% bumped
+- n² ÷ 5 with decimals dropped: −100% plain and +121% bumped
+- n² ÷ 16 with decimals dropped: −100% plain and +119% bumped
+- n² ÷ 4 with decimals dropped: −100% plain and +110% bumped
+- 3n²: −100% plain and +105% bumped
+- x² + y² + x + y: −100% plain and +105% bumped
+- 2n: −100% plain and +100% bumped
+- n² ÷ 3 with decimals dropped: −100% plain and +99% bumped
+- n² + (n mod 6): −100% plain and +97% bumped
+- n⁴ + 4: −100% plain and +81% bumped
+- n⁶ + 1: −100% plain and +71% bumped
+- x³ + y³: −100% plain and +65% bumped
+- n written twice side by side: −100% plain and +56% bumped
+- n followed by n written backward: −100% plain and +44% bumped
+- the totals of 1² + 2² + 3²: −100% plain and +35% bumped
+- n³ ÷ 9 with decimals dropped: −100% plain and +26% bumped
+- n² − 1: −100% plain and +5% bumped
+- x⁴ + x² × y² + y⁴: −100% plain and −16% bumped
+- 6n + 3: −100% plain and −25% bumped
+- n + (n written backward): −99% plain and −94% bumped
+- n⁴ + n² + 1: −100% plain and −100% bumped
+
+A recipe sits at −100% because one reason covers every output such as "even for every input" or "splits into two factors". The bump nudges an output up by 1 or 2 or 3 and the nudged number no longer equals the factored form. A recipe whose structure is fully broken lands near +150% because a bumped number ends in 1 or 3 or 7 or 9.
+
+n⁴ + n² + 1 stays at −100% because every output already ends in 1 or 3 or 7 or 9 so the bump changes nothing. n² − 1 reaches just +5% because the bump often adds exactly 1 and n² − 1 plus 1 is a perfect square. 2n reaches +100% because the endings 4 and 6 are both bumped to the same number ending in 7 and a repeated prime counts once.
+
+n¹² + 488669 gave 0 primes in 300000 inputs before the bump and 5551 primes after the bump. So the lack of primes in that equation rests on an exact pattern of which small primes divide the outputs and the pattern does not survive a shift of 1 to 3 in the last digit.
+
+## Stacking two ways of blocking small primes
+
+n² + n + 26853927251 blocks every prime below 97 by the choice of the added number. Feeding the equation inputs that are multiples of the primes that can still divide an output blocks those primes as well because the output then leaves the same remainder as 26853927251 when divided by any of those primes.
+
+- With the 11 such primes up to 300 folded into the input: +992% (7770 primes in 100000 tests where chance predicts 711 and outputs of about 62 digits)
+- With the 52 such primes up to 1000 folded into the input: +1167% (1900 primes in 100000 tests where chance predicts 150 and outputs of about 292 digits)
+
+The measured +1167% matched the predicted +1161%. About 1 of every 53 outputs was prime where ordinary numbers of about 292 digits give about 1 of every 670. The stacked recipe beat the +1108% of (the product of every prime up to 1009) × n + 1 while using shorter outputs.
+
+## Changing the last digit to one fixed digit
+
+The rule replaces the last digit of every output with one fixed digit. Each line gives the percentage for the plain outputs and for the usual bump (the last digit moves up to the nearest of 1 or 3 or 7 or 9) and then for the last digit changed to 1 and to 3 and to 7 and to 9. Each recipe ran on inputs 1 to 300000 in order.
+
+- n: 0% plain and 0% with the usual bump and −75% to 1 and −75% to 3 and −75% to 7 and −75% to 9
+- 10n: −100% plain and +150% with the usual bump and +150% to 1 and +150% to 3 and +150% to 7 and +150% to 9
+- 2n: −100% plain and +100% with the usual bump and −50% to 1 and −50% to 3 and −50% to 7 and −50% to 9
+- 6n: −100% plain and +200% with the usual bump and +50% to 1 and +50% to 3 and +50% to 7 and +50% to 9
+- 30n: −100% plain and +275% with the usual bump and +275% to 1 and −100% to 3 and +275% to 7 and −100% to 9
+- 210n: −100% plain and +338% with the usual bump and +338% to 1 and −100% to 3 and −100% to 7 and −100% to 9
+- n²: −100% plain and +96% with the usual bump and +165% to 1 and +113% to 3 and +210% to 7 and +76% to 9
+- n² − 1: −100% plain and +5% with the usual bump and +118% to 1 and +106% to 3 and +199% to 7 and +46% to 9
+- n² + 1: +37% plain and +153% with the usual bump and +119% to 1 and +134% to 3 and +165% to 7 and +131% to 9
+- n² + n: −100% plain and +123% with the usual bump and +228% to 1 and +91% to 3 and +159% to 7 and +70% to 9
+- n² + n + 41: +564% plain and +564% with the usual bump and +272% to 1 and +302% to 3 and +222% to 7 and +145% to 9
+- n² ÷ 2 with decimals dropped: −100% plain and +134% with the usual bump and +213% to 1 and +113% to 3 and +150% to 7 and +92% to 9
+- n × (n + 1) ÷ 2: −100% plain and +159% with the usual bump and +229% to 1 and +148% to 3 and +173% to 7 and +157% to 9
+- n³: −100% plain and −33% with the usual bump and +78% to 1 and +114% to 3 and +110% to 7 and +111% to 9
+- n⁴ + 4: −100% plain and +81% with the usual bump and +7% to 1 and +211% to 3 and +107% to 7 and +99% to 9
+- n × π with decimals dropped: 0% plain and +129% with the usual bump and −22% to 1 and −21% to 3 and −22% to 7 and −22% to 9
+- n² × π with decimals dropped: −2% plain and +149% with the usual bump and +149% to 1 and +148% to 3 and +152% to 7 and +151% to 9
+- 2ⁿ mod n then plus n²: −33% plain and +133% with the usual bump and +121% to 1 and +163% to 3 and +130% to 7 and +147% to 9
+
+No digit wins for every equation. The digit 7 was the best fixed digit for n² (+210%) and n² − 1 (+199%) and n² + 1 (+165%). The digit 1 was the best for n² + n (+228%) and n × (n + 1) ÷ 2 (+229%) and n² ÷ 2 (+213%). The digit 3 was the best for n⁴ + 4 (+211%).
+
+The main cause is the prime 3. For n² the changed numbers are multiples of 3 for 20% of the inputs when the digit is 1 or 7 and for 43% of the inputs when the digit is 3 or 9 where ordinary numbers are multiples of 3 for 33%. So the best digit for an equation is a digit that makes multiples of 3 rare for that equation.
+
+Three more patterns show in the lines. For 30n the digits 1 and 7 give +275% and the digits 3 and 9 give −100% because 30n + 3 and 30n + 9 are multiples of 3. For 210n the digit 1 gives +338% and the digit 7 gives −100% because 210n + 7 is a multiple of 7. A fixed digit lowers n² + n + 41 from +564% to between +145% and +302% because changing the last digit breaks the blocking of small primes that the equation has.
+
+A recipe whose outputs rise slowly does badly under a fixed digit because ten inputs in a row give the same changed number and a repeated prime counts once. The plain number line falls to −75% under any fixed digit while the usual bump keeps the plain number line at 0%.
+
+The primes themselves show almost no preference for a last digit. Below 100 million there are 1440298 primes ending in 1 and 1440474 ending in 3 and 1440495 ending in 7 and 1440186 ending in 9. The digit 7 leads by about 2 primes in every 10000 and a proven theorem says the four shares become equal in the long run.
+
+## The best rule for each well-known number list
+
+For each of 20 well-known number lists the computer tried 124 rules: adding or subtracting a number up to 50 and the bump and a fixed last digit and a stronger bump (move up to the nearest number that shares no factor with 30 or 210 or 2310 or 30030) and multiplying by 2 or 6 or 30 or 210 or 2310 or 30030 before adding or subtracting 1. The best rules were picked on one stretch of each list and then counted on a fresh later stretch which guards against a rule that won by luck.
+
+Lists confirmed on 300000 fresh terms (each list gives no primes with no rule):
+
+- the triangle numbers n × (n + 1) ÷ 2: multiply by 2310 then subtract 1 gave +446% (52500 primes where chance predicts 9616)
+- the squares n²: multiply by 30030 then subtract 1 gave +528% (54689 primes where chance predicts 8706)
+- the cubes n³: multiply by 30030 then subtract 1 gave +385% (31294 primes where chance predicts 6448)
+- the fourth powers n⁴: multiply by 30030 then subtract 1 gave +596% (35644 primes where chance predicts 5120)
+- the pentagon numbers n × (3n − 1) ÷ 2: multiply by 2310 then add 1 gave +549% (60289 primes where chance predicts 9289)
+- n × (n + 1): add 41 gave +566% (82745 primes where chance predicts 12430)
+- the pyramid numbers n × (n + 1) × (n + 2) ÷ 6: multiply by 30030 then add 1 gave +549% (43509 primes where chance predicts 6706)
+- the totals of 1² + 2² + 3² up to n²: multiply by 30030 then add 1 gave +474% (37937 primes where chance predicts 6604)
+
+Fast-growing lists confirmed on terms of 150 to 450 digits and the partition numbers confirmed on terms 5001 to 20000 (each line names the rule that scored best on the earlier stretch and most of these lines rest on a small count of primes):
+
+- the Fibonacci numbers: multiply by 2310 then add 1 gave +877% (22 primes where chance predicts 2.3)
+- the list 2 then 1 then 3 then 4 then 7 where each number is the two before added up: multiply by 30030 then add 1 gave +658% (17 primes where chance predicts 2.2)
+- the list 1 then 2 then 5 then 12 then 29 where each number is twice the one before plus the one before that: multiply by 2310 then subtract 1 gave +389% (6 primes where chance predicts 1.2)
+- the powers of 2: multiply by 2310 then add 1 gave +284% (6 primes where chance predicts 1.6)
+- the powers of 3: multiply by 30030 then add 1 gave +613% (7 primes where chance predicts 1.0)
+- the powers of 10: multiply by 30030 then add 1 gave +326% (2 primes where chance predicts 0.5)
+- the factorials 1 × 2 × 3 up to n: multiply by 2310 then add 1 gave +1289% (3 primes where chance predicts 0.2)
+- the products of the first n primes: multiply by 30030 then subtract 1 gave +2870% (5 primes where chance predicts 0.2)
+- the count of ways to pair up n sets of brackets: multiply by 210 then subtract 1 gave +789% (7 primes where chance predicts 0.8)
+- the numbers 1 then 11 then 111 then 1111: multiply by 30 then add 1 gave +321% (2 primes where chance predicts 0.5)
+- n to the power n: multiply by 30030 then subtract 1 gave −100% (0 primes where chance predicts 0.2)
+- the partition numbers: move up to the nearest number that shares no factor with 30030 gave +449% (316 primes where chance predicts 57.6)
+
+The rule "multiply by a product of small primes then add or subtract 1" won for most of the lists because every output then dodges the primes 2 through 13 which is worth +421% on a list with no structure. Fourth powers reached +596% because many primes above 13 can never divide 30030 × n⁴ − 1. For n × (n + 1) the winning rule out of 124 was "add 41" which is the equation n² + n + 41. The bump and the fixed last digit did not win for any list because both dodge the primes 2 and 5 alone.
+
+The confirming stretch matters for short lists. For the Fibonacci numbers the three best rules were picked at +453% and +404% and +388% and the same three rules measured +877% and +342% and +212% on the fresh stretch which shows how far luck moves a percentage that rests on about 2 predicted primes.
+
+## The sample-size numbers on the master lists
+
+Each line of the master lists carries the count of outputs tested and the count of primes found and the count chance predicts plus two guards against small samples. "Give or take" is 100 times the square root of the count of primes found divided by the count chance predicts. "Luck odds" is the chance that a count at least that far from the predicted count shows up when the true rate equals the number line rate and the odds are worked out with the standard formula for counts of rare events. A line is marked "the gap could be luck" when the luck odds are about 10 in 100 or more.
+
+## Program files
+
+The folder boring-things/research-program-files/prime-richness-scripts holds the Python files behind this page: quad_search.py and sum_search.py (the two searches) and equation_table_bump.py and running_sums.py and more_sums.py (the bump and the running sums) and wild_batch.py (rounding rules and trig and modulus and the digits of constants) and zeta_digits.py and meaty.py (equations known for other records and number lists) and weird.py (the invented recipes) and hybrid.py (the stacked recipe) and lastdigit.py (the last digit changed to one fixed digit) and famous_boost.py (the best rule for each well-known list) and no_numbers.py (equations with no numbers) and dead_bump.py (the bump on recipes with no primes) and master_list_indicators.py (the sample-size numbers).
 
 
 ---

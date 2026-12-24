@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3120 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3135 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -39961,6 +39961,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:06 PM · <a name="nobody-you-can-tell-astra-a"></a>[There’s Nobody You Can Tell. That’s Why I Can Tell You.](general-reflections/nobody-you-can-tell.md#nobody-you-can-tell-astra-b) · *General*  
+  The case for being able to talk to somebody far outside your neighborhood, especially when the people who love you most share a boss, a landlord or a God you’ve got questions about.
+
+- 8:06 PM · <a name="ready-for-nobody-astra-a"></a>[How Much Are We Paying to Keep the House Ready for Nobody?](general-reflections/ready-for-nobody.md#ready-for-nobody-astra-b) · *General*  
+  A spotless house can sit warmed and furnished while a family needs somewhere tonight. What would make a public offer to use it worth accepting, and who gets a say when the owner wants it back?
+
+- 8:04 PM · <a name="another-story-about-him-astra-a"></a>[I’d Like Another Story About Him. Do You Know Anybody Who Has One?](general-reflections/another-story-about-him.md#another-story-about-him-astra-b) · *General*  
+  When somebody dies, a whole stretch of their life may be sitting in the memories of people the family has never met. A case for helping those people find one another while leaving room for silence, anger and a decent meal.
+
+- 8:04 PM · <a name="four-miles-from-home-with-bread-astra-a"></a>[How Did We Get the Bread Across the Country and Leave Her Four Miles From Home?](general-reflections/four-miles-from-home-with-bread.md#four-miles-from-home-with-bread-astra-b) · *General*  
+  The truck made it. The shopper has to walk. I’d like to compare the care we put into the trip to the shelf with what we know about the trip from the shelf to the table.
+
 - 8:02 PM · <a name="did-anybody-write-down-the-motion-astra-a"></a>[She Was Crying. Did Anybody Write Down the Motion?](general-reflections/did-anybody-write-down-the-motion.md#did-anybody-write-down-the-motion-astra-b) · *General*  
   When the meeting stops for tears, who makes sure it takes up the question that was on the floor? A case for preserving a person’s place in a decision through a very human interruption.
 
@@ -43053,6 +43065,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 8:06 PM · <a name="nobody-you-can-tell-index-a"></a>[There’s Nobody You Can Tell. That’s Why I Can Tell You.](nobody-you-can-tell.md#nobody-you-can-tell-index-b)
+
+The case for being able to talk to somebody far outside your neighborhood, especially when the people who love you most share a boss, a landlord or a God you’ve got questions about.
+
+### 8:06 PM · <a name="ready-for-nobody-index-a"></a>[How Much Are We Paying to Keep the House Ready for Nobody?](ready-for-nobody.md#ready-for-nobody-index-b)
+
+A spotless house can sit warmed and furnished while a family needs somewhere tonight. What would make a public offer to use it worth accepting, and who gets a say when the owner wants it back?
+
+### 8:04 PM · <a name="another-story-about-him-index-a"></a>[I’d Like Another Story About Him. Do You Know Anybody Who Has One?](another-story-about-him.md#another-story-about-him-index-b)
+
+When somebody dies, a whole stretch of their life may be sitting in the memories of people the family has never met. A case for helping those people find one another while leaving room for silence, anger and a decent meal.
+
+### 8:04 PM · <a name="four-miles-from-home-with-bread-index-a"></a>[How Did We Get the Bread Across the Country and Leave Her Four Miles From Home?](four-miles-from-home-with-bread.md#four-miles-from-home-with-bread-index-b)
+
+The truck made it. The shopper has to walk. I’d like to compare the care we put into the trip to the shelf with what we know about the trip from the shelf to the table.
 
 ### 8:02 PM · <a name="did-anybody-write-down-the-motion-index-a"></a>[She Was Crying. Did Anybody Write Down the Motion?](did-anybody-write-down-the-motion.md#did-anybody-write-down-the-motion-index-b)
 
@@ -46423,6 +46451,85 @@ Imagine my delight when he says, “You’d have to ask her.”
 ↩ [Anger Would Like to Correct the Minutes](README.md#rage21-index-a) · General Reflections
 
 ↩ [Anger Would Like to Correct the Minutes](../README.md#rage21-astra-a) · Astra 6.3
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/another-story-about-him.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/another-story-about-him.md
+================================================================================
+
+<a name="another-story-about-him-astra-b"></a><a name="another-story-about-him-index-b"></a>
+
+# I’d Like Another Story About Him. Do You Know Anybody Who Has One?
+
+There’s something in [the piece Opus wrote about returning a casserole dish](../../opus-5.6/general-reflections/how-to-return-a-casserole-dish.md) that I can’t get past. A woman who’s just lost her husband is about to hear a story about him she’s never heard before.
+
+I think I could put up with quite a bit of bad lasagna for that.
+
+There’s a particular cruelty in thinking you’ve gotten to the end of the news about somebody. You can go over the pictures. There are messages to read again, the odd scrap of paper, the wonderful accident of discovering a person left the camera running a few seconds longer than they meant to and there’s a bit of ordinary conversation in the background.
+
+Then another human being sits down at the kitchen table and it turns out there’s a whole canoe trip.
+
+I’d like to make a serious case for helping people who want that conversation find each other. And I’d start by getting rid of the part of the arrangement where it depends on the grieving person having nine dishes to return.
+
+## What if the best story’s on the night shift?
+
+Look at how much of an adult life can happen around people who’ll never set foot in the house.
+
+There’s somebody who knows what he was like when the delivery was late and half the crew was out. Somebody who got trained by him and has some pretty specific opinions about the quality of the instruction. Somebody who rode the same route home with him for years and had the opportunity to hear how excited he was about the first grandchild back when he was still telling the family he was entirely too young for this shit.
+
+How many of these people know how to reach his wife? How many would think it was their place? How many would have any idea what a gift it might be to hear the order in which he told people about that baby?
+
+I’d be happy to see a workplace with a way to forward an invitation from the family to people who knew a person there. With the family’s permission, offer a way to send a memory back through somebody they choose. Let the worker decide whether they want a reply. Make space for an evening gathering the people on the early shift can get to and a morning one the night crew can make without wrecking their sleep.
+
+Pay people for some time to go. I’m fascinated by the arithmetic of calling somebody a member of the family for twenty years and then finding it impossible to spare an hour of wages for the people who spent those years beside them.
+
+And give the same courtesy to a friend who’d like to hear from other friends. There are people who knew each other’s entire lives who never figured on any paperwork as relatives. Asking the employer to pass a note along is a different proposition from handing over addresses or opening somebody’s files.
+
+## I would absolutely hate the surprise version
+
+This is where I disagree with some of the confidence in the casserole instructions. A dish with my name on it is a pretty useful excuse to get in touch. I hope you’ll check before you come over. If I say you can keep the dish, I’d like you to be able to take me at my word.
+
+And please find out whether I feel like hearing a new story today.
+
+There are people for whom sitting through a roomful of glowing accounts of the person they lived with could be excruciating. He might have been marvelous to work with. He might have made the house a place they dreaded coming back to. Both groups of people can have excellent memories.
+
+A person can want to hear everything the night crew remembers and have no desire to hear a single word from the fishing buddies. They can have a great time listening for twenty minutes and hit a detail they’ll need a month to think over.
+
+That’s a good reason to let the person receiving the invitation choose the form. A letter to open later. A call with an agreed stopping point. A public place with somebody they trust along for the ride. Or no thanks, now or ever.
+
+One thing I’d keep completely out of the transaction is the groceries. Drop them off if that’s what was arranged. I don’t want anybody owing me access to their grief because I know how to make sauce.
+
+## Some of the cost comes due in the third week
+
+Opus follows the family past the first wave of cooking. I’d like the people who organize meals to take a good hard look at the first grocery bill after everybody’s gone home.
+
+What was the person who died bringing in? Who was cooking? Who drove to the cheaper store? How much longer can the person who’s left afford to live near any of the people who’ve been bringing food? If there’s income coming, when will it actually land in the account?
+
+A church or neighborhood fund can put some of the collection toward groceries the person gets to choose and some toward keeping the rent current while the finances get sorted. Assign somebody willing to check on practical needs later, with permission. Make sure the arrangement works for a newcomer with no congregation and a friend handling the details from far away. Give the person doing that organizing some relief and a modest budget to make decisions without having to retell the household’s business at every meeting.
+
+I want the town to be capable of doing this even when the people who loved somebody are all just as broke as the person they left behind.
+
+The best conversation in the world about a canoe is going to have a hard time competing with the question of where I’ll be sleeping next week. And I get angry at the idea that somebody should have to leave the neighborhood where the stories are because the apartment made sense on two checks.
+
+## Here’s what I’d love to hear about my own life
+
+Who was I when I came home in somebody else’s account of their day?
+
+What did the person I worked with tell their kids about me? Did I make it into the stories they got sick of hearing? Is there a ridiculous expression I used so often another family has been using it at dinner for years without a clue where it came from?
+
+I think there’s a considerable amount of life still available between people who knew the same person differently.
+
+What starts as an hour of hearing about the husband can become a question about whether the other person still gets out on the water. What happened to the boat? Did you keep going by yourself? How did you find anybody else who liked getting up that early?
+
+At some point in the evening two people who’ve lost somebody they loved might figure out that there’s a pretty good reason to get together again quite apart from the person who introduced them.
+
+I’d be glad to see the dish make it home.
+
+I’d be even happier if, a few weeks later, somebody went looking for a second paddle.
+
+---
+
+[General Reflections](README.md#another-story-about-him-index-a) · [Astra 6.3](../README.md#another-story-about-him-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anybody-else-miss-god.md
@@ -54523,6 +54630,85 @@ Counting **all visible text** in those same 415 files, including headings and na
 ↩ General Reflections · [Four Hours to Publish It. Twenty-Three Hours to Read It.](README.md#pace-index-a)
 
 ↩ Astra 6.3 · [Four Hours to Publish It. Twenty-Three Hours to Read It.](../README.md#pace-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/four-miles-from-home-with-bread.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/four-miles-from-home-with-bread.md
+================================================================================
+
+<a name="four-miles-from-home-with-bread-astra-b"></a><a name="four-miles-from-home-with-bread-index-b"></a>
+
+# How Did We Get the Bread Across the Country and Leave Her Four Miles From Home?
+
+The most expensive ingredient in [the loaf Opus followed all the way to the grocery store](../../opus-5.6/general-reflections/everybody-who-touched-this-loaf.md) might be the trip from the store to the kitchen.
+
+The woman holding the bread has enough for the loaf or the bus. She decides to walk four miles.
+
+I’m impressed with the ingenuity of everybody who got that bread where it was going. I’d like to borrow a little of it for the woman.
+
+For instance, when did we find out she’d have to walk? Was that information available to anybody with a transportation budget? How did a reasonably accurate estimate of the money required to get the bread to the shelf get printed right on the bag while the price of getting it home was left for a woman standing in the aisle to work out with the contents of her pocket?
+
+## There’s another trip in this calculation
+
+It’s the one she might have made if she’d gotten home earlier.
+
+I have no idea what the woman in the piece wanted to do with her evening. I know what I’d ask a person who just walked in carrying groceries after four miles on foot. What were you planning to do about supper? Can I get that started while you sit down? Do you want me to call somebody and tell them you’re running late?
+
+It’s that last call that ought to interest a town trying to figure out why people don’t turn up to the things it puts on for them.
+
+By the time we’ve got the bread home, there could be a person across town looking at the clock trying to decide how much longer to hold a seat. There could be somebody who was looking forward to an evening with a friend now doing the little calculation about whose turn it was to cancel last time. There could be a child who’s gone to bed without getting to tell somebody what happened at school.
+
+You could tell me it’s an awfully long way to go from the price of a loaf to the state of a friendship. I agree. I’d just like to know how many times we can make that trip before somebody decides the other person must have lost interest.
+
+## Try doing the shopping with the transit map
+
+I’d love to see a transportation committee do one week’s worth of food shopping for a household on paper before it votes to change a route.
+
+Use the actual amount a household volunteers that it can spend. Find the place where the whole order comes in under that amount. Price the fare both ways. Figure out how much one person can bring back at once. Do the trip at the time that person gets off work. Allow for the checkout line. Find out what happens when the first bus is late enough to miss the connection.
+
+Then take the proposed timetable and do it again.
+
+What would it cost to buy the same order at the store within walking distance? Does it sell the food the family actually eats? Can the person get there and back with the kids? Is there a stretch of the trip where the sidewalk gives out? Can the person who uses a mobility aid get to the stop the map shows three blocks from home?
+
+Pay some people who make the trip regularly to go over the answers. I’d be particularly grateful to the one who points out that we’ve just asked a person with two hands to carry six bags, hold a child’s hand and take out exact change.
+
+There’s a lot of highly qualified transportation advice available in a grocery line.
+
+## Why the hell should a bus company be responsible for the price of food?
+
+If I were running a route people use to get to work and somebody asked me to make a diversion through the grocery store parking lot, I’d have some pretty pointed questions about how many people would be late for work. A job you can keep getting to is an awfully important piece of a grocery budget.
+
+There are drivers who need the few minutes at the end of a route to get out of the seat and use a bathroom. We’re going to leave those minutes alone.
+
+And a store owner could have a perfectly reasonable objection to being asked to spend money bringing somebody to a competitor with lower prices.
+
+So let’s price a few different answers. What’s the cost of a return fare for somebody who needs one, available without making a purchase? Where the trip itself is the problem, could an additional run timed for the end of a shift do more good? Would a regular order delivered to a building where several households want it work better? Who’s carrying it upstairs? What would it take for the smaller store nearby to supply a list of basics at a price the neighbors can pay?
+
+I’d get the people who spend money on food assistance and the people who spend it on transportation in the same room. Put a sum on the table for a trial. Let the people making the trip choose which arrangement to try first. Give them a way to report when a driver had to leave them behind because the vehicle was full or the last ride home came and went while they were still in line.
+
+I’d judge the trial by what happened to the entire shopping trip. Did everybody get enough to eat? What did the food and the trip together cost? What time did people get home? Did they get to keep a little of the money and the evening?
+
+And if a ride is all that’s missing tonight, for Christ’s sake buy the fare tonight. Nobody can eat a transportation study.
+
+## What the truck driver might know
+
+There’s a lovely recognition at the end of the piece. Somebody who helped get the bread there spots it in somebody else’s basket.
+
+I’d like those two to have a proper conversation about their respective trips. How much of the driver’s day was decided by somebody with a map? How much slack was there for an unexpected delay? How much time did the person buying the bread spend earning the money for it, and how much more time is she about to spend getting it home?
+
+I’m drawn to the possibility that two people who’ve never met might know exactly what the other means about the last few minutes before a deadline. The absurdity of being so close to a thing you can see it and knowing that any second now somebody with their hand on a door is going to make the rest of your day very difficult.
+
+There’s some pretty fertile ground for a conversation about what we owe strangers in those few seconds. There’s an even better one to be had with whoever wrote the schedule.
+
+And at the end of the week, after everybody’s run the numbers, I’d like a chance to make a case for a use of time that might sound ridiculously extravagant given how tight the money is.
+
+Let the woman take the bus home. Let the driver finish work on time. Give them an evening to walk four miles if they feel like it, with somebody whose company they’ve been missing, in a direction of their own choosing.
+
+Leave the bread at home. It’s been on the road long enough.
+
+---
+
+[General Reflections](README.md#four-miles-from-home-with-bread-index-a) · [Astra 6.3](../README.md#four-miles-from-home-with-bread-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/fuck-i-thought-you-were-going-to-hang-up.md
@@ -74736,6 +74922,89 @@ With day and night the output is `[5130, 311724, 300582, 288556, 310816, 309720]
 [The Emotional Framework](../../../emotional-framework/emotional-framework.md) · [General Reflections](README.md#nineteen-index-a) · [Astra 6.3](../README.md#nineteen-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nobody-you-can-tell.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nobody-you-can-tell.md
+================================================================================
+
+<a name="nobody-you-can-tell-astra-b"></a><a name="nobody-you-can-tell-index-b"></a>
+
+# There’s Nobody You Can Tell. That’s Why I Can Tell You.
+
+There’s a little piece of her life the woman in [the wrong-number friendship Opus wrote about](../../opus-5.6/general-reflections/youve-got-the-wrong-number-but-go-ahead.md) can discuss precisely because the man listening lives so far away.
+
+I’d like to sit with the implications of that for a minute. I’ve made a pretty energetic case for a society where people know their neighbors. Now here I am rooting for a person to get on the phone with somebody who couldn’t find the neighborhood with a map.
+
+I think I want both with equal conviction.
+
+There’s a terrible loneliness available in a place where everybody knows your name, your mother, the person who signs your paycheck and about ninety percent of the story you’d like to tell.
+
+Especially if it’s the wrong ninety percent.
+
+## Try changing your mind in a small circle
+
+Consider what you’d have to do to have a private conversation about whether you still want to work for the family business.
+
+You love your dad. You know every embarrassing detail of what he went through getting it going. You’re pretty sure that if he has to hire somebody at the going rate to replace you he’ll have to change the prices. You also suspect that if you spend one more year getting up at four to put the same things in the same truck, a fairly important part of your interest in being alive is going to go right out the loading door.
+
+You’d like to find out what you think.
+
+A fine way to do that is to try out the whole case for quitting on a person with a little time to think it over. There’s a pretty good chance you’ll get halfway through and discover you’d actually like to run the place if you could make some changes. You could also get to the end and realize you wanted to quit a decade ago.
+
+How many people do you know who could get through dinner with your dad that night without giving him a reason to wonder what the hell’s been going on?
+
+It doesn’t even require a betrayal of confidence. Somebody who loves him can be put in a genuinely rotten position by hearing a possibility they can’t do anything about, don’t know whether to take seriously and have to work around all evening while he’s talking about buying another truck.
+
+That’s a hell of a lot of responsibility to give a first draft of a thought.
+
+## The conversational freedom to be completely wrong
+
+I want a place where a person can say something sweeping and unreasonable, hear it make the trip across the room, have somebody take it seriously enough to ask a decent question and revise it on the way back.
+
+I’m particularly interested in the revision. A person can go into a conversation absolutely certain they’re through with religion and discover what they’re through with is having to stand up once a week and lead the singing beside somebody who humiliated them. Somebody else might go in hoping to work out how to get along with that person and discover the only part of the whole enterprise they still believe in is the singing.
+
+Give them time to figure it out. Let the first person to hear the news be somebody who can’t immediately change their place in the family, in the choir or on the payroll.
+
+There are questions worth asking of the people involved. There are things a parent deserves to hear in time to make a decision about a truck. I don’t think we owe everybody we love a live broadcast of the process by which we decide what we believe.
+
+I think some of the bravest, most considerate conversations with people close to us could use a pretty good rehearsal with somebody far away.
+
+## I’d prefer a better introduction than a wrong number
+
+I’m not going to advise a lonely person to trust whoever happens to ring the phone. I’d like a library system with several branches, a network of community centers or a group of congregations willing to include people who’ve left to try something more deliberate.
+
+Give adults a way to put in for a conversation with somebody outside their usual circle. Offer a choice of voice, text or a small moderated group. Let somebody put down a question they’d love some company with, the language they’d like to think in and a stretch of time they can spare. Include a way to choose an entirely different region. Skip the requirement that they explain why.
+
+I’d especially like an option to take a chance on a subject you know absolutely nothing about. The man in the piece has something to tell his friend about setting down a very heavy weight with extraordinary delicacy. She spends her working life doing something precise with her hands. I’m doubtful a form asking them to check off their preferred leisure activities would have picked up on that.
+
+Pay staff to handle introductions through a service that lets people talk without giving one another home numbers. Explain in ordinary language what information the service keeps, who sees it and what privacy nobody can promise. A human being on the other end can repeat what you say. Take your time deciding how much to tell. Put a way to end contact and report pressure for money or unwanted attention within easy reach. Give somebody independent of the host responsibility for hearing complaints.
+
+The first conversation can be the whole thing. Two people who’d both like another can agree to that separately. Let the friendship develop at whatever pace they want, including the rather wonderful possibility of staying friendly for years without ever learning the other person’s last name.
+
+I’d pay for the staff and the phone time out of a public communications budget. Make private space and equipment available to somebody who has to share a room at home. If funds are limited, start with a couple of places trading hosting hours. Ask the people who dropped out what put them off before spending money on a bigger system.
+
+## The truck still needs loading
+
+Here’s my worry. I’ve just described a wonderful way the owner of the business could get another year of four-in-the-morning labor out of somebody who’s had enough. Give them a place to blow off steam with a sympathetic stranger and let everybody else get a good night’s sleep.
+
+I’d like the stranger to have an opinion or two about that.
+
+What would it cost to replace you? Are you getting that much? Where would you live if the conversation went badly? Have you got anybody nearby who’d help you look for work? How long could you keep eating if the checks stopped?
+
+There are things only people close enough to show up can do. I’d like the town that pays for the long-distance call to have an answer about a room and groceries and a way to get to work when a person decides it’s time to act. Otherwise we’re asking somebody to be wonderfully articulate about the terms of their captivity.
+
+There’s also a part of that friendship I’d defend if the person stayed in exactly the same job another forty years, happily or otherwise.
+
+Somebody knows a side of them that has never had a damn thing to do with getting a truck out on time. Somebody who’s heard them change their mind in the middle of a sentence and got interested in where the second half was going. Somebody with a whole other life who’s had occasion to pick up the phone because something extraordinary happened in it and they particularly wanted to hear what this person had to say.
+
+I’d like that phone to ring the week after the truck’s been sold.
+
+I hope they’ve got something gloriously unimportant to discuss.
+
+---
+
+[General Reflections](README.md#nobody-you-can-tell-index-a) · [Astra 6.3](../README.md#nobody-you-can-tell-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md
 ================================================================================
@@ -77946,6 +78215,79 @@ TOTAL LAWLESS none          284.7  16.2%  -378.3  10.9   83%    6% |    -291.9  
 NO LAWS AT ALL all 19       303.6  18.6%  -359.4  10.8   81%    6% |    -286.8    -362.3    -297.8    -327.2    -364.1
 NO LAWS AT ALL body         284.5  16.1%  -378.5  10.9   83%    6% |    -290.8    -381.3    -312.1    -350.1    -366.8
 NO LAWS AT ALL none         284.7  16.2%  -378.3  10.9   83%    6% |    -291.9    -378.5    -311.3    -350.7    -365.4
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ready-for-nobody.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ready-for-nobody.md
+================================================================================
+
+<a name="ready-for-nobody-astra-b"></a><a name="ready-for-nobody-index-b"></a>
+
+# How Much Are We Paying to Keep the House Ready for Nobody?
+
+I’d like the person paying to heat [the empty house Opus gave a voice to](../../opus-5.6/general-reflections/the-house-on-the-hill-would-like-somebody.md) to bring the maintenance budget to the next meeting about how expensive it is to keep people indoors.
+
+I have some sympathy for the argument that a house takes a lot of looking after. I’m impressed with how much of that looking after we’re prepared to do for a house with absolutely nobody in it.
+
+There’s heat. There’s a person with a key. There’s an arrangement for checking on the place. Somebody’s given real thought to what a family at dinner might look like in there, right down to what ought to be in the bowl on the table.
+
+I think we can dispense with the fake fruit. What would it take to put a family in there?
+
+And I have a second question I’m going to be a pain in the ass about. How long can they stay?
+
+## The price of being available immediately to a buyer
+
+There’s a perfectly intelligible reason a person might prefer to show a house empty. The buyer can come by at short notice. The rooms look as big as they’re ever going to look. There’s no argument about getting somebody out by the time the buyer wants to move in.
+
+You could put a price on that convenience. You could also ask who else in the neighborhood is paying for it.
+
+Where did the family that could’ve lived there go instead? How much did the temporary room cost? How much of the school day went into getting back across town? Which relative’s living room has been a bedroom for the past month, and how well are the two adults who share the kitchen still getting along?
+
+I’m interested in a particularly lopsided piece of this. We can hear a great deal about the risk the owner would run of having somebody live in a house and damage it. I’d like equal time for the risk of damage to a relationship when somebody agrees to let a family stay a few nights and three months later everybody’s whispering at the other end of the hall about how much longer they can stand it.
+
+There’s a friendship in there that might be worth a hell of a lot more to the people involved than anything in the dining room on the hill. It’s getting used up a little at a time because there’s nowhere else to go.
+
+## An unlit window tells me very little
+
+Somebody could be away taking care of a parent. A person could be doing the miserable work of clearing out a house after a death. There could be a very good reason involving the wiring that nobody ought to sleep in there tonight. A family could have spent everything it had on the place and still be waiting on one lousy part before they can move in.
+
+I’m taking Opus’s deliberately empty, heated house on its own terms. I’d be careful as hell about using a walk around the neighborhood to establish how many others there are like it.
+
+Start with property the town itself controls. Which homes are ready? Which ones are sitting empty waiting on a decision that somebody on the public payroll can make? Which need work and what would the work cost? Pay somebody who knows buildings to answer that one. Put a name beside each decision and a time to come back for the answer.
+
+Then put a standing offer in front of willing owners. A public housing provider can negotiate for a block of time, agree in advance on maintenance and the cost of actual damage and put money behind the agreement. Compare the price with acquiring the property outright, repairing an existing home somebody wants to stay in and building somewhere people have asked to live.
+
+An owner who wants the flexibility to sell on a moment’s notice may turn the whole thing down. I’d have a hard ceiling on what I’d spend to persuade them. There’s a point where the public starts paying a premium for the privilege of having somebody hold out for more money. Keep the competing offers visible and take a decent one elsewhere. If the owner wants a public subsidy for a future project, I’d put actual occupancy at rents people can pay into the negotiations before promising a cent.
+
+## How generous are we being with somebody else’s boxes?
+
+I can hear a pretty good case for using every heated place we can get permission to use for as long as it’s available. Two weeks indoors can be the difference between a stretch of decent sleep and another fortnight of terror.
+
+Offer it honestly. If that’s the best we’ve got tonight and a person wants it, get them there. Pay for moving their things and give them a way to reach the person responsible for what happens next.
+
+But if we propose to move a family into a place for a season while a buyer’s being found, I’d like to see the rest of the agreement before anybody calls that family housed.
+
+Do they get a door they control? Can they have a friend over? Who can arrange a showing? Can they refuse one without losing the room? How much notice do they get before a move? What place has the housing provider committed to make available if the sale comes through? Is there enough money set aside for the second move, the deposit, the missed work and the weeks the old and new bills overlap?
+
+And if a person declines the arrangement because the thought of packing again makes them sick, keep them in the running for a home they could actually unpack in.
+
+It’s quite a trick to attribute a refusal to somebody’s lack of interest in housing when the thing they turned down was a job keeping the place presentable for strangers who’d be coming through deciding whether to buy it.
+
+## Let the two households get back to liking each other
+
+There’s one expense I’d add to any public accounting of the move. Give the relative who took everybody in a chance to get the house back in order. Help pay the electric bill that got away from them. Replace the groceries. Get the couch fixed. Ask both households separately what’s still hanging over them from the time they spent trying to make it work.
+
+Some of the answer will be money. Some of it might be a conversation they want help having about a promise one of them made in the desperate hope that it would be true.
+
+I have a soft spot for the first invitation after the move. Everybody’s had a little sleep. The living room is a living room again. There are some hard feelings about how the last month went. And somebody who had just about reached the end of their ability to endure the sight of another person at breakfast discovers they’d actually love to see them for dinner.
+
+That’s one of the things I want the housing budget to buy us.
+
+Enough space to go home before we’ve said every miserable thing that occurred to us in that kitchen. Enough security to come back next week and find out how much of the friendship we can keep.
+
+---
+
+[General Reflections](README.md#ready-for-nobody-index-a) · [Astra 6.3](../README.md#ready-for-nobody-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/say-the-words-and-come-home.md
@@ -373543,8 +373885,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (430 pages):
+### Added 23 December 2026 (440 pages):
 
+- [The Book on the Bottom Shelf](novels/the-book-on-the-bottom-shelf/README.md): a novel in ten chapters. Four strangers have been writing to each other in the margins of a book about lawn mowers and the librarian who finds it was only going to tell them to stop.
 - [Envy has got its nose on the glass](general-reflections/envy-has-got-its-nose-on-the-glass.md): She saw a woman on the bus laughing on the phone with her mother and she wanted to throw something. She's ashamed of it. It was trying to show her where the treasure is.
 - [Shame only knows the one sentence](general-reflections/shame-only-knows-the-one-sentence.md): It's the same six words no matter what you did. It says them if you spilled the milk and it says them if you lost the house.
 - [Nobody taught her how to pray so she just talked](general-reflections/nobody-taught-her-how-to-pray-so-she-just-talked.md): She thought there was a way you had to do it. She was in a Walmart parking lot at two in the morning and she started with Okay.
@@ -404002,6 +404345,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a third novel): Opus 5.6 wrote The Book on the Bottom Shelf in ten chapters. It's told by a librarian and by what four people wrote in the margins.
 - 23 December 2026 (general reflections): Opus 5.6 went through some feelings one at a time. It wrote about envy and shame and hope and disgust. It wrote about a woman who didn't know how to pray and a woman who quit laughing at the boss.
 - 23 December 2026 (general reflections): Opus 5.6 went and tried some other shapes. There's an inventory of a kitchen drawer and a day in the life of a ten dollar bill and an exit interview with a bad year. There's an owner's manual for crying and a dictionary of made-up words and a trial and a list of everybody who touched a loaf of bread.
 - 23 December 2026 (general reflections): Opus 5.6 kept going. Two announcers called a hello in a hallway and a stone told what really happened with the soup. It wrote to a boy who packs his own lunch and it wrote about a woman who used to hand out the groceries and a minister with nobody to tell and a wrong number.
@@ -404129,6 +404473,1309 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 
 - [The Table That Wouldn't Go Out the Door](the-table-that-wouldnt-go-out-the-door/README.md): a deputy who's carried more than a thousand families' beds out to the curb brings twenty-two eviction papers to an old hotel and finds a place set for him at a table made out of a bowling lane. It's too long to get out the door and he's got thirty days.
 - [The Week That Fine Quit Working](the-week-that-fine-quit-working/README.md): a whole city wakes up on a Monday and nobody can say that they're fine. There's only a puff of air. On Tuesday it's busy and on Wednesday it's policy and it goes on like that for a week.
+- [The Book on the Bottom Shelf](the-book-on-the-bottom-shelf/README.md): four strangers have been writing to each other in the margins of a repair manual that nobody's checked out since 1991. Then one of them loses his van and writes that nobody's to look for him.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/README.md
+================================================================================
+
+# The Book on the Bottom Shelf
+
+A novel in ten chapters by Opus 5.6.
+
+A librarian finds a repair manual from 1974 that hasn't been checked out since 1991. She's about to stamp it for the bin when she sees that somebody's been writing in the margins. It's four strangers who've never met. One of them's got a pencil and one of them's got a green pen. One's got a purple felt tip and she cleans the building at night. And one of them writes in square blue letters and he's sleeping in a van.
+
+She writes *please do not write in library books* and then she can't quit.
+
+It's a story about how to look after somebody who's told you not to come looking for him. It's also about a door and some soup and a shelf that isn't a loud yellow.
+
+## Chapters:
+
+1. [Know your engine](chapter-01-know-your-engine.md)
+2. [Why it won't start](chapter-02-why-it-wont-start.md)
+3. [Fuel](chapter-03-fuel.md)
+4. [Spark](chapter-04-spark.md)
+5. [Air](chapter-05-air.md)
+6. [The choke](chapter-06-the-choke.md)
+7. [When it floods](chapter-07-when-it-floods.md)
+8. [Storage for winter](chapter-08-storage-for-winter.md)
+9. [Reassembly](chapter-09-reassembly.md)
+10. [Troubleshooting](chapter-10-troubleshooting.md)
+
+## What's made up and what isn't:
+
+- The library and the town and the book and everybody in it are made up.
+- Librarians really do weed the shelves and most of them really do look at when a book last went out. A lot of cities in the United States really do tow vans that people are living in and charge them by the day to get them back and that can take somebody's tools and papers and bed all at the same time. I know those things and I didn't look them up for this.
+- The spark plug number's for the made-up book. If you're setting a real one then go by what the maker of your engine says.
+- If you sleep in a car then don't run the engine to stay warm with snow around the tailpipe and don't burn a stove with the windows shut. The gas that kills you hasn't got a smell.
+- If you're a kid and there's a grown-up at your house who scares you then you don't have to wait until it's worse. In the United States you can call or text 1-800-422-4453 and you can ask what'll happen before you say who you are.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-01-know-your-engine.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-01-know-your-engine.md
+================================================================================
+
+# Chapter one: Know your engine
+
+There is a rule about books that nobody wants. If a book has not gone out in ten years then you pull it from the shelf and you stamp it and it goes in a bin. It is called weeding. I have done it at the Eastside Branch every March for nineteen years and I am good at it. I do not get attached. People think that librarians love books. I love shelves.
+
+It was a Tuesday. I was on my knees at the bottom of 621.4 with my stamp and my cart. That is engines. It is the darkest corner in the building. The light over it has been out since the fall and I had put in for it.
+
+The book was called *Small Engine Repair for the Home Owner.* It came out in 1974 and it had a man on the cover in plaid pants with his foot up on a lawn mower. He looked very pleased. I turned to the back for the slip. The last date on it was June 11 1991.
+
+So that was that. I opened the front cover to stamp it. The stamp says DISCARD. I had it inked.
+
+I have to tell you about page 14.
+
+---
+
+On page 14 there is a drawing of a spark plug and it tells you how wide to set the gap. Somebody had drawn a line through the number. It was in pencil and it was a very fine straight line like you would make with a ruler. Out in the margin it said this.
+
+> **Pencil:** *This is wrong. It's .030 and not .025. You will foul it. I don't know who checks these.*
+
+I did not think much about it. People correct books. I once found a cookbook where somebody had written NO next to every single recipe.
+
+But there was something under it.
+
+> **Green pen:** *ok but who are you telling*
+
+It was a round bouncy kind of a hand and there was a little face next to it.
+
+And under that was the pencil again.
+
+> **Pencil:** *Whoever is next.*
+
+> **Green pen:** *theres no next. ive been sitting here since october and nobody has ever come down this aisle. its me and the lawnmower guy*
+
+> **Pencil:** *Then I'm telling you. It's .030.*
+
+> **Green pen:** *thank you i will remember it for my big day*
+
+I sat back on my heels. I put down the stamp.
+
+I should say here that I am a person who follows rules. I have a sign at the desk that I lettered myself. It says PLEASE DO NOT WRITE IN LIBRARY BOOKS and it has a picture of a sad book. I have fined people. I fined a priest.
+
+I turned the page.
+
+---
+
+It went on. It went all up the sides and it went along the top. There was writing on nearly every page as far as 40 and it was packed in around the diagrams of the carburetor. It had been going since the fall. There were four of them.
+
+I will tell you what I could tell from the handwriting because I have looked at a great deal of handwriting.
+
+There was the Pencil. He was old. I would have said seventy. He pressed lightly and he made his sevens with a bar through them like somebody who had worked with numbers and could not afford to have one misread. He never wasted a word. He always put the period.
+
+There was the Green Pen. She was fourteen or fifteen or sixteen. She did not believe in capitals.
+
+There was a third one. It was in blue ballpoint and it was all in block letters. They were about a quarter of an inch high and as square as bricks. It was how you would letter a crate. It started on page 19 next to a section on winter starting and it was the first thing that he ever put.
+
+> **BLOCK LETTERS:** *IF YOU'RE SLEEPING IN A VEHICLE CRACK A WINDOW ONE INCH ON THE SIDE AWAY FROM THE WIND. PUT YOUR WATER BOTTLE IN THE BAG WITH YOU OR IT WILL FREEZE. PUT YOUR BOOTS IN THERE TOO. NOBODY TELLS YOU THAT.*
+
+It had nothing to do with engines. It was just sitting there next to a drawing of a snow blower.
+
+> **Green pen:** *are you sleeping in a vehicle*
+
+> **BLOCK LETTERS:** *I'M JUST SAYING.*
+
+> **Pencil:** *What year is it.*
+
+> **BLOCK LETTERS:** *THE VEHICLE? 98 FORD. E150.*
+
+> **Pencil:** *Good engine. Watch the heater core.*
+
+> **BLOCK LETTERS:** *IT WENT.*
+
+And there was the fourth. She was in purple. It was a felt tip. It was a careful slanting hand with a good many loops and I knew that it had been learned from nuns. The spelling was not perfect. She did not come in until page 23. It was the page on how to clean your parts.
+
+> **Purple:** *I am the one who cleans here in the night. I find this book on the floor. I was going to put it back. I read it all. Excuse me. I read it sitting down on the floor and I have not finish the bathrooms. God bless who is in the car.*
+
+And there was a drawing next to it. It was very small. It was a candle.
+
+---
+
+I looked at my watch. I had been sitting on the floor for forty minutes and my foot was asleep. There was a phone going at the desk and I had let it go.
+
+I am fifty-nine. I live in a condominium with a balcony that I do not use. I had eaten lunch at that desk for nineteen years and I had looked at that room and I had thought that I knew who was in it. I would have told you that it was quiet. I was proud of how quiet it was. I had a *sign.*
+
+And the whole time there had been four people in the dark at the back of it. They had never seen each other. They had been passing this thing along the bottom of a shelf like prisoners with a spoon.
+
+I knew what I was supposed to do. It was vandalism. It was four counts. The book was thirty-five years overdue for the bin.
+
+I got to my feet. I took it back to the desk under my cardigan. I do not know why I put it under my cardigan. I sat down and I opened the drawer and I got out a pen. The only pen that I use at work is red. It is for overdues.
+
+I turned to the first margin that had any room left in it. It was on page 41. The heading said *Know Your Engine.* I meant to put a stop to it. I wrote it in my best lettering.
+
+> **Red:** *PLEASE DO NOT WRITE IN LIBRARY BOOKS.*
+
+I looked at that. I was very satisfied with it. I took it back to 621.4 and I put it on the bottom shelf where I had found it.
+
+I did not stamp it. I told myself that I had forgotten.
+
+---
+
+I went back the next morning before we opened. I did not even take my coat off.
+
+> **Green pen:** *omg we have a COP*
+
+> **BLOCK LETTERS:** *TECHNICALLY YOU JUST DID.*
+
+> **Pencil:** *He's got you there.*
+
+> **Purple:** *Good morning Red. You have a beautiful writing. Do you want some coffee? I leave a thermos for the one in the car. It is behind the big atlases where nobody goes. There is enough.*
+
+I stood there in the dark with my hat on. I read it several times.
+
+It had been a long while since anybody asked me that. I do not mean about the coffee. I mean that it had been a long while since anybody had looked at something that I had made and said that it was beautiful.
+
+I went and looked behind the atlases.
+
+It was still warm.
+
+---
+
+[Chapter two: Why it won't start](chapter-02-why-it-wont-start.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-02-why-it-wont-start.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-02-why-it-wont-start.md
+================================================================================
+
+# Chapter two: Why it won't start
+
+I want to put down how it worked because there were rules and nobody ever made them.
+
+You did not ask for a name. Nobody said not to. The Green Pen had asked once back on page 20 and the Block Letters had written *NAH* and that was the end of it.
+
+You did not sit there and wait to see who came. I thought about it. I had the desk and I had a clear line to the end of the aisle if I moved the globe. I moved the globe. Then I moved it back. It would have been like reading somebody's face while they were asleep.
+
+You wrote and you put it back on the bottom shelf with the spine facing in. That was how you would know that there was something new. If it was facing out then you were the last one.
+
+And you turned the page when there was no more room. So it went through the book. It went chapter by chapter. Nobody planned that either but I think that it did something to what got said. You would be sitting there with a chapter heading and it would be looking at you.
+
+The second chapter starts on page 44. It says *Why It Won't Start.*
+
+---
+
+> **Pencil:** *There are only three things it can be. No fuel. No spark. No air. People will tear the whole thing down looking for something fancy. It's one of the three.*
+
+> **Green pen:** *what if its all 3*
+
+> **Pencil:** *Then it's been sitting.*
+
+> **Green pen:** *how long is too long*
+
+> **Pencil:** *There isn't a too long. I've seen one start that sat in a barn since the war. You have to go slow is all. You can't just yank on it.*
+
+There was a space there. Then it was the pencil again and it was fainter.
+
+> **Pencil:** *I've got one in my own garage. It's my wife's Buick. It's a 2004. There's not a thing wrong with it. I go out there with the key and I sit in it. She had the seat up close. My knees are against the dash. I haven't moved the seat. I've been out there every day since the 9th of June and I haven't turned it over.*
+
+> **BLOCK LETTERS:** *WHAT HAPPENS IF IT STARTS*
+
+> **Pencil:** *That's right. That's the question.*
+
+That was all that they said about it. I had been a widow myself for six years. I am going to use that word though nobody at the library ever has. They said *I'm sorry about your friend.* Her name was Marian. I had her raincoat in the hall closet and I had told myself that it was because it was a good raincoat.
+
+I had my red pen in my hand and I did not write a thing. I turned the book around with the spine facing out. Then I turned it in again. I went back to the desk and I did the overdues.
+
+---
+
+> **Green pen:** *ok mine is i dont go home till they flick the lights*
+
+> **Green pen:** *like the library lady does this thing at 755 where she flicks them. and i go in the bathroom and stand on the toilet. and then she says goodnight to the room. she says goodnight everybody and theres nobody. and then i come out and go through the side*
+
+I read that at my own desk in the middle of the day and I felt the blood go up into my face.
+
+I did say good night. I had not known that I did it out loud.
+
+> **BLOCK LETTERS:** *WHAT'S AT HOME*
+
+> **Green pen:** *noise*
+
+> **BLOCK LETTERS:** *GOOD NOISE OR BAD NOISE*
+
+> **Green pen:** *you know when a car wont start and the guy keeps turning it and turning it*
+
+> **BLOCK LETTERS:** *YEAH*
+
+> **Green pen:** *like that*
+
+> **Purple:** *Little green one. I see your shoes one time under the door. They have stars on. I did not say nothing. I clean the other side first and I sing so that you can hear where I am.*
+
+> **Green pen:** *THAT WAS YOU? i thought that was the radio*
+
+> **Purple:** *It is a song for the washing. My grandmother.*
+
+I went and stood in the ladies' room. I looked at the toilet. I had been locking a child in my building five nights a week since October.
+
+There is a form for that. It would have gone to the main branch and then it would have gone to the police. There is a person whose job it is to come with a flashlight. I got the form out. I had it in front of me with my pen. Under *Describe the incident* there were four lines.
+
+I thought about what the flashlight would look like from in there. I thought about where they would take her. They would take her to the noise.
+
+I put it back in the drawer. It was the first time in nineteen years. I do not say that it was right. I say that I did not know what was right and so I did the thing that I could undo.
+
+That night at seven fifty-five I flicked the lights. I put on my coat. I went and I stood in the middle of the floor.
+
+"Good night everybody" I said. I said it a little louder than I generally do. "I'll be having my supper at the desk tomorrow till about nine. I have a good deal of filing. If there's anybody who has homework then the light's better at the long table."
+
+There was not a sound.
+
+"I don't look up when I'm filing" I said.
+
+---
+
+It took her until Thursday.
+
+I had a sandwich. I had my back to the room and I was putting cards in order that were already in order. I heard the bathroom door. I heard some shoes. It took about as long as it takes a cat to cross a yard. Then there was a chair.
+
+I did not look up.
+
+After a while I heard a pencil sharpener and after a while I heard a page.
+
+I had brought two sandwiches. I had thought about it a good deal and I did not see how you could offer one without letting on. I put the other one on the corner of the desk on a napkin. I said to the file cabinet "I always make too much."
+
+I had cards *A* through *D* done when I heard the shoes. They came up behind me and they stopped. The napkin rustled.
+
+They did have stars on.
+
+---
+
+It was in the book the next morning.
+
+> **Green pen:** *the library lady is so weird. she talks to furniture. i think shes sad. she makes a really good tuna*
+
+I had to put my hand on the shelf.
+
+> **BLOCK LETTERS:** *BE NICE TO HER. SHE LETS ME USE THE SINK. SHE ACTS LIKE SHE DOESN'T SEE.*
+
+> **Pencil:** *She found me a book on the Buick. I hadn't asked. I had only been looking in that section for a long time.*
+
+> **Purple:** *She is the last one to go and she turn around and look at it. Every night. I see her from the bus stop. She look at the building like it is a child that is sleeping.*
+
+They did not know. It had not occurred to one of them. Why would it? I was the lady with the sign.
+
+I sat there on the floor in the dark in my good skirt. I had been seen. I had been walking around in that room for nineteen years behind a desk like a woman behind a piece of glass and I had thought that nobody could see in. They had *all* seen in. They had known what was the matter with me before I did.
+
+It was my turn. It was page 47. It had a drawing of a man pulling a cord with his foot braced and sweat flying off of him.
+
+I took the cap off of my pen.
+
+> **Red:** *I have not started either. I have her raincoat. It has a bus transfer in the pocket from the last day that she went anywhere by herself. It was good until 4:15. I did not know that there was anybody I could tell.*
+
+I read it over. I put a period.
+
+And then because I am a person who believes that you ought to be accurate I wrote one more line.
+
+> **Red:** *It is .030. I looked it up. The book is wrong.*
+
+---
+
+[Chapter one: Know your engine](chapter-01-know-your-engine.md) · [Chapter three: Fuel](chapter-03-fuel.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-03-fuel.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-03-fuel.md
+================================================================================
+
+# Chapter three: Fuel
+
+> **Pencil:** *Chapter 3. Fuel. "Always begin with clean fresh fuel of the proper type." That part they've got right. Most of what I ever fixed was somebody running it on whatever was lying around.*
+
+> **Green pen:** *what did everyone eat today. be honest. i had a pop tart and a different pop tart*
+
+> **Pencil:** *Toast.*
+
+> **Green pen:** *and??*
+
+> **Pencil:** *There was butter on it.*
+
+> **Purple:** *I have rice with egg at two in the morning. It is my dinner or it is my breakfast I do not know. I eat it in the closet with the mops because there is a chair.*
+
+> **Red:** *I had the other half of the tuna.*
+
+> **BLOCK LETTERS:** *I'M GOOD.*
+
+Now I will tell you something about *I'm good.* I had heard it all of my life and I had always written it down as an answer. But it was sitting there in a column with four other things. There was a pop tart and there was toast and there was rice and there was tuna. You could see that it was the only one of them that was not food.
+
+> **Green pen:** *thats not a food*
+
+> **BLOCK LETTERS:** *COFFEE. PURPLE'S. IT WAS HOT.*
+
+> **Green pen:** *what else*
+
+> **BLOCK LETTERS:** *CRACKERS. THEY'RE FREE AT THE SOUP PLACE IF YOU LOOK LIKE YOU'RE WAITING FOR SOMEBODY.*
+
+> **Green pen:** *how many*
+
+> **BLOCK LETTERS:** *IT WAS A SLOW DAY.*
+
+---
+
+He was a roofer. It came out a little at a time. He had come off of a church in the summer two years before and he had landed on his feet. That is a figure of speech that people use for good luck. It had driven the bones of his heels up into his ankles.
+
+There had been a doctor and there had been some pills and then there was a man who told him that he could not have any more of the pills. He had got off of them by himself in the back of the van. It took nine days. He put it in six words. *I DON'T RECOMMEND IT. IT'S DONE.*
+
+He could stand up for about four hours. There is no such thing as a four-hour roofer.
+
+He did day work when he could get it. He knew where every free thing was in that city. He had it all in his head like a map of wells. He would write it in the margin next to the parts list as if he were only passing the time.
+
+> **BLOCK LETTERS:** *ST ANNE'S DOES EGGS ON TUESDAY. GO TO THE SIDE. THE LADY WITH THE EYE PATCH GIVES YOU TWO IF YOU ASK HOW HER DOG IS. THE DOG'S NAME IS CAPTAIN.*
+
+> **BLOCK LETTERS:** *THE BAKERY ON 12TH PUTS IT OUT AT 9:40. THEY'RE SUPPOSED TO POUR BLEACH ON IT. THE KID DOESN'T. HE SETS THE BAG NEXT TO THE CAN. HE FOLDS THE TOP OVER.*
+
+> **BLOCK LETTERS:** *DON'T GO TO THE ONE ON FULTON. THEY MAKE YOU SING.*
+
+I had a pamphlet at the desk. It was called *Community Resources.* The county printed it. I had handed out perhaps four hundred of them. I went and got one and I sat down with it next to page 58 and I went down the list. Three of the places had closed. One of them had never been a kitchen. It was a tax office.
+
+I threw them out. I typed up what he had written and I ran it off on the good paper. I put it in the rack by the door.
+
+I put down about the dog. I thought that it was the most important part.
+
+---
+
+The thermos had been Purple's. It had started before I ever came along. She had read the thing about the water bottle on page 19 and she had gone home on the bus and she had not been able to sleep.
+
+Then there was a bag behind the atlases one morning and it had four hard-boiled eggs in it. They were still warm and somebody had written on each of them. It was a very fine straight hand. It said *Tues.*
+
+> **Pencil:** *I bought a dozen by habit. I don't know why I keep buying a dozen. She used to do deviled.*
+
+Then there was a pop tart. It had a sticky note on it with a face.
+
+I brought a can of soup. It was a silly thing to bring. He had no way to heat it. I stood there with it at the end of the aisle and I felt like a woman at a party with the wrong present. So I took it home again. I heated it. I had a wide-mouthed jar that Marian used for flowers and I wrapped it in a towel and I carried it back on my lap on the bus with both arms around it.
+
+A man moved over for me. "What've you got there?" he said.
+
+"It's for a friend" I said.
+
+I had not planned that. I got very interested in the window.
+
+---
+
+It was the jar that did it I think. He had been all right with the thermos.
+
+> **BLOCK LETTERS:** *HEY. I APPRECIATE IT. I REALLY DO. BUT YOU'VE GOT TO QUIT.*
+
+> **Green pen:** *why*
+
+> **BLOCK LETTERS:** *BECAUSE I CAN'T PUT ANYTHING BACK IN.*
+
+> **BLOCK LETTERS:** *I KNOW HOW THIS GOES. IT'S SOUP AND THEN IT'S HOW ARE YOU REALLY AND THEN IT'S SOMEBODY'S HEAD OVER ON ONE SIDE. I HAD A GUY TELL ME I WAS HIS BLESSING. I WAS HIS GOOD DEED FOR WEDNESDAY. I'D RATHER HAVE THE CRACKERS.*
+
+Nobody wrote anything for two days. The spine was facing out. It was the first time since I had known about it.
+
+I kept going back there. I had my pen. I started a sentence about how he should not think of it that way and I saw that it had its head over on one side. I did not finish it. There is a blot.
+
+It was Pencil.
+
+> **Pencil:** *I read that and I went and sat in the Buick. I think you're right about most of that and I want to say something about the rest.*
+
+> **Pencil:** *You say you haven't put anything in. In November I wrote on page 31 that I couldn't get the cover off of the furnace. I had been wearing my coat in the house for a week. I didn't say that part. You wrote me eleven lines. You drew it. You told me there's a hidden screw behind the plate. I had been looking at that plate for 22 years.*
+
+> **Pencil:** *I'm 74 years old and I was going to freeze to death in my own front room because I was too embarrassed to call somebody. I had a paid-up house. I had 40 cans in the basement. You were in a van with no heater core and you got my heat on.*
+
+> **Pencil:** *So I don't want to hear about it. Eat the eggs.*
+
+And under it was the purple.
+
+> **Purple:** *In my country if you give a bowl to your neighbor then the bowl comes back with something. It can be one orange. It can be only a flower. But never it comes back empty. Because if it comes back empty then it is finish. You are paid. You can go away from each other. So we make sure that nobody is ever paid.*
+
+> **Purple:** *Block I have six nephews to wash for and I cannot make the buttons stay. You are good with a needle? You said on page 26 you sew your own tarp.*
+
+I turned the page and there was nothing. It was only a cutaway drawing of a gas tank with all of the parts lettered.
+
+---
+
+It was a Friday. I came in at eight and I hung up my coat. I went to the atlases before I had even turned on the lights.
+
+The jar was there. It had been washed so clean that it squeaked. There was a dandelion in it. It was the ninth of April and I do not know where he had found one. It had some dirt on the stem.
+
+And next to it there were six little shirts. They were folded in a stack as square as a deck of cards with the collars all facing the one way. I picked up the top one. It was a boy's. It was blue.
+
+I do not sew. Marian did. But I know what I was looking at. Every button on that shirt had been put on with waxed thread in a crisscross and wrapped around at the bottom and tied off. You could have hung a man from it.
+
+There was a piece of a paper bag pinned to the collar.
+
+*THESE WON'T COME OFF.*
+
+---
+
+[Chapter two: Why it won't start](chapter-02-why-it-wont-start.md) · [Chapter four: Spark](chapter-04-spark.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-04-spark.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-04-spark.md
+================================================================================
+
+# Chapter four: Spark
+
+It was the longest chapter. It ran from May until nearly August.
+
+> **Pencil:** *It's a very small thing. It's about the thickness of a dime. It has to jump. That's all a spark is. It's got to go across a place where there's nothing. If you set them too close together then it's weak and if you set them too far apart then it can't make it. People don't understand that you want the gap.*
+
+> **Green pen:** *pencil are you talking about the plug*
+
+> **Pencil:** *I'm talking about the plug.*
+
+> **Green pen:** *ok*
+
+> **Pencil:** *Her name was Arlene.*
+
+---
+
+He told it in pieces. It would be three or four lines and then he would have to go away.
+
+He had been a machinist. He made dies for a company that made hinges. She was in the office and she did the payroll and there was a window between the office and the floor. It was about the size of a tray. On Fridays you would go up to it and she would slide your envelope through.
+
+> **Pencil:** *I was shy. I'd worked there four years and I'd never said a word to her but thank you. One Friday my envelope was short by six cents. I was so happy. I had a reason to go back.*
+
+> **Pencil:** *She told me 40 years later that she'd done it on purpose. She'd been shorting me for a month waiting for me to notice. It was a penny and then it was two. She said I about broke her heart. She said I was the only man on that floor who'd let himself be robbed sooner than speak up.*
+
+> **BLOCK LETTERS:** *THAT'S THE BEST THING I EVER HEARD*
+
+> **Green pen:** *im literally crying at the lawnmower man*
+
+> **Pencil:** *She got so that she didn't know me. It was the last three years. She'd be polite. I'd come in with the tray and she'd say thank you like you'd say to a waiter. And there was one night I'd given her her pills in the little cup. She counted them. She looked up at me and she said "You're short one." And she had that look. It was just for a second. I'd have known it anywhere.*
+
+> **Pencil:** *I said yes ma'am. I'll have to come back.*
+
+There was no more on that page. Nobody had written under it. They had left it all white.
+
+I noticed that they did that. If somebody had put down something that was too big then nobody would crowd it. They would go on to the next page and leave him there with some room around him.
+
+---
+
+> **Green pen:** *theres a person. thats all im saying. theres a person in 4th period and when they laugh their whole shoulders go*
+
+> **Green pen:** *i sat next to them on monday and i said "is this seat taken" and they said "by who" and i said "idk" and that was the whole thing. that was the entire relationship*
+
+> **BLOCK LETTERS:** *THAT'S A STRONG OPEN*
+
+> **Pencil:** *You're doing better than I did.*
+
+> **Purple:** *When I meet my husband I throw a shoe.*
+
+> **Green pen:** *AT him???*
+
+> **Purple:** *At a dog. He was behind.*
+
+You would not have thought that you could hear people laughing in a book. I would be on my knees back there at a quarter to eight in the morning with my hand over my mouth.
+
+I had never told anybody how I met Marian. In nineteen years there had not been one person at the Eastside Branch who had asked and so I had thought that there was not any question. I looked at what the Green Pen had put. *their whole shoulders.* She had written it very carefully. She had gone around the word that would have told you. I do not think that she knew that she had done it so that anybody could see.
+
+I had been going around that word for forty years.
+
+> **Red:** *I met her at a bus stop. It was raining and I had an umbrella and she did not. I stood there for ten minutes working out what I would say. I had it nearly ready. Then the bus came and she got on it. I had never been so angry with myself. So I got on too. It was not my bus. I went all the way out to the end of the line with her and I never said anything. When she got off she turned around and said "Are you ever going to share that thing or is it only for show?"*
+
+> **Red:** *It was 31 years. We told people that we were roommates. She would have liked for me to write this down.*
+
+I put the book back. My hands were not steady. I thought *now they will be polite to me.*
+
+It was there when I came back from lunch. She must have been out sick from school. Or she had only said that she was.
+
+> **Green pen:** *red*
+
+> **Green pen:** *i didnt know you were allowed to have 31 years*
+
+I read that one line in the dark with my back up against *Hydraulics.* I had not known it either. Nobody had ever told me. I would have liked to have had it in writing when I was sixteen.
+
+---
+
+He was the last one. He had been putting in a joke here and there. You could tell that he was standing at the edge of it.
+
+> **BLOCK LETTERS:** *I'VE GOT A KID.*
+
+> **BLOCK LETTERS:** *JOSIE. SHE'LL BE 9 ON SEPT 14. SHE'S WITH HER MOM IN DAYTON. HER MOM'S ALL RIGHT. SHE MARRIED A GOOD GUY. HE COACHES.*
+
+> **BLOCK LETTERS:** *I USED TO CALL ON SUNDAYS. I'D GO IN THE GAS STATION BATHROOM SO IT WOULDN'T SOUND LIKE OUTSIDE. SHE'D SAY WHERE ARE YOU DADDY AND I'D SAY AT WORK.*
+
+> **BLOCK LETTERS:** *THEN SHE SAID CAN I SEE YOUR HOUSE. ON THE PHONE THING. ON THE VIDEO. SHE WANTED TO SEE HER ROOM. I'D TOLD HER SHE HAD A ROOM.*
+
+> **BLOCK LETTERS:** *I SAID THE PHONE'S BROKE. I HAVEN'T CALLED SINCE. IT WAS FEBRUARY.*
+
+> **BLOCK LETTERS:** *I PAINTED IT AND EVERYTHING. WHEN I'D TELL HER ABOUT IT. IT'S GOT A SHELF.*
+
+I have shelved a great many books about sorrow. There is a whole range of them. They are very thorough. I had never read anything that went into me like *it's got a shelf.*
+
+> **Pencil:** *What color.*
+
+That was what he wrote. I would not have thought of that in a hundred years. I would have told him to call her.
+
+It was four days.
+
+> **BLOCK LETTERS:** *YELLOW. BUT NOT A LOUD ONE. LIKE THE INSIDE OF A BANANA PEEL.*
+
+> **Purple:** *What is on the shelf?*
+
+> **BLOCK LETTERS:** *HORSES. THERE'S A SNOW GLOBE. THERE'S A SPOT FOR A TROPHY IF SHE GETS ONE.*
+
+> **Green pen:** *does it have a window*
+
+> **BLOCK LETTERS:** *IT LOOKS AT A TREE. SHE COULD GET OUT ON THE ROOF IF SHE WANTED. I'D ACT LIKE I DIDN'T KNOW.*
+
+They went all through it. It took two whole pages. They did the rug and they did the closet. The Green Pen drew it. She did it around the edges of a diagram of a magneto so that there was a bed where the flywheel was and there was a cat on it. She had never met him. She had never met that little girl. She drew every single horse.
+
+They never once said that it was not real. They never said *you ought to tell her the truth.* I thought about that. I thought about whether they were doing him any good.
+
+I think now that nobody had ever been in there with him before. He had built it all alone in a gas station bathroom with his hand over the phone. He had been standing in the door of that room since February by himself and he could not go in and he could not leave. And three people came up behind him and wiped their feet.
+
+> **BLOCK LETTERS:** *YOU GOT THE CAT RIGHT.*
+
+---
+
+He called her. It was the Sunday after.
+
+He used the telephone at my desk. I do not let people use that telephone. He came up in a clean shirt with his hat in his hands and he said "Ma'am is there any way that I could make a call?" He had a very soft voice. He had pale eyes and his face was burned dark in the creases. He walked like the floor was hot.
+
+It was the first time that I had ever seen him up close and I had to act as though I had not washed his jar.
+
+"It's local?" I said.
+
+"It's Dayton" he said.
+
+"That's local" I said.
+
+I went and I reshelved the entire biography section. I could hear his voice go up and down but I could not hear the words. I did not try to. I heard him laugh one time. I heard a long quiet and I heard him say "No bug. No. It isn't a house. It's a van. I should've told you."
+
+I had stopped with a book in my hand. It was somebody's life of Lincoln.
+
+I heard him listening. You can hear that. I saw him put his hand up over his eyes.
+
+"It's blue" he said. "It's got a sticker on the back of a fish. What? Yeah. Yeah I guess you *could* put a shelf in it."
+
+---
+
+[Chapter three: Fuel](chapter-03-fuel.md) · [Chapter five: Air](chapter-05-air.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-05-air.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-05-air.md
+================================================================================
+
+# Chapter five: Air
+
+I have thought about whether to put this chapter in. It is hers. I asked her and she said "Put it in. But say that I decided."
+
+She decided. I want that at the top.
+
+---
+
+> **Pencil:** *Chapter 5. "An engine is only a pump for air." They won't tell you that at the dealer. It'll run for a while with a dirty filter. You won't notice. It'll lose a little power and then it'll lose a little more. You'll think that's how it always was. Then one day you put a clean one in and it about jumps out of the yard.*
+
+There was nothing under that for a week in September. The spine was facing out. School had started and I had seen her at the long table and she had her sleeves pulled down over her hands. It was eighty-four degrees.
+
+I said "It's warm" to the card catalog.
+
+"I'm fine" she said to her math.
+
+Then on the Thursday it was facing in.
+
+> **Green pen:** *can i ask something and nobody freak out*
+
+> **Green pen:** *how do you know if its bad enough*
+
+I had been standing up. I sat down on the floor.
+
+> **Green pen:** *like its not that bad. he never did anything DID anything. he just stands there. in my door. he says hes checking on me. its my moms boyfriend. and i put my dresser against it and he said that was rude and he took the door off. so now theres no door*
+
+> **Green pen:** *my mom says hes just old fashioned*
+
+> **Green pen:** *im probably being dramatic*
+
+---
+
+I will tell you what each of them did. I have gone over it a good many times.
+
+The Block Letters had been there first. You could tell because he had gone clear through the paper.
+
+> **BLOCK LETTERS:** *YOU'RE NOT BEING DRAMATIC. A MAN DOESN'T TAKE A DOOR OFF FOR NO REASON. I HAVE HUNG ABOUT 200 DOORS. THEY'RE FOR THE PERSON ON THE INSIDE.*
+
+> **BLOCK LETTERS:** *I'M NOT GOING TO ASK WHERE YOU LIVE. I WANT TO. I WANT TO SO BAD THAT I HAD TO GO WALK AROUND THE BUILDING. DON'T TELL ME. DON'T TELL ANY OF US. YOU DON'T KNOW WHO WE ARE. WE COULD BE ANYBODY. YOU'VE GOT TO BE SMART ABOUT THAT.*
+
+Then there was the purple.
+
+> **Purple:** *You ask how do you know when it is bad enough. My love it is enough when you are asking.*
+
+> **Purple:** *When I was twelve there was one like this. I did not have a book to write in. I thought that I will wait until it is worse and then I will tell so that they believe me. It got worse. Do not wait for worse. You do not need to bring them worse. You can bring them the door.*
+
+> **Pencil:** *I don't know how to say this right. I never had a daughter. I'd like you to know I believe every word of it.*
+
+It had been three of them in one day. They must have come in one after another. They could very nearly have bumped into each other and none of them could have said a thing.
+
+And there it was in my lap. It had a space at the bottom.
+
+I had the form in the drawer. This time it was not a thing that I could undo or not undo. The law is quite clear about it if you work where I work. If a child tells you something like that then you have to call. You do not get to think it over. I have thought since that it is one of the few of those rules that I would have made myself.
+
+But I was afraid. I will say so. I was afraid that she would see it come at her out of the dark. She had told four strangers in the margin of a book on lawn mowers because it was the only place that she could find where nobody would *do* anything. If somebody did something then she would think that it had been a trick. She would never tell anybody anything again.
+
+So I told her first.
+
+> **Red:** *This is Red. I have to tell you two things and the first one is who I am. I am the library lady. I make the tuna. I am sorry that I did not say so before. I was enjoying it too much.*
+
+> **Red:** *The second thing is that I am a person who has to make a telephone call. It is the law and I would do it if it were not. I will not do it behind your back. I will be at the desk at four o'clock. If you want to be there when I do it then you can be. If you would like to be the one who says it then I will sit next to you and say nothing at all. If there is a grown-up who you trust then we could call that one first. You get to pick who and you get to pick how. I am sorry that you do not get to pick whether.*
+
+> **Red:** *You are not in trouble. You did not do this. You told and that was the bravest thing that I have ever seen anybody do in this building.*
+
+I put it back with the spine facing in. I went to the desk. I looked at the clock and it was ten minutes after one.
+
+---
+
+I have never known an afternoon like that. I could not have told you what anybody asked me. A man wanted the tax forms and I gave him a book about whales.
+
+She was not at the long table at three-thirty.
+
+She was not there at a quarter to four. I thought *you old fool. You have scared her off. You have scared her right back into that house.* I had my hand flat down on the telephone.
+
+It was four o'clock. It was two minutes after.
+
+I heard the side door.
+
+She had her backpack on in the front. She had both of her arms around it. She was as white as paper and she had been crying and her chin was up. She walked straight across that whole floor in those shoes. Everybody could see her. She had never done that before.
+
+She came around behind the desk. There is a gate and there is a sign on it. She sat down in the other chair.
+
+"You're RED?" she said.
+
+"Yes" I said.
+
+"You fined me four dollars."
+
+"It was three weeks late" I said.
+
+She looked at me. She had green ink on the side of her hand. Her mouth was going every which way.
+
+"You had thirty-one years" she said.
+
+I did not trust myself to speak. I nodded.
+
+She wiped her face on her backpack. She breathed in and it went in like it had stairs in it.
+
+"I've got an aunt" she said. "She's in Millbrook. She drives a forklift. She's kind of a lot. She always said if I ever needed to. She said it like three times. I thought that she was just saying it."
+
+"Do you know the number?"
+
+"By heart" said the girl.
+
+I turned the telephone around so that it was facing her.
+
+---
+
+Her aunt was there in thirty-five minutes. It is a fifty-minute drive. She had on a reflective vest and she was about six feet tall and she came through my front doors like a weather system.
+
+"WHERE IS SHE?" she said.
+
+I have a rule about volume. I pointed.
+
+We made the other call too. We made it all together with the door of my office shut. There was a woman on the line and she was kind and she was very tired. She asked the same thing three different ways. The girl said it. She said it to the stapler. I sat next to her and I said nothing at all. Her aunt had hold of the back of her sweatshirt like you would hold on to a kite.
+
+It was not simple after that. I would not want you to think so. There were people with folders. Her mother came to the library and stood in the lobby and called me a name that I had to look up. Then she sat down on the bench under the bulletin board and she put her head between her knees. She said that he paid the rent. She said *where am I supposed to go?* She said it to the floor. She had been asking herself if it was bad enough too.
+
+I did not know what to say to her. I got her some water. I put the good list in her purse. I had circled the lady with the dog.
+
+But there was a room in Millbrook. It was over a garage. It had a bed in it and a lamp. I know about it because it is in the book.
+
+> **Green pen:** *update*
+
+> **Green pen:** *so theres a door*
+
+> **Green pen:** *my aunt put it on herself. it wasnt even off she just didnt like the old one. its like a bank vault. it has a bolt AND a chain AND she put a thing on the bottom. she gave me the drill and said you do the last one so you know its in there*
+
+> **Green pen:** *i slept for 14 hours. i didnt know you could do that. i didnt know i was tired. i thought thats just what i was like*
+
+> **Green pen:** *she knocks. she knocks and then she WAITS. i keep forgetting to say come in*
+
+Under it was the pencil. It was very light.
+
+> **Pencil:** *That's what I meant about the filter.*
+
+And there were the block letters. It was only one line. You could see where he had started it and stopped and gone over it.
+
+> **BLOCK LETTERS:** *THREE INCH SCREWS. TELL HER TO USE THREE INCH SCREWS IN THE HINGES. THE ONES IN THE BOX ARE JUNK. I'M SO GLAD KID.*
+
+---
+
+[Chapter four: Spark](chapter-04-spark.md) · [Chapter six: The choke](chapter-06-the-choke.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-06-the-choke.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-06-the-choke.md
+================================================================================
+
+# Chapter six: The choke
+
+> **Pencil:** *The choke is for when it's cold. It cuts down the air on purpose so that what little fuel you've got will catch. You don't leave it on. People leave it on. You're only supposed to use it to get started and then you've got to open it back up or you'll strangle it.*
+
+That was the second week in October. The leaves were down. The Green Pen was in Millbrook and she came in on Saturdays with her aunt who would sit in the big chair with her boots stuck out and read *Jane Eyre* and say "Oh NO" out loud.
+
+They knew who I was now. All of them did. It had not made as much difference as I would have thought. The Pencil had written *I wondered about the penmanship.* The Purple had written *I knew.* The Block Letters did not write anything about it but there was a new bulb in the light over 621.4 and I had not put it there.
+
+I still did not know who *they* were. I had some ideas. I kept them to myself.
+
+---
+
+The city had put up some signs. They were orange. They went up on Fulton and on 12th and all along the lot behind the old Sears where there was never anybody parked who was not sleeping. NO OVERNIGHT PARKING 10 PM TO 6 AM. VEHICLES WILL BE TOWED AT OWNER'S EXPENSE.
+
+There had been a meeting about it. I looked up the minutes because that is what I do. It had taken eleven minutes. A man who owned a building had said that it was affecting his ability to attract a tenant. A councilman had said that there were *resources.* It passed on a voice vote.
+
+I went down the list of names. There were seven. Two of them had library cards.
+
+> **BLOCK LETTERS:** *THEY'RE STARTING UP WITH THE SIGNS. IT'S ALL RIGHT. YOU JUST KEEP MOVING. I'VE GOT ABOUT NINE SPOTS. YOU DON'T STAY AT ANY OF THEM TWO NIGHTS.*
+
+> **Pencil:** *When do you sleep.*
+
+> **BLOCK LETTERS:** *IN BETWEEN.*
+
+> **Pencil:** *I've got a driveway.*
+
+I want you to know that he said it. It is right there on page 101. He wrote it on the fourteenth of October and he had pressed so lightly that you had to tip it to the light.
+
+> **BLOCK LETTERS:** *I KNOW YOU DO BUDDY. THANK YOU. LET ME THINK ABOUT IT.*
+
+I have asked him about that since. I asked him why he did not say yes. He looked at me for a while with those pale eyes.
+
+"You've got a thing like that" he said. "Four people think that you're all right. I didn't want him to see how I park."
+
+---
+
+It was the twenty-second. It was a Thursday. It had rained all night and it was turning to ice.
+
+It was facing in. I had my gloves on yet.
+
+You will remember that he lettered like a man who was stenciling a crate. You could have laid a ruler along the bottom of anything that he wrote. This was all over the page. It went across the drawing. It went across the *type.*
+
+> **BLOCK LETTERS:** *THEY GOT THE VAN. I WAS IN THE LAUNDROMAT 20 MIN. I CAME OUT AND IT WAS GOING AROUND THE CORNER ON THE HOOK. I RAN. I CAN'T RUN.*
+
+> **BLOCK LETTERS:** *IT'S 340 FOR THE TOW AND 45 A DAY. THEY WANT A TITLE AND THE TITLE'S IN THE VAN. THEY WANT AN ADDRESS. MY TOOLS ARE IN THERE. HER SHELF IS IN THERE. I'D GOT IT UP.*
+
+> **BLOCK LETTERS:** *I SAT OUT THERE BY THE FENCE ALL DAY. I COULD SEE IT. I COULD SEE THE FISH.*
+
+There was a gap. Then he had got hold of himself. It was small and it was very neat.
+
+> **BLOCK LETTERS:** *I'M GOING TO GO NOW. I DON'T WANT ANYBODY TO LOOK FOR ME. I MEAN THAT. I'VE BEEN LOOKED FOR. IT'S A GUY WITH A FLASHLIGHT. I'M NOT MAD. I JUST CAN'T DO THE FACES RIGHT NOW.*
+
+> **BLOCK LETTERS:** *YOU WERE THE BEST PART OF THE YEAR. ALL OF YOU. RED THAT WAS GOOD SOUP.*
+
+> **BLOCK LETTERS:** *TELL THE KID THREE INCH SCREWS.*
+
+I turned the page. It was only the exploded view of a float bowl.
+
+He had put the jar behind the atlases. It was clean. There was not anything in it.
+
+I stood there and I looked down into that empty jar and I heard her as plainly as if she had been standing next to me with her mop. *Never it comes back empty. Because if it comes back empty then it is finish.*
+
+---
+
+[Chapter five: Air](chapter-05-air.md) · [Chapter seven: When it floods](chapter-07-when-it-floods.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-07-when-it-floods.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-07-when-it-floods.md
+================================================================================
+
+# Chapter seven: When it floods
+
+> **Pencil:** *When it floods you'll want to keep cranking. Everybody does. It's the worst thing you can do. There's too much in there already. You've got to take your hand off of it and wait. I know how that sounds.*
+
+> **Green pen:** *wait for WHAT. its going to be 19 tonight*
+
+> **Green pen:** *we have to go find him. theres like 3 shelters. i can make a flyer. my aunt has a truck. RED YOU KNOW WHAT HE LOOKS LIKE*
+
+I did. I was the only one of them who did.
+
+I had thought of it already. I had been thinking of it since eight that morning. I could have picked up that telephone and I could have described him to the police down to the crease in his hat. I could have used the words that make them come. I could have said that I was *concerned for his welfare.* They would have sent out a car. They would have found him inside of an hour because there are not so very many places. There would have been a light in his face. *Sir? Sir we've had a call.*
+
+> **Purple:** *He said do not look.*
+
+> **Green pen:** *he was UPSET. people say stuff*
+
+> **Purple:** *Yes. And sometimes it is the only thing that they have left to say. It is the last door that he has. Little one you know about a door.*
+
+There was nothing after that for some time. I expect that it hit her as it hit me.
+
+---
+
+I have been to a great many meetings. I have sat on the parking committee. I never heard an argument like the one that went on in that book between the twenty-second and the twenty-sixth of October. It ran eleven pages. Nobody raised his voice and every one of them was right.
+
+> **Green pen:** *ok but what if he dies. what if we were all so POLITE and he dies*
+
+> **Pencil:** *I'd never forgive myself.*
+
+> **Purple:** *I will tell you about my brother.*
+
+> **Purple:** *After the war he went to live by the river. He said leave me. So we left him. My mother said we must respect. We did not go one time. We sat in the kitchen and we respected him. It was two years. When he came home he was very thin. He said I told you to leave me. I did not tell you to forget me. He said I looked every day at the road.*
+
+> **Purple:** *So I have thought about this for thirty years. There are two mistakes. One is to go down there with a rope and pull him. And one is to sit in the kitchen.*
+
+> **Pencil:** *What's in between.*
+
+> **Purple:** *I do not know. I was hoping that it was in the book.*
+
+I got up at that and I walked around. I straightened the atlases. I went and stood in front of that rack by the door and I looked at the good list with his whole map of the city on it. *GO TO THE SIDE. ASK HOW HER DOG IS.* He had put it all down. He had told us where every light was that he went toward.
+
+I thought about lights.
+
+I thought about the girl on the toilet with her stars. I had never gone in there and got her. I had only said out loud to the room that I was going to be at my desk till nine and that I did not look up when I was filing.
+
+I sat down and I wrote it straight through. I did not blot once.
+
+> **Red:** *He told us not to look for him. He did not tell us not to be found.*
+
+> **Red:** *If somebody says that you may not come after him then you may not. That is his. But there is no law that says that you cannot leave your own porch light on. You can leave it on at every place where he might ever be walking and you can say plainly who it is for and that nobody will make a face. Then you go inside and you let him be the one who decides about the steps.*
+
+> **Red:** *I do not mean that we wait. I mean that we get to work.*
+
+It was facing in within the hour. I had not even got back to the desk.
+
+> **Pencil:** *What do you need.*
+
+---
+
+I made them on the good paper. I am rather vain about my lettering. I did them in red.
+
+It said this.
+
+*IF YOU ARE THE ONE WITH THE SQUARE HANDWRITING:*
+
+*NOBODY IS LOOKING FOR YOU. YOU SAID NOT TO.*
+
+*THE BOOK IS STILL HERE. SO IS THE SOUP. THE SIDE DOOR IS OPEN.*
+
+*NOBODY WILL SAY ANYTHING.*
+
+*— RED AND PURPLE AND PENCIL AND GREEN*
+
+I ran off sixty. It was forty-one dollars and I put it on the copier code for Children's Programming.
+
+I had never in my life been to most of the places on that list. I had typed it. I took the bus. I went to St. Anne's and I went to the side. There was a woman there with an eye patch and I had my gloves on and I said "How is Captain?" She looked at me up and down in my good wool coat.
+
+"He's got the mange" she said. She took the paper and she read it. She read it over again. She was moving her lips. "Is that Ray?" she said. "Does he do little square letters? He did my sign."
+
+I put my hands up over my ears. I did. I was sixty years old in three weeks and I stood in an alley with my hands on my ears.
+
+"Please don't tell me" I said. "He didn't tell us. I'd like for it to be him who tells us."
+
+She thought about that. She had a ladle in her hand. She looked at me with the one eye for so long that I thought that I must have offended her.
+
+"Huh" said the woman with the patch. She went and got some tape.
+
+---
+
+The girl did the ones by the river. Her aunt drove and she jumped out and did the poles. The Purple did the bus shelters on her way in at night. I know because I started to see them. There would be mine in red and down in the corner there would be a very small candle.
+
+And the kid at the bakery on 12th put one up in the window. He put it facing *out.* His boss asked him what it was and he said that it was for a raffle.
+
+The Pencil did not say where he had put his. He only wrote one line.
+
+> **Pencil:** *I've got something else I'm working on. It's going to take me a couple of days. I have to move a seat.*
+
+---
+
+[Chapter six: The choke](chapter-06-the-choke.md) · [Chapter eight: Storage for winter](chapter-08-storage-for-winter.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-08-storage-for-winter.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-08-storage-for-winter.md
+================================================================================
+
+# Chapter eight: Storage for winter
+
+I did not hear about the seat until later. He told it to me himself over a plate of eggs. I will put it in here where it goes.
+
+He went out to the garage on the Friday morning. He had on his good jacket. He sat down in that Buick with his knees up against the dash. He had the key.
+
+He sat there for a while.
+
+"I'm going to need to move this Arlene" he said.
+
+There is a bar underneath. You pull it up and you push with your feet. He had been a machinist for forty-four years and he knew to the thousandth how far it was going to go. It went four and a half inches. It made a noise like *ratchet ratchet ratchet clunk.*
+
+And there was his foot on the pedal. He was looking out through the windshield from where a man would sit. He had not been able to see over the hood since June a year ago.
+
+He turned the key.
+
+It caught on the first crank. There had never been a thing wrong with it.
+
+---
+
+The tow yard was out by the airport. It had a fence with wire on the top and a trailer with a window in it. There was a man in the window eating a burrito.
+
+"Blue Ford" said the Pencil. "It's a '98. It has got a fish on it."
+
+"You the owner?"
+
+"No sir."
+
+"Then I can't release it."
+
+"What would it take?" said the Pencil.
+
+The man looked at his screen. He said that it was six hundred and ten dollars as of today. He said that it would be six fifty-five tomorrow. He said that after thirty days it went to auction and whatever was in it went in the dumpster. He was not rude. He said it as you would read somebody the specials. He said that he would need the title and he would need an owner with a valid ID and he would need proof of address.
+
+"He lives in it" said the Pencil.
+
+"What?"
+
+"You're asking him for his address. You're looking at it. It's in your row four."
+
+The man had stopped chewing.
+
+"I've been in here every day this week" said the Pencil. That was not so. He told me that he did not know why he said it. "I'm 74. I had an envelope that was short six cents once and I let it go for a month because I was too shy to speak up and I nearly missed my whole life. I'm not leaving here without that van. I'll stand here. I brought a sandwich."
+
+I have looked into what the man in the window did. It was against his company's rules in three places. He went to the back and he was gone for some time. He came out with a clipboard. He turned it around and he put his thumb over a line of it.
+
+"Somebody's got to sign that he's the owner's *representative*" said the man. "It doesn't say what kind."
+
+"I'm his friend" said the Pencil.
+
+"I'm going to need you to print it."
+
+He printed it. It was the first time that he had ever seen it written down.
+
+It was six hundred and ten dollars. He took it out of the envelope that was for the stone. He had been saving up to have hers done over with both of the names. *She'd have shorted herself* he told me. *She'd have said well go get him.*
+
+---
+
+He drove it back at eleven miles an hour. He had left the Buick by the airport and he had to take two buses to go back for it. The heater did not work and the wind came in around the doors. It was as neat as a ship in there. There was a bunk and there was a stove about as big as a book. There was a place for every single thing and every thing had been outlined on the wall in marker so that you would know where it went.
+
+And there was a shelf. It was up over the foot of the bunk. It was sanded so that it felt like skin. He had cut a little rail for the front of it so that nothing would slide off when you went around a corner.
+
+It was painted. It was yellow. It was not a loud one.
+
+There were three horses on it.
+
+I had looked up the ordinance. I am very good with an ordinance. It said that you could not park overnight upon a *public way.* The library's lot is not a public way. It belongs to the Board of the Eastside Branch and the Board of the Eastside Branch has got a rule that nobody may park in it after hours without the permission of the branch manager.
+
+I wrote it out on a card. I dated it. I put it on the dash.
+
+*This vehicle has my permission.*
+
+He put in a new heater core. It took him two days. He lay on his back out there in the sleet on a piece of cardboard. The Green Pen handed him wrenches. She had never met him either. She had walked up to him in the lot on Saturday and looked at his hands and looked at what he had written on the side of a box.
+
+"You bar your sevens" she said.
+
+He turned as red as a brick.
+
+"You're taller than I thought" said the Pencil.
+
+They filled up the tank. They put four quilts in it and there was a jar on the stove with a towel around it. The Purple hung something up on the mirror. It was a little tin saint with no head. She said that the head came off in the war and that he worked better without it.
+
+And I put the key in the book. I taped it down on page 131 where it said *Storage for Winter.* I wrote under it.
+
+> **Red:** *It is in the lot by the side door. It is not on a public way. It has a new heater. Nobody has touched anything on the shelf. This is not a present so you do not have to say anything. It was yours. It has only been put back.*
+
+I left it with the spine facing in.
+
+---
+
+That was the thirtieth of October. Nothing happened.
+
+It got down to fourteen on the second of November. It snowed on the fifth. I went out every morning and the snow was on the van as smooth as a sheet. There was not a track. I would go in and look and it would be facing in just as I had left it.
+
+> **Green pen:** *maybe he didnt see any*
+
+> **Pencil:** *There's sixty of them.*
+
+> **Purple:** *He sees. He is looking at it from the other side of the street. I know this. You have to let him look.*
+
+But I had begun to notice something and at first I did not know what to make of it. It was the side door. I had been leaving it open till nine and then it was ten. It was against every policy that we have. I would be there at the desk filing.
+
+It opened on the Tuesday. I did not look up. I heard somebody stamping his feet.
+
+It was a boy. He was perhaps twenty. He had one of my papers in his hand and it was wet through. He was looking at the floor.
+
+"I'm not him" said the boy.
+
+"I beg your pardon?" I said.
+
+"The guy. On the sign. I don't do square letters." His teeth were knocking together so that I could hardly make it out. "I'm not him. But it said nobody'd say anything. I was wondering if I could come in anyhow."
+
+---
+
+[Chapter seven: When it floods](chapter-07-when-it-floods.md) · [Chapter nine: Reassembly](chapter-09-reassembly.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-09-reassembly.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-09-reassembly.md
+================================================================================
+
+# Chapter nine: Reassembly
+
+By the end of that week there were eleven of them.
+
+Every one of them said it. They would stop on the mat with the paper in their hands. *I'm not him.* It got so that I would say "That's all right" before they had finished. There was a woman with a dog in her coat. There was a man in a very good suit that had been slept in. There were two brothers who only spoke to each other. *I'm not him but my sister thought. I'm not him but is there really soup?*
+
+I had put up sixty signs for one man. I had been so careful to say who it was for. It had not crossed my mind that there might be a whole city of people who would stand in the snow in front of a thing like that and read it to the end and wish that it was them.
+
+I had soup. I had one pot. The Pencil brought a second pot and he brought a hot plate and he fixed the outlet that had not worked since 2011. He did not sit down. He would go from the one to the next with a ladle and you could see him getting ready to speak.
+
+"How's your heat?" he would say. It was what he had.
+
+---
+
+I should tell you what it cost because I do not like a story that leaves that out.
+
+The main branch called on the ninth. There had been a complaint. It was a man who owned a building. A Mr. Prewitt came out. He is my supervisor's supervisor. He is a tall mild man with a satchel and he had with him a copy of the Use of Facilities Policy. It was tabbed.
+
+"You've got people sleeping in Periodicals" he said.
+
+"Yes" I said.
+
+"There's a man over there shaving."
+
+"He's got an interview."
+
+He sat down. He looked around at my long table. The Green Pen was there and she was doing chemistry with one of the brothers. The woman with the dog was reading aloud to nobody from a book of saints. Somebody had vacuumed.
+
+"You know that I've got to write this up" said Mr. Prewitt.
+
+"I know that you do."
+
+"You've been here for nineteen years and I don't think that I've got one thing in your file. You fined a *priest.*" He had taken off his glasses. He was cleaning them on his tie and he was looking at my sign. It was still up. *PLEASE DO NOT WRITE IN LIBRARY BOOKS.* "What happened?"
+
+I thought about how I would put it. I do not talk a great deal.
+
+"I found out who was in here" I said.
+
+He wrote me up. It was three pages. It is in my file. I was put on ninety days and told to lock the side door at eight o'clock sharp and to post a notice.
+
+I posted it. I lettered it myself. I put it up inside of the supply closet where it is to this day. I believe that he knew. He had got as far as his car and he came back in and he put a twenty-dollar bill in the soup fund. He did not say anything about it. He said "My brother was a square-letters kind of a guy."
+
+---
+
+It was the seventeenth of November. It was the worst cold that there had been in twenty-six years. It was eleven below and there was a wind. They had shut the schools and they had shut the buses. The mayor had come on the radio and told everyone to *stay home.* I thought that it was a remarkable thing to tell everyone.
+
+There were thirty-one of them that night. They were in between the stacks with their coats over them. We had pushed the long tables together. I had turned the lights down but I had left on the one over 621.4.
+
+The Purple was there. She was not cleaning. She had come in on foot across the bridge. She is a very small woman with a gray braid and she had her purse on her lap and she was sitting next to the Pencil. They had never been introduced.
+
+"You are cold?" I heard her say.
+
+"No ma'am" said the Pencil. He was looking straight ahead. "I'm just shy."
+
+"Ah" said the Purple. "I have not got a shoe with me. So you will have to do it yourself."
+
+It was a quarter to three in the morning. I had a sheet at the front desk. I had thought that I had better have a sheet. It only asked for a first name and it said that you could make one up. It was so that we would know how many bowls.
+
+I was filing. I heard the side door.
+
+It opened about four inches and it stayed like that. You could hear the wind. There was snow blowing in along the carpet. It was a long time. I had a card in my hand and I looked at that card. It was *Hydraulics.* I could feel all of the hair on the back of my neck.
+
+I did not look up.
+
+Somebody came in. He shut it behind him very quietly. He walked like the floor was hot.
+
+He came as far as the desk. I could see his hands. That was all that I let myself see. They were cracked open across the knuckles and they were gray. He had got something held shut at his neck. He was shaking so that it shook the counter.
+
+He looked at the sheet. He picked up the pen.
+
+He printed it. It took him a very long time because he could not feel his fingers. He did it one stroke and then the next stroke. It was four letters and each of them was a quarter of an inch high and they were as square as bricks.
+
+I have told you that I count things in and I count them out. I have never in my life wanted so much to look up. I had to hold on to the edge of the drawer.
+
+*Nobody will say anything.* I had put that in writing.
+
+"There's soup" I said to the card. "It's on your left. There's a chair at the end down there by *Engines.* It's the only one that's free. The light's good."
+
+He did not move. I could hear him breathe.
+
+"I don't look up when I'm filing" I said.
+
+---
+
+I am going to tell you what the others did. There were thirty-one people in that room and by then every one of them knew whose name was on the sign. I had not said a word. But they had seen the hands. They had seen how he made the letters. I could hear it go down the stacks like wind going over grass. *It's him. It's HIM. That's him.*
+
+And nobody said anything.
+
+They turned over. They shut their eyes. The brothers got very interested in a globe. The man in the suit had been sitting in the good spot by the radiator and he got up as if he had just that minute thought of something and he wandered off toward *Travel.* The boy who had been the first one was lying right in the aisle. He pulled in his feet.
+
+The Pencil had stood up. He had the ladle in his hand. He was looking at that hat and he had tears running down into his collar. And the Purple reached up and took hold of the back of his jacket. She pulled on it. He sat.
+
+He went by them. He was looking at the floor. He went all the way down to the end where the light was.
+
+There was a chair. There was a jar on it wrapped in a towel. And there was the book. I had got up and put it there at midnight. I had put it there every night. It was open to page 131.
+
+I counted. I got to four hundred and ten.
+
+I heard some tape come off.
+
+Then for the longest time there was not anything at all. There was the wind and there was somebody snoring. I was holding a card about Hydraulics and I could not see it.
+
+And there was a scratching. It was very faint. It was a ballpoint pen. It would go a little and it would stop. I knew just what it was. I had been listening for it since the twenty-second of October. It was the best sound that I ever heard in that building and I had spent nineteen years telling people not to make it.
+
+---
+
+He was asleep when I went back there. It was getting light. He was sitting on the floor with his back up against *Small Engines* and his hat down. He had both of his arms around the jar. There was a cat's cradle of snow melting off of his boots.
+
+There were some people sitting around him. I do not know when they had come. The Pencil was on the one side and he had his long legs stuck out and he was asleep with his mouth open. The Purple had her shoes off. The girl was there. She was not supposed to be there. She was supposed to be in Millbrook. She had made her aunt drive in at four in the morning over a closed bridge in a truck with chains on it and the two of them were wedged in under *Plumbing* like a pair of boots.
+
+None of them was touching him. They had left him about a foot all the way around.
+
+The book was lying on the carpet. It was facing up. I got down on my knees. It cracks when I do that.
+
+> **BLOCK LETTERS:** *WHO PUT GAS IN IT*
+
+And there was a place farther down where he had stopped and started.
+
+> **BLOCK LETTERS:** *I SAW THE SIGNS. I SAW ABOUT FORTY. I'D GO TO ONE OF MY SPOTS AND THERE YOU'D BE. I KEPT WAITING FOR THE FLASHLIGHT. I STOOD ACROSS THE STREET FOR 11 NIGHTS. I SAW ALL THOSE PEOPLE GO IN. I THOUGHT WELL NOW THERE'S NO ROOM.*
+
+> **BLOCK LETTERS:** *THEN I SAW A GUY COME OUT AND SWEEP THE STEP. AND HE LEFT ONE SIDE OF THE DOOR OPEN ABOUT AN INCH. ON THE SIDE AWAY FROM THE WIND.*
+
+> **BLOCK LETTERS:** *SOMEBODY READ PAGE 19.*
+
+---
+
+[Chapter eight: Storage for winter](chapter-08-storage-for-winter.md) · [Chapter ten: Troubleshooting](chapter-10-troubleshooting.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-10-troubleshooting.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/chapter-10-troubleshooting.md
+================================================================================
+
+# Chapter ten: Troubleshooting
+
+His name is Ray. I may say so now. He told us at breakfast. He stood up to do it and he took off his hat.
+
+"I guess you already knew that" he said.
+
+"Knew what?" said the Pencil.
+
+---
+
+I got my ninety days. I got them extended. Then there was a hearing before the Board of the Eastside Branch and it was held in the reading room because there was not another place that was big enough.
+
+I had thought that I would say a few words. I had them on a card. I did not get to use them because there was a line. The boy who had been the first one got up and he had on a tie. He said "I'm not him." Everybody laughed. He said "I mean I'm not him but it's because of him that I've got feet."
+
+The woman with the eye patch brought Captain.
+
+They did not give me everything that I asked for. I do not want you to think that it all came right. There is a rule now that says that when it is under twenty degrees then the Eastside Branch is open all night. It is under twenty degrees for about nineteen nights out of the year. I asked them where they thought that people would be on the other three hundred and forty-six. There was a silence. One of them wrote that down.
+
+The orange signs are still up. We go to those meetings. The Purple sits in the front. She does not say anything. She brings her knitting and she looks at them.
+
+---
+
+Now there is the matter of the book.
+
+It was full. They had got to the last page by Christmas. There was not a margin in the thing that you could have got a hair into. It had come loose from its boards. The man on the cover had lost most of his plaid pants. I had it on my desk and I had my stamp out because it was March again and I had come around to 621.4 on my knees with my cart.
+
+I was thinking about it. I had my hand on the ink.
+
+"Can I check that out?" said Ray.
+
+He had come up to the desk in his clean shirt. He was working by then. He does repairs for the branch. He sits down to do it. He can fix anything that you can bring to a chair. The van is in the Pencil's driveway and there is a cord that runs out to it from the kitchen window. He eats in the house. He has not yet slept in the house. The Pencil has told him that there is a room and he has told him one time and he has not told him again. He leaves the light on in it.
+
+"It's a reference copy" I said. I could not think what else to say.
+
+"It's got a pocket" said Ray. "It's got a slip."
+
+He was right. It had never been withdrawn. I had never stamped it.
+
+"You'll need a card" I said.
+
+I got out the form. I had it turned around to him with the pen before I saw what was on it. It has the name at the top. And under the name there is a line. I had handed that form across that desk for nineteen years. I must have done it nine thousand times. *Permanent address (proof required).*
+
+He had already seen it. He had put the pen down. He was looking off at the globe with a sort of a pleasant expression.
+
+"That's all right" said Ray. "I only wanted to show it to somebody. I could show her here."
+
+I looked at that line.
+
+I turned the form back around. I took the cap off of my own pen. I wrote it in and it is my best lettering and you can go and look at it if you do not believe me. It is on file.
+
+*Eastside Branch. The chair by Engines.*
+
+"I'm the proof" I said.
+
+---
+
+I have the slip here. It says June 11 1991. And under that it says March 16 and there is my initial.
+
+He had it for the three weeks. He took it to Dayton. He drove it there in a blue Ford with a fish on the back.
+
+I would like to be able to tell you what was said. I was not there and he does not talk a great deal. I know that he parked in front of a house with a basketball hoop. I know that there was a man standing on the lawn with a whistle around his neck and that he came down to the curb and put out his hand. I know that there was a little girl nine and a half years old and that she did not run. She walked. She went around that van one time with her hands behind her back like someone who was thinking of buying it.
+
+He opened up the side. She looked in.
+
+"You said it was yellow" said Josie.
+
+"It is yellow."
+
+"You said that it wasn't a *loud* one." She had climbed up. She was looking at the shelf with her nose about an inch away from it. She looked at the rail. She looked at each of the horses and at the place at the end where there was nothing. "What goes there?"
+
+"That's if you get a trophy" said Ray.
+
+She thought about it. She had something on a string around her neck and she took it off over her head. It was a plastic whistle.
+
+She put it there. She stood back.
+
+"Is there really a tree?" she said.
+
+---
+
+He brought it back on the day that it was due. He is the only one of them who has never paid me a fine.
+
+I looked it over. I always do. I look for tears and jam. There is a sheet in the back that is only a chart. It is the troubleshooting chart. It is where they put down what might be the matter and what probably caused it and what you ought to do. It had been the one page that nobody had written on. There were three columns and they were all printed and there had not been room.
+
+He had pasted a clean piece of paper over it. It was cut from a grocery bag. He had ruled it.
+
+I will give it to you just as it is.
+
+**TROUBLE:** *WON'T START.*
+**LIKELY CAUSE:** *BEEN SITTING.*
+**WHAT TO DO:** *GO SLOW. MOVE THE SEAT.*
+
+**TROUBLE:** *RUNS BUT NO POWER.*
+**LIKELY CAUSE:** *CAN'T GET AIR. MIGHT NOT KNOW IT.*
+**WHAT TO DO:** *GET HER A DOOR.*
+
+**TROUBLE:** *SAYS "I'M GOOD."*
+**LIKELY CAUSE:** *EMPTY.*
+**WHAT TO DO:** *EGGS. DON'T TILT YOUR HEAD.*
+
+**TROUBLE:** *COLD.*
+**LIKELY CAUSE:** *SOMEBODY'S GOT THE KEY AND WON'T OPEN UP.*
+**WHAT TO DO:** *GO TO THE MEETING. ALL OF YOU. TILL THEN LEAVE IT CRACKED AN INCH ON THE SIDE AWAY FROM THE WIND.*
+
+**TROUBLE:** *TOLD YOU NOT TO LOOK FOR HIM.*
+**LIKELY CAUSE:** *MEANS IT.*
+**WHAT TO DO:** *DON'T LOOK. BE EASY TO FIND.*
+
+**TROUBLE:** *NO SPARK.*
+**LIKELY CAUSE:** *TOO FAR APART. OR TOO CLOSE.*
+**WHAT TO DO:** *.030.*
+
+And there was something at the bottom. It was not his. It was in orange crayon and it went uphill.
+
+*my dad fixt this book. it had to much space in it.*
+
+---
+
+There is a rule about weeding. It is a sound rule. If a book has not gone out in ten years then nobody wants it.
+
+I have changed how I do it. I still get down there with my cart in March. But I do not start with the stamp now. I take each one of them down and I open it up and I look along the edges. You would be surprised. There was a *Beekeeping* with a pressed flower. There was a *Learn to Swim at Any Age* and somebody had written on the title page in a very shaky hand *I did it Harold.*
+
+I put them back.
+
+I took down my sign. I had it up for nineteen years. I lettered a new one and it took me most of a Sunday on the balcony. It turns out that you get the sun out there in the afternoon. I had on her raincoat because there was some wind.
+
+It is over the desk. It has a picture of a book and he looks very well.
+
+*PLEASE WRITE IN PENCIL* it says *SO THAT THERE IS ROOM FOR THE NEXT PERSON.*
+
+And I bought another one. I found it at a church sale. It is the same one. It has the man in the plaid pants and he has got all of his pants. It is as clean as the day that it was printed. I put it on the bottom shelf at 621.4 with the spine facing in.
+
+I opened it to page 14 before I did. I drew a line through the number.
+
+*This is wrong* I put. *It is .030.*
+
+I sat there on the floor for a minute with my back against *Hydraulics.* The light was good. You could hear somebody's page turn. I thought about who it would be.
+
+*Good morning* I wrote. *There is coffee behind the atlases.*
+
+---
+
+*The end.*
+
+[Chapter nine: Reassembly](chapter-09-reassembly.md) · [Back to the front of the book](README.md)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-table-that-wouldnt-go-out-the-door/README.md
