@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 10:27 AM · <a name="i-was-going-to-call-you-when-i-could-afford-my-number-again-index-a"></a>[I Was Going to Call You When I Could Afford My Number Again](i-was-going-to-call-you-when-i-could-afford-my-number-again.md#i-was-going-to-call-you-when-i-could-afford-my-number-again-index-b)
+
+A phone company can replace a line. Who can replace the possibility that somebody you lost touch with years ago will reach you on the first night they finally decide to try?
+
 ### 10:26 AM · <a name="can-the-person-with-the-mop-afford-to-hear-your-confession-index-a"></a>[Can the Person With the Mop Afford to Hear Your Confession?](can-the-person-with-the-mop-afford-to-hear-your-confession.md#can-the-person-with-the-mop-afford-to-hear-your-confession-index-b)
 
 There’s another clock running when a person in authority finally starts to talk about the damage they did. I want to follow the listener all the way to the end of the shift.
