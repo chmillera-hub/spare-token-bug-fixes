@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and sixty-fifth batch on four more Gemini essays:
+
+- **You need three hands for a splint:** what nobody can pack for a bunker.
+- **I think you got robbed:** where to begin with a man who's angry that somebody else might be fed.
+- **Love will show you that a sentence is cruel and a name will show you who could stop it:** a swap in three steps.
+- **It isn't quite done yet and you may be the one to finish it:** what a kind page can and can't do.
+
 ## The three hundred and sixty-fourth batch on four more Gemini essays:
 
 - **It's a warm wall:** you can stop somebody completely and never once despise him.
