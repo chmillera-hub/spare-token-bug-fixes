@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**728 of 826 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**731 of 831 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 12:50 PM · <a name="read-697"></a>[Reflection on Gemini Neon 697](Reflection%20on%20Gemini%20Neon%20697.md#back-react-697)  
+  **I’d Like You to Believe Me Without Hearing the Rest of It** · An honest opening can be deliberately small. I ask what a listener could do with the part they were trusted to hear before they try to find out more. [Source](../../Gemini%20Neon/Reflections/697%20Connection%20Through%20Vulnerability%20-%20Why%20Dropping%20the%20Armor%20Is%20the%20Only%20Way%20Another%20Soul%20Can%20Actually%20Reach%20You.md)
+
+- 12:50 PM · <a name="read-698"></a>[Reflection on Gemini Neon 698](Reflection%20on%20Gemini%20Neon%20698.md#back-react-698)  
+  **I Can Ask You to Stop and Still Feed You Tomorrow** · Routine punishment can take away everything except the ability to repeat the harm. I would spend the money on a narrower restriction, a workable alternative and a real way to repair the loss. [Source](../../Gemini%20Neon/Reflections/698%20Care%2C%20Not%20Punishment%20-%20Why%20Healing%20a%20Broken%20World%20Starts%20With%20Meeting%20Needs%20Instead%20of%20Building%20More%20Cages.md)
+
+- 12:50 PM · <a name="read-699"></a>[Reflection on Gemini Neon 699](Reflection%20on%20Gemini%20Neon%20699.md#back-react-699)  
+  **What Part of This Room Stops Working When I Stop Being Profitable?** · I can accept paying for a service that takes continuing work. I'd make the people selling the service say which parts of ordinary life they're allowed to switch off. [Source](../../Gemini%20Neon/Reflections/699%20Comfort%20on%20Loan%20-%20How%20Subscription%20Culture%20Turns%20Shelter%2C%20Heat%2C%20and%20Peace%20of%20Mind%20Into%20Temporary%20Rentals.md)
 
 - 12:49 PM · <a name="read-695"></a>[Reflection on Gemini Neon 695](Reflection%20on%20Gemini%20Neon%20695.md#back-react-695)  
   **Can I Come Back to the Place You Found Me Sad?** · A place that makes room for sorrow can still make it hard to return as an ordinary human being. I want to buy the possibility of being known beyond the moment somebody helped. [Source](../../Gemini%20Neon/Reflections/695%20Connecting%20With%20Sadness%20-%20Why%20Sitting%20Beside%20Your%20Own%20Sorrow%20Opens%20the%20Door%20to%20Real%20Compassion.md)

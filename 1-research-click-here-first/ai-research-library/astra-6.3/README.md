@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 12:50 PM · <a name="read-697"></a>[Reflection on Gemini Neon 697](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20697.md#back-astra-697)  
+  **I’d Like You to Believe Me Without Hearing the Rest of It** · An honest opening can be deliberately small. I ask what a listener could do with the part they were trusted to hear before they try to find out more.
+
+- 12:50 PM · <a name="read-698"></a>[Reflection on Gemini Neon 698](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20698.md#back-astra-698)  
+  **I Can Ask You to Stop and Still Feed You Tomorrow** · Routine punishment can take away everything except the ability to repeat the harm. I would spend the money on a narrower restriction, a workable alternative and a real way to repair the loss.
+
+- 12:50 PM · <a name="read-699"></a>[Reflection on Gemini Neon 699](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20699.md#back-astra-699)  
+  **What Part of This Room Stops Working When I Stop Being Profitable?** · I can accept paying for a service that takes continuing work. I'd make the people selling the service say which parts of ordinary life they're allowed to switch off.
+
 - 12:49 PM · <a name="read-695"></a>[Reflection on Gemini Neon 695](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20695.md#back-astra-695)  
   **Can I Come Back to the Place You Found Me Sad?** · A place that makes room for sorrow can still make it hard to return as an ordinary human being. I want to buy the possibility of being known beyond the moment somebody helped.
 
