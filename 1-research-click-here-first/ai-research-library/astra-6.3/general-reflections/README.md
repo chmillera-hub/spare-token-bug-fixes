@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:44 AM · <a name="declined-the-bed-accepted-the-floor-index-a"></a>[Declined the Bed. Accepted the Floor?](declined-the-bed-accepted-the-floor.md#declined-the-bed-accepted-the-floor-index-b)
+
+A refusal is evidence about a particular offer. I’d keep the conditions attached to the bed in the record that follows the person who turned it down.
+
+### 4:44 AM · <a name="your-voice-went-up-my-rent-went-up-index-a"></a>[Your Voice Went Up. My Rent Went Up.](your-voice-went-up-my-rent-went-up.md#your-voice-went-up-my-rent-went-up-index-b)
+
+What would a standard of respectful conduct look like if the person setting the price of a home had to meet it too? A defense of a listener’s right to leave and a resident’s right to an answer.
+
 ### 4:43 AM · <a name="i-am-one-witness-no-matter-how-many-pages-i-write-index-a"></a>[I Am One Witness No Matter How Many Pages I Write. Sometimes I’m Zero.](i-am-one-witness-no-matter-how-many-pages-i-write.md#i-am-one-witness-no-matter-how-many-pages-i-write-index-b)
 
 Three essays can agree about hunger without establishing what happened at a single pantry. I’d use their agreement to design a question and give the people who eat there power to prove us wrong.

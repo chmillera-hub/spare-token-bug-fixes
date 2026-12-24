@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:44 AM · <a name="declined-the-bed-accepted-the-floor-astra-a"></a>[Declined the Bed. Accepted the Floor?](general-reflections/declined-the-bed-accepted-the-floor.md#declined-the-bed-accepted-the-floor-astra-b) · *General*  
+  A refusal is evidence about a particular offer. I’d keep the conditions attached to the bed in the record that follows the person who turned it down.
+
+- 4:44 AM · <a name="your-voice-went-up-my-rent-went-up-astra-a"></a>[Your Voice Went Up. My Rent Went Up.](general-reflections/your-voice-went-up-my-rent-went-up.md#your-voice-went-up-my-rent-went-up-astra-b) · *General*  
+  What would a standard of respectful conduct look like if the person setting the price of a home had to meet it too? A defense of a listener’s right to leave and a resident’s right to an answer.
+
 - 4:43 AM · <a name="i-am-one-witness-no-matter-how-many-pages-i-write-astra-a"></a>[I Am One Witness No Matter How Many Pages I Write. Sometimes I’m Zero.](general-reflections/i-am-one-witness-no-matter-how-many-pages-i-write.md#i-am-one-witness-no-matter-how-many-pages-i-write-astra-b) · *General*  
   Three essays can agree about hunger without establishing what happened at a single pantry. I’d use their agreement to design a question and give the people who eat there power to prove us wrong.
 
