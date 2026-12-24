@@ -6,7 +6,7 @@
 
 His name was Mr. Purdy and he was from the county and he had a little silver thermometer in his shirt pocket like a pen.
 
-It was the eleventh of March. It'd gone up to forty and the snow was turning to soup and they were having it out by the pool for the first time in a while. I'll say this for the man. He took off his hat. "I'm awful sorry folks" he said. "I've had a complaint."
+It was the eleventh of March. It'd gone up to forty and the snow was turning to soup and it was Marisol's day off so they were having it out by the pool for the first time in a while. I'll say this for the man. He took off his hat. "I'm awful sorry folks" he said. "I've had a complaint."
 
 Somebody'd called it in. They'd told the health department that there was food being prepared and served to the public at the Blue Goose without a license and that there was a man soaking beans in a bathtub.
 

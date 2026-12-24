@@ -28,5 +28,9 @@ It's told by Fern Tackett who's the night clerk. She used to take down what peop
 - [Boggs and Reece](the-supper-clause-18-boggs-and-reece.md)
 - [The Inspector](the-supper-clause-19-no-exceptions.md)
 - [A Place With Nothing on the Walls](the-supper-clause-20-a-place-with-nothing-on-the-walls.md)
+- [Piper](the-supper-clause-21-piper.md)
+- [The Waiting Room](the-supper-clause-22-the-waiting-room.md)
+- [Ruthanne](the-supper-clause-23-ruthanne.md)
+- [The Day After](the-supper-clause-24-the-day-after.md)
 
 *The Blue Goose is made up and so's everybody in it and so's the will. It's so that in a good many places people pay more to live by the week in a motel than they'd pay for an apartment because they haven't got the deposit or there's an eviction on their record. I know that and I didn't look it up.*

@@ -6,13 +6,13 @@
 
 The next night there was no Wade.
 
-It was ten past five and then it was half past. They'd got the food. There'd been some talk with Mr. Purdy on the bumper and it had turned out that if somebody was to cook it in the kitchen of the Lutheran church which has got a three-basin sink then it was legal as church mice and so Bobby had been over there since noon and it was split pea. It was all laid out. There was the empty chair with the napkin on it.
+It was half past six and then it was ten to seven and he was always there by six. They'd got the food. There'd been some talk with Mr. Purdy on the bumper and it had turned out that if somebody was to cook it in the kitchen of the Lutheran church which has got a three-basin sink then it was legal as church mice and so Bobby had been over there since noon and it was split pea. It was all up on the truck and ready to go over to the plant. There was the empty chair with the napkin on it.
 
 They hadn't talked about him. I'd noticed it all day. They'd talked about the sink.
 
 "What time is it?" said Denton.
 
-"It's twenty to six."
+"It's seven."
 
 You could see it start to go around. I'd thought of it at about four in the morning and I'd wondered who'd be the next one. *He's going to sit there with you and count.* It says so. I'd typed it.
 
@@ -44,7 +44,7 @@ There was somebody's fork going around and around on the wood.
 
 I got the address from Abel. It was forty miles.
 
-It's one of those glass buildings down by the river. It has a fountain and it's got a man at a desk in the lobby with a wire in his ear. I don't think that he'd ever had a flatbed pull up under the awning before. It was ten to eight. They'd had to go around by the plant and get Marisol and she'd told the line boss that it was the egg again.
+It's one of those glass buildings down by the river. It has a fountain and it's got a man at a desk in the lobby with a wire in his ear. I don't think that he'd ever had a flatbed pull up under the awning before. It was ten past eight. They'd had to go around by the plant and get Marisol and she'd told the line boss that it was the egg again.
 
 "Can I help you?" said the man at the desk.
 
@@ -66,7 +66,7 @@ He opened it.
 
 He was in his undershirt and his good trousers. He hadn't shaved. He looked at them all standing there in that hallway. There was a closet door with a horse on it. There was somebody lying on the floor.
 
-"It's five minutes past eight" said Lucille. "You weren't there. It doesn't count if you aren't there. Did you know that?"
+"It's twenty-five minutes to nine" said Lucille. "You weren't there. It doesn't count if you aren't there. Did you know that?"
 
 I watched it hit him. Mr. Whitlock had been right as he generally was. His whole face just fell open. "Oh my God" said Wade. "I didn't. I wasn't trying to. I thought that I'd just stay out of your *way.* I didn't even think of it." And there wasn't a mark on his neck. It was as clean as a plate.
 
@@ -113,3 +113,5 @@ He counted. He did it with his finger. He got around to the end of it and he'd s
 [Back to The Inspector](the-supper-clause-19-no-exceptions.md)
 
 [The front of the book](README.md)
+
+[On to Piper](the-supper-clause-21-piper.md)
