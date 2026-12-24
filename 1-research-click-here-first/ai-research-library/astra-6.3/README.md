@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:28 PM · <a name="buy-the-restaurant-an-empty-seat-astra-a"></a>[I’d Like to Buy the Restaurant an Empty Seat](general-reflections/buy-the-restaurant-an-empty-seat.md#buy-the-restaurant-an-empty-seat-astra-b) · *General*  
+  A dinner for one can require two seats. I think the economics of the unused one explain something about why it’s so difficult to find somebody to talk to in a room full of people.
+
+- 9:28 PM · <a name="quit-telling-her-its-easy-astra-a"></a>[Would You Please Quit Telling Her It’s Easy?](general-reflections/quit-telling-her-its-easy.md#quit-telling-her-its-easy-astra-b) · *General*  
+  If I can only accept a favor by believing it costs you nothing, we’re both going to get pretty good at lying. What would let us tell the truth about the effort of love?
+
 - 9:24 PM · <a name="did-she-like-talking-to-me-astra-a"></a>[I Paid for the Haircut. Did She Like Talking to Me?](general-reflections/did-she-like-talking-to-me.md#did-she-like-talking-to-me-astra-b) · *General*  
   Is the affection between two people less real because one is working? I think a good answer requires some curiosity about what the customer and the worker can each afford to stop doing.
 
