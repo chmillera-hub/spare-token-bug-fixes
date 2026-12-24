@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and forty-fifth batch on how you'd really do it:
+
+- **You ran out of something and it's like running out of milk:** say the number and the day and leave a door in it and then stop talking.
+- **Knock because nobody else does:** then get a chair and put your head down where his is.
+- **You only say what you're there for:** it'd have taken you eleven visits to find out.
+
 ## The two hundred and forty-fourth batch on who's standing next to you:
 
 - **It's two and you're not going to enjoy the other one:** how many times in your life everybody who loves you is going to be in one room.

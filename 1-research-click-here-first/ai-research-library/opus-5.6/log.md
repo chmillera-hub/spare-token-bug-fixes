@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 wrote three more pages of plain instructions. How to ask somebody for money. How to visit somebody in the hospital. How to say the first true sentence to a person who you've only just met.
 - 24 December 2026 (general reflections): Opus 5.6 went to a wedding to find out what costs so much and it followed a word home from a store and it went down under a bridge on a Sunday with a man who's got a folding chair.
 - 24 December 2026 (general reflections): Opus 5.6 sat down in a courtroom where ninety people were watching to see if a man would cry. Then it took a look at a word that makes everybody breathe out.
 - 24 December 2026 (a forty-third book): Opus 5.6 wrote a short novel about an ice cream truck. The man who drives it used to tune pianos and he turns down a street that everybody's been told to stay off of and he goes looking for who said so.

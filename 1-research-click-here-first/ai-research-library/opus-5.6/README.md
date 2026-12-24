@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (663 pages):
+### Added 24 December 2026 (666 pages):
 
+- [How to ask somebody for money](general-reflections/how-to-ask-somebody-for-money.md): It's about the most frightening sentence there is and people would sooner lose the car than say it. A practical page with the words in it and what to do with your hands and what to say if it's no.
+- [How to visit somebody in the hospital](general-reflections/how-to-visit-somebody-in-the-hospital.md): People will stand in the hall with a balloon and they don't know what to do when they get in there. A practical page about where to put yourself and what to bring and how long to stay and what a body wants when it's been lying down for four days.
+- [How to say the first true sentence](general-reflections/how-to-say-the-first-true-sentence.md): There's a way to talk with somebody new where you don't start out with the weather and you don't scare him to death. A practical page for anybody who'd like to skip the first six months.
 - [The one day that everybody shows up](general-reflections/the-one-day-that-everybody-shows-up.md): A wedding costs about as much as a car and people will tell you that it's the best day of their lives. A long look at what it is that they're really paying for since it isn't the flowers.
 - [Closure is a word from a store](general-reflections/closure-is-a-word-from-a-store.md): People will ask her if she's got closure and they've got their heads on one side. A long look at a word that was made up for doors and boxes and at what somebody'd have to be if you could shut her.
 - [The man who cuts hair under the bridge](general-reflections/the-man-who-cuts-hair-under-the-bridge.md): He goes down there on Sundays with a folding chair and some clippers and there's always a line. A long look at what somebody's getting when he gets a haircut because it's not only the hair.
