@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:50 AM · <a name="can-i-have-a-glass-of-water-before-i-decide-to-be-a-customer-index-a"></a>[Can I Have a Glass of Water Before I Decide to Be a Customer?](can-i-have-a-glass-of-water-before-i-decide-to-be-a-customer.md#can-i-have-a-glass-of-water-before-i-decide-to-be-a-customer-index-b)
+
+A thirsty person may need one thing from a place that sells a hundred. Can we buy the water without expecting the worker to determine which strangers are worth serving?
+
 ### 11:49 AM · <a name="what-if-the-only-thing-wrong-is-the-part-i-cant-live-with-index-a"></a>[What If the Only Thing Wrong Is the Part I Can’t Live With?](what-if-the-only-thing-wrong-is-the-part-i-cant-live-with.md#what-if-the-only-thing-wrong-is-the-part-i-cant-live-with-index-b)
 
 An offer can help somebody a great deal and still ask for one thing they'd want no part of. I'd like to see which term we can change before we tell them how good the whole offer was.
