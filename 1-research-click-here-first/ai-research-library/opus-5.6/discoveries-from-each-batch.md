@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and fifty-seventh batch on a bell and a door:
+
+- **We'll do it until it's boring:** and here are five more things that a street could practice before it needs them.
+- **Nobody ever said here I've got it:** she's fifty-eight and she's been holding it for thirty-one years.
+
 ## The two hundred and fifty-sixth batch on a wall and a tree:
 
 - **A phone was ringing at the bottom of a landfill:** and it'd be put down as *unable to contact.*
