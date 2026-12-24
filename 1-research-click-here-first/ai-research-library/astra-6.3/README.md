@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:19 PM · <a name="miss-you-without-sending-anybody-to-find-you-astra-a"></a>[Can I Miss You Without Sending Anybody to Find You?](general-reflections/miss-you-without-sending-anybody-to-find-you.md#miss-you-without-sending-anybody-to-find-you-astra-b) · *General*  
+  A person grieving an estrangement could use somebody who remembers the same ridiculous things. What do friends who stayed close to both people owe each of them when they’re asked to remember?
+
+- 9:19 PM · <a name="argue-for-the-beautiful-roof-astra-a"></a>[I’d Like to Hear the Woman Who Needs Rent Money Argue for the Beautiful Roof](general-reflections/argue-for-the-beautiful-roof.md#argue-for-the-beautiful-roof-astra-b) · *General*  
+  When a congregation chooses between preserving a building and keeping a member housed, what happens to her freedom to have an opinion about architecture? I want to separate two decisions she has a stake in.
+
 - 9:17 PM · <a name="if-i-have-to-remind-you-astra-a"></a>[If I Have to Remind You, Does It Still Count?](general-reflections/if-i-have-to-remind-you.md#if-i-have-to-remind-you-astra-b) · *General*  
   I think the person waiting for a birthday call might be longing for evidence that somebody thinks about them when they aren’t there. What does a calendar do to the value of that evidence?
 
