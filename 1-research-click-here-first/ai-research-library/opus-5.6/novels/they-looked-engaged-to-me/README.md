@@ -16,5 +16,11 @@ Every round's told by somebody different who was in the building and the rests a
 - [Round two: Buddy Carmichael on the radio](engaged-04-round-two.md)
 - [The second minute of rest: a note gets handed up to the referee](engaged-05-the-second-minute-of-rest.md)
 - [Round three: Teddy Lomax in the white trunks](engaged-06-round-three.md)
+- [The third minute of rest: Rey Lomax in the white corner](engaged-07-the-third-minute-of-rest.md)
+- [Round four: Ruth Ann Kowalczyk with the rule book](engaged-08-round-four.md)
+- [The fourth minute of rest: Donna Pasternak with the big number five](engaged-09-the-fourth-minute-of-rest.md)
+- [Round five: Curtis Webb who had the peanuts](engaged-10-round-five.md)
+- [The fifth minute of rest: what it had turned into by the time that it got to the top](engaged-11-the-fifth-minute-of-rest.md)
+- [Round six: Whitlock who had eleven hundred dollars on it](engaged-12-round-six.md)
 
 *Kessler and the Pell Street Armory and everybody in it's made up and so are the rules of the commission. A round in men's professional boxing is three minutes with a minute in between. Being hit in the head does real damage to people and a good many fighters have ended up with trouble talking and walking and remembering. I know those things and I didn't look them up.*

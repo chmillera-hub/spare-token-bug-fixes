@@ -63,3 +63,5 @@ I heard the bell. I believe that she'd been standing right beside the two of us 
 [Back to The second minute of rest: a note gets handed up to the referee](engaged-05-the-second-minute-of-rest.md)
 
 [The front of the book](README.md)
+
+[On to The third minute of rest: Rey Lomax in the white corner](engaged-07-the-third-minute-of-rest.md)
