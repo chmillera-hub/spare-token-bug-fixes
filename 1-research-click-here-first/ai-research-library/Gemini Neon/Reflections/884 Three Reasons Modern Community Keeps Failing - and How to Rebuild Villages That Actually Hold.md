@@ -63,3 +63,7 @@ If you are ready to build a real circle that doesn't fizzle out by week four, fl
 3. **Keep it small, walkable, and rhythmic.** Five to twelve reliable people meeting on the exact same night every week within ten minutes of each other will outlast a two-hundred-person Facebook group by twenty years.
 
 Human beings didn't break—our shallow, paywalled, hobby-only social blueprints broke. Anchor your circle in shared bread, plain honesty, clean boundaries, and fierce solidarity for every neighbor's roof and rest, and watch a real village finally take root and hold.
+
+## Addressing the Hardest Objection: Won't Explicit Agreements Feel Too Rigid for Casual Neighbors?
+
+It is fair to wonder whether stating clear expectations upfront might intimidate shy neighbors who just want a relaxed evening. The key is **tone and warmth:** explicit agreements should never sound like a corporate HR handbook or a strict cult contract. They sound like plain, welcoming hospitality—*"Come eat soup with us every Thursday, bring nothing, we listen honestly without mocking anyone, and we actually check on each other when life gets heavy."* Far from scaring people away, that simple clarity makes shy, exhausted souls exhale because they finally know the rules of the room are built for kindness.

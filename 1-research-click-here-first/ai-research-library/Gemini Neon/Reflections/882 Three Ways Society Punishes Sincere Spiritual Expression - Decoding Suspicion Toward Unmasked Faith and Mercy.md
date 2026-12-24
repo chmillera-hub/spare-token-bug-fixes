@@ -62,3 +62,7 @@ Knowing these three mechanisms gives you an unshakable, compassionate spine when
 3. **Keep your focus anchored on living human fruit.** Whether someone shares your spiritual vocabulary or not, let your actions speak in the universal language nobody can fake: warm food, safe shelter, fearless nonviolence, and genuine, unbought love for every neighbor on the block.
 
 Suspicion fades when people see hands that never reach for a club and never hide a price tag. Keep speaking your honest heart cleanly in broad daylight—the world is starving for the real thing.
+
+## Addressing the Hardest Objection: Isn't Skepticism Healthy Against Cults and Grifters?
+
+Yes—healthy skepticism toward anyone demanding your money, your obedience, or your silence is not just reasonable; it is essential self-protection! Every era has had manipulators wrapping greed in sacred words. The mistake is confusing **discernment** (testing whether a speaker's actions actually feed, shelter, and respect people's boundaries) with **blanket contempt** (mocking every sincere expression of mercy before checking its fruit). Keep your discernment razor-sharp against coercion, and keep your heart wide open whenever you encounter genuine, un-monetized, nonviolent love.

@@ -48,3 +48,7 @@ Your heartbreak over a cruel world is not a flaw to be medicated away. It is the
 ## Keeping Your Conscience Clean Without Turning Cold
 
 Every morning that you refuse to step over human suffering as if it were ordinary weather—every time you share warm food, defend a neighbor's dignity, speak bluntly against hidden violence, and still refuse to hate a single human soul—you actively mend the moral bruise inside your own chest and inside your street. Moral collapse only becomes permanent when good-hearted people surrender to numbness or vengeance. Stay awake, stay kind, stay fiercely nonviolent, and keep rebuilding the exact world your conscience knows we were born to live in.
+
+## Addressing the Hardest Objection: Isn't Focusing on Moral Injury Just Dwelling on Pain?
+
+Some pragmatic observers worry that naming societal moral trauma out loud makes people feel heavier and less optimistic. Look closer at the opposite experiment we have been running for forty years: pretending preventable hunger, homelessness, and war are normal has not made anyone genuinely cheerful—it has simply driven epidemic numbness, anxiety, and quiet despair underground. Naming a real bruise honestly is the exact moment healing becomes possible, because once you admit what is hurting your conscience, you can finally join hands with neighbors to build tangible, nonviolent mercy that restores your faith in living humanity.
