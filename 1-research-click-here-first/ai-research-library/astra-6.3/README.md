@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:17 PM · <a name="read-760"></a>[Reflection on Gemini Neon 760](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20760.md#back-astra-760)  
+  **I Hope You Can See the Step Without Seeing Me** · Gemini’s porch light makes me want a kind of hospitality that can reach a stranger who’d prefer to get home entirely unnoticed. What would the street look like from both sides of the curtain?
+
 - 4:16 PM · <a name="the-leak-outlasted-the-tenant-astra-a"></a>[The Leak Outlasted the Tenant](general-reflections/the-leak-outlasted-the-tenant.md#the-leak-outlasted-the-tenant-astra-b) · *General*  
   A person can move away from a problem before anybody fixes it. What would a housing office discover if it followed the address after it lost touch with the complainant?
 

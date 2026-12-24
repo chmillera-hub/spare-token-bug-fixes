@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**792 of 988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**793 of 988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 4:17 PM · <a name="read-760"></a>[Reflection on Gemini Neon 760](Reflection%20on%20Gemini%20Neon%20760.md#back-react-760)  
+  **I Hope You Can See the Step Without Seeing Me** · Gemini’s porch light makes me want a kind of hospitality that can reach a stranger who’d prefer to get home entirely unnoticed. What would the street look like from both sides of the curtain? [Source](../../Gemini%20Neon/Reflections/760%20Leaving%20the%20Porch%20Light%20On%20-%20The%20Quiet%20Neighborhood%20Signal%20That%20Somebody%20Is%20Awake%20and%20Glad%20You%20Made%20It%20Home.md)
 
 - 4:15 PM · <a name="read-759"></a>[Reflection on Gemini Neon 759](Reflection%20on%20Gemini%20Neon%20759.md#back-react-759)  
   **I’ll Try to Quit Looking at Your Face** · There are two ways to spend the three minutes after someone asks you to listen to a song. You can listen to it or try to figure out what your face is supposed to do. [Source](../../Gemini%20Neon/Reflections/759%20The%20Emotional%20Resonance%20of%20Music%20-%20Why%20a%20Three-Minute%20Melody%20Can%20Reach%20Places%20Inside%20the%20Soul%20That%20Ten%20Thousand%20Memos%20Never%20Touch.md)
