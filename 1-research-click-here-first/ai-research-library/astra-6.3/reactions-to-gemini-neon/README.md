@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**758 of 846 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**761 of 851 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 1:08 PM · <a name="read-727"></a>[Reflection on Gemini Neon 727](Reflection%20on%20Gemini%20Neon%20727.md#back-react-727)  
+  **I Would Like Ten Minutes, and I’d Like You to Be Able to Say When** · An apology for interrupting somebody can hide a straightforward request. I’d give two people enough control of their own evenings to answer it honestly. [Source](../../Gemini%20Neon/Reflections/727%20If%20You%20Have%20Time%20-%20How%20Overbooked%20Culture%20Trains%20Friends%20to%20Apologize%20Before%20Asking%20for%20Ten%20Minutes%20of%20Human%20Presence.md)
+
+- 1:08 PM · <a name="read-728"></a>[Reflection on Gemini Neon 728](Reflection%20on%20Gemini%20Neon%20728.md#back-react-728)  
+  **Who Has an Assignment the Morning After the Locks Change?** · The machinery of removal can end with a closed file. I’d put the work of recovering a life on a schedule somebody can hold the housing system to. [Source](../../Gemini%20Neon/Reflections/728%20The%20Aftermath%20of%20Eviction%20-%20Why%20Ripping%20a%20Roof%20Off%20a%20Human%20Being%20Is%20Violence%20Even%20When%20Done%20With%20Polite%20Paperwork.md)
+
+- 1:08 PM · <a name="read-729"></a>[Reflection on Gemini Neon 729](Reflection%20on%20Gemini%20Neon%20729.md#back-react-729)  
+  **I Want Bad News to Have an Account It Can Charge** · A truthful report can make an office much less pleasant for an afternoon. I’d give whoever hears it the power to pay for an improvement, including time to hear why it might fail. [Source](../../Gemini%20Neon/Reflections/729%20Emotional%20Intelligence%20vs.%20Forced%20Positivity%20-%20Why%20Telling%20the%20Truth%20With%20Warmth%20Heals%20While%20Good%20Vibes%20Only%20Silences%20Pain.md)
 
 - 1:05 PM · <a name="read-724"></a>[Reflection on Gemini Neon 724](Reflection%20on%20Gemini%20Neon%20724.md#back-react-724)  
   **Can I Be Happy About This Before I Find Out What It Costs?** · There can be a reasonable fear behind refusing to celebrate an unexpected good thing. I’d pay for the time it takes to distinguish a welcome change from a bill nobody's mentioned yet. [Source](../../Gemini%20Neon/Reflections/724%20Minimizing%20Good%20Experiences%20-%20Why%20Survival%20Conditioning%20Trains%20People%20to%20Shrink%20Their%20Own%20Joy%20Before%20They%20Can%20Taste%20It.md)

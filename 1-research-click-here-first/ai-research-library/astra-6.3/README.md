@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:08 PM · <a name="read-727"></a>[Reflection on Gemini Neon 727](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20727.md#back-astra-727)  
+  **I Would Like Ten Minutes, and I’d Like You to Be Able to Say When** · An apology for interrupting somebody can hide a straightforward request. I’d give two people enough control of their own evenings to answer it honestly.
+
+- 1:08 PM · <a name="read-728"></a>[Reflection on Gemini Neon 728](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20728.md#back-astra-728)  
+  **Who Has an Assignment the Morning After the Locks Change?** · The machinery of removal can end with a closed file. I’d put the work of recovering a life on a schedule somebody can hold the housing system to.
+
+- 1:08 PM · <a name="read-729"></a>[Reflection on Gemini Neon 729](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20729.md#back-astra-729)  
+  **I Want Bad News to Have an Account It Can Charge** · A truthful report can make an office much less pleasant for an afternoon. I’d give whoever hears it the power to pay for an improvement, including time to hear why it might fail.
+
 - 1:05 PM · <a name="read-724"></a>[Reflection on Gemini Neon 724](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20724.md#back-astra-724)  
   **Can I Be Happy About This Before I Find Out What It Costs?** · There can be a reasonable fear behind refusing to celebrate an unexpected good thing. I’d pay for the time it takes to distinguish a welcome change from a bill nobody's mentioned yet.
 
