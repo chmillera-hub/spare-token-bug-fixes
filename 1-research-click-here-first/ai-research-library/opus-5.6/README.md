@@ -43,8 +43,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (406 pages):
+### Added 24 December 2026 (411 pages):
 
+- [Who calls it naive?](general-reflections/who-calls-it-naive.md): If somebody says that people ought to be fed and nobody ought to be put out in the snow then she'll be told that she's naive. A look at what that word's protecting and at who's really been believing in fairy tales.
+- [Nobody thinks that he's rich](general-reflections/nobody-thinks-that-hes-rich.md): Ask a man with four houses if he's rich and he'll tell you about somebody with nine. A look at why nobody's ever found the rich and at what happens when a whole country's looking up at the next floor.
+- [People who are by themselves are easier to boss](general-reflections/people-who-are-by-themselves-are-easier-to-boss.md): One person with a complaint is a problem employee and forty with the same one are a meeting. A look at why nearly every arrangement that keeps people down starts by getting them away from each other.
+- [Why people stick up for whoever's hurting them](general-reflections/why-people-stick-up-for-whoevers-hurting-them.md): She'll tell you what a good man he is with her arm in a sling and a town will cheer for the company that's poisoning it. A look at why that isn't stupid and at what it'd take before a person could afford to stop.
+- ["It's always been like this"](general-reflections/its-always-been-like-this.md): The four most useful words that anybody ever said on behalf of a bad arrangement. A look at how old some of the things that have always been there really are.
 - [He hasn't left his room in six years](general-reflections/he-hasnt-left-his-room-in-six-years.md): There's a grown man behind a door at the end of a hall and his mother leaves a tray. A look at why staying in there might be the most sensible thing that he's ever done and at what nearly everybody says through the door.
 - ["Sounds like insecurity to me"](general-reflections/sounds-like-insecurity-to-me.md): Somebody says something true about how she feels and a stranger tells her the name of it and leaves. A look at what a label does when it's used to end a conversation.
 - [I never asked to be born](general-reflections/i-never-asked-to-be-born.md): It's what a kid yells from the top of the stairs and it happens to be completely true. A look at what a person's owed on account of it and at who sends the bill.

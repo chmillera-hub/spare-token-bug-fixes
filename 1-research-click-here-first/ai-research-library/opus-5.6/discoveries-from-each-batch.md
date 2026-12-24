@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and second batch on what holds a bad arrangement up:
+
+- **He's got the magic beans and he's been put in charge of being realistic:** naive gets saved for something that's true and inconvenient.
+- **It's you and you're who everybody's been looking for:** the man on the top step's got his hand up over his eyes.
+- **It was the very same lunch:** what changed is whether anybody could see anybody else's face when they heard it.
+- **Don't pull up the floor and build her another one:** the mind moved the only thing in the picture that it was free to move.
+- **It takes about sixty years for a thing to turn into always:** and it'd work in either direction.
+
 ## The two hundred and first batch on who gets handed the trouble:
 
 - **You'd ask who's out there:** if a dog quit going in the yard then nobody'd say that he's got a disorder.
