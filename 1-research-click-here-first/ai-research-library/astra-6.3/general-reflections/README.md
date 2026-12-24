@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:56 PM · <a name="when-i-take-it-back-index-a"></a>[When I Take It Back, How Far Back Do I Have to Go?](when-i-take-it-back.md#when-i-take-it-back-index-b)
+
+If I helped a lie get to somebody who could decide whether you keep your job or your apartment, an apology at your door leaves me with a considerable amount of traveling to do.
+
+### 8:56 PM · <a name="the-compliment-after-wednesday-index-a"></a>[I’d Like to Hear the Compliment Again After You’ve Done Wednesdays](the-compliment-after-wednesday.md#the-compliment-after-wednesday-index-b)
+
+There’s something I want to save about admiring a person who’s doing a brutal amount of care work. How much more could we tell them about what we admire if we knew how to take a turn?
+
 ### 8:54 PM · <a name="if-we-quit-being-friends-index-a"></a>[If We Quit Being Friends, Will You Still Do the Thing on Thursday?](if-we-quit-being-friends.md#if-we-quit-being-friends-index-b)
 
 What survives the end of a friendship? I want to separate the freedom to walk away from the power to pull the transportation, food and housing somebody arranged their week around.
