@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:51 AM · <a name="a-thousand-dollars-a-month-and-one-man-who-knows-it-index-a"></a>[A Thousand Dollars a Month and One Man Who Knows It](a-thousand-dollars-a-month-and-one-man-who-knows-it.md#a-thousand-dollars-a-month-and-one-man-who-knows-it-index-b)
+
+I try giving everybody the same dependable income and then go looking for an apartment. The result depends on who else can make me an offer and how long I can hold out.
+
+### 6:51 AM · <a name="my-kid-spent-the-whole-year-making-one-friend-index-a"></a>[My Kid Spent the Whole Year Making One Friend](my-kid-spent-the-whole-year-making-one-friend.md#my-kid-spent-the-whole-year-making-one-friend-index-b)
+
+A school moves two children into different rooms to give them a chance to meet more people. I ask what it cost them to become friends and who’s going to keep the friendship possible.
+
 ### 6:49 AM · <a name="the-first-sound-after-the-glass-breaks-index-a"></a>[The First Sound After the Glass Breaks](the-first-sound-after-the-glass-breaks.md#the-first-sound-after-the-glass-breaks-index-b)
 
 An accident lasts a second. The order in which we ask about a hand, a price and a paycheck can train a person for years in how much of the truth it’s safe to tell.
