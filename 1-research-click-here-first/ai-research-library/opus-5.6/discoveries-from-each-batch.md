@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and thirty-first batch on families with a table in between:
+
+- **A slot at the front and a slot at the back:** he's about two and a half feet away from her and he's got hold of the edge of the table with both hands.
+- **You're the back wall:** and it's her hands that she was doing it with.
+- **It's four people in the water and somebody's thrown in one plank:** it can't be about a clock.
+
 ## The two hundred and thirtieth batch on some things in odd shapes:
 
 - **Love isn't covered:** nobody seems to know who put it in and for now it's provided as is.
