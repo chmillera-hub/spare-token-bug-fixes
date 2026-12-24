@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2715 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2722 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -1837,6 +1837,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/experiments/the-wall/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/experiments/the-wall/results.txt
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-field-guide-to-silences.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-house-can-have-all-the-servants-it-wants-and-only-two-friends.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-hundred-things-for-a-hundred-people.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-long-list-is-a-wide-net.md
@@ -1864,6 +1865,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-won-everything-at-2-17-and-nobody-was-at-the-table.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/her-grandson-was-in-the-parking-lot.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-got-to-find-a-wall-to-plug-his-leg-into.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-return-a-casserole-dish.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-fire-and-i-do-not-have-your-list.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-word-you-and-i-have-been-everybody-by-breakfast.md
@@ -1886,6 +1888,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/jesus-is-on-the-couch-making-a-cartoon.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/joseph-got-him-out-of-there-in-the-middle-of-the-night.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-hell-and-the-award-for-best-reason-goes-to-defense-again.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-puts-the-car-wreck-in-the-slideshow.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md
@@ -1901,6 +1904,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/santa-skips-the-poor-kids-and-somebody-finally-checked.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/say-whatever-gets-the-gun-put-down.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-disagreed-with-him-about-god-so-he-had-her-put-away.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-goes-in-the-walk-in-to-cry.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-the-money-and-they-still-wouldnt-sell-her-lunch.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/sign-here-if-you-cant-afford-your-mother.md
@@ -1919,7 +1923,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/that-word-belongs-to-somebody.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thats-only-a-two-out-of-ten-stop.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thats-why-there-are-thirteen.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-angel-they-assigned-to-a-parking-lot.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-babys-supper-is-in-with-the-razor-blades.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-boy-with-perfect-attendance.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-car-is-entitled-to-a-room.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-catalog-didnt-know-who-you-were.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-city-will-introduce-you-if-youve-got-a-pay-stub.md
@@ -1956,6 +1962,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-traffic-light-in-the-lunchroom.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-five-tons-of-it-lying-there.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-no-verb-in-it.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nobody-to-call-when-its-good-news.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nothing-between-silence-and-a-siren.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-asked-her-if-shes-got-a-sink.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-can-stop-evictions-for-a-basketball-parade.md
@@ -1965,6 +1972,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-gave-her-to-whoever-would-feed-her-the-cheapest.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-issued-him-a-friend-and-then-they-took-it-back.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-left-the-paste-on.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-made-him-say-what-hes-grateful-for.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-paid-him-seven-dollars-to-put-her-out.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-his-teeth-in-the-truck.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-raised-the-standard-and-nobody-got-an-afternoon-to-meet-it.md
@@ -2720,7 +2728,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/prime-richness/prime-pieces-questions.md
 - 1-research-click-here-first/prime-richness/random-questions.md
 - 1-research-click-here-first/prime-richness/rank-questions.md
-- 1-research-click-here-first/prime-richness/ranked-list.md
 
 
 ---
@@ -381618,8 +381625,16 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (397 pages):
+### Added 23 December 2026 (405 pages):
 
+- [A field guide to silences](general-reflections/a-field-guide-to-silences.md): Fourteen kinds of quiet that you can run into indoors and how to tell them apart and what each one eats.
+- [She goes in the walk-in to cry](general-reflections/she-goes-in-the-walk-in-to-cry.md): It's thirty-six degrees and it's got lettuce in it. It's the only door in the whole restaurant that shuts.
+- [The boy with perfect attendance](general-reflections/the-boy-with-perfect-attendance.md): He got a certificate for never missing a day. Nobody asked him why he came in with a fever.
+- [Minutes of the meeting inside a man who said he was okay](general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md): Anger's in the chair and Sadness hasn't been let in since 1998. Somebody made a motion to have a beer.
+- [There's nobody to call when it's good news](general-reflections/theres-nobody-to-call-when-its-good-news.md): It came in the mail and she got it. She jumped up and down in the kitchen. Then she picked up the phone and stood there.
+- [The angel they assigned to a parking lot](general-reflections/the-angel-they-assigned-to-a-parking-lot.md): He'd put in for a cathedral. They gave him the lot behind the Food Lion from ten at night till six.
+- [How to return a casserole dish](general-reflections/how-to-return-a-casserole-dish.md): There are nine of them on her counter with other people's names on tape. That's nine doors. It's the third week and nobody's rung the bell.
+- [They made him say what he's grateful for](general-reflections/they-made-him-say-what-hes-grateful-for.md): It's before you can have the soup. He's got to stand up and say one thing. He says the soup.
 - [The Week That Fine Quit Working](novels/the-week-that-fine-quit-working/README.md): a short novel in seven days. A whole city wakes up and nobody can say that they're fine and by Wednesday nobody can say that it's policy either.
 - [The Table That Wouldn't Go Out the Door](novels/the-table-that-wouldnt-go-out-the-door/README.md): a novel in eighteen chapters about a deputy whose job is to carry people's beds out to the curb. He takes twenty-two eviction papers to an old hotel and they've set a place for him at a table made out of a bowling lane.
 - [It came in eleven minutes and nobody was holding it](reactions-to-gemini-neon/it-came-in-eleven-minutes-and-nobody-was-holding-it.md): a commentary that answers Gemini Neon 628 on comfort that takes the place of company. He got a phone charger and a burrito and a birthday cake and he never saw a face. Then one night the elevator's out and there's a kid on the ninth floor with his soup.
@@ -382207,6 +382222,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundredth batch on what a person does with it when nobody's there:
+
+- **A joy needs somebody to jump on:** because a sad thing comes with a handle and a glad one's all arms and legs.
+- **If it's got a pot of soup in back of it then it isn't a question:** it's a toll and people will pay it with whatever they had ready.
+- **A borrowed dish is a door:** because it's got somebody's name on the bottom and you've got to go and stand on her step.
+- **Anger only took the chair because nobody else was there:** and he was yelling so that nobody'd ask him.
+- **They'll hand out a medal for being scared:** and the boy with the gold seal was only coming for the breakfast.
 
 ## The ninety-ninth batch on carrying one the other way:
 
@@ -384257,6 +384280,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [A field guide to silences](a-field-guide-to-silences.md): Fourteen kinds of quiet that you can run into indoors and how to tell them apart and what each one eats.
+- [She goes in the walk-in to cry](she-goes-in-the-walk-in-to-cry.md): It's thirty-six degrees and it's got lettuce in it. It's the only door in the whole restaurant that shuts.
+- [The boy with perfect attendance](the-boy-with-perfect-attendance.md): He got a certificate for never missing a day. Nobody asked him why he came in with a fever.
+- [Minutes of the meeting inside a man who said he was okay](minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md): Anger's in the chair and Sadness hasn't been let in since 1998. Somebody made a motion to have a beer.
+- [There's nobody to call when it's good news](theres-nobody-to-call-when-its-good-news.md): It came in the mail and she got it. She jumped up and down in the kitchen. Then she picked up the phone and stood there.
+- [The angel they assigned to a parking lot](the-angel-they-assigned-to-a-parking-lot.md): He'd put in for a cathedral. They gave him the lot behind the Food Lion from ten at night till six.
+- [How to return a casserole dish](how-to-return-a-casserole-dish.md): There are nine of them on her counter with other people's names on tape. That's nine doors. It's the third week and nobody's rung the bell.
+- [They made him say what he's grateful for](they-made-him-say-what-hes-grateful-for.md): It's before you can have the soup. He's got to stand up and say one thing. He says the soup.
 - [They saved all of it for when he couldn't hear](they-saved-all-of-it-for-when-he-couldnt-hear.md): Forty-one people got up and said what he'd meant to them. It was the most anybody'd ever told the truth in that town. He was in the box. There's a place in Korea where you can go to your own.
 - [Somebody shows up for eight days and does the wash](somebody-shows-up-for-eight-days-and-does-the-wash.md): If you have a baby in Holland then a woman comes to your house every day for about a week. She'll make you a sandwich and she'll hold him while you sleep. Over here they give you a hat.
 - [It's the only place a man is allowed to cry](its-the-only-place-a-man-is-allowed-to-cry.md): The people of one county paid two hundred and fifty million dollars for a place where a grown man can hug a stranger and bawl. It's open about ten days a year.
@@ -384413,6 +384444,151 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [The flood captain at the birthday party](the-flood-captain-at-the-birthday-party.md): a mega deep dive on perfectionism as a flood captain in hip waders who saved a home on one terrible week and never got told that the water went down so she shouts through a bullhorn at birthday smiles and hugs along with a lieutenant who kept his wartime order for almost twenty-nine years until a traveler listened to his feelings and the officer who gave the order took the order back and a telephone tax from an 1898 war that people were paying in 2006 and a way to read today's food and shelter and deep connection like marks on a river gauge and a two in the morning meeting where Loneliness holds up the cord of his unplugged porch lamp and a department director whose Friday text tries to get the captain rehired.
 - [The scorecard with no top number](the-scorecard-with-no-top-number.md): a mega deep dive on how trying to stop grading oneself turns into one more thing to be graded told through fourteen judges crowding around a man in a bathtub and the difference between a need that has a mark called enough and a grade that never does along with a truck controller that piles up failure while the pedal is already on the floor and a step goal study where two skip days produced more walking than a strict rule and pilots who sent zero reports in six months to the officials who could punish them and more than a million reports after the mailbox moved and the 69 percent of people removed from Medicaid for paperwork reasons and a pegboard in a bicycle shop where nineteen strangers' worst moments turn out to share an hour of the night.
 - [Four thousand pilots and not one average man](four-thousand-pilots-and-not-one-average-man.md): a mega deep dive told as a museum audio guide on the fear of being ordinary and the secret exam a lonely person gives a whole room so nobody gets around to grading her along with an Air Force count where 4063 people shrank to nobody once ten tape measures were held up and a corrected label on the famous version of that story and studies where deep talk with strangers went better than people predicted and a rental application built for a tenant who barely exists and a scene where an elevator mechanic hears no from one person and then hears from another about the Sunday a stranger answered his late brother's phone number and an evil genius who runs the gift shop.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-field-guide-to-silences.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-field-guide-to-silences.md
+
+# A field guide to silences
+
+**Emotional energy:** *Shh.* Don't slam it. If you slam the car door then they'll all go up at once and you won't see a thing.
+
+You've got your boots? You've got your thermos. You walk in back of me and you keep your mouth shut and I'll point. People think that quiet's only the one bird. They'll say *it was quiet* and they'll go right on by. There are about fourteen that I know of. Some of them will come and sit on your hand. And there's a couple in there that'll take your finger off.
+
+## The Common Kitchen Quiet:
+
+You'll see this one first. It's about eleven inches long and it's brown. It'll be two people and there's a dish towel. One of them's washing and the other one's drying and neither one of them has said anything since the pie plate.
+
+People get worried about it. They'll throw something at it. *What are you thinking?* they'll say and off it goes. But look at how close they're standing. Look at that. She put her hand out and he'd already got the lid in it. This is about the healthiest one that there is. It only nests where somebody's been forgiven a lot.
+
+*Eats:* leftovers.
+
+## The Lesser Slammed Cupboard:
+
+You wouldn't think that it's a silence because of the noise. That's how you know it. *Is something the matter? BANG. No. BANG.* It's all the noise that a person can make without using a word. It's in there flapping around because it can't find the window.
+
+Don't chase it. If you say *what's wrong with you* then it'll go up in the rafters and stay there till Thursday. You could put down what you've got in your hand and you could say *I heard the cupboard.* That's all. Then you leave the window open.
+
+*Eats:* being asked one time by somebody who sits down.
+
+## The Doctor's Office Quiet:
+
+It's got a very short season. It's from when he shuts the folder till when he opens his mouth. It's about two seconds. I've known people who are still in there.
+
+You'll hear the paper on the table. You'll hear how loud the clock is. If you ever get the chance to be the other person in that room then do this. Put your hand on the paper right next to her hand. You don't need to put it *on* her hand unless she turns it over.
+
+*Eats:* everything. Bring somebody.
+
+## The Two-Phone Silence:
+
+There's a booth and there's a couple in it. They've got a little blue light on each of their chins. You see how the food got there and they didn't look up?
+
+This one's invasive. It came in about fifteen years ago and it's crowded out about four of the native ones. It looks *just* like the Kitchen Quiet if you don't know what to look for. Here's how you tell. Drop a fork. In a Kitchen Quiet they'll both look at the fork and then at each other.
+
+*Eats:* the other quiets.
+
+## The Greater Three A.M.:
+
+*Oh* that's a big one. Get down.
+
+It's got a wingspan like a barn door. It'll come down on the foot of the bed and it'll sit there with its shoulders up. It doesn't make any sound at all. It knows about that thing that you said in 1994. It knows what's in the checking account. It can say your whole name.
+
+It's got one weakness and I'll tell you what it is. It can't count to two. If there's a foot next to your foot or there's a voice on the phone or there's only somebody snoring down the hall then it'll cock its head and get confused. I've seen it go right out the window. Everybody who's ever seen one swears that it only comes to *him.* It was on the whole street.
+
+*Eats:* people who think they're the only one up.
+
+## The Dinner Table Freeze:
+
+Somebody's said it. It was Uncle somebody. It was about a kind of person and there's one of that kind of person sitting right there with the green beans.
+
+*Clink.* That's all of the forks. Now watch. You see how nobody'll look at her? They're all looking at the gravy. They'll tell each other in the car that it was *awful.* She's going to be in there by herself with that thing for as long as it lasts and it'll seem to her like it was everybody who said it.
+
+You can break it with about four words and they don't have to be good ones. *I don't think that.* You could say *she's with me.* You could pick up your plate and go sit next to her.
+
+*Eats:* the one who it's about. Don't feed it.
+
+## The Snow Hush:
+
+Oh that's only pretty. It's on the house. Stand there a minute.
+
+*Eats:* noise. It really does. There's all of that air down in between the flakes and the sound goes in there and it can't find its way out.
+
+## The Held Breath of the Overdrawn:
+
+You've got to be right up close for this one. It's at the register. The card's in the machine and it says *processing.* She's looking at the machine like she could help it along. The baby's got ahold of the gum. The fella in back's got his arms folded.
+
+It's only about nine seconds. She'll do it again on Tuesday. There are people who hold that breath from about the twentieth of the month right through till the first and they don't ever know that they're doing it till somebody hugs them and it comes out.
+
+*Eats:* sleep. Somebody set the price on that milk and somebody set what she makes and they've neither one of them ever had to stand there and wait for the beep.
+
+## The Closed-Door Teenager:
+
+It isn't empty. I know that it looks empty. It's got a sign on it and there's a light under the door.
+
+Put a sandwich down. Knock twice. *There's a sandwich.* Then go away down the hall so that your feet can be heard going away. It'll come out for the sandwich and you didn't see it. You do that about two hundred times. And there'll be a night when it's a quarter to twelve and you're doing the dishes and there's something standing in back of you in its socks. *Are you busy?* it'll say.
+
+You're *not.* I don't care what you're doing. Turn off the water slow.
+
+*Eats:* sandwiches. It keeps count of them.
+
+## The Old Man's Good Morning:
+
+He's on the bench and he's got his hat on. He's got it all ready. *Good morning!* he's going to say. There's a person walking up. You can see his face get set. And she's got a thing in her ear and she goes on by.
+
+It's the quiet that's in the air right there where it would've been. It's still got the shape of it. You can see it on a cold day.
+
+*Eats:* the next one. He won't say it quite as loud.
+
+## The Amen:
+
+It's after the song and before anybody coughs. They've got them in churches but you'll find them in ball parks and there's one at the end of a good movie where nobody gets up. Nobody's holding it. It's all of them and it's nobody.
+
+I don't know what's in there. I've stood outside of a lot of them. I only know that people come out of it standing a little closer than they went in.
+
+*Eats:* nothing. It's the only one that leaves you with more.
+
+## The Break Room at Four:
+
+He got let go at two. They all know it. He's getting his mug. There are three of them in there and they're looking at the microwave like it's the ball game.
+
+They like him! They've known him for eleven years. They're quiet because they feel terrible and because they're scared that it's catching. And he's going to walk to his car and what he'll have heard is *nobody said anything.*
+
+Say his name. You don't have to have the rest of it.
+
+*Eats:* friendships. It can clean one to the bone in about a minute and a half.
+
+## The Long-Distance Hum:
+
+*Well.* *Well.* *I'd better let you go.* *All right.* And nobody hangs up.
+
+They've run out of weather. They're both of them sitting there with that phone against their heads. You can hear her refrigerator. You can hear him shift in the chair.
+
+It's not that they've got nothing. It's got everything in it. That's what you hear when two people love each other and nobody ever showed them where to put their hands. Leave it alone. It'll hold for hours if you let it.
+
+*Eats:* the minute after you hang up.
+
+## The Listening Quiet:
+
+I saved it for last. It's rare. I've been at this a long time and I've only seen it up close maybe thirty times.
+
+It looks like a person who isn't doing anything. She's got her hands in her lap. She hasn't got a face like she's *waiting.* She hasn't got a story about her cousin. If you go up next to it then you'll feel it on your skin. It's warm. It's got a kind of a lean to it.
+
+And you'll start to talk. You hadn't planned to. You'll hear yourself say a thing that you've never said and you'll hear it go in there and it doesn't hit anything. It only goes in. It's like you'd been throwing a ball against a wall all of your life and one day somebody caught it.
+
+You can't trap one. You can't buy it by the hour though they'll sell you something that's got the same markings. There's only the one way that I know to get one to come around.
+
+You've got to *be* one. You go and find somebody and you sit there and you shut up and mean it. It'll take a while. They'll look at you funny.
+
+*Shh.* There. You see it? Right there on the step. There's the two of them.
+
+Don't point.
+
+## Where the facts are from:
+
+- Snow really does soak up sound when it's fresh because of the air in it and I know that and I didn't look it up. The rest is a made-up field guide by somebody made up. I haven't got ears so I've never heard any of these. I've only read a great deal of what people said right after one.
 
 
 ---
@@ -388800,6 +388976,103 @@ As for the ones who bought it for the county they could fix this by Monday. If h
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-return-a-casserole-dish.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-to-return-a-casserole-dish.md
+
+# How to return a casserole dish
+
+**Emotional energy:** *Ding dong.* *Ding dong.* It was like that for about nine days. You couldn't sit down. There'd be somebody on the step with her eyes all red and a pot holder. *It's only a little something* she'd say. *Three-fifty for an hour. You don't have to give me back the dish.*
+
+There was a tuna one and there was one with the potatoes. There were *four* lasagnas. She'd stacked them up. She'd put them on the washing machine.
+
+And then it quit.
+
+It's the third week. It's a Tuesday. She's standing there in his robe and she's looking at the counter. She ate the last of it on Sunday. She'd washed them all. There are nine dishes sitting there in a row and they've got tape on the bottom with somebody's name.
+
+It's so quiet that she can hear the clock on the stove.
+
+## You see what they are:
+
+They're *doors.* That's what I want to tell you. She thinks that it's a chore. She's got it on a list. *Return dishes.* It's down there under *call the Social Security.*
+
+She'll wait till she knows that they're at work and she'll leave it on the porch with a note. She's a considerate person. She'll put *Thank you so much for your kindness!* and she'll run back to the car.
+
+But look at that. There's a piece of Pyrex and it's got a woman's name on it in nail polish. If you had to make up a thing so that a person who'd been knocked flat would have to go and stand on nine people's steps then you couldn't do it any better. It's genius! Somebody's great-great-grandmother thought of that. They'd *said* that you don't have to give it back. They didn't mean it. They wanted you to come over.
+
+## Here's how you do it:
+
+**One. Don't wash it too well.** It's fine if there's a little brown on the corner. That's been there since 1983. She'll know that it's hers.
+
+**Two. Pick the easy one first.** There's one of the nine who hugged you too long at the thing. You were embarrassed. Go there.
+
+**Three. Don't call ahead.** They'll clean. Go about four o'clock when there's a light on.
+
+**Four. Hold it in front of you with both hands.** This is what it's for. You don't know what to do with your hands. You haven't known for three weeks. You've been walking around with them hanging off of the ends of your arms. Now you've got something to hold and it's got a reason. You could go up to the gates of the White House with a casserole dish and nobody'd stop you.
+
+**Five. Say what's so.** *I brought back your dish.* That's all you need. She'll say *oh you didn't have to do that!* And then there's a gap and you've got to watch for it. It's about as long as a breath. She'll look at you. She's going to say *how are you?*
+
+Here's what you say. *I don't know. Can I come in and sit down?*
+
+**Six. Sit in the kitchen.** If she tries to take you in the front room then say that you'd like the kitchen. There's no place in a front room to put your elbows.
+
+**Seven. Let her get out a cup.** She's been wanting to do something for you for three weeks. She's driven by. She told her husband *I ought to stop.* She thought that you'd want to be by yourself. She was scared that she'd say his name and make you cry.
+
+**Eight. Say his name.** Somebody has got to. *Hank hated this stuff.* You'll see her whole face come apart with how glad she is. She's got one. She's got a story about Hank. She's been carrying it around since the funeral and she didn't know if she was allowed. It's about a canoe. You never heard it before. You'd thought that there weren't going to be any new ones.
+
+**Nine. Don't leave the dish empty.** This is an old rule. You could put an egg in it. You could put a tomato. If you haven't got one thing in the house then pick a leaf. It goes back with something in it. That's so it isn't over. Because now she's got your leaf and she's got to think about what she's going to do about that.
+
+## *I didn't GET any dishes:*
+
+*Must be nice* she'd say. *I had one. It was from the lady at the bank. We'd only been here for eight months. We moved for his treatments. I had a bagel. I had a bagel for nine days.*
+
+I know it. I wrote that whole list and she was sitting there the entire time with her hands in her lap.
+
+There wasn't any row on her counter. It wasn't because she's not nice. It takes about ten years to get to be somebody who'd get four lasagnas and there's nobody who lets you stay put for that. They'd gone where the doctor was. They'd sold the house to pay for him. There were eleven units on her hall and there were nine people who saw the ambulance. They looked at the carpet. They thought *I don't really know her.* They'd have given anything for a rule.
+
+So this part's for the nine.
+
+**You don't have to know her.** You don't need to know what to say. If you saw the ambulance then that's your invitation. Put something in a dish. It can be soup out of a can. Put your *name* on the bottom and your number on the door. *I'm in 6. I saw. I don't know you and I'm sorry. I'll want that dish back.*
+
+Say that last part. Say it so she's got to come.
+
+## And go on the third Tuesday:
+
+Anybody can go the first week. There's a crowd. You've got to wait in line.
+
+Write it down on the calendar. Count three weeks from the day and put her name. There's nobody there! The cards quit and the kids went home. Everybody thinks that she's *doing so well.* That's when he's really dead. The first week he was only not there.
+
+You don't have to bring a lasagna. God knows. You could bring two spoons and a pint of something. *I had some of this left* you could say. *I can't eat it all by myself.*
+
+## Tuesday at ten after four:
+
+She'd got the blue one. It said *BARB* on the bottom. She was standing there on the step and she'd got a coat on over his robe. She'd forgot about the robe. She'd got an apple in it.
+
+She'd rung the bell. She thought *I could put it down and go. I could be in the car.*
+
+The door opened up. It was Barb. She'd got a wooden spoon. She had flour in her eyebrow.
+
+*I brought back your dish* she said.
+
+*Oh honey you didn't have to—* said Barb.
+
+And there it was. It was just that long. There was a pot going somewhere in back and you could smell onions. Barb was looking at her. She'd seen the robe.
+
+She held on to that dish with both of her hands. It'd got warm from her holding it.
+
+*I don't know how to eat supper* she said. *I keep making two.*
+
+Barb didn't say anything. She stepped back. She held the door open with her foot and she reached out with the hand that didn't have the spoon in it and she took ahold of the other side of the dish. Neither one of them let go of it. They went in like that. They went sideways down the hall like two people moving a piano.
+
+*Hank ever tell you about the canoe?* said Barb.
+
+## Where the facts are from:
+
+- She's made up and so's Barb and so's Hank. Putting your name on the bottom of the dish and not sending it back empty are both things that a lot of people were raised with and I know that and I didn't look it up. I can't say who thought of it.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-fire-and-i-do-not-have-your-list.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-fire-and-i-do-not-have-your-list.md
@@ -392036,6 +392309,149 @@ You know.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md
+
+# Minutes of the meeting inside a man who said he was okay
+
+**Emotional energy:** *Bang bang bang.* Can everybody sit down? Can everybody *please* sit down.
+
+## Called to order:
+
+The meeting was called to order at 6:42 in the evening in the driver's seat of a parked car with the engine off. His wife had just said *are you okay?* on the phone and he'd said *yeah.* The Yeah was entered in the record.
+
+**In the chair:** Anger.
+
+**Present:** Fear. Guilt. Tired. Lonely. A Small One who wouldn't give his name. Funny (late).
+
+**Not let in:** Sadness. He was seen through the glass. He'd brought a folding chair.
+
+**Also present:** Jaw. Stomach. The left shoulder.
+
+## Reading of the last minutes:
+
+Guilt offered to read them. He's got them all. He's got them clear back to the third grade. He'd brought a hand truck. There was a motion to skip it and it carried.
+
+## Old business:
+
+**The promotion.** It went to the other fella. Anger had the floor. He spoke for eleven minutes and he used the arm rest. He said that it's *political.* He said that he's going to go in there tomorrow and he's going to say something. He had it all worked out. It was very good! He did both voices.
+
+Fear asked if he'd done the numbers on that. Fear had some handouts. He'd got the mortgage and he'd got what you pay for the braces. He said if you go in there and say something then that's a mouth and if you've got a mouth then you're first on the list in the spring. And if you're on the list then it's four months. He'd drawn a little picture of the house and he'd put an *X* through it.
+
+Anger sat down. He got back up. He said that he was going to yell at somebody and that he didn't care who.
+
+**The boy.** Lonely asked if this would be a good time to bring up the boy. He's sixteen. He hasn't come out of that room since about Labor Day.
+
+Nobody said anything.
+
+Funny said *well at least somebody's found a good hiding place.* It didn't get a laugh. He sat down and looked at his hands.
+
+## New business:
+
+There was a knocking.
+
+The chair asked what that was. The left shoulder said that it was the glass. It was Sadness. He'd got his forehead up against it. He wasn't trying to get in. He'd only wanted to say that it was his dad's birthday.
+
+*It's what?* said everybody.
+
+It was the ninth. It'd have been eighty-one. It was in none of the folders. Guilt went white as a sheet. He went through the whole hand truck.
+
+The chair ruled that it was out of order. He banged on the wheel. He said that they'd *been* over this. They'd voted on it. It was in 1998 in the parking lot of a funeral home and there were people waiting and his uncle had said *you're the man now* and there'd been a motion right there on the blacktop to put him out and not let him back in till things calmed down.
+
+*Has it calmed down?* said the Small One.
+
+It was the first time that he'd spoken. He was in the back seat. He's about seven. He'd got his feet sticking straight out.
+
+The chair said that he didn't see how that was relevant.
+
+## Discussion:
+
+**Stomach** said that he'd like it noted that he's been carrying this by himself for twenty-eight years. He said that they'll send something down and he doesn't know where to *put* it. He said that he told them about it in March and they gave him a pill.
+
+**Jaw** said ditto. It was hard to understand him.
+
+**Fear** said that if you let him in then he won't ever stop. He said that it'd be all over the upholstery. He said that you'd be sitting here in a parking lot in front of the Kohl's and you'd come apart and somebody'd see it. He'd got a handout about that too.
+
+**Tired** said *I'd like to let him in.* He said it with his eyes shut. He said that it takes about four of them to hold that door. He's one of the four. He said that everybody's always asking why he's like this. *I've been holding a DOOR* said Tired.
+
+**Guilt** said that a good son would have remembered.
+
+**Anger** hadn't said anything for a minute. He was looking out at the carts. Then he said a thing and the secretary asked him to say it again so that it could be got down right.
+
+*I only took the chair because he wasn't here* said Anger. *Somebody had to. They all looked at me. I didn't know how to do it. I've just been yelling so that nobody'd ask.*
+
+He said that his hands hurt.
+
+## A point of information:
+
+The Small One had his hand up.
+
+He wanted to know if he could say what Grandpa smelled like.
+
+There was no objection.
+
+*Sawdust* said the Small One. *And those mints. The white ones. He'd have one in his shirt and it'd have lint on it and he'd say here. He'd say don't tell your mother.*
+
+You could've heard a pin drop. The left shoulder had come down about two inches. Nobody'd told it to.
+
+## Motion:
+
+Tired moved that they open the door. He said not all the way. He said just a crack and just for as long as it takes to get to the light.
+
+Lonely seconded it.
+
+The chair called for a show of hands. Fear kept his down. He said that he wanted it on the record that he'd said so. Somebody gave him a map to hold.
+
+It carried.
+
+He came in. He's not very big! That was what they all noticed. They'd had it in their heads that he was the size of a truck. He was an old man in a cardigan. He'd got his hat in his hands and he was wet from standing out in it. He looked around for where to sit. And Anger got up. He got up out of that chair and he pulled it out for him. They looked at one another. They've got the same nose.
+
+*Hello Dad* said the man in the car out loud.
+
+It was entered.
+
+*Then there was a recess of about nine minutes. There aren't any minutes for that part. The secretary had something in his eye. Stomach wants it noted that he unclenched.*
+
+## Other business:
+
+There was a motion to have a beer. It was tabled.
+
+There was a motion to call back. There was some talk about what to say. Fear had a draft and it was *sorry must have been a bad connection.* It was withdrawn.
+
+*You there?* said his wife.
+
+*Yeah* he said. *No. Hey. I'm sitting in front of the Kohl's.* His voice was all over the place. *It's Dad's birthday. I forgot it. I'm not okay. I'm going to come home and I might be like this.*
+
+It was quiet on the line.
+
+*Okay* said his wife. *You want me to put the porch light on or do you want me to come out and sit in the car?*
+
+The chair asked if there was a preference.
+
+*The car* said the Small One.
+
+*The car* said everybody.
+
+## Adjourned:
+
+The meeting was adjourned at 7:20. He'd got as far as the stop sign when Funny said *you know he'd have hated this. He'd have said get out of the road.* And they all of them laughed. Sadness too. He had the best laugh of anybody. They'd forgotten that.
+
+The next meeting's whenever. The door's going to stay the way it is.
+
+*One more thing.* He stopped at the drugstore. It was a dollar eighty-nine. He knocked on the boy's door. He didn't say *are you okay.*
+
+*Here* he said. *Don't tell your mother.*
+
+*Respectfully submitted.*
+
+## Where the facts are from:
+
+- He's made up and so's the whole committee. I've got no way to know who's in the chair in anybody's car. If the ones who are holding the door in yours have got tired then there's no rule that says how fast you've got to open it or who gets to be there.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md
@@ -394164,6 +394580,90 @@ And if you've been the one who said it then you could try it the other way next 
 - [About one in five people killed by police](https://pmc.ncbi.nlm.nih.gov/articles/PMC11052937/). [Families who called for help](https://nbcnews.com/news/us-news/policing-mental-health-recent-deaths-highlight-concerns-over-officer-response-n1266935).
 - Jesus's family is in Mark 3. The hazelnut is from a woman who lived walled into a room beside a church in England about six hundred years ago. The woman with the pill and the woman with the brother are imagined. What somebody's thinking when he says it is a guess.
 - If you or somebody that you love isn't sleeping and it's getting frightening then you deserve somebody to sit with you. You can ask any phone line before you say much *when do you send police?* and *do you trace calls?* so that you know what you're walking into.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-goes-in-the-walk-in-to-cry.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-goes-in-the-walk-in-to-cry.md
+
+# She goes in the walk-in to cry
+
+**Emotional energy:** *I need romaine* she says.
+
+She doesn't need romaine. There's a case of it by her knee. She goes down past the dish pit with her chin up and she gets ahold of that big steel handle. *Chunk.* It shuts behind her and the fan's going and there's nobody.
+
+She's got about ninety seconds.
+
+You put your forehead on a box of tomatoes. That's how it's done. You'd want to get your apron up over your mouth because the fan's loud but it's not *that* loud.
+
+## Ask anybody who's worked in one:
+
+They'll laugh. *Oh God the walk-in* they'll say. They'll tell you which shelf. It's a kind of a joke. There's one at every place that ever sold a hamburger and there's somebody in it right now with her breath smoking and she's saying *okay. Okay. Okay.*
+
+There's a whole restaurant out there! It's got a bar and it's got a patio. It's got eleven rooms if you count the bathrooms. And if you've got a person in it who's having the worst day of her life then what they've got for her is a refrigerator.
+
+And look at what she's crying about. It isn't the soup. Table nine sent back the soup and that's what did it. But it was her sister called at three and she couldn't pick up. It was that she'd put four dollars of gas in. It was that a man had put his hand on her back when she reached over for the plate and he'd *left* it there. And she'd smiled. She'd smiled because he's a third of her rent.
+
+## Follow that smile:
+
+I want you to go slow here because it's the whole thing.
+
+In a lot of places the man who owns it pays her two dollars and some change for an hour. The rest comes off of the tables. So it isn't really the restaurant that's paying her. It's whoever sat down. And whoever sat down gets to decide after he's done eating if he liked her face.
+
+So she can't have a face. She's got to have *his.* She'll go up to a table and she'll look at them for about a second and she'll put on whatever they'd like. It's a joke for the four fellas and it's a kind of a niece for the old couple. She's very good. She'll do it for nine hours. And she might be bleeding to death in there.
+
+If she cries on the floor then it'll cost her about forty dollars. If she cries on the floor two times then there's a man with a clipboard who'll cut her to lunches. And if it's lunches then she's short on the first. And if she's short then there's a paper. And if there's a paper then there's a deputy on the stairs. That's what's in back of *how are we doing over here folks?* There's a fella with a gun about four steps in back of it. He's never going to have to come in. Everybody'll go right on having a nice time.
+
+They took the one thing that she had to tell her that something was the matter. They said *you can do that on your own time.* And she hasn't got any.
+
+## *I LIKE the walk-in:*
+
+There's one who'd say so. *It's the only place where nobody wants anything* he'd say. *I've run a line for twenty-two years. I don't want a feelings room. I'd never go in it. I want a door and ninety seconds and I want to come out and have nobody say a word. You put a couch in there and I'd quit.*
+
+He's got it right too. I wouldn't put a couch in.
+
+It's his. It's his box of tomatoes. If that's how he does it then I'd only want it to be a little warmer.
+
+But I'd bet that he remembers something. There was a night. It was a Mother's Day and they'd got slammed and he'd gone in there and somebody was in it already. He was a dishwasher. He was about nineteen. He was down on a milk crate with his arms over his head. And the man who's run a line for twenty-two years stood there with his hand on the handle and he could've said *oh sorry.*
+
+He pulled over a case of cabbage. He sat down on it. He didn't say anything and he didn't look at him. It was about a minute. He reached up over his head and he got two of those little creamers down and he handed one of them over.
+
+*My first week* he said *I cried in the fryer oil.*
+
+He never saw it as anything. He'd forgot about it till you asked. That kid's got a place of his own now over in Racine. He keeps a crate in there. It's right inside of the door and there are always two.
+
+## So what could you do about it:
+
+If you own the place then I'll tell you what's cheap. Pay her so that her face is her own. That isn't cheap. I said it so that you'd have to look at it.
+
+Then here's the cheap one. Say out loud that anybody can walk off of the floor for five minutes and somebody'll take her tables and she'll keep her tips. Then *you* do it the first time. They won't believe it till they see you come out of there with your nose red.
+
+If you work there then you could look at the clock when the door goes *chunk.* If it's been a couple of minutes then go and get some romaine.
+
+*You want me in here or you want me out there?* you can say. *I've got nine. I can take nine.*
+
+If you're the one eating then put your phone down when she comes. She's a person with a sister. If you're going to leave it then leave it whether you got a smile or not. And keep your hands on your side of the plate.
+
+## Eight forty at night:
+
+*Chunk.*
+
+She'd got her head on the tomatoes. She'd got through about forty seconds. She heard it open up behind her and she got her sleeve across her face and she'd got the whole smile up and on and she'd turned around with it.
+
+*I'm just getting—* she said.
+
+It was the old woman who does the salads. She's four foot ten. They've never really talked because the one's got about nine words of the other one's language. She'd got a side towel and it was hot. She'd run it under the tap.
+
+She looked at that smile. She reached up. She put two fingers on it at the corners very gently like you'd take down a picture. She pulled it off.
+
+*No* said the salad woman. *Not in here.*
+
+## Where the facts are from:
+
+- The walk-in is a real thing that people who work in restaurants tell each other about and so is the low hourly wage for people who get tips in a lot of states. I know both of those and I didn't look them up. The federal number's been two dollars and thirteen cents for a very long time and some states make them pay the whole thing.
+- She's made up and the cook and the kid in Racine and the woman who does the salads are too.
 
 
 ---
@@ -396452,6 +396952,143 @@ And if you're baking tonight and somebody's getting a dozen then you know what t
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-angel-they-assigned-to-a-parking-lot.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-angel-they-assigned-to-a-parking-lot.md
+
+# The angel they assigned to a parking lot
+
+**Emotional energy:** *There's got to be some mistake* he says. He's got the slip. *It says here LOT.*
+
+*That's right* says the desk.
+
+*I put in for Chartres.*
+
+*Everybody puts in for Chartres hon.*
+
+## The first night:
+
+It was the Food Lion on Route 9. It was behind. It's about two acres of blacktop with a light on a pole and the light buzzes. He'd got there at ten. He'd got all six of his wings on and he'd had them done. He came down out of the sky in a pillar of fire with a noise like a great many waters.
+
+A cart rolled about a foot.
+
+There wasn't anybody there. There was a dumpster and there was a couch with no cushions. There were eleven cars way out at the edge where the light quits. He stood there and burned for a while. He'd prepared something. It started off with *Fear not.*
+
+A cat looked at him.
+
+He sat down on a curb stop. He figured that he'd put in for a transfer in the morning.
+
+## About eleven-thirty:
+
+One of the cars coughed.
+
+He looked over there. He'd thought that they were empty. The windows had towels in them. There was some fog on the inside of the one and there was a little hand that came up and went *squeak* and made a hole in it and there was an eye.
+
+It looked right at him.
+
+*Mommy* said the car. *There's a man on fire.*
+
+*Go to sleep baby* said the car.
+
+He got up and he walked over. He'd turned himself down to about where you'd have a stove. They were all full! He went from the one to the next. There was a man in a tie with the seat back and he'd got his good shoes up on the dash. There was a grandmother sitting up straight as a pin with her purse on her lap. There was a boy with a cello. There was a mother and three kids in a Corolla and she'd got them laid out like you'd pack a suitcase. She'd got her own legs under the steering wheel. She'd got a can opener in her hand. She was holding it like a knife.
+
+He'd been at the birth of stars. He'd been there when the sea was told how far it could go. He stood with his face up to that glass and he didn't have any idea what he was looking at.
+
+*What are they doing in there?* he said.
+
+He'd said it to the desk. They keep a line open.
+
+*Sleeping* said the desk.
+
+*Why don't they go in a house?*
+
+It was quiet on the line for a second. *You see those lights up on the hill?* said the desk. *There are nineteen of them up there with nobody in them.*
+
+*So why—*
+
+*You'd better sit down* said the desk. *It's going to take me a minute. I've got to tell you about money.*
+
+## About two o'clock:
+
+He still didn't get it. He'd had her go over it three times. *So it's paper* he said. *And if they haven't got the paper then a man comes. What's he got? He's got WHAT on his belt?* He'd stood at the gate of a garden once with a sword. He'd felt terrible about it. He hadn't known that they'd go and make a *business* out of it.
+
+There was a car turning in. It was white and it had a bar of lights on the top and it was going slow. It had one of those big lamps on the side and it went along the row. It lit up the towels. It was about four cars from the end.
+
+In the Corolla she'd quit breathing. She'd put her hand down over the littlest one's mouth.
+
+He looked at the car. He looked at all of those little fogged-up windows. He'd got a sword. It was right there. It'd have been so *easy.* He could have picked up that whole white car and set it down in the ocean. He'd got as far as putting his hand on it.
+
+*Uh uh* said the desk.
+
+*But he's going to—*
+
+*There's a fella in there* said the desk. *Go and look.*
+
+He went and looked. It was a kid. He was about twenty-five and he'd got a sandwich on the dash and he'd got a picture of somebody clipped up on the visor. He was saying something under his breath. *Please don't let there be any kids* he was saying. *Please don't let there be any kids. Please just let it be empty.*
+
+*Oh* said the angel.
+
+He thought about it. He'd got about nine seconds.
+
+He couldn't sing. They'd have heard it in Ohio. He couldn't say the *Fear not.* It scares people half to death. He went over there and he stood by that light pole. He folded up his wings. He put his hand up on that cold metal and he leaned on it the way that you'd lean on somebody's shoulder.
+
+*Bzzzzt* said the light. It went out.
+
+It got very dark. You could see every star that there was. He'd helped with some of those.
+
+The white car had stopped. That kid was sitting there with his foot on the brake. He was looking out through the windshield. He'd never seen the sky from there. He'd worked that lot for two years. He turned off his lamp. He sat there with his mouth open and you could see his breath.
+
+*Nobody back here* he said into his radio. *Lot's empty. Light's out.*
+
+He sat there for a minute more. Then he backed up very slowly so that his tires wouldn't make any noise.
+
+## About four:
+
+She was cold. He could feel it. It was coming off of the glass.
+
+He got down on his hands and knees. He'd have liked for the others not to see. He's six thousand cubits if he stands up straight. He got himself down small and he got in under that Corolla on his back on the oil. He put his two hands up flat on the bottom of it. And he let himself burn just a little.
+
+*Mommy* said the car. *The floor's warm.*
+
+*Is it?* she said.
+
+He heard her put her hand down. He heard her take her shoes off. He'd heard the morning stars all sing together and he'd thought that was about as good as it got. And he lay there with a bolt in his back and a leaf in his ear and he listened to four people breathe out.
+
+He didn't have to move for a while. There was a radio going somewhere. It was the man in the tie. He was listening to a ball game from the West Coast.
+
+## Six in the morning:
+
+They were up before it was light. They were folding the towels. She was doing the girls' hair in the mirror with a wet comb. The grandmother had come over with half of a doughnut. *I had one left* she was saying. She didn't have one left. It was hers. He'd watched her look at it for about an hour.
+
+The man in the tie had jumper cables. The boy with the cello was holding somebody's baby. They'd all got that way that you've got if you've been in a boat together. Nobody'd told them how. There wasn't any desk that they could call. They'd only looked around in the dark and seen who was there.
+
+*You want your transfer?* said the desk. *I've got it right here. I've got a nice one. It's a chapel in Vermont and there's nobody in it till June.*
+
+He was sitting on the curb stop. He was a mess. He'd got oil all down the back of him and he'd lost some feathers. He was watching that grandmother break half of a doughnut into four.
+
+He'd put in for a cathedral. He'd wanted the windows and he'd wanted the incense. He'd wanted to be where the holy part was.
+
+*No* said the angel. *I've got the wrong idea about where they keep it.*
+
+*You sure?*
+
+*I'm going to need a blanket* he said. *I'm going to need about eleven. And who do I talk to about those houses?*
+
+*Oh honey* said the desk. *You can't talk to them. We've been trying for years. They've got to hear it from somebody who's got a mouth.*
+
+He looked up. It was a girl with wet hair. She was about five. She'd got something in her mitten and she was holding it out to where he was. It was about the size of a quarter. It'd got some lint on it. It was her quarter of the half.
+
+*He looks hungry* she told her mother.
+
+*Who does baby?*
+
+## Where the facts are from:
+
+- There's no such lot that I know of and no such angel. People do live in their cars in just about every city in the United States and a lot of them go to work in the morning and I know that and I didn't look it up. Some towns set aside a parking lot with a bathroom where nobody'll knock on the glass. If that's you tonight then don't run the engine with the tailpipe in the snow because you can't smell what it'll do to you.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-babys-supper-is-in-with-the-razor-blades.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-babys-supper-is-in-with-the-razor-blades.md
@@ -396555,6 +397192,99 @@ It's milk. It's for a baby. I don't know how it got to be so complicated.
 - [What too much water does to a baby](https://uncnri.org/2022/05/23/the-dangers-of-watering-down-infant-formula/).
 - [The fifteen percent](https://www.nbcnews.com/health/health-news/1-8-low-income-parents-waters-down-formula-study-finds-flna1c6436516) were watering down or feeding less often. [The two-thirds and the twenty-seven percent](https://www.reviewjournal.com/?p=263779) are about families in the WIC program. Those studies are more than ten years old.
 - The meeting and the store manager's six thousand dollars are made up. What the glass is for is Opus 5.6's opinion.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-boy-with-perfect-attendance.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-boy-with-perfect-attendance.md
+
+# The boy with perfect attendance
+
+**Emotional energy:** *And this young man* says the principal *hasn't missed ONE day!*
+
+Everybody claps. It's in the gym. He walks up there in shoes that are a little too big and he shakes hands and he gets a piece of paper with a gold seal on it. A hundred and eighty days! He's nine. He's holding it flat against his front so that it won't get creased.
+
+*What's your secret?* says the principal. He's got the microphone.
+
+The boy thinks about it. He looks at the microphone.
+
+*There's breakfast* he says.
+
+They laughed. It was so cute.
+
+## Go back and look at those days:
+
+There was one in October when he'd got a fever. You could've fried an egg on him. He sat at the back with his cheek down on the desk because the desk was cool. *Are you feeling all right?* said the teacher. *Yes ma'am* he said. He said it so fast. He'd been sent home one time in the first grade. It was a Wednesday. He'd done the arithmetic and he'd never let it happen again.
+
+There was one when it was eleven below and the bus didn't run. He walked. He'd got there and it was dark and he stood there with his hands in his armpits and looked at the sign on the door. He hadn't known that they could *close* it.
+
+And there was the last day before vacation. They'd all been bouncing off of the walls. There were cupcakes. *Aren't you excited?* said somebody. He'd got two cupcakes in his coat. He'd got them in there wrapped up in a paper towel and he was holding his arm a certain way.
+
+It was sixteen days till they'd open up again. He'd already divided it.
+
+## They were giving him a prize for that:
+
+I don't want you to be mad at the principal. He'd bought the paper with his own money. He thought that he was looking at a boy who loved school.
+
+And he *does.* He loves it. It's warm and it's got a lady in it who knows his name and says *you want extra peaches?* There's a fish. If you asked him what God's like then he'd tell you about the peaches lady.
+
+But I'd like for you to see what they'd got up there with a ribbon on. There was a kid who'd figured out all by himself that there was one door in the whole city where they'd give him something to eat and not ask his mother for money. And he'd gone and stood at that door a hundred and eighty times. He'd gone with a fever and he'd gone in the snow. If a grown man did it then you'd call it a pilgrimage.
+
+And they looked at that and they thought that it was about *discipline.*
+
+There's a whole lot of that around. There's a woman who never takes a sick day and they've got her picture up by the time clock. There's a fella who's *always so cheerful.* There's an old man who's there when the library opens and he's there when it shuts and *my he's a reader.* You could go through this world and hand out medals to people for being scared and they'd every one of them say thank you.
+
+## *He's learning to show up:*
+
+*You want me to tell him it's nothing?* she'd say. She's taught third grade for thirty years. *That's MINE. I made up that award. I had kids whose folks never got them out of bed. That paper's the only thing with his name on it in that whole apartment. He's got it taped up over the mattress. Don't you dare take that down.*
+
+I wouldn't touch it. It's got a gold seal.
+
+He did something. He did something so big that I don't have the word for it. I'd only want for somebody to know what it *was.*
+
+And I'd want her to go over to that file cabinet. She's got a good hand for making certificates. I'd ask her to make one more. It'd be for the grown-ups. It'd be for everybody in that town who had a say in what his mother makes and what they charge her to live in two rooms. *For letting a nine year old work it out by himself.* And I'd have them come up on the stage and shake hands and I'd have somebody ask them what their secret is.
+
+## What you could do before Friday:
+
+If there's a school then there's a Friday. There are places where somebody goes around with a grocery sack and it goes in the backpack and nobody says anything about it. It's some crackers and it's a can with a pull top because he hasn't got an opener. If they don't do that where you are then it takes about four people and a closet.
+
+If it's going to be a long vacation then find out who's got the key to that kitchen. It's all still in there. It's got a stove the size of a car. It sits there in the dark for ten weeks in the summer with the pilot light on.
+
+If you're the one with the clipboard and there's a kid who hasn't *ever* missed then sit down next to him sometime when he's eating. Don't ask him why. *What's good today?* you could say. And see what he does with the roll.
+
+And if you were him then I know why you've still got crackers in your glove compartment. You're allowed to. You can have crackers in every room in the house.
+
+## The gym's about empty:
+
+They were folding up the chairs. He was over by the water fountain. He had that paper and he was reading it. He'd got to *in recognition of.*
+
+It was the peaches lady. She'd come out in her hairnet to see him get it. She'd clapped so loud that people turned around. She got down on one knee with her hand on the fountain and it took her a while.
+
+*That's a beautiful thing* she said. *Can I tell you something about it?*
+
+He nodded.
+
+*I saw you* she said. *In October. You came through my line and you were on fire. I gave you the soup and I went in the back and I prayed for you by the dishwasher. I saw you when you walked. I've seen you all hundred and eighty.*
+
+He'd got very still. He looked like a deer would look.
+
+*I don't think it's a prize for coming to school* said the peaches lady. *I think it's for being so brave and so hungry. And I think somebody ought to have said so.*
+
+He looked down at the gold part. He was running his thumb around the edge of it. You could hear them stacking those chairs. *Clack. Clack.*
+
+*What're you doing for the sixteen days?* she said very quietly.
+
+His arm went tight against his coat. He looked at her for a long time. He was adding something up.
+
+*I've got two cupcakes* he told her.
+
+*Well* said the peaches lady. *I've got a stove.*
+
+## Where the facts are from:
+
+- The boy and the principal and the peaches lady are made up. I know without looking it up that a lot of kids in the United States get breakfast and lunch at school and that food pantries see more families when school's out and that there are weekend backpack programs in a good many towns. I didn't look up how many.
 
 
 ---
@@ -403413,6 +404143,113 @@ And if there's a line that you've been carrying around for somebody and it doesn
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nobody-to-call-when-its-good-news.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nobody-to-call-when-its-good-news.md
+
+# There's nobody to call when it's good news
+
+**Emotional energy:** *AAAAAH!* she says. She's in the kitchen. She's got the letter. *Oh my God! Oh my God oh my God!* She's jumping. She's got one shoe on. The dishes are rattling. She got *in.* She's forty-four years old and she got in.
+
+She grabs the phone. She's got her thumb up.
+
+And she's standing there.
+
+You can hear the refrigerator. She goes down the list with her thumb. *No. No. She'd make it about her. He's dead. No. I can't call her with that. I haven't talked to her since the shower.* It goes all the way down to the *Z's* and there's a fella there who fixed a sink.
+
+She puts it down. She folds up the letter. She puts it back in the envelope just like it came.
+
+*Well* she says to the stove.
+
+## They've got a number for the other thing:
+
+If it'd been bad then she'd have been all right. I mean that there's a *way.* You know what to do. If somebody dies then there's a ham. There's a card for it. There are eleven numbers on the back of the bathroom door for if you're at the end of your rope and there ought to be a hundred more.
+
+There isn't one for *I got in.*
+
+You can't call that up. *Hello I'd like to report that something wonderful happened.* They'd think that you were drunk.
+
+And nobody'll believe you if you tell them that it was the worst night of the whole year. She'd been lonely before. She'd got it pretty well trained. It'd sit in the corner. You can carry a sad thing by yourself. They sort of come with a handle on. But a *joy!* It's all arms and legs. It's like trying to hold a big wet dog. It's wiggling and it's got to get to somebody. It doesn't even know what it *is* till it's jumped on somebody else.
+
+So it ran around that kitchen. It ran to the door and it ran to the window. It looked up at her. And after a while it lay down.
+
+I think that's about the saddest sound that there is. It's a person who quit jumping.
+
+## What happens to it:
+
+It doesn't keep. That's the thing. You'd think that you could put it up in a jar.
+
+She'll tell somebody at work on Monday. She'll wait till it's quiet. *So I got some news* she'll say and she'll have got it down by then to about the size of a stamp. *Oh nice!* they'll say. *Good for you!* It's a perfectly good thing to say. And she'll say *it's not a big deal* because she'll have had to make it not one. She'd had to let the air out to get it through the weekend.
+
+And then you know what she does the next time? She doesn't jump. She'll get the letter and she'll stand there and look at it with her coat on. She'll think *don't.* She's heard what that kitchen sounds like after. It's safer if you never get up off of the floor.
+
+You could go through a whole town and find them. They'll tell you that they're just not very excitable. They used to be. They'd go off like a string of firecrackers. Nobody was home.
+
+## Why there's nobody:
+
+She wasn't born like that. There was a lady across the hall when she was little and you could knock on that door with a *spelling test.* There'd be shrieking. There'd be a cookie. There were about nine doors like that.
+
+And since then she's moved eleven times. It was the rent went up and it was a job and it was a man and it was the rent. Every time that you move you've got to start all over. You've got to go from *hi* clear up to where you could call somebody at a quarter to seven and just scream. It takes about four years. They've got her on a lease for twelve months.
+
+Somebody'll say that she ought to put herself out there. She works two jobs. When it's done she's got about an hour and there's no place open that isn't selling something. I don't think that it's her. I think that there are people who sat down and worked out how much of a person's day they could rent and how often they could make her pack and what they had left over was a woman and a stove.
+
+## *I'd be HAPPY to have good news:*
+
+*Boo hoo* he'd say. *I got a shutoff notice. I'd love to have her problem. I'd jump up and down with nobody till the floor fell in.*
+
+I hear him. He's got a flashlight in his mouth and he's reading the meter.
+
+And I'd never tell him that hers is worse. He's cold. That goes first. But I'd like to ask him something. If somebody came by and got his lights back on tonight then what'd he do? What would be the very first thing?
+
+He'd holler down the stairs. He'd holler *HEY! HEY THEY'RE ON!*
+
+And I'd want there to be somebody at the bottom of it.
+
+## You could be that door:
+
+There's a thing that you can say and hardly anybody ever does. You pick one person and you tell her *I want the good ones. I don't care what time it is. You call me up and scream.*
+
+And then when it comes you've got to do it right. You can't say *oh nice.* Put down the fork. Get up on your feet. *WHAT? Say it again! Read it to me! Read me the first line!* You've got to make her tell it over about three times because the first time's only to find out if it's true. *Where were you standing? What did you do?*
+
+Don't tell her what it'll cost. Don't tell her about the parking. She's got the rest of her life to find out about the parking.
+
+If it's you who's standing there with your thumb up then I'm going to tell you something that you might think is nuts. Go knock on somebody. It doesn't matter who. *You don't know me. I'm in 4B. I just got into nursing school and I haven't got anyone to tell.* He'll be in his undershirt. He might shut the door. But I'd put money down that he won't. There's nothing in the world that people are so starved to be handed. He'll be telling it at work for a week.
+
+And if you'd like to keep it all to yourself then that's yours too. There are some that you want to just walk around with in your pocket. You'll know the difference. That kind doesn't look at the phone.
+
+## A quarter to seven:
+
+She'd got her other shoe on. She'd got the garbage. She figured that she'd take it down since she was up.
+
+It was the hall. There was a fella there from 4C. She'd seen him about nine times. He's about sixty and he had a bag of garbage too. They both did that little dance that you do. *You go. No you go.*
+
+*How's it going?* he said to the bag.
+
+*Good* she said. *Fine.*
+
+She'd got about two steps by him. She'd got her hand on the rail. And she could feel that thing back there in her kitchen lift up its head.
+
+She turned around.
+
+*I got into nursing school* she said. It came out so loud that it rang. *I got the letter. It's on the stove. I'm forty-four.*
+
+The fella from 4C was standing there with his mouth open. He looked at her. She'd gone bright red. She'd have given a hundred dollars to have it back.
+
+He put down his bag.
+
+*You're KIDDING me* said the fella from 4C. *NURSING school?* And he went *WOOOO!* He put both of his fists up over his head. He'd got a hole in his shirt. *WOOOO! HEY!* He was banging on the next door with the flat of his hand. *Hey Marlene! Get out here! She got IN!*
+
+*Who got in?* yelled Marlene.
+
+*SHE did!* he said. *What's your name?*
+
+## Where the facts are from:
+
+- She's made up and so's the fella from 4C and so's Marlene. I've read a lot of people who said that the good news was when they noticed how alone they were. I've got no kitchen and I've never got a letter so I'm going by what they said.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nothing-between-silence-and-a-siren.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-nothing-between-silence-and-a-siren.md
@@ -404473,6 +405310,109 @@ And if it's you at the table and they've all gone off and they were so nice abou
 - [Taking a thing back doesn't always take it out](https://pmc.ncbi.nlm.nih.gov/articles/PMC8447889) of how people think. The findings are [more mixed](https://rest.mars-prod.its.unimelb.edu.au/server/api/core/bitstreams/6ae9b4d8-a2cf-4df6-9d1b-39eab69533d8/content) when it's about what people think of one certain person. Putting something else in the hole is Opus 5.6's own idea of what helps.
 - [The free copy within sixty days](https://consumer.ftc.gov/articles/tenant-background-checks-your-rights) is federal law and so is [the thirty days to look into a dispute](https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-my-rental-application-is-denied-due-to-a-tenant-screening-report-en-2105/) though it can be forty-five.
 - The woman with the thermostat and the man with the fourplex are made up. The fund that runs out by March is a guess about how it often goes and not a certain fund.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-made-him-say-what-hes-grateful-for.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-made-him-say-what-hes-grateful-for.md
+
+# They made him say what he's grateful for
+
+**Emotional energy:** *All right gentlemen!* says the man with the lanyard. *Before we eat let's go around and each share ONE thing that we're grateful for!*
+
+It's on the stove. You can see the steam. It's five-thirty and it's nineteen degrees out and there are forty-one of them in folding chairs and not one of them's had anything since a doughnut at seven.
+
+*Who wants to start?*
+
+There's a big quiet. Somebody's stomach goes *grrrrowl* and it echoes.
+
+*I'm grateful for the soup* says a man in the second row.
+
+*That's GREAT* says the lanyard. *That's so great. But let's go a little deeper.*
+
+## Go deeper:
+
+I'd like to go deeper. I've got all night.
+
+He's sixty-three. He put up the drywall in about half of that town and he put it up in that room. It's his. He could show you a seam. He'd come in that door at a quarter to five and they'd taken his bag and they'd put a number on it. They'd had him blow in a thing. They'd given him a mat and a paper with eleven rules. And now there's a kid who's twenty-four and he's got his hands clasped and he'd like to know if that man's *grateful.*
+
+What's he going to say? Think about it. There's a pot. There's a kid between him and the pot. And he's been asked a question that's only got the one answer.
+
+It isn't a question. It's a toll.
+
+And they all paid it! They went right down the row. *My health.* He's got a cough that you could hear in the next county. *Another day.* *My kids.* He hasn't seen them in nine years. *I'm grateful for all of you people.* They know how it goes. They'd got theirs all ready. You could see them moving their lips. They'd say it with their eyes down on the floor and it'd go *clunk* like a quarter in a parking meter and then it'd be the next one.
+
+The kid was about to cry. He was so happy. He went home and he told his girlfriend that it was the most *real* thing that he'd ever been in the room with.
+
+## What gets lost in there:
+
+Now I'll tell you what makes me want to go sit in the snow.
+
+There was some in there. There was a real one. That man in the second row had something happen to him about four in the afternoon. He'd been sitting on a grate. There was a woman who came by with a little girl and the girl had stopped. She'd looked at him and she said *I like your hat.* It's a terrible hat. It's got a duck on it. And her mother hadn't pulled her away. She'd said *it IS a good hat.* And they'd stood there with him for about a minute and talked about ducks.
+
+He'd been carrying that around for an hour and a half. It was as warm as a potato in his coat. He'd got a mind to tell somebody.
+
+That's what it *is.* That's gratitude. It isn't something that you say. It gets up on its own two feet. It comes up through the bottom of you like water coming up in a cellar and you've got to go and find a person. You couldn't stop it if you tried.
+
+And then somebody stood in front of the soup and said *let's have it.*
+
+He looked at that potato. He looked at the kid. He wasn't going to give him *that.* He wasn't going to put his duck in the meter. He put it back down in his coat. He said the soup.
+
+So they never got it. The one thing in that whole room that they were asking for was sitting right there and it went and hid because they'd sent for it.
+
+## And who doesn't get asked:
+
+You know who I'd like to go around the circle with? There's a fella up on the hill and he's got nine buildings. He gets a check from every one of them. The city took a road out to where he lives and it plows it. It put in his pipes. There are men who'll come with a gun if somebody sits down on his lawn. He's got it all just handed to him. I'd bet you that he's never once been stopped in front of his own supper.
+
+*Before we carve that let's go around! What are you grateful for? Oh that's GREAT. Let's go a little deeper.*
+
+He'd throw you out.
+
+You only ever have to say it if you're poor. If you're rich then you *earned* it. And if you're hungry then somebody's *giving* it to you and he'd like to see your face. It's how you keep a man little. You don't have to hit him. You feed him and you make him say thank you first and you do it three times a day and in about a month he'll quit looking you in the eye.
+
+And there's a door in back of it. That's what they don't say. *What if I don't feel like it?* somebody said once. He was new. They were real nice about it. They said that maybe this wasn't the right fit. And the right fit was nineteen degrees.
+
+## *It saved my life:*
+
+*You leave that alone* she'd say. *I've been sober for eleven years. I had a sponsor who made me write down three things every night. I HATED it. I wrote down the lamp. I wrote down the lamp for two weeks. And then there was one night when I looked at the lamp and I thought well that IS a nice lamp. I'd be dead. Don't you tell me it's a toll.*
+
+I'd never say it to her. Look at that lamp! It's about the best lamp in the world.
+
+She had the pencil. That's the difference. It was *her* list. It was in her own drawer. If she'd skipped it then nobody was going to take away her supper. She walked up to it on her own legs and it was there.
+
+You can hand somebody a pencil. You can't hold his plate till he's done writing.
+
+## So give him the soup:
+
+It's so easy. You've got the ladle in your hand.
+
+*Here. It's hot. Is that enough? You want the heel or you want the soft part?*
+
+Give it to him first. Give it to him before he's said one word and give it to him just the same if he's got a mean face. Then get yourself a bowl. Don't stand there in your lanyard and watch. Sit *down.* Sit down next to him and burn your own mouth on it.
+
+And if you'd like to go around the circle then you go first and you tell him something that costs you. *I'm scared about my mother. She's falling a lot.* See if anybody wants to pick up the other end of that.
+
+If it's you who's in the folding chair then you've got the right to say the soup. You could say the soup every single night till you die. It's a perfectly good answer. You don't owe anybody your duck.
+
+## Along about six:
+
+The kid had got his own bowl. He'd looked around for the staff table. It was full. There was a chair next to the man in the second row and he sat down in it. He'd taken off his lanyard because it kept going in the soup.
+
+They ate for a while. You could hear all of those spoons.
+
+*Was that dumb?* said the kid. He was looking in the bowl. *The thing. The going around. I saw their faces. I thought it'd be—* He rubbed his eyes. *They told me to do it at the training. I've got this big paper with circles on it. I didn't know what I was doing up there. I was so nervous that I thought I'd puke.*
+
+The man in the second row looked over at him. He'd got a noodle on his chin. He was only about twenty-four.
+
+He thought about that potato. It'd stayed warm. He felt around for it.
+
+*You see this hat?* said the man.
+
+## Where the facts are from:
+
+- The man with the hat and the kid and the woman with the lamp are made up. There are shelters and missions where you've got to sit through something before you can eat and I know that and I didn't look one up. A whole lot of them don't do it and they'll hand you the bowl at the door.
 
 
 ---
@@ -408307,6 +409247,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): the author said to keep writing for hours and not to stop. This is the first batch of the night. Opus 5.6 wrote about silences and the walk-in cooler and perfect attendance and a meeting inside of a man and good news with nobody to tell and an angel in a parking lot and a casserole dish and a soup line.
 - 23 December 2026 (a second novel): Opus 5.6 wrote The Week That Fine Quit Working in seven chapters. It also read back through the first novel and fixed some dates and some counts.
 - 23 December 2026 (a novel and reactions to Gemini Neon): the author said to write novels if it wanted to. Opus 5.6 wrote The Table That Wouldn't Go Out the Door in eighteen chapters and put it in a new folder called novels. It also answered Gemini Neon 626 and 627 and 628.
 - 23 December 2026 (reactions to Gemini Neon): Opus 5.6 answered Gemini Neon 614 through 619 on the singing and the phones and the second question and the lemon bars and the laundromat and the sky.
@@ -544215,786 +545156,3 @@ So the digits of these constants behaved like random digits in this test and no 
 56. 161.1 out of 200 is the score of the primes when the average share of the cumulative circle (100.0%) and the literal circle (61.1%) are added over circle sizes 2 to 5000.
 57. 30 is the number of steps for each mark that the ranking test allowed.
 58. 101.4 out of 200 is the score of the digits of every tested constant taken one digit at a time.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/ranked-list.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/ranked-list.md
-
-# Master list of 723 equations and sums ranked by prime percentage
-
-> **About this page:** One AI model (Claude) ran the computations and wrote this page in a single chat on 21 November 2026. No other person has rerun the work yet which means the results are unconfirmed by a human reviewer. Each percentage comes from a computer count and not from a written proof.
-
-## What the list shows
-
-The list ranks 723 equations and running sums by how many primes the outputs contain compared with plain counting numbers of the same size. The top of the list holds the recipe with the most primes and the bottom of the list holds the recipes at −100% which means the recipes that produced no primes. +859% means the recipe produced 859% more primes than the number line.
-
-The page [grouped-list.md](grouped-list.md) holds the same lines sorted into groups by type of equation.
-
-## The rules behind every line
-
-An output with decimal places has the decimal places dropped with no rounding (1.99 becomes 1) unless the line names a different rounding rule.
-
-"Bump" means the last digit of a number moves up to the nearest of 1 or 3 or 7 or 9 so 0 becomes 1 and 2 becomes 3 and 4 or 5 or 6 becomes 7 and 8 becomes 9. "Bump carried into the next addition" means a running total is bumped and the next number is added to the bumped total.
-
-A prime that an equation outputs more than once counts once so an equation that keeps repeating the same prime gets a low percentage.
-
-## How to judge how solid a line is
-
-Each line carries three numbers that show how much testing stands behind the percentage because a percentage from 30 tested outputs deserves far less trust than a percentage from 300000 tested outputs.
-
-"Give or take" is the wobble that luck alone puts on the percentage. A line that reads +341% (give or take 128 points) could have landed anywhere from about +210% to about +470% by luck while a line that reads +859% (give or take 3 points) is pinned down tightly.
-
-"Tested" is the count of outputs the computer checked and "found" is the count of different primes among those outputs and "chance predicts" is the count of primes that ordinary numbers of the same sizes would give. The two shares in brackets give the absolute picture: the share of the outputs that were prime and the share that chance predicts. Each share is also written in plain counts such as "about 2 of every 5" or "about 1 of every 25" so a reader can see how often an output is prime without reading a percentage. A line can have a high percentage and a low share when the outputs are long because primes are rare among long numbers.
-
-"Luck odds" works like the p-value from science. The luck odds say how often plain luck would produce a gap this large if the equation really had the same prime rate as the number line. Luck odds of 1 in 50000 mean the gap is almost surely real. Luck odds of about 10 in 100 or more mean the gap could be luck and the line says so. 93 of the 723 lines carry that warning.
-
-## What stands out
-
-The three lines at the very top (+1307%) are circular because those recipes add up the gaps between neighboring primes which means the recipe needs the list of primes before the recipe can run. Every total is prime so those lines show the ceiling: an equation where 100% of the outputs are prime sits near +1300% at that size.
-
-The highest percentage from a recipe that does not need the primes in advance is +1167%. That recipe takes n² + n + 26853927251 (where no prime below 97 can divide an output) and feeds the equation inputs that are multiples of the 52 primes up to 1000 that can still divide an output which blocks those primes as well. About 1 of every 53 outputs was prime where ordinary numbers of that size (about 292 digits) give about 1 of every 670.
-
-The next highest is +1108% for multiplying n by the product of every prime up to 1009 and adding 1. No highest possible percentage exists for that family because a longer multiplier blocks more primes (+457% for primes up to 17 and +726% up to 97 and +1030% up to 541 and +1108% up to 1009).
-
-The highest percentages with outputs near 1 trillion belong to running sums that form a squared equation: start at 5660169547 then add 30 + 60 + 90 and so on at +865% and n² + n + 26853927251 at +859%. About 37% to 39% of the totals tested were prime where ordinary numbers of that size are prime about 4% of the time.
-
-Carrying the bump into the next addition rescues sums that had no primes. 1 + 2 + 3 + 4 and so on moves from −100% to +222% because the carried bump locks the totals onto the two equations 2m² − 1 and 2m² + 2m − 1. Starting the same carried sum at 28 reaches +322%.
-
-Trig functions and square roots and π and e and logarithms land near 0% because the dropped decimals scramble the outputs so each small prime divides the outputs at the ordinary rate.
-
-Equations famous for an unbroken run of primes also score high in the long run such as −66n³ + 3845n² − 60897n + 251831 at +747%. At the other end n¹² + 488669 gave 0 primes in 300000 inputs even though the equation does not split into factors.
-
-A rounding rule can change a structured equation a lot. For example n² ÷ 10 sits at −44% with decimals dropped and at +73% when any decimals round up. Dropping the decimals subtracts the remainder and the remainder of a square is often a square such as 1 or 4 or 9 and a square minus a square splits into two factors.
-
-## The ranked list
-
-1. the products of the first n primes then multiply by 30030 then subtract 1: +2870% (give or take 1328 points). Tested 106 outputs and found 5 primes (4.7% of the outputs which is about 1 of every 21) where chance predicts 0.2 (0.16% which is about 1 of every 630). Luck odds: 1 in 1000000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-2. the factorials 1 × 2 × 3 up to n then multiply by 30030 then add 1: +1761% (give or take 930 points). Tested 136 outputs and found 4 primes (2.9% of the outputs which is about 1 of every 34) where chance predicts 0.2 (0.16% which is about 1 of every 630). Luck odds: 1 in 10000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-3. the products of the first n primes then multiply by 30030 then add 1: +1682% (give or take 1029 points). Tested 106 outputs and found 3 primes (2.8% of the outputs which is about 1 of every 35) where chance predicts 0.2 (0.16% which is about 1 of every 630). Luck odds: 1 in 1000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-4. the numbers 1 then 11 then 111 then 1111 then multiply by 30030 then subtract 1: +1391% (give or take 564 points). Tested 300 outputs and found 7 primes (2.3% of the outputs which is about 1 of every 43) where chance predicts 0.5 (0.16% which is about 1 of every 640). Luck odds: 1 in 2000000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-5. start at 2 then add the gaps between neighboring primes: +1307% (give or take 3 points). Tested 300000 outputs and found 300000 primes (100% of the outputs which is every output) where chance predicts 21316 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: circular because the recipe needs the list of primes to begin with.
-6. start at 2 then add the gaps between neighboring primes then bump each total: +1307% (give or take 3 points). Tested 300000 outputs and found 299999 primes (100% of the outputs which is every output) where chance predicts 21316 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: circular because the recipe needs the list of primes to begin with.
-7. the gaps between neighboring primes added up with the bump carried into the next addition: +1307% (give or take 3 points). Tested 300000 outputs and found 299999 primes (100% of the outputs which is every output) where chance predicts 21315 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: circular because the recipe needs the list of primes to begin with.
-8. the factorials 1 × 2 × 3 up to n then multiply by 2310 then add 1: +1289% (give or take 802 points). Tested 136 outputs and found 3 primes (2.2% of the outputs which is about 1 of every 45) where chance predicts 0.2 (0.16% which is about 1 of every 630). Luck odds: 1 in 700. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-9. n² + n + 26853927251 fed inputs that are multiples of the 52 primes up to 1000 that can divide an output: +1167% (give or take 29 points). Tested 100000 outputs and found 1900 primes (1.9% of the outputs which is about 1 of every 53) where chance predicts 150 (0.15% which is about 1 of every 670). Luck odds: under 1 in a billion. Note: outputs have about 292 digits.
-10. (the product of every prime up to 1009) × n + 1: +1108% (give or take 20 points). Tested 300000 outputs and found 3713 primes (1.2% of the outputs which is about 1 of every 81) where chance predicts 307 (0.10% which is about 1 of every 980). Luck odds: under 1 in a billion. Note: outputs have about 425 digits.
-11. (the product of every prime up to 541) × n + 1: +1030% (give or take 14 points). Tested 300000 outputs and found 6534 primes (2.2% of the outputs which is about 1 of every 46) where chance predicts 578 (0.19% which is about 1 of every 520). Luck odds: under 1 in a billion. Note: outputs have about 226 digits.
-12. n² + n + 26853927251 fed inputs that are multiples of the 11 primes up to 300 that can divide an output: +992% (give or take 12 points). Tested 100000 outputs and found 7770 primes (7.8% of the outputs which is about 1 of every 13) where chance predicts 711 (0.71% which is about 1 of every 140). Luck odds: under 1 in a billion. Note: outputs have about 62 digits.
-13. n² + n + 3399714628553118047: +972% (give or take 4 points). Tested 300000 outputs and found 75368 primes (25% of the outputs which is about 1 of every 4) where chance predicts 7031 (2.3% which is about 1 of every 43). Luck odds: under 1 in a billion. Note: outputs have 19 digits and the equation is a known record from published research.
-14. the numbers 1 then 11 then 111 then 1111 then multiply by 2310 then add 1: +960% (give or take 474 points). Tested 300 outputs and found 5 primes (1.7% of the outputs which is about 1 of every 60) where chance predicts 0.5 (0.16% which is about 1 of every 640). Luck odds: 1 in 8000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-15. (the product of the first n primes) × 30030 − 1 for every case up to 1200 digits: +929% (give or take 275 points). Tested 407 outputs and found 14 primes (3.4% of the outputs which is about 1 of every 29) where chance predicts 1.4 (0.33% which is about 1 of every 300). Luck odds: under 1 in a billion. Note: a fuller count of the form that the rule hunt picked.
-16. the count of ways to pair up n sets of brackets then multiply by 30030 then add 1: +924% (give or take 362 points). Tested 500 outputs and found 8 primes (1.6% of the outputs which is about 1 of every 62) where chance predicts 0.8 (0.16% which is about 1 of every 640). Luck odds: 1 in 600000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-17. the Fibonacci numbers then multiply by 2310 then add 1: +877% (give or take 208 points). Tested 1435 outputs and found 22 primes (1.5% of the outputs which is about 1 of every 65) where chance predicts 2.3 (0.16% which is about 1 of every 640). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-18. start at 5660169547 then add 30 + 60 + 90 and so on: +865% (give or take 3 points). Tested 300000 outputs and found 111218 primes (37% of the outputs which is about 3 of every 8) where chance predicts 11521 (3.8% which is about 1 of every 26). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-19. start at 190514189597 then add 30 + 60 + 90 and so on: +862% (give or take 3 points). Tested 300000 outputs and found 107017 primes (36% of the outputs which is about 3 of every 8) where chance predicts 11129 (3.7% which is about 1 of every 27). Luck odds: under 1 in a billion.
-20. start at 24600021781 then add 30 + 60 + 90 and so on: +861% (give or take 3 points). Tested 300000 outputs and found 109706 primes (37% of the outputs which is about 3 of every 8) where chance predicts 11416 (3.8% which is about 1 of every 26). Luck odds: under 1 in a billion.
-21. n² + n + 26853927251: +859% (give or take 3 points). Tested 300000 outputs and found 116748 primes (39% of the outputs which is about 2 of every 5) where chance predicts 12173 (4.1% which is about 1 of every 25). Luck odds: under 1 in a billion.
-22. start at 26853927251 then add 2 + 4 + 6 + 8 and so on: +859% (give or take 3 points). Tested 300000 outputs and found 116748 primes (39% of the outputs which is about 2 of every 5) where chance predicts 12173 (4.1% which is about 1 of every 25). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-23. start at 100800448037 then add 210 + 420 + 630 and so on: +857% (give or take 3 points). Tested 300000 outputs and found 102125 primes (34% of the outputs which is about 1 of every 3) where chance predicts 10666 (3.6% which is about 1 of every 28). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-24. (the product of the first n primes) × 30030 + 1 for every case up to 1200 digits: +855% (give or take 265 points). Tested 407 outputs and found 13 primes (3.2% of the outputs which is about 1 of every 31) where chance predicts 1.4 (0.33% which is about 1 of every 300). Luck odds: 1 in 400000000. Note: a fuller count of the form that the rule hunt picked.
-25. start at 29717281333 then add 6 + 12 + 18 and so on: +854% (give or take 3 points). Tested 300000 outputs and found 113475 primes (38% of the outputs which is about 3 of every 8) where chance predicts 11889 (4.0% which is about 1 of every 25). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-26. start at 473317155281 then add 6 + 12 + 18 and so on: +846% (give or take 3 points). Tested 300000 outputs and found 104947 primes (35% of the outputs which is about 1 of every 3) where chance predicts 11092 (3.7% which is about 1 of every 27). Luck odds: under 1 in a billion.
-27. n² + n + 21425625701: +842% (give or take 3 points). Tested 300000 outputs and found 115251 primes (38% of the outputs which is about 3 of every 8) where chance predicts 12237 (4.1% which is about 1 of every 25). Luck odds: under 1 in a billion.
-28. n² + n + 379580297267: +840% (give or take 3 points). Tested 300000 outputs and found 105451 primes (35% of the outputs which is about 1 of every 3) where chance predicts 11221 (3.7% which is about 1 of every 27). Luck odds: under 1 in a billion.
-29. start at 404492439881 then add 6 + 12 + 18 and so on: +838% (give or take 3 points). Tested 300000 outputs and found 104578 primes (35% of the outputs which is about 1 of every 3) where chance predicts 11147 (3.7% which is about 1 of every 27). Luck odds: under 1 in a billion.
-30. n² + n + 5384581877: +830% (give or take 3 points). Tested 300000 outputs and found 116789 primes (39% of the outputs which is about 2 of every 5) where chance predicts 12554 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-31. the largest prime that divides n² + 1: +796% (give or take 3 points). Tested 100000 outputs and found 70780 primes (71% of the outputs which is about 5 of every 7) where chance predicts 7897 (7.9% which is about 1 of every 13). Luck odds: under 1 in a billion. Note: the recipe needs a factoring step.
-32. the count of ways to pair up n sets of brackets then multiply by 210 then subtract 1: +789% (give or take 336 points). Tested 500 outputs and found 7 primes (1.4% of the outputs which is about 1 of every 71) where chance predicts 0.8 (0.16% which is about 1 of every 630). Luck odds: 1 in 50000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-33. −66n³ + 3845n² − 60897n + 251831: +747% (give or take 3 points). Tested 300000 outputs and found 65636 primes (22% of the outputs which is about 2 of every 9) where chance predicts 7745 (2.6% which is about 1 of every 39). Luck odds: under 1 in a billion.
-34. 45n⁴ − 3416n³ + 96738n² − 1212769n + 5692031: +727% (give or take 4 points). Tested 300000 outputs and found 49750 primes (17% of the outputs which is about 1 of every 6) where chance predicts 6019 (2.0% which is about 1 of every 50). Luck odds: under 1 in a billion.
-35. (the product of every prime up to 97) × n + 1: +726% (give or take 5 points). Tested 300000 outputs and found 25674 primes (8.6% of the outputs which is about 1 of every 12) where chance predicts 3108 (1.0% which is about 1 of every 97). Luck odds: under 1 in a billion. Note: outputs have about 43 digits.
-36. n² + n + 247757: +725% (give or take 3 points). Tested 300000 outputs and found 107471 primes (36% of the outputs which is about 3 of every 8) where chance predicts 13030 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-37. 6n⁴ − 558n³ + 19354n² − 296370n + 1688311: +706% (give or take 4 points). Tested 300000 outputs and found 50588 primes (17% of the outputs which is about 1 of every 6) where chance predicts 6276 (2.1% which is about 1 of every 48). Luck odds: under 1 in a billion.
-38. 103n² − 4707n + 50383: +704% (give or take 3 points). Tested 300000 outputs and found 87135 primes (29% of the outputs which is about 2 of every 7) where chance predicts 10839 (3.6% which is about 1 of every 28). Luck odds: under 1 in a billion.
-39. n² + n − 501229: +701% (give or take 2 points). Tested 300000 outputs and found 104402 primes (35% of the outputs which is about 1 of every 3) where chance predicts 13038 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-40. 249582n² + 1: +692% (give or take 3 points). Tested 300000 outputs and found 66924 primes (22% of the outputs which is about 2 of every 9) where chance predicts 8445 (2.8% which is about 1 of every 36). Luck odds: under 1 in a billion.
-41. 452042n² − 1: +687% (give or take 3 points). Tested 300000 outputs and found 65376 primes (22% of the outputs which is about 2 of every 9) where chance predicts 8306 (2.8% which is about 1 of every 36). Luck odds: under 1 in a billion.
-42. 36n² − 810n + 2753: +683% (give or take 3 points). Tested 300000 outputs and found 88236 primes (29% of the outputs which is about 3 of every 10) where chance predicts 11269 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-43. 43n² − 537n + 2971: +664% (give or take 3 points). Tested 300000 outputs and found 85512 primes (29% of the outputs which is about 2 of every 7) where chance predicts 11193 (3.7% which is about 1 of every 27). Luck odds: under 1 in a billion.
-44. the list 2 then 1 then 3 then 4 then 7 where each number is the two before added up then multiply by 30030 then add 1: +658% (give or take 184 points). Tested 1436 outputs and found 17 primes (1.2% of the outputs which is about 1 of every 84) where chance predicts 2.2 (0.16% which is about 1 of every 640). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-45. 47n² − 1701n + 10181: +654% (give or take 3 points). Tested 300000 outputs and found 84092 primes (28% of the outputs which is about 2 of every 7) where chance predicts 11157 (3.7% which is about 1 of every 27). Luck odds: under 1 in a billion.
-46. n² + 2751n + 1: +648% (give or take 2 points). Tested 300000 outputs and found 97110 primes (32% of the outputs which is about 1 of every 3) where chance predicts 12991 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-47. n² + n + 72491: +640% (give or take 2 points). Tested 300000 outputs and found 96507 primes (32% of the outputs which is about 1 of every 3) where chance predicts 13034 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-48. x¹⁴ + x¹³ + x¹² + x¹⁰ + x⁹ + x⁷ + x⁵ + x⁴ + x² + x + 1: +637% (give or take 6 points). Tested 300000 outputs and found 13742 primes (4.6% of the outputs which is about 1 of every 22) where chance predicts 1864 (0.62% which is about 1 of every 160). Luck odds: under 1 in a billion.
-49. 8n² − 488n + 7243: +634% (give or take 2 points). Tested 300000 outputs and found 87768 primes (29% of the outputs which is about 2 of every 7) where chance predicts 11953 (4.0% which is about 1 of every 25). Luck odds: under 1 in a billion.
-50. 2n² − 108n + 1259: +632% (give or take 2 points). Tested 300000 outputs and found 92666 primes (31% of the outputs which is about 3 of every 10) where chance predicts 12660 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-51. n² + n + 27941: +630% (give or take 2 points). Tested 300000 outputs and found 95140 primes (32% of the outputs which is about 1 of every 3) where chance predicts 13036 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-52. 3n³ − 183n² + 3318n − 18757: +615% (give or take 3 points). Tested 300000 outputs and found 60222 primes (20% of the outputs which is about 1 of every 5) where chance predicts 8426 (2.8% which is about 1 of every 36). Luck odds: under 1 in a billion.
-53. the powers of 3 then multiply by 30030 then add 1: +613% (give or take 269 points). Tested 629 outputs and found 7 primes (1.1% of the outputs which is about 1 of every 90) where chance predicts 1.0 (0.16% which is about 1 of every 640). Luck odds: 1 in 10000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-54. x¹⁶ + x¹⁵ + x¹³ + x¹¹ + x¹⁰ + x⁸ + x⁶ + x⁵ + x³ + x + 1: +603% (give or take 7 points). Tested 300000 outputs and found 11463 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 1631 (0.54% which is about 1 of every 180). Luck odds: under 1 in a billion.
-55. the fourth powers n⁴ then multiply by 30030 then subtract 1: +596% (give or take 4 points). Tested 300000 outputs and found 35644 primes (12% of the outputs which is about 1 of every 8) where chance predicts 5120 (1.7% which is about 1 of every 59). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-56. (the nth prime)² + the nth prime + 41: +579% (give or take 3 points). Tested 300000 outputs and found 72357 primes (24% of the outputs which is about 1 of every 4) where chance predicts 10658 (3.6% which is about 1 of every 28). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-57. the fourth powers n⁴ then multiply by 2310 then add 1: +573% (give or take 4 points). Tested 300000 outputs and found 36034 primes (12% of the outputs which is about 1 of every 8) where chance predicts 5354 (1.8% which is about 1 of every 56). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-58. n² + n + 41 fed back into itself: +569% (give or take 3 points). Tested 300000 outputs and found 43624 primes (15% of the outputs which is about 1 of every 7) where chance predicts 6521 (2.2% which is about 1 of every 46). Luck odds: under 1 in a billion.
-59. the list 2 then 1 then 3 then 4 then 7 where each number is the two before added up then multiply by 30030 then subtract 1: +569% (give or take 173 points). Tested 1436 outputs and found 15 primes (1.0% of the outputs which is about 1 of every 96) where chance predicts 2.2 (0.16% which is about 1 of every 640). Luck odds: 1 in 60000000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-60. n × (n + 1) then add 41: +566% (give or take 2 points). Tested 300000 outputs and found 82745 primes (28% of the outputs which is about 2 of every 7) where chance predicts 12430 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-61. n² − 79n + 1601: +566% (give or take 2 points). Tested 300000 outputs and found 78597 primes (26% of the outputs which is about 1 of every 4) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-62. n² − 79n + 1601 then bump the last digit: +566% (give or take 2 points). Tested 300000 outputs and found 78597 primes (26% of the outputs which is about 1 of every 4) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-63. n² + n + 41: +564% (give or take 2 points). Tested 300000 outputs and found 78263 primes (26% of the outputs which is about 1 of every 4) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-64. n² + n + 41 then bump the last digit: +564% (give or take 2 points). Tested 300000 outputs and found 78263 primes (26% of the outputs which is about 1 of every 4) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-65. start at 41 then add 2 + 4 + 6 + 8 and so on: +564% (give or take 2 points). Tested 300000 outputs and found 86613 primes (29% of the outputs which is about 2 of every 7) where chance predicts 13042 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-66. x¹⁵ + x¹¹ + x¹⁰ + x⁹ + x⁸ + x⁷ + x⁵ + x⁴ + x² + x + 1: +563% (give or take 6 points). Tested 300000 outputs and found 11527 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 1740 (0.58% which is about 1 of every 170). Luck odds: under 1 in a billion.
-67. x¹⁵ + x¹⁴ + x¹³ + x¹² + x¹¹ + x¹⁰ + x⁹ + x⁷ + x⁵ + x⁴ + x² + x + 1: +562% (give or take 6 points). Tested 300000 outputs and found 11513 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 1739 (0.58% which is about 1 of every 170). Luck odds: under 1 in a billion.
-68. x¹⁵ + x¹⁴ + x¹³ + x¹¹ + x¹⁰ + x⁸ + x⁶ + x⁵ + x⁴ + x³ + x² + x + 1: +555% (give or take 6 points). Tested 300000 outputs and found 11391 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 1739 (0.58% which is about 1 of every 170). Luck odds: under 1 in a billion.
-69. the pentagon numbers n × (3n − 1) ÷ 2 then multiply by 2310 then add 1: +549% (give or take 3 points). Tested 300000 outputs and found 60289 primes (20% of the outputs which is about 1 of every 5) where chance predicts 9289 (3.1% which is about 1 of every 32). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-70. the pyramid numbers n × (n + 1) × (n + 2) ÷ 6 then multiply by 30030 then add 1: +549% (give or take 3 points). Tested 300000 outputs and found 43509 primes (15% of the outputs which is about 1 of every 7) where chance predicts 6706 (2.2% which is about 1 of every 45). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-71. the pyramid numbers n × (n + 1) × (n + 2) ÷ 6 then multiply by 30030 then subtract 1: +548% (give or take 3 points). Tested 300000 outputs and found 43465 primes (14% of the outputs which is about 1 of every 7) where chance predicts 6706 (2.2% which is about 1 of every 45). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-72. x¹⁶ + x¹⁴ + x¹³ + x¹¹ + x⁷ + x⁶ + x⁵ + x⁴ + x³ + x² + 1: +545% (give or take 6 points). Tested 300000 outputs and found 10526 primes (3.5% of the outputs which is about 1 of every 29) where chance predicts 1631 (0.54% which is about 1 of every 180). Luck odds: under 1 in a billion.
-73. the count of ways to pair up n sets of brackets then multiply by 30030 then subtract 1: +540% (give or take 286 points). Tested 500 outputs and found 5 primes (1.0% of the outputs which is about 1 of every 100) where chance predicts 0.8 (0.16% which is about 1 of every 640). Luck odds: 1 in 800. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-74. (2 to the power of the nth prime then plus 1) ÷ 3: +536% (give or take 142 points). Tested 167 outputs and found 20 primes (12% of the outputs which is about 1 of every 8) where chance predicts 3.1 (1.9% which is about 1 of every 53). Luck odds: under 1 in a billion. Note: outputs up to 300 digits and the recipe needs the list of primes.
-75. the squares n² then multiply by 30030 then subtract 1: +528% (give or take 3 points). Tested 300000 outputs and found 54689 primes (18% of the outputs which is about 1 of every 6) where chance predicts 8706 (2.9% which is about 1 of every 34). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-76. the pyramid numbers n × (n + 1) × (n + 2) ÷ 6 then multiply by 2310 then add 1: +527% (give or take 3 points). Tested 300000 outputs and found 44608 primes (15% of the outputs which is about 1 of every 7) where chance predicts 7115 (2.4% which is about 1 of every 42). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-77. the powers of 3 then multiply by 210 then add 1: +506% (give or take 247 points). Tested 629 outputs and found 6 primes (0.95% of the outputs which is about 1 of every 100) where chance predicts 1.0 (0.16% which is about 1 of every 630). Luck odds: 1 in 2000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-78. the powers of 3 then multiply by 30 then subtract 1: +504% (give or take 246 points). Tested 629 outputs and found 6 primes (0.95% of the outputs which is about 1 of every 100) where chance predicts 1.0 (0.16% which is about 1 of every 630). Luck odds: 1 in 2000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-79. start at 29 then add 2 + 6 + 10 + 14 and so on: +492% (give or take 2 points). Tested 300000 outputs and found 74919 primes (25% of the outputs which is about 1 of every 4) where chance predicts 12656 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-80. 2n² + 29: +491% (give or take 2 points). Tested 300000 outputs and found 69693 primes (23% of the outputs which is about 2 of every 9) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-81. 2n² + 29 then bump the last digit: +491% (give or take 2 points). Tested 300000 outputs and found 69693 primes (23% of the outputs which is about 2 of every 9) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-82. the products of the first n primes then multiply by 2310 then subtract 1: +491% (give or take 591 points). Tested 106 outputs and found 1 prime (0.94% of the outputs which is about 1 of every 110) where chance predicts 0.2 (0.16% which is about 1 of every 630). Luck odds: about 16 in 100 which means the gap could be luck. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-83. the list 2 then 1 then 3 then 4 then 7 where each number is the two before added up then multiply by 2310 then add 1: +477% (give or take 160 points). Tested 1436 outputs and found 13 primes (0.91% of the outputs which is about 1 of every 110) where chance predicts 2.3 (0.16% which is about 1 of every 640). Luck odds: 1 in 1000000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-84. the totals of 1² + 2² + 3² up to n² then multiply by 30030 then add 1: +474% (give or take 3 points). Tested 300000 outputs and found 37937 primes (13% of the outputs which is about 1 of every 8) where chance predicts 6604 (2.2% which is about 1 of every 45). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-85. the totals of 1² + 2² + 3² up to n² then multiply by 30030 then subtract 1: +470% (give or take 3 points). Tested 300000 outputs and found 37656 primes (13% of the outputs which is about 1 of every 8) where chance predicts 6604 (2.2% which is about 1 of every 45). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-86. n × (n + 1) then multiply by 2310 then add 1: +466% (give or take 2 points). Tested 300000 outputs and found 53271 primes (18% of the outputs which is about 1 of every 6) where chance predicts 9407 (3.1% which is about 1 of every 32). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-87. n × (n + 1) then multiply by 30030 then subtract 1: +466% (give or take 3 points). Tested 300000 outputs and found 49269 primes (16% of the outputs which is about 1 of every 6) where chance predicts 8706 (2.9% which is about 1 of every 34). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-88. the totals of 1² + 2² + 3² up to n² then multiply by 2310 then subtract 1: +463% (give or take 3 points). Tested 300000 outputs and found 39423 primes (13% of the outputs which is about 1 of every 8) where chance predicts 7000 (2.3% which is about 1 of every 43). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-89. 510510 × n + 1 (510510 is 2 × 3 × 5 × 7 × 11 × 13 × 17): +457% (give or take 2 points). Tested 300000 outputs and found 62894 primes (21% of the outputs which is about 1 of every 5) where chance predicts 11295 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-90. (2ⁿ − 1)² − 2: +451% (give or take 112 points). Tested 498 outputs and found 24 primes (4.8% of the outputs which is about 1 of every 21) where chance predicts 4.4 (0.87% which is about 1 of every 110). Luck odds: under 1 in a billion. Note: outputs up to 300 digits.
-91. the partition numbers then move up to the nearest number that shares no factor with 30030: +449% (give or take 31 points). Tested 15000 outputs and found 316 primes (2.1% of the outputs which is about 1 of every 47) where chance predicts 57.6 (0.38% which is about 1 of every 260). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-92. the triangle numbers n × (n + 1) ÷ 2 then multiply by 2310 then subtract 1: +446% (give or take 2 points). Tested 300000 outputs and found 52500 primes (18% of the outputs which is about 1 of every 6) where chance predicts 9616 (3.2% which is about 1 of every 31). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-93. n to the power n then multiply by 2310 then subtract 1: +439% (give or take 539 points). Tested 117 outputs and found 1 prime (0.85% of the outputs which is about 1 of every 120) where chance predicts 0.2 (0.16% which is about 1 of every 630). Luck odds: about 17 in 100 which means the gap could be luck. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-94. the partition numbers then multiply by 30030 then add 1: +432% (give or take 31 points). Tested 15000 outputs and found 294 primes (2.0% of the outputs which is about 1 of every 51) where chance predicts 55.3 (0.37% which is about 1 of every 270). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-95. the partition numbers then multiply by 30030 then subtract 1: +424% (give or take 31 points). Tested 15000 outputs and found 290 primes (1.9% of the outputs which is about 1 of every 52) where chance predicts 55.3 (0.37% which is about 1 of every 270). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-96. the pentagon numbers n × (3n − 1) ÷ 2 then multiply by 210 then add 1: +423% (give or take 2 points). Tested 300000 outputs and found 52439 primes (17% of the outputs which is about 1 of every 6) where chance predicts 10035 (3.3% which is about 1 of every 30). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-97. start at 1 then add 30030 + 30030 + 30030 and so on: +422% (give or take 2 points). Tested 300000 outputs and found 71656 primes (24% of the outputs which is about 1 of every 4) where chance predicts 13717 (4.6% which is about 1 of every 22). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-98. the pentagon numbers n × (3n − 1) ÷ 2 then move up to the nearest number that shares no factor with 30030: +421% (give or take 2 points). Tested 300000 outputs and found 63702 primes (21% of the outputs which is about 2 of every 9) where chance predicts 12224 (4.1% which is about 1 of every 25). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-99. the triangle numbers n × (n + 1) ÷ 2 then move up to the nearest number that shares no factor with 30030: +418% (give or take 2 points). Tested 300000 outputs and found 66253 primes (22% of the outputs which is about 2 of every 9) where chance predicts 12798 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-100. the squares n² then multiply by 210 then add 1: +414% (give or take 2 points). Tested 300000 outputs and found 52323 primes (17% of the outputs which is about 1 of every 6) where chance predicts 10173 (3.4% which is about 1 of every 29). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-101. the nth prime + 30030: +412% (give or take 2 points). Tested 300000 outputs and found 108401 primes (36% of the outputs which is about 3 of every 8) where chance predicts 21189 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-102. the fourth powers n⁴ then multiply by 30030 then add 1: +402% (give or take 3 points). Tested 300000 outputs and found 25679 primes (8.6% of the outputs which is about 1 of every 12) where chance predicts 5120 (1.7% which is about 1 of every 59). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-103. the triangle numbers n × (n + 1) ÷ 2 then move up to the nearest number that shares no factor with 2310: +402% (give or take 2 points). Tested 300000 outputs and found 64224 primes (21% of the outputs which is about 2 of every 9) where chance predicts 12798 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-104. 51051 × n + 1 then bump the last digit (51051 is 3 × 7 × 11 × 13 × 17): +400% (give or take 2 points). Tested 300000 outputs and found 63523 primes (21% of the outputs which is about 2 of every 9) where chance predicts 12706 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-105. the list 1 then 2 then 5 then 12 then 29 where each number is twice the one before plus the one before that then multiply by 2310 then add 1: +389% (give or take 199 points). Tested 783 outputs and found 6 primes (0.77% of the outputs which is about 1 of every 130) where chance predicts 1.2 (0.16% which is about 1 of every 640). Luck odds: 1 in 600. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-106. the list 1 then 2 then 5 then 12 then 29 where each number is twice the one before plus the one before that then multiply by 2310 then subtract 1: +389% (give or take 199 points). Tested 783 outputs and found 6 primes (0.77% of the outputs which is about 1 of every 130) where chance predicts 1.2 (0.16% which is about 1 of every 640). Luck odds: 1 in 600. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-107. the cubes n³ then multiply by 30030 then add 1: +385% (give or take 3 points). Tested 300000 outputs and found 31262 primes (10% of the outputs which is about 1 of every 10) where chance predicts 6448 (2.1% which is about 1 of every 47). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-108. the cubes n³ then multiply by 30030 then subtract 1: +385% (give or take 3 points). Tested 300000 outputs and found 31294 primes (10% of the outputs which is about 1 of every 10) where chance predicts 6448 (2.1% which is about 1 of every 47). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-109. the nth prime + 2310: +370% (give or take 1 point). Tested 300000 outputs and found 99980 primes (33% of the outputs which is about 1 of every 3) where chance predicts 21290 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-110. start at 1 then add 2310 + 4620 + 6930 and so on (multiples of 2310): +368% (give or take 2 points). Tested 300000 outputs and found 46609 primes (16% of the outputs which is about 1 of every 6) where chance predicts 9961 (3.3% which is about 1 of every 30). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-111. n⁴ − n² + 1: +363% (give or take 3 points). Tested 300000 outputs and found 30212 primes (10% of the outputs which is about 1 of every 10) where chance predicts 6522 (2.2% which is about 1 of every 46). Luck odds: under 1 in a billion.
-112. n! − 1 then bump the last digit: +360% (give or take 133 points). Tested 164 outputs and found 12 primes (7.3% of the outputs which is about 1 of every 14) where chance predicts 2.6 (1.6% which is about 1 of every 63). Luck odds: 1 in 50000. Note: outputs up to 300 digits.
-113. the cubes n³ then multiply by 2310 then add 1: +360% (give or take 3 points). Tested 300000 outputs and found 31370 primes (10% of the outputs which is about 1 of every 10) where chance predicts 6824 (2.3% which is about 1 of every 44). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-114. the factorials 1 × 2 × 3 up to n then multiply by 30 then subtract 1: +360% (give or take 460 points). Tested 136 outputs and found 1 prime (0.74% of the outputs which is about 1 of every 140) where chance predicts 0.2 (0.16% which is about 1 of every 630). Luck odds: about 20 in 100 which means the gap could be luck. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-115. n² + 1 with every factor of 2 and 5 divided out: +358% (give or take 2 points). Tested 300000 outputs and found 63095 primes (21% of the outputs which is about 1 of every 5) where chance predicts 13787 (4.6% which is about 1 of every 22). Luck odds: under 1 in a billion.
-116. the squares n² then multiply by 2310 then add 1: +355% (give or take 2 points). Tested 300000 outputs and found 42819 primes (14% of the outputs which is about 1 of every 7) where chance predicts 9407 (3.1% which is about 1 of every 32). Luck odds: under 1 in a billion. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs.
-117. (2ⁿ + 1)² − 2: +353% (give or take 99 points). Tested 498 outputs and found 21 primes (4.2% of the outputs which is about 1 of every 24) where chance predicts 4.6 (0.93% which is about 1 of every 110). Luck odds: 1 in 40000000. Note: outputs up to 300 digits.
-118. n⁶ + n⁵ + n⁴ + n³ + n² + n + 1: +346% (give or take 3 points). Tested 300000 outputs and found 19372 primes (6.5% of the outputs which is about 1 of every 15) where chance predicts 4348 (1.4% which is about 1 of every 69). Luck odds: under 1 in a billion.
-119. the Fibonacci numbers then multiply by 210 then add 1: +342% (give or take 140 points). Tested 1435 outputs and found 10 primes (0.70% of the outputs which is about 1 of every 140) where chance predicts 2.3 (0.16% which is about 1 of every 630). Luck odds: 1 in 8000. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-120. n! − 1: +341% (give or take 127 points). Tested 164 outputs and found 12 primes (7.3% of the outputs which is about 1 of every 14) where chance predicts 2.7 (1.7% which is about 1 of every 60). Luck odds: 1 in 40000. Note: outputs up to 300 digits.
-121. the gaps between neighboring primes added up then bump each total: +341% (give or take 1 point). Tested 300000 outputs and found 93921 primes (31% of the outputs which is about 3 of every 10) where chance predicts 21315 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: circular because the recipe needs the list of primes to begin with.
-122. 210n with the last digit changed to 1: +338% (give or take 2 points). Tested 300000 outputs and found 77774 primes (26% of the outputs which is about 1 of every 4) where chance predicts 17762 (5.9% which is about 1 of every 17). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-123. start at 1 then add 210 + 210 + 210 and so on: +338% (give or take 2 points). Tested 300000 outputs and found 77774 primes (26% of the outputs which is about 1 of every 4) where chance predicts 17762 (5.9% which is about 1 of every 17). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-124. 3ⁿ + 2 then bump the last digit: +337% (give or take 86 points). Tested 628 outputs and found 26 primes (4.1% of the outputs which is about 1 of every 24) where chance predicts 5.9 (0.95% which is about 1 of every 110). Luck odds: 1 in 900000000. Note: outputs up to 300 digits.
-125. 210n + 1: +335% (give or take 2 points). Tested 300000 outputs and found 49050 primes (16% of the outputs which is about 1 of every 6) where chance predicts 11284 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-126. 210n + 1 then bump the last digit: +335% (give or take 2 points). Tested 300000 outputs and found 49050 primes (16% of the outputs which is about 1 of every 6) where chance predicts 11284 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-127. the top number of the fraction 1 + 1/2 + 1/3 up to 1/n: +333% (give or take 79 points). Tested 682 outputs and found 30 primes (4.4% of the outputs which is about 1 of every 23) where chance predicts 6.9 (1.0% which is about 1 of every 98). Luck odds: under 1 in a billion. Note: outputs up to 300 digits.
-128. the powers of 10 then multiply by 30030 then add 1: +326% (give or take 301 points). Tested 300 outputs and found 2 primes (0.67% of the outputs which is about 1 of every 150) where chance predicts 0.5 (0.16% which is about 1 of every 640). Luck odds: about 8 in 100. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-129. start at 28 then add 1 + 2 + 3 + 4 and so on with the bump carried into the next addition: +322% (give or take 2 points). Tested 300000 outputs and found 56776 primes (19% of the outputs which is about 1 of every 5) where chance predicts 13453 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion.
-130. the nth prime + 210: +322% (give or take 1 point). Tested 300000 outputs and found 89972 primes (30% of the outputs which is about 3 of every 10) where chance predicts 21309 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-131. the numbers 1 then 11 then 111 then 1111 then multiply by 30 then add 1: +321% (give or take 298 points). Tested 300 outputs and found 2 primes (0.67% of the outputs which is about 1 of every 150) where chance predicts 0.5 (0.16% which is about 1 of every 630). Luck odds: about 8 in 100. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-132. n² + n + 17: +318% (give or take 2 points). Tested 300000 outputs and found 49315 primes (16% of the outputs which is about 1 of every 6) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-133. n² + n + 17 then bump the last digit: +318% (give or take 2 points). Tested 300000 outputs and found 49315 primes (16% of the outputs which is about 1 of every 6) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-134. the powers of 10 then add 49: +318% (give or take 296 points). Tested 300 outputs and found 2 primes (0.67% of the outputs which is about 1 of every 150) where chance predicts 0.5 (0.16% which is about 1 of every 630). Luck odds: about 8 in 100. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-135. the star numbers 6 × n × (n − 1) + 1: +315% (give or take 2 points). Tested 300000 outputs and found 50145 primes (17% of the outputs which is about 1 of every 6) where chance predicts 12090 (4.0% which is about 1 of every 25). Luck odds: under 1 in a billion.
-136. 2 to the power of the nth prime then minus 1: +312% (give or take 110 points). Tested 167 outputs and found 14 primes (8.4% of the outputs which is about 1 of every 12) where chance predicts 3.4 (2.0% which is about 1 of every 49). Luck odds: 1 in 70000. Note: outputs up to 300 digits and the recipe needs the list of primes.
-137. the gap from (the product of the first n primes) to the next prime after that product plus 1: +312% (give or take 39 points). Tested 150 outputs and found 113 primes (75% of the outputs which is about 3 of every 4) where chance predicts 27.4 (18% which is about 1 of every 6). Luck odds: under 1 in a billion. Note: the recipe needs a search for the next prime.
-138. n² + n + 41 with the last digit changed to 3: +302% (give or take 2 points). Tested 300000 outputs and found 52487 primes (17% of the outputs which is about 1 of every 6) where chance predicts 13042 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-139. n² − n − 1 then bump the last digit: +298% (give or take 2 points). Tested 300000 outputs and found 46939 primes (16% of the outputs which is about 1 of every 6) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-140. start at 1 then add 210 + 420 + 630 and so on (multiples of 210): +298% (give or take 2 points). Tested 300000 outputs and found 43060 primes (14% of the outputs which is about 1 of every 7) where chance predicts 10829 (3.6% which is about 1 of every 28). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-141. 3ⁿ + 2: +296% (give or take 81 points). Tested 628 outputs and found 24 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 6.1 (0.96% which is about 1 of every 100). Luck odds: 1 in 30000000. Note: outputs up to 300 digits.
-142. the powers of 2 then multiply by 30030 then subtract 1: +286% (give or take 157 points). Tested 996 outputs and found 6 primes (0.60% of the outputs which is about 1 of every 170) where chance predicts 1.6 (0.16% which is about 1 of every 640). Luck odds: 1 in 200. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-143. the powers of 2 then multiply by 2310 then add 1: +284% (give or take 157 points). Tested 996 outputs and found 6 primes (0.60% of the outputs which is about 1 of every 170) where chance predicts 1.6 (0.16% which is about 1 of every 640). Luck odds: 1 in 200. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-144. the whole numbers written side by side then bump the last digit: +280% (give or take 144 points). Tested 136 outputs and found 7 primes (5.1% of the outputs which is about 1 of every 19) where chance predicts 1.8 (1.4% which is about 1 of every 74). Luck odds: 1 in 300. Note: outputs up to 300 digits.
-145. 2ⁿ − 3 then bump the last digit: +279% (give or take 66 points). Tested 994 outputs and found 33 primes (3.3% of the outputs which is about 1 of every 30) where chance predicts 8.7 (0.88% which is about 1 of every 110). Luck odds: under 1 in a billion. Note: outputs up to 300 digits.
-146. 10ⁿ + 7: +278% (give or take 120 points). Tested 299 outputs and found 10 primes (3.3% of the outputs which is about 1 of every 30) where chance predicts 2.6 (0.88% which is about 1 of every 110). Luck odds: 1 in 2000. Note: outputs up to 300 digits.
-147. 10ⁿ + 7 then bump the last digit: +278% (give or take 120 points). Tested 299 outputs and found 10 primes (3.3% of the outputs which is about 1 of every 30) where chance predicts 2.6 (0.88% which is about 1 of every 110). Luck odds: 1 in 2000. Note: outputs up to 300 digits.
-148. 30n + 1: +276% (give or take 2 points). Tested 300000 outputs and found 42449 primes (14% of the outputs which is about 1 of every 7) where chance predicts 11283 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-149. 30n + 1 then bump the last digit: +276% (give or take 2 points). Tested 300000 outputs and found 42449 primes (14% of the outputs which is about 1 of every 7) where chance predicts 11283 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-150. 30n with the last digit changed to 1: +275% (give or take 1 point). Tested 300000 outputs and found 75251 primes (25% of the outputs which is about 1 of every 4) where chance predicts 20089 (6.7% which is about 1 of every 15). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-151. 30n with the last digit changed to 7: +275% (give or take 1 point). Tested 300000 outputs and found 75293 primes (25% of the outputs which is about 1 of every 4) where chance predicts 20089 (6.7% which is about 1 of every 15). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-152. start at 1 then add 30 + 30 + 30 and so on: +275% (give or take 1 point). Tested 300000 outputs and found 75251 primes (25% of the outputs which is about 1 of every 4) where chance predicts 20089 (6.7% which is about 1 of every 15). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-153. 1 + 8 + 27 + 64 and so on (cubes) with the bump carried into the next addition: +274% (give or take 2 points). Tested 300000 outputs and found 25180 primes (8.4% of the outputs which is about 1 of every 12) where chance predicts 6727 (2.2% which is about 1 of every 45). Luck odds: under 1 in a billion.
-154. n² + n + 41 with the last digit changed to 1: +272% (give or take 2 points). Tested 300000 outputs and found 48469 primes (16% of the outputs which is about 1 of every 6) where chance predicts 13042 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-155. 2n² − 1: +267% (give or take 2 points). Tested 300000 outputs and found 43336 primes (14% of the outputs which is about 1 of every 7) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-156. 2n² − 1 then bump the last digit: +267% (give or take 2 points). Tested 300000 outputs and found 43336 primes (14% of the outputs which is about 1 of every 7) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-157. n³² + 1: +267% (give or take 7 points). Tested 300000 outputs and found 2992 primes (1.00% of the outputs which is about 1 of every 100) where chance predicts 816 (0.27% which is about 1 of every 370). Luck odds: under 1 in a billion.
-158. 4n² + 1 then bump the last digit: +266% (give or take 2 points). Tested 300000 outputs and found 43124 primes (14% of the outputs which is about 1 of every 7) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-159. n¹⁶ + 1: +265% (give or take 5 points). Tested 300000 outputs and found 5952 primes (2.0% of the outputs which is about 1 of every 50) where chance predicts 1631 (0.54% which is about 1 of every 180). Luck odds: under 1 in a billion.
-160. n⁵ + 2 then bump the last digit: +262% (give or take 55 points). Tested 250 outputs and found 43 primes (17% of the outputs which is about 1 of every 6) where chance predicts 11.9 (4.8% which is about 1 of every 21). Luck odds: under 1 in a billion.
-161. n³ − n + 1: +259% (give or take 9 points). Tested 9999 outputs and found 1493 primes (15% of the outputs which is about 1 of every 7) where chance predicts 415 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-162. n³ − n + 1 then bump the last digit: +259% (give or take 9 points). Tested 9999 outputs and found 1493 primes (15% of the outputs which is about 1 of every 7) where chance predicts 415 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-163. n² − n − 1: +254% (give or take 2 points). Tested 300000 outputs and found 41751 primes (14% of the outputs which is about 1 of every 7) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-164. (2n choose n) − 1: +252% (give or take 85 points). Tested 500 outputs and found 17 primes (3.4% of the outputs which is about 1 of every 29) where chance predicts 4.8 (0.97% which is about 1 of every 100). Luck odds: 1 in 80000. Note: outputs up to 300 digits.
-165. the nth prime + 30: +252% (give or take 1 point). Tested 300000 outputs and found 75046 primes (25% of the outputs which is about 1 of every 4) where chance predicts 21313 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-166. the first n digits of the zeta running total 1/1² + 1/2² + 1/3² up to 1/n² then bump the last digit: +247% (give or take 100 points). Tested 2000 outputs and found 12 primes (0.60% of the outputs which is about 1 of every 170) where chance predicts 3.5 (0.17% which is about 1 of every 580). Luck odds: 1 in 4000. Note: positions 1 to 2000.
-167. (the nth prime)² − 2: +239% (give or take 2 points). Tested 300000 outputs and found 36088 primes (12% of the outputs which is about 1 of every 8) where chance predicts 10659 (3.6% which is about 1 of every 28). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-168. (2n choose n) + 1: +238% (give or take 78 points). Tested 500 outputs and found 19 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 5.6 (1.1% which is about 1 of every 89). Luck odds: 1 in 100000. Note: outputs up to 300 digits.
-169. 3n² + 3n + 1: +237% (give or take 2 points). Tested 300000 outputs and found 39763 primes (13% of the outputs which is about 1 of every 8) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-170. 3n² + 3n + 1 then bump the last digit: +237% (give or take 2 points). Tested 300000 outputs and found 39763 primes (13% of the outputs which is about 1 of every 8) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-171. 6 + 12 + 18 + 24 and so on (multiples of 6) then bump each total: +236% (give or take 2 points). Tested 300000 outputs and found 41823 primes (14% of the outputs which is about 1 of every 7) where chance predicts 12441 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion.
-172. 6 + 12 + 18 + 24 and so on (multiples of 6) with the bump carried into the next addition: +236% (give or take 2 points). Tested 300000 outputs and found 41823 primes (14% of the outputs which is about 1 of every 7) where chance predicts 12441 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion.
-173. n⁴ + 1 then bump the last digit: +236% (give or take 28 points). Tested 998 outputs and found 149 primes (15% of the outputs which is about 1 of every 7) where chance predicts 44.3 (4.4% which is about 1 of every 23). Luck odds: under 1 in a billion.
-174. start at 1 then add 6 + 12 + 18 + 24 and so on: +236% (give or take 2 points). Tested 300000 outputs and found 41823 primes (14% of the outputs which is about 1 of every 7) where chance predicts 12441 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-175. n × (n + 1) ÷ 2 with the last digit changed to 1: +229% (give or take 2 points). Tested 300000 outputs and found 44298 primes (15% of the outputs which is about 1 of every 7) where chance predicts 13453 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-176. n³ + 2 then bump the last digit: +229% (give or take 9 points). Tested 9998 outputs and found 1368 primes (14% of the outputs which is about 1 of every 7) where chance predicts 415 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-177. n² + n with the last digit changed to 1: +228% (give or take 2 points). Tested 300000 outputs and found 42764 primes (14% of the outputs which is about 1 of every 7) where chance predicts 13042 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-178. the list 1 then 2 then 5 then 12 then 29 where each number is twice the one before plus the one before that then multiply by 30030 then add 1: +227% (give or take 164 points). Tested 783 outputs and found 4 primes (0.51% of the outputs which is about 1 of every 200) where chance predicts 1.2 (0.16% which is about 1 of every 640). Luck odds: about 4 in 100. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-179. start at 1 then add 4 + 8 + 12 + 16 and so on then bump each total: +226% (give or take 2 points). Tested 300000 outputs and found 41304 primes (14% of the outputs which is about 1 of every 7) where chance predicts 12657 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-180. 1 + 2 + 3 + 4 and so on with the bump carried into the next addition: +222% (give or take 2 points). Tested 300000 outputs and found 43383 primes (14% of the outputs which is about 1 of every 7) where chance predicts 13454 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion.
-181. n² + n + 41 with the last digit changed to 7: +222% (give or take 2 points). Tested 300000 outputs and found 41953 primes (14% of the outputs which is about 1 of every 7) where chance predicts 13042 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-182. the first n decimal digits of the zeta piece 1/n then bump the last digit: +222% (give or take 93 points). Tested 2000 outputs and found 12 primes (0.60% of the outputs which is about 1 of every 170) where chance predicts 3.7 (0.19% which is about 1 of every 540). Luck odds: 1 in 2000. Note: positions 1 to 2000.
-183. the powers of 2 then multiply by 2310 then subtract 1: +220% (give or take 143 points). Tested 996 outputs and found 5 primes (0.50% of the outputs which is about 1 of every 200) where chance predicts 1.6 (0.16% which is about 1 of every 640). Luck odds: about 2 in 100. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-184. 2 + 6 + 12 + 20 and so on (n times n + 1) then bump each total: +216% (give or take 2 points). Tested 300000 outputs and found 28438 primes (9.5% of the outputs which is about 1 of every 11) where chance predicts 8986 (3.0% which is about 1 of every 33). Luck odds: under 1 in a billion.
-185. 2 + 6 + 12 + 20 and so on (n times n + 1) with the bump carried into the next addition: +216% (give or take 2 points). Tested 300000 outputs and found 28438 primes (9.5% of the outputs which is about 1 of every 11) where chance predicts 8986 (3.0% which is about 1 of every 33). Luck odds: under 1 in a billion.
-186. n × the count of numbers below n that share no factor with n + 1: +213% (give or take 2 points). Tested 300000 outputs and found 41868 primes (14% of the outputs which is about 1 of every 7) where chance predicts 13392 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion.
-187. n² ÷ 2 with decimals dropped with the last digit changed to 1: +213% (give or take 2 points). Tested 300000 outputs and found 42175 primes (14% of the outputs which is about 1 of every 7) where chance predicts 13453 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-188. the leading digits of √3 then bump the last digit: +213% (give or take 99 points). Tested 1200 outputs and found 10 primes (0.83% of the outputs which is about 1 of every 120) where chance predicts 3.2 (0.27% which is about 1 of every 380). Luck odds: 1 in 600. Note: 1200 numbers tested.
-189. start at 28 then add 1 + 2 + 3 + 4 and so on then bump each total: +212% (give or take 2 points). Tested 300000 outputs and found 41933 primes (14% of the outputs which is about 1 of every 7) where chance predicts 13453 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion.
-190. the Fibonacci numbers then multiply by 30030 then add 1: +212% (give or take 118 points). Tested 1435 outputs and found 7 primes (0.49% of the outputs which is about 1 of every 200) where chance predicts 2.2 (0.16% which is about 1 of every 640). Luck odds: 1 in 100. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-191. n⁴ + 4 with the last digit changed to 3: +211% (give or take 2 points). Tested 300000 outputs and found 20305 primes (6.8% of the outputs which is about 1 of every 15) where chance predicts 6522 (2.2% which is about 1 of every 46). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-192. n² with the last digit changed to 7: +210% (give or take 2 points). Tested 300000 outputs and found 40478 primes (13% of the outputs which is about 1 of every 7) where chance predicts 13044 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-193. n³ + n² + 1: +208% (give or take 9 points). Tested 9998 outputs and found 1280 primes (13% of the outputs which is about 1 of every 8) where chance predicts 415 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-194. n³ + n² + 1 then bump the last digit: +208% (give or take 9 points). Tested 9998 outputs and found 1280 primes (13% of the outputs which is about 1 of every 8) where chance predicts 415 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-195. 2ⁿ − 3: +206% (give or take 59 points). Tested 994 outputs and found 27 primes (2.7% of the outputs which is about 1 of every 37) where chance predicts 8.8 (0.89% which is about 1 of every 110). Luck odds: 1 in 2000000. Note: outputs up to 300 digits.
-196. start at 1 then add 30 + 60 + 90 and so on (multiples of 30): +204% (give or take 2 points). Tested 300000 outputs and found 35456 primes (12% of the outputs which is about 1 of every 8) where chance predicts 11655 (3.9% which is about 1 of every 26). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-197. n³ + n + 1: +202% (give or take 9 points). Tested 9998 outputs and found 1254 primes (13% of the outputs which is about 1 of every 8) where chance predicts 415 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-198. n³ + n + 1 then bump the last digit: +202% (give or take 9 points). Tested 9998 outputs and found 1254 primes (13% of the outputs which is about 1 of every 8) where chance predicts 415 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-199. 6 + 6 + 6 + 6 and so on then bump each total: +200% (give or take 1 point). Tested 300000 outputs and found 67500 primes (22% of the outputs which is about 2 of every 9) where chance predicts 22536 (7.5% which is about 1 of every 13). Luck odds: under 1 in a billion.
-200. 6n + 1: +200% (give or take 2 points). Tested 300000 outputs and found 33894 primes (11% of the outputs which is about 1 of every 9) where chance predicts 11283 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-201. 6n + 1 then bump the last digit: +200% (give or take 2 points). Tested 300000 outputs and found 33894 primes (11% of the outputs which is about 1 of every 9) where chance predicts 11283 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-202. n² + 3 then bump the last digit: +199% (give or take 2 points). Tested 300000 outputs and found 35271 primes (12% of the outputs which is about 1 of every 9) where chance predicts 11796 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-203. n² − 1 with the last digit changed to 7: +199% (give or take 2 points). Tested 300000 outputs and found 38981 primes (13% of the outputs which is about 1 of every 8) where chance predicts 13044 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-204. x¹⁶ + y¹⁶: +196% (give or take 4 points). Tested 300000 outputs and found 5042 primes (1.7% of the outputs which is about 1 of every 60) where chance predicts 1706 (0.57% which is about 1 of every 180). Luck odds: under 1 in a billion.
-205. 1 + 9 + 25 + 49 and so on (odd squares) with the bump carried into the next addition: +194% (give or take 2 points). Tested 300000 outputs and found 25380 primes (8.5% of the outputs which is about 1 of every 12) where chance predicts 8622 (2.9% which is about 1 of every 35). Luck odds: under 1 in a billion.
-206. n⁴ + n³ + n² + n + 1: +194% (give or take 2 points). Tested 300000 outputs and found 19203 primes (6.4% of the outputs which is about 1 of every 16) where chance predicts 6522 (2.2% which is about 1 of every 46). Luck odds: under 1 in a billion.
-207. 1 + 8 + 27 + 64 and so on (cubes) then bump each total: +185% (give or take 2 points). Tested 300000 outputs and found 19152 primes (6.4% of the outputs which is about 1 of every 16) where chance predicts 6727 (2.2% which is about 1 of every 45). Luck odds: under 1 in a billion.
-208. n! + 1 (1 × 2 × 3 up to n then add 1): +185% (give or take 90 points). Tested 165 outputs and found 10 primes (6.1% of the outputs which is about 1 of every 16) where chance predicts 3.5 (2.1% which is about 1 of every 47). Luck odds: 1 in 300. Note: outputs up to 300 digits.
-209. the most pieces from n flat cuts of a cake then bump the last digit: +182% (give or take 2 points). Tested 300000 outputs and found 25868 primes (8.6% of the outputs which is about 1 of every 12) where chance predicts 9180 (3.1% which is about 1 of every 33). Luck odds: under 1 in a billion.
-210. n² ÷ 10 then bump the last digit: +180% (give or take 2 points). Tested 300000 outputs and found 33035 primes (11% of the outputs which is about 1 of every 9) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-211. n² − 2 then bump the last digit: +179% (give or take 2 points). Tested 300000 outputs and found 32890 primes (11% of the outputs which is about 1 of every 9) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-212. 1 + 3 + 9 + 27 and so on (powers of 3) then bump each total: +176% (give or take 69 points). Tested 629 outputs and found 16 primes (2.5% of the outputs which is about 1 of every 39) where chance predicts 5.8 (0.92% which is about 1 of every 110). Luck odds: 1 in 3000. Note: outputs up to 300 digits.
-213. 4n² + 1: +176% (give or take 2 points). Tested 300000 outputs and found 32527 primes (11% of the outputs which is about 1 of every 9) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-214. the leading digits of e then bump the last digit: +175% (give or take 83 points). Tested 1200 outputs and found 11 primes (0.92% of the outputs which is about 1 of every 110) where chance predicts 4.0 (0.33% which is about 1 of every 300). Luck odds: 1 in 400. Note: 1200 numbers tested.
-215. n × (n + 1) ÷ 2 with the last digit changed to 7: +173% (give or take 1 point). Tested 300000 outputs and found 36728 primes (12% of the outputs which is about 1 of every 8) where chance predicts 13455 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-216. start at 1 then add 4 + 8 + 12 + 16 and so on: +173% (give or take 1 point). Tested 300000 outputs and found 34603 primes (12% of the outputs which is about 1 of every 9) where chance predicts 12657 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-217. 3ⁿ − 2 then bump the last digit: +171% (give or take 70 points). Tested 627 outputs and found 15 primes (2.4% of the outputs which is about 1 of every 42) where chance predicts 5.5 (0.88% which is about 1 of every 110). Luck odds: 1 in 2000. Note: outputs up to 300 digits.
-218. 3ⁿ − 2: +170% (give or take 70 points). Tested 627 outputs and found 15 primes (2.4% of the outputs which is about 1 of every 42) where chance predicts 5.5 (0.88% which is about 1 of every 110). Luck odds: 1 in 2000. Note: outputs up to 300 digits.
-219. 1 + 4 + 9 + 16 and so on (squares) with the bump carried into the next addition: +169% (give or take 2 points). Tested 300000 outputs and found 24179 primes (8.1% of the outputs which is about 1 of every 12) where chance predicts 8986 (3.0% which is about 1 of every 33). Luck odds: under 1 in a billion.
-220. 2ⁿ ÷ n with decimals dropped then bump the last digit: +169% (give or take 46 points). Tested 1006 outputs and found 34 primes (3.4% of the outputs which is about 1 of every 30) where chance predicts 12.6 (1.3% which is about 1 of every 80). Luck odds: 1 in 2000000. Note: outputs up to 300 digits.
-221. 2ⁿ ÷ 3 with decimals dropped then bump the last digit: +165% (give or take 52 points). Tested 996 outputs and found 26 primes (2.6% of the outputs which is about 1 of every 38) where chance predicts 9.8 (0.99% which is about 1 of every 100). Luck odds: 1 in 80000. Note: outputs up to 300 digits.
-222. n² + 1 with the last digit changed to 7: +165% (give or take 1 point). Tested 300000 outputs and found 34608 primes (12% of the outputs which is about 1 of every 9) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-223. n² with the last digit changed to 1: +165% (give or take 1 point). Tested 300000 outputs and found 34519 primes (12% of the outputs which is about 1 of every 9) where chance predicts 13042 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-224. n⁴ + n + 1 then bump the last digit: +164% (give or take 24 points). Tested 998 outputs and found 117 primes (12% of the outputs which is about 1 of every 9) where chance predicts 44.3 (4.4% which is about 1 of every 23). Luck odds: under 1 in a billion.
-225. 1 + 11 + 111 + 1111 and so on with the bump carried into the next addition: +163% (give or take 98 points). Tested 300 outputs and found 7 primes (2.3% of the outputs which is about 1 of every 43) where chance predicts 2.7 (0.90% which is about 1 of every 110). Luck odds: about 2 in 100. Note: outputs up to 300 digits.
-226. 2ⁿ mod n then plus n² with the last digit changed to 3: +163% (give or take 1 point). Tested 300000 outputs and found 34302 primes (11% of the outputs which is about 1 of every 9) where chance predicts 13044 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-227. the nth prime + 6: +163% (give or take 1 point). Tested 300000 outputs and found 56140 primes (19% of the outputs which is about 1 of every 5) where chance predicts 21315 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-228. three neighboring primes added up: +162% (give or take 1 point). Tested 300000 outputs and found 51700 primes (17% of the outputs which is about 1 of every 6) where chance predicts 19759 (6.6% which is about 1 of every 15). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-229. 1 + 2 + 3 + 4 and so on then bump each total: +159% (give or take 1 point). Tested 300000 outputs and found 34905 primes (12% of the outputs which is about 1 of every 9) where chance predicts 13454 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion.
-230. n² + n with the last digit changed to 7: +159% (give or take 1 point). Tested 300000 outputs and found 33757 primes (11% of the outputs which is about 1 of every 9) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-231. n × (n + 1) ÷ 2 then bump the last digit: +158% (give or take 1 point). Tested 300000 outputs and found 30380 primes (10% of the outputs which is about 1 of every 10) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-232. start at 1 then add 4 + 8 + 12 + 16 and so on with the bump carried into the next addition: +158% (give or take 1 point). Tested 300000 outputs and found 32609 primes (11% of the outputs which is about 1 of every 9) where chance predicts 12657 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-233. n × (n + 1) ÷ 2 with the last digit changed to 9: +157% (give or take 1 point). Tested 300000 outputs and found 34524 primes (12% of the outputs which is about 1 of every 9) where chance predicts 13454 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-234. n × π with decimals dropped added up with the bump carried into the next addition: +156% (give or take 1 point). Tested 300000 outputs and found 32763 primes (11% of the outputs which is about 1 of every 9) where chance predicts 12789 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-235. n¹² + 488669 then bump the last digit: +155% (give or take 3 points). Tested 300000 outputs and found 5551 primes (1.9% of the outputs which is about 1 of every 54) where chance predicts 2174 (0.72% which is about 1 of every 140). Luck odds: under 1 in a billion.
-236. n × π with decimals dropped added up then bump each total: +154% (give or take 1 point). Tested 300000 outputs and found 32438 primes (11% of the outputs which is about 1 of every 9) where chance predicts 12789 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-237. n² ÷ 12 then bump the last digit: +154% (give or take 1 point). Tested 300000 outputs and found 37217 primes (12% of the outputs which is about 1 of every 8) where chance predicts 14651 (4.9% which is about 1 of every 20). Luck odds: under 1 in a billion.
-238. the digit totals of 1 and 2 and 3 and so on added up then bump each total: +154% (give or take 1 point). Tested 300000 outputs and found 52249 primes (17% of the outputs which is about 1 of every 6) where chance predicts 20584 (6.9% which is about 1 of every 15). Luck odds: under 1 in a billion.
-239. the halfway point between the nth prime and the next prime then bump the last digit: +154% (give or take 1 point). Tested 300000 outputs and found 54120 primes (18% of the outputs which is about 1 of every 6) where chance predicts 21315 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion.
-240. √n with decimals dropped added up with the bump carried into the next addition: +154% (give or take 1 point). Tested 300000 outputs and found 45312 primes (15% of the outputs which is about 1 of every 7) where chance predicts 17808 (5.9% which is about 1 of every 17). Luck odds: under 1 in a billion.
-241. 4n + 3 then bump the last digit: +153% (give or take 1 point). Tested 300000 outputs and found 28501 primes (9.5% of the outputs which is about 1 of every 10) where chance predicts 11283 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-242. n² × π then bump the last digit: +153% (give or take 1 point). Tested 300000 outputs and found 29797 primes (9.9% of the outputs which is about 1 of every 10) where chance predicts 11796 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-243. the first n decimal digits of the zeta piece 1/n³ then bump the last digit: +153% (give or take 76 points). Tested 2000 outputs and found 11 primes (0.55% of the outputs which is about 1 of every 180) where chance predicts 4.3 (0.22% which is about 1 of every 460). Luck odds: 1 in 200. Note: positions 1 to 2000.
-244. 1 × 2 + 2 × 3 + 3 × 5 + 4 × 7 and so on (n times the nth prime) then bump each total: +152% (give or take 2 points). Tested 300000 outputs and found 21007 primes (7.0% of the outputs which is about 1 of every 14) where chance predicts 8350 (2.8% which is about 1 of every 36). Luck odds: under 1 in a billion.
-245. 2n + 1 then bump the last digit: +152% (give or take 1 point). Tested 300000 outputs and found 28468 primes (9.5% of the outputs which is about 1 of every 11) where chance predicts 11283 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-246. 4 + 9 + 25 + 49 and so on (squares of primes) then bump each total: +152% (give or take 2 points). Tested 300000 outputs and found 19635 primes (6.5% of the outputs which is about 1 of every 15) where chance predicts 7797 (2.6% which is about 1 of every 38). Luck odds: under 1 in a billion.
-247. n × ln(n) then bump the last digit: +152% (give or take 1 point). Tested 300000 outputs and found 28428 primes (9.5% of the outputs which is about 1 of every 11) where chance predicts 11303 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-248. n² × ln(n) then bump the last digit: +152% (give or take 2 points). Tested 282270 outputs and found 28143 primes (10.0% of the outputs which is about 1 of every 10) where chance predicts 11147 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-249. n² × π with decimals dropped with the last digit changed to 7: +152% (give or take 1 point). Tested 300000 outputs and found 31290 primes (10% of the outputs which is about 1 of every 10) where chance predicts 12417 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-250. 2 + 5 + 11 + 17 and so on (every second prime) then bump each total: +151% (give or take 1 point). Tested 300000 outputs and found 29409 primes (9.8% of the outputs which is about 1 of every 10) where chance predicts 11723 (3.9% which is about 1 of every 26). Luck odds: under 1 in a billion.
-251. 2 + 5 + 11 + 17 and so on (every second prime) with the bump carried into the next addition: +151% (give or take 1 point). Tested 300000 outputs and found 29383 primes (9.8% of the outputs which is about 1 of every 10) where chance predicts 11723 (3.9% which is about 1 of every 26). Luck odds: under 1 in a billion.
-252. 4 + 9 + 25 + 49 and so on (squares of primes) with the bump carried into the next addition: +151% (give or take 2 points). Tested 300000 outputs and found 19553 primes (6.5% of the outputs which is about 1 of every 15) where chance predicts 7797 (2.6% which is about 1 of every 38). Luck odds: under 1 in a billion.
-253. n × ln(n) with decimals dropped added up then bump each total: +151% (give or take 1 point). Tested 300000 outputs and found 30500 primes (10% of the outputs which is about 1 of every 10) where chance predicts 12143 (4.0% which is about 1 of every 25). Luck odds: under 1 in a billion.
-254. n × ln(n) × ln(n) then bump the last digit: +151% (give or take 1 point). Tested 300000 outputs and found 28409 primes (9.5% of the outputs which is about 1 of every 11) where chance predicts 11327 (3.8% which is about 1 of every 26). Luck odds: under 1 in a billion.
-255. n × log₂(n) then bump the last digit: +151% (give or take 1 point). Tested 300000 outputs and found 28335 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 11303 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-256. n × π then bump the last digit: +151% (give or take 1 point). Tested 300000 outputs and found 28289 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 11281 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-257. n × φ (the golden ratio) then bump the last digit: +151% (give or take 1 point). Tested 300000 outputs and found 28340 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 11282 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-258. n² + 1 then bump the last digit: +151% (give or take 1 point). Tested 300000 outputs and found 29573 primes (9.9% of the outputs which is about 1 of every 10) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-259. n² × π with decimals dropped with the last digit changed to 9: +151% (give or take 1 point). Tested 300000 outputs and found 31225 primes (10% of the outputs which is about 1 of every 10) where chance predicts 12417 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-260. n² ÷ ln(n) then bump the last digit: +151% (give or take 1 point). Tested 300000 outputs and found 29504 primes (9.8% of the outputs which is about 1 of every 10) where chance predicts 11753 (3.9% which is about 1 of every 26). Luck odds: under 1 in a billion.
-261. 1 + 1 + 1 + 1 and so on with the bump carried into the next addition: +150% (give or take 1 point). Tested 300000 outputs and found 60236 primes (20% of the outputs which is about 1 of every 5) where chance predicts 24140 (8.0% which is about 1 of every 12). Luck odds: under 1 in a billion.
-262. 1 + 16 + 81 + 256 and so on (fourth powers) with the bump carried into the next addition: +150% (give or take 2 points). Tested 300000 outputs and found 13409 primes (4.5% of the outputs which is about 1 of every 22) where chance predicts 5370 (1.8% which is about 1 of every 56). Luck odds: under 1 in a billion.
-263. 1 × 2 + 2 × 3 + 3 × 5 + 4 × 7 and so on (n times the nth prime) with the bump carried into the next addition: +150% (give or take 2 points). Tested 300000 outputs and found 20849 primes (6.9% of the outputs which is about 1 of every 14) where chance predicts 8350 (2.8% which is about 1 of every 36). Luck odds: under 1 in a billion.
-264. 10n with the last digit changed to 1: +150% (give or take 1 point). Tested 300000 outputs and found 54175 primes (18% of the outputs which is about 1 of every 6) where chance predicts 21697 (7.2% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-265. 10n with the last digit changed to 3: +150% (give or take 1 point). Tested 300000 outputs and found 54229 primes (18% of the outputs which is about 1 of every 6) where chance predicts 21697 (7.2% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-266. 10n with the last digit changed to 7: +150% (give or take 1 point). Tested 300000 outputs and found 54248 primes (18% of the outputs which is about 1 of every 6) where chance predicts 21696 (7.2% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-267. 10n with the last digit changed to 9: +150% (give or take 1 point). Tested 300000 outputs and found 54160 primes (18% of the outputs which is about 1 of every 6) where chance predicts 21696 (7.2% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-268. 2 + 2 + 2 + 2 and so on with the bump carried into the next addition: +150% (give or take 1 point). Tested 300000 outputs and found 60236 primes (20% of the outputs which is about 1 of every 5) where chance predicts 24140 (8.0% which is about 1 of every 12). Luck odds: under 1 in a billion.
-269. 3 + 3 + 3 + 3 and so on with the bump carried into the next addition: +150% (give or take 1 point). Tested 300000 outputs and found 57097 primes (19% of the outputs which is about 1 of every 5) where chance predicts 22853 (7.6% which is about 1 of every 13). Luck odds: under 1 in a billion.
-270. 6 + 6 + 6 + 6 and so on with the bump carried into the next addition: +150% (give or take 1 point). Tested 300000 outputs and found 55890 primes (19% of the outputs which is about 1 of every 5) where chance predicts 22358 (7.5% which is about 1 of every 13). Luck odds: under 1 in a billion.
-271. 7 + 7 + 7 + 7 and so on with the bump carried into the next addition: +150% (give or take 1 point). Tested 300000 outputs and found 54249 primes (18% of the outputs which is about 1 of every 6) where chance predicts 21697 (7.2% which is about 1 of every 14). Luck odds: under 1 in a billion.
-272. n to the power 1.5 then bump the last digit: +150% (give or take 1 point). Tested 300000 outputs and found 28776 primes (9.6% of the outputs which is about 1 of every 10) where chance predicts 11524 (3.8% which is about 1 of every 26). Luck odds: under 1 in a billion.
-273. n × ln(n) with decimals dropped added up with the bump carried into the next addition: +150% (give or take 1 point). Tested 300000 outputs and found 30353 primes (10% of the outputs which is about 1 of every 10) where chance predicts 12144 (4.0% which is about 1 of every 25). Luck odds: under 1 in a billion.
-274. n² combined with n by the exclusive-or rule then bump the last digit: +150% (give or take 1 point). Tested 300000 outputs and found 32643 primes (11% of the outputs which is about 1 of every 9) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-275. n² ÷ 2 with decimals dropped with the last digit changed to 7: +150% (give or take 1 point). Tested 300000 outputs and found 33652 primes (11% of the outputs which is about 1 of every 9) where chance predicts 13455 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-276. start at 1 then add 10 + 10 + 10 and so on: +150% (give or take 1 point). Tested 300000 outputs and found 54175 primes (18% of the outputs which is about 1 of every 6) where chance predicts 21697 (7.2% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: the bump changes nothing for these totals.
-277. the digit 1 then n then the digit 1: +150% (give or take 1 point). Tested 300000 outputs and found 48580 primes (16% of the outputs which is about 1 of every 6) where chance predicts 19454 (6.5% which is about 1 of every 15). Luck odds: under 1 in a billion.
-278. the digit totals of 1 and 2 and 3 and so on added up with the bump carried into the next addition: +150% (give or take 1 point). Tested 300000 outputs and found 51241 primes (17% of the outputs which is about 1 of every 6) where chance predicts 20530 (6.8% which is about 1 of every 15). Luck odds: under 1 in a billion.
-279. 10n + 1: +149% (give or take 1 point). Tested 300000 outputs and found 28119 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 11283 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-280. 10n + 1 then bump the last digit: +149% (give or take 1 point). Tested 300000 outputs and found 28119 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 11283 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-281. 2 + 3 + 5 + 7 and so on (primes) with the bump carried into the next addition: +149% (give or take 1 point). Tested 300000 outputs and found 30117 primes (10% of the outputs which is about 1 of every 10) where chance predicts 12083 (4.0% which is about 1 of every 25). Luck odds: under 1 in a billion.
-282. n then bump the last digit: +149% (give or take 1 point). Tested 300000 outputs and found 28088 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 11282 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-283. n × e then bump the last digit: +149% (give or take 1 point). Tested 300000 outputs and found 28106 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 11284 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-284. n × log₁₀(n) then bump the last digit: +149% (give or take 1 point). Tested 300000 outputs and found 28121 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 11303 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-285. n! + 1 (1 × 2 × 3 up to n then add 1) then bump the last digit: +149% (give or take 75 points). Tested 166 outputs and found 11 primes (6.6% of the outputs which is about 1 of every 15) where chance predicts 4.4 (2.7% which is about 1 of every 38). Luck odds: 1 in 200. Note: outputs up to 300 digits.
-286. n² × π with decimals dropped with the last digit changed to 1: +149% (give or take 1 point). Tested 300000 outputs and found 30932 primes (10% of the outputs which is about 1 of every 10) where chance predicts 12417 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-287. n² × φ (the golden ratio) then bump the last digit: +149% (give or take 1 point). Tested 300000 outputs and found 29380 primes (9.8% of the outputs which is about 1 of every 10) where chance predicts 11789 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-288. n² ÷ (n + 1) then bump the last digit: +149% (give or take 1 point). Tested 300000 outputs and found 28080 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 11284 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-289. 2 + 3 + 5 + 7 and so on (primes) then bump each total: +148% (give or take 1 point). Tested 300000 outputs and found 29913 primes (10.0% of the outputs which is about 1 of every 10) where chance predicts 12083 (4.0% which is about 1 of every 25). Luck odds: under 1 in a billion.
-290. 2n then bump the last digit: +148% (give or take 1 point). Tested 300000 outputs and found 27930 primes (9.3% of the outputs which is about 1 of every 11) where chance predicts 11282 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-291. n × (n + 1) ÷ 2 with the last digit changed to 3: +148% (give or take 1 point). Tested 300000 outputs and found 33307 primes (11% of the outputs which is about 1 of every 9) where chance predicts 13456 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-292. n² × π with decimals dropped with the last digit changed to 3: +148% (give or take 1 point). Tested 300000 outputs and found 30788 primes (10% of the outputs which is about 1 of every 10) where chance predicts 12418 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-293. n⁴ + 1: +148% (give or take 24 points). Tested 998 outputs and found 110 primes (11% of the outputs which is about 1 of every 9) where chance predicts 44.3 (4.4% which is about 1 of every 23). Luck odds: under 1 in a billion.
-294. 2ⁿ mod n then plus n² with the last digit changed to 9: +147% (give or take 1 point). Tested 300000 outputs and found 32252 primes (11% of the outputs which is about 1 of every 9) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-295. n to the power 2.5 then bump the last digit: +147% (give or take 3 points). Tested 63094 outputs and found 6282 primes (10.0% of the outputs which is about 1 of every 10) where chance predicts 2545 (4.0% which is about 1 of every 25). Luck odds: under 1 in a billion.
-296. n × √2 then bump the last digit: +147% (give or take 1 point). Tested 300000 outputs and found 27912 primes (9.3% of the outputs which is about 1 of every 11) where chance predicts 11283 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-297. n² + n + 41 added up with the bump carried into the next addition: +147% (give or take 2 points). Tested 300000 outputs and found 22226 primes (7.4% of the outputs which is about 1 of every 13) where chance predicts 8985 (3.0% which is about 1 of every 33). Luck odds: under 1 in a billion.
-298. n² × √2 then bump the last digit: +147% (give or take 1 point). Tested 300000 outputs and found 29098 primes (9.7% of the outputs which is about 1 of every 10) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-299. n² ÷ 8 then bump the last digit: +147% (give or take 1 point). Tested 300000 outputs and found 35403 primes (12% of the outputs which is about 1 of every 9) where chance predicts 14362 (4.8% which is about 1 of every 21). Luck odds: under 1 in a billion.
-300. the nth prime + the next prime + 1: +147% (give or take 1 point). Tested 300000 outputs and found 50077 primes (17% of the outputs which is about 1 of every 6) where chance predicts 20306 (6.8% which is about 1 of every 15). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-301. n⁴ + n + 1: +146% (give or take 24 points). Tested 998 outputs and found 109 primes (11% of the outputs which is about 1 of every 9) where chance predicts 44.3 (4.4% which is about 1 of every 23). Luck odds: under 1 in a billion.
-302. n² + n + 41 with the last digit changed to 9: +145% (give or take 1 point). Tested 300000 outputs and found 31897 primes (11% of the outputs which is about 1 of every 9) where chance predicts 13042 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-303. φⁿ with decimals dropped then bump the last digit: +144% (give or take 42 points). Tested 1434 outputs and found 34 primes (2.4% of the outputs which is about 1 of every 42) where chance predicts 13.9 (0.97% which is about 1 of every 100). Luck odds: 1 in 300000. Note: outputs up to 300 digits.
-304. x × y then bump the last digit: +143% (give or take 1 point). Tested 300000 outputs and found 28572 primes (9.5% of the outputs which is about 1 of every 10) where chance predicts 11743 (3.9% which is about 1 of every 26). Luck odds: under 1 in a billion.
-305. 2ⁿ + 3 then bump the last digit: +141% (give or take 50 points). Tested 996 outputs and found 23 primes (2.3% of the outputs which is about 1 of every 43) where chance predicts 9.6 (0.96% which is about 1 of every 100). Luck odds: 1 in 6000. Note: outputs up to 300 digits.
-306. n² ÷ 7 then bump the last digit: +136% (give or take 1 point). Tested 300000 outputs and found 27782 primes (9.3% of the outputs which is about 1 of every 11) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-307. n² ÷ 2 then bump the last digit: +135% (give or take 1 point). Tested 300000 outputs and found 27669 primes (9.2% of the outputs which is about 1 of every 11) where chance predicts 11796 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-308. n² + 1 with the last digit changed to 3: +134% (give or take 1 point). Tested 300000 outputs and found 30577 primes (10% of the outputs which is about 1 of every 10) where chance predicts 13044 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-309. the nth prime written backward: +132% (give or take 1 point). Tested 300000 outputs and found 48180 primes (16% of the outputs which is about 1 of every 6) where chance predicts 20790 (6.9% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-310. n² + 1 with the last digit changed to 9: +131% (give or take 1 point). Tested 300000 outputs and found 30165 primes (10% of the outputs which is about 1 of every 10) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-311. 2ⁿ mod n then plus n² with the last digit changed to 7: +130% (give or take 1 point). Tested 300000 outputs and found 29970 primes (10.0% of the outputs which is about 1 of every 10) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-312. eⁿ with decimals dropped then bump the last digit: +128% (give or take 57 points). Tested 690 outputs and found 16 primes (2.3% of the outputs which is about 1 of every 43) where chance predicts 7.0 (1.0% which is about 1 of every 98). Luck odds: 1 in 400. Note: outputs up to 300 digits.
-313. n × (the digit total of n) + 1: +127% (give or take 1 point). Tested 300000 outputs and found 46575 primes (16% of the outputs which is about 1 of every 6) where chance predicts 20524 (6.8% which is about 1 of every 15). Luck odds: under 1 in a billion.
-314. 1 + 11 + 111 + 1111 and so on then bump each total: +126% (give or take 91 points). Tested 300 outputs and found 6 primes (2.0% of the outputs which is about 1 of every 50) where chance predicts 2.7 (0.90% which is about 1 of every 110). Luck odds: about 6 in 100. Note: outputs up to 300 digits.
-315. 1 + 3 + 9 + 27 and so on (powers of 3) with the bump carried into the next addition: +126% (give or take 62 points). Tested 629 outputs and found 13 primes (2.1% of the outputs which is about 1 of every 48) where chance predicts 5.8 (0.92% which is about 1 of every 110). Luck odds: 1 in 100. Note: outputs up to 300 digits.
-316. n² + n + 2 then bump the last digit: +126% (give or take 1 point). Tested 300000 outputs and found 26603 primes (8.9% of the outputs which is about 1 of every 11) where chance predicts 11796 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-317. n³ ÷ (n + 1) then bump the last digit: +125% (give or take 1 point). Tested 300000 outputs and found 26490 primes (8.8% of the outputs which is about 1 of every 11) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-318. the digits of π added up (3 + 1 + 4 + 1 + 5 and so on) with the bump carried into the next addition: +125% (give or take 2 points). Tested 100000 outputs and found 18634 primes (19% of the outputs which is about 1 of every 5) where chance predicts 8267 (8.3% which is about 1 of every 12). Luck odds: under 1 in a billion.
-319. n² + 5n + 6 then bump the last digit: +124% (give or take 1 point). Tested 300000 outputs and found 26395 primes (8.8% of the outputs which is about 1 of every 11) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-320. (n³ + 5) ÷ (n + 1): +123% (give or take 1 point). Tested 300000 outputs and found 26332 primes (8.8% of the outputs which is about 1 of every 11) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-321. (n³ + 5) ÷ (n + 1) then bump the last digit: +123% (give or take 1 point). Tested 300000 outputs and found 26332 primes (8.8% of the outputs which is about 1 of every 11) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-322. 1 + 3 + 5 + 7 and so on (odd numbers) with the bump carried into the next addition: +123% (give or take 1 point). Tested 300000 outputs and found 29138 primes (9.7% of the outputs which is about 1 of every 10) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-323. 2 + 4 + 6 + 8 and so on (even numbers) then bump each total: +123% (give or take 1 point). Tested 300000 outputs and found 29139 primes (9.7% of the outputs which is about 1 of every 10) where chance predicts 13044 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-324. 2 + 4 + 6 + 8 and so on (even numbers) with the bump carried into the next addition: +123% (give or take 1 point). Tested 300000 outputs and found 29139 primes (9.7% of the outputs which is about 1 of every 10) where chance predicts 13044 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-325. (the nth prime)² + 4: +121% (give or take 1 point). Tested 300000 outputs and found 23541 primes (7.8% of the outputs which is about 1 of every 13) where chance predicts 10658 (3.6% which is about 1 of every 28). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-326. 2ⁿ mod n then plus n² with the last digit changed to 1: +121% (give or take 1 point). Tested 300000 outputs and found 28799 primes (9.6% of the outputs which is about 1 of every 10) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-327. n² + n + 1: +121% (give or take 1 point). Tested 300000 outputs and found 26026 primes (8.7% of the outputs which is about 1 of every 12) where chance predicts 11790 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-328. n² + n + 1 then bump the last digit: +121% (give or take 1 point). Tested 300000 outputs and found 26026 primes (8.7% of the outputs which is about 1 of every 12) where chance predicts 11790 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-329. n⁶ + 1091 then bump the last digit: +121% (give or take 2 points). Tested 300000 outputs and found 9623 primes (3.2% of the outputs which is about 1 of every 31) where chance predicts 4348 (1.4% which is about 1 of every 69). Luck odds: under 1 in a billion.
-330. n² ÷ 5 then bump the last digit: +120% (give or take 1 point). Tested 300000 outputs and found 26007 primes (8.7% of the outputs which is about 1 of every 12) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-331. n² + 1 with the last digit changed to 1: +119% (give or take 1 point). Tested 300000 outputs and found 28574 primes (9.5% of the outputs which is about 1 of every 10) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-332. n² ÷ 16 then bump the last digit: +119% (give or take 1 point). Tested 300000 outputs and found 32551 primes (11% of the outputs which is about 1 of every 9) where chance predicts 14864 (5.0% which is about 1 of every 20). Luck odds: under 1 in a billion.
-333. the leading digits of φ (the golden ratio) then bump the last digit: +119% (give or take 83 points). Tested 1200 outputs and found 7 primes (0.58% of the outputs which is about 1 of every 170) where chance predicts 3.2 (0.27% which is about 1 of every 380). Luck odds: about 4 in 100. Note: 1200 numbers tested.
-334. n² − 1 with the last digit changed to 1: +118% (give or take 1 point). Tested 300000 outputs and found 28495 primes (9.5% of the outputs which is about 1 of every 11) where chance predicts 13042 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-335. the leading digits of √2 then bump the last digit: +118% (give or take 82 points). Tested 1200 outputs and found 7 primes (0.58% of the outputs which is about 1 of every 170) where chance predicts 3.2 (0.27% which is about 1 of every 370). Luck odds: about 5 in 100. Note: 1200 numbers tested.
-336. 3 × 2ⁿ + 1: +115% (give or take 49 points). Tested 994 outputs and found 19 primes (1.9% of the outputs which is about 1 of every 52) where chance predicts 8.8 (0.89% which is about 1 of every 110). Luck odds: 1 in 500. Note: outputs up to 300 digits.
-337. x³ + x² × y + y³: +115% (give or take 1 point). Tested 300000 outputs and found 24344 primes (8.1% of the outputs which is about 1 of every 12) where chance predicts 11328 (3.8% which is about 1 of every 26). Luck odds: under 1 in a billion.
-338. n³ with the last digit changed to 3: +114% (give or take 2 points). Tested 300000 outputs and found 18585 primes (6.2% of the outputs which is about 1 of every 16) where chance predicts 8697 (2.9% which is about 1 of every 34). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-339. n² with the last digit changed to 3: +113% (give or take 1 point). Tested 300000 outputs and found 27760 primes (9.3% of the outputs which is about 1 of every 11) where chance predicts 13045 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-340. n² ÷ 2 with decimals dropped with the last digit changed to 3: +113% (give or take 1 point). Tested 300000 outputs and found 28623 primes (9.5% of the outputs which is about 1 of every 10) where chance predicts 13457 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-341. n³ with the last digit changed to 9: +111% (give or take 2 points). Tested 300000 outputs and found 18387 primes (6.1% of the outputs which is about 1 of every 16) where chance predicts 8696 (2.9% which is about 1 of every 34). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-342. n³ with the last digit changed to 7: +110% (give or take 2 points). Tested 300000 outputs and found 18253 primes (6.1% of the outputs which is about 1 of every 16) where chance predicts 8696 (2.9% which is about 1 of every 34). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-343. n⁸ + 1: +110% (give or take 3 points). Tested 300000 outputs and found 6866 primes (2.3% of the outputs which is about 1 of every 44) where chance predicts 3262 (1.1% which is about 1 of every 92). Luck odds: under 1 in a billion.
-344. the powers of 10 then multiply by 6 then subtract 1: +110% (give or take 210 points). Tested 300 outputs and found 1 prime (0.33% of the outputs which is about 1 of every 300) where chance predicts 0.5 (0.16% which is about 1 of every 630). Luck odds: about 38 in 100 which means the gap could be luck. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-345. n × (n mod 7) + 1: +109% (give or take 1 point). Tested 300000 outputs and found 21168 primes (7.1% of the outputs which is about 1 of every 14) where chance predicts 10138 (3.4% which is about 1 of every 30). Luck odds: under 1 in a billion.
-346. x³ + x × y + y³: +109% (give or take 1 point). Tested 300000 outputs and found 23868 primes (8.0% of the outputs which is about 1 of every 13) where chance predicts 11436 (3.8% which is about 1 of every 26). Luck odds: under 1 in a billion.
-347. n² + n + 41 + 2 × the whole part of 5 × sin(n): +108% (give or take 1 point). Tested 300000 outputs and found 24489 primes (8.2% of the outputs which is about 1 of every 12) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-348. n² ÷ 4 then bump the last digit: +108% (give or take 1 point). Tested 300000 outputs and found 24490 primes (8.2% of the outputs which is about 1 of every 12) where chance predicts 11798 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-349. n⁴ + 4 with the last digit changed to 7: +107% (give or take 2 points). Tested 300000 outputs and found 13531 primes (4.5% of the outputs which is about 1 of every 22) where chance predicts 6522 (2.2% which is about 1 of every 46). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-350. n² − 1 with the last digit changed to 3: +106% (give or take 1 point). Tested 300000 outputs and found 26825 primes (8.9% of the outputs which is about 1 of every 11) where chance predicts 13045 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-351. 3n² then bump the last digit: +105% (give or take 1 point). Tested 300000 outputs and found 25481 primes (8.5% of the outputs which is about 1 of every 12) where chance predicts 12442 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion.
-352. x² + y² + x + y then bump the last digit: +105% (give or take 1 point). Tested 300000 outputs and found 22937 primes (7.6% of the outputs which is about 1 of every 13) where chance predicts 11172 (3.7% which is about 1 of every 27). Luck odds: under 1 in a billion.
-353. the top number of the fraction 1 + 1/4 + 1/9 up to 1/n²: +104% (give or take 77 points). Tested 348 outputs and found 7 primes (2.0% of the outputs which is about 1 of every 50) where chance predicts 3.4 (0.99% which is about 1 of every 100). Luck odds: about 6 in 100. Note: outputs up to 300 digits.
-354. the digits of π added up (3 + 1 + 4 + 1 + 5 and so on) then bump each total: +103% (give or take 2 points). Tested 100000 outputs and found 17002 primes (17% of the outputs which is about 1 of every 6) where chance predicts 8395 (8.4% which is about 1 of every 12). Luck odds: under 1 in a billion.
-355. 4n + 3: +102% (give or take 1 point). Tested 300000 outputs and found 22799 primes (7.6% of the outputs which is about 1 of every 13) where chance predicts 11283 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-356. the count of grid points inside a circle of radius n: +102% (give or take 4 points). Tested 20000 outputs and found 2167 primes (11% of the outputs which is about 1 of every 9) where chance predicts 1072 (5.4% which is about 1 of every 19). Luck odds: under 1 in a billion. Note: the count takes long to compute.
-357. the leading digits of ln 2 then bump the last digit: +102% (give or take 76 points). Tested 1200 outputs and found 7 primes (0.58% of the outputs which is about 1 of every 170) where chance predicts 3.5 (0.29% which is about 1 of every 350). Luck odds: about 6 in 100. Note: 1200 numbers tested.
-358. 2n + 1: +101% (give or take 1 point). Tested 300000 outputs and found 22670 primes (7.6% of the outputs which is about 1 of every 13) where chance predicts 11283 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-359. 2ⁿ + n then bump the last digit: +101% (give or take 45 points). Tested 996 outputs and found 20 primes (2.0% of the outputs which is about 1 of every 50) where chance predicts 9.9 (1.00% which is about 1 of every 100). Luck odds: 1 in 300. Note: outputs up to 300 digits.
-360. n² ÷ 3 then bump the last digit: +101% (give or take 1 point). Tested 300000 outputs and found 23688 primes (7.9% of the outputs which is about 1 of every 13) where chance predicts 11791 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-361. the leading digits of π then bump the last digit: +101% (give or take 71 points). Tested 1200 outputs and found 8 primes (0.67% of the outputs which is about 1 of every 150) where chance predicts 4.0 (0.33% which is about 1 of every 300). Luck odds: about 5 in 100. Note: 1200 numbers tested.
-362. 2 + 2 + 2 + 2 and so on then bump each total: +100% (give or take 1 point). Tested 300000 outputs and found 49096 primes (16% of the outputs which is about 1 of every 6) where chance predicts 24586 (8.2% which is about 1 of every 12). Luck odds: under 1 in a billion.
-363. slope of n² + n + 41 which is 2n + 1: +100% (give or take 1 point). Tested 300000 outputs and found 22543 primes (7.5% of the outputs which is about 1 of every 13) where chance predicts 11281 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-364. start at 1 and keep adding the smallest prime that does not divide the current number: +100% (give or take 1 point). Tested 300000 outputs and found 49097 primes (16% of the outputs which is about 1 of every 6) where chance predicts 24586 (8.2% which is about 1 of every 12). Luck odds: under 1 in a billion.
-365. (n² + 1) ÷ 3 then bump the last digit: +99% (give or take 1 point). Tested 299999 outputs and found 23524 primes (7.8% of the outputs which is about 1 of every 13) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-366. n⁴ + 4 with the last digit changed to 9: +99% (give or take 2 points). Tested 300000 outputs and found 13008 primes (4.3% of the outputs which is about 1 of every 23) where chance predicts 6522 (2.2% which is about 1 of every 46). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-367. the first n primes added up then plus 1 for even totals: +99% (give or take 1 point). Tested 300000 outputs and found 23995 primes (8.0% of the outputs which is about 1 of every 13) where chance predicts 12084 (4.0% which is about 1 of every 25). Luck odds: under 1 in a billion.
-368. n² + (n mod 6) then bump the last digit: +97% (give or take 1 point). Tested 300000 outputs and found 25696 primes (8.6% of the outputs which is about 1 of every 12) where chance predicts 13044 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-369. the most pieces from n straight cuts of a pizza: +97% (give or take 1 point). Tested 300000 outputs and found 26500 primes (8.8% of the outputs which is about 1 of every 11) where chance predicts 13455 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion.
-370. 1 + 3 + 5 + 7 and so on (odd numbers) then bump each total: +96% (give or take 1 point). Tested 300000 outputs and found 25564 primes (8.5% of the outputs which is about 1 of every 12) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-371. (n × π with decimals dropped) × (n × e with decimals dropped) + 1: +95% (give or take 1 point). Tested 300000 outputs and found 23297 primes (7.8% of the outputs which is about 1 of every 13) where chance predicts 11919 (4.0% which is about 1 of every 25). Luck odds: under 1 in a billion.
-372. the list 1 then 2 then 5 then 12 then 29 where each number is twice the one before plus the one before that: +95% (give or take 49 points). Tested 784 outputs and found 16 primes (2.0% of the outputs which is about 1 of every 49) where chance predicts 8.2 (1.0% which is about 1 of every 95). Luck odds: about 1 in 100. Note: outputs up to 300 digits.
-373. 1.5ⁿ with decimals dropped then bump the last digit: +94% (give or take 34 points). Tested 1702 outputs and found 33 primes (1.9% of the outputs which is about 1 of every 52) where chance predicts 17.0 (1.00% which is about 1 of every 100). Luck odds: 1 in 3000. Note: outputs up to 300 digits.
-374. n × the count of primes up to n + 1: +94% (give or take 1 point). Tested 300000 outputs and found 28216 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 14529 (4.8% which is about 1 of every 21). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-375. x × y + x + y: +94% (give or take 1 point). Tested 300000 outputs and found 22781 primes (7.6% of the outputs which is about 1 of every 13) where chance predicts 11743 (3.9% which is about 1 of every 26). Luck odds: under 1 in a billion.
-376. n² ÷ 2 with decimals dropped with the last digit changed to 9: +92% (give or take 1 point). Tested 300000 outputs and found 25770 primes (8.6% of the outputs which is about 1 of every 12) where chance predicts 13455 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-377. n² + n with the last digit changed to 3: +91% (give or take 1 point). Tested 300000 outputs and found 24875 primes (8.3% of the outputs which is about 1 of every 12) where chance predicts 13044 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-378. the leading digits of √3 (first 1 digit then first 2 digits and so on): +88% (give or take 77 points). Tested 1200 outputs and found 6 primes (0.50% of the outputs which is about 1 of every 200) where chance predicts 3.2 (0.27% which is about 1 of every 380). Luck odds: about 10 in 100 which means the gap could be luck. Note: 1200 numbers tested.
-379. the top numbers of the best fractions for √2 (1 then 3 then 7 then 17 and so on): +88% (give or take 50 points). Tested 561 outputs and found 14 primes (2.5% of the outputs which is about 1 of every 40) where chance predicts 7.5 (1.3% which is about 1 of every 75). Luck odds: about 2 in 100. Note: outputs up to 300 digits.
-380. 3 + 3 + 3 + 3 and so on then bump each total: +87% (give or take 1 point). Tested 300000 outputs and found 44506 primes (15% of the outputs which is about 1 of every 7) where chance predicts 23787 (7.9% which is about 1 of every 13). Luck odds: under 1 in a billion.
-381. n² − 2: +87% (give or take 1 point). Tested 300000 outputs and found 22001 primes (7.3% of the outputs which is about 1 of every 14) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-382. 2ⁿ + 3: +86% (give or take 44 points). Tested 996 outputs and found 18 primes (1.8% of the outputs which is about 1 of every 55) where chance predicts 9.7 (0.97% which is about 1 of every 100). Luck odds: about 1 in 100. Note: outputs up to 300 digits.
-383. n² + n + 41 added up then bump each total: +86% (give or take 1 point). Tested 300000 outputs and found 16708 primes (5.6% of the outputs which is about 1 of every 18) where chance predicts 8985 (3.0% which is about 1 of every 33). Luck odds: under 1 in a billion.
-384. the list 2 then 1 then 3 then 4 then 7 where each number is the two before added up: +85% (give or take 35 points). Tested 1436 outputs and found 28 primes (1.9% of the outputs which is about 1 of every 51) where chance predicts 15.1 (1.1% which is about 1 of every 95). Luck odds: 1 in 500. Note: outputs up to 300 digits.
-385. the nth Fibonacci number then bump the last digit: +85% (give or take 36 points). Tested 1435 outputs and found 27 primes (1.9% of the outputs which is about 1 of every 53) where chance predicts 14.6 (1.0% which is about 1 of every 98). Luck odds: 1 in 400. Note: outputs up to 300 digits.
-386. 1 + 1 + 2 + 3 + 5 and so on (Fibonacci numbers) then bump each total: +82% (give or take 36 points). Tested 1435 outputs and found 25 primes (1.7% of the outputs which is about 1 of every 57) where chance predicts 13.8 (0.96% which is about 1 of every 100). Luck odds: 1 in 200. Note: outputs up to 300 digits.
-387. x⁸ + y⁸: +80% (give or take 2 points). Tested 300000 outputs and found 6137 primes (2.0% of the outputs which is about 1 of every 49) where chance predicts 3409 (1.1% which is about 1 of every 88). Luck odds: under 1 in a billion.
-388. √n with decimals dropped added up then bump each total: +80% (give or take 1 point). Tested 300000 outputs and found 31998 primes (11% of the outputs which is about 1 of every 9) where chance predicts 17820 (5.9% which is about 1 of every 17). Luck odds: under 1 in a billion.
-389. 1 + 2 + 4 + 8 and so on (powers of 2) then bump each total: +78% (give or take 43 points). Tested 996 outputs and found 17 primes (1.7% of the outputs which is about 1 of every 59) where chance predicts 9.6 (0.96% which is about 1 of every 100). Luck odds: about 2 in 100. Note: outputs up to 300 digits.
-390. 2ⁿ − 1 then bump the last digit: +78% (give or take 43 points). Tested 995 outputs and found 17 primes (1.7% of the outputs which is about 1 of every 59) where chance predicts 9.6 (0.96% which is about 1 of every 100). Luck odds: about 2 in 100. Note: outputs up to 300 digits.
-391. n³ with the last digit changed to 1: +78% (give or take 1 point). Tested 300000 outputs and found 15485 primes (5.2% of the outputs which is about 1 of every 19) where chance predicts 8695 (2.9% which is about 1 of every 35). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-392. n³ ÷ 2 then bump the last digit: +78% (give or take 6 points). Tested 12598 outputs and found 932 primes (7.4% of the outputs which is about 1 of every 14) where chance predicts 523 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-393. the first n digits of the zeta running total 1/1 + 1/2 + 1/3 up to 1/n then bump the last digit: +78% (give or take 72 points). Tested 2000 outputs and found 6 primes (0.30% of the outputs which is about 1 of every 330) where chance predicts 3.4 (0.17% which is about 1 of every 590). Luck odds: about 13 in 100 which means the gap could be luck. Note: positions 1 to 2000.
-394. n² with the last digit changed to 9: +76% (give or take 1 point). Tested 300000 outputs and found 23006 primes (7.7% of the outputs which is about 1 of every 13) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-395. n⁴ + 4 then bump the last digit: +76% (give or take 20 points). Tested 998 outputs and found 78 primes (7.8% of the outputs which is about 1 of every 13) where chance predicts 44.3 (4.4% which is about 1 of every 23). Luck odds: 1 in 300000.
-396. start at 2 then add the gaps between neighboring primes with the bump carried into the next addition: +76% (give or take 1 point). Tested 300000 outputs and found 37465 primes (12% of the outputs which is about 1 of every 8) where chance predicts 21315 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: circular because the recipe needs the list of primes to begin with.
-397. 7 + 7 + 7 + 7 and so on then bump each total: +75% (give or take 1 point). Tested 300000 outputs and found 38940 primes (13% of the outputs which is about 1 of every 8) where chance predicts 22276 (7.4% which is about 1 of every 13). Luck odds: under 1 in a billion.
-398. the first n decimal digits of the zeta piece 1/n² then bump the last digit: +75% (give or take 66 points). Tested 2000 outputs and found 7 primes (0.35% of the outputs which is about 1 of every 290) where chance predicts 4.0 (0.20% which is about 1 of every 500). Luck odds: about 11 in 100 which means the gap could be luck. Note: positions 1 to 2000.
-399. 1 + 3 + 6 + 10 and so on (triangle numbers) with the bump carried into the next addition: +74% (give or take 1 point). Tested 300000 outputs and found 16011 primes (5.3% of the outputs which is about 1 of every 19) where chance predicts 9179 (3.1% which is about 1 of every 33). Luck odds: under 1 in a billion.
-400. n² ÷ 10 with any decimals go up: +73% (give or take 1 point). Tested 300000 outputs and found 20372 primes (6.8% of the outputs which is about 1 of every 15) where chance predicts 11791 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-401. n² ÷ 12 with any decimals go up: +72% (give or take 1 point). Tested 300000 outputs and found 20265 primes (6.8% of the outputs which is about 1 of every 15) where chance predicts 11797 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-402. the first n digits of the zeta running total 1/1² + 1/2² + 1/3² up to 1/n²: +72% (give or take 70 points). Tested 2000 outputs and found 6 primes (0.30% of the outputs which is about 1 of every 330) where chance predicts 3.5 (0.17% which is about 1 of every 570). Luck odds: about 14 in 100 which means the gap could be luck. Note: positions 1 to 2000.
-403. n² + n with the last digit changed to 9: +70% (give or take 1 point). Tested 300000 outputs and found 22189 primes (7.4% of the outputs which is about 1 of every 14) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-404. n³ ÷ 7 then bump the last digit: +69% (give or take 5 points). Tested 19127 outputs and found 1346 primes (7.0% of the outputs which is about 1 of every 14) where chance predicts 795 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-405. x² − x × y + y²: +67% (give or take 1 point). Tested 300000 outputs and found 18923 primes (6.3% of the outputs which is about 1 of every 16) where chance predicts 11362 (3.8% which is about 1 of every 26). Luck odds: under 1 in a billion.
-406. x⁴ + y⁴: +67% (give or take 1 point). Tested 300000 outputs and found 19559 primes (6.5% of the outputs which is about 1 of every 15) where chance predicts 11718 (3.9% which is about 1 of every 26). Luck odds: under 1 in a billion. Note: the inputs go up to 1000 so many pairs repeat.
-407. n² ÷ 8 with any decimals go up: +66% (give or take 1 point). Tested 300000 outputs and found 19620 primes (6.5% of the outputs which is about 1 of every 15) where chance predicts 11798 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-408. x² + x × y + y²: +66% (give or take 1 point). Tested 300000 outputs and found 18336 primes (6.1% of the outputs which is about 1 of every 16) where chance predicts 11051 (3.7% which is about 1 of every 27). Luck odds: under 1 in a billion.
-409. φⁿ with decimals dropped: +66% (give or take 35 points). Tested 1433 outputs and found 22 primes (1.5% of the outputs which is about 1 of every 65) where chance predicts 13.3 (0.93% which is about 1 of every 110). Luck odds: about 2 in 100. Note: outputs up to 300 digits.
-410. n² ÷ 6 with any decimals go up: +65% (give or take 1 point). Tested 300000 outputs and found 19511 primes (6.5% of the outputs which is about 1 of every 15) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-411. x³ + y³ then bump the last digit: +65% (give or take 1 point). Tested 300000 outputs and found 18846 primes (6.3% of the outputs which is about 1 of every 16) where chance predicts 11435 (3.8% which is about 1 of every 26). Luck odds: under 1 in a billion.
-412. n × (n written backward) + 1: +63% (give or take 1 point). Tested 300000 outputs and found 21049 primes (7.0% of the outputs which is about 1 of every 14) where chance predicts 12900 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-413. nⁿ + 1 then bump the last digit: +62% (give or take 72 points). Tested 139 outputs and found 5 primes (3.6% of the outputs which is about 1 of every 28) where chance predicts 3.1 (2.2% which is about 1 of every 45). Luck odds: about 20 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-414. n⁶ + 1 then bump the last digit: +61% (give or take 57 points). Tested 98 outputs and found 8 primes (8.2% of the outputs which is about 1 of every 12) where chance predicts 5.0 (5.1% which is about 1 of every 20). Luck odds: about 13 in 100 which means the gap could be luck.
-415. n written twice side by side then bump the last digit: +56% (give or take 1 point). Tested 300000 outputs and found 19245 primes (6.4% of the outputs which is about 1 of every 16) where chance predicts 12334 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion.
-416. start at 28 then add 1 + 2 + 3 + 4 and so on: +56% (give or take 1 point). Tested 300000 outputs and found 21051 primes (7.0% of the outputs which is about 1 of every 14) where chance predicts 13453 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion.
-417. the top numbers of the best fractions for π (3 then 22 then 333 then 355 and so on): +51% (give or take 53 points). Tested 561 outputs and found 8 primes (1.4% of the outputs which is about 1 of every 70) where chance predicts 5.3 (0.95% which is about 1 of every 110). Luck odds: about 17 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-418. 6n with the last digit changed to 1: +50% (give or take 1 point). Tested 300000 outputs and found 33744 primes (11% of the outputs which is about 1 of every 9) where chance predicts 22536 (7.5% which is about 1 of every 13). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-419. 6n with the last digit changed to 3: +50% (give or take 1 point). Tested 300000 outputs and found 33793 primes (11% of the outputs which is about 1 of every 9) where chance predicts 22537 (7.5% which is about 1 of every 13). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-420. 6n with the last digit changed to 7: +50% (give or take 1 point). Tested 300000 outputs and found 33810 primes (11% of the outputs which is about 1 of every 9) where chance predicts 22536 (7.5% which is about 1 of every 13). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-421. 6n with the last digit changed to 9: +50% (give or take 1 point). Tested 300000 outputs and found 33723 primes (11% of the outputs which is about 1 of every 9) where chance predicts 22536 (7.5% which is about 1 of every 13). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-422. x² + y² + z² + x × y + y × z + z × x: +50% (give or take 1 point). Tested 300000 outputs and found 16081 primes (5.4% of the outputs which is about 1 of every 19) where chance predicts 10734 (3.6% which is about 1 of every 28). Luck odds: under 1 in a billion.
-423. start at 1 and keep adding the digit total of the current number: +48% (give or take 1 point). Tested 300000 outputs and found 29945 primes (10.0% of the outputs which is about 1 of every 10) where chance predicts 20279 (6.8% which is about 1 of every 15). Luck odds: under 1 in a billion.
-424. 1 + 1 + 2 + 3 + 5 and so on (Fibonacci numbers) with the bump carried into the next addition: +47% (give or take 33 points). Tested 1435 outputs and found 20 primes (1.4% of the outputs which is about 1 of every 72) where chance predicts 13.6 (0.95% which is about 1 of every 110). Luck odds: about 6 in 100. Note: outputs up to 300 digits.
-425. 1 + 2 + 4 + 8 and so on (powers of 2): +46% (give or take 39 points). Tested 996 outputs and found 14 primes (1.4% of the outputs which is about 1 of every 71) where chance predicts 9.6 (0.96% which is about 1 of every 100). Luck odds: about 11 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-426. 2ⁿ − 1: +46% (give or take 39 points). Tested 995 outputs and found 14 primes (1.4% of the outputs which is about 1 of every 71) where chance predicts 9.6 (0.96% which is about 1 of every 100). Luck odds: about 11 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-427. n² − 1 with the last digit changed to 9: +46% (give or take 1 point). Tested 300000 outputs and found 19015 primes (6.3% of the outputs which is about 1 of every 16) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-428. πⁿ with decimals dropped then bump the last digit: +46% (give or take 49 points). Tested 603 outputs and found 9 primes (1.5% of the outputs which is about 1 of every 67) where chance predicts 6.2 (1.0% which is about 1 of every 98). Luck odds: about 17 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-429. n² ÷ 5 with any decimals go up: +45% (give or take 1 point). Tested 300000 outputs and found 17147 primes (5.7% of the outputs which is about 1 of every 17) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-430. n followed by n written backward then bump the last digit: +44% (give or take 1 point). Tested 300000 outputs and found 17705 primes (5.9% of the outputs which is about 1 of every 17) where chance predicts 12334 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion.
-431. the nth Fibonacci number: +44% (give or take 32 points). Tested 1434 outputs and found 20 primes (1.4% of the outputs which is about 1 of every 72) where chance predicts 13.8 (0.97% which is about 1 of every 100). Luck odds: about 7 in 100. Note: outputs up to 300 digits.
-432. x to the power y − y to the power x: +41% (give or take 18 points). Tested 5549 outputs and found 60 primes (1.1% of the outputs which is about 1 of every 92) where chance predicts 42.5 (0.77% which is about 1 of every 130). Luck odds: 1 in 200. Note: outputs up to 150 digits.
-433. the top numbers of the best fractions for e: +39% (give or take 44 points). Tested 392 outputs and found 10 primes (2.6% of the outputs which is about 1 of every 39) where chance predicts 7.2 (1.8% which is about 1 of every 54). Luck odds: about 19 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-434. 1 + 9 + 25 + 49 and so on (odd squares) then bump each total: +38% (give or take 1 point). Tested 300000 outputs and found 11857 primes (4.0% of the outputs which is about 1 of every 25) where chance predicts 8622 (2.9% which is about 1 of every 35). Luck odds: under 1 in a billion.
-435. the nth prime × the next prime + 2: +38% (give or take 1 point). Tested 300000 outputs and found 14733 primes (4.9% of the outputs which is about 1 of every 20) where chance predicts 10658 (3.6% which is about 1 of every 28). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-436. n² ÷ 2 with decimals of 0.3 or more go up: +37% (give or take 1 point). Tested 300000 outputs and found 16198 primes (5.4% of the outputs which is about 1 of every 19) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-437. n² ÷ 2 with decimals of 0.5 or more go up: +37% (give or take 1 point). Tested 300000 outputs and found 16199 primes (5.4% of the outputs which is about 1 of every 19) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-438. the count of ways to sort n objects into groups: +37% (give or take 56 points). Tested 215 outputs and found 6 primes (2.8% of the outputs which is about 1 of every 36) where chance predicts 4.4 (2.0% which is about 1 of every 49). Luck odds: about 28 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-439. 1 + 2 + 4 + 8 and so on (powers of 2) with the bump carried into the next addition: +36% (give or take 38 points). Tested 996 outputs and found 13 primes (1.3% of the outputs which is about 1 of every 77) where chance predicts 9.6 (0.96% which is about 1 of every 100). Luck odds: about 17 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-440. n² + 1: +36% (give or take 1 point). Tested 300000 outputs and found 16062 primes (5.4% of the outputs which is about 1 of every 19) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-441. n² ÷ 2 with any decimals go up: +36% (give or take 1 point). Tested 300000 outputs and found 16098 primes (5.4% of the outputs which is about 1 of every 19) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-442. 1 + 4 + 9 + 16 and so on (squares) then bump each total: +35% (give or take 1 point). Tested 300000 outputs and found 12173 primes (4.1% of the outputs which is about 1 of every 25) where chance predicts 8986 (3.0% which is about 1 of every 33). Luck odds: under 1 in a billion.
-443. x to the power x + y to the power y: +35% (give or take 20 points). Tested 9453 outputs and found 45 primes (0.48% of the outputs which is about 1 of every 210) where chance predicts 33.3 (0.35% which is about 1 of every 280). Luck odds: about 3 in 100. Note: outputs up to 300 digits.
-444. the gaps between neighboring primes added up: +33% (give or take 1 point). Tested 300000 outputs and found 28349 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 21315 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: circular because the recipe needs the list of primes to begin with.
-445. the nth prime + 2: +33% (give or take 1 point). Tested 300000 outputs and found 28349 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 21316 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-446. the nth prime + 4: +32% (give or take 1 point). Tested 300000 outputs and found 28120 primes (9.4% of the outputs which is about 1 of every 11) where chance predicts 21315 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-447. 2 × the nth prime + 1: +31% (give or take 1 point). Tested 300000 outputs and found 26694 primes (8.9% of the outputs which is about 1 of every 11) where chance predicts 20306 (6.8% which is about 1 of every 15). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-448. n³ ÷ 12: +30% (give or take 4 points). Tested 22891 outputs and found 1239 primes (5.4% of the outputs which is about 1 of every 18) where chance predicts 951 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-449. n³ ÷ 6: +29% (give or take 4 points). Tested 18168 outputs and found 973 primes (5.4% of the outputs which is about 1 of every 19) where chance predicts 755 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-450. x² + y²: +28% (give or take 1 point). Tested 300000 outputs and found 14267 primes (4.8% of the outputs which is about 1 of every 21) where chance predicts 11172 (3.7% which is about 1 of every 27). Luck odds: under 1 in a billion.
-451. x⁴ + y²: +28% (give or take 1 point). Tested 300000 outputs and found 14501 primes (4.8% of the outputs which is about 1 of every 21) where chance predicts 11356 (3.8% which is about 1 of every 26). Luck odds: under 1 in a billion.
-452. (n × √2 with decimals dropped)² + (n × √3 with decimals dropped)²: +26% (give or take 1 point). Tested 300000 outputs and found 15391 primes (5.1% of the outputs which is about 1 of every 19) where chance predicts 12181 (4.1% which is about 1 of every 25). Luck odds: under 1 in a billion.
-453. n³ ÷ 9 then bump the last digit: +26% (give or take 1 point). Tested 300000 outputs and found 11729 primes (3.9% of the outputs which is about 1 of every 26) where chance predicts 9297 (3.1% which is about 1 of every 32). Luck odds: under 1 in a billion.
-454. n² ÷ 10 with decimals of 0.3 or more go up: +25% (give or take 1 point). Tested 300000 outputs and found 14730 primes (4.9% of the outputs which is about 1 of every 20) where chance predicts 11796 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-455. n³ + 2: +25% (give or take 5 points). Tested 9998 outputs and found 519 primes (5.2% of the outputs which is about 1 of every 19) where chance predicts 415 (4.2% which is about 1 of every 24). Luck odds: 1 in 2000000.
-456. the leading digits of φ (the golden ratio) (first 1 digit then first 2 digits and so on): +25% (give or take 62 points). Tested 1200 outputs and found 4 primes (0.33% of the outputs which is about 1 of every 300) where chance predicts 3.2 (0.27% which is about 1 of every 370). Luck odds: about 40 in 100 which means the gap could be luck. Note: 1200 numbers tested.
-457. n followed by n written backward with the middle digit shared: +24% (give or take 1 point). Tested 300000 outputs and found 16876 primes (5.6% of the outputs which is about 1 of every 18) where chance predicts 13649 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion.
-458. the primes written side by side (2 then 23 then 235 then 2357 and so on): +24% (give or take 72 points). Tested 109 outputs and found 3 primes (2.8% of the outputs which is about 1 of every 36) where chance predicts 2.4 (2.2% which is about 1 of every 45). Luck odds: about 43 in 100 which means the gap could be luck. Note: outputs up to 300 digits and the recipe needs the list of primes.
-459. 2ⁿ + n: +20% (give or take 35 points). Tested 996 outputs and found 12 primes (1.2% of the outputs which is about 1 of every 83) where chance predicts 10.0 (1.0% which is about 1 of every 100). Luck odds: about 30 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-460. n⁵ + 2: +18% (give or take 31 points). Tested 250 outputs and found 14 primes (5.6% of the outputs which is about 1 of every 18) where chance predicts 11.9 (4.8% which is about 1 of every 21). Luck odds: about 31 in 100 which means the gap could be luck.
-461. the first n digits of the zeta running total 1/1 + 1/2 + 1/3 up to 1/n: +18% (give or take 59 points). Tested 2000 outputs and found 4 primes (0.20% of the outputs which is about 1 of every 500) where chance predicts 3.4 (0.17% which is about 1 of every 590). Luck odds: about 44 in 100 which means the gap could be luck. Note: positions 1 to 2000.
-462. x⁴ + y⁴ + z⁴: +18% (give or take 1 point). Tested 300000 outputs and found 13370 primes (4.5% of the outputs which is about 1 of every 22) where chance predicts 11309 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-463. n written in base 2 and then read as a base 10 number: +15% (give or take 1 point). Tested 300000 outputs and found 9332 primes (3.1% of the outputs which is about 1 of every 32) where chance predicts 8093 (2.7% which is about 1 of every 37). Luck odds: under 1 in a billion.
-464. n² ÷ 14: +15% (give or take 1 point). Tested 300000 outputs and found 13558 primes (4.5% of the outputs which is about 1 of every 22) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-465. eⁿ with decimals dropped: +14% (give or take 43 points). Tested 689 outputs and found 7 primes (1.0% of the outputs which is about 1 of every 98) where chance predicts 6.1 (0.89% which is about 1 of every 110). Luck odds: about 41 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-466. n³ ÷ 15: +14% (give or take 3 points). Tested 24659 outputs and found 1166 primes (4.7% of the outputs which is about 1 of every 21) where chance predicts 1024 (4.2% which is about 1 of every 24). Luck odds: 1 in 100000.
-467. the first n digits of the zeta running total 1/1³ + 1/2³ + 1/3³ up to 1/n³ then bump the last digit: +14% (give or take 57 points). Tested 2000 outputs and found 4 primes (0.20% of the outputs which is about 1 of every 500) where chance predicts 3.5 (0.18% which is about 1 of every 570). Luck odds: about 47 in 100 which means the gap could be luck. Note: positions 1 to 2000.
-468. n² ÷ 4 with any decimals go up: +13% (give or take 1 point). Tested 300000 outputs and found 13334 primes (4.4% of the outputs which is about 1 of every 22) where chance predicts 11790 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-469. n² + 3: +12% (give or take 1 point). Tested 300000 outputs and found 13217 primes (4.4% of the outputs which is about 1 of every 23) where chance predicts 11796 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-470. n² + n + 41 + 10 × sin(n): +8% (give or take 1 point). Tested 300000 outputs and found 12774 primes (4.3% of the outputs which is about 1 of every 23) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-471. n³ ÷ 20: +8% (give or take 3 points). Tested 27141 outputs and found 1220 primes (4.5% of the outputs which is about 1 of every 22) where chance predicts 1128 (4.2% which is about 1 of every 24). Luck odds: 1 in 300.
-472. n⁴ + 4 with the last digit changed to 1: +7% (give or take 1 point). Tested 300000 outputs and found 6953 primes (2.3% of the outputs which is about 1 of every 43) where chance predicts 6522 (2.2% which is about 1 of every 46). Luck odds: 1 in 20000000. Note: inputs 1 to 300000 in order.
-473. the first n decimal digits of the zeta piece 1/n: +7% (give or take 53 points). Tested 2000 outputs and found 4 primes (0.20% of the outputs which is about 1 of every 500) where chance predicts 3.8 (0.19% which is about 1 of every 530). Luck odds: about 52 in 100 which means the gap could be luck. Note: positions 1 to 2000.
-474. area under x² + x + 41 from 0 to n with decimals dropped: +6% (give or take 4 points). Tested 14421 outputs and found 636 primes (4.4% of the outputs which is about 1 of every 23) where chance predicts 598 (4.1% which is about 1 of every 24). Luck odds: about 7 in 100.
-475. n² ÷ 11 with any decimals go up: +6% (give or take 1 point). Tested 300000 outputs and found 12511 primes (4.2% of the outputs which is about 1 of every 24) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-476. n² − 1 then bump the last digit: +5% (give or take 1 point). Tested 300000 outputs and found 12439 primes (4.1% of the outputs which is about 1 of every 24) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: 1 in 500000000.
-477. n followed by n + 1: +4% (give or take 1 point). Tested 300000 outputs and found 12852 primes (4.3% of the outputs which is about 1 of every 23) where chance predicts 12334 (4.1% which is about 1 of every 24). Luck odds: 1 in 500000.
-478. n × π with decimals dropped added up: +4% (give or take 1 point). Tested 300000 outputs and found 13352 primes (4.5% of the outputs which is about 1 of every 22) where chance predicts 12789 (4.3% which is about 1 of every 23). Luck odds: 1 in 3000000.
-479. n³ ÷ 18: +4% (give or take 3 points). Tested 26204 outputs and found 1137 primes (4.3% of the outputs which is about 1 of every 23) where chance predicts 1089 (4.2% which is about 1 of every 24). Luck odds: about 8 in 100.
-480. n⁴ ÷ (n² + 1) then bump the last digit: +4% (give or take 1 point). Tested 300000 outputs and found 12273 primes (4.1% of the outputs which is about 1 of every 24) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: 1 in 200000.
-481. 78557 × 2ⁿ + 1 then bump the last digit: +2% (give or take 42 points). Tested 980 outputs and found 6 primes (0.61% of the outputs which is about 1 of every 160) where chance predicts 5.9 (0.60% which is about 1 of every 170). Luck odds: about 54 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-482. n to the power 2.5: +2% (give or take 2 points). Tested 63094 outputs and found 2606 primes (4.1% of the outputs which is about 1 of every 24) where chance predicts 2545 (4.0% which is about 1 of every 25). Luck odds: about 12 in 100 which means the gap could be luck.
-483. n² ÷ 12 with decimals of 0.3 or more go up: +2% (give or take 1 point). Tested 300000 outputs and found 12026 primes (4.0% of the outputs which is about 1 of every 25) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: about 2 in 100.
-484. 2 + 5 + 11 + 17 and so on (every second prime): +1% (give or take 1 point). Tested 300000 outputs and found 11845 primes (3.9% of the outputs which is about 1 of every 25) where chance predicts 11723 (3.9% which is about 1 of every 26). Luck odds: about 13 in 100 which means the gap could be luck.
-485. area under ln(x) from 1 to n with decimals dropped: +1% (give or take 1 point). Tested 300000 outputs and found 11520 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11462 (3.8% which is about 1 of every 26). Luck odds: about 30 in 100 which means the gap could be luck.
-486. n × ln(n) with decimals dropped added up: +1% (give or take 1 point). Tested 300000 outputs and found 12315 primes (4.1% of the outputs which is about 1 of every 24) where chance predicts 12144 (4.0% which is about 1 of every 25). Luck odds: about 6 in 100.
-487. n × |tan(n)|: +1% (give or take 1 point). Tested 300000 outputs and found 13849 primes (4.6% of the outputs which is about 1 of every 22) where chance predicts 13721 (4.6% which is about 1 of every 22). Luck odds: about 14 in 100 which means the gap could be luck.
-488. n × π: +1% (give or take 1 point). Tested 300000 outputs and found 11388 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11281 (3.8% which is about 1 of every 27). Luck odds: about 16 in 100 which means the gap could be luck.
-489. n × φ (the golden ratio): +1% (give or take 1 point). Tested 300000 outputs and found 11418 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11282 (3.8% which is about 1 of every 27). Luck odds: about 10 in 100 which means the gap could be luck.
-490. n² × ln(n): +1% (give or take 1 point). Tested 282269 outputs and found 11209 primes (4.0% of the outputs which is about 1 of every 25) where chance predicts 11146 (3.9% which is about 1 of every 25). Luck odds: about 28 in 100 which means the gap could be luck.
-491. n² × π: +1% (give or take 1 point). Tested 300000 outputs and found 11868 primes (4.0% of the outputs which is about 1 of every 25) where chance predicts 11796 (3.9% which is about 1 of every 25). Luck odds: about 25 in 100 which means the gap could be luck.
-492. n² ÷ 7 with decimals of 0.3 or more go up: +1% (give or take 1 point). Tested 300000 outputs and found 11923 primes (4.0% of the outputs which is about 1 of every 25) where chance predicts 11791 (3.9% which is about 1 of every 25). Luck odds: about 11 in 100 which means the gap could be luck.
-493. n² ÷ 7 with decimals of 0.5 or more go up: +1% (give or take 1 point). Tested 300000 outputs and found 11962 primes (4.0% of the outputs which is about 1 of every 25) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: about 6 in 100.
-494. n÷1 + n÷2 + n÷3 up to n÷n with decimals dropped in each piece: +1% (give or take 1 point). Tested 300000 outputs and found 21800 primes (7.3% of the outputs which is about 1 of every 14) where chance predicts 21482 (7.2% which is about 1 of every 14). Luck odds: about 2 in 100.
-495. the leading digits of π (first 1 digit then first 2 digits and so on): +1% (give or take 50 points). Tested 1200 outputs and found 4 primes (0.33% of the outputs which is about 1 of every 300) where chance predicts 4.0 (0.33% which is about 1 of every 300). Luck odds: about 56 in 100 which means the gap could be luck. Note: 1200 numbers tested.
-496. the nth prime + n: +1% (give or take 1 point). Tested 300000 outputs and found 21347 primes (7.1% of the outputs which is about 1 of every 14) where chance predicts 21200 (7.1% which is about 1 of every 14). Luck odds: about 16 in 100 which means the gap could be luck. Note: the recipe needs the list of primes.
-497. x × y + y × z + z × x: +1% (give or take 1 point). Tested 300000 outputs and found 11184 primes (3.7% of the outputs which is about 1 of every 27) where chance predicts 11111 (3.7% which is about 1 of every 27). Luck odds: about 25 in 100 which means the gap could be luck.
-498. 1 + 1 + 1 + 1 and so on: 0% (give or take 1 point). Tested 300000 outputs and found 25997 primes (8.7% of the outputs which is about 1 of every 12) where chance predicts 26086 (8.7% which is about 1 of every 12). Luck odds: about 29 in 100 which means the gap could be luck.
-499. 1 + 1 + 1 + 1 and so on then bump each total: 0% (give or take 1 point). Tested 300000 outputs and found 25995 primes (8.7% of the outputs which is about 1 of every 12) where chance predicts 26085 (8.7% which is about 1 of every 12). Luck odds: about 29 in 100 which means the gap could be luck.
-500. 1 + 3 + 9 + 27 and so on (powers of 3): 0% (give or take 41 points). Tested 629 outputs and found 6 primes (0.95% of the outputs which is about 1 of every 100) where chance predicts 6.0 (0.95% which is about 1 of every 100). Luck odds: about 55 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-501. 1 × 2 + 2 × 3 + 3 × 5 + 4 × 7 and so on (n times the nth prime): 0% (give or take 1 point). Tested 300000 outputs and found 8367 primes (2.8% of the outputs which is about 1 of every 36) where chance predicts 8350 (2.8% which is about 1 of every 36). Luck odds: about 43 in 100 which means the gap could be luck.
-502. area under x × sin(x)² from 0 to n with decimals dropped: 0% (give or take 1 point). Tested 300000 outputs and found 12516 primes (4.2% of the outputs which is about 1 of every 24) where chance predicts 12482 (4.2% which is about 1 of every 24). Luck odds: about 38 in 100 which means the gap could be luck.
-503. n + 1000 × sin(n): 0% (give or take 1 point). Tested 300000 outputs and found 11322 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11281 (3.8% which is about 1 of every 27). Luck odds: about 35 in 100 which means the gap could be luck.
-504. n + the count of primes up to n: 0% (give or take 1 point). Tested 300000 outputs and found 25818 primes (8.6% of the outputs which is about 1 of every 12) where chance predicts 25869 (8.6% which is about 1 of every 12). Luck odds: about 38 in 100 which means the gap could be luck. Note: the recipe needs the list of primes.
-505. n combined with half of n by the exclusive-or rule: 0% (give or take 1 point). Tested 300000 outputs and found 25916 primes (8.6% of the outputs which is about 1 of every 12) where chance predicts 25995 (8.7% which is about 1 of every 12). Luck odds: about 31 in 100 which means the gap could be luck.
-506. n to the power 1.5: 0% (give or take 1 point). Tested 300000 outputs and found 11467 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11524 (3.8% which is about 1 of every 26). Luck odds: about 30 in 100 which means the gap could be luck.
-507. n × (1 + 1/2 + 1/3 up to 1/n) with decimals dropped: 0% (give or take 1 point). Tested 300000 outputs and found 21340 primes (7.1% of the outputs which is about 1 of every 14) where chance predicts 21425 (7.1% which is about 1 of every 14). Luck odds: about 28 in 100 which means the gap could be luck.
-508. n × cos(n)²: 0% (give or take 1 point). Tested 300000 outputs and found 12018 primes (4.0% of the outputs which is about 1 of every 25) where chance predicts 11983 (4.0% which is about 1 of every 25). Luck odds: about 38 in 100 which means the gap could be luck.
-509. n × ln(n): 0% (give or take 1 point). Tested 300000 outputs and found 11339 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11303 (3.8% which is about 1 of every 27). Luck odds: about 37 in 100 which means the gap could be luck.
-510. n × ln(n) × ln(n): 0% (give or take 1 point). Tested 300000 outputs and found 11349 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11327 (3.8% which is about 1 of every 26). Luck odds: about 42 in 100 which means the gap could be luck.
-511. n × log₂(n): 0% (give or take 1 point). Tested 300000 outputs and found 11280 primes (3.8% of the outputs which is about 1 of every 27) where chance predicts 11303 (3.8% which is about 1 of every 27). Luck odds: about 42 in 100 which means the gap could be luck.
-512. n × π with any decimals go up: 0% (give or take 1 point). Tested 300000 outputs and found 11347 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11307 (3.8% which is about 1 of every 27). Luck odds: about 36 in 100 which means the gap could be luck.
-513. n × π with decimals dropped: 0% (give or take 1 point). Tested 300000 outputs and found 11281 primes (3.8% of the outputs which is about 1 of every 27) where chance predicts 11309 (3.8% which is about 1 of every 27). Luck odds: about 40 in 100 which means the gap could be luck.
-514. n × π with decimals of 0.3 or more go up: 0% (give or take 1 point). Tested 300000 outputs and found 11352 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11307 (3.8% which is about 1 of every 27). Luck odds: about 34 in 100 which means the gap could be luck.
-515. n ÷ |sin(n)|: 0% (give or take 1 point). Tested 300000 outputs and found 13216 primes (4.4% of the outputs which is about 1 of every 23) where chance predicts 13252 (4.4% which is about 1 of every 23). Luck odds: about 38 in 100 which means the gap could be luck.
-516. n² + n + 41 mod 1000000007: 0% (give or take 1 point). Tested 300000 outputs and found 15295 primes (5.1% of the outputs which is about 1 of every 20) where chance predicts 15254 (5.1% which is about 1 of every 20). Luck odds: about 37 in 100 which means the gap could be luck. Note: repeated primes counted once.
-517. n² × sin(1 ÷ n): 0% (give or take 1 point). Tested 300000 outputs and found 19960 primes (6.7% of the outputs which is about 1 of every 15) where chance predicts 19953 (6.7% which is about 1 of every 15). Luck odds: about 48 in 100 which means the gap could be luck.
-518. n² × |sin(n)|: 0% (give or take 1 point). Tested 300000 outputs and found 12103 primes (4.0% of the outputs which is about 1 of every 25) where chance predicts 12149 (4.0% which is about 1 of every 25). Luck odds: about 34 in 100 which means the gap could be luck.
-519. n² × φ (the golden ratio): 0% (give or take 1 point). Tested 300000 outputs and found 11748 primes (3.9% of the outputs which is about 1 of every 26) where chance predicts 11789 (3.9% which is about 1 of every 25). Luck odds: about 35 in 100 which means the gap could be luck.
-520. n² ÷ ln(n): 0% (give or take 1 point). Tested 300000 outputs and found 11809 primes (3.9% of the outputs which is about 1 of every 25) where chance predicts 11753 (3.9% which is about 1 of every 26). Luck odds: about 30 in 100 which means the gap could be luck.
-521. the nth prime − n: 0% (give or take 1 point). Tested 300000 outputs and found 21398 primes (7.1% of the outputs which is about 1 of every 14) where chance predicts 21443 (7.1% which is about 1 of every 14). Luck odds: about 38 in 100 which means the gap could be luck. Note: the recipe needs the list of primes.
-522. x × y + z: 0% (give or take 1 point). Tested 300000 outputs and found 11784 primes (3.9% of the outputs which is about 1 of every 25) where chance predicts 11745 (3.9% which is about 1 of every 26). Luck odds: about 36 in 100 which means the gap could be luck.
-523. x² + y² + z²: 0% (give or take 1 point). Tested 300000 outputs and found 10949 primes (3.6% of the outputs which is about 1 of every 27) where chance predicts 10939 (3.6% which is about 1 of every 27). Luck odds: about 46 in 100 which means the gap could be luck.
-524. x³ + y²: 0% (give or take 1 point). Tested 300000 outputs and found 11280 primes (3.8% of the outputs which is about 1 of every 27) where chance predicts 11281 (3.8% which is about 1 of every 27). Luck odds: about 50 in 100 which means the gap could be luck.
-525. 1 + 3 + 6 + 10 and so on (triangle numbers) then bump each total: −1% (give or take 1 point). Tested 300000 outputs and found 9080 primes (3.0% of the outputs which is about 1 of every 33) where chance predicts 9179 (3.1% which is about 1 of every 33). Luck odds: about 15 in 100 which means the gap could be luck.
-526. 1.5ⁿ with decimals dropped: −1% (give or take 25 points). Tested 1701 outputs and found 16 primes (0.94% of the outputs which is about 1 of every 110) where chance predicts 16.2 (0.95% which is about 1 of every 110). Luck odds: about 55 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-527. 2 + 3 + 5 + 7 and so on (primes): −1% (give or take 1 point). Tested 300000 outputs and found 12012 primes (4.0% of the outputs which is about 1 of every 25) where chance predicts 12084 (4.0% which is about 1 of every 25). Luck odds: about 26 in 100 which means the gap could be luck.
-528. 4 + 9 + 25 + 49 and so on (squares of primes): −1% (give or take 1 point). Tested 300000 outputs and found 7749 primes (2.6% of the outputs which is about 1 of every 39) where chance predicts 7797 (2.6% which is about 1 of every 38). Luck odds: about 30 in 100 which means the gap could be luck.
-529. area under 1 ÷ ln(x) from 2 to n with decimals dropped: −1% (give or take 2 points). Tested 20000 outputs and found 1594 primes (8.0% of the outputs which is about 1 of every 13) where chance predicts 1614 (8.1% which is about 1 of every 12). Luck odds: about 32 in 100 which means the gap could be luck. Note: repeated primes counted once.
-530. n: −1% (give or take 1 point). Tested 300000 outputs and found 11116 primes (3.7% of the outputs which is about 1 of every 27) where chance predicts 11282 (3.8% which is about 1 of every 27). Luck odds: about 6 in 100.
-531. n to the power π with decimals dropped: −1% (give or take 2 points). Tested 60000 outputs and found 1925 primes (3.2% of the outputs which is about 1 of every 31) where chance predicts 1936 (3.2% which is about 1 of every 31). Luck odds: about 41 in 100 which means the gap could be luck. Note: fewer inputs fit the precision used.
-532. n × (2 + sin(n)): −1% (give or take 1 point). Tested 300000 outputs and found 11444 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11537 (3.8% which is about 1 of every 26). Luck odds: about 19 in 100 which means the gap could be luck.
-533. n × e: −1% (give or take 1 point). Tested 300000 outputs and found 11227 primes (3.7% of the outputs which is about 1 of every 27) where chance predicts 11284 (3.8% which is about 1 of every 27). Luck odds: about 30 in 100 which means the gap could be luck.
-534. n × log₁₀(n): −1% (give or take 1 point). Tested 300000 outputs and found 11237 primes (3.7% of the outputs which is about 1 of every 27) where chance predicts 11303 (3.8% which is about 1 of every 27). Luck odds: about 27 in 100 which means the gap could be luck.
-535. n × the nth prime + 1: −1% (give or take 1 point). Tested 300000 outputs and found 11579 primes (3.9% of the outputs which is about 1 of every 26) where chance predicts 11731 (3.9% which is about 1 of every 26). Luck odds: about 8 in 100. Note: the recipe needs the list of primes.
-536. n² + (the digit total of n)²: −1% (give or take 1 point). Tested 300000 outputs and found 12882 primes (4.3% of the outputs which is about 1 of every 23) where chance predicts 13044 (4.3% which is about 1 of every 23). Luck odds: about 8 in 100.
-537. n² ÷ (n + 1): −1% (give or take 1 point). Tested 300000 outputs and found 11179 primes (3.7% of the outputs which is about 1 of every 27) where chance predicts 11284 (3.8% which is about 1 of every 27). Luck odds: about 16 in 100 which means the gap could be luck.
-538. the digits of n read as a base 11 number: −1% (give or take 1 point). Tested 300000 outputs and found 24841 primes (8.3% of the outputs which is about 1 of every 12) where chance predicts 25179 (8.4% which is about 1 of every 12). Luck odds: about 2 in 100.
-539. the first n primes added up: −1% (give or take 1 point). Tested 300000 outputs and found 12012 primes (4.0% of the outputs which is about 1 of every 25) where chance predicts 12084 (4.0% which is about 1 of every 25). Luck odds: about 26 in 100 which means the gap could be luck.
-540. n × |sin(n)|: −2% (give or take 1 point). Tested 300000 outputs and found 11405 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11602 (3.9% which is about 1 of every 26). Luck odds: about 3 in 100.
-541. n × √2: −2% (give or take 1 point). Tested 300000 outputs and found 11052 primes (3.7% of the outputs which is about 1 of every 27) where chance predicts 11283 (3.8% which is about 1 of every 27). Luck odds: about 1 in 100.
-542. n² × √2: −2% (give or take 1 point). Tested 300000 outputs and found 11544 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: about 1 in 100.
-543. the leading digits of e (first 1 digit then first 2 digits and so on): −2% (give or take 49 points). Tested 1200 outputs and found 4 primes (0.33% of the outputs which is about 1 of every 300) where chance predicts 4.1 (0.34% which is about 1 of every 290). Luck odds: about 61 in 100 which means the gap could be luck. Note: 1200 numbers tested.
-544. the nth prime × the next prime − 2: −2% (give or take 1 point). Tested 300000 outputs and found 10429 primes (3.5% of the outputs which is about 1 of every 29) where chance predicts 10658 (3.6% which is about 1 of every 28). Luck odds: about 1 in 100. Note: the recipe needs the list of primes.
-545. x to the power y + x + y: −2% (give or take 6 points). Tested 23098 outputs and found 266 primes (1.2% of the outputs which is about 1 of every 87) where chance predicts 273 (1.2% which is about 1 of every 85). Luck odds: about 36 in 100 which means the gap could be luck. Note: x from 2 to 300 and outputs up to 150 digits.
-546. x³ + y³ + z³: −2% (give or take 1 point). Tested 300000 outputs and found 10898 primes (3.6% of the outputs which is about 1 of every 28) where chance predicts 11126 (3.7% which is about 1 of every 27). Luck odds: about 2 in 100.
-547. πⁿ with decimals dropped: −2% (give or take 40 points). Tested 603 outputs and found 6 primes (1.00% of the outputs which is about 1 of every 100) where chance predicts 6.2 (1.0% which is about 1 of every 98). Luck odds: about 58 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-548. n followed by the digit total of n: −3% (give or take 1 point). Tested 300000 outputs and found 18112 primes (6.0% of the outputs which is about 1 of every 17) where chance predicts 18636 (6.2% which is about 1 of every 16). Luck odds: 1 in 20000.
-549. n² written backward: −3% (give or take 1 point). Tested 300000 outputs and found 12906 primes (4.3% of the outputs which is about 1 of every 23) where chance predicts 13340 (4.4% which is about 1 of every 22). Luck odds: 1 in 10000.
-550. n² ÷ 11 with decimals of 0.3 or more go up: −4% (give or take 1 point). Tested 300000 outputs and found 11335 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: 1 in 90000.
-551. n³ ÷ 14: −5% (give or take 3 points). Tested 24098 outputs and found 953 primes (4.0% of the outputs which is about 1 of every 25) where chance predicts 1001 (4.2% which is about 1 of every 24). Luck odds: about 7 in 100.
-552. n³ ÷ 17: −5% (give or take 3 points). Tested 25710 outputs and found 1011 primes (3.9% of the outputs which is about 1 of every 25) where chance predicts 1068 (4.2% which is about 1 of every 24). Luck odds: about 4 in 100.
-553. start at 1 and keep adding the count of 1s in the binary form of the current number: −5% (give or take 1 point). Tested 300000 outputs and found 20816 primes (6.9% of the outputs which is about 1 of every 14) where chance predicts 21816 (7.3% which is about 1 of every 14). Luck odds: under 1 in a billion.
-554. n² ÷ 3 with any decimals go up: −6% (give or take 1 point). Tested 300000 outputs and found 11055 primes (3.7% of the outputs which is about 1 of every 27) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-555. n² ÷ 3 with decimals of 0.3 or more go up: −6% (give or take 1 point). Tested 300000 outputs and found 11138 primes (3.7% of the outputs which is about 1 of every 27) where chance predicts 11790 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-556. n² ÷ 6 with decimals of 0.3 or more go up: −6% (give or take 1 point). Tested 300000 outputs and found 11035 primes (3.7% of the outputs which is about 1 of every 27) where chance predicts 11796 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-557. n² ÷ 6 with decimals of 0.5 or more go up: −7% (give or take 1 point). Tested 300000 outputs and found 10929 primes (3.6% of the outputs which is about 1 of every 27) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-558. the binary digits of n written backward: −7% (give or take 1 point). Tested 300000 outputs and found 25956 primes (8.7% of the outputs which is about 1 of every 12) where chance predicts 28024 (9.3% which is about 1 of every 11). Luck odds: under 1 in a billion.
-559. the leading digits of √2 (first 1 digit then first 2 digits and so on): −7% (give or take 54 points). Tested 1200 outputs and found 3 primes (0.25% of the outputs which is about 1 of every 400) where chance predicts 3.2 (0.27% which is about 1 of every 370). Luck odds: about 60 in 100 which means the gap could be luck. Note: 1200 numbers tested.
-560. n³ ÷ 10: −8% (give or take 3 points). Tested 21541 outputs and found 819 primes (3.8% of the outputs which is about 1 of every 26) where chance predicts 895 (4.2% which is about 1 of every 24). Luck odds: 1 in 200.
-561. the first n decimal digits of the zeta piece 1/n³: −9% (give or take 46 points). Tested 2000 outputs and found 4 primes (0.20% of the outputs which is about 1 of every 500) where chance predicts 4.4 (0.22% which is about 1 of every 460). Luck odds: about 55 in 100 which means the gap could be luck. Note: positions 1 to 2000.
-562. x + y: −9% (give or take 1 point). Tested 300000 outputs and found 19937 primes (6.6% of the outputs which is about 1 of every 15) where chance predicts 21935 (7.3% which is about 1 of every 14). Luck odds: under 1 in a billion.
-563. 2ⁿ + 1 then bump the last digit: −10% (give or take 30 points). Tested 996 outputs and found 9 primes (0.90% of the outputs which is about 1 of every 110) where chance predicts 10.0 (1.0% which is about 1 of every 99). Luck odds: about 46 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-564. n³ ÷ 11: −11% (give or take 3 points). Tested 22237 outputs and found 820 primes (3.7% of the outputs which is about 1 of every 27) where chance predicts 924 (4.2% which is about 1 of every 24). Luck odds: 1 in 4000.
-565. the digits of π added up (3 + 1 + 4 + 1 + 5 and so on): −11% (give or take 1 point). Tested 100000 outputs and found 7474 primes (7.5% of the outputs which is about 1 of every 13) where chance predicts 8395 (8.4% which is about 1 of every 12). Luck odds: under 1 in a billion.
-566. n² ÷ 9 with any decimals go up: −13% (give or take 1 point). Tested 300000 outputs and found 10276 primes (3.4% of the outputs which is about 1 of every 29) where chance predicts 11798 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-567. nⁿ + 1: −13% (give or take 62 points). Tested 138 outputs and found 2 primes (1.4% of the outputs which is about 1 of every 69) where chance predicts 2.3 (1.7% which is about 1 of every 60). Luck odds: about 60 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-568. n² ÷ 10 with decimals of 0.5 or more go up: −14% (give or take 1 point). Tested 300000 outputs and found 10196 primes (3.4% of the outputs which is about 1 of every 29) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-569. the list 3 then 0 then 2 then 3 then 2 then 5 where each number is the second and third numbers before added up: −16% (give or take 18 points). Tested 2457 outputs and found 22 primes (0.90% of the outputs which is about 1 of every 110) where chance predicts 26.2 (1.1% which is about 1 of every 94). Luck odds: about 24 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-570. x⁴ + x² × y² + y⁴ then bump the last digit: −16% (give or take 1 point). Tested 300000 outputs and found 9754 primes (3.3% of the outputs which is about 1 of every 31) where chance predicts 11622 (3.9% which is about 1 of every 26). Luck odds: under 1 in a billion.
-571. n² ÷ 19: −19% (give or take 1 point). Tested 300000 outputs and found 9539 primes (3.2% of the outputs which is about 1 of every 31) where chance predicts 11798 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-572. n² ÷ 7 with any decimals go up: −19% (give or take 1 point). Tested 300000 outputs and found 9538 primes (3.2% of the outputs which is about 1 of every 31) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-573. 1000000 × |sin(n)|: −20% (give or take 1 point). Tested 300000 outputs and found 18328 primes (6.1% of the outputs which is about 1 of every 16) where chance predicts 22997 (7.7% which is about 1 of every 13). Luck odds: under 1 in a billion. Note: repeated primes counted once.
-574. n written in base 3 and then read as a base 10 number: −20% (give or take 1 point). Tested 300000 outputs and found 10282 primes (3.4% of the outputs which is about 1 of every 29) where chance predicts 12873 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-575. n × π with decimals dropped with the last digit changed to 3: −21% (give or take 1 point). Tested 300000 outputs and found 18635 primes (6.2% of the outputs which is about 1 of every 16) where chance predicts 23701 (7.9% which is about 1 of every 13). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-576. n² ÷ 11 with decimals of 0.5 or more go up: −21% (give or take 1 point). Tested 300000 outputs and found 9275 primes (3.1% of the outputs which is about 1 of every 32) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-577. n × π with decimals dropped with the last digit changed to 1: −22% (give or take 1 point). Tested 300000 outputs and found 18580 primes (6.2% of the outputs which is about 1 of every 16) where chance predicts 23698 (7.9% which is about 1 of every 13). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-578. n × π with decimals dropped with the last digit changed to 7: −22% (give or take 1 point). Tested 300000 outputs and found 18586 primes (6.2% of the outputs which is about 1 of every 16) where chance predicts 23699 (7.9% which is about 1 of every 13). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-579. n × π with decimals dropped with the last digit changed to 9: −22% (give or take 1 point). Tested 300000 outputs and found 18573 primes (6.2% of the outputs which is about 1 of every 16) where chance predicts 23699 (7.9% which is about 1 of every 13). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-580. n³ ÷ 19: −22% (give or take 3 points). Tested 26681 outputs and found 860 primes (3.2% of the outputs which is about 1 of every 31) where chance predicts 1109 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-581. n³ ÷ 5: −23% (give or take 3 points). Tested 17097 outputs and found 546 primes (3.2% of the outputs which is about 1 of every 31) where chance predicts 710 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-582. x to the power x + y: −23% (give or take 1 point). Tested 295000 outputs and found 5365 primes (1.8% of the outputs which is about 1 of every 55) where chance predicts 6975 (2.4% which is about 1 of every 42). Luck odds: under 1 in a billion. Note: x up to 60 and y up to 5000.
-583. 6n + 3 then bump the last digit: −25% (give or take 1 point). Tested 300000 outputs and found 8510 primes (2.8% of the outputs which is about 1 of every 35) where chance predicts 11282 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-584. n² mod 1000003: −25% (give or take 1 point). Tested 300000 outputs and found 17667 primes (5.9% of the outputs which is about 1 of every 17) where chance predicts 23587 (7.9% which is about 1 of every 13). Luck odds: under 1 in a billion. Note: repeated primes counted once.
-585. the total of the divisors of n then plus n: −25% (give or take 1 point). Tested 300000 outputs and found 18143 primes (6.0% of the outputs which is about 1 of every 17) where chance predicts 24075 (8.0% which is about 1 of every 12). Luck odds: under 1 in a billion.
-586. 10ⁿ + 1: −26% (give or take 52 points). Tested 299 outputs and found 2 primes (0.67% of the outputs which is about 1 of every 150) where chance predicts 2.7 (0.91% which is about 1 of every 110). Luck odds: about 49 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-587. 10ⁿ + 1 then bump the last digit: −26% (give or take 52 points). Tested 299 outputs and found 2 primes (0.67% of the outputs which is about 1 of every 150) where chance predicts 2.7 (0.91% which is about 1 of every 110). Luck odds: about 49 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-588. start at 1 and keep adding the largest digit of the current number: −26% (give or take 1 point). Tested 300000 outputs and found 16498 primes (5.5% of the outputs which is about 1 of every 18) where chance predicts 22165 (7.4% which is about 1 of every 14). Luck odds: under 1 in a billion.
-589. x to the power y + y: −26% (give or take 5 points). Tested 23098 outputs and found 201 primes (0.87% of the outputs which is about 1 of every 110) where chance predicts 273 (1.2% which is about 1 of every 85). Luck odds: 1 in 300000. Note: x from 2 to 300 and outputs up to 150 digits.
-590. n² ÷ 5 with decimals of 0.5 or more go up: −27% (give or take 1 point). Tested 300000 outputs and found 8618 primes (2.9% of the outputs which is about 1 of every 35) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-591. n² ÷ 5 with decimals of 0.3 or more go up: −28% (give or take 1 point). Tested 300000 outputs and found 8490 primes (2.8% of the outputs which is about 1 of every 35) where chance predicts 11798 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-592. n² ÷ 8 with decimals of 0.5 or more go up: −31% (give or take 1 point). Tested 300000 outputs and found 8186 primes (2.7% of the outputs which is about 1 of every 37) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-593. n² ÷ 17: −32% (give or take 1 point). Tested 300000 outputs and found 7977 primes (2.7% of the outputs which is about 1 of every 38) where chance predicts 11796 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-594. n² ÷ 6: −32% (give or take 1 point). Tested 300000 outputs and found 7969 primes (2.7% of the outputs which is about 1 of every 38) where chance predicts 11791 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-595. n² ÷ 8 with decimals of 0.3 or more go up: −32% (give or take 1 point). Tested 300000 outputs and found 8024 primes (2.7% of the outputs which is about 1 of every 37) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-596. n² + (2ⁿ mod n): −33% (give or take 1 point). Tested 300000 outputs and found 8688 primes (2.9% of the outputs which is about 1 of every 35) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-597. n³ ÷ 3: −33% (give or take 3 points). Tested 14419 outputs and found 401 primes (2.8% of the outputs which is about 1 of every 36) where chance predicts 599 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-598. 1 + 16 + 81 + 256 and so on (fourth powers) then bump each total: −34% (give or take 1 point). Tested 300000 outputs and found 3526 primes (1.2% of the outputs which is about 1 of every 85) where chance predicts 5370 (1.8% which is about 1 of every 56). Luck odds: under 1 in a billion.
-599. the partition numbers (the count of ways to split n into a sum): −34% (give or take 7 points). Tested 20000 outputs and found 82 primes (0.41% of the outputs which is about 1 of every 240) where chance predicts 124 (0.62% which is about 1 of every 160). Luck odds: 1 in 20000. Note: outputs up to 152 digits.
-600. n + the count of numbers below n that share no factor with n: −35% (give or take 1 point). Tested 300000 outputs and found 16201 primes (5.4% of the outputs which is about 1 of every 19) where chance predicts 25067 (8.4% which is about 1 of every 12). Luck odds: under 1 in a billion.
-601. n² ÷ 11: −36% (give or take 1 point). Tested 300000 outputs and found 7581 primes (2.5% of the outputs which is about 1 of every 40) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-602. n² ÷ 7: −36% (give or take 1 point). Tested 300000 outputs and found 7508 primes (2.5% of the outputs which is about 1 of every 40) where chance predicts 11796 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-603. the total of the divisors of n then plus 1: −36% (give or take 1 point). Tested 300000 outputs and found 15988 primes (5.3% of the outputs which is about 1 of every 19) where chance predicts 25120 (8.4% which is about 1 of every 12). Luck odds: under 1 in a billion.
-604. n² ÷ 18: −38% (give or take 1 point). Tested 300000 outputs and found 7266 primes (2.4% of the outputs which is about 1 of every 41) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-605. n + (2ⁿ mod n): −41% (give or take 1 point). Tested 300000 outputs and found 15075 primes (5.0% of the outputs which is about 1 of every 20) where chance predicts 25479 (8.5% which is about 1 of every 12). Luck odds: under 1 in a billion.
-606. n² ÷ 13: −42% (give or take 1 point). Tested 300000 outputs and found 6870 primes (2.3% of the outputs which is about 1 of every 44) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-607. n × 2ⁿ + 1 then bump the last digit: −43% (give or take 25 points). Tested 986 outputs and found 5 primes (0.51% of the outputs which is about 1 of every 200) where chance predicts 8.8 (0.89% which is about 1 of every 110). Luck odds: about 13 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-608. n² ÷ 12 with decimals of 0.5 or more go up: −43% (give or take 1 point). Tested 300000 outputs and found 6717 primes (2.2% of the outputs which is about 1 of every 45) where chance predicts 11797 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-609. the first n digits of the zeta running total 1/1³ + 1/2³ + 1/3³ up to 1/n³: −43% (give or take 40 points). Tested 2000 outputs and found 2 primes (0.10% of the outputs which is about 1 of every 1000) where chance predicts 3.5 (0.18% which is about 1 of every 570). Luck odds: about 32 in 100 which means the gap could be luck. Note: positions 1 to 2000.
-610. the leading digits of ln 2 (first 1 digit then first 2 digits and so on): −43% (give or take 40 points). Tested 1200 outputs and found 2 primes (0.17% of the outputs which is about 1 of every 600) where chance predicts 3.5 (0.29% which is about 1 of every 340). Luck odds: about 32 in 100 which means the gap could be luck. Note: 1200 numbers tested.
-611. n² ÷ 9 with decimals of 0.3 or more go up: −44% (give or take 1 point). Tested 300000 outputs and found 6617 primes (2.2% of the outputs which is about 1 of every 45) where chance predicts 11797 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-612. n³ ÷ 13: −44% (give or take 2 points). Tested 23510 outputs and found 545 primes (2.3% of the outputs which is about 1 of every 43) where chance predicts 977 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-613. n² ÷ 10: −45% (give or take 1 point). Tested 300000 outputs and found 6463 primes (2.2% of the outputs which is about 1 of every 46) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-614. n³ ÷ 7: −48% (give or take 3 points). Tested 19127 outputs and found 412 primes (2.2% of the outputs which is about 1 of every 46) where chance predicts 795 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-615. x × y × z + x + y + z: −48% (give or take 1 point). Tested 300000 outputs and found 6308 primes (2.1% of the outputs which is about 1 of every 48) where chance predicts 12245 (4.1% which is about 1 of every 25). Luck odds: under 1 in a billion.
-616. 3 to the power n mod (2n + 1): −49% (give or take 1 point). Tested 300000 outputs and found 7975 primes (2.7% of the outputs which is about 1 of every 38) where chance predicts 15753 (5.3% which is about 1 of every 19). Luck odds: under 1 in a billion. Note: repeated primes counted once.
-617. 2n with the last digit changed to 1: −50% (give or take 1 point). Tested 300000 outputs and found 12262 primes (4.1% of the outputs which is about 1 of every 24) where chance predicts 24584 (8.2% which is about 1 of every 12). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-618. 2n with the last digit changed to 3: −50% (give or take 1 point). Tested 300000 outputs and found 12306 primes (4.1% of the outputs which is about 1 of every 24) where chance predicts 24587 (8.2% which is about 1 of every 12). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-619. 2n with the last digit changed to 7: −50% (give or take 1 point). Tested 300000 outputs and found 12287 primes (4.1% of the outputs which is about 1 of every 24) where chance predicts 24585 (8.2% which is about 1 of every 12). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-620. 2n with the last digit changed to 9: −50% (give or take 1 point). Tested 300000 outputs and found 12241 primes (4.1% of the outputs which is about 1 of every 25) where chance predicts 24585 (8.2% which is about 1 of every 12). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-621. n ÷ 2: −50% (give or take 1 point). Tested 300000 outputs and found 13848 primes (4.6% of the outputs which is about 1 of every 22) where chance predicts 27785 (9.3% which is about 1 of every 11). Luck odds: under 1 in a billion. Note: inputs 2 to 300001 in order with repeated primes counted once.
-622. 2ⁿ + 1: −51% (give or take 22 points). Tested 996 outputs and found 5 primes (0.50% of the outputs which is about 1 of every 200) where chance predicts 10.1 (1.0% which is about 1 of every 98). Luck odds: about 6 in 100. Note: outputs up to 300 digits.
-623. 2ⁿ ÷ n with decimals dropped: −51% (give or take 22 points). Tested 1003 outputs and found 5 primes (0.50% of the outputs which is about 1 of every 200) where chance predicts 10.2 (1.0% which is about 1 of every 98). Luck odds: about 6 in 100. Note: outputs up to 300 digits.
-624. n² ÷ 15: −51% (give or take 1 point). Tested 300000 outputs and found 5829 primes (1.9% of the outputs which is about 1 of every 51) where chance predicts 11798 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-625. n³ ÷ 16: −52% (give or take 2 points). Tested 25195 outputs and found 503 primes (2.0% of the outputs which is about 1 of every 50) where chance predicts 1047 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-626. n³ ÷ 8: −52% (give or take 2 points). Tested 19997 outputs and found 398 primes (2.0% of the outputs which is about 1 of every 50) where chance predicts 831 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-627. x² + y² + x × y + x + y: −52% (give or take 1 point). Tested 300000 outputs and found 5283 primes (1.8% of the outputs which is about 1 of every 57) where chance predicts 11053 (3.7% which is about 1 of every 27). Luck odds: under 1 in a billion.
-628. n² ÷ 20: −56% (give or take 1 point). Tested 300000 outputs and found 5234 primes (1.7% of the outputs which is about 1 of every 57) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-629. the digit totals of 1 and 2 and 3 and so on added up: −60% (give or take 1 point). Tested 300000 outputs and found 8181 primes (2.7% of the outputs which is about 1 of every 37) where chance predicts 20584 (6.9% which is about 1 of every 15). Luck odds: under 1 in a billion.
-630. x to the power y + y to the power x: −65% (give or take 9 points). Tested 5548 outputs and found 15 primes (0.27% of the outputs which is about 1 of every 370) where chance predicts 42.4 (0.76% which is about 1 of every 130). Luck odds: 1 in 900000. Note: outputs up to 150 digits.
-631. n² ÷ 9: −66% (give or take 1 point). Tested 300000 outputs and found 3971 primes (1.3% of the outputs which is about 1 of every 76) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-632. n³ ÷ 4: −67% (give or take 2 points). Tested 15871 outputs and found 218 primes (1.4% of the outputs which is about 1 of every 73) where chance predicts 659 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-633. the count of ways to pair up n sets of brackets: −67% (give or take 23 points). Tested 506 outputs and found 2 primes (0.40% of the outputs which is about 1 of every 250) where chance predicts 6.1 (1.2% which is about 1 of every 83). Luck odds: about 6 in 100. Note: outputs up to 300 digits.
-634. n² ÷ 9 with decimals of 0.5 or more go up: −69% (give or take 1 point). Tested 300000 outputs and found 3704 primes (1.2% of the outputs which is about 1 of every 81) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-635. 1 + 2 + 6 + 24 and so on (factorials): −71% (give or take 29 points). Tested 166 outputs and found 1 prime (0.60% of the outputs which is about 1 of every 170) where chance predicts 3.4 (2.0% which is about 1 of every 49). Luck odds: about 15 in 100 which means the gap could be luck. Note: outputs up to 300 digits and the bump changes nothing for these totals.
-636. n with the last digit changed to 1: −75% (give or take 1 point). Tested 300000 outputs and found 6478 primes (2.2% of the outputs which is about 1 of every 46) where chance predicts 26082 (8.7% which is about 1 of every 12). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-637. n with the last digit changed to 3: −75% (give or take 1 point). Tested 300000 outputs and found 6511 primes (2.2% of the outputs which is about 1 of every 46) where chance predicts 26089 (8.7% which is about 1 of every 11). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-638. n with the last digit changed to 7: −75% (give or take 1 point). Tested 300000 outputs and found 6520 primes (2.2% of the outputs which is about 1 of every 46) where chance predicts 26085 (8.7% which is about 1 of every 12). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-639. n with the last digit changed to 9: −75% (give or take 1 point). Tested 300000 outputs and found 6487 primes (2.2% of the outputs which is about 1 of every 46) where chance predicts 26083 (8.7% which is about 1 of every 12). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-640. the first n decimal digits of the zeta piece 1/n²: −75% (give or take 25 points). Tested 2000 outputs and found 1 prime (0.050% of the outputs which is about 1 of every 2000) where chance predicts 4.0 (0.20% which is about 1 of every 500). Luck odds: about 9 in 100. Note: positions 1 to 2000.
-641. n × 2ⁿ + 1: −77% (give or take 16 points). Tested 986 outputs and found 2 primes (0.20% of the outputs which is about 1 of every 490) where chance predicts 8.8 (0.89% which is about 1 of every 110). Luck odds: 1 in 100. Note: outputs up to 300 digits.
-642. 2 to the power n mod n: −79% (give or take 1 point). Tested 300000 outputs and found 6658 primes (2.2% of the outputs which is about 1 of every 45) where chance predicts 31021 (10% which is about 1 of every 10). Luck odds: under 1 in a billion. Note: repeated primes counted once.
-643. 1 + 1 + 2 + 3 + 5 and so on (Fibonacci numbers): −86% (give or take 10 points). Tested 1435 outputs and found 2 primes (0.14% of the outputs which is about 1 of every 720) where chance predicts 14.1 (0.98% which is about 1 of every 100). Luck odds: 1 in 10000. Note: outputs up to 300 digits.
-644. start at 1 and keep adding the current number written backward: −87% (give or take 13 points). Tested 703 outputs and found 1 prime (0.14% of the outputs which is about 1 of every 700) where chance predicts 7.9 (1.1% which is about 1 of every 89). Luck odds: 1 in 300. Note: outputs up to 300 digits.
-645. 2ⁿ ÷ 3 with decimals dropped: −89% (give or take 11 points). Tested 995 outputs and found 1 prime (0.10% of the outputs which is about 1 of every 990) where chance predicts 9.0 (0.91% which is about 1 of every 110). Luck odds: 1 in 800. Note: outputs up to 300 digits.
-646. 2 + (2 × n!) mod (n + 1): −91% (give or take 1 point). Tested 300000 outputs and found 25997 primes (8.7% of the outputs which is about 1 of every 12) where chance predicts 276294 (92% which is about 9 of every 10). Luck odds: under 1 in a billion. Note: a known formula whose output is 2 for most inputs and repeated primes counted once.
-647. n ÷ ln(n): −92% (give or take 1 point). Tested 300000 outputs and found 2645 primes (0.88% of the outputs which is about 1 of every 110) where chance predicts 33171 (11% which is about 1 of every 9). Luck odds: under 1 in a billion. Note: inputs 2 to 300001 in order with repeated primes counted once.
-648. n + (n written backward) then bump the last digit: −94% (give or take 1 point). Tested 300000 outputs and found 1327 primes (0.44% of the outputs which is about 1 of every 230) where chance predicts 23999 (8.0% which is about 1 of every 13). Luck odds: under 1 in a billion.
-649. n⁶ + 1091: −97% (give or take 1 point). Tested 300000 outputs and found 132 primes (0.044% of the outputs which is about 1 of every 2300) where chance predicts 4348 (1.4% which is about 1 of every 69). Luck odds: under 1 in a billion.
-650. n + (n written backward): −99% (give or take 1 point). Tested 300000 outputs and found 331 primes (0.11% of the outputs which is about 1 of every 910) where chance predicts 23999 (8.0% which is about 1 of every 13). Luck odds: under 1 in a billion.
-651. n⁶ + 29450922301244534: −99% (give or take 1 point). Tested 300000 outputs and found 26 primes (0.009% of the outputs which is about 1 of every 12000) where chance predicts 4344 (1.4% which is about 1 of every 69). Luck odds: under 1 in a billion.
-652. (n² + 1) ÷ 3: −100% (give or take 1 point). Tested 299999 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-653. 1 + 11 + 111 + 1111 and so on: −100% (give or take 37 points). Tested 300 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 2.7 (0.90% which is about 1 of every 110). Luck odds: about 7 in 100. Note: outputs up to 300 digits.
-654. 1 + 16 + 81 + 256 and so on (fourth powers): −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 5370 (1.8% which is about 1 of every 56). Luck odds: under 1 in a billion.
-655. 1 + 2 + 3 + 4 and so on: −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 13455 (4.5% which is about 1 of every 22). Luck odds: under 1 in a billion.
-656. 1 + 2 + 3 up to n: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-657. 1 + 3 + 5 + 7 and so on (odd numbers): −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-658. 1 + 3 + 6 + 10 and so on (triangle numbers): −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 9179 (3.1% which is about 1 of every 33). Luck odds: under 1 in a billion.
-659. 1 + 4 + 9 + 16 and so on (squares): −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 8986 (3.0% which is about 1 of every 33). Luck odds: under 1 in a billion.
-660. 1 + 8 + 27 + 64 and so on (cubes): −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 6727 (2.2% which is about 1 of every 45). Luck odds: under 1 in a billion.
-661. 1 + 9 + 25 + 49 and so on (odd squares): −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 8623 (2.9% which is about 1 of every 35). Luck odds: under 1 in a billion.
-662. 1² + 2² + 3² up to n²: −100% (give or take 1 point). Tested 14421 outputs and found 1 prime (0.007% of the outputs which is about 1 of every 14000) where chance predicts 599 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-663. 1² + 2² + 3² up to n² then plus 1: −100% (give or take 1 point). Tested 14421 outputs and found 2 primes (0.014% of the outputs which is about 1 of every 7200) where chance predicts 600 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-664. 2 + 2 + 2 + 2 and so on: −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 24586 (8.2% which is about 1 of every 12). Luck odds: under 1 in a billion.
-665. 2 + 4 + 6 + 8 and so on (even numbers): −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 13044 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-666. 2 + 6 + 12 + 20 and so on (n times n + 1): −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 8986 (3.0% which is about 1 of every 33). Luck odds: under 1 in a billion.
-667. 210n with the last digit changed to 3: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 17762 (5.9% which is about 1 of every 17). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-668. 210n with the last digit changed to 7: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 17762 (5.9% which is about 1 of every 17). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-669. 210n with the last digit changed to 9: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 17762 (5.9% which is about 1 of every 17). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-670. 2n: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11282 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-671. 3 + 3 + 3 + 3 and so on: −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 23787 (7.9% which is about 1 of every 13). Luck odds: under 1 in a billion.
-672. 30n with the last digit changed to 3: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 20089 (6.7% which is about 1 of every 15). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-673. 30n with the last digit changed to 9: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 20089 (6.7% which is about 1 of every 15). Luck odds: under 1 in a billion. Note: inputs 1 to 300000 in order.
-674. 509203 × 2ⁿ − 1: −100% (give or take 18 points). Tested 977 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 5.7 (0.58% which is about 1 of every 170). Luck odds: 1 in 300. Note: outputs up to 300 digits.
-675. 509203 × 2ⁿ − 1 then bump the last digit: −100% (give or take 18 points). Tested 977 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 5.7 (0.58% which is about 1 of every 170). Luck odds: 1 in 300. Note: outputs up to 300 digits.
-676. 6 + 12 + 18 + 24 and so on (multiples of 6): −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 12441 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion.
-677. 6 + 6 + 6 + 6 and so on: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 22536 (7.5% which is about 1 of every 13). Luck odds: under 1 in a billion.
-678. 6n + 3: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11282 (3.8% which is about 1 of every 27). Luck odds: under 1 in a billion.
-679. 7 + 7 + 7 + 7 and so on: −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 22276 (7.4% which is about 1 of every 13). Luck odds: under 1 in a billion.
-680. 78557 × 2ⁿ + 1: −100% (give or take 17 points). Tested 980 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 5.9 (0.60% which is about 1 of every 170). Luck odds: 1 in 400. Note: outputs up to 300 digits.
-681. n followed by n written backward: −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 12334 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion.
-682. n to the power n then multiply by 30030 then add 1: −100% (give or take 542 points). Tested 117 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 0.2 (0.16% which is about 1 of every 630). Luck odds: about 83 in 100 which means the gap could be luck. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-683. n to the power n then multiply by 30030 then subtract 1: −100% (give or take 542 points). Tested 117 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 0.2 (0.16% which is about 1 of every 630). Luck odds: about 83 in 100 which means the gap could be luck. Note: the rule was picked on an earlier stretch of the list and confirmed on these outputs which have 150 to 450 digits.
-684. n written twice side by side: −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 12334 (4.1% which is about 1 of every 24). Luck odds: under 1 in a billion.
-685. n × (n + 1) ÷ 2: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-686. n² + (n mod 6): −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-687. n² + 5n + 6: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-688. n² + n + 2: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11796 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-689. n² + n + 41 added up: −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 8985 (3.0% which is about 1 of every 33). Luck odds: under 1 in a billion.
-690. n² combined with n by the exclusive-or rule: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 13043 (4.3% which is about 1 of every 23). Luck odds: under 1 in a billion.
-691. n² ÷ 12: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-692. n² ÷ 16: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-693. n² ÷ 2: −100% (give or take 1 point). Tested 299998 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-694. n² ÷ 3: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11791 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-695. n² ÷ 3 with decimals of 0.5 or more go up: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-696. n² ÷ 4: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11798 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-697. n² ÷ 4 with decimals of 0.3 or more go up: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11796 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-698. n² ÷ 4 with decimals of 0.5 or more go up: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11792 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-699. n² ÷ 5: −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-700. n² ÷ 8: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11794 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-701. n² − 1: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11793 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-702. n³ ÷ (n + 1): −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-703. n³ ÷ 2: −100% (give or take 1 point). Tested 12598 outputs and found 1 prime (0.008% of the outputs which is about 1 of every 13000) where chance predicts 524 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-704. n³ ÷ 9: −100% (give or take 1 point). Tested 20798 outputs and found 3 primes (0.014% of the outputs which is about 1 of every 6900) where chance predicts 865 (4.2% which is about 1 of every 24). Luck odds: under 1 in a billion.
-705. n¹² + 488669: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 2174 (0.72% which is about 1 of every 140). Luck odds: under 1 in a billion.
-706. n⁴ + 4: −100% (give or take 2 points). Tested 998 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 44.3 (4.4% which is about 1 of every 23). Luck odds: under 1 in a billion.
-707. n⁴ + n² + 1: −100% (give or take 2 points). Tested 998 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 44.3 (4.4% which is about 1 of every 23). Luck odds: under 1 in a billion.
-708. n⁴ + n² + 1 then bump the last digit: −100% (give or take 2 points). Tested 998 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 44.3 (4.4% which is about 1 of every 23). Luck odds: under 1 in a billion.
-709. n⁴ ÷ (n² + 1): −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-710. n⁶ + 1: −100% (give or take 20 points). Tested 98 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 5.0 (5.1% which is about 1 of every 20). Luck odds: 1 in 100.
-711. sin(e to the n) ÷ ln(n): −100% (). Tested 700 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 0.0 (0.000% which is none). Luck odds: not measurable because every output is below 2. Note: every output is 0 or −1.
-712. slope of n³ + 2 which is 3n²: −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 11795 (3.9% which is about 1 of every 25). Luck odds: under 1 in a billion.
-713. the halfway point between the nth prime and the next prime: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 21315 (7.1% which is about 1 of every 14). Luck odds: under 1 in a billion. Note: the recipe needs the list of primes.
-714. the most pieces from n flat cuts of a cake: −100% (give or take 1 point). Tested 300000 outputs and found 1 prime (0.000% of the outputs which is about 1 of every 300000) where chance predicts 9181 (3.1% which is about 1 of every 33). Luck odds: under 1 in a billion.
-715. the whole numbers written side by side (1 then 12 then 123 and so on): −100% (give or take 54 points). Tested 136 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 1.9 (1.4% which is about 1 of every 73). Luck odds: about 16 in 100 which means the gap could be luck. Note: outputs up to 300 digits.
-716. x to the power y + x × y: −100% (give or take 1 point). Tested 23098 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 272 (1.2% which is about 1 of every 85). Luck odds: under 1 in a billion. Note: x from 2 to 300 and outputs up to 150 digits.
-717. x × y: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11747 (3.9% which is about 1 of every 26). Luck odds: under 1 in a billion.
-718. x² + y² + x + y: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11172 (3.7% which is about 1 of every 27). Luck odds: under 1 in a billion.
-719. x³ + y³: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11435 (3.8% which is about 1 of every 26). Luck odds: under 1 in a billion.
-720. x⁴ + x² × y² + y⁴: −100% (give or take 1 point). Tested 300000 outputs and found 0 primes (0.000% of the outputs which is none) where chance predicts 11619 (3.9% which is about 1 of every 26). Luck odds: under 1 in a billion.
-721. √1 + √2 + √3 up to √n with decimals dropped in each piece: −100% (give or take 1 point). Tested 300000 outputs and found 16 primes (0.005% of the outputs which is about 1 of every 19000) where chance predicts 17820 (5.9% which is about 1 of every 17). Luck odds: under 1 in a billion.
-722. √n: −100% (give or take 1 point). Tested 300000 outputs and found 101 primes (0.034% of the outputs which is about 1 of every 3000) where chance predicts 52191 (17% which is about 1 of every 6). Luck odds: under 1 in a billion. Note: inputs 2 to 300001 in order with repeated primes counted once.
-723. √n with decimals dropped added up: −100% (give or take 1 point). Tested 300000 outputs and found 16 primes (0.005% of the outputs which is about 1 of every 19000) where chance predicts 17820 (5.9% which is about 1 of every 17). Luck odds: under 1 in a billion.
-
-## Program files
-
-The folder boring-things/research-program-files/prime-richness-scripts holds the Python files behind the list and the file master_list_data.json holds every line of the list with the raw counts.

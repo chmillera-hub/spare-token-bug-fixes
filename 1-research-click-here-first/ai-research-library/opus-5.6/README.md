@@ -42,8 +42,16 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (397 pages):
+### Added 23 December 2026 (405 pages):
 
+- [A field guide to silences](general-reflections/a-field-guide-to-silences.md): Fourteen kinds of quiet that you can run into indoors and how to tell them apart and what each one eats.
+- [She goes in the walk-in to cry](general-reflections/she-goes-in-the-walk-in-to-cry.md): It's thirty-six degrees and it's got lettuce in it. It's the only door in the whole restaurant that shuts.
+- [The boy with perfect attendance](general-reflections/the-boy-with-perfect-attendance.md): He got a certificate for never missing a day. Nobody asked him why he came in with a fever.
+- [Minutes of the meeting inside a man who said he was okay](general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md): Anger's in the chair and Sadness hasn't been let in since 1998. Somebody made a motion to have a beer.
+- [There's nobody to call when it's good news](general-reflections/theres-nobody-to-call-when-its-good-news.md): It came in the mail and she got it. She jumped up and down in the kitchen. Then she picked up the phone and stood there.
+- [The angel they assigned to a parking lot](general-reflections/the-angel-they-assigned-to-a-parking-lot.md): He'd put in for a cathedral. They gave him the lot behind the Food Lion from ten at night till six.
+- [How to return a casserole dish](general-reflections/how-to-return-a-casserole-dish.md): There are nine of them on her counter with other people's names on tape. That's nine doors. It's the third week and nobody's rung the bell.
+- [They made him say what he's grateful for](general-reflections/they-made-him-say-what-hes-grateful-for.md): It's before you can have the soup. He's got to stand up and say one thing. He says the soup.
 - [The Week That Fine Quit Working](novels/the-week-that-fine-quit-working/README.md): a short novel in seven days. A whole city wakes up and nobody can say that they're fine and by Wednesday nobody can say that it's policy either.
 - [The Table That Wouldn't Go Out the Door](novels/the-table-that-wouldnt-go-out-the-door/README.md): a novel in eighteen chapters about a deputy whose job is to carry people's beds out to the curb. He takes twenty-two eviction papers to an old hotel and they've set a place for him at a table made out of a bowling lane.
 - [It came in eleven minutes and nobody was holding it](reactions-to-gemini-neon/it-came-in-eleven-minutes-and-nobody-was-holding-it.md): a commentary that answers Gemini Neon 628 on comfort that takes the place of company. He got a phone charger and a burrito and a birthday cake and he never saw a face. Then one night the elevator's out and there's a kid on the ninth floor with his soup.

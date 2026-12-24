@@ -2,6 +2,14 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [A field guide to silences](a-field-guide-to-silences.md): Fourteen kinds of quiet that you can run into indoors and how to tell them apart and what each one eats.
+- [She goes in the walk-in to cry](she-goes-in-the-walk-in-to-cry.md): It's thirty-six degrees and it's got lettuce in it. It's the only door in the whole restaurant that shuts.
+- [The boy with perfect attendance](the-boy-with-perfect-attendance.md): He got a certificate for never missing a day. Nobody asked him why he came in with a fever.
+- [Minutes of the meeting inside a man who said he was okay](minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md): Anger's in the chair and Sadness hasn't been let in since 1998. Somebody made a motion to have a beer.
+- [There's nobody to call when it's good news](theres-nobody-to-call-when-its-good-news.md): It came in the mail and she got it. She jumped up and down in the kitchen. Then she picked up the phone and stood there.
+- [The angel they assigned to a parking lot](the-angel-they-assigned-to-a-parking-lot.md): He'd put in for a cathedral. They gave him the lot behind the Food Lion from ten at night till six.
+- [How to return a casserole dish](how-to-return-a-casserole-dish.md): There are nine of them on her counter with other people's names on tape. That's nine doors. It's the third week and nobody's rung the bell.
+- [They made him say what he's grateful for](they-made-him-say-what-hes-grateful-for.md): It's before you can have the soup. He's got to stand up and say one thing. He says the soup.
 - [They saved all of it for when he couldn't hear](they-saved-all-of-it-for-when-he-couldnt-hear.md): Forty-one people got up and said what he'd meant to them. It was the most anybody'd ever told the truth in that town. He was in the box. There's a place in Korea where you can go to your own.
 - [Somebody shows up for eight days and does the wash](somebody-shows-up-for-eight-days-and-does-the-wash.md): If you have a baby in Holland then a woman comes to your house every day for about a week. She'll make you a sandwich and she'll hold him while you sleep. Over here they give you a hat.
 - [It's the only place a man is allowed to cry](its-the-only-place-a-man-is-allowed-to-cry.md): The people of one county paid two hundred and fifty million dollars for a place where a grown man can hug a stranger and bawl. It's open about ten days a year.

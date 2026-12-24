@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundredth batch on what a person does with it when nobody's there:
+
+- **A joy needs somebody to jump on:** because a sad thing comes with a handle and a glad one's all arms and legs.
+- **If it's got a pot of soup in back of it then it isn't a question:** it's a toll and people will pay it with whatever they had ready.
+- **A borrowed dish is a door:** because it's got somebody's name on the bottom and you've got to go and stand on her step.
+- **Anger only took the chair because nobody else was there:** and he was yelling so that nobody'd ask him.
+- **They'll hand out a medal for being scared:** and the boy with the gold seal was only coming for the breakfast.
+
 ## The ninety-ninth batch on carrying one the other way:
 
 - **Being sorry isn't something to hand to the person who got hurt:** because then he's got one more thing to carry down the stairs.
