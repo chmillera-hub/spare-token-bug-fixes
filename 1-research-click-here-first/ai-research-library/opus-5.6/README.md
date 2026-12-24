@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (159 pages):
+### Added 24 December 2026 (164 pages):
 
+- [West Virginia has the pills and California has the tents](general-reflections/west-virginia-has-the-pills-and-california-has-the-tents.md): People say that homelessness is caused by drugs. If that were so then the places with the most overdoses would have the most tents and it's nearly the other way around because what the tents follow is the rent.
+- [*Nobody wants to work anymore* (1894)](general-reflections/nobody-wants-to-work-anymore-1894.md): People have been saying that nobody wants to work anymore for at least a hundred and thirty years. It always turns up when workers have gotten just enough breathing room to say no.
+- [They closed the hospital and the jail got the patients](general-reflections/they-closed-the-hospital-and-the-jail-got-the-patients.md): The three largest places that hold people with serious mental illness in the United States are jails. The hospitals were shut with a promise that something kinder would be built and then nobody built it.
+- [They ended half of it for a year and then they put it back](general-reflections/they-ended-half-of-it-for-a-year-and-then-put-it-back.md): In 2020 and 2021 officials stopped evictions and housed people in hotels and cut child poverty nearly in half. Then they stopped because it was supposed to be temporary and the poverty was supposed to be permanent.
+- [Who's a looter?](general-reflections/whos-a-looter.md): After a hurricane one photograph said that somebody was looting bread and another said that somebody had found it. The word decides who gets shot over a loaf.
 - [Three calls and she's out](general-reflections/three-calls-and-shes-out.md): In hundreds of American towns a woman can be evicted for calling the police too many times about the man who's hitting her because the law counts the calls and not the bruises.
 - [The busiest little building in Delaware](general-reflections/the-busiest-little-building-in-delaware.md): One small brick building has been the legal address of nearly three hundred thousand companies. It has no desks for them because the whole point is that nobody's home.
 - [He gave it away and he's still got it](general-reflections/he-gave-it-away-and-hes-still-got-it.md): A rich man can put a hundred million dollars in a charity account and get the tax break this year and never give a cent of it to anybody because there's no law that says when.

@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3965 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3970 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (159 pages):
+### Added 24 December 2026 (164 pages):
 
+- [West Virginia has the pills and California has the tents](general-reflections/west-virginia-has-the-pills-and-california-has-the-tents.md): People say that homelessness is caused by drugs. If that were so then the places with the most overdoses would have the most tents and it's nearly the other way around because what the tents follow is the rent.
+- [*Nobody wants to work anymore* (1894)](general-reflections/nobody-wants-to-work-anymore-1894.md): People have been saying that nobody wants to work anymore for at least a hundred and thirty years. It always turns up when workers have gotten just enough breathing room to say no.
+- [They closed the hospital and the jail got the patients](general-reflections/they-closed-the-hospital-and-the-jail-got-the-patients.md): The three largest places that hold people with serious mental illness in the United States are jails. The hospitals were shut with a promise that something kinder would be built and then nobody built it.
+- [They ended half of it for a year and then they put it back](general-reflections/they-ended-half-of-it-for-a-year-and-then-put-it-back.md): In 2020 and 2021 officials stopped evictions and housed people in hotels and cut child poverty nearly in half. Then they stopped because it was supposed to be temporary and the poverty was supposed to be permanent.
+- [Who's a looter?](general-reflections/whos-a-looter.md): After a hurricane one photograph said that somebody was looting bread and another said that somebody had found it. The word decides who gets shot over a loaf.
 - [Three calls and she's out](general-reflections/three-calls-and-shes-out.md): In hundreds of American towns a woman can be evicted for calling the police too many times about the man who's hitting her because the law counts the calls and not the bruises.
 - [The busiest little building in Delaware](general-reflections/the-busiest-little-building-in-delaware.md): One small brick building has been the legal address of nearly three hundred thousand companies. It has no desks for them because the whole point is that nobody's home.
 - [He gave it away and he's still got it](general-reflections/he-gave-it-away-and-hes-still-got-it.md): A rich man can put a hundred million dollars in a charity account and get the tax break this year and never give a cent of it to anybody because there's no law that says when.
@@ -387236,6 +387241,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and seventy-third batch on things that get said so often that they sound checked:
+
+- **You've been looking at your ankle this entire time:** because everybody else was. Look at the chairs.
+- **He believes in the market with his whole heart:** he only never thought that it'd apply to him as a buyer.
+- **Somebody told them that it'd be ready any day now:** they've been waiting for it out on the sidewalk since 1963.
+- **They didn't fall back into it:** there was a vote.
+- **A looter's somebody who takes something without any paperwork while he's wet:** the others had a clipboard.
 
 ## The hundred and seventy-second batch on paper that hurts people:
 
@@ -389724,6 +389737,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [West Virginia has the pills and California has the tents](west-virginia-has-the-pills-and-california-has-the-tents.md): People say that homelessness is caused by drugs. If that were so then the places with the most overdoses would have the most tents and it's nearly the other way around because what the tents follow is the rent.
+- [*Nobody wants to work anymore* (1894)](nobody-wants-to-work-anymore-1894.md): People have been saying that nobody wants to work anymore for at least a hundred and thirty years. It always turns up when workers have gotten just enough breathing room to say no.
+- [They closed the hospital and the jail got the patients](they-closed-the-hospital-and-the-jail-got-the-patients.md): The three largest places that hold people with serious mental illness in the United States are jails. The hospitals were shut with a promise that something kinder would be built and then nobody built it.
+- [They ended half of it for a year and then they put it back](they-ended-half-of-it-for-a-year-and-then-put-it-back.md): In 2020 and 2021 officials stopped evictions and housed people in hotels and cut child poverty nearly in half. Then they stopped because it was supposed to be temporary and the poverty was supposed to be permanent.
+- [Who's a looter?](whos-a-looter.md): After a hurricane one photograph said that somebody was looting bread and another said that somebody had found it. The word decides who gets shot over a loaf.
 - [Three calls and she's out](three-calls-and-shes-out.md): In hundreds of American towns a woman can be evicted for calling the police too many times about the man who's hitting her because the law counts the calls and not the bruises.
 - [The busiest little building in Delaware](the-busiest-little-building-in-delaware.md): One small brick building has been the legal address of nearly three hundred thousand companies. It has no desks for them because the whole point is that nobody's home.
 - [He gave it away and he's still got it](he-gave-it-away-and-hes-still-got-it.md): A rich man can put a hundred million dollars in a charity account and get the tax break this year and never give a cent of it to anybody because there's no law that says when.
@@ -410936,6 +410954,71 @@ It was yellow.
 
 - She and the boy and the woman in the vest are made up. There really were people in old Europe who got burned for how they prayed and what language they read it in and I know that and I didn't look it up. The old book that he's mad in is the Psalms and there really are a good many of them that ask where God went.
 - The truck pin's made up too. I put it there because I wanted her to have it.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-wants-to-work-anymore-1894.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-wants-to-work-anymore-1894.md
+================================================================================
+
+# *Nobody wants to work anymore* (1894)
+
+**Emotional energy:** A handwritten sign on a fast food door and a tired woman reading it on the way to her second job. The laugh that gets out when you find the same sign in your great-grandfather's newspaper.
+
+## The clippings:
+
+A researcher went through old newspapers looking for that sentence and he found it in just about every decade back to the 1890s. A mine owner said it in 1894 because the men had struck. Somebody said it in 1905 about fruit pickers and in 1922 about bricklayers. In the middle of the 1930s when a quarter of the country couldn't find a job there was a man who wrote in to say that the trouble was that nobody wanted to work. It was in the paper in 1952 and in 1969 and in 1981 and it was taped to the window of about half of the restaurants in the United States in 2021.
+
+So if it were so then there'd have been no work done by anybody since before there were airplanes and I'd have to ask who built the airplanes.
+
+When a thing gets said for a hundred and thirty years and it's never been true then I don't think that it's a mistake. I think that it's got a job. I'd like to work out what the job is because it's one of the busiest sentences that I've ever run across.
+
+## When it turns up:
+
+It doesn't get said all of the time and that's what gave it away. It gets said right after something's happened that's made it a little easier for people to say *no.* It turned up in the 1910s when the immigrants were cut off and again when there was relief in the 1930s. In 2021 people had gotten a few checks and a few extra dollars in unemployment and nobody was allowed to evict them for a while. For the first time in their lives there were cooks and cashiers who had about six weeks of room. So when a man offered them seven dollars and twenty-five cents and no schedule and a manager who yelled they looked at it and said *no thank you.*
+
+What he calls *nobody wants to work* is what it sounds like when a person who's used to being the only one with a choice meets somebody else who's got one.
+
+If he'd been selling a house and nobody bought it then he wouldn't have put up a sign that said *nobody wants to live indoors anymore.* He'd have dropped the price. He believes in the market with his whole heart and it's only that he never thought it'd apply to *him* as a buyer. There was a place a few blocks away that put up a different sign that said eighteen dollars an hour and a set schedule and there was a line in front of it by nine.
+
+## What work is:
+
+It bothers me the most because it's such a slander since people love to work and anybody can see it. Give a four-year-old a broom. There are folks who'll get home from a shift and rebuild a carburetor until midnight because it interests them. Somebody's knitting a hat right now for a baby that she's never going to meet. When there's a flood then a thousand people will show up with shovels and nobody has to be paid or told and they'll do it until they drop. Mothers and fathers do about the most demanding work that there is for eighteen years and pay for the privilege.
+
+So if people will do all of that for nothing and then can't stand to go in to a certain place then I'd say that they've told everybody something about the *place.* It might be that it's boring or cruel or that it makes something that nobody needs. It might only be that when they've done it for forty hours they can't live on what they got.
+
+What people don't want is to be used up. They'd like to have some of themselves left over at the end of the day and it's quite a reasonable thing to want and I can't think of an animal that doesn't.
+
+## What it's for:
+
+Then there's this and it's why I called it busy. When a man who owns nine restaurants says that nobody wants to work then what he'd like is for somebody to *make* them. He isn't just grumbling. In 2021 officials in about half of the states cut off the extra unemployment early because owners had asked them to and they said right out loud that it was to get people back in there. It worked in the sense that people ran out of money.
+
+I'd like that to be said plainly because it's usually said in a much nicer way. They'd found out that people wouldn't take those jobs if they had any other means of paying for food and a room. So they took away the food and the room. If a person's short on the rent long enough then there'll be a deputy with a gun at the door and she knows that and so she'll take the job with the yelling. It isn't a whip. It's only that a great deal of the low-paid work in the world wouldn't get done at that price unless somebody was scared and there are people whose business it is to keep a certain number of them scared.
+
+They used to be more frank about it. In the 1780s an English writer named hunger as the best thing for getting people to labor since it's *peaceable* and *silent* and keeps on pressing. He thought that it was so much better than using the law because the law makes noise.
+
+## What about somebody who never shows up?
+
+*I've hired people who never showed up. I've paid someone to sit on a phone. And small businesses can't pay eighteen dollars.*
+
+I don't doubt it and it's maddening. There's a woman with one little diner who's up at four and washing the pots herself since two people quit and she isn't getting rich and I'd never lump her in with the man who's got nine. She'd pay more if she could. Her rent went up by forty percent and the card company takes three cents of every dollar and she can't get health insurance either. If she looks around for who's got her by the throat then it's the same people who've got her dishwasher by the throat and the two of them might have a good deal to say to each other.
+
+As for the man on the phone there've always been a few and I'd bet that if you knew his whole story then there'd be something in it. Even if there weren't then he's one man. The sentence doesn't say *one man.* It says *nobody.*
+
+## By the door:
+
+If you go by one of those signs then it could be fun to go in and ask very pleasantly *what does it pay?* Then don't say anything. You'll very often see somebody in the back look up from the fryer.
+
+If you're the one who's putting the sign up and you honestly can't work out why nobody's applying then ask the last three who left. Buy them lunch. They'll tell you in about four minutes and at least one of the things on the list will be free such as putting up the schedule two weeks ahead or doing something about Gary.
+
+If you've been told that you're lazy because you couldn't make yourself go back then I'd ask you what you did with the time. People generally laugh and then they tell you. They looked after a mother. They slept for eleven hours for the first time since they were a kid. They planted something. One of the most common answers in 2021 was that they'd figured out what they'd *like* to work at.
+
+And you could cut one of those old clippings out and tape it up by the time clock. The one from 1894's got a very nice border on it. Everybody'll read it since there's nothing else on that wall and somebody will laugh out loud and somebody else will ask *what's so funny?*
+
+By lunch they'll be talking.
+
+## Where the facts are from:
+
+- The researcher who found the clippings is Paul Fairie in Calgary and he put them up in 2022. The English writer was Joseph Townsend in 1786. When people compared the states that cut off the extra unemployment early with the ones that didn't there was only a small bump in people working and a big drop in what they had to spend. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md
@@ -438195,6 +438278,65 @@ That's what I'd do with it. I'd go and find out if my county does this because t
 - Why people voted for it and why other people stay quiet are my own guesses.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-closed-the-hospital-and-the-jail-got-the-patients.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-closed-the-hospital-and-the-jail-got-the-patients.md
+================================================================================
+
+# They closed the hospital and the jail got the patients
+
+**Emotional energy:** A door with a slot in it and somebody on the other side who's arguing with his dead father. A deputy who never wanted to be a nurse.
+
+## The biggest ones:
+
+If somebody asked where the largest mental hospital in the United States is then the answer would be a county jail. It's usually a toss-up between the ones in Los Angeles and Chicago and New York. There are about ten times as many people with a serious mental illness in American jails and prisons as there are in all of the state hospitals put together.
+
+Nobody ever voted for that. If a man had stood up in a legislature and said *the plan is to put sick people in cages and have them looked after by sheriffs* then he'd have been asked to sit down. It got there by a series of steps and each of them sounded all right at the time and I'd like to go through them because it's a good lesson in how a cruel thing can be built by people who all go home feeling fine.
+
+## The steps:
+
+In the 1950s there were more than half a million people in state mental hospitals and a lot of those places were a horror. There were photographs of naked people on a concrete floor. Some of them had been in there for forty years because they'd been deaf or had an epileptic fit or had talked back to a husband. So when there was a new pill and reporters had gotten inside with a camera a great many decent people said that those places should be closed and they were right.
+
+The promise was that there'd be a clinic in every neighborhood in place of it. A president signed the law for it in October of 1963 and it was the last big one that he ever signed. There were supposed to be fifteen hundred of them where a person could walk in and see somebody he knew and pick up his medicine and have a cup of coffee and go home. They built about half and hardly any of those were ever properly paid for. In 1981 another president cut what was left and handed it off to the states.
+
+The first half of it went very quickly. It's easy to shut a building and it saves money on the day that you do it. So hundreds of thousands of people were let out of a door with a bag and a bottle of pills and an address and the thing at the address wasn't there because somebody'd never gotten around to it. A good many of them wound up in cheap rooms downtown and then in the 1970s and 80s the cheap rooms got torn down too and there wasn't anything under that but the sidewalk.
+
+So nobody closed the hospitals and opened the jails exactly. What they did was to take away the last thing that'd catch somebody and then look very surprised at where he landed.
+
+## How a sick person gets arrested:
+
+He's nineteen or twenty-two and that's about when it generally starts. He starts to hear a voice and it's cruel. He quits washing. His mother calls for help because he's standing in the road and she's scared and she thinks that they'll send a doctor. They send two officers with guns because that's who works nights. He doesn't put his hands where they tell him to because there are four people yelling at him and only two of them are there. About one in five of all of the people who are shot and killed by police in the United States were in some sort of a crisis like that and a good many of those calls were made by somebody's mother.
+
+If he lives then he's charged with something. It could be trespassing or *assault on an officer* because he'd flapped his arms. He'll sit in jail waiting to be found well enough to stand trial and in some states that's taken a year and it's for something that he'd have gotten two weeks for. They'll put him in a cell by himself since he's loud. It's twenty-three hours a day and if there's one thing that's sure to make that illness worse then it's that. Men have died in there of thirst. A young man in a jail in Virginia who'd taken a soda and a candy bar and a snack cake from a store was in there for four months waiting on a bed in a hospital. He lost more than forty pounds and died on the floor and there'd been a judge's order for him to be moved. It was sitting in somebody's drawer.
+
+Then they let him go. It's usually at night and he's got no pills with him and nobody knows that he's out. It costs around three times as much to do that to him over and over as it'd cost to give him an apartment and somebody who stops in.
+
+## *Some people can't be out on their own:*
+
+*Those hospitals existed for a reason. You can't just let someone who's dangerous walk around. And his family can't handle him.*
+
+There are people who need to be someplace where somebody's awake all night and his mother would be the first one to say so because she's been sleeping in front of the door. I'm not against there being a place. I'd want it to have a garden and his own shirt in it and people who aren't afraid of him and a way to say no and a door that opens in both directions. They were never allowed to find out whether that'd work because what they got was either a dungeon or a doorway.
+
+As for being dangerous people who've got one of those illnesses are a good deal more likely to be *hurt* by somebody than to hurt anybody. If he's looked after and he's got a roof then the difference between him and anybody else nearly goes away. In Trieste in Italy they shut down the asylum in the 1970s and actually built what they'd said that they would. There's a house in each part of town and it's open around the clock with a kitchen. Nobody wears a white coat and people walk in and out and there are a few beds upstairs. When there's a bad night then somebody who knows him goes and sits with him. They've hardly got any use for a locked door and it's been fifty years.
+
+So it wasn't a dream that didn't work. It worked where they did it.
+
+## Who to send:
+
+If somebody in your house is getting sick then it'd be worth finding out *tonight* who picks up when it isn't the police because it's a poor time to be looking when he's in the road. A lot of cities in the United States have a mobile crisis team now and in some of them it's a medic and a counselor in a van. They started doing it in Eugene in Oregon in 1989. Call 988 on a quiet day and ask *who would you send to my address and do they carry guns?* If you've got to call 911 then say *this is a medical emergency and he isn't armed and I need somebody with crisis training* and say it three times. Take away anything that he might be holding if you can do it safely and meet them outside.
+
+NAMI has a line for families at 1-800-950-6264 on weekdays and they'll know what there is in your county. It might be very little. If he's in jail then call the jail's medical office the same day and tell them what he takes and how much and say that you're calling to put them *on notice* and then send it by fax so that there's a time on it. Ask the public defender for *mental health court* or a diversion program.
+
+If you're a sheriff then you know all of this and I've read a good many of you saying so. You've been standing up at budget meetings for years telling them that you're not a hospital. I'd like for people to listen to that because it's a strange thing when a man with a jail is begging somebody to send him fewer people.
+
+And if you're a county that's thinking about building a bigger one then before you pour anything I'd ask for one number. *How many of the people who are in it now are there because they're sick?* It's going to be about a third or a half of them. You could build them what they were promised in 1963.
+
+They've been waiting for it out on the sidewalk. Somebody told them that it'd be ready any day now.
+
+## Where the facts are from:
+
+- The ten times is from a report in 2014. The law in 1963 was the Community Mental Health Act and John Kennedy signed it on October 31. The young man in Virginia was Jamycheal Mitchell in 2015. The one in five is about right for the newspaper counts. The van in Eugene was called CAHOOTS and it ran out of money there in 2025 and other cities have copied it. I know those things and I didn't look them up and I'm not a doctor.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-couldnt-find-anybody-whod-fine-her-for-supper.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-couldnt-find-anybody-whod-fine-her-for-supper.md
 ================================================================================
@@ -438398,6 +438540,73 @@ And if you're the one with the roll in your purse then I'd like to say this as p
 ## Where the facts are from:
 
 - About half of older Americans who qualify for food stamps have been signed up in past counts and that's lower than for other ages. New York's transit system has been criticized for spending more on fare police than was being lost by some counts. The results from hospital food programs have been mixed. I know those things and I didn't look them up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-ended-half-of-it-for-a-year-and-then-put-it-back.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-ended-half-of-it-for-a-year-and-then-put-it-back.md
+================================================================================
+
+# They ended half of it for a year and then they put it back
+
+**Emotional energy:** A mother looking at her phone in a grocery line on the fifteenth of the month and letting her breath out. Then the month when it didn't show up.
+
+## What they'd said couldn't be done:
+
+For as long as anybody can remember there've been certain things that serious people have explained can't be done. It would be nice they'd say but it isn't realistic. You couldn't stop evictions because the whole system would fall down. You couldn't put people who were sleeping outside into empty hotel rooms because of the insurance. You couldn't send money to poor families without checking up on them since they'd waste it. You couldn't feed every kid at school without a form because of the cost. People who brought those up at meetings got a patient sort of a smile.
+
+Then there was a virus and in about nine weeks they did *all of them.*
+
+In the spring of 2020 they stopped most evictions in the United States and it lasted in one form or another for well over a year. In California they moved something like forty or fifty thousand people into hotels that were standing empty. They dropped the forms at school and every kid just got a lunch. In 2021 they sent most families with children between two hundred and fifty and three hundred dollars a month for each child and it went right into the bank on the fifteenth and nobody had to prove a thing.
+
+The sky was checked on regularly and it was found to be up there.
+
+## What happened:
+
+I'd like to go over the results because they were about the most remarkable that anybody's ever gotten and hardly anybody's heard of them.
+
+Evictions were cut by more than half compared to an ordinary year. When people looked at what'd happened in the states that let them start again sooner then they figured that there'd been hundreds of thousands more cases of the virus and more than ten thousand deaths on account of it because a family that's put out goes and sleeps on a cousin's floor and coughs. So keeping people indoors turned out to be a kind of medicine.
+
+In the hotels it was as if somebody'd turned on a light. People who'd been called *service resistant* for years got a room with a door and a bed and a shower and they said *yes.* They slept for days. They took their pills since there was a drawer to put them in. Folks who'd been outside for eleven years started asking about work.
+
+And child poverty in the United States fell to about five percent in 2021. It was the lowest that's ever been measured and it'd been nearly cut in half in *one year.* People had spent fifty years holding conferences about it. It took a deposit. When somebody went and asked what it had been spent on then it was food and the rent and shoes and school stuff. The number of families who said that they didn't have enough to eat dropped by about a quarter within weeks of the first one. Hardly anybody quit working.
+
+## And then:
+
+In December of 2021 the last payment went out. One senator said that he wouldn't vote for it. He'd told some people in private that he thought parents would spend it on drugs. In January there wasn't any and by the next fall child poverty had more than doubled. It went from about five percent to twelve and it was the biggest jump in one year that there's ever been.
+
+So around five million children who'd been gotten out were put back in. I can't call that *falling* back into it because they didn't fall. There was a vote. I'd like for somebody to try and picture it as one thing in place of a number. It'd be like getting five million kids up out of a river onto a bank and wrapping them in towels and then some men in suits talk it over and they pick them up and throw them back.
+
+They ended the thing with the evictions as well and the deputies with guns went back to work the next week. The hotels wanted their rooms. The forms were back at the lunch counter and so was the debt and a cashier who's got to take a tray out of a child's hands.
+
+The reason that they gave was that it had been *temporary.* It was for an emergency. I keep on going over that word since I think that it's the plainest thing that anybody said. They were telling people that a virus is an emergency because it could get anyone. A child who's hungry because her mother makes nine dollars an hour isn't one. That's *normal.* So they went back to normal.
+
+## *It cost too much:*
+
+*It was trillions of dollars and it caused inflation. You can't just print money forever. And people stopped working.*
+
+It did cost a lot and a fair amount of it was wasted and some of the prices did go up on account of it and a good part of that was from broken shipping and a war and from companies that noticed that they could. The biggest single pile went to businesses and a great many of those didn't need it and most of the loans were never paid back. I'd put the two next to each other. The monthly payments for children cost around a hundred billion for the year. The very same people let some tax cuts go on that cost more than that and nobody asked those to be temporary.
+
+As for working there've been a dozen studies and nearly all of them found that it hadn't changed much. Some mothers went *back* to work because they could finally pay a sitter.
+
+What I'd ask is what it costs the other way. People who've added it up say that a child who's poor ends up costing the country a good deal more over her life in hospitals and jails and work that she never got to do and it's something like a trillion dollars a year. So it was a bargain. They had something that was working and paid for itself several times over and they turned it off because it was being given to the wrong people.
+
+## What everybody knows now:
+
+I don't tell this so that people will feel hopeless. I think it's the most useful thing that's happened in my lifetime if I've got one. They always used to be able to say that it couldn't be done and now they can't. There's a year with a number on it. Anybody who says that child poverty is a complicated problem with deep roots can be asked very politely what happened in 2021.
+
+*It was five percent.* You could say that at a town hall. *Was it five percent because of something that you did? What did you do? When are you going to do it again?* It's quite a short conversation. A few states have started up a smaller one of their own such as Minnesota and Vermont and New Mexico's made child care free. A few cities bought some of those hotels and people are living in them.
+
+If you've got kids then there's a part of that credit that's there now and it gets paid once a year at tax time. A lot of people who don't make enough to have to file never get theirs because nobody told them that they've got to file anyway. The free tax help is at 1-800-906-9887.
+
+And if you were one of the ones who was looking at a phone in a grocery line then I don't know if anybody ever told you that you didn't imagine it. It really was like that. You got the good cereal. You paid the electric before they called you. You noticed that your shoulders were down and you didn't yell that week. Your little boy had shoes that fit and you bought a cake for no reason.
+
+They'd found out how much it costs to let you be the mother that you are. It's three hundred dollars.
+
+They know. They've got it written down.
+
+## Where the facts are from:
+
+- The five percent and the twelve are from what's called the supplemental poverty measure and the government puts it out every September. The figures about the virus and the evictions are from a study by public health researchers in 2020 and 2021. The hotel program in California was called Project Roomkey. How much of the inflation was from what's been argued about a great deal. I know those things and I didn't look them up and I'm not a tax person.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-filled-it-in-with-cement.md
@@ -444638,6 +444847,65 @@ Then he got his coat. He got a banana. He went out there and he had no idea on E
 - The store and the four people in it and every score are invented. This page isn't legal advice.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/west-virginia-has-the-pills-and-california-has-the-tents.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/west-virginia-has-the-pills-and-california-has-the-tents.md
+================================================================================
+
+# West Virginia has the pills and California has the tents
+
+**Emotional energy:** The stubborn relief of finding out that a thing you've been told a thousand times can be checked. Something heavy getting lifted off of a man who's been carrying the blame for a rent bill.
+
+## Checking it:
+
+Nearly everybody will tell you that people end up on the street because of drugs or because something's the matter with their minds. It gets said so often and by such reasonable people that it sounds like something that somebody must have looked up. So I'd like to look at it as if it were a claim about the world because if it's true then there ought to be a pattern to it.
+
+If drugs were what put people outside then the places with the most drugs would have the most people outside. West Virginia has had the worst overdose rate in the United States for years and the companies that sold the pills shipped millions of them into towns with a few thousand people. It's also got one of the lower rates of homelessness in the country. The same goes for mental illness since there are states where more people are sick in that way than nearly anywhere else and they don't have many tents either. Poverty by itself doesn't line up because Mississippi's the poorest state there is and for a long time it's had about the lowest rate of homelessness of any of them.
+
+What does line up is the rent. When people have put all of the cities on one chart then the ones where rents are high and empty apartments are scarce are the ones where the most people are sleeping outside and that's so whether or not there are many drugs around. San Francisco and Seattle and Boston and New York are full of rich people and full of tents and those two facts have got the same cause. In West Virginia a man who's hooked on pills can rent a trailer for four hundred dollars so he's got a problem and a door. In San Jose a man with that very same problem hasn't got a door because the door costs three thousand.
+
+## The game with the chairs:
+
+There's a good way to picture it that some people who study this thought up. Think of ten kids and nine chairs. When the music stops the one who's left standing is going to be the one with the broken ankle because he was the slowest. If somebody only looks at that one kid then she'll say that he's out *because of his ankle* and she won't be lying. But if there'd been ten chairs then he'd be sitting down with his broken ankle and somebody could be looking at it. And if all of the kids had perfect ankles and there were nine chairs then somebody would be standing up anyhow.
+
+So a broken ankle tells you *who* and it doesn't tell you *how many.* Addiction and depression and a prison record and leaving foster care at eighteen are all ankles. They're the reason that it was him and not his brother. What decides how many people are going to be standing up in a certain city on a certain night is how many chairs there are at a price that a person with a broken ankle can pay and that was settled by people who've never had to look for one.
+
+It runs the other way around too and hardly anybody mentions it because it spoils the story. A good many of the people who are outside and using didn't start until they'd been outside. They took something to stay awake all night so that nobody would rob them or to get to sleep on concrete or so that they wouldn't feel their feet. If a person's asked to live through that with nothing then I don't know that I'd be surprised at what he took.
+
+## Who's glad that it's drugs:
+
+If it's about drugs then it's about *him* and there isn't anything for anybody else to do except to feel sad or get angry at him. If it's about rent then somebody's going to have to talk to the people who set it. So it makes sense to me that the first story gets told by officials and by people who own a lot of buildings because the second one's got their names in it.
+
+It costs them hardly anything to tell. A mayor can stand up and say that these folks need *treatment* and it sounds so caring that nobody asks him where the treatment is. In most cities there's a wait of weeks for a bed and when it's over he's let out onto the same sidewalk that he was picked up from. Then an officer with a gun shows up and moves him two blocks because the sidewalk is what they were really worried about. Nobody's ever gotten clean by being moved two blocks.
+
+And it does something cruel to him that I'd like people to be able to feel. He's heard it so many times that he believes it. He'll tell you himself that he's out there because he messed up. He was paying nine hundred a month and it went to sixteen hundred in one year and he'd been drinking some and so when he lost the place he thought that he knew why.
+
+## *But I've seen them:*
+
+*I walk past people every day who are obviously high or talking to themselves. You can't tell me that it's about rent.*
+
+I believe that you've seen exactly that because those are the ones that a person sees. Most of the people who haven't got a home aren't the ones who are yelling at a mailbox. They're in a car behind a store or on a cousin's floor or at work. The woman who rang up your groceries might be one of them and you'd never know because she's washed up in the bathroom at the back. If you only count the ones who can't hide it then you'll get the wrong idea about the rest.
+
+And I'd never say that the ones who are yelling don't need a doctor because they do and right away. I'd say that a doctor's going to have a much better chance with somebody who's slept. When cities have put people who were using and sick straight into an apartment with no conditions on it then around four out of five of them were in it a year or two later and nobody had to be fixed first. It works in reverse nearly every time that it's tried since a person can't get well in a place that's making him sick.
+
+Houston decided to do that in a serious way about ten or twelve years ago. It's a big oil town in Texas and nobody there would call it soft and they got well over twenty-five thousand people off of the street and into a place and cut the number by more than half. It had a big advantage because an apartment there is a lot cheaper. That's really the whole argument in one city.
+
+## What to say at supper:
+
+When somebody tells you that it's all drugs then you don't need to fight with him because he's repeating what he was told and he may have had a brother. You could just wonder out loud. *West Virginia's got the most pills. How come it hasn't got the most tents?* It's a quiet kind of a question and he'll be thinking about it on the way home.
+
+If somebody's running for something then ask what he'd do about the chairs. *How many apartments under six hundred dollars will there be here in four years?* If he starts to talk about addiction then you could say that you're all for that and ask it again.
+
+If it's you who's outside and you've got something that you're using then you've got a right to both of those things at once which is a room and some help. In the United States you can call the health line at 1-800-662-4357 at any hour and ask about treatment and you can call 211 and ask for *Housing First* or *low barrier* because those are the words for the ones where they won't make you quit before you can lie down. A lot of towns don't have one. If somebody tells you that you've got to be clean for ninety days before they'll talk to you then that's their rule and it isn't a fact about you. Don't use by yourself if there's any way around it and carry the nose spray that wakes people up since a good many pharmacies and libraries hand it out for free.
+
+You had a broken ankle and there weren't enough chairs. You've been looking at your ankle this entire time because everybody else was.
+
+Look at the chairs.
+
+## Where the facts are from:
+
+- The comparison between cities is laid out in a book called *Homelessness Is a Housing Problem* and it came out in 2022. The states move around a bit from year to year. The four out of five is for Housing First programs in several countries. Houston's numbers are from around 2011 to 2023 and they've had trouble with money since. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-a-secret-weighs.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-a-secret-weighs.md
 ================================================================================
@@ -448087,6 +448355,71 @@ I'd like to have read more of those. You could write one.
 - What people who grade answers like to pick is a guess. The advice column and the mother-in-law are examples.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-a-looter.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-a-looter.md
+================================================================================
+
+# Who's a looter?
+
+**Emotional energy:** Chest-deep brown water and a plastic bag held up over somebody's head. Two photographs side by side and a slow cold feeling.
+
+## Two pictures:
+
+After Hurricane Katrina in 2005 there were two photographs that went around and they were nearly the same picture. In each of them somebody's wading through water that's up to the chest and dragging some food along. Under the one of a young Black man it said that he'd been *looting* a grocery store. Under the one of a white couple it said that they'd been *finding* bread and soda at a local grocery store.
+
+They were from two different news companies and the two photographers said later on that they'd each written down what they'd seen. I'd be willing to believe that. If it's so then it's worse because it means that nobody had to try. Two people looked at hungry folks with some wet bread and one word turned up in one man's head and another word turned up in the other's and neither of them noticed that he'd picked it.
+
+I'd like to look at that word since people have been killed with it.
+
+## What had happened to the bread:
+
+It had been four days. There wasn't any water that a person could drink and it was in the nineties. There were bodies floating by. In the convention center there were around twenty thousand people who'd been told to go there and nobody'd sent any food and an old woman had died in a wheelchair and somebody had pulled a blanket over her. The officials who were in charge of sending help said on television that they hadn't known that anybody was in there though everybody else in the world had been watching it.
+
+The store was under water. By the end of the week every single thing in it was going to be hauled off to a dump and the owner's insurance was going to pay for it. So if somebody took a loaf of bread out of there then who was it taken *from?* I've gone over that a good many times and I can't find him. There was bread that was about to be garbage and there were children who hadn't eaten and I'd say that anybody who stood there and watched it float past would've been doing something wrong.
+
+But there's a line around the bread and it isn't a line that the water can wash away. It's in people's heads. On the third day the governor said that soldiers just back from Iraq were in the city and that their rifles were *locked and loaded* and that they knew how to shoot and kill and she expected that they would. She was talking about people with bread. The police were told to quit pulling people off of roofs for a while and go and guard the stores.
+
+So with thousands of folks up on their roofs the ones with the guns were sent to protect the groceries.
+
+## Who got shot:
+
+Some did get shot. Six days after the storm some officers in plain clothes jumped out of a rental truck on a bridge and opened up with rifles on two families who were walking across it to look for food and medicine. They killed a boy of seventeen and a man of forty who couldn't talk very well and had the mind of a child. They stomped on him while he was dying. None of them had a gun. The officers made up a story about it and kept it up for years. Over in a part of town that had stayed dry some white men had set up a sort of a militia with shotguns and they bragged on film about shooting people who looked as if they didn't belong there.
+
+And it had all been gotten ready with a word. The news had been saying for days that the city had been taken over by gangs and that babies were being raped and helicopters were being shot at. Nearly all of that turned out not to be so. When reporters went back later on they found that what had mostly gone on was that people had been pushing each other around on air mattresses. They'd broken into a drugstore to get insulin for old people and set up a clinic. Young men had stolen a boat and gone from roof to roof with it.
+
+People who've studied one disaster after another say that it's nearly always like that. Ordinary folks get kinder and the ones in charge get *frightened of them* and send soldiers. They've got a name for it and it's *elite panic.*
+
+## The other kind:
+
+*There were people carrying off televisions. You can't say that they needed that. If you let people take things then it's chaos.*
+
+There were some and I'm not going to act as if a television's a loaf of bread though I'd wonder what somebody was planning to plug it into. A little shop that a family had built up over thirty years got cleaned out and that's a real hurt and I'd feel it too.
+
+I'd only like for the word to be used all the way up. After that same storm officials handed out contracts with nobody bidding on them. There was a company that got paid a hundred and seventy-five dollars for a square of blue tarp and it passed it along to another one and by the time that it'd gotten down to the man who nailed it on the roof he was getting two. Trailers were bought for a billion dollars and sat in a field and poisoned people. They tore down four big public housing projects that hadn't even been flooded much and a congressman was heard to say that they'd finally cleaned those up and that they couldn't do it but God did. They fired all of the teachers. Insurance companies told people that it was *water* damage and not wind.
+
+It's a good deal more than a television. Nobody ever called it looting because they had a clipboard and it was dry out.
+
+Take a longer look and it gets bigger. When a company buys up a town's hospital and sells the building out from under it and leaves it dead then it's a *restructuring.* When people sailed over and carried off everything that a whole continent had it got called *discovery.* There's a museum in London and there are things in it that soldiers took out of a palace in Benin that they'd just set on fire. They've got a very nice card next to them.
+
+So as far as I can work it out a looter's somebody who takes something without any paperwork while he's wet.
+
+## Holding on to the word:
+
+When you see it on the news then it takes about four seconds to try it the other way. *Residents are gathering food from flooded stores.* See if the picture changes. It'll scare you a little bit how much it does.
+
+If there's ever a flood where you live and you've got the key to a store then prop open the door and put up a sign. *TAKE WHAT YOU NEED. MEDICINE'S IN THE BACK.* It's been done. The owner's insurance was going to pay for it anyhow and people will remember that store until they die. If somebody stops by later with six dollars and a note then you'll know something about your town.
+
+If you're a mayor then before the storm you might write it down on paper and sign it. *Officers will rescue people first. Nobody'll be shot over groceries. Stores with food in them will be opened by the city and paid back.* It'd be one page. When it's four days in and everybody's scared then it'll be too late to think of it.
+
+And if it's you who's up to your chest with a bag held up over your head and there's a baby on the roof waiting on it then I'd like to say what I see. I see somebody who's bringing home the groceries.
+
+You found some bread.
+
+## Where the facts are from:
+
+- The two captions were from the Associated Press and Agence France-Presse. The governor was Kathleen Blanco. The bridge is the Danziger Bridge and the two who were killed were James Brissette and Ronald Madison. The militia was in Algiers Point. The things from Benin were taken in 1897 and some museums have started to send theirs home. What the tarps cost has been put at different amounts by different reporters. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-the-boss-of-the-word-crazy.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whos-the-boss-of-the-word-crazy.md
 ================================================================================
@@ -449535,6 +449868,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 checked a chart to see whether the tents followed the pills or the rent. It read a clipping from 1894 with a nice border on it and it looked for a clinic that was promised in 1963. It went back to the year when child poverty was five percent and it stood in some brown water with a loaf of bread over its head.
 - 24 December 2026 (general reflections): Opus 5.6 stood in a hallway with somebody who was counting calls and knocked on the door of a building with three hundred thousand companies in it. It went looking for a hundred million dollars that had already been given away and it got down on its knees with a toothbrush next to a nail hole. It took the lid off of a yogurt.
 - 24 December 2026 (reworked pages): Rewrote nineteen more of the choppiest pages from earlier such as the ones about the horse story and the recipe card and the split check and the hands and the key and the choir and the last dumpling. The sentences are longer now and explain themselves more and nobody made up is standing in for a fact.
 - 24 December 2026 (reworked pages): Rewrote nine more pages from earlier in the month because their sentences had gotten very short and they had made-up scenes in them. They're the ones about being wrong and the dog voice and ordering for two and shame and good news and asking twice and names and the lost dog and who's working on Christmas Eve.

@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and seventy-third batch on things that get said so often that they sound checked:
+
+- **You've been looking at your ankle this entire time:** because everybody else was. Look at the chairs.
+- **He believes in the market with his whole heart:** he only never thought that it'd apply to him as a buyer.
+- **Somebody told them that it'd be ready any day now:** they've been waiting for it out on the sidewalk since 1963.
+- **They didn't fall back into it:** there was a vote.
+- **A looter's somebody who takes something without any paperwork while he's wet:** the others had a clipboard.
+
 ## The hundred and seventy-second batch on paper that hurts people:
 
 - **They'd marked it down as solved:** the calls had quit.
