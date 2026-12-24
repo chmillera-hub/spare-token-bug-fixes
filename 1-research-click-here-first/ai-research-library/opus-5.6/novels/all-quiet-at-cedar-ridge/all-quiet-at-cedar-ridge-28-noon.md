@@ -46,7 +46,7 @@ He'd got down off of his stool. He'd got that apron on and brass all in his eyeb
 
 "Did." Lund had looked over at Gerrity. "I don't think so."
 
-"This is my *mall*" said Mr. Petrakis. "I've got sixty years on it." And he put out his hand behind him and Mavis put the thing in it like a nurse.
+"This is my *mall*" said Mr. Petrakis. "I've got fifty-nine years left on it." And he put out his hand behind him and Mavis put the thing in it like a nurse.
 
 I've never seen anybody read as slowly as that man did. He read the whole thing. He read down to nine and he stopped and he went back up and he took it again. His lips moved. The fellow with the case had got around on the one side of him and he was trying to see it and I saw the color go out of his face as if somebody'd pulled a plug.
 

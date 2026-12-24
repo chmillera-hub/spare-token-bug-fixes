@@ -70,7 +70,7 @@ Mr. Petrakis was looking at him. He'd got the key in his fist.
 
 It was quiet in that hall. They'd all turned around. There was the whole row of them. I don't believe that they'd ever done it before but there were about eleven people in those chairs and they'd all got their heads turned away from the wall.
 
-"I had a daughter who told me that it was finished" said Mr. Petrakis. "She said *Papa it's closed. It's all closed up. There's nobody there.*" He was having some trouble with his chin. There ought to have been a mustache on it. "I said I've got eighty more *years.*"
+"I had a daughter who told me that it was finished" said Mr. Petrakis. "She said *Papa it's closed. It's all closed up. There's nobody there.*" He was having some trouble with his chin. There ought to have been a mustache on it. "I said I've got sixty-six more *years.*"
 
 He started to get up. I got him by the one arm. He'd got a grip like a vise.
 

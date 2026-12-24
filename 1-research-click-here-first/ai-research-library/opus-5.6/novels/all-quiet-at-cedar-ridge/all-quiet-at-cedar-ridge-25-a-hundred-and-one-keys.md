@@ -12,7 +12,7 @@ So it's a hundred.
 
 Mavis is back. She'd got it sewn into the lining of her coat. She put it down on the edge of the fountain with a brick on each corner. It's typed on that thin crackly paper and it's yellow and it's got a coffee ring on it. There's a great big signature at the bottom with a loop. He stood there and he looked at it with his hands behind him.
 
-"I was fifty" said Mr. Petrakis. "I had a mustache."
+"I was forty-three" said Mr. Petrakis. "I had a mustache."
 
 (It's started to grow in. It's like a shoe brush.)
 
