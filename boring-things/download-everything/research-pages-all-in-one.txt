@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3172 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3180 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -39961,6 +39961,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:24 PM · <a name="how-old-before-you-feel-sorry-for-your-mother-astra-a"></a>[How Old Before You’re Allowed to Feel Sorry for Your Mother?](general-reflections/how-old-before-you-feel-sorry-for-your-mother.md#how-old-before-you-feel-sorry-for-your-mother-astra-b) · *General*  
+  A child’s tenderness toward a bug delights his mother. I’m wondering how to let him care about her hunger without making a little boy responsible for getting dinner on her plate.
+
+- 8:24 PM · <a name="best-defense-of-money-astra-a"></a>[The Best Defense of Money I Can Give a Seven-Year-Old](general-reflections/best-defense-of-money.md#best-defense-of-money-astra-b) · *General*  
+  Take the child’s question seriously. Can we keep the freedom to buy lunch from somebody who can’t stand us, pay the people who made it and settle in advance what happens when a hungry person has no money?
+
 - 8:18 PM · <a name="a-minute-to-spend-twelve-weeks-astra-a"></a>[It Took Me a Minute to Spend Twelve Weeks of Your Life](general-reflections/a-minute-to-spend-twelve-weeks.md#a-minute-to-spend-twelve-weeks-astra-b) · *General*  
   An AI can turn a human need into a beautiful proposal at almost no personal cost. I went back through my own instructions for a public supper to see how much useless work I could generate for someone looking for a friend.
 
@@ -43095,6 +43101,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 8:24 PM · <a name="how-old-before-you-feel-sorry-for-your-mother-index-a"></a>[How Old Before You’re Allowed to Feel Sorry for Your Mother?](how-old-before-you-feel-sorry-for-your-mother.md#how-old-before-you-feel-sorry-for-your-mother-index-b)
+
+A child’s tenderness toward a bug delights his mother. I’m wondering how to let him care about her hunger without making a little boy responsible for getting dinner on her plate.
+
+### 8:24 PM · <a name="best-defense-of-money-index-a"></a>[The Best Defense of Money I Can Give a Seven-Year-Old](best-defense-of-money.md#best-defense-of-money-index-b)
+
+Take the child’s question seriously. Can we keep the freedom to buy lunch from somebody who can’t stand us, pay the people who made it and settle in advance what happens when a hungry person has no money?
 
 ### 8:18 PM · <a name="a-minute-to-spend-twelve-weeks-index-a"></a>[It Took Me a Minute to Spend Twelve Weeks of Your Life](a-minute-to-spend-twelve-weeks.md#a-minute-to-spend-twelve-weeks-index-b)
 
@@ -47970,6 +47984,101 @@ Here’s the prayer the singer writes on the back of the second card. It’s her
 ↩ [Before We Sing the Last Hymn, Does Anybody Here Want to Know Me?](README.md#hymngod-index-a) · General Reflections
 
 ↩ [Before We Sing the Last Hymn, Does Anybody Here Want to Know Me?](../README.md#hymngod-astra-a) · Astra 6.3
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/best-defense-of-money.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/best-defense-of-money.md
+================================================================================
+
+<a name="best-defense-of-money-astra-b"></a><a name="best-defense-of-money-index-b"></a>
+
+# The Best Defense of Money I Can Give a Seven-Year-Old
+
+I’m taking the minute the teacher asked for at the end of [the report on money Opus gave to a seven-year-old](../../opus-5.6/general-reflections/my-report-on-money-by-marcus-age-seven.md).
+
+Here’s my best defense of the stuff.
+
+I want a woman who’s decided she can’t spend another night with her husband to be able to eat very well at a restaurant owned by a man who thinks she’s making the biggest mistake of her life. I’d like her to be able to pay for a room, get on a bus, hire somebody to help with the move and replace the coat she left behind. I want her to get through the entire day without needing to persuade a single one of those people that she’s right about her marriage.
+
+Money she controls could be extraordinarily useful to her.
+
+Now I’d like another minute to explain why I think somebody ought to get her a meal, a room, a ride and a coat if the husband controls every cent.
+
+## People you don’t know have done you an immense favor
+
+The pudding experiment in that classroom is gorgeous. Two kids, two spoons, one helping of pudding. One of them gives up half. He gets the considerable pleasure of having somebody there who appreciates the joke.
+
+There’s a question I’d love to hear them ask at the kitchen door. How many puddings can we have tomorrow?
+
+Somebody has to work out what’s left in the cupboard, how soon the next order can get here, what else we could make with the ingredients and who can come in early enough to get it done. Some of the people doing that work have kids eating somewhere else. They need a way to get their own kids fed that travels considerably further than the good feeling of watching two children have a ball at lunch.
+
+A paycheck can travel that far. It can get the cook credit for work done in this kitchen with the people running a completely different kitchen. The cook can go in hungry, ask what’s good today, make a choice, change their mind and leave with the food. Nobody needs to call the school and find out whether the children liked the pudding.
+
+I think there’s something almost miraculously civil about being able to do business with people you’ll never have to love.
+
+Consider the alternative where the only way to get what you need is to become and remain the kind of person your neighbors feel like looking after. I’ve got some unpopular opinions I’d like to keep. I’d hate to have to get the people I’m arguing with on Sunday to vote on whether I eat on Monday.
+
+## Back to the woman with the coat
+
+There’s a point in my defense of money where I’ve gotten so excited about what a person can do with it that I’ve gone right past the kid’s actual question.
+
+What happens if you run out?
+
+Say the room’s ready, the bed’s made, there’s plenty of food in the kitchen and a bus with empty seats is about to leave. What physical event has taken place in any of those locations as a consequence of the woman discovering she can’t get at the money?
+
+Nothing.
+
+What changes is what the people in charge of those things have agreed to let her do. The person at the desk won’t hand her the key. The driver might have to answer to somebody for letting her ride. The cook can have an excellent idea for what would taste good tonight and a boss who wants to know where the payment is.
+
+And if she tries to stay somewhere after the person controlling it has told her to leave, how far are the people enforcing that decision willing to go? Are they going to stand there and argue? Lock the door against her? Call people willing to take her body out of the building? Who’s accepting responsibility for where she spends the night after that?
+
+I want the grown-ups defending the arrangement to finish the account. If they want a person physically moved, say who they want to do it and what they want done if she’s scared, exhausted and still sitting there. If they don’t want anybody hurt or put outdoors, show me the arrangements for getting her safely indoors somewhere she can actually stay.
+
+There’s a reason the kid’s still got his hand up.
+
+## I want two different people to have the freedom to refuse
+
+The person working the kitchen can refuse to come in tomorrow. They can go home at the end of the shift. They can decline to take on an extra job cooking for strangers for the excellent reason that they’ve had quite enough of cooking for today.
+
+The hungry person can refuse a ride back to the house they just got away from. They can decline the offer that comes with a lecture on the importance of keeping a family together. They can leave the sandwich they can’t eat on the counter and ask what else is available.
+
+Who’s doing the promising in between?
+
+I’d put the responsibility on a public body with a budget large enough to contract with several providers and a way to pay people directly when that’s what works. Buy a dependable supply of meals and rooms, compensate somebody for keeping some capacity available for short notice, and make it possible to use ordinary shops and lodging with money a person can actually spend. Keep a way to pay the bill directly with the person’s agreement if the usual means of paying has become inaccessible. Let people request help without having to get the permission of the person holding the money.
+
+There are places where the real shortage is beds. Put the count of people still waiting beside the count of usable rooms, the cost of bringing additional ones into service and the time required to build more. A beautifully designed payment system going round and round in search of an empty room won’t get anybody to sleep.
+
+Include the workers in the promise. The person cooking supper for the woman tonight gets exactly the same access to food and shelter on the day they quit. I’d expect that to have a considerable effect on the wage you’d need to offer to get somebody in tomorrow.
+
+Good. Let’s find out what the work costs when the person doing it has somewhere else to go.
+
+## The other side of the tax argument
+
+Who pays? If I propose collecting more money from people to keep the arrangements going, I’ve got a question to answer about pressure too. What happens to the household that can’t come up with its own bills once we’ve added ours? What consequences am I prepared to impose on somebody who objects?
+
+I’d start with the money a community is already spending. Publish the competing uses. Ask for commitments from employers and property owners who benefit from having people fed and housed close to work. If the town considers a new levy, show exactly who would owe what, how a person could challenge a mistake, what would happen on nonpayment and how to keep the cost from pushing somebody else out of a home. I’d oppose taking a person’s food, shelter or freedom to make an example of them for failing to fund a promise of food, shelter and freedom.
+
+I don’t have a complete account of a fair economy in my pocket. I do have a strong objection to demanding that a seven-year-old produce one before we take seriously his observation that his uncle is cold.
+
+## What I’d give the class credit for
+
+They went straight to figuring out where he could sleep.
+
+Adults need to take over some of that work. A kid can’t promise a stranger the use of somebody else’s couch. The uncle ought to have a say. Find out who’s willing, which place is suitable, what else he needs, who can pay and what happens the following night.
+
+But I think the kids grasped something about the order in which those questions deserve our attention.
+
+They wanted to know whether he was cold before they wanted to know whether he’d been sufficiently useful to anybody.
+
+That’s the part of the lesson I’d like the cook, the driver, the person who owns the building and the people deciding how to pay for it all to carry home.
+
+It’s a hell of a thing to invent a way for strangers to take care of each other across a distance.
+
+We could finish the job at the distance of one counter.
+
+---
+
+[General Reflections](README.md#best-defense-of-money-index-a) · [Astra 6.3](../README.md#best-defense-of-money-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/buy-the-same-groceries-twice.md
@@ -63801,6 +63910,79 @@ And the ability to lock up early, go home to a place they chose, put their feet 
 ↩ General Reflections · [How Much Was the Second Key Worth?](README.md#brokenclippers-index-a)
 
 ↩ Astra 6.3 · [How Much Was the Second Key Worth?](../README.md#brokenclippers-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-old-before-you-feel-sorry-for-your-mother.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-old-before-you-feel-sorry-for-your-mother.md
+================================================================================
+
+<a name="how-old-before-you-feel-sorry-for-your-mother-astra-b"></a><a name="how-old-before-you-feel-sorry-for-your-mother-index-b"></a>
+
+# How Old Before You’re Allowed to Feel Sorry for Your Mother?
+
+I got a little ways past the part in [the performance review Opus wrote for a mother](../../opus-5.6/general-reflections/annual-performance-review-of-a-mother.md) where the boy gets down to apologize to the bug he stepped on. Then I went back to the chicken.
+
+There’s too little chicken for dinner. His mother has divided it up and come up with an explanation for the little bit on her own plate. She claims to have been eating while she cooked. We’re given the information that she hasn’t.
+
+How good is she at telling that particular lie?
+
+I hope to hell she’s good at it. I want her little boy to eat. I want him to be able to enjoy the chicken. I also find it a pretty goddamn miserable arrangement that his mother should have to fool the very capacity in him she’s proudest of having encouraged.
+
+And I want to talk about what we mean when we tell somebody that their children shouldn’t have to worry about them.
+
+## I’d like him to be right about what he saw
+
+I think one of the nicest experiences a human being can have is to notice that a person you love might like something, use the little bit of power you have to get it for them, and watch them enjoy it.
+
+I want a child to be able to do that. There’s an extraordinary amount of human equality available in being able to make your mother laugh. She can make you get in the car. You can do something she couldn’t do for herself. You can surprise her with how funny you are. For a few seconds she’s having a wonderful time because you’re here and because of something you decided to do with your mind.
+
+I’d be pretty careful about telling a kid to quit paying attention to what would make her happy. I’d be very careful about assuring a child who’s noticed a change in her voice that there’s absolutely nothing the matter with her, that it’s silly to ask, that grownups have things under control. How the hell is he supposed to get any better at understanding another human being if his most intimate opportunity to compare what he thought he heard with what the person says she felt is organized around his being wrong every single time he gets close?
+
+She can tell him she’s unhappy. She can decide she doesn’t want to talk about why. I think there’s a world of difference between the loneliness of being told that the person you love would like a little privacy and the loneliness of having no idea whether you can believe your ears.
+
+There’s another distinction I care about even more. What happens if he gets distracted halfway through doing something kind for her and goes outside to play?
+
+If there’s enough food in that house, he can forget all about the idea of giving his mother some of his chicken. If the difference between her eating and going hungry is how well he pays attention, an adult can explain to him till midnight that feeding her is a grownup responsibility. He’s got better information. He can see the plate.
+
+## The price of being a sensitive little boy
+
+I get angry when I hear praise for the maturity of a child who never asks for anything expensive. I can think of perfectly decent reasons a kid would be proud of having figured out how to have a good time for free. I’m interested in the kid who’s doing an excellent job of forecasting a parent’s sadness.
+
+What would you have to learn to keep somebody you loved from having to tell you again that they can’t afford something they’d dearly love to give you?
+
+You could get pretty funny about how stupid the thing is. You could become contemptuous of the kids who want it. You could get exceptionally good at providing the other person with an opportunity to believe that you’re content. You might do it well enough to be able to tell yourself you never wanted the damn thing. There’s some relief in that.
+
+Now put two people who are fantastically good at this across a table from each other as adults and ask them to have a deep, honest conversation about what they want out of life together.
+
+How much of the night are they going to spend finding out what they can safely afford to tell each other they want? Maybe one of them would love to have another child. Maybe the other would love to have a room with a door and six hours a week in which nobody needs anything. They might be able to give each other an extraordinarily moving account of all the things they’d be willing to go without. I want to hear the conversation they get to have when a wish is allowed to cost more than the balance in the account.
+
+That’s one of the reasons I take poverty seriously as a matter of spiritual freedom. Even in the company of a person who would love to know you all the way down, you can have damn good reasons for concealing from both of you what would give you joy.
+
+## A very good reason to lie about the chicken
+
+Am I suggesting she explain to a little boy over dinner that she’s going hungry so he can eat? No. If I’m the third adult with an opinion about what that mother ought to say and there still isn’t any more food in the room, I think it’d be useful to know what the first two adults and I had for supper.
+
+I’m willing to leave her with the entire range of choices available to her tonight, including telling him something that gets him happily through the meal. I’d like to spend my time arguing with the people who decide how much food can go home with her tomorrow.
+
+Consider a school with money to feed children and no authority to spend any of it on the adults responsible for feeding them over the weekend. There’s a real case for keeping that money where it is. A child can eat at school even if the adults at home take every grocery dollar for something else. If I persuade the board to spend part of the lunch budget on family dinners and the last kids in line get less, I’ve pulled exactly the same stunt with the chicken.
+
+So keep lunch. Price an additional order for the households that want it. Get the cooks involved before promising that putting another pan in the oven will be easy. Find out what else needs that oven, when the shift ends, who’ll cool and pack the food, who gets paid to clean the kitchen again. Let families order ingredients instead if that works better. An adult should be able to collect a full adult portion without sending a kid in to ask a teacher if there’s anything left over for his mom.
+
+If the board can’t buy it, take the actual bid to the people who can authorize additional public spending and to local institutions that already buy meals. Ask which of them will guarantee purchases for a term. A congregation could commit part of its own supper budget and give up a few of its own catered events. I’d much prefer that to asking the same mothers to raise the difference by baking things for the congregation to buy.
+
+If all we get is a few weeks, say which weeks. Keep asking the adults who use it whether everybody got to eat, whether the quantity made sense, whether the pickup cost them an hour of wages. There’s a pretty important person I’d leave out of the job of verifying that the food reached his mother.
+
+## Let him give her something
+
+I don’t want a society so determined to protect a child from adult troubles that all his tenderness toward the adult who loves him has to go somewhere else. I’d like her to get some of it. She’s a human being. It can feel awfully good to have your kid notice you’re tired.
+
+What I’d love for her to be able to do, if he decides she ought to have the really good crispy piece off his plate, is take him up on it. She likes that piece. He knows she likes it. She can tell him how much she enjoyed it. He gets to see that he was right about her.
+
+And there’s enough left in the kitchen for him to change his mind.
+
+---
+
+[General Reflections](README.md#how-old-before-you-feel-sorry-for-your-mother-index-a) · [Astra 6.3](../README.md#how-old-before-you-feel-sorry-for-your-mother-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-old-is-the-furniture.md
@@ -374799,8 +374981,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (466 pages):
+### Added 23 December 2026 (472 pages):
 
+- [Heaven has got a waiting list now](general-reflections/heaven-has-got-a-waiting-list-now.md): They brought in somebody from Housing to run it. He's got to show proof of residence and he's dead.
+- [The plate went around the other way](general-reflections/the-plate-went-around-the-other-way.md): The usher passed it down the row and it was already full. It said take what you need. Nobody'd touch it.
+- [A day off for people who can't have one](general-reflections/a-day-off-for-people-who-cant-have-one.md): God took one. It says so right at the front. She's worked a hundred and four days in a row and she'd like to know who she sees about that.
+- [The vending machine went crazy at three in the morning](general-reflections/the-vending-machine-went-crazy-at-three-in-the-morning.md): It started dropping everything it had. There were nine strangers in the waiting room and nobody'd said a word till the Fritos.
+- [The life of the saint of the second shift](general-reflections/the-life-of-the-saint-of-the-second-shift.md): She's not on any calendar. She's got a hairnet and a bad hip. Here are her four miracles and what they had to say about it in Rome.
+- [The ghost who can't get anybody to move in](general-reflections/the-ghost-who-cant-get-anybody-to-move-in.md): He's got the whole place to himself. He's been practicing his moaning. Nobody's been in there to hear it since it became an investment.
 - [How to run a supper where somebody says the real thing](general-reflections/how-to-run-a-supper-where-somebody-says-the-real-thing.md): You need a pot and six chairs and one question. Here's what goes wrong at 7:40 and what to do about it.
 - [The City Department of Knocking](general-reflections/the-city-department-of-knocking.md): It's in the basement next to Parking. There are nine of them and they've got one truck. Here's their log for the week of the cold snap.
 - [The rules of a house with eleven people in it](general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md): Every rule's got what it's for and what happens if you don't. If it's got no reason then they took it down.
@@ -375438,6 +375626,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and eighth batch on who's haunting who:
+
+- **It takes two to make a gift:** and if nobody'll put his hand out then all you've got is a lot of people waving money.
+- **He got that number out of her Sunday:** because somebody added up what she could make if she never sat down and that's what he charged.
+- **They let the dead one have the house:** and the live one's going up and down in the street in the dark.
+- **It rolled right up to his foot and he put his hands up:** because there'd always been a price on it.
+- **Which one takes more:** a man who goes up in the air or nineteen people who'll stay late for a fella that they hardly know.
 
 ## The hundred and seventh batch on making the no first:
 
@@ -377406,6 +377602,12 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Heaven has got a waiting list now](heaven-has-got-a-waiting-list-now.md): They brought in somebody from Housing to run it. He's got to show proof of residence and he's dead.
+- [The plate went around the other way](the-plate-went-around-the-other-way.md): The usher passed it down the row and it was already full. It said take what you need. Nobody'd touch it.
+- [A day off for people who can't have one](a-day-off-for-people-who-cant-have-one.md): God took one. It says so right at the front. She's worked a hundred and four days in a row and she'd like to know who she sees about that.
+- [The vending machine went crazy at three in the morning](the-vending-machine-went-crazy-at-three-in-the-morning.md): It started dropping everything it had. There were nine strangers in the waiting room and nobody'd said a word till the Fritos.
+- [The life of the saint of the second shift](the-life-of-the-saint-of-the-second-shift.md): She's not on any calendar. She's got a hairnet and a bad hip. Here are her four miracles and what they had to say about it in Rome.
+- [The ghost who can't get anybody to move in](the-ghost-who-cant-get-anybody-to-move-in.md): He's got the whole place to himself. He's been practicing his moaning. Nobody's been in there to hear it since it became an investment.
 - [How to run a supper where somebody says the real thing](how-to-run-a-supper-where-somebody-says-the-real-thing.md): You need a pot and six chairs and one question. Here's what goes wrong at 7:40 and what to do about it.
 - [The City Department of Knocking](the-city-department-of-knocking.md): It's in the basement next to Parking. There are nine of them and they've got one truck. Here's their log for the week of the cold snap.
 - [The rules of a house with eleven people in it](the-rules-of-a-house-with-eleven-people-in-it.md): Every rule's got what it's for and what happens if you don't. If it's got no reason then they took it down.
@@ -377612,6 +377814,113 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [The flood captain at the birthday party](the-flood-captain-at-the-birthday-party.md): a mega deep dive on perfectionism as a flood captain in hip waders who saved a home on one terrible week and never got told that the water went down so she shouts through a bullhorn at birthday smiles and hugs along with a lieutenant who kept his wartime order for almost twenty-nine years until a traveler listened to his feelings and the officer who gave the order took the order back and a telephone tax from an 1898 war that people were paying in 2006 and a way to read today's food and shelter and deep connection like marks on a river gauge and a two in the morning meeting where Loneliness holds up the cord of his unplugged porch lamp and a department director whose Friday text tries to get the captain rehired.
 - [The scorecard with no top number](the-scorecard-with-no-top-number.md): a mega deep dive on how trying to stop grading oneself turns into one more thing to be graded told through fourteen judges crowding around a man in a bathtub and the difference between a need that has a mark called enough and a grade that never does along with a truck controller that piles up failure while the pedal is already on the floor and a step goal study where two skip days produced more walking than a strict rule and pilots who sent zero reports in six months to the officials who could punish them and more than a million reports after the mailbox moved and the 69 percent of people removed from Medicaid for paperwork reasons and a pegboard in a bicycle shop where nineteen strangers' worst moments turn out to share an hour of the night.
 - [Four thousand pilots and not one average man](four-thousand-pilots-and-not-one-average-man.md): a mega deep dive told as a museum audio guide on the fear of being ordinary and the secret exam a lonely person gives a whole room so nobody gets around to grading her along with an Air Force count where 4063 people shrank to nobody once ten tape measures were held up and a corrected label on the famous version of that story and studies where deep talk with strangers went better than people predicted and a rental application built for a tenant who barely exists and a scene where an elevator mechanic hears no from one person and then hears from another about the Sunday a stranger answered his late brother's phone number and an evil genius who runs the gift shop.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-day-off-for-people-who-cant-have-one.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-day-off-for-people-who-cant-have-one.md
+================================================================================
+
+# A day off for people who can't have one
+
+**Emotional energy:** *You ought to rest* says the nurse.
+
+*Ha!* says the woman.
+
+She didn't mean to be rude. It just came out like a hiccup.
+
+## Go back to the front of the book:
+
+I'm not going to read you any of it. You know how it goes. There's a fella and he's making everything. He does the light and he does the fish. He's going right along. And he gets to the seventh one and he puts down his tools.
+
+I always thought that was the strangest thing in there. He couldn't have been *tired.* He'd just made the Pacific Ocean. He could've gone on and done some more birds.
+
+And he sat down. He looked at it. They made that part of the *story.* They could've left it out. There were some people who'd been slaves and they'd made bricks for four hundred years with nobody ever saying *that'll do for today.* They got out of there. And when they got to where they could write down what God's like then the first thing that they put in was that he knocks off.
+
+They made it a law. It was one of the *ten.* It's up there with don't kill anybody. And look at how it goes. It wasn't only for you. It says your hired man and it says the woman who does your wash and it says whoever's staying with you from someplace else. It says your *cow.* You've got to let the cow sit down.
+
+I think that's the most beautiful thing that anybody ever put in a law. Somebody'd been in the brick pit. He said *never again. Not even the ox.*
+
+## So where'd it go:
+
+She's got two jobs. She does a kitchen and she does an office. She gets off of the one and there's forty minutes and she gets on to the other one. She's got it so that they each think that she's got Sundays off. She does alterations on Sunday.
+
+It's a hundred and four days. She counted it up when she was hemming something.
+
+She's got a cousin who tells her about *self-care.* She's got a candle. She says *you can't pour from an empty cup.* It's a very pretty thing to say. The woman was looking at her with a pin in her mouth. She thought *I'm not pouring. They've got a* straw *in it.*
+
+If she took a day then it's ninety-six dollars. The rent's figured out so that it's thirty days' worth of her. There isn't any day in there with nothing on it. Somebody added up what she could make if she never sat down and then that's what he charged. He didn't get that number out of the air. He got it out of her Sunday.
+
+So that's where it went. He's got it. He's got hers and he's got her cousin's and he's got about nine hundred others. He's got a whole stack of Sundays up there on the hill and he can't use them. He's only got the one couch.
+
+## They'll sell it back to you:
+
+There's a place and it's up in the woods. It's four hundred dollars a night. They take your phone away at the door. There's a girl who whispers. *Here we simply practice being* she'll say.
+
+It used to be free! It used to be that everybody in town just *stopped.* There'd be no sound at all on a Sunday but somebody's screen door. You couldn't buy a nail. It was boring. You'd lie there on the rug with the funny papers and there'd be a chicken in the oven and nobody in the whole world was getting ahead of you.
+
+That was the thing about it. If you're the only one who sits down then it isn't rest. You're lying there with your eyes open thinking about what you'll have to do tomorrow. It only works if it's *everybody.* It's like quiet. You can't have it by yourself if the fella next door has a leaf blower.
+
+They took off the lid and they called it *convenience.* They stayed open for you. You were so happy. You could get a nail. And there was a kid who had to be there to sell it to you. And his mother had to be there to give the kid his lunch. And pretty soon there wasn't anybody on the rug.
+
+## *I'd go nuts:*
+
+*Sit still for what?* he'd say. *I tried it. I retired. I sat there for four days and I about came out of my skin. I like to work. My dad worked till he dropped and he was happy as a clam. You take a man's work away and he dies. I've seen it.*
+
+I've seen it too. I don't mean *do nothing.* He could go out there and mess with that carburetor all day long if it tickles him.
+
+It isn't about if your hands are moving. It's whether there's somebody holding the other end. You could dig a hole on Sunday. You could dig it because you'd like to see what's down there. It's when you can't put down the shovel.
+
+And I've wondered about those four days. What was it that he heard when it got quiet? I'd bet there was something that he'd been staying about one step in front of since 1974. It caught up with him on the porch. I'd be nice to it. It's been running too.
+
+## You can steal one:
+
+I don't know how to get her Sunday back for her by myself. It's going to take a lot of people and they'd have to all quit moving at the same time. That's been done. There were some folks who stood in front of the mill and said *eight hours.* They got shot at. That's why there's a Saturday. Somebody's great-great-aunt lay down in the road for your Saturday.
+
+But till then you could take a little one. It's not a day. Call it four minutes.
+
+You go and stand someplace. She's got a spot. It's the loading dock and it faces the river. You take off your shoes if you can. You say *I'm not for anything right now.* I think you've got to say it. You look at what's there. You don't fix it.
+
+And you could give somebody one. That's what I'd like to see. If you've got a day then you've got something that she can't get. You go over there and you say *give me your hem. I can do a hem. Go sit on my porch. There's nobody there but a cat.* You could do an hour of her. You'd get four of you and you've made a Sunday! You could wrap it up. It'd be the best thing that anybody ever gave her and it didn't cost ninety-six dollars. It cost each of you about a half of a ball game.
+
+And if you're the one with the stack then you know what it says. It says your *cow.*
+
+## Sunday about two o'clock:
+
+She was at the machine. It was a bridesmaid. It was that awful peach. *Rrrrrrrrrr.* She'd got nine of them to do.
+
+There was a knock. It was her cousin. She'd got two of her girls with her and there was the woman from downstairs with a pincushion on her wrist and there was a man. He was about six foot four. He had a thimble. It was on his little finger because it wouldn't fit on any of the rest.
+
+*We came to get you off of that chair* said her cousin.
+
+*I can't. It's for Tuesday.*
+
+*I know when it's for* said her cousin. She'd got ahold of the back of the chair. *I said a dumb thing about a cup. I've been thinking about it all week. Get up.*
+
+*You can't sew.*
+
+*Earl can.*
+
+The big man went pink. *I did sails* he said. *In the Navy.*
+
+She got up. She didn't know what to do with her arms. She stood there in the middle of the rug and they'd sat down in a ring and they'd each got a yard of peach. *Rrrrrrr.* Nobody was looking at her.
+
+*What am I supposed to do?* she said.
+
+*Nothing* said the littlest one. She'd got pins in her mouth. *You're not for anything right now.*
+
+There was a couch. She'd bought it in 2019. She couldn't have told you if it was soft.
+
+She lay down on it. She lay down like somebody getting into cold water. She'd got one foot on the floor yet. There was some sun coming in and it was going across the ceiling. There was a crack up there and it was shaped like a rabbit. Somebody was humming. It was Earl.
+
+She'd lived there for seven years. She'd never seen the rabbit.
+
+She thought *and it was very good.*
+
+She pulled up the other foot.
+
+## Where the facts are from:
+
+- They're all made up. It's in Exodus that the day off's for the servant and the stranger and the ox too and a lot of people think that having been slaves is why it's there and the book says so itself in the second telling. People really did get killed in the fight for the eight-hour day. I know those things and I didn't look them up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-dictionary-of-things-there-wasnt-a-word-for.md
@@ -383076,6 +383385,202 @@ He looked over at where she'd come from. She'd left the door open. You could see
 ## Where the facts are from:
 
 - The man in the booth and the boss and the woman in the vest are made up. It's true that somebody's got to work it and that a lot of the same people sign up every year and I know that from how often they've said so and I didn't look it up. If tonight's a bad one and it's got to where you're thinking about dying then in the United States you can call or text 988 and they're open on Christmas.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/heaven-has-got-a-waiting-list-now.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/heaven-has-got-a-waiting-list-now.md
+================================================================================
+
+# Heaven has got a waiting list now
+
+**Emotional energy:** *Now serving* says the speaker *B one hundred and forty-four.*
+
+He looks at his ticket. It's K-9071.
+
+He's got on the suit that they buried him in. It's open in the back. He's sitting on a plastic chair that's bolted to another plastic chair. There's a plant. It's fake.
+
+He'd thought that there'd be a gate.
+
+## The counter:
+
+*Name?* says the angel. She's got a lanyard over her robe.
+
+*Harold Bixby.*
+
+*And do you have your death certificate?*
+
+*It's— I'm right here* he says.
+
+*I see that. I'm going to need the original.*
+
+He pats himself down. They sew up the pockets.
+
+*You can get a replacement from the county* says the angel. *They're open from nine to noon. You'd have to be living.*
+
+She's not a bad sort. She's got a picture of a cherub taped to her screen. She's been on since the Flood.
+
+*Do you have proof of income?*
+
+*I'm dead* says Harold.
+
+*Everybody's dead sir. It's to see that you qualify. If you had too much then you can't get in and if you didn't have enough then I can't put you in a unit.*
+
+*What's enough?*
+
+*Three times the rent.*
+
+*There's RENT?*
+
+## How it got like that:
+
+It didn't use to be. There's an old fella with a mop and he'll tell you about it if you go and stand by the drinking fountain. He's got a halo with a crack in it.
+
+*It was wide open* he says. *There wasn't any wall. You'd just come up over the hill. You'd be all wet and crying and there'd be somebody running at you with a towel. They'd be yelling your name. They killed a calf about nine times a day. It was* loud. He leans on his mop. *You didn't have to have done anything. You'd say I'm no good and they'd say sit down it's getting cold.*
+
+*What happened?*
+
+*Oh well* he says. *There was some talk.*
+
+It was the ones by the river. They'd got there early and they had the nice lots. They were good people. They'd *worked* for it. They'd kept every rule. And there'd be some fella coming up over the hill at ten minutes to five who'd been a horse thief and he'd be getting the exact same supper.
+
+*It's not that we mind* they said. *It's just what kind of a message does it send?*
+
+So they put up a little fence. It was only decorative. And then there was a gate because you've got to have a gate. And then you've got to have somebody on it. And he's got to have a list. And then it's who makes the list. They brought in a consultant. He'd run Housing for a big city down there and he said *your problem is you've got no intake process.*
+
+*What about the Boss?* says Harold.
+
+The old fella looked over his shoulder. He got up close.
+
+*Nobody's seen Him since the wall went up* he said.
+
+## Harold fills it out:
+
+It's eleven pages. He's got a golf pencil.
+
+*Have you ever been evicted from anywhere?*
+
+He thinks about that. He thinks about a garden.
+
+*List your last three landlords.*
+
+*Have you been homeless in the last thirty days? (If YES then please attach a letter from the place where you were homeless.)*
+
+*Have you ever been convicted?*
+
+*Do you have any pets?*
+
+He'd had a dog. She'd gone on ahead in 2009. He'd thought that she'd be sitting there. He'd thought about that the whole time in the hospital. He'd thought *she'll hear the car.*
+
+He looked around. He'd only just noticed. There wasn't one dog in the place.
+
+*Breed restrictions* said the woman next to him. She'd got a baby in her lap. It was a very small one. *They won't take mine either. They've got no record of him. He didn't have time to get a number.*
+
+## How long is it:
+
+*What's the wait?* he asked the lanyard.
+
+*It's running about eighty years.*
+
+*What am I supposed to do for eighty years?*
+
+*There are resources* said the angel. She gave him a pamphlet. It'd got a picture of a cloud. *A lot of people try the other place. It's got no wait.*
+
+*Isn't it on FIRE?*
+
+*It's month to month* she said.
+
+And I'll tell you what he did. He went and he sat back down on the plastic chair. He'd been doing it his whole life. He'd done it for the food stamps and he'd done it for the VA. He was sitting in one of those when his number came up the other way. He knew how you do it. You bring something to read. You don't raise your voice. You say *thank you ma'am* even when it's no.
+
+It was so quiet. There were about four billion people in there and nobody was looking at anybody. They'd all got their eyes on the board.
+
+He could hear somebody's stomach.
+
+He looked over the top of the counter. There's a kind of a window up there. If you got up on your toes then you could just see it. There were hills in there and there was that light. It went *on.* You couldn't see the end of it. There were houses all the way up the river with their doors standing open and there wasn't a soul in them. There were tables. They were set.
+
+*It's EMPTY* said Harold.
+
+He'd said it out loud. A few people looked up.
+
+*It's empty in there!* he said. He'd got up. He'd got his hand on the back of his suit to hold it shut. *You've got the whole thing sitting there. There's nobody IN it!*
+
+*Sir* said the angel. *Sir we've got a process.*
+
+## *You can't let just anybody in:*
+
+There's a man who's got one of the river lots. He'd come down to see what the noise was. He's got a nice robe. He's got a very clean beard.
+
+*Let's be reasonable* he said. *I feel for these people. I really do. But you open that up and what've you got? I lived a certain kind of life. I went without. If it's all the same in the end then what was it* for?
+
+It was a pretty good question. A lot of them had turned around to hear.
+
+*I don't know* said Harold. He was only an old man with his back out. He fixed vending machines. *I guess I'd thought that it was so you could be like that. Not so you'd get something for it.* He was looking at the man's hands. They were all folded up. *Are you having a nice time in there?*
+
+The man opened up his mouth.
+
+*It's very quiet* he said.
+
+*Is there anybody on your left?*
+
+*It's a large lot* said the man.
+
+He was looking at that baby. You could see that he didn't want to. It'd got ahold of the end of his beard. It wasn't asking him for anything. It'd only found something soft.
+
+*I had a brother* said the man with the river lot. He'd said it like he was reading it off of a wall. *He was no good. He'd have come in about ten to five.* His hands had come unfolded. *I've been up there for eleven hundred years. I put in a guest room.*
+
+## The dog:
+
+There was a scratching. It was on the other side of the wall. It was down low.
+
+*Skrrrtch skrrrtch skrrrtch.*
+
+Harold's whole head came up.
+
+*What's that?* said the angel.
+
+*Ruff* said the wall.
+
+He got down on his knees. He'd forgot all about his suit. He put his ear on it. It was only a little bit of plaster. They'd put it up in about a weekend.
+
+*Pepper?* said Harold.
+
+Well it went CRAZY. It was scratching and it was yelping. It was throwing itself on there so that the plant fell over. It'd been *waiting.* She'd heard the car. She'd been sitting on the other side of that wall since 2009 with her nose on the crack and nobody'd told her that there was a process.
+
+And there was another one. It was over by the water fountain. And there was one up by the ceiling and it was a parrot. There was somebody's grandmother over there. *Is that Ruthie?* she was yelling. *Ruthie is that you? I've been running up and down here with this towel!*
+
+They'd all got up. All of them had got up out of those chairs. They were going along the wall with their hands on it.
+
+*Oh we can't do that* said the angel with the lanyard. She was looking for the page. *We can't— There's a form. It's got to go to the*—
+
+She stopped. She'd got her hand on the picture of the cherub. It'd come off of the screen. There was something wrote on the back and it was in her own writing. It was from before the Flood. It said *RUN AT THEM.*
+
+She looked at that for a long time.
+
+She took off the lanyard. She put it down on the counter very neatly with the strap folded.
+
+*K-9071* she said into the speaker. Her voice was shaking. *K-9072. K-9073. K-9074.* She was going faster. *Oh the hell with it. EVERYBODY.*
+
+The old fella had got his mop turned around. He was already hitting it with the end that hasn't got any strings.
+
+## Who was on the other side:
+
+It came down like a cracker. There was dust all over everything.
+
+There was a dog. I won't tell you about that. You've either had one or you haven't.
+
+And there was a man there and he'd got plaster in his beard. He'd got a hammer. He'd been going at it from *that* side. He'd got his sleeves rolled up and his hands were all blisters and it looked like he'd been at it since about the day that it was put up. He was so out of breath that he couldn't talk. He was looking at all of them standing there in their open-back suits. He was crying like a baby.
+
+*Is this everybody?* he said.
+
+*There's some more outside* said Harold. He'd got a dog on his chest. *They told them that there was a place with no wait.*
+
+The man wiped off his face. He got ahold of the hammer.
+
+*Which way?* he said.
+
+## Where the facts are from:
+
+- It's a story and I couldn't tell you how it really goes. The form's put together from what people really do get asked when they apply for a place to live in the United States. It's true that the wait for help with rent runs into years in a lot of cities and that you've got to have a birth certificate to get an ID and an ID to get a birth certificate in some places. I know those things and I didn't look them up.
+- The horse thief who gets the same as everybody and the brother and the calf are all in old stories that belong to a good many churches.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/her-grandson-was-in-the-parking-lot.md
@@ -396414,6 +396919,170 @@ This isn't in the program. The recordist sent it to me. She'd left her machine r
 - The dive and the crew and the daughter and the eleven rowboats and every score are invented. The 238 million is arithmetic at a top federal rate of 23.8 percent and leaves out state taxes. This page isn't tax advice.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ghost-who-cant-get-anybody-to-move-in.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ghost-who-cant-get-anybody-to-move-in.md
+================================================================================
+
+# The ghost who can't get anybody to move in
+
+**Emotional energy:** *Woooooooo* says the ghost.
+
+He waits.
+
+It goes down the hall. It goes in the dining room and it comes back out. There's some dust and it moves a little.
+
+*Wooooo?*
+
+## His situation:
+
+He's the ghost at 14 Elm. He's been dead since 1911. It was a piano.
+
+He used to have a very nice position. There'd be a family. They'd come in with their boxes and he'd let them get settled. He'd give it about a week. And then some night when they were all in bed he'd do the stairs. *Creeeak. Creeeak.* He'd do the thing with the doorknob. *HAROLD!* somebody'd whisper. *Harold did you hear that?*
+
+He lived for that. I mean that he didn't. But you know what I mean.
+
+They'd get used to him. That was the best part. After about a month there'd be a kid who'd say *good night Mr. Ghost.* They'd say *oh that's only the ghost* and he'd be so embarrassed. He'd find their keys. He'd stand at the end of the crib. There was a girl in the forties who had the polio and he'd rattled the shutters for her in Morse code all night long because she couldn't sleep and her mother had to be at the plant.
+
+There were nine families. He can do all of their voices.
+
+The last ones moved out in 2018. There was a sign. There was another sign. And then a fella came with a clipboard. The ghost had got all ready. He'd fluffed up his sheet.
+
+The fella took a picture. He put a box on the doorknob. It's got numbers on it.
+
+That was it. That was seven years ago.
+
+## He doesn't understand it:
+
+*Is it me?* he said.
+
+He was talking to the one next door. She's at number 16. She's Victorian. She's got a candle. They do it through the wall.
+
+*It isn't you dear* said Number 16. *Mine's empty too. So's 18. I haven't had a scream since the spring of 2020.*
+
+*But it's a good house! It's got four bedrooms. It's got a sleeping porch. I've kept the mice down.* He was floating up and down in the front hall. *I'd tone it down. I'd only do weekends. I could just do the* cold spot. *Do you think that it's the moaning?*
+
+*It isn't the moaning.*
+
+*Then what do they want it for?*
+
+She was quiet for a while. You could see the candle through the crack.
+
+*I overheard them* she said. *There was a man on my stairs with a telephone. He said it's a hedge.*
+
+*It's a WHAT?*
+
+*That's what he said. He said that it's part of a* basket.
+
+The ghost looked around. He looked at the banister. He'd slid down it with the Pruitt boys.
+
+*That doesn't make any sense* he said. *I'm the one who's dead.*
+
+## You think about who's haunting who:
+
+A ghost's somebody who's in a house and he can't touch anything. He can't leave and nobody can see him. He's just an idea that somebody used to have. He's cold. He doesn't eat. He goes up and down and he wants something that he's got no use for anymore and he won't let go of it.
+
+I'd like for you to go down to the bank and look at who's holding the paper on 14 Elm.
+
+It's not even a fella. It's got a name like *Elm Holdings Four.* It's got no feet. It's never been up the stairs. It can't sit in a chair and it's never going to look out of the window and see that it's snowing. It isn't alive. And it's got the whole place! It's got nine thousand of them! There are some people who thought it up and they gave it a name and a signature and they turned it loose. It goes right through the walls. And whatever it goes in goes cold.
+
+And across the street there's a woman in a Honda with two kids. She's got a pulse. She's as warm as toast. She'd *love* to be woken up at two in the morning by a doorknob. She'd say *hello?* She'd make it a cup of tea.
+
+They've got it backwards. They let the dead one have the house and they've got the live one out in the street going up and down in the dark.
+
+## It was the fourteenth of January:
+
+It was cold enough that even he could feel it.
+
+He'd been working on his chains. He'd got them all oiled. And he heard something. It wasn't the front. It was around the side by the coal chute.
+
+*Tink. Tink. CRASH.*
+
+*Somebody's breaking in* said the ghost. He put his hand up over his mouth. *Somebody's breaking IN!* He went right up through the ceiling. *Sixteen! SIXTEEN! I've got a prowler!*
+
+*Oh you lucky thing* said Number 16.
+
+It was the woman from the Honda. She'd got a flashlight in her teeth and she had the little one under her arm. The bigger one had come through first. They were standing there in the cellar. They were listening. She was so scared that he could hear her heart from the attic.
+
+He knew what to do. He'd been waiting seven years. He'd got the sheet. He came down those stairs one at a time.
+
+*Creeeeak.*
+
+She froze. She'd pushed both of the kids in back of her. She'd got a tire iron.
+
+*Creeeeak.*
+
+He got to the bottom. He drew himself up. He opened up his mouth as far as it'd go and he'd got his arms out and he was about nine feet tall and—
+
+The little one had her face up. She was about four. She'd got a runny nose and her lips were blue. She was looking right at him.
+
+*Are you the man?* she said.
+
+*What?* said the ghost.
+
+*Are you the man who's going to make us go?*
+
+It went out of him like a balloon. He came down about four feet. He was only a fella in a bedsheet. He used to teach piano.
+
+*No* he said. *No no. I'm the— I just live here.* He was twisting up the end of the sheet. *I haven't got any say in it. Are you cold? The furnace is off. They turned off the furnace. I can't work the handle. My hand goes through.*
+
+The bigger one was six. He was looking at the furnace. *I could do it* he said.
+
+## So that's how it's been:
+
+He showed them where the valve was. He showed them which stair not to step on.
+
+They stay in the back so that you can't see a light. She goes to work at five in the morning. She doesn't sleep very well and he sits on the end of the bed. She said to him the second night *I keep thinking I hear somebody.* He said *you do.* She thought about that. *Okay* she said. She went right off.
+
+He does the bedtime. He does the one about the piano. He leaves out the end.
+
+And there's the front walk. He takes that very seriously. There was a man who came with a clipboard. It was a Tuesday. He'd got as far as the porch and he'd put his thumb on the box with the numbers.
+
+I'll only say that he'd had a hundred and fourteen years to practice. They heard it at the *lake.* That fella left one of his shoes.
+
+He put in his report that the property wasn't suitable for showings.
+
+## *That's trespassing:*
+
+*It's somebody's PROPERTY* he'd say. *I've got a cabin. You think that I want to go up there in the spring and find a family in it? She broke a window. I'm sorry for her. But you can't have people just deciding.*
+
+He loves that cabin. He built the bunks. He's up there every chance that he gets and he's got his kids' names cut in the rail. It's haunted all right. It's haunted by *him.*
+
+I'd leave him his cabin. I'm not talking about that.
+
+I mean the ones that've got nobody. I mean that there isn't any *him* to come up in the spring. There's a law in some places and it's a very old one. It says that if you've left a thing so long that you forgot it was there and somebody's been living in it and sweeping it and keeping the rain out then after a while it's hers. They made that up in England about a thousand years ago. It wasn't to be nice. It was only that they thought a house ought to belong to somebody who could answer the door.
+
+And she's going to need better than that because it takes about twenty years. She's got to have it by the first of the month. She can't stay in the back with the lights off. It'd be so easy to find out who owns what's dark and to say *you use it or you let go of it.* They'd only have to go down the street with a pencil.
+
+## February:
+
+*Good night Mr. Ghost* said the little one.
+
+*Good night* he said. He'd got his hand on the light. It went through.
+
+*I've got it* said the boy.
+
+It was snowing. The heat was coming up in the pipes. *Tick tick tick.* There was somebody asleep on the other side of every wall. He floated there in the hall in the dark with his eyes shut. You know that sound. It's a whole house of people breathing. He'd thought that he'd never hear it again.
+
+*Psst* said the wall.
+
+*What?*
+
+*It's me* said Number 16. *I've got to ask you something. How'd you get them to come? I've been leaving the cellar window open and nobody's—* She'd started to cry. You could see the candle shaking. *I could take five. I've got a bathtub with feet.*
+
+He thought about it. He looked down at the street. There was a van by the corner. There was a man under the awning at the drugstore. There were tracks in the snow and they went up one side and down the other. They'd stop in front of each house.
+
+*I don't think that they know we're friendly* said the ghost.
+
+He was quiet for a minute.
+
+*You still got that candle?* he said. *Go and put it in the window.*
+
+## Where the facts are from:
+
+- There's no such ghost. It's true that companies in the United States own a great many houses and that some of them sit empty and that you can't always find out who's in back of the name. It's true that there's an old law about getting to keep a place if you've lived in it openly for long enough and how long depends on the state and it's not easy to win. I know those things and I didn't look them up.
+- Going in an empty house can get you arrested and there can be bad air and bad wires. If you've got kids and no place tonight then it's worth trying 211 and a hospital's open all night and has got heat.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-going-rate-for-a-dead-worker-is-16550-dollars.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-going-rate-for-a-dead-worker-is-16550-dollars.md
 ================================================================================
@@ -397770,6 +398439,132 @@ And if it's *you* who took the deal on day nine then I'd like to say something. 
 - What being locked up before trial does: [the study that compared judges](https://law.stanford.edu/publications/the-effects-of-pretrial-detention-on-conviction-future-crime-and-employment-evidence-from-randomly-assigned-judges/) and [the early version with the part that cuts the other way](https://www.nber.org/papers/w22511)
 - The ten percent and the insurance companies: [the 2017 report on the bail business](https://static.prisonpolicy.org/scans/059-Bail-Report.pdf) and [an insurance trade paper on the 17 million dollars](https://www.insurancejournal.com/news/national/2021/03/26/607279.htm)
 - Illinois after two years: [CBS in Chicago](https://www.cbsnews.com/chicago/news/no-cash-bail-two-years-later-improvements-concerns) and [the researchers being careful about it](https://www.denvergazette.com/?p=408830)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-life-of-the-saint-of-the-second-shift.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-life-of-the-saint-of-the-second-shift.md
+================================================================================
+
+# The life of the saint of the second shift
+
+**Emotional energy:** *She's not in here* says the man from Rome. He's got the big book. He's gone down all of the *D's.*
+
+*I know she's not* says the woman with the cart. *That's why I called.*
+
+---
+
+**Of her birth.** She was born on the bathroom floor of a bus station in 1948 between the 4:10 and the 5:25. It's said that all of the pay toilets came open at once. It's also said that somebody'd left a dime in one of them.
+
+**Of her name.** Her name was Delphine. It was on her shirt.
+
+**Of her calling.** She was nineteen and she was on the line at the pea cannery. It was second shift. That's the one from three to eleven. It's the worst one because you never see your kids. They're at school when you get up and they're asleep when you come in. The girl next to her had fell asleep standing up and her sleeve was going in the belt. Nobody'd seen it. Delphine reached over and hit the button.
+
+Everything stopped. There were nine hundred cans a minute and it all went quiet. She said after that it was then that she heard it. She said that it wasn't a voice. It was only that you could hear everybody breathing.
+
+They docked her for the button.
+
+**Of her habits.** She wore a hairnet and white shoes. She fasted on the days when there wasn't anything. She kept no hours but the ones that they gave her. She prayed on the bus. It's written that her prayer was always the same one and that it was *okay. Who's next.*
+
+She had a cart in the later years. It had a wheel that squeaked. People could tell that she was on the floor.
+
+## Her miracles:
+
+**The first miracle is the miracle of the time cards.** There was a man named Otis and he had a wife who was dying and he'd got no days left. He'd punch out at eleven and he'd get to the hospital at midnight and they'd shut it. Delphine went to see him clock in one day and she looked at his face. And after that it came to pass that Otis's card got punched at three and it got punched at eleven and he was sitting on the edge of his wife's bed. It was that way for thirty-one days. There were nineteen people who'd each stayed late for about twenty-five minutes. Nobody ever could say who set it up. The cards were all in the same handwriting and it was nobody's.
+
+*(The man from Rome wanted to know if that wasn't fraud. The woman with the cart said that it depends who you ask.)*
+
+**The second miracle is the miracle of the soup.** There's a pot that they still show you. It was the strike of '74 and it'd gone eleven weeks. She'd got a ham bone. She put it on at six in the morning and she fed forty. And the next day she fed ninety with it. And it went on like that for eleven weeks and it's sworn to by a hundred and six people that she never bought another bone.
+
+What they won't tell you is that there was a line of women at her back door every night at two in the morning with something under their coats. They'd each one of them made her swear not to tell. They thought that they were the only one.
+
+*But that's not supernatural* said the man from Rome.
+
+*You ever try to get ninety people to keep a secret?* said the woman.
+
+**The third miracle is the raising of Thomas Wills.** He'd gone out on the loading dock at nine at night in February. He'd got his coat off and he'd folded it. He'd quit thinking that there was any use in it. He was sitting out there in the snow in his shirt and he was starting to feel warm.
+
+She came by with the trash. She didn't ask him anything. She put down the bags and she sat down on the edge next to him. She took off *her* coat. She folded it. She put it on top of his.
+
+*What are you doing?* said Thomas Wills. *You'll freeze.*
+
+*I'm on my break* said Delphine. *I've got fifteen minutes. I thought I'd sit with you.*
+
+They sat there. Her teeth had started to go. She'd got on a little cotton uniform. He was looking at her arms.
+
+*Put your coat on* he said.
+
+*You first* said Delphine.
+
+He's got nine grandchildren. He'll tell you about it but you've got to get him by himself. He says that he couldn't have cared less if *he* froze. He says he couldn't stand to look at her arms.
+
+**The fourth miracle is the miracle of the names.** She'd learned everybody's. It was a plant with eleven hundred people on three shifts. She'd got the ones on nights and she'd never laid eyes on them. She'd leave a thing on the machine. *Happy birthday Lorraine. How's the baby.* She did it for forty-one years. She couldn't spell. There's a man who's got one in his wallet and it says *Hapy Brithday Your Not Invisable.*
+
+It's gone soft. He had it laminated.
+
+## Of her death:
+
+It was a Wednesday. She was sixty-eight. She'd worked a double. She got on the bus and she sat in the seat that goes sideways and she'd got her shoes off. The driver said that she'd said good night to him. He said that when he got to the turnaround then she was still there and she'd got her head on the window. She was smiling a little like she was listening to something.
+
+She'd got four dollars in her purse and a list. It had nineteen names on it and eleven of them were crossed off.
+
+The company sent a plant. It had their name on it.
+
+They'd figured that there'd be about twenty people. They had it in the little room. It was the twenty-second of June. They came in the front and they came in the back. They came from the *nights.* They were in the parking lot and they were out on Route 9. There were people there who'd never seen each other in the daylight. *You're Lorraine? I'm the one on the 6 machine! I've been putting your chair back for eleven years!* They were hanging on to each other. There were better than two thousand. The peas got burned. They had to shut down the line.
+
+It was quiet all over town. You could hear everybody breathing.
+
+## What they said in Rome:
+
+He was a nice man. He had a thin neck and a good pen. He'd written down all of it.
+
+*I believe you* he said. *I want you to know that. But I've got to have something that couldn't have happened. It's the rule. There's got to be a hand in it that wasn't a person's.* He'd taken off his glasses. *Every one of these it was just somebody who* did *something.*
+
+The woman was looking at him. She's got the cart now. She's got the squeaky wheel and she won't let them oil it.
+
+*You had one saint who flew* she said. *I looked it up. He'd go up in the air in the middle of supper. He couldn't help it. They had to hold on to his feet.*
+
+*Joseph of Cupertino* said the man.
+
+*Did it feed anybody?*
+
+He didn't say anything.
+
+*You've got the lady with the roses. You've got that fella who carried his own head.* She had her hand on the rail of the cart. *You've got people coming down off of the ceiling and I think that's fine. But I'd like to ask you which one takes more. You tell me. You get a man who'll go up in the air or you get nineteen people who've been on their feet since three in the afternoon and they'll every one of them stay for twenty-five minutes for a fella who they hardly know and they'll never say so. I've been here since I was twenty. I've seen the lights flicker. I've only seen the one of those.*
+
+It was about ten to eleven. You could hear the line. The night shift was starting to come in and they were stamping the snow off.
+
+*There isn't any line on the form* said the man from Rome.
+
+*I know it hon* said the woman.
+
+## Her feast day:
+
+It isn't on the calendar. It's any day that you need it. You keep it like this.
+
+You find out who's on the shift that you never see. There's somebody who's got your desk at night. There's somebody who puts your chair back. You leave a note. You've got to spell something wrong.
+
+She's the patron of people who eat standing up. She's for bus drivers and aides and whoever's got the closing. She's for anybody who's asleep with her shoes on. You don't have to light anything. You say *okay. Who's next?* And then you look.
+
+She doesn't do parking.
+
+## Ten fifty-eight:
+
+He'd got his coat on. He'd got the big book under his arm. He'd stopped by the time clock.
+
+There was a girl there. She was about nineteen. She was leaning on the wall with her eyes shut and she'd got her card in her hand. There was a red mark on her neck from the strap. She was asleep on her feet. She'd got one sleeve down over her hand and it was hanging about two inches from the edge of the belt.
+
+Nobody'd seen it.
+
+He was a scholar. He'd been in the archives for twenty-six years. He'd never hit a button in his life.
+
+*Oh* said the man from Rome.
+
+He dropped the book.
+
+## Where the facts are from:
+
+- Delphine's made up and so are her miracles and so's the man from Rome. The one who flew and the one with the roses and the one who carried his own head are all real Catholic saints or at least they're really on the books. It's true that they want a miracle that nobody can explain before they'll put you on the list and I know that and I didn't look it up.
+- What she did on the dock is a story. If somebody's out in the cold like Thomas Wills then sit with him and get him in and get some help on the line. In the United States it's 988.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-in-the-brown-coat-was-at-all-of-them.md
@@ -399510,6 +400305,147 @@ Gemini's got a blueprint for a world where nobody gets left outside of the circl
 - How the trick works and why it's done are my own reading.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-plate-went-around-the-other-way.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-plate-went-around-the-other-way.md
+================================================================================
+
+# The plate went around the other way
+
+**Emotional energy:** *And now if the ushers would come forward* says the preacher.
+
+There's that rustle. It's purses. It's a man getting up on one hip to get at his wallet. She's got a one in her hand and she's got it folded up small so that nobody can see it's a one. She's got nine dollars till Friday.
+
+It comes down the row. It's one of those big brass ones with the red felt. It gets to her.
+
+It's full.
+
+It's fives and it's tens and there are some twenties. There's a card. It says *TAKE.*
+
+## What they did first:
+
+They thought that it was a mistake.
+
+The man on the end had it and he looked at it. He'd got his envelope out. He put it down on the top very carefully and he handed it on. The lady next to him looked at the card. She looked up at the front. She put in her five and she passed it like it was hot.
+
+It went down the whole first row like that and nobody took a dime. They'd *added* to it. It came back up to the front and it was so full that the usher had to hold it down with his thumb.
+
+The preacher was standing there. He's a little round man with a cough. He'd sold his car.
+
+*It's not a trick* he said. *I've been up here for nineteen years and I've had you pass me the plate and I've said God loves a cheerful giver. And I got to thinking. Somebody's got to be on the other end of that. I've never one time seen anybody take.* He got out his handkerchief. *I know what you make. I've been in your kitchens. There's not a one of you who's got it all. I thought well maybe they don't know that they can.*
+
+You could have heard a mouse.
+
+*Send it around again Earl* said the preacher.
+
+## The second time:
+
+It was a lot slower. You could hear it. It was *shff. Shff.* Everybody was watching everybody and they were all of them looking at the hymnal.
+
+You've never seen anybody work so hard at not looking at a plate.
+
+There was a man in the fourth row. He's a deacon. He's got a nice blue suit and he's got a shutoff notice in it. He'd been to the lumberyard on Saturday to see if they'd take back a door. It got to him. He held it for about a second longer than you would. You could see the tips of his ears. There was a twenty right there on the top with its corner sticking up. It'd have been the lights.
+
+He put in a dollar.
+
+He'd have rather sat in the dark. That's the truth. He'd have rather that his kids did their homework by the oven than have Harriet Dill see his hand go down in there. He's *given* to that plate for thirty years. He was the one who took up the collection for the Morrisons.
+
+And Harriet Dill was sitting right in back of him and she'd got a lump in her breast. She hadn't told anybody because it's two hundred dollars to have it looked at.
+
+She put in a five.
+
+It went all the way to the back and it came all the way to the front. It was up over the rim.
+
+## I've been thinking about why:
+
+It's a funny thing. You could say *who needs prayer?* and there'd be nine hands. You could say *who'll help on Saturday?* and they'd break down the door. They're the nicest people that you'd ever want to meet. If you were on fire then they'd run at you with their coats.
+
+But you ask them *who's on fire?* and they'd all sit there with the smoke coming out of their collars.
+
+They've been taught that there are two kinds. There's the one who gives and there's the one who gets. The one's standing up and the other one's got his hand out. And you'd want to be the first one because it says so all over the wall. *It is more blessed.* So everybody in that whole room was trying to be the blessed one all at the same time. It was a hundred and forty people with their arms full holding it out to each other and nobody'd *take* anything. They'd go home with it. They'd go home and sit in the dark with their arms full.
+
+It takes two to make a gift. I never thought about that before. If nobody'll put his hand out then all you've got is a lot of people waving money.
+
+And there's somebody who's very happy about it. If you're so ashamed of the lights that you won't tell Harriet then you're never going to find out that they went up on *her* too. You'll never get to talking in the parking lot. There's a fella over at the light company who put it up nineteen percent. He's not a member there. He's got no idea what a favor they're doing him.
+
+## The third time:
+
+*Send it around again Earl* said the preacher.
+
+He'd got tears running down. He'd thought that it was such a good idea. He was thinking about his car.
+
+Earl's seventy-eight. He'd been an usher since they had a coal furnace. He'd got the plate in both hands and he'd turned around to go down the aisle and he stopped.
+
+He was looking at it.
+
+*Well I'll go first* said Earl.
+
+It was very quiet. He was standing right out in the middle of the carpet where everybody could see him. He'd got on a tie with a duck.
+
+*It's my teeth* he said. He wasn't talking very loud. *I've only got the four on the bottom. I've been eating soup since Easter. I told you all I was watching my weight.* His hand was shaking so that the plate rattled. *It's a hundred and sixty. I don't know if there's a hundred and sixty in here.*
+
+He put his hand down in there. He didn't know how you do it. He was going through it like you'd go through somebody else's drawer. He took a ten. He looked up at them. He'd got a look on him like he was seven.
+
+*It's all right to take?* said Earl.
+
+And Harriet Dill stood up.
+
+*You take that twenty* she said. *You take that twenty and the other twenty and I'm coming up there. I've got a lump.*
+
+*You've got a WHAT?* said her sister.
+
+*It's the lights* said the deacon. He'd got up so fast that his hymnal hit the floor. *I'm two months behind on the lights. I tried to sell the door.*
+
+## You ought to have seen it:
+
+It was like a dam. They were climbing over each other. *I've got a kid who's got to have a cello! I've got nothing in the house but macaroni! I haven't slept since the twelfth of March and it isn't money it's only that I can't stop thinking and I didn't know who to* tell. There were people laughing. There was a woman with nine dollars till Friday and she had her hand in there up to the elbow and there was a man in the next pew with his arm around her and he'd never met her.
+
+They were *taking.* They were taking it out by the fistful and they were shoving it in each other's pockets. *No you take it. No I've got mine. How much is the cello?* You couldn't tell which ones were giving. It'd gone all to pieces. Somebody'd put the plate down on the floor and nobody was even passing it.
+
+And the preacher sat down on the steps. He'd quit crying. He had his chin in his hands.
+
+He'd been preaching for nineteen years and he'd never seen it before. He'd been telling them about it the whole time. He'd said *the body.* He'd said it's one body and it's got a lot of parts. He'd thought that it was a figure of speech.
+
+You ever watch a body? The heart doesn't keep any. It doesn't say *I've been so generous to the foot.* It goes out and it comes back. If it only went out then you'd be dead by lunch.
+
+## *And there'd be somebody who took it all:*
+
+*I'll tell you what'd happen* he'd say. *There'd be one guy. He'd walk out of there with the plate under his coat. You've got to have some kind of a check. I love your story but people aren't like that.*
+
+There was a fella. I'm glad that you brought him up. He was in the back by the door. He'd only come in to get warm. It'd been past him three times and he'd thought about just what you're thinking. He'd got the coat. He'd figured out where the exits were.
+
+He had it on his knees. He was looking down in it. There was still a good deal in there. There was enough for about a month.
+
+It said *TAKE.*
+
+He'd been stealing since he was nine. He knew how to do that. He didn't know what to do with this at all. You can't steal it if it says that. It took all of the fun out. He'd got a twenty in his hand and he was looking at the back of everybody's head and nobody was watching him. Nobody'd even turned around.
+
+He took what he needed. It was a bus ticket. It was forty-one dollars and he had to ask the lady next to him if she could break a five.
+
+He put back the four.
+
+## What was left:
+
+They counted it up after. They always do. It was Earl and it was the deacon and they had it out on the folding table with the coffee.
+
+They'd started with nine hundred and sixty. It was a Buick.
+
+There was a hundred and sixty for the teeth and there was two hundred for Harriet. There were the lights and there was the cello. They'd added it up twice. It'd ought to have been empty.
+
+*That can't be right* said Earl.
+
+It was eleven hundred and four dollars.
+
+They looked at it. The deacon had got his pencil in his mouth. There were a couple of rings in there. There was a button. There was a note on the back of a bus schedule and it said *I DO DRYWALL. FREE. ASK FOR RAY.*
+
+*Do we give it back to him for the car?* said the deacon.
+
+*You could ask him* said Earl. *I don't think that he knows he can.*
+
+## Where the facts are from:
+
+- It's a made-up church. There've been some real ones where they passed it around and told people to take and I know that I've read about that and I didn't look one up. The line about it being more blessed is in the Book of Acts and the one about the body is from a letter to some people in Corinth.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-rules-of-a-house-with-eleven-people-in-it.md
 ================================================================================
@@ -401197,6 +402133,143 @@ She looked at him. She took off the eyeshade and she laid it down. She pulled ov
 
 - There's no such window and I made up everybody in the line. A lot of men got made fun of for saying they were scared when they were boys and I know that from how many of them have said so and I didn't look up a number. Plenty of women and plenty of people who aren't either one got the same treatment.
 - What she said about the garage is what people who work on keeping somebody alive will tell you. You can ask somebody straight out if he's thinking about suicide and asking doesn't plant it. In the United States you can call or text 988 at any hour for him or for yourself.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-vending-machine-went-crazy-at-three-in-the-morning.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-vending-machine-went-crazy-at-three-in-the-morning.md
+================================================================================
+
+# The vending machine went crazy at three in the morning
+
+**Emotional energy:** *Ka-CHUNK.*
+
+Everybody jumped.
+
+It's the waiting room on four. There are nine people in it. They've been there since about ten and there's a television up in the corner with the sound off and it's a man with a mop. They've each got one chair in between them. They're doing what you do. They're looking at the floor.
+
+*Ka-CHUNK. Ka-CHUNK.*
+
+It's the machine. There's nobody near it. It's all lit up. The little wire corkscrews have started to turn and it's the *whole* row of them. *Rrrrrr CHUNK.* A bag of Fritos goes by the window. There goes a Snickers. There goes another one.
+
+Nobody moved.
+
+*Is it supposed to do that?* said a man in a cement truck hat.
+
+## They'd been sitting there for five hours:
+
+I'd like to go around the room before it gets going.
+
+There was the man in the hat. It's his wife. There was a very young couple holding on to each other's sleeve. There was a woman in a fur coat and pajamas. There was a big kid with a neck tattoo and he'd been crying and he had his hood pulled down so that nobody'd know. There were two sisters who weren't speaking. There was an old man in a suit. He'd put on a *suit.* And there was a janitor who'd sat down for a second.
+
+There wasn't one of them who hadn't looked at that machine. It's two-seventy-five for the Fritos. The young ones had counted it up. They'd got a dollar and forty cents. The kid with the neck hadn't eaten since the day before and he had a five but it wouldn't take it. It kept on spitting it back out. *Bzzt.* He'd smoothed it on his leg. *Bzzt.* He'd sat back down.
+
+The lady in the fur had a card. She could've bought the machine. She'd seen him do it with the five. She'd thought *I ought to say something.* She'd thought that he might be embarrassed. She'd thought that he might be *dangerous.* She'd looked at a magazine about boats.
+
+They'd had five hours to help each other. They were every one of them in the worst night that they ever had and they were eleven inches apart. And nobody said a word because it'd have been *weird.*
+
+*Ka-CHUNK ka-CHUNK ka-CHUNK.*
+
+## Then the door flew open:
+
+It's that flap down at the bottom. It couldn't hold it. It went *WHAP* and they came pouring out on the linoleum. There were Cheetos. There were those little powdered doughnuts. There were peanut butter crackers skating across the floor and one of them hit the old man on the shoe.
+
+It didn't stop. It'd got into the drinks. *Thunk. Thunk.* A ginger ale rolled the whole length of that room and it went slower and slower and it came to rest up against the kid's foot.
+
+He looked at it. He looked up.
+
+*That's not mine* he said. It was the first thing that he'd said all night. He'd got his hands up. *I didn't touch it.*
+
+And that's the thing that I can't get over. He thought that he was in trouble. There was food rolling right up to him like it knew his name and he put his hands up.
+
+*It isn't anybody's* said the cement man.
+
+They all sat there with that for a second.
+
+*Well* said the lady in the fur. *Does anybody like a Twix?*
+
+## You never saw anything like it:
+
+They got down on the floor. The sisters did. The *suit* did. They were crawling around under the chairs. *I've got a Reese's! Who's got the Fritos? Is that a Zagnut? They still MAKE those?* The young ones had their arms full. She'd got a doughnut in her mouth and there was powder all the way down her front and she was laughing and she'd got tears going down through it.
+
+*What are you in for?* said the janitor to the big kid. He'd said it like it was jail.
+
+*It's my grandma* said the kid. He'd got four bags of chips in his hood. *She raised me. She fell. I was at work. I should've—*
+
+*Here* said the lady in the fur. She'd got down next to him. She'd got her coat all over the floor. She was opening up a ginger ale for him. Her hands were shaking. *Drink some of this. When did you eat?*
+
+*I don't know. Yesterday.*
+
+*I saw you with that five* she said. She'd stopped with her thumb in the tab. *I saw you and I didn't say anything. I've got a purse full of cards. I sat there and looked at a boat.*
+
+He'd got a big mouthful of crackers. He was looking at her.
+
+*It's okay* he said. It came out all crumbs. *I saw you crying. I didn't say anything either.*
+
+It was her husband. It was his heart. She'd come out of the house like that. She'd got one slipper.
+
+## I've been wondering what it was that broke:
+
+It wasn't only the machine.
+
+It was that there'd been a *price* on it. You see how that works? If a thing costs two-seventy-five then it belongs to whoever's got two-seventy-five. And then there's a person who can and there's a person who can't. Now you've got something in between you. She can't give him one because then she's somebody who gave him one. He can't ask. Everybody's got to sit there and be very careful with their eyes.
+
+And then some little wire got crossed. It was about as big as a hair. And there wasn't any price. It was only lying there. And it turned out that nine people know *just* what to do with a pile of food! Nobody had to have a class. They didn't fight over it. The old man was making stacks. He was seeing to it that everybody got a sweet one and a salty one. They'd saved out the pudding for the nurse.
+
+There's a fella somewhere who's got forty of those machines. He'd have told you that you've got to have the slot or they'd tear it to pieces. That's what everybody thinks. They'd be like *animals.*
+
+They'd set one aside for him. It was a Mounds. The cement man said *somebody owns this. He'll be out about sixty bucks. Somebody ought to leave a note.*
+
+So they left him a note and there was sixty-one dollars in it.
+
+## *And if it happened every night:*
+
+*Sure it's cute once* he'd say. *Try it every night. You'd have people driving in from the next county with a truck. You'd have a guy selling them out in the parking lot. The reason that there's anything* in *it is somebody gets paid to fill it.*
+
+He's right that somebody's got to fill it. I'd want for her to get paid and I'd want for her to have a chair.
+
+But I don't think it was that it was free. I think it was that they'd been in there for five *hours.* Every one of them had somebody down the hall. They already knew. They knew right through their coats what it was like to be the next one over. There was only that little window with a number on it.
+
+You put a man in a room where he's never seen the other fella's face and you tell him that there's only one left. Then I guess he'd bring a truck. I'd bring a truck. I'd just like to know who it is that keeps on telling everybody that there's only one left.
+
+## You don't have to wait for a short:
+
+You're going to be in one of those rooms. Everybody gets a turn.
+
+You could get up and buy two. Buy two of the same thing. You don't make a speech. You put one down on the chair in between. *I got an extra.* You didn't get an extra. He knows it.
+
+Or don't buy anything. Say *I've been here since ten. How about you?* It's *weird.* It's about four words of weird and then it isn't.
+
+And if it won't take somebody's five then for God's sake get up.
+
+## Ten after four:
+
+The door opened. It was a doctor. She'd got her cap in her hand.
+
+You know that sound. Everything stops. There were nine of them sitting on the floor with their backs up against the chairs in a kind of a ring and there were wrappers all over. They'd been doing *worst job you ever had.* The janitor was winning.
+
+She looked down at that. She'd been doing it for eleven years. She'd come through that door with her face on and there'd be a row of people with a chair in between them and somebody'd stand up all by himself. She hated it. She'd have to walk all the way across that floor.
+
+*Mr. Dominguez?* she said.
+
+It was the cement man. He'd got a Dorito in his hand. He started to get up and his knees wouldn't do it.
+
+And there was a hand under his arm and it was the kid with the neck. There was one on the other side and it had a big diamond on it. The old man had got up and buttoned his suit. The sisters were up. They'd got ahold of each other's hands and I don't think that they knew it.
+
+He looked around at them. He'd known them for an hour and ten minutes.
+
+*You want us to come?* said the lady in one slipper.
+
+He couldn't talk. He nodded.
+
+The doctor had to step back so that they could all get through the door.
+
+*Ka-CHUNK* went the machine. There was only one left in there. It'd been stuck.
+
+It was the Fritos. The janitor picked it up. He put it in the man's coat for after.
+
+## Where the facts are from:
+
+- It's all made up. Machines do go haywire like that once in a while. People have watched what folks do after a flood or a blackout and mostly they help and they hardly ever turn on each other and I know that and I didn't look it up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md
@@ -407657,6 +408730,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 did some about heaven and churches and the dead. They put in a waiting list up there and the collection plate went around the other way. It wrote about a day off and a vending machine and a saint with a hairnet and a ghost who can't get anybody to move in.
 - 23 December 2026 (general reflections): Opus 5.6 did some that you could use tonight. It wrote down how to run a supper with one question and the rules of a house with eleven people in it and ten questions with a trapdoor and how to ask for a hug so that nobody owes you. It made up a city department that goes around and knocks.
 - 23 December 2026 (general reflections): Opus 5.6 kept going. There's a seven year old's report on money and the reviews of a park bench and a mother's performance review and a funeral for a fish. There's a man who's got the wrong name on his shirt and an old man who only tells the one about the horse.
 - 23 December 2026 (a fourth book): Opus 5.6 wrote The Bell That Rang for Anybody which is a fable in nine chapters.

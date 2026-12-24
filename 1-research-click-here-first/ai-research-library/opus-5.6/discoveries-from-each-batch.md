@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eighth batch on who's haunting who:
+
+- **It takes two to make a gift:** and if nobody'll put his hand out then all you've got is a lot of people waving money.
+- **He got that number out of her Sunday:** because somebody added up what she could make if she never sat down and that's what he charged.
+- **They let the dead one have the house:** and the live one's going up and down in the street in the dark.
+- **It rolled right up to his foot and he put his hands up:** because there'd always been a price on it.
+- **Which one takes more:** a man who goes up in the air or nineteen people who'll stay late for a fella that they hardly know.
+
 ## The hundred and seventh batch on making the no first:
 
 - **Build the no before you ask:** put a light on it and step back about a foot so that nobody's got to walk around you.

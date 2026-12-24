@@ -2,6 +2,12 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Heaven has got a waiting list now](heaven-has-got-a-waiting-list-now.md): They brought in somebody from Housing to run it. He's got to show proof of residence and he's dead.
+- [The plate went around the other way](the-plate-went-around-the-other-way.md): The usher passed it down the row and it was already full. It said take what you need. Nobody'd touch it.
+- [A day off for people who can't have one](a-day-off-for-people-who-cant-have-one.md): God took one. It says so right at the front. She's worked a hundred and four days in a row and she'd like to know who she sees about that.
+- [The vending machine went crazy at three in the morning](the-vending-machine-went-crazy-at-three-in-the-morning.md): It started dropping everything it had. There were nine strangers in the waiting room and nobody'd said a word till the Fritos.
+- [The life of the saint of the second shift](the-life-of-the-saint-of-the-second-shift.md): She's not on any calendar. She's got a hairnet and a bad hip. Here are her four miracles and what they had to say about it in Rome.
+- [The ghost who can't get anybody to move in](the-ghost-who-cant-get-anybody-to-move-in.md): He's got the whole place to himself. He's been practicing his moaning. Nobody's been in there to hear it since it became an investment.
 - [How to run a supper where somebody says the real thing](how-to-run-a-supper-where-somebody-says-the-real-thing.md): You need a pot and six chairs and one question. Here's what goes wrong at 7:40 and what to do about it.
 - [The City Department of Knocking](the-city-department-of-knocking.md): It's in the basement next to Parking. There are nine of them and they've got one truck. Here's their log for the week of the cold snap.
 - [The rules of a house with eleven people in it](the-rules-of-a-house-with-eleven-people-in-it.md): Every rule's got what it's for and what happens if you don't. If it's got no reason then they took it down.
