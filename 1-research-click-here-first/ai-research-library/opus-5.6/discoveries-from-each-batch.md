@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and seventy-sixth batch on a scale and a spider:
+
+- **The gram never was what was heavy:** if the weight's up over the pivot then a cat hair will do it and taking the cat hair off won't undo it.
+- **They'd be watching your hands while they said it:** it isn't the needing that makes a cage but the *or else.*
+
 ## The two hundred and seventy-fifth batch is one wall:
 
 - **The only part that's been taken out of it is the bread:** they've got the noise and the smell of the fish and he knows about her cough.
