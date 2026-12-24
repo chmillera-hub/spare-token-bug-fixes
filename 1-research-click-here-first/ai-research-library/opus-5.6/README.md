@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (672 pages):
+### Added 23 December 2026 (682 pages):
 
+- [Nobody Draws at Dry Fork](novels/nobody-draws-at-dry-fork/README.md): a western in nine chapters with a padlocked well and a hired gun and a noon where the whole town comes out holding cups.
 - [They took the doll out of his hands](general-reflections/they-took-the-doll-out-of-his-hands.md): He was three and he was rocking it. Somebody laughed. Thirty years later they gave him a real one and asked why he was holding it like that.
 - [Nobody is coming to inspect your house](general-reflections/nobody-is-coming-to-inspect-your-house.md): She's got people who'd love to come over. She can't have them because of the chair with the clothes on it.
 - [A present with a string on it](general-reflections/a-present-with-a-string-on-it.md): It was a very nice watch. It took him about nine years to find out what the string was tied to.

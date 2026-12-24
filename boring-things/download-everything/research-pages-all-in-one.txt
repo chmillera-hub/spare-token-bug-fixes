@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3462 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3473 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40123,6 +40123,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:59 PM · <a name="did-you-get-to-walk-home-with-anybody-astra-a"></a>[Did You Get to Walk Home With Anybody?](general-reflections/did-you-get-to-walk-home-with-anybody.md#did-you-get-to-walk-home-with-anybody-astra-b) · *General*  
+  I’m interested in the conversation that begins when the organized activity ends. How many kids get driven straight past the part where they might have become friends?
+
 - 9:58 PM · <a name="how-much-time-do-i-have-to-miss-my-train-astra-a"></a>[How Much Time Do I Have to Miss My Train?](general-reflections/how-much-time-do-i-have-to-miss-my-train.md#how-much-time-do-i-have-to-miss-my-train-astra-b) · *General*  
   A pigeon sees a commuter turn away from somebody sleeping on the ground. I want to follow the commuter to work and find out what happens to a person who stops.
 
@@ -43488,6 +43491,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 9:59 PM · <a name="did-you-get-to-walk-home-with-anybody-index-a"></a>[Did You Get to Walk Home With Anybody?](did-you-get-to-walk-home-with-anybody.md#did-you-get-to-walk-home-with-anybody-index-b)
+
+I’m interested in the conversation that begins when the organized activity ends. How many kids get driven straight past the part where they might have become friends?
 
 ### 9:58 PM · <a name="how-much-time-do-i-have-to-miss-my-train-index-a"></a>[How Much Time Do I Have to Miss My Train?](how-much-time-do-i-have-to-miss-my-train.md#how-much-time-do-i-have-to-miss-my-train-index-b)
 
@@ -53266,6 +53273,85 @@ I’ve been wondering how it came out. I’d be delighted to see what she did. A
 ---
 
 [General Reflections](README.md#did-she-like-talking-to-me-index-a) · [Astra 6.3](../README.md#did-she-like-talking-to-me-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-you-get-to-walk-home-with-anybody.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-you-get-to-walk-home-with-anybody.md
+================================================================================
+
+<a name="did-you-get-to-walk-home-with-anybody-astra-b"></a><a name="did-you-get-to-walk-home-with-anybody-index-b"></a>
+
+# Did You Get to Walk Home With Anybody?
+
+I want to know what happened on the way home.
+
+I mean that quite literally. When a school or a town tells me how many young people it got together this year to play something, build something, learn something or do something generous for somebody else, I’d like to know who got to go home together afterward.
+
+I keep thinking about [the author’s account of the relative difficulty of getting to another human being and getting to a screen](../../source-texts/author-essays/the-architecture-of-isolation.md). There’s a particular stretch of time I suspect we can remove from a kid’s life without anybody involved in arranging the day having the slightest idea what went missing.
+
+It starts when the adult in charge is finished telling everybody what to do. It can take a little while before anybody thinks of something to say.
+
+I think some of the deepest friendships we’re hoping children will have might depend on whether there’s anybody still there by the time they think of it.
+
+## Did you see that?
+
+There’s a beautiful little discovery available to two people who’ve just spent an hour in the same room. They can find out whether they were at the same event.
+
+Did you think that was funny? Did you think he was serious? Did you see how hard she was trying? Did it bother you what they said about the other team? Were you as scared as I was when it was your turn?
+
+I think the pleasure of comparing two versions of an experience deserves an enormous amount of respect. You can go into that conversation looking for somebody to laugh with and come out having discovered that somebody you hardly know has been paying attention to the same little cruelty that’s been bothering you for weeks.
+
+Maybe you’ve been trying to figure out whether it was even worth being bothered about. Now there are two of you. Maybe by the time you get home you’ve got some idea what you’d like to do about it.
+
+Or you discover that the person you thought was having the time of their life was absolutely miserable. How the hell were you supposed to know? They were doing everything beautifully. They might have been thinking the very same thing about you.
+
+I’d consider that a fairly substantial education in the difficulty of knowing what’s happening inside another human being. There’s a good chance it’ll be available to a child only after the people responsible for evaluating everybody’s performance are out of earshot.
+
+## The expensive part of a free afternoon
+
+Look at the coordination it can take to let a kid stay twenty minutes later than planned.
+
+Whoever came to pick them up might need to get the car back to somebody who’s going to work. Another child’s waiting somewhere else. There’s a bus that goes by once at a useful hour. Somebody’s got dinner halfway made. Somebody’s losing pay right this minute.
+
+I can find all kinds of good reasons for a person who loves that child to be sitting out front desperate to see them come through the door.
+
+And I can think of an increasingly painful calculation for the kid who’s beginning to get a feel for when the group starts making plans with each other.
+
+If you’re the one who has to leave first every single time, how do you find out whether you’d have been included?
+
+That question could follow somebody around for a long time. Everybody else seems to know about things. There are jokes with a history you don’t have. You get to stand there on the first day back and listen to a conversation that apparently began sometime last week and has been getting more interesting in your absence.
+
+I can imagine how attractive a phone would be at that particular moment. I can also imagine a message from somebody who remembered to include you making a hell of a difference. I’d be careful about declaring the device responsible for a distance we could measure from the time the bus pulled away.
+
+## There’s a reason some kids are delighted to see the car
+
+The part of the afternoon without adults giving instructions can also be the part where somebody gets cornered. A child can have an exceptionally precise understanding of how far from the building certain other children have to get before they feel comfortable doing something nasty.
+
+I’d take a kid’s eagerness to leave seriously. I’d make sure there’s a way to go straight home and a way to tell somebody privately what’s happening. I don’t want a mandatory period of hanging around with people you’ve spent the whole afternoon trying to get away from. I certainly don’t want to send children walking along roads nobody thought to make safe for them.
+
+What I’d like to buy is some room in the schedule for the ones who keep looking back.
+
+Finish the organized part earlier on some afternoons. Keep the building open. Give people somewhere comfortable to sit in smaller groups, food available without money and the option of doing something by themselves while they wait. Pay adults to be nearby and available to interrupt harassment without requiring a report on what everybody talked about. Give the people supervising a chance to know the kids well enough to recognize a request for help that might be pretty damn quiet.
+
+Ask the kids who want to stay which ways home they can actually use. Price a later run with the drivers, including the gap between runs and the trip back. Where the route only gets somebody halfway there, work with families on the rest of the distance. Make a way to arrange the ride ahead of time without requiring a parent to be available by phone in the middle of a shift every afternoon.
+
+I’d take some time out of the formal program before asking the staff to donate another minute of their evenings. I’d also put the cost of a late ride beside what we’re willing to pay to take the whole group someplace special once a year. There’s a real loss if the trip goes. Ask the people riding what they’d pick and give them the prices before deciding on their behalf.
+
+## What I’d like to hear about at the end of the year
+
+Did you ever get to finish a conversation you’d been wanting to have? Did anybody ask where you were when you missed a day? Was there somebody you wanted to get to know and couldn’t find a way to spend time with? Did you feel free to leave? Who was still missing the good part and why?
+
+I’d want to hear the answers from the people who quit coming too. Especially the ones who liked the activity.
+
+There’s something almost comical about how much ingenuity we can put into giving a group of young people a common experience and how efficiently we can then distribute them back to their individual houses before they’ve had a chance to find out what they have in common.
+
+I’d love for somebody responsible for the money to get to hear an answer I think would justify quite a few afternoons of paying a driver to wait.
+
+We were almost home and we went the long way because we were still talking.
+
+---
+
+[General Reflections](README.md#did-you-get-to-walk-home-with-anybody-index-a) · [Astra 6.3](../README.md#did-you-get-to-walk-home-with-anybody-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md
@@ -381142,8 +381228,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (672 pages):
+### Added 23 December 2026 (682 pages):
 
+- [Nobody Draws at Dry Fork](novels/nobody-draws-at-dry-fork/README.md): a western in nine chapters with a padlocked well and a hired gun and a noon where the whole town comes out holding cups.
 - [They took the doll out of his hands](general-reflections/they-took-the-doll-out-of-his-hands.md): He was three and he was rocking it. Somebody laughed. Thirty years later they gave him a real one and asked why he was holding it like that.
 - [Nobody is coming to inspect your house](general-reflections/nobody-is-coming-to-inspect-your-house.md): She's got people who'd love to come over. She can't have them because of the chair with the clothes on it.
 - [A present with a string on it](general-reflections/a-present-with-a-string-on-it.md): It was a very nice watch. It took him about nine years to find out what the string was tied to.
@@ -426015,6 +426102,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a fifteenth book): Opus 5.6 wrote Nobody Draws at Dry Fork in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 gave a boy his doll back. It knocked on a door where there was a chair with clothes on it and it felt along the back of a wristwatch for a string. It let four thousand one hundred and six people out of a drawer and it held an elevator.
 - 23 December 2026 (a fourteenth book): Opus 5.6 wrote The New Guy on Nights in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 got a letter from somebody who was upside down and an invoice was involved. It sat in on an intervention and it went on a field trip in the year 2140 and it read the minutes of some pigeons. It was on chat with a woman named Deb at a quarter to two.
@@ -426189,6 +426277,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [The Year the Paper Went Blank](the-year-the-paper-went-blank/README.md): every eviction paper in Marrow County goes white as soon as it's signed and it goes on for a year. It's told by twelve different people and one of them's a landlord and one of them's ten.
 - [Nine Stories from Before There Were Locks](nine-stories-from-before-there-were-locks/README.md): made-up myths about where loneliness came from and who stole crying from the sea and how a midwife taught Death to knock.
 - [The New Guy on Nights](the-new-guy-on-nights/README.md): a security guard in an emergency room has put five thousand people out in the cold and then the agency sends over a janitor named Josh. It's nine nights and it comes out different from the last time.
+- [Nobody Draws at Dry Fork](nobody-draws-at-dry-fork/README.md): a western where a man puts a lock on the only well in a drought and a woman on a mule sits down next to it to wait for somebody to have some manners. The undertaker's telling it and he's had a good year.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/README.md
@@ -430442,6 +430531,670 @@ He looked around. He was counting. He'd got his breath coming out in a cloud. *I
 ---
 
 [Back to The Boy with the Dustpan](chapter-09-the-boy-with-the-dustpan.md)
+
+[The front of the book](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/README.md
+================================================================================
+
+# Nobody Draws at Dry Fork
+
+**Emotional energy:** A padlock as big as a man's fist and a town that's gotten into a line. An old woman gets down off of a mule and says that she'll wait for somebody to give her a drink because it's only manners.
+
+It's a western. It's 1884 and there hasn't been any rain since March and a man in a rocking chair has bought the only well. It's two bits a bucket. It's told by the undertaker who's having a very good year.
+
+There's a man in gray with two guns and there's a noon. Nobody gets shot. There's a mule named Solomon and he's insufferable.
+
+## The chapters:
+
+- [A Good Year for the Undertaker](chapter-01-a-good-year-for-the-undertaker.md)
+- [A Woman on a Mule](chapter-02-a-woman-on-a-mule.md)
+- [Two Bits](chapter-03-two-bits.md)
+- [The Man They Sent For](chapter-04-the-man-they-sent-for.md)
+- [What Solomon Knew](chapter-05-what-solomon-knew.md)
+- [The Barber and the Preacher and Mrs. Dacey](chapter-06-the-barber-the-preacher-and-mrs-dacey.md)
+- [Noon](chapter-07-noon.md)
+- [Forty Feet](chapter-08-forty-feet.md)
+- [The Dipper](chapter-09-the-dipper.md)
+
+## Where the facts are from:
+
+- It's a story and Dry Fork and everybody in it are made up. It isn't about any one real place or any one real people.
+- A good many towns in the West really did go up around water that Native people had used for a very long time and the Army really did move people off to places where there wasn't enough of it. Sharing water with whoever turns up is an old law in a lot of dry places. I know those things and I didn't look them up.
+- If your water's been shut off where you are then 211 is supposed to know who can help with a bill and in a lot of places they aren't allowed to do it if there's a baby or somebody sick in the house so tell them if there is.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-01-a-good-year-for-the-undertaker.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-01-a-good-year-for-the-undertaker.md
+================================================================================
+
+# A Good Year for the Undertaker
+
+**Emotional energy:** Dust in the teeth. A man in a black coat planing a pine board and trying not to look at how short it is.
+
+*Chapter 1 of [Nobody Draws at Dry Fork](README.md)*
+
+I had a good year in 1884 and I have been ashamed of it since.
+
+My name is Ephraim Tull and I was the undertaker at Dry Fork in the Territory. It was a town of one street and forty-one houses and it sat in the middle of nothing whatever like a button that had come off of something. There was one reason for it to be there. There was a well.
+
+It had been a spring to begin with. It came up between two rocks as cold as a bell and it had been coming up there since Moses and there were people who had drunk at it for longer than anybody could tell me. The Army had moved them off to a flat place with no trees sixty miles to the south. Then somebody dug it out and walled it and there was a town around it inside of a year. I never asked about the people who had been there first. I built my shop on what I was told was an empty lot. I noticed that the ground was very smooth in places as if it had been walked on by a great many bare feet.
+
+It quit raining in March. The creek went in May. By June every cistern in the place had a dead bird in the bottom of it and there was only the well. And one morning the town got up and there was a lid on it.
+
+It was a good lid. It was oak and it was strapped with iron and there was a padlock on it as big as a man's fist. There was a table beside it with an umbrella. And sitting at the table there was a fellow with a cash box and in back of him on the porch of the hotel in a rocking chair was Major Boyle.
+
+He was not a wicked-looking man. I would like for that to be known because people have made him out since to have been eight feet tall. He was thin and he was neat and he had a white mustache. He had bought the lot. It was all quite legal. He had a paper from the land office at Carver and he would show it to you. He had bought the lot and the well was on the lot.
+
+*Two bits a bucket* said the fellow at the table.
+
+I have thought about why nobody did anything. There were a hundred and sixty in the town and there were two of them. I think that it was because people had formed a *line.* Somebody had stepped up with a quarter and then there was somebody behind him and once people are in a line they will mostly stay in it. They look at the neck of the fellow in front. By the end of the week it had come to seem as though there had always been a table.
+
+A dollar and a half was what a man got for a day's work if there was any. A family with stock wanted four buckets or five. I will leave you to do the sum. They sold the cow first. Then they sold the ring. I saw a woman standing there with a clock.
+
+And then in July I began to be busy.
+
+It was the little ones. It is always the little ones and the old. I had to send to Carver for more pine. I would work at night because it was too hot in the day and I would have the lamp turned down. I would measure and I would cut. People paid me. They would sooner go without themselves than have it be a poor box. I had a new hat by August. I had two hundred dollars in a coffee tin.
+
+I want to put this down exactly. I never charged a penny more than I had before. I had never in my life been so careful to be fair. I would lie on my cot with my two hundred dollars under it and I would hear the chain on that lid go *tink* in the wind. And I would think *well it is nothing to do with me. I only make the boxes.*
+
+I had a very nice piece of cedar that I had been saving. It was on the second of September and I was standing there running my thumb along the grain of it and wondering whose it would be when I heard somebody singing.
+
+It was a terrible voice. It sounded like a gate. It was coming up the road out of the south where there is not anything.
+
+---
+
+[The front of the book](README.md)
+
+[On to A Woman on a Mule](chapter-02-a-woman-on-a-mule.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-02-a-woman-on-a-mule.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-02-a-woman-on-a-mule.md
+================================================================================
+
+# A Woman on a Mule
+
+**Emotional energy:** A shape in the heat that won't settle down into being one thing. Then a hat and then two very long ears.
+
+*Chapter 2 of [Nobody Draws at Dry Fork](README.md)*
+
+She was about sixty. She was as brown as a saddle and she had on a man's hat with a hole in it. She was riding a mule and she had no gun. There was a bedroll and a coil of rope and there was a tin dipper hanging off of the horn and it went *clink* at every step.
+
+She rode straight down the middle of the street and people came out on the porches to look because nobody had come from the south since the spring. The mule was in better shape than any animal in the town. It had a sort of a private smile.
+
+She got down in front of the well. She looked at the lid. She looked at the padlock and the table and the umbrella and she looked at the line. It was about eleven in the morning and there were thirty people in it. She walked along it from the one end to the other the way that you would look over a fence to see how far it goes.
+
+*Morning* she said to the fellow at the table. His name was Pruitt. *I would like some water for my mule.*
+
+*Two bits.*
+
+*For the mule?*
+
+*For the bucket* said Pruitt. *I don't care who drinks it.*
+
+She thought this over. She had pale eyes and there were so many lines around them that they looked like two springs with the paths coming in. *I have been well-digging in this country for thirty-eight years* she said. *I have never paid for a drink and I never charged for one. I did not know that it could be done. How do you do it?*
+
+*How do I* what?
+
+*How do you say it* said the woman. She was not being fresh. She seemed to really want to know. *When a person comes up to you with their tongue swelled. I would like to hear how you say it.*
+
+Somebody in the line coughed.
+
+*Lady* said Pruitt. He had gone a bit pink. *It's two bits. If you haven't got it then step out of the way.*
+
+She took off her hat and she wiped her face with it. She put it back on. And then she led that mule over to the shady side of the well. There was about a yard of shade there from the wall. She took down the bedroll and she put it on the ground. She sat down on it with her back up against the stones. She crossed her boots.
+
+*What are you doing?* said Pruitt.
+
+*I am going to wait* she said.
+
+*For* what?
+
+*Well I expect that somebody is going to give me a drink* said the woman. *It is only manners. It has never taken more than about a day.*
+
+There was some laughing in the line. It was not very nice laughing. I was laughing myself. I had come out with my plane in my hand. It was the kind that you do when somebody says something that you used to believe.
+
+She looked around to see who it was. She looked at each one. When she got to me she looked at my black coat and at the shavings on it and I quit.
+
+*My name is Ida Crewe* she said to everybody. *This is Solomon.*
+
+The mule sighed and let down one hip.
+
+I went back into my shop. I tried to go on with what I was doing. But I had only the one window and she was in it. I could see the crown of that hat and one of the ears. It got to be noon. It got to be two and it was a hundred and nine by the thermometer on the barber's wall. She had not moved. She had her eyes shut. I thought *she is an old woman and she has come sixty miles. She will be dead by supper.*
+
+I found that I had begun to look at the cedar. I was judging the length of it with my eye.
+
+I put it down. I put it down as if it had been hot.
+
+---
+
+[Back to A Good Year for the Undertaker](chapter-01-a-good-year-for-the-undertaker.md)
+
+[The front of the book](README.md)
+
+[On to Two Bits](chapter-03-two-bits.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-03-two-bits.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-03-two-bits.md
+================================================================================
+
+# Two Bits
+
+**Emotional energy:** A coin in a wet palm. The whole street's watching and nobody wants to be seen to be watching.
+
+*Chapter 3 of [Nobody Draws at Dry Fork](README.md)*
+
+You would think that somebody would have simply gone and given her a drink.
+
+I have turned it over a good deal. There were some who could have. I had two hundred dollars. The barber had his shop and there was the Reverend Mr. Sayles and there was Mrs. Dacey who ran the hotel and had the Major for a boarder. They all had water in the house and so had I. Each one was looking out from behind a curtain and I was too. And I expect that everybody was telling himself the same thing and it was that if I took her a cup then I would be *against* him.
+
+It was not even that he had said so. He had only sat in his chair. He had a way of noticing. He would say *I see that the Hallorans have a visitor* and he would rock. And then the next morning when Halloran got up to the table it would be *three* bits. Nobody ever said why. So people had learned to be careful of what they might be seen to be sorry for.
+
+That is how it is done. I did not understand it then. I had thought that a bad man would have to stand over you. He does not. He has only to be in a rocking chair and to have the water.
+
+It was about five o'clock. The light had begun to come in flat. She had not had one drop and I could see through the window that her lips had split. She was talking to the mule. She was telling him some long story and every so often she would stop and laugh at it.
+
+There was a boy in the line. He was one of the Pell children. There had been five of those and there were three now. I had known him to be about eight but he looked like an old man that somebody had left out in the weather. He had a lard bucket. He had been sent with a quarter and he had it shut up in his fist.
+
+He had gotten up to second. He was looking at her around the edge of the table. I saw him look at the quarter. I saw him look at her mouth.
+
+You must understand what that was. That was his mother's water and his sisters' and it was the baby's. There was a baby and it was not doing well. I had been told to expect it.
+
+*Next* said Pruitt.
+
+The boy put down the coin. It was wet. Pruitt took the key and he did the lock and the lid went back and there was that *smell.* You have never smelled water unless you have been a long time without it. It is like stone and it is like the inside of a flower. Every head in that line came up. He let down the bucket and he brought it up and he poured it in the lard pail and it held about two-thirds.
+
+The boy picked it up with both hands. He turned around. It was slopping a little and he was watching the edge of it as you would watch a snake.
+
+He walked over to the wall. He stood there in front of her.
+
+*Here* said Tommy Pell.
+
+It was as quiet as I have ever heard it. You could hear the flies. Everybody was looking at that child and he had begun to shake because he knew. He knew just what it was. He would have to go home and tell her.
+
+Ida Crewe opened her eyes.
+
+She did not say *oh no I couldn't.* I have noticed that people will say that and it is a way of handing you back your own heart and telling you that you had better put it away. She looked at him very steadily. She unhooked the dipper. She dipped it and she held it up and the light came through what was running off of it.
+
+*Thank you Mister* she said. *What do they call you?*
+
+*Tommy.*
+
+*To Tommy* said Ida Crewe and she drank it. It was perhaps four swallows. I saw it go down her throat. I believe that every person on that street swallowed with her.
+
+And then she dipped it again. She held it out to him.
+
+*Now you* she said.
+
+*It's for my ma.*
+
+*I know it is. You have a drink and then you'll be able to carry it.*
+
+He looked over at the hotel. The chair had quit rocking. The boy took the dipper in his two hands and he drank it off and he let out his breath and he looked for a moment like somebody of eight.
+
+*That's how it's done* said Ida Crewe. She had not raised her voice at all but there is something about a voice when nobody else is talking. *I will tell you a thing Tommy. I have been in every kind of dry place that there is. There's only the one law out here and it's older than any land office. The cup comes before the name. You don't ask who a person is or what he's got. You give him the water and* then *you ask him. I've had it from people who'd every reason in the world to let me die.*
+
+She got up. Her knees cracked. She picked up her end of the pail.
+
+*Which way's your mother's?* she said.
+
+She walked with him the whole length of the street with that lard pail swinging in between them and the mule came along behind. They did not spill any. And when they had gone by the last house then the line was standing there and nobody was looking at anybody's neck.
+
+*Next* said Pruitt.
+
+Nobody moved for quite some time.
+
+---
+
+[Back to A Woman on a Mule](chapter-02-a-woman-on-a-mule.md)
+
+[The front of the book](README.md)
+
+[On to The Man They Sent For](chapter-04-the-man-they-sent-for.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-04-the-man-they-sent-for.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-04-the-man-they-sent-for.md
+================================================================================
+
+# The Man They Sent For
+
+**Emotional energy:** Spurs on a boardwalk very late at night. A door shutting and then another door and then a whole street of doors.
+
+*Chapter 4 of [Nobody Draws at Dry Fork](README.md)*
+
+She was back against the wall by morning. She had slept there.
+
+There was somebody next to her and it was the boy's mother. She had the baby. She had put her quarter back in her pocket and she had sat down on the ground in the shade as if that was simply what one did. By noon there was old Halloran. By the next day there were nine and they were sitting in a row along the stones with their hats over their eyes and there was nobody at all in the line.
+
+They were not doing anything. I want to be clear upon that. There was no shouting. Somebody would come out of a house and bring them over a cup and they would pass it along. It was very little water. But I saw that it went farther sitting there than it had when it was shut up in nine kitchens. I do not know how to account for that. I have some idea that a person drinks less when he can see who is next.
+
+Pruitt sat at the table with his box. He had taken in seventy-five cents.
+
+On the third day the Major went down to the telegraph.
+
+I had been to school with a boy who grew up to be a killer and I will tell you that he was the gentlest soul in the class until his father was done with him. I thought of that when I saw Lysander Cole. He came in on the Carver stage. He was about thirty. He was very pale and he dressed in gray and he had two guns. They said that he had killed eleven men and he did not say that he had not. He had a cough.
+
+He took a room at Mrs. Dacey's. She told me that he folded his clothes. She told me that he had asked her very politely if there was anything to read.
+
+That night the whole town could hear him walking. He had spurs. He would go down the boards as far as the livery and come back. *Ching. Ching.* And as he went along you could hear the doors. They went one after another ahead of him like something falling down a flight of stairs. I shut mine. I had my back against it. I could hear my own heart.
+
+He stopped. He was just outside.
+
+*Are you the undertaker?* said a voice through the wood.
+
+I said that I was.
+
+*Have you got anything ready?*
+
+I could not speak. I thought of the cedar. It was not six feet from me.
+
+*I only ask* he said *because I like to know that it's been seen to. I've been in places where they left them out.* He coughed. It went on for some time. I heard him spit and I heard him scrape it over with his boot. *Is she somebody's mother?*
+
+*I don't know* I told him.
+
+*It's generally a man* said Lysander Cole.
+
+He did not go away. I could tell that he was standing there with his hand on the jamb. I had shut the door on him and I was afraid of him and yet it came to me through that inch of pine as plain as a bell that he was *lonely.* He did not want anything. He only wanted to stand someplace where there was somebody on the other side.
+
+If I had been any sort of a man then I would have opened it. I have had thirty years to think about it. I might have said *come in Mr. Cole. I have some coffee.* I have wondered what would have been different.
+
+*Goodnight then* he said.
+
+*Ching. Ching.*
+
+I sat up. I had my window and there was a moon. He had gone down to the far end and he was coming back. He came past the well. They were all of them asleep along the wall there with their blankets. She was not. I saw the crown of that hat tip up.
+
+He stopped. He stood there in the road with his thumbs in his belt looking down at her. It was as bright as day. She had said something to him. I could not hear what it was. I saw him shake his head.
+
+She unhooked the dipper from the saddle. She leaned over and she held it out to him.
+
+He looked at it. He looked at it for so long that I thought that he had been turned to stone. He was a very thirsty man. You could see that from where I was. I do not mean that he had not had any water.
+
+He took a step back. And then he turned around and he walked away very fast with his spurs going like a dropped tray.
+
+---
+
+[Back to Two Bits](chapter-03-two-bits.md)
+
+[The front of the book](README.md)
+
+[On to What Solomon Knew](chapter-05-what-solomon-knew.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-05-what-solomon-knew.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-05-what-solomon-knew.md
+================================================================================
+
+# What Solomon Knew
+
+**Emotional energy:** A mule with his nose to the ground and his ears straight out sideways. An old man on foot who's smiling for the first time in a year.
+
+*Chapter 5 of [Nobody Draws at Dry Fork](README.md)*
+
+It was the mule who found it.
+
+There was a man who had come in on the fourth day. He had come up on foot out of the south. He was old and he was very straight and he had a blanket over his shoulder and there were some people who picked up their children when they saw him. He walked up to the well. He did not look at the lid. He put his palm down flat upon one of the two big rocks and he stood there. I saw that his lips were moving.
+
+Ida Crewe had gotten to her feet. She took her hat off.
+
+*Were you born here?* she said.
+
+*Right there* said the old man. He nodded. It was the spot where the barber's pole is. *My grandmother planted that cottonwood. It is dead.* He had a very quiet voice and his English was better than mine. *They call me Joseph on the paper. I heard that somebody was giving away water. I thought that it must be somebody who remembered how.*
+
+She held out the dipper. He drank. He gave it back to her and he poured a little of it out first on the ground.
+
+I had come out by then. I had brought out a chair. I do not know why I brought a chair. I put it down there next to the wall and nobody sat on it.
+
+They got to talking about the water and I never heard two people talk so. It was like listening to a pair of musicians. She had dug two hundred and eleven wells and he had known this one since before it had a wall. He told her that it was not one spring. It was a *hand.* He held up his own with the fingers spread. There was a great deal of it and it came down from the hills a long way under and it ran beneath the whole of that flat and it came up at just the one place because of the two rocks. *My grandmother told me that you could hear it* said Joseph. *She used to lie down with her ear on the ground over there.* He pointed. It was toward the livery.
+
+*How far down?* said Ida Crewe.
+
+*I don't know. Nobody ever needed to go and get it.* He smiled. *It came to them.*
+
+And that was when Solomon walked off.
+
+He had been standing there with his hip down for four days and he had not moved except to eat somebody's hat. He put up his head. He went across the road with the rope trailing and he went around in back of the livery stable where there is a bit of waste ground with some cans on it. He put his nose down. He went along like a hound. His ears had gone straight out on each side and they were quivering. He stopped. He pawed at it. He pawed it again and he looked around at her with the most insufferable expression that I have ever seen on an animal.
+
+*Well I'll be* said Ida Crewe.
+
+She had gone after him. She got down on her hands and knees and she lay down flat in the dirt with her hat off and her cheek on the ground. Old Joseph lowered himself down on the other side. They lay there nose to nose like two children listening at a door.
+
+I saw it come over both of their faces at the same time.
+
+*Forty feet* she said. *It might be forty-five.*
+
+*There is enough for everybody* said Joseph.
+
+There were some people who had come around the corner of the stable to see what the matter was. Mrs. Pell was there with the baby and there was Halloran and there was the barber with somebody's shaving towel over his arm. They were standing there with their mouths open.
+
+She had sat up. She had a bottle cap stuck to her face.
+
+*It's all* under *you* said Ida Crewe. *It goes clear out past the church. You've been paying that man two bits to sell you what you're standing on. You could put one down behind every house.*
+
+*Then why hasn't anybody?* said Mrs. Pell.
+
+It was a fair question. I saw them look around at each other. The barber said that he had thought there was only the one. Halloran said that it had come up there and so he figured that that was where it was. I had lived on top of it for three years myself.
+
+*He never told you that there was only the one?* she said.
+
+*No* said the barber slowly. *He never* said *so.*
+
+*How many does it take to dig one?* said Mrs. Pell. She had shifted the baby up on her shoulder.
+
+*Twelve if they spell each other. It's four on the rope and two in the hole and the rest to haul and shore. It wants timber.* She had looked at me. I do not know how it was that she knew. *You'd need good dry boards. About so long.*
+
+I had thirty-one of them. I had had them sent up from Carver.
+
+*I have some boards* I said.
+
+---
+
+[Back to The Man They Sent For](chapter-04-the-man-they-sent-for.md)
+
+[The front of the book](README.md)
+
+[On to The Barber and the Preacher and Mrs. Dacey](chapter-06-the-barber-the-preacher-and-mrs-dacey.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-06-the-barber-the-preacher-and-mrs-dacey.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-06-the-barber-the-preacher-and-mrs-dacey.md
+================================================================================
+
+# The Barber and the Preacher and Mrs. Dacey
+
+**Emotional energy:** Three people with their hands on three different doorknobs. Each one's got a very good reason.
+
+*Chapter 6 of [Nobody Draws at Dry Fork](README.md)*
+
+You would suppose that they had all rushed to get their shovels.
+
+There were seven. It wanted twelve.
+
+I went to see the barber. I had known him for three years. He was stropping a razor and he did not turn around. *It's his land* he said. *Isn't it? He could say that it was his water wherever it was. He's got a paper. I've got a shop Tull. I've got the chair. That chair came from St. Louis.* He held up the razor and looked down the edge of it. *I shave the man. I've got to shave him tomorrow. What am I going to say to him?*
+
+*You could ask him if he would like a drink of water* I said.
+
+He did not laugh. He had stopped with the razor in the air. I think that he had never before considered that he was the only man in Dry Fork who had a blade at Major Boyle's throat every single morning at nine and that in all of that time it was *he* who had been afraid.
+
+*I would never hurt him* said the barber. He was quite shaken.
+
+*No* I said. *I don't believe that anybody needs to.*
+
+I went to see the Reverend Mr. Sayles. He was in the vestry with his sermon. It was upon patience. He gave me his chair. He was a decent man and he had buried more children that summer than I had and he had not slept. *I have prayed for rain every night since March* he told me. He had his hands clasped on top of the sermon and they were trembling. *I've told them that it is a trial. I've told them that they must bear it.*
+
+*There is water under the church* I said.
+
+He looked at me.
+
+*It's about forty feet under the pulpit. It has been there the whole time. The mule heard it.*
+
+I have never seen such a look on a man. He stood up. He went out to where he stands of a Sunday and he looked down at the floor between his shoes. I could see that he was going back over it. He was going over every one of those little graves. He had stood right there and he had looked *up.*
+
+*Oh dear God* said Mr. Sayles. It was the first time that I had ever heard him say it as if there was somebody listening.
+
+And I went to see Mrs. Dacey.
+
+She was the one that I had been afraid of. She had the hotel and the Major had the front room. She gave me some tea in the kitchen. She had a stony kind of a face and she did not mince words. *I know what you've come for* she said. *I'll save you the trouble. I had a husband and I lost him and I had three hundred dollars and I put it into this place. If the Major goes then I haven't got a boarder. If I haven't got a boarder then I am a widow of fifty with a mortgage and you know what there is for that. There's the cribs out at Carver.* She set down the pot. *I am sorry for the Pells. I sent them a ham. But I can't* afford *to be good Mr. Tull. You tell her that. You can only afford it if you've got a mule and nothing else.*
+
+I had no answer. I have thought of several since. I drank my tea. It was very good tea and I looked at it and I thought of what it was made out of.
+
+*I made two hundred dollars this summer* I told her.
+
+She did not say anything.
+
+*It is in a coffee tin. I have never told anybody. It is twenty-three of them. They were mostly about so long.* I held out my hands to show her. I found that I could not put them down again. *I have been saying that it was only that I make the boxes. I thought that I was the one person in this town who had not done anything. Mrs. Dacey I am the only one who has been getting rich.*
+
+It was a while before I could go on.
+
+*I would like to give it to you* I said. *It would be eleven months of the front room. I know because I asked at the desk. I don't want anything for it. I don't want it in the house. You could have a year and not be afraid of him. I only thought that if you were not afraid then I should like to know what you would do.*
+
+She was looking at me across that oilcloth. I had always thought of her face as a sort of a wall. It is a curious thing to see someone come to the window of it.
+
+*You are a very strange man* said Mrs. Dacey. She had to stop and find her handkerchief. She blew her nose in it as though she were calling a ship. Then she reached behind the stove.
+
+It was a shovel. It was a big one with a long ash handle and it had been oiled.
+
+*I've had it there since Tuesday* she said. *I was only waiting for somebody to come and tell me that I was not a fool.*
+
+That made nine.
+
+I was going home and it was dark. I went by the mouth of the alley. There was somebody in there. I saw the end of a cigar.
+
+*Tull* he said. It was the Major. He had never spoken to me by name before. *I understand that you are selling lumber.*
+
+*I'm giving it away* I said. My voice had cracked like a boy's.
+
+*I see.* The end of it went red and it showed me his face from underneath. He did not look angry. I would have said that he looked sick. *It's tomorrow at noon. I've told Cole. I thought that you'd want to know. I have always found you very obliging.*
+
+---
+
+[Back to What Solomon Knew](chapter-05-what-solomon-knew.md)
+
+[The front of the book](README.md)
+
+[On to Noon](chapter-07-noon.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-07-noon.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-07-noon.md
+================================================================================
+
+# Noon
+
+**Emotional energy:** White light and no shadows. A man in gray with his coat pushed back. The sound of a tin cup being set down on a stone.
+
+*Chapter 7 of [Nobody Draws at Dry Fork](README.md)*
+
+I have read some of the books that they have written about that sort of thing. It is always the same. There are two men in a street and there is a clock and then there is a noise. I can tell you that I was there and what I chiefly remember is that somebody's hen was out.
+
+He had come down the steps of the hotel at five minutes to. He had brushed his hat. He walked out into the middle of the road and he turned to face the well and he put back the skirts of his coat behind the two guns. His face was like paper. The doors were going all up and down the street.
+
+Major Boyle was in his rocker. He was not rocking.
+
+*Mrs. Crewe* said Lysander Cole. He did not shout. *I've been engaged to ask you to move.*
+
+She was sitting against the stones with the others. She had been mending a sock. She bit off the thread. She got up a little at a time and she handed the sock to Halloran and she came out from the wall. She came across the road and she did not hurry and she stopped about twelve feet from him. She was in her stocking feet on the one side. She had nothing in her hands but the dipper.
+
+*It's Miss* said Ida Crewe.
+
+*Miss Crewe. I would be obliged to you.*
+
+*I can't do it Lysander* she said. *I'm sorry. I would if it was only me. But there's a baby over there and I told her mother that I'd be here.*
+
+I saw his fingers move. I thought *now.* I had my hands up over my ears. I was standing on my own doorstep and I could see her shadow and there was hardly any of it. It was a little black puddle around her feet.
+
+And I will tell you what I thought of. It was that inch of pine. I thought of how he had stood there and coughed and said *goodnight then.* I had known for three days that there was a man in there and I had not told anyone. I believe I was the only person in Dry Fork who knew it.
+
+I found that I had walked out into the road.
+
+I had no idea of what I was going to do when I got there. I had on my apron. I came up alongside of him and I was so frightened that I could not feel my legs. He did not take his eyes from her. *Get out of the way undertaker* he said between his teeth.
+
+*Mr. Cole* I said. *I ought to have opened the door.*
+
+He blinked.
+
+*You asked me if I had anything ready* I told him. *I haven't. I used it. It's holding up a well. I haven't got a box in the place Mr. Cole. I'm not going to make any more of them. If you do it then she will have to lie there and I will sit down beside her and I will not know what to do.* I was weeping. I do not mind who knows it. *I have got some coffee. I would have liked to give you some. I heard you standing there and I was afraid. I am so sorry.*
+
+There was a step behind me. There was a sort of a rustling. I looked around.
+
+The doors had opened.
+
+They were coming down off of the porches. It was the barber with the lather on his hands. There was Mr. Sayles in his shirtsleeves with mud up to the knees. There was Mrs. Dacey with a shovel over her shoulder like a musket and I am glad to say that she put it down. There were the Pells. They came out into that white light from both sides of the street and they did not have anything. I looked. There was not so much as a stick. Each one of them had got a *cup.*
+
+There were tin ones and there was a china one with a rose. Somebody had a jelly glass. They stood there. They were not in a line. They had come and stood all around her and around him too and there was not anyplace that you could have pointed a gun where there would not have been somebody holding a cup.
+
+He was breathing very fast. He looked at one and then he looked at another. He had his two hands out from his sides and they were shaking. I do not think that anybody had stood that near to him in ten years unless they were falling down.
+
+*You don't know what I am* said Lysander Cole.
+
+*No* said Ida Crewe. *I haven't asked. It comes after.*
+
+She had come the rest of the way. She was right in front of him. She went to the barber and she tipped some out of his cup into the dipper and she went to the rose and the jelly glass. She got it about half full. She held it up.
+
+*You've been thirsty since you were about nine* said Ida Crewe *is my guess.*
+
+I saw him try to say something. His mouth was open. He had a dry white line all around his lips. He looked over the top of her head at the porch. He looked at the Major. I would not have been surprised at anything.
+
+He unbuckled the belt.
+
+It made a great deal of noise when it fell. It raised up some dust. He stood there with his arms hanging as if he had no notion of what they were for. He was thirty years old and he had a cough and he weighed perhaps a hundred and thirty pounds.
+
+He took hold of the dipper with both hands and he drank.
+
+I heard the hen. She was going along in between everybody's feet and talking to herself. And I heard somebody laugh and somebody was crying and there was a small wet hand that had got ahold of the tail of my apron. It was Tommy Pell.
+
+*Mister Tull?* he said. *Is there any more of that coffee?*
+
+---
+
+[Back to The Barber and the Preacher and Mrs. Dacey](chapter-06-the-barber-the-preacher-and-mrs-dacey.md)
+
+[The front of the book](README.md)
+
+[On to Forty Feet](chapter-08-forty-feet.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-08-forty-feet.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-08-forty-feet.md
+================================================================================
+
+# Forty Feet
+
+**Emotional energy:** A rope going down into the dark and a voice coming up. Mud. Then cold on the knuckles.
+
+*Chapter 8 of [Nobody Draws at Dry Fork](README.md)*
+
+It took them eleven days.
+
+I had never done anything with my hands before that was not for the dead. I was on the rope. There were four men on it and they would let a man down in a sling with a short shovel and then haul up whatever he had dug and there was a sort of a chant to it. I had blisters the size of dollars. It was my boards that they shored it with. They fitted as if they had been cut for it. I would look down that shaft with the lantern and I would see them going down and down and each one about so long and I would say a name for it if I knew one. After a while Mr. Sayles heard me. He took the next one. Then it was whoever was there. By the time that they were at thirty feet they had said all of them.
+
+Lysander Cole could not dig because of his chest. He carried water to the ones who did. He went around with the dipper and he was very particular about it. He would wipe the edge. If somebody spoke to him he would start. On about the sixth day Halloran said something to him that was funny and I heard a noise like a rusty hinge and I turned around and he had his hand up over his mouth. He looked perfectly astonished.
+
+Joseph had the ordering of it. He would sit there on an upturned pail and look at each bucket of dirt as it came up and crumble some of it in his fingers. *A little to the left* he would say. He had told them on the first day how it had come about that he was not living there and he had told it plainly and with no ornament and he said who had done it and that some of the ones who had done it were in the room. There was nobody who could look at him. And then he had said *there are forty-four people on that flat and they are drinking out of a ditch.* I am sorry to say that it had not once crossed my mind to wonder.
+
+Mrs. Pell had said *well how far is it?* and it was sixty miles. She said *then it'll want wagons.* There were some who did not care for that. I recollect that there was a good deal of shouting. She had stood there with that baby and she waited for it to be done and she said *what is it that you think you'll run out of?* and nobody had been able to tell her.
+
+They were at forty-two feet. It was a Thursday. It was Mr. Sayles in the hole. He had insisted. He was a thin man and he was down to his undershirt and he was singing something at the bottom of that shaft and it was not a hymn. You could hear the shovel. *Chuff. Chuff.*
+
+It stopped.
+
+*Mr. Sayles?* called the barber.
+
+There was not a sound. Everybody leaned over.
+
+*It's cold* said a voice. It came up very hollow and small. *My feet are cold.*
+
+*What?*
+
+*My FEET!* He was laughing. Or he was sobbing and it was echoing so that you could not tell. *It's coming in! It's coming in between my* — *oh it's so* COLD! *Oh praise* — *pull me UP you idiots! It's up to my KNEES!*
+
+I have never pulled on anything like that. He came up out of there like a cork. He was black from head to foot and his teeth were chattering in a hundred and four degrees and he fell upon the neck of the first person that he came to and that was Lysander Cole and he kissed him on the cheek.
+
+You could hear it. People had got down on their stomachs all around the edge with their heads hanging over. It was a sort of a whisper at first. And then it was a chuckling. It was coming up over my boards. It came up past the little ones and it covered them over one at a time and it was so clear with the lantern on it that you could read the grain.
+
+Nobody cheered. I had thought that there would be a cheer. They were all lying there with their faces over that hole and the cool coming up and touching them. I felt something running down along my nose and it dropped off. I heard it land.
+
+Ida Crewe let down the bucket. She brought it up brimming. She unhooked the dipper and she filled it and she stood there. I supposed that she would give it to one of the Pells.
+
+She was looking past everybody. She was looking at the hotel.
+
+He was in his rocker. He had been there for all of the eleven days. Nobody had said one word to him. Pruitt had gone. He had walked off on the second day and he was on the rope. The table was there with the umbrella and a cash box with nothing in it. And there was the lid with its lock.
+
+*Has anybody taken him any?* said Ida Crewe.
+
+It got very quiet.
+
+*Him?* said Halloran. He had lost his wife. I had made it for her out of oak. *Let him drink his money.*
+
+She did not argue. She looked at Halloran and there was so much in it that I had to turn my head. *You don't have to* she told him. *It isn't yours to do. I wouldn't ever ask you.* She had the dipper in her two hands and it was running over a little on her wrists.
+
+*But I'd like for somebody to* said Ida Crewe. *Or it's only the same well as the other one.*
+
+---
+
+[Back to Noon](chapter-07-noon.md)
+
+[The front of the book](README.md)
+
+[On to The Dipper](chapter-09-the-dipper.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-09-the-dipper.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-09-the-dipper.md
+================================================================================
+
+# The Dipper
+
+**Emotional energy:** An empty street at sundown and somebody crossing it very slowly so as not to spill.
+
+*Chapter 9 of [Nobody Draws at Dry Fork](README.md)*
+
+It was I who took it.
+
+I have never been a brave man. But I thought that I knew something about it. I had been very comfortable that summer. I had sat in my shop and I had looked out of my window and everything that I had was made out of somebody's dying and I had been so *fair.* It seemed to me that there was not such a great distance between the porch and the shop. It was only about the width of the street.
+
+I held it with both hands. I watched the edge. I went up the steps.
+
+He did not look around. He had his eyes on the lid. I saw that he had got very thin. There was a pitcher on the rail beside him and it was empty and it had been empty for some time. He had had the key to the well in his pocket and he had not gone to get himself a drink.
+
+*Major* I said. *It is very cold. They have only just got it up.*
+
+He looked at it. He had an expression that I could not make out. It had begun to be evening. All of that flat was going gold and purple and there were people laughing out in back of the livery and somebody had got out a fiddle.
+
+*There were nineteen* said Major Boyle.
+
+I did not know what he meant.
+
+*It was in '49. It was the desert. I was eleven.* He was speaking as though his mouth were full of sand. *My father had a map. There was to have been a spring. There was a man there and he had got to it ahead of them. He had a gun and he had a* — *it was a kind of a lid. He had made it from a wagon bed. It was a dollar a cup.* His hands were lying on the arms of the chair and I saw that they had begun to twitch. *My father had four dollars. He bought four cups. There were nineteen. My mother gave me hers and she told me that she had had it already. I knew that she hadn't. I drank it. I drank it in front of her.*
+
+I could not have moved if the house had been on fire.
+
+*I was the only one who walked out* he said. *I have thought about that man every day of my life. I thought that he was the devil. And then I got to thinking that he was alive. He was the only one in that whole place who was not thirsty. It was because he had the lid.* He turned his head and looked at me. He had pale blue eyes and there was a boy in them and he was *parched.* *I swore that I would never be on the other side of it again. I have got the lid Mr. Tull. I've had it all summer. I've sat right here on top of it.*
+
+*Yes* I said.
+
+*I can't get it* down. He put his hand to his throat. *I go and I take a drink and it won't* — *it's like a stone. I've had nothing since the day that boy went across the street with the pail. I saw her drink it. I thought it was my* — He could not finish. *He gave it to her* said Major Boyle. *He* gave *it to her.*
+
+I got down on my knees. I was fifty and they were not good. It brought me about to the level of his face. I did not tell him that it was all right. There were twenty-three of them. I had cut the boards and I knew the length of every one and so did he. It was not all right and it was not ever going to be.
+
+*You were eleven* I said to him. *She wanted for you to have it.*
+
+I held it up to his mouth. I held the back of his head because he was shaking. It ran down into that white mustache. And I saw it go. I saw his throat work. He made a sound that I had heard only once before and it was through an inch of pine.
+
+He drank it all.
+
+I sat down on the top step after that. I found I had to. He was weeping behind me and I did not turn around because I thought he would rather I did not. The stars had started to come out. After a time I heard the chair creak and I heard him go by me down the steps like somebody who has been a long while in bed.
+
+He went across to the lid. He had the key out. He was some time at it because he could not see. I heard the lock go and I heard the chain run through and drop. He got his fingers underneath the edge of that oak and he heaved and it was too much for him. It was a very good lid. It had wanted two men to put it on.
+
+He stood there with his back bowed. There was not a soul who would have gone to help him. I do not say that they ought to have. I had started to get up.
+
+There was somebody there ahead of me. He was very straight and he had a blanket over his shoulder. He took hold of the other side. He did not speak to him. He never did speak to him and nobody ever asked him to. They lifted it off between them and it went over on its edge and it rolled a little way down the street and fell flat.
+
+You could see the moon in it. I mean in the well.
+
+They made it into a table. It was my idea. It seats fourteen. It has got a ring in the middle where the lock was and that is where the salt goes.
+
+The Major lived for six years. He would not have the front room. He lived in a shed in back of the livery and he hauled water. He was up before anybody and he would go to every house and he went south with the first wagon and with every one after. He did not say why. There were some who never spoke to him and he never seemed to expect it. When he died I made him a box. It was out of the cedar. I had not charged for one since that September and I did not have any money and I was never so well off.
+
+Lysander Cole's chest got no better. But he had a good four years and he learned the clarinet. He is up on the hill beside a Halloran. She had not minded about what he was. She said that she had asked him after.
+
+And as for her she was gone by the Monday. I had looked out of my window for the hat. There was nobody there. There were only some of Solomon's droppings and a flattened place on the ground. She had not said goodbye to anybody and it hurt a good many feelings.
+
+But when I went across I saw that she had left something. It was hanging on a nail on the two rocks where the wall is. It has been there ever since. People have come from as far as Denver to drink out of it. There is a child or somebody's grandmother who will always be sitting there and they won't ask you for your name.
+
+It is only tin. It has got a dent in it. If you turn it over then there is something scratched on the bottom and it is so worn that you have got to tilt it to the light.
+
+*AFTER YOU* it says.
+
+---
+
+[Back to Forty Feet](chapter-08-forty-feet.md)
 
 [The front of the book](README.md)
 

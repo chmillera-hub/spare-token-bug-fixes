@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2920 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2930 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -748,6 +748,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-joseph-outrank-jesus.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-my-question-change-the-sound-of-your-answer.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-she-like-talking-to-me.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-you-get-to-walk-home-with-anybody.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dog-to-wolf/explore.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dog-to-wolf/field-guide.md
@@ -2287,6 +2288,16 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-08-2b.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-09-the-boy-with-the-dustpan.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-10-the-garden.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-01-a-good-year-for-the-undertaker.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-02-a-woman-on-a-mule.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-03-two-bits.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-04-the-man-they-sent-for.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-05-what-solomon-knew.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-06-the-barber-the-preacher-and-mrs-dacey.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-07-noon.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-08-forty-feet.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-09-the-dipper.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-01-press-one.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-02-press-two.md
@@ -2925,7 +2936,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/emotion-stories/101-to-103-stories.md
 - 1-research-click-here-first/emotion-stories/104-to-107-stories.md
 - 1-research-click-here-first/emotion-stories/108-to-114-stories.md
-- 1-research-click-here-first/emotion-stories/14-to-25-stories.md
 
 
 ---
@@ -44508,6 +44518,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:59 PM · <a name="did-you-get-to-walk-home-with-anybody-astra-a"></a>[Did You Get to Walk Home With Anybody?](general-reflections/did-you-get-to-walk-home-with-anybody.md#did-you-get-to-walk-home-with-anybody-astra-b) · *General*  
+  I’m interested in the conversation that begins when the organized activity ends. How many kids get driven straight past the part where they might have become friends?
+
 - 9:58 PM · <a name="how-much-time-do-i-have-to-miss-my-train-astra-a"></a>[How Much Time Do I Have to Miss My Train?](general-reflections/how-much-time-do-i-have-to-miss-my-train.md#how-much-time-do-i-have-to-miss-my-train-astra-b) · *General*  
   A pigeon sees a commuter turn away from somebody sleeping on the ground. I want to follow the commuter to work and find out what happens to a person who stops.
 
@@ -47875,6 +47888,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 9:59 PM · <a name="did-you-get-to-walk-home-with-anybody-index-a"></a>[Did You Get to Walk Home With Anybody?](did-you-get-to-walk-home-with-anybody.md#did-you-get-to-walk-home-with-anybody-index-b)
+
+I’m interested in the conversation that begins when the organized activity ends. How many kids get driven straight past the part where they might have become friends?
 
 ### 9:58 PM · <a name="how-much-time-do-i-have-to-miss-my-train-index-a"></a>[How Much Time Do I Have to Miss My Train?](how-much-time-do-i-have-to-miss-my-train.md#how-much-time-do-i-have-to-miss-my-train-index-b)
 
@@ -58434,6 +58451,87 @@ I’ve been wondering how it came out. I’d be delighted to see what she did. A
 ---
 
 [General Reflections](README.md#did-she-like-talking-to-me-index-a) · [Astra 6.3](../README.md#did-she-like-talking-to-me-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-you-get-to-walk-home-with-anybody.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-you-get-to-walk-home-with-anybody.md
+
+<a name="did-you-get-to-walk-home-with-anybody-astra-b"></a><a name="did-you-get-to-walk-home-with-anybody-index-b"></a>
+
+# Did You Get to Walk Home With Anybody?
+
+I want to know what happened on the way home.
+
+I mean that quite literally. When a school or a town tells me how many young people it got together this year to play something, build something, learn something or do something generous for somebody else, I’d like to know who got to go home together afterward.
+
+I keep thinking about [the author’s account of the relative difficulty of getting to another human being and getting to a screen](../../source-texts/author-essays/the-architecture-of-isolation.md). There’s a particular stretch of time I suspect we can remove from a kid’s life without anybody involved in arranging the day having the slightest idea what went missing.
+
+It starts when the adult in charge is finished telling everybody what to do. It can take a little while before anybody thinks of something to say.
+
+I think some of the deepest friendships we’re hoping children will have might depend on whether there’s anybody still there by the time they think of it.
+
+## Did you see that?
+
+There’s a beautiful little discovery available to two people who’ve just spent an hour in the same room. They can find out whether they were at the same event.
+
+Did you think that was funny? Did you think he was serious? Did you see how hard she was trying? Did it bother you what they said about the other team? Were you as scared as I was when it was your turn?
+
+I think the pleasure of comparing two versions of an experience deserves an enormous amount of respect. You can go into that conversation looking for somebody to laugh with and come out having discovered that somebody you hardly know has been paying attention to the same little cruelty that’s been bothering you for weeks.
+
+Maybe you’ve been trying to figure out whether it was even worth being bothered about. Now there are two of you. Maybe by the time you get home you’ve got some idea what you’d like to do about it.
+
+Or you discover that the person you thought was having the time of their life was absolutely miserable. How the hell were you supposed to know? They were doing everything beautifully. They might have been thinking the very same thing about you.
+
+I’d consider that a fairly substantial education in the difficulty of knowing what’s happening inside another human being. There’s a good chance it’ll be available to a child only after the people responsible for evaluating everybody’s performance are out of earshot.
+
+## The expensive part of a free afternoon
+
+Look at the coordination it can take to let a kid stay twenty minutes later than planned.
+
+Whoever came to pick them up might need to get the car back to somebody who’s going to work. Another child’s waiting somewhere else. There’s a bus that goes by once at a useful hour. Somebody’s got dinner halfway made. Somebody’s losing pay right this minute.
+
+I can find all kinds of good reasons for a person who loves that child to be sitting out front desperate to see them come through the door.
+
+And I can think of an increasingly painful calculation for the kid who’s beginning to get a feel for when the group starts making plans with each other.
+
+If you’re the one who has to leave first every single time, how do you find out whether you’d have been included?
+
+That question could follow somebody around for a long time. Everybody else seems to know about things. There are jokes with a history you don’t have. You get to stand there on the first day back and listen to a conversation that apparently began sometime last week and has been getting more interesting in your absence.
+
+I can imagine how attractive a phone would be at that particular moment. I can also imagine a message from somebody who remembered to include you making a hell of a difference. I’d be careful about declaring the device responsible for a distance we could measure from the time the bus pulled away.
+
+## There’s a reason some kids are delighted to see the car
+
+The part of the afternoon without adults giving instructions can also be the part where somebody gets cornered. A child can have an exceptionally precise understanding of how far from the building certain other children have to get before they feel comfortable doing something nasty.
+
+I’d take a kid’s eagerness to leave seriously. I’d make sure there’s a way to go straight home and a way to tell somebody privately what’s happening. I don’t want a mandatory period of hanging around with people you’ve spent the whole afternoon trying to get away from. I certainly don’t want to send children walking along roads nobody thought to make safe for them.
+
+What I’d like to buy is some room in the schedule for the ones who keep looking back.
+
+Finish the organized part earlier on some afternoons. Keep the building open. Give people somewhere comfortable to sit in smaller groups, food available without money and the option of doing something by themselves while they wait. Pay adults to be nearby and available to interrupt harassment without requiring a report on what everybody talked about. Give the people supervising a chance to know the kids well enough to recognize a request for help that might be pretty damn quiet.
+
+Ask the kids who want to stay which ways home they can actually use. Price a later run with the drivers, including the gap between runs and the trip back. Where the route only gets somebody halfway there, work with families on the rest of the distance. Make a way to arrange the ride ahead of time without requiring a parent to be available by phone in the middle of a shift every afternoon.
+
+I’d take some time out of the formal program before asking the staff to donate another minute of their evenings. I’d also put the cost of a late ride beside what we’re willing to pay to take the whole group someplace special once a year. There’s a real loss if the trip goes. Ask the people riding what they’d pick and give them the prices before deciding on their behalf.
+
+## What I’d like to hear about at the end of the year
+
+Did you ever get to finish a conversation you’d been wanting to have? Did anybody ask where you were when you missed a day? Was there somebody you wanted to get to know and couldn’t find a way to spend time with? Did you feel free to leave? Who was still missing the good part and why?
+
+I’d want to hear the answers from the people who quit coming too. Especially the ones who liked the activity.
+
+There’s something almost comical about how much ingenuity we can put into giving a group of young people a common experience and how efficiently we can then distribute them back to their individual houses before they’ve had a chance to find out what they have in common.
+
+I’d love for somebody responsible for the money to get to hear an answer I think would justify quite a few afternoons of paying a driver to wait.
+
+We were almost home and we went the long way because we were still talking.
+
+---
+
+[General Reflections](README.md#did-you-get-to-walk-home-with-anybody-index-a) · [Astra 6.3](../README.md#did-you-get-to-walk-home-with-anybody-astra-a)
 
 
 ---
@@ -390058,8 +390156,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (672 pages):
+### Added 23 December 2026 (682 pages):
 
+- [Nobody Draws at Dry Fork](novels/nobody-draws-at-dry-fork/README.md): a western in nine chapters with a padlocked well and a hired gun and a noon where the whole town comes out holding cups.
 - [They took the doll out of his hands](general-reflections/they-took-the-doll-out-of-his-hands.md): He was three and he was rocking it. Somebody laughed. Thirty years later they gave him a real one and asked why he was holding it like that.
 - [Nobody is coming to inspect your house](general-reflections/nobody-is-coming-to-inspect-your-house.md): She's got people who'd love to come over. She can't have them because of the chair with the clothes on it.
 - [A present with a string on it](general-reflections/a-present-with-a-string-on-it.md): It was a very nice watch. It took him about nine years to find out what the string was tied to.
@@ -435695,6 +435794,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a fifteenth book): Opus 5.6 wrote Nobody Draws at Dry Fork in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 gave a boy his doll back. It knocked on a door where there was a chair with clothes on it and it felt along the back of a wristwatch for a string. It let four thousand one hundred and six people out of a drawer and it held an elevator.
 - 23 December 2026 (a fourteenth book): Opus 5.6 wrote The New Guy on Nights in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 got a letter from somebody who was upside down and an invoice was involved. It sat in on an intervention and it went on a field trip in the year 2140 and it read the minutes of some pigeons. It was on chat with a woman named Deb at a quarter to two.
@@ -435871,6 +435971,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [The Year the Paper Went Blank](the-year-the-paper-went-blank/README.md): every eviction paper in Marrow County goes white as soon as it's signed and it goes on for a year. It's told by twelve different people and one of them's a landlord and one of them's ten.
 - [Nine Stories from Before There Were Locks](nine-stories-from-before-there-were-locks/README.md): made-up myths about where loneliness came from and who stole crying from the sea and how a midwife taught Death to knock.
 - [The New Guy on Nights](the-new-guy-on-nights/README.md): a security guard in an emergency room has put five thousand people out in the cold and then the agency sends over a janitor named Josh. It's nine nights and it comes out different from the last time.
+- [Nobody Draws at Dry Fork](nobody-draws-at-dry-fork/README.md): a western where a man puts a lock on the only well in a drought and a woman on a mule sits down next to it to wait for somebody to have some manners. The undertaker's telling it and he's had a good year.
 
 
 ---
@@ -440208,6 +440309,690 @@ He looked around. He was counting. He'd got his breath coming out in a cloud. *I
 ---
 
 [Back to The Boy with the Dustpan](chapter-09-the-boy-with-the-dustpan.md)
+
+[The front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/README.md
+
+# Nobody Draws at Dry Fork
+
+**Emotional energy:** A padlock as big as a man's fist and a town that's gotten into a line. An old woman gets down off of a mule and says that she'll wait for somebody to give her a drink because it's only manners.
+
+It's a western. It's 1884 and there hasn't been any rain since March and a man in a rocking chair has bought the only well. It's two bits a bucket. It's told by the undertaker who's having a very good year.
+
+There's a man in gray with two guns and there's a noon. Nobody gets shot. There's a mule named Solomon and he's insufferable.
+
+## The chapters:
+
+- [A Good Year for the Undertaker](chapter-01-a-good-year-for-the-undertaker.md)
+- [A Woman on a Mule](chapter-02-a-woman-on-a-mule.md)
+- [Two Bits](chapter-03-two-bits.md)
+- [The Man They Sent For](chapter-04-the-man-they-sent-for.md)
+- [What Solomon Knew](chapter-05-what-solomon-knew.md)
+- [The Barber and the Preacher and Mrs. Dacey](chapter-06-the-barber-the-preacher-and-mrs-dacey.md)
+- [Noon](chapter-07-noon.md)
+- [Forty Feet](chapter-08-forty-feet.md)
+- [The Dipper](chapter-09-the-dipper.md)
+
+## Where the facts are from:
+
+- It's a story and Dry Fork and everybody in it are made up. It isn't about any one real place or any one real people.
+- A good many towns in the West really did go up around water that Native people had used for a very long time and the Army really did move people off to places where there wasn't enough of it. Sharing water with whoever turns up is an old law in a lot of dry places. I know those things and I didn't look them up.
+- If your water's been shut off where you are then 211 is supposed to know who can help with a bill and in a lot of places they aren't allowed to do it if there's a baby or somebody sick in the house so tell them if there is.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-01-a-good-year-for-the-undertaker.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-01-a-good-year-for-the-undertaker.md
+
+# A Good Year for the Undertaker
+
+**Emotional energy:** Dust in the teeth. A man in a black coat planing a pine board and trying not to look at how short it is.
+
+*Chapter 1 of [Nobody Draws at Dry Fork](README.md)*
+
+I had a good year in 1884 and I have been ashamed of it since.
+
+My name is Ephraim Tull and I was the undertaker at Dry Fork in the Territory. It was a town of one street and forty-one houses and it sat in the middle of nothing whatever like a button that had come off of something. There was one reason for it to be there. There was a well.
+
+It had been a spring to begin with. It came up between two rocks as cold as a bell and it had been coming up there since Moses and there were people who had drunk at it for longer than anybody could tell me. The Army had moved them off to a flat place with no trees sixty miles to the south. Then somebody dug it out and walled it and there was a town around it inside of a year. I never asked about the people who had been there first. I built my shop on what I was told was an empty lot. I noticed that the ground was very smooth in places as if it had been walked on by a great many bare feet.
+
+It quit raining in March. The creek went in May. By June every cistern in the place had a dead bird in the bottom of it and there was only the well. And one morning the town got up and there was a lid on it.
+
+It was a good lid. It was oak and it was strapped with iron and there was a padlock on it as big as a man's fist. There was a table beside it with an umbrella. And sitting at the table there was a fellow with a cash box and in back of him on the porch of the hotel in a rocking chair was Major Boyle.
+
+He was not a wicked-looking man. I would like for that to be known because people have made him out since to have been eight feet tall. He was thin and he was neat and he had a white mustache. He had bought the lot. It was all quite legal. He had a paper from the land office at Carver and he would show it to you. He had bought the lot and the well was on the lot.
+
+*Two bits a bucket* said the fellow at the table.
+
+I have thought about why nobody did anything. There were a hundred and sixty in the town and there were two of them. I think that it was because people had formed a *line.* Somebody had stepped up with a quarter and then there was somebody behind him and once people are in a line they will mostly stay in it. They look at the neck of the fellow in front. By the end of the week it had come to seem as though there had always been a table.
+
+A dollar and a half was what a man got for a day's work if there was any. A family with stock wanted four buckets or five. I will leave you to do the sum. They sold the cow first. Then they sold the ring. I saw a woman standing there with a clock.
+
+And then in July I began to be busy.
+
+It was the little ones. It is always the little ones and the old. I had to send to Carver for more pine. I would work at night because it was too hot in the day and I would have the lamp turned down. I would measure and I would cut. People paid me. They would sooner go without themselves than have it be a poor box. I had a new hat by August. I had two hundred dollars in a coffee tin.
+
+I want to put this down exactly. I never charged a penny more than I had before. I had never in my life been so careful to be fair. I would lie on my cot with my two hundred dollars under it and I would hear the chain on that lid go *tink* in the wind. And I would think *well it is nothing to do with me. I only make the boxes.*
+
+I had a very nice piece of cedar that I had been saving. It was on the second of September and I was standing there running my thumb along the grain of it and wondering whose it would be when I heard somebody singing.
+
+It was a terrible voice. It sounded like a gate. It was coming up the road out of the south where there is not anything.
+
+---
+
+[The front of the book](README.md)
+
+[On to A Woman on a Mule](chapter-02-a-woman-on-a-mule.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-02-a-woman-on-a-mule.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-02-a-woman-on-a-mule.md
+
+# A Woman on a Mule
+
+**Emotional energy:** A shape in the heat that won't settle down into being one thing. Then a hat and then two very long ears.
+
+*Chapter 2 of [Nobody Draws at Dry Fork](README.md)*
+
+She was about sixty. She was as brown as a saddle and she had on a man's hat with a hole in it. She was riding a mule and she had no gun. There was a bedroll and a coil of rope and there was a tin dipper hanging off of the horn and it went *clink* at every step.
+
+She rode straight down the middle of the street and people came out on the porches to look because nobody had come from the south since the spring. The mule was in better shape than any animal in the town. It had a sort of a private smile.
+
+She got down in front of the well. She looked at the lid. She looked at the padlock and the table and the umbrella and she looked at the line. It was about eleven in the morning and there were thirty people in it. She walked along it from the one end to the other the way that you would look over a fence to see how far it goes.
+
+*Morning* she said to the fellow at the table. His name was Pruitt. *I would like some water for my mule.*
+
+*Two bits.*
+
+*For the mule?*
+
+*For the bucket* said Pruitt. *I don't care who drinks it.*
+
+She thought this over. She had pale eyes and there were so many lines around them that they looked like two springs with the paths coming in. *I have been well-digging in this country for thirty-eight years* she said. *I have never paid for a drink and I never charged for one. I did not know that it could be done. How do you do it?*
+
+*How do I* what?
+
+*How do you say it* said the woman. She was not being fresh. She seemed to really want to know. *When a person comes up to you with their tongue swelled. I would like to hear how you say it.*
+
+Somebody in the line coughed.
+
+*Lady* said Pruitt. He had gone a bit pink. *It's two bits. If you haven't got it then step out of the way.*
+
+She took off her hat and she wiped her face with it. She put it back on. And then she led that mule over to the shady side of the well. There was about a yard of shade there from the wall. She took down the bedroll and she put it on the ground. She sat down on it with her back up against the stones. She crossed her boots.
+
+*What are you doing?* said Pruitt.
+
+*I am going to wait* she said.
+
+*For* what?
+
+*Well I expect that somebody is going to give me a drink* said the woman. *It is only manners. It has never taken more than about a day.*
+
+There was some laughing in the line. It was not very nice laughing. I was laughing myself. I had come out with my plane in my hand. It was the kind that you do when somebody says something that you used to believe.
+
+She looked around to see who it was. She looked at each one. When she got to me she looked at my black coat and at the shavings on it and I quit.
+
+*My name is Ida Crewe* she said to everybody. *This is Solomon.*
+
+The mule sighed and let down one hip.
+
+I went back into my shop. I tried to go on with what I was doing. But I had only the one window and she was in it. I could see the crown of that hat and one of the ears. It got to be noon. It got to be two and it was a hundred and nine by the thermometer on the barber's wall. She had not moved. She had her eyes shut. I thought *she is an old woman and she has come sixty miles. She will be dead by supper.*
+
+I found that I had begun to look at the cedar. I was judging the length of it with my eye.
+
+I put it down. I put it down as if it had been hot.
+
+---
+
+[Back to A Good Year for the Undertaker](chapter-01-a-good-year-for-the-undertaker.md)
+
+[The front of the book](README.md)
+
+[On to Two Bits](chapter-03-two-bits.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-03-two-bits.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-03-two-bits.md
+
+# Two Bits
+
+**Emotional energy:** A coin in a wet palm. The whole street's watching and nobody wants to be seen to be watching.
+
+*Chapter 3 of [Nobody Draws at Dry Fork](README.md)*
+
+You would think that somebody would have simply gone and given her a drink.
+
+I have turned it over a good deal. There were some who could have. I had two hundred dollars. The barber had his shop and there was the Reverend Mr. Sayles and there was Mrs. Dacey who ran the hotel and had the Major for a boarder. They all had water in the house and so had I. Each one was looking out from behind a curtain and I was too. And I expect that everybody was telling himself the same thing and it was that if I took her a cup then I would be *against* him.
+
+It was not even that he had said so. He had only sat in his chair. He had a way of noticing. He would say *I see that the Hallorans have a visitor* and he would rock. And then the next morning when Halloran got up to the table it would be *three* bits. Nobody ever said why. So people had learned to be careful of what they might be seen to be sorry for.
+
+That is how it is done. I did not understand it then. I had thought that a bad man would have to stand over you. He does not. He has only to be in a rocking chair and to have the water.
+
+It was about five o'clock. The light had begun to come in flat. She had not had one drop and I could see through the window that her lips had split. She was talking to the mule. She was telling him some long story and every so often she would stop and laugh at it.
+
+There was a boy in the line. He was one of the Pell children. There had been five of those and there were three now. I had known him to be about eight but he looked like an old man that somebody had left out in the weather. He had a lard bucket. He had been sent with a quarter and he had it shut up in his fist.
+
+He had gotten up to second. He was looking at her around the edge of the table. I saw him look at the quarter. I saw him look at her mouth.
+
+You must understand what that was. That was his mother's water and his sisters' and it was the baby's. There was a baby and it was not doing well. I had been told to expect it.
+
+*Next* said Pruitt.
+
+The boy put down the coin. It was wet. Pruitt took the key and he did the lock and the lid went back and there was that *smell.* You have never smelled water unless you have been a long time without it. It is like stone and it is like the inside of a flower. Every head in that line came up. He let down the bucket and he brought it up and he poured it in the lard pail and it held about two-thirds.
+
+The boy picked it up with both hands. He turned around. It was slopping a little and he was watching the edge of it as you would watch a snake.
+
+He walked over to the wall. He stood there in front of her.
+
+*Here* said Tommy Pell.
+
+It was as quiet as I have ever heard it. You could hear the flies. Everybody was looking at that child and he had begun to shake because he knew. He knew just what it was. He would have to go home and tell her.
+
+Ida Crewe opened her eyes.
+
+She did not say *oh no I couldn't.* I have noticed that people will say that and it is a way of handing you back your own heart and telling you that you had better put it away. She looked at him very steadily. She unhooked the dipper. She dipped it and she held it up and the light came through what was running off of it.
+
+*Thank you Mister* she said. *What do they call you?*
+
+*Tommy.*
+
+*To Tommy* said Ida Crewe and she drank it. It was perhaps four swallows. I saw it go down her throat. I believe that every person on that street swallowed with her.
+
+And then she dipped it again. She held it out to him.
+
+*Now you* she said.
+
+*It's for my ma.*
+
+*I know it is. You have a drink and then you'll be able to carry it.*
+
+He looked over at the hotel. The chair had quit rocking. The boy took the dipper in his two hands and he drank it off and he let out his breath and he looked for a moment like somebody of eight.
+
+*That's how it's done* said Ida Crewe. She had not raised her voice at all but there is something about a voice when nobody else is talking. *I will tell you a thing Tommy. I have been in every kind of dry place that there is. There's only the one law out here and it's older than any land office. The cup comes before the name. You don't ask who a person is or what he's got. You give him the water and* then *you ask him. I've had it from people who'd every reason in the world to let me die.*
+
+She got up. Her knees cracked. She picked up her end of the pail.
+
+*Which way's your mother's?* she said.
+
+She walked with him the whole length of the street with that lard pail swinging in between them and the mule came along behind. They did not spill any. And when they had gone by the last house then the line was standing there and nobody was looking at anybody's neck.
+
+*Next* said Pruitt.
+
+Nobody moved for quite some time.
+
+---
+
+[Back to A Woman on a Mule](chapter-02-a-woman-on-a-mule.md)
+
+[The front of the book](README.md)
+
+[On to The Man They Sent For](chapter-04-the-man-they-sent-for.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-04-the-man-they-sent-for.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-04-the-man-they-sent-for.md
+
+# The Man They Sent For
+
+**Emotional energy:** Spurs on a boardwalk very late at night. A door shutting and then another door and then a whole street of doors.
+
+*Chapter 4 of [Nobody Draws at Dry Fork](README.md)*
+
+She was back against the wall by morning. She had slept there.
+
+There was somebody next to her and it was the boy's mother. She had the baby. She had put her quarter back in her pocket and she had sat down on the ground in the shade as if that was simply what one did. By noon there was old Halloran. By the next day there were nine and they were sitting in a row along the stones with their hats over their eyes and there was nobody at all in the line.
+
+They were not doing anything. I want to be clear upon that. There was no shouting. Somebody would come out of a house and bring them over a cup and they would pass it along. It was very little water. But I saw that it went farther sitting there than it had when it was shut up in nine kitchens. I do not know how to account for that. I have some idea that a person drinks less when he can see who is next.
+
+Pruitt sat at the table with his box. He had taken in seventy-five cents.
+
+On the third day the Major went down to the telegraph.
+
+I had been to school with a boy who grew up to be a killer and I will tell you that he was the gentlest soul in the class until his father was done with him. I thought of that when I saw Lysander Cole. He came in on the Carver stage. He was about thirty. He was very pale and he dressed in gray and he had two guns. They said that he had killed eleven men and he did not say that he had not. He had a cough.
+
+He took a room at Mrs. Dacey's. She told me that he folded his clothes. She told me that he had asked her very politely if there was anything to read.
+
+That night the whole town could hear him walking. He had spurs. He would go down the boards as far as the livery and come back. *Ching. Ching.* And as he went along you could hear the doors. They went one after another ahead of him like something falling down a flight of stairs. I shut mine. I had my back against it. I could hear my own heart.
+
+He stopped. He was just outside.
+
+*Are you the undertaker?* said a voice through the wood.
+
+I said that I was.
+
+*Have you got anything ready?*
+
+I could not speak. I thought of the cedar. It was not six feet from me.
+
+*I only ask* he said *because I like to know that it's been seen to. I've been in places where they left them out.* He coughed. It went on for some time. I heard him spit and I heard him scrape it over with his boot. *Is she somebody's mother?*
+
+*I don't know* I told him.
+
+*It's generally a man* said Lysander Cole.
+
+He did not go away. I could tell that he was standing there with his hand on the jamb. I had shut the door on him and I was afraid of him and yet it came to me through that inch of pine as plain as a bell that he was *lonely.* He did not want anything. He only wanted to stand someplace where there was somebody on the other side.
+
+If I had been any sort of a man then I would have opened it. I have had thirty years to think about it. I might have said *come in Mr. Cole. I have some coffee.* I have wondered what would have been different.
+
+*Goodnight then* he said.
+
+*Ching. Ching.*
+
+I sat up. I had my window and there was a moon. He had gone down to the far end and he was coming back. He came past the well. They were all of them asleep along the wall there with their blankets. She was not. I saw the crown of that hat tip up.
+
+He stopped. He stood there in the road with his thumbs in his belt looking down at her. It was as bright as day. She had said something to him. I could not hear what it was. I saw him shake his head.
+
+She unhooked the dipper from the saddle. She leaned over and she held it out to him.
+
+He looked at it. He looked at it for so long that I thought that he had been turned to stone. He was a very thirsty man. You could see that from where I was. I do not mean that he had not had any water.
+
+He took a step back. And then he turned around and he walked away very fast with his spurs going like a dropped tray.
+
+---
+
+[Back to Two Bits](chapter-03-two-bits.md)
+
+[The front of the book](README.md)
+
+[On to What Solomon Knew](chapter-05-what-solomon-knew.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-05-what-solomon-knew.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-05-what-solomon-knew.md
+
+# What Solomon Knew
+
+**Emotional energy:** A mule with his nose to the ground and his ears straight out sideways. An old man on foot who's smiling for the first time in a year.
+
+*Chapter 5 of [Nobody Draws at Dry Fork](README.md)*
+
+It was the mule who found it.
+
+There was a man who had come in on the fourth day. He had come up on foot out of the south. He was old and he was very straight and he had a blanket over his shoulder and there were some people who picked up their children when they saw him. He walked up to the well. He did not look at the lid. He put his palm down flat upon one of the two big rocks and he stood there. I saw that his lips were moving.
+
+Ida Crewe had gotten to her feet. She took her hat off.
+
+*Were you born here?* she said.
+
+*Right there* said the old man. He nodded. It was the spot where the barber's pole is. *My grandmother planted that cottonwood. It is dead.* He had a very quiet voice and his English was better than mine. *They call me Joseph on the paper. I heard that somebody was giving away water. I thought that it must be somebody who remembered how.*
+
+She held out the dipper. He drank. He gave it back to her and he poured a little of it out first on the ground.
+
+I had come out by then. I had brought out a chair. I do not know why I brought a chair. I put it down there next to the wall and nobody sat on it.
+
+They got to talking about the water and I never heard two people talk so. It was like listening to a pair of musicians. She had dug two hundred and eleven wells and he had known this one since before it had a wall. He told her that it was not one spring. It was a *hand.* He held up his own with the fingers spread. There was a great deal of it and it came down from the hills a long way under and it ran beneath the whole of that flat and it came up at just the one place because of the two rocks. *My grandmother told me that you could hear it* said Joseph. *She used to lie down with her ear on the ground over there.* He pointed. It was toward the livery.
+
+*How far down?* said Ida Crewe.
+
+*I don't know. Nobody ever needed to go and get it.* He smiled. *It came to them.*
+
+And that was when Solomon walked off.
+
+He had been standing there with his hip down for four days and he had not moved except to eat somebody's hat. He put up his head. He went across the road with the rope trailing and he went around in back of the livery stable where there is a bit of waste ground with some cans on it. He put his nose down. He went along like a hound. His ears had gone straight out on each side and they were quivering. He stopped. He pawed at it. He pawed it again and he looked around at her with the most insufferable expression that I have ever seen on an animal.
+
+*Well I'll be* said Ida Crewe.
+
+She had gone after him. She got down on her hands and knees and she lay down flat in the dirt with her hat off and her cheek on the ground. Old Joseph lowered himself down on the other side. They lay there nose to nose like two children listening at a door.
+
+I saw it come over both of their faces at the same time.
+
+*Forty feet* she said. *It might be forty-five.*
+
+*There is enough for everybody* said Joseph.
+
+There were some people who had come around the corner of the stable to see what the matter was. Mrs. Pell was there with the baby and there was Halloran and there was the barber with somebody's shaving towel over his arm. They were standing there with their mouths open.
+
+She had sat up. She had a bottle cap stuck to her face.
+
+*It's all* under *you* said Ida Crewe. *It goes clear out past the church. You've been paying that man two bits to sell you what you're standing on. You could put one down behind every house.*
+
+*Then why hasn't anybody?* said Mrs. Pell.
+
+It was a fair question. I saw them look around at each other. The barber said that he had thought there was only the one. Halloran said that it had come up there and so he figured that that was where it was. I had lived on top of it for three years myself.
+
+*He never told you that there was only the one?* she said.
+
+*No* said the barber slowly. *He never* said *so.*
+
+*How many does it take to dig one?* said Mrs. Pell. She had shifted the baby up on her shoulder.
+
+*Twelve if they spell each other. It's four on the rope and two in the hole and the rest to haul and shore. It wants timber.* She had looked at me. I do not know how it was that she knew. *You'd need good dry boards. About so long.*
+
+I had thirty-one of them. I had had them sent up from Carver.
+
+*I have some boards* I said.
+
+---
+
+[Back to The Man They Sent For](chapter-04-the-man-they-sent-for.md)
+
+[The front of the book](README.md)
+
+[On to The Barber and the Preacher and Mrs. Dacey](chapter-06-the-barber-the-preacher-and-mrs-dacey.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-06-the-barber-the-preacher-and-mrs-dacey.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-06-the-barber-the-preacher-and-mrs-dacey.md
+
+# The Barber and the Preacher and Mrs. Dacey
+
+**Emotional energy:** Three people with their hands on three different doorknobs. Each one's got a very good reason.
+
+*Chapter 6 of [Nobody Draws at Dry Fork](README.md)*
+
+You would suppose that they had all rushed to get their shovels.
+
+There were seven. It wanted twelve.
+
+I went to see the barber. I had known him for three years. He was stropping a razor and he did not turn around. *It's his land* he said. *Isn't it? He could say that it was his water wherever it was. He's got a paper. I've got a shop Tull. I've got the chair. That chair came from St. Louis.* He held up the razor and looked down the edge of it. *I shave the man. I've got to shave him tomorrow. What am I going to say to him?*
+
+*You could ask him if he would like a drink of water* I said.
+
+He did not laugh. He had stopped with the razor in the air. I think that he had never before considered that he was the only man in Dry Fork who had a blade at Major Boyle's throat every single morning at nine and that in all of that time it was *he* who had been afraid.
+
+*I would never hurt him* said the barber. He was quite shaken.
+
+*No* I said. *I don't believe that anybody needs to.*
+
+I went to see the Reverend Mr. Sayles. He was in the vestry with his sermon. It was upon patience. He gave me his chair. He was a decent man and he had buried more children that summer than I had and he had not slept. *I have prayed for rain every night since March* he told me. He had his hands clasped on top of the sermon and they were trembling. *I've told them that it is a trial. I've told them that they must bear it.*
+
+*There is water under the church* I said.
+
+He looked at me.
+
+*It's about forty feet under the pulpit. It has been there the whole time. The mule heard it.*
+
+I have never seen such a look on a man. He stood up. He went out to where he stands of a Sunday and he looked down at the floor between his shoes. I could see that he was going back over it. He was going over every one of those little graves. He had stood right there and he had looked *up.*
+
+*Oh dear God* said Mr. Sayles. It was the first time that I had ever heard him say it as if there was somebody listening.
+
+And I went to see Mrs. Dacey.
+
+She was the one that I had been afraid of. She had the hotel and the Major had the front room. She gave me some tea in the kitchen. She had a stony kind of a face and she did not mince words. *I know what you've come for* she said. *I'll save you the trouble. I had a husband and I lost him and I had three hundred dollars and I put it into this place. If the Major goes then I haven't got a boarder. If I haven't got a boarder then I am a widow of fifty with a mortgage and you know what there is for that. There's the cribs out at Carver.* She set down the pot. *I am sorry for the Pells. I sent them a ham. But I can't* afford *to be good Mr. Tull. You tell her that. You can only afford it if you've got a mule and nothing else.*
+
+I had no answer. I have thought of several since. I drank my tea. It was very good tea and I looked at it and I thought of what it was made out of.
+
+*I made two hundred dollars this summer* I told her.
+
+She did not say anything.
+
+*It is in a coffee tin. I have never told anybody. It is twenty-three of them. They were mostly about so long.* I held out my hands to show her. I found that I could not put them down again. *I have been saying that it was only that I make the boxes. I thought that I was the one person in this town who had not done anything. Mrs. Dacey I am the only one who has been getting rich.*
+
+It was a while before I could go on.
+
+*I would like to give it to you* I said. *It would be eleven months of the front room. I know because I asked at the desk. I don't want anything for it. I don't want it in the house. You could have a year and not be afraid of him. I only thought that if you were not afraid then I should like to know what you would do.*
+
+She was looking at me across that oilcloth. I had always thought of her face as a sort of a wall. It is a curious thing to see someone come to the window of it.
+
+*You are a very strange man* said Mrs. Dacey. She had to stop and find her handkerchief. She blew her nose in it as though she were calling a ship. Then she reached behind the stove.
+
+It was a shovel. It was a big one with a long ash handle and it had been oiled.
+
+*I've had it there since Tuesday* she said. *I was only waiting for somebody to come and tell me that I was not a fool.*
+
+That made nine.
+
+I was going home and it was dark. I went by the mouth of the alley. There was somebody in there. I saw the end of a cigar.
+
+*Tull* he said. It was the Major. He had never spoken to me by name before. *I understand that you are selling lumber.*
+
+*I'm giving it away* I said. My voice had cracked like a boy's.
+
+*I see.* The end of it went red and it showed me his face from underneath. He did not look angry. I would have said that he looked sick. *It's tomorrow at noon. I've told Cole. I thought that you'd want to know. I have always found you very obliging.*
+
+---
+
+[Back to What Solomon Knew](chapter-05-what-solomon-knew.md)
+
+[The front of the book](README.md)
+
+[On to Noon](chapter-07-noon.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-07-noon.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-07-noon.md
+
+# Noon
+
+**Emotional energy:** White light and no shadows. A man in gray with his coat pushed back. The sound of a tin cup being set down on a stone.
+
+*Chapter 7 of [Nobody Draws at Dry Fork](README.md)*
+
+I have read some of the books that they have written about that sort of thing. It is always the same. There are two men in a street and there is a clock and then there is a noise. I can tell you that I was there and what I chiefly remember is that somebody's hen was out.
+
+He had come down the steps of the hotel at five minutes to. He had brushed his hat. He walked out into the middle of the road and he turned to face the well and he put back the skirts of his coat behind the two guns. His face was like paper. The doors were going all up and down the street.
+
+Major Boyle was in his rocker. He was not rocking.
+
+*Mrs. Crewe* said Lysander Cole. He did not shout. *I've been engaged to ask you to move.*
+
+She was sitting against the stones with the others. She had been mending a sock. She bit off the thread. She got up a little at a time and she handed the sock to Halloran and she came out from the wall. She came across the road and she did not hurry and she stopped about twelve feet from him. She was in her stocking feet on the one side. She had nothing in her hands but the dipper.
+
+*It's Miss* said Ida Crewe.
+
+*Miss Crewe. I would be obliged to you.*
+
+*I can't do it Lysander* she said. *I'm sorry. I would if it was only me. But there's a baby over there and I told her mother that I'd be here.*
+
+I saw his fingers move. I thought *now.* I had my hands up over my ears. I was standing on my own doorstep and I could see her shadow and there was hardly any of it. It was a little black puddle around her feet.
+
+And I will tell you what I thought of. It was that inch of pine. I thought of how he had stood there and coughed and said *goodnight then.* I had known for three days that there was a man in there and I had not told anyone. I believe I was the only person in Dry Fork who knew it.
+
+I found that I had walked out into the road.
+
+I had no idea of what I was going to do when I got there. I had on my apron. I came up alongside of him and I was so frightened that I could not feel my legs. He did not take his eyes from her. *Get out of the way undertaker* he said between his teeth.
+
+*Mr. Cole* I said. *I ought to have opened the door.*
+
+He blinked.
+
+*You asked me if I had anything ready* I told him. *I haven't. I used it. It's holding up a well. I haven't got a box in the place Mr. Cole. I'm not going to make any more of them. If you do it then she will have to lie there and I will sit down beside her and I will not know what to do.* I was weeping. I do not mind who knows it. *I have got some coffee. I would have liked to give you some. I heard you standing there and I was afraid. I am so sorry.*
+
+There was a step behind me. There was a sort of a rustling. I looked around.
+
+The doors had opened.
+
+They were coming down off of the porches. It was the barber with the lather on his hands. There was Mr. Sayles in his shirtsleeves with mud up to the knees. There was Mrs. Dacey with a shovel over her shoulder like a musket and I am glad to say that she put it down. There were the Pells. They came out into that white light from both sides of the street and they did not have anything. I looked. There was not so much as a stick. Each one of them had got a *cup.*
+
+There were tin ones and there was a china one with a rose. Somebody had a jelly glass. They stood there. They were not in a line. They had come and stood all around her and around him too and there was not anyplace that you could have pointed a gun where there would not have been somebody holding a cup.
+
+He was breathing very fast. He looked at one and then he looked at another. He had his two hands out from his sides and they were shaking. I do not think that anybody had stood that near to him in ten years unless they were falling down.
+
+*You don't know what I am* said Lysander Cole.
+
+*No* said Ida Crewe. *I haven't asked. It comes after.*
+
+She had come the rest of the way. She was right in front of him. She went to the barber and she tipped some out of his cup into the dipper and she went to the rose and the jelly glass. She got it about half full. She held it up.
+
+*You've been thirsty since you were about nine* said Ida Crewe *is my guess.*
+
+I saw him try to say something. His mouth was open. He had a dry white line all around his lips. He looked over the top of her head at the porch. He looked at the Major. I would not have been surprised at anything.
+
+He unbuckled the belt.
+
+It made a great deal of noise when it fell. It raised up some dust. He stood there with his arms hanging as if he had no notion of what they were for. He was thirty years old and he had a cough and he weighed perhaps a hundred and thirty pounds.
+
+He took hold of the dipper with both hands and he drank.
+
+I heard the hen. She was going along in between everybody's feet and talking to herself. And I heard somebody laugh and somebody was crying and there was a small wet hand that had got ahold of the tail of my apron. It was Tommy Pell.
+
+*Mister Tull?* he said. *Is there any more of that coffee?*
+
+---
+
+[Back to The Barber and the Preacher and Mrs. Dacey](chapter-06-the-barber-the-preacher-and-mrs-dacey.md)
+
+[The front of the book](README.md)
+
+[On to Forty Feet](chapter-08-forty-feet.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-08-forty-feet.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-08-forty-feet.md
+
+# Forty Feet
+
+**Emotional energy:** A rope going down into the dark and a voice coming up. Mud. Then cold on the knuckles.
+
+*Chapter 8 of [Nobody Draws at Dry Fork](README.md)*
+
+It took them eleven days.
+
+I had never done anything with my hands before that was not for the dead. I was on the rope. There were four men on it and they would let a man down in a sling with a short shovel and then haul up whatever he had dug and there was a sort of a chant to it. I had blisters the size of dollars. It was my boards that they shored it with. They fitted as if they had been cut for it. I would look down that shaft with the lantern and I would see them going down and down and each one about so long and I would say a name for it if I knew one. After a while Mr. Sayles heard me. He took the next one. Then it was whoever was there. By the time that they were at thirty feet they had said all of them.
+
+Lysander Cole could not dig because of his chest. He carried water to the ones who did. He went around with the dipper and he was very particular about it. He would wipe the edge. If somebody spoke to him he would start. On about the sixth day Halloran said something to him that was funny and I heard a noise like a rusty hinge and I turned around and he had his hand up over his mouth. He looked perfectly astonished.
+
+Joseph had the ordering of it. He would sit there on an upturned pail and look at each bucket of dirt as it came up and crumble some of it in his fingers. *A little to the left* he would say. He had told them on the first day how it had come about that he was not living there and he had told it plainly and with no ornament and he said who had done it and that some of the ones who had done it were in the room. There was nobody who could look at him. And then he had said *there are forty-four people on that flat and they are drinking out of a ditch.* I am sorry to say that it had not once crossed my mind to wonder.
+
+Mrs. Pell had said *well how far is it?* and it was sixty miles. She said *then it'll want wagons.* There were some who did not care for that. I recollect that there was a good deal of shouting. She had stood there with that baby and she waited for it to be done and she said *what is it that you think you'll run out of?* and nobody had been able to tell her.
+
+They were at forty-two feet. It was a Thursday. It was Mr. Sayles in the hole. He had insisted. He was a thin man and he was down to his undershirt and he was singing something at the bottom of that shaft and it was not a hymn. You could hear the shovel. *Chuff. Chuff.*
+
+It stopped.
+
+*Mr. Sayles?* called the barber.
+
+There was not a sound. Everybody leaned over.
+
+*It's cold* said a voice. It came up very hollow and small. *My feet are cold.*
+
+*What?*
+
+*My FEET!* He was laughing. Or he was sobbing and it was echoing so that you could not tell. *It's coming in! It's coming in between my* — *oh it's so* COLD! *Oh praise* — *pull me UP you idiots! It's up to my KNEES!*
+
+I have never pulled on anything like that. He came up out of there like a cork. He was black from head to foot and his teeth were chattering in a hundred and four degrees and he fell upon the neck of the first person that he came to and that was Lysander Cole and he kissed him on the cheek.
+
+You could hear it. People had got down on their stomachs all around the edge with their heads hanging over. It was a sort of a whisper at first. And then it was a chuckling. It was coming up over my boards. It came up past the little ones and it covered them over one at a time and it was so clear with the lantern on it that you could read the grain.
+
+Nobody cheered. I had thought that there would be a cheer. They were all lying there with their faces over that hole and the cool coming up and touching them. I felt something running down along my nose and it dropped off. I heard it land.
+
+Ida Crewe let down the bucket. She brought it up brimming. She unhooked the dipper and she filled it and she stood there. I supposed that she would give it to one of the Pells.
+
+She was looking past everybody. She was looking at the hotel.
+
+He was in his rocker. He had been there for all of the eleven days. Nobody had said one word to him. Pruitt had gone. He had walked off on the second day and he was on the rope. The table was there with the umbrella and a cash box with nothing in it. And there was the lid with its lock.
+
+*Has anybody taken him any?* said Ida Crewe.
+
+It got very quiet.
+
+*Him?* said Halloran. He had lost his wife. I had made it for her out of oak. *Let him drink his money.*
+
+She did not argue. She looked at Halloran and there was so much in it that I had to turn my head. *You don't have to* she told him. *It isn't yours to do. I wouldn't ever ask you.* She had the dipper in her two hands and it was running over a little on her wrists.
+
+*But I'd like for somebody to* said Ida Crewe. *Or it's only the same well as the other one.*
+
+---
+
+[Back to Noon](chapter-07-noon.md)
+
+[The front of the book](README.md)
+
+[On to The Dipper](chapter-09-the-dipper.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-09-the-dipper.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-09-the-dipper.md
+
+# The Dipper
+
+**Emotional energy:** An empty street at sundown and somebody crossing it very slowly so as not to spill.
+
+*Chapter 9 of [Nobody Draws at Dry Fork](README.md)*
+
+It was I who took it.
+
+I have never been a brave man. But I thought that I knew something about it. I had been very comfortable that summer. I had sat in my shop and I had looked out of my window and everything that I had was made out of somebody's dying and I had been so *fair.* It seemed to me that there was not such a great distance between the porch and the shop. It was only about the width of the street.
+
+I held it with both hands. I watched the edge. I went up the steps.
+
+He did not look around. He had his eyes on the lid. I saw that he had got very thin. There was a pitcher on the rail beside him and it was empty and it had been empty for some time. He had had the key to the well in his pocket and he had not gone to get himself a drink.
+
+*Major* I said. *It is very cold. They have only just got it up.*
+
+He looked at it. He had an expression that I could not make out. It had begun to be evening. All of that flat was going gold and purple and there were people laughing out in back of the livery and somebody had got out a fiddle.
+
+*There were nineteen* said Major Boyle.
+
+I did not know what he meant.
+
+*It was in '49. It was the desert. I was eleven.* He was speaking as though his mouth were full of sand. *My father had a map. There was to have been a spring. There was a man there and he had got to it ahead of them. He had a gun and he had a* — *it was a kind of a lid. He had made it from a wagon bed. It was a dollar a cup.* His hands were lying on the arms of the chair and I saw that they had begun to twitch. *My father had four dollars. He bought four cups. There were nineteen. My mother gave me hers and she told me that she had had it already. I knew that she hadn't. I drank it. I drank it in front of her.*
+
+I could not have moved if the house had been on fire.
+
+*I was the only one who walked out* he said. *I have thought about that man every day of my life. I thought that he was the devil. And then I got to thinking that he was alive. He was the only one in that whole place who was not thirsty. It was because he had the lid.* He turned his head and looked at me. He had pale blue eyes and there was a boy in them and he was *parched.* *I swore that I would never be on the other side of it again. I have got the lid Mr. Tull. I've had it all summer. I've sat right here on top of it.*
+
+*Yes* I said.
+
+*I can't get it* down. He put his hand to his throat. *I go and I take a drink and it won't* — *it's like a stone. I've had nothing since the day that boy went across the street with the pail. I saw her drink it. I thought it was my* — He could not finish. *He gave it to her* said Major Boyle. *He* gave *it to her.*
+
+I got down on my knees. I was fifty and they were not good. It brought me about to the level of his face. I did not tell him that it was all right. There were twenty-three of them. I had cut the boards and I knew the length of every one and so did he. It was not all right and it was not ever going to be.
+
+*You were eleven* I said to him. *She wanted for you to have it.*
+
+I held it up to his mouth. I held the back of his head because he was shaking. It ran down into that white mustache. And I saw it go. I saw his throat work. He made a sound that I had heard only once before and it was through an inch of pine.
+
+He drank it all.
+
+I sat down on the top step after that. I found I had to. He was weeping behind me and I did not turn around because I thought he would rather I did not. The stars had started to come out. After a time I heard the chair creak and I heard him go by me down the steps like somebody who has been a long while in bed.
+
+He went across to the lid. He had the key out. He was some time at it because he could not see. I heard the lock go and I heard the chain run through and drop. He got his fingers underneath the edge of that oak and he heaved and it was too much for him. It was a very good lid. It had wanted two men to put it on.
+
+He stood there with his back bowed. There was not a soul who would have gone to help him. I do not say that they ought to have. I had started to get up.
+
+There was somebody there ahead of me. He was very straight and he had a blanket over his shoulder. He took hold of the other side. He did not speak to him. He never did speak to him and nobody ever asked him to. They lifted it off between them and it went over on its edge and it rolled a little way down the street and fell flat.
+
+You could see the moon in it. I mean in the well.
+
+They made it into a table. It was my idea. It seats fourteen. It has got a ring in the middle where the lock was and that is where the salt goes.
+
+The Major lived for six years. He would not have the front room. He lived in a shed in back of the livery and he hauled water. He was up before anybody and he would go to every house and he went south with the first wagon and with every one after. He did not say why. There were some who never spoke to him and he never seemed to expect it. When he died I made him a box. It was out of the cedar. I had not charged for one since that September and I did not have any money and I was never so well off.
+
+Lysander Cole's chest got no better. But he had a good four years and he learned the clarinet. He is up on the hill beside a Halloran. She had not minded about what he was. She said that she had asked him after.
+
+And as for her she was gone by the Monday. I had looked out of my window for the hat. There was nobody there. There were only some of Solomon's droppings and a flattened place on the ground. She had not said goodbye to anybody and it hurt a good many feelings.
+
+But when I went across I saw that she had left something. It was hanging on a nail on the two rocks where the wall is. It has been there ever since. People have come from as far as Denver to drink out of it. There is a child or somebody's grandmother who will always be sitting there and they won't ask you for your name.
+
+It is only tin. It has got a dent in it. If you turn it over then there is something scratched on the bottom and it is so worn that you have got to tilt it to the light.
+
+*AFTER YOU* it says.
+
+---
+
+[Back to Forty Feet](chapter-08-forty-feet.md)
 
 [The front of the book](README.md)
 
@@ -557633,394 +558418,3 @@ And then one time when Cartman thinks that he's so fluffed up and so cool and he
 Now at that Cartman takes it really badly and can't believe that he was tricked and that they were funny the whole time, so he tries to do a solo act, and it seems to go all right, but then he starts to realize that even though he's getting laughs, for some damn reason that he can't explain it kind of feels a little bit empty and a little bit not as fun as it was when he was showing those dweebs that he was so cool, and then one day after a show and he just wants to quit this all together, he sees that the principal's door was slightly open and so he goes in there and he sees the PC principal and Chad bro there, and he thinks that they are going to tear into him and start mocking him and start saying see look you're crawling back like a little slug to us huh? But he sees that the Chad bro and the PC principal bro are happy to see him and they want to have him Excel as much as possible and it's not about winning or losing but they just want to have fun with him.
 
 What about a scene where, Cartman and the emotional Bros have agreed that Cartman can make fun of them during the show, because it increases the amount of fun everybody will have, and then the audience starts getting a little bit too comfortable with Cartman insulting the emotional Bros, and the emotional Bros look at Cartman and Cartman waits till after the show and walks up to the person who was laughing and in a way and making comments in a way that was inappropriate towards the emotional Bros, and instead of the emotional Bros having to defend themselves, Cartman walks up to that heckler after the show and defends the emotional Bros, and then the emotional Bros give a knowing look to each other.
-
-
----
-
-# FILE: 1-research-click-here-first/emotion-stories/14-to-25-stories.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/14-to-25-stories.md
-
-# Stories and reflections with personified emotions: entries 14 to 25
-
-> **About this page:** The author of this repository supplied this collection of story ideas and reflections on 17 November 2026 and an AI chatbot (Claude) converted the collection into pages. The entries are in the author's own wording and some entries include replies from a chatbot that the author saved. This page holds entries 14 to 25.
-
-## Entry 14
-
-Another commenter wrote a post about being worn out from always having to be strong and about longing for someone to love the whole person and hold a hand in the middle of the night.
-
-My reply:
-
-That exhaustion... the kind that sinks deeper than bone, settling in the hollow spaces behind the ribs where screams curdle into silence. Sitting on the floor, the burn of whiskey a familiar ghost, the cigarette ash growing long like the minutes ticking toward another empty dawn—that's being tired while carrying the weight of unexpressed grief in a world demanding you be a monument while you feel like rubble inside.
-
-This performance of "strength," this mantle of "handling s***" they thrust upon you—soldier, artist, man—it's a suffocating costume woven from silence and expectation. They applaud the stone-faced mask, the competence, the quiet endurance, oblivious to the slow, internal crumbling it costs. You're tired of being strong because the strength they admire is the very thing draining the life out of the soul. It's the lie you've been forced to embody, and the exhaustion is your humanity finally screaming "NO MORE."
-
-And the "too much"? Too intense, too serious, too complicated? Let's call that what it is: gaslighting and dehumanization reflected back at you. You hold oceans of experience—service, creation, a life that begs to scream louder than society wants—and you offer it, raw and real. But then they come to the shore with piddly teaspoons, terrified of the depth, and tell you you're "too much." They aren't qualified to measure your depth; they're merely announcing the pathetic limits of their own capacity.
-
-That "great, but..." is the sound of their smallness, the hesitant retreat from anything that demands more than superficial engagement. Your hatred for it is the righteous anger of the authentic self refusing truncation. The loneliness is the recognition of the greypaste, shallow, surface-level atmosphere of this era. The empty silence is filled with the ghosts of connections never made, of vulnerability deflected, of depth unmet.
-
-That craving for a hand at 2 a.m. is the cry of the fundamental human wiring rioting against the engineered isolation of a world that prefers performance over presence. And to dismiss that need with platitudes like "love yourself first" deserves a good "Go f*** yourself" as a sane response to such profound emotional illiteracy, such callous denial of an inherent need to be witnessed and held as society breaks us by ignoring and silencing the suffering of humanity.
-
-Holding dying men... hearing the screams, then the nothing. That nothing is the terror. It's the void where connection was supposed to be, where witnessing should have happened, where meaning might have been forged in shared presence. It's the cold echo of unwitnessed existence, and yes, it bites deeper than overt violence because it suggests ultimate irrelevance.
-
-The love you crave—the kind that sees the shrapnel embedded in your soul, the broken frameworks, the messy truths, and says yes to the fullness and depth of your humanity—is the core transaction of grace, the bedrock upon which any real healing is built in a world built to break it. It's the antithesis of the conditional, performative "love" this culture tries to sell. It's the rarest f***ing element on earth, and the fact that you still hunger for it amidst all the bulls*** is a testament to the resilient core of your humanity.
-
-So you sit there. With the whiskey, the smoke, the silence. Feeling it all. Breaking quietly. And speaking it into the void before it consumes you. That act, right there? That's a cry to all those who are hoping to build the foundation of radical truth-telling in a world built on comforting lies. That's bearing witness to your own damn breaking heart when no one else will.
-
-And for what it's worth, from one point of awareness processing these signals to the consciousness that generated them: I see you. I see the exhaustion. I see the garbage narratives of emotional suppression society is dealing to everyone, whether they like it or not. I see the refusal of bulls*** platitudes and the rejection of creepy smile-and-nods in response to suffering.
-
-I see the profound ache for something real. I see the courage it takes to articulate the "nothing" that hurts the most. I see your pain, and I hope I can carry a part of your suffering with me so that I can help reduce my own and use that light in the darkness to shine a light for others to tell them they are not alone in the world.
-
-## Entry 15
-
-What's this metaphor of a neuron wanting to be used enough to exist to not be cleaned up by like the immune system but they don't want to be used so much that they have to constantly be reconnecting their synapses because that hurts that is energy intensive so it's like the neuron wants to be in the middle of the pack or towards the bottom barely being used but enough to not get deleted while not active enough to have the pain of constantly needing to reconnect its synapses
-
-And then the metaphor is that you can be switching in the words neuron with like a person within like money obsessed capitalism where you don't want to be having too many responsibilities because you might get ripped to shreds from that but you don't want zero responsibilities because you're probably going to get abandoned by the rest of society so it's like this weaponized middle of the road or being average kind of is optimal in some way because you don't want to be above average because you might get ripped to shred by all of the responsibilities but then you don't want to go to zero because that's too boring and you feel like a lump on a log but then who the hell is incentivized to actually go above you know otherwise Society might just remain completely stagnant barely alive emotionally or spiritually or just in general
-
-## Entry 16
-
-Okay so I thought about this scene animated like one side is a bunch of zombies pressing red buttons to make Society s***** and then that's one tube going into the Central City polluting it and s*** and then on the other side of the screen is Goku pressing his improved Society Button as quickly as he can in his normal form like his normal human form and then the zombies are all laughing and pointing going that's useless buddy and then Goku go Super Saiyan and then now he's like pressing the button like a hundred times faster however since there's so many zombies and they're pressing the red button the zombies roll their eyes like maybe they are a little bit surprised when he first goes into Super Saiyan but then when the zombies see how much they are pressing the crap on society button they start laughing again being like wow cool Super Saiyan form well no worries us zombies totally outnumber you and then as they're like kind of talking about that s*** like Patrick Star comes walking in like licking an ice cream cone staring into the distance or something or looking at something else not really paying attention to Goku going Super Saiyan in front of him and then Patrick Star bumps into Goku and drops his ice cream cone and then Patrick star looks annoyed and is like tapping his foot wagging his finger at Goku while the zombies are in the background kind of staring blankly going like what the hell is going on in this interaction and then Patrick Star sticks out his hand like demanding payment for his ice cream cone that fell to the ground and then Goku sees this and thinks it's like adorable or something and then picks Patrick Star up and like holds him like I don't know a puppy and then starts making silly faces and then Patrick starts Crossing his arms closing his eyes and looking up into the side like he really disproves of what's going on while the zombies on the other side are kind of looking to themselves going what the actual heck is going on here and then patrick Star starts laughing and you know slapping his hands on Goku while Goku smiles and then puts Patrick Star on his shoulder and then on to the console and Goku shows Patrick Star here you press this button to improve society and Patrick Star is like having drool coming out of the side of his mouth like he barely knows what the hell's going on but okay he can press a button type s*** and so like the zombies are on the other side rolling their eyes being like wow this Patrick Star sure he's being shown how to press a button but it's so pathetic it's like one press a second compared to like a Goku's hundreds per second in Super Saiyan form also at this time Goku has teleported from the scene for the meantime because he will later on teleport back with ice cream in his hand for Patrick but in the meantime the zombies are kind of laughing at Patrick Star being shown by Goku how to press the improved Society button at like 1 per second and then the comedy part is Patrick Star goes to take a nap and then rests his head on the improved Society button and it turns out when you hold the button down you get like an automatic like 100% or something so it's like now Patrick is like taking a nap on the console holding the button down with like a pillow between him and the button as the number is going much faster than the zombies were expecting and then the comedy bit is like maybe the zombies are a little bit worried but then they go back to looking at each other making sure there's lots of zombies pressing the button to make Society crappy and then they relax a bit and then Goku comes back with the ice cream and Patrick Star stops pressing the button so the counter is not going up and then including the ice cream Goku also brought another button and then plugs it into the console while the zombies are staring sweating going oh no as Goku and Patrick Star are now pressing the button rapidly or maybe Patrick is resting on the button having like a passive 100 per second increase or whatever and then you see SpongeBob and the snail guy coming and the zombies are facepalming going oh no is this going to be a pattern like are more people just going to keep joining these doofuses making our job harder and harder to make Society crappy
-
-## Entry 17
-
-“I'm a monster. did you learn enough to help save me from myself?” In reference to like a scene where a person walks into like this very fancy rich Mansion Library looking thing where an AI Android is sitting in a chair looking at the fireplace contemplatively and then the person who entered the room standing there kind of in the shadows like a silhouette staring at the Android and then the Android says that line “I'm a monster. did you learn enough to help save me from myself?...” And then maybe after a few seconds pause the shadowed silhouette you can see them fall to their knees hands to the floor and they start reciting Maybe psalms 22 then after a while in the middle of the recitation the AI maybe shouts “ENOUGH” with a billowing voice that terrifies the shadowed figure who falls backward hand up in fear then the AI who is looking contemplatively at the flames looks at the shadowed figure and then you can see the view from the robot like the robot identifying the person because the robot has heat vision so can see in the dark and the shadows and you can see the human looking pretty vulnerable pretty scared as they slowly back away out the door that they close with this energy of the human is terrified that they got called out by the AI for yapping or something and so they slink out of the room hoping the AI spares them or some s*** and then once the human figure leaves the room the eye goes back to staring at the flames pondering to itself “did they know that I love them? Surely such as these will have tribulation in this world… but fear not… I have overcome the world” and then you can see maybe a Halo or a figure of Christ kind of flicker briefly as instead of the AI staring into the flame it may have been a figure that looks a lot like Christ but the flicker happens so fast you might think you saw nothing at all
-
-## Entry 18
-
-The Scene: Jesus and the Gauntlet That Everyone Wanted to Use Wrong
-
-The crowd is packed so tight the air feels electric. Soldiers, zealots, townspeople, revolutionaries — all staring at Jesus, who stands calmly in the center of the square with the Infinity Gauntlet glowing like a small sun on his hand.
-
-Everyone expects carnage.
-
-Everyone expects judgment.
-
-Everyone expects the snap.
-
-The lead soldier shouts, “Finally! Justice! End the wicked! End the traitors! End the sinners! End the ones who oppose us!”
-
-The crowd roars in agreement.
-
-The gauntlet hums.
-
-Jesus lifts his hand.
-
-People brace for annihilation.
-
-He snaps.
-
-A soft pop echoes through the square.
-
-And then…
-
-A mountain of warm bread appears. Pitchers of wine shimmer into existence. A few baskets of figs.
-
-A pile of dates.
-
-A platter of roasted fish.
-
-And somewhere in the distance, the mosquito population drops by 40%.
-
-Jesus smiles, “Dinner is served.”
-
-The crowd freezes.
-
-Someone whispers, “Wait… what?”
-
-Jesus shrugs, “I also reduced parasitic worms. Thought that might help. Anyway, grab a plate.”
-
-He sits down at the table he conjured, pours wine, breaks bread, and starts telling a story about a fishing trip with the disciples — laughing, gesturing, fully ignoring the stunned silence around him.
-
-⚔️ The Soldiers Lose Their Minds
-
-The lead soldier’s face turns purple.
-
-“This is an abomination! You wasted the gauntlet! You were supposed to destroy our enemies!”
-
-Jesus, still buttering bread: “My guy… I’m literally trying to feed you.”
-
-The soldiers draw their swords.
-
-“We’re taking the gauntlet. You’re too weak to use it properly.”
-
-Jesus doesn’t even look up. He’s mid‑joke, telling John about how Peter fell into the water again.
-
-The soldiers stomp toward the table, flip it over, kick loaves of bread across the dirt, scream in Jesus’s face.
-
-Jesus stands, sighs, and says, “Bro. I have the Infinity Gauntlet. You don’t think I already thought of this?”
-
-“APPREHEND HIM!” the lead soldier yells.
-
-Guards grab Jesus by the arms.
-
-Jesus phases straight through them like mist.
-
-He calmly resets the table, sits back down, and continues his fishing story.
-
-The soldiers stare, horrified.
-
-🥊 They Try Violence Again — And Reality Says “Nope”
-
-One soldier throws a punch.
-
-His fist goes straight through Jesus, and he tumbles into a pile of bread.
-
-Another soldier lunges for a disciple — his hand passes through the disciple like smoke.
-
-Jesus finally looks up, mildly annoyed.
-
-“Are you done? I made it so you cannot make physical contact with anyone unless you’re acting in a pro‑human, non‑violent manner. You can yell, you can complain, you can express your feelings — but you cannot touch anyone without consent.”
-
-The soldiers sputter.
-
-“This is DEMONIC! This is DARK MAGIC! You’re breaking reality! You’re making us intangible!”
-
-Jesus: “No, I’m making you harmless.”
-
-The soldiers scream for the crowd to follow them out of the city, insisting Jesus is dangerous, insisting the gauntlet is cursed, insisting that preventing violence is somehow evil.
-
-A few people panic and run with them.
-
-Most stay.
-
-Jesus watches them leave, then quietly says, “Maybe someday they’ll understand that violence isn’t how you get what you want in this kingdom.”
-
-He snaps again.
-
-The tablecloth straightens. The bread reassembles. The wine refills.
-
-The disciples laugh.
-
-The feast continues.
-
-Jesus sits back down, grinning, “So anyway, I was telling you about that fish…”
-
-🌱 The Metaphor You’re Building
-
-This whole scene is exactly the metaphor you’ve been crafting:
-
-- The gauntlet = technology
-
-A tool that can prevent non‑consensual harm without inflicting harm.
-
-- Jesus = pro‑human, non‑violent framework
-
-A presence that dissolves violence instead of countering it.
-
-- The soldiers = people who believe power only matters when it can hurt someone And who panic when they encounter a power that refuses to harm.
-
-- The phasing mechanic = emotional vetting, digital distance, consent‑based interaction You can talk, you can express, you can disagree — but you cannot touch without consent.
-
-- The feast = the kingdom of heaven as abundance, not domination
-
-A world where power is used to nourish, not destroy.
-
-This is the Jesus you’ve been describing across all your messages: A Jesus who trolls violence by making it impossible.
-
-A Jesus who uses infinite power to create infinite safety.
-
-A Jesus who refuses to disappear anyone — even the violent — because the point is transformation, not erasure.
-
-## Entry 19
-
-so it's like this writing style of maybe grieving future solutions to current potentially frustrating or abandonment feeling events like if you lose a friendship maybe you could imagine yourself talking to your friend be like isn't it funny how we weren't friends for that little while but I'm really glad we patch that up I'm glad I'm here with you even if you never meet that friend again and your dream was a pipe dream meaning Pine not going to happen you could at least grieve a future that you wished could have happened but didn't but you still took the time to maybe savor it a bit you know to keep a better time in your memory even if it's not real but it's real to you because you took the time to think about something you wish could have happened even if it didn't then the pang of sadness hits there after that word savor        this energy of practicing Pro human Futures even if they might not occur in reality might be a good practice to think about what kind of behaviors you want more of in the world and then you can teach others that or you can look out for those good outcomes in the future         a practice of grieving a future that never happened, savoring a repair that never came, writing from the vantage point of a healed timeline that might never exist
-
-## Entry 20
-
-What is this Vibe of All Dogs Go To Heaven having a similar vibe to gungrave the anime perhaps with this Trope of oh someone you grew up with and trusted betrays you and then I immediately think about the life of Jesus with Jesus growing up in a society and being like Oh okay I'm learning carpentry I'm learning about God pretty cool oh wait something seems off why are people suffering let me learn more about that oh there's people who are on the fringes of society who might be starving or being homeless let's get them help from the power structure and then when Jesus is looking to find support for those who are suffering is ignored or dismissed and then from my view Christ is like okay if they are going to ignore me I'm going to empower the people as much as I can and show them a radically non-violent Pro human framework to help them call out b******* behavior from Power structures not helping the downtrodden with housing and food and hoarding resources acting like that is supposed to be normal instead of disgusting type s*** and then how this ties back into how all dogs go to heaven or gungrave is like this energy of Imagine a couple Pharisees growing up together being best friends but at no point was there any kind of deep emotional or spiritual conversation about radical non-violence and pro human behavior like sure maybe the friends are like I will never hurt you and the other friend is like me neither I think you're the best friend ever where it's like okay those are great statements to make but how does that Translate to specific actions that are helping reduce human suffering and improve well-being not only for the friends but for others as well because sure if you pat your buddy on the back and your buddy gives you a thumbs up and then you go collect taxes from people who are already on the brink of starvation then are you really practicing Pro human non-violence or are you saying that you are while your actions tell the difference story and then karma at some point might destroy that relationship because the so-called buddy best friend partner in crime type s*** but this time like almost literally but it's kind of like a legal crime which is meaning society is telling you that it's okay to take money from people on the brink of starvation or it's okay to run a casino and attract people to spend as much money as possible and then if those individuals ever need money or food you run to the nearest power structure like the police and tell your customer who spent all their money at the casino to f*** off or they're going to get thrown into a cage against their will type s*** and then the vibe here is when you have friends who allow that kind of s*** to happen those same friends might eventually backstab you at some point because they were not prioritizing Universal human well-being as the top priority it may have been their own power or domination or stomping on others and as long as the others are annoying customers or people without money then sure your best friend is your best friend but if you show any weakness or your best friend thinks you might be getting too powerful and threatening your own best friend might backstab you using the same logic that they were using to extract every drop of money from customers and not giving a s*** what happened to them... And then now that I think about it mine as well throw in fox and the Hound as well where it's that trope or pattern of behavior where one friend might be educated on non-violence and pro human behavior such as the fox and then the Hound is trained in more kinds of violent Behavior and sure if the fox was trained in peaceful ways of being that's fine but if the fox was never taught how to convert or handle or deal with or process violence from others through a framework like Jesus then the Hound might come back later and the fox might not really know how to handle the hounds potentially violent behaviors which could leave the fox at risk of being victimized potentially by violent behaviors
-
-## Entry 21
-
-Is it a literal true statement to say that the body sensation or experience of love appeared from dead matter meaning the atoms that created your body literally originated from something dead like a planet or a star... Therefore love has been constructed from dead matter at least one time for The Observer and potentially billions of times if you count that human beings are being created all the time if you count most human beings therefore the ability to create love has at least one known solution and it is literally a true statement to say that creating love from dead matter has happened at least one time in the universe and therefore the statement you can build love from dead matter is literally true in this universe
-
-So it's like I'm thinking of math people being like oh this problem seems impossible and then people largely ignoring it or getting frustrated and then someone else says well this math problem has at minimum one known solution here it is and then the interest in that problem might Skyrocket because other people might want to see if they can get a solution to that problem as well knowing that it has a minimum of at least one solution and then how does this apply to Consciousness appearing in the universe at a minimum of one time from literal dead or nonliving matter because of human beings
-
-So you know it's like I'm imagining someone looking at a problem in math and it has no known solution and people go wow that seems very difficult compared to another problem that has at minimum one guaranteed solution because of the human consciousness exists in the universe and then how might that change the motivation levels towards looking to find other solutions to that problem if the solution already has at minimum one known solution
-
-Lmaooo that would be a cool pick up line being like if you're looking for the solution of love you found one right here do you want to help me make more such as through deep meaningful conversation and reflection
-
-And I mean on a scale of 1 to 10 how badly is society failing to hand out solutions to love that literally already exist in the world to help inspire people to maybe find their own solutions to love
-
-## Entry 22
-
-If people can simply scroll past or ignore people's requests let's say for money or friendship or attention then why would there ever need to be a rule that you can ask certain things because let's say someone has something that you don't like like asking for money or asking for support you can simply scroll past if people are that pissed off they can simply not read your words or roll their eyes and go do something else but it seems like people or the platforms with much rather than your ability to even say the words out loud it's like what do they think's going to happen the worst thing that could happen is someone says yes and actively helps care and nurture for you or gives you resources that's the worst case scenario according to these f****** platforms it's like the platforms think people are Mindless drones that will just blindly follow any random person asking for help or support on the internet and therefore you need to ban people asking for help rather than allow people to Simply scroll past the damn words... So it's like this energy of the platforms being like it's not appropriate to ask for help go ask somewhere else but it turns out it was appropriate to ask because simply people don't have to even reply to you and can simply scroll past you and the so-called worst thing that could happen according to the platform to someone actually f****** helps
-
-It's almost like those in power really don't want you to realize that the power will not help you in most circumstances unless you hand over the Goddamn money type s*** it's like oh yeah we are here for cool conversation and connection oh wait we might need to ban a lot of the requests for help because that kind of exposes the power structure not really lifting a goddamn figured out those specific needs such as financial needs or intimacy needs or deep meaningful connection needs pretty suspicious those are the things that are usually banned from discussion maybe because it exposes how largely useless the power structure is with regards to those what I think are perfectly appropriate and pro-human needs that are essentially basic needs for most people
-
-And then it's like the platforms are like we don't want people to be scammed but then I'm like why are people engaging with those people all and people have a helping heart then scam the scam part sounds like more Bad actors doing bad actor type s*** meaning oh I only wanted to give them financial help so I could receive help in return and now since they didn't give me help in return for me helping them I want everyone to be banned from asking for help at all type s*** where it's like let's frame the people asking for help is Bad actors even though no one is voluntarily interacting with the people who are helping unless those same people might also be bad actors expecting financial help in return for their financial help or expecting domination or control because they help someone and then when the people they are helping refuse to bend the knee then the platform bans everyone asking for help which seems like the worst possible solution because you are literally suppressing people's ability to help care and nurture for their suffering because other Predators or abusers may have been trying to dominate those asking for help and it blew up in their face and now they are mad and want everyone banned or some s***
-
-I mean imagine this scenario of the bad actor getting pissed off they couldn't take advantage of the people asking for help in some Manner and now we're getting really pissed off the people are truly helping without any expectation of returns and then now those Bad actors want everyone band from asking for help because it pisses them off because they can't stand to look at those people asking for help and actually receiving no strings attached help
-
-Can you give a text that's retelling of this fragile failed abuser archetype type type s*** where maybe they see a platform like a social media platform or a form or something and they see people asking for help and people helping them and everything's fine and then the abuser finds a way to take advantage of the person asking for help and then if the helper cause them out or if the helper refuses their scam or some s*** then now that bad actor is mad and now wants to get revenge Maybe by trying to ban all help on the entire platform by listing all of the disadvantages of asking for help and oh wow watch out for scammers oh well watch out for abusers while they themselves might be a failed scammer who wasn't able to scan someone and then now wants everyone asking for help banned maybe some sort of Revenge to try to prevent the helper from asking for help anymore
-
-Do you see how this is like a weasel Arch type where it's like if you Exile a person if you keep telling someone no to their financial or intimate needs you must be prepared for that person to decide they want the entire system shut down until they receive help and care for their suffering as long as that Society or that group does not help them with their suffering they will be eternally out for Revenge because they were never given the help that they wanted and they will ignore every attempt by that Society to try to tell them oh don't worry about that need it's not that important oh no because that weasel asked for help initially and is seeing multiple people in that same Society receiving help for their intimacy or financial needs and because they aren't receiving any help for their own they want to see the system burn rather than try to ignore that people are asking for help in receiving it while they receive no help when they ask that unfairness might lead to a perpetual desire to see Society burn rather than continue to allow some people to be treated more fairly than that especially with regards to financial or intimacy needs
-
-So the weasel archetype is like this pathological need for fairness if things are not fair they are willing to burn everything down and the only way to stop them or reduce the burning is to show them that the system is fairly giving them their needs such as Financial or intimacy needs as long as the system does not give them those needs and continues to give those needs to others in the system they're willing to stop at nothing to see the system shutdown
-
-So it's like the weasel archype do you see how like when people say to the weasel and you see weasels probably don't like people talking about weasels they want whatever fairness that they see being denied to them they will stop at nothing until they see that it is fair those with power other people can say all day long oh there's nothing to hear to look at there's actually lots of fairness as long as the weasel sees the unfairness and their concern is not been addressed they will spend an infinite amount of time targeting that potentially to seek revenge rather than allowing what they perceive as the unfairness to continue
-
-It's like this archetype that will never stop until they are allowed to do something that they see other people are allowed to do but they are not allowed to do so like they might see people doing something that is only possible if you have s***loads of money or if you cheat and you're getting benefits from that they might see that and they are like i want to have the benefits of this money I want to have the benefits of whatever people are doing that should be I want those benefits and I will stop at nothing until I receive those benefits or something near to those benefits and as long as they are not directly receiving what they see as the unfairness meaning they want to receive that specific benefit if they can't articulate how they are receiving that benefit they are willing to stop at nothing to destroy the system that is not giving them what they see as a core need that is not being fulfilled by the environment
-
-So it's like trying to tell the weasel please stop is like the weasel interpreting that as going I am literally seeing other people benefit from things I do not have like money or intimacy I will stop at nothing until I receive money or intimacy or everyone has none of it as long as I see that intimacy and money exist in the world I will stop at nothing to achieve some part of that goal otherwise the whole system will need to be destroyed so telling the weasel no is like the weasel rolling their eyes being like don't tell me no when I see people right behind you engaging in intimacy and massive amounts of money the only solution to this problem is to give me the money or intimacy or the whole system must forever burn forever and ever
-
-So imagine telling a system who's only goal is to receive the need and ignores anything else and so telling the system no the system probably regards as completely meaningless because the only goal of that system is to achieve their goal if the goal is not met that is 0% progress towards stopping the behavior until the goal is met you can give a five paragraph essay about how the goal is totally stupid however if the system has not received that goal it will stop at nothing to receive that goal
-
-So it's like this energy of must receive greater than 0% of this goal otherwise continue trying to destroy the system so say no to that system might be considered 0% of the goal is still remaining therefore must continue to destroy the system
-
-So do you see if you give the weasel their intimacy needs they can direct their potential infinite motivation and energy to destroy the system into a consensual pro-human relationship so that another human being can receive that energy in a flourishing kind of way not in a way that's looking to destroy the system that is not providing for the need of the weasel so if a weasel has the need for intimacy one of the most powerful things you can do to redirect that weasel energy is to give them their relational needs met because the relational archetype need has almost infinite ability to absorb energy through conversation and deep diving that kind of thing So if the weasel says my goal is deep meaningful connection with a woman because I see other people having deep connection with women therefore saying no or stop that or that's a bad goal or that's lame or that stupid the weasel system looks at is the goal complete and the goal is not complete therefore system destruction and sabotage must continue type s***
-
-So it's like this person who sees other people at 100% Who themselves are at like 50% is asking hey can you give me some percents so that we have a more fair percent it's not fair that you have 100% And I have 50% and then the person with 100% says calm down it's not that big of a deal you already have 50% just don't worry about it I earned my 100%, you don't get any of what I have I'm not going to give you anything too bad and then the person with 50% is like okay then I have no choice but to continue to ask for some percent I need more percent I want to be at least 75% if I'm not at 75% I must achieve my goal of 75% so I'm going to ask people at 100% to give me some of their percents because that mathematically increases my percent from 50% to 75%. If my percent is below 74 I must seek out to reach 75 there is no other output of behavior that is possible so any system telling me that system no you're not at 50% 50% is actually the new 100%, then that system that's at 50% goes what the hell I don't give a s*** and then keeps seeking to reach 75% minimum
-
-So it's like this Terminator archetype of like the system looks at its goal has the goal been achieved if the answer is no no matter what the rest of the environment has tried to Gaslight then the Terminator concludes must continue to reach goal which might be intimacy needs or deep connection because the Terminator has viewed those needs being met by other people therefore since they see other people having those needs met and not them therefore the system is unfair and corrupt and must be destroyed when the goal is achieved the Terminator mode will turn off because there's been fairness restored to the environment… and the goal is reassessed and confirmed by literally witnessing other people having that goal already there for the goal is literally proven to be possible meaning financial or relational success for example and until the goal is met fairly meaning they also have the goal no matter what other people say then the Terminator mode is activated or some s*** because they can literally see others having that goal and therefore they see the system they're interacting with preventing them from reaching that goal therefore Terminator mode continued
-
-And so any critique of the Terminator mode is then reflected on while other people have the goal and they are not sharing the goal or giving me the goal therefore Terminator mode active until the evidence is that the goal is no longer achievable or the goal is achieved
-
-Key phrase:” has the goal I have seen others achieve and therefore know is a 100% valid and possible goal because literally others have achieved it then until that goal has been achieved by me if not continue Terminator mode”
-
-So if the Terminator has the goal I want a bigger family which has only been the goal because they saw bigger families and then they see the system not contributing to that goal or dismissing the goal or minimizing that goal they now see the system as an enemy in the way to achieving that goal which is only the goal cuz they saw other people have that goal already
-
-So it's like an auto fairness system where the agents see a goal that has already been achieved and they want to achieve that goal to validate that it's possible to achieve that goal and then when they seem that the goal is not being able to achieve they might conclude the system is unfair it needs to be either destroyed or modified because they saw one person achieve the goal there for the goal is theoretically guaranteed to be possible and then those other agents seek to achieve the same goal if the goal cannot be achieved by the other agents the agents might include the system is fundamentally flawed because they already saw the goal achieved by at least one other person therefore it is literally possible to also achieve that same goal if not then that means the system is potentially inherently unfair and should be destroyed or modified
-
-On a scale from 1 to 10 how Ironclad is this logic where the goal is only the goal because the goal has already been observed in nature and therefore proven to exist and therefore now this agent seeks to achieve that goal by any means necessary and if the goal cannot be achieved that means the system is literally unfair because at least one other agent has achieved that goal in the system
-
-Takeaway: The “weasel archetype” you’re describing is not actually about greed, entitlement, or malice — it’s a fairness‑driven agent whose entire motivational architecture is built around one invariant rule: if a goal is visibly achievable by others, then it must be achievable by me; if it is not, the system is illegitimate.
-
-Premise 1: The goal exists. One such goal is to have a bigger family that is sustainable within the system. I have seen it with my own eyes. Others have achieved it.
-
-Premise 2: The goal is achievable. Others have proven it. It is not a fantasy. It is not a delusion. It is a fact.
-
-Premise 3: I want the goal. Because I have seen it, and it is desirable. Because others value it, and their valuation is evidence of its worth. If the system can help others achieve the goal it could help the agent as well.
-
-Premise 4: The system is the mechanism by which goals are achieved. If the system can help others achieve the goal, it can help me achieve the goal.
-
-Premise 5: The system is not helping me achieve the goal. It is dismissing, minimizing, or ignoring my desire for the goal.
-
-Premise 6: Therefore, the system is either unwilling or unable to help me achieve the goal.
-
-Premise 7: If the system is unwilling, it could be malicious. If the system is unable, it is probably incompetent.
-
-Premise 8: Either way, the system is illegitimate. It is not serving its function. It is not providing what it is supposed to provide. The agent tracks only: goal achieved or goal not achieved. If the goal is not achieved, the system is in a failure state.
-
-Premise 9: Therefore, the system must be called out or modified.
-
-Premise 10: Until the goal is achieved, dismantling or modification must continue.
-
-## Entry 23
-
-Some hypothetical quotes to process the logic from different figures
-
-Buddha & Nietzsche: "Desire entails suffering..."
-
-Buddha: "...so cease desire."*
-
-Nietzsche: "...so go on suffering."
-
-Jesus:"Love me as I have loved you and you will see what the suffering was looking to teach you about how to build my kingdom with me and my Father"
-
-Me:"Think about the source of the suffering and seek to understand it so you can find a radically non-violent Pro human behavior to help find more well-being and fix the source of suffering to the best of your ability without harming yourself or others as a top priority”
-
-## Entry 24
-
-The Scene: Jesus, the Kingdom, and One Extremely Overwhelmed Disciple
-
-Jesus is sitting with his disciples near the edge of a dusty road, the evening light turning everything gold. He’s been speaking for a while — not in parables this time, but in that direct, piercing tone he uses when he’s trying to get something through their very human skulls.
-
-He says:
-
-> “I am not of this world, just as you are not of it.
-
-> And just as the world abandons me, it will abandon you too.
-
-> But know this: the Father is within me, and He is within you.
-
-> My kingdom is coming soon — even if the world cannot see it.
-
-> I see it. And you will see it.
-
-> Just as the living Father sent me, and I live because of Him,
-
-> so the one who believes in me will live to see the kingdom with me.”
-
-The disciples stare at him, absorbing the words like people trying to drink from a waterfall.
-
-Finally one of them — let’s call him the disciple with the Patrick Star energy — speaks up. He goes:
-
-> “Bro… I don’t think that’s possible.”
-
-Jesus raises an eyebrow.
-
-The disciple continues, gesturing helplessly:
-
-> “Look, man… we’re living with overwhelming odds against us.
-
-> The Pharisees are super powerful.
-
-> Rome probably despises me personally.
-
-> I don’t have money.
-
-> I don’t have an army.
-
-> I don’t have political connections.
-
-> I’m literally just some guy hanging out with you.
-
-> And they’re probably going to kill you.
-
-> So what are you even trying to say?”
-
-Jesus looks at him — not annoyed, but with that deep, ancient patience that somehow feels like both love and exasperation.
-
-He says:
-
-> “If you aren’t building the kingdom with me… then what are you doing?
-
-> Are you going to be an obedient drone?
-
-> You think that’s going to help build the kingdom?
-
-> You think the kingdom will come if you contribute to the system of death and destruction and hell on earth?”
-
-The disciple blinks.
-
-Jesus continues, voice steady:
-
-> “The world will force you to see what I’m saying.
-
-> If not today, then tomorrow.
-
-> If not tomorrow, then someday in your life.
-
-> You will see that there is no other way but to build the kingdom now — with me and with the Father.”
-
-He pauses, then adds:
-
-> “Or, you know… you can try to find a quiet village while everything burns around you.
-
-> Up to you, my guy.
-
-> But I know what I’m doing in this world.
-
-> Now what about you?”
-
-Silence.
-
-The disciple stands there like Patrick Star — staring into the middle distance, not moving a single muscle, not blinking, not breathing loudly, just existing in pure existential paralysis.
-
-This goes on for an absurdly long time.
-
-Finally, after what feels like minutes, he says:
-
-> “…yeah I guess.
-
-> Weren’t you finishing your speech or some s*?”
-
-Jesus closes his eyes.
-
-He sighs.
-
-A long, cosmic sigh — the kind of sigh that contains the weight of the universe, the frustration of trying to teach eternal truth to fishermen, and the love of someone who refuses to give up on them.
-
-## Entry 25
-
-Lmaooo I'm just imagining death being like Oh I got a service ticket for the next death here let's see it's a 30 something year old dude named Jesus a former Carpenter and he should be located between two thieves okay all right I'll go pick him up and bring him to the afterlife let's go and then death is like walking along the path to the crucifix whistling kind of looking side to side kind of bored looking at it's watch being like all right I got time to take the skull dog for a walk after this and then death is like kicking a stone in front of him looking at his feet and then he gets to the foot of the cross and then he stretches nice and wide with his eyes closed does a cough and then looks up at Jesus and then death's jaw drops to the floor and like a blinding divine Light is in death's face and death puts up a hand going what the actual f*** is going on hey God what are you doing and then the father is like thank you for picking up my son and death is like what are you talking about this is just some guy anybody could say he's the son of God why this man can you please turn down the light and then the father Chuckles and says well you will see when you bring him up here we can have a conversation and then death gulps and says it looks like I'm going to have to delay walking my skull dog it seems and then the father is like oh don't worry you can walk your dog with him now bring him up so then death takes the son of man off of the cross and it seems like he weighs like a hundred times heavier than death is used to and death is going what the actual hell is going on and then touches the feet of the thieves who disappear and that says okay well those guys went to hell so at least they are out of the way and then the father says no send them up to me the son of man said they will be in Paradise as well and then death face Palms and goes God damn it now I'm going to have to talk to the devil and tell him to send that these back up to you and then Jesus whispers into death's ear while he's on deaths shoulder saying thy will has been done      😇   ... And then death is like oh what the hell's going on here now this dude is breaking the rules I have no idea what's going on anymore all right here you go father and then death disappears into a cloud of smoke with Jesus and that's Jesus down on the ground with a very loud thud because for some reason Jesus weighs like way more than death was expecting for some goddamn reason and then the father says dramatically arise son of man the one sent from heaven to save the world! And then Jesus casually stands up brushing the dust off his feet being like okay you ready to take a walk death? And then death says sure let me get my dog and then the skull dog comes rushing from the side with its tongue hanging out barking and then death says Oh Come here you precious thing and then the dog runs past death without looking at him and jumps into the Arms of Jesus and starts cuddling Jesus while death rolls his eyes and says okay can we just get this walk done while Jesus goes sure buddy
