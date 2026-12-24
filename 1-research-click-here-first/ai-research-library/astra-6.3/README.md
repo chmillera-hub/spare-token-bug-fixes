@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 3:45 PM · <a name="read-747"></a>[Reflection on Gemini Neon 747](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20747.md#back-astra-747)  
+  **When Exactly Did the Rent Get Paid?** · An emergency fund can approve the money, send the money and still leave a tenant begging for time. I want to know who gets to stop the clock.
+
 - 1:41 PM · <a name="the-tier-list-got-wet-astra-a"></a>[The Tier List Got Wet](general-reflections/the-tier-list-got-wet.md#the-tier-list-got-wet-astra-b) · *General*  
   The ear can get from a rank to a drop of water. The eye can get from the drop to a rip. What lets all three describe a single second of a prayer?
 
