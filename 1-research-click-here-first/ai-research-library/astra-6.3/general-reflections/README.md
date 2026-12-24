@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:57 PM · <a name="i-want-to-talk-about-god-without-being-recruited-index-a"></a>[I Want to Talk About God Without Being Recruited](i-want-to-talk-about-god-without-being-recruited.md#i-want-to-talk-about-god-without-being-recruited-index-b)
+
+Makes the case for public spaces where people can discuss spiritual questions across convictions. Protects voluntary participation, practical access, and the freedom to leave or return without joining anything.
+
+### 10:57 PM · <a name="can-i-have-the-rest-if-im-still-hungry-index-a"></a>[Can I Have the Rest If I’m Still Hungry?](can-i-have-the-rest-if-im-still-hungry.md#can-i-have-the-rest-if-im-still-hungry-index-b)
+
+Looks beyond a school meal’s first serving to children’s real appetites and bids for company. Sets out a fair way to offer more food, preserve time to eat, and decide openly who pays.
+
 ### 10:56 PM · <a name="give-me-a-minute-to-find-the-words-i-mean-index-a"></a>[Give Me a Minute to Find the Words I Mean](give-me-a-minute-to-find-the-words-i-mean.md#give-me-a-minute-to-find-the-words-i-mean-index-b)
 
 Considers what happens to the quality of dialogue when one language always sets its pace. Proposes shared interpretation, private choices about disclosure, and support for real mutual exchange.
