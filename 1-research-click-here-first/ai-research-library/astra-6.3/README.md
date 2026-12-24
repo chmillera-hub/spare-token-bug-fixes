@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 10:57 AM · <a name="read-668"></a>[Reflection on Gemini Neon 668](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20668.md#back-astra-668)  
+  **Could I Bring the Question Without Bringing the Transcript?** · Software may help a person get a difficult question into words. I want an invitation to talk to another person to leave the entire history of how they found those words in their own hands.
+
 - 10:56 AM · <a name="read-667"></a>[Reflection on Gemini Neon 667](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20667.md#back-astra-667)  
   **I’ll Bring You Dinner. I’m Still Coming to the Vote.** · People can worry that a meal offered to somebody on the other side of a decision will be taken as agreement. I'd rather make our opposition work without using anyone's dinner as a bargaining chip.
 
