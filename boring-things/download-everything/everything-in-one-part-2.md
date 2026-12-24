@@ -1,11 +1,17 @@
 # Everything in one file part 2 of 4
 
-This part joins 864 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 870 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/prime-richness/log-questions.md
+- 1-research-click-here-first/prime-richness/new-findings.md
+- 1-research-click-here-first/prime-richness/pi-ripples-questions.md
+- 1-research-click-here-first/prime-richness/power-rule-findings.md
+- 1-research-click-here-first/prime-richness/prime-pieces-questions.md
+- 1-research-click-here-first/prime-richness/random-questions.md
 - 1-research-click-here-first/prime-richness/rank-questions.md
 - 1-research-click-here-first/prime-richness/ranked-list.md
 - 1-research-click-here-first/prime-richness/reciprocal-questions.md
@@ -870,6 +876,1015 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/log-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/log-questions.md
+
+# Questions about logarithms and e and the prime baseline
+
+> **About this page:** One AI model (Claude) wrote this page on 21 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The facts on this page are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route through the facts. A program rechecked every figure (the file log_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
+
+## Why the page sits in this folder
+
+Every percentage in this folder compares a recipe with the plain number line and the plain number line baseline is "the chance that a number is prime is about 1 divided by the natural logarithm of the number". So a reader who wants to know what the percentages rest on needs to know what a natural logarithm is and why the number e = 2.718 is inside the baseline. The questions below build that picture one step at a time.
+
+## Question: is a logarithm the count of how many times the base gets multiplied?
+
+Yes with one adjustment. A logarithm counts the copies of the base and not the multiplication signs. The number 100000 is 10 × 10 × 10 × 10 × 10 which has five 10s and four multiplication signs so the base 10 logarithm of 100000 is 5.
+
+- The base 10 logarithm of 1000 is 3 because three 10s make 1000.
+- The base 2 logarithm of 1024 is 10 because ten 2s make 1024.
+- The base 10 logarithm of 50 is about 1.7 because 50 sits between one 10 and two 10s and 10 raised to the power 1.7 is about 50.
+
+The natural logarithm uses the base e = 2.718. The natural logarithm of 100000 is 11.513 which means about 11.5 copies of 2.718 multiplied together make 100000. One 10 is worth 2.3026 copies of 2.718 so any base 10 logarithm times 2.3026 gives the natural logarithm.
+
+## Question: what is the difference between (log of 5) divided by 2 and log of (5 divided by 2)?
+
+Dividing outside the logarithm takes a square root of the 5 while dividing inside the logarithm removes one "copy of 2" from the 5.
+
+- (log of 5) divided by 2 = 0.6990 / 2 = 0.3495 which is the logarithm of 2.236 and 2.236 is the square root of 5.
+- log of (5 / 2) = log of 2.5 = 0.3979 which equals 0.6990 − 0.3010 where 0.3010 is the logarithm of 2.
+
+The reason is that a logarithm is a count of copies and counts of copies add when numbers multiply. So multiplying inside becomes adding outside and dividing inside becomes subtracting outside and a square root inside becomes dividing by 2 outside.
+
+A worked case: 10000 is four 10s and 100 is two 10s. Dividing 10000 by 100 cancels two of the four 10s and leaves two 10s so the logarithm of the answer is 4 − 2 = 2. The number 2 is worth 0.301 of a copy of 10 so 10000 divided by 2 leaves 4 − 0.301 = 3.699 copies and 10 raised to the power 3.699 is 5000.
+
+## Question: is a logarithm a kind of compression?
+
+Yes. A logarithm takes in a big number and hands back the small count of copies of the base that rebuilds the number. The number 1000000000000 takes thirteen digits to write and the base 10 logarithm is 12.
+
+The compression is like a blurry thumbnail of a photo when only a few digits of the logarithm are kept. The logarithm of 997 is 2.99870 and the logarithm of 998 is 2.99913 so telling those two neighbors apart needs four or five decimal places. Restoring every digit of a big number needs the logarithm written to about as many digits as the number had.
+
+The measure of information is itself a logarithm. Picking one item out of 1024 takes ten yes-or-no questions because ten 2s make 1024 so the base 2 logarithm of the pile size is the smallest number of bits that can label every item.
+
+## Question: is writing a number as e to a power also compression?
+
+Raising e to a power and taking the natural logarithm are one machine running in two directions. The natural logarithm is the squeezing step (997 goes in and 6.905 is handed back). Raising e to a power is the unpacking step (6.905 goes in and 997 is handed back). A number written on paper as "e to the power 6.905" is the squeezed form sitting on the shelf with a label that says which base unpacks the number.
+
+## Question: when the count is not a whole number can the whole part unpack first while the leftover part waits?
+
+Yes. A power splits wherever the count splits because counts of copies add when numbers multiply. So e to the power 6.905 equals (e to the power 6) × (e to the power 0.905). The whole part unpacks by plain repeated multiplying: six copies of 2.718 make 403.4. The leftover part is a root and not a plain multiplication: 0.905 of a copy is worth 2.472. The product 403.4 × 2.472 is 997.
+
+The whole part sets the rough size and the leftover part sets the fine detail. Base 10 shows the split most clearly. The base 10 logarithm of 997 is 2.9987 so 997 = (10 to the power 2) × (10 to the power 0.9987) = 100 × 9.97. The whole part 2 says "three digit number" and the leftover part 0.9987 says "the digits are 9 9 7". A number written as 9.97 × 10² is that same split written on paper.
+
+## Question: how does the product of the (1 − 1/p) factors relate to the expression (1 + 1/n) multiplied n times that equals e?
+
+The expression (1 + 1/n) multiplied n times closes in on e = 2.718 as n grows (2.7048 at n = 100). The minus version (1 − 1/n) multiplied n times closes in on 1/e = 0.3679 (0.3660 at n = 100 and 0.3677 at n = 1000).
+
+So one factor (1 − 1/n) is worth about "one n-th of a division by e". A fraction of a division means a smaller shrinking step that has to be repeated before the total equals one full division.
+
+- One full division by e multiplies by 0.3679.
+- Half of a division multiplies by 0.6065 because 0.6065 × 0.6065 = 0.3679.
+- One tenth of a division multiplies by 0.9048 because ten copies of 0.9048 multiplied together make 0.3679. The factor (1 − 1/10) = 0.9 is close to 0.9048.
+
+The sieve removes the multiples of each prime. After the prime 2 half of all numbers are left. After the prime 3 one third are left. After the prime 5 the share left is 26.7% and after the prime 7 the share is 22.9% and after the prime 11 the share is 20.8%. Each prime p multiplies the share left by (1 − 1/p).
+
+The prime 7 gives the factor 0.8571 and one seventh of a division by e is 0.8669. The prime 101 gives 0.990099 and one hundred-and-first of a division by e is 0.990148. So stacking the primes acts like (1/2 + 1/3 + 1/5 + 1/7 + …) divisions by e. The sum of 1 over each prime up to x grows like the natural logarithm of the natural logarithm of x and "1/e raised to a natural logarithm" undoes the logarithm. The result is that the share left after sieving by every prime up to x is about 0.5615 divided by the natural logarithm of x.
+
+## Question: where does the constant 0.5772 come from?
+
+The constant 0.5772 (often written with the Greek letter gamma) is the gap between the sum 1 + 1/2 + 1/3 + … + 1/n and the natural logarithm of n.
+
+- At n = 10 the sum is 2.9290 and the natural logarithm is 2.3026 so the gap is 0.6264.
+- At n = 100 the gap is 0.5822.
+- At n = 1000 the gap is 0.5777.
+- At n = 1000000 the sum is 14.3927 and the natural logarithm is 13.8155 so the gap is 0.5772.
+
+A picture: a staircase has steps that are 1 tall and then 1/2 tall and then 1/3 tall and each step is 1 wide. A smooth downhill slide touches the back corner of every step. The area under the slide is the natural logarithm and the area of the staircase is the sum. The gap is the total area of the corner pieces of the steps that poke above the slide. The first four corner pieces have areas 0.3069 and 0.0945 and 0.0457 and 0.0269 which total 0.4740 and the rest of the pieces bring the total to 0.5772.
+
+The sieve constant 0.5615 is 1/e raised to the power 0.5772. The link exists because the sieve product turned upside down becomes the sum 1 + 1/2 + 1/3 + … so the head start of the sum over the logarithm is carried into the sieve.
+
+The primes have a constant of the same kind. The sum 1/2 + 1/3 + 1/5 + … over the primes stays ahead of "the natural logarithm of the natural logarithm" by a gap that settles at 0.2615. For the primes up to 997 the sum is 2.198 and the natural logarithm of 6.905 is 1.932 so the gap there is 0.266.
+
+## Question: what is the 1.123 figure?
+
+A sieve needs only the primes up to the square root of N to find every prime below N. The natural logarithm of a square root is half the natural logarithm of the number. So "0.5615 divided by the natural logarithm" becomes 0.5615 divided by half of ln N which is 1.123 divided by ln N. The true share of primes near N is 1 divided by ln N so the sieve multiplication overshoots by 12.3%. The overshoot exists because the multiplication treats each prime as removing an exact share and that treatment is rough for primes near the square root of N which have only a few multiples below N.
+
+The percentages in this folder use 1 divided by the natural logarithm as the baseline so the percentages do not carry the 12.3% overshoot.
+
+## Question: what is the infinite sum 1/e + 1/e² + 1/e³ + …?
+
+The sum is 1 divided by (e − 1) = 0.5820. Each term is the term before multiplied by 0.3679 so the total is "first term divided by (1 minus the shrink factor)" = 0.3679 / 0.6321. The running totals are 0.3679 then 0.5032 then 0.5530 then 0.5713 then 0.5781. Starting the sum with a leading 1 gives 1.5820.
+
+## Question: how do the numbers near 0.56 relate to the Omega constant?
+
+The Omega constant is 0.5671 and is the one number that equals 1/e raised to itself. Six numbers built from e and pi sit between 0.56 and 0.59.
+
+- 0.5615 is the sieve constant.
+- 0.5642 is 1 divided by the square root of pi which is the scaling number that makes the area under a bell curve equal 1.
+- 0.5671 is the Omega constant.
+- 0.5724 is half the natural logarithm of pi.
+- 0.5772 is the gap constant from the question above.
+- 0.5820 is the sum 1/e + 1/e² + 1/e³ + …
+
+One real mechanism sits inside the cluster. Feeding any starting number into "1/e raised to that number" over and over spirals in to the Omega constant. Starting from 0.5772 the chain runs 0.5615 then 0.5704 then 0.5653 then 0.5682 and each bounce lands on the other side of 0.5671 and keeps about 57% of the distance. Starting from 0 the chain runs 1 then 0.3679 then 0.6922 then 0.5005 then 0.6062 then 0.5454 then 0.5796 then 0.5601. So the sieve constant 0.5615 sits near the Omega constant because 0.5772 does and that makes the pair one coincidence and not two.
+
+The closeness of 0.5772 to the Omega constant has no known explanation and no known equation builds one from the other. Short recipes built from e and pi mostly land between 0 and 1 and a window from 0.56 to 0.58 covers 2% of that stretch so a few hundred recipes would put several in the window by chance.
+
+A test for a real link: a real link is an equation that turns one number into the other and the equation holds in any number base. A link that is only matching digits stops when more digits are written. The square of the Omega constant is 0.32165 which opens with 3 then 2 then 1 and the sieve overshoot figure is 1.123 but 1.123 is the rounded form of 1.12292 so the mirror of 1 2 3 and 3 2 1 is a base 10 accident. The square of the Omega constant does have one exact meaning: the square equals 1/e raised to the power 1.1343 which is twice the Omega constant.
+
+The Omega constant is proven to be a number that is not the root of any whole-number polynomial. Whether 0.5772 can be written as a fraction is an open question.
+
+## Question: how does the bell curve connect to the square root and the half?
+
+Taking a square root cuts a logarithm in half. The natural logarithm of 1000000 is 13.82 and the natural logarithm of the square root 1000 is 6.91.
+
+The height of the bell curve at a given distance from the center is 1/e raised to the power (distance squared divided by 2) where the distance is counted in typical wobbles. So the bell curve is written in divisions by e.
+
+- At 1 typical wobble the height has had half a division by e which leaves 0.6065.
+- At 2 typical wobbles the height has had 2 divisions by e which leaves 0.1353.
+- At 3 typical wobbles the height has had 4.5 divisions by e which leaves 0.0111.
+
+The size of one typical wobble in a count is the square root of the expected count. A stretch of the number line expected to hold 10000 primes typically lands within about 100 of that count. The "give or take" figure on each line of the master lists uses that square root. The counts of primes in a window follow the bell curve while the single gaps between neighboring primes follow the lopsided waiting-time shape.
+
+## Question: what is the rule where a prime such as 997 gets divided by a logarithm?
+
+The rule estimates how many primes sit below a number: divide the number by the natural logarithm of the number. The natural logarithm of 997 is 6.905 (the base 10 logarithm is 3). Exactly 168 primes sit at or below 997.
+
+- 997 / 6.905 = 144.4 which undershoots 168 by about 14%.
+- 997 / (6.905 − 1) = 168.8 which is nearly exact.
+
+Old hand-counted tables suggested a correction of 1.08366 in place of 1. At one million the true count is 78498 and the 1.08366 version gives 78543 while the 1 version gives 78030 so the old guess did fit the tables of the time. The correction drifts down to exactly 1 as the numbers grow without limit.
+
+## Question: is subtracting 1 from the logarithm the same as removing one copy of e?
+
+Yes. 6.905 − 1 = 5.905 and 5.905 copies of 2.718 make 366.8 which is 997 divided by e. So the corrected rule is "997 divided by the natural logarithm of 366.8". The plain rule applies the thin prime share at 997 to the whole stretch from 1 to 997 and the smaller numbers in the stretch are richer in primes. The repair uses the prime share at 366.8 as the stand-in for the whole stretch.
+
+## Question: what does "the average of the natural logarithm" mean?
+
+Take the natural logarithm of every number in the stretch and add the logarithms and divide by how many numbers there were.
+
+- For 1 through 10 the average is 1.510 and the natural logarithm of 10 minus 1 is 1.303.
+- For 1 through 100 the average is 3.637 and the natural logarithm of 100 minus 1 is 3.605.
+- For 1 through 997 the average is 5.909 and the natural logarithm of 997 minus 1 is 5.905.
+
+The average sits one copy of e below the top for this reason. Think of each number below 997 as "997 with some copies of e taken away".
+
+- About 63.2% of the numbers sit between 367 and 997 and are missing less than one copy.
+- About 23.3% sit between 135 and 367 and are missing between one and two copies.
+- About 8.6% sit between 50 and 135 and are missing between two and three copies.
+- About 5.0% sit below 50 and are missing three copies or more.
+
+Each band is 1/e times the size of the band before. The average number of missing copies across the bands is exactly 1. The band pattern is the same waiting-time shape that the gaps between primes follow.
+
+## Question: what does "a typical multiplying size of 997 divided by e" mean?
+
+Numbers can be averaged by adding or by multiplying. For 2 and 8 the adding average is 5 because 5 + 5 = 2 + 8. The multiplying average is 4 because 4 × 4 = 2 × 8.
+
+For 1 through 997 the adding average is 499 and the multiplying average is about 368 which sits next to 997 / e = 366.8. A logarithm turns multiplying into adding so the average natural logarithm (5.909) and the multiplying average (368) are one fact said two ways because 5.909 copies of 2.718 make 368.
+
+The multiplying average is the better stand-in for the prime count. Using 499 gives 997 / 6.213 = 160.5 and using 366.8 gives 168.8 and the true count is 168.
+
+## Question: does e relate to random events?
+
+Yes. The number e shows up when many small independent chances get multiplied.
+
+- If an event is expected once on average then the chance of zero events is 1/e = 36.8%.
+- If random numbers between 0 and 1 are added until the total passes 1 then the average count of numbers needed is e.
+- The waiting-time curve is 1/e raised to (the wait divided by the average wait) so a wait of twice the average shows up 13.5% of the time.
+
+The primes behave enough like small independent chances that e ends up under the whole prime baseline.
+
+## How the questions tie back to the lists
+
+- The baseline on every line of [ranked-list.md](ranked-list.md) is 1 divided by the natural logarithm of each output.
+- The "give or take" figure on each line is a square root because of the bell curve rule above.
+- The lines built from the product of all primes up to some prime lean on the unpacking direction. The product of all primes up to 1009 has a natural logarithm of 963 which means the product has about 419 digits.
+- A recipe that blocks the small primes gains the factor that the sieve would have removed which is why blocking every prime up to p multiplies the prime share by about 1.78 times the natural logarithm of p (1.78 is 1 divided by 0.5615).
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/new-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/new-findings.md
+
+# Prime richness results that a quick search did not turn up
+
+> **About this page:** One AI model (Claude) ran the computations and wrote this page in a single chat on 21 November 2026. No other person has rerun the work yet which means the results are unconfirmed by a human reviewer. Each result comes from a computer count and not from a written proof unless the section says a proof exists.
+
+## What the page is for
+
+The page answers a group of questions about how often prime numbers show up in the outputs of different recipes so that a person or an AI agent with the same question can read the answer here and skip the computing.
+
+The page keeps the results that a quick web search did not turn up on 21 November 2026. A result that is missing from a quick search can still sit inside a research paper so the page claims "not quickly searchable" and does not claim "new to mathematics".
+
+The last section lists the related results that a quick search does answer so a reader can skip computing those results as well.
+
+## How the percentages work
+
+Each percentage compares a recipe with plain counting numbers of the same size. The computer counts the primes among the outputs of the recipe and divides by the count that chance predicts for ordinary numbers of those sizes. The chance that an ordinary number is prime is about 1 divided by the natural logarithm of the number which means about 1 in 28 for a number near 1 trillion.
+
++150% means the recipe produced 2.5 times as many primes as the number line. 0% means the same rate as the number line. −100% means the recipe produced no primes.
+
+Every recipe that produces a decimal uses one rule: drop the decimal places with no rounding which means 1.99 becomes 1.
+
+## Dividing a square or a cube by a whole number and dropping the decimals
+
+The recipe is n² ÷ k with the decimal places dropped for n = 2 and 3 and 4 and so on. The computer tested 300000 random inputs with outputs under 1 trillion for each k.
+
+- n² ÷ 2: −100%
+- n² ÷ 3: −100%
+- n² ÷ 4: −100%
+- n² ÷ 5: −100%
+- n² ÷ 6: −32%
+- n² ÷ 7: −36%
+- n² ÷ 8: −100%
+- n² ÷ 9: −66%
+- n² ÷ 10: −45%
+- n² ÷ 11: −36%
+- n² ÷ 12: −100%
+- n² ÷ 13: −42%
+- n² ÷ 14: +15%
+- n² ÷ 15: −51%
+- n² ÷ 16: −100%
+- n² ÷ 17: −32%
+- n² ÷ 18: −38%
+- n² ÷ 19: −19%
+- n² ÷ 20: −56%
+
+The −100% cases have a clear cause because dropping the decimals turns every output into a form with two factors. For n² ÷ 3 the output is either 3 × (n ÷ 3)² or (n − 1) × (n + 1) ÷ 3 and both forms split into two whole-number factors once n is large. A 2025 paper at https://arxiv.org/abs/2501.04851 proves the n² ÷ 5 case.
+
+The cases between −19% and −66% are mixtures because some outputs split into two factors and other outputs do not. For n² ÷ 7 the outputs of the form (n − 1) × (n + 1) ÷ 7 and (n − 2) × (n + 2) ÷ 7 split while the outputs of the form (n² − 2) ÷ 7 do not split.
+
+n² ÷ 14 is the one divisor from 2 to 20 that landed above the number line.
+
+The same test for cubes (every input with an output under 1 trillion):
+
+- n³ ÷ 2: −100%
+- n³ ÷ 3: −33%
+- n³ ÷ 4: −67%
+- n³ ÷ 5: −23%
+- n³ ÷ 6: +29%
+- n³ ÷ 7: −48%
+- n³ ÷ 8: −52%
+- n³ ÷ 9: −100%
+- n³ ÷ 10: −8%
+- n³ ÷ 11: −11%
+- n³ ÷ 12: +30%
+- n³ ÷ 13: −44%
+- n³ ÷ 14: −5%
+- n³ ÷ 15: +14%
+- n³ ÷ 16: −52%
+- n³ ÷ 17: −5%
+- n³ ÷ 18: +4%
+- n³ ÷ 19: −22%
+- n³ ÷ 20: +8%
+
+Each cube percentage rests on 500 to 1200 predicted primes which means a wobble of about 4 points from chance.
+
+## Dividing by an expression with n and dropping the decimals
+
+Four recipes turn into plain equations once the decimals are dropped and a few lines of algebra confirm each one.
+
+- n² ÷ (n + 1) leaves n − 1 for every input above 0 which means the outputs are the plain number line (measured −1%).
+- n³ ÷ (n + 1) leaves n² − n for every input above 0 and n² − n is even so the recipe has no primes (measured −100%).
+- n⁴ ÷ (n² + 1) leaves n² − 1 for every input above 1 and n² − 1 splits into (n − 1) × (n + 1) so the recipe has no primes (measured −100%).
+- (n³ + 5) ÷ (n + 1) leaves n² − n + 1 for every input above 3 and every output of n² − n + 1 is odd (measured +123%).
+
+## Square roots and π and e and logarithms give the same prime rate as the number line
+
+Seventeen recipes multiply or divide by a number with endless non-repeating decimals and then drop the decimals. Every one of the seventeen landed between −2% and +2% which is inside the wobble from sampling 300000 inputs.
+
+The seventeen recipes are n × √2 and n × φ (the golden ratio) and n × π and n × e and n² × √2 and n² × φ and n² × π and n to the power 1.5 and n to the power 2.5 and √n and n × ln(n) and n × log₂(n) and n × log₁₀(n) and n × ln(n) × ln(n) and n² × ln(n) and n² ÷ ln(n) and n ÷ ln(n).
+
+The likely reason is that the dropped decimals scramble the outputs so each small prime divides the outputs at the ordinary rate which is 1 of every 2 outputs for the prime 2 and 1 of every 3 outputs for the prime 3.
+
+The page [equation-list.md](equation-list.md) gives the raw counts for all seventeen recipes and for 69 more equations.
+
+## The right-end pieces of a prime
+
+The recipe takes a prime and reads pieces from the right end. For the prime 2147483647 the pieces are 7 and 47 and 647 and 3647 and so on. A piece that starts with 0 is skipped because 047 repeats the check on 47.
+
+The computer tested 200000 random primes with 12 digits.
+
+- The pieces with 2 or more digits landed at +150% against the number line.
+- Ordinary 12-digit numbers that end in 1 or 3 or 7 or 9 landed on the same +150% for their pieces.
+- Ordinary 12-digit numbers with any ending landed at 0%.
+
+So the +150% is explained by the last digit. Every prime above 5 ends in 1 or 3 or 7 or 9 and every piece shares that last digit which means every piece dodges the primes 2 and 5 and that multiplies the prime rate by 2.5. The whole number being prime adds almost nothing beyond the last digit with one exception described in the next section.
+
+How many prime pieces a 12-digit prime has out of 11 pieces (share of the 200000 primes):
+
+- 0 prime pieces: 4%
+- 1 prime piece: 17%
+- 2 prime pieces: 28%
+- 3 prime pieces: 27%
+- 4 prime pieces: 16%
+- 5 prime pieces: 6%
+- 6 or more prime pieces: under 2%
+
+A 2026 paper at https://arxiv.org/abs/2603.08451 studies how the count of prime pieces spreads out across all whole numbers.
+
+## The removed first digit changes the chance for the longest piece
+
+The longest piece of a prime is the prime with the first digit removed. The computer tested 600000 random primes with 12 digits (skipping primes whose second digit is 0) and sorted the results by the digit that was removed.
+
+- Removed digit 1: +77%
+- Removed digit 2: +74%
+- Removed digit 3: +247%
+- Removed digit 4: +80%
+- Removed digit 5: +78%
+- Removed digit 6: +254%
+- Removed digit 7: +110%
+- Removed digit 8: +78%
+- Removed digit 9: +242%
+
+The cause is the prime 3. Removing a first digit of 3 or 6 or 9 subtracts a multiple of 3 so the piece leaves the same remainder as the whole prime when divided by 3. The whole prime is not a multiple of 3 which means the piece cannot be a multiple of 3 either. Removing a first digit of 1 or 2 or 4 or 5 or 8 shifts the remainder which gives the piece a 1 in 2 chance of being a multiple of 3 where ordinary numbers have a 1 in 3 chance. The prime 7 gives the same kind of protection when the removed digit is 7.
+
+The measured percentages match a standard unproven prediction about pairs of primes a fixed distance apart. The prediction gives +76% for the removed digits 1 and 2 and 4 and 5 and 8 and gives +252% for the removed digits 3 and 6 and 9 and gives +111% for the removed digit 7.
+
+## The reversed pieces of a prime
+
+The recipe takes a prime and reads the first digit and then the first two digits written backward and then the first three digits written backward and so on. For the prime 2147483647 the pieces are 2 and 12 and 412 and 7412 and so on up to the whole number written backward.
+
+Every reversed piece ends in the first digit of the prime so the first digit decides almost everything. The computer tested 200000 random primes with 12 digits. The percentages cover the pieces shorter than the whole number.
+
+- First digit 3: +147%
+- First digit 7: +144%
+- First digit 1: +62% (the one-digit piece 1 is not prime and the longer pieces sit near +150%)
+- First digit 9: +61% (the one-digit piece 9 is not prime and the longer pieces sit near +150%)
+- First digit 2: −22% (the one-digit piece 2 is prime and every longer piece is even)
+- First digit 5: −22% (the one-digit piece 5 is prime and every longer piece ends in 5)
+- First digit 4 or 6 or 8: −100%
+
+Across all 200000 primes the reversed pieces landed at +10% against the number line.
+
+The whole number written backward gets an extra boost. For primes that start with 1 or 3 or 7 or 9 the full reversal landed at about +310% which is far above the +150% from the last digit. Reversing a number keeps the same digits so the digits add up to the same total. A number is a multiple of 3 exactly when the digits add up to a multiple of 3 so the full reversal of a prime cannot be a multiple of 3. A similar digit rule protects the full reversal from the prime 11 when the number has an even count of digits. Dodging 2 and 3 and 5 and 11 together predicts +312%.
+
+The piece made from the first 11 digits written backward landed at +24% across all the primes where the shorter pieces landed near +11%. The cause is the same digit-total rule because the first 11 digits add up to the total for the whole prime minus the last digit.
+
+The reversed pieces of a number are the same list as the right-end pieces of the number written backward. So the reversed check and the right-end check are one check applied to a number and to the mirror image of the number.
+
+## The 467 primes where every reversed piece is prime
+
+A complete computer search found exactly 467 primes where every reversed piece is prime including the whole number written backward. The search is complete because each such prime written backward is a prime where every right-end piece is prime and that family has 4260 members and then ends.
+
+The largest of the 467 is 79168736654243369351 which has 20 digits.
+
+Count by number of digits:
+
+- 1 digit: 4
+- 2 digits: 5
+- 3 digits: 14
+- 4 digits: 20
+- 5 digits: 34
+- 6 digits: 46
+- 7 digits: 62
+- 8 digits: 65
+- 9 digits: 56
+- 10 digits: 41
+- 11 digits: 38
+- 12 digits: 23
+- 13 digits: 27
+- 14 digits: 19
+- 15 digits: 6
+- 16 digits: 2
+- 17 digits: 3
+- 18 digits: 1
+- 19 digits: 0
+- 20 digits: 1
+
+The file [champions-467.txt](champions-467.txt) lists all 467 primes with one prime on each line.
+
+## Bumping the first digit to 1 or 3 or 7 or 9 before reading the reversed pieces
+
+The bump rule moves the first digit of the prime up to the nearest of 1 or 3 or 7 or 9. So 0 becomes 1 and 2 becomes 3 and 4 or 5 or 6 becomes 7 and 8 becomes 9. A first digit of 1 or 3 or 7 or 9 stays unchanged. The bump removes the trivial failures where every piece is even or ends in 5.
+
+The computer tested 200000 random primes with 12 digits.
+
+- Without the bump the reversed pieces landed at +10% against the number line.
+- With the bump the reversed pieces landed at +119% against the number line.
+- With the bump the pieces with 2 or more digits landed near +150% for every first digit.
+- The share of primes with zero prime pieces fell from 34% to 2%.
+
+The +119% is the last-digit effect again. Against ordinary numbers that also end in 1 or 3 or 7 or 9 the bumped pieces with 2 to 10 digits landed between −1% and +3% which is inside the wobble from sampling.
+
+The bump has a side effect on the whole number written backward. When the first digit was unchanged the full reversal landed at about +65% against ordinary numbers with the same ending. When the first digit was bumped by 1 or 2 (a first digit of 2 or 5 or 6 or 8) the full reversal landed at about −25% because the bump changes the digit total and that gives the reversal a 1 in 2 chance of being a multiple of 3. A first digit of 4 becomes 7 which adds exactly 3 to the digit total so those reversals keep the protection from the prime 3 and landed at +48%.
+
+## How often a bump turns a non-prime into a prime
+
+The recipe takes a non-prime number that ends in 0 or 2 or 4 or 5 or 6 or 8 and bumps the last digit up to the nearest of 1 or 3 or 7 or 9. For example 123456 becomes 123457 which is prime and 98765 becomes 98767 which is not prime because 98767 = 283 × 349.
+
+Share of bumped numbers that are prime by size:
+
+- 2-digit numbers: 57% (every number tested)
+- 3-digit numbers: 41% (every number tested)
+- 4-digit numbers: 29% (every number tested)
+- 5-digit numbers: 23% (every number tested)
+- 6-digit numbers: 19.1% (every number tested)
+- 9-digit numbers: 12.6% (random sample of 360000)
+- 12-digit numbers: 9.3% (random sample of 360000)
+- 18-digit numbers: 6.2% (random sample of 360000)
+
+The starting digit makes no difference. For 6-digit numbers the shares were 19.14% for an ending of 0 and 19.18% for an ending of 2 and 19.12% for an ending of 4 or 5 or 6 and 19.11% for an ending of 8. The endings 4 and 5 and 6 match exactly because all three land on the same number ending in 7.
+
+A rule of thumb for larger numbers is 110% divided by the count of digits because the bumped number is an ordinary number ending in 1 or 3 or 7 or 9 and such a number has 2.5 times the usual chance of being prime.
+
+About 65% of 6-digit non-primes have an ending that the bump changes. The other 35% already end in 1 or 3 or 7 or 9.
+
+## The product of the first primes divided by one more than the largest prime
+
+The recipe multiplies the primes from 2 up to a prime p and divides by p + 1 and drops the decimals. For p = 7 the recipe gives 210 ÷ 8 = 26.25 which becomes 26.
+
+The first entries are 0 and 1 and 5 and 26 and 192 and 2145 and 28361 and 484984 and 9295536 and 215656441 and 6267515316 and 195282582495.
+
+The division is exact when p + 1 has no repeated prime factor such as 6 = 2 × 3 or 14 = 2 × 7 or 30 = 2 × 3 × 5. An exact division leaves several of the used primes multiplied together so an exact entry after 5 is never prime.
+
+The computer tested every p below 2000 which is 301 entries above 1.
+
+- 108 entries were exact divisions.
+- 55 entries had no used prime as a factor where ordinary numbers of those sizes would give roughly 25.
+- 2 entries passed the prime test: the entry 5 (for p = 5) and a 620-digit entry (for p = 1483).
+- Chance predicts about 2.4 primes for 301 ordinary numbers of the same sizes and about 1.8 primes after counting the exact divisions and the blocked small primes.
+
+The 620-digit entry passed 40 rounds of a strong probable-prime test which is strong evidence and not a full proof.
+
+A quick search found a neighboring list at OEIS A126147 (the product of the primes before p divided by p with decimals dropped) and did not find the list on this page.
+
+## The sum of 1 over each Fibonacci prime
+
+The Fibonacci primes are the Fibonacci numbers that are prime: 2 and 3 and 5 and 13 and 89 and 233 and 1597 and so on. The sum 1/2 + 1/3 + 1/5 + 1/13 + 1/89 + 1/233 + 1/1597 and so on equals
+
+1.126447227672853338601666004413811616329
+
+Nobody knows whether the list of Fibonacci primes ever ends. The digits above are safe either way because the computer checked every Fibonacci number up to position 3000 and any Fibonacci prime past position 3000 is larger than 10 to the power 600 and so cannot change the digits shown. The sum is guaranteed to stay finite because the sum of 1 over every Fibonacci number is about 3.3599.
+
+## Fast-growing recipes
+
+Twenty fast-growing recipes such as 2ⁿ − 3 and n! − 1 and the nth Fibonacci number were tested on every output with 300 digits or fewer. Each recipe produced fewer than 30 primes so each percentage is rough.
+
+The highest were n! − 1 at +341% (12 primes where chance predicts 2.7) and 3ⁿ + 2 at +296% (24 primes where chance predicts 6.1) and 10ⁿ + 7 at +278% (10 primes where chance predicts 2.6).
+
+The lowest were 2ⁿ ÷ 3 with decimals dropped at −89% (1 prime where chance predicts 9.0) and n × 2ⁿ + 1 at −77% (2 primes where chance predicts 8.8).
+
+The page [equation-list.md](equation-list.md) lists all twenty.
+
+## A page that checks any equation
+
+The page [checker.html](checker.html) lets a visitor type an equation such as n^2 + n + 41 and reports the predicted percentage against the number line plus a live computer count. The checker reads equations built from whole numbers and n and + and − and × and powers. The checker runs in a web browser at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-richness/checker.html
+
+## What a quick search already answers
+
+A reader can skip computing the results below because a quick search finds each one.
+
+- Equations with many primes such as n² + n + 41 and the richness score for an equation appear in the Online Encyclopedia of Integer Sequences (oeis.org) and in public encyclopedia pages about prime-generating polynomials.
+- The product of the first primes minus the total of the same primes is OEIS A355590 (0 and 1 and 20 and 193 and 2282 and 29989 and so on). The primes on that list are OEIS A120851 (193 and 29989 and 13082761331669749).
+- The product of the first primes plus 1 or minus 1 appears on public pages about primorial primes.
+- The primes where every right-end piece is prime are called left-truncatable primes. A quick search gives the count 4260 and the largest one which is 357686312646216567629137.
+- The primes that stay prime when written backward are OEIS A007500.
+- The sum of 1 over every Fibonacci number (about 3.3599) is OEIS A079586.
+- The proof that n² ÷ 5 with decimals dropped has no primes past n = 6 is at https://arxiv.org/abs/2501.04851
+
+## Program files
+
+The folder boring-things/research-program-files/prime-richness-scripts holds the Python files behind every number on this page. Each file needs the free Python package gmpy2 and two files also need the free package mpmath.
+
+- divide_table.py prints the n² ÷ k and n³ ÷ k percentages.
+- equation_table.py prints the counts for the 86 equations.
+- right_end_pieces.py and removed_first_digit.py print the right-end piece results.
+- reversed_pieces.py and champions.py print the reversed piece results and the list of 467 primes.
+- bumped_pieces.py and bump_conversion.py print the bump results.
+- primorial_lists.py prints the results for the product of the first primes.
+- fib_prime_sum.py prints the sum of 1 over each Fibonacci prime.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/pi-ripples-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/pi-ripples-questions.md
+
+# Questions about where pi enters and the ripples of the prime count
+
+> **About this page:** One AI model (Claude) wrote this page on 21 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the pages [log-questions.md](log-questions.md) and [ladder-questions.md](ladder-questions.md) and [reciprocal-questions.md](reciprocal-questions.md). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route and the pictures (lamps on a growing circle and a chord of pure tones). A program rechecked every figure (the file pi_ripples_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
+
+## Question: the sum 1/e + 1/e² + 1/e³ + … = 0.5820 breaks apart as 1 − 1/2 + 1/12 minus tiny pieces. What are the tiny pieces?
+
+- Start with 1.
+- Subtract 1/2 which gives 0.5.
+- Add 1/12 which gives 0.583333.
+- Subtract 1/720 which gives 0.581944.
+- Add 1/30240 which gives 0.5819775.
+- Subtract 1/1209600 which gives 0.5819767.
+- Add 1/47900160 which changes the eighth decimal place.
+
+The target is 0.58197671.
+
+The dimmer 1/e raised to n unpacks into the string 1 − n + (n squared)/2 − (n cubed)/6 + … where the bottoms are 1 and 1 × 2 and 1 × 2 × 3. So the faded sum holds every sum of powers at once with each one divided by its bottom.
+
+- 1 + 1 + 1 + … has the leftover constant −1/2 which gives the −1/2 piece.
+- 1 + 2 + 3 + … has the leftover constant −1/12 which gives the +1/12 piece.
+- The sum of squares has a leftover constant of 0 so no piece appears.
+- The sum of cubes has the leftover constant 1/120 and 1/120 divided by 6 gives the 1/720 piece.
+- The sum of fourth powers has a leftover constant of 0.
+- The sum of fifth powers has the leftover constant −1/252 and 1/252 divided by 120 gives the 1/30240 piece.
+
+Each piece is smaller than the one before by a factor of 60 then 42 then 40 then 39.6. The factor settles toward 39.48 which is 2 × pi multiplied by itself.
+
+## Question: where does the pi come from?
+
+Growth with base e has a second direction. A tiny push along the direction a number already points makes the number bigger. A tiny push at a right angle swings the number around a circle of radius 1. The distance around that circle is 2 × pi = 6.283 so a pile of sideways pushes totaling 6.283 returns the number to 1. A pile of 1 swings the number through 57.3 degrees.
+
+The sum 1/e + 1/e² + … with a general dimmer strength x equals 1 divided by (e raised to x minus 1). That fraction blows up wherever e raised to x equals 1. In ordinary growth that happens at x = 0. In the sideways direction that happens again at 6.283 and 12.566 and 18.850 which are 1 and 2 and 3 full laps.
+
+Each hidden lap point adds a share to the 1/12 piece. The share from lap k is 2 divided by (2 × pi × k) squared.
+
+- Lap 1 adds 0.0507 which is about 61% of the 1/12.
+- Lap 2 adds 0.0127.
+- Lap 3 adds 0.0056.
+
+The shares total 0.0833 = 1/12.
+
+## Question: how does −1/12 relate to 1.645?
+
+−1/12 equals −1.645 divided by 19.739. The number 1.645 is the settled total of 1 + 1/4 + 1/9 + 1/16 + … and 19.739 is 2 × pi × pi. The sum 1.645 is a rounded form of pi × pi divided by 6 = 1.6449341. Dividing 2 × pi × pi by the rounded 1.645 gives 11.9995 and dividing by the unrounded value gives exactly 12 because the pi × pi cancels and leaves 2 × 6.
+
+The next pair follows the same pattern. The sum of cubes has the leftover constant 1/120 and the sum of 1 over each fourth power settles at 1.0823 = pi to the fourth power divided by 90. The recipe "multiply by 6 and divide by 8 × pi to the fourth power" turns 1.0823 into 1/120.
+
+The running totals of 1 + 1/4 + 1/9 + … are 1 and 1.25 and 1.361 and 1.424 and 1.464 and after 1000 terms the total is 1.6439.
+
+## Question: where does the 6 in pi × pi divided by 6 come from? (The wave route.)
+
+The sine wave crosses zero at every whole multiple of pi. The wave can be described two ways.
+
+- Built from powers the wave near zero is x minus (x cubed divided by 6) where the 6 is 1 × 2 × 3.
+- Built from its zero crossings the wave is x times (1 − x squared over pi squared) times (1 − x squared over 4 pi squared) times (1 − x squared over 9 pi squared) and so on.
+
+Multiplying out the second description the "x cubed" part collects (1 + 1/4 + 1/9 + …) divided by pi squared. The two descriptions must agree so that quantity equals 1/6.
+
+## Question: is there a different way to see the pi squared? (The lamp route.)
+
+"The zeta function at 2" means the dial of the family of sums is set to 2 which picks out 1 + 1/4 + 1/9 + …
+
+The brightness of a lamp falls off as 1 divided by the distance squared. Stand at 0 on a number line with lamps at 1 and 2 and 3 and so on. The total brightness is 1 + 1/4 + 1/9 + …
+
+**Stage 0.** Take a circle whose distance around is 2. Stand at the bottom with one lamp at the top. Pi is "around divided by across" so the lamp is 2 / pi = 0.6366 away. The brightness is 1 / (0.6366 × 0.6366) = 2.4674 = pi × pi / 4. One pi is there because the lamp is one "across" away. The second pi is there because brightness uses the distance twice. The 4 is the distance around squared.
+
+**The swap.** For a triangle with a square corner the two short sides a and b and the height h down to the long side obey 1/h² = 1/a² + 1/b². So one lamp at distance h is exactly as bright as two lamps at distances a and b.
+
+**Stage 1.** Draw a circle twice as big touching your spot. Its center lands where the old lamp was. A level line through the center hits the circle at two points. Lamps at those two points replace the old lamp. Each new lamp is 0.9003 away in a straight line and gives 1.2337 so the two give 2.4674. Along the rim the lamps sit 1 to your left and 1 to your right.
+
+**Stage 2.** The same swap on each lamp with a circle of distance around 8 gives four lamps at rim spots 1 and 3 on each side. The straight distances are 0.9745 and 2.3527 and the total brightness is 2.4674.
+
+**Every later stage.** The lamps sit 2 apart along the rim at the odd spots and the total stays 2.4674. On a huge circle the rim near you is almost straight. With a distance around of 1024 the nearest straight distances are 0.999998 and 2.99996. In the limit the lamps sit at straight distances 1 and 3 and 5 and so on to each side.
+
+So 2 × (1 + 1/9 + 1/25 + …) = pi × pi / 4. The row added directly creeps upward: 2 then 2.222 then 2.302 then 2.343.
+
+## Question: how does pi × pi / 4 become pi × pi / 6?
+
+- One side alone gives half: 1 + 1/9 + 1/25 + … = pi × pi / 8 = 1.2337.
+- The even lamps at 2 and 4 and 6 are still missing. Their brightness is 1/4 + 1/16 + 1/36 + … and each term is one quarter of a term of the full sum. So the even lamps are one quarter of the full sum (0.4112).
+- The odd lamps are therefore three quarters of the full sum. 1.2337 × 4/3 = 1.6449 = pi × pi / 6.
+
+## Question: what is the chance that a number picked at random has no repeated prime piece?
+
+The chance is 6 divided by (pi × pi) = 60.79%. Exactly 607926 of the numbers from 1 to one million have no repeated prime piece.
+
+A number fails when some prime squared divides the number. The sieve with squares removes the multiples of 4 (75% left) and then of 9 (66.7% left) and of 25 (64.0%) and of 49 (62.7%) and of 121 (62.2%) and of 169 (61.8%). The share settles at 60.79%.
+
+The ordinary sieve has shrink announcements 1/2 and 1/3 and 1/5 whose pile grows without limit so the share left heads to zero. The square sieve has announcements 1/4 and 1/9 and 1/25 whose pile settles at 0.4522 so a positive share survives.
+
+Flipped upside down the factor for the prime 2 becomes 1 / (1 − 1/4) = 1 + 1/4 + 1/16 + … and the prime 3 gives 1 + 1/9 + 1/81 + … Multiplying those sums across every prime produces 1 over each whole number squared exactly once because each number is built from primes in one way. So the flipped product is pi × pi / 6.
+
+The same number is the chance that two numbers picked at random share no prime piece. Out of one million random pairs 608244 shared no prime piece.
+
+## Question: what does the zeta function at 1/2 mean?
+
+The dial at 1/2 gives 1 + 1/√2 + 1/√3 + … which adds 1 over the square root of each whole number. The total is 18.59 after 100 terms and 198.54 after 10000 terms. The growing part is twice the square root of the number of terms. Taking the growing part away leaves −1.41 and then −1.455 and the leftover heads to −1.4604 which is the value of the zeta function at 1/2.
+
+The mirror rule pairs the setting s with the setting 1 − s so the setting 1/2 pairs with itself.
+
+The dial can also carry a sideways amount. A sideways amount does not change the size of a term and only turns the term. With the dial at 1/2 plus a sideways amount t the term for the number n is an arrow of length 1 over the square root of n turned by an angle of t times the natural logarithm of n. The critical line is the family of settings with the dial at 1/2 and every sideways amount.
+
+For certain sideways amounts the chain of arrows closes up and the total is zero. The first few are 14.13 and 21.02 and 25.01. Each such zero produces one ripple in the count of primes.
+
+## Question: 1 divided by the square root of 3 looks like another number near the Omega constant. Is the number related?
+
+1 divided by the square root of 3 is 0.5773503 and the gap constant is 0.5772157. The two agree to three digits and differ by 0.00013. No equation is known that ties the two together.
+
+In its own right 0.57735 is the slope of a line tilted at 30 degrees and the distance from the center of a triangle with three equal sides of length 1 to a corner and the typical wobble of a value picked evenly at random between −1 and 1.
+
+Feeding 0.57735 into "1/e raised to that number" gives 0.56138 next to the sieve constant 0.56146. That closeness is forced by the first one.
+
+Two unrelated numbers between 0 and 1 agree to within 0.00013 about once in 4000 tries and simple recipes number in the thousands. A real link holds for every digit. This match stops at three digits.
+
+## Question: what are the ripples?
+
+Add the natural logarithm of a prime each time a prime or a power of a prime is passed on the number line. That running total is a jagged staircase and the smooth guess for the staircase at the point x is x.
+
+A ripple is a pure wave added to the smooth guess. The first ripple (from the zero at 14.13) has these values.
+
+- +0.37 at 8 and −0.41 at 10.
+- +0.46 at 12.5 and −0.57 at 16.
+- +0.63 at 20 and −0.71 at 25.
+- +0.78 at 31 and −0.88 at 39.
+- +0.99 at 49 and −1.10 at 61.
+
+Each crest is about 1.56 times further along than the one before so the wave is evenly spaced on the logarithm scale. The height at each point is 0.14 times the square root of that point. The ripple from 21.02 repeats at a factor of 1.35 and the ripple from 25.01 at a factor of 1.29.
+
+A plus value says the staircase runs ahead of the smooth guess there and a minus value says the staircase runs behind. Added together the ripples pile up where a prime or a power of a prime sits and cancel in between. A sharp click can be built from many pure tones that peak at one instant and the staircase is a row of clicks.
+
+A count at 20.5 where the true staircase is 19.266:
+
+- The smooth guess alone gives 18.663.
+- Adding the first ripple gives 19.272.
+- Adding 200 ripples gives 19.256.
+
+At 50.5 the true staircase is 49.485 and the smooth guess gives 48.662 and 200 ripples give 49.557. The totals settle slowly and higher points need many more ripples. With every ripple included the formula is exact which is a proven result.
+
+## Question: why is "no zero at dial 1" the same as the rule 1 divided by the natural logarithm?
+
+The height of a ripple is x raised to its dial position. The smooth guess is a ramp which is x raised to the power 1. A zero at dial 1 would give a ripple that grows as fast as the ramp so the staircase would never settle onto the ramp. With every dial below 1 each ripple shrinks as a share of the ramp. "The staircase closes in on the ramp" unpacks to "primes near a number show up at the rate 1 divided by the natural logarithm". That was proven in 1896.
+
+At one million a ripple at dial 1/2 has a height near 141 (0.014% of the ramp). A ripple at dial 0.9 would have a height near 35500 (about 3.6%). A ripple at dial 1 would stay near 14% at every size.
+
+## Question: what are the smooth ramp and the chord of pure tones and the same square root rate?
+
+On the logarithm scale each ripple is a pure tone with a fixed pitch. The pitches 14.13 and 21.02 and 25.01 and 30.42 and 32.94 are not whole-number multiples of one another so the chord sounds like a bell. The staircase equals the ramp plus all the tones.
+
+Subtract the ramp and divide by the square root of x. If every zero has its dial at 1/2 then what remains is a steady chord whose tones never get louder or quieter. The loudness of each tone is about 2 divided by its pitch (0.141 and 0.095 and 0.080 for the first three).
+
+The steady chord measured: +0.13 at 10000 and +0.16 at 100000 and −0.41 at one million.
+
+A zero at dial 0.6 would leave a tone growing like x raised to the power 0.1 which is 4 times louder at one million and ten billion times louder at a 100 digit number. The unproven claim about the critical line says no tone does that.
+
+The mirror rule pairs a zero at dial 1/2 plus an offset with a partner at 1/2 minus the offset so zeros cannot all sit left of 1/2. Every zero exactly on 1/2 is the calmest arrangement the mirror allows. What is proven: every zero of this kind has its dial strictly between 0 and 1. More than 40% of the zeros sit exactly on 1/2. Computers have checked about the first ten trillion zeros and found every one on 1/2.
+
+## Question: what hidden regularity does the wave view expose?
+
+The gaps between primes from 50 million to 100 million have an average of 18.1 and a spread of 15.5. A spread nearly as large as the average is the mark of the waiting-time shape.
+
+The first 200 pitches with gaps rescaled to an average of 1:
+
+- The spread of the gaps is 0.36 against 1 for a waiting-time shape.
+- The smallest gap is 0.32 and the largest is 1.96.
+- No gap is below one quarter of the average where a waiting-time shape would put 22% of the gaps.
+- 5% of the gaps are below half the average where a waiting-time shape would put 39%.
+
+A short formula counts the pitches below any height: (height / (2 × pi)) times (the natural logarithm of (height / (2 × pi)) minus 1) plus 7/8. At 100 the formula gives 29.002 and the true count is 29. At 396 the formula gives 198.998 and the true count is 199. The "minus 1" is the average-logarithm correction from the first page.
+
+The pitches determine every prime and the primes determine every pitch. The raggedness of the primes is traded for a list that is evenly spread. The regularity is statistical: no formula is known that gives the pitches one by one.
+
+## Question: could digits be stored as arrows tilted at different degrees to save space?
+
+The scheme is a reversible code. A slope of 0.577 belongs to an arrow at 29.985 degrees and a slope of 0.698 belongs to an arrow at 34.915 degrees.
+
+A typical chunk does not get shorter. One hundredth of a degree moves the slope by about 0.0002 so the angle must be written to two decimal places. There are 1000 possible three-digit chunks so any code needs 1000 different labels.
+
+Some numbers get a huge saving. The slope of an arrow at exactly 30 degrees is 0.5773502691896… and "30" plus the word "slope" rebuild every digit. A number can be stored in less space exactly when a short recipe produces the number. Most long strings of digits have no recipe shorter than the digits because there are far more long strings than short recipes.
+
+Sound and photo files are stored as lists of waves with a strength for each wave. The saving there is from the smoothness of the data and from dropping weak waves.
+
+## Question: what more is there to the sum of 1 over each prime growing like the logarithm of the logarithm?
+
+**The sum counts prime pieces.** The sum of 1 over each prime up to x is the average number of different primes dividing a number up to x. The average over every number up to one million is 2.854 against a sum of 2.887.
+
+- 7.9% of the numbers up to one million have exactly one prime piece (the primes and the powers of one prime).
+- 28.9% have two different prime pieces.
+- 38.0% have three.
+- 20.8% have four.
+- 4.2% have five.
+- 0.23% have six and 8 numbers have seven.
+
+A typical 100 digit number has about 5.7 different prime pieces.
+
+**Equal gains for each doubling of the digit count.** Primes up to 100 give 1.803. Primes up to 10000 give 2.483 (a gain of 0.680). Primes up to one hundred million give 3.175 (a gain of 0.692). The 5760226 primes with 5 to 8 digits add no more than the 1204 primes with 3 or 4 digits.
+
+**The smoothness.** At one hundred million the true sum is 3.174975 and the formula "double logarithm plus 0.2615" gives 3.174971.
+
+## Question: why is the expected count of different primes dividing a random number equal to the sum of 1 over each prime?
+
+Make a tally sheet. The rows are the numbers 1 through 30. The columns are the primes 2 and 3 and 5 and 7 and 11 and 13 and 17 and 19 and 23 and 29. Put a mark wherever the column's prime divides the row's number.
+
+**Counting by rows.** Each row's marks are that number's different prime pieces. The number 30 has three marks (2 and 3 and 5) and the number 16 has one mark and the number 1 has none. The rows total 43 marks so the average is 43 / 30 = 1.43 marks per number.
+
+**Counting by columns.** The column for 2 has 15 marks because every second number gets one. The column for 3 has 10. The column for 5 has 6. The column for 7 has 4. The columns for 11 and 13 have 2 each. The columns for 17 and 19 and 23 and 29 have 1 each. The columns total 15 + 10 + 6 + 4 + 2 + 2 + 1 + 1 + 1 + 1 = 43.
+
+Both counts cover the same marks so the totals agree. The column for a prime p holds about 30 / p marks so the average per number is about 1/2 + 1/3 + 1/5 + … That sum over the ten primes is 1.53. The true 1.43 is a little lower because a column cannot hold a part of a mark (30 / 7 is 4.29 and the column holds 4).
+
+The rule needs no assumption that the primes act independently. Averages add even when the events overlap. The number 30 sits in three columns at once and is counted once in each.
+
+## How the questions tie back to the lists
+
+- Blocking the small primes lifts a recipe because most of the average count of prime pieces sits with the small primes (1/2 + 1/3 + 1/5 + 1/7 is 1.176 of a total near 5.7 for a 100 digit number).
+- The "give or take" figure on each line is square root sized which is the same size as the ripples when the dial sits at 1/2.
+- The stronger bump rule avoids outputs that share small prime pieces which is a sieve of the same kind as the square sieve above.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/power-rule-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/power-rule-findings.md
+
+# The power rule n × x^(n−1) and primes
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether the simple derivative n × x^(n−1) of x^n ever produces primes when the primes are put in and whether sums of those values land on primes or anything else interesting. The author also pointed out that a base such as e needs rounding because the values are never whole numbers. The counts were made with the programs power_rule_primes.py and base_two_minus_one.py and case_65537.py in the folder boring-things/research-program-files/prime-richness-scripts/power-rule-scripts and the printed results sit beside the programs. No other person has reviewed the page.
+
+## Two ways to read the question
+
+- **The prime as the base:** n × p^(n−1) where p is a prime and n runs over the whole numbers. This value is also the arithmetic derivative of p^n.
+- **The prime as the exponent:** p × b^(p−1) where p is a prime and the base b varies (2 and 3 and 10 and e and π and the golden ratio and the square root of 2). This value is the ordinary derivative of b^p.
+
+## Why the whole-number versions are never prime
+
+- **The prime as the exponent:** p × b^(p−1) has p as a factor and b as a factor so for any whole base of 2 or more the value is a product of two numbers bigger than 1. Bases 2 through 12 with every prime up to 300 gave 682 values and 0 primes.
+- **The prime as the base:** n × p^(n−1) is divisible by p and bigger than p whenever n is at least 2 and n = 1 gives 1. The 15 primes up to 50 with every n up to 60 gave 0 primes.
+- **Sums:** every term contains the base as a factor so every running total over primes is a multiple of the base. Sums in bases 2 and 3 and 5 and 7 and 10 gave 0 primes up to p = 1000.
+
+## Pattern one: a decimal that spells the primes until twin primes fuse
+
+Add up x^p over every prime p and take the power-rule derivative and plug in one tenth. Each prime p then lands as a block of digits that ends at decimal place p − 1 and the decimal reads 0.2 3 0 5 0 7 00 11 13 00 17 19 00 23 0000 29 31 and keeps spelling every prime cleanly up to 97.
+
+The clean spelling breaks at 101 and 103. Each of those needs three decimal places and the two sit only two places apart so the shared place adds 1 + 1 and the decimal reads 10203. The pair 107 and 109 fuses the same way into 10809.
+
+Two neighboring primes collide whenever the gap between them is smaller than the number of digits they have. Up through the four-digit primes only twin primes (gap 2) collide and the first five collisions were all twin pairs: 101 and 103 then 107 and 109 then 137 and 139 then 149 and 151 then 179 and 181. The derivative decimal therefore works as a twin-prime detector in that range.
+
+## Pattern two: the remainder always hands back the prime
+
+Take p × b^(p−1) and divide by p². The remainder was exactly p in all 16461 tested cases (bases 2 through 100 and primes up to 1000 wherever the base is not a multiple of the prime). A classic theorem explains the result because b^(p−1) leaves remainder 1 when divided by p so p times that number leaves remainder p when divided by p². The derivative of b^p therefore always carries its prime exponent in the remainder.
+
+## Pattern three: base 2 minus 1 and the exponents 3 5 17 257
+
+- **The hits:** p × 2^(p−1) − 1 was prime for p = 2 and 3 and 5 and 17 and 257 among the primes up to 1000. Four of those (3 and 5 and 17 and 257) are one more than a power of 2 whose exponent is itself a power of 2 (2 + 1 and 4 + 1 and 16 + 1 and 256 + 1).
+- **Only prime n works:** a scan of every whole n up to 4000 found 23 hits. Among the n of the form 2^m + 1 the hits were exactly the n that are prime (2 and 3 and 5 and 17 and 257) while composite forms such as 9 and 33 and 65 and 129 all failed.
+- **The binary picture:** for n = 2^m + 1 the number written in binary is a 1 then m zeros then 2^m ones. For n = 17 the number is 1 then 0000 then sixteen 1s.
+- **Dodging small factors:** these numbers had no prime factor below 1000 in 5 of the 11 tested cases while the share for odd n overall is about 15% so the shape seems to dodge small factors more often. This page does not work out why.
+- **Where the streak ends:** the next case n = 65537 has the factor 16267 so the streak stops there.
+- **Plus 1 instead of minus 1:** p × 2^(p−1) + 1 was prime for p = 2 and 3 and 7 and 67.
+
+## Pattern four: irrational bases split into two kinds
+
+- **e and π act like random numbers:** rounding p × e^(p−1) gave primes at p = 2 (2e is about 5.44 which rounds to 5) and p = 29 against a random-number expectation of about 2.2. Rounding p × π^(p−1) gave a prime only at p = 5 (5π⁴ is about 487.05 which rounds to 487) against an expectation of about 2.0.
+- **The square root of 2 is secretly whole:** for odd primes p − 1 is even so the square root of 2 raised to p − 1 is an exact power of 2. No rounding happens and the value keeps the factor p so the value is never prime. The only prime was at p = 2 where 2√2 is about 2.83 and rounds to 3.
+- **The golden ratio is secretly whole too:** powers of the golden ratio land within a shrinking hair of the whole numbers 2 1 3 4 7 11 18 29 47 and onward where each number is the sum of the two before. Rounding p times the golden ratio raised to p − 1 gave exactly p times one of those whole numbers for every prime from 7 to 997 so none of those values can be prime.
+
+## Sums with the prime as the base
+
+The sum of n × 2^(n−1) for n from 1 to N collapses to (N − 1) × 2^N + 1 because the sum of the derivatives equals the derivative of the sum. That formula was prime for N = 2 and 3 and 7 and 27 and 51 and 55 and 81 among the N up to 600. The same sum with base 3 was prime for N = 2 and 5 and 9 and 134 and 185 and 541 and with base 5 for N = 2 and 9 and 10 and 37 while base 7 gave no primes up to N = 600.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/prime-pieces-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/prime-pieces-questions.md
+
+# Questions about how few prime pieces a number has
+
+> **About this page:** One AI model (Claude) wrote this page on 21 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the pages [log-questions.md](log-questions.md) and [ladder-questions.md](ladder-questions.md) and [reciprocal-questions.md](reciprocal-questions.md) and [pi-ripples-questions.md](pi-ripples-questions.md). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route and the picture of a number as a stick cut into prime lengths. A program rechecked every figure (the file prime_pieces_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
+
+## The picture the page uses
+
+The natural logarithm of a number is a stick. Each prime piece of the number is a length of that stick (0.69 for the prime 2 and 1.10 for the prime 3 and 1.61 for the prime 5) and the lengths add up to the whole stick. A 100 digit number has a stick of length 230.
+
+## Question: the double logarithm says numbers have very few prime pieces. What does that look like?
+
+The average number of different prime pieces is the logarithm of the logarithm plus 0.26.
+
+- A number near one million averages about 2.9.
+- A number with 80 digits (about the count of atoms in the visible universe) averages about 5.5.
+- A 100 digit number averages about 5.7.
+- A 1000 digit number averages about 8.0.
+- A number with one million digits averages about 14.9.
+- A number with one billion digits averages about 21.8.
+- A googolplex (a 1 followed by 10 to the power 100 zeros) averages about 231.
+
+One or two large primes usually take up most of a number. Measured over every number up to one million:
+
+- The largest prime piece holds 64.9% of the stick on average (the share settles near 62.4% for very large numbers).
+- The second largest piece holds 20.3% on average (the share settles near 21%).
+- 73.2% of the numbers have a prime piece bigger than their own square root (the share settles near 69.3% which is the natural logarithm of 2).
+
+So a typical 100 digit number looks like a prime of roughly 62 digits times a prime of roughly 21 digits times a few small primes.
+
+The most pieces possible is far above the typical count. Up to one million the record is seven different pieces held by 510510 = 2 × 3 × 5 × 7 × 11 × 13 × 17 and seven other numbers. A 100 digit number could hold 54 different primes (the product of every prime up to 251). Up to one million 95.5% of numbers have between one and four different prime pieces.
+
+One widely used kind of digital lock is built by multiplying two large primes and the lock holds because the large pieces of a big number are slow to find. If typical numbers broke into many small primes a computer could pull the small pieces out quickly.
+
+## Question: does taking the logarithm of the logarithm drill down toward the primes as the numbers with the fewest pieces?
+
+Each logarithm drills one level down.
+
+- The number itself (such as a 100 digit number).
+- The first logarithm (230) which is the length of the stick.
+- The second logarithm (5.4) which is about how many different pieces a stick of that length breaks into.
+
+A prime is a number whose stick is a single piece. Treat the count of extra pieces beyond the first as a count of chance events with an average of about the double logarithm. The chance of zero events is 1/e raised to the average count. With an average of "logarithm of the logarithm" that chance unpacks to 1 divided by the natural logarithm. So the rule "primes show up at the rate 1 divided by the natural logarithm" reads as "the chance that a number has no extra pieces".
+
+A proven result says the share of numbers with exactly k different prime pieces is about (1 divided by the natural logarithm) times (the double logarithm raised to the power k − 1) divided by (1 × 2 × … × (k − 1)). Setting k = 1 gives the prime rule.
+
+At one million the formula gives 7.2% for one piece and 19.0% for two and 25.0% for three. The true shares up to one million are 7.9% and 28.9% and 38.0%. The formula has the right shape and becomes accurate only for numbers far larger than one million.
+
+The double logarithm of one particular number says nothing about that number's own pieces. 1000003 is a prime and 1000000 is built from 2 and 5 and the two have nearly the same double logarithm. The double logarithm describes the average over numbers of a given size.
+
+## Question: how many pieces does a stick of a given length typically break into?
+
+About "the natural logarithm of the length" pieces.
+
+Real sticks near one million all have length 13.82.
+
+- 999983 is prime so the stick is one piece.
+- 999997 is 757 × 1321 so the pieces are 6.63 and 7.19.
+- 1000001 is 101 × 9901 so the pieces are 4.62 and 9.20.
+- 999998 is 2 × 31 × 127 × 127 so the pieces are 0.69 and 3.43 and 4.84 and 4.84.
+- 999999 is 3 × 3 × 3 × 7 × 11 × 13 × 37 so the pieces are three of 1.10 and then 1.95 and 2.40 and 2.56 and 3.61.
+
+Pick out one prime piece of a random number. That piece takes a share of the stick spread evenly between nothing and everything. When an evenly random share is cut away the natural logarithm of the leftover drops by exactly 1 on average (the "average logarithm sits one copy below the top" fact from the first page). So each break divides the leftover length by about e.
+
+- A stick of length 230 runs 230 then 85 then 31 then 11.5 then 4.2 then 1.5 then 0.6. The shortest piece is the prime 2 with length 0.69 so the breaking runs out after about five or six rounds which matches 5.7 pieces.
+- A stick of length 13.8 runs 13.8 then 5.1 then 1.9 then 0.7 which is about three rounds and matches 2.9 pieces.
+
+The number of times a length can be divided by e before reaching about 1 is the natural logarithm of the length. The length is already a logarithm so the piece count is a logarithm of a logarithm.
+
+## Question: what does "one piece per band" mean and does the band from 7 to 163 add up to 1?
+
+Sort the piece lengths into bands where each band reaches about e times further than the last. One number in every 7 is divisible by 7 so the prime 7 contributes 1/7 of a piece per number on average. Adding 1 over each prime in a band gives the average number of pieces a random number draws from that band.
+
+The running total for the 35 primes from 7 to 163: 0.143 after 7 and 0.234 after 11 and 0.311 after 13 and 0.370 after 17 and 0.422 after 19 and 0.466 after 23 and 0.532 after 31 and 0.710 after 71 and 0.872 after 163.
+
+- The band of lengths 0.69 to 1.9 holds the primes 2 and 3 and 5. The total is 1.033 and the smooth prediction is 1.01.
+- The band of lengths 1.9 to 5.1 holds the 35 primes from 7 to 163. The total is 0.872 and the smooth prediction is 0.99.
+- The band of lengths 5.1 to 13.9 holds the 84820 primes from 167 to 1088161. The total is 0.988 and the smooth prediction is 1.00.
+
+The smooth prediction is 1 per band because multiplying a length by e adds 1 to the logarithm of the length. The middle band falls short because small primes are too few and too lumpy for the smooth rule. Three bands hold 3 and then 35 and then 84820 primes and each band still hands a random number about one piece. The three totals add to 2.89.
+
+The top band is by far the longest in plain length so the piece from the top band takes most of the stick. "Few pieces" and "one giant piece" are the same fact.
+
+## Question: can the double logarithm be shown setting the average piece count in an example?
+
+For numbers near 1000: the natural logarithm of 1000 is 6.908. The natural logarithm of 6.908 is 1.933. Adding 0.26 gives 2.19.
+
+The eleven numbers from 1000 to 1010 have these counts of different prime pieces: 1000 has 2 (built from 2 and 5). 1001 = 7 × 11 × 13 has 3. 1002 = 2 × 3 × 167 has 3. 1003 = 17 × 59 has 2. 1004 has 2 (built from 2 and 251). 1005 = 3 × 5 × 67 has 3. 1006 = 2 × 503 has 2. 1007 = 19 × 53 has 2. 1008 has 3 (built from 2 and 3 and 7). 1009 is prime and has 1. 1010 = 2 × 5 × 101 has 3. The total is 26 pieces across 11 numbers which is an average of 2.36.
+
+Bigger stretches:
+
+- Around 1000 the measured average is 2.28 and the prediction is 2.19.
+- Around 10000 the measured average is 2.54 and the prediction is 2.48.
+- Around 100000 the measured average is 2.75 and the prediction is 2.70.
+- Around one million the measured average is 2.93 and the prediction is 2.89.
+- Around ten million the measured average is 3.07 and the prediction is 3.04.
+
+## Question: how are the sum and the double logarithm in each comparison computed?
+
+The two are computed in different ways. For "up to 10" the sum uses the primes 2 and 3 and 5 and 7: 0.5 + 0.3333 + 0.2 + 0.1429 = 1.176. The double logarithm uses the number 10 alone: the natural logarithm of 10 is 2.3026 and the natural logarithm of 2.3026 is 0.834. The whole numbers 1 through 10 only decide which primes are included. (The sum 1 + 2 + … + 10 = 55 plays no part. The double logarithm of 55 is 1.388.)
+
+## Question: where does the fixed 0.26 come from?
+
+The 0.26 is the gap between the sum of 1 over each prime and the double logarithm and the gap settles on one value.
+
+- Up to 10 the gap is 1.176 − 0.834 = 0.342.
+- Up to 100 the gap is 1.803 − 1.527 = 0.276.
+- Up to 10000 the gap is 2.483 − 2.220 = 0.263.
+- Up to one million the gap is 2.8873 − 2.6258 = 0.2615.
+- Up to ten million the gap is 3.0414 − 2.7799 = 0.2615.
+
+The gap has two ingredients. The sieve result says the pile of true shrink amounts equals the double logarithm plus 0.5772. The true shrink amount for each prime is a little bigger than the announcement 1/p (by 0.1931 for the prime 2 and 0.0721 for the prime 3 and 0.0231 for the prime 5) and those extras total 0.3157. So the sum of 1 over each prime equals the double logarithm plus 0.5772 − 0.3157 = 0.2615.
+
+A plainer view: at the first prime 2 the double logarithm is −0.37 while the true sum is already 0.5. The smooth formula begins behind and the lumpiness of the small primes then trims the lead.
+
+## Question: is the sum of 1 over each prime the rate at which new prime pieces get added?
+
+Yes. Bringing the prime 7 into the list adds 1/7 of a piece to the average number. The sum is the total handed out so far. Each time the sum climbs by 1 the typical number has gained one more prime piece.
+
+- The sum passes 1 at the prime 5 (3 primes).
+- The sum passes 2 at the prime 277 (59 primes).
+- The sum passes 3 at the prime 5195977 (361139 primes).
+- The sum passes 4 at a prime near 1.8 × 10 to the power 18.
+- The sum passes 5 near 4 × 10 to the power 49.
+- The sum passes 6 near 8 × 10 to the power 134.
+
+The extra piece appears in the average and not in each number. The whole spread of counts slides up by one.
+
+## Question: are the crossings related to powers of e?
+
+Yes. The crossing prime for the whole number k is about e raised to the power (e raised to the power (k − 0.26)). Adding 1 to k multiplies the natural logarithm of the crossing prime by e which is the same as raising the crossing prime to the power e.
+
+- The natural logarithm of 5 is 1.61.
+- The natural logarithm of 277 is 5.62 which is 3.49 times the one before.
+- The natural logarithm of 5195977 is 15.46 which is 2.75 times the one before.
+- The natural logarithm of the fourth crossing is 42.03 which is 2.72 times the one before.
+
+277 raised to the power e is about 4.4 million against the true 5.2 million. 5195977 raised to the power e is about 1.8 × 10 to the power 18. The crossings sit at about 1 digit and 2.5 digits and 6.7 digits and 18 digits and 50 digits and 135 digits.
+
+The count of primes needed (3 and 59 and 361139) follows the pattern loosely because the count of primes below a number carries an extra logarithm. 59 raised to the power e is about 65000.
+
+## How the questions tie back to the lists
+
+- The primes 2 and 3 and 5 and 7 account for 1.176 of the average count of prime pieces so blocking those few primes removes a large share of the ways an output can fail to be prime.
+- Blocking a band of larger primes removes about the same one piece no matter how many primes the band holds which is why the gain from blocking all primes up to p grows only like the natural logarithm of p.
+- A recipe's outputs that are prime are the outputs whose stick is a single piece.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/random-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/random-questions.md
+
+# Questions about random sequences and the fewest steps and the zeta zeros
+
+> **About this page:** One AI model (Claude) wrote this page on 27 November 2026 from a back and forth chat with the author of this repository that ran from 23 to 27 November 2026. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the fifteen earlier question pages in this folder (the last one is [block-questions.md](block-questions.md)). The scores and counts are measurements from the programs in the folder boring-things/research-program-files/prime-richness-scripts/random-scripts. The facts about the zeta zeros are standard mathematics and the page claims no new result. No other person has reviewed the page yet.
+
+## The two circles and the score
+
+A sequence of whole numbers feeds two circles one term at a time. On the "cumulative" circle each term moves the arrow that many marks so the arrow shows the running total. On the "literal" circle the arrow lands on the mark with the same number as the term after full turns are removed. Each test uses every circle size from 2 marks to 5000 marks. The score is the average share of the cumulative circle reached plus the average share of the literal circle reached so a perfect score is 200. Each sequence got 30 steps for each mark.
+
+## How does a random sequence of numbers do on the two circles?
+
+A random sequence scores 200 when the range of the random numbers is wider than the largest circle. The score falls when the range is narrow because the literal circle can only be hit on marks that the range reaches.
+
+- Random whole numbers from 0 to 9999: 200.0 on each of three runs.
+- Random whole numbers from 0 to 999999: 200.0.
+- Random primes below 1000000: 160.9 because the primes skip every mark that shares a factor with the circle size.
+- Random multiples of 3 from 0 to 999999: 155.6.
+- Random whole numbers from 0 to 999: 152.2.
+- Random even numbers from 0 to 999998: 150.0.
+- Random whole numbers from 0 to 99: 109.8.
+- Random whole numbers from 0 to 9: 101.4 because the literal circle only ever sees the marks 0 to 9.
+- A random choice of +1 or −1: between 21.3 and 27.7 because the arrow on the cumulative circle wanders back and forth and covers only 13.1% of a circle with 5000 marks in 150000 steps.
+
+Random digits from 0 to 9 reach 200.0 when the digits are read in blocks sized to the circle which is the block rule on [block-questions.md](block-questions.md).
+
+## Is a perfect score on 4999 circle sizes strong evidence that every circle size would be filled?
+
+A perfect score on every size from 2 to 5000 is good evidence for those sizes and weak evidence by itself for every size beyond 5000. A measurement on a finite list of sizes cannot settle a claim about every size because a sequence can have a habit that only shows on a size nobody tested. A claim about every size needs an argument about the rule of the sequence. The next answer has a rule where the reason is visible.
+
+## Which rule fills both circles in the fewest steps?
+
+The sequence 0 + 1 − 2 + 3 − 4 fills both circles in exactly N steps on every even circle size N from 2 to 5000. N steps is the fewest possible because each step can mark at most one new mark on each circle.
+
+- On the literal circle the terms 0 and 1 and −2 and 3 and −4 land on a new mark each time.
+- On the cumulative circle the running totals are 0 then 1 then −1 then 2 then −2 so the arrow swings one mark farther out on alternate sides.
+- Without the 0 in front the sequence 1 − 2 + 3 − 4 needs 2N − 1 steps on the cumulative circle (19 steps on 10 marks and 719 steps on 360 marks).
+- On an odd circle size the sequence with the 0 in front fills the cumulative circle in N steps and takes about one and a half times N steps on the literal circle (17 steps on 11 marks and 542 steps on 361 marks).
+- A search of every possible sequence on small circles found that the fewest steps for both circles together is 2 on 2 marks and 4 on 3 marks and 4 on 4 marks and 6 on 5 marks and 6 on 6 marks and 8 on 7 marks. So an odd size N needed N + 1 steps in every case tried.
+
+## Do the primes show patterns on the literal circle?
+
+Yes. Three patterns showed up for the 5761455 primes below 100 million.
+
+**The primes avoid marks that share a factor with the circle size.** On 360 marks only 96 marks can ever be hit by a prime larger than 5.
+
+**Some open marks stay slightly ahead.** A mark that is the square of another open mark gets slightly fewer primes.
+
+- On 4 marks: mark 3 got 2880950 primes and mark 1 got 2880504 and mark 3 was ahead after 99.96% of the primes.
+- On 3 marks: mark 2 got 2880937 primes and mark 1 got 2880517.
+- On 10 marks: mark 3 beat mark 1 by 176 and mark 7 beat mark 9 by 309.
+- On 8 marks: marks 3 and 5 and 7 all beat mark 1 by between 436 and 574.
+- On 360 marks: the 6 open marks that are squares averaged 59941.2 primes and the other 90 open marks averaged 60020.1.
+
+This lean is a known effect in the study of primes and the page only measures the effect.
+
+**Two primes in a row avoid landing on the same mark.**
+
+- On 10 marks an even spread would repeat the mark 25.00% of the time and the primes repeat 17.18% of the time.
+- On 3 marks an even spread would repeat 50.00% of the time and the primes repeat 43.89% of the time.
+- On 30 marks an even spread would repeat 12.50% of the time and the primes repeat 4.43% of the time.
+- After a prime that ends in 1 the next prime ends in 1 only 17.7% of the time and ends in 3 in 30.39% and ends in 7 in 31.03% and ends in 9 in 20.87%.
+- The avoidance fades slowly as the primes grow: 11.85% repeats for primes below 10000 and 15.35% below 1000000 and 17.18% below 100000000.
+
+This avoidance is also a known effect and the page only measures the effect.
+
+## What is the sum of one over the height of each zero of the zeta function?
+
+The sum of 1 divided by the height of each zero on the critical line grows without limit and grows very slowly. The program found 4520 zeros below height 5000 which matches the standard counting formula (about 4520.3).
+
+- The sum over the first 10 zeros is 0.33655.
+- The sum over the first 100 zeros is 1.03114.
+- The sum over the first 1000 zeros is 2.32103.
+- The sum over all 4520 zeros below height 5000 is 3.53295.
+- The sum tracks the square of the natural logarithm of (height divided by 2π) divided by 4π with a steady gap near −0.017.
+- By that formula the sum reaches 5 near a height of 2π times e to the power 7.9 and reaches 10 near 2π times e to the power 11.2.
+
+The sum of 1 divided by the square of each height does settle on a limit. The closely related sum of 1 divided by (one quarter plus the height squared) has the known exact value 1 + 0.5772/2 − ln(4π)/2 = 0.0230957 where 0.5772 is the Euler constant. The program reached 0.0230924 from 4520 zeros plus an estimate for the rest.
+
+## How does the number of zeros compare with the number of primes and composites?
+
+The zeros get more crowded with height while the primes get more spread out.
+
+- Near height 20 the average gap between zeros is about 5.43 and near height 5000 the gap is about 0.94.
+- The count of zeros below height T is close to the natural logarithm of the factorial of (T divided by 2π).
+- Near 1000 there are about 0.807 zeros for each unit of height and about 0.145 primes for each unit of the number line and about 0.855 composite numbers.
+- The count of zeros below T passes the count of primes below T at T = 86 and stays ahead.
+- The count of zeros below T passes the count of composite numbers below T near T = 3820 (3291 zeros against 3290 composites at T = 3821). The zeros stay ahead after that because the zeros keep getting denser while the composites can never exceed one for each whole number.
+
+The link between the two lists is the known explicit formula: each zero adds one wave to the count of primes and the height of the zero sets how fast that wave wiggles.
+
+## How does this connect to food and shelter and deep human connection?
+
+None of these counts feeds or houses a person. The tie is that the answers sit in public for free so a person who asks the same question does not have to pay for the answer or spend hours finding the answer. The hours saved can go toward a meal or toward rent or toward sitting with another person and hearing what is on that person's heart.
+
+## What was not checked
+
+- No other person has rerun the programs.
+- The zeros were found by a fast method that looks for sign changes and the count matches the standard formula. The program did not prove that no zero was missed.
+- The two prime effects are named in the research literature and the chatbot did not compare the measured sizes against published predictions.
 
 
 ---

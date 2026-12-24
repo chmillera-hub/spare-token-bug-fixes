@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fourth batch on feelings that somebody else got ahold of the wires to:
+
+- **They were ashamed of what he did:** and the fella with the pen never had to raise his voice because every apartment had its own guard.
+- **You don't get to look at a window over a sink for free:** and she's been put out of eleven houses that she never set foot in.
+- **You can do somebody's hoping for her:** because she's all out and it's a lot lighter if it isn't your house.
+- **If there's a pillow in back of it then it's love and if there's a bench then it's rent:** and that's how you tell about a laugh.
+- **They didn't teach her to think it:** they taught her nose with one squeeze of the hand.
+
 ## The hundred and third batch on what you find when you write down every single thing in the drawer:
 
 - **You can go your whole life digging right past it:** because she'd folded up the shutoff notice and put it under the rubber bands.

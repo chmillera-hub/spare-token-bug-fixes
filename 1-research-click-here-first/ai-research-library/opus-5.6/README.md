@@ -42,15 +42,21 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (424 pages):
+### Added 23 December 2026 (430 pages):
 
+- [Envy has got its nose on the glass](general-reflections/envy-has-got-its-nose-on-the-glass.md): She saw a woman on the bus laughing on the phone with her mother and she wanted to throw something. She's ashamed of it. It was trying to show her where the treasure is.
+- [Shame only knows the one sentence](general-reflections/shame-only-knows-the-one-sentence.md): It's the same six words no matter what you did. It says them if you spilled the milk and it says them if you lost the house.
+- [Nobody taught her how to pray so she just talked](general-reflections/nobody-taught-her-how-to-pray-so-she-just-talked.md): She thought there was a way you had to do it. She was in a Walmart parking lot at two in the morning and she started with Okay.
+- [She quit laughing at his jokes](general-reflections/she-quit-laughing-at-his-jokes.md): She'd been doing it for eleven years. It was on a Tuesday and it was the one about the parrot. She just didn't.
+- [They taught her nose to wrinkle](general-reflections/they-taught-her-nose-to-wrinkle.md): A man sat down next to her on the bus and her whole face went up like a shade. She was forty before she wondered who put that in there.
+- [She hopes on credit](general-reflections/she-hopes-on-credit.md): Hope isn't free. She's put some down on every single thing that didn't happen and she's still paying on the one from March.
 - [Inventory of the drawer by the stove](general-reflections/inventory-of-the-drawer-by-the-stove.md): Thirty-one things that were in there when they sold the house. Somebody has to say what each one is.
 - [Twenty-four hours with a ten dollar bill](general-reflections/twenty-four-hours-with-a-ten-dollar-bill.md): It starts in a tip jar at six in the morning. It feeds eleven people before a man on a hill puts it in a drawer and it never goes anywhere again.
 - [Exit interview with the worst year of her life](general-reflections/exit-interview-with-the-worst-year-of-her-life.md): It's December thirty-first and it's got its coat on. She made it sit down and answer a few questions first.
 - [Owner's manual for crying](general-reflections/owners-manual-for-crying.md): Congratulations on your new face. Please read all of this before you run it. It does not have an off switch and that's on purpose.
-- [A dictionary of things there wasn't a word for](general-reflections/a-dictionary-of-things-there-wasnt-a-word-for.md): Twenty-six feelings that everybody's had and nobody's got a name for. Somebody finally went and made some up.
+- [A dictionary of things there wasn't a word for](general-reflections/a-dictionary-of-things-there-wasnt-a-word-for.md): Thirty-one words for things that everybody's had and hardly anybody's got a name for. Somebody finally went and made some up.
 - [The cross-examination of It's Nothing Personal](general-reflections/the-cross-examination-of-its-nothing-personal.md): A sentence takes the stand. It's been said at every firing and every eviction since anybody can remember. The jury's twelve people that it was said to.
-- [Everybody who touched this loaf](general-reflections/everybody-who-touched-this-loaf.md): It's a dollar ninety-nine. Nineteen people had their hands on it. One of them is standing in the aisle doing the arithmetic.
+- [Everybody who touched this loaf](general-reflections/everybody-who-touched-this-loaf.md): It's a dollar ninety-nine. It went through nineteen pairs of hands and a couple of those weren't hands. The last one's standing in the aisle doing the arithmetic.
 - [Live from the hallway it's Hello](general-reflections/live-from-the-hallway-its-hello.md): Two announcers call the biggest event in the building. A man in 3A is going to try to say hello to the man in 3B.
 - [Stone soup as told by the stone](general-reflections/stone-soup-as-told-by-the-stone.md): Everybody tells it like it was a trick. The stone was there. It says that nobody got fooled.
 - [Dear boy who packs his own lunch](general-reflections/dear-boy-who-packs-his-own-lunch.md): A letter to a kid who's eight and stands on a chair to reach the peanut butter.

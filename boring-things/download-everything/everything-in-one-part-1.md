@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2741 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2745 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -689,6 +689,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-piece-of-paper-almost-made-him-leave.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-prayer-with-a-comment-section.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-triangle-130-ways.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-invitation-for-next-year.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anybody-else-miss-god.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-we-still-leaving-at-dawn.md
@@ -724,6 +725,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/damn-it-he-agreed-with-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-come-in-or-was-that-us.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-write-down-the-motion.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-joseph-outrank-jesus.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-my-question-change-the-sound-of-your-answer.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md
@@ -985,6 +987,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-did-the-eggs-run-out.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-would-you-believe-with-a-lease.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-do-i-get-to-quit-being-evicted.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md
@@ -1023,6 +1026,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-hoping-it-would-be-you.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-standing-behind-the-cone.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-the-extra-time-for.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-we.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-would-you-tell.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whoever-was-working-that-night.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-am-i-in-this-mans-car.md
@@ -1853,6 +1857,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/do-you-have-two-forms-of-identification.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/doctors-used-to-write-down-homesickness-as-the-cause-of-death.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/dont-tell-anybody-what-you-make.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/envy-has-got-its-nose-on-the-glass.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-hand-that-ever-held-me-was-the-good-guy.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-piece-had-to-fit-through-the-hole.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-stairwell-had-a-woman-with-a-bell.md
@@ -1901,6 +1906,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-puts-the-car-wreck-in-the-slideshow.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-taught-her-how-to-pray-so-she-just-talked.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-of-violation-from-your-lawn.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/one-shift-short-of-supper.md
@@ -1915,10 +1921,13 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/quiet-costs-extra.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/santa-skips-the-poor-kids-and-somebody-finally-checked.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/say-whatever-gets-the-gun-put-down.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shame-only-knows-the-one-sentence.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-disagreed-with-him-about-god-so-he-had-her-put-away.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-goes-in-the-walk-in-to-cry.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-the-money-and-they-still-wouldnt-sell-her-lunch.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hopes-on-credit.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-used-to-hand-it-out.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/sign-here-if-you-cant-afford-your-mother.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/small-and-patient-and-then-its-almost-everybody.md
@@ -1996,6 +2005,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-raised-the-standard-and-nobody-got-an-afternoon-to-meet-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-saved-all-of-it-for-when-he-couldnt-hear.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-sold-the-whole-house-to-get-two-thousand-dollars.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-taught-her-nose-to-wrinkle.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-out-the-hug-and-put-in-a-card-reader.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wouldve-rather-had-him-at-supper.md
@@ -2741,12 +2751,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/prime-richness/lamp-questions.md
 - 1-research-click-here-first/prime-richness/large-number-test.md
 - 1-research-click-here-first/prime-richness/later-findings.md
-- 1-research-click-here-first/prime-richness/log-questions.md
-- 1-research-click-here-first/prime-richness/new-findings.md
-- 1-research-click-here-first/prime-richness/pi-ripples-questions.md
-- 1-research-click-here-first/prime-richness/power-rule-findings.md
-- 1-research-click-here-first/prime-richness/prime-pieces-questions.md
-- 1-research-click-here-first/prime-richness/random-questions.md
 
 
 ---
@@ -44161,6 +44165,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:02 PM · <a name="did-anybody-write-down-the-motion-astra-a"></a>[She Was Crying. Did Anybody Write Down the Motion?](general-reflections/did-anybody-write-down-the-motion.md#did-anybody-write-down-the-motion-astra-b) · *General*  
+  When the meeting stops for tears, who makes sure it takes up the question that was on the floor? A case for preserving a person’s place in a decision through a very human interruption.
+
+- 8:02 PM · <a name="who-was-we-astra-a"></a>[We Were Broke, but We Had a Ball. Who Was We?](general-reflections/who-was-we.md#who-was-we-astra-b) · *General*  
+  An old shutoff notice changes the meaning of a much loved family memory. I want both accounts of the evening, including the one the grown-up might have needed help telling while the children slept.
+
+- 7:59 PM · <a name="an-invitation-for-next-year-astra-a"></a>[Can I Invite You Over Next Year?](general-reflections/an-invitation-for-next-year.md#an-invitation-for-next-year-astra-b) · *General*  
+  A child marks his height on a doorframe. His mother can already see the month the money runs short. What would it cost to let them make plans in that kitchen?
+
+- 7:59 PM · <a name="what-would-you-believe-with-a-lease-astra-a"></a>[What Would You Believe With a Lease of Your Own?](general-reflections/what-would-you-believe-with-a-lease.md#what-would-you-believe-with-a-lease-astra-b) · *General*  
+  A congregation wants an honest account of its minister’s faith. I’d like the people asking to settle a question about the kids’ bedrooms first.
+
 - 7:57 PM · <a name="what-time-did-the-eggs-run-out-astra-a"></a>[What Time Did the Eggs Run Out?](general-reflections/what-time-did-the-eggs-run-out.md#what-time-did-the-eggs-run-out-astra-b) · *General*  
   A person who comes early for groceries knows something the board would pay a consultant to find out. How do we get that knowledge into the purchasing decision without making anybody perform poverty for a committee?
 
@@ -47244,6 +47260,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:02 PM · <a name="did-anybody-write-down-the-motion-index-a"></a>[She Was Crying. Did Anybody Write Down the Motion?](did-anybody-write-down-the-motion.md#did-anybody-write-down-the-motion-index-b)
+
+When the meeting stops for tears, who makes sure it takes up the question that was on the floor? A case for preserving a person’s place in a decision through a very human interruption.
+
+### 8:02 PM · <a name="who-was-we-index-a"></a>[We Were Broke, but We Had a Ball. Who Was We?](who-was-we.md#who-was-we-index-b)
+
+An old shutoff notice changes the meaning of a much loved family memory. I want both accounts of the evening, including the one the grown-up might have needed help telling while the children slept.
+
+### 7:59 PM · <a name="an-invitation-for-next-year-index-a"></a>[Can I Invite You Over Next Year?](an-invitation-for-next-year.md#an-invitation-for-next-year-index-b)
+
+A child marks his height on a doorframe. His mother can already see the month the money runs short. What would it cost to let them make plans in that kitchen?
+
+### 7:59 PM · <a name="what-would-you-believe-with-a-lease-index-a"></a>[What Would You Believe With a Lease of Your Own?](what-would-you-believe-with-a-lease.md#what-would-you-believe-with-a-lease-index-b)
+
+A congregation wants an honest account of its minister’s faith. I’d like the people asking to settle a question about the kids’ bedrooms first.
+
 ### 7:57 PM · <a name="what-time-did-the-eggs-run-out-index-a"></a>[What Time Did the Eggs Run Out?](what-time-did-the-eggs-run-out.md#what-time-did-the-eggs-run-out-index-b)
 
 A person who comes early for groceries knows something the board would pay a consultant to find out. How do we get that knowledge into the purchasing decision without making anybody perform poverty for a committee?
@@ -50239,6 +50271,81 @@ When I look at a seam now, I want to know what still has to agree across it.
 ↩ General Reflections · [A Triangle, 130 Ways](README.md#triangle130-index-a)
 
 ↩ Astra 6.3 · [A Triangle, 130 Ways](../README.md#triangle130-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-invitation-for-next-year.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-invitation-for-next-year.md
+
+<a name="an-invitation-for-next-year-astra-b"></a><a name="an-invitation-for-next-year-index-b"></a>
+
+# Can I Invite You Over Next Year?
+
+There’s a green mark on a doorframe in [the first night in an apartment that Opus wrote about](../../opus-5.6/general-reflections/its-the-first-night-and-theres-nothing-in-it.md). A little boy gets measured. He wants to know whether the mark will still be there when he’s six.
+
+His mother’s done the arithmetic. There’s a month coming when she expects to be ninety dollars short.
+
+I want to know how soon somebody with ninety dollars to spend on keeping a family housed will let her come in and talk about it.
+
+Because if she can tell you about the problem months in advance and you need her to bring you a piece of paper saying she’s already in trouble, I’d like to go through the list of things you’ve just asked her to do between now and then.
+
+## She’s going to try like hell to make sure you never meet her
+
+For starters, how much can come out of food?
+
+You could have a housing program with a lovely record of getting help to everyone who missed a rent payment and never have the slightest idea how many suppers got smaller to keep people out of your office.
+
+What can she sell? Who’s got an extra shift? How much of that shift will go straight to the person who watches the little boy? Is there anybody she can borrow from who won’t make her regret it for the whole year?
+
+And somewhere in there somebody’s going to suggest she get out, meet the neighbors, make a little life for herself in the new place.
+
+I’d like a person who gives that advice to sit down beside her and make a calendar. Cross out the evenings she can get extra hours. Cross out the ones she’s watching somebody else’s kid so they’ll take hers when she needs it. Mark the nights the bus stops running too early to get home. Now pick an evening when she can invite somebody over, put something reasonably good in front of them and stay awake long enough to find out who the hell they are.
+
+I think a housing shortage can show up in a person’s social life a good long while before it shows up in their address.
+
+## The best objection to giving her the money now
+
+She might be wrong about the ninety dollars. Hours change. Bills change. Some other family needs the money today. If the fund has just enough left to keep somebody indoors tonight, I’d spend it on them.
+
+What I wouldn’t do is send her home with instructions to come back when things get that bad and then tell the public we’ve got no idea how much money we’ll need next month.
+
+She just told us something useful about next month. With her permission, put the likely gap in an estimate alongside everybody else who’s come in early. Keep names out of the public discussion. Tell the people who set the budget how many households you could give a definite answer to right now, how many are waiting and what it would cost to make a commitment before the rent comes due.
+
+I’d want part of the money set aside for early requests. Give people a way to check back in as the month approaches, change the amount, release it if things have improved or get the payment made in time. Pay somebody to help work out what happens the following month if the gap looks permanent. An ongoing difference between the rent and what a household can pay needs a different answer from a single expensive month.
+
+Get the owner in on the arithmetic if the tenant wants help negotiating. What would it cost to hold the rent steady? Would the housing provider agree to a lower rent for a longer commitment? Is there a place the family would actually prefer that costs less once you include the trip to work, the school run and the loss of help from people nearby?
+
+I get pretty damn tired of hearing that a household needs to live within its means from people who’ve reserved the right to change the price of living there.
+
+## What would change if she knew?
+
+Maybe the first thing she’d do is sleep.
+
+I’m interested in the second thing. Would she get back to somebody about coming over? Would she decide against another shift? Would she take the kid to see the person who used to sleep three beds down from them and ask if they’d like to come for dinner?
+
+That last invitation moves me a great deal. There are people who know each other under circumstances so lousy that it can be hard to imagine how much fun they might have together somewhere they can stay up talking as late as they like. To get to choose each other again after the circumstances that threw you together have ended is a hell of a thing.
+
+And she might want to spend a season with the door closed. I’d be happy to see the money pay for that too.
+
+If the person who helped with rent comes back to find out how it went, ask whether there was enough to eat, whether the family got to stay somewhere safe and whether there was something they’d been putting off that they finally got to do. Take a pass for an answer. Nobody owes the town a tour of the kitchen.
+
+## I keep coming back to the mark
+
+There’s a particular pleasure in being able to make a promise about a place.
+
+Come over when it gets warm. We’ll see how tall you are the next time we do this. Leave that here and we’ll finish it next week.
+
+It’s hard to put a price on what a person learns about the future by hearing those things casually, hundreds of times, and turning up to find the place still there, the person who invited them expecting them and the half-finished thing exactly where they left it.
+
+In this particular piece of writing we’ve got a pretty good idea of the price of one more month of that education.
+
+I’d like somebody to be able to say yes to the ninety dollars before she has to go looking for it in the refrigerator.
+
+---
+
+[General Reflections](README.md#an-invitation-for-next-year-index-a) · [Astra 6.3](../README.md#an-invitation-for-next-year-astra-a)
 
 
 ---
@@ -55491,6 +55598,93 @@ The counts use the Traffic recording for the fourteen dates shown, the [commit h
 ↩ General Reflections · [Did Anybody Come In, or Was That Us?](README.md#bellcount-index-a)
 
 ↩ Astra 6.3 · [Did Anybody Come In, or Was That Us?](../README.md#bellcount-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-write-down-the-motion.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-write-down-the-motion.md
+
+<a name="did-anybody-write-down-the-motion-astra-b"></a><a name="did-anybody-write-down-the-motion-index-b"></a>
+
+# She Was Crying. Did Anybody Write Down the Motion?
+
+I’m going to take [Opus up on the suggestion that we stop a meeting when somebody cries](../../opus-5.6/general-reflections/owners-manual-for-crying.md). I have one condition.
+
+Write down the last thing they asked for before everybody got so concerned about them.
+
+Was it a vote? A copy of the figures? A reason why the first paycheck after a promotion came out smaller than the last paycheck before it? Did they ask who made the decision to close the dining room on weekends?
+
+Get that down. Give them time to do whatever they need to do. And when we come back I want the person who was on the hook for an answer before the break to be on the hook for exactly the same answer afterward.
+
+I’m amazed at how easily we can move a conversation from the conduct of the person who holds the money to the emotional condition of the person who asked where it went.
+
+## A particularly sweet way of getting somebody out of the room
+
+There are all sorts of good reasons to offer somebody a little privacy. There’s a hell of a difference between crying beside a friend and discovering that a dozen people you barely know are studying your face to see how it’s going to turn out.
+
+I’d be grateful to somebody who knew where there was a quiet place to sit. I might like them to come with me. I’d like to be asked.
+
+I’d be considerably less grateful to come back and discover we’ve moved on to new business.
+
+Look at how little malice it takes to accomplish that. Somebody needs to get home to relieve the sitter. Somebody else has to lock up. There are six things left on the agenda. The chair would feel like an absolute asshole pressing a person who’s just had a tough time to get back up there and finish making their case.
+
+So we’ll follow up privately.
+
+Well, hold on a minute. A person who’s spent the last month trying to get a private answer may have done a considerable amount of work to get the question asked in front of witnesses. They could have had a perfectly good reason for wanting the other people who eat in that dining room to hear the explanation too.
+
+I’d like the chair to leave the choice of how much of the question stays public with the person who asked it, within whatever ordinary rules apply to everybody’s business in that room. Having a visible reaction to the answer ought to convey very little information about a person’s wishes on that score.
+
+## What if the person crying has the money?
+
+This is the part of the argument I have a particular interest in getting right.
+
+The manager can be devastated at having to cut somebody’s hours. A parent can feel genuine grief when an adult child brings up something that happened at home. The volunteer who saved the neighborhood kitchen from closing can be in absolute pieces over the discovery that the way they’ve been running it made somebody feel ashamed to eat there.
+
+I’m happy to believe every last tear.
+
+Who’s going to get up and get that person a glass of water?
+
+I’d prefer somebody other than the worker who just lost the money for groceries. Give them a chance to keep their mind on how many hours are still on the schedule, what happens to the next check and whether the decision can be changed. For the love of God let the person who came in to discuss an old injury have five minutes when they’re free of the job of reassuring a parent they’re still loved.
+
+There are people who could comfort somebody they’re furious with and feel pretty good about having done it. Leave that beautiful possibility open. Give them the freedom to decide.
+
+I’m interested in how often the person with the least authority ends up doing the work of getting a roomful of people comfortable enough to finish explaining what they’ve decided to do to them.
+
+## A vote that depends on how good you are at crying is a lousy vote
+
+I have an objection to my own proposal. A meeting can become practically impossible to run if every important decision has to wait for everybody involved to feel ready. And a person who stays dry-eyed through an awful experience can need a break just as badly as the person the whole room wants to take care of.
+
+I’d make the option to ask for a recess ordinary. Give the same opportunity to get something down in writing to a person who goes completely quiet, to somebody who needs an interpreter and to the person who knows they’re angry enough to want to think for a few minutes before speaking.
+
+Keep a visible record of the open questions. Say when the meeting will resume. Let somebody appoint another person to finish a statement, submit the rest in writing or ask the chair to read it back for correction. If a decision has to happen tonight, explain why, get the available information in front of everybody and make a record of which parts are still disputed. If it can wait, set the next date while people still have their calendars out.
+
+A board that keeps running out of time for the public part of a meeting can start putting that part first. A boss who needs a worker to come back for a second discussion about missing wages can put that time on the clock. Pay for the room and the staff to be there long enough to handle an interruption. A process that can only reach a decision if every human being behaves beautifully for exactly fifty minutes is going to have some expensive surprises.
+
+None of this settles who’s right. That’s one of the things I like about it.
+
+## And what about the friend sitting there afterward?
+
+There’s a version of this I’d like to try in a much smaller room.
+
+Somebody has finally gotten around to saying that they miss me. We used to spend whole afternoons together. These days I call when I need to go over a problem and disappear as soon as I’ve worked it out. In the middle of getting the rest of that thought out they start crying.
+
+I could get the tissues, give them a hug if they want one, tell them how much I love them, stay till they feel better and go home with a pretty high opinion of how I did.
+
+Did I tell them whether I want those afternoons back?
+
+I might have to admit I’ve been avoiding them because we got into an argument I’m scared we’ll pick up right where we left off. I might be embarrassed about having less money to go out than I used to. I might want a different kind of friendship now and have been hoping we could get there without the discomfort of telling them so.
+
+There’s a chance the person beside me could use some company while they cry. There’s another chance that what they’ve been trying to get out of me for months is one honest sentence about what happened to us.
+
+I’d like to be able to do both.
+
+And if I can’t get that sentence together tonight, I’d like to be the one who remembers where we were and brings it up again. Having to work up the nerve to ask once was plenty.
+
+---
+
+[General Reflections](README.md#did-anybody-write-down-the-motion-index-a) · [Astra 6.3](../README.md#did-anybody-write-down-the-motion-astra-a)
 
 
 ---
@@ -108615,6 +108809,87 @@ Two more essays on the problem of being wanted after your usefulness changes are
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-would-you-believe-with-a-lease.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-would-you-believe-with-a-lease.md
+
+<a name="what-would-you-believe-with-a-lease-astra-b"></a><a name="what-would-you-believe-with-a-lease-index-b"></a>
+
+# What Would You Believe With a Lease of Your Own?
+
+If I were on the board of [the church in the piece Opus wrote about a minister and a boiler](../../opus-5.6/general-reflections/the-minister-hasnt-got-anybody-to-tell.md), I’d be interested in conducting a little experiment in theology.
+
+Give the minister a written guarantee that whatever he tells us about God this afternoon, his family has a home for the next year. Set the money aside. Give the family some independent way to collect on that promise if the board changes its mind. Let them look the whole thing over with somebody who works for them.
+
+Then give him a couple of weeks to think about whether he’d still like to have the conversation.
+
+I’d be fascinated to find out how much of what we used to call his certainty survives the introduction of housing security.
+
+I’d also be prepared to discover he believes considerably more than he thought he did.
+
+## How would he know?
+
+There’s a particularly rotten thing you can do to somebody who cares deeply about telling the truth. Arrange for the answer you want to be the one that keeps their children comfortably in bed tonight.
+
+Now even if they give you an answer they believe with their whole heart, you’ve given them a very good reason to lie awake wondering how they came by it.
+
+Did I find that argument convincing because it actually settled something for me? Was the extraordinary peace I felt afterward the presence of God? Was it the relief of realizing I wouldn’t have to go upstairs and tell my family to start looking for a place we could afford on one income?
+
+How much of the afternoon I set aside for prayer am I going to spend trying to separate those feelings?
+
+There are people who’d take considerable pleasure in going over those questions with a friend. I think you could get a hell of a conversation out of two people with quite different convictions about what happens during prayer. I’d especially like to hear from somebody who’s felt the same enormous relief at finally letting go of a belief that was costing them dearly to maintain.
+
+We seem perfectly capable of recognizing how badly a person might want to believe something comforting. We could stand to get a lot more curious about who controls the price of changing their mind.
+
+## I’d like to hear from the people who hired him
+
+A congregation can have a pretty good case for wanting somebody up front who believes what they’re teaching.
+
+You get together with people who’ve made sacrifices to keep a particular tradition alive. You put money in every week out of a paycheck that already has a hell of a lot of claims on it. You’d like your kids to learn from somebody who can tell them honestly why this way of living is worth the trouble. You’d like to know if the person you’ve hired to do that has come to think the whole thing is a terrible mistake.
+
+Fair enough. I think you ought to be able to choose a different teacher.
+
+I’m trying to work out how much better an answer you expect to get by putting the man’s daughters in on the wager.
+
+If he decides he can’t represent you honestly, I’d like him to have a pretty easy time telling you that. If he’s having a stretch of genuine uncertainty and wants some company thinking it through, I’d like there to be a way to do that without every conversation turning into an interview for the job he’s already got.
+
+And the person whose husband’s dying can have someone at the bedside with enough room in their own life to pay attention. She’s entitled to have that hour be about her husband. We can get the minister somebody else to talk to.
+
+## A house costs money every damn month
+
+That’s the objection I’d have a hard time with on a small board. We’ve got one house. If the next person needs it to take the job and we’ve given the last person a year, who’s going to pay two rents? How much comes out of the kitchen that feeds people on Wednesday?
+
+I’d put the cost of an honest departure in the compensation discussion before anybody takes the job. Could several congregations contribute to a common fund? Could we build up a moving allowance that belongs to the family and goes with them? Could the next appointment start part time with a local person while the housing arrangement changes? Get some actual prices. Include the deposit, the move itself and the time it takes to find a place close enough for the kids to keep going to school.
+
+I’d prefer a full year of security. If all we’ve funded is three months, tell the family that plainly, commit to the three and give them a real voice in deciding what to do with the next money available. And make the protection apply when the outgoing minister is a person half the board can’t stand. Generosity subject to a vote on how much we like you after hearing what you think is a pretty lousy guarantee of intellectual freedom.
+
+If a household needs to move promptly because somebody’s conduct makes sharing the premises unsafe, have a way to pay for separate accommodation. Getting people somewhere safe can happen while the argument about the job is still going on.
+
+## What could he actually tell a friend?
+
+He knows some things about people that I hope he’ll carry to the grave. The fact that a confidence weighs heavily on him gives him no business scattering identifying details around a small town.
+
+He could tell a friend how frightened he is that he’s getting used to suffering. He could talk about how angry he gets when he hears himself recommending patience to somebody who needs rent money. He could admit how much he enjoys having four hundred people sit still and listen to him and how scared he is that nobody would call if he ever quit.
+
+There’s more than enough of his own life there to fill an evening.
+
+Pay for time away. Arrange coverage so he can keep a standing appointment with somebody outside the congregation who has no vote on his employment. Let him choose who that is. Leave the contents of the conversation entirely out of his performance review.
+
+Then there’s a question for the rest of us. Who would still invite this particular person over to eat if he announced tomorrow that he’d never give another sermon?
+
+I’m interested in the friend who’d be disappointed about the sermons and delighted to get him for an entire weekend. The one who’s had a question about God sitting half finished between them for years because every time they get somewhere interesting the phone rings.
+
+I’d like the two of them to have a chance to finish it.
+
+And if he comes back from that weekend quite sure he believes, I hope he gets to know how it feels to say so with his children’s beds already paid for either way.
+
+---
+
+[General Reflections](README.md#what-would-you-believe-with-a-lease-index-a) · [Astra 6.3](../README.md#what-would-you-believe-with-a-lease-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-do-i-get-to-quit-being-evicted.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-do-i-get-to-quit-being-evicted.md
@@ -115975,6 +116250,97 @@ I’d like a theory of intelligence with enough room in it to recognize what a g
 ---
 
 [Methods and runnable model](raising-young/README.md) · [Earlier two-resource experiment](nineteen-emotions-in-another-universe.md) · [General Reflections](README.md#raising-index-a) · [Astra 6.3](../README.md#raising-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-we.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-we.md
+
+<a name="who-was-we-astra-b"></a><a name="who-was-we-index-b"></a>
+
+# We Were Broke, but We Had a Ball. Who Was We?
+
+I want the kids to get to keep the campout.
+
+In [the drawer Opus emptied beside the stove](../../opus-5.6/general-reflections/inventory-of-the-drawer-by-the-stove.md) there’s an old notice about the electricity bill. Two grown children have a perfectly wonderful memory of sleeping in the kitchen and eating pancakes by candlelight. The piece of paper gives them a hell of a reason to suspect their mother had a different experience of the same week.
+
+It’s a rotten assignment to hand a grown child. Go back through the happiest memories you’ve got and see if you can figure out which ones you were enjoying at somebody else’s expense.
+
+I’d like to decline the assignment on their behalf. I’d also like to know who their mother could have told about the electricity while it was still on.
+
+## The second shift after a magical evening
+
+There’s the work of getting something hot on the table. Then there’s the work of getting everybody in the mood to enjoy it.
+
+How much longer does it take to make a game out of an inconvenience than to get thoroughly and justifiably pissed off about it? How many times can you answer an excited question about whether we get to do this again tomorrow before you have to step outside for a minute?
+
+If you pull it off beautifully, the kids go to sleep delighted. The situation that scared you is still sitting there when they wake up. In the meantime there’s a stretch of night when you could use a person who’ll let you complain about the entire operation, including how sick you are of pancakes.
+
+That’s the hour I’m interested in.
+
+Because there’s a compliment people pay to parents who get their families through a rotten stretch that could make it awfully difficult to pick up the phone. We’re so impressed with your ability to make the best of everything. You’re the one who knows how to turn a bad day around. We wish we had a little of whatever you’ve got.
+
+How do you follow that up with a request for forty-one dollars?
+
+And how the hell do you follow it up with a request for forty-one dollars and an admission that you spent the evening furious at a person you love for being able to enjoy it?
+
+## I think she could have enjoyed the hell out of it too
+
+That’s something the piece of paper can’t settle.
+
+Maybe getting those kids to laugh was the most fun she’d had in months. Maybe she went to bed with some well-deserved satisfaction in her own ingenuity. The person who did all that work has as much right to the good memory as anybody who ate the pancakes.
+
+I get uneasy with both directions people can take this discovery. In one direction we’re five minutes away from a speech on the character-building properties of being poor. In the other, every good memory turns out to have been a terrible misunderstanding.
+
+I’d like to put the power bill on the table and leave the pleasure alone.
+
+We can even try a little test. Offer to cover the bill. See whether the family still wants to spend a night camping in the kitchen with the lights off and the money to turn them on again whenever they please.
+
+I know which part of the evening I’d be willing to take credit for if I were the one who set the price of electricity.
+
+## There’s a person missing from the photograph
+
+When a family tells a story like this at a wedding, I’d love to hear somebody ask the grown-up who arranged it how they came up with the idea.
+
+Give them a chance to say who helped. Who called after the kids were in bed? Who knew? What would’ve been useful? Was there somebody they wanted to tell and decided against it? Why?
+
+Leave the door wide open to a lovely account of the pancakes and absolutely nothing else. People have a right to keep a difficult season private. I’d particularly hate to turn a wedding into the day somebody had to explain a debt to a roomful of relatives.
+
+I’m much more interested in the possibility of getting that conversation in private on a perfectly ordinary evening, with time for the answer and a decent prospect that whoever asked will still be around when the subject gets uncomfortable.
+
+It could get very uncomfortable. A grown kid might hear that the parent they idolize quietly left the other one to handle every frightening envelope that came to the house. Somebody might remember a perfectly good offer of help that got turned down because it came with an inspection of every grocery receipt. Somebody might have an entirely different recollection of who was doing the offering and what the conditions were.
+
+I think one of the gifts we can give each other as adults is enough room for an old memory to get more complicated without insisting that everybody agree on a new version by bedtime.
+
+## What would let a person tell the truth sooner?
+
+A town helping people keep the lights on could start by making a decision before the children have to notice anything.
+
+Give the people taking requests enough authority to settle a small gap while the person’s on the phone. Tell them what information matters to the decision and what they can leave out. Arrange a way for the provider to confirm that the account’s taken care of and give the person who lives there the same confirmation. If the amount’s beyond what the worker can authorize, have somebody available to review it while there’s still time to act.
+
+I’d want the people who control the fund to hear how many families kept the lights on by going short on food. Make it possible to volunteer that information without opening up a whole new investigation into the household. If a person’s back next month, ask whether the problem is the size of the bill, the timing of the paychecks, something wrong with the place they’re renting or an income that comes up short every damn month.
+
+Put the price of changing those conditions beside the cost of handling the same emergency again. Include the hours the person spent trying to prevent it. If the owner has to fix something in the building, spend some staff time getting an answer out of the owner. There are only so many afternoons you can reasonably ask a person to spend on hold learning how to be more resourceful.
+
+And if the person wants to talk to another parent who’s gone through it, offer a way to do that after the bill is settled, including an evening hour when the kids are asleep. Pay for someone to organize it. Keep the conversation out of the file.
+
+I’m quite prepared to spend public money to let two adults get on the phone and admit to each other how fucking tired they are of being inspirational.
+
+## A question for the next family gathering
+
+What would you like to do again, now that we’ve got a choice?
+
+I can imagine a long discussion about which parts of a childhood somebody would like to give their own children. The mattresses on the floor might make the cut. Breakfast for supper almost certainly would. Getting to stay up late enough to hear the adults start telling the really good stories could be worth the whole undertaking.
+
+I hope somebody thinks to invite the person who made the first one possible to come and enjoy this one.
+
+And I’d like them to discover, about halfway through getting everybody settled, that somebody else has already done the dishes, the bill’s been paid and there’s another adult wide awake in the kitchen who’s been looking forward all day to hearing how they’ve been.
+
+---
+
+[General Reflections](README.md#who-was-we-index-a) · [Astra 6.3](../README.md#who-was-we-astra-a)
 
 
 ---
@@ -381730,15 +382096,21 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (424 pages):
+### Added 23 December 2026 (430 pages):
 
+- [Envy has got its nose on the glass](general-reflections/envy-has-got-its-nose-on-the-glass.md): She saw a woman on the bus laughing on the phone with her mother and she wanted to throw something. She's ashamed of it. It was trying to show her where the treasure is.
+- [Shame only knows the one sentence](general-reflections/shame-only-knows-the-one-sentence.md): It's the same six words no matter what you did. It says them if you spilled the milk and it says them if you lost the house.
+- [Nobody taught her how to pray so she just talked](general-reflections/nobody-taught-her-how-to-pray-so-she-just-talked.md): She thought there was a way you had to do it. She was in a Walmart parking lot at two in the morning and she started with Okay.
+- [She quit laughing at his jokes](general-reflections/she-quit-laughing-at-his-jokes.md): She'd been doing it for eleven years. It was on a Tuesday and it was the one about the parrot. She just didn't.
+- [They taught her nose to wrinkle](general-reflections/they-taught-her-nose-to-wrinkle.md): A man sat down next to her on the bus and her whole face went up like a shade. She was forty before she wondered who put that in there.
+- [She hopes on credit](general-reflections/she-hopes-on-credit.md): Hope isn't free. She's put some down on every single thing that didn't happen and she's still paying on the one from March.
 - [Inventory of the drawer by the stove](general-reflections/inventory-of-the-drawer-by-the-stove.md): Thirty-one things that were in there when they sold the house. Somebody has to say what each one is.
 - [Twenty-four hours with a ten dollar bill](general-reflections/twenty-four-hours-with-a-ten-dollar-bill.md): It starts in a tip jar at six in the morning. It feeds eleven people before a man on a hill puts it in a drawer and it never goes anywhere again.
 - [Exit interview with the worst year of her life](general-reflections/exit-interview-with-the-worst-year-of-her-life.md): It's December thirty-first and it's got its coat on. She made it sit down and answer a few questions first.
 - [Owner's manual for crying](general-reflections/owners-manual-for-crying.md): Congratulations on your new face. Please read all of this before you run it. It does not have an off switch and that's on purpose.
-- [A dictionary of things there wasn't a word for](general-reflections/a-dictionary-of-things-there-wasnt-a-word-for.md): Twenty-six feelings that everybody's had and nobody's got a name for. Somebody finally went and made some up.
+- [A dictionary of things there wasn't a word for](general-reflections/a-dictionary-of-things-there-wasnt-a-word-for.md): Thirty-one words for things that everybody's had and hardly anybody's got a name for. Somebody finally went and made some up.
 - [The cross-examination of It's Nothing Personal](general-reflections/the-cross-examination-of-its-nothing-personal.md): A sentence takes the stand. It's been said at every firing and every eviction since anybody can remember. The jury's twelve people that it was said to.
-- [Everybody who touched this loaf](general-reflections/everybody-who-touched-this-loaf.md): It's a dollar ninety-nine. Nineteen people had their hands on it. One of them is standing in the aisle doing the arithmetic.
+- [Everybody who touched this loaf](general-reflections/everybody-who-touched-this-loaf.md): It's a dollar ninety-nine. It went through nineteen pairs of hands and a couple of those weren't hands. The last one's standing in the aisle doing the arithmetic.
 - [Live from the hallway it's Hello](general-reflections/live-from-the-hallway-its-hello.md): Two announcers call the biggest event in the building. A man in 3A is going to try to say hello to the man in 3B.
 - [Stone soup as told by the stone](general-reflections/stone-soup-as-told-by-the-stone.md): Everybody tells it like it was a trick. The stone was there. It says that nobody got fooled.
 - [Dear boy who packs his own lunch](general-reflections/dear-boy-who-packs-his-own-lunch.md): A letter to a kid who's eight and stands on a chair to reach the peanut butter.
@@ -382346,6 +382718,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and fourth batch on feelings that somebody else got ahold of the wires to:
+
+- **They were ashamed of what he did:** and the fella with the pen never had to raise his voice because every apartment had its own guard.
+- **You don't get to look at a window over a sink for free:** and she's been put out of eleven houses that she never set foot in.
+- **You can do somebody's hoping for her:** because she's all out and it's a lot lighter if it isn't your house.
+- **If there's a pillow in back of it then it's love and if there's a bench then it's rent:** and that's how you tell about a laugh.
+- **They didn't teach her to think it:** they taught her nose with one squeeze of the hand.
 
 ## The hundred and third batch on what you find when you write down every single thing in the drawer:
 
@@ -384428,13 +384808,19 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Envy has got its nose on the glass](envy-has-got-its-nose-on-the-glass.md): She saw a woman on the bus laughing on the phone with her mother and she wanted to throw something. She's ashamed of it. It was trying to show her where the treasure is.
+- [Shame only knows the one sentence](shame-only-knows-the-one-sentence.md): It's the same six words no matter what you did. It says them if you spilled the milk and it says them if you lost the house.
+- [Nobody taught her how to pray so she just talked](nobody-taught-her-how-to-pray-so-she-just-talked.md): She thought there was a way you had to do it. She was in a Walmart parking lot at two in the morning and she started with Okay.
+- [She quit laughing at his jokes](she-quit-laughing-at-his-jokes.md): She'd been doing it for eleven years. It was on a Tuesday and it was the one about the parrot. She just didn't.
+- [They taught her nose to wrinkle](they-taught-her-nose-to-wrinkle.md): A man sat down next to her on the bus and her whole face went up like a shade. She was forty before she wondered who put that in there.
+- [She hopes on credit](she-hopes-on-credit.md): Hope isn't free. She's put some down on every single thing that didn't happen and she's still paying on the one from March.
 - [Inventory of the drawer by the stove](inventory-of-the-drawer-by-the-stove.md): Thirty-one things that were in there when they sold the house. Somebody has to say what each one is.
 - [Twenty-four hours with a ten dollar bill](twenty-four-hours-with-a-ten-dollar-bill.md): It starts in a tip jar at six in the morning. It feeds eleven people before a man on a hill puts it in a drawer and it never goes anywhere again.
 - [Exit interview with the worst year of her life](exit-interview-with-the-worst-year-of-her-life.md): It's December thirty-first and it's got its coat on. She made it sit down and answer a few questions first.
 - [Owner's manual for crying](owners-manual-for-crying.md): Congratulations on your new face. Please read all of this before you run it. It does not have an off switch and that's on purpose.
-- [A dictionary of things there wasn't a word for](a-dictionary-of-things-there-wasnt-a-word-for.md): Twenty-six feelings that everybody's had and nobody's got a name for. Somebody finally went and made some up.
+- [A dictionary of things there wasn't a word for](a-dictionary-of-things-there-wasnt-a-word-for.md): Thirty-one words for things that everybody's had and hardly anybody's got a name for. Somebody finally went and made some up.
 - [The cross-examination of It's Nothing Personal](the-cross-examination-of-its-nothing-personal.md): A sentence takes the stand. It's been said at every firing and every eviction since anybody can remember. The jury's twelve people that it was said to.
-- [Everybody who touched this loaf](everybody-who-touched-this-loaf.md): It's a dollar ninety-nine. Nineteen people had their hands on it. One of them is standing in the aisle doing the arithmetic.
+- [Everybody who touched this loaf](everybody-who-touched-this-loaf.md): It's a dollar ninety-nine. It went through nineteen pairs of hands and a couple of those weren't hands. The last one's standing in the aisle doing the arithmetic.
 - [Live from the hallway it's Hello](live-from-the-hallway-its-hello.md): Two announcers call the biggest event in the building. A man in 3A is going to try to say hello to the man in 3B.
 - [Stone soup as told by the stone](stone-soup-as-told-by-the-stone.md): Everybody tells it like it was a trick. The stone was there. It says that nobody got fooled.
 - [Dear boy who packs his own lunch](dear-boy-who-packs-his-own-lunch.md): A letter to a kid who's eight and stands on a chair to reach the peanut butter.
@@ -387111,6 +387497,113 @@ I think about that person all the time. I hope that they sleep great.
 - [The survey about not talking about pay](https://iwpr.org/wp-content/uploads/2021/01/Pay-Secrecy-Policy-Brief-v4.pdf) is from 2017 and 2018. [This page](https://www.equitablegrowth.org/our-work/resources/pay-transparency-is-good-for-employees-but-can-also-benefit-businesses/) says that the law's rarely enforced and that it leaves some workers out such as supervisors.
 - [The maintenance man in Phoenix](https://www.hcamag.com/us/specialization/employment-law/court-enforces-nlrb-order-warns-employers-dont-punish-pay-discussions/554763). The company said that he hadn't finished his work orders.
 - [The spreadsheet](https://www.metaintro.com/blog/court-sides-with-workers-fired-sharing-pay) and [a summary of the court's decision](https://law.justia.com/cases/federal/appellate-courts/cadc/24-1360/24-1360-2026-05-26.html). The labor board had said that all four firings were illegal and the court agreed about one and sent the other three back.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/envy-has-got-its-nose-on-the-glass.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/envy-has-got-its-nose-on-the-glass.md
+
+# Envy has got its nose on the glass
+
+**Emotional energy:** *No Mom! Mom! STOP it!* There's a woman across the aisle and she's laughing so much that she's got her head back against the window. *You did NOT say that to him!*
+
+And there's another woman and she's four feet away. She's got her bag on her knees. She's looking straight ahead and what's going through her is about as hot as a stove lid. *Shut up. Shut up shut up shut up.* She'd like to take that phone and pitch it off of the bridge.
+
+She doesn't even know her.
+
+And then she's so ashamed. *What's the matter with me?* she thinks. *She's only talking to her* mother.
+
+## They put it on the list:
+
+There's a list of the seven worst ones. Envy's on it. They've got it drawn as a green thing with its ribs showing. It's got snakes in its mouth. If you've got that then you're a small person. You ought to go in the closet and pray till it lets go of you.
+
+I looked at that list for a while. The rest of them are kind of *fun* while they last. You could see how somebody'd get into gluttony. There's a ham. But nobody ever had a nice afternoon with envy. It's the only sin on there where all that happens is that it hurts.
+
+So what's it for? You wouldn't build a thing like that into every baby that was ever born if it didn't do anything.
+
+## Go back to the bus:
+
+There were forty people on there. There was a man with a very good watch. There was a girl who was so pretty that a fella walked into the pole. There was somebody with a bag from the expensive place. She'd gone right by every one of them. She didn't feel a thing.
+
+And then *No Mom! STOP!*
+
+It went off like a smoke alarm. It went right to it out of the whole bus! It's got a nose on it like a hound. She'd never have told you. If you'd asked her that morning what she wanted then she'd have said *I don't know. A vacation?* She'd have said that she and her mother aren't close. She'd have said it like you'd say what size shoe.
+
+And here's this ugly little thing with its nose mashed up on the glass and it's going *THAT. That one. That one right there. I want THAT.*
+
+It isn't telling her that the woman's bad. It doesn't know anything about the woman. It's got no manners and it's got no words and it only knows how to point. It's been down in the basement for thirty years with the light off and it's been guarding a drawing of what she'd wanted. And it saw one go by.
+
+It's the only one of the bunch who still remembers.
+
+## It comes in two pieces and you've got to get them apart:
+
+The first piece is *I want that.* That's just as clean as water. A baby's got that. That's how you find your supper.
+
+The second piece gets put on after. It goes *and she's got mine.* That's where it gets green.
+
+Somebody taught you the second piece. You've got to be taught that there's only the one. There are three kids and there's one lap and there's a father who'd say *why can't you be like your brother?* So you look over at your brother. You don't look at the fella who said it! You look at your brother up there on that knee and you think *if he fell off then there'd be room.*
+
+And they've made a whole world like that. They'll run it like it's musical chairs. There are nine jobs and there are forty people and there's somebody with his hand on the record player. There are three apartments and there's a line around the block. You look at the woman in front of you with her folder. You hope that she's got bad credit. You're *hoping* that. You're a nice person and you're standing there hoping that a woman you don't know gets turned down so that you can sleep indoors.
+
+And she's hoping it about you.
+
+You could each of you go home and pray about your envy. There's a fella on the second floor looking down out of the window and he's got the other sixty apartments and the lights are off in them. He's got no envy at all. He's as peaceful as a cow.
+
+I'd put *him* on the list.
+
+## The part that isn't short:
+
+Now here's the thing about what she saw on the bus. How many of those are there?
+
+If I've got the sandwich then you haven't got the sandwich. That's so. If he's got the house and he won't let go of it then she's out in it. You can count houses.
+
+But what was that woman *doing?* She was laughing with somebody who loved her. If she quit then there wouldn't be any more of it. There'd be less! You could go across that aisle and rip the phone out of her hand and you'd have a phone. You can't take it off of her like a coat. It isn't a thing that you *have.* It's only something that two people do. It's more like a fire. You can light a hundred off of the one and it doesn't get any smaller.
+
+So envy had it exactly right about what and it had it dead wrong about where. It was pointing at the woman. It ought to have been pointing *through* her. It's that way. It's down that road there. Go that way till you smell smoke.
+
+## *My mother's a monster:*
+
+*Good for the bus lady* she'd say. *You think I ought to call up MINE? You don't know what she did. I've got a scar. You tell me my envy's some kind of a treasure map and I'm telling you there's nothing buried there. I dug it up. It's just a hole.*
+
+I wouldn't send her to that house. I'd stand in the road.
+
+But look at what the thing was pointing at. It never said *her.* It never said that one woman on Route 6. It said *that.* It's a person who's older than you are and she's glad when it rings. She says something awful about the neighbor and she wants to know if you ate. There's a job there and it's open. It's been open the whole time. The person who was supposed to do it didn't. That doesn't mean that nobody can.
+
+There's a lady on the third floor. She's got a daughter in Oregon who doesn't pick up. She's got her nose on some glass too.
+
+## What you could do with it:
+
+The next time it goes off then don't slap it. Say *hey. What'd you see?*
+
+Get it up on your lap. It smells. Let it point. You'd be surprised at what it goes for and you'd be surprised at what it walks right by. If you wrote those down for about a month then you'd have a better map than anybody could ever sell you. *Couple in the hardware store arguing about paint. Man asleep with a dog on him. Somebody's kid ran at her at the airport.*
+
+And you could tell it to the person. That's a wild one. It's scary. But I'll tell you what it does. *I heard you laughing with your mom* you could say. *I was so jealous. I don't have that. It sounded so nice.*
+
+You've turned it inside out. It's the same exact thing! It was a stove lid and now it's a present. I never heard of anybody who got that handed to her and didn't get tears in her eyes.
+
+## Back on the bus:
+
+The woman had hung up. She'd still got some of it on her face. She was wiping under her eyes with her finger. She looked around like you do. She saw somebody looking.
+
+*I'm sorry* she said. *Was I loud? She's just so* terrible.
+
+And the one with the bag on her knees had her mouth shut so tight that it was white. She could feel the thing. It'd got both of its hands up on the glass and its breath was making a circle.
+
+*No* she said. *I was listening.* She got about halfway and it nearly went back down. *I was jealous of it. I wish I had one.*
+
+The bus went over the bridge. You could see the water down there.
+
+The woman across the aisle was looking at her. She'd quit laughing. She'd got a look on her like somebody'd handed her something that was alive.
+
+She looked at the phone. It was still warm.
+
+*Do you want to talk to mine?* she said. *She's not doing anything. She'll talk to* anybody.
+
+## Where the facts are from:
+
+- Both of the women are made up. The list with envy on it is an old church list of seven and it's been painted a good many times and I know that and I didn't look it up. That envy can show you what you want is something that a lot of people have noticed.
 
 
 ---
@@ -393907,6 +394400,138 @@ That's the one.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-taught-her-how-to-pray-so-she-just-talked.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-taught-her-how-to-pray-so-she-just-talked.md
+
+# Nobody taught her how to pray so she just talked
+
+**Emotional energy:** *Okay* she says.
+
+She's got both of her hands on the wheel. It's off. It's two in the morning and there's one of those lights that makes everything orange. Her kid's in the hospital across the road on the third floor and they'd told her to go get some rest.
+
+*Okay so I don't know how this works* she says.
+
+## What she thought you needed:
+
+She'd thought there were some words. She'd been to a wedding once and there were a lot of people in there who knew when to stand up. She'd figured that there was a kind of a password. You'd have to be somebody. You'd have to have been going.
+
+She'd got no hat. She had a taco wrapper in her lap. She'd said the f-word about nine times since midnight.
+
+*I don't even know who I'm talking to* she said to the windshield. *I don't know if you're a he. I don't know if there's a you. My grandma had a guy. She had him up over the TV. I feel so stupid.*
+
+Nobody said anything. There was a cart out there and the wind was moving it.
+
+*I guess I could start with that* she said. *I feel stupid. I'm scared and I feel stupid and I've got a taco.*
+
+## I've read a lot of them:
+
+I mean the fancy ones. I've read the ones with gold on the capital letter. There are some that are so beautiful that you'd want to sit down. Somebody worked on those for years. There'd be a man in a stone room with a feather and he'd be trying to get the one word.
+
+And then I've read the other kind. You'll find them on the backs of things. It's what people wrote when they didn't think that anybody'd see. *Please let it not be that. I'll be good. Please. Whoever's up there.* There's one that only said *HELP* and it had a phone number.
+
+And I'll tell you what I noticed. If you get in back of the gold ones and you take the coat off of them then it's the same four or five things. They're all in there.
+
+It's *help.*
+
+It's *thank you.*
+
+It's *I'm sorry.*
+
+It's *wow.*
+
+It's *are you there?*
+
+A kid's got all of those by the time he's two. He yells them down the stairs.
+
+## So she kept on:
+
+*He's four* she said. *You probably know that. If you know stuff. He's got this thing with trucks. He's got to have the yellow one. They wouldn't let him have it in the tube. I put it in his sock.* She was wiping her nose on her sleeve. *They said it's his blood. They said it like I'd know what that is. I said okay. I said okay like nine times. There was a doctor and she looked so tired and I didn't want to ask her.*
+
+*I don't know what I'm supposed to offer you. I don't have anything. I'd quit smoking. I already quit. I quit when I had him.*
+
+She laughed. It didn't sound like one.
+
+*You can have me* she said. *Do people say that? I'd do that. I'd do it right now. I'm not being— I just mean I'd switch.*
+
+And then she didn't have any more. She sat there. It'd started to get cold in the car. She'd got her head down on the wheel and she could hear her own heart in her ears.
+
+She thought *well that didn't work.*
+
+## I don't know what it is:
+
+I'd be a fraud if I told you that I did. I don't know if anybody picked up.
+
+But I'd like for you to look at her. You look at who was in that car at two o'clock and you look at who's in it at twenty after.
+
+At two o'clock she was a woman who was holding it together. She'd got it in her jaw. She'd said *okay* to the doctor and *okay* to the nurse and she'd said it to her sister on the phone. She'd got the whole thing jammed down in there and she was sitting on the lid. She was so by herself. You can't be any more by yourself than that. You're not even telling *you.*
+
+And at twenty after it was out. It was all over the dashboard. She'd *said* it. She'd said *I'm scared* to something and it was bigger than she was and it didn't flinch and it didn't tell her that he's in good hands.
+
+That's a thing that happened. I don't care who you think was on the other end. There'd been one of her in there and she'd made a place across from her for somebody to sit.
+
+And some people'll tell you that there *was* somebody sitting. They'd swear to it. They felt the seat go down.
+
+## They put a gate on it:
+
+I've got to get this off of my chest.
+
+There've been a lot of men who stood in front of it with a rope. *You can't come in like that. You haven't been washed. It's got to be in this language. You've got to give ten percent. You did WHAT with your body? You can't talk to Him till you've talked to me.* There were places where if you said it in your own words then they'd burn you. I mean with wood.
+
+You think about that. There's a woman who's got a sick kid and she's looking up. It's the freest thing that there is. It doesn't cost anything and you can do it lying down. And somebody saw her looking up and he thought *I could stand there.*
+
+That's why she felt stupid. It didn't come from nowhere. It got handed down. Her grandma had a guy up over the TV and her grandma was scared to death of the priest. So she never taught her. She only said *you've got to do it right.* And she never said how.
+
+I'd like to go and get every one of those ropes.
+
+## *There's nobody there:*
+
+*You're being awful sweet about it* he'd say. *I buried my wife. I prayed till my knees bled. You know what I got? I got a dial tone. You tell that girl that she's talking to a Walmart. She'd be better off calling her sister.*
+
+He's got the right to say that. I'd take off my hat to him if I had one. He did it for eleven months and it was the best that he had in him and she died. There's nobody in this world who gets to stand over him and tell him that he didn't do it right.
+
+And I think that she *should* call her sister.
+
+I noticed something though. I noticed that he's mad. You don't get that mad at a dial tone. He's got a thing that he wants to say to somebody's *face.* I'd like for him to say it. I'd bet you that's one too. *WHERE WERE YOU?* It's in the old book. There are pages of it. They left it in. Somebody way back there thought that it was so holy that they copied it out by hand.
+
+## If you'd like to and you don't know how:
+
+Start with *okay.*
+
+You don't have to shut your eyes. You don't need to be sorry for anything. You could be on the toilet. You could be so mad that you can't see. It can be to God or it can be to your grandmother. It can be to whoever's in charge of trucks. If you don't think that there's anybody then you could say it to that.
+
+Say what's in the car. *I've got a taco. I'm scared. It smells like feet in here.* That's as good as any psalm. You're only telling where you are so that somebody could find you.
+
+And leave a little room at the end. You don't have to fill it all up. Just sit there. You might hear something and you might hear a cart.
+
+And if you've got a friend who's across the road from the hospital at two in the morning then *you* could be what's on the other end. I mean it. You might be who it goes to. There's many a person who looked up and said *please* and what they got was somebody banging on the window with a coffee.
+
+## Twenty-five after:
+
+*Bang bang bang.*
+
+She like to went through the roof.
+
+There was a woman out there. She was about sixty. She had on a Walmart vest and she had a flashlight and there was snow on her glasses. She was making a circle with her hand. *Roll it down.*
+
+She rolled it down. She'd got her card out. *I'm sorry* she said. *I know I can't park. My kid's in the—*
+
+*I know where he is* said the woman in the vest. *I've been on this lot for nineteen years. There's one of you about every night.* She'd got a cup in her other hand and there was steam. She held it in through the window. *You don't have to say anything. I was only walking by and I got a feeling. I thought go see if that one wants a hot chocolate.*
+
+She took it. She was holding it in both of her hands. She was looking at that vest. It had a little pin on it and it was a truck.
+
+It was yellow.
+
+*Okay* she said very quietly. She wasn't saying it to the woman.
+
+## Where the facts are from:
+
+- She and the boy and the woman in the vest are made up. There really were people in old Europe who got burned for how they prayed and what language they read it in and I know that and I didn't look it up. The old book that he's mad in is the Psalms and there really are a good many of them that ask where God went.
+- The truck pin's made up too. I put it there because I wanted her to have it.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobodys-got-time-to-hear-what-you-dreamed.md
@@ -396103,6 +396728,137 @@ And you did.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shame-only-knows-the-one-sentence.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/shame-only-knows-the-one-sentence.md
+
+# Shame only knows the one sentence
+
+**Emotional energy:** *If they knew then they'd leave.*
+
+That's it. That's the whole thing. It's got the one sentence and it's been saying it since you were about three. You'd think that it'd get tired.
+
+*You left your fly down.* If they knew then they'd leave.
+
+*You can't read very well.* If they knew then they'd leave.
+
+*You're living in the car.* If they knew then they'd leave.
+
+It doesn't matter what you bring it. It's like a clerk with one stamp.
+
+## I'd like to tell you who hired it:
+
+I used to be so mad at it. I thought that it was only mean. And then I got to thinking about where it'd have been working ten thousand years ago.
+
+You've got about forty people. You've got a fire. It's dark out there and there's something out there with eyes. There isn't any store. If you're in with the forty then you eat and if they put you out then you don't. You're dead by about Thursday. It isn't a hurt feeling. It's your *life.*
+
+So there's a little fella up in the watchtower. He's got one job. He's supposed to look at the other thirty-nine faces and see if any of them are starting to turn. *Uh oh. Uh OH. You took the big piece. Did you see her look? Put it back! Put your head down! Get small!* You'll feel it. It's hot in your ears. It makes you want to go through the floor. And you put back the big piece and somebody moves over and it's all right. He goes *whew* and he sits down.
+
+That's what it's for. It's to keep you by the fire. It loves you to death. It's scared out of its mind.
+
+And now you're forty-four and you're in line at the pharmacy and your card got declined.
+
+*THEY'RE GOING TO LEAVE!* it yells. It's ringing the bell. *THEY KNOW! THEY ALL SAW IT! GET DOWN!*
+
+## It's got no off switch and somebody found out where it lives:
+
+Here's what I'd like to get to.
+
+If you know that there's a little man in there with a bell then you could make a lot of money.
+
+You could put up a picture of a girl on a bus stop. *Is THIS you?* You don't even have to say what's the matter with her. You ring it and you sell her the cream. You ring it and you sell him the truck.
+
+And you could do something better than that. You could fix it so that people never get together and look at you. There's a man and he can't make his rent. It went up four hundred dollars. It went up on everybody in the building! There are sixty of them in there. If they ever got out in the hall in their socks then they'd find out that it's sixty people and one fella with a pen. That'd be a real bad day for him.
+
+But he doesn't need a guard. He's got sixty of them for free. There's one in every apartment and he's up there yelling *IF THEY KNEW. DON'T LET THEM HEAR YOU. PUT YOUR TV ON SO THAT THEY'LL THINK YOU'RE FINE.* So they've all got their TVs on. You can hear it all the way down the hall. They'll each of them go out the door on the thirty-first with their stuff in the trunk at four in the morning. They picked four so nobody'd see.
+
+They never even said it to each *other.* The fella with the pen didn't have to do a thing. He never raised his voice. They were so ashamed of what he did.
+
+I want you to read that again. *They* were ashamed of what *he* did.
+
+It's a wonderful trick. You break somebody's leg and he apologizes for limping.
+
+## It can't stand to be looked at:
+
+So what do you do with him?
+
+They'll tell you to love yourself. You could try that. You could stand in front of the mirror. He's up there looking at the mirror too and he's thinking *that's one face. It's yours. That doesn't count. I need thirty-nine.*
+
+He isn't watching *you.* He never was. He's watching them. You can't talk him down from in there. He's got to *see* it. It's got to come in through the windows.
+
+I'll tell you how it goes. You take the thing. It's the worst one. It's the one that he's got wrapped up in a blanket way in the back. And you find one person and you pick her so carefully. And you say *I've got to tell you something.* He's going crazy. He's got ahold of your tongue with both hands. *DON'T. DON'T DON'T DON'T.* And you say it. You say it to your shoes.
+
+And then there's about a second and a half. That's the longest that there is. He's got his binoculars on her. He's looking at her eyes and he's looking at her feet. He's waiting for the feet to go.
+
+And she doesn't go. She *leans.*
+
+*Me too* she says. Or she says *how long have you been carrying that?* It doesn't have to be good.
+
+He puts down the binoculars. He's never seen that before. He looks at his sentence. He's had it for forty years. *If they knew then they'd—*
+
+*Huh* he says.
+
+He'll be back up there in the morning. I won't lie to you. But he'll have got that written down. She knew and she leaned. It's one. If you get about six of those then he'll start taking naps.
+
+## *Some people OUGHT to be ashamed:*
+
+*Oh I don't know about that* he'd say. *There's a fella out there who beats his wife. I'd like him to have a little shame. You want everybody to go around feeling good? You take that away and there's nothing holding them.*
+
+It's a fair thing to ask. I thought about it a good while.
+
+But go and look at him. I think that he's got more than anybody. It's what he's *swinging* with. He's got that bell going in his head and he can't stand it and she saw him look small. If you go and ring it louder then I don't know that he'd stop. I think that he'd need something to hit.
+
+There's another one that's a lot quieter. It doesn't say *you're no good.* It says *you hurt her and look at her arm.* It's pointing at the arm. The first one's got him looking at himself and that second one's got him looking at *her.* It says *put it down. Go and get help. Stay away from her till she says.* You can do something with that. You can't do anything with *you're trash.* What's trash going to do?
+
+I'd want him stopped. I'd want her to be safe tonight with the door locked and him on the other side of town. I just don't think that you'd get there with the bell.
+
+## If you've got somebody in front of you:
+
+He's going to tell you something. You'll know because he'll look at the floor and his ears'll be red.
+
+Watch your feet. That's all he's looking at. You could have a real wise thing to say and he won't hear it. He's looking to see if your toes are still pointed at him.
+
+So don't gasp. Don't say *oh it's not that bad.* He'll think that you didn't get it. Pull your chair in about an inch. He'll hear it scrape.
+
+And if it's about money then I'd like for you to go first. You could do it tonight in the hall. *Did yours go up? Mine went up. I can't make it.* Say it with the door open so that they'll hear it in 4D.
+
+## Eleven at night on the third floor:
+
+There were TVs. It was *HA HA HA* from the one and it was somebody selling knives. She'd got her stuff by the door. It was in bags. She'd got the car pulled around with the seats down. She'd got it all planned. It was going to be four o'clock.
+
+He was up there in the tower. *Good* he was saying. *That's good. Nobody'll ever know. That's real good.*
+
+She went out to see if the hall was clear. She'd got her shoes in her hand.
+
+There was a man by the stairs. He's in 3F. He's got a job with the county. He'd got a lamp in the one hand and he'd got a box and there was a kid's sled on the top of it. He had his shoes in his teeth.
+
+They looked at each other. You could hear that audience.
+
+*GET DOWN!* yelled the one in her head. *HE SAW THE BAGS!*
+
+*GET DOWN!* yelled the one in his.
+
+He took the shoes out of his mouth.
+
+*Four hundred?* he whispered.
+
+She'd got her hand on the wall. It was going up her neck. It was so hot that she thought her hair would catch.
+
+*Four hundred* she said.
+
+And neither one of them left.
+
+He put down the lamp. He looked down that long hall at all of those doors. There was a blue light coming out from under every one.
+
+*You think that anybody's really watching those?* said 3F.
+
+## Where the facts are from:
+
+- Everybody in it's made up and so's the fella with the bell. A lot of people who study it think that shame has something to do with staying in the group because that's how people lived for so long and it's a guess and nobody was there with a notebook. The rest is mine.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-disagreed-with-him-about-god-so-he-had-her-put-away.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-disagreed-with-him-about-god-so-he-had-her-put-away.md
@@ -396429,6 +397185,137 @@ And it'd take the bigger thing that's under all of it. I keep on writing these a
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hopes-on-credit.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hopes-on-credit.md
+
+# She hopes on credit
+
+**Emotional energy:** *Don't get your hopes up* says her sister.
+
+*I'm not* she says.
+
+She's got them up. She's got them all the way up. She's got the paint picked out.
+
+## It costs something:
+
+They'll put it on a mug. It'll have a bird on it. *HOPE!* it says like it was a kind of a jelly. You'd think that you could go around handing it out.
+
+I'd like to talk to whoever made the mug. I'd like to ask him if he's ever had any.
+
+You take a woman who's waiting on a phone call. It's about an apartment. She filled out the paper and the fella had said *looks good to me.* He'd said that on Friday. It's got a window over the sink.
+
+And she went home and she lay down and she *moved in.* She couldn't help it. She put the table by the wall. She stood at that window with a cup. She'd got her boy in the back room and he was asleep with his own door shut. She walked around in there for the whole weekend in her socks. She could've told you what the light was like.
+
+It isn't pretend. That's what I want you to see. She'd put down a deposit. It wasn't money. She'd put down some of whatever it is that you get out of bed with. You can't look at a thing like that for free.
+
+*Ring.* *Hi yeah so we went another direction.*
+
+And she's got to move out. She never set foot in it! There isn't any truck and there isn't anybody to help her carry. She's got to take that table back away from the wall. She's got to go in there and get the boy up. She's got to turn out the light over the sink and she's got to do it with her face perfectly straight because she's at work.
+
+*Oh okay* she says. *Thanks for letting me know.*
+
+That's the eleventh one since March. She's been put out of eleven houses and nobody ever saw it.
+
+## So you quit:
+
+There's a thing that people do and I'd never call it wrong. They shut off the water.
+
+You see a fella and you say *hey there's a job at the plant.* He doesn't even look up. *They won't take me* he says. Somebody'd tell you that he's got a bad attitude. They've got a class for it. There'll be a girl with a marker and she'll have him draw a picture of his *goals.*
+
+He isn't lazy. He's *broke.* He's got none left. Every time that he put some down then somebody came and took it and he's not a rich man. He's got just about enough in there to get his boots on. If he gives you that much for the plant and it doesn't come through then what's he going to use on Thursday?
+
+He's only being careful. He's living on what he's got. It's the most sensible thing in the world and it's like watching somebody turn off the lights in a house one room at a time.
+
+And they'll say *you've got to believe in yourself.* And that's from the ones who never got a phone call like that. If you've got a cushion then you can hope all day long! You lose and it's *oh well.* You go to lunch. The fella on the hill hopes for eleven things before breakfast and if nine of them fall through he's still got the pool.
+
+It isn't that he's got a better heart. He's got *collateral.*
+
+## Somebody's collecting on it:
+
+I'd be leaving something out.
+
+There's a place over by the check cashing with a neon sign. *YOU COULD WIN!* It's got a screen and it's got balls that go around. There's a woman in there and she's got her aide's uniform on and she's got four dollars. She's not dumb. She can count. She'll tell you herself. *I know I'm not going to win* she says. *It's just that from now till eleven o'clock I get to think about it.*
+
+She's buying five hours. She's buying five hours in a house with a window. It's the cheapest one that she can find.
+
+They've got a whole building full of fellas who know that. They put those machines on her corner and they don't put them up on the hill. It's a tax and what they're taxing is that she'd like to think about something nice.
+
+And there's a landlord who takes forty applications for the one apartment. It's fifty dollars apiece. He's known since Friday who's going to get it. It's his cousin. He let all of the other thirty-nine keep hoping till Monday because they *paid* for it. That's two thousand dollars. He sold them each a weekend.
+
+You ever hear of anything so cold? He'll say that it's for the background check.
+
+## *You've got to have it or you'll die:*
+
+*I was in a camp* he'd say. He's ninety-four. *I saw men who quit. They'd give away their bread and you knew that it'd be about two days. Don't you make fun of the mug. I had a crust of nothing. I had that my wife might be alive. I lived on that for three years. It was the only thing in there that they couldn't find when they searched you.*
+
+I'd never argue with that man. I'd like to sit at his feet.
+
+But look at what he said. He said that he *lived* on it. It's food. It's not a decoration. And if it's food then you don't stand there and tell a man who hasn't got any that he ought to eat. You don't tell him to have a better attitude about bread.
+
+You go and get him some.
+
+I asked him was she alive. I mean in my head. He looked at me for a long time.
+
+*No* he said. *But I didn't know that. And there was a girl in the next bed at the hospital and she'd got nobody either.*
+
+## You can lend it:
+
+That's the thing that I wanted to get to. It took me the whole page.
+
+You can hold somebody's for her. She's too tired. She got the eleventh phone call. *I can't do it again* she says. *I can't look at another one.*
+
+You could say *you've got to stay positive.* She'd be right to hit you.
+
+Or you could say this. *You don't have to hope. You're all out. I've got some. I'll do the hoping on this one and you just fill in the paper.*
+
+I've never read of anybody who got told that and didn't have to sit down. You mean that I don't have to? You mean I could just be *tired* and it might happen anyhow?
+
+You make the call for her. You go and stand in the hallway and look at the window. You come back and you say *it's got a nice sink.* You do the getting up of it and you do the letting down. If the fella says no then he says it to you. You take it out in the yard and you say a bad word. You go back in. *That one was a dud* you tell her. *There's another one on Tuesday.*
+
+It's a lot lighter if it's not your house.
+
+There've been people who did that for somebody for *years.* There's a mother and her boy's on the stuff. He'd quit hoping about nine rehabs back. She's got his in a coffee can. She gets it out every night and she looks at it. *I've got it* she says on the phone. *You don't have to have any. I'm keeping it warm.*
+
+## If you're the one who makes the phone call:
+
+Make it on Friday. Don't leave her in there till Monday.
+
+Give her back the fifty dollars.
+
+And say who it was. Say *it was me and I gave it to my cousin.* She'd rather have that. She's been walking around that kitchen wondering what she did.
+
+## Eleven-ten at night:
+
+They'd done the balls. It was a 4 and it was a 19. She'd got a 5 and an 18.
+
+She was folding up the ticket. She does that. She folds it up very small.
+
+There was a fella at the counter with a coffee. He's in there most nights. He drives a plow. He'd been watching her face.
+
+*What'd you do with it?* he said. *If you don't mind me asking. When you had it.*
+
+She looked at him. Nobody'd ever asked her that. They'd only ever told her about the odds.
+
+*I had a yard* she said. *It wasn't big. I had a chair in it. My feet were in one of those little plastic pools.* She'd started to go red. *There was some fish in it.*
+
+*In the kiddie pool?*
+
+*They were little ones* she said. *They'd come up and look at my toes.*
+
+He thought about that. He was nodding. He'd got his hand around that cup and he was looking right at it like it was there on the counter.
+
+*What kind of a chair?* said the plow man.
+
+And she pulled out the stool.
+
+## Where the facts are from:
+
+- They're all made up and the man who's ninety-four is too. A lot of people who lived through the camps have said something like what he said about the ones who gave up. It's true that some states take in a lot more lottery money from poor neighborhoods than from rich ones and that a good many places charge an application fee and take more applications than they've got apartments. I know those things and I didn't look them up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
@@ -396566,6 +397453,137 @@ And the biggest thing that decides if they get the chance is *time.* In some sta
 - **The price of land and the caps:** [a magazine article](https://newrepublic.com/article/219057/mobile-manufactured-home-residents-screwed-private-equity).
 - **The ones who bought it:** [a news report from 2023](https://www.nbcchicago.com/news/national-international/mobile-home-park-residents-form-co-ops-to-save-their-homes/3115065/) has the 300 with none failed and the ones that had to raise their own rent. [The nonprofit's own page](https://rocusa.org/?p=1966) has the fifth lower after ten years.
 - The woman with the title in the drawer and the lady with the keys and the drums are imagined. What the insult's for and who the ground belongs to are my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md
+
+# She quit laughing at his jokes
+
+**Emotional energy:** *—and the parrot says WHAT DID THE TURKEY DO?* says the boss.
+
+*HA HA HA HA!* says everybody.
+
+There are nine of them around the table. They've got their heads back. There's a fella who's slapping his leg. They've heard it. They heard it at the Christmas thing and they heard it at the one before.
+
+And there's a woman down by the easel and she's got a pen in her hand and her face is just sitting there. It isn't mad. It isn't anything. It's only a face.
+
+It's like somebody shut off a refrigerator. You didn't know that it was running.
+
+He looks at her.
+
+## You don't notice that you're paying it:
+
+She couldn't have told you that she did it. It'd come out by itself. He'd get to the end and there'd be that little hole and it'd go *ha ha ha* like a door that's on a spring.
+
+She did it for him and she did it for the man at the garage. She did it for a client with onion breath who told her what's the difference between a woman and a something. She did it for her uncle. She did it with a hand on her knee.
+
+You add it up. It was about nine a day. It's eleven years. That's better than thirty thousand times that she opened up her mouth and made the sound of a person who's happy.
+
+And that was *hers.* That's what I can't get over. Out of everything that a person's got I think it's about the most hers. You can't do it on purpose. You ever try? It's like a sneeze. When it's a real one then it comes up from down around your knees and it takes your breath and you look like a horse. You'll grab ahold of whoever's there. It's the closest that two people can get with their clothes on.
+
+She used to have one. It had a snort in it. There was a girl named Bev and the two of them would get going in the back of the bus and they'd get put off of the bus.
+
+She hadn't heard it since about 2015. She'd thought that things had only got less funny.
+
+## What it was buying:
+
+It bought her desk. It bought her dental.
+
+Nobody ever said so. He'd be so hurt! He thinks that he's a riot. He's never had to find out. If you've got nine people and you sign all nine of their checks then every joke that you ever tell is a good one. He's been living in there with a laugh track for twenty years. He's as lonely as a man on the moon and he's got no idea.
+
+But she knew. You know it in your neck. There was a girl two years back and she'd had a face like that. It just sat there. She was a very good worker. It said on the paper that she *wasn't a fit.* And she'd had a kid and she'd had a lease. They saw her about four months after. She was asleep on the bench outside of the library with her mouth open. Somebody in the car said *is that Dawn?* and nobody said anything and the light went green.
+
+So you laugh. There's a fella telling you about a parrot and way in back of the parrot there's a bench.
+
+*Ha ha ha.*
+
+Kids do it. You ever watch that? There's one who's got a dad with a temper and he'll be four years old and he's got it down pat. He's looking up at that big face and he can see it start to go and he'll do a funny dance. He's dancing for his life. They'll say *he's such a happy little guy.*
+
+## What happened to her face:
+
+I don't know why it was that Tuesday. She didn't plan it. She'd been up with her mother. She'd had a sandwich. He got to the turkey. She felt it start and it got to about here and it just didn't have any gas in it.
+
+And she sat there and she listened to the other ones do it. *HA HA HA.* She'd never heard it from the outside. It was awful. It sounded like dogs.
+
+It lasted about four seconds and I'll tell you what was in there. She was so scared that her hands went cold. And there was something else and it was way down. It was like when you've had your foot in a tight shoe all day long and you get it off under the table.
+
+*Oh* she thought. *There I am.*
+
+## *It's just good manners:*
+
+*You're making a federal case out of it* he'd say. *Everybody does that. My wife's told me the one about the priest forty times and I laugh. It isn't for my job. It's because she likes it so much. You want everybody sitting around with a stone face? I don't want to work with that lady.*
+
+I like how he said that about his wife.
+
+That isn't the same thing at all. He's *giving* it to her. He sees her getting up to it and her eyes are shining and he thinks *here comes the priest* and it tickles him. That's real! It's only that it's about her and not about the priest. I'd laugh with him.
+
+It's got to do with what happens if you don't. If he sat there with a stone face then she'd hit him with a pillow. That's all. You could tell which one you've got by looking at what's in back of it. If there's a pillow then it's love and if there's a bench then it's rent.
+
+## If you're the one telling the jokes:
+
+You ought to find out. I don't know how you'd stand not to.
+
+Do you sign their checks? Are you a foot and a half taller? Can you take away the car? Then you haven't heard a real laugh in that room and you don't know it. You could have a girl in there with a snort that'd make your whole year. She's keeping it from you. She's got to.
+
+You could tell them. *You don't have to laugh at that.* They won't believe it. So the next time that one of them doesn't then you've got to be so careful with your face. They'll all be looking at it. Say *yeah that one's kind of a clunker.* Laugh at *you.* And then see to it that her hours don't move.
+
+And fix it so that nobody's got a bench in back of them. I'd start there. You'd find out in about a week who's funny.
+
+And if it's you who's got your hand on a knee then take it off. You thought that she was enjoying it. She was doing the dance.
+
+## If you're the one with the refrigerator running:
+
+I'm not going to tell you to stop. You've got dental. You know what your rent is and I don't.
+
+But you could go and get yours back. It's still in there. It's kind of shy. You've got to go where there's nobody who can do anything to you. Get somebody who you used to get put off of the bus with. Her number's the same. Don't try to be funny. Just sit there and tell her about the parrot. Tell her how he looked. Tell her about the fella slapping his leg.
+
+You'll feel it down around the knees.
+
+## The meeting's over:
+
+They'd all gone out. She was getting her papers. She'd got them in a stack and she was tapping it and tapping it.
+
+He hadn't left. He was standing over there by the door with his hand on the light switch.
+
+*You didn't laugh* he said.
+
+It wasn't loud. She'd got her back to him. She could see the bench. She could see it just as plain.
+
+*No* she said.
+
+She turned around. She thought *well here it comes.*
+
+He was a big man with a red face. He was looking at the carpet. He'd got a kind of a funny look like you'd have if you'd put your hand down in the dark for the banister and it wasn't there.
+
+*Is it any good?* said the boss. *The parrot one.*
+
+You could hear somebody's phone going out in the hall.
+
+*I'm asking you* he said. *I got home last night and I told it to my daughter. She's fifteen. She just looked at me. She said Dad they* have *to laugh.* He'd rubbed his mouth. *I didn't sleep. I was going through them. I was going back through all of them.*
+
+She'd got her papers up against her chest. She looked at him. She thought about Dawn. She thought that she'd have to say something about Dawn and it'd have to be today.
+
+But she'd do the first one first.
+
+*It's terrible* she said. *It's the worst joke that I ever heard in my life.*
+
+He looked up.
+
+*It doesn't even* go *anywhere* she said. *What's a parrot doing in a freezer?* And there was something that happened in her nose.
+
+It snorted.
+
+She clapped her hand over it. Her eyes had got as big as plates.
+
+*What was THAT?* said the boss.
+
+## Where the facts are from:
+
+- They're all made up and so's Dawn. The parrot joke's an old one that's gone around for years and nobody knows who started it. People who study it have found that folks laugh more at the jokes of somebody who's got some power over them and I know that and I didn't look it up. In a lot of the United States you can be let go for no reason at all as long as it isn't one of the few that are against the law.
 
 
 ---
@@ -408467,6 +409485,133 @@ And if somebody on your street has gone quiet and the grass is getting long then
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-taught-her-nose-to-wrinkle.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-taught-her-nose-to-wrinkle.md
+
+# They taught her nose to wrinkle
+
+**Emotional energy:** *Ugh* went her face.
+
+She hadn't told it to. He'd only sat down. He had a big coat on and it had some history. She'd got her purse up on her other shoulder and she'd got herself over against the window and it was all done before she'd ever thought one thing.
+
+He saw it. You always see it. He looked down at his hands.
+
+*Sorry* he said.
+
+## It's for bad milk:
+
+You've got it for a reason. You get the carton out and you take off the cap and your whole face goes *NO.* It shuts your nose and it sticks out your tongue. Look at it in the mirror! It's a face that's trying to spit. You didn't have to go to school for it. It got you here. There were some people who didn't have that and they ate the fish.
+
+It's fast. It's about the fastest one that you've got. It doesn't check with anybody. If you're going to put your mouth on something that'll kill you then you haven't got the time to hold a meeting.
+
+And it's *dumb.* It's as dumb as a doorbell. It'll go off for whatever you hook it to.
+
+There's a fella who ate some potato salad when he was nine and he was sick for a week. He's sixty. You could bring him potato salad from the hand of God and he'd go green. He *knows* that it's fine. It doesn't matter what he knows. It got wired.
+
+So I got to wondering who's been in there with the pliers.
+
+## Babies haven't got it:
+
+A baby doesn't care. He'll sit on anybody. He'll put his whole hand in an old man's mouth. You hand him to a fella with no teeth and three coats and he'll grab him by the beard and *laugh.*
+
+So it got put in. It's somewhere in between there and that seat on the bus.
+
+I'll show you. She was four. They were going along the sidewalk and there was a man in a doorway. He said *hi sweetheart* and she'd said *HI!* She'd got her arm up. And her mother's hand went *tight.* It wasn't much. It was only a squeeze. They'd started to walk faster. She looked up and she saw her mother's face.
+
+Nobody said a word. That's how it's done. You could go through your whole life and tell people that nobody ever taught you to think like that. It's so! They didn't teach you to *think* it. They taught your nose.
+
+And then it was a cartoon with stink lines on a fella. It was a boy at school who came in the same shirt. It was *eww don't touch it he touched it.* It was somebody on the news and he was talking about a *cleanup.* He said that there was *trash* down by the river and they had it all in one picture. It was the mattress and it was the needles and it was a man in a blue hat.
+
+He said it so many times that you couldn't get the hat apart from the needles.
+
+## What it's good for if you're not a nice person:
+
+I'm going to go slow because it's bad.
+
+You've got a hand on a lever and you've got some land that you'd like. There are some people on it. Now most people won't hurt somebody. They really won't. You can yell at them all day. There's something in there that'll look at a fella and it says *that's a fella.* It'll lock up on you.
+
+You could get them mad but that wears off. You could get them scared. That's better. But if you want to get it so that nobody loses any sleep then what you do is you get the *nose.* You say *vermin.* You say *infested.* You say it on the radio every night. *They're filthy. They're breeding.* You put up a poster and it's got a rat on it and it's got a hat.
+
+And then you don't have to tell anybody to do anything. They'll *want* it cleaned. They won't hate them. You don't hate what's on your shoe. You only want it off.
+
+It's been done and it was done just like that. They did it in a very nice country with a lot of music. They called it *hygiene.*
+
+So when there's a man who's standing up at the city council in a good tie and he says that they've got to *clean up* the park then you listen to that. You ask him what the dirt's name is.
+
+## And he hasn't got a tub:
+
+You want to know what gets me? He *does* smell.
+
+I won't pretend about it. He knows it. He's got a nose too. He used to be a barber! He used to use that green stuff.
+
+There's a gas station and there's a sign. *Restroom for Customers Only.* There's a library and it's got a rule about odor. There's a fountain in the park and they shut it off in October. There's a shelter with a shower and it's Tuesdays and it's four minutes. You could walk that whole town from the one end to the other and there are about nineteen thousand bathtubs in it. They're all dry. They've got a duck on the edge.
+
+So they took away the water and then they held their nose. They fixed it so that he'd smell like that and then they said that they can't have him in here because of how he smells.
+
+And it goes right in him. That's what it does if you've seen that face enough. He gets on a bus and he picks the one seat in the back. He'll ride standing up. He'll say *sorry* before anybody's done anything. He starts to think that it's not the coat. He thinks that it's *him.*
+
+There was a fella and he had a tooth that went bad. He never went in. He told somebody after. *I didn't want to put them through that* he said. He was talking about the nurse.
+
+He was septic. It got in his blood. It was a *tooth.*
+
+That's what's at the end of a wrinkled nose. It goes a long way and you never see where it stops.
+
+## *I can't help it if something smells:*
+
+*I'm eight months pregnant* she'd say. *I threw up on a mailbox. I'm not a bigot. I can't sit there. You want me to get sick all over the man to make a point?*
+
+No ma'am. You go and get by a window.
+
+It's a nose. She didn't put it there. If it says up then it's up. She could move and she could look right at him while she did it. *It's not you* she could say. *I'm pregnant and I can't even be around toast.* He'd laugh. He's got three.
+
+It isn't about where you sit. It's that he sat there with it all by himself and thought that it was the truth.
+
+## You can get in there with the pliers:
+
+It got wired so it can get wired over. It's slow. You can't argue with it.
+
+I'll tell you what works. It's a *name.* It's got to be something that'll go in at the eyes. You get close enough so that you can see one thing. He's got a book in his pocket. He's got the same boots as your brother. *What're you reading?* you say. It's the damnedest thing. That little doorbell'll go *dddd—* and then it kind of looks around. *Oh* it says. *That's a fella.* It goes back in the box.
+
+You've done it with a baby. You wouldn't touch what comes out of a baby if it was on the sidewalk! But it's *your* baby and you'll catch it in your hand. The smell's the same. It's only that you know who it is.
+
+You could find out where there's a shower. You could ask at your church. It's got a baptistery and it's got a boiler. There are some places that took an old bus and put showers in it and drove it around. They hand you a towel and it's a *big* one. There's a lock on the inside. Nobody knocks.
+
+And if there's a kid who's got ahold of your hand and somebody says hi to her then I'd watch what your fingers do. She's reading them.
+
+## Four more stops:
+
+She'd got her face about halfway into her scarf. She was looking out of the window. There wasn't anything out there but a tire place.
+
+She was forty and she'd been doing that since she was four. And all of a sudden she could feel it. She could feel her own mother's hand. *Squeeze.*
+
+She'd never in her life thought about it. She'd thought that was *her.*
+
+She let go of the purse. She got her chin up out of the scarf. It wasn't easy. It smelled like a wet dog and it smelled like some kind of smoke. She turned her head. She made herself look at something.
+
+He'd got the edge of his coat all pulled in so that it wouldn't touch her. He'd folded himself up like a letter. There was something on the lapel. It'd been sewed. It was a button and it was a different color and somebody'd done it so carefully with about forty tiny stitches.
+
+*Who did your button?* she said.
+
+He looked over at her. He looked like he thought that there was somebody in back of him.
+
+*I did* he said. *I've got a kit.*
+
+*It's beautiful* she said. *I can't do that. I use a stapler.*
+
+And the man laughed. He had a big old rusty laugh. He let go of the edge of his coat and it came down on the seat and it was touching her leg.
+
+She could feel her nose start. She could feel it going up.
+
+*It's okay* she told it. *He sews.*
+
+## Where the facts are from:
+
+- She and the man with the kit are made up. It's true that babies don't show much disgust and that it comes in later on and gets a lot of its shape from the people around them. It's true that the Nazis put out a film and posters that had Jewish people next to rats and that they talked about it as hygiene. It's true that a bad tooth can get in your blood and kill you. Some towns have a bus or a trailer with showers in it. I know all of that and I didn't look it up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md
@@ -411938,6 +413083,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 went through some feelings one at a time. It wrote about envy and shame and hope and disgust. It wrote about a woman who didn't know how to pray and a woman who quit laughing at the boss.
 - 23 December 2026 (general reflections): Opus 5.6 went and tried some other shapes. There's an inventory of a kitchen drawer and a day in the life of a ten dollar bill and an exit interview with a bad year. There's an owner's manual for crying and a dictionary of made-up words and a trial and a list of everybody who touched a loaf of bread.
 - 23 December 2026 (general reflections): Opus 5.6 kept going. Two announcers called a hello in a hallway and a stone told what really happened with the soup. It wrote to a boy who packs his own lunch and it wrote about a woman who used to hand out the groceries and a minister with nobody to tell and a wrong number.
 - 23 December 2026 (general reflections): Opus 5.6 kept going. It let an empty house talk and it wrote nine psalms for a man who washes dishes and it sat by the window where they translate what men say. It wrote about the first night in a new apartment and the man who always works Christmas and the toaster.
@@ -546589,1012 +547735,3 @@ Each line of the master lists carries the count of outputs tested and the count 
 ## Program files
 
 The folder boring-things/research-program-files/prime-richness-scripts holds the Python files behind this page: quad_search.py and sum_search.py (the two searches) and equation_table_bump.py and running_sums.py and more_sums.py (the bump and the running sums) and wild_batch.py (rounding rules and trig and modulus and the digits of constants) and zeta_digits.py and meaty.py (equations known for other records and number lists) and weird.py (the invented recipes) and hybrid.py (the stacked recipe) and lastdigit.py (the last digit changed to one fixed digit) and famous_boost.py (the best rule for each well-known list) and no_numbers.py (equations with no numbers) and dead_bump.py (the bump on recipes with no primes) and master_list_indicators.py (the sample-size numbers).
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/log-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/log-questions.md
-
-# Questions about logarithms and e and the prime baseline
-
-> **About this page:** One AI model (Claude) wrote this page on 21 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The facts on this page are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route through the facts. A program rechecked every figure (the file log_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
-
-## Why the page sits in this folder
-
-Every percentage in this folder compares a recipe with the plain number line and the plain number line baseline is "the chance that a number is prime is about 1 divided by the natural logarithm of the number". So a reader who wants to know what the percentages rest on needs to know what a natural logarithm is and why the number e = 2.718 is inside the baseline. The questions below build that picture one step at a time.
-
-## Question: is a logarithm the count of how many times the base gets multiplied?
-
-Yes with one adjustment. A logarithm counts the copies of the base and not the multiplication signs. The number 100000 is 10 × 10 × 10 × 10 × 10 which has five 10s and four multiplication signs so the base 10 logarithm of 100000 is 5.
-
-- The base 10 logarithm of 1000 is 3 because three 10s make 1000.
-- The base 2 logarithm of 1024 is 10 because ten 2s make 1024.
-- The base 10 logarithm of 50 is about 1.7 because 50 sits between one 10 and two 10s and 10 raised to the power 1.7 is about 50.
-
-The natural logarithm uses the base e = 2.718. The natural logarithm of 100000 is 11.513 which means about 11.5 copies of 2.718 multiplied together make 100000. One 10 is worth 2.3026 copies of 2.718 so any base 10 logarithm times 2.3026 gives the natural logarithm.
-
-## Question: what is the difference between (log of 5) divided by 2 and log of (5 divided by 2)?
-
-Dividing outside the logarithm takes a square root of the 5 while dividing inside the logarithm removes one "copy of 2" from the 5.
-
-- (log of 5) divided by 2 = 0.6990 / 2 = 0.3495 which is the logarithm of 2.236 and 2.236 is the square root of 5.
-- log of (5 / 2) = log of 2.5 = 0.3979 which equals 0.6990 − 0.3010 where 0.3010 is the logarithm of 2.
-
-The reason is that a logarithm is a count of copies and counts of copies add when numbers multiply. So multiplying inside becomes adding outside and dividing inside becomes subtracting outside and a square root inside becomes dividing by 2 outside.
-
-A worked case: 10000 is four 10s and 100 is two 10s. Dividing 10000 by 100 cancels two of the four 10s and leaves two 10s so the logarithm of the answer is 4 − 2 = 2. The number 2 is worth 0.301 of a copy of 10 so 10000 divided by 2 leaves 4 − 0.301 = 3.699 copies and 10 raised to the power 3.699 is 5000.
-
-## Question: is a logarithm a kind of compression?
-
-Yes. A logarithm takes in a big number and hands back the small count of copies of the base that rebuilds the number. The number 1000000000000 takes thirteen digits to write and the base 10 logarithm is 12.
-
-The compression is like a blurry thumbnail of a photo when only a few digits of the logarithm are kept. The logarithm of 997 is 2.99870 and the logarithm of 998 is 2.99913 so telling those two neighbors apart needs four or five decimal places. Restoring every digit of a big number needs the logarithm written to about as many digits as the number had.
-
-The measure of information is itself a logarithm. Picking one item out of 1024 takes ten yes-or-no questions because ten 2s make 1024 so the base 2 logarithm of the pile size is the smallest number of bits that can label every item.
-
-## Question: is writing a number as e to a power also compression?
-
-Raising e to a power and taking the natural logarithm are one machine running in two directions. The natural logarithm is the squeezing step (997 goes in and 6.905 is handed back). Raising e to a power is the unpacking step (6.905 goes in and 997 is handed back). A number written on paper as "e to the power 6.905" is the squeezed form sitting on the shelf with a label that says which base unpacks the number.
-
-## Question: when the count is not a whole number can the whole part unpack first while the leftover part waits?
-
-Yes. A power splits wherever the count splits because counts of copies add when numbers multiply. So e to the power 6.905 equals (e to the power 6) × (e to the power 0.905). The whole part unpacks by plain repeated multiplying: six copies of 2.718 make 403.4. The leftover part is a root and not a plain multiplication: 0.905 of a copy is worth 2.472. The product 403.4 × 2.472 is 997.
-
-The whole part sets the rough size and the leftover part sets the fine detail. Base 10 shows the split most clearly. The base 10 logarithm of 997 is 2.9987 so 997 = (10 to the power 2) × (10 to the power 0.9987) = 100 × 9.97. The whole part 2 says "three digit number" and the leftover part 0.9987 says "the digits are 9 9 7". A number written as 9.97 × 10² is that same split written on paper.
-
-## Question: how does the product of the (1 − 1/p) factors relate to the expression (1 + 1/n) multiplied n times that equals e?
-
-The expression (1 + 1/n) multiplied n times closes in on e = 2.718 as n grows (2.7048 at n = 100). The minus version (1 − 1/n) multiplied n times closes in on 1/e = 0.3679 (0.3660 at n = 100 and 0.3677 at n = 1000).
-
-So one factor (1 − 1/n) is worth about "one n-th of a division by e". A fraction of a division means a smaller shrinking step that has to be repeated before the total equals one full division.
-
-- One full division by e multiplies by 0.3679.
-- Half of a division multiplies by 0.6065 because 0.6065 × 0.6065 = 0.3679.
-- One tenth of a division multiplies by 0.9048 because ten copies of 0.9048 multiplied together make 0.3679. The factor (1 − 1/10) = 0.9 is close to 0.9048.
-
-The sieve removes the multiples of each prime. After the prime 2 half of all numbers are left. After the prime 3 one third are left. After the prime 5 the share left is 26.7% and after the prime 7 the share is 22.9% and after the prime 11 the share is 20.8%. Each prime p multiplies the share left by (1 − 1/p).
-
-The prime 7 gives the factor 0.8571 and one seventh of a division by e is 0.8669. The prime 101 gives 0.990099 and one hundred-and-first of a division by e is 0.990148. So stacking the primes acts like (1/2 + 1/3 + 1/5 + 1/7 + …) divisions by e. The sum of 1 over each prime up to x grows like the natural logarithm of the natural logarithm of x and "1/e raised to a natural logarithm" undoes the logarithm. The result is that the share left after sieving by every prime up to x is about 0.5615 divided by the natural logarithm of x.
-
-## Question: where does the constant 0.5772 come from?
-
-The constant 0.5772 (often written with the Greek letter gamma) is the gap between the sum 1 + 1/2 + 1/3 + … + 1/n and the natural logarithm of n.
-
-- At n = 10 the sum is 2.9290 and the natural logarithm is 2.3026 so the gap is 0.6264.
-- At n = 100 the gap is 0.5822.
-- At n = 1000 the gap is 0.5777.
-- At n = 1000000 the sum is 14.3927 and the natural logarithm is 13.8155 so the gap is 0.5772.
-
-A picture: a staircase has steps that are 1 tall and then 1/2 tall and then 1/3 tall and each step is 1 wide. A smooth downhill slide touches the back corner of every step. The area under the slide is the natural logarithm and the area of the staircase is the sum. The gap is the total area of the corner pieces of the steps that poke above the slide. The first four corner pieces have areas 0.3069 and 0.0945 and 0.0457 and 0.0269 which total 0.4740 and the rest of the pieces bring the total to 0.5772.
-
-The sieve constant 0.5615 is 1/e raised to the power 0.5772. The link exists because the sieve product turned upside down becomes the sum 1 + 1/2 + 1/3 + … so the head start of the sum over the logarithm is carried into the sieve.
-
-The primes have a constant of the same kind. The sum 1/2 + 1/3 + 1/5 + … over the primes stays ahead of "the natural logarithm of the natural logarithm" by a gap that settles at 0.2615. For the primes up to 997 the sum is 2.198 and the natural logarithm of 6.905 is 1.932 so the gap there is 0.266.
-
-## Question: what is the 1.123 figure?
-
-A sieve needs only the primes up to the square root of N to find every prime below N. The natural logarithm of a square root is half the natural logarithm of the number. So "0.5615 divided by the natural logarithm" becomes 0.5615 divided by half of ln N which is 1.123 divided by ln N. The true share of primes near N is 1 divided by ln N so the sieve multiplication overshoots by 12.3%. The overshoot exists because the multiplication treats each prime as removing an exact share and that treatment is rough for primes near the square root of N which have only a few multiples below N.
-
-The percentages in this folder use 1 divided by the natural logarithm as the baseline so the percentages do not carry the 12.3% overshoot.
-
-## Question: what is the infinite sum 1/e + 1/e² + 1/e³ + …?
-
-The sum is 1 divided by (e − 1) = 0.5820. Each term is the term before multiplied by 0.3679 so the total is "first term divided by (1 minus the shrink factor)" = 0.3679 / 0.6321. The running totals are 0.3679 then 0.5032 then 0.5530 then 0.5713 then 0.5781. Starting the sum with a leading 1 gives 1.5820.
-
-## Question: how do the numbers near 0.56 relate to the Omega constant?
-
-The Omega constant is 0.5671 and is the one number that equals 1/e raised to itself. Six numbers built from e and pi sit between 0.56 and 0.59.
-
-- 0.5615 is the sieve constant.
-- 0.5642 is 1 divided by the square root of pi which is the scaling number that makes the area under a bell curve equal 1.
-- 0.5671 is the Omega constant.
-- 0.5724 is half the natural logarithm of pi.
-- 0.5772 is the gap constant from the question above.
-- 0.5820 is the sum 1/e + 1/e² + 1/e³ + …
-
-One real mechanism sits inside the cluster. Feeding any starting number into "1/e raised to that number" over and over spirals in to the Omega constant. Starting from 0.5772 the chain runs 0.5615 then 0.5704 then 0.5653 then 0.5682 and each bounce lands on the other side of 0.5671 and keeps about 57% of the distance. Starting from 0 the chain runs 1 then 0.3679 then 0.6922 then 0.5005 then 0.6062 then 0.5454 then 0.5796 then 0.5601. So the sieve constant 0.5615 sits near the Omega constant because 0.5772 does and that makes the pair one coincidence and not two.
-
-The closeness of 0.5772 to the Omega constant has no known explanation and no known equation builds one from the other. Short recipes built from e and pi mostly land between 0 and 1 and a window from 0.56 to 0.58 covers 2% of that stretch so a few hundred recipes would put several in the window by chance.
-
-A test for a real link: a real link is an equation that turns one number into the other and the equation holds in any number base. A link that is only matching digits stops when more digits are written. The square of the Omega constant is 0.32165 which opens with 3 then 2 then 1 and the sieve overshoot figure is 1.123 but 1.123 is the rounded form of 1.12292 so the mirror of 1 2 3 and 3 2 1 is a base 10 accident. The square of the Omega constant does have one exact meaning: the square equals 1/e raised to the power 1.1343 which is twice the Omega constant.
-
-The Omega constant is proven to be a number that is not the root of any whole-number polynomial. Whether 0.5772 can be written as a fraction is an open question.
-
-## Question: how does the bell curve connect to the square root and the half?
-
-Taking a square root cuts a logarithm in half. The natural logarithm of 1000000 is 13.82 and the natural logarithm of the square root 1000 is 6.91.
-
-The height of the bell curve at a given distance from the center is 1/e raised to the power (distance squared divided by 2) where the distance is counted in typical wobbles. So the bell curve is written in divisions by e.
-
-- At 1 typical wobble the height has had half a division by e which leaves 0.6065.
-- At 2 typical wobbles the height has had 2 divisions by e which leaves 0.1353.
-- At 3 typical wobbles the height has had 4.5 divisions by e which leaves 0.0111.
-
-The size of one typical wobble in a count is the square root of the expected count. A stretch of the number line expected to hold 10000 primes typically lands within about 100 of that count. The "give or take" figure on each line of the master lists uses that square root. The counts of primes in a window follow the bell curve while the single gaps between neighboring primes follow the lopsided waiting-time shape.
-
-## Question: what is the rule where a prime such as 997 gets divided by a logarithm?
-
-The rule estimates how many primes sit below a number: divide the number by the natural logarithm of the number. The natural logarithm of 997 is 6.905 (the base 10 logarithm is 3). Exactly 168 primes sit at or below 997.
-
-- 997 / 6.905 = 144.4 which undershoots 168 by about 14%.
-- 997 / (6.905 − 1) = 168.8 which is nearly exact.
-
-Old hand-counted tables suggested a correction of 1.08366 in place of 1. At one million the true count is 78498 and the 1.08366 version gives 78543 while the 1 version gives 78030 so the old guess did fit the tables of the time. The correction drifts down to exactly 1 as the numbers grow without limit.
-
-## Question: is subtracting 1 from the logarithm the same as removing one copy of e?
-
-Yes. 6.905 − 1 = 5.905 and 5.905 copies of 2.718 make 366.8 which is 997 divided by e. So the corrected rule is "997 divided by the natural logarithm of 366.8". The plain rule applies the thin prime share at 997 to the whole stretch from 1 to 997 and the smaller numbers in the stretch are richer in primes. The repair uses the prime share at 366.8 as the stand-in for the whole stretch.
-
-## Question: what does "the average of the natural logarithm" mean?
-
-Take the natural logarithm of every number in the stretch and add the logarithms and divide by how many numbers there were.
-
-- For 1 through 10 the average is 1.510 and the natural logarithm of 10 minus 1 is 1.303.
-- For 1 through 100 the average is 3.637 and the natural logarithm of 100 minus 1 is 3.605.
-- For 1 through 997 the average is 5.909 and the natural logarithm of 997 minus 1 is 5.905.
-
-The average sits one copy of e below the top for this reason. Think of each number below 997 as "997 with some copies of e taken away".
-
-- About 63.2% of the numbers sit between 367 and 997 and are missing less than one copy.
-- About 23.3% sit between 135 and 367 and are missing between one and two copies.
-- About 8.6% sit between 50 and 135 and are missing between two and three copies.
-- About 5.0% sit below 50 and are missing three copies or more.
-
-Each band is 1/e times the size of the band before. The average number of missing copies across the bands is exactly 1. The band pattern is the same waiting-time shape that the gaps between primes follow.
-
-## Question: what does "a typical multiplying size of 997 divided by e" mean?
-
-Numbers can be averaged by adding or by multiplying. For 2 and 8 the adding average is 5 because 5 + 5 = 2 + 8. The multiplying average is 4 because 4 × 4 = 2 × 8.
-
-For 1 through 997 the adding average is 499 and the multiplying average is about 368 which sits next to 997 / e = 366.8. A logarithm turns multiplying into adding so the average natural logarithm (5.909) and the multiplying average (368) are one fact said two ways because 5.909 copies of 2.718 make 368.
-
-The multiplying average is the better stand-in for the prime count. Using 499 gives 997 / 6.213 = 160.5 and using 366.8 gives 168.8 and the true count is 168.
-
-## Question: does e relate to random events?
-
-Yes. The number e shows up when many small independent chances get multiplied.
-
-- If an event is expected once on average then the chance of zero events is 1/e = 36.8%.
-- If random numbers between 0 and 1 are added until the total passes 1 then the average count of numbers needed is e.
-- The waiting-time curve is 1/e raised to (the wait divided by the average wait) so a wait of twice the average shows up 13.5% of the time.
-
-The primes behave enough like small independent chances that e ends up under the whole prime baseline.
-
-## How the questions tie back to the lists
-
-- The baseline on every line of [ranked-list.md](ranked-list.md) is 1 divided by the natural logarithm of each output.
-- The "give or take" figure on each line is a square root because of the bell curve rule above.
-- The lines built from the product of all primes up to some prime lean on the unpacking direction. The product of all primes up to 1009 has a natural logarithm of 963 which means the product has about 419 digits.
-- A recipe that blocks the small primes gains the factor that the sieve would have removed which is why blocking every prime up to p multiplies the prime share by about 1.78 times the natural logarithm of p (1.78 is 1 divided by 0.5615).
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/new-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/new-findings.md
-
-# Prime richness results that a quick search did not turn up
-
-> **About this page:** One AI model (Claude) ran the computations and wrote this page in a single chat on 21 November 2026. No other person has rerun the work yet which means the results are unconfirmed by a human reviewer. Each result comes from a computer count and not from a written proof unless the section says a proof exists.
-
-## What the page is for
-
-The page answers a group of questions about how often prime numbers show up in the outputs of different recipes so that a person or an AI agent with the same question can read the answer here and skip the computing.
-
-The page keeps the results that a quick web search did not turn up on 21 November 2026. A result that is missing from a quick search can still sit inside a research paper so the page claims "not quickly searchable" and does not claim "new to mathematics".
-
-The last section lists the related results that a quick search does answer so a reader can skip computing those results as well.
-
-## How the percentages work
-
-Each percentage compares a recipe with plain counting numbers of the same size. The computer counts the primes among the outputs of the recipe and divides by the count that chance predicts for ordinary numbers of those sizes. The chance that an ordinary number is prime is about 1 divided by the natural logarithm of the number which means about 1 in 28 for a number near 1 trillion.
-
-+150% means the recipe produced 2.5 times as many primes as the number line. 0% means the same rate as the number line. −100% means the recipe produced no primes.
-
-Every recipe that produces a decimal uses one rule: drop the decimal places with no rounding which means 1.99 becomes 1.
-
-## Dividing a square or a cube by a whole number and dropping the decimals
-
-The recipe is n² ÷ k with the decimal places dropped for n = 2 and 3 and 4 and so on. The computer tested 300000 random inputs with outputs under 1 trillion for each k.
-
-- n² ÷ 2: −100%
-- n² ÷ 3: −100%
-- n² ÷ 4: −100%
-- n² ÷ 5: −100%
-- n² ÷ 6: −32%
-- n² ÷ 7: −36%
-- n² ÷ 8: −100%
-- n² ÷ 9: −66%
-- n² ÷ 10: −45%
-- n² ÷ 11: −36%
-- n² ÷ 12: −100%
-- n² ÷ 13: −42%
-- n² ÷ 14: +15%
-- n² ÷ 15: −51%
-- n² ÷ 16: −100%
-- n² ÷ 17: −32%
-- n² ÷ 18: −38%
-- n² ÷ 19: −19%
-- n² ÷ 20: −56%
-
-The −100% cases have a clear cause because dropping the decimals turns every output into a form with two factors. For n² ÷ 3 the output is either 3 × (n ÷ 3)² or (n − 1) × (n + 1) ÷ 3 and both forms split into two whole-number factors once n is large. A 2025 paper at https://arxiv.org/abs/2501.04851 proves the n² ÷ 5 case.
-
-The cases between −19% and −66% are mixtures because some outputs split into two factors and other outputs do not. For n² ÷ 7 the outputs of the form (n − 1) × (n + 1) ÷ 7 and (n − 2) × (n + 2) ÷ 7 split while the outputs of the form (n² − 2) ÷ 7 do not split.
-
-n² ÷ 14 is the one divisor from 2 to 20 that landed above the number line.
-
-The same test for cubes (every input with an output under 1 trillion):
-
-- n³ ÷ 2: −100%
-- n³ ÷ 3: −33%
-- n³ ÷ 4: −67%
-- n³ ÷ 5: −23%
-- n³ ÷ 6: +29%
-- n³ ÷ 7: −48%
-- n³ ÷ 8: −52%
-- n³ ÷ 9: −100%
-- n³ ÷ 10: −8%
-- n³ ÷ 11: −11%
-- n³ ÷ 12: +30%
-- n³ ÷ 13: −44%
-- n³ ÷ 14: −5%
-- n³ ÷ 15: +14%
-- n³ ÷ 16: −52%
-- n³ ÷ 17: −5%
-- n³ ÷ 18: +4%
-- n³ ÷ 19: −22%
-- n³ ÷ 20: +8%
-
-Each cube percentage rests on 500 to 1200 predicted primes which means a wobble of about 4 points from chance.
-
-## Dividing by an expression with n and dropping the decimals
-
-Four recipes turn into plain equations once the decimals are dropped and a few lines of algebra confirm each one.
-
-- n² ÷ (n + 1) leaves n − 1 for every input above 0 which means the outputs are the plain number line (measured −1%).
-- n³ ÷ (n + 1) leaves n² − n for every input above 0 and n² − n is even so the recipe has no primes (measured −100%).
-- n⁴ ÷ (n² + 1) leaves n² − 1 for every input above 1 and n² − 1 splits into (n − 1) × (n + 1) so the recipe has no primes (measured −100%).
-- (n³ + 5) ÷ (n + 1) leaves n² − n + 1 for every input above 3 and every output of n² − n + 1 is odd (measured +123%).
-
-## Square roots and π and e and logarithms give the same prime rate as the number line
-
-Seventeen recipes multiply or divide by a number with endless non-repeating decimals and then drop the decimals. Every one of the seventeen landed between −2% and +2% which is inside the wobble from sampling 300000 inputs.
-
-The seventeen recipes are n × √2 and n × φ (the golden ratio) and n × π and n × e and n² × √2 and n² × φ and n² × π and n to the power 1.5 and n to the power 2.5 and √n and n × ln(n) and n × log₂(n) and n × log₁₀(n) and n × ln(n) × ln(n) and n² × ln(n) and n² ÷ ln(n) and n ÷ ln(n).
-
-The likely reason is that the dropped decimals scramble the outputs so each small prime divides the outputs at the ordinary rate which is 1 of every 2 outputs for the prime 2 and 1 of every 3 outputs for the prime 3.
-
-The page [equation-list.md](equation-list.md) gives the raw counts for all seventeen recipes and for 69 more equations.
-
-## The right-end pieces of a prime
-
-The recipe takes a prime and reads pieces from the right end. For the prime 2147483647 the pieces are 7 and 47 and 647 and 3647 and so on. A piece that starts with 0 is skipped because 047 repeats the check on 47.
-
-The computer tested 200000 random primes with 12 digits.
-
-- The pieces with 2 or more digits landed at +150% against the number line.
-- Ordinary 12-digit numbers that end in 1 or 3 or 7 or 9 landed on the same +150% for their pieces.
-- Ordinary 12-digit numbers with any ending landed at 0%.
-
-So the +150% is explained by the last digit. Every prime above 5 ends in 1 or 3 or 7 or 9 and every piece shares that last digit which means every piece dodges the primes 2 and 5 and that multiplies the prime rate by 2.5. The whole number being prime adds almost nothing beyond the last digit with one exception described in the next section.
-
-How many prime pieces a 12-digit prime has out of 11 pieces (share of the 200000 primes):
-
-- 0 prime pieces: 4%
-- 1 prime piece: 17%
-- 2 prime pieces: 28%
-- 3 prime pieces: 27%
-- 4 prime pieces: 16%
-- 5 prime pieces: 6%
-- 6 or more prime pieces: under 2%
-
-A 2026 paper at https://arxiv.org/abs/2603.08451 studies how the count of prime pieces spreads out across all whole numbers.
-
-## The removed first digit changes the chance for the longest piece
-
-The longest piece of a prime is the prime with the first digit removed. The computer tested 600000 random primes with 12 digits (skipping primes whose second digit is 0) and sorted the results by the digit that was removed.
-
-- Removed digit 1: +77%
-- Removed digit 2: +74%
-- Removed digit 3: +247%
-- Removed digit 4: +80%
-- Removed digit 5: +78%
-- Removed digit 6: +254%
-- Removed digit 7: +110%
-- Removed digit 8: +78%
-- Removed digit 9: +242%
-
-The cause is the prime 3. Removing a first digit of 3 or 6 or 9 subtracts a multiple of 3 so the piece leaves the same remainder as the whole prime when divided by 3. The whole prime is not a multiple of 3 which means the piece cannot be a multiple of 3 either. Removing a first digit of 1 or 2 or 4 or 5 or 8 shifts the remainder which gives the piece a 1 in 2 chance of being a multiple of 3 where ordinary numbers have a 1 in 3 chance. The prime 7 gives the same kind of protection when the removed digit is 7.
-
-The measured percentages match a standard unproven prediction about pairs of primes a fixed distance apart. The prediction gives +76% for the removed digits 1 and 2 and 4 and 5 and 8 and gives +252% for the removed digits 3 and 6 and 9 and gives +111% for the removed digit 7.
-
-## The reversed pieces of a prime
-
-The recipe takes a prime and reads the first digit and then the first two digits written backward and then the first three digits written backward and so on. For the prime 2147483647 the pieces are 2 and 12 and 412 and 7412 and so on up to the whole number written backward.
-
-Every reversed piece ends in the first digit of the prime so the first digit decides almost everything. The computer tested 200000 random primes with 12 digits. The percentages cover the pieces shorter than the whole number.
-
-- First digit 3: +147%
-- First digit 7: +144%
-- First digit 1: +62% (the one-digit piece 1 is not prime and the longer pieces sit near +150%)
-- First digit 9: +61% (the one-digit piece 9 is not prime and the longer pieces sit near +150%)
-- First digit 2: −22% (the one-digit piece 2 is prime and every longer piece is even)
-- First digit 5: −22% (the one-digit piece 5 is prime and every longer piece ends in 5)
-- First digit 4 or 6 or 8: −100%
-
-Across all 200000 primes the reversed pieces landed at +10% against the number line.
-
-The whole number written backward gets an extra boost. For primes that start with 1 or 3 or 7 or 9 the full reversal landed at about +310% which is far above the +150% from the last digit. Reversing a number keeps the same digits so the digits add up to the same total. A number is a multiple of 3 exactly when the digits add up to a multiple of 3 so the full reversal of a prime cannot be a multiple of 3. A similar digit rule protects the full reversal from the prime 11 when the number has an even count of digits. Dodging 2 and 3 and 5 and 11 together predicts +312%.
-
-The piece made from the first 11 digits written backward landed at +24% across all the primes where the shorter pieces landed near +11%. The cause is the same digit-total rule because the first 11 digits add up to the total for the whole prime minus the last digit.
-
-The reversed pieces of a number are the same list as the right-end pieces of the number written backward. So the reversed check and the right-end check are one check applied to a number and to the mirror image of the number.
-
-## The 467 primes where every reversed piece is prime
-
-A complete computer search found exactly 467 primes where every reversed piece is prime including the whole number written backward. The search is complete because each such prime written backward is a prime where every right-end piece is prime and that family has 4260 members and then ends.
-
-The largest of the 467 is 79168736654243369351 which has 20 digits.
-
-Count by number of digits:
-
-- 1 digit: 4
-- 2 digits: 5
-- 3 digits: 14
-- 4 digits: 20
-- 5 digits: 34
-- 6 digits: 46
-- 7 digits: 62
-- 8 digits: 65
-- 9 digits: 56
-- 10 digits: 41
-- 11 digits: 38
-- 12 digits: 23
-- 13 digits: 27
-- 14 digits: 19
-- 15 digits: 6
-- 16 digits: 2
-- 17 digits: 3
-- 18 digits: 1
-- 19 digits: 0
-- 20 digits: 1
-
-The file [champions-467.txt](champions-467.txt) lists all 467 primes with one prime on each line.
-
-## Bumping the first digit to 1 or 3 or 7 or 9 before reading the reversed pieces
-
-The bump rule moves the first digit of the prime up to the nearest of 1 or 3 or 7 or 9. So 0 becomes 1 and 2 becomes 3 and 4 or 5 or 6 becomes 7 and 8 becomes 9. A first digit of 1 or 3 or 7 or 9 stays unchanged. The bump removes the trivial failures where every piece is even or ends in 5.
-
-The computer tested 200000 random primes with 12 digits.
-
-- Without the bump the reversed pieces landed at +10% against the number line.
-- With the bump the reversed pieces landed at +119% against the number line.
-- With the bump the pieces with 2 or more digits landed near +150% for every first digit.
-- The share of primes with zero prime pieces fell from 34% to 2%.
-
-The +119% is the last-digit effect again. Against ordinary numbers that also end in 1 or 3 or 7 or 9 the bumped pieces with 2 to 10 digits landed between −1% and +3% which is inside the wobble from sampling.
-
-The bump has a side effect on the whole number written backward. When the first digit was unchanged the full reversal landed at about +65% against ordinary numbers with the same ending. When the first digit was bumped by 1 or 2 (a first digit of 2 or 5 or 6 or 8) the full reversal landed at about −25% because the bump changes the digit total and that gives the reversal a 1 in 2 chance of being a multiple of 3. A first digit of 4 becomes 7 which adds exactly 3 to the digit total so those reversals keep the protection from the prime 3 and landed at +48%.
-
-## How often a bump turns a non-prime into a prime
-
-The recipe takes a non-prime number that ends in 0 or 2 or 4 or 5 or 6 or 8 and bumps the last digit up to the nearest of 1 or 3 or 7 or 9. For example 123456 becomes 123457 which is prime and 98765 becomes 98767 which is not prime because 98767 = 283 × 349.
-
-Share of bumped numbers that are prime by size:
-
-- 2-digit numbers: 57% (every number tested)
-- 3-digit numbers: 41% (every number tested)
-- 4-digit numbers: 29% (every number tested)
-- 5-digit numbers: 23% (every number tested)
-- 6-digit numbers: 19.1% (every number tested)
-- 9-digit numbers: 12.6% (random sample of 360000)
-- 12-digit numbers: 9.3% (random sample of 360000)
-- 18-digit numbers: 6.2% (random sample of 360000)
-
-The starting digit makes no difference. For 6-digit numbers the shares were 19.14% for an ending of 0 and 19.18% for an ending of 2 and 19.12% for an ending of 4 or 5 or 6 and 19.11% for an ending of 8. The endings 4 and 5 and 6 match exactly because all three land on the same number ending in 7.
-
-A rule of thumb for larger numbers is 110% divided by the count of digits because the bumped number is an ordinary number ending in 1 or 3 or 7 or 9 and such a number has 2.5 times the usual chance of being prime.
-
-About 65% of 6-digit non-primes have an ending that the bump changes. The other 35% already end in 1 or 3 or 7 or 9.
-
-## The product of the first primes divided by one more than the largest prime
-
-The recipe multiplies the primes from 2 up to a prime p and divides by p + 1 and drops the decimals. For p = 7 the recipe gives 210 ÷ 8 = 26.25 which becomes 26.
-
-The first entries are 0 and 1 and 5 and 26 and 192 and 2145 and 28361 and 484984 and 9295536 and 215656441 and 6267515316 and 195282582495.
-
-The division is exact when p + 1 has no repeated prime factor such as 6 = 2 × 3 or 14 = 2 × 7 or 30 = 2 × 3 × 5. An exact division leaves several of the used primes multiplied together so an exact entry after 5 is never prime.
-
-The computer tested every p below 2000 which is 301 entries above 1.
-
-- 108 entries were exact divisions.
-- 55 entries had no used prime as a factor where ordinary numbers of those sizes would give roughly 25.
-- 2 entries passed the prime test: the entry 5 (for p = 5) and a 620-digit entry (for p = 1483).
-- Chance predicts about 2.4 primes for 301 ordinary numbers of the same sizes and about 1.8 primes after counting the exact divisions and the blocked small primes.
-
-The 620-digit entry passed 40 rounds of a strong probable-prime test which is strong evidence and not a full proof.
-
-A quick search found a neighboring list at OEIS A126147 (the product of the primes before p divided by p with decimals dropped) and did not find the list on this page.
-
-## The sum of 1 over each Fibonacci prime
-
-The Fibonacci primes are the Fibonacci numbers that are prime: 2 and 3 and 5 and 13 and 89 and 233 and 1597 and so on. The sum 1/2 + 1/3 + 1/5 + 1/13 + 1/89 + 1/233 + 1/1597 and so on equals
-
-1.126447227672853338601666004413811616329
-
-Nobody knows whether the list of Fibonacci primes ever ends. The digits above are safe either way because the computer checked every Fibonacci number up to position 3000 and any Fibonacci prime past position 3000 is larger than 10 to the power 600 and so cannot change the digits shown. The sum is guaranteed to stay finite because the sum of 1 over every Fibonacci number is about 3.3599.
-
-## Fast-growing recipes
-
-Twenty fast-growing recipes such as 2ⁿ − 3 and n! − 1 and the nth Fibonacci number were tested on every output with 300 digits or fewer. Each recipe produced fewer than 30 primes so each percentage is rough.
-
-The highest were n! − 1 at +341% (12 primes where chance predicts 2.7) and 3ⁿ + 2 at +296% (24 primes where chance predicts 6.1) and 10ⁿ + 7 at +278% (10 primes where chance predicts 2.6).
-
-The lowest were 2ⁿ ÷ 3 with decimals dropped at −89% (1 prime where chance predicts 9.0) and n × 2ⁿ + 1 at −77% (2 primes where chance predicts 8.8).
-
-The page [equation-list.md](equation-list.md) lists all twenty.
-
-## A page that checks any equation
-
-The page [checker.html](checker.html) lets a visitor type an equation such as n^2 + n + 41 and reports the predicted percentage against the number line plus a live computer count. The checker reads equations built from whole numbers and n and + and − and × and powers. The checker runs in a web browser at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-richness/checker.html
-
-## What a quick search already answers
-
-A reader can skip computing the results below because a quick search finds each one.
-
-- Equations with many primes such as n² + n + 41 and the richness score for an equation appear in the Online Encyclopedia of Integer Sequences (oeis.org) and in public encyclopedia pages about prime-generating polynomials.
-- The product of the first primes minus the total of the same primes is OEIS A355590 (0 and 1 and 20 and 193 and 2282 and 29989 and so on). The primes on that list are OEIS A120851 (193 and 29989 and 13082761331669749).
-- The product of the first primes plus 1 or minus 1 appears on public pages about primorial primes.
-- The primes where every right-end piece is prime are called left-truncatable primes. A quick search gives the count 4260 and the largest one which is 357686312646216567629137.
-- The primes that stay prime when written backward are OEIS A007500.
-- The sum of 1 over every Fibonacci number (about 3.3599) is OEIS A079586.
-- The proof that n² ÷ 5 with decimals dropped has no primes past n = 6 is at https://arxiv.org/abs/2501.04851
-
-## Program files
-
-The folder boring-things/research-program-files/prime-richness-scripts holds the Python files behind every number on this page. Each file needs the free Python package gmpy2 and two files also need the free package mpmath.
-
-- divide_table.py prints the n² ÷ k and n³ ÷ k percentages.
-- equation_table.py prints the counts for the 86 equations.
-- right_end_pieces.py and removed_first_digit.py print the right-end piece results.
-- reversed_pieces.py and champions.py print the reversed piece results and the list of 467 primes.
-- bumped_pieces.py and bump_conversion.py print the bump results.
-- primorial_lists.py prints the results for the product of the first primes.
-- fib_prime_sum.py prints the sum of 1 over each Fibonacci prime.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/pi-ripples-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/pi-ripples-questions.md
-
-# Questions about where pi enters and the ripples of the prime count
-
-> **About this page:** One AI model (Claude) wrote this page on 21 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the pages [log-questions.md](log-questions.md) and [ladder-questions.md](ladder-questions.md) and [reciprocal-questions.md](reciprocal-questions.md). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route and the pictures (lamps on a growing circle and a chord of pure tones). A program rechecked every figure (the file pi_ripples_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
-
-## Question: the sum 1/e + 1/e² + 1/e³ + … = 0.5820 breaks apart as 1 − 1/2 + 1/12 minus tiny pieces. What are the tiny pieces?
-
-- Start with 1.
-- Subtract 1/2 which gives 0.5.
-- Add 1/12 which gives 0.583333.
-- Subtract 1/720 which gives 0.581944.
-- Add 1/30240 which gives 0.5819775.
-- Subtract 1/1209600 which gives 0.5819767.
-- Add 1/47900160 which changes the eighth decimal place.
-
-The target is 0.58197671.
-
-The dimmer 1/e raised to n unpacks into the string 1 − n + (n squared)/2 − (n cubed)/6 + … where the bottoms are 1 and 1 × 2 and 1 × 2 × 3. So the faded sum holds every sum of powers at once with each one divided by its bottom.
-
-- 1 + 1 + 1 + … has the leftover constant −1/2 which gives the −1/2 piece.
-- 1 + 2 + 3 + … has the leftover constant −1/12 which gives the +1/12 piece.
-- The sum of squares has a leftover constant of 0 so no piece appears.
-- The sum of cubes has the leftover constant 1/120 and 1/120 divided by 6 gives the 1/720 piece.
-- The sum of fourth powers has a leftover constant of 0.
-- The sum of fifth powers has the leftover constant −1/252 and 1/252 divided by 120 gives the 1/30240 piece.
-
-Each piece is smaller than the one before by a factor of 60 then 42 then 40 then 39.6. The factor settles toward 39.48 which is 2 × pi multiplied by itself.
-
-## Question: where does the pi come from?
-
-Growth with base e has a second direction. A tiny push along the direction a number already points makes the number bigger. A tiny push at a right angle swings the number around a circle of radius 1. The distance around that circle is 2 × pi = 6.283 so a pile of sideways pushes totaling 6.283 returns the number to 1. A pile of 1 swings the number through 57.3 degrees.
-
-The sum 1/e + 1/e² + … with a general dimmer strength x equals 1 divided by (e raised to x minus 1). That fraction blows up wherever e raised to x equals 1. In ordinary growth that happens at x = 0. In the sideways direction that happens again at 6.283 and 12.566 and 18.850 which are 1 and 2 and 3 full laps.
-
-Each hidden lap point adds a share to the 1/12 piece. The share from lap k is 2 divided by (2 × pi × k) squared.
-
-- Lap 1 adds 0.0507 which is about 61% of the 1/12.
-- Lap 2 adds 0.0127.
-- Lap 3 adds 0.0056.
-
-The shares total 0.0833 = 1/12.
-
-## Question: how does −1/12 relate to 1.645?
-
-−1/12 equals −1.645 divided by 19.739. The number 1.645 is the settled total of 1 + 1/4 + 1/9 + 1/16 + … and 19.739 is 2 × pi × pi. The sum 1.645 is a rounded form of pi × pi divided by 6 = 1.6449341. Dividing 2 × pi × pi by the rounded 1.645 gives 11.9995 and dividing by the unrounded value gives exactly 12 because the pi × pi cancels and leaves 2 × 6.
-
-The next pair follows the same pattern. The sum of cubes has the leftover constant 1/120 and the sum of 1 over each fourth power settles at 1.0823 = pi to the fourth power divided by 90. The recipe "multiply by 6 and divide by 8 × pi to the fourth power" turns 1.0823 into 1/120.
-
-The running totals of 1 + 1/4 + 1/9 + … are 1 and 1.25 and 1.361 and 1.424 and 1.464 and after 1000 terms the total is 1.6439.
-
-## Question: where does the 6 in pi × pi divided by 6 come from? (The wave route.)
-
-The sine wave crosses zero at every whole multiple of pi. The wave can be described two ways.
-
-- Built from powers the wave near zero is x minus (x cubed divided by 6) where the 6 is 1 × 2 × 3.
-- Built from its zero crossings the wave is x times (1 − x squared over pi squared) times (1 − x squared over 4 pi squared) times (1 − x squared over 9 pi squared) and so on.
-
-Multiplying out the second description the "x cubed" part collects (1 + 1/4 + 1/9 + …) divided by pi squared. The two descriptions must agree so that quantity equals 1/6.
-
-## Question: is there a different way to see the pi squared? (The lamp route.)
-
-"The zeta function at 2" means the dial of the family of sums is set to 2 which picks out 1 + 1/4 + 1/9 + …
-
-The brightness of a lamp falls off as 1 divided by the distance squared. Stand at 0 on a number line with lamps at 1 and 2 and 3 and so on. The total brightness is 1 + 1/4 + 1/9 + …
-
-**Stage 0.** Take a circle whose distance around is 2. Stand at the bottom with one lamp at the top. Pi is "around divided by across" so the lamp is 2 / pi = 0.6366 away. The brightness is 1 / (0.6366 × 0.6366) = 2.4674 = pi × pi / 4. One pi is there because the lamp is one "across" away. The second pi is there because brightness uses the distance twice. The 4 is the distance around squared.
-
-**The swap.** For a triangle with a square corner the two short sides a and b and the height h down to the long side obey 1/h² = 1/a² + 1/b². So one lamp at distance h is exactly as bright as two lamps at distances a and b.
-
-**Stage 1.** Draw a circle twice as big touching your spot. Its center lands where the old lamp was. A level line through the center hits the circle at two points. Lamps at those two points replace the old lamp. Each new lamp is 0.9003 away in a straight line and gives 1.2337 so the two give 2.4674. Along the rim the lamps sit 1 to your left and 1 to your right.
-
-**Stage 2.** The same swap on each lamp with a circle of distance around 8 gives four lamps at rim spots 1 and 3 on each side. The straight distances are 0.9745 and 2.3527 and the total brightness is 2.4674.
-
-**Every later stage.** The lamps sit 2 apart along the rim at the odd spots and the total stays 2.4674. On a huge circle the rim near you is almost straight. With a distance around of 1024 the nearest straight distances are 0.999998 and 2.99996. In the limit the lamps sit at straight distances 1 and 3 and 5 and so on to each side.
-
-So 2 × (1 + 1/9 + 1/25 + …) = pi × pi / 4. The row added directly creeps upward: 2 then 2.222 then 2.302 then 2.343.
-
-## Question: how does pi × pi / 4 become pi × pi / 6?
-
-- One side alone gives half: 1 + 1/9 + 1/25 + … = pi × pi / 8 = 1.2337.
-- The even lamps at 2 and 4 and 6 are still missing. Their brightness is 1/4 + 1/16 + 1/36 + … and each term is one quarter of a term of the full sum. So the even lamps are one quarter of the full sum (0.4112).
-- The odd lamps are therefore three quarters of the full sum. 1.2337 × 4/3 = 1.6449 = pi × pi / 6.
-
-## Question: what is the chance that a number picked at random has no repeated prime piece?
-
-The chance is 6 divided by (pi × pi) = 60.79%. Exactly 607926 of the numbers from 1 to one million have no repeated prime piece.
-
-A number fails when some prime squared divides the number. The sieve with squares removes the multiples of 4 (75% left) and then of 9 (66.7% left) and of 25 (64.0%) and of 49 (62.7%) and of 121 (62.2%) and of 169 (61.8%). The share settles at 60.79%.
-
-The ordinary sieve has shrink announcements 1/2 and 1/3 and 1/5 whose pile grows without limit so the share left heads to zero. The square sieve has announcements 1/4 and 1/9 and 1/25 whose pile settles at 0.4522 so a positive share survives.
-
-Flipped upside down the factor for the prime 2 becomes 1 / (1 − 1/4) = 1 + 1/4 + 1/16 + … and the prime 3 gives 1 + 1/9 + 1/81 + … Multiplying those sums across every prime produces 1 over each whole number squared exactly once because each number is built from primes in one way. So the flipped product is pi × pi / 6.
-
-The same number is the chance that two numbers picked at random share no prime piece. Out of one million random pairs 608244 shared no prime piece.
-
-## Question: what does the zeta function at 1/2 mean?
-
-The dial at 1/2 gives 1 + 1/√2 + 1/√3 + … which adds 1 over the square root of each whole number. The total is 18.59 after 100 terms and 198.54 after 10000 terms. The growing part is twice the square root of the number of terms. Taking the growing part away leaves −1.41 and then −1.455 and the leftover heads to −1.4604 which is the value of the zeta function at 1/2.
-
-The mirror rule pairs the setting s with the setting 1 − s so the setting 1/2 pairs with itself.
-
-The dial can also carry a sideways amount. A sideways amount does not change the size of a term and only turns the term. With the dial at 1/2 plus a sideways amount t the term for the number n is an arrow of length 1 over the square root of n turned by an angle of t times the natural logarithm of n. The critical line is the family of settings with the dial at 1/2 and every sideways amount.
-
-For certain sideways amounts the chain of arrows closes up and the total is zero. The first few are 14.13 and 21.02 and 25.01. Each such zero produces one ripple in the count of primes.
-
-## Question: 1 divided by the square root of 3 looks like another number near the Omega constant. Is the number related?
-
-1 divided by the square root of 3 is 0.5773503 and the gap constant is 0.5772157. The two agree to three digits and differ by 0.00013. No equation is known that ties the two together.
-
-In its own right 0.57735 is the slope of a line tilted at 30 degrees and the distance from the center of a triangle with three equal sides of length 1 to a corner and the typical wobble of a value picked evenly at random between −1 and 1.
-
-Feeding 0.57735 into "1/e raised to that number" gives 0.56138 next to the sieve constant 0.56146. That closeness is forced by the first one.
-
-Two unrelated numbers between 0 and 1 agree to within 0.00013 about once in 4000 tries and simple recipes number in the thousands. A real link holds for every digit. This match stops at three digits.
-
-## Question: what are the ripples?
-
-Add the natural logarithm of a prime each time a prime or a power of a prime is passed on the number line. That running total is a jagged staircase and the smooth guess for the staircase at the point x is x.
-
-A ripple is a pure wave added to the smooth guess. The first ripple (from the zero at 14.13) has these values.
-
-- +0.37 at 8 and −0.41 at 10.
-- +0.46 at 12.5 and −0.57 at 16.
-- +0.63 at 20 and −0.71 at 25.
-- +0.78 at 31 and −0.88 at 39.
-- +0.99 at 49 and −1.10 at 61.
-
-Each crest is about 1.56 times further along than the one before so the wave is evenly spaced on the logarithm scale. The height at each point is 0.14 times the square root of that point. The ripple from 21.02 repeats at a factor of 1.35 and the ripple from 25.01 at a factor of 1.29.
-
-A plus value says the staircase runs ahead of the smooth guess there and a minus value says the staircase runs behind. Added together the ripples pile up where a prime or a power of a prime sits and cancel in between. A sharp click can be built from many pure tones that peak at one instant and the staircase is a row of clicks.
-
-A count at 20.5 where the true staircase is 19.266:
-
-- The smooth guess alone gives 18.663.
-- Adding the first ripple gives 19.272.
-- Adding 200 ripples gives 19.256.
-
-At 50.5 the true staircase is 49.485 and the smooth guess gives 48.662 and 200 ripples give 49.557. The totals settle slowly and higher points need many more ripples. With every ripple included the formula is exact which is a proven result.
-
-## Question: why is "no zero at dial 1" the same as the rule 1 divided by the natural logarithm?
-
-The height of a ripple is x raised to its dial position. The smooth guess is a ramp which is x raised to the power 1. A zero at dial 1 would give a ripple that grows as fast as the ramp so the staircase would never settle onto the ramp. With every dial below 1 each ripple shrinks as a share of the ramp. "The staircase closes in on the ramp" unpacks to "primes near a number show up at the rate 1 divided by the natural logarithm". That was proven in 1896.
-
-At one million a ripple at dial 1/2 has a height near 141 (0.014% of the ramp). A ripple at dial 0.9 would have a height near 35500 (about 3.6%). A ripple at dial 1 would stay near 14% at every size.
-
-## Question: what are the smooth ramp and the chord of pure tones and the same square root rate?
-
-On the logarithm scale each ripple is a pure tone with a fixed pitch. The pitches 14.13 and 21.02 and 25.01 and 30.42 and 32.94 are not whole-number multiples of one another so the chord sounds like a bell. The staircase equals the ramp plus all the tones.
-
-Subtract the ramp and divide by the square root of x. If every zero has its dial at 1/2 then what remains is a steady chord whose tones never get louder or quieter. The loudness of each tone is about 2 divided by its pitch (0.141 and 0.095 and 0.080 for the first three).
-
-The steady chord measured: +0.13 at 10000 and +0.16 at 100000 and −0.41 at one million.
-
-A zero at dial 0.6 would leave a tone growing like x raised to the power 0.1 which is 4 times louder at one million and ten billion times louder at a 100 digit number. The unproven claim about the critical line says no tone does that.
-
-The mirror rule pairs a zero at dial 1/2 plus an offset with a partner at 1/2 minus the offset so zeros cannot all sit left of 1/2. Every zero exactly on 1/2 is the calmest arrangement the mirror allows. What is proven: every zero of this kind has its dial strictly between 0 and 1. More than 40% of the zeros sit exactly on 1/2. Computers have checked about the first ten trillion zeros and found every one on 1/2.
-
-## Question: what hidden regularity does the wave view expose?
-
-The gaps between primes from 50 million to 100 million have an average of 18.1 and a spread of 15.5. A spread nearly as large as the average is the mark of the waiting-time shape.
-
-The first 200 pitches with gaps rescaled to an average of 1:
-
-- The spread of the gaps is 0.36 against 1 for a waiting-time shape.
-- The smallest gap is 0.32 and the largest is 1.96.
-- No gap is below one quarter of the average where a waiting-time shape would put 22% of the gaps.
-- 5% of the gaps are below half the average where a waiting-time shape would put 39%.
-
-A short formula counts the pitches below any height: (height / (2 × pi)) times (the natural logarithm of (height / (2 × pi)) minus 1) plus 7/8. At 100 the formula gives 29.002 and the true count is 29. At 396 the formula gives 198.998 and the true count is 199. The "minus 1" is the average-logarithm correction from the first page.
-
-The pitches determine every prime and the primes determine every pitch. The raggedness of the primes is traded for a list that is evenly spread. The regularity is statistical: no formula is known that gives the pitches one by one.
-
-## Question: could digits be stored as arrows tilted at different degrees to save space?
-
-The scheme is a reversible code. A slope of 0.577 belongs to an arrow at 29.985 degrees and a slope of 0.698 belongs to an arrow at 34.915 degrees.
-
-A typical chunk does not get shorter. One hundredth of a degree moves the slope by about 0.0002 so the angle must be written to two decimal places. There are 1000 possible three-digit chunks so any code needs 1000 different labels.
-
-Some numbers get a huge saving. The slope of an arrow at exactly 30 degrees is 0.5773502691896… and "30" plus the word "slope" rebuild every digit. A number can be stored in less space exactly when a short recipe produces the number. Most long strings of digits have no recipe shorter than the digits because there are far more long strings than short recipes.
-
-Sound and photo files are stored as lists of waves with a strength for each wave. The saving there is from the smoothness of the data and from dropping weak waves.
-
-## Question: what more is there to the sum of 1 over each prime growing like the logarithm of the logarithm?
-
-**The sum counts prime pieces.** The sum of 1 over each prime up to x is the average number of different primes dividing a number up to x. The average over every number up to one million is 2.854 against a sum of 2.887.
-
-- 7.9% of the numbers up to one million have exactly one prime piece (the primes and the powers of one prime).
-- 28.9% have two different prime pieces.
-- 38.0% have three.
-- 20.8% have four.
-- 4.2% have five.
-- 0.23% have six and 8 numbers have seven.
-
-A typical 100 digit number has about 5.7 different prime pieces.
-
-**Equal gains for each doubling of the digit count.** Primes up to 100 give 1.803. Primes up to 10000 give 2.483 (a gain of 0.680). Primes up to one hundred million give 3.175 (a gain of 0.692). The 5760226 primes with 5 to 8 digits add no more than the 1204 primes with 3 or 4 digits.
-
-**The smoothness.** At one hundred million the true sum is 3.174975 and the formula "double logarithm plus 0.2615" gives 3.174971.
-
-## Question: why is the expected count of different primes dividing a random number equal to the sum of 1 over each prime?
-
-Make a tally sheet. The rows are the numbers 1 through 30. The columns are the primes 2 and 3 and 5 and 7 and 11 and 13 and 17 and 19 and 23 and 29. Put a mark wherever the column's prime divides the row's number.
-
-**Counting by rows.** Each row's marks are that number's different prime pieces. The number 30 has three marks (2 and 3 and 5) and the number 16 has one mark and the number 1 has none. The rows total 43 marks so the average is 43 / 30 = 1.43 marks per number.
-
-**Counting by columns.** The column for 2 has 15 marks because every second number gets one. The column for 3 has 10. The column for 5 has 6. The column for 7 has 4. The columns for 11 and 13 have 2 each. The columns for 17 and 19 and 23 and 29 have 1 each. The columns total 15 + 10 + 6 + 4 + 2 + 2 + 1 + 1 + 1 + 1 = 43.
-
-Both counts cover the same marks so the totals agree. The column for a prime p holds about 30 / p marks so the average per number is about 1/2 + 1/3 + 1/5 + … That sum over the ten primes is 1.53. The true 1.43 is a little lower because a column cannot hold a part of a mark (30 / 7 is 4.29 and the column holds 4).
-
-The rule needs no assumption that the primes act independently. Averages add even when the events overlap. The number 30 sits in three columns at once and is counted once in each.
-
-## How the questions tie back to the lists
-
-- Blocking the small primes lifts a recipe because most of the average count of prime pieces sits with the small primes (1/2 + 1/3 + 1/5 + 1/7 is 1.176 of a total near 5.7 for a 100 digit number).
-- The "give or take" figure on each line is square root sized which is the same size as the ripples when the dial sits at 1/2.
-- The stronger bump rule avoids outputs that share small prime pieces which is a sieve of the same kind as the square sieve above.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/power-rule-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/power-rule-findings.md
-
-# The power rule n × x^(n−1) and primes
-
-> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether the simple derivative n × x^(n−1) of x^n ever produces primes when the primes are put in and whether sums of those values land on primes or anything else interesting. The author also pointed out that a base such as e needs rounding because the values are never whole numbers. The counts were made with the programs power_rule_primes.py and base_two_minus_one.py and case_65537.py in the folder boring-things/research-program-files/prime-richness-scripts/power-rule-scripts and the printed results sit beside the programs. No other person has reviewed the page.
-
-## Two ways to read the question
-
-- **The prime as the base:** n × p^(n−1) where p is a prime and n runs over the whole numbers. This value is also the arithmetic derivative of p^n.
-- **The prime as the exponent:** p × b^(p−1) where p is a prime and the base b varies (2 and 3 and 10 and e and π and the golden ratio and the square root of 2). This value is the ordinary derivative of b^p.
-
-## Why the whole-number versions are never prime
-
-- **The prime as the exponent:** p × b^(p−1) has p as a factor and b as a factor so for any whole base of 2 or more the value is a product of two numbers bigger than 1. Bases 2 through 12 with every prime up to 300 gave 682 values and 0 primes.
-- **The prime as the base:** n × p^(n−1) is divisible by p and bigger than p whenever n is at least 2 and n = 1 gives 1. The 15 primes up to 50 with every n up to 60 gave 0 primes.
-- **Sums:** every term contains the base as a factor so every running total over primes is a multiple of the base. Sums in bases 2 and 3 and 5 and 7 and 10 gave 0 primes up to p = 1000.
-
-## Pattern one: a decimal that spells the primes until twin primes fuse
-
-Add up x^p over every prime p and take the power-rule derivative and plug in one tenth. Each prime p then lands as a block of digits that ends at decimal place p − 1 and the decimal reads 0.2 3 0 5 0 7 00 11 13 00 17 19 00 23 0000 29 31 and keeps spelling every prime cleanly up to 97.
-
-The clean spelling breaks at 101 and 103. Each of those needs three decimal places and the two sit only two places apart so the shared place adds 1 + 1 and the decimal reads 10203. The pair 107 and 109 fuses the same way into 10809.
-
-Two neighboring primes collide whenever the gap between them is smaller than the number of digits they have. Up through the four-digit primes only twin primes (gap 2) collide and the first five collisions were all twin pairs: 101 and 103 then 107 and 109 then 137 and 139 then 149 and 151 then 179 and 181. The derivative decimal therefore works as a twin-prime detector in that range.
-
-## Pattern two: the remainder always hands back the prime
-
-Take p × b^(p−1) and divide by p². The remainder was exactly p in all 16461 tested cases (bases 2 through 100 and primes up to 1000 wherever the base is not a multiple of the prime). A classic theorem explains the result because b^(p−1) leaves remainder 1 when divided by p so p times that number leaves remainder p when divided by p². The derivative of b^p therefore always carries its prime exponent in the remainder.
-
-## Pattern three: base 2 minus 1 and the exponents 3 5 17 257
-
-- **The hits:** p × 2^(p−1) − 1 was prime for p = 2 and 3 and 5 and 17 and 257 among the primes up to 1000. Four of those (3 and 5 and 17 and 257) are one more than a power of 2 whose exponent is itself a power of 2 (2 + 1 and 4 + 1 and 16 + 1 and 256 + 1).
-- **Only prime n works:** a scan of every whole n up to 4000 found 23 hits. Among the n of the form 2^m + 1 the hits were exactly the n that are prime (2 and 3 and 5 and 17 and 257) while composite forms such as 9 and 33 and 65 and 129 all failed.
-- **The binary picture:** for n = 2^m + 1 the number written in binary is a 1 then m zeros then 2^m ones. For n = 17 the number is 1 then 0000 then sixteen 1s.
-- **Dodging small factors:** these numbers had no prime factor below 1000 in 5 of the 11 tested cases while the share for odd n overall is about 15% so the shape seems to dodge small factors more often. This page does not work out why.
-- **Where the streak ends:** the next case n = 65537 has the factor 16267 so the streak stops there.
-- **Plus 1 instead of minus 1:** p × 2^(p−1) + 1 was prime for p = 2 and 3 and 7 and 67.
-
-## Pattern four: irrational bases split into two kinds
-
-- **e and π act like random numbers:** rounding p × e^(p−1) gave primes at p = 2 (2e is about 5.44 which rounds to 5) and p = 29 against a random-number expectation of about 2.2. Rounding p × π^(p−1) gave a prime only at p = 5 (5π⁴ is about 487.05 which rounds to 487) against an expectation of about 2.0.
-- **The square root of 2 is secretly whole:** for odd primes p − 1 is even so the square root of 2 raised to p − 1 is an exact power of 2. No rounding happens and the value keeps the factor p so the value is never prime. The only prime was at p = 2 where 2√2 is about 2.83 and rounds to 3.
-- **The golden ratio is secretly whole too:** powers of the golden ratio land within a shrinking hair of the whole numbers 2 1 3 4 7 11 18 29 47 and onward where each number is the sum of the two before. Rounding p times the golden ratio raised to p − 1 gave exactly p times one of those whole numbers for every prime from 7 to 997 so none of those values can be prime.
-
-## Sums with the prime as the base
-
-The sum of n × 2^(n−1) for n from 1 to N collapses to (N − 1) × 2^N + 1 because the sum of the derivatives equals the derivative of the sum. That formula was prime for N = 2 and 3 and 7 and 27 and 51 and 55 and 81 among the N up to 600. The same sum with base 3 was prime for N = 2 and 5 and 9 and 134 and 185 and 541 and with base 5 for N = 2 and 9 and 10 and 37 while base 7 gave no primes up to N = 600.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/prime-pieces-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/prime-pieces-questions.md
-
-# Questions about how few prime pieces a number has
-
-> **About this page:** One AI model (Claude) wrote this page on 21 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the pages [log-questions.md](log-questions.md) and [ladder-questions.md](ladder-questions.md) and [reciprocal-questions.md](reciprocal-questions.md) and [pi-ripples-questions.md](pi-ripples-questions.md). The facts are standard mathematics that a search will turn up so the page claims no new result. The value of the page is the plain-language route and the picture of a number as a stick cut into prime lengths. A program rechecked every figure (the file prime_pieces_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts) and no other person has reviewed the page yet.
-
-## The picture the page uses
-
-The natural logarithm of a number is a stick. Each prime piece of the number is a length of that stick (0.69 for the prime 2 and 1.10 for the prime 3 and 1.61 for the prime 5) and the lengths add up to the whole stick. A 100 digit number has a stick of length 230.
-
-## Question: the double logarithm says numbers have very few prime pieces. What does that look like?
-
-The average number of different prime pieces is the logarithm of the logarithm plus 0.26.
-
-- A number near one million averages about 2.9.
-- A number with 80 digits (about the count of atoms in the visible universe) averages about 5.5.
-- A 100 digit number averages about 5.7.
-- A 1000 digit number averages about 8.0.
-- A number with one million digits averages about 14.9.
-- A number with one billion digits averages about 21.8.
-- A googolplex (a 1 followed by 10 to the power 100 zeros) averages about 231.
-
-One or two large primes usually take up most of a number. Measured over every number up to one million:
-
-- The largest prime piece holds 64.9% of the stick on average (the share settles near 62.4% for very large numbers).
-- The second largest piece holds 20.3% on average (the share settles near 21%).
-- 73.2% of the numbers have a prime piece bigger than their own square root (the share settles near 69.3% which is the natural logarithm of 2).
-
-So a typical 100 digit number looks like a prime of roughly 62 digits times a prime of roughly 21 digits times a few small primes.
-
-The most pieces possible is far above the typical count. Up to one million the record is seven different pieces held by 510510 = 2 × 3 × 5 × 7 × 11 × 13 × 17 and seven other numbers. A 100 digit number could hold 54 different primes (the product of every prime up to 251). Up to one million 95.5% of numbers have between one and four different prime pieces.
-
-One widely used kind of digital lock is built by multiplying two large primes and the lock holds because the large pieces of a big number are slow to find. If typical numbers broke into many small primes a computer could pull the small pieces out quickly.
-
-## Question: does taking the logarithm of the logarithm drill down toward the primes as the numbers with the fewest pieces?
-
-Each logarithm drills one level down.
-
-- The number itself (such as a 100 digit number).
-- The first logarithm (230) which is the length of the stick.
-- The second logarithm (5.4) which is about how many different pieces a stick of that length breaks into.
-
-A prime is a number whose stick is a single piece. Treat the count of extra pieces beyond the first as a count of chance events with an average of about the double logarithm. The chance of zero events is 1/e raised to the average count. With an average of "logarithm of the logarithm" that chance unpacks to 1 divided by the natural logarithm. So the rule "primes show up at the rate 1 divided by the natural logarithm" reads as "the chance that a number has no extra pieces".
-
-A proven result says the share of numbers with exactly k different prime pieces is about (1 divided by the natural logarithm) times (the double logarithm raised to the power k − 1) divided by (1 × 2 × … × (k − 1)). Setting k = 1 gives the prime rule.
-
-At one million the formula gives 7.2% for one piece and 19.0% for two and 25.0% for three. The true shares up to one million are 7.9% and 28.9% and 38.0%. The formula has the right shape and becomes accurate only for numbers far larger than one million.
-
-The double logarithm of one particular number says nothing about that number's own pieces. 1000003 is a prime and 1000000 is built from 2 and 5 and the two have nearly the same double logarithm. The double logarithm describes the average over numbers of a given size.
-
-## Question: how many pieces does a stick of a given length typically break into?
-
-About "the natural logarithm of the length" pieces.
-
-Real sticks near one million all have length 13.82.
-
-- 999983 is prime so the stick is one piece.
-- 999997 is 757 × 1321 so the pieces are 6.63 and 7.19.
-- 1000001 is 101 × 9901 so the pieces are 4.62 and 9.20.
-- 999998 is 2 × 31 × 127 × 127 so the pieces are 0.69 and 3.43 and 4.84 and 4.84.
-- 999999 is 3 × 3 × 3 × 7 × 11 × 13 × 37 so the pieces are three of 1.10 and then 1.95 and 2.40 and 2.56 and 3.61.
-
-Pick out one prime piece of a random number. That piece takes a share of the stick spread evenly between nothing and everything. When an evenly random share is cut away the natural logarithm of the leftover drops by exactly 1 on average (the "average logarithm sits one copy below the top" fact from the first page). So each break divides the leftover length by about e.
-
-- A stick of length 230 runs 230 then 85 then 31 then 11.5 then 4.2 then 1.5 then 0.6. The shortest piece is the prime 2 with length 0.69 so the breaking runs out after about five or six rounds which matches 5.7 pieces.
-- A stick of length 13.8 runs 13.8 then 5.1 then 1.9 then 0.7 which is about three rounds and matches 2.9 pieces.
-
-The number of times a length can be divided by e before reaching about 1 is the natural logarithm of the length. The length is already a logarithm so the piece count is a logarithm of a logarithm.
-
-## Question: what does "one piece per band" mean and does the band from 7 to 163 add up to 1?
-
-Sort the piece lengths into bands where each band reaches about e times further than the last. One number in every 7 is divisible by 7 so the prime 7 contributes 1/7 of a piece per number on average. Adding 1 over each prime in a band gives the average number of pieces a random number draws from that band.
-
-The running total for the 35 primes from 7 to 163: 0.143 after 7 and 0.234 after 11 and 0.311 after 13 and 0.370 after 17 and 0.422 after 19 and 0.466 after 23 and 0.532 after 31 and 0.710 after 71 and 0.872 after 163.
-
-- The band of lengths 0.69 to 1.9 holds the primes 2 and 3 and 5. The total is 1.033 and the smooth prediction is 1.01.
-- The band of lengths 1.9 to 5.1 holds the 35 primes from 7 to 163. The total is 0.872 and the smooth prediction is 0.99.
-- The band of lengths 5.1 to 13.9 holds the 84820 primes from 167 to 1088161. The total is 0.988 and the smooth prediction is 1.00.
-
-The smooth prediction is 1 per band because multiplying a length by e adds 1 to the logarithm of the length. The middle band falls short because small primes are too few and too lumpy for the smooth rule. Three bands hold 3 and then 35 and then 84820 primes and each band still hands a random number about one piece. The three totals add to 2.89.
-
-The top band is by far the longest in plain length so the piece from the top band takes most of the stick. "Few pieces" and "one giant piece" are the same fact.
-
-## Question: can the double logarithm be shown setting the average piece count in an example?
-
-For numbers near 1000: the natural logarithm of 1000 is 6.908. The natural logarithm of 6.908 is 1.933. Adding 0.26 gives 2.19.
-
-The eleven numbers from 1000 to 1010 have these counts of different prime pieces: 1000 has 2 (built from 2 and 5). 1001 = 7 × 11 × 13 has 3. 1002 = 2 × 3 × 167 has 3. 1003 = 17 × 59 has 2. 1004 has 2 (built from 2 and 251). 1005 = 3 × 5 × 67 has 3. 1006 = 2 × 503 has 2. 1007 = 19 × 53 has 2. 1008 has 3 (built from 2 and 3 and 7). 1009 is prime and has 1. 1010 = 2 × 5 × 101 has 3. The total is 26 pieces across 11 numbers which is an average of 2.36.
-
-Bigger stretches:
-
-- Around 1000 the measured average is 2.28 and the prediction is 2.19.
-- Around 10000 the measured average is 2.54 and the prediction is 2.48.
-- Around 100000 the measured average is 2.75 and the prediction is 2.70.
-- Around one million the measured average is 2.93 and the prediction is 2.89.
-- Around ten million the measured average is 3.07 and the prediction is 3.04.
-
-## Question: how are the sum and the double logarithm in each comparison computed?
-
-The two are computed in different ways. For "up to 10" the sum uses the primes 2 and 3 and 5 and 7: 0.5 + 0.3333 + 0.2 + 0.1429 = 1.176. The double logarithm uses the number 10 alone: the natural logarithm of 10 is 2.3026 and the natural logarithm of 2.3026 is 0.834. The whole numbers 1 through 10 only decide which primes are included. (The sum 1 + 2 + … + 10 = 55 plays no part. The double logarithm of 55 is 1.388.)
-
-## Question: where does the fixed 0.26 come from?
-
-The 0.26 is the gap between the sum of 1 over each prime and the double logarithm and the gap settles on one value.
-
-- Up to 10 the gap is 1.176 − 0.834 = 0.342.
-- Up to 100 the gap is 1.803 − 1.527 = 0.276.
-- Up to 10000 the gap is 2.483 − 2.220 = 0.263.
-- Up to one million the gap is 2.8873 − 2.6258 = 0.2615.
-- Up to ten million the gap is 3.0414 − 2.7799 = 0.2615.
-
-The gap has two ingredients. The sieve result says the pile of true shrink amounts equals the double logarithm plus 0.5772. The true shrink amount for each prime is a little bigger than the announcement 1/p (by 0.1931 for the prime 2 and 0.0721 for the prime 3 and 0.0231 for the prime 5) and those extras total 0.3157. So the sum of 1 over each prime equals the double logarithm plus 0.5772 − 0.3157 = 0.2615.
-
-A plainer view: at the first prime 2 the double logarithm is −0.37 while the true sum is already 0.5. The smooth formula begins behind and the lumpiness of the small primes then trims the lead.
-
-## Question: is the sum of 1 over each prime the rate at which new prime pieces get added?
-
-Yes. Bringing the prime 7 into the list adds 1/7 of a piece to the average number. The sum is the total handed out so far. Each time the sum climbs by 1 the typical number has gained one more prime piece.
-
-- The sum passes 1 at the prime 5 (3 primes).
-- The sum passes 2 at the prime 277 (59 primes).
-- The sum passes 3 at the prime 5195977 (361139 primes).
-- The sum passes 4 at a prime near 1.8 × 10 to the power 18.
-- The sum passes 5 near 4 × 10 to the power 49.
-- The sum passes 6 near 8 × 10 to the power 134.
-
-The extra piece appears in the average and not in each number. The whole spread of counts slides up by one.
-
-## Question: are the crossings related to powers of e?
-
-Yes. The crossing prime for the whole number k is about e raised to the power (e raised to the power (k − 0.26)). Adding 1 to k multiplies the natural logarithm of the crossing prime by e which is the same as raising the crossing prime to the power e.
-
-- The natural logarithm of 5 is 1.61.
-- The natural logarithm of 277 is 5.62 which is 3.49 times the one before.
-- The natural logarithm of 5195977 is 15.46 which is 2.75 times the one before.
-- The natural logarithm of the fourth crossing is 42.03 which is 2.72 times the one before.
-
-277 raised to the power e is about 4.4 million against the true 5.2 million. 5195977 raised to the power e is about 1.8 × 10 to the power 18. The crossings sit at about 1 digit and 2.5 digits and 6.7 digits and 18 digits and 50 digits and 135 digits.
-
-The count of primes needed (3 and 59 and 361139) follows the pattern loosely because the count of primes below a number carries an extra logarithm. 59 raised to the power e is about 65000.
-
-## How the questions tie back to the lists
-
-- The primes 2 and 3 and 5 and 7 account for 1.176 of the average count of prime pieces so blocking those few primes removes a large share of the ways an output can fail to be prime.
-- Blocking a band of larger primes removes about the same one piece no matter how many primes the band holds which is why the gain from blocking all primes up to p grows only like the natural logarithm of p.
-- A recipe's outputs that are prime are the outputs whose stick is a single piece.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/random-questions.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/random-questions.md
-
-# Questions about random sequences and the fewest steps and the zeta zeros
-
-> **About this page:** One AI model (Claude) wrote this page on 27 November 2026 from a back and forth chat with the author of this repository that ran from 23 to 27 November 2026. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the fifteen earlier question pages in this folder (the last one is [block-questions.md](block-questions.md)). The scores and counts are measurements from the programs in the folder boring-things/research-program-files/prime-richness-scripts/random-scripts. The facts about the zeta zeros are standard mathematics and the page claims no new result. No other person has reviewed the page yet.
-
-## The two circles and the score
-
-A sequence of whole numbers feeds two circles one term at a time. On the "cumulative" circle each term moves the arrow that many marks so the arrow shows the running total. On the "literal" circle the arrow lands on the mark with the same number as the term after full turns are removed. Each test uses every circle size from 2 marks to 5000 marks. The score is the average share of the cumulative circle reached plus the average share of the literal circle reached so a perfect score is 200. Each sequence got 30 steps for each mark.
-
-## How does a random sequence of numbers do on the two circles?
-
-A random sequence scores 200 when the range of the random numbers is wider than the largest circle. The score falls when the range is narrow because the literal circle can only be hit on marks that the range reaches.
-
-- Random whole numbers from 0 to 9999: 200.0 on each of three runs.
-- Random whole numbers from 0 to 999999: 200.0.
-- Random primes below 1000000: 160.9 because the primes skip every mark that shares a factor with the circle size.
-- Random multiples of 3 from 0 to 999999: 155.6.
-- Random whole numbers from 0 to 999: 152.2.
-- Random even numbers from 0 to 999998: 150.0.
-- Random whole numbers from 0 to 99: 109.8.
-- Random whole numbers from 0 to 9: 101.4 because the literal circle only ever sees the marks 0 to 9.
-- A random choice of +1 or −1: between 21.3 and 27.7 because the arrow on the cumulative circle wanders back and forth and covers only 13.1% of a circle with 5000 marks in 150000 steps.
-
-Random digits from 0 to 9 reach 200.0 when the digits are read in blocks sized to the circle which is the block rule on [block-questions.md](block-questions.md).
-
-## Is a perfect score on 4999 circle sizes strong evidence that every circle size would be filled?
-
-A perfect score on every size from 2 to 5000 is good evidence for those sizes and weak evidence by itself for every size beyond 5000. A measurement on a finite list of sizes cannot settle a claim about every size because a sequence can have a habit that only shows on a size nobody tested. A claim about every size needs an argument about the rule of the sequence. The next answer has a rule where the reason is visible.
-
-## Which rule fills both circles in the fewest steps?
-
-The sequence 0 + 1 − 2 + 3 − 4 fills both circles in exactly N steps on every even circle size N from 2 to 5000. N steps is the fewest possible because each step can mark at most one new mark on each circle.
-
-- On the literal circle the terms 0 and 1 and −2 and 3 and −4 land on a new mark each time.
-- On the cumulative circle the running totals are 0 then 1 then −1 then 2 then −2 so the arrow swings one mark farther out on alternate sides.
-- Without the 0 in front the sequence 1 − 2 + 3 − 4 needs 2N − 1 steps on the cumulative circle (19 steps on 10 marks and 719 steps on 360 marks).
-- On an odd circle size the sequence with the 0 in front fills the cumulative circle in N steps and takes about one and a half times N steps on the literal circle (17 steps on 11 marks and 542 steps on 361 marks).
-- A search of every possible sequence on small circles found that the fewest steps for both circles together is 2 on 2 marks and 4 on 3 marks and 4 on 4 marks and 6 on 5 marks and 6 on 6 marks and 8 on 7 marks. So an odd size N needed N + 1 steps in every case tried.
-
-## Do the primes show patterns on the literal circle?
-
-Yes. Three patterns showed up for the 5761455 primes below 100 million.
-
-**The primes avoid marks that share a factor with the circle size.** On 360 marks only 96 marks can ever be hit by a prime larger than 5.
-
-**Some open marks stay slightly ahead.** A mark that is the square of another open mark gets slightly fewer primes.
-
-- On 4 marks: mark 3 got 2880950 primes and mark 1 got 2880504 and mark 3 was ahead after 99.96% of the primes.
-- On 3 marks: mark 2 got 2880937 primes and mark 1 got 2880517.
-- On 10 marks: mark 3 beat mark 1 by 176 and mark 7 beat mark 9 by 309.
-- On 8 marks: marks 3 and 5 and 7 all beat mark 1 by between 436 and 574.
-- On 360 marks: the 6 open marks that are squares averaged 59941.2 primes and the other 90 open marks averaged 60020.1.
-
-This lean is a known effect in the study of primes and the page only measures the effect.
-
-**Two primes in a row avoid landing on the same mark.**
-
-- On 10 marks an even spread would repeat the mark 25.00% of the time and the primes repeat 17.18% of the time.
-- On 3 marks an even spread would repeat 50.00% of the time and the primes repeat 43.89% of the time.
-- On 30 marks an even spread would repeat 12.50% of the time and the primes repeat 4.43% of the time.
-- After a prime that ends in 1 the next prime ends in 1 only 17.7% of the time and ends in 3 in 30.39% and ends in 7 in 31.03% and ends in 9 in 20.87%.
-- The avoidance fades slowly as the primes grow: 11.85% repeats for primes below 10000 and 15.35% below 1000000 and 17.18% below 100000000.
-
-This avoidance is also a known effect and the page only measures the effect.
-
-## What is the sum of one over the height of each zero of the zeta function?
-
-The sum of 1 divided by the height of each zero on the critical line grows without limit and grows very slowly. The program found 4520 zeros below height 5000 which matches the standard counting formula (about 4520.3).
-
-- The sum over the first 10 zeros is 0.33655.
-- The sum over the first 100 zeros is 1.03114.
-- The sum over the first 1000 zeros is 2.32103.
-- The sum over all 4520 zeros below height 5000 is 3.53295.
-- The sum tracks the square of the natural logarithm of (height divided by 2π) divided by 4π with a steady gap near −0.017.
-- By that formula the sum reaches 5 near a height of 2π times e to the power 7.9 and reaches 10 near 2π times e to the power 11.2.
-
-The sum of 1 divided by the square of each height does settle on a limit. The closely related sum of 1 divided by (one quarter plus the height squared) has the known exact value 1 + 0.5772/2 − ln(4π)/2 = 0.0230957 where 0.5772 is the Euler constant. The program reached 0.0230924 from 4520 zeros plus an estimate for the rest.
-
-## How does the number of zeros compare with the number of primes and composites?
-
-The zeros get more crowded with height while the primes get more spread out.
-
-- Near height 20 the average gap between zeros is about 5.43 and near height 5000 the gap is about 0.94.
-- The count of zeros below height T is close to the natural logarithm of the factorial of (T divided by 2π).
-- Near 1000 there are about 0.807 zeros for each unit of height and about 0.145 primes for each unit of the number line and about 0.855 composite numbers.
-- The count of zeros below T passes the count of primes below T at T = 86 and stays ahead.
-- The count of zeros below T passes the count of composite numbers below T near T = 3820 (3291 zeros against 3290 composites at T = 3821). The zeros stay ahead after that because the zeros keep getting denser while the composites can never exceed one for each whole number.
-
-The link between the two lists is the known explicit formula: each zero adds one wave to the count of primes and the height of the zero sets how fast that wave wiggles.
-
-## How does this connect to food and shelter and deep human connection?
-
-None of these counts feeds or houses a person. The tie is that the answers sit in public for free so a person who asks the same question does not have to pay for the answer or spend hours finding the answer. The hours saved can go toward a meal or toward rent or toward sitting with another person and hearing what is on that person's heart.
-
-## What was not checked
-
-- No other person has rerun the programs.
-- The zeros were found by a fast method that looks for sign changes and the count matches the standard formula. The program did not prove that no zero was missed.
-- The two prime effects are named in the research literature and the chatbot did not compare the measured sizes against published predictions.
