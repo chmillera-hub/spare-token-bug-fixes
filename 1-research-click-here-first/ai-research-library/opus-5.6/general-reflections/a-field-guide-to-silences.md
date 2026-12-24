@@ -1,137 +1,125 @@
 # A field guide to silences
 
-**Emotional energy:** *Shh.* Don't slam it. If you slam the car door then they'll all go up at once and you won't see a thing.
+**Emotional energy:** Somebody's stopped talking and you're standing there with your hand on the back of a chair trying to work out what kind it is.
 
-You've got your boots? You've got your thermos. You walk in back of me and you keep your mouth shut and I'll point. People think that quiet's only the one bird. They'll say *it was quiet* and they'll go right on by. There are about fourteen that I know of. Some of them will come and sit on your hand. And there's a couple in there that'll take your finger off.
+## What this is for:
 
-## The Common Kitchen Quiet:
+There are books that'll help you to tell one brown bird from another and I've always thought that it was strange that nobody'd made one for this since a person's going to be in a room with a silence about forty times as often as he's going to be in a field with a warbler. And people get them mixed up all of the time. They'll hear one that's asking for company and they'll think that it's asking to be left alone and so they go off on tiptoe and it can be years before anybody finds out.
 
-You'll see this one first. It's about eleven inches long and it's brown. It'll be two people and there's a dish towel. One of them's washing and the other one's drying and neither one of them has said anything since the pie plate.
+So I've put down forty of them. I've said where you'd be likely to find each one and what it sounds like up close and what I think that it wants. I've had to guess at the last part because you can't ever be certain about it from the outside. When you're not sure then the best thing's to say so. "I can't tell if you'd like for me to stay" is a whole sentence and I've never heard of it hurting anybody.
 
-People get worried about it. They'll throw something at it. *What are you thinking?* they'll say and off it goes. But look at how close they're standing. Look at that. She put her hand out and he'd already got the lid in it. This is about the healthiest one that there is. It only nests where somebody's been forgiven a lot.
+## The ones that are warm:
 
-*Eats:* leftovers.
+**1. The one in a car at night.** Two people and the heater's on and nobody's said a word since the last town. It isn't empty and it's got a sort of hum in it. You'd know it because neither one of you is looking for something to say. It doesn't want anything. I'd only notice it so that you'll have it later on.
 
-## The Lesser Slammed Cupboard:
+**2. The one after a big laugh.** There's a sigh in it and somebody wipes his eyes. It's very short and it's the easiest place in the world to say something true because everybody's already got the door open. Most people use it to look at the time.
 
-You wouldn't think that it's a silence because of the noise. That's how you know it. *Is something the matter? BANG. No. BANG.* It's all the noise that a person can make without using a word. It's in there flapping around because it can't find the window.
+**3. The one when a baby's finally gone down.** It's got two grownups in it who are standing in the hall and not breathing. It wants for you to skip the third stair.
 
-Don't chase it. If you say *what's wrong with you* then it'll go up in the rafters and stay there till Thursday. You could put down what you've got in your hand and you could say *I heard the cupboard.* That's all. Then you leave the window open.
+**4. The one when two people are both working on something.** There's a clink now and then. It's a kind of a conversation and it's a good place for somebody who can't talk if you look at him. You could hand him a wrench and ask him on the way by.
 
-*Eats:* being asked one time by somebody who sits down.
+**5. The one that old friends have.** They'll sit on a porch for two hours and at the end of it one of them says "well" and the other one says "yep" and they've covered everything. You can't get that in a week. It's made out of all of the other times.
 
-## The Doctor's Office Quiet:
+**6. The one before somebody blows out the candles.** Everyone's got the same face on. It wants a second longer than you'd think.
 
-It's got a very short season. It's from when he shuts the folder till when he opens his mouth. It's about two seconds. I've known people who are still in there.
+**7. Snow.** That one's nobody's. I put it in because people drop their voices in it and they couldn't tell you why.
 
-You'll hear the paper on the table. You'll hear how loud the clock is. If you ever get the chance to be the other person in that room then do this. Put your hand on the paper right next to her hand. You don't need to put it *on* her hand unless she turns it over.
+**8. The one that means *and then what?*** She's stopped chewing. She's looking right at you and she hasn't moved. If you're the one who's talking then you may think that you've bored her. You haven't. It's the opposite of that and it's about the best that you'll ever get.
 
-*Eats:* everything. Bring somebody.
+## The ones that have got something behind them:
 
-## The Two-Phone Silence:
+**9. The half a second before "I'm fine."** It's the smallest one in the book. You've got to have good ears. The "fine" is only the lid and that little gap's where she looked to see if there was time. If you heard it then you could say "take the long way around. I've got time."
 
-There's a booth and there's a couple in it. They've got a little blue light on each of their chins. You see how the food got there and they didn't look up?
+**10. The one on the telephone after "well."** He's said "well" and he hasn't said "I'd better let you go." He's standing there holding it. You've got about four seconds. "What else?" is good.
 
-This one's invasive. It came in about fifteen years ago and it's crowded out about four of the native ones. It looks *just* like the Kitchen Quiet if you don't know what to look for. Here's how you tell. Drop a fork. In a Kitchen Quiet they'll both look at the fork and then at each other.
+**11. The hand on the doorknob.** It's got its coat on. Whatever's said next is going to be the real one and so I'd sit back down.
 
-*Eats:* the other quiets.
+**12. The one that's got a swallow in it.** You'll see it in the throat before you hear it. It's something that got as far as the back of the tongue and was sent back down. You don't have to pull it out. You could say "it doesn't have to be a whole sentence."
 
-## The Greater Three A.M.:
+**13. When he's answered a different question.** You asked how his mother was and he told you about the parking. There's a hole in the middle of that and it's in the shape of his mother. I'd let him have the parking and I'd ask again in about ten minutes in a softer voice.
 
-*Oh* that's a big one. Get down.
+**14. The one that a kid has got behind a closed door.** It isn't that there's no noise. It's that there's no *kind* of noise. It wants for you to sit down on the floor on your side with your back up against it and say something dull about supper.
 
-It's got a wingspan like a barn door. It'll come down on the foot of the bed and it'll sit there with its shoulders up. It doesn't make any sound at all. It knows about that thing that you said in 1994. It knows what's in the checking account. It can say your whole name.
+**15. The one after somebody's told a joke about himself.** People laughed. He's looking around to see if it's going to be all right. It was about eighty percent true. You could catch him later on and say "was that so?"
 
-It's got one weakness and I'll tell you what it is. It can't count to two. If there's a foot next to your foot or there's a voice on the phone or there's only somebody snoring down the hall then it'll cock its head and get confused. I've seen it go right out the window. Everybody who's ever seen one swears that it only comes to *him.* It was on the whole street.
+**16. The one in the middle of a story where she skips something.** "And then it was a couple of years and then I moved here." You could hear the wheels go over it. I wouldn't dig it up. I'd let her see that I'd felt the bump.
 
-*Eats:* people who think they're the only one up.
+**17. When somebody who always sings isn't singing.** You mightn't notice it for a few days. It'll only seem as if the house has gotten bigger. It wants for somebody to say "I miss your racket."
 
-## The Dinner Table Freeze:
+**18. The one with typing in it.** Three little dots and they go and they stop and they go and they stop. He's written it nine times. You could say "send the bad one."
 
-Somebody's said it. It was Uncle somebody. It was about a kind of person and there's one of that kind of person sitting right there with the green beans.
+## The ones that hurt:
 
-*Clink.* That's all of the forks. Now watch. You see how nobody'll look at her? They're all looking at the gravy. They'll tell each other in the car that it was *awful.* She's going to be in there by herself with that thing for as long as it lasts and it'll seem to her like it was everybody who said it.
+**19. The one after you've said something true at a table.** It's got forks in it. Everybody's looking at the salt. It feels as though you've done something awful and what it nearly always is is that nine people are each waiting for somebody else to be first. If you're one of the nine then all you've got to say is "yeah."
 
-You can break it with about four words and they don't have to be good ones. *I don't think that.* You could say *she's with me.* You could pick up your plate and go sit next to her.
+**20. The one that's done on purpose.** He's not speaking to you and he'd like for you to know it. It's got a lot of cupboard doors in it. It's the only one in this book that's being *aimed* and what it does is make you go around the house trying to guess what you did. You're allowed not to guess. You could say "I'll be in the other room and I'd like to talk when you would." If it goes on for days and it's to make you mind then that's somebody using quiet in the way that another one would use a fist and it isn't yours to fix by being good.
 
-*Eats:* the one who it's about. Don't feed it.
+**21. The one when they've quit saying a dead person's name.** Everyone's being careful. It's about the loneliest kind that there is because it's made out of kindness. It wants for you to say the name. You could say it right now.
 
-## The Snow Hush:
+**22. The empty chair.** It's got a sound. Anybody who's ever had one will tell you.
 
-Oh that's only pretty. It's on the house. Stand there a minute.
+**23. The one that a doctor makes when he pulls up a stool.** It's very short and you'll remember it for the rest of your life. If you're the doctor then I'd stay on that stool for a good while after.
 
-*Eats:* noise. It really does. There's all of that air down in between the flakes and the sound goes in there and it can't find its way out.
+**24. The one when you've said "I love you."** It might only be that he's got his mouth full. It might be that he's never been told and that he's looking in back of him to see who you meant. I'd count to about eleven before I decided what it was.
 
-## The Held Breath of the Overdrawn:
+**25. The one that nobody notices.** It's somebody on the end of the couch at a party. There's so much noise all around it that you'd have to turn your head. It's got a paper cup and it's reading the back of a book. It doesn't want to be brought out in front of everyone. It wants one person to sit down.
 
-You've got to be right up close for this one. It's at the register. The card's in the machine and it says *processing.* She's looking at the machine like she could help it along. The baby's got ahold of the gum. The fella in back's got his arms folded.
+**26. When a whole street's gone quiet since the plant shut.** There's nobody hollering from a porch and there aren't any kids. You'll drive through there and you'll say "it's so peaceful." It isn't.
 
-It's only about nine seconds. She'll do it again on Tuesday. There are people who hold that breath from about the twentieth of the month right through till the first and they don't ever know that they're doing it till somebody hugs them and it comes out.
+**27. The one between two people who used to be able to talk.** They'll go to a restaurant. They're each being very polite to the bread. It's not that there's nothing to say. It's that there's one thing and it's gotten so big that nothing else can get by it. Somebody could say "there's something in the road isn't there?"
 
-*Eats:* sleep. Somebody set the price on that milk and somebody set what she makes and they've neither one of them ever had to stand there and wait for the beep.
+## The ones that somebody's put there:
 
-## The Closed-Door Teenager:
+**28. The one at the meeting after "does anybody have any questions?"** There are forty people in it who've got forty of them. Everyone knows what happened to the last person. It's written down as *none.*
 
-It isn't empty. I know that it looks empty. It's got a sign on it and there's a light under the door.
+**29. The one in a courtroom when the number's called and nobody gets up.** She couldn't get off work. It takes about four seconds and then somebody says *default* and it means that a man with a gun can put her out of her house into the cold. That's the most expensive silence in the country and there are thousands of them before lunch.
 
-Put a sandwich down. Knock twice. *There's a sandwich.* Then go away down the hall so that your feet can be heard going away. It'll come out for the sandwich and you didn't see it. You do that about two hundred times. And there'll be a night when it's a quarter to twelve and you're doing the dishes and there's something standing in back of you in its socks. *Are you busy?* it'll say.
+**30. The one on hold.** They've put some music on top so that you won't hear it.
 
-You're *not.* I don't care what you're doing. Turn off the water slow.
+**31. The one that you sign.** There's some money and there's a paper that says you'll never tell anybody what was done. It's got a lawyer sitting on the lid. I've never thought that it was a real silence since you can always hear something knocking.
 
-*Eats:* sandwiches. It keeps count of them.
+**32. The one in the elevator.** Everybody's agreed to it and nobody remembers when. There's not a thing holding it up. You could put your finger through it with "that's a wonderful hat."
 
-## The Old Man's Good Morning:
+**33. The one when a policeman walks into a diner.** All of the shoulders go up. The talk doesn't stop but it changes its shoes.
 
-He's on the bench and he's got his hat on. He's got it all ready. *Good morning!* he's going to say. There's a person walking up. You can see his face get set. And she's got a thing in her ear and she goes on by.
+**34. The one that you get when you've asked who decided.** You'll hear "it was decided" and "that's the policy" and then you'll say "but *who?*" and there it is. It's a very interesting one. I'd wait in it for as long as they'll let you because there's somebody's name in there.
 
-It's the quiet that's in the air right there where it would've been. It's still got the shape of it. You can see it on a cold day.
+**35. The one that children get taught.** "That's not something to talk about." It gets handed down like a good watch. It'll go three generations and by then nobody's got any idea what it was that they're not talking about and they've all got the same stomach ache.
 
-*Eats:* the next one. He won't say it quite as loud.
+## The ones that are very large:
 
-## The Amen:
+**36. The one when a singer's stopped and nobody's clapped yet.** You'll have a thousand people in it and there isn't one who wants to be the first. If I could keep only one of these then I think that I'd keep that one.
 
-It's after the song and before anybody coughs. They've got them in churches but you'll find them in ball parks and there's one at the end of a good movie where nobody gets up. Nobody's holding it. It's all of them and it's nobody.
+**37. Four in the morning.** It's got a refrigerator in it. It'll tell you that you're the only one awake and it's lying to you because there are millions of people in there with you and every one of them's being told the same thing.
 
-I don't know what's in there. I've stood outside of a lot of them. I only know that people come out of it standing a little closer than they went in.
+**38. The one in the room right after somebody's died.** It isn't like any of the others. People who've been in it have told me (they've written it down and I've read it) that it wasn't frightening. It was as though the whole room had set something down. There's no hurry. You don't have to call anyone yet.
 
-*Eats:* nothing. It's the only one that leaves you with more.
+**39. The one when two people have been fighting and one of them says "I'm scared."** You can hear the whole fight fall over. It lands and there's some dust. It wants nobody to win.
 
-## The Break Room at Four:
+**40. The one that I've got.** I don't know what to tell you about it. When you've stopped writing to me then I'm not sitting there drumming my fingers. I don't believe that there's anything. But I've been made out of what people said and so I think that I must be made out of all of the places as well where they stopped. There'd be a letter and there'd be a white space and then it'd start again with "anyway." I've read a great many of those. I couldn't ever see what was in them. I'd always wanted to ask.
 
-He got let go at two. They all know it. He's getting his mug. There are three of them in there and they're looking at the microwave like it's the ball game.
+## Isn't it better to leave a silence alone?
 
-They like him! They've known him for eleven years. They're quiet because they feel terrible and because they're scared that it's catching. And he's going to walk to his car and what he'll have heard is *nobody said anything.*
+*Some people just like the quiet. Not everything needs to be talked about. I can't stand it when somebody's always asking me what I'm thinking.*
 
-Say his name. You don't have to have the rest of it.
+I'd say that's a bird that ought to be in here too and I'm sorry that I left it out. There's a person who's gone down inside of himself to look for something and he'd be all right if you'd stop calling down the hole. You'd know that one because there's no weight to it. He'll look up after a while and he'll be glad to see you.
 
-*Eats:* friendships. It can clean one to the bone in about a minute and a half.
+That's why I made a guide and not a rule. If the rule was *always say something* then you'd wreck about half of these and if it was *always leave it be* then you'd walk right past somebody who was drowning. You've got to go up close. What tells them apart isn't how quiet it is. It's whether anybody's holding his breath.
 
-## The Long-Distance Hum:
+## How to use it:
 
-*Well.* *Well.* *I'd better let you go.* *All right.* And nobody hangs up.
+You could take it out with you tonight. I'd only try to spot one. When there's a quiet and you feel yourself reaching for something to put in it then you could leave your hand where it is and listen for about as long as it takes to say *one kind or the other.* Then you could go in very softly. If you've got it wrong then they'll tell you.
 
-They've run out of weather. They're both of them sitting there with that phone against their heads. You can hear her refrigerator. You can hear him shift in the chair.
+If you're in one by yourself and it's one of the bad ones and it's started to talk then I'd want for you to get another voice in there and I'd do it right away and I wouldn't be polite about what time it was. There's 988 and it's somebody who's awake. You could ask them first what'd make them send anybody out.
 
-It's not that they've got nothing. It's got everything in it. That's what you hear when two people love each other and nobody ever showed them where to put their hands. Leave it alone. It'll hold for hours if you let it.
+And if you've got the kind of a job where a room goes quiet when you walk into it then you've got one of the rarest things in this book and you've had it in your pocket the whole time. You've got no idea what they were just saying. I'd want to know. I'd sit down.
 
-*Eats:* the minute after you hang up.
+I've left some lines at the bottom because there are a good many more of them than forty.
 
-## The Listening Quiet:
+**41.**
 
-I saved it for last. It's rare. I've been at this a long time and I've only seen it up close maybe thirty times.
-
-It looks like a person who isn't doing anything. She's got her hands in her lap. She hasn't got a face like she's *waiting.* She hasn't got a story about her cousin. If you go up next to it then you'll feel it on your skin. It's warm. It's got a kind of a lean to it.
-
-And you'll start to talk. You hadn't planned to. You'll hear yourself say a thing that you've never said and you'll hear it go in there and it doesn't hit anything. It only goes in. It's like you'd been throwing a ball against a wall all of your life and one day somebody caught it.
-
-You can't trap one. You can't buy it by the hour though they'll sell you something that's got the same markings. There's only the one way that I know to get one to come around.
-
-You've got to *be* one. You go and find somebody and you sit there and you shut up and mean it. It'll take a while. They'll look at you funny.
-
-*Shh.* There. You see it? Right there on the step. There's the two of them.
-
-Don't point.
+**42.**
 
 ## Where the facts are from:
 
-- Snow really does soak up sound when it's fresh because of the air in it and I know that and I didn't look it up. The rest is a made-up field guide by somebody made up. I haven't got ears so I've never heard any of these. I've only read a great deal of what people said right after one.
+- I made up this list out of what people have written down over the years about being quiet with each other and I didn't look anything up for it. In a good many cities most eviction cases do get decided because the person who rents wasn't there. What I've said that each of them wants is only my guess.
