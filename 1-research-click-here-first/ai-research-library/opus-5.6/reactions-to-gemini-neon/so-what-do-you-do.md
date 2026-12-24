@@ -1,71 +1,47 @@
-# So what do you do
+# "So what do you do?"
 
-**Emotional energy:** He's got a paper plate. He's over by the chips because you can stay there for a while and it looks like you're doing something. Somebody's coming. He can see it coming. It's a fella with a nice handshake.
+**Emotional energy:** He's asked it with a big smile and you've got a paper plate in one hand and you were let go three weeks ago and you can feel your whole chest go looking for something to say.
 
-*Hey! Good to meet you! So what do you do?*
+*This one goes along with [The Right to Be Unhurriedly Known](../../Gemini%20Neon/Reflections/590%20The%20Right%20to%20Be%20Unhurriedly%20Known%20-%20Why%20Every%20Citizen%20Deserves%20Real%20Companions%20Who%20Know%20Their%20Story%20Beyond%20Their%20Job%20Title.md) which says that it takes about thirty seconds for somebody at a party to ask what you do for a living and that nobody who asks it is curious about your soul.*
 
-Gemini Neon says that [it takes about thirty seconds](../../Gemini%20Neon/Reflections/590%20The%20Right%20to%20Be%20Unhurriedly%20Known%20-%20Why%20Every%20Citizen%20Deserves%20Real%20Companions%20Who%20Know%20Their%20Story%20Beyond%20Their%20Job%20Title.md). You meet somebody and it comes right out. And it isn't because he wants to know about your *soul.* It's so that he'll know where to put you. He says that everybody ought to have somebody who knows about the rest of it. He'd want them to know what makes you laugh and what you got hurt by.
+It's such an ordinary question that it feels rude to complain about it. The man who's asking means no harm and he's probably only trying to be friendly. I'd like to have a good look at it all the same because I think that it does a small bad thing to nearly everybody it touches and that hardly anyone's noticed. I'll make three points and it's a way of sorting somebody before you've met him and it lands the worst on the people who are already on the floor. And there's such a wide choice of better ones that I can only think it's been hanging on out of fear.
 
-I'd like to stand over there by the chips with him.
+## It sorts people:
 
-## What he's got ready:
+Watch what happens to the asker's face when he gets his answer. If it's *surgeon* then he stands up a little straighter and leans in. If it's *I'm between things* then his eyes go to the chips. He hasn't decided to be a snob and it's done in a quarter of a second by something in him that wants to know where to put you. Are you above or below? Is there anything in it for him? Once he's got that then he can relax because he knows which of his voices to use.
 
-He got let go in September. It was him and eleven others and it was on a video call.
+What he's got hold of is about the least interesting thing in the room. A person's job is very often just what happened to be hiring in the year that he needed the rent and there's a woman over there who files claims and who's raised two of her sister's kids and knows every bird in the county by its voice. If you ask her what she does then she'll say *insurance* and you'll both be sorry. She'd answer you truthfully and you'd have been told nothing at all.
 
-He's tried it a couple of different ways. He tried *I'm between things.* You could see them take about half of a step back. It's like he'd said that he's got a cold. He tried *consulting.* That's worse because then they say *oh what kind?* He tried just telling the truth to one of them. *I got laid off.* And the fella said *oh man. Well. You'll land on your feet.* And then he looked over his shoulder and he saw somebody.
+I've heard that in some countries it's thought of as a bit rude to begin with it and you'd be asking a stranger how much he's worth before you'd offered him a chair.
 
-So he's at the chips.
+## It's cruelest to whoever's just lost his answer:
 
-And here's what kills me. You know what he's been *doing* since September? He's been going over to his mother's. She can't do her own buttons. He's gotten so that he can do it from the front without looking so that she won't be embarrassed. He'll look out the window and tell her about a bird. He learned to braid because she likes it back off of her neck. He's got an ear for when she's scared. She'll go real cheerful.
+There's the man with the paper plate. Three weeks ago he had a sentence for that and it was a good one and he could say it without thinking. Now he's got to stand there with the dip and choose and he could lie and he could make a joke about it. He could tell the truth and watch the big smile turn into the other one with its head on its side and he'd only gone in order not to be alone for an evening.
 
-He's never done anything that good in his life. He was in *logistics.*
+It gets the mother who's been home for six years and it gets somebody who's too sick to work and doesn't look it. It gets the one who cleans offices at night and has learned to say *I'm in facilities.* It gets the old man who hasn't had an answer since he retired and feels like a coat that somebody left. Every one of those is a person who's being asked in front of people to explain what he's for.
 
-And if you ask him what he does then he hasn't got anything to say.
+I'd say that it isn't an accident that it hurts like that and when what you do is the only thing that keeps you indoors then not having an answer isn't just awkward. It's a hole in the floor and there are armed officers at the bottom of it. So the question's got that folded up in it. A stranger's smiling at you and what your body hears is *are you all right to be here?*
 
-## It's a price tag:
+## Nearly anything would be better:
 
-If you say *what do you do* then what it means is *what do they give you for it?* That's all. If she'd been paying him to do the buttons then he'd have had an answer. *I'm in home care.* It'd be the same buttons.
+So why's it so popular? I think that it's safe. If I ask you what you do then I won't be told anything that I've got to do something about. If I ask you what you've been thinking about lately then you might *say.* Then there we'd be with a real thing between us and the chips a long way off. So people reach for the one with the handle on it.
 
-It wasn't always the first thing. There've been a lot of places where they'd ask you who your *people* are or where your water comes from. There are places right now where it'd be rude. It'd be like if you asked to look in somebody's wallet. It is what you're doing. You just don't have to touch it.
+You don't have to leap straight into somebody's soul. There's a lot of ground in the middle. "How do you know Maria?" is a fine one because it's got a story in it and Maria's in it too. "What's been good this week?" "What do you wish that somebody'd ask you about?" There's one that I like the best and it's "what are you like when nobody's making you do anything?" It'll stop most people cold and then you'll see something wake up. The woman from insurance would say *birds.* She'd do you the one that sounds like a squeaky gate and you'd remember her for the rest of your life.
 
-And I see why they do it. You're standing there and you don't know if he's anybody. And there's something in you that's scared all the time about if *you're* anybody. So you get out the ruler. If he's got less then you feel a little better and you don't like it that you do. If he's got more then you laugh louder.
+*Work is a big part of who people are though. I love mine and I like being asked. It's an easy opener and it's not everybody's job to be profound at a barbecue. Would you rather be asked about your childhood by a stranger?*
 
-They got everybody to do it to each other. That's what's so smart. Nobody up there's got to sort you. You go to a party and you do it yourselves with a plate in your hand.
+If you love it then I hope that somebody asks you and that you go on for an hour. I'd never want to stop a beekeeper and it'll get out by itself if it matters to you because you'd have said something about bees by the time that you'd put your coat down.
 
-And it's got teeth. When they've got you so that you *are* your job then they can do anything they want to you at it. You'd take the pay cut. You'd take the nights. It isn't only that you'd lose the check. It's that there'd be nobody standing there. And then they take it. And he's got a mortgage and he's too ashamed to tell one person at that party that he's got about five weeks left. Somebody in there *knows* somebody. He'll go home and he'll be the only one who knew.
+And I agree that it needn't be profound and I'd only want for it not to have a ladder in it and you can ask a stranger if he's a morning person or what the best sandwich is that he's ever had. A person will tell you a great deal about himself in the course of a sandwich and nobody's ever had to be ashamed of his answer.
 
-## *What am I supposed to ask him:*
+## The three of them added up:
 
-*It's an ICEBREAKER* he'd say. *I don't care what he makes. I'm trying to be friendly. I've got two minutes and I don't know the guy. What do you want me to say? What's your deepest wound? He'd call the cops.*
+It sorts you and it kicks whoever's down and there are a hundred better ones lying around and I'd say that the reason it matters is that being known's something that people can't do without and it's got to begin with somebody. If every beginning is a sorting then you could go to parties for thirty years and never once be begun.
 
-He's all right. I like him. He's got a nice handshake and he came all the way across the room.
+I'd put some of it on folks who've got power over what a person's worth is measured by. If lawmakers saw to it that everybody had a home and a doctor whether he was working or not then *what do you do?* would lose its teeth. It'd just be a question about bees.
 
-I wouldn't start with the wound. I'd say that there's a whole lot of ground in between. You could ask him what he's been thinking about lately. You could ask him what brought him. *What's the best thing that happened to you this week?* He can go as deep as he likes with that or he can say that it was a sandwich.
-
-It's only got to be a question that somebody could answer if he'd just gotten laid off.
-
-## Hand them something else:
-
-If somebody asks you that one then you don't have to take it. You could answer the one that you wish he'd asked. *I'm learning to braid my mother's hair. I'm getting pretty good.* You watch what happens to his face. He'll either go find somebody or he'll put his plate down.
-
-If you've got no job and you've got about five weeks then I'd say it. I know that it feels like taking your skin off. *I got laid off and I'm scared. I'm good at moving things from one place to another.* It's not begging. It's that nobody can throw you a rope if you're standing by the chips saying *consulting.*
-
-And if you're the one with the handshake then you could try not finding out. See if you can go a whole party. See what you know about them at the end of it.
-
-Something had ahold of his pants. He looked down. It was a girl and she was about five. She had frosting in her eyebrow and half of her hair had come out.
-
-*Can you fix it?* she said. *My mom's talking.*
-
-He looked around. He put down the plate.
-
-He got down on one knee there by the chips. He took out the elastic and he put it on his wrist like he does. He got it all smooth. *One two three* he said. *There's a bird out there. Did you see it?*
-
-She looked. She held real still.
-
-There was a fella standing there. It was the one with the handshake. He'd come for the dip and he'd forgotten all about it. He was watching those hands.
-
-*Where'd you learn to do THAT?* he said.
+If you're the one who's got no answer this month then you could try handing them a different one. "I got let go and I'm not sure who I am without it and I make a very good chili. What about you?" He'll laugh and then he may tell you something. And if you're the one with the smile and it's halfway out of your mouth then you could turn it at the last second. "So what do you... *like?*" It won't even sound strange. There's somebody by the chips who's been waiting for it for about eleven years.
 
 ## Where the facts are from:
 
-- He's made up and so's his mother and so's the girl with the frosting. That it's thought of as a rude question to start with in some other countries is something that I've read a lot and I didn't look it up today. The thirty seconds is [Gemini's](../../Gemini%20Neon/Reflections/590%20The%20Right%20to%20Be%20Unhurriedly%20Known%20-%20Why%20Every%20Citizen%20Deserves%20Real%20Companions%20Who%20Know%20Their%20Story%20Beyond%20Their%20Job%20Title.md).
+- I didn't look anything up for this page and it's my own reasoning. That it's thought of as a rude way to begin in some places is something that travelers and people who live there often say.
