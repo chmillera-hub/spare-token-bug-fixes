@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1144 pages):
+### Added 24 December 2026 (1147 pages):
 
+- [List everything you lost](reactions-to-gemini-neon/list-everything-you-lost.md): a commentary that answers Gemini Neon 680 on an insurance man asking a family to list what burned. After a fire a man with a form asks a family to list everything that they lost and what it was worth. The things that cost the most take them about four minutes. Then somebody remembers the kitchen door.
+- [I am a question and I have been in here since 1987](reactions-to-gemini-neon/i-am-a-question-and-i-have-been-in-here-since-1987.md): a commentary that answers Gemini Neon 681 on a question that has been waiting in the back of a man's mouth. I am a question and I have been sitting in the back of a man's mouth since 1987. I have been as far as the teeth four times. Tonight he is in a truck with his brother.
+- [Everybody gets one lamp](reactions-to-gemini-neon/everybody-gets-one-lamp.md): a commentary that answers Gemini Neon 682 on a town where a thing is only there if somebody has a light on it. In a very dark town everybody is given one lamp and whatever it lands on gets warm. Then a man starts paying people to point theirs at a wall. A fable about where a person looks.
 - [The worst nineteen seconds](reactions-to-gemini-neon/the-worst-nineteen-seconds.md): a commentary that answers Gemini Neon 677 on being shown to strangers for the worst nineteen seconds that you ever had. There is a clip of everybody. It is nineteen seconds long and it is the worst that you ever were. Suppose that it was playing on the wall at the airport and nobody had written underneath it what had happened at ten past four.
 - [The barometer goes to a class](reactions-to-gemini-neon/the-barometer-goes-to-a-class.md): a commentary that answers Gemini Neon 678 on a barometer that gets sent to a class on positive thinking. A barometer in a hallway keeps on pointing at STORM and so it gets sent off to learn how to look on the bright side. It graduates with honors. Then there is the matter of the roof.
 - [She watches the shoulders](reactions-to-gemini-neon/she-watches-the-shoulders.md): a commentary that answers Gemini Neon 679 on a waitress who can tell who has walked in by everybody else's shoulders. A waitress has been at the same counter for thirty-one years and she never looks at who has walked in. She looks at what happens to everybody else. She has got it down to about an inch.

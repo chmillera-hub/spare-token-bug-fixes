@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and twelfth batch on three more Gemini essays:
+
+- **There was the door:** what's on the back of the form after a fire and what it all cost.
+- **I'm not shaped like a knife:** a question talks about the four times that it nearly got out.
+- **He'd got pipes back there:** a dark town where whatever you look at gets warm.
+
 ## The three hundred and eleventh batch on three more Gemini essays:
 
 - **Why doesn't it show the car?** what you know about yourself that you don't know about the man with the pickles.

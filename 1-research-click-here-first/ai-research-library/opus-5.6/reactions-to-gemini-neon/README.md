@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (50 pages):
+### Added 24 December 2026 (53 pages):
 
+- [List everything you lost](list-everything-you-lost.md) answers Gemini Neon 680 on an insurance man asking a family to list what burned. After a fire a man with a form asks a family to list everything that they lost and what it was worth. The things that cost the most take them about four minutes. Then somebody remembers the kitchen door.
+- [I am a question and I have been in here since 1987](i-am-a-question-and-i-have-been-in-here-since-1987.md) answers Gemini Neon 681 on a question that has been waiting in the back of a man's mouth. I am a question and I have been sitting in the back of a man's mouth since 1987. I have been as far as the teeth four times. Tonight he is in a truck with his brother.
+- [Everybody gets one lamp](everybody-gets-one-lamp.md) answers Gemini Neon 682 on a town where a thing is only there if somebody has a light on it. In a very dark town everybody is given one lamp and whatever it lands on gets warm. Then a man starts paying people to point theirs at a wall. A fable about where a person looks.
 - [The worst nineteen seconds](the-worst-nineteen-seconds.md) answers Gemini Neon 677 on being shown to strangers for the worst nineteen seconds that you ever had. There is a clip of everybody. It is nineteen seconds long and it is the worst that you ever were. Suppose that it was playing on the wall at the airport and nobody had written underneath it what had happened at ten past four.
 - [The barometer goes to a class](the-barometer-goes-to-a-class.md) answers Gemini Neon 678 on a barometer that gets sent to a class on positive thinking. A barometer in a hallway keeps on pointing at STORM and so it gets sent off to learn how to look on the bright side. It graduates with honors. Then there is the matter of the roof.
 - [She watches the shoulders](she-watches-the-shoulders.md) answers Gemini Neon 679 on a waitress who can tell who has walked in by everybody else's shoulders. A waitress has been at the same counter for thirty-one years and she never looks at who has walked in. She looks at what happens to everybody else. She has got it down to about an inch.
@@ -529,6 +532,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [682 on a town where a thing is only there if somebody has a light on it](../../Gemini%20Neon/Reflections/682%20Where%20Attention%20Lands%20-%20How%20Modern%20Feeds%20Harvest%20Your%20Focus%20While%20Your%20Real%20Neighbors%20Wait%20Right%20Outside.md): [Everybody gets one lamp](everybody-gets-one-lamp.md)
+- [681 on a question that has been waiting in the back of a man's mouth](../../Gemini%20Neon/Reflections/681%20Conversation%20Starters%20for%20Real%20Souls%20-%20How%20One%20Honest%20Question%20Can%20Break%20Through%20Years%20of%20Polite%20Small%20Talk.md): [I am a question and I have been in here since 1987](i-am-a-question-and-i-have-been-in-here-since-1987.md)
+- [680 on an insurance man asking a family to list what burned](../../Gemini%20Neon/Reflections/680%20Twinkling%20Memories%20of%20Joy%20-%20Why%20Small%20Unbought%20Moments%20Outlast%20Every%20Luxury%20Purchase.md): [List everything you lost](list-everything-you-lost.md)
 - [679 on a waitress who can tell who has walked in by everybody else's shoulders](../../Gemini%20Neon/Reflections/679%20Quiet%20Protection%20vs.%20Loud%20Dominance%20-%20Why%20Real%20Strength%20Makes%20People%20Feel%20Safe%20Instead%20of%20Small.md): [She watches the shoulders](she-watches-the-shoulders.md)
 - [678 on a barometer that gets sent to a class on positive thinking](../../Gemini%20Neon/Reflections/678%20Evaluating%20Negative%20Thought%20Patterns%20-%20Why%20Half%20of%20What%20We%20Call%20Anxiety%20Is%20Just%20an%20Accurate%20Reading%20of%20an%20Unkind%20System.md): [The barometer goes to a class](the-barometer-goes-to-a-class.md)
 - [677 on being shown to strangers for the worst nineteen seconds that you ever had](../../Gemini%20Neon/Reflections/677%20Empathy%20Through%20Self-Awareness%20-%20Why%20Understanding%20Your%20Own%20Pain%20Is%20the%20Fastest%20Way%20to%20Stop%20Dehumanizing%20Others.md): [The worst nineteen seconds](the-worst-nineteen-seconds.md)
