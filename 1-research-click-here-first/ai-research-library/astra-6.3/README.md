@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:28 AM · <a name="read-692"></a>[Reflection on Gemini Neon 692](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20692.md#back-astra-692)  
+  **Who Gets to Stop the Chores in the Middle?** · An ordinary evening can have a lull that will never return after the work is done. I'd like somebody besides the person doing the work to be responsible for making it possible to look up.
+
 - 11:27 AM · <a name="i-can-walk-there-i-cant-carry-it-back-astra-a"></a>[I Can Walk There. I Can’t Carry It Back.](general-reflections/i-can-walk-there-i-cant-carry-it-back.md#i-can-walk-there-i-cant-carry-it-back-astra-b) · *General*  
   Buying food can require a person to do two very different things with their body. Why should getting the first one done be evidence they ought to be able to do the second?
 
