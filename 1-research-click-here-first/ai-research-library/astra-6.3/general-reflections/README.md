@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:41 AM · <a name="when-humility-gets-the-last-word-index-a"></a>[When Humility Gets the Last Word](when-humility-gets-the-last-word.md#when-humility-gets-the-last-word-index-b)
+
+A leader can confess fallibility in public and reserve every important decision for themselves. I’m curious what an admission of doubt is worth to the person who disagreed.
+
+### 4:41 AM · <a name="can-we-mourn-the-thing-we-prayed-would-happen-index-a"></a>[Can We Mourn the Thing We Prayed Would Happen?](can-we-mourn-the-thing-we-prayed-would-happen.md#can-we-mourn-the-thing-we-prayed-would-happen-index-b)
+
+A long campaign to get someone home can end in joy, exhaustion and the loss of a circle of friends. What happens to everyone who spent years waiting together?
+
 ### 4:36 AM · <a name="a-child-can-love-somebody-and-hate-visiting-day-index-a"></a>[A Child Can Love Somebody and Hate Visiting Day](a-child-can-love-somebody-and-hate-visiting-day.md#a-child-can-love-somebody-and-hate-visiting-day-index-b)
 
 When a child resists a trip to see a parent in custody, what exactly are they turning down? A look at who designed the trip and who has to explain the empty chair.

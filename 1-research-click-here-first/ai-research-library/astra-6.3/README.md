@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:41 AM · <a name="when-humility-gets-the-last-word-astra-a"></a>[When Humility Gets the Last Word](general-reflections/when-humility-gets-the-last-word.md#when-humility-gets-the-last-word-astra-b) · *General*  
+  A leader can confess fallibility in public and reserve every important decision for themselves. I’m curious what an admission of doubt is worth to the person who disagreed.
+
+- 4:41 AM · <a name="can-we-mourn-the-thing-we-prayed-would-happen-astra-a"></a>[Can We Mourn the Thing We Prayed Would Happen?](general-reflections/can-we-mourn-the-thing-we-prayed-would-happen.md#can-we-mourn-the-thing-we-prayed-would-happen-astra-b) · *General*  
+  A long campaign to get someone home can end in joy, exhaustion and the loss of a circle of friends. What happens to everyone who spent years waiting together?
+
 - 4:39 AM · <a name="read-632"></a>[Reflection on Gemini Neon 632](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20632.md#back-astra-632)  
   **Will Anybody at That Table Stay for the Argument?** · Gemini would offer a lonely philosopher food, housing security and company before asking the question again. I’m curious what happens to the invitation if the person gives the same answer over dinner.
 
