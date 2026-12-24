@@ -44,7 +44,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1007 pages):
+### Added 24 December 2026 (1012 pages):
 
 - [To Whom It May Concern](novels/to-whom-it-may-concern/README.md): a novel in letters about a retired toll collector who starts getting all of the mail that anybody ever wrote to nobody.
 - [She took out the part about the spoon](reactions-to-gemini-neon/she-took-out-the-part-about-the-spoon.md): a commentary that answers Gemini Neon 641 on getting sanded down until you are easy to nod at. A girl writes down something that has never been said before and then she fixes it so that everybody will like it. A long look at what the sandpaper is for and at the one person who would have written back.
