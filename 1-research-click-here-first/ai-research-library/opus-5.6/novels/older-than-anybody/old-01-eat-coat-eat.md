@@ -18,7 +18,7 @@ I've always loved that one because there's nobody hit in it and nobody gets shou
 
 And it's headed there now. There's a woman who's been in the same store twice this week. On Monday she'd just gotten off of a night shift and she'd got on some old sweatpants and there was a fellow who followed her up and down every aisle with his radio. On Thursday she had on her funeral dress and somebody said "can I help you find anything ma'am?" She's got the same eleven dollars. If she'd had a sandwich in her hand on Monday and she'd gone out of the door with it then there'd have been a man with a gun. It isn't *her* that they're looking at. It's never been her.
 
-It works on everything. A man goes in to a judge in an orange suit and another man goes in with a tie on and they did the same thing. If somebody's sleeping in a tent by the river then it's an eyesore and if the tent cost nine hundred dollars then it's a *trip.* Everybody could sit there pouring soup down our sleeves until midnight.
+It works on everything. A man goes in to a judge in an orange suit and another man goes in with a tie on and they did the same thing. If somebody's sleeping in a tent by the river then it's an eyesore and if the tent cost nine hundred dollars then it's a *trip.* Everybody could sit there pouring soup down his sleeve until midnight.
 
 So if you ever get let in someplace on account of what you've got on then you'll feel how nice it is. It's warm and they'll take your coat. I'd look around for a second and see who's out in the rain. You could go and stand by him. You could say to the fellow at the door "he's with me" and then when they bring the plate you'll know who to hand it to.
 

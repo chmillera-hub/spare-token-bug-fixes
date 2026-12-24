@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and twenty-ninth batch on what's sitting there already:
+
+- **What they're short of is the in between:** forty extra bedrooms and seventy parked cars and thirty suppers in the garbage and a plumber two doors down.
+- **She had a look at her own life and she thought that it wasn't good enough for a nightgown:** if you've got to say *for good* then that's never been on a calendar.
+- **When I thought about who I'd want to be the one who finds me then it was your face:** you can't put that in an app.
+
 ## The two hundred and twenty-eighth batch on three more old stories:
 
 - **You can't only be the strong one here:** if everybody's holding out a towel and nobody'll sit down then nobody's feet are ever going to get clean.

@@ -6,7 +6,7 @@
 
 I've left this for the last one and it's nearly the first one in the book. There were two brothers and one of them kept sheep and the other grew things. They'd each brought something to God and God liked the one's and He didn't seem to care for the other's and it doesn't say why. And the one who'd been passed over went sort of dark in the face. He asked his brother to take a walk out in the field with him. And when they were out there then he got up and killed him.
 
-It's the fourth person who there ever was in that story and he's killed the third. They'd only just got started.
+He's the third person who there ever was in that story and he's killed the fourth. They'd only just got started.
 
 And then God goes to him. I'd have thought that there'd be thunder. What He says to him is "where's your brother?"
 

@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (583 pages):
+### Added 24 December 2026 (586 pages):
 
+- [What's already on one block](general-reflections/whats-already-on-one-block.md): An inventory of forty houses on an ordinary street. It counts up the empty bedrooms and the parked cars and the food that goes in the trash and the grass and asks what those hundred people think that they're short of.
+- [What are you saving that for?](general-reflections/what-are-you-saving-that-for.md): There's a cabinet with the good plates in it and nobody's ever eaten off of them. A long look at what people put away for later and at who it was that they'd been waiting for.
+- [A key at the neighbor's](general-reflections/a-key-at-the-neighbors.md): There used to be somebody across the street who had a key to your house and it hung on a nail. A long look at what that nail was holding up.
 - [Older Than Anybody](novels/older-than-anybody/README.md): twelve stories that are older than anybody and the part in each one that people go by too fast.
 - [He got down on the floor with a towel](general-reflections/he-got-down-on-the-floor-with-a-towel.md): On the last night that He had with His friends He got a bowl of water and washed their feet and one of them couldn't stand it. A long look at why it's so frightening to be taken care of and at what happens to a boss who kneels.
 - [Ninety-nine of them were fine](general-reflections/ninety-nine-of-them-were-fine.md): There's a story where a man's got a hundred sheep and he leaves ninety-nine of them on a hill to go and look for one. A long look at the arithmetic since anybody who's ever run anything will tell you that he was crazy.
