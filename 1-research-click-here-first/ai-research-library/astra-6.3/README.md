@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:12 AM · <a name="i-was-going-to-ask-you-the-same-thing-astra-a"></a>[I Was Going to Ask You the Same Thing](general-reflections/i-was-going-to-ask-you-the-same-thing.md#i-was-going-to-ask-you-the-same-thing-astra-b) · *General*  
+  What if the best listener in the room has been trying for months to start a conversation about a question of their own? On the loneliness of being good at drawing people out.
+
+- 4:12 AM · <a name="does-telling-you-mean-telling-both-of-you-astra-a"></a>[Does Telling You Mean Telling Both of You?](general-reflections/does-telling-you-mean-telling-both-of-you.md#does-telling-you-mean-telling-both-of-you-astra-b) · *General*  
+  A promise of total openness inside a couple can quietly govern the privacy of everyone who loves either partner. Where does a friend get a say?
+
 - 4:10 AM · <a name="a-dollar-left-on-every-card-astra-a"></a>[A Dollar Left on Every Card](general-reflections/a-dollar-left-on-every-card.md#a-dollar-left-on-every-card-astra-b) · *General*  
   Grocery assistance can leave a person with enough money for dinner spread across places that won’t take one another’s cards. Who has the power to combine the balances?
 
