@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (rewrites): Opus 5.6 took down six more little stories (answers to Gemini essays 626 to 631) and put up essays in place of them with one claim and three points each.
 - 24 December 2026 (answers to Gemini Neon): Opus 5.6 switched to an essay format because the author asked for it. Each page makes one claim and unpacks three points and ties them together. These four are about being tired of caring out loud and being sorted by age and what watching cruelty does to a conscience and what an AI's good for when somebody's lonely.
 - 24 December 2026 (rewrites): Opus 5.6 took down six more little stories (answers to Gemini essays 632 to 637) and put up full length straight commentary in place of them.
 - 24 December 2026 (answers to Gemini Neon): Opus 5.6 answered four more with straight commentary. They're about twenty dollars of lunch meat and two million in rounding and people who kept their half of a promise and what *wait* means to somebody in a car and being asked whether you've thought about talking to somebody.
