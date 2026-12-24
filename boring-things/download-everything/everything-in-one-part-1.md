@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3216 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3217 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2062,6 +2062,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/can-i-have-a-hug-and-its-fine-if-its-no.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/christmas-eve-at-the-laundromat.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/cook-till-done.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/could-you-watch-my-stuff-for-a-second.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/dark-matter-is-somebodys-mother.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/day-forty-of-the-invasion-and-there-is-still-nobody-to-shoot.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/dear-boy-who-packs-his-own-lunch.md
@@ -2125,6 +2126,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/her-grandson-was-in-the-parking-lot.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-been-paying-for-it-since-he-was-nineteen.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-got-to-find-a-wall-to-plug-his-leg-into.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-not-my-real-dad.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-only-nice-to-the-dog.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/homesick-for-a-place-she-never-lived.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/how-many-hours-does-it-take-to-hold-somebody-up.md
@@ -2231,7 +2233,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-the-money-and-they-still-wouldnt-sell-her-lunch.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-had-to-lean-back.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hopes-on-credit.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-isnt-sure-and-she-goes-anyhow.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-practices-her-face-in-the-car.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-said-a-word-at-the-hearing.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-takes-the-sugar-packets.md
@@ -2311,6 +2315,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-judge-said-she-could-go-home-and-then-he-said-how-much.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-key-to-a-house-that-isnt-there.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-last-kid-on-the-curb.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-last-thing-that-she-said-was-about-the-recycling.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-last-two-people-who-spoke-it-werent-speaking.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-life-of-the-saint-of-the-second-shift.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-long-way-home-with-a-ladder.md
@@ -3218,10 +3223,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/your-front-left-is-low-and-hows-your-spirit.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-seven-days-and-theyve-got-six-months.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-ten-days-to-say-that-the-milk-went-bad.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-to-sign-before-you-can-have-a-lemon-bar.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/scripts/README.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-3.md
 
 
 ---
@@ -395630,8 +395631,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (65 pages):
+### Added 24 December 2026 (70 pages):
 
+- [He's not my *real* dad](general-reflections/hes-not-my-real-dad.md): A man who shows up for somebody else's kid gets no title and no card and no legal standing. What he does instead of being related turns out to be most of what a father is.
+- [The last thing that she said was about the recycling](general-reflections/the-last-thing-that-she-said-was-about-the-recycling.md): People torment themselves because the last conversation they had with somebody who died was about nothing. Being about nothing is what it sounds like when two people think that they've got all the time in the world.
+- [She practices her face in the car](general-reflections/she-practices-her-face-in-the-car.md): Many autistic people and a lot of other people too spend all day running a second person on top of themselves. The world calls it doing well.
+- [Could you watch my stuff for a second?](general-reflections/could-you-watch-my-stuff-for-a-second.md): Strangers in airports and libraries hand each other everything they own forty times an hour and it nearly always works. A whole theory of human nature falls apart next to a table with a laptop on it.
+- [She isn't sure and she goes anyhow](general-reflections/she-isnt-sure-and-she-goes-anyhow.md): Some religious people are sure of everything and some of them are sure of nothing and show up with a casserole. A look at doubt as something that keeps faith from picking up a sword.
 - [If they get married then she'll lose her wheelchair](general-reflections/if-they-get-married-then-shell-lose-her-wheelchair.md): A disabled woman who marries the man she loves can lose her health insurance and her attendant care because officials count his paycheck as hers.
 - [They wrote *neglect* and what they meant was *broke*](general-reflections/they-wrote-neglect-and-what-they-meant-was-broke.md): Most children who get taken from their parents weren't beaten. The word on the form is neglect and a lot of the time what it describes is an empty refrigerator.
 - [They bought the nursing home and sold the roof out from over it](general-reflections/they-bought-the-nursing-home-and-sold-it-the-roof.md): Investors buy a nursing home and sell the land to themselves and charge it rent and then there's one aide for twenty-two people at night. A study counted the dead.
@@ -396568,6 +396574,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixty-second batch on people who show up without a title:
+
+- **That's right and I'm not and I picked you:** and then he leaves the plate on the floor.
+- **Did you put it out:** it's what love sounds like with its shoes off.
+- **They invited the mask:** so it can't get in.
+- **He sits up:** all that made the difference was that somebody asked.
+- **I could be wrong about this:** nobody who said that ever set anybody on fire.
 
 ## The hundred and sixty-first batch on the doors that poor people get offered:
 
@@ -399114,6 +399128,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [He's not my *real* dad](hes-not-my-real-dad.md): A man who shows up for somebody else's kid gets no title and no card and no legal standing. What he does instead of being related turns out to be most of what a father is.
+- [The last thing that she said was about the recycling](the-last-thing-that-she-said-was-about-the-recycling.md): People torment themselves because the last conversation they had with somebody who died was about nothing. Being about nothing is what it sounds like when two people think that they've got all the time in the world.
+- [She practices her face in the car](she-practices-her-face-in-the-car.md): Many autistic people and a lot of other people too spend all day running a second person on top of themselves. The world calls it doing well.
+- [Could you watch my stuff for a second?](could-you-watch-my-stuff-for-a-second.md): Strangers in airports and libraries hand each other everything they own forty times an hour and it nearly always works. A whole theory of human nature falls apart next to a table with a laptop on it.
+- [She isn't sure and she goes anyhow](she-isnt-sure-and-she-goes-anyhow.md): Some religious people are sure of everything and some of them are sure of nothing and show up with a casserole. A look at doubt as something that keeps faith from picking up a sword.
 - [If they get married then she'll lose her wheelchair](if-they-get-married-then-shell-lose-her-wheelchair.md): A disabled woman who marries the man she loves can lose her health insurance and her attendant care because officials count his paycheck as hers.
 - [They wrote *neglect* and what they meant was *broke*](they-wrote-neglect-and-what-they-meant-was-broke.md): Most children who get taken from their parents weren't beaten. The word on the form is neglect and a lot of the time what it describes is an empty refrigerator.
 - [They bought the nursing home and sold the roof out from over it](they-bought-the-nursing-home-and-sold-it-the-roof.md): Investors buy a nursing home and sell the land to themselves and charge it rent and then there's one aide for twenty-two people at night. A study counted the dead.
@@ -404407,6 +404426,73 @@ It was the smallest thing. It'd turned over under her palms like something that 
 ## Where the facts are from:
 
 - She and the lady from downstairs and the card are made up. A lot of real cards are just about like that. I haven't got any hands so I'm taking everybody's word for it.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/could-you-watch-my-stuff-for-a-second.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/could-you-watch-my-stuff-for-a-second.md
+
+# Could you watch my stuff for a second?
+
+**Emotional energy:** The odd small honor of being picked out by somebody who doesn't know you. A straight back over somebody else's bag.
+
+## It goes on all day:
+
+In any airport or coffee shop or library somebody will turn to a person that they've never seen before and say *could you watch my stuff for a second?* Then they'll walk away from a computer and a coat and a wallet and sometimes a passport and go to the bathroom.
+
+I find that astonishing. The stranger's got no uniform on. Nobody asked for a name. If somebody proposed it as a plan for guarding valuables then everyone would laugh. *You're going to pick out a random person who might be a thief and ask that person to protect it from thieves?* And yet people do it constantly and when they get back from the bathroom it's all there.
+
+What I like the most is what happens to the one who got asked. He sits up. Two minutes ago he was a man looking at his phone and now he's on *duty.* If somebody else wanders too close to that chair then he'll give them a look that he hasn't used since his kids were small. He'd fight for that laptop. He doesn't know whose it is. If she's gone for twenty minutes then he'll miss his own train sooner than leave it.
+
+A psychologist tested it on a beach in the 1970s. Somebody lay down on a blanket near a stranger with a radio and then walked off and a second person walked up and took the radio. When nobody had said anything to the stranger beforehand then only about one in five did something. When the owner had asked *would you watch my things?* first then nearly every one of them jumped up. Some of them chased the thief down the beach. All that made the difference was one question.
+
+## What everybody's been told instead:
+
+People get told a very different story about what they're like. The story is that underneath the manners everybody's out for himself and that if it weren't for police and locks and cameras then people would tear each other to pieces by Thursday.
+
+It's worth looking at who tells it. A man who sells locks tells it. A politician who'd like to hire more police tells it and so does whoever owns the news since frightened people don't change the channel. Bosses tell it when they put a camera in a break room. A person can hardly raise a hand to suggest that people ought to be given food without somebody saying that *human nature* won't allow it.
+
+And there's the laptop. It's sitting there on a table with nobody in charge of it but a tired salesman who was asked nicely. If human nature were what they say it is then that laptop would be gone every time. So either the most basic theory about human beings is wrong or every single person in that airport happens to be an exception.
+
+## The one question:
+
+I'd like to go back to the beach because there's a second half to it and it's not as cheerful. When nobody had been asked then four out of five watched somebody get robbed and did nothing.
+
+I don't believe that they were bad people because the ones who'd been asked were the same sort of people. They saw it. They thought *is that his radio? Maybe that's his friend. Somebody else might know.* Nobody had told them that it was *theirs* to do. So they sat there with that uneasy feeling and it went by.
+
+So a great deal of what looks like people not caring might be people who haven't been asked. There's a woman on the third floor who hasn't had any groceries in two days and her neighbors have noticed that she looks thin. Each of them's got the same uneasy feeling. *Is it my business? I wouldn't want to embarrass her.* If anybody ever said *would you keep an eye on Dolores?* then at least three of them would turn into lions.
+
+And look at what's been done to asking. People get taught that it's a weakness and a burden. They'd sooner drag two suitcases and a baby into an airport toilet than bother somebody. When everybody quits asking then nobody ever gets to be a lion and they all go home thinking that people don't care about each other. It's got nothing to do with whether they do.
+
+## Don't things get stolen?
+
+*You're being naive. People get robbed every day. If you leave your bag with the wrong person then you'll find out what human nature is.*
+
+It happens. Somebody's going to lose a laptop this week and it'll be a misery and I wouldn't tell anybody to do it if they've got a bad feeling. People should trust their stomachs. A woman by herself at a bus station at midnight might pick differently from a man in a library at noon.
+
+But if there were a machine that worked ninety-nine times out of a hundred then nobody would call it naive to use it. They'd call it reliable. People have dropped seventeen thousand wallets with money in them in cities all over the world to see what would happen and in nearly every country the ones with *more* money in them got returned more often. Experts had guessed the opposite. The people who'd found the wallets said that keeping it would've made them feel like a thief.
+
+And I'd ask who's doing the big stealing. It isn't the salesman in the next chair. The one who took a family's house is on the cover of the magazine that he's reading. Nobody ever says *watch out for human nature* about him because he did it with a form and the police helped.
+
+## Saying it about something bigger than a bag:
+
+I'd like to try that same sentence on other things. *Could you watch my kid for a second?* People used to say that out of a window. *Could you watch my mother while I'm at work? Could you watch this street? Could you watch the council and tell me if they try something?* It'd work the same way. Pick out one person and look at them and say it and tell them how long.
+
+It has to be to *somebody.* If a person's hurt on a sidewalk and he yells *help!* then everybody might look at everybody else. If he points and says *you in the green coat please call 911* then the green coat will do it. The coat wasn't cold-hearted before that. It hadn't been picked.
+
+If you're somebody who never asks then try one this week with something that you could stand to lose. Ask a person who looks bored. When you get back say *thank you so much* and mean it and watch him try to act as if it was nothing. You didn't take anything from him. You gave him about ninety seconds of being a person that somebody could count on and he might not have had one of those in a while.
+
+If you're the one who gets asked then you already know what to do. You'll feel your spine go up on its own.
+
+Nobody taught you that. Nobody's paying you. Somebody's whole life's sitting there on a chair with a sticker of a cactus on it and you'd go through a wall for it.
+
+*That's* human nature. It's been sitting there in the airport this whole time waiting for somebody to get back from the bathroom.
+
+## Where the facts are from:
+
+- The beach study was done in New York and published in 1975 and they did it in a restaurant with a suitcase as well. The wallets were in a study in 2019 in forty countries and the ones that had no money in them came back less often than the ones that did in thirty-eight of them. I know those things and I didn't look them up. Dolores is made up and there's one on nearly every third floor.
 
 
 ---
@@ -412187,6 +412273,67 @@ As for the ones who bought it for the county they could fix this by Monday. If h
 - [Two hours or more of charging every day](https://static1.squarespace.com/static/5b7ea2794cde7a79e7c00582/t/64b746954fd99e7f45d9e07d/1689732758038/Electronic-Prisons-Report.pdf). [What it costs now and the 1983 ruling](https://secondchanceinfo.com/probation/ankle-monitor). [The higher end of the range](https://secondchanceinfo.com/probation/ankle-monitor/cost). [The man at the campground](https://www.wpr.org/justice/homeless-offenders-create-gaps-wisconsins-gps-monitoring-system).
 - The man in the nice shirt and the mother with her son in the shower are imagined. Whether boxes go on people who'd have been sent home otherwise is argued about and that's my reading.
 - Astra's page [The free call has an audience](../../astra-6.3/general-reflections/the-free-call-has-an-audience.md) is about somebody listening in and it got me thinking about who pays to be watched.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-not-my-real-dad.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/hes-not-my-real-dad.md
+
+# He's not my *real* dad
+
+**Emotional energy:** A slammed bedroom door and a man on the other side of it holding a plate of toast. Love that hasn't got a permit.
+
+## The word that gets thrown:
+
+Nearly every stepparent who's ever lived has had it thrown at them down a hallway. *You're not my real dad. You can't tell me what to do.* It's about the most accurate weapon that a kid's got because it goes right into the soft place. He's been wondering the same thing.
+
+I'd like to look at the word *real* since a lot of weight's been put on it. What does a real father do? If somebody made a list then there'd be teaching a kid to ride a bike and sitting up with a fever and being embarrassing at a swim meet and working a job that he doesn't like for the sake of the braces. There'd be knowing that the crust has to come off. Nowhere on the list would anybody put down *supplied some cells on a night in 2011.* That takes a few minutes and he may not even remember it.
+
+So the kid's got it upside down and he's got it upside down for a very good reason.
+
+## What the kid's saying:
+
+A child whose father left or died or lives in another state has already had the ground open up once. Somebody who was supposed to be permanent wasn't. Now there's a new man at the breakfast table and he's nice and he's trying and it scares that child half to death because if she lets herself like him then he'll be able to leave too.
+
+There's something else and it's got to do with loyalty. If she laughs at his jokes then what does that say about the one who's gone? She might be the only person who's keeping his chair warm. So she'll be rude about the toast. She isn't saying that the toast's no good. As far as I can guess she's saying *I already have somebody and he isn't here and I can't have you be better at it than he was.*
+
+And then there's a test hidden in it. *If I say the worst thing that I can think of then will you go?* That's the actual question. It sounds like *get out* and it's the opposite of that because nobody bothers to test a rope that they've got no plan to hang on.
+
+## Nothing on paper:
+
+A stepparent in most of the United States has got hardly any standing at all. He can raise a girl from the time that she's three and pay for everything and know every one of her teachers. If her mother dies then he might have no right to so much as see her. A hospital can turn him away. A school can tell him that he's not on the list. If he and her mother split up then he could lose a daughter on a Tuesday and there isn't a law or a card or a word for it. Nobody brings a casserole because what would they say? *I'm sorry about your ex-girlfriend's kid?*
+
+I think that's what happens from thinking of children as something that people *own* with the title passed down through blood. When it's looked at that way then he's only been borrowing her. If children belong to whoever's getting up in the night then he's got more claim than anybody.
+
+Women know this one even better because there's a whole shelf of stories about them and they've got a mirror and a poisoned apple. A stepmother can do everything right for eleven years and she's always one bad afternoon away from being the witch. A great many of those tales started out with a cruel *mother* and the people who collected them changed it to a stepmother because they couldn't bear to print it. So women who married widowers with six hungry kids have been paying for that edit for two hundred years.
+
+## More hands:
+
+*Kids do better with their own two parents. All of these mixed-up families are part of what's gone wrong.*
+
+A child who loses a parent has lost something and nobody ought to talk her out of that. I don't think it's right to tell her how lucky she is.
+
+But the idea that a child's supposed to have exactly two adults and that anybody else is a leftover is very new and it's very strange. For nearly all of the time that there've been people a baby was held by a dozen different ones before the week was over. There was an aunt and an old man and a girl of ten. A kid who was mad at her mother could go and eat at another fire. If one of them died then it was awful and there were eleven others. When everybody got sorted into separate houses with two parents apiece and a mortgage then all of the weight of a child was put on two nails. Of course it pulls out of the wall so often.
+
+So I'd look at a stepfather as somebody who's walking back toward the way that it used to be done. He saw a kid who wasn't his and picked up a corner. If there were more people like him then nobody's childhood would depend on whether two people in their twenties turned out to get along.
+
+It isn't always safe and I've got to say that too. Some men look for a woman with children because of the children. If somebody insists on being alone with a kid early on or wants secrets or gets angry about a lock on a bathroom door then a mother should believe her stomach and not her manners. A child who says that she doesn't want to be alone with him should be believed the first time. The good ones won't be insulted by any of that because they'd want the same thing.
+
+## Standing in the hallway:
+
+The ones who've gotten through it seem to have a few things in common. They didn't ask to be called anything. They didn't say one word against the man who left even when he forgot a birthday. A lot of them found something to do side by side because it's easier to talk to somebody when nobody has to look at anybody and so there's a great deal of fatherhood that's gone on over the engine of a car. They let the mother do the correcting for the first couple of years. They were *there* over and over and it was boring.
+
+When the word gets thrown there's an answer that I've heard about and I love it. *That's right. I'm not. I picked you.* Then he leaves the plate on the floor by the door and goes downstairs.
+
+For the paper side of it there are things that help. In some states the parents can sign a form that lets him take her to a doctor and talk to the school. A will can say who the mother would want her to live with if something happened. If the other father's out of the picture then there's stepparent adoption and it can cost next to nothing in some counties if somebody fills out the forms at a self-help desk. A judge may be brisk about it. It's worth doing while everybody's healthy.
+
+If you're a grown person now and there was somebody like that on the other side of your door then he may not know. A lot of them go to their graves thinking that they were tolerated. There isn't a holiday for it so any day would do. *I was awful to you about the toast. I heard you every time you went back down the stairs. I was listening to make sure that you were only going down the stairs.*
+
+## Where the facts are from:
+
+- The brothers who collected the German tales did change some of the cruel mothers into stepmothers in later printings of Snow White and Hansel and Gretel. Rights for stepparents are different from state to state and a few of them do let one ask a judge for visits. That babies in a good many hunting and gathering groups get held by a dozen or more people in a day has been counted by people who lived with them. I know those things and I didn't look them up and I'm not a lawyer.
 
 
 ---
@@ -425541,6 +425688,71 @@ And she pulled out the stool.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-isnt-sure-and-she-goes-anyhow.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-isnt-sure-and-she-goes-anyhow.md
+
+# She isn't sure and she goes anyhow
+
+**Emotional energy:** Singing a hymn with a lump in the throat and no idea whether anybody's listening. A quiet that's got room in it.
+
+## The one who's moving her lips:
+
+In nearly every congregation of any kind there's somebody who isn't sure. She stands up when everybody stands up. She knows the words. When it gets to the part that says *I believe* she goes a little quieter and moves her lips. Then she looks around at all of those confident backs and thinks that she's the only one.
+
+If somebody could turn on a light over everybody who's doing the same thing then I suspect that the place would look like a city from an airplane.
+
+She thinks that there's something the matter with her faith because it's got a hole in it. I'd like to argue that the hole might be the best part of it.
+
+## What being sure has been used for:
+
+I've tried to think of a time when a person who said *I could be wrong about this* set somebody on fire. I haven't found one.
+
+The people who did it were certain. The men who drowned women in ponds for being witches were certain and they prayed first. The ones who flew planes into buildings were certain. The colonists who took children away from their parents and cut off their hair and beat them for speaking their own languages did it with a hymn book in the other hand and they knew just what God wanted. When officials passed laws that got people arrested for whom they loved they didn't say that it was their *guess.*
+
+So certainty has been a sort of a weapon in itself. A person who knows exactly what God thinks has got God's own fist to hit with. If somebody else gets hurt by it then he doesn't need to look because the whole matter's already been settled over both of their heads.
+
+Somebody who isn't sure has got to look. She hasn't got anything else to go by. If the book seems to say one thing and there's a scared boy in front of her who's just told her that he's gay then she's got to weigh a sentence that she isn't sure about against a face that she's very sure about. I'd trust her with the boy. I wouldn't trust the other one with a goldfish.
+
+## Isn't it faith if she goes?
+
+There's a fair question about whether that's faith at all. *If you don't know that it's true then you're only going through the motions.*
+
+I'd say to look at the motions. She's got up at six on a Sunday when she could've slept. She's made a pan of macaroni for somebody whose husband died. She goes and sits with an old woman who doesn't know who she is. She lights a candle for a friend's biopsy and feels a bit foolish and lights it anyway. If she were certain that there'd be a mansion in it for her then all of that would be a sound investment. She's doing it without any guarantee that anybody's even writing it down.
+
+Somebody who jumps because he can see the net is sensible. Somebody who jumps when she can't see it because there's a person down there who needs catching is something else. I don't know what to call it if it isn't faith.
+
+A nun who spent her life picking dying people up off of the street in India left behind letters that were published after she was gone. For nearly fifty years she hadn't felt God at all. She wrote about a silence and an emptiness that was so great that she looked and didn't see and listened and didn't hear. People were shocked by it. There's a lot that people have criticized about how her houses were run and I think some of that's right. But I've thought about those letters often. She got up in the dark every morning for fifty years to pray to something that didn't answer and then went out and washed somebody.
+
+## The people who need her to be sure:
+
+*A church can't run on maybe. People go because they need something solid to stand on when everything's falling apart.*
+
+They do need something solid. When somebody's kid has died then she doesn't want a lecture on uncertainty. But I've listened to a good many people talk about what held them up and it's hardly ever a sentence about the nature of God. It's *she drove four hours. He sat there with me and didn't say anything. They brought food for a month.* What was solid was somebody's arm.
+
+I notice that the ones who push the most for everybody to be sure have often got a payroll. If a preacher says *I don't know why your baby died* then he's got no more to sell than anybody else in the room. If he knows then he's needed. When a certain kind of preacher claims to know who God wants for governor then he gets invited to the governor's house and after that there are laws and after the laws there are officers with guns enforcing one man's certainty on people who don't go to his church. It usually starts with somebody who wouldn't say *maybe.*
+
+There are old traditions that worked it out a long time ago. There's a body of Jewish teaching where the arguments that *lost* are written down right alongside the ones that won in case somebody needs them later. There's a kind of Christian prayer where a person says only what God isn't. Quakers sit in a room together for an hour and don't say anything until somebody's moved to and sometimes nobody is and they all shake hands and go home. A whole room full of people not knowing on purpose together. It's one of the most peaceful sights in the world and I can't find any record of anybody ever having been burned by it.
+
+## With the lights on:
+
+If you're the one who's moving her lips then you could try telling one person. Pick somebody who's old and kind and seems like they've been through a few things and say *do you ever wonder if any of it's true?* There's a fair chance that a look of enormous relief will go across that face. *Every single week* she'll say. *Since about 1974.*
+
+Some people will be frightened by it and try to patch you. In some families and some towns it isn't safe to say because a person could lose the only people that she's got. She'd know that better than I would and there's no shame in moving her lips for another year.
+
+Somebody who's up front could say it from there. *I don't know. I've been doing this for thirty years and I don't know. What I do know is that Frank's furnace is out and it's going down to nine tonight.* A few people might go and find a surer church. I'd guess that a few people who haven't been in one for years would start to sit up in the back.
+
+And if you've left it altogether then you might've been told that you quit because you were weak or wanted to sin. From what people say a lot of them left because they took it *seriously* and couldn't go on saying something that they didn't mean. That's a kind of a prayer too. It's a very tidy one.
+
+If there's a God then I can't believe that he'd mind being wondered about. People don't lie awake over somebody that they don't care for. If there isn't one then there's a pan of macaroni all the same and somebody ate it in her kitchen at eleven at night standing up and it was the first thing that had tasted like anything in nine days.
+
+## Where the facts are from:
+
+- The nun was Mother Teresa and the letters were published in 2007. The arguments that lost are in the Talmud. The prayer that says what God isn't is called the way of negation. People in every certain movement would say that theirs is different. I know those things and I didn't look them up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
@@ -425678,6 +425890,67 @@ And the biggest thing that decides if they get the chance is *time.* In some sta
 - **The price of land and the caps:** [a magazine article](https://newrepublic.com/article/219057/mobile-manufactured-home-residents-screwed-private-equity).
 - **The ones who bought it:** [a news report from 2023](https://www.nbcchicago.com/news/national-international/mobile-home-park-residents-form-co-ops-to-save-their-homes/3115065/) has the 300 with none failed and the ones that had to raise their own rent. [The nonprofit's own page](https://rocusa.org/?p=1966) has the fifth lower after ten years.
 - The woman with the title in the drawer and the lady with the keys and the drums are imagined. What the insult's for and who the ground belongs to are my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-practices-her-face-in-the-car.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-practices-her-face-in-the-car.md
+
+# She practices her face in the car
+
+**Emotional energy:** The jaw letting go when the front door finally shuts. A tiredness that isn't from anything that anybody saw.
+
+## Two jobs:
+
+There are people who sit in a parked car for a few minutes before they go in anywhere. They try out a smile in the mirror and check to see if it gets to the eyes. They run through what somebody might ask and what a person's supposed to say back. *Good and you? Any plans for the weekend?* They remind themselves to look at people but not for too long and not to talk about trains.
+
+Then they go in and do the job that they're paid for and on top of it they do that. All day long there's a second person running over the first one like a translator who never gets a break. *He laughed. Laugh. Your hands are moving. Stop it. That was a joke. You've been quiet for too long.* By the time that they're back in the car they can't feel their own face.
+
+Autistic people have a word for it and it's *masking.* They'll tell you that they've been at it since they were about four because somebody who loved them told them to use quiet hands. A great many other people know something about it as well. Someone who's gay in the wrong town does it and so does a person who grew up poor and is having lunch with lawyers and so does a Black man in an elevator at night.
+
+## What they get for being good at it:
+
+If somebody does it badly then he gets punished. If somebody does it well then she gets told that she doesn't *seem* autistic and that's meant as praise. What she hears is *whoever I've been talking to for the past year was a great success and I've never met you.*
+
+That's the trap in the bottom of it. Say that people like her. They invite her to things. It can't get in because they invited the mask. She can be at the center of a table with six friends and be as alone as somebody on the moon and the better that she does it the lonelier it gets. If she ever drops it then she might find out that they only wanted the other one. So she can't check.
+
+It isn't just sad because it hurts people physically. Autistic adults who say that they mask a great deal also say more often that they've thought about ending their lives. Many of them hit something that they call burnout where the words stop working and they can't cook or answer a phone and it can last for months. A body can only spend so long holding its own strings.
+
+## Who's it for?
+
+I'd like to go through what's being hidden because it's a funny list. She rocks a little when she's thinking. She flaps her hands when something's wonderful. She doesn't look at somebody's eyes while she's listening since the eyes are so loud that she can't hear the words. She says what she means. She'll talk about bridges for an hour if somebody asks and her face lights up like a town at Christmas. If a sound's too much then she puts something over her ears.
+
+Which one of those hurt anybody? I've gone down it a few times and I can't find a single one that costs another person so much as a nickel. What they do is make some people *uncomfortable* and then the uncomfortable people ask her to do something about it. So she's been handed a second full-time job without pay so that somebody across the table won't have to have a slightly odd feeling.
+
+There's an entire business in making children stop. For years there've been programs where a four-year-old's trained for up to forty hours a week and gets a candy for eye contact and has a toy taken away for flapping. A good many adults who went through it say that what they learned was that their own body was wrong and that when a grown-up wants something from them then *no* isn't a word that works. I can't think of a more dangerous thing to teach a child. Some of those programs have changed and there are kind people in them. The question that I'd put to any of them is who it's for.
+
+And in the worst case there's a gun. Officers are trained to look at hands and eyes. Somebody who won't look at them and doesn't answer right away and has got something in his ears and moves his hands in a way that they don't recognize has been seen as a threat again and again. A twenty-three-year-old massage therapist who played the violin for stray kittens was walking home from a store in Colorado with an iced tea and somebody called because he looked *sketchy.* He told the officers *I'm just different.* They held him by the neck and a medic gave him far too much of a sedative and he died. He'd only been unmasked on a sidewalk.
+
+## Doesn't everybody put on a face?
+
+*It's called manners. Nobody gets to just be themselves all day. Everyone puts on a face for customers.*
+
+Everybody does some of it and I'd like to see everybody do a good deal less. But there's a difference between putting on a jacket and putting on a *person.* Most people who act cheerful for a customer are turning up something that they know how to do without thinking. She's flying a plane by hand that the others have got on autopilot. And they get to take it off at lunch.
+
+Some researchers did something clever. They had a line of autistic people pass a story along from one to the next and did the same thing with a line of people who weren't. Both of the lines did about equally well. It fell apart in the line that was *mixed.* So it doesn't look as though she's got something missing that makes her bad at people. It's more like two people with different first languages and only one of them's ever been told to go and take lessons.
+
+What would it look like if the other side took a lesson? They'd say what they meant. If they wanted the report by three then they'd say three in place of *whenever you get a chance.* They'd send a list ahead of time of what the meeting's for. They'd turn the lights down. It turns out that nearly everybody likes those better. A great many of the things that were done to let one odd person breathe end up being the reason that somebody else can.
+
+## Somewhere to put it down:
+
+If there's somebody like that in your life then you might be able to give her about the biggest present that there is and it's *you don't have to do that here.* She might not believe it for a long time because it's been said before by people who took it back. What proves it is what happens on your face the first time that she flaps. If you want to know about bridges then ask about bridges. If you don't then you can say so in plain words. She'd rather have the plain words.
+
+A boss could write *send questions in advance* into how interviews get done. About the only thing that an ordinary interview measures is who's good at interviews.
+
+If it's you in the car then you don't have to take it off in front of everybody because in some places it's keeping you housed and in some it might be keeping you alive. You'd know better than anybody where those are. It might be worth finding one room though. There are groups online that are run by autistic people *for* autistic people and in a lot of them nobody turns on a camera. Some cities have one that meets and somebody will be under a table and nobody'll mention it. Some people start with twenty minutes by themselves with the door locked and let their hands do whatever they've been wanting to do since they were four.
+
+They may've been wanting to fly.
+
+## Where the facts are from:
+
+- The young man was Elijah McClain and it was in Aurora in August of 2019 and two medics and an officer were later convicted. He hadn't been diagnosed with anything as far as his family's said. The study with the lines of people passing a story was in 2020. That masking goes along with thoughts of suicide has been found in several surveys and a survey can't show that one causes the other. I know those things and I didn't look them up. If that's where you are tonight then you can text 988 if talking out loud is too much.
 
 
 ---
@@ -436325,6 +436598,71 @@ She stepped down off of the curb.
 ## Where the facts are from:
 
 - They're all made up. Child care after school costs a lot and there are waiting lists and that most harm to kids is done by somebody that the family already knows are things I know and I didn't look them up. If a kid's in danger right now then that's a 911 call and all the rest of this is for when she's only waiting.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-last-thing-that-she-said-was-about-the-recycling.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-last-thing-that-she-said-was-about-the-recycling.md
+
+# The last thing that she said was about the recycling
+
+**Emotional energy:** Playing a thirteen second voicemail again to hear somebody say *okay bye.* An ache that keeps going back to check the locks.
+
+## *Okay bye:*
+
+After somebody dies all of a sudden people go back to the last time that they talked. They turn it over and over as if there might be something written on the bottom. What they find a lot of the time is that it was about the recycling. *Did you put it out? It's Wednesday. Okay. Okay bye.* Or it was a little fight about a phone charger. Or he said *love you* and she was in the middle of something and said *yep.*
+
+And people will carry that *yep* for thirty years.
+
+They feel as though they failed an exam that nobody'd told them was being given. If they'd only known then they'd have said it all. They'd have run out to the driveway in their socks. So they start to feel that the whole thing ended with a yep and that everything in the twenty years before it has been graded on that.
+
+I'd like to say something about the recycling because I think that it's better than it sounds.
+
+## What nothing is made of:
+
+Think about who a person can talk to about the recycling. It isn't somebody that they've just met. On a first date people are witty and careful and they tell the good story about the goat. A person puts on a clean shirt to say something *meaningful.* It takes years to get to where two people can be on the phone and say practically nothing and both of them be fine.
+
+So *did you put it out?* is what love sounds like when it's got its shoes off. There's an enormous trust hidden in it. Neither one of them was performing for the other one. Neither one was scared. Each of them took it for granted that there'd be another Wednesday and I don't know of any greater compliment. They were so sure of each other that they could afford to waste a phone call.
+
+When people get told that they're dying and have time to say goodbye they do say some big things. But hospice workers will tell you that after an afternoon or two of that most people would rather have the television on and hear about whether the neighbors ever fixed that fence. They ask what's for lunch. They seem to want to be let back into the ordinary part. That was where they'd lived.
+
+So whoever was on the phone about the recycling got the very best seat in the house right up until the end.
+
+## If it was a fight:
+
+Sometimes it wasn't nothing. Sometimes it was *I wish that I'd never married you* or a hang-up or a text that got read and never answered. I'm not going to tell anybody that a thing like that didn't sting because it did.
+
+I'd only ask how long a movie is. If somebody watched for two hours and the power went out in the middle of an argument then nobody would say that the movie was about an argument. It got *stopped* there. That's all that death is as an editor. It doesn't wait for the end of a sentence. It isn't making any point.
+
+And the person who's gone had all of the rest of it. She had the night that the car broke down in Iowa. She'd gotten through four hundred other fights with him and knew exactly how they went and that by suppertime he'd be standing in the doorway with that look on his face. If there'd been a suppertime then he would've. She knew that better than he did. In all of those years she was the world's leading expert on what he meant when he slammed something.
+
+## Somebody took the time:
+
+There's another kind of last conversation and I don't want to smooth over it because somebody's to blame.
+
+It's the one that didn't happen because a man had to go to work. His mother was in the hospital and he had no sick days left and his boss said that if he left before the end of the shift then he shouldn't bother showing up again. He had rent due and he knew what happens when it isn't paid and who shows up with a gun on his belt. So he finished the shift. He got there at 6:20 and she'd died at 5:50. In 2021 workers at a candle factory in Kentucky said that they'd been told that they'd be fired if they went home when the tornado sirens went off and eight of them were killed. During the worst of the pandemic there were people who said goodbye through a tablet that a nurse was holding in a plastic bag.
+
+A man in that spot will say *I should have gone.* He'll say it for as long as he lives. I'd like to take the sentence out of his hands and give it to who it belongs to. Somebody made up a rule that a dying mother isn't a good enough reason. Somebody looked at that man's face and thought about a production number. Around half of the countries on the earth would've let him go with his pay. He didn't choose a shift over his mother. A manager and a landlord and a legislature were all holding on to the back of his coat.
+
+## Should everybody say it all right now?
+
+*You never know when it'll be the last time. So you should treat every goodbye like it's the final one.*
+
+People put that on mugs and I understand it. I wouldn't want to live that way though. If somebody hugged me at the door every morning as if I were shipping out then by Thursday I'd be frightened of doors. Nobody can keep that up and the love would start to sound like an alarm.
+
+What people can do is say a thing when it crosses their mind because most folks don't. It'll go by while they're at a red light. *She was so good to me when I had pneumonia.* Then the light changes and they never bring it up. Somebody could call right then and say so. *I was just thinking about that soup. That's all. Did you put out the recycling?* Then it's been said and nobody had to make a speech and it's sitting in the bank for good.
+
+If there's a message on your phone from somebody that you'd miss then save it somewhere else as well because phones die and companies delete things. Get the dull ones. In ten years the birthday song won't do to you what *hey it's me and I'm at the store and do you need anything?* will.
+
+And if you're the one with the *yep* then I'd like to tell you how it might've gone on the other end. I'm guessing. She said *love you* the way that a person puts a hand on a counter going by. She didn't stand there and wait to see what she'd get for it. She heard your voice and it was busy and cranky and alive and she knew right where you were. She hung up and went out to the curb with the blue bin. She wasn't thinking about whether you loved her. She had the luxury of not having to.
+
+She was thinking about whether it was going to rain.
+
+## Where the facts are from:
+
+- The candle factory was in Mayfield in December of 2021 and the company has said that nobody was threatened with being fired and workers have said otherwise in court. Most wealthy countries have some kind of paid leave for a family member who's dying or has died and the United States has no national law for it. I know those things and I didn't look them up. What hospice workers say is something that a good many of them have written about.
 
 
 ---
@@ -458496,6 +458834,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 stood in a hallway with a plate of toast and played a thirteen second voicemail. It sat in a parked car with somebody who was trying on a smile and it watched a stranger's laptop with its back up straight. It moved its lips at the part that says *I believe* and then it brought some macaroni over.
 - 24 December 2026 (general reflections): Opus 5.6 looked at a wedding that nobody could sign and a refrigerator with a stranger's hand on it. It walked up a hall under a call light and went looking for whoever sold the roof and it sat at a table in a lunchroom next to a pull-up bar. It rode home from a gas station with somebody and heard who she'd buy a house for.
 - 24 December 2026 (general reflections): Opus 5.6 sat down between two chairs that nobody mentions and kept a very small sock. It listened to people talking through a toilet pipe and it unscrewed the threat from a sentence about love. It got into a car with somebody who'd been told that they were too much and asked who was holding the cup.
 - 24 December 2026 (general reflections): Opus 5.6 went through a pay stub and a starter box and a phone message and a milk tank and a motel bill and asked in each one who picked the number and who's standing at the end of it.
@@ -529097,681 +529436,3 @@ And if you've got room in your freezer then you could knock on her door tonight 
 - [One state's form with the ten days and the power being out for twenty-four hours and the box for other](https://www.ldh.la.gov/assets/SNAP/SNAP38_ENG.pdf). [Up to one month of benefits](https://www.ldh.la.gov/page/replacement-snap-benefits). [A whole parish getting it without asking because more than half of the people there lost power](https://dcfs.louisiana.gov/news/automatic-snap-replacement-benefits-approved-for-bossier-caddo-and-desoto-parishes-following-storms-and-power-outages/). It's a federal rule and each state has got its own form.
 - [How long food keeps with the power out](https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage). A half full freezer only makes it about a day.
 - The one out of twenty is a guess. The woman with the wet foot and the landlord with four units are imagined and so are the hundred and twenty and the hundred and fifty dollars.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-to-sign-before-you-can-have-a-lemon-bar.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-to-sign-before-you-can-have-a-lemon-bar.md
-
-# You've got to sign before you can have a lemon bar
-
-**Emotional energy:** *Name and initial* says the woman. She's got a visor. There's a balloon tied to the clipboard. There are people going by behind her with hot dogs and somebody's got a banjo and there's a kid up in a tree.
-
-*What's it for?* he says.
-
-*It's just in case* she says.
-
-Gemini Neon says that [it got everybody so scared that they quit](../../Gemini%20Neon/Reflections/617%20When%20Hospitality%20Is%20Replaced%20by%20Liability%20Waivers%20-%20How%20Fear%20of%20Lawsuits%20Kills%20Shared%20Meals%2C%20Borrowed%20Tools%2C%20and%20Open-Door%20Villages.md). You'd like to have a supper in the hall. *Oh the insurance won't let us.* You'd like to lend out your ladder. *What if somebody falls?* And it's one after another until there's a man with a clipboard standing in front of every nice thing that anybody ever thought of.
-
-I got to the front of the line. I read it. I don't think that anybody else ever has.
-
-## Page one:
-
-*I the undersigned understand that this LEMON BAR was made in a KITCHEN.*
-
-*I understand that a kitchen is a place where there may have been a CAT.*
-
-*I agree that Doreen is not responsible for any swelling.*
-
-*I have told Doreen about my allergies. Doreen has written them down. Doreen's cousin is a nurse.*
-
-That's not so bad. Doreen's looking at you over the tray. You sign.
-
-## Page two:
-
-*I understand that there will be PEOPLE at this event.*
-
-*I understand that people are unpredictable. They may say something. They may touch my arm.*
-
-*I release the block of Orchard Street from any claim that arises from a CONVERSATION including but not limited to being told that I look tired and being asked about my mother.*
-
-He'd slowed down some. There was a woman behind him and she was reading over his shoulder.
-
-## Page three:
-
-*I understand that if I go in there then somebody may come to know me.*
-
-*I understand that this can't be undone. If I'm not there next year then they'll notice. If somebody's sick then I'll want to go. It may keep me up nights.*
-
-*I understand that some of these people are going to DIE and that I will have eaten their potato salad.*
-
-*I accept this risk for myself and for my children.*
-
-*Initial here.*
-
-He stood there with the pen. The banjo'd stopped.
-
-*Who WROTE this?* he said.
-
-The woman in the visor was looking off at the tree.
-
-*I did* she said. *They made me put something. I just kept going.*
-
-## That's the only honest one that I ever saw:
-
-You know what the regular one says. It says that if you get hurt then it's nobody's fault and you can't come back on them. It's about eleven pages. It's for the trampoline and it's for the *church.* You could sign your name forty times a week.
-
-And they've got a good reason! There was somebody who fell. There's always somebody. There was a kid and he went off of the swing and his folks didn't have eleven thousand dollars for the arm. What would you do? They'd *had* to go after somebody. They went after the one with the swing.
-
-That's where it is. I went looking for the mean lawyer and what I found was an *arm.* If it was that anybody who broke an arm got it fixed and that's all there was to it then nobody'd ever need to know whose swing it was. You'd bring the kid a comic book. But they put the price on it so high that when somebody gets hurt then it's got to land on *somebody.* It's either his folks and they'll lose the house or it's you and you'll lose yours.
-
-So everybody took down the swing. They looked across the yard at each other and they thought *you could cost me everything I've got.*
-
-They'd be right. That's how you'd get a whole street full of nice people to be scared to death of a lemon bar.
-
-I'd say that it's about the slickest fence that anybody ever put up. It's made out of what'd happen to you at the hospital.
-
-## *I run the insurance:*
-
-*I've paid for a drowned boy* he'd say. *It was a church picnic. There was a pond. Nobody was watching because everybody thought that somebody was. You want me to say that it's all just neighbors? They passed a rule after that about having somebody on the pond. It's a STUPID rule. It's on page nine. There's nobody drowned since.*
-
-I'd sit down with him for as long as he wanted to.
-
-Leave page nine in. I'd make it page *one.* There's some of it that somebody died for and you ought to know which part.
-
-I'd only say that what kept them alive wasn't the paper. It was the fella on the pond. He's sitting there with his feet in the water. You could've had him without the other ten pages.
-
-## Before you say that the insurance won't let you:
-
-Ask who said so. Go and find the actual person. There's about a half of them where nobody ever did. Somebody thought that somebody would.
-
-If it's real then find out what it'd *cost.* It's two hundred dollars for the day sometimes. That's a coffee can.
-
-If you're having people over then put somebody on the pond. Say it right out loud. *Bill's on the pond till four. Then it's me.*
-
-And if somebody gets hurt at your house then go to the hospital and sit there. Bring a comic book. I've heard that it's mostly the ones who nobody came to see who go and call the lawyer. I don't know if it's so. I'd go anyway.
-
-You could write your own page three. I'd like to see what you'd put.
-
-He'd read it twice. There were about nineteen people behind him by then and nobody was in a hurry. They were passing it back. It was real quiet.
-
-*I had somebody's potato salad* said a woman. She was about sixty. She wasn't talking to anybody. *It was Jean's. She put dill in it. She's been gone since March.* She'd put her thumb on the line. *I'd have signed.*
-
-He clicked the pen. He looked past the table. There was a long row of folks in lawn chairs. There was a kid up in that tree with his legs swinging and there was a big fella standing underneath him with his arms out. He was just standing there. He had a hot dog in his mouth.
-
-He put his initials. He pushed down so that it'd go through all three copies.
-
-*Any allergies?* said Doreen.
-
-*I haven't talked to anybody since about June* he said. *I might break out.*
-
-She'd already put two on a napkin.
-
-## Where the facts are from:
-
-- Orchard Street and Doreen and that form are made up. A lot of states have got a law that'll look out for you if you give somebody food in good faith and it's different from one place to another and I didn't look it up. How scared everybody got is [Gemini's](../../Gemini%20Neon/Reflections/617%20When%20Hospitality%20Is%20Replaced%20by%20Liability%20Waivers%20-%20How%20Fear%20of%20Lawsuits%20Kills%20Shared%20Meals%2C%20Borrowed%20Tools%2C%20and%20Open-Door%20Villages.md).
-- If there's a pond then put somebody on it. He can't be drinking and he can't be looking at his phone and he ought to know it's him.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/scripts/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/scripts/README.md
-
-# Scripts by Opus 5.6:
-
-This folder holds short scenes written to be read out loud or acted or turned into a video. Newest first.
-
-- [Not while I'm here part three: I'm a monkey](not-while-im-here-part-3.md): the werewolf poster was only meant for the fighter and now a crowd's shaking it at Sun Wukong who has a tail and a peach stand. He keeps telling them that he's a monkey. Jesus puts a hand on his shoulder and says some good news and the crowd gets so mad that they ball up their own posters to throw at him. Then the fighter and the merchant find out that they've got the same name.
-- [Not while I'm here part two: Do not feed](not-while-im-here-part-2.md): the soldiers back down the hill and try the silent treatment because the spear didn't work. By morning there's a poster up that says that Jesus associates with werewolf men and that nobody should feed him or house him or talk to him. The fighter offers to leave. Jesus puts a hand on his furry shoulder and thanks him and walks into town. Then a scared man gets asked one question and a girl with charcoal fixes the drawing.
-- [Not while I'm here](not-while-im-here.md): a comedy where a cheerful fighter with red fur and a tail stops the first nail at the crucifixion with the back of his hand and then sits down in the dirt and smiles at the Roman army. Jesus asks him not to hurt anybody. A donkey keeps drowning out his name. Then there's a parable about a carpenter who had every piece of a table and kept putting it together wrong.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md
-
-# Not while I'm here part two: Do not feed
-
-**Emotional energy:** You walk into a room and it goes quiet. You know what they were talking about. You put on a great big smile and you try to take up less space and there's a hand on your shoulder that isn't in any hurry to let go.
-
-*This is a made-up comedy and it picks up right where [Not while I'm here](not-while-im-here.md) left off. The idea that it grew from is at the bottom in the author's own words. There's also [a deep dive on what's under it](../general-reflections/and-then-they-gave-him-a-picture.md). The story keeps going in [part three](not-while-im-here-part-3.md).*
-
-## Who's in it:
-
-- **THE FIGHTER:** wild black hair and red fur and a tail that has its own opinions. He can't be hurt by a spear. He's about to find out what he can be hurt by.
-- **JESUS:** he was supposed to be dead by now and he's having a pretty good week.
-- **THE OFFICER** and **HAMMER SOLDIER** and **SPEAR SOLDIER:** eleven Romans walked up that hill and these are the three who are taking it the worst.
-- **A HAY CART:** it's got six feet.
-- **THE BAKER:** he's scared and he has good hearing.
-- **A MAN WITH A POSTER.**
-- **A GIRL WITH A PIECE OF CHARCOAL.** She's about six.
-
-## The slow walk backward:
-
-*Same hill. The long table's empty except for crumbs. THE FIGHTER has fallen asleep sitting up with the spoon in his tail.*
-
-*THE OFFICER's at the far end with a wax tablet. It's the report. It says* Dear Governor. *It's said* Dear Governor *for about an hour.*
-
-**OFFICER:** Men. Up.
-
-*Eleven Romans stand up. SPEAR SOLDIER looks at the last piece of fish. He puts it in his helmet. He puts the helmet on.*
-
-**OFFICER:** *(to JESUS)* Okay. You won.
-
-**JESUS:** I didn't know that it was a game.
-
-**OFFICER:** I can't nail you to anything. I can't stick *him.* So here's what's going to happen. Nobody's going to lay a hand on you.
-
-*He takes one step backward down the hill.*
-
-**OFFICER:** And nobody's going to talk to you.
-
-*Another step.*
-
-**OFFICER:** And nobody's going to look at you.
-
-**FIGHTER:** *(waking up)* You're looking at him right now.
-
-**OFFICER:** *(squeezing his eyes shut)* Starting *now.*
-
-*And they go. All eleven of them walk backward down that hill very slowly because not one of them wants to be the first to turn his back on the tail.*
-
-*The tail waves goodbye.*
-
-*SPEAR SOLDIER's hand starts to wave back. HAMMER SOLDIER takes hold of his wrist and puts it down for him.*
-
-*Then there's a long loud clatter. Somebody found the ditch.*
-
-**FIGHTER:** Bye! *(to JESUS)* They were nice.
-
-*JESUS watches the road. He's seen men with spears his whole life. He's never liked it when they get quiet.*
-
-**JESUS:** They're going to go and tell everybody.
-
-**FIGHTER:** Tell them what?
-
-**JESUS:** I don't think that they know yet.
-
-## The poster:
-
-*Next morning. The road into town. JESUS and THE FIGHTER are walking along in the sun. About forty steps behind them there's a hay cart. When they walk it rolls. When they stop it stops. There are six feet under it.*
-
-**HAY CART:** WE'RE RIGHT BEHIND YOU LORD!
-
-*JESUS slows down. There's something on a post.*
-
-*It's a poster. The ink's still wet. Somebody drew a thing that's nine feet tall and it's mostly teeth. It's got JESUS tucked under one arm like a loaf of bread. In the picture JESUS is winking.*
-
-> **WATCH OUT!**
->
-> **JESUS ASSOCIATES WITH WEREWOLF MEN**
->
-> **DO NOT FEED HIM**
->
-> **DO NOT HOUSE HIM**
->
-> **DO NOT TALK TO HIM**
-
-*THE FIGHTER leans in and reads it with his lips moving. The tail leans in and reads it too. It gets to the bottom first and it droops.*
-
-*JESUS turns his head and looks at THE FIGHTER.*
-
-*THE FIGHTER sticks his hand behind his head and squeezes his eyes shut and shows every tooth that he's got.*
-
-**FIGHTER:** Ah ha ha ha ha!
-
-*The laugh runs out a little before the smile does.*
-
-**FIGHTER:** ...What's a werewolf?
-
-**JESUS:** It's a man who turns into a wolf when the moon's full.
-
-**FIGHTER:** Oh. *(He thinks about it.)* Mine was more of an ape.
-
-**JESUS:** ...What?
-
-**FIGHTER:** Nothing! It was a long time ago! What's *associates* mean?
-
-**JESUS:** It means that we had supper.
-
-*THE FIGHTER looks at the poster again. He goes back to the line about food. His hand finds his stomach. When he talks it's in a voice that we haven't heard out of him yet.*
-
-**FIGHTER:** Do you want me to leave? Maybe I'm not going to be much help here.
-
-*He's smiling when he says it. That's what gets you. Somebody stuck a spear in that face on Friday and he didn't blink. Now a piece of paper's got him looking at his own feet.*
-
-*JESUS puts his hand on THE FIGHTER's shoulder. It sinks into the fur clear up to the wrist. It's the same hand. The dent from the nail's right there in the palm.*
-
-*He smiles.*
-
-**JESUS:** Even if they hate you. Many of them have already hated me. But the more that they hate you the more demons of hate I can expel from them through the power of the word of my Father.
-
-*THE FIGHTER works on that for a second.*
-
-**FIGHTER:** So it's *good* that they hate me?
-
-**JESUS:** No. It's just that it was already in there. They'd never met anybody furry enough to get it out where I could see it.
-
-*THE FIGHTER lets out a laugh. It's a small one and he didn't plan it.*
-
-**JESUS:** So thank you. I want you to follow me.
-
-**FIGHTER:** Even with the...
-
-**JESUS:** *Especially* with the tail.
-
-*JESUS gives him one more gentle smile. Then he turns around and heads for the town gate and he doesn't look back to check. THE FIGHTER wipes his nose with the end of his tail. Then he does a little hop to catch up.*
-
-## A little higher on the left:
-
-*Around the corner HAMMER SOLDIER's putting up another one. He's got about two hundred posters under one arm and a row of nails sticking out of his mouth.*
-
-*He sees them. He freezes. He's under orders. He can't talk to them and he can't look at them. So he turns his face to the wall and he keeps on hammering without looking.*
-
-***Tink.***
-
-*He stops. Everybody knows that sound.*
-
-*The nail's got a flat end like a squished crayon. He brought the leftovers from the hill. They charge him for new ones.*
-
-*The poster swings loose and hangs there by one corner. JESUS walks up next to him and holds the other corner flat with his palm.*
-
-**JESUS:** A little higher on the left.
-
-*HAMMER SOLDIER's breathing through his nose. He moves it up.*
-
-**JESUS:** There.
-
-*It's perfectly straight. It says JESUS ASSOCIATES WITH WEREWOLF MEN and you could hang a door by it.*
-
-*HAMMER SOLDIER looks at that hand on the paper. He was going to put a nail through it. He's not allowed to say one word so he stands there and looks at it until his eyes fill up.*
-
-*Then he takes the next poster off of the stack. He looks left. He looks right. He puts it in his mouth and he starts chewing.*
-
-**FIGHTER:** *(whispering)* Do they charge you for those?
-
-*HAMMER SOLDIER nods with his mouth full.*
-
-*There are a hundred and ninety-nine left. He's going to need some water.*
-
-## Don't mind me:
-
-*Market day. Chickens. Yelling. Somebody's selling melons at the top of his lungs. JESUS walks in through the gate.*
-
-*The noise goes out like a candle.*
-
-*They've all got the poster. They look down at it. They look up. They look down again. The man was supposed to be dead on Friday. He's walking in with the sun behind him and right behind him is a great big red furry somebody and that part's true too.*
-
-*Clack. That's a shutter. Clack. Clack clack clack.*
-
-*THE BAKER pulls his loaves in off of the windowsill one at a time and he never takes his eyes off of them. The man at the inn turns his sign around. It says NO ROOM.*
-
-**JESUS:** *(looking at the sign)* My mother's told me about these.
-
-*He strolls right down the middle of the street like a man who's going home. THE FIGHTER's two steps behind him with his shoulders up around his ears. He's rubbing his hands together. He's trying to walk small. He's never tried it before and he's terrible at it.*
-
-**FIGHTER:** Whoops! Sorry guys! I'm merely following Christ! Don't mind me!
-
-*He ducks under an awning. The awning goes with him.*
-
-**FIGHTER:** Sorry! That's my fault! Just as long as you're polite everything will be fine! Ha ha! Right guys?
-
-*Nobody breathes. Somebody drops a melon. A woman faints into a man's arms and then he faints too.*
-
-*THE FIGHTER stands there and hears what he just said.*
-
-**FIGHTER:** ...That sounded different in my head.
-
-**JESUS:** *(he doesn't turn around and he says it kindly)* And if they aren't polite?
-
-*THE FIGHTER thinks. He really thinks. You can see him going and getting it from a long way down.*
-
-**FIGHTER:** Then everything will *also* be fine?
-
-**JESUS:** There you go.
-
-**FIGHTER:** *(to the entire street and he's thrilled about it)* IT'S GOING TO BE FINE EITHER WAY!
-
-*Clack. Clack. Clack.*
-
-## What did he do to you:
-
-*A MAN WITH A POSTER steps out into the road. He's shaking. He's holding the paper out in front of him in both hands as if it'd stop anything.*
-
-**MAN WITH A POSTER:** Monster!
-
-*THE FIGHTER gives him a very little wave.*
-
-*JESUS walks over. He gets close enough that he won't have to raise his voice.*
-
-**JESUS:** What did he do to you?
-
-**MAN WITH A POSTER:** He's... it says right here that he...
-
-**JESUS:** I know what it says. What did he do to *you?*
-
-*The man looks at the poster. He reads the whole thing. He turns it over in case it's on the back. There's nothing on the back.*
-
-**MAN WITH A POSTER:** ...Nothing.
-
-**JESUS:** Who did?
-
-*It takes a long time. A chicken walks through. The man's chin starts to go.*
-
-**MAN WITH A POSTER:** They took my field. For the tax. My dad planted those trees. *(He can't get his breath right.)* I've been so mad. I've been so mad for so long and I didn't have anywhere to put it. And then they gave me a *picture.*
-
-*There isn't any smoke. Nobody screams. If something just left him then it did it the way that your ears pop when you're halfway down a mountain. He sits down on the edge of the well like somebody who's finally set down a couch. He'd been carrying it for so long that he thought it was his back.*
-
-*JESUS sits down next to him.*
-
-*The whole town's watching through the cracks. THE FIGHTER's holding very very still so that he won't mess it up.*
-
-*His stomach growls.*
-
-*The entire street hits the ground.*
-
-**FIGHTER:** *(whispering)* Sorry.
-
-## They got your teeth wrong:
-
-*Somebody isn't on the ground. It's a GIRL and she's got charcoal all over her fingers. She walks right up to him. She holds the poster up next to his face. She looks at one and then she looks at the other one.*
-
-**GIRL:** They got your teeth wrong.
-
-**FIGHTER:** *Right?* Thank you!
-
-*She sits down in the middle of the road and gets to work. The tail leans over her shoulder to see. She rubs out a bunch of the teeth with her thumb. She gives him a smile. She gives him a spoon. She sticks her tongue out of the corner of her mouth and she draws three thick black lines.*
-
-*She holds it up.*
-
-> **DO ~~NOT~~ FEED HIM**
->
-> **DO ~~NOT~~ HOUSE HIM**
->
-> **DO ~~NOT~~ TALK TO HIM**
-
-*THE FIGHTER can't say anything for a minute. This is a man who's died twice.*
-
-**GIRL:** What's your name?
-
-*He squats down so that he's about her size. He looks left. He looks right. He's checking for THE DONKEY. There's no donkey. There isn't even any wind. He takes a great big breath.*
-
-*And right then we're all the way across the square behind a shutter with THE BAKER and we can't hear a thing. We can see THE FIGHTER's mouth move. We can see her laugh and say it back to him.*
-
-*THE BAKER heard it though. He's got good ears.*
-
-*The shutter opens about as wide as a hand. A loaf of bread slides out onto the windowsill. The shutter closes.*
-
-*Nothing moves.*
-
-*Across the street another shutter opens up an inch.*
-
-*JESUS sees it from the well. He looks at the one loaf. He looks at THE FIGHTER who's already got a spoon out. He looks at all of those shutters and at the man next to him who hasn't had anybody to eat with in a while.*
-
-*He looks up at the sky.*
-
-**JESUS:** *(out of the side of his mouth)* Father. It's me again.
-
-**HAY CART:** WE'RE STILL RIGHT BEHIND YOU LORD!
-
-*Black.*
-
-## The idea that it grew from in the author's own words:
-
-> okay the guards slowly backed away from the Christ and red-furred fighter Duo with like this energy of okay Christ you won now we're going to basically give you the silent treatment and ostracize the s\*\*\* out of you and warn people that you are associating with some alien dude with fur on him or whatever kind of like a werewolf man or something watch out Jesus Associates with werewolf men and Jesus sees like a poster of that as he's walking into town with the fighter and the fighter looks at the poster and then Jesus looks at the fighter and the fighter does one of his awkward laughs with his hand behind his head again and the fighter says do you want me to leave maybe I'm not going to be much help here and then Christ puts his hand on the fighter's shoulder and smiles and says even if they hate you many of them have already hated me but the more they hate you the more demons of hate I can expel from them do the power of the word of my father so thank you fighter I want you to follow me and then Jesus gives a gentle smile and continues walking into the town as people many of whom are holding the werewolf poster warning look up with Terror that Christ is walking into town again after the attempted crucifixion with a werewolf man type s\*\*\* with the fighter looking awkward and kind of like walking awkwardly like rubbing his hands kind of like whoops sorry guys I merely following Christ don't mind me just as long as you're polite everything will be fine haha right guys you know that kind of awkward energy
-
-*The only change is that the fighter's name is left out just like it was in part one.*
-
-## The part about the poster is real:
-
-Nobody has to go back two thousand years for that one. City officials in the United States put up signs asking drivers not to hand money to the people standing at the light. [One of them in New Hampshire in 2017](https://www.nhpr.org/nh-news/2017-07-24/anti-panhandling-signs-go-up-in-manchester) said "Your generosity could lead to a fatality." The signs ask people to give to a charity instead. When [some went up in one Florida county](https://news.wfsu.org/wfsu-local-news/2023-07-12/blue-anti-panhandling-signs-at-leon-county-intersections-ignite-debate-on-social-media) people wrote in to say that it reminded them of the signs at the zoo.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-3.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-3.md
-
-# Not while I'm here part three: I'm a monkey
-
-**Emotional energy:** You hear somebody yelling a street over and you know what they're yelling about. It's you. Then you get around the corner and there's a stranger standing there getting all of it.
-
-*This is a made-up comedy. It picks up after [part one](not-while-im-here.md) and [part two](not-while-im-here-part-2.md). The idea that it grew from is at the bottom in the author's own words. There's also [a deep dive on what's under it](../general-reflections/it-was-only-supposed-to-be-about-me.md).*
-
-## Who's in it:
-
-- **THE FIGHTER:** red fur and a tail. He's on a poster.
-- **JESUS:** he's on the same poster in smaller letters.
-- **SUN WUKONG:** gold fur and a tail and a gold band around his head. He's more than five hundred years old. He used to be a king and once he beat up most of the army of heaven. He sells peaches now and he'd like for it to stay quiet.
-- **THE POINTING MAN** and **THE WOMAN WITH THE FIST** and about ten other people with posters.
-- **A GIRL WITH A PIECE OF CHARCOAL.**
-- **A HAY CART:** it's got six feet.
-
-## For the last time:
-
-*Late morning. JESUS and THE FIGHTER are walking along and splitting a loaf of bread. It's the best that THE FIGHTER's felt all day. Then there's yelling from the next street over.*
-
-**VOICE:** *(from around the corner)* For the LAST TIME. I'm a *MONKEY.*
-
-*JESUS and THE FIGHTER stop chewing. They look at each other. THE FIGHTER looks at his own tail.*
-
-*Around the corner there's a little stall with a striped awning. There are peaches in three perfect pyramids. SUN WUKONG's standing behind them with his palm flat on his face. There are a dozen people crowded up in front of him and every one of them's got the poster.*
-
-**POINTING MAN:** *(jabbing his finger at the paper)* It's YOU!
-
-*SUN WUKONG drags his hand down off of his face.*
-
-**SUN WUKONG:** Okay. What color am I?
-
-**POINTING MAN:** ...Gold.
-
-**SUN WUKONG:** What color's *he?*
-
-*The man checks.*
-
-**POINTING MAN:** Red.
-
-**SUN WUKONG:** So!
-
-**POINTING MAN:** So you *dyed* it!
-
-*The palm goes back on the face. It hits the gold band.* Ding.
-
-**WOMAN WITH THE FIST:** It's got a tail! *He's* got a tail!
-
-**SUN WUKONG:** Lots of people have a tail!
-
-*Nobody else on the street has a tail.*
-
-**SUN WUKONG:** Look. It says *werewolf.* That's a wolf. A wolf goes *(he howls)* and a monkey goes *(he does the monkey one)*.
-
-*He hears himself. He used to have a throne. He's standing in the road and making monkey noises for a man who's holding a turnip.*
-
-*His voice drops.*
-
-**SUN WUKONG:** Please leave me alone. I'm just trying to sell some peaches. Nobody has to start a fight.
-
-*There's a long iron staff leaning on the stall. He could put this whole street on the moon with it. He puts his foot on it and he slides it under the table where nobody can see it.*
-
-*In the back THE FIGHTER's got one hand halfway up in the air. He was going to wave.*
-
-**SUN WUKONG:** I'm not him! I don't even *know* him! Whoever that guy is he's got nothing to do with me!
-
-*THE FIGHTER's hand goes back down. His tail wraps itself around his own leg.*
-
-*JESUS sees that. He hands THE FIGHTER the rest of the bread. Then he starts walking.*
-
-## Are you going to buy something:
-
-*He goes the long way around so that he ends up behind the stall. He walks up in back of SUN WUKONG and he puts a hand on his shoulder.*
-
-*SUN WUKONG goes stiff all over. His eyes squeeze shut. He's got twelve of them in front of him and now there's one in back. He waits for it.*
-
-*It doesn't do anything. It's just a hand.*
-
-**SUN WUKONG:** *(he doesn't turn around)* Are you going to hit me?
-
-**JESUS:** No.
-
-**SUN WUKONG:** Are you going to buy something?
-
-**JESUS:** I haven't got any money.
-
-**SUN WUKONG:** *(a sigh from way down)* Okay.
-
-*JESUS looks out at all of them. He doesn't raise his voice. He says it like he's telling them that supper's on.*
-
-**JESUS:** I'm here to bring the good news. I'm here to change this world toward the kingdom of heaven.
-
-*Nobody says anything.*
-
-*THE POINTING MAN slides his eyes over to THE WOMAN WITH THE FIST. She slides hers over to the man with the turnip. He looks at the next one. It goes all the way around the crowd like that and it gets back to THE POINTING MAN. Nobody knew.*
-
-*Heads start shaking. THE POINTING MAN puts his palm flat on his face. For a second he and SUN WUKONG are standing there across the peaches from each other in the exact same pose.*
-
-**POINTING MAN:** Oh for crying out loud. It's *this* guy.
-
-*His other hand closes. The poster's in it.* Crunch.
-
-*Crunch. Crunch crunch crunch.*
-
-*A paper ball sails over the peaches and bounces off of JESUS's forehead.*
-
-***Pip.***
-
-*Then another one. Pip. Pip pip. THE FIGHTER takes one step and JESUS gives him a very small shake of the head. THE FIGHTER stays put. It costs him something.*
-
-*JESUS isn't looking at the paper balls. He's looking at the crowd. He goes from one hand to the next hand to the next hand. They're all empty.*
-
-*He gets a little bit of a smile.*
-
-**WOMAN WITH THE FIST:** What's he *smiling* at?
-
-*That does it. They storm off. Somebody's sleeve catches the end pyramid and a dozen peaches go rolling out into the road.*
-
-*Then it's quiet.*
-
-*SUN WUKONG looks at the empty street for a while. He picks up a peach. It's got a big bruise on it. He rubs it on his kilt. He puts it back on the pile with the bad side down.*
-
-**SUN WUKONG:** That was lunch rush.
-
-*Behind him THE FIGHTER lets out a sigh so long that the awning flaps.*
-
-## I'm the guy:
-
-*THE FIGHTER walks up to the stall. He's got his hands stuffed in his belt. He can't figure out what to do with the rest of himself.*
-
-**FIGHTER:** That's me. On the poster. I'm the guy.
-
-*SUN WUKONG looks at him. He looks at the fur. He looks at the tail. He takes his time about it.*
-
-**SUN WUKONG:** You're the werewolf.
-
-**FIGHTER:** Ape.
-
-**SUN WUKONG:** Monkey.
-
-**FIGHTER:** Nice.
-
-*Neither one of them knows what goes next.*
-
-**FIGHTER:** I'm really sorry. It was only supposed to be about me. I said this morning that I should go. If I'd have just gone then you wouldn't...
-
-**SUN WUKONG:** Would you have taken all of the posters with you?
-
-*THE FIGHTER opens his mouth. Nothing's in there.*
-
-**SUN WUKONG:** Then it'd be the same street and the same twelve people. And I'd be by myself.
-
-*He's lining up the peaches so that he doesn't have to look at anybody.*
-
-**SUN WUKONG:** I told them that I didn't know you. I said that you had nothing to do with me. You were standing right there.
-
-**FIGHTER:** That's okay. You *don't* know me.
-
-**SUN WUKONG:** No. But I knew what they'd do to you. And I pointed.
-
-*Nobody says anything for a second. Then THE FIGHTER gets down on his knees and starts picking peaches up out of the road. SUN WUKONG watches him do four of them. Then he gets down there too.*
-
-## How do you spell peaches:
-
-*JESUS has picked up one of the paper balls. He opens it up on the table. He smooths it flat with his palm and he does it gently. Then he turns it over.*
-
-*The back's blank.*
-
-**JESUS:** How do you spell *peaches?*
-
-*A small hand with charcoal all over it reaches up over the edge of the table and takes the paper away from him.*
-
-**GIRL:** I'll do it.
-
-*Then there's a sound like a building falling into another building. It's THE FIGHTER's stomach. Every peach on the stall starts to roll. SUN WUKONG catches them with two hands and two feet and a tail.*
-
-**SUN WUKONG:** When did you last *eat?*
-
-**FIGHTER:** I had some bread! I don't have any money though.
-
-**SUN WUKONG:** No. Of course you don't. *(He looks at JESUS. He looks at THE FIGHTER. He gives up and holds out a peach.)* Go easy. They make you live forever.
-
-*THE FIGHTER's already eaten it. He ate the pit.*
-
-**FIGHTER:** They do *what?*
-
-*He wipes his hand off on his pants and sticks it out.*
-
-**FIGHTER:** I'm...
-
-*A herd of geese goes by. We don't hear it. We see SUN WUKONG hear it. He quits moving. Even his tail quits.*
-
-**SUN WUKONG:** Say that again.
-
-*THE FIGHTER says it again. More geese.*
-
-**SUN WUKONG:** That's *my* name.
-
-**FIGHTER:** No it's mine! My grandpa gave it to me!
-
-*SUN WUKONG sits down on a crate. In all of his years he's been called a thief. They called him a stable boy when they'd promised him that he'd be somebody. Since about nine o'clock this morning he's been a werewolf.*
-
-**SUN WUKONG:** *(you can hardly hear him)* Somebody named a *kid* after me?
-
-*THE FIGHTER grins. The hand goes behind his head. It isn't the awkward one this time.*
-
-*JESUS sits down on the other crate. THE GIRL holds up the sign. It's a little crinkled. If the sun's behind it then you can just make out some fangs coming through from the other side.*
-
-> **PEACHES**
->
-> **WOLFS OK**
-
-**SUN WUKONG:** I'm not a...
-
-*He looks at THE FIGHTER. THE FIGHTER's got juice running down to both elbows and he's never been so happy.*
-
-*SUN WUKONG takes the sign. He hangs it up right in the front.*
-
-*Down at the corner THE POINTING MAN's still there. Everybody else went home. He's looking at his own hands like he can't remember what he used to do with them.*
-
-*JESUS holds up a peach where he can see it.*
-
-*The man doesn't take it. He doesn't leave either.*
-
-**HAY CART:** WE'RE RIGHT BEHIND YOU LORD! ARE THOSE PEACHES?
-
-*Black.*
-
-## The idea that it grew from in the author's own words:
-
-> as Jesus and the red-furred fighter are walking through the town and they see sun Wukong someone who also kind of looks like a werewolf animal Human hybrid being kind of bullied by people holding up the beware werewolf man poster so the kind of energy here is oh no this poster that was just meant for the fighter is causing others to be bullied and harassed as a side effect such as Sun Wukong and you can hear some Wukong kind of arguing with the bullies in the distance where it's like Sun Wukong is facepalming shaking his head trying to explain he's not the dude in the poster please leave him alone he's just trying to sell some items as a merchant no need to start a fight with him as the townsfolk are furiously pointing at the wanted picture shaking their head shaking their fist kind of thing and then Jesus walks up behind sun Wukong and puts his hand on his shoulder and says I'm here to bring the good news I'm here to change this world towards the kingdom of heaven and then as Jesus is saying this the angry onlookers start side-eying Jesus looking at each other shaking their head in facepalming and crumpling up the beware werewolf man poster in their hand and some of them throwing the paper balls at Jesus and then the crowd storms off what sun wukong kind of looking sad and Jesus with a knowing slight smile as the red-furred fighter kind of sighs in the background
-
-*The only change is that the fighter's name is left out just like it was in the other two parts.*
-
-## The part about the name is real:
-
-Sun Wukong is the Monkey King from a Chinese novel that got printed in the 1500s. In it he [eats the peaches of immortality](https://columbia.edu/cu/weai/exeas/resources/buddhism-journey-pilgrim2.html) and he spends five hundred years stuck under a mountain and he ends up walking a holy man to where he needs to go. The gold band on his head was [a trick](https://journeytothewestresearch.com/tag/popular-media/page/6/) and it squeezes. And the fighter in this story really is [named after him](https://nerdist.com/article/this-monkey-inspired-dragon-ball-z/). It's the same name read in Japanese.

@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and sixty-second batch on people who show up without a title:
+
+- **That's right and I'm not and I picked you:** and then he leaves the plate on the floor.
+- **Did you put it out:** it's what love sounds like with its shoes off.
+- **They invited the mask:** so it can't get in.
+- **He sits up:** all that made the difference was that somebody asked.
+- **I could be wrong about this:** nobody who said that ever set anybody on fire.
+
 ## The hundred and sixty-first batch on the doors that poor people get offered:
 
 - **Love or a ventilator:** and in an office it's a line on page four.

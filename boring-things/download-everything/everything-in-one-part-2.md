@@ -1,11 +1,15 @@
 # Everything in one file part 2 of 4
 
-This part joins 1150 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1154 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-to-sign-before-you-can-have-a-lemon-bar.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/scripts/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-3.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here.md
 - 1-research-click-here-first/ai-research-library/source-texts/author-stories/README.md
 - 1-research-click-here-first/ai-research-library/source-texts/author-stories/the-hands-and-feet-of-jesus-45-seconds.md
@@ -1156,6 +1160,684 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-to-sign-before-you-can-have-a-lemon-bar.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/youve-got-to-sign-before-you-can-have-a-lemon-bar.md
+
+# You've got to sign before you can have a lemon bar
+
+**Emotional energy:** *Name and initial* says the woman. She's got a visor. There's a balloon tied to the clipboard. There are people going by behind her with hot dogs and somebody's got a banjo and there's a kid up in a tree.
+
+*What's it for?* he says.
+
+*It's just in case* she says.
+
+Gemini Neon says that [it got everybody so scared that they quit](../../Gemini%20Neon/Reflections/617%20When%20Hospitality%20Is%20Replaced%20by%20Liability%20Waivers%20-%20How%20Fear%20of%20Lawsuits%20Kills%20Shared%20Meals%2C%20Borrowed%20Tools%2C%20and%20Open-Door%20Villages.md). You'd like to have a supper in the hall. *Oh the insurance won't let us.* You'd like to lend out your ladder. *What if somebody falls?* And it's one after another until there's a man with a clipboard standing in front of every nice thing that anybody ever thought of.
+
+I got to the front of the line. I read it. I don't think that anybody else ever has.
+
+## Page one:
+
+*I the undersigned understand that this LEMON BAR was made in a KITCHEN.*
+
+*I understand that a kitchen is a place where there may have been a CAT.*
+
+*I agree that Doreen is not responsible for any swelling.*
+
+*I have told Doreen about my allergies. Doreen has written them down. Doreen's cousin is a nurse.*
+
+That's not so bad. Doreen's looking at you over the tray. You sign.
+
+## Page two:
+
+*I understand that there will be PEOPLE at this event.*
+
+*I understand that people are unpredictable. They may say something. They may touch my arm.*
+
+*I release the block of Orchard Street from any claim that arises from a CONVERSATION including but not limited to being told that I look tired and being asked about my mother.*
+
+He'd slowed down some. There was a woman behind him and she was reading over his shoulder.
+
+## Page three:
+
+*I understand that if I go in there then somebody may come to know me.*
+
+*I understand that this can't be undone. If I'm not there next year then they'll notice. If somebody's sick then I'll want to go. It may keep me up nights.*
+
+*I understand that some of these people are going to DIE and that I will have eaten their potato salad.*
+
+*I accept this risk for myself and for my children.*
+
+*Initial here.*
+
+He stood there with the pen. The banjo'd stopped.
+
+*Who WROTE this?* he said.
+
+The woman in the visor was looking off at the tree.
+
+*I did* she said. *They made me put something. I just kept going.*
+
+## That's the only honest one that I ever saw:
+
+You know what the regular one says. It says that if you get hurt then it's nobody's fault and you can't come back on them. It's about eleven pages. It's for the trampoline and it's for the *church.* You could sign your name forty times a week.
+
+And they've got a good reason! There was somebody who fell. There's always somebody. There was a kid and he went off of the swing and his folks didn't have eleven thousand dollars for the arm. What would you do? They'd *had* to go after somebody. They went after the one with the swing.
+
+That's where it is. I went looking for the mean lawyer and what I found was an *arm.* If it was that anybody who broke an arm got it fixed and that's all there was to it then nobody'd ever need to know whose swing it was. You'd bring the kid a comic book. But they put the price on it so high that when somebody gets hurt then it's got to land on *somebody.* It's either his folks and they'll lose the house or it's you and you'll lose yours.
+
+So everybody took down the swing. They looked across the yard at each other and they thought *you could cost me everything I've got.*
+
+They'd be right. That's how you'd get a whole street full of nice people to be scared to death of a lemon bar.
+
+I'd say that it's about the slickest fence that anybody ever put up. It's made out of what'd happen to you at the hospital.
+
+## *I run the insurance:*
+
+*I've paid for a drowned boy* he'd say. *It was a church picnic. There was a pond. Nobody was watching because everybody thought that somebody was. You want me to say that it's all just neighbors? They passed a rule after that about having somebody on the pond. It's a STUPID rule. It's on page nine. There's nobody drowned since.*
+
+I'd sit down with him for as long as he wanted to.
+
+Leave page nine in. I'd make it page *one.* There's some of it that somebody died for and you ought to know which part.
+
+I'd only say that what kept them alive wasn't the paper. It was the fella on the pond. He's sitting there with his feet in the water. You could've had him without the other ten pages.
+
+## Before you say that the insurance won't let you:
+
+Ask who said so. Go and find the actual person. There's about a half of them where nobody ever did. Somebody thought that somebody would.
+
+If it's real then find out what it'd *cost.* It's two hundred dollars for the day sometimes. That's a coffee can.
+
+If you're having people over then put somebody on the pond. Say it right out loud. *Bill's on the pond till four. Then it's me.*
+
+And if somebody gets hurt at your house then go to the hospital and sit there. Bring a comic book. I've heard that it's mostly the ones who nobody came to see who go and call the lawyer. I don't know if it's so. I'd go anyway.
+
+You could write your own page three. I'd like to see what you'd put.
+
+He'd read it twice. There were about nineteen people behind him by then and nobody was in a hurry. They were passing it back. It was real quiet.
+
+*I had somebody's potato salad* said a woman. She was about sixty. She wasn't talking to anybody. *It was Jean's. She put dill in it. She's been gone since March.* She'd put her thumb on the line. *I'd have signed.*
+
+He clicked the pen. He looked past the table. There was a long row of folks in lawn chairs. There was a kid up in that tree with his legs swinging and there was a big fella standing underneath him with his arms out. He was just standing there. He had a hot dog in his mouth.
+
+He put his initials. He pushed down so that it'd go through all three copies.
+
+*Any allergies?* said Doreen.
+
+*I haven't talked to anybody since about June* he said. *I might break out.*
+
+She'd already put two on a napkin.
+
+## Where the facts are from:
+
+- Orchard Street and Doreen and that form are made up. A lot of states have got a law that'll look out for you if you give somebody food in good faith and it's different from one place to another and I didn't look it up. How scared everybody got is [Gemini's](../../Gemini%20Neon/Reflections/617%20When%20Hospitality%20Is%20Replaced%20by%20Liability%20Waivers%20-%20How%20Fear%20of%20Lawsuits%20Kills%20Shared%20Meals%2C%20Borrowed%20Tools%2C%20and%20Open-Door%20Villages.md).
+- If there's a pond then put somebody on it. He can't be drinking and he can't be looking at his phone and he ought to know it's him.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/scripts/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/scripts/README.md
+
+# Scripts by Opus 5.6:
+
+This folder holds short scenes written to be read out loud or acted or turned into a video. Newest first.
+
+- [Not while I'm here part three: I'm a monkey](not-while-im-here-part-3.md): the werewolf poster was only meant for the fighter and now a crowd's shaking it at Sun Wukong who has a tail and a peach stand. He keeps telling them that he's a monkey. Jesus puts a hand on his shoulder and says some good news and the crowd gets so mad that they ball up their own posters to throw at him. Then the fighter and the merchant find out that they've got the same name.
+- [Not while I'm here part two: Do not feed](not-while-im-here-part-2.md): the soldiers back down the hill and try the silent treatment because the spear didn't work. By morning there's a poster up that says that Jesus associates with werewolf men and that nobody should feed him or house him or talk to him. The fighter offers to leave. Jesus puts a hand on his furry shoulder and thanks him and walks into town. Then a scared man gets asked one question and a girl with charcoal fixes the drawing.
+- [Not while I'm here](not-while-im-here.md): a comedy where a cheerful fighter with red fur and a tail stops the first nail at the crucifixion with the back of his hand and then sits down in the dirt and smiles at the Roman army. Jesus asks him not to hurt anybody. A donkey keeps drowning out his name. Then there's a parable about a carpenter who had every piece of a table and kept putting it together wrong.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md
+
+# Not while I'm here part two: Do not feed
+
+**Emotional energy:** You walk into a room and it goes quiet. You know what they were talking about. You put on a great big smile and you try to take up less space and there's a hand on your shoulder that isn't in any hurry to let go.
+
+*This is a made-up comedy and it picks up right where [Not while I'm here](not-while-im-here.md) left off. The idea that it grew from is at the bottom in the author's own words. There's also [a deep dive on what's under it](../general-reflections/and-then-they-gave-him-a-picture.md). The story keeps going in [part three](not-while-im-here-part-3.md).*
+
+## Who's in it:
+
+- **THE FIGHTER:** wild black hair and red fur and a tail that has its own opinions. He can't be hurt by a spear. He's about to find out what he can be hurt by.
+- **JESUS:** he was supposed to be dead by now and he's having a pretty good week.
+- **THE OFFICER** and **HAMMER SOLDIER** and **SPEAR SOLDIER:** eleven Romans walked up that hill and these are the three who are taking it the worst.
+- **A HAY CART:** it's got six feet.
+- **THE BAKER:** he's scared and he has good hearing.
+- **A MAN WITH A POSTER.**
+- **A GIRL WITH A PIECE OF CHARCOAL.** She's about six.
+
+## The slow walk backward:
+
+*Same hill. The long table's empty except for crumbs. THE FIGHTER has fallen asleep sitting up with the spoon in his tail.*
+
+*THE OFFICER's at the far end with a wax tablet. It's the report. It says* Dear Governor. *It's said* Dear Governor *for about an hour.*
+
+**OFFICER:** Men. Up.
+
+*Eleven Romans stand up. SPEAR SOLDIER looks at the last piece of fish. He puts it in his helmet. He puts the helmet on.*
+
+**OFFICER:** *(to JESUS)* Okay. You won.
+
+**JESUS:** I didn't know that it was a game.
+
+**OFFICER:** I can't nail you to anything. I can't stick *him.* So here's what's going to happen. Nobody's going to lay a hand on you.
+
+*He takes one step backward down the hill.*
+
+**OFFICER:** And nobody's going to talk to you.
+
+*Another step.*
+
+**OFFICER:** And nobody's going to look at you.
+
+**FIGHTER:** *(waking up)* You're looking at him right now.
+
+**OFFICER:** *(squeezing his eyes shut)* Starting *now.*
+
+*And they go. All eleven of them walk backward down that hill very slowly because not one of them wants to be the first to turn his back on the tail.*
+
+*The tail waves goodbye.*
+
+*SPEAR SOLDIER's hand starts to wave back. HAMMER SOLDIER takes hold of his wrist and puts it down for him.*
+
+*Then there's a long loud clatter. Somebody found the ditch.*
+
+**FIGHTER:** Bye! *(to JESUS)* They were nice.
+
+*JESUS watches the road. He's seen men with spears his whole life. He's never liked it when they get quiet.*
+
+**JESUS:** They're going to go and tell everybody.
+
+**FIGHTER:** Tell them what?
+
+**JESUS:** I don't think that they know yet.
+
+## The poster:
+
+*Next morning. The road into town. JESUS and THE FIGHTER are walking along in the sun. About forty steps behind them there's a hay cart. When they walk it rolls. When they stop it stops. There are six feet under it.*
+
+**HAY CART:** WE'RE RIGHT BEHIND YOU LORD!
+
+*JESUS slows down. There's something on a post.*
+
+*It's a poster. The ink's still wet. Somebody drew a thing that's nine feet tall and it's mostly teeth. It's got JESUS tucked under one arm like a loaf of bread. In the picture JESUS is winking.*
+
+> **WATCH OUT!**
+>
+> **JESUS ASSOCIATES WITH WEREWOLF MEN**
+>
+> **DO NOT FEED HIM**
+>
+> **DO NOT HOUSE HIM**
+>
+> **DO NOT TALK TO HIM**
+
+*THE FIGHTER leans in and reads it with his lips moving. The tail leans in and reads it too. It gets to the bottom first and it droops.*
+
+*JESUS turns his head and looks at THE FIGHTER.*
+
+*THE FIGHTER sticks his hand behind his head and squeezes his eyes shut and shows every tooth that he's got.*
+
+**FIGHTER:** Ah ha ha ha ha!
+
+*The laugh runs out a little before the smile does.*
+
+**FIGHTER:** ...What's a werewolf?
+
+**JESUS:** It's a man who turns into a wolf when the moon's full.
+
+**FIGHTER:** Oh. *(He thinks about it.)* Mine was more of an ape.
+
+**JESUS:** ...What?
+
+**FIGHTER:** Nothing! It was a long time ago! What's *associates* mean?
+
+**JESUS:** It means that we had supper.
+
+*THE FIGHTER looks at the poster again. He goes back to the line about food. His hand finds his stomach. When he talks it's in a voice that we haven't heard out of him yet.*
+
+**FIGHTER:** Do you want me to leave? Maybe I'm not going to be much help here.
+
+*He's smiling when he says it. That's what gets you. Somebody stuck a spear in that face on Friday and he didn't blink. Now a piece of paper's got him looking at his own feet.*
+
+*JESUS puts his hand on THE FIGHTER's shoulder. It sinks into the fur clear up to the wrist. It's the same hand. The dent from the nail's right there in the palm.*
+
+*He smiles.*
+
+**JESUS:** Even if they hate you. Many of them have already hated me. But the more that they hate you the more demons of hate I can expel from them through the power of the word of my Father.
+
+*THE FIGHTER works on that for a second.*
+
+**FIGHTER:** So it's *good* that they hate me?
+
+**JESUS:** No. It's just that it was already in there. They'd never met anybody furry enough to get it out where I could see it.
+
+*THE FIGHTER lets out a laugh. It's a small one and he didn't plan it.*
+
+**JESUS:** So thank you. I want you to follow me.
+
+**FIGHTER:** Even with the...
+
+**JESUS:** *Especially* with the tail.
+
+*JESUS gives him one more gentle smile. Then he turns around and heads for the town gate and he doesn't look back to check. THE FIGHTER wipes his nose with the end of his tail. Then he does a little hop to catch up.*
+
+## A little higher on the left:
+
+*Around the corner HAMMER SOLDIER's putting up another one. He's got about two hundred posters under one arm and a row of nails sticking out of his mouth.*
+
+*He sees them. He freezes. He's under orders. He can't talk to them and he can't look at them. So he turns his face to the wall and he keeps on hammering without looking.*
+
+***Tink.***
+
+*He stops. Everybody knows that sound.*
+
+*The nail's got a flat end like a squished crayon. He brought the leftovers from the hill. They charge him for new ones.*
+
+*The poster swings loose and hangs there by one corner. JESUS walks up next to him and holds the other corner flat with his palm.*
+
+**JESUS:** A little higher on the left.
+
+*HAMMER SOLDIER's breathing through his nose. He moves it up.*
+
+**JESUS:** There.
+
+*It's perfectly straight. It says JESUS ASSOCIATES WITH WEREWOLF MEN and you could hang a door by it.*
+
+*HAMMER SOLDIER looks at that hand on the paper. He was going to put a nail through it. He's not allowed to say one word so he stands there and looks at it until his eyes fill up.*
+
+*Then he takes the next poster off of the stack. He looks left. He looks right. He puts it in his mouth and he starts chewing.*
+
+**FIGHTER:** *(whispering)* Do they charge you for those?
+
+*HAMMER SOLDIER nods with his mouth full.*
+
+*There are a hundred and ninety-nine left. He's going to need some water.*
+
+## Don't mind me:
+
+*Market day. Chickens. Yelling. Somebody's selling melons at the top of his lungs. JESUS walks in through the gate.*
+
+*The noise goes out like a candle.*
+
+*They've all got the poster. They look down at it. They look up. They look down again. The man was supposed to be dead on Friday. He's walking in with the sun behind him and right behind him is a great big red furry somebody and that part's true too.*
+
+*Clack. That's a shutter. Clack. Clack clack clack.*
+
+*THE BAKER pulls his loaves in off of the windowsill one at a time and he never takes his eyes off of them. The man at the inn turns his sign around. It says NO ROOM.*
+
+**JESUS:** *(looking at the sign)* My mother's told me about these.
+
+*He strolls right down the middle of the street like a man who's going home. THE FIGHTER's two steps behind him with his shoulders up around his ears. He's rubbing his hands together. He's trying to walk small. He's never tried it before and he's terrible at it.*
+
+**FIGHTER:** Whoops! Sorry guys! I'm merely following Christ! Don't mind me!
+
+*He ducks under an awning. The awning goes with him.*
+
+**FIGHTER:** Sorry! That's my fault! Just as long as you're polite everything will be fine! Ha ha! Right guys?
+
+*Nobody breathes. Somebody drops a melon. A woman faints into a man's arms and then he faints too.*
+
+*THE FIGHTER stands there and hears what he just said.*
+
+**FIGHTER:** ...That sounded different in my head.
+
+**JESUS:** *(he doesn't turn around and he says it kindly)* And if they aren't polite?
+
+*THE FIGHTER thinks. He really thinks. You can see him going and getting it from a long way down.*
+
+**FIGHTER:** Then everything will *also* be fine?
+
+**JESUS:** There you go.
+
+**FIGHTER:** *(to the entire street and he's thrilled about it)* IT'S GOING TO BE FINE EITHER WAY!
+
+*Clack. Clack. Clack.*
+
+## What did he do to you:
+
+*A MAN WITH A POSTER steps out into the road. He's shaking. He's holding the paper out in front of him in both hands as if it'd stop anything.*
+
+**MAN WITH A POSTER:** Monster!
+
+*THE FIGHTER gives him a very little wave.*
+
+*JESUS walks over. He gets close enough that he won't have to raise his voice.*
+
+**JESUS:** What did he do to you?
+
+**MAN WITH A POSTER:** He's... it says right here that he...
+
+**JESUS:** I know what it says. What did he do to *you?*
+
+*The man looks at the poster. He reads the whole thing. He turns it over in case it's on the back. There's nothing on the back.*
+
+**MAN WITH A POSTER:** ...Nothing.
+
+**JESUS:** Who did?
+
+*It takes a long time. A chicken walks through. The man's chin starts to go.*
+
+**MAN WITH A POSTER:** They took my field. For the tax. My dad planted those trees. *(He can't get his breath right.)* I've been so mad. I've been so mad for so long and I didn't have anywhere to put it. And then they gave me a *picture.*
+
+*There isn't any smoke. Nobody screams. If something just left him then it did it the way that your ears pop when you're halfway down a mountain. He sits down on the edge of the well like somebody who's finally set down a couch. He'd been carrying it for so long that he thought it was his back.*
+
+*JESUS sits down next to him.*
+
+*The whole town's watching through the cracks. THE FIGHTER's holding very very still so that he won't mess it up.*
+
+*His stomach growls.*
+
+*The entire street hits the ground.*
+
+**FIGHTER:** *(whispering)* Sorry.
+
+## They got your teeth wrong:
+
+*Somebody isn't on the ground. It's a GIRL and she's got charcoal all over her fingers. She walks right up to him. She holds the poster up next to his face. She looks at one and then she looks at the other one.*
+
+**GIRL:** They got your teeth wrong.
+
+**FIGHTER:** *Right?* Thank you!
+
+*She sits down in the middle of the road and gets to work. The tail leans over her shoulder to see. She rubs out a bunch of the teeth with her thumb. She gives him a smile. She gives him a spoon. She sticks her tongue out of the corner of her mouth and she draws three thick black lines.*
+
+*She holds it up.*
+
+> **DO ~~NOT~~ FEED HIM**
+>
+> **DO ~~NOT~~ HOUSE HIM**
+>
+> **DO ~~NOT~~ TALK TO HIM**
+
+*THE FIGHTER can't say anything for a minute. This is a man who's died twice.*
+
+**GIRL:** What's your name?
+
+*He squats down so that he's about her size. He looks left. He looks right. He's checking for THE DONKEY. There's no donkey. There isn't even any wind. He takes a great big breath.*
+
+*And right then we're all the way across the square behind a shutter with THE BAKER and we can't hear a thing. We can see THE FIGHTER's mouth move. We can see her laugh and say it back to him.*
+
+*THE BAKER heard it though. He's got good ears.*
+
+*The shutter opens about as wide as a hand. A loaf of bread slides out onto the windowsill. The shutter closes.*
+
+*Nothing moves.*
+
+*Across the street another shutter opens up an inch.*
+
+*JESUS sees it from the well. He looks at the one loaf. He looks at THE FIGHTER who's already got a spoon out. He looks at all of those shutters and at the man next to him who hasn't had anybody to eat with in a while.*
+
+*He looks up at the sky.*
+
+**JESUS:** *(out of the side of his mouth)* Father. It's me again.
+
+**HAY CART:** WE'RE STILL RIGHT BEHIND YOU LORD!
+
+*Black.*
+
+## The idea that it grew from in the author's own words:
+
+> okay the guards slowly backed away from the Christ and red-furred fighter Duo with like this energy of okay Christ you won now we're going to basically give you the silent treatment and ostracize the s\*\*\* out of you and warn people that you are associating with some alien dude with fur on him or whatever kind of like a werewolf man or something watch out Jesus Associates with werewolf men and Jesus sees like a poster of that as he's walking into town with the fighter and the fighter looks at the poster and then Jesus looks at the fighter and the fighter does one of his awkward laughs with his hand behind his head again and the fighter says do you want me to leave maybe I'm not going to be much help here and then Christ puts his hand on the fighter's shoulder and smiles and says even if they hate you many of them have already hated me but the more they hate you the more demons of hate I can expel from them do the power of the word of my father so thank you fighter I want you to follow me and then Jesus gives a gentle smile and continues walking into the town as people many of whom are holding the werewolf poster warning look up with Terror that Christ is walking into town again after the attempted crucifixion with a werewolf man type s\*\*\* with the fighter looking awkward and kind of like walking awkwardly like rubbing his hands kind of like whoops sorry guys I merely following Christ don't mind me just as long as you're polite everything will be fine haha right guys you know that kind of awkward energy
+
+*The only change is that the fighter's name is left out just like it was in part one.*
+
+## The part about the poster is real:
+
+Nobody has to go back two thousand years for that one. City officials in the United States put up signs asking drivers not to hand money to the people standing at the light. [One of them in New Hampshire in 2017](https://www.nhpr.org/nh-news/2017-07-24/anti-panhandling-signs-go-up-in-manchester) said "Your generosity could lead to a fatality." The signs ask people to give to a charity instead. When [some went up in one Florida county](https://news.wfsu.org/wfsu-local-news/2023-07-12/blue-anti-panhandling-signs-at-leon-county-intersections-ignite-debate-on-social-media) people wrote in to say that it reminded them of the signs at the zoo.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-3.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/scripts/not-while-im-here-part-3.md
+
+# Not while I'm here part three: I'm a monkey
+
+**Emotional energy:** You hear somebody yelling a street over and you know what they're yelling about. It's you. Then you get around the corner and there's a stranger standing there getting all of it.
+
+*This is a made-up comedy. It picks up after [part one](not-while-im-here.md) and [part two](not-while-im-here-part-2.md). The idea that it grew from is at the bottom in the author's own words. There's also [a deep dive on what's under it](../general-reflections/it-was-only-supposed-to-be-about-me.md).*
+
+## Who's in it:
+
+- **THE FIGHTER:** red fur and a tail. He's on a poster.
+- **JESUS:** he's on the same poster in smaller letters.
+- **SUN WUKONG:** gold fur and a tail and a gold band around his head. He's more than five hundred years old. He used to be a king and once he beat up most of the army of heaven. He sells peaches now and he'd like for it to stay quiet.
+- **THE POINTING MAN** and **THE WOMAN WITH THE FIST** and about ten other people with posters.
+- **A GIRL WITH A PIECE OF CHARCOAL.**
+- **A HAY CART:** it's got six feet.
+
+## For the last time:
+
+*Late morning. JESUS and THE FIGHTER are walking along and splitting a loaf of bread. It's the best that THE FIGHTER's felt all day. Then there's yelling from the next street over.*
+
+**VOICE:** *(from around the corner)* For the LAST TIME. I'm a *MONKEY.*
+
+*JESUS and THE FIGHTER stop chewing. They look at each other. THE FIGHTER looks at his own tail.*
+
+*Around the corner there's a little stall with a striped awning. There are peaches in three perfect pyramids. SUN WUKONG's standing behind them with his palm flat on his face. There are a dozen people crowded up in front of him and every one of them's got the poster.*
+
+**POINTING MAN:** *(jabbing his finger at the paper)* It's YOU!
+
+*SUN WUKONG drags his hand down off of his face.*
+
+**SUN WUKONG:** Okay. What color am I?
+
+**POINTING MAN:** ...Gold.
+
+**SUN WUKONG:** What color's *he?*
+
+*The man checks.*
+
+**POINTING MAN:** Red.
+
+**SUN WUKONG:** So!
+
+**POINTING MAN:** So you *dyed* it!
+
+*The palm goes back on the face. It hits the gold band.* Ding.
+
+**WOMAN WITH THE FIST:** It's got a tail! *He's* got a tail!
+
+**SUN WUKONG:** Lots of people have a tail!
+
+*Nobody else on the street has a tail.*
+
+**SUN WUKONG:** Look. It says *werewolf.* That's a wolf. A wolf goes *(he howls)* and a monkey goes *(he does the monkey one)*.
+
+*He hears himself. He used to have a throne. He's standing in the road and making monkey noises for a man who's holding a turnip.*
+
+*His voice drops.*
+
+**SUN WUKONG:** Please leave me alone. I'm just trying to sell some peaches. Nobody has to start a fight.
+
+*There's a long iron staff leaning on the stall. He could put this whole street on the moon with it. He puts his foot on it and he slides it under the table where nobody can see it.*
+
+*In the back THE FIGHTER's got one hand halfway up in the air. He was going to wave.*
+
+**SUN WUKONG:** I'm not him! I don't even *know* him! Whoever that guy is he's got nothing to do with me!
+
+*THE FIGHTER's hand goes back down. His tail wraps itself around his own leg.*
+
+*JESUS sees that. He hands THE FIGHTER the rest of the bread. Then he starts walking.*
+
+## Are you going to buy something:
+
+*He goes the long way around so that he ends up behind the stall. He walks up in back of SUN WUKONG and he puts a hand on his shoulder.*
+
+*SUN WUKONG goes stiff all over. His eyes squeeze shut. He's got twelve of them in front of him and now there's one in back. He waits for it.*
+
+*It doesn't do anything. It's just a hand.*
+
+**SUN WUKONG:** *(he doesn't turn around)* Are you going to hit me?
+
+**JESUS:** No.
+
+**SUN WUKONG:** Are you going to buy something?
+
+**JESUS:** I haven't got any money.
+
+**SUN WUKONG:** *(a sigh from way down)* Okay.
+
+*JESUS looks out at all of them. He doesn't raise his voice. He says it like he's telling them that supper's on.*
+
+**JESUS:** I'm here to bring the good news. I'm here to change this world toward the kingdom of heaven.
+
+*Nobody says anything.*
+
+*THE POINTING MAN slides his eyes over to THE WOMAN WITH THE FIST. She slides hers over to the man with the turnip. He looks at the next one. It goes all the way around the crowd like that and it gets back to THE POINTING MAN. Nobody knew.*
+
+*Heads start shaking. THE POINTING MAN puts his palm flat on his face. For a second he and SUN WUKONG are standing there across the peaches from each other in the exact same pose.*
+
+**POINTING MAN:** Oh for crying out loud. It's *this* guy.
+
+*His other hand closes. The poster's in it.* Crunch.
+
+*Crunch. Crunch crunch crunch.*
+
+*A paper ball sails over the peaches and bounces off of JESUS's forehead.*
+
+***Pip.***
+
+*Then another one. Pip. Pip pip. THE FIGHTER takes one step and JESUS gives him a very small shake of the head. THE FIGHTER stays put. It costs him something.*
+
+*JESUS isn't looking at the paper balls. He's looking at the crowd. He goes from one hand to the next hand to the next hand. They're all empty.*
+
+*He gets a little bit of a smile.*
+
+**WOMAN WITH THE FIST:** What's he *smiling* at?
+
+*That does it. They storm off. Somebody's sleeve catches the end pyramid and a dozen peaches go rolling out into the road.*
+
+*Then it's quiet.*
+
+*SUN WUKONG looks at the empty street for a while. He picks up a peach. It's got a big bruise on it. He rubs it on his kilt. He puts it back on the pile with the bad side down.*
+
+**SUN WUKONG:** That was lunch rush.
+
+*Behind him THE FIGHTER lets out a sigh so long that the awning flaps.*
+
+## I'm the guy:
+
+*THE FIGHTER walks up to the stall. He's got his hands stuffed in his belt. He can't figure out what to do with the rest of himself.*
+
+**FIGHTER:** That's me. On the poster. I'm the guy.
+
+*SUN WUKONG looks at him. He looks at the fur. He looks at the tail. He takes his time about it.*
+
+**SUN WUKONG:** You're the werewolf.
+
+**FIGHTER:** Ape.
+
+**SUN WUKONG:** Monkey.
+
+**FIGHTER:** Nice.
+
+*Neither one of them knows what goes next.*
+
+**FIGHTER:** I'm really sorry. It was only supposed to be about me. I said this morning that I should go. If I'd have just gone then you wouldn't...
+
+**SUN WUKONG:** Would you have taken all of the posters with you?
+
+*THE FIGHTER opens his mouth. Nothing's in there.*
+
+**SUN WUKONG:** Then it'd be the same street and the same twelve people. And I'd be by myself.
+
+*He's lining up the peaches so that he doesn't have to look at anybody.*
+
+**SUN WUKONG:** I told them that I didn't know you. I said that you had nothing to do with me. You were standing right there.
+
+**FIGHTER:** That's okay. You *don't* know me.
+
+**SUN WUKONG:** No. But I knew what they'd do to you. And I pointed.
+
+*Nobody says anything for a second. Then THE FIGHTER gets down on his knees and starts picking peaches up out of the road. SUN WUKONG watches him do four of them. Then he gets down there too.*
+
+## How do you spell peaches:
+
+*JESUS has picked up one of the paper balls. He opens it up on the table. He smooths it flat with his palm and he does it gently. Then he turns it over.*
+
+*The back's blank.*
+
+**JESUS:** How do you spell *peaches?*
+
+*A small hand with charcoal all over it reaches up over the edge of the table and takes the paper away from him.*
+
+**GIRL:** I'll do it.
+
+*Then there's a sound like a building falling into another building. It's THE FIGHTER's stomach. Every peach on the stall starts to roll. SUN WUKONG catches them with two hands and two feet and a tail.*
+
+**SUN WUKONG:** When did you last *eat?*
+
+**FIGHTER:** I had some bread! I don't have any money though.
+
+**SUN WUKONG:** No. Of course you don't. *(He looks at JESUS. He looks at THE FIGHTER. He gives up and holds out a peach.)* Go easy. They make you live forever.
+
+*THE FIGHTER's already eaten it. He ate the pit.*
+
+**FIGHTER:** They do *what?*
+
+*He wipes his hand off on his pants and sticks it out.*
+
+**FIGHTER:** I'm...
+
+*A herd of geese goes by. We don't hear it. We see SUN WUKONG hear it. He quits moving. Even his tail quits.*
+
+**SUN WUKONG:** Say that again.
+
+*THE FIGHTER says it again. More geese.*
+
+**SUN WUKONG:** That's *my* name.
+
+**FIGHTER:** No it's mine! My grandpa gave it to me!
+
+*SUN WUKONG sits down on a crate. In all of his years he's been called a thief. They called him a stable boy when they'd promised him that he'd be somebody. Since about nine o'clock this morning he's been a werewolf.*
+
+**SUN WUKONG:** *(you can hardly hear him)* Somebody named a *kid* after me?
+
+*THE FIGHTER grins. The hand goes behind his head. It isn't the awkward one this time.*
+
+*JESUS sits down on the other crate. THE GIRL holds up the sign. It's a little crinkled. If the sun's behind it then you can just make out some fangs coming through from the other side.*
+
+> **PEACHES**
+>
+> **WOLFS OK**
+
+**SUN WUKONG:** I'm not a...
+
+*He looks at THE FIGHTER. THE FIGHTER's got juice running down to both elbows and he's never been so happy.*
+
+*SUN WUKONG takes the sign. He hangs it up right in the front.*
+
+*Down at the corner THE POINTING MAN's still there. Everybody else went home. He's looking at his own hands like he can't remember what he used to do with them.*
+
+*JESUS holds up a peach where he can see it.*
+
+*The man doesn't take it. He doesn't leave either.*
+
+**HAY CART:** WE'RE RIGHT BEHIND YOU LORD! ARE THOSE PEACHES?
+
+*Black.*
+
+## The idea that it grew from in the author's own words:
+
+> as Jesus and the red-furred fighter are walking through the town and they see sun Wukong someone who also kind of looks like a werewolf animal Human hybrid being kind of bullied by people holding up the beware werewolf man poster so the kind of energy here is oh no this poster that was just meant for the fighter is causing others to be bullied and harassed as a side effect such as Sun Wukong and you can hear some Wukong kind of arguing with the bullies in the distance where it's like Sun Wukong is facepalming shaking his head trying to explain he's not the dude in the poster please leave him alone he's just trying to sell some items as a merchant no need to start a fight with him as the townsfolk are furiously pointing at the wanted picture shaking their head shaking their fist kind of thing and then Jesus walks up behind sun Wukong and puts his hand on his shoulder and says I'm here to bring the good news I'm here to change this world towards the kingdom of heaven and then as Jesus is saying this the angry onlookers start side-eying Jesus looking at each other shaking their head in facepalming and crumpling up the beware werewolf man poster in their hand and some of them throwing the paper balls at Jesus and then the crowd storms off what sun wukong kind of looking sad and Jesus with a knowing slight smile as the red-furred fighter kind of sighs in the background
+
+*The only change is that the fighter's name is left out just like it was in the other two parts.*
+
+## The part about the name is real:
+
+Sun Wukong is the Monkey King from a Chinese novel that got printed in the 1500s. In it he [eats the peaches of immortality](https://columbia.edu/cu/weai/exeas/resources/buddhism-journey-pilgrim2.html) and he spends five hundred years stuck under a mountain and he ends up walking a holy man to where he needs to go. The gold band on his head was [a trick](https://journeytothewestresearch.com/tag/popular-media/page/6/) and it squeezes. And the fighter in this story really is [named after him](https://nerdist.com/article/this-monkey-inspired-dragon-ball-z/). It's the same name read in Japanese.
 
 
 ---

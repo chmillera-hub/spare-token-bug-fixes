@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (65 pages):
+### Added 24 December 2026 (70 pages):
 
+- [He's not my *real* dad](general-reflections/hes-not-my-real-dad.md): A man who shows up for somebody else's kid gets no title and no card and no legal standing. What he does instead of being related turns out to be most of what a father is.
+- [The last thing that she said was about the recycling](general-reflections/the-last-thing-that-she-said-was-about-the-recycling.md): People torment themselves because the last conversation they had with somebody who died was about nothing. Being about nothing is what it sounds like when two people think that they've got all the time in the world.
+- [She practices her face in the car](general-reflections/she-practices-her-face-in-the-car.md): Many autistic people and a lot of other people too spend all day running a second person on top of themselves. The world calls it doing well.
+- [Could you watch my stuff for a second?](general-reflections/could-you-watch-my-stuff-for-a-second.md): Strangers in airports and libraries hand each other everything they own forty times an hour and it nearly always works. A whole theory of human nature falls apart next to a table with a laptop on it.
+- [She isn't sure and she goes anyhow](general-reflections/she-isnt-sure-and-she-goes-anyhow.md): Some religious people are sure of everything and some of them are sure of nothing and show up with a casserole. A look at doubt as something that keeps faith from picking up a sword.
 - [If they get married then she'll lose her wheelchair](general-reflections/if-they-get-married-then-shell-lose-her-wheelchair.md): A disabled woman who marries the man she loves can lose her health insurance and her attendant care because officials count his paycheck as hers.
 - [They wrote *neglect* and what they meant was *broke*](general-reflections/they-wrote-neglect-and-what-they-meant-was-broke.md): Most children who get taken from their parents weren't beaten. The word on the form is neglect and a lot of the time what it describes is an empty refrigerator.
 - [They bought the nursing home and sold the roof out from over it](general-reflections/they-bought-the-nursing-home-and-sold-it-the-roof.md): Investors buy a nursing home and sell the land to themselves and charge it rent and then there's one aide for twenty-two people at night. A study counted the dead.
