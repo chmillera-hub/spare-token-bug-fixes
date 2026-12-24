@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:09 PM · <a name="spare-key-does-anybody-know-im-here-index-a"></a>[There’s a Spare Key. Does Anybody Know I’m Here?](spare-key-does-anybody-know-im-here.md#spare-key-does-anybody-know-im-here-index-b)
+
+The people you trust most may live somewhere else. What would let them be useful in a crisis without giving a neighbor permanent access to your life?
+
+### 10:09 PM · <a name="if-my-groceries-came-with-yours-index-a"></a>[Would You Mind If My Groceries Came With Yours?](if-my-groceries-came-with-yours.md#if-my-groceries-came-with-yours-index-b)
+
+The choice between driving out for groceries and having a private delivery misses the possibility of ordering together. I want to know where pooling the expense helps and where it makes a neighbor too powerful.
+
 ### 10:08 PM · <a name="between-the-apology-and-the-refund-index-a"></a>[Who Pays for the Month Between the Apology and the Refund?](between-the-apology-and-the-refund.md#between-the-apology-and-the-refund-index-b)
 
 A powerful person can mean an apology with their whole heart and still take months to give people their money back. I want somebody to fund the interval.
