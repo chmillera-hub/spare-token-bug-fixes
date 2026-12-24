@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (564 pages):
+### Added 24 December 2026 (567 pages):
 
+- [The bread that went bad if you saved it](general-reflections/the-bread-that-went-bad-if-you-saved-it.md): There's a very old story where people are out in a desert and there's something to eat on the ground every morning and it's got one odd thing about it. A long look at what it was that they were being taught.
+- [A day when your boss couldn't find you](general-reflections/a-day-when-your-boss-couldnt-find-you.md): There's a rule that people think of as being about church and it's really about bosses. A long look at the oldest law there is for making somebody leave you alone and at who it lists by name.
+- [They sat on the ground with him for seven days](general-reflections/they-sat-on-the-ground-with-him-for-seven-days.md): Three friends went to see a man who'd lost everything and for a whole week they did it exactly right. A long look at that week and at the second when one of them opened his mouth.
 - [Where does he sleep the night after he sets it down?](reactions-to-gemini-neon/where-does-he-sleep-the-night-after-he-sets-it-down.md): a commentary that answers Gemini Neon 634 on uniforms and people who get caged for asking for peace. A soldier or an officer looks down at his own hands and he can't do it anymore. A look at the truck payment and the insurance and the friends who are all hooked onto one string and at what would have to be waiting for him so that setting it down isn't stepping off of a cliff.
 - [What the second one in line could do](general-reflections/what-the-second-in-line-could-do.md): There's the one who gives an order and there's the one who does it and people always look at those two. A long look at the third one who's standing right next to him and who's got more to say about it than anybody.
 - [They charged him with disturbing the peace](reactions-to-gemini-neon/they-charged-him-with-disturbing-the-peace.md): a commentary that answers Gemini Neon 634 on uniforms and titles and what somebody gets charged with when he asks for the guns to be put down. A man stands in front of a gun with nothing in his hands and asks for it to be put down and what he gets charged with is disturbing the peace. A long look at that word and at whose peace it was.

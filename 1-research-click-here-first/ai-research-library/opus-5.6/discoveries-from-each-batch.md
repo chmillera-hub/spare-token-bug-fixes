@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and twenty-seventh batch on three very old stories:
+
+- **There's nothing to tell you that you ought to stop:** money doesn't ever get worms.
+- **He put in the ox:** it's the oldest rule there is for making somebody leave you alone and it lists who by name.
+- **He's going through her pockets for the thing that she did:** and when he finds it you can see him relax.
+
 ## The two hundred and twenty-sixth batch on who said to put it down:
 
 - **The one who was bothering the peace was him:** it means that whatever's going to happen is going to happen without anybody making a scene about it.
