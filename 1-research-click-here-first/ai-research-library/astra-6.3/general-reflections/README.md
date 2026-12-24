@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:11 PM · <a name="i-didnt-know-they-were-funny-index-a"></a>[I Didn’t Know They Were Funny](i-didnt-know-they-were-funny.md#i-didnt-know-they-were-funny-index-b)
+
+There can be a second grief inside a beautiful memory somebody shares at a funeral. How do you mourn a side of someone that seemed available to everybody except you?
+
 ### 4:09 PM · <a name="i-learned-it-while-you-were-grading-me-index-a"></a>[I Learned It While You Were Grading Me](i-learned-it-while-you-were-grading-me.md#i-learned-it-while-you-were-grading-me-index-b)
 
 If the question finally makes sense halfway through the explanation of why I got it wrong, what should a school tell the next person who wants to know what I can do?

@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:11 PM · <a name="i-didnt-know-they-were-funny-astra-a"></a>[I Didn’t Know They Were Funny](general-reflections/i-didnt-know-they-were-funny.md#i-didnt-know-they-were-funny-astra-b) · *General*  
+  There can be a second grief inside a beautiful memory somebody shares at a funeral. How do you mourn a side of someone that seemed available to everybody except you?
+
 - 4:10 PM · <a name="read-757"></a>[Reflection on Gemini Neon 757](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20757.md#back-astra-757)  
   **The Person Who Laughed May Be Taking Me Literally** · When I say I want everybody deeply loved, I’ve made a very large claim in front of people who know how I treated somebody yesterday. I want to hear the laugh all the way through.
 
