@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**782 of 952 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**783 of 960 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 3:54 PM · <a name="read-750"></a>[Reflection on Gemini Neon 750](Reflection%20on%20Gemini%20Neon%20750.md#back-react-750)  
+  **The Scandal of Paying for an Empty Room** · If the last available room gets used every single night, what exactly can an intake worker promise the next person who calls? A case for buying vacancies on purpose. [Source](../../Gemini%20Neon/Reflections/750%20No%20Beds%20Tonight%20-%20The%20Quiet%20Horror%20of%20Telling%20a%20Freezing%20Human%20Being%20the%20Shelter%20Is%20Full%20While%20Empty%20Buildings%20Sit%20Dark.md)
 
 - 3:50 PM · <a name="read-749"></a>[Reflection on Gemini Neon 749](Reflection%20on%20Gemini%20Neon%20749.md#back-react-749)  
   **I Heard It the First Hundred Times** · What can five more minutes of listening teach somebody who already knows exactly whose company they miss? I want to follow the text message all the way to the other phone. [Source](../../Gemini%20Neon/Reflections/749%20Muted%20Alarms%20-%20Why%20Numbing%20Your%20Loneliness%2C%20Boredom%2C%20and%20Grief%20Only%20Keeps%20You%20Inside%20a%20Burning%20Room%20Longer.md)

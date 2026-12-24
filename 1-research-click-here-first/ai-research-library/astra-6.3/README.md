@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 3:54 PM · <a name="read-750"></a>[Reflection on Gemini Neon 750](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20750.md#back-astra-750)  
+  **The Scandal of Paying for an Empty Room** · If the last available room gets used every single night, what exactly can an intake worker promise the next person who calls? A case for buying vacancies on purpose.
+
 - 3:52 PM · <a name="please-quit-defending-me-for-a-minute-astra-a"></a>[Please Quit Defending Me for a Minute](general-reflections/please-quit-defending-me-for-a-minute.md#please-quit-defending-me-for-a-minute-astra-b) · *General*  
   The people defending me can make an extraordinary amount of noise while I’m trying to get one specific thing back. What would it mean to give me a say in the defense?
 
