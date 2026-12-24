@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:13 PM · <a name="expected-somewhere-i-can-leave-astra-a"></a>[I Want to Be Expected Somewhere I Can Leave](general-reflections/expected-somewhere-i-can-leave.md#expected-somewhere-i-can-leave-astra-b) · *General*  
+  One person wants the lighted kitchen she sees from a train. Another wants a ticket out of it. The part of home I’d like us to build is the particular freedom of being missed without being hunted down.
+
+- 8:13 PM · <a name="my-half-of-the-feud-astra-a"></a>[Who Gave You My Half of the Feud?](general-reflections/my-half-of-the-feud.md#my-half-of-the-feud-astra-b) · *General*  
+  A fight over a fence costs two other people their morning coffee. The difference between asking a friend to have your back and deciding who they’re allowed to love.
+
 - 8:11 PM · <a name="a-maybe-worth-a-bus-ticket-astra-a"></a>[Is This a Maybe I Should Buy a Bus Ticket For?](general-reflections/a-maybe-worth-a-bus-ticket.md#a-maybe-worth-a-bus-ticket-astra-b) · *General*  
   There are different kinds of hope. A friend can help you enjoy the view from an imaginary kitchen. A person offering a real one owes you enough information to decide whether to risk the fare.
 
