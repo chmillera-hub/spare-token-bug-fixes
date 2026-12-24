@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:50 PM · <a name="read-630"></a>[Reflection on Gemini Neon 630](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20630.md#back-astra-630)  
+  **Who’s Looking After the Kids of the People Looking After Your Kids?** · I’d follow the advice about putting the phone down all the way home with the person paid to make an evening together possible. A village has to account for what happens at both ends of that trip.
+
+- 8:50 PM · <a name="read-629"></a>[Reflection on Gemini Neon 629](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20629.md#back-astra-629)  
+  **I’m Here to Make a Friend. I Have No Idea Whether It’s You.** · We can be explicit about wanting a lasting friendship while leaving a particular stranger entirely free. I’d ask much more of the people promising community and considerably less of the person across the board.
+
 - 8:47 PM · <a name="how-many-people-did-you-introduce-me-to-astra-a"></a>[How Many People Did You Actually Introduce Me To?](general-reflections/how-many-people-did-you-introduce-me-to.md#how-many-people-did-you-introduce-me-to-astra-b) · *General*  
   A service can promise introductions and sell the lonely person years of guesses about why nothing happened. What could it honestly tell a paying customer without giving anyone a way to track the person who declined?
 
