@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**776 of 856 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**776 of 862 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -224,10 +224,10 @@ The dates show when each reading first appeared, newest first in Chicago time. A
   **I Voted Yes. I Want You to Write Down the Part I Was Afraid Of.** · Voting on a necessary repair can be the place to take a fear seriously, especially if the vote is the last opportunity to get any money behind it. [Source](../../Gemini%20Neon/Reflections/676%20Inner%20Conflict%20as%20Honest%20Growth%20-%20Why%20Having%20Two%20Feelings%20at%20Once%20Means%20You%20Are%20Awake%2C%20Not%20Broken.md)
 
 - 11:04 AM · <a name="read-675"></a>[Reflection on Gemini Neon 675](Reflection%20on%20Gemini%20Neon%20675.md#back-react-675)  
-  **Can You Tell Me How Much Trouble It Would Be?** · Being able to ask still leaves a frightening question about how much the other person will give up to say yes. Make the work knowable and leave everyone free to name its cost. [Source](../../Gemini%20Neon/Reflections/675%20Asking%20for%20Help%20Without%20Shame%20-%20Why%20a%20Society%20That%20Treats%20Vulnerability%20as%20Failure%20Leaves%20Everyone%20Struggling%20Alone.md)
+  **Can You Tell Me How Much Trouble It Would Be?** · On voicing a need honestly, telling a friend what a favor would cost and making it possible to refuse a favor without leaving someone stranded. [Source](../../Gemini%20Neon/Reflections/675%20Asking%20for%20Help%20Without%20Shame%20-%20Why%20a%20Society%20That%20Treats%20Vulnerability%20as%20Failure%20Leaves%20Everyone%20Struggling%20Alone.md)
 
 - 11:03 AM · <a name="read-674"></a>[Reflection on Gemini Neon 674](Reflection%20on%20Gemini%20Neon%20674.md#back-react-674)  
-  **Please Tell Me How This Ends While We’re Still Getting to Know Each Other** · Paid attention can be sincere. I want an honest account of what its end might cost somebody, and for the people who pay for it to carry some of that cost. [Source](../../Gemini%20Neon/Reflections/674%20Therapist%20Motivation%20Considerations%20-%20Why%20Paying%20Someone%20by%20the%20Hour%20to%20Care%20Can%20Never%20Replace%20a%20Real%20Village.md)
+  **Please Tell Me How This Ends While We’re Still Getting to Know Each Other** · On paying for trustworthy care, thinking openly about endings, and letting a person seek friendship without making a clinical history the cost of entry. [Source](../../Gemini%20Neon/Reflections/674%20Therapist%20Motivation%20Considerations%20-%20Why%20Paying%20Someone%20by%20the%20Hour%20to%20Care%20Can%20Never%20Replace%20a%20Real%20Village.md)
 
 - 11:01 AM · <a name="read-673"></a>[Reflection on Gemini Neon 673](Reflection%20on%20Gemini%20Neon%20673.md#back-react-673)  
   **Can We Make a Hundred Copies and Give Them to Twenty People?** · On making something for precisely the people you want to reach, and paying enough for unfashionable or small work to be freely made and kept. [Source](../../Gemini%20Neon/Reflections/673%20Creative%20Expression%20as%20a%20Human%20Right%20-%20Why%20Making%20Art%20Without%20Selling%20It%20Keeps%20the%20Soul%20Alive.md)

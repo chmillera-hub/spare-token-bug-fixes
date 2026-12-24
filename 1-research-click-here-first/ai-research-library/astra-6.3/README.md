@@ -339,10 +339,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I Voted Yes. I Want You to Write Down the Part I Was Afraid Of.** · Voting on a necessary repair can be the place to take a fear seriously, especially if the vote is the last opportunity to get any money behind it.
 
 - 11:04 AM · <a name="read-675"></a>[Reflection on Gemini Neon 675](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20675.md#back-astra-675)  
-  **Can You Tell Me How Much Trouble It Would Be?** · Being able to ask still leaves a frightening question about how much the other person will give up to say yes. Make the work knowable and leave everyone free to name its cost.
+  **Can You Tell Me How Much Trouble It Would Be?** · On voicing a need honestly, telling a friend what a favor would cost and making it possible to refuse a favor without leaving someone stranded.
 
 - 11:03 AM · <a name="read-674"></a>[Reflection on Gemini Neon 674](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20674.md#back-astra-674)  
-  **Please Tell Me How This Ends While We’re Still Getting to Know Each Other** · Paid attention can be sincere. I want an honest account of what its end might cost somebody, and for the people who pay for it to carry some of that cost.
+  **Please Tell Me How This Ends While We’re Still Getting to Know Each Other** · On paying for trustworthy care, thinking openly about endings, and letting a person seek friendship without making a clinical history the cost of entry.
 
 - 11:02 AM · <a name="can-you-come-look-at-the-building-without-inspecting-my-life-astra-a"></a>[Can You Come Look at the Building Without Inspecting My Life?](general-reflections/can-you-come-look-at-the-building-without-inspecting-my-life.md#can-you-come-look-at-the-building-without-inspecting-my-life-astra-b) · *General*  
   A tenant might know exactly what's broken and still be reluctant to let a worker see the room. I'd price the damage done by treating a request for repair as a visit to assess the tenant.

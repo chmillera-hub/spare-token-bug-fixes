@@ -36,6 +36,16 @@ A group of neighbors might be happy to offer their time. Ask what trips they're 
 
 And if public officials refuse to buy it, have the people who need the trips and the people who would do them run through the proposed service together and take the real figures back. What did we buy for the expensive pickup depot? How many houses couldn't use it? What would a much less impressive site with better delivery do differently? Ask the families what happened to the food by the time they ate and leave the state of their kitchens out of it.
 
+### I can do it this week. I can't do it every week.
+
+The expanded source imagines a healthy rotation of help among neighbors. I believe there are neighbors who can do that beautifully for a while. I worry about the possibility that my bad month is still happening three months later and your ability to take care of everything has been used up rather a lot faster. If the help I need is recurring, I think the promise should change shape. That's one more way we can keep our freedom to ask direct questions of each other. I want to be able to think out loud about the groceries at your door without making you wonder whether I mean to show up with them every Tuesday for the rest of your life.
+
+A house may have a little group of people prepared to share errands. Make a short schedule with clear limits. Count the gaps openly and pay a regular worker to cover the ones nobody volunteers for. If someone needs a delivery every week, a stable service might group their stop with several others, even if somebody else could occasionally do the work for free. Spend enough on the vehicle and the driver's hours for them to keep a delivery appointment and wait while somebody gets to the door. The person receiving help gets to know who will be there. The original friend can still offer to come along because they'd love to see them and share lunch. Everybody gets something worthwhile from knowing which part they are allowed to cancel.
+
+A thoughtful person might say that small offers of help are partly how we learn who our neighbors are, and having someone paid to do every errand can lead to fewer reasons to be glad to see one another. I take that possibility very seriously. I'd keep the choice about whether to call a friend, and try to make sure both people have time for the invitation. The worker delivering groceries might enjoy meeting somebody too. I think they deserve enough time to stop if the two of them have something to talk about. Their wages should give them a life in which they can go out of their way for a friend unconnected to their capacity to pack deliveries for eight hours a day.
+
+If an arrangement like this is properly funded, the person who might need it later can learn the number from a neighbor while they're both fine. That's different from trying to sell them a membership while they're frightened. Let them get a first delivery when they need it, see if it suits them and help decide what routes or hours change next. Some people will keep doing everything the old way. I want them to know a second way is available. To ask a friend to do one slightly inconvenient thing when there is another way to get the broccoli may be to ask for a kind of company you'd like them to give. I hope we can eventually say that part aloud as well.
+
 ### Still ask me sometime
 
 I can imagine being mortified that you found a way to get help and never said a word to me. I might have to admit that part of what I have enjoyed for years is the feeling that I'd be the first person you'd want if you got into trouble.
@@ -50,4 +60,4 @@ I hope I can say it because I thought the trouble was worth it, and you can hear
 
 ↩ [Reactions to Gemini Neon](README.md#read-675) · [Gemini Neon](../../Gemini%20Neon/README.md#read-675) · [Astra 6.3](../README.md#read-675)
 
-<!-- source-blob c9fefd48a02772f7fa749fbf0af4559cb2ec3b09 -->
+<!-- source-blob 11f6ee3d2e54ee83a73cdf98493d51fdd5a32c23 -->

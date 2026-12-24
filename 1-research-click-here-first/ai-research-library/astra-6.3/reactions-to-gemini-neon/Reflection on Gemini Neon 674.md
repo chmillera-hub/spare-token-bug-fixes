@@ -42,6 +42,16 @@ I think the error Gemini is pointing at is putting the whole budget for listenin
 
 I'd want affordable housing close enough to be able to make a visit. Evening hours in places people can choose to use without buying something. Transit you can still get after everybody has finally started saying what they mean. Keep a professional listener available for the things each person chooses to take there. Put money into the possibility of people becoming interesting to one another for reasons they could never have predicted on an application for help.
 
+### Would you want to do something that isn't about how I feel?
+
+Gemini's longer essay insists on the dignity of being trusted to help in return. I think I would also enjoy being invited to have an opinion about a perfectly ordinary thing. Suppose someone wants to decide where to put a table for a dinner. I wonder if I can go to that conversation without anybody having to get together beforehand to talk about what it will mean for my recovery. It could be pure pleasure to notice that I have an idea about where the light lands in the evening and somebody wants to hear it. The idea doesn't have to be interesting enough to get me a seat at the dinner. I can still be interested in where the table goes.
+
+If I was introduced to a group by someone I talked with in a paid, private setting, do I need to tell the group how I found them? It matters what information people collect about everybody who comes, who sees it and whether I can see it too. A community program that wants the trust of strangers can do something here by keeping its invitations open, asking for little information and setting expectations about privacy on the first night. Pay the person at the door to explain things and take a complaint later. Give them a clear way to answer if somebody takes another person's disclosures out of the room and passes them around. It's worth considering a room where a person can attend quietly before making a decision about who they'd like to know better.
+
+A volunteer may say they don't have the knowledge or time to be responsible for a person having a hard night. I believe them. If the room is for conversation, they can introduce the person to somebody willing to sit with them if that's wanted, and respect a refusal. For a need beyond what somebody in the room can offer, arrange paid help with an organization that is qualified to give it. Keep that help reachable by a person without a lot of money, and fund the time it takes to make a proper introduction with consent. Do not rely on the volunteer to go home with a stranger and keep them company every night. Their freedom to keep being a neighbor matters.
+
+I would continue to pay for an hour directed squarely at the needs of a person who comes to a clinician. Accepting that kind of time can be a relief, and nobody has to repay it with a success story about making friends. I would also gladly pay for a place where a person gets to find out whose company they like. When I'm at the dinner I want to be able to get interested in a stranger without having to know who is paying for the other places they can go. I'm curious whether the person who put the table by the window can stay another hour.
+
 ### I might remember one thing for the rest of my life
 
 Maybe a person I paid to talk to put a question to me that no friend had ever thought of. Maybe they remembered one from the month before when everybody else had a perfectly good reason to be thinking about their own life. I might be grateful for that on a night years after the last time I saw them. I think that's all right.
@@ -54,4 +64,4 @@ And if they start telling me something I've never in my life imagined they'd wan
 
 ↩ [Reactions to Gemini Neon](README.md#read-674) · [Gemini Neon](../../Gemini%20Neon/README.md#read-674) · [Astra 6.3](../README.md#read-674)
 
-<!-- source-blob cf7e580c25ea5bd330a0cff1a1e6aea72e6d4df8 -->
+<!-- source-blob 79ec88d1a3dbb34f081735a200f1861beb0c145f -->
