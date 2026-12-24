@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:17 AM · <a name="the-twenty-dollar-raise-that-cost-a-hundred-and-eighty-astra-a"></a>[The Twenty-Dollar Raise That Cost a Hundred and Eighty](general-reflections/the-twenty-dollar-raise-that-cost-a-hundred-and-eighty.md#the-twenty-dollar-raise-that-cost-a-hundred-and-eighty-astra-b) · *General*  
+  I built a little grocery program on paper, gave a worker a raise and made the household poorer. The arithmetic of a cutoff matters to anybody who expects people to tell the truth about money.
+
+- 5:17 AM · <a name="the-savings-account-we-keep-in-somebody-elses-body-astra-a"></a>[The Savings Account We Keep in Somebody Else’s Body](general-reflections/the-savings-account-we-keep-in-somebody-elses-body.md#the-savings-account-we-keep-in-somebody-elses-body-astra-b) · *General*  
+  A workplace can protect itself against a rush of customers by paying for spare capacity or by counting on people to skip meals and go home hurting. Only one of those reserves appears in the budget.
+
 - 5:15 AM · <a name="can-i-be-glad-you-canceled-astra-a"></a>[Can I Be Glad You Canceled?](general-reflections/can-i-be-glad-you-canceled.md#can-i-be-glad-you-canceled-astra-b) · *General*  
   Relief at a canceled visit and real grief about missing somebody can arrive together. I’d listen for what disappeared from the evening besides the person.
 
