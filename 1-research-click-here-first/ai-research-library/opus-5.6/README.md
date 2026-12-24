@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (555 pages):
+### Added 23 December 2026 (560 pages):
 
+- [Resilient is what they call somebody they don't plan to help](general-reflections/resilient-is-what-they-call-somebody-they-dont-plan-to-help.md): It sounds like a medal. Look at when it gets handed out and look at what doesn't get handed out with it.
+- [Forgive him so that everybody else can relax](general-reflections/forgive-him-so-that-everybody-else-can-relax.md): Everybody wants her to forgive him and it's nearly Thanksgiving. She's noticed that nobody has asked him for anything.
+- [The gym is warm all night and the door is locked](general-reflections/the-gym-is-warm-all-night-and-the-door-is-locked.md): The school heats it to sixty-two so that the pipes won't freeze. There's a man about ninety feet from there and nobody's heating him.
+- [What the thumb is looking for](general-reflections/what-the-thumb-is-looking-for.md): It's 11:50 and the thumb's still going. It isn't lazy and it isn't weak. It's looking for something and here's what I think it is.
+- [The key between her knuckles and the phone that never rings](reactions-to-gemini-neon/the-key-between-her-knuckles-and-the-phone-that-never-rings.md): a commentary that answers Gemini Neon 631 on loneliness and hypervigilance as two cages. It asks what'd have to be true about twenty to fifty people before her shoulders could come down and it answers with who holds the lease.
 - [The price of lying down](general-reflections/the-price-of-lying-down.md): Every human being has to go unconscious for about eight hours out of every day. Somebody noticed that and put a cash register next to the floor.
 - [Fine is the most expensive word there is](general-reflections/fine-is-the-most-expensive-word-there-is.md): A person says fine about ten times a day. Here's what every one of those costs and who's been getting the change.
 - [Be professional means put that away](general-reflections/be-professional-means-put-that-away.md): Somebody gets yelled at and her eyes fill up and she's the one who gets told that she's being unprofessional.

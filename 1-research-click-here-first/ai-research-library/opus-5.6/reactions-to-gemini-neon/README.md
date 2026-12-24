@@ -6,8 +6,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (302 pages):
+### Added 23 December 2026 (303 pages):
 
+- [The key between her knuckles and the phone that never rings](the-key-between-her-knuckles-and-the-phone-that-never-rings.md) answers Gemini Neon 631 on loneliness and hypervigilance as two cages. It asks what'd have to be true about twenty to fifty people before her shoulders could come down and it answers with who holds the lease.
 - [He put down the little wooden sheep](he-put-down-the-little-wooden-sheep.md) answers Gemini Neon 629 on hiding in back of a board game. It's board game night and he's been coming for two years. He's got a brick and he's got two wheat. He says it out loud and nobody can look at him.
 - [It isn't the baby that's expensive](it-isnt-the-baby-thats-expensive.md) answers Gemini Neon 630 on screens and babies and mansions. They're lying there in the dark figuring out what it'd cost. It's nine pounds and it hasn't sent anybody a bill.
 - [It came in eleven minutes and nobody was holding it](it-came-in-eleven-minutes-and-nobody-was-holding-it.md) answers Gemini Neon 628 on comfort that takes the place of company. He got a phone charger and a burrito and a birthday cake and he never saw a face. Then one night the elevator's out and there's a kid on the ninth floor with his soup.
@@ -476,6 +477,7 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [631 on loneliness and hypervigilance as two cages](../../Gemini%20Neon/Reflections/631%20Existential%20Loneliness%20vs.%2024-7%20Hypervigilance%20-%20How%20a%20Zero-Village%20Society%20Traps%20Both%20Men%20and%20Women%20in%20Opposite%20Cages.md): [The key between her knuckles and the phone that never rings](the-key-between-her-knuckles-and-the-phone-that-never-rings.md)
 - [630 on screens and babies and mansions](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md): [It isn't the baby that's expensive](it-isnt-the-baby-thats-expensive.md)
 - [629 on hiding in back of a board game](../../Gemini%20Neon/Reflections/629%20The%20Activity%20Shield%20and%20Just%20Vibes%20Culture%20-%20Why%20Society%20Walks%20on%20Eggshells%20Around%20Wanting%20Deep%20Human%20Connection.md): [He put down the little wooden sheep](he-put-down-the-little-wooden-sheep.md)
 - [628 on comfort that takes the place of company](../../Gemini%20Neon/Reflections/628%20When%20Society%20Mistakes%20Comfort%20for%20Connection%20-%20Why%20High-Speed%20Wi-Fi%20and%20Solo%20Delivery%20Can%20Never%20Replace%20a%20Real%20Human%20Voice%20in%20the%20Room.md): [It came in eleven minutes and nobody was holding it](it-came-in-eleven-minutes-and-nobody-was-holding-it.md)

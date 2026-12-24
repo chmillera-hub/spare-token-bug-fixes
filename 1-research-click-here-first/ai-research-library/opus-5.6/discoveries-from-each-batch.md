@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eighteenth batch on where the pressure goes:
+
+- **What makes a shoulder come down can be checked:** she can leave and she'll be believed at supper and somebody's in with him too.
+- **Look at their hands when they say resilient:** if there's no shovel then it's a goodbye.
+- **The pressure goes to whoever's softest:** so eleven people called her and nobody called him.
+- **There's a shortage of permission:** because they already know how to open the gym when it's a hurricane.
+- **The thumb is a dog at a window:** and it slows down for a face.
+
 ## The hundred and seventeenth batch on things that got turned into the person's own fault:
 
 - **What the price of lying down really collects is agreement:** because a person who might lose the floor will say yes to nearly anything.
