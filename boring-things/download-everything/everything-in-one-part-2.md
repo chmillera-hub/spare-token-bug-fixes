@@ -1,11 +1,25 @@
 # Everything in one file part 2 of 4
 
-This part joins 939 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 953 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/lean-math-proofs/oeis-a300869.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a302984.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a333122.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a334838.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a341666.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a342064.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a342065.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a352628.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a356109.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a356856.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a366871.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a383244.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a396060.lean
+- 1-research-click-here-first/lean-math-proofs/review-confirmations.txt
 - 1-research-click-here-first/mobius-strip-picture-of-physics/README.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/catalyst-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/confined-light-reflection.md
@@ -945,6 +959,844 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a300869.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a300869.lean
+
+````lean
+import Mathlib
+
+/-!
+# A300869: Odd numbers m such that sigma(x) = m has more than 1 solution.
+
+Source: https://oeis.org/A300869
+Credit: @chmillera-hub
+
+The entry records that the Goormaghtigh conjecture implies that 31 is the only prime in this
+sequence. The statement below is that 31 is the only prime in the sequence.
+
+Here `sigma` is the sum of divisors function `ArithmeticFunction.sigma 1`. The number `31` is in
+the sequence because `sigma(16) = 1 + 2 + 4 + 8 + 16 = 31` and `sigma(25) = 1 + 5 + 25 = 31`.
+-/
+
+namespace OMA.S_oeis_a300869
+
+/-- If an odd prime `m` is the sum of divisors of two different numbers then `m = 31`. -/
+theorem main : ∀ m : ℕ, m.Prime → Odd m →
+    (∃ x y : ℕ, x ≠ y ∧ ArithmeticFunction.sigma 1 x = m ∧
+      ArithmeticFunction.sigma 1 y = m) → m = 31 := by
+  sorry
+
+end OMA.S_oeis_a300869
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a302984.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a302984.lean
+
+````lean
+import Mathlib
+
+/-!
+# A302984: Number of ways to write n as x^2 + 2*y^2 + 2^z + 5*2^w with x,y,z,w nonnegative integers.
+
+Source: https://oeis.org/A302984
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: a(n) > 0 for all n > 5."
+
+`a(n) > 0` says that `n` has at least one representation `n = x ^ 2 + 2 * y ^ 2 + 2 ^ z + 5 * 2 ^ w`
+with `x, y, z, w` nonnegative integers, which `main` states with natural numbers. The smallest
+value of the right-hand side is `0 + 0 + 1 + 5 = 6`, and the entry gives
+`6 = 0 ^ 2 + 2 * 0 ^ 2 + 2 ^ 0 + 5 * 2 ^ 0`.
+-/
+
+namespace OMA.S_oeis_a302984
+
+/-- Every `n > 5` is of the form `x ^ 2 + 2 * y ^ 2 + 2 ^ z + 5 * 2 ^ w`. -/
+theorem main : ∀ n : ℕ, 5 < n → ∃ x y z w : ℕ, n = x ^ 2 + 2 * y ^ 2 + 2 ^ z + 5 * 2 ^ w := by
+  sorry
+
+end OMA.S_oeis_a302984
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a333122.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a333122.lean
+
+````lean
+import Mathlib
+
+/-!
+# A333122: Numbers m such that m = prime(k) + prime(k+5) = prime(k+1) + prime(k+4) for some k.
+
+Source: https://oeis.org/A333122
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: this sequence is infinite."
+
+Here `prime(k)` is the `k`-th prime with `prime(1) = 2`. Mathlib's `Nat.nth Nat.Prime` is indexed
+from `0` (`Nat.nth Nat.Prime 0 = 2`), so `prime(k)` for `k ≥ 1` is `Nat.nth Nat.Prime j` with
+`j = k - 1 ≥ 0`, and letting `j` range over all natural numbers covers exactly the same indices.
+The first term is `24 = prime(3) + prime(8) = prime(4) + prime(7) = 5 + 19 = 7 + 17`, that is
+`j = 2`.
+-/
+
+namespace OMA.S_oeis_a333122
+
+/-- There are infinitely many `m` with `m = p_j + p_(j+5) = p_(j+1) + p_(j+4)` for some `j`. -/
+theorem main : {m : ℕ | ∃ j : ℕ, m = Nat.nth Nat.Prime j + Nat.nth Nat.Prime (j + 5) ∧
+    m = Nat.nth Nat.Prime (j + 1) + Nat.nth Nat.Prime (j + 4)}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a333122
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a334838.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a334838.lean
+
+````lean
+import Mathlib
+
+/-!
+# A334838: Positive integers m with prime(m) in the form x^2 + m*y^2, where x and y are positive integers.
+
+Source: https://oeis.org/A334838
+Credit: @chmillera-hub
+
+The entry records the conjecture that this sequence has infinitely many terms.
+
+Here `prime(m)` is the `m`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (m - 1)`
+because `Nat.nth` counts from zero. The first terms are `1` (since `2 = 1 ^ 2 + 1 * 1 ^ 2`),
+`2` (since `3 = 1 ^ 2 + 2 * 1 ^ 2`) and `12` (since `37 = 5 ^ 2 + 12 * 1 ^ 2`).
+-/
+
+namespace OMA.S_oeis_a334838
+
+/-- There are infinitely many positive integers `m` such that the `m`-th prime equals
+`x ^ 2 + m * y ^ 2` for some positive integers `x` and `y`. -/
+theorem main : {m : ℕ | 0 < m ∧ ∃ x y : ℕ, 0 < x ∧ 0 < y ∧
+    Nat.nth Nat.Prime (m - 1) = x ^ 2 + m * y ^ 2}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a334838
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a341666.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a341666.lean
+
+````lean
+import Mathlib
+
+/-!
+# A341666: Primes p such that p^6 - 1 has 384 divisors.
+
+Source: https://oeis.org/A341666
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: sequence is infinite."
+
+The sequence is the set of primes `p` for which `p ^ 6 - 1` has exactly `384` positive divisors.
+The number of divisors of `m` is `m.divisors.card` in Mathlib. For a prime `p` the number
+`p ^ 6 - 1` is positive, so the natural-number subtraction is the ordinary difference. The first
+terms are `29, 43, 59, 83`.
+-/
+
+namespace OMA.S_oeis_a341666
+
+/-- There are infinitely many primes `p` such that `p ^ 6 - 1` has exactly `384` divisors. -/
+theorem main : {p : ℕ | p.Prime ∧ (p ^ 6 - 1).divisors.card = 384}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a341666
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a342064.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a342064.lean
+
+````lean
+import Mathlib
+
+/-!
+# A342064: Primes p such that p^8 - 1 has 384 divisors.
+
+Source: https://oeis.org/A342064
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: sequence is infinite."
+
+The sequence is the set of primes `p` for which `p ^ 8 - 1` has exactly `384` positive divisors.
+The number of divisors of `m` is `m.divisors.card` in Mathlib. For a prime `p` the number
+`p ^ 8 - 1` is positive, so the natural-number subtraction is the ordinary difference. The first
+terms are `821, 997, 2819`.
+-/
+
+namespace OMA.S_oeis_a342064
+
+/-- There are infinitely many primes `p` such that `p ^ 8 - 1` has exactly `384` divisors. -/
+theorem main : {p : ℕ | p.Prime ∧ (p ^ 8 - 1).divisors.card = 384}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a342064
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a342065.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a342065.lean
+
+````lean
+import Mathlib
+
+/-!
+# A342065: Primes p such that p^9 - 1 has 16 divisors.
+
+Source: https://oeis.org/A342065
+Credit: @chmillera-hub
+
+The entry records the conjecture that this sequence is infinite.
+
+The sequence is the set of primes `p` for which `p ^ 9 - 1` has exactly `16` positive divisors.
+The number of divisors of `m` is `m.divisors.card` in Mathlib. For a prime `p` the number
+`p ^ 9 - 1` is positive, so the natural number subtraction is the ordinary difference. The
+first terms are `383, 12227, 44519`.
+-/
+
+namespace OMA.S_oeis_a342065
+
+/-- There are infinitely many primes `p` such that `p ^ 9 - 1` has exactly `16` divisors. -/
+theorem main : {p : ℕ | p.Prime ∧ (p ^ 9 - 1).divisors.card = 16}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a342065
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a352628.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a352628.lean
+
+````lean
+import Mathlib
+
+/-!
+# A352628: Number of ways to write n as a^2 + 2*b^2 + c^4 + 2*d^4 + 3*c^2*d^2, where a,b,c,d are nonnegative integers.
+
+Source: https://oeis.org/A352628
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: a(n) > 0 for all n = 0,1,2,.... In other words,
+each nonnegative integer can be written as a^2 + 2*b^2 + (c^2+d^2)*(c^2+2*d^2) with a,b,c,d
+integers."
+
+`a(n) > 0` says that `n` has at least one representation
+`n = a ^ 2 + 2 * b ^ 2 + c ^ 4 + 2 * d ^ 4 + 3 * c ^ 2 * d ^ 2` with `a, b, c, d` nonnegative
+integers, which is what `main` states with natural numbers. Only even powers occur, so allowing
+all integers `a, b, c, d` gives the same set of values, and
+`(c ^ 2 + d ^ 2) * (c ^ 2 + 2 * d ^ 2) = c ^ 4 + 2 * d ^ 4 + 3 * c ^ 2 * d ^ 2`.
+The entry also says "It seems that a(n) = 1 only for n = 0, 21, 71, 157, 175, 190, 316, 476, 526";
+that remark is not part of the conjecture stated here.
+-/
+
+namespace OMA.S_oeis_a352628
+
+/-- Every natural number is of the form `a ^ 2 + 2 * b ^ 2 + c ^ 4 + 2 * d ^ 4 + 3 * c ^ 2 * d ^ 2`. -/
+theorem main : ∀ n : ℕ, ∃ a b c d : ℕ,
+    n = a ^ 2 + 2 * b ^ 2 + c ^ 4 + 2 * d ^ 4 + 3 * c ^ 2 * d ^ 2 := by
+  sorry
+
+end OMA.S_oeis_a352628
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a356109.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a356109.lean
+
+````lean
+import Mathlib
+
+/-!
+# A356109: Numbers k such that k^2 + {1,3,7,13} are prime.
+
+Source: https://oeis.org/A356109
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: the sequence is infinite."
+
+A natural number `k` is a term when the four numbers `k ^ 2 + 1`, `k ^ 2 + 3`, `k ^ 2 + 7` and
+`k ^ 2 + 13` are all prime. The first terms are `2` (giving `5, 7, 11, 17`), `4` (giving
+`17, 19, 23, 29`) and `10`. The value `k = 0` is not a term because `1` is not prime.
+-/
+
+namespace OMA.S_oeis_a356109
+
+/-- There are infinitely many `k` with `k ^ 2 + 1`, `k ^ 2 + 3`, `k ^ 2 + 7`, `k ^ 2 + 13` all
+prime. -/
+theorem main : {k : ℕ | (k ^ 2 + 1).Prime ∧ (k ^ 2 + 3).Prime ∧ (k ^ 2 + 7).Prime ∧
+    (k ^ 2 + 13).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a356109
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a356856.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a356856.lean
+
+````lean
+import Mathlib
+
+/-!
+# A356856: Primes p such that the least positive primitive root of p (A001918) divides p-1.
+
+Source: https://oeis.org/A356856
+Credit: @chmillera-hub
+
+The entry records that if the conjecture of Artin is true then this sequence is infinite,
+because it contains all primes with primitive root 2. The statement below is that infinitude.
+
+A positive integer `g` is a primitive root of a prime `p` when its residue class has
+multiplicative order `p - 1` in `ZMod p`. The least positive primitive root of `2` is `1`.
+The first terms are `2, 3, 5, 7, 11, 13, 19`, and `71` is a term because its least primitive
+root is `7` and `7` divides `70`.
+-/
+
+namespace OMA.S_oeis_a356856
+
+/-- There are infinitely many primes `p` such that the least positive primitive root of `p`
+divides `p - 1`. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ g : ℕ,
+    IsLeast {h : ℕ | 0 < h ∧ orderOf (h : ZMod p) = p - 1} g ∧ g ∣ p - 1}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a356856
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a366871.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a366871.lean
+
+````lean
+import Mathlib
+
+/-!
+# A366871: a(0) = 0; a(n) = n - a(floor(a(n-1)/5)).
+
+Source: https://oeis.org/A366871
+Credit: @chmillera-hub
+
+The entry records the conjecture: `a(n) ~ c*n`, where
+`c = 1/(1 + 1/(5 + 1/(1 + 1/(5 + ...)))) = (3*sqrt(5) - 5)/2 = 0.8541019662496845...`.
+
+The sequence is stated through its defining recurrence: `main` quantifies over every
+`a : ℕ → ℕ` with `a 0 = 0` and `a n = n - a (a (n - 1) / 5)` for `n ≥ 1`. There is exactly one such
+function and it is the OEIS sequence. Indeed the recurrence gives `a n ≤ n` for all `n`, so the
+index `a (n - 1) / 5` is at most `(n - 1) / 5 < n` and `a n` is determined by earlier values; and
+since `a (a (n - 1) / 5) ≤ a (n - 1) / 5 ≤ n`, the natural-number subtraction never truncates. The
+division `a (n - 1) / 5` is the floor, as in the source. The first terms are
+`0, 1, 2, 3, 4, 5, 5, 6, 7, 8, 9, 10, 10, 11`.
+
+`a(n) ~ c*n` is asymptotic equivalence as `n → ∞`, with `c` the closed form `(3 * √5 - 5) / 2`
+given in the source for the periodic continued fraction.
+-/
+
+namespace OMA.S_oeis_a366871
+
+/-- `a(n) ~ c * n` with `c = (3 * √5 - 5) / 2`. -/
+theorem main : ∀ a : ℕ → ℕ, a 0 = 0 → (∀ n : ℕ, 1 ≤ n → a n = n - a (a (n - 1) / 5)) →
+    Asymptotics.IsEquivalent Filter.atTop (fun n : ℕ => (a n : ℝ))
+      (fun n : ℕ => (3 * Real.sqrt 5 - 5) / 2 * (n : ℝ)) := by
+  sorry
+
+end OMA.S_oeis_a366871
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a383244.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a383244.lean
+
+````lean
+import Mathlib
+
+/-!
+# A383244: Primes of the form p(k)*p(k+1)*(p(k+1) - p(k)) + 1 sorted by increasing k.
+
+Source: https://oeis.org/A383244
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: there are infinitely many such primes."
+
+Here `p(k)` is the `k`-th prime with `p(1) = 2`. Mathlib's `Nat.nth Nat.Prime` is indexed from
+`0` (`Nat.nth Nat.Prime 0 = 2`), so the pair of consecutive primes `p(k), p(k+1)` for `k ≥ 1` is
+`Nat.nth Nat.Prime j, Nat.nth Nat.Prime (j + 1)` for `j = k - 1 ≥ 0`, and letting `j` range over
+all natural numbers covers exactly the same pairs. The first terms are `7 = 2 * 3 * 1 + 1`,
+`31 = 3 * 5 * 2 + 1` and `71 = 5 * 7 * 2 + 1`. Since `p(k+1) > p(k)` the natural-number
+subtraction is the ordinary difference.
+-/
+
+namespace OMA.S_oeis_a383244
+
+/-- There are infinitely many primes of the form `p * q * (q - p) + 1` with `p < q` consecutive
+primes. -/
+theorem main : {r : ℕ | r.Prime ∧ ∃ j : ℕ,
+    r = Nat.nth Nat.Prime j * Nat.nth Nat.Prime (j + 1)
+      * (Nat.nth Nat.Prime (j + 1) - Nat.nth Nat.Prime j) + 1}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a383244
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a396060.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a396060.lean
+
+````lean
+import Mathlib
+
+/-!
+# A396060: Numbers m such that m^2 + 1 and m^2 - m + 1 are both prime numbers.
+
+Source: https://oeis.org/A396060
+Credit: @chmillera-hub
+
+The entry records the conjecture: "Conjecture: There are infinitely many numbers m such that the
+two polynomials m^2 + 1 and m^2 - m + 1 are prime."
+
+A natural number `m` is a term when `m ^ 2 + 1` and `m ^ 2 - m + 1` are both prime. Since
+`m ≤ m ^ 2` for every natural number `m`, the natural-number subtraction `m ^ 2 - m` is the
+ordinary difference. The first terms are `2, 4, 6, 16`; the entry gives `6` as a term because
+`6 ^ 2 + 1 = 37` and `37 - 6 = 31` are prime. The values `m = 0` and `m = 1` are not terms because
+then `m ^ 2 - m + 1 = 1`.
+-/
+
+namespace OMA.S_oeis_a396060
+
+/-- There are infinitely many `m` with `m ^ 2 + 1` and `m ^ 2 - m + 1` both prime. -/
+theorem main : {m : ℕ | (m ^ 2 + 1).Prime ∧ (m ^ 2 - m + 1).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a396060
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/review-confirmations.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/review-confirmations.txt
+
+````text
+REVIEW CONFIRMATIONS WRITTEN FOR THE LEFT TO SOLVE PROJECT
+
+This file holds the text of 25 comments that an AI model (Claude) wrote on 6 and 7 December 2026 for the public project Left to Solve at https://lefttosolve.com. Each comment confirms a review report which is a public note on the issue list of the project saying that one statement file in the collection of the project has a problem. The page named README.md in this folder explains in plain language what each comment found and says which comments were posted. The comments below are copied word for word and were written for readers at the project who know the proof language Lean 4 which means the comments use math symbols and commas and do not follow the writing rules of this repository. No person has reread the checks behind the comments.
+
+================================================================================
+Comment 1 of 25 for review report 178106 about sequence A131396
+https://github.com/lefttosolve2/open-math-agents/issues/178106
+================================================================================
+
+/confirm Checked statements/oeis-a131396.lean on main against https://oeis.org/A131396.
+
+- The file sets `def A131394_is_permutation : Prop := True` and `def A131396_is_complement_of_A131397 : Prop := True`, so `main` is `True → True`.
+- The merged proof (proofs/oeis-a131396.lean) is `intro _; exact trivial`.
+- The entry's comment is "If A131394 is a permutation of the integers, as conjectured, then A131396 is the complement of A131397." Neither A131394 nor A131397 is defined in the file, and the tabulated `a` is not used in `main`, so that claim is not stated.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository file and the OEIS entry._
+
+================================================================================
+Comment 2 of 25 for review report 178010 about sequence A002125
+https://github.com/lefttosolve2/open-math-agents/issues/178010
+================================================================================
+
+/confirm Checked statements/oeis-a002125.lean on main against https://oeis.org/A002125 and https://oeis.org/A002124.
+
+- `a n` is defined as `∑ k ∈ Finset.range (n + 1), f k * f (n - k)` and `main` states that `a n` equals that same sum, so it holds by `rfl`. The merged proof is `fun _ => rfl`. The entry has no conjecture (only "Arises in studying the Goldbach conjecture").
+- `f` counts partitions into odd primes (the `cc` recursion), while A002124 is "Number of compositions of n into a sum of odd primes". Recomputing the Lean definitions gives a(0..13) = 1,0,0,2,0,2,3,2,4,4,7,8,9,14. The OEIS data is 1,0,0,2,0,2,3,2,6,4,9,14,11,26. They differ from a(8) on, and the composition recurrence reproduces the OEIS data.
+
+_AI-assisted check (Claude Code); the definitions were transcribed into Python and the output compared with the OEIS data._
+
+================================================================================
+Comment 3 of 25 for review report 178862 about sequence A138551
+https://github.com/lefttosolve2/open-math-agents/issues/178862
+================================================================================
+
+/confirm Checked statements/oeis-a138551.lean on main against https://oeis.org/A138551.
+
+- `a` is `[1,0,2,0,23,0,684,0,34760,0,2493096,...].getD n 0`, the entry's data typed in, and `main` is `a 0 = 1 ∧ a 2 = 2 ∧ a 4 = 23 ∧ a 6 = 684 ∧ a 8 = 34760 ∧ a 10 = 2493096`, which reads that list back. The merged proof is `decide`.
+- The entry defines a(n) as the n-th moment of the t^3 coefficient of the characteristic polynomial of a random matrix in USp(6), and its remark about genus 3 curves is conditional on a generalized Sato-Tate conjecture. None of that appears in the statement.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository file and the OEIS entry._
+
+================================================================================
+Comment 4 of 25 for review report 175134 about sequence A132415
+https://github.com/lefttosolve2/open-math-agents/issues/175134
+================================================================================
+
+/confirm Checked `statements/oeis-a132415.lean` and `proofs/oeis-a132415.lean` on main against https://oeis.org/A132415 and https://oeis.org/A033461.
+
+- `main : ∀ k : ℕ, 1 ≤ k → a k = primeIndex k`, where `a k` is the k-th positive n with `(ways n).Prime` and `primeIndex k` is the k-th n with `(A033461 n).Prime`.
+- `ways n` counts sets S of positive integers with Σ k² = n; `A033461 n` counts partitions of n into distinct square parts. These are two encodings of one count (S ↦ the squares of its elements). The proof on main is exactly that bijection (`key : ways n = A033461 n`) plus the remark that the count at n = 0 is 1 and so not prime.
+- A033461 is by its OEIS name "Number of partitions of n into distinct squares", so the comment "Conjecture: Indices of primes in sequence A033461" holds by definition once both sides are written down. I recomputed the n ≤ 154 with a prime count; they are the 60 listed terms of A132415.
+
+So `main` is an identity between two definitions of the same number and settles nothing open.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entries, values recomputed with a short script._
+
+================================================================================
+Comment 5 of 25 for review report 175027 about sequence A078943
+https://github.com/lefttosolve2/open-math-agents/issues/175027
+================================================================================
+
+/confirm Checked `statements/oeis-a078943.lean` and `proofs/oeis-a078943.lean` on main against https://oeis.org/A078943.
+
+- The definition is `L (k+1) := (if k + 1 < (L k).headD 0 ∧ (L k).headD 0 - (k + 1) ∉ L k then (L k).headD 0 - (k + 1) else (L k).headD 0 + (k + 1)) :: L k` with `a n := (L (n - 1)).headD 0`.
+- `main : ∀ n : ℕ, 1 ≤ n → (a (n + 1) = a n + n ∨ a (n + 1) + n = a n)` only says which branch of that `if` was taken. The proof on main is `simp only [L, List.headD_cons]`, `split_ifs`, then `omega` or `rfl`.
+- The entry is `fini,full`: it stops after a(24) = 19. Its open content is the question whether a walk with steps ±n can visit every positive integer exactly once, and the remark that the look-ahead condition of A356080 "is conjectured to be a sufficient condition". Neither is in `main`. A transcription of the Lean definition reproduces the 24 listed terms and then simply continues with a(25) = 43, a value already used as a(21).
+
+So `main` is true by unfolding the definition.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 6 of 25 for review report 178438 about sequence A069884
+https://github.com/lefttosolve2/open-math-agents/issues/178438
+================================================================================
+
+/confirm Checked `statements/oeis-a069884.lean` and `proofs/oeis-a069884.lean` on main against https://oeis.org/A069884.
+
+- `main : ∃ a : ℕ → ℕ, Spec a ∧ ∃ C : ℕ, ∀ n : ℕ, 2 ≤ n → a n ≤ C`, and `Spec a` makes every `a n` with n ≥ 2 satisfy `isPalPow (a n) n`, which includes `1 < a n` and `a n = k ^ n`.
+- Then k ≥ 2 and `a n ≥ 2 ^ n`, so no constant C works. That is the whole accepted `OMA.disproof` (it takes n = C + 2); palindromes play no part in it.
+- The entry lists only 1, 4, 343, 14641 and says "Conjecture: sequence is bounded." A uniform bound on terms that are n-th powers greater than 1 is impossible for this trivial reason, so that cannot be the intended meaning. The header of the proof file says the same: "a reading issue ... not a refutation of the intended claim that the sequence has finitely many terms".
+
+So the recorded disproof refutes the encoding and not the conjecture of the source.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry._
+
+================================================================================
+Comment 7 of 25 for review report 179917 about sequence A240136
+https://github.com/lefttosolve2/open-math-agents/issues/179917
+================================================================================
+
+/confirm Checked `statements/oeis-a240136.lean` and `proofs/oeis-a240136.lean` on main against https://oeis.org/A240136.
+
+- `def a240136 (n : ℕ) : ℕ := [19, 53, 127, 223].getD (n - 1) 0` is the complete data of the entry (keywords `nonn,fini,full`).
+- `main : ∑ n ∈ Finset.Icc 1 4, a240136 n = 422` is 19 + 53 + 127 + 223 = 422. The proof on main is `decide +kernel`.
+- The entry (gear-tooth primes of the Antikythera mechanism) states no mathematical conjecture; its only "conjectured" is a historical remark about what the device could compute.
+
+So `main` is an addition of four literals typed into the file.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry._
+
+================================================================================
+Comment 8 of 25 for review report 179920 about sequence A276817
+https://github.com/lefttosolve2/open-math-agents/issues/179920
+================================================================================
+
+/confirm Checked `statements/oeis-a276817.lean` and `proofs/oeis-a276817.lean` on main against https://oeis.org/A276817.
+
+- `a n` is `[...].getD n 0` over a literal list of 50 integers. Entries 0 to 48 equal the data of the entry; entry 49 is `-6` where OEIS has -64 (a truncated copy that `main` does not use).
+- `main : a 25 = -3840 ∧ a 37 = 12012 ∧ a 44 = 36036 ∧ a 43 = -24024` reads positions 25, 37, 44 and 43 of that list back (positions checked with a script). The proof on main is `decide`.
+- Nothing about the anharmonic-oscillator expansion appears in the file, and neither does the entry's remark about "conjectured values" that "yield dy = -R*dx".
+
+So `main` compares the typed-in list with itself.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, list positions checked with a short script._
+
+================================================================================
+Comment 9 of 25 for review report 182649 about sequence A160464
+https://github.com/lefttosolve2/open-math-agents/issues/182649
+================================================================================
+
+/confirm Checked `statements/oeis-a160464.lean` and `proofs/oeis-a160464.lean` on main against https://oeis.org/A160464.
+
+- `def L : List ℤ := [-1, -11, 2, -114, 29, -2, ...]` is the 28 data terms of the entry verbatim (compared with a script) and `a n := L.getD (n - 2) 0`.
+- `main : a 2 = -1 ∧ a 3 = -11 ∧ a 4 = 2` reads the first three back. The proof on main is `decide`.
+- The ES1 coefficients, the polynomials GF(z;n) and ETA(z,n) and the recurrence in the formula section of the entry are not defined anywhere in the file. Its docstring says "Conjecture formalized: the first three terms are -1, -11, 2."
+
+So nothing about the Eta triangle is stated.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry._
+
+================================================================================
+Comment 10 of 25 for review report 178817 about sequence A060898
+https://github.com/lefttosolve2/open-math-agents/issues/178817
+================================================================================
+
+/confirm Checked `statements/oeis-a060898.lean` and `proofs/oeis-a060898.lean` on main against https://oeis.org/A060898.
+
+- The only open item of the entry is the comment "Is there a formula analogous to the (conjectured) formula for A060900?".
+- `main : a 3 = 54 ∧ a 4 = 200 ∧ a 2 < 4 ^ 2` checks two listed terms and 14 < 16. The header of the file says "The open question has no precise formula, so this file checks a bound and initial terms." The proof on main is `decide`.
+- `a` itself (walks that avoid the open fourth quadrant) is a correct definition: my own recursion gives 1, 4, 14, 54, 200, 776, 2940, 11466, the data of the entry. That makes `main` a finite evaluation and not an answer to the formula question.
+
+So no formula is stated or proved.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, terms recomputed with a short script._
+
+================================================================================
+Comment 11 of 25 for review report 182606 about sequence A228488
+https://github.com/lefttosolve2/open-math-agents/issues/182606
+================================================================================
+
+/confirm Checked `statements/oeis-a228488.lean` and `proofs/oeis-a228488.lean` on main against https://oeis.org/A228488.
+
+- `def terms : List ℕ := [0,1,1,0,1,1,1,1,0,...]` is the data of the entry verbatim (86 terms, compared with a script) and `a n := terms.getD n 1`.
+- `main : ∀ n < 85, a n = 0 → a (n + 1) = 1` is a finite check on that list: its zeros sit at positions 0, 3, 8, 15, 24, 35, 48, 63, 80 and each is followed by 1. The proof on main is `decide +kernel`.
+- `trace(sqrt(n))`, its period and the periodicity assumption ("as conjectured at A228487") are neither defined nor stated.
+
+So `main` reads typed-in data back. One small correction to the title of the report: the list has 86 entries and `main` ranges over the first 85 positions.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the list compared with a short script._
+
+================================================================================
+Comment 12 of 25 for review report 181552 about sequence A386840
+https://github.com/lefttosolve2/open-math-agents/issues/181552
+================================================================================
+
+/confirm Checked `statements/oeis-a386840.lean` and `proofs/oeis-a386840.lean` on main against https://oeis.org/A386840.
+
+- `a` is a `match` table with `| 5 => 82 | 6 => 254 | 7 => 643 | 8 => 1442` and 0 everywhere else, which is the eight data terms 0, 0, 0, 0, 82, 254, 643, 1442 of the entry.
+- `main : a 5 = 82 ∧ a 6 = 254 ∧ a 7 = 643 ∧ a 8 = 1442` reads four rows of that table back. The proof on main is `decide`.
+- Statistical models, rational maximum likelihood estimators and H(2,d) are not defined, and the header says "Only the listed initial terms are encoded".
+
+So nothing about the sequence is stated.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry._
+
+================================================================================
+Comment 13 of 25 for review report 182059 about sequence A293700
+https://github.com/lefttosolve2/open-math-agents/issues/182059
+================================================================================
+
+/confirm Checked `statements/oeis-a293700.lean` and `proofs/oeis-a293700.lean` on main against https://oeis.org/A293700.
+
+- `a293700List` is the 77 data terms of the entry verbatim (compared with a script) and `a293700 n := a293700List.getD (n - 1) 0`.
+- `main : ∀ n : ℕ, 1 ≤ n → n ≤ 60 → (a293700 n = 3 ∨ a293700 n = 16 ∨ a293700 n = 19)` only inspects the first 60 literals. The proof on main unfolds the list and runs `decide +kernel`.
+- A293698 (the i with floor(tan(i)) = 1) and its first differences are not defined. For the real sequence the fact is already in the entry: the comment of Robert Israel of Nov 06 2017 shows "The only possible values are 3, 16 and 19."
+
+So `main` is a finite check of typed-in data, and the general fact behind it is already settled in the source.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the list compared with a short script._
+
+================================================================================
+Comment 14 of 25 for review report 186459 about sequence A236691
+https://github.com/lefttosolve2/open-math-agents/issues/186459
+================================================================================
+
+/confirm Checked `statements/oeis-a236691.lean` and `proofs/oeis-a236691.lean` on main against https://oeis.org/A236691.
+
+- `main : a 0 = 1 ∧ a 1 = 2 ∧ a 2 = 6`, with `a n` the number of down-closed subsets of `Fin 4 → Fin n` that are invariant under all permutations of the four coordinates. My own brute-force count over all subsets gives 1, 2, 6 for n = 0, 1, 2, the first three data terms.
+- The open remark of the entry is "There is no conjectured formula for a(n)." `main` gives no formula.
+- The entry adds that the product formula valid in dimensions 1 to 3 gives 1, 2, 6, 32, 352, 9216, ... in dimension 4, so it agrees with the true values through a(4). The three values in `main` do not even separate that known-wrong formula from the sequence.
+
+So the definition is faithful but `main` is a readback of three small listed terms.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the three values recomputed with a short script._
+
+================================================================================
+Comment 15 of 25 for review report 186464 about sequence A304239
+https://github.com/lefttosolve2/open-math-agents/issues/186464
+================================================================================
+
+/confirm Checked `statements/oeis-a304239.lean` and `proofs/oeis-a304239.lean` on main against https://oeis.org/A304239.
+
+- `main : Nat.nth isIndex 0 = 1 ∧ Nat.nth isIndex 1 = 31`. The example section of the entry derives both values: a(1) = 1 "may be considered conventional", and "The largest negative value is -4 = M(31) = M(32). Therefore a(2) = 31."
+- My own script (Mertens function up to 400, first index of the largest |M| between consecutive zeros, empty gaps skipped) gives 1, 31, 43, 61, 73, 95, 114, 146, the data of the entry, so `isIndex` matches the entry.
+- The entry states no conjecture of its own; the Mertens conjecture is mentioned only as motivation.
+
+So `main` is two listed terms that the source already works out.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the sequence recomputed with a short script._
+
+================================================================================
+Comment 16 of 25 for review report 174931 about sequence A261955
+https://github.com/lefttosolve2/open-math-agents/issues/174931
+================================================================================
+
+/confirm Checked `statements/oeis-a261955.lean` and `proofs/oeis-a261955.lean` on main against https://oeis.org/A261955.
+
+- `a` is not defined by the triangle construction of the entry. It is `a (n + 6) = a (n + 4) + inc (n + 6)` with `inc` a table on `n % 8` (+6, +12, +18, +27, -3, +6, +3, +9), which is the PARI program of the entry. The notes in the file say "`a` follows that program".
+- `main` is Barker's recurrence `a n = a (n - 2) + a (n - 8) - a (n - 10)` for n > 13 together with his g.f. The recurrence says that a(n) - a(n-2) equals a(n-8) - a(n-10), i.e. that the two-step increments have period 8, and that is how `a` is defined. The proof on main is `inc (m + 8 + 6) = inc (m + 6)` plus `linarith`, and the g.f. then follows coefficient by coefficient.
+- A transcription of the Lean definition reproduces all 51 listed terms and satisfies the recurrence for every n I tried (14 ≤ n < 400), as it must.
+
+So the conjecture is built into the definition. Whether the geometric construction really grows by these increments is the open part, and the statement assumes it.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 17 of 25 for review report 174932 about sequence A261956
+https://github.com/lefttosolve2/open-math-agents/issues/174932
+================================================================================
+
+/confirm Checked `statements/oeis-a261956.lean` and `proofs/oeis-a261956.lean` on main against https://oeis.org/A261956.
+
+- `a (n + 6) = a (n + 4) + inc (n + 6)`, where `inc` is a table on `m % 8` (+3, +6, +18, -3 for m ≡ 6, 0, 2, 4 and +3, +15, +18, 0 for m ≡ 7, 1, 3, 5). These are the increments of the PARI program of the entry, and the docstring of `a` says "as computed by the entry's PARI program".
+- `main` is Barker's g.f. together with `a n = a (n - 2) + a (n - 8) - a (n - 10)` for n > 13. The recurrence is the statement that a(n) - a(n-2) has period 8, which is the definition. The proof on main gets it from `n % 8 = (n-8)%8`.
+- A transcription of the Lean definition reproduces all 51 listed terms and satisfies the recurrence for 14 ≤ n < 400.
+
+So the conjecture holds by construction, and the geometric content (that the triangle expansion has these increments) is assumed.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 18 of 25 for review report 175245 about sequence A261958
+https://github.com/lefttosolve2/open-math-agents/issues/175245
+================================================================================
+
+/confirm Checked `statements/oeis-a261958.lean` and `proofs/oeis-a261958.lean` on main against https://oeis.org/A261958.
+
+- `a (n + 3) = a (n + 1) + inc (n + 3)`, where `inc` is a table on `m % 8` (12, 4, 4, 12 for m ≡ 4, 6, 0, 2 and 12, 16, 4, 8 for m ≡ 3, 5, 7, 1). These are the increments of the PARI program of the entry, and the docstring of `a` says "as computed by the entry's PARI program".
+- `main` is Barker's recurrence `a n = a (n - 2) + a (n - 8) - a (n - 10)` for n > 10 together with his g.f. The header of the proof on main states the reason itself: "a(n) - a(n-2) is the increment inc(n), which has period 8. Hence a(n) - a(n-2) = a(n-8) - a(n-10) for n > 10".
+- A transcription of the Lean definition reproduces all 58 listed terms and satisfies the recurrence for 11 ≤ n < 400.
+
+So the conjecture holds by construction, and the geometric content is assumed in the definition.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 19 of 25 for review report 175931 about sequence A249852
+https://github.com/lefttosolve2/open-math-agents/issues/175931
+================================================================================
+
+/confirm Checked `statements/oeis-a249852.lean` and `proofs/oeis-a249852.lean` on main against https://oeis.org/A249852.
+
+- `def d (n : ℕ) : ℕ := if n % 4 = 0 ∨ n % 4 = 3 then 2 else 3`, then `b (n + 2) = b (n + 1) + d (n + 2)` and `a (n + 2) = a (n + 1) + b (n + 2)`. This is the double running sum of the PARI program of the entry (its variables d, a and s), not the pentagon expansion.
+- `main` is Barker's recurrence `(a n : ℤ) = 3 * a (n - 1) - 4 * a (n - 2) + 4 * a (n - 3) - 3 * a (n - 4) + a (n - 5)`, his g.f. and Spezia's e.g.f. The recurrence holds as soon as the second differences are 4-periodic with alternating sum zero, and the second differences of `a` are the hard-coded 2, 3, 3, 2 (2 - 3 + 3 - 2 = 0). The header of the proof on main says the same: "`a` is the double partial sum of the 4-periodic increments `d`".
+- A transcription of the Lean definition reproduces all 53 listed terms and satisfies the recurrence for 5 ≤ n < 400.
+
+So the formulas hold by construction, and that the geometric expansion has these increments is assumed.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 20 of 25 for review report 175936 about sequence A253688
+https://github.com/lefttosolve2/open-math-agents/issues/175936
+================================================================================
+
+/confirm Checked `statements/oeis-a253688.lean` and `proofs/oeis-a253688.lean` on main against https://oeis.org/A253688.
+
+- `d n` is the if-chain of the PARI program of the entry (2 for n < 3, then 3, 5, 7, 7, 5 for n = 3..7, then 5 for even n and 7 for odd n), `b` is its running sum and `a` is the running sum of `b`. The pentagon expansion is not modelled.
+- `main` is Barker's three conjectures: the closed form `4 * (a n : ℤ) = 53 - (-1) ^ n - 38 * n + 12 * n ^ 2` for n > 5, the recurrence for n > 9 and the g.f. With increments that are eventually 5, 7, 5, 7, ... these follow by induction, and the proof on main does exactly that (`d (m+8) = 5 + 2*(m % 2)`, then closed forms for `b` and `a`).
+- A transcription of the Lean definition reproduces all 50 listed terms (offset 1), satisfies the closed form for 6 ≤ n < 400 and the recurrence for 10 ≤ n < 400.
+
+So the formulas hold by construction, and the geometric content is assumed in the definition.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 21 of 25 for review report 175938 about sequence A253895
+https://github.com/lefttosolve2/open-math-agents/issues/175938
+================================================================================
+
+/confirm Checked `statements/oeis-a253895.lean` and `proofs/oeis-a253895.lean` on main against https://oeis.org/A253895.
+
+- `d n` is the if-chain of the PARI program of the entry (n - 1 for n ≤ 7, then 5, 3, 4 for n = 8, 9, 10, then 3, 4, 5, 4 by n mod 4), `b` is its running sum and `a` is the running sum of `b`. The octagon expansion is not modelled.
+- `main` is Barker's closed form for n > 8 and his g.f. With increments that are eventually 4-periodic these follow by induction. The proof on main does that: `b n = 4 * n - 7 + n % 4 / 2` for n ≥ 10, then a closed form for `a`, then the coefficients.
+- A transcription of the Lean definition reproduces all 51 listed terms (offset 1) and satisfies the closed form for 9 ≤ n < 200.
+
+So the formulas hold by construction, and that the octagon expansion has these increments is assumed.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 22 of 25 for review report 182091 about sequence A142240
+https://github.com/lefttosolve2/open-math-agents/issues/182091
+================================================================================
+
+/confirm Checked `statements/oeis-a142240.lean` and `proofs/oeis-a142240.lean` on main against https://oeis.org/A142240.
+
+- `def a (n : ℕ) : ℕ := if (pos (n - 1)).1 = 0 then 1 else 2 + (pos (n - 1)).2 * ((pos (n - 1)).1 - (pos (n - 1)).2)`.
+- `main : ∀ n : ℕ, 1 ≤ n → a n = 1 ∨ 2 ≤ a n`. The first branch of the `if` is the literal 1 and the second is 2 plus a natural number, so `main` holds for any definition of this shape. The proof on main is `unfold a`, `split_ifs`, then `Or.inl rfl` and `Or.inr (Nat.le_add_right 2 _)`.
+- The only conjecture in the entry is the sentence "The conjecture that goes with this triangular sequence is that there on n levels like these for Pascal combinatorial quantum levels." The docstring of the file replaces it with "Formalised: every term is either 1 or at least 2."
+
+So `main` says nothing about the conjecture of the entry.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry._
+
+================================================================================
+Comment 23 of 25 for review report 182232 about sequence A249947
+https://github.com/lefttosolve2/open-math-agents/issues/182232
+================================================================================
+
+/confirm Checked `statements/oeis-a249947.lean` and `proofs/oeis-a249947.lean` on main against https://oeis.org/A249947.
+
+- `main : (List.range 19).map (fun i => a249947 (i + 1)) = [1,1,3,1,3,1,5,3,1,5,3,1,7,5,3,1,7,5,3]` says that the formula of the file (orbital counts 2l+1 in Madelung order) reproduces the 19 data terms of the entry, which has keywords `nonn,full,fini`. A transcription of the definition gives the same list. The proof on main is `decide +kernel`.
+- The only conjectural sentence of the entry is "Theoretically, the integers follow the pattern infinitely, but (conjecturally) the subshells stop after 7p, with 8s not existing as predicted." That is a statement about atoms and it is not what `main` says.
+
+So `main` is a finite check that the encoding matches the listed data.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 24 of 25 for review report 182245 about sequence A338421
+https://github.com/lefttosolve2/open-math-agents/issues/182245
+================================================================================
+
+/confirm Checked `statements/oeis-a338421.lean` and `proofs/oeis-a338421.lean` on main against https://oeis.org/A338421.
+
+- For odd n the file defines `a n` as `6 * ((n - 1) / 2) ^ 2 + 13 * ((n - 1) / 2) + corr ((n - 1) / 2)` (the first branch of an if-chain).
+- `main : ∀ n : ℕ, 3 ≤ n → n ≤ 642 → n % 2 = 1 → a n = 6 * ((n - 1) / 2) ^ 2 + 13 * ((n - 1) / 2) + corr ((n - 1) / 2)` restates that branch. The proof on main is `unfold a` and `rw [if_pos h]`.
+- The entry defines a(n) as the number of regions made by n rays from each of four points on a circle and gives a table of quadratic formulas as "Conjectured for 3 <= n <= 642." The first branch equals the table rows for n ≡ 1, 3, 5, 7 (mod 8) (checked with a script), but rays and regions are not defined anywhere in the file.
+
+So `main` is true by definition, and the conjecture (that the region count follows the table) is not stated.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the formula compared with the table of the entry by a short script._
+
+================================================================================
+Comment 25 of 25 for review report 182652 about sequence A298819
+https://github.com/lefttosolve2/open-math-agents/issues/182652
+================================================================================
+
+/confirm Checked `statements/oeis-a298819.lean` and `proofs/oeis-a298819.lean` on main against https://oeis.org/A298819.
+
+- `a298819 n := [0,0,2,2,2,0,6,6,12,4,28,...,917448].getD (n - 1) 0` is the first 55 data terms of the entry (compared with a script; the entry lists 64) and `b k := if a298819 (2 * k) = 0 then 1 else a298819 (2 * k)`.
+- `main : ∀ k : ℕ, 1 ≤ k → k ≤ 26 → a298819 (2 * k + 1) = Nat.lcm (b k) (b (k + 1))` is a finite check on those literals (it also holds for k = 1..26 in my script). The proof on main is `interval_cases k <;> decide`.
+- The cellular automaton is not defined, and A268754 is replaced by the even-indexed entries of the same list. So the first half of the conjecture "a(2k) = A268754(k)" is assumed and the second half is only checked on listed data.
+
+So nothing beyond the typed-in terms is stated.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the list and the lcm relation checked with a short script._
+````
 
 
 ---

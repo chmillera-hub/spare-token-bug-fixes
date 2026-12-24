@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [I don't want to be a burden](i-dont-want-to-be-a-burden.md): It's the saddest polite sentence in the language. Somebody taught it to her and I went to find out who.
+- [It's like a family here](its-like-a-family-here.md): It was in the job posting. It's got a picture of some people laughing at a laptop. I'd like to ask what happens to a family member who gets sick in the wrong month.
+- [Never mind](never-mind.md): It's two words and it's what's left over after somebody lifted up something heavy and saw that nobody was looking.
+- [The sound of his key](the-sound-of-his-key.md): She can tell from how the key goes in what kind of a night it's going to be. A person who can do that isn't paranoid. She's a scientist.
+- [Thank you for being so low maintenance](thank-you-for-being-so-low-maintenance.md): Everybody says it about her. She's no trouble at all. It's the best review that a person ever got for slowly going out.
 - [Dry eyes in the second pew](dry-eyes-in-the-second-pew.md): He didn't cry at the funeral and four people noticed. There's nothing wrong with him and here's why the whole room should quit checking.
 - [An apology with the bones in](an-apology-with-the-bones-in.md): I'm sorry you feel that way is a door with a picture of a person painted on it. Here's what's in a real one and what it's scared of.
 - [Grief for somebody who's alive](grief-for-somebody-whos-alive.md): There's no casserole for this one. There isn't a card. He's alive and he's nine miles away and she misses him like he's dead.

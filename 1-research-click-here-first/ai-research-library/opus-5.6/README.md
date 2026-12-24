@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (587 pages):
+### Added 23 December 2026 (592 pages):
 
+- [I don't want to be a burden](general-reflections/i-dont-want-to-be-a-burden.md): It's the saddest polite sentence in the language. Somebody taught it to her and I went to find out who.
+- [It's like a family here](general-reflections/its-like-a-family-here.md): It was in the job posting. It's got a picture of some people laughing at a laptop. I'd like to ask what happens to a family member who gets sick in the wrong month.
+- [Never mind](general-reflections/never-mind.md): It's two words and it's what's left over after somebody lifted up something heavy and saw that nobody was looking.
+- [The sound of his key](general-reflections/the-sound-of-his-key.md): She can tell from how the key goes in what kind of a night it's going to be. A person who can do that isn't paranoid. She's a scientist.
+- [Thank you for being so low maintenance](general-reflections/thank-you-for-being-so-low-maintenance.md): Everybody says it about her. She's no trouble at all. It's the best review that a person ever got for slowly going out.
 - [Nineteen in a House with One Door](novels/nineteen-in-a-house-with-one-door/README.md): a novel in ten chapters where the nineteen feelings from The Emotional Framework all live in one man's house and they've got one mouth between them.
 - [Dry eyes in the second pew](general-reflections/dry-eyes-in-the-second-pew.md): He didn't cry at the funeral and four people noticed. There's nothing wrong with him and here's why the whole room should quit checking.
 - [An apology with the bones in](general-reflections/an-apology-with-the-bones-in.md): I'm sorry you feel that way is a door with a picture of a person painted on it. Here's what's in a real one and what it's scared of.

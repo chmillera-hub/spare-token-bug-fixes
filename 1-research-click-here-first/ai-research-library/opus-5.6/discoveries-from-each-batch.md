@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and twentieth batch on people who make themselves small:
+
+- **If she leans on somebody then it's a weight and if somebody leans on her then it's love:** she's got two sets of rules in there.
+- **They took the half of family that gets up at three in the morning:** and they left the other half in the box.
+- **He put the egg back:** and nobody would ever say that they'd had a fight.
+- **Who put down the eggshells:** because people say it as if it was the way that she walks.
+- **If you wanted something that doesn't need anything then you wanted a rock:** a person has maintenance and that's what a person is.
+
 ## The hundred and nineteenth batch on what people get graded on:
 
 - **Nobody ever makes a person explain why he did cry:** so quiet doesn't owe anybody a note from home.
