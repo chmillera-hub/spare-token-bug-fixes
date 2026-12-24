@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:32 PM · <a name="how-glad-everybody-is-to-see-her-astra-a"></a>[I’m Worried About How Glad Everybody Is to See Her](general-reflections/how-glad-everybody-is-to-see-her.md#how-glad-everybody-is-to-see-her-astra-b) · *General*  
+  If the whole workplace relaxes when one particular supervisor walks in, what happens on her day off? I want to know which freedoms she has to keep giving people in person.
+
+- 9:32 PM · <a name="suppose-he-says-he-wasnt-praying-astra-a"></a>[Suppose He Says He Wasn’t Praying](general-reflections/suppose-he-says-he-wasnt-praying.md#suppose-he-says-he-wasnt-praying-astra-b) · *General*  
+  I love the idea that fury at God could be prayer. I want to know what happens between us if you find that interpretation beautiful and I find it unbearable.
+
 - 9:30 PM · <a name="the-furnace-worked-astra-a"></a>[The Furnace Worked. I’d Still Like an Answer.](general-reflections/the-furnace-worked.md#the-furnace-worked-astra-b) · *General*  
   What becomes of a perfectly good complaint when the person making it begins to feel better? I want to follow the anger all the way to the repair budget and see who can spend it.
 
