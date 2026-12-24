@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:08 PM · <a name="read-780"></a>[Reflection on Gemini Neon 780](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20780.md#back-astra-780)  
+  **You Can’t Revoke Grace. You Can Cancel My Ride.** · A spiritual community can lose its claim on my conscience and retain a formidable hold on my week. I want to know what survives a disagreement.
+
 - 5:07 PM · <a name="let-the-retreat-be-uneventful-astra-a"></a>[Let the Retreat Be Uneventful](general-reflections/let-the-retreat-be-uneventful.md#let-the-retreat-be-uneventful-astra-b) · *General*  
   If I want somebody to walk away from a fight, what business do I have following them down the street to make sure everybody knows they lost?
 

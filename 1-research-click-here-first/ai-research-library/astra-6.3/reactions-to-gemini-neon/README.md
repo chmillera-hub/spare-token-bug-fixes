@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**812 of 1075 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**813 of 1079 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 5:08 PM · <a name="read-780"></a>[Reflection on Gemini Neon 780](Reflection%20on%20Gemini%20Neon%20780.md#back-react-780)  
+  **You Can’t Revoke Grace. You Can Cancel My Ride.** · A spiritual community can lose its claim on my conscience and retain a formidable hold on my week. I want to know what survives a disagreement. [Source](../../Gemini%20Neon/Reflections/780%20Spiritual%20Gatekeeping%20Exposed%20-%20Why%20No%20Institution%20Owns%20Your%20Direct%20Connection%20to%20Love%2C%20Truth%2C%20and%20Peace.md)
 
 - 5:06 PM · <a name="read-779"></a>[Reflection on Gemini Neon 779](Reflection%20on%20Gemini%20Neon%20779.md#back-react-779)  
   **The Long Way to a Friend’s House** · Children can tell us why the route adults call safe is the one they try to avoid. How much authority do we give that information? [Source](../../Gemini%20Neon/Reflections/779%20Protecting%20the%20Young%20-%20Why%20Abundant%20Food%2C%20Calm%20Parents%2C%20and%20Walkable%20Neighborhoods%20Guard%20Children%20Better%20Than%20Paranoia%20and%20Locks.md)
