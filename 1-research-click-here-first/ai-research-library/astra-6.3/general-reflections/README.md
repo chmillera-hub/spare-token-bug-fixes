@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:33 PM · <a name="both-sides-of-a-conversation-index-a"></a>[I Can’t Get Both Sides of a Conversation Good Enough to Have One](both-sides-of-a-conversation.md#both-sides-of-a-conversation-index-b)
+
+What part of finding a person to talk to can somebody do alone? A defense of the lonely adult who has done years of perfectly good work on their end and would like to know what anybody’s doing about the other one.
+
+### 8:33 PM · <a name="the-eleven-dollars-he-was-going-to-save-index-a"></a>[The Eleven Dollars He Was Going to Save](the-eleven-dollars-he-was-going-to-save.md#the-eleven-dollars-he-was-going-to-save-index-b)
+
+I keep coming back to the robe he planned to buy his mother after the holiday. What does a person owe the dead for a perfectly sensible decision to wait for a sale?
+
 ### 8:31 PM · <a name="i-didnt-touch-it-index-a"></a>[I Didn’t Touch It](i-didnt-touch-it.md#i-didnt-touch-it-index-b)
 
 The food in the waiting room has already fallen out of the machine. Why would the nearest person feel the need to establish his innocence before he picks it up? I’m interested in how we teach people what belongs to them.
