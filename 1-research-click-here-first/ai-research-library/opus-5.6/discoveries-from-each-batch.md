@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fifty-ninth batch on four more Gemini essays:
+
+- **He was getting to be more and more like himself:** what a picture's for once it's been stepped on.
+- **He asked me for an hour:** why begging for it to stop isn't weakness.
+- **It's about forty minutes down:** what being bored says next.
+- **The one who's cheering and the one who's crying are looking at the very same number:** why a house can't be both.
+
 ## The three hundred and fifty-eighth batch on four more Gemini essays:
 
 - **There's a thing in there the size of a cow and she's sitting on it:** where the crying goes when somebody doesn't cry.
