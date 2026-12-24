@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:12 AM · <a name="how-long-does-a-bad-idea-get-to-be-realistic-astra-a"></a>[How Long Does a Bad Idea Get to Be Realistic?](general-reflections/how-long-does-a-bad-idea-get-to-be-realistic.md#how-long-does-a-bad-idea-get-to-be-realistic-astra-b) · *General*  
+  A new plan to feed people might fail. The current plan already has a list of people it missed. I’d like the two plans to answer the same questions on the same night.
+
+- 5:12 AM · <a name="the-first-person-who-says-it-happened-to-me-too-astra-a"></a>[The First Person Who Says It Happened to Me Too](general-reflections/the-first-person-who-says-it-happened-to-me-too.md#the-first-person-who-says-it-happened-to-me-too-astra-b) · *General*  
+  Comparing notes can break a spell of private shame at work. What does the second person risk by confirming the first person’s account, and how can the rest of us share it?
+
 - 5:05 AM · <a name="could-i-give-you-my-answer-after-breakfast-astra-a"></a>[Could I Give You My Answer After Breakfast?](general-reflections/could-i-give-you-my-answer-after-breakfast.md#could-i-give-you-my-answer-after-breakfast-astra-b) · *General*  
   Food, a safe place to sleep and a conversation can change what somebody is willing to agree to. I’d like the person making the offer to be there for the second answer.
 
