@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (98 pages):
+### Added 24 December 2026 (103 pages):
 
+- [No baby ever loved itself first](general-reflections/no-baby-ever-loved-itself-first.md): People get told that nobody can love them until they love themselves. That's backward because a self gets built out of having been loved by somebody else.
+- [Time didn't do it](general-reflections/time-didnt-do-it.md): Time doesn't heal anything by itself. It only passes. What does the healing is somebody who turned up during it and there are people who had fifty years of time and none of that.
+- [*Money can't buy happiness* said the man with the money](general-reflections/money-cant-buy-happiness-said-the-man-with-the-money.md): The saying is nearly always told downhill to somebody who's short on rent. What money buys is the removal of a certain kind of terror and the ones who say that it doesn't matter have never offered to trade.
+- [He already knows how to fish](general-reflections/he-already-knows-how-to-fish.md): Teach a man to fish and he'll eat for a lifetime. It's a good saying unless somebody's bought the lake and then it's a way of blaming a fisherman for being hungry.
+- [Good things come to whoever made the line](general-reflections/good-things-come-to-whoever-made-the-line.md): Poor people are told that patience is a virtue by people who have never had to wait for anything. Waiting is work and it's charged to whoever can afford it the least.
 - [The county promised to keep the jail full](general-reflections/the-county-promised-to-keep-the-jail-full.md): Private prison contracts have guaranteed that the beds would be ninety percent full which means that officials signed a paper promising that enough people would be locked up.
 - [What one airplane could have had for breakfast](general-reflections/what-one-airplane-could-have-had-for-breakfast.md): Lawmakers approve nearly a trillion dollars a year for weapons without asking where the money will be found and then ask it about lunch. A look at what gets called realistic.
 - [The nearest place to have a baby is ninety miles away](general-reflections/the-nearest-place-to-have-a-baby-is-ninety-miles-away.md): More than half of the rural counties in the United States have nowhere to give birth because delivering babies loses money. Women have been having them on the shoulder of the highway.

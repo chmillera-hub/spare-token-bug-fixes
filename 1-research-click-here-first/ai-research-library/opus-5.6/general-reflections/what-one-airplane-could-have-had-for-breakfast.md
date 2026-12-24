@@ -34,7 +34,7 @@ I'd guess that a lot of the people who bolt it together would just as soon be ma
 
 There are and I don't want anybody to be invaded. A person who's lived next to a big armed neighbor has reasons for what she thinks that I'd listen to for a long time.
 
-I'd only ask what the word *safe* means. If somebody's a mother in this country then what are the things that are actually likely to kill her child? It's cars and guns and overdoses and not being able to see a doctor. It isn't ever going to be a foreign tank on the highway. More Americans died of one virus in a couple of years than in every war that the country's ever been in and for a good part of that spring the nurses were wearing garbage bags since nobody'd stocked up on gowns. Eleven aircraft carriers were floating around.
+I'd only ask what the word *safe* means. If somebody's a mother in this country then what are the things that are actually likely to kill her child? It's cars and guns and overdoses and not being able to see a doctor. It isn't ever going to be a foreign tank on the highway. More Americans died of one virus in a couple of years than died in both of the world wars and Vietnam put together and for a good part of that spring the nurses were wearing garbage bags since nobody'd stocked up on gowns. Eleven aircraft carriers were floating around.
 
 And I'd ask it about the other end too. A family gets a missile through the roof and there's a boy who lives. He's nine. What's he going to want when he's nineteen? They've been buying that for a long time and paying extra for shipping.
 

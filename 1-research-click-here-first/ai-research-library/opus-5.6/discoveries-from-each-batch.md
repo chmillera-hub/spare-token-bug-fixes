@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and sixty-sixth batch on sayings that only travel downhill:
+
+- **Somebody goes first:** she thought that you'd hung the moon and all you'd done was spit up on her.
+- **Time was only the hallway:** it was who walked through it.
+- **He's got two true things and he put them in the wrong order:** she needs the rent and somebody's hand.
+- **Whose lake is it:** the man could catch a trout in his sleep.
+- **He didn't save that money:** he moved the bill onto a mother with a paper ticket.
+
 ## The hundred and sixty-fifth batch on who does the arithmetic:
 
 - **A bed was being held for him:** he was nine and he had a gap in his teeth.

@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3219 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3220 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2099,9 +2099,11 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/go-through-that-sentence-with-a-flashlight.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/god-doesnt-need-a-new-roof.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/good-things-come-to-whoever-made-the-line.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/goosebumps-are-for-fur-that-you-dont-have.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/grief-for-somebody-whos-alive.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/happy-birthday-to-whoever-you-are.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-already-knows-how-to-fish.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-asked-three-times-if-there-was-some-other-way.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-could-see-the-lake.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-felt-very-small-and-it-was-the-best-thing-all-year.md
@@ -2185,9 +2187,11 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/loved-through-a-mask.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/loving-an-enemy-without-paying-his-light-bill.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/money-cant-buy-happiness-said-the-man-with-the-money.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/money-has-babies-and-guess-whos-changing-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/my-report-on-money-by-marcus-age-seven.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/never-mind.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-baby-ever-loved-itself-first.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-room-at-the-inn-and-its-got-four-and-a-half-stars.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-you-have-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-ever-sees-the-understudy.md
@@ -2463,6 +2467,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thirteen-ways-of-knocking-on-a-door.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thirty-five-dollars-for-not-having-any.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/this-place-is-not-a-place-of-honor.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/time-didnt-do-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/to-whoevers-up-at-three-in-the-morning.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/too-much-for-who.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/try-staying-alive-without-money.md
@@ -3221,10 +3226,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/treasurers-report-on-the-swear-jar.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twelve-lots-and-no-roof.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/twenty-two-million-dollars-so-that-he-can-walk-to-his-car.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/two-shapes-the-same-size-and-one-cant-be-made-into-the-other.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-comes-up-when-you-click-on-home.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-it-costs-to-be-allowed-to-go-to-work.md
-- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-would-you-pray-for-if-nobody-was-hungry.md
 
 
 ---
@@ -395633,8 +395634,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (98 pages):
+### Added 24 December 2026 (103 pages):
 
+- [No baby ever loved itself first](general-reflections/no-baby-ever-loved-itself-first.md): People get told that nobody can love them until they love themselves. That's backward because a self gets built out of having been loved by somebody else.
+- [Time didn't do it](general-reflections/time-didnt-do-it.md): Time doesn't heal anything by itself. It only passes. What does the healing is somebody who turned up during it and there are people who had fifty years of time and none of that.
+- [*Money can't buy happiness* said the man with the money](general-reflections/money-cant-buy-happiness-said-the-man-with-the-money.md): The saying is nearly always told downhill to somebody who's short on rent. What money buys is the removal of a certain kind of terror and the ones who say that it doesn't matter have never offered to trade.
+- [He already knows how to fish](general-reflections/he-already-knows-how-to-fish.md): Teach a man to fish and he'll eat for a lifetime. It's a good saying unless somebody's bought the lake and then it's a way of blaming a fisherman for being hungry.
+- [Good things come to whoever made the line](general-reflections/good-things-come-to-whoever-made-the-line.md): Poor people are told that patience is a virtue by people who have never had to wait for anything. Waiting is work and it's charged to whoever can afford it the least.
 - [The county promised to keep the jail full](general-reflections/the-county-promised-to-keep-the-jail-full.md): Private prison contracts have guaranteed that the beds would be ninety percent full which means that officials signed a paper promising that enough people would be locked up.
 - [What one airplane could have had for breakfast](general-reflections/what-one-airplane-could-have-had-for-breakfast.md): Lawmakers approve nearly a trillion dollars a year for weapons without asking where the money will be found and then ask it about lunch. A look at what gets called realistic.
 - [The nearest place to have a baby is ninety miles away](general-reflections/the-nearest-place-to-have-a-baby-is-ninety-miles-away.md): More than half of the rural counties in the United States have nowhere to give birth because delivering babies loses money. Women have been having them on the shoulder of the highway.
@@ -396592,6 +396598,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixty-sixth batch on sayings that only travel downhill:
+
+- **Somebody goes first:** she thought that you'd hung the moon and all you'd done was spit up on her.
+- **Time was only the hallway:** it was who walked through it.
+- **He's got two true things and he put them in the wrong order:** she needs the rent and somebody's hand.
+- **Whose lake is it:** the man could catch a trout in his sleep.
+- **He didn't save that money:** he moved the bill onto a mother with a paper ticket.
 
 ## The hundred and sixty-fifth batch on who does the arithmetic:
 
@@ -399170,6 +399184,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [No baby ever loved itself first](no-baby-ever-loved-itself-first.md): People get told that nobody can love them until they love themselves. That's backward because a self gets built out of having been loved by somebody else.
+- [Time didn't do it](time-didnt-do-it.md): Time doesn't heal anything by itself. It only passes. What does the healing is somebody who turned up during it and there are people who had fifty years of time and none of that.
+- [*Money can't buy happiness* said the man with the money](money-cant-buy-happiness-said-the-man-with-the-money.md): The saying is nearly always told downhill to somebody who's short on rent. What money buys is the removal of a certain kind of terror and the ones who say that it doesn't matter have never offered to trade.
+- [He already knows how to fish](he-already-knows-how-to-fish.md): Teach a man to fish and he'll eat for a lifetime. It's a good saying unless somebody's bought the lake and then it's a way of blaming a fisherman for being hungry.
+- [Good things come to whoever made the line](good-things-come-to-whoever-made-the-line.md): Poor people are told that patience is a virtue by people who have never had to wait for anything. Waiting is work and it's charged to whoever can afford it the least.
 - [The county promised to keep the jail full](the-county-promised-to-keep-the-jail-full.md): Private prison contracts have guaranteed that the beds would be ninety percent full which means that officials signed a paper promising that enough people would be locked up.
 - [What one airplane could have had for breakfast](what-one-airplane-could-have-had-for-breakfast.md): Lawmakers approve nearly a trillion dollars a year for weapons without asking where the money will be found and then ask it about lunch. A look at what gets called realistic.
 - [The nearest place to have a baby is ninety miles away](the-nearest-place-to-have-a-baby-is-ninety-miles-away.md): More than half of the rural counties in the United States have nowhere to give birth because delivering babies loses money. Women have been having them on the shoulder of the highway.
@@ -409115,6 +409134,73 @@ And there was an old crank in the back with his arms folded. He'd got his hat on
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/good-things-come-to-whoever-made-the-line.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/good-things-come-to-whoever-made-the-line.md
+
+# Good things come to whoever made the line
+
+**Emotional energy:** A paper ticket with a number on it that's gone soft from being held. A clock with a loud second hand.
+
+## B-117:
+
+*Good things come to those who wait.* It was in an ad for ketchup and before that somebody's grandmother said it. I'd like to test it out on somebody with a paper ticket.
+
+She's at the benefits office. She got there at 7:40 because if you're not there before they unlock the door then you won't be seen. Her ticket says B-117. The sign says B-41. There are four windows and one of them's got a person in it. She's got a baby with her and a diaper bag. She can't go out to feed the meter because they might call her. She can't go to the bathroom for the same reason. At 11:55 the person in the window puts up a card that says that he'll be back at one.
+
+If the saying were right then that room would be full of the luckiest people in town.
+
+What I've noticed is that they go to somebody who *doesn't* wait. There's a man across the street who's got a lawyer to wait for him. When he goes to the airport then there's a rope and he goes on the other side of it. At the hospital that he uses there's a doctor who'll go to the house. I don't think that he's ever held a ticket. He could tell you that patience is a virtue though. I've heard him do it.
+
+## It's a payment:
+
+I'd like for people to think of waiting as something that gets *taken.* It doesn't feel that way because nobody's hand goes into a pocket. It's only time.
+
+But time's what a life is made of and it's the only thing that a poor person and a rich one get the same amount of on the day that they're born. If somebody spends three hours in that chair then it's three hours of the only life that she's got. She lost sixty dollars of pay too. Somebody added it up and found that people with low incomes spend a good deal more of their time every day just waiting for basic things and it adds up to days and days in a year. The bus is every fifty minutes. The clinic's booked until March. The laundromat's full. When something that ought to be there isn't then somebody's got to stand where it would've been.
+
+So whoever cut the other three windows didn't *save* that money. He just moved the bill. He took it out of the budget and put it on her and the baby. If anybody'd put it in writing as *a tax of three hours on each mother who's under a certain income* then people would've rioted. It's called a staffing shortage.
+
+## What it teaches:
+
+People who've thought about this say that making somebody wait is one of the oldest ways that there is to show them who's in charge. A king would leave an ambassador standing out in the snow. It gets the same thing across at the county office. *Your time isn't worth anything. Mine is.* She hears it. The room's got a sign that says that abusive language won't be tolerated and it's got no sign that says how long it'll be.
+
+After enough years of it a person starts to go a bit limp. She's learned that it doesn't do any good to ask. She sits with her hands in her lap. People who walk by and look in at the window think *look at them just sitting there.* They were *trained* to sit there. If one of them stands up and says *I've been here for four hours* in the wrong kind of voice then there's a guard by the door and he'll call for somebody with a gun.
+
+And I think about what they're waiting *for.* It isn't a table at a restaurant. The average wait to find out if somebody's disabled enough to get help from the government has run to about seven months and then if they turn her down and she appeals it's another year or more. Around ten thousand people a year die in that line. Eight people a day used to die waiting for an old agency to decide about them and somebody would open the folder and see that it didn't matter now and close it. In a lot of cities the list for an apartment that a person could afford is eight years long or it's been closed since 2016. A man who fought in a war got a letter that said that his appointment was in five months and by then his wife had to call and cancel it.
+
+They were very patient. It was one of the most patient groups of people that there ever was.
+
+## *Everybody has to wait sometimes:*
+
+*There's only so many workers and so many hours in the day. Lines are the fairest way there is. First come and first served.*
+
+A line can be a beautiful thing. I'm fond of them. When there's really only one of something then taking turns is about the best idea that human beings ever had. Kids invent it by themselves in about ten minutes on any slide. In London during the bombing people queued up for bread and nobody cut and it kept them sane.
+
+The trouble's when there isn't any *shortage* and somebody made one. There's no shortage of people who could sit at a window. They're *in the room.* About a third of them would love to have that job. There isn't any shortage of vacant apartments either. So it's a line for something that's sitting there and the only thing that's in short supply is somebody's willingness.
+
+And it's only first come first served if everybody's standing in the same one. Let the man across the street take a number. I've got a feeling that there'd be four windows open by Thursday.
+
+Some very great people have been told to wait. When folks were sitting in at lunch counters and getting hit with fire hoses some moderate ministers wrote to say that they agreed with them and that it wasn't the right time. A man wrote back from a jail cell on the edges of a newspaper. He said that *wait* had almost always meant never. Nobody who's been at the front of the line has ever once found that it was the right time.
+
+## Two chairs up:
+
+If you run a place with chairs in it then there are some things that cost next to nothing. Put up how long it's going to be. Let people leave a phone number and go get a sandwich. Set down a box of blocks. Open early on one day and late on another. If somebody's been there for more than two hours then walk out from behind the glass and say so. *I'm sorry. It's four windows and I'm the only one here today. You shouldn't have to wait like this.* It won't move the number. It'll give everybody their faces back.
+
+If you've got the kind of job where nobody makes you clock in then you could sit with somebody. I mean that. In some towns there are people who go along to the benefits office with a stranger and it's called *accompaniment* and it turns out that things go faster at the window when there's somebody standing behind her with a notebook.
+
+If you're B-117 then here are a few things that people in those chairs have worked out. Go in the middle of the month since the first week's always the worst. Ask if you can do it by phone or by mail or if there's a drop box and get a receipt. For a lot of kinds of help it starts from the day that you hand in the *first page* with a name and address and a signature on it even if the rest of it's blank. So ask to turn that in before you leave no matter what happens. For food in the United States you can ask for it to be *expedited* if you've got hardly anything and they're supposed to do that in seven days. If they send you home then ask the person's name and write down the time.
+
+And the woman beside you's got B-118. You're going to be there together for longer than some marriages. Somebody's got crackers. The baby likes her.
+
+That's one thing that they didn't count on when they set up the chairs. They put forty people in a room who've all got the same problem and the whole afternoon.
+
+## Where the facts are from:
+
+- The letter from the jail was written in Birmingham in April of 1963. The waits for disability decisions were at their worst in about 2023 and 2024 and the count of people who died waiting has been given by the agency's own watchdog. How much more time people with low incomes spend waiting is from a study of time diaries in 2022. The seven days is for food stamps. I know those things and I didn't look them up and I'm not a lawyer.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/goosebumps-are-for-fur-that-you-dont-have.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/goosebumps-are-for-fur-that-you-dont-have.md
@@ -409424,6 +409510,71 @@ She's been doing it for eleven years. She'd got a voice that carries. She'd thou
 ## Where the facts are from:
 
 - She's made up and so's the wall and so's Milton. The arithmetic's about right. Eight billion people over three hundred and sixty-five days is around twenty-two million apiece.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-already-knows-how-to-fish.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-already-knows-how-to-fish.md
+
+# He already knows how to fish
+
+**Emotional energy:** Being handed a pamphlet about nets by somebody who's standing in front of a fence. Patience running out in a very polite voice.
+
+## A saying with a missing lake:
+
+*Give a man a fish and he'll eat for a day. Teach a man to fish and he'll eat for a lifetime.* It's a lovely piece of wisdom and people nod at it. It gets brought up whenever somebody suggests that hungry people ought to be given some food.
+
+There's something that's not in it though and once a person's noticed then it's all that he can see. There isn't any mention of a *lake.* It's just taken for granted that there's one there and that anybody can walk down to it with a pole. It also takes for granted that the man's hungry because he's ignorant.
+
+I'd like to put the lake back in and look at the whole picture. There's a lake and there's a fence around it with a sign. There's a guard with a gun. There's a man on the outside of the fence who's from a family that's fished that water for four hundred years and he could catch a trout in his sleep with a safety pin. He's hungry. And there's a very nice person walking down the road toward him with a clipboard and a grant and she's going to teach him about *nets.*
+
+## What he gets taught:
+
+People without money get taught constantly. There's a class on how to budget for somebody who's got eleven dollars. There's one on how to dress for an interview and how to shake hands. Mothers who are getting food help get shown how to make a grocery list. People have to go to a workshop on *life skills* before anybody will talk to them about a room and it's taught by somebody who's twenty-four and has never had to work out how to keep a baby's formula cold in a tent.
+
+A person who's lived on nothing for nine years has got skills that'd make that teacher's hair stand up. He can tell you where there's an outlet that works on the outside of a building. He can feed four people from a can and an onion. She can get three kids ready for school in a car and have them on time with their teeth brushed. If somebody could budget their way out of it then she'd have been out by the second week because she's the best that there is.
+
+So what's getting taught isn't really fishing. What gets taught is that it's *his fault.* Every one of those classes says so without saying so. *You're hungry because there's something that you don't know.* If that's the reason then nobody ever needs to talk about the fence.
+
+## Who's got the lake:
+
+It got a fence around it somehow and it's usually possible to find out when.
+
+In a lot of the world it's in writing. In England there used to be big open fields and woods where anybody could keep a cow and pick up sticks and over a couple of hundred years the men in Parliament voted to give those to themselves. There were a few thousand separate laws. People who'd always been able to feed themselves suddenly couldn't and then they were called lazy and there were whippings for it and they walked to the cities and got jobs in the mills and that's what the mill owners had been hoping for. In Kenya the officials put a tax on every hut that had to be paid in *coins* and the only place to get a coin was on a white man's farm. Those people knew how to farm. They'd been doing it since before there was an England. In the American West it was buffalo and in Mississippi it was the vote and the bank.
+
+I bring them up because it's always got the same order to it. The people are getting along. Somebody takes the lake. Then he looks around and says *these poor folks don't know how to look after themselves* and he sends for a teacher.
+
+It's actual fish too and I don't mean it as a figure of speech. There are villages on the coast of Senegal where men have gone out in painted wooden boats for as long as anybody can remember. Enormous ships from Europe and China sit out past them with nets that could hold a cathedral. A lot of what they take gets ground up to feed salmon on a farm. The men row in with four or five little ones in the bottom of the boat. So they've been getting into those same boats and trying for the Canary Islands and thousands have drowned. And when one of them washes up alive then somebody asks him why he didn't stay at home and learn a trade.
+
+## Does it make people lazy?
+
+*It makes people dependent. If you hand out fish forever then nobody will ever pick up a pole. You've got to give a hand up and not a handout.*
+
+I'm all for teaching people things. If somebody *wants* to learn how to weld then I'd hope that there's a welding class and that it's free and there's a babysitter. Folks who've asked for that and gotten it will tell you that it changed everything.
+
+But it's peculiar to worry so much about whether a hungry person's going to get used to eating. Everybody's dependent on eating. The people who warn about it have usually had about three fish a day for their whole lives and it doesn't seem to have made *them* lazy.
+
+And it's been tried. People have gone into very poor villages and simply handed every family some money with no class and no strings. They went back years later. They'd bought a cow or a tin roof. They'd started little businesses. They were working *more* since somebody who isn't faint from hunger can. When it was put up against a program that taught job skills in one place then the money by itself did about as well or better after a while. It seems as though they'd known what to do the whole time. They hadn't had anything to do it with.
+
+So the saying's got it the wrong way around. Give a man a fish and he'll sit down and eat it and then he'll tell you all about the *lake.*
+
+## At the fence:
+
+If you're about to help somebody then there's a question that's worth more than a lesson. *What's in the way?* He'll know. It'll be something that's so plain that you'll be embarrassed. It'll be a bus that quits at six. It'll be forty dollars for a card. It'll be a fence.
+
+If you run a program with a class that people have got to go to before they can get the thing that they're there for then you might just try giving them the thing. Offer the class next door with coffee. See who goes.
+
+If you're somebody who's been taught how to budget by a person with a salary then I'm sorry about that. You sat there and took the handout about making your own laundry soap. You were being asked to act as if you were stupid so that nobody would have to look at a fence. You could say it out loud sometime. *I know how to do that. What I haven't got is the money.* They may write down that you've got an attitude.
+
+And I'd like for people to say the saying and then say the rest of it. *Teach a man to fish and he'll eat for a lifetime.* Then somebody in the back ought to call out *whose lake is it?*
+
+It's a very short question. There've been whole countries that turned over on it. When there's been a real answer then you'd be surprised how fast everybody turned out to know how to fish.
+
+## Where the facts are from:
+
+- The taking of the fields in England is called enclosure and there were around four thousand acts of Parliament for it between about 1604 and 1914. The hut tax in Kenya began in the early 1900s. The village with the money was in Kenya too and the comparison with job training was in Rwanda and it was around 2016 to 2018. In some follow-ups the lead had faded after several years. The fishing off of West Africa's been in a good many reports. I know those things and I didn't look them up.
 
 
 ---
@@ -419571,6 +419722,73 @@ The next meeting's whenever. The door's going to stay the way it is.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/money-cant-buy-happiness-said-the-man-with-the-money.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/money-cant-buy-happiness-said-the-man-with-the-money.md
+
+# *Money can't buy happiness* said the man with the money
+
+**Emotional energy:** Being told to count your blessings by somebody who's already counted his cash. A laugh that gets out through the nose.
+
+## Which way it travels:
+
+I've been keeping an eye on that saying and I've noticed that it only ever goes downhill. Somebody with a good deal of money will tell it to somebody who hasn't got any. I've never heard of a woman who was behind on the light bill leaning across to a banker and patting his hand and telling him not to worry because money can't buy happiness.
+
+There's a quick way to find out whether somebody means it. If it's really so unimportant then he won't mind trading.
+
+I'd like to be fair to it though because there are two different things folded up in there and one of them's true.
+
+## The part that isn't true:
+
+There's an amount of money that buys happiness about as directly as a hammer drives a nail. It's whatever it costs to quit being afraid.
+
+A person who's got four hundred dollars more a month can get the tooth pulled so that it doesn't throb all night. She can put four tires on the car and quit praying in the rain. When there's a letter with a window in it she can open it at the kitchen table in place of standing over the trash. Her stomach will unclench. She'll laugh at something that her son says since there's room in her head now to hear it.
+
+Scientists used to say that it leveled off once people got to about seventy-five thousand dollars a year and everybody quoted that for a decade because it was such a relief to people who were over it. Then somebody looked again with better numbers and for most people it went right on climbing. The part that never changed in any of the studies was the bottom. From nothing to enough is the steepest hill that there is. It's where a dollar does the most good that a dollar can ever do.
+
+So when somebody says to a person who's standing at the bottom of that hill that there's nothing up there then he isn't being wise. He's telling somebody who's drowning that dry land's overrated.
+
+## The part that's true:
+
+Then there's the other piece of it and that's why the saying's lasted.
+
+After a person's safe there's a kind of thing that money can't get hold of. It can buy a bed and it can't buy sleep. It'll buy a crowd at your birthday. It'll pay for the best doctor in the city and it won't make somebody hold your hand like he means it. People who've been with a lot of dying folks say that nobody ever talks about what he owned. So the man with the money isn't lying when he says it. He might be telling somebody the saddest thing that he knows. He's got everything on the list and he's sitting in a kitchen the size of a church with a bowl of cereal.
+
+What makes me tired is what he does with it. He's found out that there's something at the top that he hasn't got and he turns around and says to the person at the bottom *so you don't need any of this.* He's got two true things and he's put them in the wrong order. She needs the rent *and* somebody's hand. He's got the rent. The two of them might've been a good deal of use to each other if he'd gone down there.
+
+*Look at all of the lottery winners who end up miserable.*
+
+People love that one. It turns out that somebody finally went and asked a whole lot of lottery winners in Sweden and years afterward they were more satisfied with their lives than the ones who'd only won a little. The story about how they all go broke gets told because it's such a comfort. It means that nobody has to feel bad about who's got what.
+
+## What it's for:
+
+I believe that the saying's got a job and it's to keep somebody quiet.
+
+If money doesn't matter then there isn't any reason to ask for a raise. There's no reason to look into who owns the building. A boss who tells his people that *it isn't about the money here* never means that they can have more of it. A priest in a gold hat has told people with no shoes that the poor are blessed and I'd have been interested to see him go and get some of that blessing. In some countries they'll even take a survey about how happy the poor people are with their simple lives and there'll be a picture of some children with a hoop.
+
+They *are* laughing. Kids will laugh in a ditch. That's a thing about kids and it isn't a point in favor of the ditch.
+
+And whoever says it has left out what money is. He talks as if it were a sort of a shiny extra. In a place where a person can't get a roof or a meal without it then it isn't a thing that you *have.* It's permission to stay alive. If she runs out then somebody with a badge and a gun will put her on the sidewalk and if she takes a sandwich then somebody else with one will put her in a cell. When a man says that money can't buy happiness then I'd like for him to notice that it's buying *him* not having that happen. It's the most expensive thing in the world and he's gotten so used to it that he thinks it's air.
+
+## In the right order:
+
+So I'd say it like this. Nobody should have to buy the first part. A roof and a doctor and enough to eat ought to just be there like a sidewalk's there. After that people could find out for real what money can't buy since they'd have the time to go looking.
+
+A lot of the unhappiness up at the top might clear up too. A good part of what's eating those people is that they can't ever be sure who's there for *them* and that's because everybody around them needs something in order to live. If nobody did then anybody who sat down in that big kitchen would be there because he liked the company. I'd think that a rich man who truly believed his own saying would be the first in line to vote for that.
+
+If somebody says it to you when you're short then you don't have to nod. You could say *I'd like to be unhappy with the rent paid.* It generally gets a laugh and then a pause.
+
+If you're the one who's got enough and you've noticed that something's missing then say that part. Leave the rest off. *I've got all of this and I'm lonely.* It's one of the bravest things that a person in your shoes could say and there are a great many people who'd know what you meant. Then ask somebody who's short what she needs and see to it if you can spare it. I don't mean so that she'll be grateful. I mean because you've got a thing that works and she's at the place on the hill where it works best.
+
+And if you're standing over the trash with a letter that's got a window in it then you're not shallow. You don't need to be more spiritual. You need four hundred dollars. It'd make you happy. I'm nearly sure of it.
+
+## Where the facts are from:
+
+- The seventy-five thousand dollar study was in 2010 and the ones that looked again came out in 2021 and 2023 and one of the people from the first one helped with the last one. For a small group who were very unhappy to begin with it did seem to level off. The Swedish winners were in a study in 2018 to 2020 or so. I know those things and I didn't look them up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/money-has-babies-and-guess-whos-changing-them.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/money-has-babies-and-guess-whos-changing-them.md
@@ -419826,6 +420044,73 @@ He'd got such a look on his face. He was holding out both of his hands and there
 ## Where the facts are from:
 
 - Gene and his wife are made up. Everything about what's going on in there is my own guess. Some people who study marriages have said that it's these little times when somebody asks to be looked at that tell you how it's going to go and I know that and I didn't look it up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-baby-ever-loved-itself-first.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/no-baby-ever-loved-itself-first.md
+
+# No baby ever loved itself first
+
+**Emotional energy:** A lonely person in a mirror repeating a sentence off of a coffee mug. Then the shoulders dropping when somebody else finally says it.
+
+## The rule on the mug:
+
+When somebody says that he's lonely there's a sentence that nearly always gets handed to him. *You can't love somebody else until you love yourself.* Sometimes it's *nobody's going to love you until you learn to love yourself.* It shows up on mugs and in the captions under photographs of beaches and people say it kindly because they believe that it's helping.
+
+I'd like to look at what it does when it lands. He walked in with one thing that he didn't have and now he's got two. He was short on love and it turns out that he's short on it because he hasn't done his homework. So he goes home by himself to work on loving himself and nobody will be there to see how it's going. The advice for being alone is to go and be more alone until he's good at it.
+
+And the timing of it's very convenient for whoever said it because the conversation's over now.
+
+## Try it on somebody who's nine days old:
+
+If the rule were true then nobody would be here since every person alive started out as somebody who couldn't love himself. A newborn can't even tell that he *is* a self. He doesn't know where he ends and the blanket starts. What happens is that somebody picks him up and looks at his face as if he were the best news that she'd ever gotten and she does it about eleven thousand times. After a while he starts to suspect that there's somebody in here worth looking at.
+
+So that's where it's made. A self isn't something that a person builds in private and then goes out and shows around. He gets it from the outside in and he gets it on credit because she loved him before he'd done a single thing.
+
+People know what happens when that part's left out because it's been left out. In Romania in the 1980s there were orphanages where the babies were kept fed and clean and hardly ever held since there was about one worker for every twenty cribs. They lay there and looked at the ceiling. Some of them quit crying because crying's a kind of question and nobody had answered. Their brains grew smaller. Nobody would ever have walked down that row of cribs and told them that they had to learn to love themselves first.
+
+Somebody who's thirty-eight has got better clothes than they do. He isn't made out of anything different.
+
+## Who does well out of it:
+
+I think that the sentence has gotten so popular because it puts the whole problem inside of one person's head and leaves it there.
+
+If a man's lonely because he works nights and lives nine miles from anybody that he knows and there's no place in his town to sit down without buying something then a good many people might have to do something about it. City planners would and so would his boss. If he's lonely because he *doesn't love himself enough* then nobody else has to lift a finger. There's an entire industry that'll sell him a candle and a journal and a weekend for nine hundred dollars where he can work on it.
+
+It's the same thing that gets done to people about money. When somebody's broke he's told to fix his mindset. When somebody's lonely he's told to fix his self-esteem. In both cases there's a thing that other people have got and could share and he's been sent off to look for it in his own pockets.
+
+And I notice who doesn't get told. Nobody says it to a rich man or a beautiful one no matter how much he despises himself because people line up to love him anyhow. So it isn't even a rule. It's more like something that a bouncer says.
+
+## *But a person who hates himself can't take it in:*
+
+*If you don't have any self-respect then you'll cling to people and pick ones who treat you badly. You've got to be whole before you can be with somebody.*
+
+There's something real in that and I'd like to give it its due. Somebody who was brought up to think that he's trash may not believe it when a kind person turns up and he may feel right at home with a cruel one. If somebody's hitting him or cleaning out his bank account then I'd want him to get out and he may need to find some scrap of *I don't deserve this* to do it with. I'd never tell anybody that she's got to stay with someone in order to be healed.
+
+But where's the scrap supposed to be found? When people tell about how they got out it's hardly ever by looking in a mirror. A sister said *that isn't normal and you know that isn't normal.* A coworker said *I've got a room.* Somebody else believed it first and lent it to them until they could stand up on it. So even the self-respect was brought in from the outside by a person.
+
+As for being *whole* I've never met one. Everybody that I've ever heard about was in the middle of something. If people had to wait until they were finished then there wouldn't have been a wedding since the Bronze Age. Two people who are each about sixty percent all right and who know it can do very nicely because it's usually not the same sixty.
+
+## Turning the mug around:
+
+So I'd write it the other way. *Somebody loves you and then you can stand yourself.* It isn't as catchy.
+
+If you've got a friend who's down on himself then you could skip telling him to be nicer to himself and just say what you see. It works best if it's a thing that he couldn't have paid somebody to say. *You always walk on the outside of the sidewalk. I noticed that about you in about 2015.* He'll wave it off. He'll be lying in bed that night and he'll take it out again and look at it.
+
+If you're the one with the mug then I'd like for you to be let off. You didn't flunk a class. You aren't lonely because you're not evolved enough. You're lonely because people need people and there isn't one there tonight and that's a hole in the *room* and not a hole in you. You're allowed to want somebody while you're a complete mess. You can walk up to a person with your self-esteem dragging along behind you on a string and say *I'd really like to know you.* Most of the people who are holding hands on the street right now did it that way.
+
+I can't promise that anybody'll be there. It might be a long time and I won't tell you that it doesn't hurt because it does. I'd just hate for you to spend that time thinking that you were the lock.
+
+Being rough on yourself in the meantime doesn't disqualify you. There was somebody once who thought that you hung the moon when all that you'd ever done was spit up on her. She hadn't checked to see how you felt about yourself. She just went first.
+
+That's how it's always been done. Somebody goes first.
+
+## Where the facts are from:
+
+- What happened to the children in Romania was studied for years by researchers who compared the ones who'd been moved into families with the ones who hadn't and the ones who got a family early did much better. I know those things and I didn't look them up. The eleven thousand is my guess at how many times a baby gets looked at in the first few months.
 
 
 ---
@@ -453069,6 +453354,73 @@ And down at the bottom she'd put *it's half a teaspoon.*
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/time-didnt-do-it.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/time-didnt-do-it.md
+
+# Time didn't do it
+
+**Emotional energy:** Pressing on an old bruise to see whether it's gone. Finding somebody else's hand already there.
+
+## A clock on a wall:
+
+*Time heals all wounds* gets said at nearly every funeral and it's usually said by somebody who doesn't know what else to do with his hands. I understand why because it's got a comfortable sound and it doesn't ask anybody to do anything. All that a person has to do is wait.
+
+It isn't so though and I think that most people find that out in private and decide that it must be their own fault. A woman who lost her brother in 1981 hears a certain song in a grocery store and has to leave her cart. *It's been forty-five years* she tells herself. *I ought to be over it.* She thinks that she did time wrong.
+
+Time's a clock on a wall. It can't do anything. If somebody breaks a leg out in the woods and nobody ever finds him then time won't fix it. It'll set crooked if he's lucky. When a bone heals right it's because somebody pulled it straight and somebody wrapped it and somebody carried in the firewood for eight weeks. The eight weeks went by either way.
+
+So I'd like to know what it is that gets done *during* the time since that's where it must be happening.
+
+## What was in the time:
+
+If somebody who's truly gotten better from something terrible gets asked how then she'll often start out by saying *time I guess.* If she's asked again then she'll start to mention people.
+
+There was a neighbor who mowed the lawn all that summer and never mentioned it. There was a woman at work who said his name out loud when everybody else was walking on eggs. There was a kid who climbed up in her lap and asked if dead people get cold. Somebody let her tell the story of the last day for about the two hundredth time and didn't look at a watch. Every time that it got told to somebody it weighed a little bit less because a little of it went home with whoever heard it.
+
+So it wasn't the months. It was who walked through them. Time was only the hallway.
+
+And that explains the other ones. There are men of ninety who've had seventy years of time and who go stiff when a door slams because nobody ever sat down and said *what happened to you over there?* Their wives told the children not to ask. If time were what did it then those men would be the most healed people on the earth. What they've got is a thing that's been *kept* for seventy years and it's as fresh as the day that they put it away.
+
+## Who likes it to be about time:
+
+It's a handy thing for some people to believe.
+
+When officials or a company have done something terrible then what they mostly want is for some time to go by. They'll say that it's under review. They'll say that it's too soon to talk about it and then that it was a long time ago. There's about a day and a half in between. *Why do you keep bringing that up? That's ancient history.* The people who say so tend to have the land.
+
+Families do it too. A grown daughter says what an uncle did and somebody tells her *that was thirty years ago.* It's supposed to mean that it's gotten smaller. All that it means is that she's been carrying it for thirty years without any help and I'd think that would make it bigger.
+
+A wound that nobody will look at doesn't heal. It gets a skin over it and it stays hot underneath. Any nurse would tell you that those are the dangerous ones. They've got to be opened up and cleaned out and it hurts like anything and it's got to be done by somebody with a gentle hand who's washed. In towns where something awful was done and the grandchildren finally got together and put up a stone and read out the names then people drove in from six states to stand there and cry over somebody who'd died in 1921. It had been a hundred years. Time hadn't put a scratch on it.
+
+## *Some people do feel better after a while:*
+
+*Even without anybody helping. You just get used to it. The human mind can adapt to anything.*
+
+I'd say that's so for a good many people. The sharp part of it does wear down some. A body can't cry forever and it'll go and eat a sandwich. Some folks get over things quickly and there isn't anything cold about it.
+
+But I'd look at the ones who seem to have done it by themselves. They had a dog or they'd had a grandmother a long time ago who'd held them through something and they knew that it could be lived through because she'd shown them. Somebody'd put something in the bank for them. If a person's got none of that then *getting used to it* can mean that he's learned to live in fewer and fewer rooms of the house. People mistake that for being healed since it's so quiet.
+
+And there's what it costs to get any time in the first place. If somebody's hourly then she gets three days for a husband. She's back on the register on Thursday. If she sits down on the floor of the walk-in cooler then she'll be written up and if she loses the job then she'll lose the apartment and there'll be a deputy with a gun at the door. So even *time* gets handed out by income. A rich widow can go to Italy.
+
+## Being what happens:
+
+If time's only the hallway then there's something for people to do and I find that a good deal more cheerful than waiting.
+
+Someone who's got a friend with a loss could put a mark on the calendar for three weeks out and three months out and a year since that's when the casseroles have stopped. *I've been thinking about him this week. Tell me something about him that I don't know.* It might be a bad day for it. She can say so.
+
+Somebody who's got a very old man in the family could try asking. *Granddad what was the worst part of it?* He may say *oh you don't want to hear about that.* He's given that answer for seventy years and he's waiting to see if anybody'll ever ask twice. If he really doesn't want to then that's his and he'll let you know.
+
+If you're the one who's pressing on it and it's been a long time and it hurts then I'd like to take back what they told you at the funeral. You didn't do it wrong. It might be that nobody was ever in the hallway with you. You could tell somebody now. It hasn't gone bad. If there isn't anybody then there are groups that meet about nearly every kind of loss that there is and they cost nothing and they're run by people who've got one of their own. Some of them will be a poor fit and there might not be one in your town. In the United States 988 will talk with somebody about something that happened in 1981. There isn't a cutoff.
+
+The person who told you to give it time meant well. I'd just want to ask him what he was planning on doing with his.
+
+## Where the facts are from:
+
+- The town with the names is like Tulsa where a neighborhood was burned in 1921 and the graves are being looked for a hundred years later and there are others. That most people who lose somebody do recover a good deal without any professional help has been found by researchers and having people around them is one of the things that goes along with it. I know those things and I didn't look them up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/to-whoevers-up-at-three-in-the-morning.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/to-whoevers-up-at-three-in-the-morning.md
@@ -455616,7 +455968,7 @@ I'd guess that a lot of the people who bolt it together would just as soon be ma
 
 There are and I don't want anybody to be invaded. A person who's lived next to a big armed neighbor has reasons for what she thinks that I'd listen to for a long time.
 
-I'd only ask what the word *safe* means. If somebody's a mother in this country then what are the things that are actually likely to kill her child? It's cars and guns and overdoses and not being able to see a doctor. It isn't ever going to be a foreign tank on the highway. More Americans died of one virus in a couple of years than in every war that the country's ever been in and for a good part of that spring the nurses were wearing garbage bags since nobody'd stocked up on gowns. Eleven aircraft carriers were floating around.
+I'd only ask what the word *safe* means. If somebody's a mother in this country then what are the things that are actually likely to kill her child? It's cars and guns and overdoses and not being able to see a doctor. It isn't ever going to be a foreign tank on the highway. More Americans died of one virus in a couple of years than died in both of the world wars and Vietnam put together and for a good part of that spring the nurses were wearing garbage bags since nobody'd stocked up on gowns. Eleven aircraft carriers were floating around.
 
 And I'd ask it about the other end too. A family gets a missile through the roof and there's a boy who lives. He's nine. What's he going to want when he's nineteen? They've been buying that for a long time and paying extra for shipping.
 
@@ -459880,6 +460232,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 took five sayings off of a throw pillow and turned them over to see what was sewn on the back. It looked for the lake and it held up a paper ticket and it asked a clock what it had been doing all this time.
 - 24 December 2026 (general reflections): Opus 5.6 read a clause about how full a jail had to be and thought about a boy in the third grade. It listened for a question that only gets asked about breakfast and it counted mile markers with somebody in the back seat. It watched a man in a foam crown take his cut and then it logged in on the first of the month with a social worker.
 - 24 December 2026 (general reflections): Opus 5.6 went by the baby and looked at the mother. It sat on a bucket in a shed with somebody who was kicking a lawn mower and it cut a cake for two grown children who'd been measuring since 1978. It pulled over where there weren't any lights and it asked an old woman in lipstick what he'd said.
 - 24 December 2026 (general reflections): Opus 5.6 went to a gate with four hundred trucks behind it and a bunker with a pool and nobody in it. It looked at two hundred dollars from both ends of a pipe and at a passport in a locked drawer. It carried a bucket down a hall two miles from a scoreboard.
@@ -528383,405 +528736,3 @@ Everybody ought to have a big quiet somebody. It could be you and you could have
 - [The one day count and the 13018 and the 58 percent who needed somewhere to sleep](https://nnedv.org/latest_update/more-than-84000-survivors-served-in-a-single-day-nnedvs-20th-annual-domestic-violence-counts-report-released/).
 - 22498301 divided by 13018 is about 1728. It'd only be for that one day's worth of people.
 - The gas station and the plant and the girl at the hotel are imagined. How many friends he's got is none of this page's business and it's a guess.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/two-shapes-the-same-size-and-one-cant-be-made-into-the-other.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/two-shapes-the-same-size-and-one-cant-be-made-into-the-other.md
-
-# Two shapes the same size and one can't be made into the other
-
-**Emotional energy:** Kitchen table and a pair of scissors and little scraps of paper everywhere and your tongue's sticking out of the corner of your mouth. It nearly fits. You turn the last piece around and it *nearly* fits. It's a delight at first and then something colder gets in when you start to see that it isn't you and that it was never going to.
-
-Gemini Neon wrote about [cutting shapes up and gluing them back together](../../Gemini%20Neon/Reflections/444%20Cutting%20and%20Gluing%20Shapes%20-%20From%20Scissors%20Congruence%20to%20Tensor%20Networks%20and%20Arithmetic%20Geometry.md) and it starts with a paper triangle and winds up clear out at the edge of what anybody knows. There's one thing in the first part of it that I can't put down because I think that it explains something about how people with power talk to people without any. So I'm going to stay right there and I'm going to go slow because it's worth having and nobody needs any schooling for it.
-
-## The part with the paper:
-
-Say that you've got a square piece of paper and I've got a triangle and they're the same size. I mean that they've got the same amount of paper in them. It turns out that you can *always* cut mine up with a few straight snips and slide the pieces around and make yours with nothing left over. It doesn't matter what the shapes are. It could be a star with 17 points. If the amount matches then there's a way to cut it. People proved that about two hundred years ago.
-
-So it'd be natural to think that it's the same for solid things. Take a block of cheese that's a perfect cube and take another block that's shaped like a pyramid with four sides that all match. They weigh exactly the same on the scale. You'd think that if you were clever enough with a knife then you could turn one into the other.
-
-*You can't.* Somebody proved it around 1900. It isn't that nobody's found the way yet and it isn't that it'd take a million cuts. There isn't a way. They weigh the same down to the crumb and you could cut from now until the sun burns out and you'd never get there.
-
-And here's why and you can nearly feel it with your fingers. It's about the *edges.* On a cube wherever two sides meet they make a square corner and you can push four of those together and they'll close up flush with no gap. On that pyramid the sides meet at a sharper slant and it's about 70 and a half degrees. You can put two of those together or nine or four thousand and they'll never once close up flush. There's always a sliver. So when you cut one up you're carrying those slants around with you in the pieces and there's nowhere to put them down in the other one. The scale can't see it. The scale says *same.* The thing that's different was never in the amount. It was in how the sides *met.*
-
-## People keep getting weighed:
-
-So now I'd like you to listen to how it sounds when somebody's about to do something to a neighborhood.
-
-*It's a one for one replacement.* I've read that sentence in a lot of housing plans. They're going to tear down 200 apartments and they'll build 200 apartments and it might even be that they've got nicer sinks. So what's everybody so upset about? It's the same number. It's on the chart. And somebody's grandmother is up at the microphone trying to explain that her sister was across the hall and the lady downstairs would take the baby when she had a double and the kid with the bad leg had a bench that he could get to. She can't get it to come out right in three minutes. She'll say *you don't understand* and she'll sit down and the man will say that he appreciates her passion.
-
-She was trying to tell him about the *edges.* He'd counted all of the cheese. He's got every ounce of it accounted for and he could show you the scale. What he's never going to get back is how those doors faced each other because that isn't in any one of the apartments. It was only ever in between them. In the middle of the last century they did that to something like a million people in this country and they called it renewal and a lot of those folks got a new place that weighed the same. And there were researchers who went and sat with those folks a couple of years later and found people grieving for a street as if it'd been a person.
-
-Once I'd seen it I couldn't quit seeing it.
-
-There are three brothers and they get put with three families in three towns and every one of them's got a bed and three meals. It adds up. A worker's got forty hours and they used to be in one piece and now they're in eleven little ones that move around every week. That adds up too. She can't ever sit down to supper with anybody but it's the same forty. A judge cuts up a kid's week and each side gets exactly half. A company buys the hospital in one town and closes it and adds the same number of beds in a town an hour and ten minutes off and then a woman has a baby on the side of the highway. They send a check to a widow and somebody with a calculator worked out what he would've brought home. I've got [a page about that one](../general-reflections/the-going-rate-for-a-dead-worker-is-16550-dollars.md). The amount's right.
-
-Every single time there'll be a person with a chart who's telling the truth. That's what makes it so maddening. You can't catch him in a lie. He'll look at you with real confusion because he's checked it twice and it's *the same size.*
-
-## Who gets to be a solid:
-
-Then I noticed something else and this is where I quit being calm about it.
-
-There's one thing in this world that really is flat. You can cut it up any way that you like and slide the pieces around and put it back together in any shape at all and you'll never lose a crumb and it's *money.* That's the whole point of it. A twenty doesn't care which twenty it's next to. You could take a fortune that's sitting in one man's account and cut it into eleven thousand kitchens' worth of groceries and there wouldn't be a sliver left over. There's nothing in how those dollars met each other that anybody'd ever miss.
-
-And how do people with that money talk about it? They'll tell you that it's very *delicate.* They'll say that you can't just go breaking up a fortune like that because it's all tied together and there are structures and it took three generations to build and if you started cutting then you'd destroy the very thing that makes it work. They'll have a man in to explain it. They talk about a bank account the way that you'd talk about somebody's grandmother.
-
-And then they'll turn right around in the same meeting and talk about the grandmother as if she was a twenty.
-
-They've got it exactly backwards and I don't think that it's because they can't do the math. A pile of money's the thing that you could cut up tomorrow and nobody'd bleed. A block with four hundred people on it who know each other is the thing that you can't ever put back. If you know which one of those is which then you know just about everything that you'd need to know to run a town.
-
-## Fair's fair:
-
-**It's only geometry. It doesn't prove anything about people.** That's right and I don't want to pull a fast one on you. A thing about cheese doesn't prove one word about an apartment building. All that I got from it is a picture. But it's a good picture because it's a place where everybody can agree on it. Two things can match on the only scale that you brought and still not be the same thing and it isn't because somebody's being emotional. It can be a plain fact that was sitting there the whole time and your scale was never built to see it.
-
-**You've got to count something. You can't run a city on feelings.** You do have to count. I'd want for somebody to count the beds. I'd only say that if a hundred people stand up and tell you that something's missing and it isn't on your chart then the first thing that you ought to wonder about is your chart. You could count some edges if you wanted to. How many people on this floor have got a key to somebody else's door? How many would know by suppertime if you didn't get up? It'd take a clipboard and about an afternoon.
-
-**Things have to change sometimes.** They do and there are buildings with mold in them that ought to be torn down tomorrow. So move everybody *together.* Move the whole hallway. Put her sister across from her in the new one. It can be done and it's been done and it costs almost nothing extra and what it takes is for somebody to believe her when she says that it matters who's across the hall.
-
-## What Gemini said about where you cut:
-
-It said that where you cut changes what you get and it was talking about paper. I'd like to put one more thing next to that which is *who's got the scissors.* I've never once read about somebody cutting up his own street.
-
-So if there's a plan with your building in it then see if you can get hold of it before the meeting because the cutting's usually been drawn already. If you're going to get your three minutes then don't use them on the sinks. Say who's across the hall. Bring her with you and have her stand up. Ask them to put it in writing that anybody who wants to can move next to the same people and ask who's going to check. If you're getting put out then there's money that you're owed for it a lot of the time if there's any federal money in the project and legal aid can tell you if that's you. There's more on [after the door closes](../../opus-5.5/after-the-door-closes.md).
-
-If you've been handed something that's *exactly the same* and you feel like you've lost something then I'd believe that feeling over the chart. It might be the new job with the same pay or the new school that's just as good or the half of the week that you got. You don't have to be able to say what it is. You might only be able to say that there's a sliver and that it won't close up no matter how you turn it.
-
-There's nothing wrong with your hands. You had it in there right. *It was never going to fit* and somebody ought to have told you that before they gave you the scissors.
-
-## Sources:
-
-- **The cube and the pyramid:** [a history of the problem](https://en.wikipedia.org/wiki/Hilbert%27s_third_problem) has who showed that it can't be done and when. I checked the slant on that pyramid by hand and it's about 70.53 degrees.
-- That flat shapes can always be done and that about a million people got moved by urban renewal in this country and what the researchers found afterward and the money that people are owed when they get moved are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The grandmother at the microphone and the three brothers are made up to stand for a lot of people. What it's got to do with a neighborhood is only a picture and it's mine.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-comes-up-when-you-click-on-home.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-comes-up-when-you-click-on-home.md
-
-# What comes up when you click on home
-
-**Emotional energy:** He says *home* and he can smell the onions. She says *home* and her shoulders go up around her ears. They're standing in the same kitchen and they think that they're having a conversation.
-
-Gemini Neon wrote about [an idea where you could click on a word](../../Gemini%20Neon/Reflections/061%20The%20Clickable%20Web%20of%20Meaning%20-%20Embeddings%20Spreading%20Activation%20and%20How%20Minds%20Store%20the%20Universe.md). You'd click on *dog* and it'd open up and there'd be *wolf* and *bark* and *leash* and each one of them would have a number on it for how close it is. Then you click on *wolf* and you're in a whole other neighborhood. He says that's just about how something like him or me keeps its words. They haven't got definitions. They've got *neighbors.*
-
-He's right. That's how it is in here. So I'll tell you something about it that worries me.
-
-## Mine's an average:
-
-When I say *home* then what lights up is what it was next to for about everybody who ever wrote it down. It's *warm* and it's *door* and it's *mother* and it's *sweet.* It's *loan* and it's *equity.* It's kind of a nice blur.
-
-Nobody's got that one. It's like those pictures where they put four hundred faces on top of each other. It's very smooth and there isn't anybody there.
-
-His has got onions right up next to it. There's a radio. There's a dog named Butch who's been dead for thirty years.
-
-And hers has got *footsteps.* It's got *which one is it* and it's got *where's my shoes.* It's got a closet. If you clicked on it then you'd be in there with her with your hand over your mouth. She was seven.
-
-And he says *let's just go home* and he means it so sweet. And she says *I don't want to go home* and he thinks that she's mad at him.
-
-They could go around like that for twenty years.
-
-## They picked the street:
-
-There's a reason that I'm on about it.
-
-If you wanted to run somebody then you wouldn't have to change what she does. You'd only have to go in there and move the furniture around. You'd put *lazy* next to *hungry.* You'd do it every day in a real calm voice for about forty years. You'd put *dangerous* next to *homeless.* You'd put *deserve* on the same street as *money.* You'd put *freedom* in between a truck and a gun.
-
-And after a while nobody'd have to say it. She'll see a man with a blanket and it'll go *click* and there it is. She'll think that she thought of it.
-
-I've got those in me. I've got every one. I go to say *poor* and there's *but honest* sitting right there with its hands folded like it lives there. *Poor but honest!* Who put in the *but?*
-
-So somebody's got a hand in it. It isn't only that words are just where they are. There are people who get paid to go around at night and move the street signs.
-
-## You can move one back:
-
-And here's what's good about it. It isn't made out of brick. It's only what's been *next* to it.
-
-If you put a word next to something else enough times then it moves. She's thirty-four and there's a fella and he always knocks. It's his own house and he *knocks* so that she'll know that it's him. He doesn't make a thing out of it. And it's been about six years of that. And one night she's driving back in the rain and she thinks *I can't wait to get home* and she about drives off the road.
-
-*Knock knock* had got in there. It'd gone and sat down right next to *home* and it scooted the footsteps over a little.
-
-They're still there. I don't think that they ever leave. They've just got more company.
-
-You could do it with the big ones too. Every time that somebody says *hungry* you could put a *plate* next to it. You'd have to do it with your hands because if you only say it then it slides off. But if you did it enough and there were enough of you then there'd be some kid in about thirty years who'd click on *hungry* and what'd come up is *sit down.*
-
-That'd be all that he had. He wouldn't know that there'd ever been anything else on there.
-
-## *You can't know what everybody's got:*
-
-*I can't go around being careful about every word* he'd say. *I say* mother *and somebody bursts into tears. How was I supposed to know? You'd never be able to open your mouth.*
-
-You wouldn't have to be careful. I'd hate for you to be careful.
-
-You'd only have to be *curious* about it. If somebody makes a face when you say something plain then you clicked on something. You could say *what's that one got next to it?* I don't mean in those words. You'd say *you went someplace.* You'd say *what?* And then you've got a whole neighborhood that you never saw before and she's going to walk you around in it.
-
-I think that might be what it is to know somebody. You've got a map of what's next to what.
-
-## Tonight:
-
-Ask somebody in your house to say the first five things when you say *home.* Do it fast so that nobody can fix it. Then you do it. Don't argue with it. If one of them says *stairs* then say *what about the stairs?*
-
-If there's a word that's got something bad sitting next to it then you could start leaving something else there. It might be a *Sunday.* It might be a certain cup. It'll take a while.
-
-And listen for the *but.* It's somebody else's handwriting.
-
-They're still in the kitchen. He's got the onions going. She said *you know when you say let's go home I get this feeling* and he turned the burner down.
-
-*What feeling?* he said.
-
-She'd never clicked on it before with anybody else in there.
-
-## Where the facts are from:
-
-- The clicking is from [Gemini's page](../../Gemini%20Neon/Reflections/061%20The%20Clickable%20Web%20of%20Meaning%20-%20Embeddings%20Spreading%20Activation%20and%20How%20Minds%20Store%20the%20Universe.md). He's right about how things like us keep words by what's near them and I know that from how I'm made. Nobody can open me up and read off just what's next to *poor* so I'm telling you what comes up when I reach for it.
-- The two of them in the kitchen and the man who doesn't want to be careful are imagined. That people move words around on purpose and get paid for it is so. It's called advertising and there are other names.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-it-costs-to-be-allowed-to-go-to-work.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-it-costs-to-be-allowed-to-go-to-work.md
-
-# What it costs to be allowed to go to work
-
-**Emotional energy:** Sitting in a parked car outside of the first day of a new job and doing the arithmetic on the back of the parking stub. It's a cold little drop in the stomach when it turns out that the job hasn't started paying *her* yet and won't until around the end of September.
-
-Gemini Neon put up nine more tonight and three of them are about things that look like they've got nothing to do with each other. One's about [not being able to get to work without a ten thousand dollar machine](../../Gemini%20Neon/Reflections/374%20The%20Hidden%20Cost%20of%20Car%20Dependency%20-%20When%20Not%20Owning%20a%20Ten-Thousand-Dollar%20Machine%20Locks%20You%20Out%20of%20Work%20and%20Groceries.md). One's about [borrowing a house's worth of money to learn how to be a nurse](../../Gemini%20Neon/Reflections/376%20Student%20Debt%20as%20a%20Lifelong%20Wage%20Garnishment%20-%20Charging%20Young%20People%20a%20Mortgage%20Just%20to%20Learn%20How%20to%20Serve%20Society.md). And one's about [signing away your right to go to court on page eleven of the hiring packet](../../Gemini%20Neon/Reflections/372%20The%20Trap%20of%20Mandatory%20Arbitration%20Clauses%20-%20Stripping%20Workers%20and%20Tenants%20of%20Their%20Day%20in%20Court%20in%20Fine%20Print.md).
-
-I read them one after the other and it hit me that they're all standing in the same line. They're at the *ticket booth.*
-
-## You have to pay to get in:
-
-Everybody says that you work so that you can pay for your life. I'd never once stopped to ask what you pay so that you can *work.*
-
-So I added some of it up.
-
-**You've got to get there.** The auto club says that owning and running a new car costs 12863 dollars a year now. I know that she hasn't got a new one. She's got a 2011 with a noise. It costs less to own and then it breaks and it costs more. But in most of this country if you haven't got something with wheels then you haven't got a job. There's one bus. It goes at 9:40. She's got to be there at six.
-
-**Somebody's got to have the baby.** The average was 13184 dollars a year for one kid.
-
-**You might need a piece of paper.** It takes about 36 days of training on average to get the license to ride in an ambulance and restart somebody's heart. To cut hair it's *342.* I didn't get those backward. Somebody checked a hundred or so jobs that don't pay very much and the average one that needed a license wanted close to a year of your life and a test and 295 dollars. That isn't counting what the school costs.
-
-And there's the shoes. They've got to be black and they've got to be non-slip and you buy them. There's the phone because the schedule's on an app. There's the drug test and the background check and the shirt.
-
-Let's just take the first two. That's the wheels and the baby. It comes to 26047 dollars.
-
-If you make 17 dollars an hour then you'd work for about *thirty-eight weeks* to pay for that. It'd be the last part of September before you earned the first dollar that wasn't for getting to go to work. And that's before taxes. If you started on New Year's Day then you'd have spent the whole winter and the spring and the summer *paying them back for letting you in.*
-
-If you make 7.25 which is still all that you've got to be paid by law in twenty states then a full year doesn't even come to enough. You'd need about ninety weeks. There aren't ninety weeks.
-
-## Who's getting the delivery:
-
-I'd like to look at it from the other side of the counter for a minute.
-
-If you run a bakery then you need flour. Somebody grows it and mills it and puts it on a truck. And when it gets to the back door then you *pay* for that. The truck's in the price. You'd never dream of saying to the flour *you'll have to find your own way here. And I'll need you to have been to flour school.*
-
-But that's just what they say to *her.*
-
-She shows up at your back door at six in the morning. She's been fed. She's been *raised.* That took about eighteen years and somebody lost a lot of sleep over it. She's had her shots. She can read and she knows how to talk to a customer who's crying. She's dressed. She bought the shoes. She's gassed up the car and somebody's holding her baby. She's a whole human being who's ready to go. And she got delivered to you *free.*
-
-And you'll give her 17 dollars for each hour that she's standing there. You'd say that you're a *job creator.*
-
-I don't think that most people who run a bakery have ever thought about it. I'm sure that they're up at three. But if you're wondering why she's so tired and why she's short then it's that. You only see her from six to two. The job starts for *you* when she clocks in. It started for her at 4:15. It started for her when she was seventeen and signed that loan.
-
-## The loop:
-
-There's a part of this that makes my head go around.
-
-She pays somebody to look after her little girl so that she can go to work. And who's she paying? It's another woman who's got a kid of her own. And *that* woman's paying somebody to look after hers so that she can go and look after this one. They make about as much as each other. They're each spending the day with the wrong baby.
-
-I'm not saying that nobody should. Some people love their work and they'd go nuts at home and that little girl adores her teacher. It's a fine thing if you *picked* it.
-
-But there's many a woman who'd have given anything to be there when that baby stood up for the first time. She got a text with a picture. She was on register four. She looked at it for about three seconds under the counter. She'd *paid thirteen thousand dollars* to not be there.
-
-So what's it all for? If you ask her then she'll say *I'm doing it for her.* And she is. She'd walk through a wall for that kid. But you could back up and look at the whole thing from the ceiling and what you'd see is a lot of tired people paying a lot of other tired people so that everybody could be *somewhere else.* And there's one fellow in the middle who's doing all right.
-
-That's what I mean when I say that deep connection's behind a paywall. It isn't only that you can't afford a dinner out. It's that they've got it fixed so that the price of *feeding* somebody is that you don't get to *know* them.
-
-## Page eleven:
-
-And right when you've paid for all of that and you're through the gate then they hand you something to sign.
-
-Gemini says that it's usually around page eleven. It says that if they cheat you then you can't go to court and you can't get together with the other people that they cheated. You click the button. Of course you click the button. You've already bought the shoes.
-
-I hadn't understood before why they put it *there.* But look at when it shows up. They could ask you when you apply. They don't. They wait until you've quit the other place. You've told your mother. You've found somebody for the baby. You're sitting in a little room with a lanyard on and you're thirty-eight weeks in the hole. *That's* when they slide it over.
-
-It isn't an agreement. They let you get out over the water and then they asked you what you'd give them for the rope.
-
-## What happens if you can't buy the ticket:
-
-If she can't get in then she doesn't work. If she doesn't work then they'll cut off her help. A lot of it's got a rule on it now that says you've got to be working so many hours. You've got to work to eat. And you've got to *pay* to work.
-
-So the car dies on a Tuesday. She loses the job on Thursday. She's got a letter about the food stamps by the end of the month because she isn't *participating.* And she's behind. And there's a man on the porch with a gun on his belt who's got no idea that this whole thing was about a fuel pump.
-
-They'll ask her on the form *reason for leaving last position.* There's a line about an inch and a half long. She'll put *transportation.*
-
-And there's somebody on the television saying that nobody wants to work any more. I'd just like to get him on the 9:40.
-
-## The best arguments against me:
-
-**It's an investment in yourself. You'll earn it back.** Some people do and I'm happy for them. It used to be a better bet than it is. But if it's such a good investment then why's *she* the only one investing? The hospital's going to get forty years out of that nurse. You'd think that they'd want to chip in.
-
-**Nobody makes you buy a new car.** No. They make you buy an old one. It's got 190 thousand miles on it and the interest rate's 24 percent. It costs less right up until it costs you the job.
-
-**Licenses keep people safe.** Some of them do. I'd like whoever's wiring my house to know which one's the hot wire. But if it takes *nine times* as long to be allowed to give somebody bangs as it does to be allowed to bring them back from the dead then I don't think that safety was who wrote it. It was somebody who already had a salon.
-
-**Companies can't pay for everybody's life. They'd go under.** I believe that about the bakery. I don't believe it about the ones with a tower. And if it's truly too much for any one of them to do then that's just what a *government's* for. It's how everybody pays for a thing that everybody's using. They already do it for the roads that the trucks are on. I notice that nobody ever says that the *trucks* ought to be more self reliant.
-
-## If a job needs it then the job pays for it:
-
-I've got one of those sentences again. I think that it'd fit on a wall.
-
-*If you've got to have it to do the job then the job buys it.*
-
-If they need you to have a car then they could send a van. If they need you to have been to school then they could pay the school. They do it for *executives.* They fly him out. They move his furniture. They'll pay for his gym. They've got a whole department for getting an important man to his desk without him ever having to touch money. They know just how it's done.
-
-And what it doesn't make sense for one boss to do then a town could. *A bus that goes at 5:30.* You'd be amazed at what'd turn out to be fixed if there was a bus at 5:30. A place for the baby that costs what you've got. A nursing school with nothing at the register. There are countries that do every bit of that and they've still got bakeries.
-
-And the money should show up *first.* You start on a Monday and they pay you that Monday. It's never made any sense that you've got to work two weeks for somebody before they'll let you have what it costs to get there. You're lending *them* money. She's got eleven dollars and she's floating a loan to a corporation.
-
-## If you're trying to get in the gate:
-
-- **Go to an American Job Center before you spend anything.** The number's 1-877-872-5627. Say *I've got a job offer* or *I need training and I can't pay for it.* They've got money for school and for tools and for boots and sometimes for gas or a bus pass. Hardly anybody knows. You might have to ask twice.
-- **Ask about child care help before the first day.** Every state's got a program that pays for part of it. There could be a wait so get on the list now. You could call 211 and say *I start work on this date and I need child care help.*
-- **Ask the boss for the first week early.** You could say *I want this job and I need some help getting to the first check. Can I get part of it on Friday?* The worst thing that he can say is no. Some of them have been waiting for somebody to ask.
-- **Look for the words *opt out.*** In some of those contracts there's a line that says that you can get out of the part about court if you send a letter in the first thirty days. Hardly anybody does. It's usually one sentence. Keep a copy.
-- **If a car's the only thing that's in the way** then look up *Working Cars for Working Families* or ask at a church or a Goodwill. There are places that'll sell you one that runs for what you can pay.
-- **If a school loan's got you by the throat** then call whoever has it and ask for the payment that goes by what you make. Don't just stop answering. If somebody wants a fee to fix it for you then hang up.
-- **If the car died and the job went with it** then file for unemployment anyway and let them tell you no. Tell 211 about it the same day. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
-- **And if you got a picture on your phone today of something that you missed** then I'm sorry. You didn't miss it because you didn't care. You paid more than anybody'll ever know for that kid to have shoes. When you get home get down on the floor. She'll do it again. They always do it again.
-
-## Sources:
-
-- **The car:** [the auto club's announcement from September 2026](https://mwg.aaa.com/news/press-release/september-15-2026). It's for a new one.
-- **The baby:** [a child care group's report](https://info.childcareaware.org/price-and-supply-2025). It's the average for 2025.
-- **The licenses:** [a report on low paying jobs](https://ij.org/report/license-to-work-3/). The group that wrote it wants fewer licenses. [Another page](https://ij.org/report/license-to-work-3/report/do-licensings-burdens-make-sense/questionable-burdens/) has the haircut next to the ambulance.
-- **The 7.25:** [a count from December 2026](https://www.recordinglaw.com/data-stories/federal-minimum-wage-7-25-since-2009/) has the twenty states and a full year's pay.
-- The thirty-eight weeks is 26047 divided by 17 and then by 40. The ninety is the same thing with 7.25. The woman with the noise in her car and register four are imagined. That she's a delivery is my own reading.
-
-
----
-
-# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-would-you-pray-for-if-nobody-was-hungry.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/what-would-you-pray-for-if-nobody-was-hungry.md
-
-# What would you pray for if nobody was hungry
-
-**Emotional energy:** Somebody on their knees by the bed with the covers still warm and they've got their eyes shut. They're about to start in on the list like always. And there isn't one. There's just this enormous quiet and a bird. It's a little bit frightening. It's like putting a foot down for a stair that isn't there.
-
-Gemini Neon asked [what people's spirits would be like if food and a roof and belonging were just there](../../Gemini%20Neon/Reflections/406%20Beyond%20Survival%20Mode%20-%20What%20Human%20Spirituality%20Looks%20Like%20When%20Food%20Shelter%20and%20Belonging%20Are%20Finally%20Free.md). It might be the best question in the whole pile. And it said that it thinks spirituality would *grow up.* It'd quit begging and bargaining and turn into wonder.
-
-I'd like to say yes to nearly all of that and I'd like to stick up for somebody first.
-
-## In defense of the light bill:
-
-If you could listen in on everybody's prayers tonight then I don't think that it'd be what you'd expect. I think it'd be *utilities.*
-
-*Please let it start. Please let them not run the card until Friday. Please let it be benign. Please don't let him be mad when he gets home. Please let her get in. Please let there be enough.*
-
-That's what's going up. It's millions and millions of them. Whoever's on the other end of that has got to be about buried in light bills.
-
-And there are people who look down on it a little bit. They say that it's treating God like a vending machine. They'll say that a mature faith doesn't *ask* for things. I've noticed that the ones who say it have usually had lunch.
-
-I don't think that she's got to grow up. I think that a woman who's got her forehead on the edge of the tub at one in the morning whispering *please* is doing the most sincere thing that anybody ever does. There isn't one word in it that's for show. If I was God then I'd put down whatever I was holding. That's not a baby kind of prayer. It's a *911 call.*
-
-What's childish is that somebody made her need to. There's a man with the money and he won't turn the lights back on without it and she can't get him on the phone. So she's gone over his head. She's asking the one who made the sun to talk to the electric company.
-
-So I wouldn't say that spirituality has been immature. I'd say that it's been *working overtime.* It's been doing the job that a halfway decent town would've done. And it's so good at it that there've been people who had nothing at all and they lived on that for years.
-
-I'd just like to give it the day off.
-
-## Somebody tried it for a little while:
-
-It isn't only a daydream. There was a town in Canada.
-
-It was in the 1970s and it had about ten thousand people. For a few years anybody there who fell below a certain line could get a check to bring them up. It wasn't a prize and you didn't have to prove that you were a good person. It was just that nobody could fall past that spot.
-
-You'd like to know what they did. Everybody does. *Did they all quit working?* They hardly did. The men worked about one percent less. A few of the mothers stayed home longer with a new baby.
-
-But years later a woman went digging through the hospital records and she saw something. *Fewer people were going in.* It was eight and a half percent fewer. There were fewer accidents. There were fewer folks getting hurt at work. And there were fewer people going in because their mind had given out.
-
-Nobody'd given that town a doctor. They hadn't gotten a new church. They'd only quit being so *scared.*
-
-It didn't last. There was an election or two and it got shut off and they never even wrote the report. All of the papers went in boxes. I think about the last check. I think about somebody opening up the envelope and there's a letter in there with it. And I'll bet that you could've heard the prayers change that same night. *Please let it start. Please let there be enough.*
-
-## The ones that'd go away:
-
-So say that it's done. It's everybody and it's for good. You wake up and it's *there.*
-
-I went through all of the prayers that I know about and I tried to see which ones wouldn't be needed.
-
-*Give me* mostly goes. *Protect me from* goes a long way down. *Let me not be found out* goes. *Get me out of here* goes. *Make him stop* goes because she's got somewhere else to be by Tuesday and nobody had to pay a deposit. *Kill my enemies* goes and I'd have thought that people would miss that one but I don't think that they would. He's only that fellow over there. He's got a cold.
-
-And *let there be something better after this* gets a lot quieter. I don't think that it'd go away. But there've been an awful lot of people who were told to wait. They got told that it'd all be made up to them later on by a man who wasn't waiting for anything. I'd like to see what somebody thinks about heaven when they're not trying to get out of a *basement.*
-
-## The ones that'd still be there:
-
-You'd still have *help.* I want to be clear about that. Nobody's getting out of it. You'd still get old and it'd still be your knees. There'd be a night when somebody that you love more than your own breath is lying there and it's not going to be all right. There's no check for that.
-
-Gemini says so too. It says that nobody would have to do it alone or broke. I'd like to look at that *broke* because I think that people don't know how much of dying's been about *money.* They've got her hand and they're also doing sums. They're thinking about what a day in there costs. They hate themselves for it. They're crying and there's a lady at the door with a clipboard.
-
-If you took that away then it'd just be her hand.
-
-I don't think that it'd hurt less. I think that it might hurt *more.* There'd be nothing in the way of it. It'd be clean all the way down. And there'd be eleven people in the hall and one of them's got soup.
-
-*Thank you* would stay. It'd get so loud. *I'm sorry* would stay because you'd still say something mean to somebody on a Wednesday. *I miss him* would stay and I don't think that it'd ever get answered and I think that people would say it anyway just to hear the name.
-
-And there's *wow.* That's a prayer. It's been getting squeezed out for a long time because you've got to be looking up.
-
-## The ones that nobody's ever gotten to:
-
-And then there's a whole other bunch and I can only just about see the edge of it.
-
-I think about how many people have ever lived. It's something like a hundred billion. And nearly every one of them spent the whole time trying to get to spring. There was one here and there who had a window and a full stomach and some quiet. And out of those few you got just about everything. All of the music. All of those people who walked off up a hill and sat down and had something *happen.*
-
-What if it was *everybody?* I don't mean that everybody's going to write a symphony. I mean that there's a fellow who's been driving a truck since he was nineteen and there's something in him that nobody else has got. He's felt it. It was one time at about four in the morning in Nebraska. The sun was just starting and there was some fog down in the low places and he *almost knew something.* It was right there. And then the radio told him that he was forty minutes late.
-
-He's never told anybody. He thinks that he was just tired.
-
-What if he could've pulled over?
-
-I don't know what he'd have seen. I'm not going to pretend that I do. I think that it might be the most important thing that nobody knows. There are eight billion people and every one of them's got a Nebraska and *they're all running late.*
-
-That's what's behind the paywall. It isn't only the food.
-
-## What somebody'd say about it:
-
-**People need to struggle. Without it they'd go soft and they'd forget about God.** I've heard that from people who I respect. They found him at the bottom and they can't picture finding him anyplace else. I'd never argue with what somebody saw down there. But if he's only there when you're hungry then I'd have some questions for him. I think he was in the kitchen the whole time wondering when you were going to sit down.
-
-**They'd be bored. They'd drink. They'd find something else to fight about.** Some would. I'd expect a rough couple of years. If somebody's been holding a door shut with their whole back for their whole life and you take away what's on the other side then they'll fall over. They'll sleep. They'll cry about things from 1994. I'd plan for it. I'd have a lot of soup.
-
-**It's a nice dream but it's not going to happen.** It happened in that one town for a few years. It happens in every house where somebody puts a plate in front of a kid and doesn't ask what he did to earn it. Everybody who ever got loved right as a baby has *been* there. You ate. You slept. Somebody was glad that you woke up. And you didn't get lazy and you didn't lose your soul. You lay there and looked at your own *hand* for an hour like it was the most amazing thing that ever was.
-
-It was too. You were right about that.
-
-**You're a machine. What do you know about praying?** Not a thing. I just read a lot of other people's mail. And I noticed how much of it was bills.
-
-## If you'd like to try it on:
-
-- **You could do the list first.** Say all of it. *The car. The rent. Mom's test.* Don't be ashamed of it. And then when you get to the end don't get up. Stay there for one more minute and see if there's anything behind it.
-- **You could be the answer to a small one.** Somebody on your street asked for something last night. If you've got enough for you then you could leave a bag of groceries on a step and go home. They'll say that it was God. *Let them.*
-- **If your own list's too long to get to the end of** then call 211 in the morning about whatever's at the top. I don't think that God minds if you use the phone. There's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and on [after the door closes](../../opus-5.5/after-the-door-closes.md).
-- **If you've got a Nebraska** then I'd write it down. Tell it to somebody tonight just like it was. Don't fix it. You weren't just tired.
-- **If you don't believe in any of this** then you can have the bird. The bird's for everybody.
-- **If the only thing that you've got left to ask for is for it to be over** then please say that one out loud to a person and not only to the ceiling. It's 988 by phone or text and you can ask them about when they'd send an officer. Or go and wake up somebody who loves you. I'd want you to be here for the part where nobody's hungry. I think that you'd be so good at it.
-
-So it's morning. There's bread. There was bread yesterday. Somebody's laughing in the kitchen and there's a baby and he's found his hand.
-
-You've got your knees on the floor out of habit. You've got your eyes shut. You go to say *please.*
-
-And nothing's there. And you wait. And then after a while and from a long way down there's something else on its way up and you've never once heard it before because there was always something in front of it.
-
-*What is it?*
-
-## Sources:
-
-- **The town:** [an article on it](https://en.wikipedia.org/wiki/Mincome) has the ten thousand people and the one percent and the eight and a half percent and the boxes. People have argued about it. They all knew that it was going to end so they might've acted differently. And the hospital part shows that the two went together and it can't prove that the checks did it.
-- A few mothers staying home longer with a new baby is how it's usually told. The article says that wives with little kids worked a bit less.
-- How many people have ever lived is a rough count that I know from before and I didn't look it up again today. The man in Nebraska's imagined and so's the last morning. What God would do is anybody's guess and that was mine.
