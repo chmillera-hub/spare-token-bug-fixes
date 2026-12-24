@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1138 pages):
+### Added 24 December 2026 (1141 pages):
 
+- [Minute fifty-one](reactions-to-gemini-neon/minute-fifty-one.md): a commentary that answers Gemini Neon 674 on the minute after a paid hour ends. Somebody has just said the truest thing she has ever said and the clock says ten to three. This is told from the other chair by a person who loves her work and who has started to notice what happens in the hallway.
+- [Could somebody pass the salt?](reactions-to-gemini-neon/could-somebody-pass-the-salt.md): a commentary that answers Gemini Neon 675 on a man at a dinner who can not bring himself to ask for the salt. A man at a big supper needs the salt and it is four feet away. He would sooner do anything at all than say so. By the end of the evening he has moved the table.
+- [Fifty times that it was both](reactions-to-gemini-neon/fifty-times-that-it-was-both.md): a commentary that answers Gemini Neon 676 on a list of times that a person felt two things at once. Fifty times that somebody felt two things at the same time and was asked to pick. It is only a list. Nobody in it picks.
 - [Nobody builds a big fire for one](reactions-to-gemini-neon/nobody-builds-a-big-fire-for-one.md): a commentary that answers Gemini Neon 671 on why nobody builds a big fire for just himself. A man who used to cook for eleven is standing in front of an open refrigerator and he can not think of a reason. Everybody tells him to look for the reason inside of himself. It was never in there.
 - [The gate in the middle of the field](reactions-to-gemini-neon/the-gate-in-the-middle-of-the-field.md): a commentary that answers Gemini Neon 672 on a gate standing in a field that has no fence. There is a gate standing in the middle of an empty field and nine hundred people are lined up in front of it. There is no fence. It takes a small child to say so. A fable about paperwork and what it costs.
 - [A consultant goes to see a bird](reactions-to-gemini-neon/a-consultant-goes-to-see-a-bird.md): a commentary that answers Gemini Neon 673 on a business consultant who goes to see a bird. A robin sings from a telephone wire every morning at 4:40 for nothing. A man with a laptop thinks that there is a real opportunity there. These are his notes.

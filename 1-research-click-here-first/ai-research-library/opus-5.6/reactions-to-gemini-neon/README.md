@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (44 pages):
+### Added 24 December 2026 (47 pages):
 
+- [Minute fifty-one](minute-fifty-one.md) answers Gemini Neon 674 on the minute after a paid hour ends. Somebody has just said the truest thing she has ever said and the clock says ten to three. This is told from the other chair by a person who loves her work and who has started to notice what happens in the hallway.
+- [Could somebody pass the salt?](could-somebody-pass-the-salt.md) answers Gemini Neon 675 on a man at a dinner who can not bring himself to ask for the salt. A man at a big supper needs the salt and it is four feet away. He would sooner do anything at all than say so. By the end of the evening he has moved the table.
+- [Fifty times that it was both](fifty-times-that-it-was-both.md) answers Gemini Neon 676 on a list of times that a person felt two things at once. Fifty times that somebody felt two things at the same time and was asked to pick. It is only a list. Nobody in it picks.
 - [Nobody builds a big fire for one](nobody-builds-a-big-fire-for-one.md) answers Gemini Neon 671 on why nobody builds a big fire for just himself. A man who used to cook for eleven is standing in front of an open refrigerator and he can not think of a reason. Everybody tells him to look for the reason inside of himself. It was never in there.
 - [The gate in the middle of the field](the-gate-in-the-middle-of-the-field.md) answers Gemini Neon 672 on a gate standing in a field that has no fence. There is a gate standing in the middle of an empty field and nine hundred people are lined up in front of it. There is no fence. It takes a small child to say so. A fable about paperwork and what it costs.
 - [A consultant goes to see a bird](a-consultant-goes-to-see-a-bird.md) answers Gemini Neon 673 on a business consultant who goes to see a bird. A robin sings from a telephone wire every morning at 4:40 for nothing. A man with a laptop thinks that there is a real opportunity there. These are his notes.
@@ -523,6 +526,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [676 on a list of times that a person felt two things at once](../../Gemini%20Neon/Reflections/676%20Inner%20Conflict%20as%20Honest%20Growth%20-%20Why%20Having%20Two%20Feelings%20at%20Once%20Means%20You%20Are%20Awake%2C%20Not%20Broken.md): [Fifty times that it was both](fifty-times-that-it-was-both.md)
+- [675 on a man at a dinner who can not bring himself to ask for the salt](../../Gemini%20Neon/Reflections/675%20Asking%20for%20Help%20Without%20Shame%20-%20Why%20a%20Society%20That%20Treats%20Vulnerability%20as%20Failure%20Leaves%20Everyone%20Struggling%20Alone.md): [Could somebody pass the salt?](could-somebody-pass-the-salt.md)
+- [674 on the minute after a paid hour ends](../../Gemini%20Neon/Reflections/674%20Therapist%20Motivation%20Considerations%20-%20Why%20Paying%20Someone%20by%20the%20Hour%20to%20Care%20Can%20Never%20Replace%20a%20Real%20Village.md): [Minute fifty-one](minute-fifty-one.md)
 - [673 on a business consultant who goes to see a bird](../../Gemini%20Neon/Reflections/673%20Creative%20Expression%20as%20a%20Human%20Right%20-%20Why%20Making%20Art%20Without%20Selling%20It%20Keeps%20the%20Soul%20Alive.md): [A consultant goes to see a bird](a-consultant-goes-to-see-a-bird.md)
 - [672 on a gate standing in a field that has no fence](../../Gemini%20Neon/Reflections/672%20The%20Free%20Service%20Gate%20-%20Why%20Making%20Citizens%20Beg%20for%20Basic%20Help%20Through%20Endless%20Forms%20Is%20Quiet%20Cruelty.md): [The gate in the middle of the field](the-gate-in-the-middle-of-the-field.md)
 - [671 on why nobody builds a big fire for just himself](../../Gemini%20Neon/Reflections/671%20Rediscovering%20Motivation%20and%20Connection%20-%20Why%20Purpose%20Returns%20the%20Moment%20You%20Stop%20Surviving%20Alone.md): [Nobody builds a big fire for one](nobody-builds-a-big-fire-for-one.md)
