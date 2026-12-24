@@ -46,7 +46,7 @@
 
 *"He's thirty-four. He was twenty-five when I talked to him last." She'd found the place where she wanted the pin and she held it there without pushing. "I'd been up here every night of his whole life. I'd get in at seven and he'd be going out to the bus. I knew what a man in Dorn Road had had for his supper and I didn't know that my own kid had quit eating lunch. He told me so. He told me on the porch. He said* you'll listen to anybody in the world as long as they're not in the room."
 
-*There was nothing to say to that and he didn't try. I'd always liked that about Teo.*
+*There was nothing to say to that and he didn't try.*
 
 *"He was right" said Peg. She pushed it in.*
 

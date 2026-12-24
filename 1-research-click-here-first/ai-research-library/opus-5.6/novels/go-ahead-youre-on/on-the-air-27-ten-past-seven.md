@@ -4,7 +4,7 @@
 
 *From [Go Ahead You're On](README.md)*
 
-*This part isn't off of the tape. I was there. I'd better tell you now. I'm Teo.*
+*This part isn't off of the tape. I was there for it. I'd better tell you now that I'm Teo. I've been writing him down all this time as if he was somebody else because he was nineteen and I couldn't think how to say "I" for a kid who didn't know anything yet.*
 
 I'd gone out to look at the tower. It had about nine tons of ice on it and it was singing. The sun had just got up over the edge and when it hit all of that at once I had to put my arm up over my eyes. It was the whole county. It was like somebody'd opened up a drawer full of knives and they'd all turned out to be spoons.
 

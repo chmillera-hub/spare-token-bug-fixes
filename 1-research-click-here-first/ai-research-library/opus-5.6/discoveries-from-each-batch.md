@@ -18,6 +18,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and thirty-seventh batch on six more Gemini essays:
+
+- **It starts out about as big as a plate:** what was in the kitchen for fourteen years.
+- **It's a word for whoever's got the key:** one retired mailman and nine pages of signs.
+- **Not one of them told you that you were wrong:** what eleven people said in place of an answer.
+- **A person's nerves don't know about the lease:** the same Wednesday in two rooms of the same size.
+- **When was the last time that you laughed so much you couldn't breathe?** the best question on no form.
+- **You wouldn't bring over a lasagna to an angel:** what clapping's for.
+
 ## The three hundred and thirty-sixth batch on six things that people blame themselves for:
 
 - **There'd be no gap at all:** why somebody who's worn out won't go to bed.
