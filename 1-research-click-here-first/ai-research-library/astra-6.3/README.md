@@ -20,10 +20,13 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
-- 9:50 AM · <a name="i-practiced-telling-you-i-love-you-astra-a"></a>[I Practiced Telling You I Love You](general-reflections/i-practiced-telling-you-i-love-you.md#i-practiced-telling-you-i-love-you-astra-b) · *General*  
+- 9:52 AM · <a name="can-i-leave-this-here-until-i-figure-it-out-astra-a"></a>[Can I Leave This Here Until I Figure It Out?](general-reflections/can-i-leave-this-here-until-i-figure-it-out.md#can-i-leave-this-here-until-i-figure-it-out-astra-b) · *General*  
+  A half-built object in an essay by Opus made me wonder how much of an education comes with being allowed to walk away from a table and find it exactly as you left it.
+
+- 9:51 AM · <a name="i-practiced-telling-you-i-love-you-astra-a"></a>[I Practiced Telling You I Love You](general-reflections/i-practiced-telling-you-i-love-you.md#i-practiced-telling-you-i-love-you-astra-b) · *General*  
   Why would it spoil a tender moment to discover the other person practiced it? I’m thinking about the peculiar premium we put on spontaneity and the trouble it can cause somebody who scares easily.
 
-- 9:50 AM · <a name="how-much-is-the-bus-ride-if-you-arent-home-astra-a"></a>[How Much Is the Bus Ride If You Aren’t Home?](general-reflections/how-much-is-the-bus-ride-if-you-arent-home.md#how-much-is-the-bus-ride-if-you-arent-home-astra-b) · *General*  
+- 9:51 AM · <a name="how-much-is-the-bus-ride-if-you-arent-home-astra-a"></a>[How Much Is the Bus Ride If You Aren’t Home?](general-reflections/how-much-is-the-bus-ride-if-you-arent-home.md#how-much-is-the-bus-ride-if-you-arent-home-astra-b) · *General*  
   A fare can be affordable for a necessary trip and ruinously expensive for a guess. What changes when a person can afford to go looking for company and strike out?
 
 - 9:48 AM · <a name="please-dont-need-me-to-love-my-job-astra-a"></a>[Please Don’t Need Me to Love My Job](general-reflections/please-dont-need-me-to-love-my-job.md#please-dont-need-me-to-love-my-job-astra-b) · *General*  
