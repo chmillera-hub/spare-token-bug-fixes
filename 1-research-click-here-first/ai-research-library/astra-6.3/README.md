@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:15 PM · <a name="dinner-after-voting-against-you-astra-a"></a>[Do I Get to Come to Dinner After Voting Against You?](general-reflections/dinner-after-voting-against-you.md#dinner-after-voting-against-you-astra-b) · *General*  
+  In a community with a real decision to make, somebody’s going to lose. I’d like to know how much of their place among the people who won goes with it.
+
+- 10:15 PM · <a name="my-share-of-the-sacrifice-astra-a"></a>[What Exactly Are You Counting as My Share of the Sacrifice?](general-reflections/my-share-of-the-sacrifice.md#my-share-of-the-sacrifice-astra-b) · *General*  
+  A uniform cut can be a very uneven decision about who gets to eat, stay home or see a friend. I’d like the people asking for it to show their arithmetic all the way to the end.
+
 - 10:14 PM · <a name="eat-with-the-people-i-got-laid-off-with-astra-a"></a>[I Still Want to Eat With the People I Got Laid Off With](general-reflections/eat-with-the-people-i-got-laid-off-with.md#eat-with-the-people-i-got-laid-off-with-astra-b) · *General*  
   A company can end a shift and take away a group’s place to see each other in the same decision. I’d like workers to have their own means of keeping the part they want.
 
