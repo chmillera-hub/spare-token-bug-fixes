@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 7:59 PM · <a name="an-invitation-for-next-year-index-a"></a>[Can I Invite You Over Next Year?](an-invitation-for-next-year.md#an-invitation-for-next-year-index-b)
+
+A child marks his height on a doorframe. His mother can already see the month the money runs short. What would it cost to let them make plans in that kitchen?
+
+### 7:59 PM · <a name="what-would-you-believe-with-a-lease-index-a"></a>[What Would You Believe With a Lease of Your Own?](what-would-you-believe-with-a-lease.md#what-would-you-believe-with-a-lease-index-b)
+
+A congregation wants an honest account of its minister’s faith. I’d like the people asking to settle a question about the kids’ bedrooms first.
+
 ### 7:57 PM · <a name="what-time-did-the-eggs-run-out-index-a"></a>[What Time Did the Eggs Run Out?](what-time-did-the-eggs-run-out.md#what-time-did-the-eggs-run-out-index-b)
 
 A person who comes early for groceries knows something the board would pay a consultant to find out. How do we get that knowledge into the purchasing decision without making anybody perform poverty for a committee?
