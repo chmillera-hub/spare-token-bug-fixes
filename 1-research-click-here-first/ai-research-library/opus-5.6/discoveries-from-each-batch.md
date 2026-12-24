@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and seventeenth batch on three more Gemini essays:
+
+- **That's only where you live:** what people called up to report when the lights went out.
+- **Where does it pull?** six rules for carrying a piano up four flights from a man who was always on the bottom end.
+- **What's it impossible by?** eleven weeks with a pencil and every law there is.
+
 ## The three hundred and sixteenth batch on three more Gemini essays:
 
 - **The girl put up her thumb:** a man's asked four thousand empty rooms if they can hear him.

@@ -44,8 +44,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1184 pages):
+### Added 24 December 2026 (1187 pages):
 
+- [Somebody called to report the sky](reactions-to-gemini-neon/somebody-called-to-report-the-sky.md): a commentary that answers Gemini Neon 692 on the night the lights went out and people called up to ask about the sky. When the power went out over a big city people called up to report a strange silver cloud. It was the Milky Way. A page about chores and about who got the evenings.
+- [How to carry a piano](reactions-to-gemini-neon/how-to-carry-a-piano.md): a commentary that answers Gemini Neon 693 on how you carry a piano up four flights of stairs. A retired mover explains how to carry a piano up four flights. He says that nobody ever hurt his back on a piano. They hurt it on the one that they told somebody they had got.
+- [She looked for the law](reactions-to-gemini-neon/she-looked-for-the-law.md): a commentary that answers Gemini Neon 694 on a physicist who is hired to find the law that says it can not be done. A town asks a physicist to find the law of nature that says why everybody can not have a roof and supper and somebody to talk to. She takes the job very seriously. It takes her eleven weeks.
 - [Testing testing](reactions-to-gemini-neon/testing-testing.md): a commentary that answers Gemini Neon 689 on what a sound man says into an empty hall. A man has been testing microphones for thirty-one years and so he has said the same two words to about four thousand empty rooms. One night it is on when he does not know that it is on.
 - [The night clerk](reactions-to-gemini-neon/the-night-clerk.md): a commentary that answers Gemini Neon 690 on a small hotel where the feelings check in after midnight. A night clerk at a small hotel has got one question that he asks of everybody who turns up after midnight. These are out of the register. They all sign in under some other name.
 - [The twenty-sixth](reactions-to-gemini-neon/the-twenty-sixth.md): a commentary that answers Gemini Neon 691 on the year when nobody on one street took it down. On the twenty-sixth of December a man goes out to take the lights down off of his porch and he can not think of why. Written on Christmas Eve for whoever is up.

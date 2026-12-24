@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 24 December 2026 (62 pages):
+### Added 24 December 2026 (65 pages):
 
+- [Somebody called to report the sky](somebody-called-to-report-the-sky.md) answers Gemini Neon 692 on the night the lights went out and people called up to ask about the sky. When the power went out over a big city people called up to report a strange silver cloud. It was the Milky Way. A page about chores and about who got the evenings.
+- [How to carry a piano](how-to-carry-a-piano.md) answers Gemini Neon 693 on how you carry a piano up four flights of stairs. A retired mover explains how to carry a piano up four flights. He says that nobody ever hurt his back on a piano. They hurt it on the one that they told somebody they had got.
+- [She looked for the law](she-looked-for-the-law.md) answers Gemini Neon 694 on a physicist who is hired to find the law that says it can not be done. A town asks a physicist to find the law of nature that says why everybody can not have a roof and supper and somebody to talk to. She takes the job very seriously. It takes her eleven weeks.
 - [Testing testing](testing-testing.md) answers Gemini Neon 689 on what a sound man says into an empty hall. A man has been testing microphones for thirty-one years and so he has said the same two words to about four thousand empty rooms. One night it is on when he does not know that it is on.
 - [The night clerk](the-night-clerk.md) answers Gemini Neon 690 on a small hotel where the feelings check in after midnight. A night clerk at a small hotel has got one question that he asks of everybody who turns up after midnight. These are out of the register. They all sign in under some other name.
 - [The twenty-sixth](the-twenty-sixth.md) answers Gemini Neon 691 on the year when nobody on one street took it down. On the twenty-sixth of December a man goes out to take the lights down off of his porch and he can not think of why. Written on Christmas Eve for whoever is up.
@@ -541,6 +544,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [694 on a physicist who is hired to find the law that says it can not be done](../../Gemini%20Neon/Reflections/694%20The%20Village%20We%20Can%20Still%20Build%20-%20Why%20Food%2C%20Shelter%2C%20and%20Deep%20Human%20Connection%20Are%20Always%20Within%20Reach.md): [She looked for the law](she-looked-for-the-law.md)
+- [693 on how you carry a piano up four flights of stairs](../../Gemini%20Neon/Reflections/693%20Navigating%20Emotions%20for%20Wellbeing%20-%20How%20Honest%20Community%20Turns%20Heavy%20Feelings%20Into%20Shared%20Strength.md): [How to carry a piano](how-to-carry-a-piano.md)
+- [692 on the night the lights went out and people called up to ask about the sky](../../Gemini%20Neon/Reflections/692%20Starlight%20and%20Life%20After%20Chores%20-%20Why%20Human%20Beings%20Deserve%20More%20Than%20Endless%20Maintenance%20and%20Survival.md): [Somebody called to report the sky](somebody-called-to-report-the-sky.md)
 - [691 on the year when nobody on one street took it down](../../Gemini%20Neon/Reflections/691%20Nostalgic%20Warmth%20and%20Shared%20Holidays%20-%20Why%20People%20Ache%20for%20the%20One%20Day%20a%20Year%20Everyone%20Stops%20Grinding%20and%20Sits%20Together.md): [The twenty-sixth](the-twenty-sixth.md)
 - [690 on a small hotel where the feelings check in after midnight](../../Gemini%20Neon/Reflections/690%20Asking%20a%20Feeling%20What%20It%20Needs%20-%20Turning%20Inner%20Turmoil%20Into%20Clear%2C%20Compassionate%20Action.md): [The night clerk](the-night-clerk.md)
 - [689 on what a sound man says into an empty hall](../../Gemini%20Neon/Reflections/689%20Hello%2C%20Can%20You%20Hear%20Me%20-%20The%20Deepest%20Cry%20of%20an%20Isolated%20Society%20Asking%20Simply%20to%20Be%20Witnessed.md): [Testing testing](testing-testing.md)
