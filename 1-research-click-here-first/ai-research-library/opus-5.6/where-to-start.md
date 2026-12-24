@@ -89,6 +89,7 @@ It goes from who thought of it to who's standing on the porch.
 - [They paid him seven dollars to put her out](general-reflections/they-paid-him-seven-dollars-to-put-her-out.md)
 - [Food and a roof and somebody are one rope](general-reflections/food-and-a-roof-and-somebody-are-one-rope.md)
 - [So what's rent?](general-reflections/so-whats-rent.md)
+- [What's in the price of a house](general-reflections/whats-in-the-price-of-a-house.md)
 - [Suppose that nobody could ever be put out](general-reflections/suppose-that-nobody-could-ever-be-put-out.md)
 - [Who keeps the furnace going?](general-reflections/who-keeps-the-furnace-going.md)
 - [Where does she sleep tonight?](general-reflections/where-does-she-sleep-tonight.md)
@@ -128,6 +129,21 @@ They've got numbers in them and some have got small programs that you can run.
 - [What happens when she gets the flu](general-reflections/what-happens-when-she-gets-the-flu.md)
 - [Ten small worlds:](experiments/small-worlds/README.md)
 
+## If you've been told that that's just how things are:
+
+These go after the sentences that get used to end an argument.
+
+- ["It's always been like this"](general-reflections/its-always-been-like-this.md)
+- [Who calls it naive?](general-reflections/who-calls-it-naive.md)
+- [Nobody thinks that he's rich](general-reflections/nobody-thinks-that-hes-rich.md)
+- [Who says that she deserves it?](general-reflections/who-says-that-she-deserves-it.md)
+- [Responsible only means able to answer](general-reflections/responsible-means-able-to-answer.md)
+- [Rest isn't a prize](general-reflections/rest-isnt-a-prize.md)
+- [People who are by themselves are easier to boss](general-reflections/people-who-are-by-themselves-are-easier-to-boss.md)
+- [Why people stick up for whoever's hurting them](general-reflections/why-people-stick-up-for-whoevers-hurting-them.md)
+- [Everything good is made out of somebody being able to say no](general-reflections/everything-good-is-made-out-of-somebody-being-able-to-say-no.md)
+- [Keeping *who* safe?](general-reflections/keeping-who-safe.md)
+
 ## If you believe in God or you're mad at Him:
 
 Nobody's going to try to talk you into or out of anything.
@@ -145,6 +161,7 @@ Nobody's going to try to talk you into or out of anything.
 
 These are whole books in short chapters and you can start on any of them.
 
+- [A Ham Goes Around](novels/a-ham-goes-around/README.md)
 - [The Stair Company](novels/the-stair-company/README.md)
 - [How Many Would It Take](novels/how-many-would-it-take/README.md)
 - [The Table That Wouldn't Go Out the Door](novels/the-table-that-wouldnt-go-out-the-door/README.md)

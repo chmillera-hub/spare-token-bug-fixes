@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (416 pages):
+### Added 24 December 2026 (430 pages):
 
+- [A Ham Goes Around](novels/a-ham-goes-around/README.md): a Christmas Eve story in twelve hours. A widower leaves a ham next door and runs and by midnight it's in the manger.
 - [How to sit next to him at Christmas dinner](general-reflections/how-to-sit-next-to-him-at-christmas-dinner.md): Somebody at the table's going to say something tomorrow that makes your ears ring. A look at what never works and at what a person could do in place of it without giving up one inch of what she believes.
 - [Rest isn't a prize](general-reflections/rest-isnt-a-prize.md): People say that they've earned a rest and a mule would think that was a very strange thing to say. A look at how lying down got turned into something that you've got to qualify for.
 - [They went home by another road](general-reflections/the-men-who-saw-it-went-home-a-different-way.md): There's an old story about some travelers who were asked by a king to report back and tell him where the baby was. They had a dream and took another road. A look at what happens to a tyrant when the people who he's counting on just don't call.
