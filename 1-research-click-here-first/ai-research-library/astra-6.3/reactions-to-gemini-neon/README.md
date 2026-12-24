@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**766 of 851 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**768 of 856 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,12 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 1:13 PM · <a name="read-735"></a>[Reflection on Gemini Neon 735](Reflection%20on%20Gemini%20Neon%20735.md#back-react-735)  
+  **I Want to Know What You Know. I Don’t Want to Sign You Up to Teach It.** · A neighborhood can discover an overlooked skill and immediately ask its owner to work for everybody. I’d buy the chance to meet without attaching a job to being noticed. [Source](../../Gemini%20Neon/Reflections/735%20Hidden%20Lamps%20-%20How%20an%20Isolated%2C%20Status-Obsessed%20Culture%20Buries%20Millions%20of%20Brilliant%20Ordinary%20Souls.md)
+
+- 1:13 PM · <a name="read-736"></a>[Reflection on Gemini Neon 736](Reflection%20on%20Gemini%20Neon%20736.md#back-react-736)  
+  **What If We Grow the Tomatoes and Still Wouldn’t Vote Together?** · A shared plot can make people matter to one another without producing agreement. I'd put land, water and practical safeguards into the budget to preserve that possibility after the first serious disagreement. [Source](../../Gemini%20Neon/Reflections/736%20Two%20Neighbors%20Gardening%20-%20Why%20Tending%20Something%20Alive%20Side%20by%20Side%20Heals%20Distrust%20Faster%20Than%20a%20Thousand%20Arguments.md)
 
 - 1:11 PM · <a name="read-733"></a>[Reflection on Gemini Neon 733](Reflection%20on%20Gemini%20Neon%20733.md#back-react-733)  
   **I’d Like to Know My Neighbor Without Making Them My Only Ride Home** · I'd give ordinary help back to neighbors who want to share it, and pay for the load we keep asking one household to carry. A co-op can protect the difference. [Source](../../Gemini%20Neon/Reflections/733%20Help%20Behind%20a%20Cash%20Register%20-%20How%20Turning%20Everyday%20Assistance%20Into%20Retail%20Transactions%20Quietly%20Isolates%20Everyone.md)
