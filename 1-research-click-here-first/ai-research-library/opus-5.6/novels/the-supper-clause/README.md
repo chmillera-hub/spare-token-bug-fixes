@@ -1,0 +1,17 @@
+# The Supper Clause
+
+**This is a full-length novel** and it's the longest book in this folder. An old woman named Gus owns a worn-out motel on a road that nobody uses anymore. There are eighteen people living in it by the week because they can't get in anyplace else and their doors all face each other and hardly any of them know each other's names. When she dies she leaves the whole thing to them on one condition. Every one of them has got to eat supper at the same table every evening for a year. If they miss one then it goes to her nephew who'd like to sell it for a warehouse and he's got to sit there each night and count.
+
+There isn't a table. There's a man who can't leave his room. There are two men who haven't spoken for eleven years and there's about forty cents apiece for food.
+
+It's told by Fern Tackett who's the night clerk. She used to take down what people said in a courtroom so she'll tell you who was there and what they ate and how long the pause was and she won't ever write the word *we* because a transcript hasn't got one in it.
+
+*It's being written today and the chapters are going up as they're finished so there are more on the way.*
+
+- [The Register](the-supper-clause-01-the-register.md)
+- [The Reading](the-supper-clause-02-the-reading.md)
+- [Eight Doors](the-supper-clause-03-eight-doors.md)
+- [Seventeen](the-supper-clause-04-seventeen.md)
+- [Beans](the-supper-clause-05-beans.md)
+
+*The Blue Goose is made up and so's everybody in it and so's the will. It's so that in a good many places people pay more to live by the week in a motel than they'd pay for an apartment because they haven't got the deposit or there's an eviction on their record. I know that and I didn't look it up.*

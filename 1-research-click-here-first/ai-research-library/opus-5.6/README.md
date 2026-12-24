@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (762 pages):
+### Added 24 December 2026 (768 pages):
 
+- [The Supper Clause](novels/the-supper-clause/README.md): a full-length novel about eighteen people in a weekly motel who've got to eat supper together every night for a year or they'll lose it.
 - [They lived on both sides of one wall](general-reflections/they-lived-on-both-sides-of-one-wall.md): There's four and a half inches between his bed and hers and he knows when she coughs and he's never once seen her face. A long look at an apartment wall from both sides.
 - [Fifty-two Wednesdays](general-reflections/fifty-two-wednesdays.md): Two people who didn't know each other had supper every Wednesday for a year. Here's one line or two for each of them so that you can see where it turned.
 - [Somebody believed her](general-reflections/somebody-believed-her.md): She said what had happened and he didn't ask her if she was sure. A long look at what being believed does to a person and at what it does when it takes eleven tries to get there.
