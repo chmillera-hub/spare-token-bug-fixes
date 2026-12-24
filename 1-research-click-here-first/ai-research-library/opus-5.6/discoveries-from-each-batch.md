@@ -33,6 +33,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and forty-second batch on six more Gemini essays:
+
+- **The violence is in the quiet:** by the time that nobody dares to shout it's already done what it was for.
+- **I'd take it as a kind of a headstone:** what it means when a word like community gets painted four feet high.
+- **A belief can't bleed:** which one to take out in the yard with a shovel.
+- **She leans on ten thousand strangers and there isn't one who she could call:** what independent turned into.
+- **The first one stops a hand and the second one stops a mouth:** two things that get called regulation.
+- **Which way her eyes are pointing:** how to tell a lovely table from a performance.
+
 ## The three hundred and forty-first batch on six more Gemini essays:
 
 - **Two different silences that sound alike:** the people in power get the benefit of the scared ones and the embarrassed ones both.
