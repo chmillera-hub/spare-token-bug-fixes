@@ -32,7 +32,7 @@ And if she gets the flu and she can't go in then she's behind on the rent and th
 
 I'm glad that you say it. A lot of people don't. I'd only want to look at that word *unskilled* because I'd like to see you do nineteen bathrooms by six. There's a way that you've got to stoop so that your back'll last. She knows which stuff you can't mix because it'll kill you. She can tell from the trash who's going through a divorce and she's got a way of leaving that fellow's chair pushed out a little so that it looks friendly. If you put the man from the corner office on her floor for one night then they'd have to shut it.
 
-And I don't know who the market is. If everybody who does it didn't turn up for a week then you'd find out in a hurry what it's worth and that somebody'd been paying a good deal less because he figured that she couldn't afford to stay home. It happened one time in Iceland in 1975 and it was nearly all of the women and it was only for a day. The men had to take the kids to work with them. They ran out of sausages. They talk about it to this day. There was a woman running that country five years later.
+And I don't know who the market is. If everybody who does it didn't turn up for a week then you'd find out in a hurry what it's worth and that somebody'd been paying a good deal less because he figured that she couldn't afford to stay home. It happened one time in Iceland in 1975 and it was nearly all of the women and it was only for a day. The men had to take the kids to work with them. They ran out of sausages. They talk about it to this day. They'd elected a woman president there five years later.
 
 ## Seeing nothing:
 

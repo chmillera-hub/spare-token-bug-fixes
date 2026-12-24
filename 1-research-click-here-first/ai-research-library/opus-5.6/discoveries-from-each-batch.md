@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and fortieth batch on what got given up:
+
+- **It takes something a good deal stranger than greed to fill in your own pool:** he's got his hand on the boy's shoulder and the truck's going.
+- **They both laughed and they dropped their arms and they never put them back:** it took about a second and a half and it's lasted for forty years.
+- **He's got a little scale back there and it's two and a half grams:** there's a line on the ticket for the weight.
+
 ## The two hundred and thirty-ninth batch on what people don't get told:
 
 - **It's that I'm Akron:** she didn't trust the stranger more and it's that she didn't have to.

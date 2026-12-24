@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (637 pages):
+### Added 24 December 2026 (640 pages):
 
+- [They filled the pool with cement](general-reflections/they-filled-the-pool-with-cement.md): There used to be big public swimming pools with sand and a thousand people in them and then somebody said that everybody had to be let in. A long look at what some towns did next and at how it's being done to nearly everything.
+- [He was my best friend and I never told him](general-reflections/he-was-my-best-friend-and-i-never-told-him.md): Two boys who couldn't be pulled apart and now they've got each other's numbers and neither one's called since a wedding. A long look at what gets done to boys at about thirteen and at how a whole lot of men ended up with nobody.
+- [The ring in the window](general-reflections/the-ring-in-the-window.md): There's a store with a tray of wedding rings in the front of it and every one of them's got a little tag. A long look at who was standing at the counter and at what forty dollars was for.
 - [Why it's easier to tell somebody on a bus](general-reflections/why-its-easier-to-tell-somebody-on-a-bus.md): She told a man who she'd never see again a thing that her own husband doesn't know. A long look at why that is and at what it says about the people who you'd think would be the easy ones.
 - [What the deputy takes home](general-reflections/what-the-deputy-takes-home.md): He's put out about four hundred families and he's got a lawn and a daughter and a bad stomach. A long look at the man at the end of the chain and at what happens to somebody who gets paid not to feel something.
 - [Somebody cleaned this before you got here](general-reflections/somebody-cleaned-this-before-you-got-here.md): You walk into a room and there's nothing wrong with it and you don't notice. A long look at all of the work that you could only see if it wasn't done and at who's been doing it with the lights off.

@@ -18,7 +18,7 @@ So he learned that. You'd find something to put your eyes on. You'd say *ma'am* 
 
 You can't shut out only the one thing. That's what the older fellow never told him. It's the same door. If you nail it up so that a crying kid can't get in then your own kid's laughing out in the hall and she can't get in either. He sat there at the table with a paper hat on and he thought *I ought to be feeling something.*
 
-## What it does to a body?
+## What it does to the rest of him:
 
 It's got to go somewhere. He's got a stomach that they've had a camera down twice. He's had his back out. He drinks four beers and it used to be two. He'll wake up at three and he'll be all the way awake with his heart going and there's nothing in the room. He's got a temper on him that he never had before and it'll be over a *spoon.*
 
