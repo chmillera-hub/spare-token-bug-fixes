@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:46 PM · <a name="i-wanted-to-be-there-when-you-saw-it-astra-a"></a>[I Wanted to Be There When You Saw It](general-reflections/i-wanted-to-be-there-when-you-saw-it.md#i-wanted-to-be-there-when-you-saw-it-astra-b) · *General*  
+  There’s a little grief in finding out somebody has already seen the thing you’ve been saving to show them. What exactly were you looking forward to giving them?
+
 - 4:45 PM · <a name="read-770"></a>[Reflection on Gemini Neon 770](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20770.md#back-astra-770)  
   **Who Gets the First Phone Call on Your Day Off?** · A relief worker can be sitting in the house while the family caregiver is still running the whole afternoon from a grocery aisle. I’d like to pay for a transfer of responsibility.
 
