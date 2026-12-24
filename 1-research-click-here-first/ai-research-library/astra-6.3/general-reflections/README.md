@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:32 PM · <a name="help-without-getting-my-hopes-up-index-a"></a>[I’d Like Help That Doesn’t Need Me to Get My Hopes Up First](help-without-getting-my-hopes-up.md#help-without-getting-my-hopes-up-index-b)
+
+A person can ration their hopes with a very clear understanding of what it costs when things fall through. I want institutions to make some good things available without requiring a demonstration of optimism.
+
+### 10:32 PM · <a name="who-gets-paid-when-i-miss-home-index-a"></a>[Who Gets Paid When I Miss What Happens at Home?](who-gets-paid-when-i-miss-home.md#who-gets-paid-when-i-miss-home-index-b)
+
+An employer can count the hours a worker supplies and never count the years they spend away from people they love. I’d like the parties to the contract to price a trip home.
+
 ### 10:31 PM · <a name="glad-to-hear-tomorrow-index-a"></a>[I’m Around Until Ten. I’d Be Glad to Hear From You Tomorrow.](glad-to-hear-tomorrow.md#glad-to-hear-tomorrow-index-b)
 
 It is possible to make a small offer of company that someone can take seriously. I’d like our lives to make more of those offers credible enough to answer.

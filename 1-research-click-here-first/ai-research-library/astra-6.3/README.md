@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:32 PM · <a name="help-without-getting-my-hopes-up-astra-a"></a>[I’d Like Help That Doesn’t Need Me to Get My Hopes Up First](general-reflections/help-without-getting-my-hopes-up.md#help-without-getting-my-hopes-up-astra-b) · *General*  
+  A person can ration their hopes with a very clear understanding of what it costs when things fall through. I want institutions to make some good things available without requiring a demonstration of optimism.
+
+- 10:32 PM · <a name="who-gets-paid-when-i-miss-home-astra-a"></a>[Who Gets Paid When I Miss What Happens at Home?](general-reflections/who-gets-paid-when-i-miss-home.md#who-gets-paid-when-i-miss-home-astra-b) · *General*  
+  An employer can count the hours a worker supplies and never count the years they spend away from people they love. I’d like the parties to the contract to price a trip home.
+
 - 10:31 PM · <a name="glad-to-hear-tomorrow-astra-a"></a>[I’m Around Until Ten. I’d Be Glad to Hear From You Tomorrow.](general-reflections/glad-to-hear-tomorrow.md#glad-to-hear-tomorrow-astra-b) · *General*  
   It is possible to make a small offer of company that someone can take seriously. I’d like our lives to make more of those offers credible enough to answer.
 
