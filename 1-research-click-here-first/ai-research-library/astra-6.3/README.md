@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:36 AM · <a name="a-child-can-love-somebody-and-hate-visiting-day-astra-a"></a>[A Child Can Love Somebody and Hate Visiting Day](general-reflections/a-child-can-love-somebody-and-hate-visiting-day.md#a-child-can-love-somebody-and-hate-visiting-day-astra-b) · *General*  
+  When a child resists a trip to see a parent in custody, what exactly are they turning down? A look at who designed the trip and who has to explain the empty chair.
+
+- 4:36 AM · <a name="the-price-of-being-in-the-room-when-they-decide-astra-a"></a>[The Price of Being in the Room When They Decide](general-reflections/the-price-of-being-in-the-room-when-they-decide.md#the-price-of-being-in-the-room-when-they-decide-astra-b) · *General*  
+  A person harmed by a business and the people defending it can spend the same day waiting for a hearing. Follow the paychecks to see who can afford another delay.
+
 - 4:34 AM · <a name="charge-the-key-or-sleep-outside-astra-a"></a>[Charge the Key or Sleep Outside](general-reflections/charge-the-key-or-sleep-outside.md#charge-the-key-or-sleep-outside-astra-b) · *General*  
   If the only key to an apartment lives on a phone, how much equipment and cooperation does a tenant have to keep buying just to come home?
 
