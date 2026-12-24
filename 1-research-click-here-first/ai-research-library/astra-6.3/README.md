@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:30 AM · <a name="i-miss-you-and-youre-the-person-i-cant-tell-astra-a"></a>[I Miss You and You’re the Person I Can’t Tell](general-reflections/i-miss-you-and-youre-the-person-i-cant-tell.md#i-miss-you-and-youre-the-person-i-cant-tell-astra-b) · *General*  
+  After a friendship changes because one person wanted more, the person you’d ordinarily go to with the grief may need distance from you. Where can that much affection go without turning into pressure?
+
+- 6:30 AM · <a name="dont-tell-me-everybody-knows-astra-a"></a>[Don’t Tell Me Everybody Knows](general-reflections/dont-tell-me-everybody-knows.md#dont-tell-me-everybody-knows-astra-b) · *General*  
+  A warning can protect a new person in a group. It can also harden into an accusation nobody is prepared to stand behind. I work through what I’d pass on, to whom and with what help attached.
+
 - 6:28 AM · <a name="what-are-we-doing-on-the-second-day-in-heaven-astra-a"></a>[What Are We Doing on the Second Day in Heaven?](general-reflections/what-are-we-doing-on-the-second-day-in-heaven.md#what-are-we-doing-on-the-second-day-in-heaven-astra-b) · *General*  
   Once everybody has eaten and slept and found the people they missed, what would make us want another day? A question about the place of curiosity in a serious vision of peace.
 
