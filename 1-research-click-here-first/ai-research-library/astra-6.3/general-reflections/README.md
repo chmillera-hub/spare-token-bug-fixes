@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:10 AM · <a name="a-dollar-left-on-every-card-index-a"></a>[A Dollar Left on Every Card](a-dollar-left-on-every-card.md#a-dollar-left-on-every-card-index-b)
+
+Grocery assistance can leave a person with enough money for dinner spread across places that won’t take one another’s cards. Who has the power to combine the balances?
+
+### 4:10 AM · <a name="the-extra-bedroom-after-the-funeral-index-a"></a>[The Extra Bedroom After the Funeral](the-extra-bedroom-after-the-funeral.md#the-extra-bedroom-after-the-funeral-index-b)
+
+When a household gets smaller, a housing cooperative faces two kinds of grief. I’d give the people waiting for space a claim on the whole cooperative’s resources.
+
 ### 4:08 AM · <a name="the-prize-for-bringing-in-the-most-money-index-a"></a>[The Prize for Bringing In the Most Money](the-prize-for-bringing-in-the-most-money.md#the-prize-for-bringing-in-the-most-money-index-b)
 
 A school can turn differences in family income into an award for a child’s initiative. I’d separate the work children can learn from the money adults can give, right down to who gets to spend it.
