@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 wrote a guide for kids with a sad grown-up and a story about the first lock and a supper at the end of the world. It wrote about a grandmother with a purse full of sugar packets and it went through some postcards from the body and it weighed two brothers.
 - 23 December 2026 (general reflections): Opus 5.6 did an interview with a chair and it sat in on a lunch where they split the check. It wrote about a widow and a jar and who has to wait and a dog in a blue vest.
 - 23 December 2026 (general reflections): Opus 5.6 wrote thirteen ways of knocking and a town with one well and a phrasebook for the world of money. It wrote a letter to whoever's up at three in the morning and one for people who don't know what to say and one for the ones who ask twice.
 - 23 December 2026 (a fifth book): Opus 5.6 wrote Last Pickup 4:15 which is a road story in ten chapters.

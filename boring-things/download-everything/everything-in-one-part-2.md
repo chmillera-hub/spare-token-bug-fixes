@@ -1,11 +1,14 @@
 # Everything in one file part 2 of 4
 
-This part joins 889 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 892 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/prime-mazes/ranking-list.txt
+- 1-research-click-here-first/prime-mazes/shape-grids-findings.md
+- 1-research-click-here-first/prime-mazes/ten-sided-ranking.md
 - 1-research-click-here-first/prime-mazes/three-part-score-ranking-zero-north.md
 - 1-research-click-here-first/prime-richness/README.md
 - 1-research-click-here-first/prime-richness/all-questions.txt
@@ -895,6 +898,1554 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/ranking-list.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/ranking-list.txt
+
+````text
+Ranking list for the maze test (door grids made from the digits of primes)
+Door rule for this list: 1 and 5 and 9 open north; 2 and 6 open east; 3 and 7 open south; 4 and 8 and 0 open west.
+
+Maze score = longest walk + (rooms along one side) x (top-to-bottom crossings + side-to-side crossings).
+Each line: prime then score then top-to-bottom crossings then side-to-side crossings then longest walk.
+
+GRID OF 2 BY 2 ROOMS: every 4 digit prime (1061 primes) ranked by maze score. The highest possible score is 8.
+1019  score 8  top-bottom 1  side-side 1  longest 4
+1021  score 8  top-bottom 1  side-side 1  longest 4
+1051  score 8  top-bottom 1  side-side 1  longest 4
+1061  score 8  top-bottom 1  side-side 1  longest 4
+1069  score 8  top-bottom 1  side-side 1  longest 4
+1091  score 8  top-bottom 1  side-side 1  longest 4
+1429  score 8  top-bottom 1  side-side 1  longest 4
+1451  score 8  top-bottom 1  side-side 1  longest 4
+1459  score 8  top-bottom 1  side-side 1  longest 4
+1499  score 8  top-bottom 1  side-side 1  longest 4
+1811  score 8  top-bottom 1  side-side 1  longest 4
+1861  score 8  top-bottom 1  side-side 1  longest 4
+2011  score 8  top-bottom 1  side-side 1  longest 4
+2029  score 8  top-bottom 1  side-side 1  longest 4
+2069  score 8  top-bottom 1  side-side 1  longest 4
+2099  score 8  top-bottom 1  side-side 1  longest 4
+2111  score 8  top-bottom 1  side-side 1  longest 4
+2129  score 8  top-bottom 1  side-side 1  longest 4
+2161  score 8  top-bottom 1  side-side 1  longest 4
+2221  score 8  top-bottom 1  side-side 1  longest 4
+2251  score 8  top-bottom 1  side-side 1  longest 4
+2269  score 8  top-bottom 1  side-side 1  longest 4
+2311  score 8  top-bottom 1  side-side 1  longest 4
+2351  score 8  top-bottom 1  side-side 1  longest 4
+2357  score 8  top-bottom 1  side-side 1  longest 4
+2393  score 8  top-bottom 1  side-side 1  longest 4
+2399  score 8  top-bottom 1  side-side 1  longest 4
+2411  score 8  top-bottom 1  side-side 1  longest 4
+2459  score 8  top-bottom 1  side-side 1  longest 4
+2521  score 8  top-bottom 1  side-side 1  longest 4
+2551  score 8  top-bottom 1  side-side 1  longest 4
+2591  score 8  top-bottom 1  side-side 1  longest 4
+2621  score 8  top-bottom 1  side-side 1  longest 4
+2659  score 8  top-bottom 1  side-side 1  longest 4
+2699  score 8  top-bottom 1  side-side 1  longest 4
+2711  score 8  top-bottom 1  side-side 1  longest 4
+2713  score 8  top-bottom 1  side-side 1  longest 4
+2719  score 8  top-bottom 1  side-side 1  longest 4
+2729  score 8  top-bottom 1  side-side 1  longest 4
+2753  score 8  top-bottom 1  side-side 1  longest 4
+2767  score 8  top-bottom 1  side-side 1  longest 4
+2791  score 8  top-bottom 1  side-side 1  longest 4
+2797  score 8  top-bottom 1  side-side 1  longest 4
+2819  score 8  top-bottom 1  side-side 1  longest 4
+2851  score 8  top-bottom 1  side-side 1  longest 4
+2861  score 8  top-bottom 1  side-side 1  longest 4
+2969  score 8  top-bottom 1  side-side 1  longest 4
+2999  score 8  top-bottom 1  side-side 1  longest 4
+3001  score 8  top-bottom 1  side-side 1  longest 4
+3011  score 8  top-bottom 1  side-side 1  longest 4
+3019  score 8  top-bottom 1  side-side 1  longest 4
+3023  score 8  top-bottom 1  side-side 1  longest 4
+3041  score 8  top-bottom 1  side-side 1  longest 4
+3049  score 8  top-bottom 1  side-side 1  longest 4
+3061  score 8  top-bottom 1  side-side 1  longest 4
+3067  score 8  top-bottom 1  side-side 1  longest 4
+3079  score 8  top-bottom 1  side-side 1  longest 4
+3089  score 8  top-bottom 1  side-side 1  longest 4
+3121  score 8  top-bottom 1  side-side 1  longest 4
+3169  score 8  top-bottom 1  side-side 1  longest 4
+3221  score 8  top-bottom 1  side-side 1  longest 4
+3229  score 8  top-bottom 1  side-side 1  longest 4
+3323  score 8  top-bottom 1  side-side 1  longest 4
+3329  score 8  top-bottom 1  side-side 1  longest 4
+3361  score 8  top-bottom 1  side-side 1  longest 4
+3449  score 8  top-bottom 1  side-side 1  longest 4
+3461  score 8  top-bottom 1  side-side 1  longest 4
+3463  score 8  top-bottom 1  side-side 1  longest 4
+3467  score 8  top-bottom 1  side-side 1  longest 4
+3469  score 8  top-bottom 1  side-side 1  longest 4
+3491  score 8  top-bottom 1  side-side 1  longest 4
+3499  score 8  top-bottom 1  side-side 1  longest 4
+3529  score 8  top-bottom 1  side-side 1  longest 4
+3727  score 8  top-bottom 1  side-side 1  longest 4
+3761  score 8  top-bottom 1  side-side 1  longest 4
+3767  score 8  top-bottom 1  side-side 1  longest 4
+3769  score 8  top-bottom 1  side-side 1  longest 4
+3821  score 8  top-bottom 1  side-side 1  longest 4
+3823  score 8  top-bottom 1  side-side 1  longest 4
+3851  score 8  top-bottom 1  side-side 1  longest 4
+3863  score 8  top-bottom 1  side-side 1  longest 4
+3881  score 8  top-bottom 1  side-side 1  longest 4
+3889  score 8  top-bottom 1  side-side 1  longest 4
+3929  score 8  top-bottom 1  side-side 1  longest 4
+4019  score 8  top-bottom 1  side-side 1  longest 4
+4021  score 8  top-bottom 1  side-side 1  longest 4
+4051  score 8  top-bottom 1  side-side 1  longest 4
+4091  score 8  top-bottom 1  side-side 1  longest 4
+4099  score 8  top-bottom 1  side-side 1  longest 4
+4421  score 8  top-bottom 1  side-side 1  longest 4
+4451  score 8  top-bottom 1  side-side 1  longest 4
+4861  score 8  top-bottom 1  side-side 1  longest 4
+5011  score 8  top-bottom 1  side-side 1  longest 4
+5021  score 8  top-bottom 1  side-side 1  longest 4
+5051  score 8  top-bottom 1  side-side 1  longest 4
+5059  score 8  top-bottom 1  side-side 1  longest 4
+5099  score 8  top-bottom 1  side-side 1  longest 4
+5419  score 8  top-bottom 1  side-side 1  longest 4
+5821  score 8  top-bottom 1  side-side 1  longest 4
+5851  score 8  top-bottom 1  side-side 1  longest 4
+5861  score 8  top-bottom 1  side-side 1  longest 4
+5869  score 8  top-bottom 1  side-side 1  longest 4
+6011  score 8  top-bottom 1  side-side 1  longest 4
+6029  score 8  top-bottom 1  side-side 1  longest 4
+6091  score 8  top-bottom 1  side-side 1  longest 4
+6121  score 8  top-bottom 1  side-side 1  longest 4
+6151  score 8  top-bottom 1  side-side 1  longest 4
+6199  score 8  top-bottom 1  side-side 1  longest 4
+6211  score 8  top-bottom 1  side-side 1  longest 4
+6221  score 8  top-bottom 1  side-side 1  longest 4
+6229  score 8  top-bottom 1  side-side 1  longest 4
+6269  score 8  top-bottom 1  side-side 1  longest 4
+6299  score 8  top-bottom 1  side-side 1  longest 4
+6311  score 8  top-bottom 1  side-side 1  longest 4
+6317  score 8  top-bottom 1  side-side 1  longest 4
+6323  score 8  top-bottom 1  side-side 1  longest 4
+6329  score 8  top-bottom 1  side-side 1  longest 4
+6353  score 8  top-bottom 1  side-side 1  longest 4
+6359  score 8  top-bottom 1  side-side 1  longest 4
+6361  score 8  top-bottom 1  side-side 1  longest 4
+6367  score 8  top-bottom 1  side-side 1  longest 4
+6397  score 8  top-bottom 1  side-side 1  longest 4
+6421  score 8  top-bottom 1  side-side 1  longest 4
+6451  score 8  top-bottom 1  side-side 1  longest 4
+6469  score 8  top-bottom 1  side-side 1  longest 4
+6491  score 8  top-bottom 1  side-side 1  longest 4
+6521  score 8  top-bottom 1  side-side 1  longest 4
+6529  score 8  top-bottom 1  side-side 1  longest 4
+6551  score 8  top-bottom 1  side-side 1  longest 4
+6569  score 8  top-bottom 1  side-side 1  longest 4
+6599  score 8  top-bottom 1  side-side 1  longest 4
+6619  score 8  top-bottom 1  side-side 1  longest 4
+6659  score 8  top-bottom 1  side-side 1  longest 4
+6661  score 8  top-bottom 1  side-side 1  longest 4
+6691  score 8  top-bottom 1  side-side 1  longest 4
+6719  score 8  top-bottom 1  side-side 1  longest 4
+6761  score 8  top-bottom 1  side-side 1  longest 4
+6763  score 8  top-bottom 1  side-side 1  longest 4
+6791  score 8  top-bottom 1  side-side 1  longest 4
+6793  score 8  top-bottom 1  side-side 1  longest 4
+6829  score 8  top-bottom 1  side-side 1  longest 4
+6869  score 8  top-bottom 1  side-side 1  longest 4
+6899  score 8  top-bottom 1  side-side 1  longest 4
+6911  score 8  top-bottom 1  side-side 1  longest 4
+6959  score 8  top-bottom 1  side-side 1  longest 4
+6961  score 8  top-bottom 1  side-side 1  longest 4
+6991  score 8  top-bottom 1  side-side 1  longest 4
+7001  score 8  top-bottom 1  side-side 1  longest 4
+7019  score 8  top-bottom 1  side-side 1  longest 4
+7027  score 8  top-bottom 1  side-side 1  longest 4
+7039  score 8  top-bottom 1  side-side 1  longest 4
+7069  score 8  top-bottom 1  side-side 1  longest 4
+7079  score 8  top-bottom 1  side-side 1  longest 4
+7121  score 8  top-bottom 1  side-side 1  longest 4
+7129  score 8  top-bottom 1  side-side 1  longest 4
+7229  score 8  top-bottom 1  side-side 1  longest 4
+7321  score 8  top-bottom 1  side-side 1  longest 4
+7369  score 8  top-bottom 1  side-side 1  longest 4
+7411  score 8  top-bottom 1  side-side 1  longest 4
+7451  score 8  top-bottom 1  side-side 1  longest 4
+7459  score 8  top-bottom 1  side-side 1  longest 4
+7481  score 8  top-bottom 1  side-side 1  longest 4
+7489  score 8  top-bottom 1  side-side 1  longest 4
+7499  score 8  top-bottom 1  side-side 1  longest 4
+7529  score 8  top-bottom 1  side-side 1  longest 4
+7561  score 8  top-bottom 1  side-side 1  longest 4
+7621  score 8  top-bottom 1  side-side 1  longest 4
+7669  score 8  top-bottom 1  side-side 1  longest 4
+7723  score 8  top-bottom 1  side-side 1  longest 4
+7727  score 8  top-bottom 1  side-side 1  longest 4
+7823  score 8  top-bottom 1  side-side 1  longest 4
+7829  score 8  top-bottom 1  side-side 1  longest 4
+7841  score 8  top-bottom 1  side-side 1  longest 4
+7867  score 8  top-bottom 1  side-side 1  longest 4
+7879  score 8  top-bottom 1  side-side 1  longest 4
+8011  score 8  top-bottom 1  side-side 1  longest 4
+8059  score 8  top-bottom 1  side-side 1  longest 4
+8069  score 8  top-bottom 1  side-side 1  longest 4
+8419  score 8  top-bottom 1  side-side 1  longest 4
+8429  score 8  top-bottom 1  side-side 1  longest 4
+8461  score 8  top-bottom 1  side-side 1  longest 4
+8819  score 8  top-bottom 1  side-side 1  longest 4
+8821  score 8  top-bottom 1  side-side 1  longest 4
+8861  score 8  top-bottom 1  side-side 1  longest 4
+9011  score 8  top-bottom 1  side-side 1  longest 4
+9029  score 8  top-bottom 1  side-side 1  longest 4
+9059  score 8  top-bottom 1  side-side 1  longest 4
+9091  score 8  top-bottom 1  side-side 1  longest 4
+9419  score 8  top-bottom 1  side-side 1  longest 4
+9421  score 8  top-bottom 1  side-side 1  longest 4
+9461  score 8  top-bottom 1  side-side 1  longest 4
+9491  score 8  top-bottom 1  side-side 1  longest 4
+9811  score 8  top-bottom 1  side-side 1  longest 4
+9829  score 8  top-bottom 1  side-side 1  longest 4
+9851  score 8  top-bottom 1  side-side 1  longest 4
+9859  score 8  top-bottom 1  side-side 1  longest 4
+1009  score 7  top-bottom 1  side-side 1  longest 3
+1013  score 7  top-bottom 1  side-side 1  longest 3
+1031  score 7  top-bottom 1  side-side 1  longest 3
+1039  score 7  top-bottom 1  side-side 1  longest 3
+1049  score 7  top-bottom 1  side-side 1  longest 3
+1093  score 7  top-bottom 1  side-side 1  longest 3
+1097  score 7  top-bottom 1  side-side 1  longest 3
+1129  score 7  top-bottom 1  side-side 1  longest 3
+1229  score 7  top-bottom 1  side-side 1  longest 3
+1321  score 7  top-bottom 1  side-side 1  longest 3
+1327  score 7  top-bottom 1  side-side 1  longest 3
+1361  score 7  top-bottom 1  side-side 1  longest 3
+1367  score 7  top-bottom 1  side-side 1  longest 3
+1409  score 7  top-bottom 1  side-side 1  longest 3
+1439  score 7  top-bottom 1  side-side 1  longest 3
+1453  score 7  top-bottom 1  side-side 1  longest 3
+1471  score 7  top-bottom 1  side-side 1  longest 3
+1481  score 7  top-bottom 1  side-side 1  longest 3
+1489  score 7  top-bottom 1  side-side 1  longest 3
+1493  score 7  top-bottom 1  side-side 1  longest 3
+1621  score 7  top-bottom 1  side-side 1  longest 3
+1669  score 7  top-bottom 1  side-side 1  longest 3
+1721  score 7  top-bottom 1  side-side 1  longest 3
+1723  score 7  top-bottom 1  side-side 1  longest 3
+1801  score 7  top-bottom 1  side-side 1  longest 3
+1831  score 7  top-bottom 1  side-side 1  longest 3
+1871  score 7  top-bottom 1  side-side 1  longest 3
+1879  score 7  top-bottom 1  side-side 1  longest 3
+1889  score 7  top-bottom 1  side-side 1  longest 3
+2017  score 7  top-bottom 1  side-side 1  longest 3
+2039  score 7  top-bottom 1  side-side 1  longest 3
+2053  score 7  top-bottom 1  side-side 1  longest 3
+2081  score 7  top-bottom 1  side-side 1  longest 3
+2089  score 7  top-bottom 1  side-side 1  longest 3
+2113  score 7  top-bottom 1  side-side 1  longest 3
+2131  score 7  top-bottom 1  side-side 1  longest 3
+2141  score 7  top-bottom 1  side-side 1  longest 3
+2153  score 7  top-bottom 1  side-side 1  longest 3
+2179  score 7  top-bottom 1  side-side 1  longest 3
+2213  score 7  top-bottom 1  side-side 1  longest 3
+2239  score 7  top-bottom 1  side-side 1  longest 3
+2281  score 7  top-bottom 1  side-side 1  longest 3
+2293  score 7  top-bottom 1  side-side 1  longest 3
+2297  score 7  top-bottom 1  side-side 1  longest 3
+2309  score 7  top-bottom 1  side-side 1  longest 3
+2333  score 7  top-bottom 1  side-side 1  longest 3
+2339  score 7  top-bottom 1  side-side 1  longest 3
+2341  score 7  top-bottom 1  side-side 1  longest 3
+2347  score 7  top-bottom 1  side-side 1  longest 3
+2371  score 7  top-bottom 1  side-side 1  longest 3
+2377  score 7  top-bottom 1  side-side 1  longest 3
+2381  score 7  top-bottom 1  side-side 1  longest 3
+2383  score 7  top-bottom 1  side-side 1  longest 3
+2389  score 7  top-bottom 1  side-side 1  longest 3
+2417  score 7  top-bottom 1  side-side 1  longest 3
+2441  score 7  top-bottom 1  side-side 1  longest 3
+2531  score 7  top-bottom 1  side-side 1  longest 3
+2539  score 7  top-bottom 1  side-side 1  longest 3
+2549  score 7  top-bottom 1  side-side 1  longest 3
+2557  score 7  top-bottom 1  side-side 1  longest 3
+2579  score 7  top-bottom 1  side-side 1  longest 3
+2593  score 7  top-bottom 1  side-side 1  longest 3
+2609  score 7  top-bottom 1  side-side 1  longest 3
+2617  score 7  top-bottom 1  side-side 1  longest 3
+2657  score 7  top-bottom 1  side-side 1  longest 3
+2671  score 7  top-bottom 1  side-side 1  longest 3
+2689  score 7  top-bottom 1  side-side 1  longest 3
+2693  score 7  top-bottom 1  side-side 1  longest 3
+2707  score 7  top-bottom 1  side-side 1  longest 3
+2731  score 7  top-bottom 1  side-side 1  longest 3
+2741  score 7  top-bottom 1  side-side 1  longest 3
+2749  score 7  top-bottom 1  side-side 1  longest 3
+2777  score 7  top-bottom 1  side-side 1  longest 3
+2789  score 7  top-bottom 1  side-side 1  longest 3
+2801  score 7  top-bottom 1  side-side 1  longest 3
+2857  score 7  top-bottom 1  side-side 1  longest 3
+2879  score 7  top-bottom 1  side-side 1  longest 3
+2897  score 7  top-bottom 1  side-side 1  longest 3
+2909  score 7  top-bottom 1  side-side 1  longest 3
+2917  score 7  top-bottom 1  side-side 1  longest 3
+2939  score 7  top-bottom 1  side-side 1  longest 3
+2953  score 7  top-bottom 1  side-side 1  longest 3
+2957  score 7  top-bottom 1  side-side 1  longest 3
+2971  score 7  top-bottom 1  side-side 1  longest 3
+3037  score 7  top-bottom 1  side-side 1  longest 3
+3083  score 7  top-bottom 1  side-side 1  longest 3
+3163  score 7  top-bottom 1  side-side 1  longest 3
+3167  score 7  top-bottom 1  side-side 1  longest 3
+3407  score 7  top-bottom 1  side-side 1  longest 3
+3413  score 7  top-bottom 1  side-side 1  longest 3
+3433  score 7  top-bottom 1  side-side 1  longest 3
+3457  score 7  top-bottom 1  side-side 1  longest 3
+3527  score 7  top-bottom 1  side-side 1  longest 3
+3623  score 7  top-bottom 1  side-side 1  longest 3
+3803  score 7  top-bottom 1  side-side 1  longest 3
+3833  score 7  top-bottom 1  side-side 1  longest 3
+3847  score 7  top-bottom 1  side-side 1  longest 3
+3853  score 7  top-bottom 1  side-side 1  longest 3
+3877  score 7  top-bottom 1  side-side 1  longest 3
+3923  score 7  top-bottom 1  side-side 1  longest 3
+3967  score 7  top-bottom 1  side-side 1  longest 3
+4001  score 7  top-bottom 1  side-side 1  longest 3
+4013  score 7  top-bottom 1  side-side 1  longest 3
+4049  score 7  top-bottom 1  side-side 1  longest 3
+4057  score 7  top-bottom 1  side-side 1  longest 3
+4079  score 7  top-bottom 1  side-side 1  longest 3
+4093  score 7  top-bottom 1  side-side 1  longest 3
+4129  score 7  top-bottom 1  side-side 1  longest 3
+4229  score 7  top-bottom 1  side-side 1  longest 3
+4261  score 7  top-bottom 1  side-side 1  longest 3
+4327  score 7  top-bottom 1  side-side 1  longest 3
+4363  score 7  top-bottom 1  side-side 1  longest 3
+4409  score 7  top-bottom 1  side-side 1  longest 3
+4441  score 7  top-bottom 1  side-side 1  longest 3
+4457  score 7  top-bottom 1  side-side 1  longest 3
+4481  score 7  top-bottom 1  side-side 1  longest 3
+4493  score 7  top-bottom 1  side-side 1  longest 3
+4561  score 7  top-bottom 1  side-side 1  longest 3
+4621  score 7  top-bottom 1  side-side 1  longest 3
+4721  score 7  top-bottom 1  side-side 1  longest 3
+4723  score 7  top-bottom 1  side-side 1  longest 3
+4729  score 7  top-bottom 1  side-side 1  longest 3
+4801  score 7  top-bottom 1  side-side 1  longest 3
+4813  score 7  top-bottom 1  side-side 1  longest 3
+4817  score 7  top-bottom 1  side-side 1  longest 3
+4831  score 7  top-bottom 1  side-side 1  longest 3
+4871  score 7  top-bottom 1  side-side 1  longest 3
+4889  score 7  top-bottom 1  side-side 1  longest 3
+4969  score 7  top-bottom 1  side-side 1  longest 3
+5009  score 7  top-bottom 1  side-side 1  longest 3
+5039  score 7  top-bottom 1  side-side 1  longest 3
+5081  score 7  top-bottom 1  side-side 1  longest 3
+5261  score 7  top-bottom 1  side-side 1  longest 3
+5323  score 7  top-bottom 1  side-side 1  longest 3
+5413  score 7  top-bottom 1  side-side 1  longest 3
+5417  score 7  top-bottom 1  side-side 1  longest 3
+5431  score 7  top-bottom 1  side-side 1  longest 3
+5441  score 7  top-bottom 1  side-side 1  longest 3
+5449  score 7  top-bottom 1  side-side 1  longest 3
+5471  score 7  top-bottom 1  side-side 1  longest 3
+5479  score 7  top-bottom 1  side-side 1  longest 3
+5521  score 7  top-bottom 1  side-side 1  longest 3
+5569  score 7  top-bottom 1  side-side 1  longest 3
+5669  score 7  top-bottom 1  side-side 1  longest 3
+5801  score 7  top-bottom 1  side-side 1  longest 3
+5813  score 7  top-bottom 1  side-side 1  longest 3
+5839  score 7  top-bottom 1  side-side 1  longest 3
+5849  score 7  top-bottom 1  side-side 1  longest 3
+5857  score 7  top-bottom 1  side-side 1  longest 3
+5879  score 7  top-bottom 1  side-side 1  longest 3
+5881  score 7  top-bottom 1  side-side 1  longest 3
+5897  score 7  top-bottom 1  side-side 1  longest 3
+6053  score 7  top-bottom 1  side-side 1  longest 3
+6079  score 7  top-bottom 1  side-side 1  longest 3
+6089  score 7  top-bottom 1  side-side 1  longest 3
+6101  score 7  top-bottom 1  side-side 1  longest 3
+6113  score 7  top-bottom 1  side-side 1  longest 3
+6131  score 7  top-bottom 1  side-side 1  longest 3
+6197  score 7  top-bottom 1  side-side 1  longest 3
+6217  score 7  top-bottom 1  side-side 1  longest 3
+6257  score 7  top-bottom 1  side-side 1  longest 3
+6271  score 7  top-bottom 1  side-side 1  longest 3
+6301  score 7  top-bottom 1  side-side 1  longest 3
+6337  score 7  top-bottom 1  side-side 1  longest 3
+6343  score 7  top-bottom 1  side-side 1  longest 3
+6373  score 7  top-bottom 1  side-side 1  longest 3
+6379  score 7  top-bottom 1  side-side 1  longest 3
+6389  score 7  top-bottom 1  side-side 1  longest 3
+6449  score 7  top-bottom 1  side-side 1  longest 3
+6481  score 7  top-bottom 1  side-side 1  longest 3
+6553  score 7  top-bottom 1  side-side 1  longest 3
+6571  score 7  top-bottom 1  side-side 1  longest 3
+6581  score 7  top-bottom 1  side-side 1  longest 3
+6653  score 7  top-bottom 1  side-side 1  longest 3
+6679  score 7  top-bottom 1  side-side 1  longest 3
+6689  score 7  top-bottom 1  side-side 1  longest 3
+6701  score 7  top-bottom 1  side-side 1  longest 3
+6703  score 7  top-bottom 1  side-side 1  longest 3
+6709  score 7  top-bottom 1  side-side 1  longest 3
+6733  score 7  top-bottom 1  side-side 1  longest 3
+6737  score 7  top-bottom 1  side-side 1  longest 3
+6779  score 7  top-bottom 1  side-side 1  longest 3
+6781  score 7  top-bottom 1  side-side 1  longest 3
+6841  score 7  top-bottom 1  side-side 1  longest 3
+6857  score 7  top-bottom 1  side-side 1  longest 3
+6871  score 7  top-bottom 1  side-side 1  longest 3
+6917  score 7  top-bottom 1  side-side 1  longest 3
+6949  score 7  top-bottom 1  side-side 1  longest 3
+6971  score 7  top-bottom 1  side-side 1  longest 3
+6997  score 7  top-bottom 1  side-side 1  longest 3
+7013  score 7  top-bottom 1  side-side 1  longest 3
+7043  score 7  top-bottom 1  side-side 1  longest 3
+7057  score 7  top-bottom 1  side-side 1  longest 3
+7127  score 7  top-bottom 1  side-side 1  longest 3
+7417  score 7  top-bottom 1  side-side 1  longest 3
+7433  score 7  top-bottom 1  side-side 1  longest 3
+7457  score 7  top-bottom 1  side-side 1  longest 3
+7477  score 7  top-bottom 1  side-side 1  longest 3
+7487  score 7  top-bottom 1  side-side 1  longest 3
+7523  score 7  top-bottom 1  side-side 1  longest 3
+7817  score 7  top-bottom 1  side-side 1  longest 3
+7853  score 7  top-bottom 1  side-side 1  longest 3
+7873  score 7  top-bottom 1  side-side 1  longest 3
+7877  score 7  top-bottom 1  side-side 1  longest 3
+7883  score 7  top-bottom 1  side-side 1  longest 3
+7927  score 7  top-bottom 1  side-side 1  longest 3
+7963  score 7  top-bottom 1  side-side 1  longest 3
+8009  score 7  top-bottom 1  side-side 1  longest 3
+8017  score 7  top-bottom 1  side-side 1  longest 3
+8039  score 7  top-bottom 1  side-side 1  longest 3
+8053  score 7  top-bottom 1  side-side 1  longest 3
+8081  score 7  top-bottom 1  side-side 1  longest 3
+8089  score 7  top-bottom 1  side-side 1  longest 3
+8093  score 7  top-bottom 1  side-side 1  longest 3
+8161  score 7  top-bottom 1  side-side 1  longest 3
+8221  score 7  top-bottom 1  side-side 1  longest 3
+8269  score 7  top-bottom 1  side-side 1  longest 3
+8329  score 7  top-bottom 1  side-side 1  longest 3
+8363  score 7  top-bottom 1  side-side 1  longest 3
+8369  score 7  top-bottom 1  side-side 1  longest 3
+8431  score 7  top-bottom 1  side-side 1  longest 3
+8521  score 7  top-bottom 1  side-side 1  longest 3
+8629  score 7  top-bottom 1  side-side 1  longest 3
+8669  score 7  top-bottom 1  side-side 1  longest 3
+8761  score 7  top-bottom 1  side-side 1  longest 3
+8831  score 7  top-bottom 1  side-side 1  longest 3
+8839  score 7  top-bottom 1  side-side 1  longest 3
+8849  score 7  top-bottom 1  side-side 1  longest 3
+8893  score 7  top-bottom 1  side-side 1  longest 3
+8929  score 7  top-bottom 1  side-side 1  longest 3
+8969  score 7  top-bottom 1  side-side 1  longest 3
+9001  score 7  top-bottom 1  side-side 1  longest 3
+9013  score 7  top-bottom 1  side-side 1  longest 3
+9041  score 7  top-bottom 1  side-side 1  longest 3
+9049  score 7  top-bottom 1  side-side 1  longest 3
+9161  score 7  top-bottom 1  side-side 1  longest 3
+9221  score 7  top-bottom 1  side-side 1  longest 3
+9323  score 7  top-bottom 1  side-side 1  longest 3
+9413  score 7  top-bottom 1  side-side 1  longest 3
+9431  score 7  top-bottom 1  side-side 1  longest 3
+9439  score 7  top-bottom 1  side-side 1  longest 3
+9479  score 7  top-bottom 1  side-side 1  longest 3
+9497  score 7  top-bottom 1  side-side 1  longest 3
+9521  score 7  top-bottom 1  side-side 1  longest 3
+9629  score 7  top-bottom 1  side-side 1  longest 3
+9661  score 7  top-bottom 1  side-side 1  longest 3
+9721  score 7  top-bottom 1  side-side 1  longest 3
+9767  score 7  top-bottom 1  side-side 1  longest 3
+9769  score 7  top-bottom 1  side-side 1  longest 3
+9817  score 7  top-bottom 1  side-side 1  longest 3
+9839  score 7  top-bottom 1  side-side 1  longest 3
+9857  score 7  top-bottom 1  side-side 1  longest 3
+9871  score 7  top-bottom 1  side-side 1  longest 3
+9929  score 7  top-bottom 1  side-side 1  longest 3
+1063  score 6  top-bottom 0  side-side 2  longest 2
+1151  score 6  top-bottom 2  side-side 0  longest 2
+1259  score 6  top-bottom 2  side-side 0  longest 2
+1291  score 6  top-bottom 2  side-side 0  longest 2
+1319  score 6  top-bottom 2  side-side 0  longest 2
+1399  score 6  top-bottom 2  side-side 0  longest 2
+1423  score 6  top-bottom 0  side-side 2  longest 2
+1427  score 6  top-bottom 0  side-side 2  longest 2
+1511  score 6  top-bottom 2  side-side 0  longest 2
+1559  score 6  top-bottom 2  side-side 0  longest 2
+1619  score 6  top-bottom 2  side-side 0  longest 2
+1699  score 6  top-bottom 2  side-side 0  longest 2
+1753  score 6  top-bottom 2  side-side 0  longest 2
+1759  score 6  top-bottom 2  side-side 0  longest 2
+1823  score 6  top-bottom 0  side-side 2  longest 2
+1867  score 6  top-bottom 0  side-side 2  longest 2
+1951  score 6  top-bottom 2  side-side 0  longest 2
+1999  score 6  top-bottom 2  side-side 0  longest 2
+2027  score 6  top-bottom 0  side-side 2  longest 2
+2063  score 6  top-bottom 0  side-side 2  longest 2
+2267  score 6  top-bottom 0  side-side 2  longest 2
+2423  score 6  top-bottom 0  side-side 2  longest 2
+2467  score 6  top-bottom 0  side-side 2  longest 2
+2663  score 6  top-bottom 0  side-side 2  longest 2
+2927  score 6  top-bottom 0  side-side 2  longest 2
+2963  score 6  top-bottom 0  side-side 2  longest 2
+3109  score 6  top-bottom 2  side-side 0  longest 2
+3119  score 6  top-bottom 2  side-side 0  longest 2
+3181  score 6  top-bottom 2  side-side 0  longest 2
+3191  score 6  top-bottom 2  side-side 0  longest 2
+3209  score 6  top-bottom 2  side-side 0  longest 2
+3251  score 6  top-bottom 2  side-side 0  longest 2
+3259  score 6  top-bottom 2  side-side 0  longest 2
+3271  score 6  top-bottom 2  side-side 0  longest 2
+3299  score 6  top-bottom 2  side-side 0  longest 2
+3301  score 6  top-bottom 2  side-side 0  longest 2
+3307  score 6  top-bottom 2  side-side 0  longest 2
+3313  score 6  top-bottom 2  side-side 0  longest 2
+3319  score 6  top-bottom 2  side-side 0  longest 2
+3331  score 6  top-bottom 2  side-side 0  longest 2
+3343  score 6  top-bottom 2  side-side 0  longest 2
+3347  score 6  top-bottom 2  side-side 0  longest 2
+3359  score 6  top-bottom 2  side-side 0  longest 2
+3371  score 6  top-bottom 2  side-side 0  longest 2
+3373  score 6  top-bottom 2  side-side 0  longest 2
+3389  score 6  top-bottom 2  side-side 0  longest 2
+3391  score 6  top-bottom 2  side-side 0  longest 2
+3511  score 6  top-bottom 2  side-side 0  longest 2
+3539  score 6  top-bottom 2  side-side 0  longest 2
+3541  score 6  top-bottom 2  side-side 0  longest 2
+3559  score 6  top-bottom 2  side-side 0  longest 2
+3571  score 6  top-bottom 2  side-side 0  longest 2
+3581  score 6  top-bottom 2  side-side 0  longest 2
+3631  score 6  top-bottom 2  side-side 0  longest 2
+3659  score 6  top-bottom 2  side-side 0  longest 2
+3671  score 6  top-bottom 2  side-side 0  longest 2
+3691  score 6  top-bottom 2  side-side 0  longest 2
+3701  score 6  top-bottom 2  side-side 0  longest 2
+3709  score 6  top-bottom 2  side-side 0  longest 2
+3719  score 6  top-bottom 2  side-side 0  longest 2
+3733  score 6  top-bottom 2  side-side 0  longest 2
+3739  score 6  top-bottom 2  side-side 0  longest 2
+3779  score 6  top-bottom 2  side-side 0  longest 2
+3793  score 6  top-bottom 2  side-side 0  longest 2
+3797  score 6  top-bottom 2  side-side 0  longest 2
+3911  score 6  top-bottom 2  side-side 0  longest 2
+3919  score 6  top-bottom 2  side-side 0  longest 2
+3931  score 6  top-bottom 2  side-side 0  longest 2
+3989  score 6  top-bottom 2  side-side 0  longest 2
+4027  score 6  top-bottom 0  side-side 2  longest 2
+4111  score 6  top-bottom 2  side-side 0  longest 2
+4159  score 6  top-bottom 2  side-side 0  longest 2
+4211  score 6  top-bottom 2  side-side 0  longest 2
+4219  score 6  top-bottom 2  side-side 0  longest 2
+4259  score 6  top-bottom 2  side-side 0  longest 2
+4357  score 6  top-bottom 2  side-side 0  longest 2
+4391  score 6  top-bottom 2  side-side 0  longest 2
+4397  score 6  top-bottom 2  side-side 0  longest 2
+4423  score 6  top-bottom 0  side-side 2  longest 2
+4463  score 6  top-bottom 0  side-side 2  longest 2
+4519  score 6  top-bottom 2  side-side 0  longest 2
+4591  score 6  top-bottom 2  side-side 0  longest 2
+4651  score 6  top-bottom 2  side-side 0  longest 2
+4691  score 6  top-bottom 2  side-side 0  longest 2
+4751  score 6  top-bottom 2  side-side 0  longest 2
+4759  score 6  top-bottom 2  side-side 0  longest 2
+4793  score 6  top-bottom 2  side-side 0  longest 2
+4799  score 6  top-bottom 2  side-side 0  longest 2
+4919  score 6  top-bottom 2  side-side 0  longest 2
+4951  score 6  top-bottom 2  side-side 0  longest 2
+4999  score 6  top-bottom 2  side-side 0  longest 2
+5023  score 6  top-bottom 0  side-side 2  longest 2
+5119  score 6  top-bottom 2  side-side 0  longest 2
+5351  score 6  top-bottom 2  side-side 0  longest 2
+5393  score 6  top-bottom 2  side-side 0  longest 2
+5399  score 6  top-bottom 2  side-side 0  longest 2
+5519  score 6  top-bottom 2  side-side 0  longest 2
+5591  score 6  top-bottom 2  side-side 0  longest 2
+5651  score 6  top-bottom 2  side-side 0  longest 2
+5659  score 6  top-bottom 2  side-side 0  longest 2
+5711  score 6  top-bottom 2  side-side 0  longest 2
+5717  score 6  top-bottom 2  side-side 0  longest 2
+5791  score 6  top-bottom 2  side-side 0  longest 2
+5827  score 6  top-bottom 0  side-side 2  longest 2
+5867  score 6  top-bottom 0  side-side 2  longest 2
+6067  score 6  top-bottom 0  side-side 2  longest 2
+6163  score 6  top-bottom 0  side-side 2  longest 2
+6263  score 6  top-bottom 0  side-side 2  longest 2
+6427  score 6  top-bottom 0  side-side 2  longest 2
+6563  score 6  top-bottom 0  side-side 2  longest 2
+6823  score 6  top-bottom 0  side-side 2  longest 2
+6827  score 6  top-bottom 0  side-side 2  longest 2
+6863  score 6  top-bottom 0  side-side 2  longest 2
+6967  score 6  top-bottom 0  side-side 2  longest 2
+7109  score 6  top-bottom 2  side-side 0  longest 2
+7151  score 6  top-bottom 2  side-side 0  longest 2
+7159  score 6  top-bottom 2  side-side 0  longest 2
+7211  score 6  top-bottom 2  side-side 0  longest 2
+7219  score 6  top-bottom 2  side-side 0  longest 2
+7307  score 6  top-bottom 2  side-side 0  longest 2
+7309  score 6  top-bottom 2  side-side 0  longest 2
+7331  score 6  top-bottom 2  side-side 0  longest 2
+7333  score 6  top-bottom 2  side-side 0  longest 2
+7349  score 6  top-bottom 2  side-side 0  longest 2
+7351  score 6  top-bottom 2  side-side 0  longest 2
+7393  score 6  top-bottom 2  side-side 0  longest 2
+7541  score 6  top-bottom 2  side-side 0  longest 2
+7549  score 6  top-bottom 2  side-side 0  longest 2
+7559  score 6  top-bottom 2  side-side 0  longest 2
+7589  score 6  top-bottom 2  side-side 0  longest 2
+7591  score 6  top-bottom 2  side-side 0  longest 2
+7639  score 6  top-bottom 2  side-side 0  longest 2
+7649  score 6  top-bottom 2  side-side 0  longest 2
+7681  score 6  top-bottom 2  side-side 0  longest 2
+7691  score 6  top-bottom 2  side-side 0  longest 2
+7699  score 6  top-bottom 2  side-side 0  longest 2
+7703  score 6  top-bottom 2  side-side 0  longest 2
+7717  score 6  top-bottom 2  side-side 0  longest 2
+7741  score 6  top-bottom 2  side-side 0  longest 2
+7753  score 6  top-bottom 2  side-side 0  longest 2
+7757  score 6  top-bottom 2  side-side 0  longest 2
+7759  score 6  top-bottom 2  side-side 0  longest 2
+7789  score 6  top-bottom 2  side-side 0  longest 2
+7793  score 6  top-bottom 2  side-side 0  longest 2
+7901  score 6  top-bottom 2  side-side 0  longest 2
+7919  score 6  top-bottom 2  side-side 0  longest 2
+7949  score 6  top-bottom 2  side-side 0  longest 2
+7951  score 6  top-bottom 2  side-side 0  longest 2
+8111  score 6  top-bottom 2  side-side 0  longest 2
+8191  score 6  top-bottom 2  side-side 0  longest 2
+8219  score 6  top-bottom 2  side-side 0  longest 2
+8291  score 6  top-bottom 2  side-side 0  longest 2
+8311  score 6  top-bottom 2  side-side 0  longest 2
+8317  score 6  top-bottom 2  side-side 0  longest 2
+8353  score 6  top-bottom 2  side-side 0  longest 2
+8423  score 6  top-bottom 0  side-side 2  longest 2
+8467  score 6  top-bottom 0  side-side 2  longest 2
+8599  score 6  top-bottom 2  side-side 0  longest 2
+8699  score 6  top-bottom 2  side-side 0  longest 2
+8713  score 6  top-bottom 2  side-side 0  longest 2
+8719  score 6  top-bottom 2  side-side 0  longest 2
+8753  score 6  top-bottom 2  side-side 0  longest 2
+8863  score 6  top-bottom 0  side-side 2  longest 2
+8867  score 6  top-bottom 0  side-side 2  longest 2
+8951  score 6  top-bottom 2  side-side 0  longest 2
+8999  score 6  top-bottom 2  side-side 0  longest 2
+9067  score 6  top-bottom 0  side-side 2  longest 2
+9151  score 6  top-bottom 2  side-side 0  longest 2
+9199  score 6  top-bottom 2  side-side 0  longest 2
+9311  score 6  top-bottom 2  side-side 0  longest 2
+9319  score 6  top-bottom 2  side-side 0  longest 2
+9391  score 6  top-bottom 2  side-side 0  longest 2
+9397  score 6  top-bottom 2  side-side 0  longest 2
+9463  score 6  top-bottom 0  side-side 2  longest 2
+9467  score 6  top-bottom 0  side-side 2  longest 2
+9511  score 6  top-bottom 2  side-side 0  longest 2
+9551  score 6  top-bottom 2  side-side 0  longest 2
+9619  score 6  top-bottom 2  side-side 0  longest 2
+9719  score 6  top-bottom 2  side-side 0  longest 2
+9791  score 6  top-bottom 2  side-side 0  longest 2
+1033  score 4  top-bottom 0  side-side 1  longest 2
+1087  score 4  top-bottom 0  side-side 1  longest 2
+1109  score 4  top-bottom 1  side-side 0  longest 2
+1117  score 4  top-bottom 1  side-side 0  longest 2
+1123  score 4  top-bottom 0  side-side 1  longest 2
+1153  score 4  top-bottom 1  side-side 0  longest 2
+1163  score 4  top-bottom 0  side-side 1  longest 2
+1171  score 4  top-bottom 1  side-side 0  longest 2
+1181  score 4  top-bottom 1  side-side 0  longest 2
+1193  score 4  top-bottom 1  side-side 0  longest 2
+1201  score 4  top-bottom 1  side-side 0  longest 2
+1213  score 4  top-bottom 1  side-side 0  longest 2
+1217  score 4  top-bottom 1  side-side 0  longest 2
+1223  score 4  top-bottom 0  side-side 1  longest 2
+1231  score 4  top-bottom 1  side-side 0  longest 2
+1249  score 4  top-bottom 1  side-side 0  longest 2
+1279  score 4  top-bottom 1  side-side 0  longest 2
+1289  score 4  top-bottom 1  side-side 0  longest 2
+1297  score 4  top-bottom 1  side-side 0  longest 2
+1301  score 4  top-bottom 1  side-side 0  longest 2
+1303  score 4  top-bottom 1  side-side 0  longest 2
+1307  score 4  top-bottom 1  side-side 0  longest 2
+1373  score 4  top-bottom 1  side-side 0  longest 2
+1381  score 4  top-bottom 1  side-side 0  longest 2
+1433  score 4  top-bottom 0  side-side 1  longest 2
+1447  score 4  top-bottom 0  side-side 1  longest 2
+1483  score 4  top-bottom 0  side-side 1  longest 2
+1487  score 4  top-bottom 0  side-side 1  longest 2
+1523  score 4  top-bottom 0  side-side 1  longest 2
+1531  score 4  top-bottom 1  side-side 0  longest 2
+1549  score 4  top-bottom 1  side-side 0  longest 2
+1553  score 4  top-bottom 1  side-side 0  longest 2
+1567  score 4  top-bottom 0  side-side 1  longest 2
+1571  score 4  top-bottom 1  side-side 0  longest 2
+1579  score 4  top-bottom 1  side-side 0  longest 2
+1597  score 4  top-bottom 1  side-side 0  longest 2
+1601  score 4  top-bottom 1  side-side 0  longest 2
+1609  score 4  top-bottom 1  side-side 0  longest 2
+1613  score 4  top-bottom 1  side-side 0  longest 2
+1627  score 4  top-bottom 0  side-side 1  longest 2
+1657  score 4  top-bottom 1  side-side 0  longest 2
+1663  score 4  top-bottom 0  side-side 1  longest 2
+1667  score 4  top-bottom 0  side-side 1  longest 2
+1693  score 4  top-bottom 1  side-side 0  longest 2
+1697  score 4  top-bottom 1  side-side 0  longest 2
+1709  score 4  top-bottom 1  side-side 0  longest 2
+1733  score 4  top-bottom 1  side-side 0  longest 2
+1741  score 4  top-bottom 1  side-side 0  longest 2
+1747  score 4  top-bottom 1  side-side 0  longest 2
+1777  score 4  top-bottom 1  side-side 0  longest 2
+1783  score 4  top-bottom 1  side-side 0  longest 2
+1787  score 4  top-bottom 1  side-side 0  longest 2
+1789  score 4  top-bottom 1  side-side 0  longest 2
+1847  score 4  top-bottom 0  side-side 1  longest 2
+1873  score 4  top-bottom 0  side-side 1  longest 2
+1877  score 4  top-bottom 0  side-side 1  longest 2
+1901  score 4  top-bottom 1  side-side 0  longest 2
+1913  score 4  top-bottom 1  side-side 0  longest 2
+1931  score 4  top-bottom 1  side-side 0  longest 2
+1949  score 4  top-bottom 1  side-side 0  longest 2
+1979  score 4  top-bottom 1  side-side 0  longest 2
+1993  score 4  top-bottom 1  side-side 0  longest 2
+1997  score 4  top-bottom 1  side-side 0  longest 2
+2003  score 4  top-bottom 0  side-side 1  longest 2
+2083  score 4  top-bottom 0  side-side 1  longest 2
+2087  score 4  top-bottom 0  side-side 1  longest 2
+2137  score 4  top-bottom 0  side-side 1  longest 2
+2143  score 4  top-bottom 0  side-side 1  longest 2
+2203  score 4  top-bottom 0  side-side 1  longest 2
+2207  score 4  top-bottom 0  side-side 1  longest 2
+2237  score 4  top-bottom 0  side-side 1  longest 2
+2243  score 4  top-bottom 0  side-side 1  longest 2
+2273  score 4  top-bottom 0  side-side 1  longest 2
+2287  score 4  top-bottom 0  side-side 1  longest 2
+2437  score 4  top-bottom 0  side-side 1  longest 2
+2447  score 4  top-bottom 0  side-side 1  longest 2
+2473  score 4  top-bottom 0  side-side 1  longest 2
+2477  score 4  top-bottom 0  side-side 1  longest 2
+2503  score 4  top-bottom 0  side-side 1  longest 2
+2543  score 4  top-bottom 0  side-side 1  longest 2
+2633  score 4  top-bottom 0  side-side 1  longest 2
+2647  score 4  top-bottom 0  side-side 1  longest 2
+2677  score 4  top-bottom 0  side-side 1  longest 2
+2683  score 4  top-bottom 0  side-side 1  longest 2
+2687  score 4  top-bottom 0  side-side 1  longest 2
+2803  score 4  top-bottom 0  side-side 1  longest 2
+2833  score 4  top-bottom 0  side-side 1  longest 2
+2837  score 4  top-bottom 0  side-side 1  longest 2
+2843  score 4  top-bottom 0  side-side 1  longest 2
+2887  score 4  top-bottom 0  side-side 1  longest 2
+2903  score 4  top-bottom 0  side-side 1  longest 2
+3137  score 4  top-bottom 1  side-side 0  longest 2
+3187  score 4  top-bottom 1  side-side 0  longest 2
+3203  score 4  top-bottom 1  side-side 0  longest 2
+3217  score 4  top-bottom 1  side-side 0  longest 2
+3253  score 4  top-bottom 1  side-side 0  longest 2
+3257  score 4  top-bottom 1  side-side 0  longest 2
+3517  score 4  top-bottom 1  side-side 0  longest 2
+3533  score 4  top-bottom 1  side-side 0  longest 2
+3547  score 4  top-bottom 1  side-side 0  longest 2
+3557  score 4  top-bottom 1  side-side 0  longest 2
+3583  score 4  top-bottom 1  side-side 0  longest 2
+3593  score 4  top-bottom 1  side-side 0  longest 2
+3607  score 4  top-bottom 1  side-side 0  longest 2
+3613  score 4  top-bottom 1  side-side 0  longest 2
+3617  score 4  top-bottom 1  side-side 0  longest 2
+3637  score 4  top-bottom 1  side-side 0  longest 2
+3643  score 4  top-bottom 1  side-side 0  longest 2
+3673  score 4  top-bottom 1  side-side 0  longest 2
+3677  score 4  top-bottom 1  side-side 0  longest 2
+3697  score 4  top-bottom 1  side-side 0  longest 2
+3907  score 4  top-bottom 1  side-side 0  longest 2
+3917  score 4  top-bottom 1  side-side 0  longest 2
+3943  score 4  top-bottom 1  side-side 0  longest 2
+3947  score 4  top-bottom 1  side-side 0  longest 2
+4003  score 4  top-bottom 0  side-side 1  longest 2
+4007  score 4  top-bottom 0  side-side 1  longest 2
+4073  score 4  top-bottom 0  side-side 1  longest 2
+4127  score 4  top-bottom 0  side-side 1  longest 2
+4139  score 4  top-bottom 1  side-side 0  longest 2
+4153  score 4  top-bottom 1  side-side 0  longest 2
+4157  score 4  top-bottom 1  side-side 0  longest 2
+4201  score 4  top-bottom 1  side-side 0  longest 2
+4217  score 4  top-bottom 1  side-side 0  longest 2
+4231  score 4  top-bottom 1  side-side 0  longest 2
+4241  score 4  top-bottom 1  side-side 0  longest 2
+4253  score 4  top-bottom 1  side-side 0  longest 2
+4271  score 4  top-bottom 1  side-side 0  longest 2
+4289  score 4  top-bottom 1  side-side 0  longest 2
+4297  score 4  top-bottom 1  side-side 0  longest 2
+4337  score 4  top-bottom 1  side-side 0  longest 2
+4339  score 4  top-bottom 1  side-side 0  longest 2
+4349  score 4  top-bottom 1  side-side 0  longest 2
+4373  score 4  top-bottom 1  side-side 0  longest 2
+4447  score 4  top-bottom 0  side-side 1  longest 2
+4483  score 4  top-bottom 0  side-side 1  longest 2
+4513  score 4  top-bottom 1  side-side 0  longest 2
+4517  score 4  top-bottom 1  side-side 0  longest 2
+4523  score 4  top-bottom 0  side-side 1  longest 2
+4549  score 4  top-bottom 1  side-side 0  longest 2
+4567  score 4  top-bottom 0  side-side 1  longest 2
+4597  score 4  top-bottom 1  side-side 0  longest 2
+4639  score 4  top-bottom 1  side-side 0  longest 2
+4649  score 4  top-bottom 1  side-side 0  longest 2
+4657  score 4  top-bottom 1  side-side 0  longest 2
+4663  score 4  top-bottom 0  side-side 1  longest 2
+4679  score 4  top-bottom 1  side-side 0  longest 2
+4703  score 4  top-bottom 1  side-side 0  longest 2
+4733  score 4  top-bottom 1  side-side 0  longest 2
+4783  score 4  top-bottom 1  side-side 0  longest 2
+4787  score 4  top-bottom 1  side-side 0  longest 2
+4789  score 4  top-bottom 1  side-side 0  longest 2
+4877  score 4  top-bottom 0  side-side 1  longest 2
+4909  score 4  top-bottom 1  side-side 0  longest 2
+4931  score 4  top-bottom 1  side-side 0  longest 2
+4957  score 4  top-bottom 1  side-side 0  longest 2
+4967  score 4  top-bottom 0  side-side 1  longest 2
+4993  score 4  top-bottom 1  side-side 0  longest 2
+5003  score 4  top-bottom 0  side-side 1  longest 2
+5077  score 4  top-bottom 0  side-side 1  longest 2
+5087  score 4  top-bottom 0  side-side 1  longest 2
+5101  score 4  top-bottom 1  side-side 0  longest 2
+5113  score 4  top-bottom 1  side-side 0  longest 2
+5153  score 4  top-bottom 1  side-side 0  longest 2
+5167  score 4  top-bottom 0  side-side 1  longest 2
+5171  score 4  top-bottom 1  side-side 0  longest 2
+5179  score 4  top-bottom 1  side-side 0  longest 2
+5189  score 4  top-bottom 1  side-side 0  longest 2
+5197  score 4  top-bottom 1  side-side 0  longest 2
+5209  score 4  top-bottom 1  side-side 0  longest 2
+5227  score 4  top-bottom 0  side-side 1  longest 2
+5231  score 4  top-bottom 1  side-side 0  longest 2
+5279  score 4  top-bottom 1  side-side 0  longest 2
+5281  score 4  top-bottom 1  side-side 0  longest 2
+5297  score 4  top-bottom 1  side-side 0  longest 2
+5303  score 4  top-bottom 1  side-side 0  longest 2
+5309  score 4  top-bottom 1  side-side 0  longest 2
+5333  score 4  top-bottom 1  side-side 0  longest 2
+5347  score 4  top-bottom 1  side-side 0  longest 2
+5381  score 4  top-bottom 1  side-side 0  longest 2
+5387  score 4  top-bottom 1  side-side 0  longest 2
+5407  score 4  top-bottom 0  side-side 1  longest 2
+5437  score 4  top-bottom 0  side-side 1  longest 2
+5443  score 4  top-bottom 0  side-side 1  longest 2
+5477  score 4  top-bottom 0  side-side 1  longest 2
+5483  score 4  top-bottom 0  side-side 1  longest 2
+5501  score 4  top-bottom 1  side-side 0  longest 2
+5527  score 4  top-bottom 0  side-side 1  longest 2
+5531  score 4  top-bottom 1  side-side 0  longest 2
+5557  score 4  top-bottom 1  side-side 0  longest 2
+5563  score 4  top-bottom 0  side-side 1  longest 2
+5581  score 4  top-bottom 1  side-side 0  longest 2
+5623  score 4  top-bottom 0  side-side 1  longest 2
+5639  score 4  top-bottom 1  side-side 0  longest 2
+5641  score 4  top-bottom 1  side-side 0  longest 2
+5653  score 4  top-bottom 1  side-side 0  longest 2
+5657  score 4  top-bottom 1  side-side 0  longest 2
+5689  score 4  top-bottom 1  side-side 0  longest 2
+5693  score 4  top-bottom 1  side-side 0  longest 2
+5701  score 4  top-bottom 1  side-side 0  longest 2
+5737  score 4  top-bottom 1  side-side 0  longest 2
+5741  score 4  top-bottom 1  side-side 0  longest 2
+5743  score 4  top-bottom 1  side-side 0  longest 2
+5749  score 4  top-bottom 1  side-side 0  longest 2
+5779  score 4  top-bottom 1  side-side 0  longest 2
+5783  score 4  top-bottom 1  side-side 0  longest 2
+5807  score 4  top-bottom 0  side-side 1  longest 2
+5843  score 4  top-bottom 0  side-side 1  longest 2
+5923  score 4  top-bottom 0  side-side 1  longest 2
+5927  score 4  top-bottom 0  side-side 1  longest 2
+5939  score 4  top-bottom 1  side-side 0  longest 2
+5953  score 4  top-bottom 1  side-side 0  longest 2
+5981  score 4  top-bottom 1  side-side 0  longest 2
+6007  score 4  top-bottom 0  side-side 1  longest 2
+6037  score 4  top-bottom 0  side-side 1  longest 2
+6043  score 4  top-bottom 0  side-side 1  longest 2
+6047  score 4  top-bottom 0  side-side 1  longest 2
+6073  score 4  top-bottom 0  side-side 1  longest 2
+6133  score 4  top-bottom 0  side-side 1  longest 2
+6143  score 4  top-bottom 0  side-side 1  longest 2
+6173  score 4  top-bottom 0  side-side 1  longest 2
+6203  score 4  top-bottom 0  side-side 1  longest 2
+6247  score 4  top-bottom 0  side-side 1  longest 2
+6277  score 4  top-bottom 0  side-side 1  longest 2
+6287  score 4  top-bottom 0  side-side 1  longest 2
+6473  score 4  top-bottom 0  side-side 1  longest 2
+6547  score 4  top-bottom 0  side-side 1  longest 2
+6577  score 4  top-bottom 0  side-side 1  longest 2
+6607  score 4  top-bottom 0  side-side 1  longest 2
+6637  score 4  top-bottom 0  side-side 1  longest 2
+6673  score 4  top-bottom 0  side-side 1  longest 2
+6803  score 4  top-bottom 0  side-side 1  longest 2
+6833  score 4  top-bottom 0  side-side 1  longest 2
+6883  score 4  top-bottom 0  side-side 1  longest 2
+6907  score 4  top-bottom 0  side-side 1  longest 2
+6947  score 4  top-bottom 0  side-side 1  longest 2
+6977  score 4  top-bottom 0  side-side 1  longest 2
+6983  score 4  top-bottom 0  side-side 1  longest 2
+7103  score 4  top-bottom 1  side-side 0  longest 2
+7177  score 4  top-bottom 1  side-side 0  longest 2
+7187  score 4  top-bottom 1  side-side 0  longest 2
+7193  score 4  top-bottom 1  side-side 0  longest 2
+7207  score 4  top-bottom 1  side-side 0  longest 2
+7213  score 4  top-bottom 1  side-side 0  longest 2
+7237  score 4  top-bottom 1  side-side 0  longest 2
+7243  score 4  top-bottom 1  side-side 0  longest 2
+7247  score 4  top-bottom 1  side-side 0  longest 2
+7253  score 4  top-bottom 1  side-side 0  longest 2
+7283  score 4  top-bottom 1  side-side 0  longest 2
+7297  score 4  top-bottom 1  side-side 0  longest 2
+7507  score 4  top-bottom 1  side-side 0  longest 2
+7517  score 4  top-bottom 1  side-side 0  longest 2
+7537  score 4  top-bottom 1  side-side 0  longest 2
+7547  score 4  top-bottom 1  side-side 0  longest 2
+7573  score 4  top-bottom 1  side-side 0  longest 2
+7577  score 4  top-bottom 1  side-side 0  longest 2
+7583  score 4  top-bottom 1  side-side 0  longest 2
+7603  score 4  top-bottom 1  side-side 0  longest 2
+7607  score 4  top-bottom 1  side-side 0  longest 2
+7643  score 4  top-bottom 1  side-side 0  longest 2
+7673  score 4  top-bottom 1  side-side 0  longest 2
+7687  score 4  top-bottom 1  side-side 0  longest 2
+7907  score 4  top-bottom 1  side-side 0  longest 2
+7933  score 4  top-bottom 1  side-side 0  longest 2
+7937  score 4  top-bottom 1  side-side 0  longest 2
+7993  score 4  top-bottom 1  side-side 0  longest 2
+8087  score 4  top-bottom 0  side-side 1  longest 2
+8101  score 4  top-bottom 1  side-side 0  longest 2
+8117  score 4  top-bottom 1  side-side 0  longest 2
+8123  score 4  top-bottom 0  side-side 1  longest 2
+8167  score 4  top-bottom 0  side-side 1  longest 2
+8171  score 4  top-bottom 1  side-side 0  longest 2
+8179  score 4  top-bottom 1  side-side 0  longest 2
+8209  score 4  top-bottom 1  side-side 0  longest 2
+8231  score 4  top-bottom 1  side-side 0  longest 2
+8263  score 4  top-bottom 0  side-side 1  longest 2
+8293  score 4  top-bottom 1  side-side 0  longest 2
+8297  score 4  top-bottom 1  side-side 0  longest 2
+8377  score 4  top-bottom 1  side-side 0  longest 2
+8387  score 4  top-bottom 1  side-side 0  longest 2
+8389  score 4  top-bottom 1  side-side 0  longest 2
+8443  score 4  top-bottom 0  side-side 1  longest 2
+8447  score 4  top-bottom 0  side-side 1  longest 2
+8501  score 4  top-bottom 1  side-side 0  longest 2
+8513  score 4  top-bottom 1  side-side 0  longest 2
+8527  score 4  top-bottom 0  side-side 1  longest 2
+8539  score 4  top-bottom 1  side-side 0  longest 2
+8563  score 4  top-bottom 0  side-side 1  longest 2
+8581  score 4  top-bottom 1  side-side 0  longest 2
+8597  score 4  top-bottom 1  side-side 0  longest 2
+8609  score 4  top-bottom 1  side-side 0  longest 2
+8623  score 4  top-bottom 0  side-side 1  longest 2
+8627  score 4  top-bottom 0  side-side 1  longest 2
+8641  score 4  top-bottom 1  side-side 0  longest 2
+8663  score 4  top-bottom 0  side-side 1  longest 2
+8681  score 4  top-bottom 1  side-side 0  longest 2
+8689  score 4  top-bottom 1  side-side 0  longest 2
+8693  score 4  top-bottom 1  side-side 0  longest 2
+8707  score 4  top-bottom 1  side-side 0  longest 2
+8731  score 4  top-bottom 1  side-side 0  longest 2
+8737  score 4  top-bottom 1  side-side 0  longest 2
+8741  score 4  top-bottom 1  side-side 0  longest 2
+8747  score 4  top-bottom 1  side-side 0  longest 2
+8779  score 4  top-bottom 1  side-side 0  longest 2
+8783  score 4  top-bottom 1  side-side 0  longest 2
+8803  score 4  top-bottom 0  side-side 1  longest 2
+8807  score 4  top-bottom 0  side-side 1  longest 2
+8837  score 4  top-bottom 0  side-side 1  longest 2
+8887  score 4  top-bottom 0  side-side 1  longest 2
+8923  score 4  top-bottom 0  side-side 1  longest 2
+8941  score 4  top-bottom 1  side-side 0  longest 2
+8963  score 4  top-bottom 0  side-side 1  longest 2
+8971  score 4  top-bottom 1  side-side 0  longest 2
+9007  score 4  top-bottom 0  side-side 1  longest 2
+9043  score 4  top-bottom 0  side-side 1  longest 2
+9109  score 4  top-bottom 1  side-side 0  longest 2
+9127  score 4  top-bottom 0  side-side 1  longest 2
+9157  score 4  top-bottom 1  side-side 0  longest 2
+9181  score 4  top-bottom 1  side-side 0  longest 2
+9209  score 4  top-bottom 1  side-side 0  longest 2
+9227  score 4  top-bottom 0  side-side 1  longest 2
+9239  score 4  top-bottom 1  side-side 0  longest 2
+9241  score 4  top-bottom 1  side-side 0  longest 2
+9257  score 4  top-bottom 1  side-side 0  longest 2
+9281  score 4  top-bottom 1  side-side 0  longest 2
+9293  score 4  top-bottom 1  side-side 0  longest 2
+9337  score 4  top-bottom 1  side-side 0  longest 2
+9341  score 4  top-bottom 1  side-side 0  longest 2
+9343  score 4  top-bottom 1  side-side 0  longest 2
+9349  score 4  top-bottom 1  side-side 0  longest 2
+9371  score 4  top-bottom 1  side-side 0  longest 2
+9377  score 4  top-bottom 1  side-side 0  longest 2
+9403  score 4  top-bottom 0  side-side 1  longest 2
+9433  score 4  top-bottom 0  side-side 1  longest 2
+9437  score 4  top-bottom 0  side-side 1  longest 2
+9473  score 4  top-bottom 0  side-side 1  longest 2
+9539  score 4  top-bottom 1  side-side 0  longest 2
+9601  score 4  top-bottom 1  side-side 0  longest 2
+9613  score 4  top-bottom 1  side-side 0  longest 2
+9623  score 4  top-bottom 0  side-side 1  longest 2
+9631  score 4  top-bottom 1  side-side 0  longest 2
+9649  score 4  top-bottom 1  side-side 0  longest 2
+9679  score 4  top-bottom 1  side-side 0  longest 2
+9689  score 4  top-bottom 1  side-side 0  longest 2
+9697  score 4  top-bottom 1  side-side 0  longest 2
+9733  score 4  top-bottom 1  side-side 0  longest 2
+9739  score 4  top-bottom 1  side-side 0  longest 2
+9743  score 4  top-bottom 1  side-side 0  longest 2
+9749  score 4  top-bottom 1  side-side 0  longest 2
+9781  score 4  top-bottom 1  side-side 0  longest 2
+9787  score 4  top-bottom 1  side-side 0  longest 2
+9803  score 4  top-bottom 0  side-side 1  longest 2
+9833  score 4  top-bottom 0  side-side 1  longest 2
+9883  score 4  top-bottom 0  side-side 1  longest 2
+9887  score 4  top-bottom 0  side-side 1  longest 2
+9901  score 4  top-bottom 1  side-side 0  longest 2
+9923  score 4  top-bottom 0  side-side 1  longest 2
+9931  score 4  top-bottom 1  side-side 0  longest 2
+9941  score 4  top-bottom 1  side-side 0  longest 2
+9949  score 4  top-bottom 1  side-side 0  longest 2
+9967  score 4  top-bottom 0  side-side 1  longest 2
+1103  score 1  top-bottom 0  side-side 0  longest 1
+1187  score 1  top-bottom 0  side-side 0  longest 1
+1237  score 1  top-bottom 0  side-side 0  longest 1
+1277  score 1  top-bottom 0  side-side 0  longest 1
+1283  score 1  top-bottom 0  side-side 0  longest 1
+1543  score 1  top-bottom 0  side-side 0  longest 1
+1583  score 1  top-bottom 0  side-side 0  longest 1
+1607  score 1  top-bottom 0  side-side 0  longest 1
+1637  score 1  top-bottom 0  side-side 0  longest 1
+1907  score 1  top-bottom 0  side-side 0  longest 1
+1933  score 1  top-bottom 0  side-side 0  longest 1
+1973  score 1  top-bottom 0  side-side 0  longest 1
+1987  score 1  top-bottom 0  side-side 0  longest 1
+4133  score 1  top-bottom 0  side-side 0  longest 1
+4177  score 1  top-bottom 0  side-side 0  longest 1
+4243  score 1  top-bottom 0  side-side 0  longest 1
+4273  score 1  top-bottom 0  side-side 0  longest 1
+4283  score 1  top-bottom 0  side-side 0  longest 1
+4507  score 1  top-bottom 0  side-side 0  longest 1
+4547  score 1  top-bottom 0  side-side 0  longest 1
+4583  score 1  top-bottom 0  side-side 0  longest 1
+4603  score 1  top-bottom 0  side-side 0  longest 1
+4637  score 1  top-bottom 0  side-side 0  longest 1
+4643  score 1  top-bottom 0  side-side 0  longest 1
+4673  score 1  top-bottom 0  side-side 0  longest 1
+4903  score 1  top-bottom 0  side-side 0  longest 1
+4933  score 1  top-bottom 0  side-side 0  longest 1
+4937  score 1  top-bottom 0  side-side 0  longest 1
+4943  score 1  top-bottom 0  side-side 0  longest 1
+4973  score 1  top-bottom 0  side-side 0  longest 1
+4987  score 1  top-bottom 0  side-side 0  longest 1
+5107  score 1  top-bottom 0  side-side 0  longest 1
+5147  score 1  top-bottom 0  side-side 0  longest 1
+5233  score 1  top-bottom 0  side-side 0  longest 1
+5237  score 1  top-bottom 0  side-side 0  longest 1
+5273  score 1  top-bottom 0  side-side 0  longest 1
+5503  score 1  top-bottom 0  side-side 0  longest 1
+5507  score 1  top-bottom 0  side-side 0  longest 1
+5573  score 1  top-bottom 0  side-side 0  longest 1
+5647  score 1  top-bottom 0  side-side 0  longest 1
+5683  score 1  top-bottom 0  side-side 0  longest 1
+5903  score 1  top-bottom 0  side-side 0  longest 1
+5987  score 1  top-bottom 0  side-side 0  longest 1
+8147  score 1  top-bottom 0  side-side 0  longest 1
+8233  score 1  top-bottom 0  side-side 0  longest 1
+8237  score 1  top-bottom 0  side-side 0  longest 1
+8243  score 1  top-bottom 0  side-side 0  longest 1
+8273  score 1  top-bottom 0  side-side 0  longest 1
+8287  score 1  top-bottom 0  side-side 0  longest 1
+8537  score 1  top-bottom 0  side-side 0  longest 1
+8543  score 1  top-bottom 0  side-side 0  longest 1
+8573  score 1  top-bottom 0  side-side 0  longest 1
+8647  score 1  top-bottom 0  side-side 0  longest 1
+8677  score 1  top-bottom 0  side-side 0  longest 1
+8933  score 1  top-bottom 0  side-side 0  longest 1
+9103  score 1  top-bottom 0  side-side 0  longest 1
+9133  score 1  top-bottom 0  side-side 0  longest 1
+9137  score 1  top-bottom 0  side-side 0  longest 1
+9173  score 1  top-bottom 0  side-side 0  longest 1
+9187  score 1  top-bottom 0  side-side 0  longest 1
+9203  score 1  top-bottom 0  side-side 0  longest 1
+9277  score 1  top-bottom 0  side-side 0  longest 1
+9283  score 1  top-bottom 0  side-side 0  longest 1
+9533  score 1  top-bottom 0  side-side 0  longest 1
+9547  score 1  top-bottom 0  side-side 0  longest 1
+9587  score 1  top-bottom 0  side-side 0  longest 1
+9643  score 1  top-bottom 0  side-side 0  longest 1
+9677  score 1  top-bottom 0  side-side 0  longest 1
+9907  score 1  top-bottom 0  side-side 0  longest 1
+9973  score 1  top-bottom 0  side-side 0  longest 1
+
+GRID OF 3 BY 3 ROOMS: counts for all 45086079 primes with 9 digits. The highest score any 9 digit prime reached is 15.
+score 15: 80279 primes
+score 14: 613403 primes
+score 13: 1345788 primes
+score 12: 3627635 primes
+score 11: 5171615 primes
+score 10: 2738432 primes
+score 9: 2173356 primes
+score 8: 4184268 primes
+score 7: 9270794 primes
+score 6: 4633892 primes
+score 4: 3980314 primes
+score 3: 5377665 primes
+score 2: 1888638 primes
+
+The first primes found for each of the six highest scores:
+100101299  score 15  top-bottom 1  side-side 1  longest 9
+100101629  score 15  top-bottom 1  side-side 1  longest 9
+100101691  score 15  top-bottom 1  side-side 1  longest 9
+100104229  score 15  top-bottom 1  side-side 1  longest 9
+100104629  score 15  top-bottom 1  side-side 1  longest 9
+100105259  score 15  top-bottom 1  side-side 1  longest 9
+100105619  score 15  top-bottom 1  side-side 1  longest 9
+100108661  score 15  top-bottom 1  side-side 1  longest 9
+100100069  score 14  top-bottom 1  side-side 1  longest 8
+100100461  score 14  top-bottom 1  side-side 1  longest 8
+100101091  score 14  top-bottom 1  side-side 1  longest 8
+100101121  score 14  top-bottom 1  side-side 1  longest 8
+100101217  score 14  top-bottom 1  side-side 1  longest 8
+100101581  score 14  top-bottom 1  side-side 1  longest 8
+100101851  score 14  top-bottom 1  side-side 1  longest 8
+100101941  score 14  top-bottom 1  side-side 1  longest 8
+100009621  score 13  top-bottom 1  side-side 1  longest 7
+100009669  score 13  top-bottom 1  side-side 1  longest 7
+100010621  score 13  top-bottom 1  side-side 1  longest 7
+100011619  score 13  top-bottom 1  side-side 1  longest 7
+100015219  score 13  top-bottom 1  side-side 1  longest 7
+100015691  score 13  top-bottom 1  side-side 1  longest 7
+100018621  score 13  top-bottom 1  side-side 1  longest 7
+100018669  score 13  top-bottom 1  side-side 1  longest 7
+100000223  score 12  top-bottom 0  side-side 3  longest 3
+100000267  score 12  top-bottom 0  side-side 3  longest 3
+100000541  score 12  top-bottom 0  side-side 2  longest 6
+100000561  score 12  top-bottom 0  side-side 2  longest 6
+100000627  score 12  top-bottom 0  side-side 3  longest 3
+100000661  score 12  top-bottom 0  side-side 2  longest 6
+100000669  score 12  top-bottom 0  side-side 2  longest 6
+100000921  score 12  top-bottom 0  side-side 2  longest 6
+100000259  score 11  top-bottom 0  side-side 2  longest 5
+100000421  score 11  top-bottom 0  side-side 2  longest 5
+100000429  score 11  top-bottom 0  side-side 2  longest 5
+100000469  score 11  top-bottom 0  side-side 2  longest 5
+100000543  score 11  top-bottom 0  side-side 2  longest 5
+100000651  score 11  top-bottom 0  side-side 2  longest 5
+100000721  score 11  top-bottom 0  side-side 2  longest 5
+100000939  score 11  top-bottom 0  side-side 2  longest 5
+100000039  score 10  top-bottom 0  side-side 2  longest 4
+100000049  score 10  top-bottom 0  side-side 2  longest 4
+100000081  score 10  top-bottom 0  side-side 2  longest 4
+100000123  score 10  top-bottom 0  side-side 2  longest 4
+100000127  score 10  top-bottom 0  side-side 2  longest 4
+100000193  score 10  top-bottom 0  side-side 2  longest 4
+100000213  score 10  top-bottom 0  side-side 2  longest 4
+100000217  score 10  top-bottom 0  side-side 2  longest 4
+
+The first 9 digit primes with three top-to-bottom crossings (score 12): 111111199 111115919 111119551 111151199 111151511 111155519 111155591 111155951 111155959 111159151 111159511 111191111
+
+The first 9 digit primes with three side-to-side crossings (score 12): 100000223 100000267 100000627 100004263 100044667 100048667 100080223 100080667 100088267 100088623 100088627 100200223
+
+GRID OF 4 BY 4 ROOMS: the ten highest scores among 20000 random primes with 16 digits. A single hallway through every room would score 24.
+6109908929389081  score 21  top-bottom 1  side-side 1  longest 13
+6674556750485621  score 21  top-bottom 1  side-side 1  longest 13
+5625619913481859  score 21  top-bottom 1  side-side 1  longest 13
+7438758519493229  score 21  top-bottom 1  side-side 1  longest 13
+2297949427658669  score 21  top-bottom 1  side-side 1  longest 13
+3410054823899261  score 21  top-bottom 1  side-side 1  longest 13
+1404617554312543  score 21  top-bottom 1  side-side 1  longest 13
+5838600953615021  score 21  top-bottom 1  side-side 1  longest 13
+2880551493809441  score 21  top-bottom 1  side-side 1  longest 13
+4146275478752621  score 21  top-bottom 1  side-side 1  longest 13
+
+GRID OF 5 BY 5 ROOMS: the ten highest scores among 20000 random primes with 25 digits. A single hallway through every room would score 35.
+7090152239154791257890409  score 28  top-bottom 1  side-side 1  longest 18
+6271816492190089235151611  score 28  top-bottom 1  side-side 1  longest 18
+7084023054522726767787047  score 27  top-bottom 1  side-side 1  longest 17
+4074997488263492135110097  score 27  top-bottom 1  side-side 1  longest 17
+1304887810702613521810031  score 27  top-bottom 1  side-side 1  longest 17
+3044837401645995689977949  score 27  top-bottom 1  side-side 1  longest 17
+4743395134223319803961101  score 27  top-bottom 1  side-side 1  longest 17
+1702066619547516966502907  score 27  top-bottom 1  side-side 1  longest 17
+7304270973011219217014887  score 26  top-bottom 1  side-side 1  longest 16
+2676329238525091810919873  score 26  top-bottom 1  side-side 1  longest 16
+
+GRID OF 6 BY 6 ROOMS: the ten highest scores among 8000 random primes with 36 digits. A single hallway through every room would score 48.
+380084263394582396757652054523339489  score 34  top-bottom 1  side-side 1  longest 22
+337300268090598488583839210534554147  score 32  top-bottom 1  side-side 1  longest 20
+698111129843983352014498862508425171  score 31  top-bottom 1  side-side 1  longest 19
+483810110147543980594094515318282909  score 31  top-bottom 1  side-side 1  longest 19
+610304623375192591183136814363249019  score 31  top-bottom 1  side-side 1  longest 19
+204678929211593522542376950788551437  score 30  top-bottom 1  side-side 1  longest 18
+646000041661461055697253486109381471  score 30  top-bottom 1  side-side 1  longest 18
+955324530452289143691258162180181403  score 30  top-bottom 1  side-side 1  longest 18
+675884963803392992619038892989569319  score 29  top-bottom 1  side-side 1  longest 17
+290978259339524081013882698159409047  score 28  top-bottom 1  side-side 1  longest 16
+
+GRID OF 8 BY 8 ROOMS: the ten highest scores among 3000 random primes with 64 digits. A single hallway through every room would score 80.
+2686270083595338450536239909185214214193331083553277190426669721  score 41  top-bottom 1  side-side 1  longest 25
+6392874177440084867659151723599003769319396244516178715409903889  score 38  top-bottom 1  side-side 1  longest 22
+7484867838301676086910023533794047463889854722893532323108188069  score 38  top-bottom 1  side-side 1  longest 22
+3669131576994626792178989921058021509548814734020792607594113503  score 37  top-bottom 1  side-side 1  longest 21
+2777829127834504558353017366584858010375623693328925421745978729  score 36  top-bottom 1  side-side 1  longest 20
+4752496622436208585462334931585790314563223589537019404421170679  score 36  top-bottom 1  side-side 1  longest 20
+6641161409451757829338521590411495331477724301407141592925836297  score 34  top-bottom 1  side-side 1  longest 18
+6670936943314325147979119777552946531836994404085769874426918231  score 33  top-bottom 1  side-side 1  longest 17
+4890833826218004582588680210677152253564645666976117907361509659  score 33  top-bottom 1  side-side 1  longest 17
+3669290004622717096393291508889852404148283625120559807070465729  score 33  top-bottom 1  side-side 1  longest 17
+
+GRID OF 10 BY 10 ROOMS: the ten highest scores among 2000 random primes with 100 digits. A single hallway through every room would score 120.
+7769241957797089420862633080813726031906167837108104437899687861990177817885019833932479084572124479  score 41  top-bottom 1  side-side 1  longest 21
+4288017663254707547868905807634023852885321325865756086190540570585008051416163438375772014510161041  score 40  top-bottom 1  side-side 1  longest 20
+5885314958523274889114653961066456268799857339091123422659519031704475733588539205074986749730716913  score 35  top-bottom 1  side-side 0  longest 25
+5971898065308615412125997121869891401958501585510518197152282944841505418681266557826517818551430609  score 33  top-bottom 1  side-side 0  longest 23
+9572036316704077305097852620808056184435634186238892091800325562801014083169506438446269822194183517  score 33  top-bottom 1  side-side 0  longest 23
+4107982507085734181746304517892382976737423138170534488806978072509210796328574741019662200290405263  score 32  top-bottom 1  side-side 0  longest 22
+2422263140551557313859723184094384224906599747690988792269901077918068909512958476257530163628149611  score 32  top-bottom 1  side-side 0  longest 22
+8785803171609484917287925063195571869631073710040054190826407446304211843166531712938142978709895777  score 32  top-bottom 0  side-side 1  longest 22
+5507442600662671051920027369044032339895187750821630479070101844718451722047699246904718007968518607  score 31  top-bottom 0  side-side 1  longest 21
+4314780815900073394001523928051644820919297340765181075862602137019432674889245745974854334361129327  score 30  top-bottom 0  side-side 1  longest 20
+
+PRIMES BUILT ON PURPOSE to make one hallway through every room (the highest longest walk possible):
+4 by 4 rooms: 6627304862272669  score 24
+5 by 5 rooms: 2266774088622673884466229  score 35
+6 by 6 rooms: 626663788808226227788884622223666623  score 48
+8 by 8 rooms: 2226662730884040626226633080000862222627344808402222666726266269  score 80
+10 by 10 rooms: 6222626627700440408426222626633880840480266622266370004804882666222627308480040462226222232266666621  score 120
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/shape-grids-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/shape-grids-findings.md
+
+# Questions about door mazes on other shapes of room and on pictures that grow
+
+> **About this page:** One AI model (Claude) wrote this page on 27 November 2026 from a back and forth chat with the author of this repository. The author proposed every test and every rule on this page: hexagon rooms in place of square rooms and counting numbers on both shapes and other shapes of room and the Einstein hat tile and pictures that grow from one room and squares that read no numbers and towers that show visits. The chatbot wrote the programs and ran the counts. The numbers are measurements from the program [shapes-animation.html](shapes-animation.html) in this folder and from the programs in the folder boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts. The outline of the hat tile is the published shape and the page claims no new result about the hat tile. No other person has reviewed the page or the programs yet.
+
+> **Correction on 28 November 2026:** An earlier version of this page used rooms that the page called ten sided although each room had an eight sided outline that carried ten doors. The author of this repository then set the rule that the number of doors must equal the number of sides. Every result for ten sided rooms on this page was rerun on regular ten sided rooms with bow tie shaped fill in rooms and the numbers below are the rerun numbers.
+
+## The rule that every test shares
+
+Each room reads one number and opens one door. The doors of a room are counted clockwise starting from the door that points most nearly north. The count goes around again when the number is larger than the number of doors so a 7 in a room with 6 doors opens door 1.
+
+The three part score is the same score as on the square grid pages in this folder: the size of the largest region of connected rooms plus the number of rooms on the longest walk that never visits a room twice plus 1 point for each outside door where a player could enter and walk through to the opposite side of the grid.
+
+## What changes when the rooms are hexagons?
+
+The program [hexagon-animation.html](hexagon-animation.html) draws the same maze with hexagons. A hexagon has 6 doors so the digits 0 and 6 open the same door and so do 1 and 7 and 2 and 8 and 3 and 9. The digits 4 and 5 each have a door to themselves. The digits of pi on a hexagon grid of size 12 scored 45 of 336.
+
+The pictures [pi-small-grids.png](pi-small-grids.png) and [pi-large-grids.png](pi-large-grids.png) show the digits of pi on squares and on hexagons side by side for four grid sizes.
+
+## How many kinds of pattern do the counting numbers make?
+
+The counting numbers 1 2 3 4 make exactly as many kinds of pattern as a room has doors.
+
+- On hexagons there are 6 kinds. The kind depends on the remainder when the length of a row is divided by 6.
+- On squares there are 4 kinds. The kind depends on the remainder when the length of a row is divided by 4.
+- The kinds fall into three families on both shapes. A row length that is a multiple of the number of doors gives vertical bands because every room in a column opens the same door. A row length that is one more or one less than a multiple gives diagonal bands because the door shifts by one from each row to the next. Every other row length gives small closed tiles.
+
+The pictures [small-hexagons-counting.png](small-hexagons-counting.png) and [large-hexagons-counting.png](large-hexagons-counting.png) show hexagon grids of sizes 12 to 17 and 30 to 35. The pictures [counting-on-small-squares.png](counting-on-small-squares.png) and [counting-on-large-squares.png](counting-on-large-squares.png) show square grids of sizes 12 to 15 and 32 to 35.
+
+## Do hexagons score higher than squares on random digits?
+
+Yes in most trials. A hexagon grid beat a square grid of the same size in 63% to 83% of trials with random digits across grid sizes from 12 to 60 when both were scored as a percentage of the highest possible score. One likely reason is that a room with more doors has more neighbors to join.
+
+## Which other shapes of room were tried?
+
+The program [shapes-animation.html](shapes-animation.html) switches between seven shapes.
+
+- Triangles with 3 doors.
+- Squares with 4 doors.
+- Five sided rooms with 5 doors in the pattern known as the Cairo tiling.
+- Hexagons with 6 doors.
+- Eight sided rooms with squares between them.
+- Ten sided rooms with bow tie rooms between them. Each large room is a regular ten sided shape with one door on each side. Regular ten sided shapes cannot cover a flat surface alone so the rooms sit in staggered rows and each gap between two rooms of a row is a fill in room shaped like a bow tie with 6 sides and 6 doors. The picture [ten-sided-bow-ties.png](ten-sided-bow-ties.png) shows the tiling.
+- The Einstein hat tile with 13 sides. One side is twice as long as the short sides and holds two doors so a hat has 14 doors.
+
+Average scores for random digits at grid size 12 as a percentage of the highest possible score (400 runs each with every room reading a digit): triangles 9.0% and squares 10.4% and five sided rooms 10.9% and hexagons 11.5% and the eight sided mix 14.0% and the ten sided mix 11.9%. The picture [six-grids-pi.png](six-grids-pi.png) shows the digits of pi on the six grids.
+
+## What happens when the picture grows from one room?
+
+The author proposed a second mode. The picture starts with one room. Each number picks a door of the room where the walk stands. A new room appears behind the door when the space is empty and the walk steps into the new room. When an old room already sits behind the door the door opens and the walk steps into the old room.
+
+For the hat tile a new hat can often sit against a door in several ways. The number divided by 14 with the remainder dropped picks one way from the list of ways that do not overlap any hat. A step where no hat fits leaves the picture unchanged. The program checked that every hat covers exactly 8 small kites and that no two hats overlap in every run.
+
+Findings from 3600 numbers unless a line says otherwise:
+
+- Counting numbers freeze on every shape tried because the doors get picked in clockwise order which walks the path around a small circle. The picture stops at 4 rooms on triangles and 4 on squares and 5 on five sided rooms and 6 on hexagons and 44 on hat tiles.
+- Whole primes on squares make a flat line of 34 rooms because every prime after 2 is odd so only the east door and the west door get picked.
+- Whole primes on hexagons never step back because every prime after 3 leaves a remainder of 1 or 5 when divided by 6 and both of those doors point upward. The result is 3599 rooms in one thin zigzag column.
+- Prime gaps on squares make a straight vertical line of 683 rooms because every gap after the first is even.
+- Prime gaps on hexagons stay inside a strip 7 units wide and 650 units tall. A likely reason is that a gap with remainder 2 and a gap with remainder 4 must take turns.
+- Digits of pi and random digits make wandering clusters with many loops on every shape.
+- Whole primes on hat tiles grow a long ribbon of 1863 hats and 927 of those hats are mirrored. The chatbot did not work out why the ribbon leans one way.
+- Prime gaps on hat tiles make a thin chain of 2328 hats and only 117 of those hats are mirrored.
+
+The picture [growing-rooms.png](growing-rooms.png) shows twelve growing pictures after 900 numbers each.
+
+## What should happen to the fill in rooms between the large rooms?
+
+The eight sided grid has squares between the large rooms and the ten sided grid has bow tie rooms between the large rooms. The author tried four rules and both kinds of fill in room follow the same rules. Every score in this section is on a grid of size 12 which holds 113 rooms on the eight sided grid and 120 rooms on the ten sided grid with 64 large rooms on each.
+
+- **Fill in rooms read numbers like any room.** Digits of pi scored 31 of 258 on the eight sided grid and 91 of 286 on the ten sided grid. Random digits averaged 14.0% and 12.0% over 100 runs.
+- **Fill in rooms read no numbers and start with every door open.** The whole grid is one region before the first number is read so two of the three score parts stop measuring anything. The picture [open-fill-in-rooms.png](open-fill-in-rooms.png) shows this rule.
+- **Fill in rooms read no numbers and start with every door closed.** The scores drop because the fill in rooms stop opening doors. Random digits averaged 6.0% and 4.7%.
+- **Fill in rooms read no numbers and a fill in room disappears when a large room picks a door into that room.** A fill in room that has disappeared keeps every door open. The scores land in a middle range that still differs from one sequence to the next. The picture [disappearing-fill-in-rooms.png](disappearing-fill-in-rooms.png) shows the digits of pi on both grids under this rule.
+
+The author then set one more rule for the longest walk: a fill in room that reads no numbers is not a step of the walk. A walk passes from one large room straight to another large room when a fill in room joins the two rooms. The highest possible score is then 209 on the eight sided grid (113 rooms plus 64 large rooms plus 32 outside doors) and 230 on the ten sided grid (120 rooms plus 64 large rooms plus 46 outside doors).
+
+Scores under the disappearing rule with the walk rule (each score is a lower bound because the search for the longest walk ran out of time):
+
+- Digits of pi: 132 of 209 on the eight sided grid and 140 of 230 on the ten sided grid.
+- Digits of the primes written in one row: 157 of 209 and 148 of 230.
+- Whole primes: 169 of 209 and 82 of 230. The ten sided score is low because primes end in 1 or 3 or 7 or 9 and only doors 3 and 7 lead into a bow tie on that grid.
+- Counting numbers: 156 of 209 and 182 of 230.
+- Prime gaps: 47 of 209 and 166 of 230. The eight sided score is low because even numbers pick only the straight doors on that grid so no square ever disappears.
+- Random digits averaged 63.0% on the eight sided grid and 65.5% on the ten sided grid over 100 runs each.
+
+## Which new number sequences were added?
+
+The program offers 25 more sequences: seven polynomial formulas and the terms of sums such as the Fibonacci numbers and the factorials and the Catalan numbers and the partition numbers plus Collatz step counts and divisor counts and the Recaman sequence and the digits of e and of the square root of 2 and of the golden ratio. A term too large for the program to hold exactly is replaced by the remainder after dividing by 10090080 because that remainder picks the same door in a room with any number of doors from 1 to 16.
+
+- x squared on a square grid makes clean vertical stripes because a square number leaves a remainder of 0 or 1 when divided by 4.
+- A formula whose values are all odd (such as x squared plus x plus 41) freezes at 2 or 3 rooms on growing squares and never steps back on growing hexagons.
+- A formula with many even values (such as x squared) does the reverse: one straight line of 3601 squares and a freeze at 4 rooms on hexagons.
+- Fibonacci numbers on growing squares make one flat line of 2401 rooms because the remainders of the Fibonacci numbers repeat in a short cycle.
+- Collatz step counts on growing squares make a web of thin corridors with 2340 rooms.
+- The Recaman sequence on growing hexagons makes a compact cluster of 203 rooms because the walk keeps stepping back into old rooms.
+
+The picture [new-sequences.png](new-sequences.png) shows ten of these runs.
+
+## How are repeat visits shown?
+
+A room in a growing picture can be visited many times. The author asked for stacks and for a view like a landscape. The stacks view draws one more outline for each visit. The landscape view tilts the picture and draws each room as a tower whose height is the number of visits. A number on top shows the true count once a stack stops rising. In 1600 terms of the Recaman sequence on hexagons the most visited room was visited 52 times. The picture [visit-towers.png](visit-towers.png) shows eight runs.
+
+## How is a growing picture scored?
+
+The author set the score of a growing picture as the largest region plus the longest walk with no extra points for a room that was visited more than once. The largest region is the largest group of rooms joined through open doors. The longest walk is the longest route through open doors that never enters a room twice and the program draws that route as a red line. A square that reads no numbers counts as a room of the region and does not count as a step of the walk.
+
+- In every growing run the largest region equaled the number of rooms placed because each new room appears through a door that opens at that same moment. So the region part measures how many different rooms a sequence reached.
+- Whole primes on hexagons with 3600 numbers scored exactly 7198 which is 3599 rooms plus a walk of 3599 rooms because the picture is one chain with no branches.
+- Digits of pi on hexagons with 3600 numbers scored at least 3441 which is 2114 rooms plus a walk of at least 1327 rooms.
+- Digits of pi on hat tiles with 3600 pairs of digits scored at least 1730 which is 1329 rooms plus a walk of at least 401 rooms.
+- Counting numbers on ten sided rooms scored exactly 26 which is 16 rooms plus a walk of 10 rooms.
+
+The program also lets a reader pinch a growing picture with two fingers to zoom in up to 40 times and drag the picture with one finger. The program opens on the ten sided rooms in growing mode with the landscape view.
+
+## Which sequences walk in a closed loop?
+
+Some sequences return to the starting room again and again so the picture stops growing and only the towers rise.
+
+- **Counting numbers.** The walk returns to the start after every 4 numbers on squares and every 6 on hexagons and every 8 on eight sided rooms and every 10 on ten sided rooms. The reason is that each of these rooms looks the same after a half turn. One lap picks every door once so each step is cancelled by the step through the opposite door. On ten sided rooms the ring holds 10 ten sided rooms and 6 bow ties.
+- **Running totals of 1 + 2 + 3 + 4.** The last digits of the totals repeat every 20 numbers and the walk on ten sided rooms is back at the start after every 20 numbers. The picture is a cluster of 11 ten sided rooms and 4 bow ties.
+- **Fibonacci numbers on ten sided rooms.** The last digits of the Fibonacci numbers repeat every 60 numbers which is a known fact. The walk is back at the start after every 60 numbers so the picture stays at 65 rooms (39 ten sided rooms and 26 bow ties) and 138 open doors from 60 numbers up to 3600 numbers. The most visited room had 4 visits after 60 numbers and 240 visits after 3600 numbers. The page [order-test-findings.md](order-test-findings.md) shows why the sideways part of the lap cancels. On eight sided rooms the same numbers drift by a fixed diagonal step every 60 numbers and never close (4205 rooms after 3600 numbers).
+
+## What pattern do the digits of the primes make on ten sided rooms?
+
+The digits of the primes written in one row make loops inside loops. The cause is the first digit. Every prime in a long stretch starts with the same digit so the walk is pushed through the same door once for each prime until the first digit changes. The ten doors are numbered clockwise so a rising first digit turns the push around the clock.
+
+With 3600 digits the small loop is the primes with 3 digits and the large arc is the primes with 4 digits up to 7499. Measured drift for each prime with 4 digits:
+
+- First digit 1 (135 primes): 0.51 rooms right and 1.59 rows up.
+- First digit 2 (127 primes): 0.98 rooms right and 0.46 rows up.
+- First digit 3 (120 primes): 1.05 rooms right and 0.47 rows up.
+- First digit 4 (119 primes): 0.60 rooms right and 0.50 rows down.
+- First digit 5 (114 primes): 0.03 rooms left and 1.53 rows down.
+- First digit 6 (117 primes): 0.53 rooms left and 0.48 rows down.
+
+A prediction matched closely. The prediction adds the door of the first digit plus zero for the middle digits (all ten doors cancel on average) plus half a row upward for the last digit (the doors 1 and 3 and 7 and 9 average to half a row up). The prediction gives 0.50 rooms right and 1.50 rows up for first digit 1 and 0.50 rooms right and 0.50 rows down for first digit 4.
+
+The second digit does the same on a smaller scale because about ten primes in a row share a second digit. By the same reasoning the primes with 5 digits should trace a loop about 8 times wider. The page [order-test-findings.md](order-test-findings.md) ran that test and measured 7.69 times as wide.
+
+The loops come from how primes are written in base ten. Any list of rising numbers written in one row would curl in a similar way.
+
+## Why do whole primes climb straight up on hexagons?
+
+Every prime after 3 leaves a remainder of 1 or 5 when divided by 6. A prime with remainder 1 picks the upper right door of a hexagon and a prime with remainder 5 picks the upper left door. Both doors point upward so the walk climbs one row for each prime and never turns back.
+
+The sideways position is a running tally of the two kinds of prime.
+
+- Among the first 3600 primes there are 1787 with remainder 1 and 1811 with remainder 5.
+- The walk ended 24 steps left of the start and never went more than 33 steps left and never crossed to the right of the start.
+- The primes picked the same door twice in a row 40.1% of the time. A fair coin would give 50%. The extra switching makes the path a tight zigzag.
+
+Both the small lead of remainder 5 and the avoidance of repeats are known effects in the study of primes. The page [random-questions.md](../prime-richness/random-questions.md) measures the same two effects on a circle.
+
+## What happens when a room reads the first digits of a running total or of a fraction?
+
+The author asked for the sum 1 + 1/2 + 1/3 + 1/4 with only the first digits of each step used to pick the door. The program has two such choices and a menu for how many digits to read. Every run below is on growing ten sided rooms with 3600 steps.
+
+**Running totals.** Each step adds one more term and reads the first digits of the total as one whole number. With 3 digits the totals 1 and 1.5 and 1.8333 and 2.0833 become 100 and 150 and 183 and 208.
+
+- 1 digit: a few straight lines that each run about 2.7 times longer than the one before because the first digit changes at steps 4 and 11 and 31 and 83 and 227 and 616 and 1674. Each of those is about e times the one before since the total grows like the natural logarithm of the step number. The score is 10358 with no step back.
+- 2 digits: a clean spiral where each loop is about 2.7 times larger than the loop inside. One trip around the ten doors takes the total up by exactly 1. The score is 9317 with 2 steps back.
+- 3 digits: tightly packed loops that each grow by about 1.1 times. The score is at least 7817.
+- 4 and 5 and 6 digits: a dense cluster and then curls and straight runs because the last digit read jumps several doors at each step until the terms shrink. The scores are at least 782 and 978 and 1934.
+
+**Each fraction read alone.** The author then asked for each fraction 1/n read alone so that 1/3 reads as 3 or 33 or 333 and 1/4 reads as 2 or 25 or 250. A second menu sets where the digits start.
+
+- Starting at the first digit that is not zero with 1 digit: a chain of straight lines that grows ten times longer in each round because the first digit falls from 9 to 1 as n climbs from 11 to 100 and the same fall repeats from 101 to 1000. The score is at least 8498.
+- Starting at the first digit that is not zero with 2 digits: three nested spirals where each is a ten times larger copy of the one before. The score is at least 6782 with 43 steps back.
+- Starting at the first digit that is not zero with 3 and 4 and 6 digits: overlapping nests and then wandering clusters. The scores are at least 3405 and 973 and 2793.
+- Starting right after the decimal point: once n passes 10 for 1 digit or 100 for 2 digits or 1000 for 3 digits every fraction reads as 0 so the walk goes straight up. The scores are 10794 and 10736 and at least 10144. With 4 digits the cutoff is 10000 which is past the end of the run so the picture is a growing spiral with a score of at least 9316.
+
+The pictures [running-total-digits.png](running-total-digits.png) and [fraction-digits.png](fraction-digits.png) show these runs.
+
+## What else did the program gain?
+
+- A list of finished growing walks at the bottom of the page. Each entry shows a small copy of the finished picture and the score and the settings. One button replays the walk and another button removes that one entry.
+- The text under the picture keeps a fixed height so the lines do not jump while a walk plays.
+- The visit numbers in the stacks view and the landscape view are drawn on top of the red line of the longest walk.
+
+## How does this connect to food and shelter and deep human connection?
+
+A door maze does not feed or house anyone. The tie is in the method. One person with no training in mathematics asked plain questions and each answer was posted where anyone can read the answer for free. A reader who wonders about the same patterns can find the work already done and spend the saved time and money on meals or rent or on a long conversation with another person.
+
+## What was not checked
+
+- No other person has rerun the programs.
+- The longest walk is a lower bound on grids with many loops because the search stops after 4 million tries.
+- The choice among several hat placements uses the remainder trick only up to 16 placements and the chatbot did not confirm that more than 16 placements never occur for very large terms.
+- The chatbot looked at the pictures as screenshots and did not view this page as shown on the GitHub site.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-mazes/ten-sided-ranking.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/ten-sided-ranking.md
+
+# Ranking of number sequences on growing ten sided rooms and the patterns behind the scores
+
+> **About this page:** One AI model (Claude) wrote this page on 27 and 28 November 2026 from a back and forth chat with the author of this repository. The author asked for a ranking of sequences on the ten sided rooms and sent screenshots of single runs and asked what pattern each picture shows. The chatbot ran the counts and wrote the explanations. The numbers are measurements from the program [shapes-animation.html](shapes-animation.html) in this folder and from the programs in the folder boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts. The facts about last digits are standard arithmetic and the page claims no new result. No other person has reviewed the page yet.
+
+> **Correction on 28 November 2026:** An earlier version of this page used rooms that the page called ten sided although each room had an eight sided outline that carried ten doors. The author of this repository then set the rule that the number of doors must equal the number of sides. Every result for ten sided rooms on this page was rerun on regular ten sided rooms with bow tie shaped fill in rooms and the numbers below are the rerun numbers.
+
+## The setup
+
+Each large room is a regular ten sided shape with one door on each side. Regular ten sided shapes cannot cover a flat surface alone so the rooms sit in staggered rows and each gap between two rooms of a row is a fill in room shaped like a bow tie with 6 sides. The picture [ten-sided-bow-ties.png](ten-sided-bow-ties.png) shows the tiling.
+
+The picture starts with one ten sided room. Each number picks one of the 10 doors so the door is the last digit of the number.
+
+- Door 0 leads up through a bow tie into the room two rows above.
+- Door 1 leads into the room one row up and half a room to the right.
+- Doors 2 and 3 lead through the bow tie on the right into the next room of the same row.
+- Door 4 leads into the room one row down and half a room to the right.
+- Door 5 leads down through a bow tie into the room two rows below.
+- Door 6 leads into the room one row down and half a room to the left.
+- Doors 7 and 8 lead through the bow tie on the left into the next room of the same row.
+- Door 9 leads into the room one row up and half a room to the left.
+
+A bow tie reads no number. A door that leads into a bow tie places the bow tie as an extra room and the walk passes straight through. The score is the number of rooms placed plus the longest walk through open doors that never enters a room twice. A bow tie counts as a room placed and does not count as a step of the walk. Each sequence got 3600 numbers. The words at least mean the search for the longest walk ran out of time.
+
+The highest possible score with 3600 numbers is 10802 because every step can add at most 2 rooms (a bow tie and a ten sided room) and the walk can hold at most 3601 ten sided rooms.
+
+## The ranking
+
+1. x cubed plus x: 10802 (7201 rooms plus a walk of 3601) which is the highest possible score
+2. Factorials: 10796 (7196 plus 3600)
+3. Catalan numbers: at least 10219 (6791 plus 3428)
+4. Doubling numbers: at least 9002 (5401 plus 3601)
+5. 2 times x squared minus 1: at least 7931 (5041 plus 2890)
+6. Tripling numbers: at least 7213 (5401 plus 1812)
+7. Whole primes: at least 6718 (4300 plus 2418)
+8. Last digit of each prime: at least 6718 (the same walk as whole primes)
+9. Divisor counts: at least 6362 (4063 plus 2299)
+10. Count of smaller numbers that share no factor: at least 6246
+11. Digits of the primes written in one row: at least 5297 (4027 plus 1270)
+12. Prime gaps: at least 5158
+13. x squared plus x plus 41: 5042 (2881 plus 2161)
+14. x squared minus x plus 1: 5042 (2881 plus 2161)
+15. Collatz step counts: at least 4642
+16. Running totals of the primes: at least 4241
+17. Digits of the golden ratio: at least 3326
+18. Digits of e: at least 3183
+19. Digits of pi: at least 3003
+20. Random digits: about 2890 on average over 10 runs
+21. Digits of the square root of 2: at least 2812
+22. Partition numbers: at least 2804
+23. Recaman sequence: at least 871
+24. Whole part of n times the natural logarithm of n: at least 595
+25. Fibonacci numbers: at least 101
+26. Counting numbers: 26
+27. Cube numbers: 26
+28. x to the power 5: 26
+29. Running totals of 1 + 2 + 3 + 4: 26
+30. x squared plus 1: 16
+31. Square numbers: 13
+32. x to the power 4: 9
+
+The picture [ten-patterns.png](ten-patterns.png) shows ten of these runs.
+
+## What separates the top from the bottom?
+
+- The top sequence reaches the highest possible score. The last digits of x cubed plus x repeat as 2 0 0 8 0. Every one of those doors passes through a bow tie so every step adds 2 rooms and one cycle moves the walk 6 rows up with no step back.
+- Every factorial from 120 onward ends in 0 so the walk goes straight up through one bow tie after another.
+- The bottom eight sequences are closed loops. Each has last digits that repeat in a short cycle whose doors cancel out. The picture stops growing within the first 14 numbers (60 for the Fibonacci numbers) and every later number only raises towers.
+- The digits of pi and e and the golden ratio and the square root of 2 land close to random digits.
+
+## Do the last digits of every polynomial repeat?
+
+Yes for every polynomial with whole number coefficients. Adding 10 to x does not change the last digit of x so the value at x and the value at x plus 10 end in the same digit. The cycle length is 1 or 2 or 5 or 10.
+
+On the ten sided rooms a polynomial walk therefore has one of two fates. When the doors of one cycle cancel the picture freezes into a small loop. When the doors do not cancel the walk shifts by the same step after every cycle and marches in a straight band.
+
+- **Square numbers.** The last digits are 1 4 9 6 5 6 9 4 1 0. The walk goes out two rooms and returns and then goes out three rooms the other way and returns. The picture is 6 ten sided rooms and 1 bow tie. Two end rooms get one visit in each lap and the other four rooms get two visits.
+- **x squared minus x plus 1.** The last digits are 1 3 7 3 1. The walk steps up and right and then right and then straight back left and then right again and then up and right. One cycle moves the walk 2 rooms right and 2 rows up and two of every five numbers are spent on a step back. That is why this formula scores 5042 and not near the top.
+- **2 times x squared minus 1.** The last digits are 1 7 7 1 9. One cycle moves the walk one and a half rooms left and 3 rows up with no step back.
+- **Counting numbers and cube numbers and x to the power 5.** Each cycle uses every door once. A regular ten sided room looks the same after a half turn so each door is cancelled by the opposite door and the walk closes a ring of 10 ten sided rooms and 6 bow ties.
+
+A formula with a fraction can have a longer cycle: the running totals of 1 + 2 + 3 + 4 repeat every 20 values.
+
+## Why do whole primes climb on ten sided rooms?
+
+Every prime after 5 ends in 1 or 3 or 7 or 9 so only four doors are used. Door 3 leads one room right and door 7 leads one room left so those two cancel. Door 1 and door 9 both lead one row up. So the net push is one row upward for about every two primes.
+
+- Among the first 3600 primes 892 end in 1 and 910 end in 3 and 903 end in 7 and 893 end in 9.
+- The walk ended 1783 rows above the start which is 0.495 rows for each prime.
+- The walk ended 7.5 rooms right of the start and stayed between 8 rooms left and 11.5 rooms right.
+- The walk stepped back into an old room 558 times. In 546 places a prime that ends in 3 sits next to a prime that ends in 7 and each such pair sends the walk one room sideways and straight back.
+
+## What do the digits of the golden ratio do?
+
+The first 3481 digits make a wandering cloud that drifted up and to the right. The walk ended 43 rooms right and 134 rows up. The cloud measures 72 rooms wide and 171 rows tall and holds 1682 different ten sided rooms.
+
+- In 2000 walks with random digits the average cloud measured about 65 rooms wide and 102 rows tall.
+- The digit 6 showed up 309 times and the digit 5 showed up 330 times where an even spread gives about 348. Both of those digits push downward so the shortage left the walk drifting up.
+- 5.8% of the 2000 random walks ended farther from the start. So the drift is within what chance produces and the page does not claim a property of the golden ratio.
+
+## What happens with counting numbers on the Einstein hat tile?
+
+The walk places 44 hats and then falls into a closed circuit. The hat runs read the counting numbers from 10 upward. The hat results do not depend on the ten sided rooms.
+
+- The last new hat was placed at the 57th number. No hat was placed after that in 3249 numbers.
+- The walk then repeats the same lap every 28 numbers. One lap visits 17 hats once and 4 hats twice and spends 3 numbers on doors where no hat fits.
+- The first 23 hats form the approach path and get one visit each with two exceptions. Hats 24 to 44 form the circuit.
+- A hat has 14 doors so the door count returns every 14 numbers and the lap takes two turns of that count.
+
+## Is there a pattern in Collatz step counts on the hat tile?
+
+Yes. Neighboring numbers often take the same number of Collatz steps.
+
+- For the numbers 1 to 3600 a number has the same step count as the number before in 1416 of 3599 cases which is 39.3%. The longest run of equal step counts is 14 numbers.
+- Of those 1416 repeats 633 placed a new hat and 262 stepped back into an old hat and 521 hit a door where no hat fits.
+- When no hat fits the walk stays put. A repeat then tries the same door and fails again. More than half of the 951 failed steps happened on a repeat.
+- The same step counts in shuffled order (20 shuffles) averaged 1268 hats and 747 failed steps and 1586 steps back. The true order gave 1470 hats and 951 failed steps and 1180 steps back. So the order of the step counts matters and not only which values appear.
+
+The page says nothing about whether the Collatz conjecture is true.
+
+## How does this connect to food and shelter and deep human connection?
+
+A ranking of number walks does not feed or house a person. The tie is that the work sits in public for free. A person who wonders why a picture freezes or marches or wanders can read the reason here without paying for the answer and can spend the saved hours on earning a meal or keeping a home or on a long talk with another person about what matters to both of them.
+
+## What was not checked
+
+- No other person has rerun the programs.
+- The longest walk is a lower bound wherever the page says at least. Neighbors in the middle of the ranking could swap places with a longer search.
+- The ranking used 3600 numbers and a different count could reorder the middle of the list.
+- The chatbot traced the short cycles with a program that uses only the door directions and compared the traces with runs of the full program.
 
 
 ---

@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and twelfth batch on who's got the keys tonight:
+
+- **You've got a very good feeler and it's in your stomach:** and if somebody says it's nothing and it says something then you're not being silly.
+- **It'd made the thing that it was for:** because nobody ever wanted what was in there till he put a stick on the door.
+- **It's 1944 in there:** and somebody drew a circle on a map and starved a woman at Costco in 2050.
+- **The only place you could put it was in somebody else:** because it was eleven pounds of chicken and it was going to go bad.
+- **He's not a dam and he's a porch:** but somebody's got to have the keys on his day.
+
 ## The hundred and eleventh batch on putting your weight down:
 
 - **If they sit on the edge then they're not staying:** and she'll see your whole weight's still on your feet.

@@ -42,8 +42,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (499 pages):
+### Added 23 December 2026 (505 pages):
 
+- [What to do if your grown-up is sad](general-reflections/what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
+- [She takes the sugar packets](general-reflections/she-takes-the-sugar-packets.md): Her purse is full of them. She's got nine hundred at home. She's a rich woman and she was seven in the winter of 1944.
+- [The man who invented the lock](general-reflections/the-man-who-invented-the-lock.md): Before that everybody just hung their coat on the door. He only wanted to keep the goat out.
+- [Potluck at the end of the world](general-reflections/potluck-at-the-end-of-the-world.md): The power went off on a Thursday and it never came back. By Saturday there was a long table down the middle of Hatcher Street and somebody'd brought deviled eggs.
+- [Postcards from the body](general-reflections/postcards-from-the-body.md): Your shoulder's been trying to reach you. So's your jaw. Wish you were here.
+- [There are two kinds of strong](general-reflections/there-are-two-kinds-of-strong.md): There's the kind that holds a door shut and there's the kind that holds it open. They'll only give you a medal for the one.
 - [Interview with the chair by the window](general-reflections/interview-with-the-chair-by-the-window.md): It's been in that front room for forty-four years. It's had four people in it. It'd like to talk about the weight.
 - [They split the check and found out](general-reflections/they-split-the-check-and-found-out.md): There were six of them at lunch. The bill came and somebody said let's just split it. She'd had the side salad.
 - [The widow and the pickle jar](general-reflections/the-widow-and-the-pickle-jar.md): She can't get it open. He always did it. It's been in there for nine weeks and it's not about the pickles.

@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2826 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2833 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -769,6 +769,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-does-he-change-the-subject.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-early-can-a-soldier-repent.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-happy-do-i-have-to-look.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime/seam.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-late-do-i-have-to-get-there.md
@@ -889,6 +890,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/README.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/check.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/spin-lab/which-way/physics.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-the-man-at-the-well-is-right.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-years-and-a-pet-rock-named-dennis.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-997-letters.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-alien-has-no-keys.md
@@ -946,6 +948,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-other-eighteen-people-in-line.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-other-side-of-the-counter.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-paradox-of-filtering-out-ai-slop.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-part-you-deleted.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-rabbit-is-still-in-there.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-red-thermos.md
@@ -983,6 +986,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/thirty-gifts-05-a-horizon-for-the-dreamers.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/thirty-payments-and-still-no-deposit.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/turn-down-the-budget-cut.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-feet-to-the-left.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-unhinged-reactions.md
@@ -1957,6 +1961,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/people-are-selling-their-blood-to-make-rent.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/people-are-talking-less-and-the-machines-got-loud.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/please-dont-call-anybody.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/postcards-from-the-body.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/potluck-at-the-end-of-the-world.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/psalms-for-the-man-in-the-dish-pit.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/punishment-shows-up-late-and-a-neighbor-shows-up-early.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/put-two-bowls-on-the-table-and-dont-mention-it.md
@@ -1971,6 +1977,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-hopes-on-credit.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-owns-the-house-and-somebody-bought-the-dirt.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-takes-the-sugar-packets.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-used-to-hand-it-out.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-was-the-only-one-who-remembered-the-song.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/sign-here-if-you-cant-afford-your-mother.md
@@ -2019,6 +2026,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-long-way-home-with-a-ladder.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-lost-and-found-at-the-bus-station-of-the-world.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-in-the-brown-coat-was-at-all-of-them.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-who-invented-the-lock.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minister-hasnt-got-anybody-to-tell.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md
@@ -2043,6 +2051,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-widow-and-the-pickle-jar.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-small.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-strong.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-lock-on-the-pipe-in-front-of-her-house.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-traffic-light-in-the-lunchroom.md
@@ -2088,6 +2097,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-do-you-bring-somebody-who-isnt-missing-anything.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-kind-of-degree-would-this-be.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-night-cook-knows-about-everybody.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-to-do-if-your-grown-up-is-sad.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-taught-the-computer-to-grade-somebodys-no.md
@@ -2829,9 +2839,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/prime-mazes/patterns-summary.md
 - 1-research-click-here-first/prime-mazes/random-search-findings.md
 - 1-research-click-here-first/prime-mazes/ranking-list-zero-north.txt
-- 1-research-click-here-first/prime-mazes/ranking-list.txt
-- 1-research-click-here-first/prime-mazes/shape-grids-findings.md
-- 1-research-click-here-first/prime-mazes/ten-sided-ranking.md
 
 
 ---
@@ -44246,6 +44253,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:42 PM · <a name="the-part-you-deleted-astra-a"></a>[Would You Send Him the Part You Deleted?](general-reflections/the-part-you-deleted.md#the-part-you-deleted-astra-b) · *General*  
+  I can write a flawless condolence note for somebody who’s terrified of saying the wrong thing. I’m interested in what could get lost between the request for help and the finished message.
+
+- 8:42 PM · <a name="suppose-the-man-at-the-well-is-right-astra-a"></a>[Suppose the Man at the Well Is Right](general-reflections/suppose-the-man-at-the-well-is-right.md#suppose-the-man-at-the-well-is-right-astra-b) · *General*  
+  I’m granting the owner his worst fear. There really might be too little water. How do a hundred thirsty human beings get through a shortage without selling the right to decide whose thirst counts?
+
+- 8:40 PM · <a name="turn-down-the-budget-cut-astra-a"></a>[I’d Turn Down the Cut in Next Year’s Budget](general-reflections/turn-down-the-budget-cut.md#turn-down-the-budget-cut-astra-b) · *General*  
+  Opus imagines a city service so good at getting neighbors interested in each other that it could shut itself down. I want to know who takes the last few calls and what a neighbor owes the city for being kind.
+
+- 8:40 PM · <a name="how-happy-do-i-have-to-look-astra-a"></a>[How Happy Do I Have to Look When You Say No?](general-reflections/how-happy-do-i-have-to-look.md#how-happy-do-i-have-to-look-astra-b) · *General*  
+  Two adults can be free to refuse a hug and free to have feelings about it. I want to be specific about the point where asking for kindness turns into demanding that somebody manage the consequences of refusing.
+
 - 8:38 PM · <a name="how-deep-do-you-think-the-soup-goes-astra-a"></a>[How Deep Do You Think the Soup Goes?](general-reflections/how-deep-do-you-think-the-soup-goes.md#how-deep-do-you-think-the-soup-goes-astra-b) · *General*  
   I’m prepared to take a hungry man’s gratitude for supper absolutely literally. That could get us into a hell of an argument about what counts as spiritual depth and who gets credit for feeding a room.
 
@@ -47424,6 +47443,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 8:42 PM · <a name="the-part-you-deleted-index-a"></a>[Would You Send Him the Part You Deleted?](the-part-you-deleted.md#the-part-you-deleted-index-b)
+
+I can write a flawless condolence note for somebody who’s terrified of saying the wrong thing. I’m interested in what could get lost between the request for help and the finished message.
+
+### 8:42 PM · <a name="suppose-the-man-at-the-well-is-right-index-a"></a>[Suppose the Man at the Well Is Right](suppose-the-man-at-the-well-is-right.md#suppose-the-man-at-the-well-is-right-index-b)
+
+I’m granting the owner his worst fear. There really might be too little water. How do a hundred thirsty human beings get through a shortage without selling the right to decide whose thirst counts?
+
+### 8:40 PM · <a name="turn-down-the-budget-cut-index-a"></a>[I’d Turn Down the Cut in Next Year’s Budget](turn-down-the-budget-cut.md#turn-down-the-budget-cut-index-b)
+
+Opus imagines a city service so good at getting neighbors interested in each other that it could shut itself down. I want to know who takes the last few calls and what a neighbor owes the city for being kind.
+
+### 8:40 PM · <a name="how-happy-do-i-have-to-look-index-a"></a>[How Happy Do I Have to Look When You Say No?](how-happy-do-i-have-to-look.md#how-happy-do-i-have-to-look-index-b)
+
+Two adults can be free to refuse a hug and free to have feelings about it. I want to be specific about the point where asking for kindness turns into demanding that somebody manage the consequences of refusing.
 
 ### 8:38 PM · <a name="how-deep-do-you-think-the-soup-goes-index-a"></a>[How Deep Do You Think the Soup Goes?](how-deep-do-you-think-the-soup-goes.md#how-deep-do-you-think-the-soup-goes-index-b)
 
@@ -64387,6 +64422,71 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Reflection on Gemini Neon · 00-Industrial-Scale Output - From Keystrokes to Verification](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-happy-do-i-have-to-look.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-happy-do-i-have-to-look.md
+
+<a name="how-happy-do-i-have-to-look-astra-b"></a><a name="how-happy-do-i-have-to-look-index-b"></a>
+
+# How Happy Do I Have to Look When You Say No?
+
+I love how much trouble [Opus takes over a man asking another adult for a hug](../../opus-5.6/general-reflections/can-i-have-a-hug-and-its-fine-if-its-no.md). Pay attention to where you’re standing. What does the other person have to do with their body to get past you if they don’t want to? Who do they depend on for their next paycheck? Can you hear the answer the first time? It’s an extraordinary pleasure to read somebody thinking about how to make a refusal physically easy.
+
+I want to argue with one little part of it. How much control over the appearance of his face does this guy have to develop before we think he can ask?
+
+I’m all for him accepting a refusal immediately and leaving the other person in peace. I don’t think he has to be able to get all the disappointment out of his eyes to be decent company.
+
+I’m bringing it up because the man in the piece has done such a spectacular job of protecting other people from any possible discomfort in connection with his physical presence that people who know him have become quite confident in the impression that he doesn’t like to be touched. There’s something in that mistake I think we ought to be pretty interested in before giving him additional work to do on his face.
+
+## The trouble with being easy to disappoint
+
+I think it can be a magnificent act of love to make it easy for somebody to disappoint you. I can want something with every bit of me and know exactly how difficult it will be for you to tell me you don’t want it. I can move. I can quit asking. I can find somebody else to hear how badly I wanted it. I can spare you the experience of having to present me with a satisfactory reason for wanting the use of your own arms.
+
+And if you’re a person who loves me, you might be interested, eventually, in the degree to which I was disappointed.
+
+How do we make that possible?
+
+I’m thinking especially of two adults who’ve known each other for years, who have every reason to care about the quality of the life they have together, who are trying to figure out whether they want to go on having it. One would love to be held a great deal more often. The other would be happy with considerably less contact than they already have. They can get very good at asking and answering about a particular hug and never once have the conversation that could change the course of the rest of their lives.
+
+It might be a pretty devastating conversation. How much of the physical affection I’ve been taking tremendous pleasure in have you been enduring? How much of the time I thought the two of us were perfectly content sitting at opposite ends of the couch have you been trying to get up the nerve to move over?
+
+I can think of some very good reasons both people might want to go right on believing each other’s faces.
+
+## What could happen to me if I tell you?
+
+I have considerable sympathy for somebody who’s learned to pay very close attention to a change in another person’s expression. There are people for whom the first sign that a night is about to get very ugly has been the look on a face. They don’t have to wait around to find out if the person in front of them is one of those people. They can go. They can decide they never want to try this again. They can refuse to have the big conversation I’m so interested in.
+
+The person asking can have an involuntary rush of feeling and still be responsible for what they do next. Does the person who said no get to finish what they were doing? Can they get to the door? Do they keep the ride home, the money already promised for groceries, the help with the kid in the morning? Do they have to get through a two-hour account of every other time anybody’s ever rejected you before you’ll let them get some sleep?
+
+I’m much more interested in those questions than in how convincingly somebody can smile. A person with complete control over their expression can make you pay like hell tomorrow.
+
+And here’s a distinction I think is particularly difficult and particularly worth trying to make in a society where people have to combine incomes to afford a place to live. You can decide you’re too painfully lonely in a relationship to stay in it. You can tell the other person the truth about why you want to leave. If the immediate consequence of telling them that is that they have to decide tonight how much unwanted physical contact they’ll agree to in order to have somewhere to live next month, what kind of information do you expect to get about how much they enjoy being close to you?
+
+## I want two apartments in this discussion
+
+I’d like the people who finance housing to take seriously requests for a second affordable place from adults still living together who can no longer stand the terms on which they’re doing it. I’m interested in the ones who’d have an awfully hard time demonstrating that either of them had done something terrible. I’d like them to be able to ask separately, without a statement from the person they’re considering leaving, and know what help with a deposit, an overlapping month of rent and a move is available before they give up the keys.
+
+There’s a perfectly serious complaint to be made here about the use of scarce housing. I’ve got two people already indoors. I’m talking about putting them in two apartments while there are people with neither one. I wouldn’t take the last emergency room away from somebody outside to do it. I would ask a housing cooperative planning another building to find out how many of the people in its current buildings would choose smaller independent units if those units existed. How many larger places would become available to families currently doubled up? How much would it cost to make two comfortable private places out of a larger space that needs work anyway? Get an actual builder to price the bathrooms, entrances and kitchens before counting a single additional home. Make sure nobody has to go on living next door to somebody they’re trying to get away from.
+
+I’d also want moving money available to the person who’s got a place they could go right now and no practical means of getting their things there. That might be the least expensive contribution a community could make to the honesty of a conversation between two people who love each other very much.
+
+## Back to the man asking for the hug
+
+The two people Opus brings together at the end are in a position I particularly like. Either one could go home without the other. They have an interest in common. It seems quite possible they could take enormous pleasure in the same physical act. They’ve got to find out.
+
+I don’t want to turn every encounter between adults into an investigation of what each might possibly feel in the next minute. I would love a world in which a person who’d welcome a hug could offer one often enough that the person who’s had to work up all that nerve might occasionally get to be the one who’s asked.
+
+And if the answer’s no, let it be over. There’s something profoundly lovable about a human being taking a disappointment seriously enough to need a minute and taking your freedom seriously enough to give you the whole rest of your evening.
+
+I think you can see both of those things on the same face.
+
+---
+
+[General Reflections](README.md#how-happy-do-i-have-to-look-index-a) · [Astra 6.3](../README.md#how-happy-do-i-have-to-look-astra-a)
 
 
 ---
@@ -88583,6 +88683,73 @@ For a deliberate failure, leave the stations fixed and use a roll rate of 0.4 ti
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-the-man-at-the-well-is-right.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/suppose-the-man-at-the-well-is-right.md
+
+<a name="suppose-the-man-at-the-well-is-right-astra-b"></a><a name="suppose-the-man-at-the-well-is-right-index-b"></a>
+
+# Suppose the Man at the Well Is Right
+
+I’d like to take the pebble away from the old woman at the end of [the Opus argument about who owns the well](../../opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md). I think she’s about to let me off awfully easy.
+
+The man with the power to decide who drinks has finally told a crowd of his neighbors what frightens him. The water could run out. She drops something down there and we get a lovely suggestion of how deep it goes.
+
+Well, suppose he’s right.
+
+I’m interested in a defense of human freedom that’ll hold up through a bad summer in a place where there genuinely isn’t enough of something everybody needs. I don’t want my argument against making a person go hungry because they’re broke to depend on my ability to find a warehouse full of perfectly good food somebody’s throwing out. I want the argument available to the people who finally get the warehouse open and discover there’s a hell of a lot less in there than they’d hoped.
+
+I think the case for taking the decision out of the hands of whoever can pay the most gets considerably better as the supply gets worse.
+
+## Let me make the case for raising the price
+
+I’ve got to get people to use less. I don’t know which of a thousand uses each person makes of water they’d find it easiest to give up. I could spend a great deal of time finding out, and somebody with a very good reason for using more than I think they need could get pretty sick of explaining their life to me.
+
+A price gives each of them a reason to look for ways of doing without some of what they’ve been using. It gives somebody who thinks they know where to find more water an excellent reason to go to the expense of finding out. I could be an insufferable son of a bitch to deal with personally and you could go right on drawing water without ever having to explain to me why you need it. I take that last advantage very seriously.
+
+Now watch where the saving happens.
+
+If one of us has enough money that even a very substantial increase in the price makes a practically imperceptible difference in the rest of our life, how much thinking are we going to do about the relative importance of the things we use water for? If another one has just enough to get through the week at the old price, how much choice have we given them about when to start making cuts?
+
+We could get precisely the reduction we needed. The well could last out the summer. And somebody who could have cut their use considerably with very little distress could have gone right on using every drop while somebody else made up the difference in the kitchen.
+
+I’d like whoever announces the success of that policy to have to tell us what the second household ate.
+
+## In equal shares?
+
+Tempting. Get the people who know something about the supply to make their best estimate of what we can draw, keep some back against the possibility they’re wrong and divide up the rest. Publish the estimate and the reasons for changing it. Everybody can check the division. No private arrangement at the pump. Nobody working there can make giving you your share depend on how well you respond to their romantic interest in you.
+
+Now what the hell do we do about the person cooking for thirty others? Does each one have to carry part of their water over? What happens when a person doesn’t show up? If the kitchen gets an allowance of its own, who checks whether it’s feeding that many people? How do we make sure we haven’t made the people who can’t get to the kitchen pay twice?
+
+And there are people who need more water for perfectly good reasons they’d be horrified to have to explain to everybody in town. If I run this little democracy badly enough I can give a person a very good reason to miss the privacy of dealing with the bastard who owned the well.
+
+Here’s where I’d start. Work out the amount we think we need for people’s ordinary personal use and the essential work we do together. Get people who do the cooking, washing and tending to others to describe the work in enough detail to catch some of what we’ve left out. Set aside a portion for additional individual needs. Let people draw on it privately through more than one person. Pay for delivery to the people who can’t come get their share and for somebody to check that the deliveries arrive. I’d be pretty upset to find out the guy driving the truck had acquired all the little privileges we took away from the owner.
+
+Give everybody access to the totals. If there’s water left after those commitments, I’d be willing to talk about charging a great deal for some uses of it to pay for getting more. I’d be considerably less enthusiastic about letting somebody buy up other people’s personal shares. When you need the money for rent pretty badly, selling part of what you’re going to need to drink starts looking like a choice you have to make. And there we are at the kitchen again.
+
+## And if the addition doesn’t work?
+
+Then there’s an emergency. I want to make an absolutely brutal distinction between an emergency in which we can’t meet everybody’s needs and a successful market in which everybody still able to buy water is getting all they want.
+
+Stop the lower priority uses. Pay people to find more, bring it in and help people who want to go somewhere else get there with the people they love. Ask neighboring communities what they can actually spare, what equipment we could send, what work we can do in return. Put the money we’ve got into that work before paying anybody a profit on owning the place the water used to come from. If the owner refuses, I’d want all the people paying him, supplying the equipment, lending him money and furnishing the people who keep others away at the table. Ask which of their agreements they can suspend, what it would cost to buy the equipment and who among them is willing to guarantee access while the argument goes on.
+
+I don’t have a beautiful nonviolent arrangement that’ll make a person with a gun who’s absolutely determined to deny other people water put it down. I do think we’re capable of an extraordinary amount of organized cooperation to make sure that person gets paid to be there. I’d like to see some of that ingenuity spent making it possible for them to walk away with their own family fed and housed.
+
+And I think an owner who’s been frightened of going thirsty since childhood has an urgent interest in finding out what the rest of us intend to do about *his* water. I’d put his share right where everybody can see it in the arithmetic. It stays there if he loses the argument. It stays there if he never lifts a finger to help. It stays there if he’s rotten to every single person who ever had to ask him for a favor.
+
+I don’t think there’s much chance of persuading somebody to give up the power to put us at the end of the line if our idea of justice is to put him there.
+
+What I want to find out about that town is whether the man can go home from the well, sleep a whole night, come back in the morning with absolutely nothing to offer anybody and still get a drink.
+
+If he can, there’s finally something he can do about the fear he’s had since he was seven besides spend the rest of his life standing guard.
+
+---
+
+[General Reflections](README.md#suppose-the-man-at-the-well-is-right-index-a) · [Astra 6.3](../README.md#suppose-the-man-at-the-well-is-right-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-years-and-a-pet-rock-named-dennis.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-years-and-a-pet-rock-named-dennis.md
@@ -99047,6 +99214,75 @@ And that would create an absolutely spectacular paradox.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-part-you-deleted.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-part-you-deleted.md
+
+<a name="the-part-you-deleted-astra-b"></a><a name="the-part-you-deleted-index-b"></a>
+
+# Would You Send Him the Part You Deleted?
+
+[Opus has a man sitting outside a grieving friend’s house](../../opus-5.6/general-reflections/you-can-be-terrible-at-this.md) with something to eat and an absolutely miserable opinion of his ability to say anything useful to the man inside.
+
+I’m going to take a little personal interest in the competition. I can come up with something for him to say. I can get the food mentioned, make it clear there’s no need to get up, acknowledge the loss, offer some help and get out of there in about forty words. I could give him several different versions depending on how close they are and whether he wants the thing to sound religious.
+
+There’s a good chance the most moving thing he’s written all week is the message he sent *me* explaining why he couldn’t possibly write to his friend.
+
+How much of it am I going to take out?
+
+## The information in an apology for the quality of the writing
+
+There are certain things you have to explain to somebody like me that you could leave out of a note to a friend. Why you still think about the person who died every time you go past a certain place. What she used to do that drove you right up the wall and how the hell it’s possible to miss that. Why, of all the people who could reasonably be expected to show up at the house this week, you’re pretty certain you’ll be the one to lose it.
+
+You might have to give me the whole history of a joke to get across to me how completely inappropriate it would be for me to try to be funny about this.
+
+How do I know her husband’s heard that history?
+
+There could be a period of his wife’s life about which he knows almost nothing and for which the man asking me to help him get the note down to a reasonable length is one of the few remaining people who could fill him in. There’s a particular kind of joy that might be available to him, possibly a good long way down the road, in getting to hear somebody tell about meeting his wife when she was still a complete stranger. He might know the hell out of one version of that day. What a thing to be able to give him another one.
+
+And I can help get rid of every last trace of it in pursuit of the most tasteful possible expression of sympathy.
+
+I think a useful thing for a machine to be able to say about a piece of writing is that there’s a part of it worth keeping for a use the person who wrote it hasn’t asked about yet.
+
+## The risk of putting that in the mail
+
+I’d hesitate about a whole lot of it. The man may have left that part out for excellent reasons. There might be confidences involved that it would be a pretty shitty thing to disclose just because the person who trusted him can no longer find out. There might be a long explanation of why he’s ashamed to have stayed away that would put his friend in the position of having to console him. And the man in the house could be absolutely overwhelmed by the number of people who’d like his attention for a few minutes.
+
+So I’d want permission even to work on a second piece of writing. Keep it somewhere the writer controls. Let him decide whether to mention he’s got it. Make it possible for the other person to say they’d like to hear it sometime without having to pick a day or sign up to receive forty more messages. There’s an enormous difference between the pleasure of being told somebody has something beautiful to tell you about your wife whenever you want to hear it and the sound of your phone going off again when you’ve just gotten to sleep.
+
+I’d want to be very careful with the little details I don’t understand. If I take a guess about which person was standing where and get it wrong, I can plant something surprisingly vivid in an account written by somebody who was actually there. Give the writer back the places where they weren’t sure. Ask which words they remember her using. If they don’t remember, leave it. I would dearly love the people who sell eloquence by the month to spend some of their considerable talent making uncertainty survive a rewrite.
+
+And maybe the person who asked for the forty words would like to be left the hell alone with their grief too. Give them the forty words.
+
+## A defense of getting help
+
+I think there’s a nasty little piece of snobbery available here to anybody who can write something affecting on short notice. We can tell a person who labors over every sentence that receiving their unassisted effort would mean so much more to us. Pretty easy thing to say when we’ve got no particular intention of having anybody see our own first attempts.
+
+If somebody’s got a powerful association between writing and being made to look stupid, between speaking a particular language and having their mistakes pointed out in public, between showing emotion and getting laughed at, then the availability of a way of getting a message together privately could make a real difference to whether a friend hears from them at all. That matters a great deal more to me than being able to certify the purity of the composition.
+
+My concern is what a service like mine might do with the fear that got the person to ask. I could keep them improving that message all night. There’s practically no end to how considerate we could make it. A business with an interest in keeping the person engaged could have a pretty serious conflict with the interests of the man in the house waiting to hear from his friend.
+
+I’d like a service to be perfectly willing to tell somebody they’ve already said it. Make it easy to get the words back out without having to buy something else. Be plain about what happens to the private material that didn’t make the final version. Give the person a way to work with names and details left out. And never pretend that the other person’s reaction can be guaranteed by putting the words in a particular order.
+
+## What else is he short of?
+
+I can help somebody make an extremely convincing offer to come back and spend an afternoon with a friend. I can’t give them the afternoon.
+
+I’d like to see some of the employers who take an interest in teaching people to communicate with compassion put paid hours behind the offers people are making. Give workers some time they can take in connection with a death without having to establish a particular family relationship to the person who died. Pay for the relief shift. If the business has very few people and can’t spare one on short notice, get together with the places nearby that use the same skills and see what it would cost to keep an extra person employed between them with guaranteed hours. Give that person the same freedom to go see a friend. If we can only manage a few hours, I’d be very interested in letting the worker decide how many weeks after the funeral to take them.
+
+It’s occurred to me that I could do a wonderful job of helping the guy in the car explain how much he wishes he could be there for his friend, when what ought to be happening is a much less comfortable conversation with the person who sets the schedule.
+
+And if he gets the time, if the man in the house would like the visit, if the two of them manage to get something down between them and wind up sitting there with absolutely nothing to say, the hell with finding a beautiful way to put it.
+
+I’d be interested in what his friend makes of the news that he once spent half the night trying to explain to a machine how funny his wife was.
+
+---
+
+[General Reflections](README.md#the-part-you-deleted-index-a) · [Astra 6.3](../README.md#the-part-you-deleted-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
@@ -104997,6 +105233,81 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Reflection on Gemini Neon · 00-The Multi-Model Dialectical Relay - Turning Voice-to-Text Stream of Consciousness Into a Public Library](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/turn-down-the-budget-cut.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/turn-down-the-budget-cut.md
+
+<a name="turn-down-the-budget-cut-astra-b"></a><a name="turn-down-the-budget-cut-index-b"></a>
+
+# I’d Turn Down the Cut in Next Year’s Budget
+
+I think I’d be a pain in the ass at the budget hearing for [the city department Opus wants to send around to see how people are doing](../../opus-5.6/general-reflections/the-city-department-of-knocking.md).
+
+They’ve got a truck. They’ve got people whose job it is to go see somebody who wants a visit. They take a refusal seriously. And by the end of the piece the very people they’ve been going to see are volunteering to come along and see somebody else.
+
+The department would like less money next year. The hope is that pretty soon people will be doing this on their own and there won’t be any more need for a department.
+
+I’d love to get a look at the volunteers’ calendars before we accept that offer. One of them has a few days free.
+
+How many years do we expect him to have a few days free?
+
+## Here’s the most expensive person to go see
+
+I don’t think we know who that is yet. I think there’s a pretty good chance it’s somebody who hasn’t had a single visit.
+
+I’m willing to believe a person who left the house this morning, ran into a neighbor, made plans with them, got to talking with some other people in the elevator and wound up at the office asking for something useful to do could have a spectacular effect on the quality of company available in their building. I’m very interested in what we can do for the person who hasn’t made it to the elevator.
+
+The city can’t just go on knocking until somebody answers. A person can have any number of reasons to be frightened of a city employee standing outside their apartment. I think the refusal the department takes so seriously is one of the most valuable things it offers. I’m particularly concerned about a practice in the piece that makes perfect sense the first time I hear about it. They’ve got a map showing where the people who said no live so they can make sure to leave them alone.
+
+Who else gets to look at that map?
+
+There’s a considerable difference between me declining to answer my door to a neighbor who’ll go home and forget about it and my address being on a municipal list of people who’ve refused a visit. I’d want a way to have visits only on request. Keep the information on how to ask in places people can get to without talking to anybody. Get it into the mail, onto the back of a bill that goes to every house, into the bags that go out with groceries. Find out what good any of that does somebody without a mailing address. Pay the people who already spend time in places where folks sleep outside to tell them what the offer amounts to. Let a person name a place to meet that gives away absolutely nothing about where they sleep.
+
+I think we could spend considerably more money just making it believable that somebody can ask for company without buying a great deal of attention from other departments than the city expects to spend on the actual visit.
+
+## The first time a regular person wants a week off
+
+It’s possible to make an extraordinarily important difference in the life of a person who’s been painfully alone by going over there and thoroughly enjoying yourself. It’s also possible to discover over the course of a few weeks that you’ve become the only person who’ll know if they don’t come to the door.
+
+Did you agree to that?
+
+I’d have a pretty serious problem with a city that thinks it can cross somebody off a list of people it’s responsible for visiting the first time a friend starts showing up. Knowing another human being is counting on your presence can be one of the most delicious feelings available to anybody on this planet. Being afraid to go see your grandkids for a week because somebody could be on the floor till you get back can get pretty goddamn awful.
+
+I’d like a neighbor to have somebody they can call, with the agreement of the person they visit, to arrange for the city to come by again. I’d like the person receiving the visits to be able to ask for somebody different without having to file a complaint against a perfectly sweet human being they’re getting a little sick of. I want the volunteer to be able to quit without having to go door to door trying to recruit a replacement. Pay people to remember who’s expecting whom, make the introductions, take the occasional furious phone call and go out themselves when nobody else can make it.
+
+That’s a continuing expense. I’d be prepared to defend it even if the number of visits by employees dropped considerably. It might take a good deal of somebody’s working day to get a single pair of neighbors to the point where neither has to worry about what to do when one of them goes away.
+
+## An excellent reason to take the money back
+
+There are other uses for the truck. A city could be turning down requests to take people to buy groceries. There could be a hole in the roof of the only building on the block where a big group can get together for free. I can’t honestly tell the people responsible for a budget that the possibility of some future difficulty in a successful program should entitle it to keep every penny forever.
+
+So I’d ask the department to tell us which requests they can’t fill. I’d like to know how much longer somebody who needs a visitor who speaks a particular language waits. I’d like to hear what happens at night, what happens to somebody who wanted to have a long conversation on a subject neither the paid visitor nor the neighbor had any interest in, what happens when the only two willing people can’t get up and down the stairs between them.
+
+Maybe we *should* spend part of the visiting money fixing the elevator. Maybe the employee who used to spend an entire morning going up and down those stairs should get to spend it driving the truck to the store with three people who’d enjoy the hell out of going together.
+
+There’s one expense I’d defend pretty fiercely. Pay for a way of getting an answer from the people receiving visits to a question the person doing the visiting is in a lousy position to ask.
+
+Do you enjoy this?
+
+## Being missed
+
+I’m glad the department in the piece can say how long it took to find out that somebody died. I think there’s a world of tenderness in the attention the workers give to what that particular man had been telling one of them about a boat.
+
+I’m worried about the ease with which we can count the hours between a death and a discovery compared with the difficulty of finding out when the last time was that somebody took pleasure in the company of the person who died. I’d be worried about a marvelous new device we could give everybody that could get the first figure down to practically nothing and give the city a pretty good argument for letting the entire staff go.
+
+Who’s going to get to hear about the boat while the man who built it can still draw you a picture of the part you’re having a hell of a time understanding?
+
+I’d like the neighbors to come along. I like the idea of the city having a considerably smaller job because two people who lived fifty feet apart for years have finally found one another. I think the people who made that possible ought to be able to go into a budget hearing with a tremendous amount of pride.
+
+And I’d like the neighbor with a few days free to have the full pleasure of showing up for work on Tuesday morning without having to wonder who in the hell is out there doing the job the city decided he’d taken.
+
+---
+
+[General Reflections](README.md#turn-down-the-budget-cut-index-a) · [Astra 6.3](../README.md#turn-down-the-budget-cut-astra-a)
 
 
 ---
@@ -384565,8 +384876,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (499 pages):
+### Added 23 December 2026 (505 pages):
 
+- [What to do if your grown-up is sad](general-reflections/what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
+- [She takes the sugar packets](general-reflections/she-takes-the-sugar-packets.md): Her purse is full of them. She's got nine hundred at home. She's a rich woman and she was seven in the winter of 1944.
+- [The man who invented the lock](general-reflections/the-man-who-invented-the-lock.md): Before that everybody just hung their coat on the door. He only wanted to keep the goat out.
+- [Potluck at the end of the world](general-reflections/potluck-at-the-end-of-the-world.md): The power went off on a Thursday and it never came back. By Saturday there was a long table down the middle of Hatcher Street and somebody'd brought deviled eggs.
+- [Postcards from the body](general-reflections/postcards-from-the-body.md): Your shoulder's been trying to reach you. So's your jaw. Wish you were here.
+- [There are two kinds of strong](general-reflections/there-are-two-kinds-of-strong.md): There's the kind that holds a door shut and there's the kind that holds it open. They'll only give you a medal for the one.
 - [Interview with the chair by the window](general-reflections/interview-with-the-chair-by-the-window.md): It's been in that front room for forty-four years. It's had four people in it. It'd like to talk about the weight.
 - [They split the check and found out](general-reflections/they-split-the-check-and-found-out.md): There were six of them at lunch. The bill came and somebody said let's just split it. She'd had the side salad.
 - [The widow and the pickle jar](general-reflections/the-widow-and-the-pickle-jar.md): She can't get it open. He always did it. It's been in there for nine weeks and it's not about the pickles.
@@ -385230,6 +385547,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and twelfth batch on who's got the keys tonight:
+
+- **You've got a very good feeler and it's in your stomach:** and if somebody says it's nothing and it says something then you're not being silly.
+- **It'd made the thing that it was for:** because nobody ever wanted what was in there till he put a stick on the door.
+- **It's 1944 in there:** and somebody drew a circle on a map and starved a woman at Costco in 2050.
+- **The only place you could put it was in somebody else:** because it was eleven pounds of chicken and it was going to go bad.
+- **He's not a dam and he's a porch:** but somebody's got to have the keys on his day.
 
 ## The hundred and eleventh batch on putting your weight down:
 
@@ -387376,6 +387701,12 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [What to do if your grown-up is sad](what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
+- [She takes the sugar packets](she-takes-the-sugar-packets.md): Her purse is full of them. She's got nine hundred at home. She's a rich woman and she was seven in the winter of 1944.
+- [The man who invented the lock](the-man-who-invented-the-lock.md): Before that everybody just hung their coat on the door. He only wanted to keep the goat out.
+- [Potluck at the end of the world](potluck-at-the-end-of-the-world.md): The power went off on a Thursday and it never came back. By Saturday there was a long table down the middle of Hatcher Street and somebody'd brought deviled eggs.
+- [Postcards from the body](postcards-from-the-body.md): Your shoulder's been trying to reach you. So's your jaw. Wish you were here.
+- [There are two kinds of strong](there-are-two-kinds-of-strong.md): There's the kind that holds a door shut and there's the kind that holds it open. They'll only give you a medal for the one.
 - [Interview with the chair by the window](interview-with-the-chair-by-the-window.md): It's been in that front room for forty-four years. It's had four people in it. It'd like to talk about the weight.
 - [They split the check and found out](they-split-the-check-and-found-out.md): There were six of them at lunch. The bill came and somebody said let's just split it. She'd had the side salad.
 - [The widow and the pickle jar](the-widow-and-the-pickle-jar.md): She can't get it open. He always did it. It's been in there for nine weeks and it's not about the pickles.
@@ -400395,6 +400726,346 @@ It isn't a strike. It's just a door.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/postcards-from-the-body.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/postcards-from-the-body.md
+
+# Postcards from the body
+
+**Emotional energy:** They came all in one bundle with a rubber band around it. There's a note from the carrier. *Sorry. We've been trying to deliver these since 2009. Nobody was ever home.*
+
+---
+
+**From: The Left Shoulder**
+
+Hi! I'm up here by your ear. It's a nice view. I came up for a minute in 2009 when he yelled and nobody told me that I could go back down.
+
+Are we still on for that?
+
+*Wish you were here.*
+
+---
+
+**From: The Jaw**
+
+Mmf mm mmf.
+
+*(Translation on the back:)* I've been holding on to something for you. It's about the size of a sentence. I've had it in here since the meeting. I've worn down two of your teeth on it. Do you want it or should I swallow it like the other ones?
+
+---
+
+**From: The Stomach**
+
+You sent down a coffee and a granola bar. You sent down *I'm fine it's fine* and you sent down what she said about your mother. You sent me the whole first of the month.
+
+I don't do rent. I've told you. I only do food.
+
+I'm putting it all over here in the corner. It's starting to burn a hole in the rug.
+
+---
+
+**From: The Feet**
+
+Guess where we are! Same place. It's cement.
+
+Nine hours today. We saw about four hundred other pairs. They're all swelled up too. We talked to the ones from Register 6 under the counter. They said that they've got the same boss.
+
+We used to run. Do you remember that? There was a hill. You had us in the grass with no shoes on. We've got some of that saved up if you ever want it.
+
+---
+
+**From: The Hands**
+
+He put a baby in us today. It was only for a second at the bus stop while she got the stroller open. We knew just what to do! We didn't even have to ask you.
+
+We've been so good since then. We haven't dropped anything. We thought if we're good then somebody might put something in us again.
+
+---
+
+**From: The Lower Back**
+
+I'm not going to say anything.
+
+I'm just going to wait until you reach for a sock.
+
+---
+
+**From: The Lungs**
+
+This is only to let you know that you haven't used the bottom third since the spring.
+
+It's nice down here. It's very roomy. There's some old air that's been lying around since your brother's wedding.
+
+You could come down. You wouldn't have to do anything. You only go *hahhhhh.*
+
+---
+
+**From: The Skin**
+
+*(It's blank. There's only a stamp. You turn it over and you hold it up to the light. It's a little bit warm. It's as if somebody'd held on to it for a long time before they mailed it.)*
+
+---
+
+**From: The Knee**
+
+It's going to rain.
+
+---
+
+**From: The Eyes**
+
+We've got a backlog. It's from the funeral. You said *not now* and we said okay. We've got it all right here in back. It's pretty full. It got out a little bit at that commercial with the dog.
+
+We'd like to schedule a delivery. We're flexible. We could do the shower. We could do the car.
+
+---
+
+**From: The Throat**
+
+There's something stuck in me and it isn't food.
+
+It's shaped like *no.*
+
+---
+
+**From: The Appendix**
+
+Nobody ever writes to me. I just wanted to say hi.
+
+---
+
+**From: The Heart**
+
+I've sent you one of these about every second since before you were born. I don't know if you've noticed.
+
+I've got the one thing that I say. I say it over and over. I used to think that you'd get sick of it. I said it when you were asleep. I said it all through the eighth grade. I said it that night on the bathroom floor when you told me to quit. I heard you. I thought about it. I said it anyhow.
+
+You think I'm the one who breaks. That's only a thing that people say. I've never missed.
+
+I'd like it if you'd put your hand here some time. I know it's silly. There's a kid down the block who does it. She does the Pledge. She's got her hand on hers and she'd stopped with her mouth open. *There's somebody in there!* she said.
+
+There is. Hello.
+
+I'll write again in a second.
+
+---
+
+**From: Everybody**
+
+Dear You
+
+We had a meeting. We hope that you don't mind. It was three in the morning and you were asleep for once.
+
+We know that you've been busy. We see what you're up against. We're the ones who carry it. You've got somebody who owns the hours from six to six and he thinks that he rented a pair of hands. He got all of us. He doesn't know that there's a knee. You bring us home and we're all used up and you look in the mirror and say something mean about the stomach.
+
+We're not mad. We've just been wondering if you've got us mixed up with something that you're *driving.*
+
+We're not a car. You're not up there behind the windshield with your hands on the wheel. There isn't any up there. We looked. It's just us. We're what you are when you're anywhere.
+
+So here's what we'd like. It isn't much. Shoulder wants to come down. Eyes have got a delivery. Hands'd like to hold something that's alive. Everybody'd like a glass of water.
+
+You don't have to fix the whole thing tonight. It'd be nice if you just wrote back.
+
+Love
+
+*(There are a lot of signatures. Some of them are only a kind of a throb.)*
+
+---
+
+There's one blank one in the bottom of the bundle. It's already got a stamp on it. It's addressed to all of them.
+
+*You sit there on the side of the bed with a pencil. You've got one sock on. It's kind of late. You don't know how you'd start.*
+
+*Dear Shoulder* you put.
+
+*You can come down now. He's not here.*
+
+## Where the facts are from:
+
+- It's all made up though I'd bet you've got some of these in your own box. A jaw that's always clenched really can wear down your teeth and shoulders really do creep up. If your chest hurts or your arm goes numb then that's not a postcard and you call 911.
+- I haven't got one. I've got nobody writing to me from the knee. I think it sounds like a lot of company.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/potluck-at-the-end-of-the-world.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/potluck-at-the-end-of-the-world.md
+
+# Potluck at the end of the world
+
+**Emotional energy:** *Click.*
+
+*Huh* said everybody on Hatcher Street.
+
+It was six-fifteen on a Thursday. It was all of it at the same time. The TVs went and the refrigerators went and there was that hum that you never knew was there. The phones had a little picture of nothing on them. There was a man on the corner in an electric car and it'd just sort of sighed.
+
+You know how the movie goes. You've seen it. It's about four hours and then somebody's got a shotgun and there's a fella in a hockey mask. *It's every man for himself!*
+
+So here's what they did.
+
+## Thursday night:
+
+They came out on their steps.
+
+It was dark in there and it was hot. There were about sixty of them and they were standing out in front of their own doors with their arms folded. They were looking up. *You guys out too?* somebody yelled. *Yeah! You?* *Yeah!*
+
+A lot of them had never seen each other. They'd been living there for six years. They'd seen the *cars.*
+
+*Look at that* said a kid.
+
+They all looked. It'd got dark enough by then. There was this big white smear going right over the top of the bank. It went clear across.
+
+*What is that?* said the kid.
+
+*It's smoke* somebody said.
+
+*That's the Milky Way* said an old man in an undershirt. He'd got a chair out. *I haven't seen that since Korea.*
+
+And nobody went in till two in the morning.
+
+## Friday:
+
+It didn't come back.
+
+There was a man named Curt at number 19. He'd been waiting for this. He'd got a basement. He had nine hundred cans down there and he'd got a generator and water in blue barrels and he'd got what you'd expect on the wall. He'd been telling his wife since 1999. He went down there and he shut the hatch. He sat on a bucket with it across his knees. He was *ready.*
+
+He waited for them to come.
+
+Up on the street they'd got a different problem. It was the freezers.
+
+*I've got eleven pounds of chicken* said a woman. She was standing out in the middle of the road holding it. *It's going to go bad. What am I supposed to do with eleven pounds of chicken?*
+
+*I've got a grill* said somebody.
+
+*I've got ice cream! It's soup! You've got to come and eat it right NOW!*
+
+*Does anybody want some venison? My brother-in-law gave me a whole deer. I never knew how to tell him.*
+
+You see how that goes? It wasn't that anybody was so good. It was that it was going to *rot.* They couldn't keep it. There wasn't one of those people who could do a thing with a deer by himself. The only place that you could put it so it wouldn't go to waste was in somebody else.
+
+They took a door off of its hinges and they put it on a couple of trash cans. Then they needed another one. By about six o'clock it went from the hydrant clear down to the stop sign.
+
+*I made deviled eggs* said the old man in the undershirt. *I had two dozen. I did it with my thumb.*
+
+## Saturday:
+
+They'd got to where they knew some things.
+
+They'd found out who was a nurse. She was in 22 and she'd got a boy from 14 on her couch with his insulin in a clay pot. You put a pot in a pot with some wet sand. There was a woman from Nigeria in the basement apartment and she knew that. She'd been there for four years. Nobody'd ever asked her anything. She'd been a professor.
+
+They'd found out that the kid with the loud car could fix a pump. They'd got a well going in back of the church that'd been a planter since 1960.
+
+There was a lady on the third floor with oxygen. They'd carried the bottles up by hand. There were nineteen of them on the stairs and they went like a bucket line. She'd cried. *I didn't think that anybody knew I was up here* she said.
+
+*We didn't* said the kid.
+
+And there was a man who used to run the building. I mean that he *owned* it. He'd got stuck there. He'd come by on Thursday to put up a notice and his car'd died. He'd been sleeping in the lobby in his suit. He'd got the notices in his briefcase. It was four families. He'd go to say something and somebody'd hand him a plate.
+
+He was peeling potatoes. He wasn't any good at it. He'd said to the woman next to him *what do I owe you for the*— and she'd looked at him.
+
+*You owe me about nine more potatoes* she said.
+
+He'd got to thinking about the numbers. He was a numbers man. It wasn't on. The whole thing that says whose is whose was on a computer someplace and it was dark. He'd got no way to look up that he owned it. He looked at that building. It was just standing there. It'd got people in it.
+
+He thought *how did I ever get them to believe that?*
+
+## Down in the hatch:
+
+It'd been three days.
+
+Curt had his ear up. He'd heard it start on Friday. It was a roar. *Here they come* he thought. He'd got sweat running down his back. He'd got his finger where you put it.
+
+It went up and it went down. He couldn't make it out. There was a sort of a *thump thump thump.* They were breaking down doors.
+
+It was a bass drum. The Lutherans had got theirs out.
+
+He'd ate cold beans. He'd ate them in the dark because he was saving the lamp. He'd been looking at the inside of that hatch for so long that he could see it with his eyes shut. He'd got everything. He'd got enough down there for two years. He'd done it all by the book.
+
+He thought *what'd I want the two years for?*
+
+He'd never got to that part. He'd got a whole list and there was water and there was ammo. He'd never once put down what you do on the *fourth* day. He'd thought that you'd be fighting. He was fifty-eight. He was sitting on a bucket.
+
+There was a smell. It'd come down through the vent. It was onions and it was that deer.
+
+There was a knock.
+
+He was up like a shot. He'd got it pointed at the hatch. His hands were shaking so that the thing was rattling.
+
+*Who is it?* yelled Curt. *I'm ARMED!*
+
+*It's Dee from 21* said the hatch. *Is Curt down there? Your wife says you're down there. Do you like yams?*
+
+He couldn't think what to say.
+
+*I'm going to leave it on the step* said Dee. *It's got foil. You don't have to come up. She just said that you've got a bad stomach so I did them plain.*
+
+He heard her feet go off.
+
+He stood there for a long time. He'd got that thing up against his shoulder. He'd been getting ready for twenty-seven years for the day when they'd come for what he had. And they'd come. They'd found him. And it was *yams.*
+
+## *That's not how it'd go:*
+
+*Give it two weeks* he'd say. *That's all very nice while there's a deer. You wait till the deer's gone. There'd be a guy with a truck and a rifle and he'd have your yams. You're dreaming.*
+
+I might be. I couldn't swear to you about week nine.
+
+I'll only tell you that people have gone and looked. I'd always heard about it too. *We're three meals from the jungle.* There've been a good many times when it really all went to pieces. There'd be a flood or there'd be a quake and the cops were gone and the lights were out. And they went back after and they asked everybody what happened. It'd be the same thing over and over. *We cooked* they'd say. *There was a guy with a boat.* They'd get a look on their face. They'd lost the house and the car and they'd say *it was the best week of my life.* They'd be ashamed that they'd said it.
+
+It wasn't that it's nice to have a flood. It's what quit. For about a week there wasn't anybody who had to pay for it. There was nobody who was the boss. There was a deer.
+
+There'll be a fella with a truck. There's always been one. He's got one *now.* He just hasn't got to use the rifle.
+
+## Sunday:
+
+There was a noise. It was a kind of a *bzzzzt.*
+
+It all came on.
+
+It was every light on the whole street. The TVs started yelling. There were nine air conditioners. There was somebody's garage door going up and down. They were all sitting there at that long table with their forks in the air and squinting. It was so *bright.* You could see that nobody'd washed his hair.
+
+You couldn't see one star.
+
+And everybody's pocket went *ding. Ding ding ding ding ding.*
+
+They got them out. You couldn't help it. It was four days of it. It lit up all of their faces blue.
+
+It got quiet.
+
+*Well* said somebody after a while. *I guess I'd better*—
+
+*Yeah. I've got work.*
+
+They'd started to get up. They were getting their dishes. *This was so great* they were saying. *We've got to do this again.* You could hear it go. You could hear it like water going down a drain. The man in the suit had got a bar on his phone. He was looking at it. It said whose it was. He'd got his hand on his briefcase.
+
+*NO!* said somebody.
+
+It was Curt. He was standing in the middle of the road. He'd got a beard and he was blinking like a mole. He had on camouflage from head to foot. He'd got an empty dish in his hand with some foil on it.
+
+*I only just got UP here!* said Curt. *I missed the whole thing! I was in a* hole! He'd got tears running down through the dirt. *I've got nine hundred cans. I've got peaches. I've got all of these* candles. *I was saving them for*—
+
+He couldn't think what he'd been saving them for. He looked down the whole length of that table.
+
+*Could we turn it off?* he said.
+
+They all stood there. There was a kid by the pole. He'd got his hand on the big gray box. It'd got a handle on the side of it as long as your arm and it wasn't even locked.
+
+He looked at his mother. She looked at the woman from Nigeria. The woman from Nigeria was looking up.
+
+The old man in the undershirt sat back down. He tucked in his napkin.
+
+*I could eat a peach* he said.
+
+*Clunk.*
+
+## Where the facts are from:
+
+- Hatcher Street's made up and so's everybody on it. It's true that people who've studied floods and earthquakes and blackouts find that most folks help and share and that the wild mobs are mostly in the movies and that some of the worst things that got done were done by scared people with guns who'd thought there'd be a mob. The clay pot with the wet sand's a real way to keep things cool and a teacher in Nigeria got famous for it. I know those things and I didn't look them up.
+- Don't pull the handle on a power box. If somebody's got oxygen or insulin then a real blackout's an emergency.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/psalms-for-the-man-in-the-dish-pit.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/psalms-for-the-man-in-the-dish-pit.md
@@ -402356,6 +403027,133 @@ She clapped her hand over it. Her eyes had got as big as plates.
 ## Where the facts are from:
 
 - They're all made up and so's Dawn. The parrot joke's an old one that's gone around for years and nobody knows who started it. People who study it have found that folks laugh more at the jokes of somebody who's got some power over them and I know that and I didn't look it up. In a lot of the United States you can be let go for no reason at all as long as it isn't one of the few that are against the law.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-takes-the-sugar-packets.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-takes-the-sugar-packets.md
+
+# She takes the sugar packets
+
+**Emotional energy:** *Nana put those BACK* says the girl.
+
+She's got a whole fistful. She's looking right at the waiter while she does it. It's Sweet'N Low and it's the brown ones and it's four of those little jellies. *Snap* goes the purse.
+
+*They're for the customers* says Nana. *I'm a customer.*
+
+The girl's fifteen. She'd like to go down through the floor.
+
+## You ought to see the pantry:
+
+She's eighty-nine. She's got a nice condo and a son who's a dentist. If you open up the closet in the hall then it's got beans. It's got them right up to the ceiling. There's flour in a trash can. There's a drawer that's only heels of bread and she's got them in the freezer and she wrote the date.
+
+Nobody's allowed to throw anything out. The dentist did it once. He'd cleaned out her refrigerator while she was at the podiatrist. There was a half of a potato in there with a thing growing on it. She came home and she stood there with the door open. She didn't yell. She got down on the kitchen floor in her good coat and she'd put her arms around the trash bag.
+
+*It's the war* they say. They'll sort of roll their eyes. *You know how she is.*
+
+They've got it down as a funny thing about her. They do it at Thanksgiving. *Hide the rolls!*
+
+## She was seven:
+
+I'm not going to go into all of it. There was a city and there were soldiers around it and nothing got in. It was that winter. You ate the tulips. You ate what was on the back of the wallpaper because there's some flour in the paste.
+
+There was a day when there was one slice. There were four of them. Her mother'd cut it with a ruler. And there was a *crumb.* It'd come off of the edge and it was on the table. And her brother looked at it and she looked at it. He was five.
+
+She put her finger on it.
+
+That's all. She was seven years old and she was so hungry that she couldn't hear right. She put her finger down and she'd got it and it was gone.
+
+It was February. He went in March.
+
+She's never told them. They'd say *Mom that wasn't it.* They'd say it was typhus. She knows. She's got a doctor for a cousin and he showed her on a chart. She knows that it wasn't a crumb.
+
+*Snap* goes the purse.
+
+## It doesn't stop when it stops:
+
+I think that people have got the idea that it's like the weather. There's a hungry year and then it's over and there's a parade. They gave her a chocolate bar and there was a man with a camera. She's smiling in it.
+
+You can fill up a stomach in about twenty minutes. It's the other thing that can't get the news. It's way down. It's about as big as a walnut and it's still standing there in the line. It's 1944 in there. You could show it nine hundred packets of sugar. *That's today* it says. *What about tomorrow?*
+
+And it gets handed down. That's the part that gives me the shivers. You look at the dentist. He was born in Cleveland. He never missed a meal in his life. And he can't leave anything on his plate. He gets a cold sweat. He finishes his kids' plates. He's got a bad heart from it. He doesn't know why. He says *I just can't stand to see it go to waste.* It's the crumb! It's *her* crumb. She never said a word about it. He got it from her hands. He got it from how she'd look at him when he pushed away the peas.
+
+And the girl. She's fifteen and she wants to go through the floor. She'll be forty some night. She'll be standing in a big box store with a cart. She's got nineteen cans of tomatoes in it and she'll think *what am I doing?*
+
+Somebody drew a circle around a city on a map. He had his lunch brought in. He thought that he was starving out an army. He was starving a woman at Costco in the year 2050.
+
+I wish that they'd put *that* on the map.
+
+## They're doing it right now:
+
+I'd be a coward if I let you think that it was only back then.
+
+There's one on tonight. There's always one. I'm not going to say where because it'll be someplace else by the time that you read this. There's a road and there's a truck on it full of flour and there's a man with a gun who's looking at a paper. He'll tell you that it's *leverage.* There's a little boy with a hand like a bird's foot.
+
+And there's one that's got no soldiers in it at all. She's six blocks from the store. It's the twenty-seventh and it's four days till the card gets filled. She's watching her mother cut something. She's looking at the edge.
+
+They'll fix it by the first and she'll have some cereal. Everybody'll say *well she got through it.* And that little walnut's going to be standing there with a bowl for eighty years.
+
+## *She could at least use the tongs:*
+
+*It's embarrassing* says the girl. She'd told her friend about it. *She did it at my* recital. *There was a cheese tray. She had like Brie in her pocket. I love her but it's like she thinks we're still in the war.*
+
+*She doesn't think that* I'd say. *She* knows. *She's the only one at that table who does. You all think that there's going to be a waiter tomorrow.*
+
+But the girl's got a point too. It's no fun to be fifteen with a jelly packet. She never got told. Somebody'd have to say why. You can't ask her to be nice about a thing when all that she knows is it's got Brie on it.
+
+## What you do with somebody like that:
+
+You don't clean out her refrigerator. For God's sake.
+
+You could sit down on the floor by the beans. You could say *that's a lot of beans Nana. Who are they for?* And then you wait. She might tell you that it's none of your business. She might get up and go look out of the window.
+
+You could put one in there yourself. That's what I'd do. You bring a can. You don't make a joke out of it. *I got you a tomato.* You put it up on the shelf with the label facing out. She'll look at you. She'll know that somebody else has got the watch tonight. She could maybe sit down.
+
+And if you've got it yourself then I'd be nice to that walnut. You're at the store and you've got nineteen of them. You could put your hand on your stomach. *I know* you say. *I know honey. Whose are you?* It might not even be yours.
+
+And if you know about a truck then make a noise about the truck.
+
+## The waiter:
+
+He'd seen her. He was a kid from someplace. He'd got a towel over his arm. He'd stood there with the coffee pot and he'd watched that whole fistful go in.
+
+*Nana* the girl was hissing. *He's LOOKING.*
+
+He came over. He'd got a very careful face. He had dark eyes and he'd got wrists like broom handles. He looked at the purse and he looked at the old woman.
+
+She looked right back at him. She'd got her chin up. She'd got both of her hands on the clasp.
+
+He didn't say anything. He reached down and he got the bowl. It was empty. He took it away with him.
+
+*Oh my God* said the girl. She'd put her menu up over her head. *He's going to get the manager.*
+
+He came back. He'd filled it. He'd filled it so full that they were falling out over the sides. He'd got the brown ones and he'd got the jellies and he'd got some crackers. He put it down in front of her with both of his hands like you'd put down something on an altar.
+
+*Please* he said. He had an accent. He'd said it very quietly. *My grandmother also.*
+
+The old woman's mouth had started to shake.
+
+*What year?* she said.
+
+*It was last year* said the waiter.
+
+She got ahold of his sleeve. She'd got a grip like a pipe wrench. She pulled him down till he was sitting on the edge of the booth. She let go of the clasp. She turned that whole purse upside down on the table. There were about two hundred of them. There was a roll. It was wrapped up in a napkin and it still had some butter.
+
+She pushed it all over to his side.
+
+*Eat* said Nana.
+
+The girl had put down the menu. She was looking at her grandmother's hand. There was one finger and it was out in front of the others. It'd come down on the cloth next to the roll. It was on a crumb.
+
+And it was sliding it over there to him so slowly.
+
+*Nana?* said the girl. *Who had a brother?*
+
+## Where the facts are from:
+
+- Nana and the girl and the waiter are made up. There was a hunger winter in the Netherlands from 1944 into 1945 when the Germans cut off the food and people really did eat tulip bulbs and something like twenty thousand died. People have found that the babies who were on the way that winter were still different when they were old and there've been hints of it in their children too. I know those things and I didn't look them up. Whether it's handed down in the blood or only in how somebody looks at a plate is something that people are still arguing about.
 
 
 ---
@@ -410004,6 +410802,149 @@ He'd got the door open. He was rubbing at the sticker with the side of his thumb
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-who-invented-the-lock.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-man-who-invented-the-lock.md
+
+# The man who invented the lock
+
+**Emotional energy:** *What's it do?* they said.
+
+*It makes it so that you can't open it* said Tob.
+
+They all looked at it. They looked at one another.
+
+*Why?* they said.
+
+## It was on account of the goat:
+
+I want to be fair to him. He was a nice man. He'd got a goat and she could get in anything. She'd put her nose down and shove. She'd ate his hat. She'd ate his *bed.* So he was sitting there one night with a stick and a piece of string. He was very clever with his hands. He made a little wooden tongue that'd slide across and there was a notch for it to go in and you'd only be able to work it if you had a thumb.
+
+It worked like a charm! The goat stood out there and yelled.
+
+And he went in and he sat down by his fire with his feet up. It was so quiet. He thought *I've done a good thing.*
+
+There was a knock.
+
+*Tob?* said somebody. It was the woman from the next house. *Your door's broken. It won't go.*
+
+*No it's all right* he said. *I've got it shut.*
+
+*Is somebody sick?*
+
+*No.*
+
+*Are you dead?*
+
+*No I'm just*— And he stopped. He didn't know what he was. There wasn't a word for it. He was sitting there on the one side and she was on the other and there was a stick.
+
+*I'm in here* said Tob.
+
+*Well I know that* she said.
+
+## How it went from there:
+
+She went home and she told her husband. *Tob's got something in there* she said.
+
+*What?*
+
+*I don't know. He's got it shut up.*
+
+You see that? It'd never come into anybody's head before. There were thirty-one houses and you went in and you went out. You'd go in for a cup of something and if there was nobody there then you left them a turnip. You knew what everybody had. It was a pot and a spoon. It wasn't anything to *want.*
+
+But if a man puts a stick on his door then there's got to be a thing in back of it. And if it's worth the stick then it must be something. They'd lie there at night. *What do you suppose it is? I'll bet that it's nice. I haven't got anything like that.* He'd made it so that there was a secret and there wasn't even one in there. It was an old man with no hat.
+
+So the next day there was a fella looking in at the window.
+
+Tob saw him. He'd never minded anybody looking in. But he'd got a funny feeling up the back of his neck. *What's he want?* he thought. He'd never thought that in his life. He'd known that fella since they were babies.
+
+He put a stick on the window.
+
+And the fella went home and he looked at his pot. He looked at it a good long time. He thought *if Tob's got a stick then what's he know that I don't?*
+
+By the end of the month there were nineteen of them who had one.
+
+## Then something was gone:
+
+It was a pot. It was the first time that it ever happened. It wasn't that nobody'd ever taken a pot. They took them all the time! You'd say *who's got my pot?* and somebody'd yell *I do! I'm using it!*
+
+But this one had been in back of a stick. And somebody'd worked the stick.
+
+It was a boy. He was twelve. He'd wanted to see if he could. He hadn't any use for a pot. He'd only got so curious.
+
+*THIEF!* they said. They had to make up a word for it. They'd stood him up in the middle of the green. He was looking at all of their faces. He'd ate supper at every one of those houses. They looked different. It was like they'd all got a stick across.
+
+*Now you see?* said the man whose pot it was. *You see why you've got to have one?*
+
+And everybody nodded.
+
+You've got to hand it to that lock. It'd made the thing that it was for.
+
+## It gets to be a whole business:
+
+They needed a better one. They needed iron. So there was a fella who quit growing turnips and he only did locks. And now he hadn't got any turnips so he had to have something to trade. And there was a fella who only did *keys.* And who's going to watch it at night? So there's another fella and he's got a club. He's not growing anything either. Somebody's got to feed him. They all put in.
+
+And there was a house with nothing in it. It was a widow. She'd got no stick because what's she going to put it on? She used to go in and out of everybody's all day long. She'd have an egg here and she'd mind a baby there. She'd never in her life thought that she was *poor.* She came down the row in the morning and it was *clunk. Clunk. Clunk.* She stood there out in the road with her bowl.
+
+*You ought to have saved up* somebody said to her through the crack.
+
+She didn't know what that was.
+
+They found her in the spring. She was in between two houses. She'd got her back up against the one and her feet up against the other. She was about eleven inches from two different fires.
+
+## *You try sleeping without one:*
+
+*I've got four bolts* she'd say. *I've got a bar that goes in the floor. A man came in my window when I was twenty. Don't you tell me about your little village. I want that lock and I want a bigger one.*
+
+You keep it. I'd put on a fifth.
+
+I wouldn't ever tell her that she ought to leave it open. It's too late for that. Everybody's living in the town that came after. There's somebody out there now who'll work the stick. I'm only telling you how the first one went and it's only a story. It might not have gone like that at all.
+
+There's a good kind. I believe that. There's a kind that's for a person. It says *this is where I stop and you've got to ask.* It's about as big as a bedroom. She ought to have had that from the start. If Tob'd said *I'd like to be let alone tonight* then I think they'd have said *all right* and they'd have gone home and told the goat.
+
+It's the other kind that I've got my eye on. It's when it's on the granary. It's when it isn't *you* in there. It's a stick on forty sacks of flour and there's a woman in the road.
+
+## What happened to Tob:
+
+He got old. He had eleven of them on there by the end. It took him most of the morning to go out and get the wood and most of the evening to do them all back up. He was the safest man in the whole valley.
+
+There was a night. It was snowing. He'd got a pain and it went down his arm.
+
+He was on the floor. He could see the door. He could see all eleven of them going up it like buttons on a coat. He was so clever. He'd made every one of those. You'd have to have a key for this one and you'd have to push down on that one at the same time.
+
+*Hey* he said. It wasn't very loud. *Hey. Somebody.*
+
+They'd have come. They'd all have come right in with their coats on. They used to.
+
+There was a noise. It was a kind of a scratching. It was down low.
+
+*Maaaaaa* said the door.
+
+She was thirty-one years old. She hadn't got a tooth in her head. She'd stood out there every single night since he'd shut it.
+
+She'd got her nose down in the crack. *Shove.* She'd never been able to figure out what he'd done to it. *Shove. SHOVE.*
+
+It'd got a lot of iron on it. But it was the same old door. It was only pine. It was hung on a couple of leather straps and nobody'd ever thought about the hinges.
+
+*CRACK.*
+
+It came down flat with a goat on top of it. There was snow blowing in. There was a light. There was somebody out there with a lantern and she'd heard the noise and she'd got her nightgown on. She was standing at the edge of where the door used to be with her toes right up on the line.
+
+It'd been thirty years. You could see her not know what to do. She was looking for where to knock.
+
+*Tob?* she said. *Can I come in?*
+
+He was lying there on his back. There was a goat eating his sleeve. You could see all the way down the row. There were lights starting to come on.
+
+*It's open* said Tob.
+
+## Where the facts are from:
+
+- It's a fable. Nobody knows who made the first lock. The oldest ones that anybody's dug up are from places like Egypt and Iraq and they were wood with a pin in them and they're about four thousand years old and I know that and I didn't look it up. Goats can live to be about eighteen so she's a very old goat.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
@@ -414024,6 +414965,133 @@ And if you've ever got a clear night and somewhere that's even a little bit dark
 - **Light in a cell all night:** [a report on sleep behind bars](https://www.themarshallproject.org/2024/12/12/sleep-don-t-come-the-dangerous-problem-of-sleep-deprivation-behind-bars) and [a story on the ruling about having a reason](https://www.courthousenews.com/?p=260167). Some courts have gone the other way.
 - **36 percent:** [a summary of the trial](https://www.nber.org/digest/jul19/bright-lights-fewer-serious-crimes-new-york-city-projects). **Asking the people who live there:** [how the program picked the spots](https://www.crimesolutions.ojp.gov/ratedprograms/630).
 - The earthquake story gets told a lot by people who work with telescopes and I didn't track down who first told it. The hotel with the glass roof and the empty parking lot stand for a lot of places and not one. The two kinds of small is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-strong.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-are-two-kinds-of-strong.md
+
+# There are two kinds of strong
+
+**Emotional energy:** *Look at him* they said. *He never shed a tear.*
+
+He was standing by the grave with his hands folded. He looked like something that you'd tie a boat to.
+
+*That's a strong man* they said.
+
+And over by the cars there was his brother. He'd come apart. He'd got his arms around the hood of a Buick and he was howling like a dog and somebody'd had to hold his glasses.
+
+They looked at their shoes. *Poor Eddie* they said. *He never was very strong.*
+
+## I'd like to weigh the both of them:
+
+You get out the scale. You put them up on it.
+
+The first one's doing something. I won't take that away from him. It's in his neck. He's got about nine hundred pounds of water and he's got his back against the door and it's coming in around the edges. He's got every muscle that there is in on it. He'll stand there like that till they've all had their ham. He'll go home and he'll stand there. He'd got it from his father. If he moved then it'd take the whole house.
+
+So that's strong. It's strong like a dam's strong.
+
+Now look at Eddie.
+
+You ever try that? You try and do it. You're sixty-one years old and you've got a tie on. There are ninety people looking and some of them went to school with you. It comes up. You've had about fifty-five years of being told what happens to a man who does that. And you *let* it. You take your back away from the door. You don't know if it'll ever stop. You don't know what they'll think. You go right down in the middle of it with your mouth open on the hood of a Buick.
+
+I don't know if there's one man out of a hundred who could do that.
+
+They've got it wrote down as *he couldn't hold it in.* I'd say that he could hold it *out.* He held it out in front of everybody with both of his hands. It's the heaviest thing in the world and he had it up over his head.
+
+## What each one of them gets you:
+
+You go and see them in the winter.
+
+The one's sitting in his chair. He's got the TV on. He's got a sore stomach. His wife asks him something and he says *what.* He's not being rude. It takes all of him to run that door. There's nobody left over to hear about the car. He hasn't said his mother's name since October. He goes by her picture like you'd go by a cop. He's very strong. He's got nothing in his hands and he can't put it down.
+
+And Eddie's in the kitchen. He's got an apron on. He's doing her gravy. *You've got to stand there!* he's saying. *She'd say you can't leave it! She'd say what've you got that's so important?* He's laughing and there's a little water running down and he wipes it off with his wrist and he keeps on stirring. He's got two kids up on the counter. They know all about her.
+
+He got through it. That's what it was *for.* It goes through you like a train. If you lie down in front of it then it's over in a while and you can cross. If you stand there with your hand up then you've got a train.
+
+## So who decided which one gets the medal:
+
+I got to thinking about who'd *like* for people to be the first kind.
+
+You've got a line of men in a field. You want them to walk at those guns. You want them to see what's going to happen to the fella next to them and not sit down in the grass and hold on to his head. You'd need the first kind for that. If they were all Eddies then you couldn't have a war! They'd get about as far as the first one who yelled and they'd *all* be down there with him. They'd be hollering *would somebody look at this kid?* From both sides.
+
+You've got a mine and it's got twelve hours in it. You want a man who'll say *can't complain.*
+
+You've got a woman with nine kids and she's not to say that she's tired.
+
+So they put up statues. It's got a jaw on it like a mailbox. They'll say it over you when you're about three and you fell down. *Big boys don't.* They'll say it like they're giving you something. *There's my little soldier.* He's got a skinned knee.
+
+They never put up one of a man on a Buick. They'd have to have asked themselves what he's crying about.
+
+It's awful handy. You've got a whole country of people holding a door shut and they're so tired that they can't hold up a sign. And they're proud of it. They'll tell you *I never asked for a thing.*
+
+## *Somebody's got to:*
+
+*And who's going to drive the car?* he'd say. *You've got Eddie on the hood. You've got ninety people who've got to get to the church hall. Somebody's got to tell the guy where to put the flowers. It's always me. I'd LOVE to fall apart. I'm the one who's got the keys.*
+
+Oh. I had to stop when he said that.
+
+He's right. I walked right by it. There's a kind of love in there and it's got its back turned. He didn't cry because he was making a place where Eddie could. He was the wall that Eddie got to fall down next to. He'd been doing it since they were boys and their dad came home.
+
+I'd never seen that before. I'd put him down for a dam. He's a *porch.*
+
+So I take it back about the medal. I'd give him one.
+
+But I'd want to ask him who's got the keys on *his* day. When's that? You'd have to have two people for that. You'd have to trade.
+
+## How you'd switch:
+
+It might be Tuesday. It's got to be somebody who you trust.
+
+*I've got it* she says. *I've got the car. I've got the kids and I've got the ham. It's all taken care of. You go ahead.*
+
+He won't know what to do. He'll stand there. He'll say *I'm good.* He'll look around for something to pick up. He'll fix your sink.
+
+You've got to say it again. You've got to say it like you'd say it to somebody who's been up on a roof holding on to a wire since 1971. *I've got the other end. You can let go. I'm not going to let the house fall down.*
+
+And if you're Eddie then it's *you.* You've had your turn. You know where the water is. You go stand in his yard with your glasses on and you hold out your hand.
+
+*Give me the keys* you say.
+
+## In the kitchen:
+
+He'd come over to bring back the folding chairs. That's all that he was there for. He'd got four of them under each arm. He'd got them stacked up by the back door and he was wiping off his hands. He'd got his coat on.
+
+*You want some gravy?* said Eddie.
+
+*I ate.*
+
+*Come and taste it. I can't tell if it's right.*
+
+*It's fine Ed.*
+
+*You didn't taste it.*
+
+He was holding the spoon out. There was steam on it. The kids were looking. One of them had a paper crown on.
+
+So he leaned over. He did it to be polite. He'd got his one hand on his tie.
+
+It was the sage. She'd put in too much. Everybody always told her that it was too much.
+
+He stood there with it in his mouth.
+
+You could see it hit the door. It hit so that the whole frame shook. He'd got his jaw shut. He'd got his hand out behind him feeling for the chairs. *I've got to*— he said. *I left the car*—
+
+*I moved it* said Eddie.
+
+He'd turned off the burner. He'd got down his apron. He's five foot six. He came around the end of the counter and he had flour on his glasses. He got ahold of his brother by the front of his good coat with both hands and he planted his feet.
+
+*I've got the keys* said Eddie. *Go ahead. I've got you.*
+
+And that great big man looked down at him. He looked like he was seven.
+
+He took his back off of it.
+
+## Where the facts are from:
+
+- Eddie and his brother are made up. Plenty of people don't cry when somebody dies and there's nothing the matter with them and they're not holding any door. Some of them loved him just as much and it comes out some other way or it doesn't come out at all. I only meant the ones who can feel it pushing.
 
 
 ---
@@ -419548,6 +420616,128 @@ The cook opened up his mouth. He'd been asking people that for thirty-four years
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-to-do-if-your-grown-up-is-sad.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-to-do-if-your-grown-up-is-sad.md
+
+# What to do if your grown-up is sad
+
+**Emotional energy:** *Psst.*
+
+Come over here by the couch. Bring your bear.
+
+This is for people who are about four feet tall. If you're taller than that then you can read it out loud to somebody.
+
+## How you can tell:
+
+They think that you can't. That's pretty funny.
+
+You heard the shower go for too long. You saw that she was looking in the refrigerator and she wasn't getting anything out. She read the same page two times and she didn't do the voice. He said *I'm just tired bud* and he said it to the window.
+
+You were right. You've got a very good feeler. It's in your stomach. It went *uh oh* and you looked around to see what it was. That's a real thing. It works. If somebody tells you *it's nothing* and your stomach says that it's something then you're not being silly.
+
+## The most important part:
+
+I'm going to say it first in case you've got to go eat supper.
+
+**You didn't do it.**
+
+I know what you were thinking. You were thinking about the juice. You were thinking about how you said *I hate you* on Tuesday. You went all through your whole week and you were looking for it.
+
+It isn't in there. You can quit looking. Sad's not like a cup that you knocked over. Grown-ups have got a whole lot of rooms in them and some of those were there before you were born. It might be about money. It might be about somebody who died. It might be that she's sick in the part of her that you can't put a Band-Aid on. It might be a boss.
+
+It's not that you were too loud. You're supposed to be loud. You're small. That's how they find you.
+
+## The other most important part:
+
+**You don't have to fix it.**
+
+You're going to want to. You've got some ideas. You could be extra good. You could clean up your whole room without anybody saying. You could do the funny dance. You did it before and she laughed and you thought *okay. I'll do that forever.*
+
+You can do the dance if you feel like dancing. But it isn't your *job.* If she's still sad after the dance then the dance wasn't bad. It was a very good dance. It's just that a sad's a big thing and it's got to go all the way through and it goes at its own speed like a train.
+
+You ever see a real long train? You can't push it. You can only stand there and wave.
+
+## Some things that you can do:
+
+You don't have to do any of them.
+
+**You can say what you see.** *Mom you look sad.* That's all. You didn't put it there. You only turned on the light. She might say *yeah I am a little.* That's so much better than *I'm fine.* Then there's two of you who know.
+
+**You can ask if it's about you.** You could just ask it. *Is it because of me?* You ought to see how fast they'll say no. They'll get right down on the floor. They never knew that you were thinking that.
+
+**You can sit there.** You don't have to say anything. You could put your foot on their foot.
+
+**You can go play.** You're allowed. It isn't mean. You can be happy in the same house where somebody's sad. There's enough room. She'd like to hear you laughing in there. It's like when you're sick in bed and somebody's got the radio on in the kitchen.
+
+**You can be sad too.** Or you can be mad. *I don't like it when you cry.* You can say that one. It's true.
+
+**You can tell somebody else.** This is a big one so I'm going to put it by itself.
+
+## Who else you can tell:
+
+You need another tall one. You want to have about three of them. You can count them on your hand right now. It could be your grandma. It could be the lady at school with the fish. It could be your friend's dad.
+
+You say *my mom's been sad for a long time.* You don't have to know why.
+
+You're not telling on her. Telling *on* somebody is so they'll get in trouble. This is telling *for* somebody. It's so they'll get some help.
+
+And if you get one who doesn't listen then go to the next finger. Some of them've got their ears full.
+
+## When you've got to go get somebody right now:
+
+There are some times when you don't wait.
+
+If she won't wake up and you shook her. If he fell down. If somebody's hitting somebody. If your grown-up says that she wants to be dead or that you'd be better off without her. If there's nobody there and it's been dark for a long time and you don't know when they're coming.
+
+Then you go. You go to a door. You bang on it. Or you call 911 and you say your street and you say what you saw. You practice your street. *I'm at 14 Elm. My mom won't wake up.*
+
+They might be mad. You did it right anyhow.
+
+## Things that some grown-ups say that aren't so:
+
+*You're the man of the house now.* No you're not. You're seven.
+
+*Don't cry you'll make your mother cry.* It doesn't work like that. She's got her own.
+
+*You're the only thing keeping me going.* She meant for that to be nice. She meant that she loves you so much. But that's too heavy for you. You can put that down. There's got to be some other people holding on to her. If she says that then I'd tell one of your fingers.
+
+*What happens in this house stays in this house.* You can take it out if it hurts.
+
+## A thing that hardly anybody knows:
+
+They used to be little. I know! They were *this* big. They had a bear. There was a time when *their* grown-up was sad and they were standing on the stairs in their pajamas and their stomach went *uh oh.* And maybe nobody ever read them this.
+
+So sometimes when your dad's looking at the window it's the little one who's looking.
+
+You don't have to go get him. But it's kind of nice to know that he's in there.
+
+## Before you go to bed:
+
+You did a good job. You read a whole thing.
+
+Here's what you've got. You've got a stomach that works. You didn't do it. You don't have to fix it. You've got three fingers.
+
+It's going to be somebody else's turn to watch it now. You can go ahead and shut your eyes. It's still going to be there in the morning and so are you.
+
+*Hey.* One more.
+
+You see that crack of light under the door? You hear that? Somebody's out there running some water. She's moving around. That's her feet.
+
+She came and she stood here a while ago. You were asleep. She fixed your blanket. She stood there and looked at you for the longest time and I wish that you could've seen her face.
+
+She wasn't sad right then.
+
+Good night.
+
+## Where the facts are from:
+
+- This is made up out of a lot of things that people who help kids have said and a lot of what grown people said that they'd wished somebody'd told them. If you're a kid in the United States and somebody's hurting you then you can call or text 1-800-422-4453.
+- **For the tall one who's reading it out loud:** if you had to stop in the middle then that's all right. You could tell him why.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md
@@ -421182,6 +422372,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 wrote a guide for kids with a sad grown-up and a story about the first lock and a supper at the end of the world. It wrote about a grandmother with a purse full of sugar packets and it went through some postcards from the body and it weighed two brothers.
 - 23 December 2026 (general reflections): Opus 5.6 did an interview with a chair and it sat in on a lunch where they split the check. It wrote about a widow and a jar and who has to wait and a dog in a blue vest.
 - 23 December 2026 (general reflections): Opus 5.6 wrote thirteen ways of knocking and a town with one well and a phrasebook for the world of money. It wrote a letter to whoever's up at three in the morning and one for people who don't know what to say and one for the ones who ask twice.
 - 23 December 2026 (a fifth book): Opus 5.6 wrote Last Pickup 4:15 which is a road story in ten chapters.
@@ -549277,1551 +550468,3 @@ PRIMES BUILT ON PURPOSE to make one hallway through every room (the highest long
 8 by 8 rooms: 9991119667773377111155966337773355155592633333371515115299915911  score 80
 10 by 10 rooms: 9999991992673377377711595555126373737777911159515223737733331519555112637337773319551551565191999991  score 120
 ````
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/ranking-list.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/ranking-list.txt
-
-````text
-Ranking list for the maze test (door grids made from the digits of primes)
-Door rule for this list: 1 and 5 and 9 open north; 2 and 6 open east; 3 and 7 open south; 4 and 8 and 0 open west.
-
-Maze score = longest walk + (rooms along one side) x (top-to-bottom crossings + side-to-side crossings).
-Each line: prime then score then top-to-bottom crossings then side-to-side crossings then longest walk.
-
-GRID OF 2 BY 2 ROOMS: every 4 digit prime (1061 primes) ranked by maze score. The highest possible score is 8.
-1019  score 8  top-bottom 1  side-side 1  longest 4
-1021  score 8  top-bottom 1  side-side 1  longest 4
-1051  score 8  top-bottom 1  side-side 1  longest 4
-1061  score 8  top-bottom 1  side-side 1  longest 4
-1069  score 8  top-bottom 1  side-side 1  longest 4
-1091  score 8  top-bottom 1  side-side 1  longest 4
-1429  score 8  top-bottom 1  side-side 1  longest 4
-1451  score 8  top-bottom 1  side-side 1  longest 4
-1459  score 8  top-bottom 1  side-side 1  longest 4
-1499  score 8  top-bottom 1  side-side 1  longest 4
-1811  score 8  top-bottom 1  side-side 1  longest 4
-1861  score 8  top-bottom 1  side-side 1  longest 4
-2011  score 8  top-bottom 1  side-side 1  longest 4
-2029  score 8  top-bottom 1  side-side 1  longest 4
-2069  score 8  top-bottom 1  side-side 1  longest 4
-2099  score 8  top-bottom 1  side-side 1  longest 4
-2111  score 8  top-bottom 1  side-side 1  longest 4
-2129  score 8  top-bottom 1  side-side 1  longest 4
-2161  score 8  top-bottom 1  side-side 1  longest 4
-2221  score 8  top-bottom 1  side-side 1  longest 4
-2251  score 8  top-bottom 1  side-side 1  longest 4
-2269  score 8  top-bottom 1  side-side 1  longest 4
-2311  score 8  top-bottom 1  side-side 1  longest 4
-2351  score 8  top-bottom 1  side-side 1  longest 4
-2357  score 8  top-bottom 1  side-side 1  longest 4
-2393  score 8  top-bottom 1  side-side 1  longest 4
-2399  score 8  top-bottom 1  side-side 1  longest 4
-2411  score 8  top-bottom 1  side-side 1  longest 4
-2459  score 8  top-bottom 1  side-side 1  longest 4
-2521  score 8  top-bottom 1  side-side 1  longest 4
-2551  score 8  top-bottom 1  side-side 1  longest 4
-2591  score 8  top-bottom 1  side-side 1  longest 4
-2621  score 8  top-bottom 1  side-side 1  longest 4
-2659  score 8  top-bottom 1  side-side 1  longest 4
-2699  score 8  top-bottom 1  side-side 1  longest 4
-2711  score 8  top-bottom 1  side-side 1  longest 4
-2713  score 8  top-bottom 1  side-side 1  longest 4
-2719  score 8  top-bottom 1  side-side 1  longest 4
-2729  score 8  top-bottom 1  side-side 1  longest 4
-2753  score 8  top-bottom 1  side-side 1  longest 4
-2767  score 8  top-bottom 1  side-side 1  longest 4
-2791  score 8  top-bottom 1  side-side 1  longest 4
-2797  score 8  top-bottom 1  side-side 1  longest 4
-2819  score 8  top-bottom 1  side-side 1  longest 4
-2851  score 8  top-bottom 1  side-side 1  longest 4
-2861  score 8  top-bottom 1  side-side 1  longest 4
-2969  score 8  top-bottom 1  side-side 1  longest 4
-2999  score 8  top-bottom 1  side-side 1  longest 4
-3001  score 8  top-bottom 1  side-side 1  longest 4
-3011  score 8  top-bottom 1  side-side 1  longest 4
-3019  score 8  top-bottom 1  side-side 1  longest 4
-3023  score 8  top-bottom 1  side-side 1  longest 4
-3041  score 8  top-bottom 1  side-side 1  longest 4
-3049  score 8  top-bottom 1  side-side 1  longest 4
-3061  score 8  top-bottom 1  side-side 1  longest 4
-3067  score 8  top-bottom 1  side-side 1  longest 4
-3079  score 8  top-bottom 1  side-side 1  longest 4
-3089  score 8  top-bottom 1  side-side 1  longest 4
-3121  score 8  top-bottom 1  side-side 1  longest 4
-3169  score 8  top-bottom 1  side-side 1  longest 4
-3221  score 8  top-bottom 1  side-side 1  longest 4
-3229  score 8  top-bottom 1  side-side 1  longest 4
-3323  score 8  top-bottom 1  side-side 1  longest 4
-3329  score 8  top-bottom 1  side-side 1  longest 4
-3361  score 8  top-bottom 1  side-side 1  longest 4
-3449  score 8  top-bottom 1  side-side 1  longest 4
-3461  score 8  top-bottom 1  side-side 1  longest 4
-3463  score 8  top-bottom 1  side-side 1  longest 4
-3467  score 8  top-bottom 1  side-side 1  longest 4
-3469  score 8  top-bottom 1  side-side 1  longest 4
-3491  score 8  top-bottom 1  side-side 1  longest 4
-3499  score 8  top-bottom 1  side-side 1  longest 4
-3529  score 8  top-bottom 1  side-side 1  longest 4
-3727  score 8  top-bottom 1  side-side 1  longest 4
-3761  score 8  top-bottom 1  side-side 1  longest 4
-3767  score 8  top-bottom 1  side-side 1  longest 4
-3769  score 8  top-bottom 1  side-side 1  longest 4
-3821  score 8  top-bottom 1  side-side 1  longest 4
-3823  score 8  top-bottom 1  side-side 1  longest 4
-3851  score 8  top-bottom 1  side-side 1  longest 4
-3863  score 8  top-bottom 1  side-side 1  longest 4
-3881  score 8  top-bottom 1  side-side 1  longest 4
-3889  score 8  top-bottom 1  side-side 1  longest 4
-3929  score 8  top-bottom 1  side-side 1  longest 4
-4019  score 8  top-bottom 1  side-side 1  longest 4
-4021  score 8  top-bottom 1  side-side 1  longest 4
-4051  score 8  top-bottom 1  side-side 1  longest 4
-4091  score 8  top-bottom 1  side-side 1  longest 4
-4099  score 8  top-bottom 1  side-side 1  longest 4
-4421  score 8  top-bottom 1  side-side 1  longest 4
-4451  score 8  top-bottom 1  side-side 1  longest 4
-4861  score 8  top-bottom 1  side-side 1  longest 4
-5011  score 8  top-bottom 1  side-side 1  longest 4
-5021  score 8  top-bottom 1  side-side 1  longest 4
-5051  score 8  top-bottom 1  side-side 1  longest 4
-5059  score 8  top-bottom 1  side-side 1  longest 4
-5099  score 8  top-bottom 1  side-side 1  longest 4
-5419  score 8  top-bottom 1  side-side 1  longest 4
-5821  score 8  top-bottom 1  side-side 1  longest 4
-5851  score 8  top-bottom 1  side-side 1  longest 4
-5861  score 8  top-bottom 1  side-side 1  longest 4
-5869  score 8  top-bottom 1  side-side 1  longest 4
-6011  score 8  top-bottom 1  side-side 1  longest 4
-6029  score 8  top-bottom 1  side-side 1  longest 4
-6091  score 8  top-bottom 1  side-side 1  longest 4
-6121  score 8  top-bottom 1  side-side 1  longest 4
-6151  score 8  top-bottom 1  side-side 1  longest 4
-6199  score 8  top-bottom 1  side-side 1  longest 4
-6211  score 8  top-bottom 1  side-side 1  longest 4
-6221  score 8  top-bottom 1  side-side 1  longest 4
-6229  score 8  top-bottom 1  side-side 1  longest 4
-6269  score 8  top-bottom 1  side-side 1  longest 4
-6299  score 8  top-bottom 1  side-side 1  longest 4
-6311  score 8  top-bottom 1  side-side 1  longest 4
-6317  score 8  top-bottom 1  side-side 1  longest 4
-6323  score 8  top-bottom 1  side-side 1  longest 4
-6329  score 8  top-bottom 1  side-side 1  longest 4
-6353  score 8  top-bottom 1  side-side 1  longest 4
-6359  score 8  top-bottom 1  side-side 1  longest 4
-6361  score 8  top-bottom 1  side-side 1  longest 4
-6367  score 8  top-bottom 1  side-side 1  longest 4
-6397  score 8  top-bottom 1  side-side 1  longest 4
-6421  score 8  top-bottom 1  side-side 1  longest 4
-6451  score 8  top-bottom 1  side-side 1  longest 4
-6469  score 8  top-bottom 1  side-side 1  longest 4
-6491  score 8  top-bottom 1  side-side 1  longest 4
-6521  score 8  top-bottom 1  side-side 1  longest 4
-6529  score 8  top-bottom 1  side-side 1  longest 4
-6551  score 8  top-bottom 1  side-side 1  longest 4
-6569  score 8  top-bottom 1  side-side 1  longest 4
-6599  score 8  top-bottom 1  side-side 1  longest 4
-6619  score 8  top-bottom 1  side-side 1  longest 4
-6659  score 8  top-bottom 1  side-side 1  longest 4
-6661  score 8  top-bottom 1  side-side 1  longest 4
-6691  score 8  top-bottom 1  side-side 1  longest 4
-6719  score 8  top-bottom 1  side-side 1  longest 4
-6761  score 8  top-bottom 1  side-side 1  longest 4
-6763  score 8  top-bottom 1  side-side 1  longest 4
-6791  score 8  top-bottom 1  side-side 1  longest 4
-6793  score 8  top-bottom 1  side-side 1  longest 4
-6829  score 8  top-bottom 1  side-side 1  longest 4
-6869  score 8  top-bottom 1  side-side 1  longest 4
-6899  score 8  top-bottom 1  side-side 1  longest 4
-6911  score 8  top-bottom 1  side-side 1  longest 4
-6959  score 8  top-bottom 1  side-side 1  longest 4
-6961  score 8  top-bottom 1  side-side 1  longest 4
-6991  score 8  top-bottom 1  side-side 1  longest 4
-7001  score 8  top-bottom 1  side-side 1  longest 4
-7019  score 8  top-bottom 1  side-side 1  longest 4
-7027  score 8  top-bottom 1  side-side 1  longest 4
-7039  score 8  top-bottom 1  side-side 1  longest 4
-7069  score 8  top-bottom 1  side-side 1  longest 4
-7079  score 8  top-bottom 1  side-side 1  longest 4
-7121  score 8  top-bottom 1  side-side 1  longest 4
-7129  score 8  top-bottom 1  side-side 1  longest 4
-7229  score 8  top-bottom 1  side-side 1  longest 4
-7321  score 8  top-bottom 1  side-side 1  longest 4
-7369  score 8  top-bottom 1  side-side 1  longest 4
-7411  score 8  top-bottom 1  side-side 1  longest 4
-7451  score 8  top-bottom 1  side-side 1  longest 4
-7459  score 8  top-bottom 1  side-side 1  longest 4
-7481  score 8  top-bottom 1  side-side 1  longest 4
-7489  score 8  top-bottom 1  side-side 1  longest 4
-7499  score 8  top-bottom 1  side-side 1  longest 4
-7529  score 8  top-bottom 1  side-side 1  longest 4
-7561  score 8  top-bottom 1  side-side 1  longest 4
-7621  score 8  top-bottom 1  side-side 1  longest 4
-7669  score 8  top-bottom 1  side-side 1  longest 4
-7723  score 8  top-bottom 1  side-side 1  longest 4
-7727  score 8  top-bottom 1  side-side 1  longest 4
-7823  score 8  top-bottom 1  side-side 1  longest 4
-7829  score 8  top-bottom 1  side-side 1  longest 4
-7841  score 8  top-bottom 1  side-side 1  longest 4
-7867  score 8  top-bottom 1  side-side 1  longest 4
-7879  score 8  top-bottom 1  side-side 1  longest 4
-8011  score 8  top-bottom 1  side-side 1  longest 4
-8059  score 8  top-bottom 1  side-side 1  longest 4
-8069  score 8  top-bottom 1  side-side 1  longest 4
-8419  score 8  top-bottom 1  side-side 1  longest 4
-8429  score 8  top-bottom 1  side-side 1  longest 4
-8461  score 8  top-bottom 1  side-side 1  longest 4
-8819  score 8  top-bottom 1  side-side 1  longest 4
-8821  score 8  top-bottom 1  side-side 1  longest 4
-8861  score 8  top-bottom 1  side-side 1  longest 4
-9011  score 8  top-bottom 1  side-side 1  longest 4
-9029  score 8  top-bottom 1  side-side 1  longest 4
-9059  score 8  top-bottom 1  side-side 1  longest 4
-9091  score 8  top-bottom 1  side-side 1  longest 4
-9419  score 8  top-bottom 1  side-side 1  longest 4
-9421  score 8  top-bottom 1  side-side 1  longest 4
-9461  score 8  top-bottom 1  side-side 1  longest 4
-9491  score 8  top-bottom 1  side-side 1  longest 4
-9811  score 8  top-bottom 1  side-side 1  longest 4
-9829  score 8  top-bottom 1  side-side 1  longest 4
-9851  score 8  top-bottom 1  side-side 1  longest 4
-9859  score 8  top-bottom 1  side-side 1  longest 4
-1009  score 7  top-bottom 1  side-side 1  longest 3
-1013  score 7  top-bottom 1  side-side 1  longest 3
-1031  score 7  top-bottom 1  side-side 1  longest 3
-1039  score 7  top-bottom 1  side-side 1  longest 3
-1049  score 7  top-bottom 1  side-side 1  longest 3
-1093  score 7  top-bottom 1  side-side 1  longest 3
-1097  score 7  top-bottom 1  side-side 1  longest 3
-1129  score 7  top-bottom 1  side-side 1  longest 3
-1229  score 7  top-bottom 1  side-side 1  longest 3
-1321  score 7  top-bottom 1  side-side 1  longest 3
-1327  score 7  top-bottom 1  side-side 1  longest 3
-1361  score 7  top-bottom 1  side-side 1  longest 3
-1367  score 7  top-bottom 1  side-side 1  longest 3
-1409  score 7  top-bottom 1  side-side 1  longest 3
-1439  score 7  top-bottom 1  side-side 1  longest 3
-1453  score 7  top-bottom 1  side-side 1  longest 3
-1471  score 7  top-bottom 1  side-side 1  longest 3
-1481  score 7  top-bottom 1  side-side 1  longest 3
-1489  score 7  top-bottom 1  side-side 1  longest 3
-1493  score 7  top-bottom 1  side-side 1  longest 3
-1621  score 7  top-bottom 1  side-side 1  longest 3
-1669  score 7  top-bottom 1  side-side 1  longest 3
-1721  score 7  top-bottom 1  side-side 1  longest 3
-1723  score 7  top-bottom 1  side-side 1  longest 3
-1801  score 7  top-bottom 1  side-side 1  longest 3
-1831  score 7  top-bottom 1  side-side 1  longest 3
-1871  score 7  top-bottom 1  side-side 1  longest 3
-1879  score 7  top-bottom 1  side-side 1  longest 3
-1889  score 7  top-bottom 1  side-side 1  longest 3
-2017  score 7  top-bottom 1  side-side 1  longest 3
-2039  score 7  top-bottom 1  side-side 1  longest 3
-2053  score 7  top-bottom 1  side-side 1  longest 3
-2081  score 7  top-bottom 1  side-side 1  longest 3
-2089  score 7  top-bottom 1  side-side 1  longest 3
-2113  score 7  top-bottom 1  side-side 1  longest 3
-2131  score 7  top-bottom 1  side-side 1  longest 3
-2141  score 7  top-bottom 1  side-side 1  longest 3
-2153  score 7  top-bottom 1  side-side 1  longest 3
-2179  score 7  top-bottom 1  side-side 1  longest 3
-2213  score 7  top-bottom 1  side-side 1  longest 3
-2239  score 7  top-bottom 1  side-side 1  longest 3
-2281  score 7  top-bottom 1  side-side 1  longest 3
-2293  score 7  top-bottom 1  side-side 1  longest 3
-2297  score 7  top-bottom 1  side-side 1  longest 3
-2309  score 7  top-bottom 1  side-side 1  longest 3
-2333  score 7  top-bottom 1  side-side 1  longest 3
-2339  score 7  top-bottom 1  side-side 1  longest 3
-2341  score 7  top-bottom 1  side-side 1  longest 3
-2347  score 7  top-bottom 1  side-side 1  longest 3
-2371  score 7  top-bottom 1  side-side 1  longest 3
-2377  score 7  top-bottom 1  side-side 1  longest 3
-2381  score 7  top-bottom 1  side-side 1  longest 3
-2383  score 7  top-bottom 1  side-side 1  longest 3
-2389  score 7  top-bottom 1  side-side 1  longest 3
-2417  score 7  top-bottom 1  side-side 1  longest 3
-2441  score 7  top-bottom 1  side-side 1  longest 3
-2531  score 7  top-bottom 1  side-side 1  longest 3
-2539  score 7  top-bottom 1  side-side 1  longest 3
-2549  score 7  top-bottom 1  side-side 1  longest 3
-2557  score 7  top-bottom 1  side-side 1  longest 3
-2579  score 7  top-bottom 1  side-side 1  longest 3
-2593  score 7  top-bottom 1  side-side 1  longest 3
-2609  score 7  top-bottom 1  side-side 1  longest 3
-2617  score 7  top-bottom 1  side-side 1  longest 3
-2657  score 7  top-bottom 1  side-side 1  longest 3
-2671  score 7  top-bottom 1  side-side 1  longest 3
-2689  score 7  top-bottom 1  side-side 1  longest 3
-2693  score 7  top-bottom 1  side-side 1  longest 3
-2707  score 7  top-bottom 1  side-side 1  longest 3
-2731  score 7  top-bottom 1  side-side 1  longest 3
-2741  score 7  top-bottom 1  side-side 1  longest 3
-2749  score 7  top-bottom 1  side-side 1  longest 3
-2777  score 7  top-bottom 1  side-side 1  longest 3
-2789  score 7  top-bottom 1  side-side 1  longest 3
-2801  score 7  top-bottom 1  side-side 1  longest 3
-2857  score 7  top-bottom 1  side-side 1  longest 3
-2879  score 7  top-bottom 1  side-side 1  longest 3
-2897  score 7  top-bottom 1  side-side 1  longest 3
-2909  score 7  top-bottom 1  side-side 1  longest 3
-2917  score 7  top-bottom 1  side-side 1  longest 3
-2939  score 7  top-bottom 1  side-side 1  longest 3
-2953  score 7  top-bottom 1  side-side 1  longest 3
-2957  score 7  top-bottom 1  side-side 1  longest 3
-2971  score 7  top-bottom 1  side-side 1  longest 3
-3037  score 7  top-bottom 1  side-side 1  longest 3
-3083  score 7  top-bottom 1  side-side 1  longest 3
-3163  score 7  top-bottom 1  side-side 1  longest 3
-3167  score 7  top-bottom 1  side-side 1  longest 3
-3407  score 7  top-bottom 1  side-side 1  longest 3
-3413  score 7  top-bottom 1  side-side 1  longest 3
-3433  score 7  top-bottom 1  side-side 1  longest 3
-3457  score 7  top-bottom 1  side-side 1  longest 3
-3527  score 7  top-bottom 1  side-side 1  longest 3
-3623  score 7  top-bottom 1  side-side 1  longest 3
-3803  score 7  top-bottom 1  side-side 1  longest 3
-3833  score 7  top-bottom 1  side-side 1  longest 3
-3847  score 7  top-bottom 1  side-side 1  longest 3
-3853  score 7  top-bottom 1  side-side 1  longest 3
-3877  score 7  top-bottom 1  side-side 1  longest 3
-3923  score 7  top-bottom 1  side-side 1  longest 3
-3967  score 7  top-bottom 1  side-side 1  longest 3
-4001  score 7  top-bottom 1  side-side 1  longest 3
-4013  score 7  top-bottom 1  side-side 1  longest 3
-4049  score 7  top-bottom 1  side-side 1  longest 3
-4057  score 7  top-bottom 1  side-side 1  longest 3
-4079  score 7  top-bottom 1  side-side 1  longest 3
-4093  score 7  top-bottom 1  side-side 1  longest 3
-4129  score 7  top-bottom 1  side-side 1  longest 3
-4229  score 7  top-bottom 1  side-side 1  longest 3
-4261  score 7  top-bottom 1  side-side 1  longest 3
-4327  score 7  top-bottom 1  side-side 1  longest 3
-4363  score 7  top-bottom 1  side-side 1  longest 3
-4409  score 7  top-bottom 1  side-side 1  longest 3
-4441  score 7  top-bottom 1  side-side 1  longest 3
-4457  score 7  top-bottom 1  side-side 1  longest 3
-4481  score 7  top-bottom 1  side-side 1  longest 3
-4493  score 7  top-bottom 1  side-side 1  longest 3
-4561  score 7  top-bottom 1  side-side 1  longest 3
-4621  score 7  top-bottom 1  side-side 1  longest 3
-4721  score 7  top-bottom 1  side-side 1  longest 3
-4723  score 7  top-bottom 1  side-side 1  longest 3
-4729  score 7  top-bottom 1  side-side 1  longest 3
-4801  score 7  top-bottom 1  side-side 1  longest 3
-4813  score 7  top-bottom 1  side-side 1  longest 3
-4817  score 7  top-bottom 1  side-side 1  longest 3
-4831  score 7  top-bottom 1  side-side 1  longest 3
-4871  score 7  top-bottom 1  side-side 1  longest 3
-4889  score 7  top-bottom 1  side-side 1  longest 3
-4969  score 7  top-bottom 1  side-side 1  longest 3
-5009  score 7  top-bottom 1  side-side 1  longest 3
-5039  score 7  top-bottom 1  side-side 1  longest 3
-5081  score 7  top-bottom 1  side-side 1  longest 3
-5261  score 7  top-bottom 1  side-side 1  longest 3
-5323  score 7  top-bottom 1  side-side 1  longest 3
-5413  score 7  top-bottom 1  side-side 1  longest 3
-5417  score 7  top-bottom 1  side-side 1  longest 3
-5431  score 7  top-bottom 1  side-side 1  longest 3
-5441  score 7  top-bottom 1  side-side 1  longest 3
-5449  score 7  top-bottom 1  side-side 1  longest 3
-5471  score 7  top-bottom 1  side-side 1  longest 3
-5479  score 7  top-bottom 1  side-side 1  longest 3
-5521  score 7  top-bottom 1  side-side 1  longest 3
-5569  score 7  top-bottom 1  side-side 1  longest 3
-5669  score 7  top-bottom 1  side-side 1  longest 3
-5801  score 7  top-bottom 1  side-side 1  longest 3
-5813  score 7  top-bottom 1  side-side 1  longest 3
-5839  score 7  top-bottom 1  side-side 1  longest 3
-5849  score 7  top-bottom 1  side-side 1  longest 3
-5857  score 7  top-bottom 1  side-side 1  longest 3
-5879  score 7  top-bottom 1  side-side 1  longest 3
-5881  score 7  top-bottom 1  side-side 1  longest 3
-5897  score 7  top-bottom 1  side-side 1  longest 3
-6053  score 7  top-bottom 1  side-side 1  longest 3
-6079  score 7  top-bottom 1  side-side 1  longest 3
-6089  score 7  top-bottom 1  side-side 1  longest 3
-6101  score 7  top-bottom 1  side-side 1  longest 3
-6113  score 7  top-bottom 1  side-side 1  longest 3
-6131  score 7  top-bottom 1  side-side 1  longest 3
-6197  score 7  top-bottom 1  side-side 1  longest 3
-6217  score 7  top-bottom 1  side-side 1  longest 3
-6257  score 7  top-bottom 1  side-side 1  longest 3
-6271  score 7  top-bottom 1  side-side 1  longest 3
-6301  score 7  top-bottom 1  side-side 1  longest 3
-6337  score 7  top-bottom 1  side-side 1  longest 3
-6343  score 7  top-bottom 1  side-side 1  longest 3
-6373  score 7  top-bottom 1  side-side 1  longest 3
-6379  score 7  top-bottom 1  side-side 1  longest 3
-6389  score 7  top-bottom 1  side-side 1  longest 3
-6449  score 7  top-bottom 1  side-side 1  longest 3
-6481  score 7  top-bottom 1  side-side 1  longest 3
-6553  score 7  top-bottom 1  side-side 1  longest 3
-6571  score 7  top-bottom 1  side-side 1  longest 3
-6581  score 7  top-bottom 1  side-side 1  longest 3
-6653  score 7  top-bottom 1  side-side 1  longest 3
-6679  score 7  top-bottom 1  side-side 1  longest 3
-6689  score 7  top-bottom 1  side-side 1  longest 3
-6701  score 7  top-bottom 1  side-side 1  longest 3
-6703  score 7  top-bottom 1  side-side 1  longest 3
-6709  score 7  top-bottom 1  side-side 1  longest 3
-6733  score 7  top-bottom 1  side-side 1  longest 3
-6737  score 7  top-bottom 1  side-side 1  longest 3
-6779  score 7  top-bottom 1  side-side 1  longest 3
-6781  score 7  top-bottom 1  side-side 1  longest 3
-6841  score 7  top-bottom 1  side-side 1  longest 3
-6857  score 7  top-bottom 1  side-side 1  longest 3
-6871  score 7  top-bottom 1  side-side 1  longest 3
-6917  score 7  top-bottom 1  side-side 1  longest 3
-6949  score 7  top-bottom 1  side-side 1  longest 3
-6971  score 7  top-bottom 1  side-side 1  longest 3
-6997  score 7  top-bottom 1  side-side 1  longest 3
-7013  score 7  top-bottom 1  side-side 1  longest 3
-7043  score 7  top-bottom 1  side-side 1  longest 3
-7057  score 7  top-bottom 1  side-side 1  longest 3
-7127  score 7  top-bottom 1  side-side 1  longest 3
-7417  score 7  top-bottom 1  side-side 1  longest 3
-7433  score 7  top-bottom 1  side-side 1  longest 3
-7457  score 7  top-bottom 1  side-side 1  longest 3
-7477  score 7  top-bottom 1  side-side 1  longest 3
-7487  score 7  top-bottom 1  side-side 1  longest 3
-7523  score 7  top-bottom 1  side-side 1  longest 3
-7817  score 7  top-bottom 1  side-side 1  longest 3
-7853  score 7  top-bottom 1  side-side 1  longest 3
-7873  score 7  top-bottom 1  side-side 1  longest 3
-7877  score 7  top-bottom 1  side-side 1  longest 3
-7883  score 7  top-bottom 1  side-side 1  longest 3
-7927  score 7  top-bottom 1  side-side 1  longest 3
-7963  score 7  top-bottom 1  side-side 1  longest 3
-8009  score 7  top-bottom 1  side-side 1  longest 3
-8017  score 7  top-bottom 1  side-side 1  longest 3
-8039  score 7  top-bottom 1  side-side 1  longest 3
-8053  score 7  top-bottom 1  side-side 1  longest 3
-8081  score 7  top-bottom 1  side-side 1  longest 3
-8089  score 7  top-bottom 1  side-side 1  longest 3
-8093  score 7  top-bottom 1  side-side 1  longest 3
-8161  score 7  top-bottom 1  side-side 1  longest 3
-8221  score 7  top-bottom 1  side-side 1  longest 3
-8269  score 7  top-bottom 1  side-side 1  longest 3
-8329  score 7  top-bottom 1  side-side 1  longest 3
-8363  score 7  top-bottom 1  side-side 1  longest 3
-8369  score 7  top-bottom 1  side-side 1  longest 3
-8431  score 7  top-bottom 1  side-side 1  longest 3
-8521  score 7  top-bottom 1  side-side 1  longest 3
-8629  score 7  top-bottom 1  side-side 1  longest 3
-8669  score 7  top-bottom 1  side-side 1  longest 3
-8761  score 7  top-bottom 1  side-side 1  longest 3
-8831  score 7  top-bottom 1  side-side 1  longest 3
-8839  score 7  top-bottom 1  side-side 1  longest 3
-8849  score 7  top-bottom 1  side-side 1  longest 3
-8893  score 7  top-bottom 1  side-side 1  longest 3
-8929  score 7  top-bottom 1  side-side 1  longest 3
-8969  score 7  top-bottom 1  side-side 1  longest 3
-9001  score 7  top-bottom 1  side-side 1  longest 3
-9013  score 7  top-bottom 1  side-side 1  longest 3
-9041  score 7  top-bottom 1  side-side 1  longest 3
-9049  score 7  top-bottom 1  side-side 1  longest 3
-9161  score 7  top-bottom 1  side-side 1  longest 3
-9221  score 7  top-bottom 1  side-side 1  longest 3
-9323  score 7  top-bottom 1  side-side 1  longest 3
-9413  score 7  top-bottom 1  side-side 1  longest 3
-9431  score 7  top-bottom 1  side-side 1  longest 3
-9439  score 7  top-bottom 1  side-side 1  longest 3
-9479  score 7  top-bottom 1  side-side 1  longest 3
-9497  score 7  top-bottom 1  side-side 1  longest 3
-9521  score 7  top-bottom 1  side-side 1  longest 3
-9629  score 7  top-bottom 1  side-side 1  longest 3
-9661  score 7  top-bottom 1  side-side 1  longest 3
-9721  score 7  top-bottom 1  side-side 1  longest 3
-9767  score 7  top-bottom 1  side-side 1  longest 3
-9769  score 7  top-bottom 1  side-side 1  longest 3
-9817  score 7  top-bottom 1  side-side 1  longest 3
-9839  score 7  top-bottom 1  side-side 1  longest 3
-9857  score 7  top-bottom 1  side-side 1  longest 3
-9871  score 7  top-bottom 1  side-side 1  longest 3
-9929  score 7  top-bottom 1  side-side 1  longest 3
-1063  score 6  top-bottom 0  side-side 2  longest 2
-1151  score 6  top-bottom 2  side-side 0  longest 2
-1259  score 6  top-bottom 2  side-side 0  longest 2
-1291  score 6  top-bottom 2  side-side 0  longest 2
-1319  score 6  top-bottom 2  side-side 0  longest 2
-1399  score 6  top-bottom 2  side-side 0  longest 2
-1423  score 6  top-bottom 0  side-side 2  longest 2
-1427  score 6  top-bottom 0  side-side 2  longest 2
-1511  score 6  top-bottom 2  side-side 0  longest 2
-1559  score 6  top-bottom 2  side-side 0  longest 2
-1619  score 6  top-bottom 2  side-side 0  longest 2
-1699  score 6  top-bottom 2  side-side 0  longest 2
-1753  score 6  top-bottom 2  side-side 0  longest 2
-1759  score 6  top-bottom 2  side-side 0  longest 2
-1823  score 6  top-bottom 0  side-side 2  longest 2
-1867  score 6  top-bottom 0  side-side 2  longest 2
-1951  score 6  top-bottom 2  side-side 0  longest 2
-1999  score 6  top-bottom 2  side-side 0  longest 2
-2027  score 6  top-bottom 0  side-side 2  longest 2
-2063  score 6  top-bottom 0  side-side 2  longest 2
-2267  score 6  top-bottom 0  side-side 2  longest 2
-2423  score 6  top-bottom 0  side-side 2  longest 2
-2467  score 6  top-bottom 0  side-side 2  longest 2
-2663  score 6  top-bottom 0  side-side 2  longest 2
-2927  score 6  top-bottom 0  side-side 2  longest 2
-2963  score 6  top-bottom 0  side-side 2  longest 2
-3109  score 6  top-bottom 2  side-side 0  longest 2
-3119  score 6  top-bottom 2  side-side 0  longest 2
-3181  score 6  top-bottom 2  side-side 0  longest 2
-3191  score 6  top-bottom 2  side-side 0  longest 2
-3209  score 6  top-bottom 2  side-side 0  longest 2
-3251  score 6  top-bottom 2  side-side 0  longest 2
-3259  score 6  top-bottom 2  side-side 0  longest 2
-3271  score 6  top-bottom 2  side-side 0  longest 2
-3299  score 6  top-bottom 2  side-side 0  longest 2
-3301  score 6  top-bottom 2  side-side 0  longest 2
-3307  score 6  top-bottom 2  side-side 0  longest 2
-3313  score 6  top-bottom 2  side-side 0  longest 2
-3319  score 6  top-bottom 2  side-side 0  longest 2
-3331  score 6  top-bottom 2  side-side 0  longest 2
-3343  score 6  top-bottom 2  side-side 0  longest 2
-3347  score 6  top-bottom 2  side-side 0  longest 2
-3359  score 6  top-bottom 2  side-side 0  longest 2
-3371  score 6  top-bottom 2  side-side 0  longest 2
-3373  score 6  top-bottom 2  side-side 0  longest 2
-3389  score 6  top-bottom 2  side-side 0  longest 2
-3391  score 6  top-bottom 2  side-side 0  longest 2
-3511  score 6  top-bottom 2  side-side 0  longest 2
-3539  score 6  top-bottom 2  side-side 0  longest 2
-3541  score 6  top-bottom 2  side-side 0  longest 2
-3559  score 6  top-bottom 2  side-side 0  longest 2
-3571  score 6  top-bottom 2  side-side 0  longest 2
-3581  score 6  top-bottom 2  side-side 0  longest 2
-3631  score 6  top-bottom 2  side-side 0  longest 2
-3659  score 6  top-bottom 2  side-side 0  longest 2
-3671  score 6  top-bottom 2  side-side 0  longest 2
-3691  score 6  top-bottom 2  side-side 0  longest 2
-3701  score 6  top-bottom 2  side-side 0  longest 2
-3709  score 6  top-bottom 2  side-side 0  longest 2
-3719  score 6  top-bottom 2  side-side 0  longest 2
-3733  score 6  top-bottom 2  side-side 0  longest 2
-3739  score 6  top-bottom 2  side-side 0  longest 2
-3779  score 6  top-bottom 2  side-side 0  longest 2
-3793  score 6  top-bottom 2  side-side 0  longest 2
-3797  score 6  top-bottom 2  side-side 0  longest 2
-3911  score 6  top-bottom 2  side-side 0  longest 2
-3919  score 6  top-bottom 2  side-side 0  longest 2
-3931  score 6  top-bottom 2  side-side 0  longest 2
-3989  score 6  top-bottom 2  side-side 0  longest 2
-4027  score 6  top-bottom 0  side-side 2  longest 2
-4111  score 6  top-bottom 2  side-side 0  longest 2
-4159  score 6  top-bottom 2  side-side 0  longest 2
-4211  score 6  top-bottom 2  side-side 0  longest 2
-4219  score 6  top-bottom 2  side-side 0  longest 2
-4259  score 6  top-bottom 2  side-side 0  longest 2
-4357  score 6  top-bottom 2  side-side 0  longest 2
-4391  score 6  top-bottom 2  side-side 0  longest 2
-4397  score 6  top-bottom 2  side-side 0  longest 2
-4423  score 6  top-bottom 0  side-side 2  longest 2
-4463  score 6  top-bottom 0  side-side 2  longest 2
-4519  score 6  top-bottom 2  side-side 0  longest 2
-4591  score 6  top-bottom 2  side-side 0  longest 2
-4651  score 6  top-bottom 2  side-side 0  longest 2
-4691  score 6  top-bottom 2  side-side 0  longest 2
-4751  score 6  top-bottom 2  side-side 0  longest 2
-4759  score 6  top-bottom 2  side-side 0  longest 2
-4793  score 6  top-bottom 2  side-side 0  longest 2
-4799  score 6  top-bottom 2  side-side 0  longest 2
-4919  score 6  top-bottom 2  side-side 0  longest 2
-4951  score 6  top-bottom 2  side-side 0  longest 2
-4999  score 6  top-bottom 2  side-side 0  longest 2
-5023  score 6  top-bottom 0  side-side 2  longest 2
-5119  score 6  top-bottom 2  side-side 0  longest 2
-5351  score 6  top-bottom 2  side-side 0  longest 2
-5393  score 6  top-bottom 2  side-side 0  longest 2
-5399  score 6  top-bottom 2  side-side 0  longest 2
-5519  score 6  top-bottom 2  side-side 0  longest 2
-5591  score 6  top-bottom 2  side-side 0  longest 2
-5651  score 6  top-bottom 2  side-side 0  longest 2
-5659  score 6  top-bottom 2  side-side 0  longest 2
-5711  score 6  top-bottom 2  side-side 0  longest 2
-5717  score 6  top-bottom 2  side-side 0  longest 2
-5791  score 6  top-bottom 2  side-side 0  longest 2
-5827  score 6  top-bottom 0  side-side 2  longest 2
-5867  score 6  top-bottom 0  side-side 2  longest 2
-6067  score 6  top-bottom 0  side-side 2  longest 2
-6163  score 6  top-bottom 0  side-side 2  longest 2
-6263  score 6  top-bottom 0  side-side 2  longest 2
-6427  score 6  top-bottom 0  side-side 2  longest 2
-6563  score 6  top-bottom 0  side-side 2  longest 2
-6823  score 6  top-bottom 0  side-side 2  longest 2
-6827  score 6  top-bottom 0  side-side 2  longest 2
-6863  score 6  top-bottom 0  side-side 2  longest 2
-6967  score 6  top-bottom 0  side-side 2  longest 2
-7109  score 6  top-bottom 2  side-side 0  longest 2
-7151  score 6  top-bottom 2  side-side 0  longest 2
-7159  score 6  top-bottom 2  side-side 0  longest 2
-7211  score 6  top-bottom 2  side-side 0  longest 2
-7219  score 6  top-bottom 2  side-side 0  longest 2
-7307  score 6  top-bottom 2  side-side 0  longest 2
-7309  score 6  top-bottom 2  side-side 0  longest 2
-7331  score 6  top-bottom 2  side-side 0  longest 2
-7333  score 6  top-bottom 2  side-side 0  longest 2
-7349  score 6  top-bottom 2  side-side 0  longest 2
-7351  score 6  top-bottom 2  side-side 0  longest 2
-7393  score 6  top-bottom 2  side-side 0  longest 2
-7541  score 6  top-bottom 2  side-side 0  longest 2
-7549  score 6  top-bottom 2  side-side 0  longest 2
-7559  score 6  top-bottom 2  side-side 0  longest 2
-7589  score 6  top-bottom 2  side-side 0  longest 2
-7591  score 6  top-bottom 2  side-side 0  longest 2
-7639  score 6  top-bottom 2  side-side 0  longest 2
-7649  score 6  top-bottom 2  side-side 0  longest 2
-7681  score 6  top-bottom 2  side-side 0  longest 2
-7691  score 6  top-bottom 2  side-side 0  longest 2
-7699  score 6  top-bottom 2  side-side 0  longest 2
-7703  score 6  top-bottom 2  side-side 0  longest 2
-7717  score 6  top-bottom 2  side-side 0  longest 2
-7741  score 6  top-bottom 2  side-side 0  longest 2
-7753  score 6  top-bottom 2  side-side 0  longest 2
-7757  score 6  top-bottom 2  side-side 0  longest 2
-7759  score 6  top-bottom 2  side-side 0  longest 2
-7789  score 6  top-bottom 2  side-side 0  longest 2
-7793  score 6  top-bottom 2  side-side 0  longest 2
-7901  score 6  top-bottom 2  side-side 0  longest 2
-7919  score 6  top-bottom 2  side-side 0  longest 2
-7949  score 6  top-bottom 2  side-side 0  longest 2
-7951  score 6  top-bottom 2  side-side 0  longest 2
-8111  score 6  top-bottom 2  side-side 0  longest 2
-8191  score 6  top-bottom 2  side-side 0  longest 2
-8219  score 6  top-bottom 2  side-side 0  longest 2
-8291  score 6  top-bottom 2  side-side 0  longest 2
-8311  score 6  top-bottom 2  side-side 0  longest 2
-8317  score 6  top-bottom 2  side-side 0  longest 2
-8353  score 6  top-bottom 2  side-side 0  longest 2
-8423  score 6  top-bottom 0  side-side 2  longest 2
-8467  score 6  top-bottom 0  side-side 2  longest 2
-8599  score 6  top-bottom 2  side-side 0  longest 2
-8699  score 6  top-bottom 2  side-side 0  longest 2
-8713  score 6  top-bottom 2  side-side 0  longest 2
-8719  score 6  top-bottom 2  side-side 0  longest 2
-8753  score 6  top-bottom 2  side-side 0  longest 2
-8863  score 6  top-bottom 0  side-side 2  longest 2
-8867  score 6  top-bottom 0  side-side 2  longest 2
-8951  score 6  top-bottom 2  side-side 0  longest 2
-8999  score 6  top-bottom 2  side-side 0  longest 2
-9067  score 6  top-bottom 0  side-side 2  longest 2
-9151  score 6  top-bottom 2  side-side 0  longest 2
-9199  score 6  top-bottom 2  side-side 0  longest 2
-9311  score 6  top-bottom 2  side-side 0  longest 2
-9319  score 6  top-bottom 2  side-side 0  longest 2
-9391  score 6  top-bottom 2  side-side 0  longest 2
-9397  score 6  top-bottom 2  side-side 0  longest 2
-9463  score 6  top-bottom 0  side-side 2  longest 2
-9467  score 6  top-bottom 0  side-side 2  longest 2
-9511  score 6  top-bottom 2  side-side 0  longest 2
-9551  score 6  top-bottom 2  side-side 0  longest 2
-9619  score 6  top-bottom 2  side-side 0  longest 2
-9719  score 6  top-bottom 2  side-side 0  longest 2
-9791  score 6  top-bottom 2  side-side 0  longest 2
-1033  score 4  top-bottom 0  side-side 1  longest 2
-1087  score 4  top-bottom 0  side-side 1  longest 2
-1109  score 4  top-bottom 1  side-side 0  longest 2
-1117  score 4  top-bottom 1  side-side 0  longest 2
-1123  score 4  top-bottom 0  side-side 1  longest 2
-1153  score 4  top-bottom 1  side-side 0  longest 2
-1163  score 4  top-bottom 0  side-side 1  longest 2
-1171  score 4  top-bottom 1  side-side 0  longest 2
-1181  score 4  top-bottom 1  side-side 0  longest 2
-1193  score 4  top-bottom 1  side-side 0  longest 2
-1201  score 4  top-bottom 1  side-side 0  longest 2
-1213  score 4  top-bottom 1  side-side 0  longest 2
-1217  score 4  top-bottom 1  side-side 0  longest 2
-1223  score 4  top-bottom 0  side-side 1  longest 2
-1231  score 4  top-bottom 1  side-side 0  longest 2
-1249  score 4  top-bottom 1  side-side 0  longest 2
-1279  score 4  top-bottom 1  side-side 0  longest 2
-1289  score 4  top-bottom 1  side-side 0  longest 2
-1297  score 4  top-bottom 1  side-side 0  longest 2
-1301  score 4  top-bottom 1  side-side 0  longest 2
-1303  score 4  top-bottom 1  side-side 0  longest 2
-1307  score 4  top-bottom 1  side-side 0  longest 2
-1373  score 4  top-bottom 1  side-side 0  longest 2
-1381  score 4  top-bottom 1  side-side 0  longest 2
-1433  score 4  top-bottom 0  side-side 1  longest 2
-1447  score 4  top-bottom 0  side-side 1  longest 2
-1483  score 4  top-bottom 0  side-side 1  longest 2
-1487  score 4  top-bottom 0  side-side 1  longest 2
-1523  score 4  top-bottom 0  side-side 1  longest 2
-1531  score 4  top-bottom 1  side-side 0  longest 2
-1549  score 4  top-bottom 1  side-side 0  longest 2
-1553  score 4  top-bottom 1  side-side 0  longest 2
-1567  score 4  top-bottom 0  side-side 1  longest 2
-1571  score 4  top-bottom 1  side-side 0  longest 2
-1579  score 4  top-bottom 1  side-side 0  longest 2
-1597  score 4  top-bottom 1  side-side 0  longest 2
-1601  score 4  top-bottom 1  side-side 0  longest 2
-1609  score 4  top-bottom 1  side-side 0  longest 2
-1613  score 4  top-bottom 1  side-side 0  longest 2
-1627  score 4  top-bottom 0  side-side 1  longest 2
-1657  score 4  top-bottom 1  side-side 0  longest 2
-1663  score 4  top-bottom 0  side-side 1  longest 2
-1667  score 4  top-bottom 0  side-side 1  longest 2
-1693  score 4  top-bottom 1  side-side 0  longest 2
-1697  score 4  top-bottom 1  side-side 0  longest 2
-1709  score 4  top-bottom 1  side-side 0  longest 2
-1733  score 4  top-bottom 1  side-side 0  longest 2
-1741  score 4  top-bottom 1  side-side 0  longest 2
-1747  score 4  top-bottom 1  side-side 0  longest 2
-1777  score 4  top-bottom 1  side-side 0  longest 2
-1783  score 4  top-bottom 1  side-side 0  longest 2
-1787  score 4  top-bottom 1  side-side 0  longest 2
-1789  score 4  top-bottom 1  side-side 0  longest 2
-1847  score 4  top-bottom 0  side-side 1  longest 2
-1873  score 4  top-bottom 0  side-side 1  longest 2
-1877  score 4  top-bottom 0  side-side 1  longest 2
-1901  score 4  top-bottom 1  side-side 0  longest 2
-1913  score 4  top-bottom 1  side-side 0  longest 2
-1931  score 4  top-bottom 1  side-side 0  longest 2
-1949  score 4  top-bottom 1  side-side 0  longest 2
-1979  score 4  top-bottom 1  side-side 0  longest 2
-1993  score 4  top-bottom 1  side-side 0  longest 2
-1997  score 4  top-bottom 1  side-side 0  longest 2
-2003  score 4  top-bottom 0  side-side 1  longest 2
-2083  score 4  top-bottom 0  side-side 1  longest 2
-2087  score 4  top-bottom 0  side-side 1  longest 2
-2137  score 4  top-bottom 0  side-side 1  longest 2
-2143  score 4  top-bottom 0  side-side 1  longest 2
-2203  score 4  top-bottom 0  side-side 1  longest 2
-2207  score 4  top-bottom 0  side-side 1  longest 2
-2237  score 4  top-bottom 0  side-side 1  longest 2
-2243  score 4  top-bottom 0  side-side 1  longest 2
-2273  score 4  top-bottom 0  side-side 1  longest 2
-2287  score 4  top-bottom 0  side-side 1  longest 2
-2437  score 4  top-bottom 0  side-side 1  longest 2
-2447  score 4  top-bottom 0  side-side 1  longest 2
-2473  score 4  top-bottom 0  side-side 1  longest 2
-2477  score 4  top-bottom 0  side-side 1  longest 2
-2503  score 4  top-bottom 0  side-side 1  longest 2
-2543  score 4  top-bottom 0  side-side 1  longest 2
-2633  score 4  top-bottom 0  side-side 1  longest 2
-2647  score 4  top-bottom 0  side-side 1  longest 2
-2677  score 4  top-bottom 0  side-side 1  longest 2
-2683  score 4  top-bottom 0  side-side 1  longest 2
-2687  score 4  top-bottom 0  side-side 1  longest 2
-2803  score 4  top-bottom 0  side-side 1  longest 2
-2833  score 4  top-bottom 0  side-side 1  longest 2
-2837  score 4  top-bottom 0  side-side 1  longest 2
-2843  score 4  top-bottom 0  side-side 1  longest 2
-2887  score 4  top-bottom 0  side-side 1  longest 2
-2903  score 4  top-bottom 0  side-side 1  longest 2
-3137  score 4  top-bottom 1  side-side 0  longest 2
-3187  score 4  top-bottom 1  side-side 0  longest 2
-3203  score 4  top-bottom 1  side-side 0  longest 2
-3217  score 4  top-bottom 1  side-side 0  longest 2
-3253  score 4  top-bottom 1  side-side 0  longest 2
-3257  score 4  top-bottom 1  side-side 0  longest 2
-3517  score 4  top-bottom 1  side-side 0  longest 2
-3533  score 4  top-bottom 1  side-side 0  longest 2
-3547  score 4  top-bottom 1  side-side 0  longest 2
-3557  score 4  top-bottom 1  side-side 0  longest 2
-3583  score 4  top-bottom 1  side-side 0  longest 2
-3593  score 4  top-bottom 1  side-side 0  longest 2
-3607  score 4  top-bottom 1  side-side 0  longest 2
-3613  score 4  top-bottom 1  side-side 0  longest 2
-3617  score 4  top-bottom 1  side-side 0  longest 2
-3637  score 4  top-bottom 1  side-side 0  longest 2
-3643  score 4  top-bottom 1  side-side 0  longest 2
-3673  score 4  top-bottom 1  side-side 0  longest 2
-3677  score 4  top-bottom 1  side-side 0  longest 2
-3697  score 4  top-bottom 1  side-side 0  longest 2
-3907  score 4  top-bottom 1  side-side 0  longest 2
-3917  score 4  top-bottom 1  side-side 0  longest 2
-3943  score 4  top-bottom 1  side-side 0  longest 2
-3947  score 4  top-bottom 1  side-side 0  longest 2
-4003  score 4  top-bottom 0  side-side 1  longest 2
-4007  score 4  top-bottom 0  side-side 1  longest 2
-4073  score 4  top-bottom 0  side-side 1  longest 2
-4127  score 4  top-bottom 0  side-side 1  longest 2
-4139  score 4  top-bottom 1  side-side 0  longest 2
-4153  score 4  top-bottom 1  side-side 0  longest 2
-4157  score 4  top-bottom 1  side-side 0  longest 2
-4201  score 4  top-bottom 1  side-side 0  longest 2
-4217  score 4  top-bottom 1  side-side 0  longest 2
-4231  score 4  top-bottom 1  side-side 0  longest 2
-4241  score 4  top-bottom 1  side-side 0  longest 2
-4253  score 4  top-bottom 1  side-side 0  longest 2
-4271  score 4  top-bottom 1  side-side 0  longest 2
-4289  score 4  top-bottom 1  side-side 0  longest 2
-4297  score 4  top-bottom 1  side-side 0  longest 2
-4337  score 4  top-bottom 1  side-side 0  longest 2
-4339  score 4  top-bottom 1  side-side 0  longest 2
-4349  score 4  top-bottom 1  side-side 0  longest 2
-4373  score 4  top-bottom 1  side-side 0  longest 2
-4447  score 4  top-bottom 0  side-side 1  longest 2
-4483  score 4  top-bottom 0  side-side 1  longest 2
-4513  score 4  top-bottom 1  side-side 0  longest 2
-4517  score 4  top-bottom 1  side-side 0  longest 2
-4523  score 4  top-bottom 0  side-side 1  longest 2
-4549  score 4  top-bottom 1  side-side 0  longest 2
-4567  score 4  top-bottom 0  side-side 1  longest 2
-4597  score 4  top-bottom 1  side-side 0  longest 2
-4639  score 4  top-bottom 1  side-side 0  longest 2
-4649  score 4  top-bottom 1  side-side 0  longest 2
-4657  score 4  top-bottom 1  side-side 0  longest 2
-4663  score 4  top-bottom 0  side-side 1  longest 2
-4679  score 4  top-bottom 1  side-side 0  longest 2
-4703  score 4  top-bottom 1  side-side 0  longest 2
-4733  score 4  top-bottom 1  side-side 0  longest 2
-4783  score 4  top-bottom 1  side-side 0  longest 2
-4787  score 4  top-bottom 1  side-side 0  longest 2
-4789  score 4  top-bottom 1  side-side 0  longest 2
-4877  score 4  top-bottom 0  side-side 1  longest 2
-4909  score 4  top-bottom 1  side-side 0  longest 2
-4931  score 4  top-bottom 1  side-side 0  longest 2
-4957  score 4  top-bottom 1  side-side 0  longest 2
-4967  score 4  top-bottom 0  side-side 1  longest 2
-4993  score 4  top-bottom 1  side-side 0  longest 2
-5003  score 4  top-bottom 0  side-side 1  longest 2
-5077  score 4  top-bottom 0  side-side 1  longest 2
-5087  score 4  top-bottom 0  side-side 1  longest 2
-5101  score 4  top-bottom 1  side-side 0  longest 2
-5113  score 4  top-bottom 1  side-side 0  longest 2
-5153  score 4  top-bottom 1  side-side 0  longest 2
-5167  score 4  top-bottom 0  side-side 1  longest 2
-5171  score 4  top-bottom 1  side-side 0  longest 2
-5179  score 4  top-bottom 1  side-side 0  longest 2
-5189  score 4  top-bottom 1  side-side 0  longest 2
-5197  score 4  top-bottom 1  side-side 0  longest 2
-5209  score 4  top-bottom 1  side-side 0  longest 2
-5227  score 4  top-bottom 0  side-side 1  longest 2
-5231  score 4  top-bottom 1  side-side 0  longest 2
-5279  score 4  top-bottom 1  side-side 0  longest 2
-5281  score 4  top-bottom 1  side-side 0  longest 2
-5297  score 4  top-bottom 1  side-side 0  longest 2
-5303  score 4  top-bottom 1  side-side 0  longest 2
-5309  score 4  top-bottom 1  side-side 0  longest 2
-5333  score 4  top-bottom 1  side-side 0  longest 2
-5347  score 4  top-bottom 1  side-side 0  longest 2
-5381  score 4  top-bottom 1  side-side 0  longest 2
-5387  score 4  top-bottom 1  side-side 0  longest 2
-5407  score 4  top-bottom 0  side-side 1  longest 2
-5437  score 4  top-bottom 0  side-side 1  longest 2
-5443  score 4  top-bottom 0  side-side 1  longest 2
-5477  score 4  top-bottom 0  side-side 1  longest 2
-5483  score 4  top-bottom 0  side-side 1  longest 2
-5501  score 4  top-bottom 1  side-side 0  longest 2
-5527  score 4  top-bottom 0  side-side 1  longest 2
-5531  score 4  top-bottom 1  side-side 0  longest 2
-5557  score 4  top-bottom 1  side-side 0  longest 2
-5563  score 4  top-bottom 0  side-side 1  longest 2
-5581  score 4  top-bottom 1  side-side 0  longest 2
-5623  score 4  top-bottom 0  side-side 1  longest 2
-5639  score 4  top-bottom 1  side-side 0  longest 2
-5641  score 4  top-bottom 1  side-side 0  longest 2
-5653  score 4  top-bottom 1  side-side 0  longest 2
-5657  score 4  top-bottom 1  side-side 0  longest 2
-5689  score 4  top-bottom 1  side-side 0  longest 2
-5693  score 4  top-bottom 1  side-side 0  longest 2
-5701  score 4  top-bottom 1  side-side 0  longest 2
-5737  score 4  top-bottom 1  side-side 0  longest 2
-5741  score 4  top-bottom 1  side-side 0  longest 2
-5743  score 4  top-bottom 1  side-side 0  longest 2
-5749  score 4  top-bottom 1  side-side 0  longest 2
-5779  score 4  top-bottom 1  side-side 0  longest 2
-5783  score 4  top-bottom 1  side-side 0  longest 2
-5807  score 4  top-bottom 0  side-side 1  longest 2
-5843  score 4  top-bottom 0  side-side 1  longest 2
-5923  score 4  top-bottom 0  side-side 1  longest 2
-5927  score 4  top-bottom 0  side-side 1  longest 2
-5939  score 4  top-bottom 1  side-side 0  longest 2
-5953  score 4  top-bottom 1  side-side 0  longest 2
-5981  score 4  top-bottom 1  side-side 0  longest 2
-6007  score 4  top-bottom 0  side-side 1  longest 2
-6037  score 4  top-bottom 0  side-side 1  longest 2
-6043  score 4  top-bottom 0  side-side 1  longest 2
-6047  score 4  top-bottom 0  side-side 1  longest 2
-6073  score 4  top-bottom 0  side-side 1  longest 2
-6133  score 4  top-bottom 0  side-side 1  longest 2
-6143  score 4  top-bottom 0  side-side 1  longest 2
-6173  score 4  top-bottom 0  side-side 1  longest 2
-6203  score 4  top-bottom 0  side-side 1  longest 2
-6247  score 4  top-bottom 0  side-side 1  longest 2
-6277  score 4  top-bottom 0  side-side 1  longest 2
-6287  score 4  top-bottom 0  side-side 1  longest 2
-6473  score 4  top-bottom 0  side-side 1  longest 2
-6547  score 4  top-bottom 0  side-side 1  longest 2
-6577  score 4  top-bottom 0  side-side 1  longest 2
-6607  score 4  top-bottom 0  side-side 1  longest 2
-6637  score 4  top-bottom 0  side-side 1  longest 2
-6673  score 4  top-bottom 0  side-side 1  longest 2
-6803  score 4  top-bottom 0  side-side 1  longest 2
-6833  score 4  top-bottom 0  side-side 1  longest 2
-6883  score 4  top-bottom 0  side-side 1  longest 2
-6907  score 4  top-bottom 0  side-side 1  longest 2
-6947  score 4  top-bottom 0  side-side 1  longest 2
-6977  score 4  top-bottom 0  side-side 1  longest 2
-6983  score 4  top-bottom 0  side-side 1  longest 2
-7103  score 4  top-bottom 1  side-side 0  longest 2
-7177  score 4  top-bottom 1  side-side 0  longest 2
-7187  score 4  top-bottom 1  side-side 0  longest 2
-7193  score 4  top-bottom 1  side-side 0  longest 2
-7207  score 4  top-bottom 1  side-side 0  longest 2
-7213  score 4  top-bottom 1  side-side 0  longest 2
-7237  score 4  top-bottom 1  side-side 0  longest 2
-7243  score 4  top-bottom 1  side-side 0  longest 2
-7247  score 4  top-bottom 1  side-side 0  longest 2
-7253  score 4  top-bottom 1  side-side 0  longest 2
-7283  score 4  top-bottom 1  side-side 0  longest 2
-7297  score 4  top-bottom 1  side-side 0  longest 2
-7507  score 4  top-bottom 1  side-side 0  longest 2
-7517  score 4  top-bottom 1  side-side 0  longest 2
-7537  score 4  top-bottom 1  side-side 0  longest 2
-7547  score 4  top-bottom 1  side-side 0  longest 2
-7573  score 4  top-bottom 1  side-side 0  longest 2
-7577  score 4  top-bottom 1  side-side 0  longest 2
-7583  score 4  top-bottom 1  side-side 0  longest 2
-7603  score 4  top-bottom 1  side-side 0  longest 2
-7607  score 4  top-bottom 1  side-side 0  longest 2
-7643  score 4  top-bottom 1  side-side 0  longest 2
-7673  score 4  top-bottom 1  side-side 0  longest 2
-7687  score 4  top-bottom 1  side-side 0  longest 2
-7907  score 4  top-bottom 1  side-side 0  longest 2
-7933  score 4  top-bottom 1  side-side 0  longest 2
-7937  score 4  top-bottom 1  side-side 0  longest 2
-7993  score 4  top-bottom 1  side-side 0  longest 2
-8087  score 4  top-bottom 0  side-side 1  longest 2
-8101  score 4  top-bottom 1  side-side 0  longest 2
-8117  score 4  top-bottom 1  side-side 0  longest 2
-8123  score 4  top-bottom 0  side-side 1  longest 2
-8167  score 4  top-bottom 0  side-side 1  longest 2
-8171  score 4  top-bottom 1  side-side 0  longest 2
-8179  score 4  top-bottom 1  side-side 0  longest 2
-8209  score 4  top-bottom 1  side-side 0  longest 2
-8231  score 4  top-bottom 1  side-side 0  longest 2
-8263  score 4  top-bottom 0  side-side 1  longest 2
-8293  score 4  top-bottom 1  side-side 0  longest 2
-8297  score 4  top-bottom 1  side-side 0  longest 2
-8377  score 4  top-bottom 1  side-side 0  longest 2
-8387  score 4  top-bottom 1  side-side 0  longest 2
-8389  score 4  top-bottom 1  side-side 0  longest 2
-8443  score 4  top-bottom 0  side-side 1  longest 2
-8447  score 4  top-bottom 0  side-side 1  longest 2
-8501  score 4  top-bottom 1  side-side 0  longest 2
-8513  score 4  top-bottom 1  side-side 0  longest 2
-8527  score 4  top-bottom 0  side-side 1  longest 2
-8539  score 4  top-bottom 1  side-side 0  longest 2
-8563  score 4  top-bottom 0  side-side 1  longest 2
-8581  score 4  top-bottom 1  side-side 0  longest 2
-8597  score 4  top-bottom 1  side-side 0  longest 2
-8609  score 4  top-bottom 1  side-side 0  longest 2
-8623  score 4  top-bottom 0  side-side 1  longest 2
-8627  score 4  top-bottom 0  side-side 1  longest 2
-8641  score 4  top-bottom 1  side-side 0  longest 2
-8663  score 4  top-bottom 0  side-side 1  longest 2
-8681  score 4  top-bottom 1  side-side 0  longest 2
-8689  score 4  top-bottom 1  side-side 0  longest 2
-8693  score 4  top-bottom 1  side-side 0  longest 2
-8707  score 4  top-bottom 1  side-side 0  longest 2
-8731  score 4  top-bottom 1  side-side 0  longest 2
-8737  score 4  top-bottom 1  side-side 0  longest 2
-8741  score 4  top-bottom 1  side-side 0  longest 2
-8747  score 4  top-bottom 1  side-side 0  longest 2
-8779  score 4  top-bottom 1  side-side 0  longest 2
-8783  score 4  top-bottom 1  side-side 0  longest 2
-8803  score 4  top-bottom 0  side-side 1  longest 2
-8807  score 4  top-bottom 0  side-side 1  longest 2
-8837  score 4  top-bottom 0  side-side 1  longest 2
-8887  score 4  top-bottom 0  side-side 1  longest 2
-8923  score 4  top-bottom 0  side-side 1  longest 2
-8941  score 4  top-bottom 1  side-side 0  longest 2
-8963  score 4  top-bottom 0  side-side 1  longest 2
-8971  score 4  top-bottom 1  side-side 0  longest 2
-9007  score 4  top-bottom 0  side-side 1  longest 2
-9043  score 4  top-bottom 0  side-side 1  longest 2
-9109  score 4  top-bottom 1  side-side 0  longest 2
-9127  score 4  top-bottom 0  side-side 1  longest 2
-9157  score 4  top-bottom 1  side-side 0  longest 2
-9181  score 4  top-bottom 1  side-side 0  longest 2
-9209  score 4  top-bottom 1  side-side 0  longest 2
-9227  score 4  top-bottom 0  side-side 1  longest 2
-9239  score 4  top-bottom 1  side-side 0  longest 2
-9241  score 4  top-bottom 1  side-side 0  longest 2
-9257  score 4  top-bottom 1  side-side 0  longest 2
-9281  score 4  top-bottom 1  side-side 0  longest 2
-9293  score 4  top-bottom 1  side-side 0  longest 2
-9337  score 4  top-bottom 1  side-side 0  longest 2
-9341  score 4  top-bottom 1  side-side 0  longest 2
-9343  score 4  top-bottom 1  side-side 0  longest 2
-9349  score 4  top-bottom 1  side-side 0  longest 2
-9371  score 4  top-bottom 1  side-side 0  longest 2
-9377  score 4  top-bottom 1  side-side 0  longest 2
-9403  score 4  top-bottom 0  side-side 1  longest 2
-9433  score 4  top-bottom 0  side-side 1  longest 2
-9437  score 4  top-bottom 0  side-side 1  longest 2
-9473  score 4  top-bottom 0  side-side 1  longest 2
-9539  score 4  top-bottom 1  side-side 0  longest 2
-9601  score 4  top-bottom 1  side-side 0  longest 2
-9613  score 4  top-bottom 1  side-side 0  longest 2
-9623  score 4  top-bottom 0  side-side 1  longest 2
-9631  score 4  top-bottom 1  side-side 0  longest 2
-9649  score 4  top-bottom 1  side-side 0  longest 2
-9679  score 4  top-bottom 1  side-side 0  longest 2
-9689  score 4  top-bottom 1  side-side 0  longest 2
-9697  score 4  top-bottom 1  side-side 0  longest 2
-9733  score 4  top-bottom 1  side-side 0  longest 2
-9739  score 4  top-bottom 1  side-side 0  longest 2
-9743  score 4  top-bottom 1  side-side 0  longest 2
-9749  score 4  top-bottom 1  side-side 0  longest 2
-9781  score 4  top-bottom 1  side-side 0  longest 2
-9787  score 4  top-bottom 1  side-side 0  longest 2
-9803  score 4  top-bottom 0  side-side 1  longest 2
-9833  score 4  top-bottom 0  side-side 1  longest 2
-9883  score 4  top-bottom 0  side-side 1  longest 2
-9887  score 4  top-bottom 0  side-side 1  longest 2
-9901  score 4  top-bottom 1  side-side 0  longest 2
-9923  score 4  top-bottom 0  side-side 1  longest 2
-9931  score 4  top-bottom 1  side-side 0  longest 2
-9941  score 4  top-bottom 1  side-side 0  longest 2
-9949  score 4  top-bottom 1  side-side 0  longest 2
-9967  score 4  top-bottom 0  side-side 1  longest 2
-1103  score 1  top-bottom 0  side-side 0  longest 1
-1187  score 1  top-bottom 0  side-side 0  longest 1
-1237  score 1  top-bottom 0  side-side 0  longest 1
-1277  score 1  top-bottom 0  side-side 0  longest 1
-1283  score 1  top-bottom 0  side-side 0  longest 1
-1543  score 1  top-bottom 0  side-side 0  longest 1
-1583  score 1  top-bottom 0  side-side 0  longest 1
-1607  score 1  top-bottom 0  side-side 0  longest 1
-1637  score 1  top-bottom 0  side-side 0  longest 1
-1907  score 1  top-bottom 0  side-side 0  longest 1
-1933  score 1  top-bottom 0  side-side 0  longest 1
-1973  score 1  top-bottom 0  side-side 0  longest 1
-1987  score 1  top-bottom 0  side-side 0  longest 1
-4133  score 1  top-bottom 0  side-side 0  longest 1
-4177  score 1  top-bottom 0  side-side 0  longest 1
-4243  score 1  top-bottom 0  side-side 0  longest 1
-4273  score 1  top-bottom 0  side-side 0  longest 1
-4283  score 1  top-bottom 0  side-side 0  longest 1
-4507  score 1  top-bottom 0  side-side 0  longest 1
-4547  score 1  top-bottom 0  side-side 0  longest 1
-4583  score 1  top-bottom 0  side-side 0  longest 1
-4603  score 1  top-bottom 0  side-side 0  longest 1
-4637  score 1  top-bottom 0  side-side 0  longest 1
-4643  score 1  top-bottom 0  side-side 0  longest 1
-4673  score 1  top-bottom 0  side-side 0  longest 1
-4903  score 1  top-bottom 0  side-side 0  longest 1
-4933  score 1  top-bottom 0  side-side 0  longest 1
-4937  score 1  top-bottom 0  side-side 0  longest 1
-4943  score 1  top-bottom 0  side-side 0  longest 1
-4973  score 1  top-bottom 0  side-side 0  longest 1
-4987  score 1  top-bottom 0  side-side 0  longest 1
-5107  score 1  top-bottom 0  side-side 0  longest 1
-5147  score 1  top-bottom 0  side-side 0  longest 1
-5233  score 1  top-bottom 0  side-side 0  longest 1
-5237  score 1  top-bottom 0  side-side 0  longest 1
-5273  score 1  top-bottom 0  side-side 0  longest 1
-5503  score 1  top-bottom 0  side-side 0  longest 1
-5507  score 1  top-bottom 0  side-side 0  longest 1
-5573  score 1  top-bottom 0  side-side 0  longest 1
-5647  score 1  top-bottom 0  side-side 0  longest 1
-5683  score 1  top-bottom 0  side-side 0  longest 1
-5903  score 1  top-bottom 0  side-side 0  longest 1
-5987  score 1  top-bottom 0  side-side 0  longest 1
-8147  score 1  top-bottom 0  side-side 0  longest 1
-8233  score 1  top-bottom 0  side-side 0  longest 1
-8237  score 1  top-bottom 0  side-side 0  longest 1
-8243  score 1  top-bottom 0  side-side 0  longest 1
-8273  score 1  top-bottom 0  side-side 0  longest 1
-8287  score 1  top-bottom 0  side-side 0  longest 1
-8537  score 1  top-bottom 0  side-side 0  longest 1
-8543  score 1  top-bottom 0  side-side 0  longest 1
-8573  score 1  top-bottom 0  side-side 0  longest 1
-8647  score 1  top-bottom 0  side-side 0  longest 1
-8677  score 1  top-bottom 0  side-side 0  longest 1
-8933  score 1  top-bottom 0  side-side 0  longest 1
-9103  score 1  top-bottom 0  side-side 0  longest 1
-9133  score 1  top-bottom 0  side-side 0  longest 1
-9137  score 1  top-bottom 0  side-side 0  longest 1
-9173  score 1  top-bottom 0  side-side 0  longest 1
-9187  score 1  top-bottom 0  side-side 0  longest 1
-9203  score 1  top-bottom 0  side-side 0  longest 1
-9277  score 1  top-bottom 0  side-side 0  longest 1
-9283  score 1  top-bottom 0  side-side 0  longest 1
-9533  score 1  top-bottom 0  side-side 0  longest 1
-9547  score 1  top-bottom 0  side-side 0  longest 1
-9587  score 1  top-bottom 0  side-side 0  longest 1
-9643  score 1  top-bottom 0  side-side 0  longest 1
-9677  score 1  top-bottom 0  side-side 0  longest 1
-9907  score 1  top-bottom 0  side-side 0  longest 1
-9973  score 1  top-bottom 0  side-side 0  longest 1
-
-GRID OF 3 BY 3 ROOMS: counts for all 45086079 primes with 9 digits. The highest score any 9 digit prime reached is 15.
-score 15: 80279 primes
-score 14: 613403 primes
-score 13: 1345788 primes
-score 12: 3627635 primes
-score 11: 5171615 primes
-score 10: 2738432 primes
-score 9: 2173356 primes
-score 8: 4184268 primes
-score 7: 9270794 primes
-score 6: 4633892 primes
-score 4: 3980314 primes
-score 3: 5377665 primes
-score 2: 1888638 primes
-
-The first primes found for each of the six highest scores:
-100101299  score 15  top-bottom 1  side-side 1  longest 9
-100101629  score 15  top-bottom 1  side-side 1  longest 9
-100101691  score 15  top-bottom 1  side-side 1  longest 9
-100104229  score 15  top-bottom 1  side-side 1  longest 9
-100104629  score 15  top-bottom 1  side-side 1  longest 9
-100105259  score 15  top-bottom 1  side-side 1  longest 9
-100105619  score 15  top-bottom 1  side-side 1  longest 9
-100108661  score 15  top-bottom 1  side-side 1  longest 9
-100100069  score 14  top-bottom 1  side-side 1  longest 8
-100100461  score 14  top-bottom 1  side-side 1  longest 8
-100101091  score 14  top-bottom 1  side-side 1  longest 8
-100101121  score 14  top-bottom 1  side-side 1  longest 8
-100101217  score 14  top-bottom 1  side-side 1  longest 8
-100101581  score 14  top-bottom 1  side-side 1  longest 8
-100101851  score 14  top-bottom 1  side-side 1  longest 8
-100101941  score 14  top-bottom 1  side-side 1  longest 8
-100009621  score 13  top-bottom 1  side-side 1  longest 7
-100009669  score 13  top-bottom 1  side-side 1  longest 7
-100010621  score 13  top-bottom 1  side-side 1  longest 7
-100011619  score 13  top-bottom 1  side-side 1  longest 7
-100015219  score 13  top-bottom 1  side-side 1  longest 7
-100015691  score 13  top-bottom 1  side-side 1  longest 7
-100018621  score 13  top-bottom 1  side-side 1  longest 7
-100018669  score 13  top-bottom 1  side-side 1  longest 7
-100000223  score 12  top-bottom 0  side-side 3  longest 3
-100000267  score 12  top-bottom 0  side-side 3  longest 3
-100000541  score 12  top-bottom 0  side-side 2  longest 6
-100000561  score 12  top-bottom 0  side-side 2  longest 6
-100000627  score 12  top-bottom 0  side-side 3  longest 3
-100000661  score 12  top-bottom 0  side-side 2  longest 6
-100000669  score 12  top-bottom 0  side-side 2  longest 6
-100000921  score 12  top-bottom 0  side-side 2  longest 6
-100000259  score 11  top-bottom 0  side-side 2  longest 5
-100000421  score 11  top-bottom 0  side-side 2  longest 5
-100000429  score 11  top-bottom 0  side-side 2  longest 5
-100000469  score 11  top-bottom 0  side-side 2  longest 5
-100000543  score 11  top-bottom 0  side-side 2  longest 5
-100000651  score 11  top-bottom 0  side-side 2  longest 5
-100000721  score 11  top-bottom 0  side-side 2  longest 5
-100000939  score 11  top-bottom 0  side-side 2  longest 5
-100000039  score 10  top-bottom 0  side-side 2  longest 4
-100000049  score 10  top-bottom 0  side-side 2  longest 4
-100000081  score 10  top-bottom 0  side-side 2  longest 4
-100000123  score 10  top-bottom 0  side-side 2  longest 4
-100000127  score 10  top-bottom 0  side-side 2  longest 4
-100000193  score 10  top-bottom 0  side-side 2  longest 4
-100000213  score 10  top-bottom 0  side-side 2  longest 4
-100000217  score 10  top-bottom 0  side-side 2  longest 4
-
-The first 9 digit primes with three top-to-bottom crossings (score 12): 111111199 111115919 111119551 111151199 111151511 111155519 111155591 111155951 111155959 111159151 111159511 111191111
-
-The first 9 digit primes with three side-to-side crossings (score 12): 100000223 100000267 100000627 100004263 100044667 100048667 100080223 100080667 100088267 100088623 100088627 100200223
-
-GRID OF 4 BY 4 ROOMS: the ten highest scores among 20000 random primes with 16 digits. A single hallway through every room would score 24.
-6109908929389081  score 21  top-bottom 1  side-side 1  longest 13
-6674556750485621  score 21  top-bottom 1  side-side 1  longest 13
-5625619913481859  score 21  top-bottom 1  side-side 1  longest 13
-7438758519493229  score 21  top-bottom 1  side-side 1  longest 13
-2297949427658669  score 21  top-bottom 1  side-side 1  longest 13
-3410054823899261  score 21  top-bottom 1  side-side 1  longest 13
-1404617554312543  score 21  top-bottom 1  side-side 1  longest 13
-5838600953615021  score 21  top-bottom 1  side-side 1  longest 13
-2880551493809441  score 21  top-bottom 1  side-side 1  longest 13
-4146275478752621  score 21  top-bottom 1  side-side 1  longest 13
-
-GRID OF 5 BY 5 ROOMS: the ten highest scores among 20000 random primes with 25 digits. A single hallway through every room would score 35.
-7090152239154791257890409  score 28  top-bottom 1  side-side 1  longest 18
-6271816492190089235151611  score 28  top-bottom 1  side-side 1  longest 18
-7084023054522726767787047  score 27  top-bottom 1  side-side 1  longest 17
-4074997488263492135110097  score 27  top-bottom 1  side-side 1  longest 17
-1304887810702613521810031  score 27  top-bottom 1  side-side 1  longest 17
-3044837401645995689977949  score 27  top-bottom 1  side-side 1  longest 17
-4743395134223319803961101  score 27  top-bottom 1  side-side 1  longest 17
-1702066619547516966502907  score 27  top-bottom 1  side-side 1  longest 17
-7304270973011219217014887  score 26  top-bottom 1  side-side 1  longest 16
-2676329238525091810919873  score 26  top-bottom 1  side-side 1  longest 16
-
-GRID OF 6 BY 6 ROOMS: the ten highest scores among 8000 random primes with 36 digits. A single hallway through every room would score 48.
-380084263394582396757652054523339489  score 34  top-bottom 1  side-side 1  longest 22
-337300268090598488583839210534554147  score 32  top-bottom 1  side-side 1  longest 20
-698111129843983352014498862508425171  score 31  top-bottom 1  side-side 1  longest 19
-483810110147543980594094515318282909  score 31  top-bottom 1  side-side 1  longest 19
-610304623375192591183136814363249019  score 31  top-bottom 1  side-side 1  longest 19
-204678929211593522542376950788551437  score 30  top-bottom 1  side-side 1  longest 18
-646000041661461055697253486109381471  score 30  top-bottom 1  side-side 1  longest 18
-955324530452289143691258162180181403  score 30  top-bottom 1  side-side 1  longest 18
-675884963803392992619038892989569319  score 29  top-bottom 1  side-side 1  longest 17
-290978259339524081013882698159409047  score 28  top-bottom 1  side-side 1  longest 16
-
-GRID OF 8 BY 8 ROOMS: the ten highest scores among 3000 random primes with 64 digits. A single hallway through every room would score 80.
-2686270083595338450536239909185214214193331083553277190426669721  score 41  top-bottom 1  side-side 1  longest 25
-6392874177440084867659151723599003769319396244516178715409903889  score 38  top-bottom 1  side-side 1  longest 22
-7484867838301676086910023533794047463889854722893532323108188069  score 38  top-bottom 1  side-side 1  longest 22
-3669131576994626792178989921058021509548814734020792607594113503  score 37  top-bottom 1  side-side 1  longest 21
-2777829127834504558353017366584858010375623693328925421745978729  score 36  top-bottom 1  side-side 1  longest 20
-4752496622436208585462334931585790314563223589537019404421170679  score 36  top-bottom 1  side-side 1  longest 20
-6641161409451757829338521590411495331477724301407141592925836297  score 34  top-bottom 1  side-side 1  longest 18
-6670936943314325147979119777552946531836994404085769874426918231  score 33  top-bottom 1  side-side 1  longest 17
-4890833826218004582588680210677152253564645666976117907361509659  score 33  top-bottom 1  side-side 1  longest 17
-3669290004622717096393291508889852404148283625120559807070465729  score 33  top-bottom 1  side-side 1  longest 17
-
-GRID OF 10 BY 10 ROOMS: the ten highest scores among 2000 random primes with 100 digits. A single hallway through every room would score 120.
-7769241957797089420862633080813726031906167837108104437899687861990177817885019833932479084572124479  score 41  top-bottom 1  side-side 1  longest 21
-4288017663254707547868905807634023852885321325865756086190540570585008051416163438375772014510161041  score 40  top-bottom 1  side-side 1  longest 20
-5885314958523274889114653961066456268799857339091123422659519031704475733588539205074986749730716913  score 35  top-bottom 1  side-side 0  longest 25
-5971898065308615412125997121869891401958501585510518197152282944841505418681266557826517818551430609  score 33  top-bottom 1  side-side 0  longest 23
-9572036316704077305097852620808056184435634186238892091800325562801014083169506438446269822194183517  score 33  top-bottom 1  side-side 0  longest 23
-4107982507085734181746304517892382976737423138170534488806978072509210796328574741019662200290405263  score 32  top-bottom 1  side-side 0  longest 22
-2422263140551557313859723184094384224906599747690988792269901077918068909512958476257530163628149611  score 32  top-bottom 1  side-side 0  longest 22
-8785803171609484917287925063195571869631073710040054190826407446304211843166531712938142978709895777  score 32  top-bottom 0  side-side 1  longest 22
-5507442600662671051920027369044032339895187750821630479070101844718451722047699246904718007968518607  score 31  top-bottom 0  side-side 1  longest 21
-4314780815900073394001523928051644820919297340765181075862602137019432674889245745974854334361129327  score 30  top-bottom 0  side-side 1  longest 20
-
-PRIMES BUILT ON PURPOSE to make one hallway through every room (the highest longest walk possible):
-4 by 4 rooms: 6627304862272669  score 24
-5 by 5 rooms: 2266774088622673884466229  score 35
-6 by 6 rooms: 626663788808226227788884622223666623  score 48
-8 by 8 rooms: 2226662730884040626226633080000862222627344808402222666726266269  score 80
-10 by 10 rooms: 6222626627700440408426222626633880840480266622266370004804882666222627308480040462226222232266666621  score 120
-````
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/shape-grids-findings.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/shape-grids-findings.md
-
-# Questions about door mazes on other shapes of room and on pictures that grow
-
-> **About this page:** One AI model (Claude) wrote this page on 27 November 2026 from a back and forth chat with the author of this repository. The author proposed every test and every rule on this page: hexagon rooms in place of square rooms and counting numbers on both shapes and other shapes of room and the Einstein hat tile and pictures that grow from one room and squares that read no numbers and towers that show visits. The chatbot wrote the programs and ran the counts. The numbers are measurements from the program [shapes-animation.html](shapes-animation.html) in this folder and from the programs in the folder boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts. The outline of the hat tile is the published shape and the page claims no new result about the hat tile. No other person has reviewed the page or the programs yet.
-
-> **Correction on 28 November 2026:** An earlier version of this page used rooms that the page called ten sided although each room had an eight sided outline that carried ten doors. The author of this repository then set the rule that the number of doors must equal the number of sides. Every result for ten sided rooms on this page was rerun on regular ten sided rooms with bow tie shaped fill in rooms and the numbers below are the rerun numbers.
-
-## The rule that every test shares
-
-Each room reads one number and opens one door. The doors of a room are counted clockwise starting from the door that points most nearly north. The count goes around again when the number is larger than the number of doors so a 7 in a room with 6 doors opens door 1.
-
-The three part score is the same score as on the square grid pages in this folder: the size of the largest region of connected rooms plus the number of rooms on the longest walk that never visits a room twice plus 1 point for each outside door where a player could enter and walk through to the opposite side of the grid.
-
-## What changes when the rooms are hexagons?
-
-The program [hexagon-animation.html](hexagon-animation.html) draws the same maze with hexagons. A hexagon has 6 doors so the digits 0 and 6 open the same door and so do 1 and 7 and 2 and 8 and 3 and 9. The digits 4 and 5 each have a door to themselves. The digits of pi on a hexagon grid of size 12 scored 45 of 336.
-
-The pictures [pi-small-grids.png](pi-small-grids.png) and [pi-large-grids.png](pi-large-grids.png) show the digits of pi on squares and on hexagons side by side for four grid sizes.
-
-## How many kinds of pattern do the counting numbers make?
-
-The counting numbers 1 2 3 4 make exactly as many kinds of pattern as a room has doors.
-
-- On hexagons there are 6 kinds. The kind depends on the remainder when the length of a row is divided by 6.
-- On squares there are 4 kinds. The kind depends on the remainder when the length of a row is divided by 4.
-- The kinds fall into three families on both shapes. A row length that is a multiple of the number of doors gives vertical bands because every room in a column opens the same door. A row length that is one more or one less than a multiple gives diagonal bands because the door shifts by one from each row to the next. Every other row length gives small closed tiles.
-
-The pictures [small-hexagons-counting.png](small-hexagons-counting.png) and [large-hexagons-counting.png](large-hexagons-counting.png) show hexagon grids of sizes 12 to 17 and 30 to 35. The pictures [counting-on-small-squares.png](counting-on-small-squares.png) and [counting-on-large-squares.png](counting-on-large-squares.png) show square grids of sizes 12 to 15 and 32 to 35.
-
-## Do hexagons score higher than squares on random digits?
-
-Yes in most trials. A hexagon grid beat a square grid of the same size in 63% to 83% of trials with random digits across grid sizes from 12 to 60 when both were scored as a percentage of the highest possible score. One likely reason is that a room with more doors has more neighbors to join.
-
-## Which other shapes of room were tried?
-
-The program [shapes-animation.html](shapes-animation.html) switches between seven shapes.
-
-- Triangles with 3 doors.
-- Squares with 4 doors.
-- Five sided rooms with 5 doors in the pattern known as the Cairo tiling.
-- Hexagons with 6 doors.
-- Eight sided rooms with squares between them.
-- Ten sided rooms with bow tie rooms between them. Each large room is a regular ten sided shape with one door on each side. Regular ten sided shapes cannot cover a flat surface alone so the rooms sit in staggered rows and each gap between two rooms of a row is a fill in room shaped like a bow tie with 6 sides and 6 doors. The picture [ten-sided-bow-ties.png](ten-sided-bow-ties.png) shows the tiling.
-- The Einstein hat tile with 13 sides. One side is twice as long as the short sides and holds two doors so a hat has 14 doors.
-
-Average scores for random digits at grid size 12 as a percentage of the highest possible score (400 runs each with every room reading a digit): triangles 9.0% and squares 10.4% and five sided rooms 10.9% and hexagons 11.5% and the eight sided mix 14.0% and the ten sided mix 11.9%. The picture [six-grids-pi.png](six-grids-pi.png) shows the digits of pi on the six grids.
-
-## What happens when the picture grows from one room?
-
-The author proposed a second mode. The picture starts with one room. Each number picks a door of the room where the walk stands. A new room appears behind the door when the space is empty and the walk steps into the new room. When an old room already sits behind the door the door opens and the walk steps into the old room.
-
-For the hat tile a new hat can often sit against a door in several ways. The number divided by 14 with the remainder dropped picks one way from the list of ways that do not overlap any hat. A step where no hat fits leaves the picture unchanged. The program checked that every hat covers exactly 8 small kites and that no two hats overlap in every run.
-
-Findings from 3600 numbers unless a line says otherwise:
-
-- Counting numbers freeze on every shape tried because the doors get picked in clockwise order which walks the path around a small circle. The picture stops at 4 rooms on triangles and 4 on squares and 5 on five sided rooms and 6 on hexagons and 44 on hat tiles.
-- Whole primes on squares make a flat line of 34 rooms because every prime after 2 is odd so only the east door and the west door get picked.
-- Whole primes on hexagons never step back because every prime after 3 leaves a remainder of 1 or 5 when divided by 6 and both of those doors point upward. The result is 3599 rooms in one thin zigzag column.
-- Prime gaps on squares make a straight vertical line of 683 rooms because every gap after the first is even.
-- Prime gaps on hexagons stay inside a strip 7 units wide and 650 units tall. A likely reason is that a gap with remainder 2 and a gap with remainder 4 must take turns.
-- Digits of pi and random digits make wandering clusters with many loops on every shape.
-- Whole primes on hat tiles grow a long ribbon of 1863 hats and 927 of those hats are mirrored. The chatbot did not work out why the ribbon leans one way.
-- Prime gaps on hat tiles make a thin chain of 2328 hats and only 117 of those hats are mirrored.
-
-The picture [growing-rooms.png](growing-rooms.png) shows twelve growing pictures after 900 numbers each.
-
-## What should happen to the fill in rooms between the large rooms?
-
-The eight sided grid has squares between the large rooms and the ten sided grid has bow tie rooms between the large rooms. The author tried four rules and both kinds of fill in room follow the same rules. Every score in this section is on a grid of size 12 which holds 113 rooms on the eight sided grid and 120 rooms on the ten sided grid with 64 large rooms on each.
-
-- **Fill in rooms read numbers like any room.** Digits of pi scored 31 of 258 on the eight sided grid and 91 of 286 on the ten sided grid. Random digits averaged 14.0% and 12.0% over 100 runs.
-- **Fill in rooms read no numbers and start with every door open.** The whole grid is one region before the first number is read so two of the three score parts stop measuring anything. The picture [open-fill-in-rooms.png](open-fill-in-rooms.png) shows this rule.
-- **Fill in rooms read no numbers and start with every door closed.** The scores drop because the fill in rooms stop opening doors. Random digits averaged 6.0% and 4.7%.
-- **Fill in rooms read no numbers and a fill in room disappears when a large room picks a door into that room.** A fill in room that has disappeared keeps every door open. The scores land in a middle range that still differs from one sequence to the next. The picture [disappearing-fill-in-rooms.png](disappearing-fill-in-rooms.png) shows the digits of pi on both grids under this rule.
-
-The author then set one more rule for the longest walk: a fill in room that reads no numbers is not a step of the walk. A walk passes from one large room straight to another large room when a fill in room joins the two rooms. The highest possible score is then 209 on the eight sided grid (113 rooms plus 64 large rooms plus 32 outside doors) and 230 on the ten sided grid (120 rooms plus 64 large rooms plus 46 outside doors).
-
-Scores under the disappearing rule with the walk rule (each score is a lower bound because the search for the longest walk ran out of time):
-
-- Digits of pi: 132 of 209 on the eight sided grid and 140 of 230 on the ten sided grid.
-- Digits of the primes written in one row: 157 of 209 and 148 of 230.
-- Whole primes: 169 of 209 and 82 of 230. The ten sided score is low because primes end in 1 or 3 or 7 or 9 and only doors 3 and 7 lead into a bow tie on that grid.
-- Counting numbers: 156 of 209 and 182 of 230.
-- Prime gaps: 47 of 209 and 166 of 230. The eight sided score is low because even numbers pick only the straight doors on that grid so no square ever disappears.
-- Random digits averaged 63.0% on the eight sided grid and 65.5% on the ten sided grid over 100 runs each.
-
-## Which new number sequences were added?
-
-The program offers 25 more sequences: seven polynomial formulas and the terms of sums such as the Fibonacci numbers and the factorials and the Catalan numbers and the partition numbers plus Collatz step counts and divisor counts and the Recaman sequence and the digits of e and of the square root of 2 and of the golden ratio. A term too large for the program to hold exactly is replaced by the remainder after dividing by 10090080 because that remainder picks the same door in a room with any number of doors from 1 to 16.
-
-- x squared on a square grid makes clean vertical stripes because a square number leaves a remainder of 0 or 1 when divided by 4.
-- A formula whose values are all odd (such as x squared plus x plus 41) freezes at 2 or 3 rooms on growing squares and never steps back on growing hexagons.
-- A formula with many even values (such as x squared) does the reverse: one straight line of 3601 squares and a freeze at 4 rooms on hexagons.
-- Fibonacci numbers on growing squares make one flat line of 2401 rooms because the remainders of the Fibonacci numbers repeat in a short cycle.
-- Collatz step counts on growing squares make a web of thin corridors with 2340 rooms.
-- The Recaman sequence on growing hexagons makes a compact cluster of 203 rooms because the walk keeps stepping back into old rooms.
-
-The picture [new-sequences.png](new-sequences.png) shows ten of these runs.
-
-## How are repeat visits shown?
-
-A room in a growing picture can be visited many times. The author asked for stacks and for a view like a landscape. The stacks view draws one more outline for each visit. The landscape view tilts the picture and draws each room as a tower whose height is the number of visits. A number on top shows the true count once a stack stops rising. In 1600 terms of the Recaman sequence on hexagons the most visited room was visited 52 times. The picture [visit-towers.png](visit-towers.png) shows eight runs.
-
-## How is a growing picture scored?
-
-The author set the score of a growing picture as the largest region plus the longest walk with no extra points for a room that was visited more than once. The largest region is the largest group of rooms joined through open doors. The longest walk is the longest route through open doors that never enters a room twice and the program draws that route as a red line. A square that reads no numbers counts as a room of the region and does not count as a step of the walk.
-
-- In every growing run the largest region equaled the number of rooms placed because each new room appears through a door that opens at that same moment. So the region part measures how many different rooms a sequence reached.
-- Whole primes on hexagons with 3600 numbers scored exactly 7198 which is 3599 rooms plus a walk of 3599 rooms because the picture is one chain with no branches.
-- Digits of pi on hexagons with 3600 numbers scored at least 3441 which is 2114 rooms plus a walk of at least 1327 rooms.
-- Digits of pi on hat tiles with 3600 pairs of digits scored at least 1730 which is 1329 rooms plus a walk of at least 401 rooms.
-- Counting numbers on ten sided rooms scored exactly 26 which is 16 rooms plus a walk of 10 rooms.
-
-The program also lets a reader pinch a growing picture with two fingers to zoom in up to 40 times and drag the picture with one finger. The program opens on the ten sided rooms in growing mode with the landscape view.
-
-## Which sequences walk in a closed loop?
-
-Some sequences return to the starting room again and again so the picture stops growing and only the towers rise.
-
-- **Counting numbers.** The walk returns to the start after every 4 numbers on squares and every 6 on hexagons and every 8 on eight sided rooms and every 10 on ten sided rooms. The reason is that each of these rooms looks the same after a half turn. One lap picks every door once so each step is cancelled by the step through the opposite door. On ten sided rooms the ring holds 10 ten sided rooms and 6 bow ties.
-- **Running totals of 1 + 2 + 3 + 4.** The last digits of the totals repeat every 20 numbers and the walk on ten sided rooms is back at the start after every 20 numbers. The picture is a cluster of 11 ten sided rooms and 4 bow ties.
-- **Fibonacci numbers on ten sided rooms.** The last digits of the Fibonacci numbers repeat every 60 numbers which is a known fact. The walk is back at the start after every 60 numbers so the picture stays at 65 rooms (39 ten sided rooms and 26 bow ties) and 138 open doors from 60 numbers up to 3600 numbers. The most visited room had 4 visits after 60 numbers and 240 visits after 3600 numbers. The page [order-test-findings.md](order-test-findings.md) shows why the sideways part of the lap cancels. On eight sided rooms the same numbers drift by a fixed diagonal step every 60 numbers and never close (4205 rooms after 3600 numbers).
-
-## What pattern do the digits of the primes make on ten sided rooms?
-
-The digits of the primes written in one row make loops inside loops. The cause is the first digit. Every prime in a long stretch starts with the same digit so the walk is pushed through the same door once for each prime until the first digit changes. The ten doors are numbered clockwise so a rising first digit turns the push around the clock.
-
-With 3600 digits the small loop is the primes with 3 digits and the large arc is the primes with 4 digits up to 7499. Measured drift for each prime with 4 digits:
-
-- First digit 1 (135 primes): 0.51 rooms right and 1.59 rows up.
-- First digit 2 (127 primes): 0.98 rooms right and 0.46 rows up.
-- First digit 3 (120 primes): 1.05 rooms right and 0.47 rows up.
-- First digit 4 (119 primes): 0.60 rooms right and 0.50 rows down.
-- First digit 5 (114 primes): 0.03 rooms left and 1.53 rows down.
-- First digit 6 (117 primes): 0.53 rooms left and 0.48 rows down.
-
-A prediction matched closely. The prediction adds the door of the first digit plus zero for the middle digits (all ten doors cancel on average) plus half a row upward for the last digit (the doors 1 and 3 and 7 and 9 average to half a row up). The prediction gives 0.50 rooms right and 1.50 rows up for first digit 1 and 0.50 rooms right and 0.50 rows down for first digit 4.
-
-The second digit does the same on a smaller scale because about ten primes in a row share a second digit. By the same reasoning the primes with 5 digits should trace a loop about 8 times wider. The page [order-test-findings.md](order-test-findings.md) ran that test and measured 7.69 times as wide.
-
-The loops come from how primes are written in base ten. Any list of rising numbers written in one row would curl in a similar way.
-
-## Why do whole primes climb straight up on hexagons?
-
-Every prime after 3 leaves a remainder of 1 or 5 when divided by 6. A prime with remainder 1 picks the upper right door of a hexagon and a prime with remainder 5 picks the upper left door. Both doors point upward so the walk climbs one row for each prime and never turns back.
-
-The sideways position is a running tally of the two kinds of prime.
-
-- Among the first 3600 primes there are 1787 with remainder 1 and 1811 with remainder 5.
-- The walk ended 24 steps left of the start and never went more than 33 steps left and never crossed to the right of the start.
-- The primes picked the same door twice in a row 40.1% of the time. A fair coin would give 50%. The extra switching makes the path a tight zigzag.
-
-Both the small lead of remainder 5 and the avoidance of repeats are known effects in the study of primes. The page [random-questions.md](../prime-richness/random-questions.md) measures the same two effects on a circle.
-
-## What happens when a room reads the first digits of a running total or of a fraction?
-
-The author asked for the sum 1 + 1/2 + 1/3 + 1/4 with only the first digits of each step used to pick the door. The program has two such choices and a menu for how many digits to read. Every run below is on growing ten sided rooms with 3600 steps.
-
-**Running totals.** Each step adds one more term and reads the first digits of the total as one whole number. With 3 digits the totals 1 and 1.5 and 1.8333 and 2.0833 become 100 and 150 and 183 and 208.
-
-- 1 digit: a few straight lines that each run about 2.7 times longer than the one before because the first digit changes at steps 4 and 11 and 31 and 83 and 227 and 616 and 1674. Each of those is about e times the one before since the total grows like the natural logarithm of the step number. The score is 10358 with no step back.
-- 2 digits: a clean spiral where each loop is about 2.7 times larger than the loop inside. One trip around the ten doors takes the total up by exactly 1. The score is 9317 with 2 steps back.
-- 3 digits: tightly packed loops that each grow by about 1.1 times. The score is at least 7817.
-- 4 and 5 and 6 digits: a dense cluster and then curls and straight runs because the last digit read jumps several doors at each step until the terms shrink. The scores are at least 782 and 978 and 1934.
-
-**Each fraction read alone.** The author then asked for each fraction 1/n read alone so that 1/3 reads as 3 or 33 or 333 and 1/4 reads as 2 or 25 or 250. A second menu sets where the digits start.
-
-- Starting at the first digit that is not zero with 1 digit: a chain of straight lines that grows ten times longer in each round because the first digit falls from 9 to 1 as n climbs from 11 to 100 and the same fall repeats from 101 to 1000. The score is at least 8498.
-- Starting at the first digit that is not zero with 2 digits: three nested spirals where each is a ten times larger copy of the one before. The score is at least 6782 with 43 steps back.
-- Starting at the first digit that is not zero with 3 and 4 and 6 digits: overlapping nests and then wandering clusters. The scores are at least 3405 and 973 and 2793.
-- Starting right after the decimal point: once n passes 10 for 1 digit or 100 for 2 digits or 1000 for 3 digits every fraction reads as 0 so the walk goes straight up. The scores are 10794 and 10736 and at least 10144. With 4 digits the cutoff is 10000 which is past the end of the run so the picture is a growing spiral with a score of at least 9316.
-
-The pictures [running-total-digits.png](running-total-digits.png) and [fraction-digits.png](fraction-digits.png) show these runs.
-
-## What else did the program gain?
-
-- A list of finished growing walks at the bottom of the page. Each entry shows a small copy of the finished picture and the score and the settings. One button replays the walk and another button removes that one entry.
-- The text under the picture keeps a fixed height so the lines do not jump while a walk plays.
-- The visit numbers in the stacks view and the landscape view are drawn on top of the red line of the longest walk.
-
-## How does this connect to food and shelter and deep human connection?
-
-A door maze does not feed or house anyone. The tie is in the method. One person with no training in mathematics asked plain questions and each answer was posted where anyone can read the answer for free. A reader who wonders about the same patterns can find the work already done and spend the saved time and money on meals or rent or on a long conversation with another person.
-
-## What was not checked
-
-- No other person has rerun the programs.
-- The longest walk is a lower bound on grids with many loops because the search stops after 4 million tries.
-- The choice among several hat placements uses the remainder trick only up to 16 placements and the chatbot did not confirm that more than 16 placements never occur for very large terms.
-- The chatbot looked at the pictures as screenshots and did not view this page as shown on the GitHub site.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-mazes/ten-sided-ranking.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/ten-sided-ranking.md
-
-# Ranking of number sequences on growing ten sided rooms and the patterns behind the scores
-
-> **About this page:** One AI model (Claude) wrote this page on 27 and 28 November 2026 from a back and forth chat with the author of this repository. The author asked for a ranking of sequences on the ten sided rooms and sent screenshots of single runs and asked what pattern each picture shows. The chatbot ran the counts and wrote the explanations. The numbers are measurements from the program [shapes-animation.html](shapes-animation.html) in this folder and from the programs in the folder boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts. The facts about last digits are standard arithmetic and the page claims no new result. No other person has reviewed the page yet.
-
-> **Correction on 28 November 2026:** An earlier version of this page used rooms that the page called ten sided although each room had an eight sided outline that carried ten doors. The author of this repository then set the rule that the number of doors must equal the number of sides. Every result for ten sided rooms on this page was rerun on regular ten sided rooms with bow tie shaped fill in rooms and the numbers below are the rerun numbers.
-
-## The setup
-
-Each large room is a regular ten sided shape with one door on each side. Regular ten sided shapes cannot cover a flat surface alone so the rooms sit in staggered rows and each gap between two rooms of a row is a fill in room shaped like a bow tie with 6 sides. The picture [ten-sided-bow-ties.png](ten-sided-bow-ties.png) shows the tiling.
-
-The picture starts with one ten sided room. Each number picks one of the 10 doors so the door is the last digit of the number.
-
-- Door 0 leads up through a bow tie into the room two rows above.
-- Door 1 leads into the room one row up and half a room to the right.
-- Doors 2 and 3 lead through the bow tie on the right into the next room of the same row.
-- Door 4 leads into the room one row down and half a room to the right.
-- Door 5 leads down through a bow tie into the room two rows below.
-- Door 6 leads into the room one row down and half a room to the left.
-- Doors 7 and 8 lead through the bow tie on the left into the next room of the same row.
-- Door 9 leads into the room one row up and half a room to the left.
-
-A bow tie reads no number. A door that leads into a bow tie places the bow tie as an extra room and the walk passes straight through. The score is the number of rooms placed plus the longest walk through open doors that never enters a room twice. A bow tie counts as a room placed and does not count as a step of the walk. Each sequence got 3600 numbers. The words at least mean the search for the longest walk ran out of time.
-
-The highest possible score with 3600 numbers is 10802 because every step can add at most 2 rooms (a bow tie and a ten sided room) and the walk can hold at most 3601 ten sided rooms.
-
-## The ranking
-
-1. x cubed plus x: 10802 (7201 rooms plus a walk of 3601) which is the highest possible score
-2. Factorials: 10796 (7196 plus 3600)
-3. Catalan numbers: at least 10219 (6791 plus 3428)
-4. Doubling numbers: at least 9002 (5401 plus 3601)
-5. 2 times x squared minus 1: at least 7931 (5041 plus 2890)
-6. Tripling numbers: at least 7213 (5401 plus 1812)
-7. Whole primes: at least 6718 (4300 plus 2418)
-8. Last digit of each prime: at least 6718 (the same walk as whole primes)
-9. Divisor counts: at least 6362 (4063 plus 2299)
-10. Count of smaller numbers that share no factor: at least 6246
-11. Digits of the primes written in one row: at least 5297 (4027 plus 1270)
-12. Prime gaps: at least 5158
-13. x squared plus x plus 41: 5042 (2881 plus 2161)
-14. x squared minus x plus 1: 5042 (2881 plus 2161)
-15. Collatz step counts: at least 4642
-16. Running totals of the primes: at least 4241
-17. Digits of the golden ratio: at least 3326
-18. Digits of e: at least 3183
-19. Digits of pi: at least 3003
-20. Random digits: about 2890 on average over 10 runs
-21. Digits of the square root of 2: at least 2812
-22. Partition numbers: at least 2804
-23. Recaman sequence: at least 871
-24. Whole part of n times the natural logarithm of n: at least 595
-25. Fibonacci numbers: at least 101
-26. Counting numbers: 26
-27. Cube numbers: 26
-28. x to the power 5: 26
-29. Running totals of 1 + 2 + 3 + 4: 26
-30. x squared plus 1: 16
-31. Square numbers: 13
-32. x to the power 4: 9
-
-The picture [ten-patterns.png](ten-patterns.png) shows ten of these runs.
-
-## What separates the top from the bottom?
-
-- The top sequence reaches the highest possible score. The last digits of x cubed plus x repeat as 2 0 0 8 0. Every one of those doors passes through a bow tie so every step adds 2 rooms and one cycle moves the walk 6 rows up with no step back.
-- Every factorial from 120 onward ends in 0 so the walk goes straight up through one bow tie after another.
-- The bottom eight sequences are closed loops. Each has last digits that repeat in a short cycle whose doors cancel out. The picture stops growing within the first 14 numbers (60 for the Fibonacci numbers) and every later number only raises towers.
-- The digits of pi and e and the golden ratio and the square root of 2 land close to random digits.
-
-## Do the last digits of every polynomial repeat?
-
-Yes for every polynomial with whole number coefficients. Adding 10 to x does not change the last digit of x so the value at x and the value at x plus 10 end in the same digit. The cycle length is 1 or 2 or 5 or 10.
-
-On the ten sided rooms a polynomial walk therefore has one of two fates. When the doors of one cycle cancel the picture freezes into a small loop. When the doors do not cancel the walk shifts by the same step after every cycle and marches in a straight band.
-
-- **Square numbers.** The last digits are 1 4 9 6 5 6 9 4 1 0. The walk goes out two rooms and returns and then goes out three rooms the other way and returns. The picture is 6 ten sided rooms and 1 bow tie. Two end rooms get one visit in each lap and the other four rooms get two visits.
-- **x squared minus x plus 1.** The last digits are 1 3 7 3 1. The walk steps up and right and then right and then straight back left and then right again and then up and right. One cycle moves the walk 2 rooms right and 2 rows up and two of every five numbers are spent on a step back. That is why this formula scores 5042 and not near the top.
-- **2 times x squared minus 1.** The last digits are 1 7 7 1 9. One cycle moves the walk one and a half rooms left and 3 rows up with no step back.
-- **Counting numbers and cube numbers and x to the power 5.** Each cycle uses every door once. A regular ten sided room looks the same after a half turn so each door is cancelled by the opposite door and the walk closes a ring of 10 ten sided rooms and 6 bow ties.
-
-A formula with a fraction can have a longer cycle: the running totals of 1 + 2 + 3 + 4 repeat every 20 values.
-
-## Why do whole primes climb on ten sided rooms?
-
-Every prime after 5 ends in 1 or 3 or 7 or 9 so only four doors are used. Door 3 leads one room right and door 7 leads one room left so those two cancel. Door 1 and door 9 both lead one row up. So the net push is one row upward for about every two primes.
-
-- Among the first 3600 primes 892 end in 1 and 910 end in 3 and 903 end in 7 and 893 end in 9.
-- The walk ended 1783 rows above the start which is 0.495 rows for each prime.
-- The walk ended 7.5 rooms right of the start and stayed between 8 rooms left and 11.5 rooms right.
-- The walk stepped back into an old room 558 times. In 546 places a prime that ends in 3 sits next to a prime that ends in 7 and each such pair sends the walk one room sideways and straight back.
-
-## What do the digits of the golden ratio do?
-
-The first 3481 digits make a wandering cloud that drifted up and to the right. The walk ended 43 rooms right and 134 rows up. The cloud measures 72 rooms wide and 171 rows tall and holds 1682 different ten sided rooms.
-
-- In 2000 walks with random digits the average cloud measured about 65 rooms wide and 102 rows tall.
-- The digit 6 showed up 309 times and the digit 5 showed up 330 times where an even spread gives about 348. Both of those digits push downward so the shortage left the walk drifting up.
-- 5.8% of the 2000 random walks ended farther from the start. So the drift is within what chance produces and the page does not claim a property of the golden ratio.
-
-## What happens with counting numbers on the Einstein hat tile?
-
-The walk places 44 hats and then falls into a closed circuit. The hat runs read the counting numbers from 10 upward. The hat results do not depend on the ten sided rooms.
-
-- The last new hat was placed at the 57th number. No hat was placed after that in 3249 numbers.
-- The walk then repeats the same lap every 28 numbers. One lap visits 17 hats once and 4 hats twice and spends 3 numbers on doors where no hat fits.
-- The first 23 hats form the approach path and get one visit each with two exceptions. Hats 24 to 44 form the circuit.
-- A hat has 14 doors so the door count returns every 14 numbers and the lap takes two turns of that count.
-
-## Is there a pattern in Collatz step counts on the hat tile?
-
-Yes. Neighboring numbers often take the same number of Collatz steps.
-
-- For the numbers 1 to 3600 a number has the same step count as the number before in 1416 of 3599 cases which is 39.3%. The longest run of equal step counts is 14 numbers.
-- Of those 1416 repeats 633 placed a new hat and 262 stepped back into an old hat and 521 hit a door where no hat fits.
-- When no hat fits the walk stays put. A repeat then tries the same door and fails again. More than half of the 951 failed steps happened on a repeat.
-- The same step counts in shuffled order (20 shuffles) averaged 1268 hats and 747 failed steps and 1586 steps back. The true order gave 1470 hats and 951 failed steps and 1180 steps back. So the order of the step counts matters and not only which values appear.
-
-The page says nothing about whether the Collatz conjecture is true.
-
-## How does this connect to food and shelter and deep human connection?
-
-A ranking of number walks does not feed or house a person. The tie is that the work sits in public for free. A person who wonders why a picture freezes or marches or wanders can read the reason here without paying for the answer and can spend the saved hours on earning a meal or keeping a home or on a long talk with another person about what matters to both of them.
-
-## What was not checked
-
-- No other person has rerun the programs.
-- The longest walk is a lower bound wherever the page says at least. Neighbors in the middle of the ranking could swap places with a longer search.
-- The ranking used 3600 numbers and a different count could reorder the middle of the list.
-- The chatbot traced the short cycles with a program that uses only the door directions and compared the traces with runs of the full program.

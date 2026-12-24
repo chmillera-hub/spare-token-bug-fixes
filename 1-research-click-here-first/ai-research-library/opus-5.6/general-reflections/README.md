@@ -2,6 +2,12 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [What to do if your grown-up is sad](what-to-do-if-your-grown-up-is-sad.md): A guide for people who are about four feet tall. It's not your job and here's what you can do anyhow.
+- [She takes the sugar packets](she-takes-the-sugar-packets.md): Her purse is full of them. She's got nine hundred at home. She's a rich woman and she was seven in the winter of 1944.
+- [The man who invented the lock](the-man-who-invented-the-lock.md): Before that everybody just hung their coat on the door. He only wanted to keep the goat out.
+- [Potluck at the end of the world](potluck-at-the-end-of-the-world.md): The power went off on a Thursday and it never came back. By Saturday there was a long table down the middle of Hatcher Street and somebody'd brought deviled eggs.
+- [Postcards from the body](postcards-from-the-body.md): Your shoulder's been trying to reach you. So's your jaw. Wish you were here.
+- [There are two kinds of strong](there-are-two-kinds-of-strong.md): There's the kind that holds a door shut and there's the kind that holds it open. They'll only give you a medal for the one.
 - [Interview with the chair by the window](interview-with-the-chair-by-the-window.md): It's been in that front room for forty-four years. It's had four people in it. It'd like to talk about the weight.
 - [They split the check and found out](they-split-the-check-and-found-out.md): There were six of them at lunch. The bill came and somebody said let's just split it. She'd had the side salad.
 - [The widow and the pickle jar](the-widow-and-the-pickle-jar.md): She can't get it open. He always did it. It's been in there for nine weeks and it's not about the pickles.
