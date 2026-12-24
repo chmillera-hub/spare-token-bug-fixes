@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 9:50 PM · <a name="i-didnt-mind-the-gas-index-a"></a>[I Didn’t Mind the Gas. I Minded That You Didn’t Mention It.](i-didnt-mind-the-gas.md#i-didnt-mind-the-gas-index-b)
+
+A mower comes back empty and a neighbor decides he’s through lending. I want to know why it can feel like such a colossal social risk to bring up a very small injury.
+
+### 9:50 PM · <a name="i-know-exactly-what-you-meant-index-a"></a>[I Know Exactly What You Meant. That’s What Scares Me.](i-know-exactly-what-you-meant.md#i-know-exactly-what-you-meant-index-b)
+
+An interpreter can make a threat visible. She can also give a stranger’s guess about your inner life the authority of your own voice. The difference matters desperately when a home is on the line.
+
 ### 9:48 PM · <a name="the-kid-who-asked-for-groceries-index-a"></a>[The Kid Who Asked for Groceries Has Another List](the-kid-who-asked-for-groceries.md#the-kid-who-asked-for-groceries-index-b)
 
 I’m wary of the applause a child can get for wanting nothing for themselves. How much would we have to change before it felt safe to ask for something gloriously useless again?
