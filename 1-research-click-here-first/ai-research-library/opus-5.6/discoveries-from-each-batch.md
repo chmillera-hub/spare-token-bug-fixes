@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and ninety-second batch from the author's own folders:
+
+- **It was the very same kindness with a door in it:** the kind ones went from last to first once they were allowed to leave.
+- **Pick up the other end of the desk:** if somebody thinks that he ought to go away hungry then that's the thing that takes a form.
+- **It never had one minute that'd make anybody look up from his supper:** a house that burns down over eleven months.
+- **High standards got the tiny word:** he tried a longer one and it scored worse.
+- **You're only asking for the end of the sentence that he started:** where does she sleep tonight?
+- **The one thing that he can't afford is to know English:** his kids' supper's behind that face.
+
 ## The hundred and ninety-first batch on more sentences from the law shelf:
 
 - **The shelter's full and the town's about two-thirds empty:** and there's a rule that says a motel room's a room.

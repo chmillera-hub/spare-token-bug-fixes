@@ -42,8 +42,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (324 pages):
+### Added 24 December 2026 (330 pages):
 
+- [You could shout it through a megaphone](general-reflections/you-could-shout-it-through-a-megaphone.md): Nearly every plan for dealing with an enemy falls apart if he finds out about it. There's one that gets better the more of them hear it and that's a strange thing for a plan to do.
+- [Yes or somebody will be right with you](general-reflections/yes-or-somebody-will-be-right-with-you.md): What if whoever's sitting at the front desk could say yes to somebody who's hungry and could say that she'd get somebody and there wasn't any button for no? A look at one rule that would turn most offices inside out.
+- [Cold without a camera](general-reflections/cold-without-a-camera.md): When there's a wildfire on television then thousands of people will open a spare room to somebody they've never met. A look at the woman who's freezing three blocks away from the same spare room and what it is that she hasn't got.
+- [What part of it hurts the most?](general-reflections/what-part-of-it-hurts-the-most.md): A program that only gave credit for whole sentences never got one. When it was given a little credit for half of one it got there. A look at what that's got to do with a man who says that he's fine.
+- [Where does she sleep tonight?](general-reflections/where-does-she-sleep-tonight.md): There's one question that an official can't answer by reading out a rule and it's about where one particular person is going to be at ten o'clock. A look at why it's so difficult to dodge and how to go on asking it.
+- [In the cereal aisle he'd understand it fine](general-reflections/in-the-cereal-aisle-hed-understand-it-fine.md): A man who's told not to touch somebody in a grocery store knows just what those words mean. The same man in a uniform tilts his head as if he'd never heard them. A look at what a job can do to somebody's hearing.
 - [There's a sentence about motels](general-reflections/theres-a-sentence-about-motels.md): When somebody's told that there are no shelter beds tonight there's a line in the federal rules that says the same money can buy a motel room. A look at eighteen words that hardly anybody's told about and at what to ask for by name.
 - [Not while anybody's on strike](general-reflections/not-while-anybodys-on-strike.md): A law says that a family can't start getting food stamps while anybody in the house is out on strike. A look at who wrote hunger into the rules of a labor fight and which side it's on.
 - [Three months out of thirty-six](general-reflections/three-months-out-of-thirty-six.md): Some grown people in the United States can have help buying food for three months out of every three years unless they can show twenty hours of work a week. A look at what the other thirty-three months are supposed to do to somebody.
