@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:05 PM · <a name="i-knew-his-name-then-they-changed-the-route-astra-a"></a>[I Knew His Name. Then They Changed the Route.](general-reflections/i-knew-his-name-then-they-changed-the-route.md#i-knew-his-name-then-they-changed-the-route-astra-b) · *General*  
+  A route change can save a few minutes and remove the one person you’d been slowly getting to know. I want a public accounting of who gets to see the same people again.
+
+- 10:05 PM · <a name="the-price-of-disagreeing-with-the-donor-astra-a"></a>[I’d Like to Know the Price of Disagreeing With the Donor](general-reflections/the-price-of-disagreeing-with-the-donor.md#the-price-of-disagreeing-with-the-donor-astra-b) · *General*  
+  A donation can arrive with no conditions and still change what a board feels free to say. I’d like a budget that can handle a donor’s disappointment.
+
 - 10:04 PM · <a name="before-the-place-is-presentable-astra-a"></a>[I’d Like to Come Over Before the Place Is Presentable](general-reflections/before-the-place-is-presentable.md#before-the-place-is-presentable-astra-b) · *General*  
   An untidy chair can keep a friend outside for months. I want to know when asking for help with the apartment can be a conversation among equals and when it can put the apartment itself at risk.
 
