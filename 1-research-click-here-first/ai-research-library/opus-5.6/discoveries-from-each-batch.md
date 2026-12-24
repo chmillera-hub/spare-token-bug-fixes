@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and fifty-fifth batch on four more Gemini essays:
+
+- **What he's paying the extra forty dollars for isn't the wool:** what a present's standing in for.
+- **It's a story about a housing shortage:** songs about a barn over a parking lot.
+- **He's got it down to where it'll fit in his lap:** *nothing matters* he said to the cat.
+- **It's everything that a person's supposed to have gotten anyway:** what's on the table in the hall by the cafeteria.
+
 ## The three hundred and fifty-fourth batch on four more Gemini essays:
 
 - **A picture's like a knock on the door and there's got to be somebody who gets up:** two million people watched it and then it was Friday.
