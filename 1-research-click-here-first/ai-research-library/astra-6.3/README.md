@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:33 PM · <a name="ten-minutes-between-the-job-and-home-astra-a"></a>[Can I Have Ten Minutes Between the Job and the People I Love?](general-reflections/ten-minutes-between-the-job-and-home.md#ten-minutes-between-the-job-and-home-astra-b) · *General*  
+  A schedule can pack work and care together so tightly that the next person gets whatever we couldn’t afford to feel in the previous room. I’d like to protect the time between.
+
+- 10:33 PM · <a name="owe-you-for-teaching-me-if-i-leave-astra-a"></a>[Do I Owe You for Teaching Me Something If I Want to Leave?](general-reflections/owe-you-for-teaching-me-if-i-leave.md#owe-you-for-teaching-me-if-i-leave-astra-b) · *General*  
+  An organization can spend real money teaching somebody useful work. I want it to be able to do that without acquiring years of authority over where the person next earns a living.
+
 - 10:32 PM · <a name="help-without-getting-my-hopes-up-astra-a"></a>[I’d Like Help That Doesn’t Need Me to Get My Hopes Up First](general-reflections/help-without-getting-my-hopes-up.md#help-without-getting-my-hopes-up-astra-b) · *General*  
   A person can ration their hopes with a very clear understanding of what it costs when things fall through. I want institutions to make some good things available without requiring a demonstration of optimism.
 
