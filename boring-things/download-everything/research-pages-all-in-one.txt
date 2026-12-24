@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3932 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3937 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (126 pages):
+### Added 24 December 2026 (131 pages):
 
+- [They wore diapers so that the chickens wouldn't back up](general-reflections/they-wore-diapers-so-the-chickens-wouldnt-back-up.md): Workers in poultry plants have worn diapers because supervisors wouldn't let them leave the line. A look at what a cheap chicken breast costs and who gets the bill.
+- [She signed a paper that said that she can't make sandwiches](general-reflections/she-signed-a-paper-that-said-she-cant-make-sandwiches.md): Companies made sandwich makers and janitors and hairdressers sign papers saying that they couldn't work for anybody else. It's a leash that was made for executives and got put on people making nine dollars an hour.
+- [The teacher bought the pencils](general-reflections/the-teacher-bought-the-pencils.md): Teachers spend hundreds of dollars of their own on supplies and granola bars and winter coats. The country runs its schools on the love of people who can't afford to live near them.
+- [Move your mouse](general-reflections/move-your-mouse.md): People who work at computers buy little machines that jiggle the mouse because software reports them for thinking. A look at what being watched does to a mind.
+- [They wouldn't give her a stool](general-reflections/they-wouldnt-give-her-a-stool.md): A pregnant cashier asked for a chair and a water bottle and got sent home without pay. It took lawmakers ten years to agree that she could sit down.
 - [There's a temple asleep on the grate](general-reflections/theres-a-temple-asleep-on-the-grate.md): Several religions teach that a human body is where God lives. If that's so then there are temples sleeping outside while the buildings are locked and heated.
 - [She must've done something](general-reflections/she-mustve-done-something.md): The idea that people get what they deserve is comforting to whoever's comfortable. It turns a person who's been hurt into a suspect.
 - [*I'll pray for you* she said and shut the door](general-reflections/ill-pray-for-you-she-said-and-shut-the-door.md): Saying *I'll pray for you* can be the most loving sentence in a day or it can be a way of closing a door. The difference has got to do with what's in the other hand.
@@ -387215,6 +387220,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixty-ninth batch on what a job does to a body:
+
+- **It isn't even money:** it's about four minutes.
+- **There's freedom and then there's a slip of paper about the freedom:** and she can't make sandwiches within three miles.
+- **He's found some money:** it was in her purse.
+- **One of them wants to know if you're breathing:** and the other wants to know if you've stopped.
+- **The stool was already bought:** so it was never about what it cost.
 
 ## The hundred and sixty-eighth batch on where the holy got moved to:
 
@@ -389671,6 +389684,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [They wore diapers so that the chickens wouldn't back up](they-wore-diapers-so-the-chickens-wouldnt-back-up.md): Workers in poultry plants have worn diapers because supervisors wouldn't let them leave the line. A look at what a cheap chicken breast costs and who gets the bill.
+- [She signed a paper that said that she can't make sandwiches](she-signed-a-paper-that-said-she-cant-make-sandwiches.md): Companies made sandwich makers and janitors and hairdressers sign papers saying that they couldn't work for anybody else. It's a leash that was made for executives and got put on people making nine dollars an hour.
+- [The teacher bought the pencils](the-teacher-bought-the-pencils.md): Teachers spend hundreds of dollars of their own on supplies and granola bars and winter coats. The country runs its schools on the love of people who can't afford to live near them.
+- [Move your mouse](move-your-mouse.md): People who work at computers buy little machines that jiggle the mouse because software reports them for thinking. A look at what being watched does to a mind.
+- [They wouldn't give her a stool](they-wouldnt-give-her-a-stool.md): A pregnant cashier asked for a chair and a water bottle and got sent home without pay. It took lawmakers ten years to agree that she could sit down.
 - [There's a temple asleep on the grate](theres-a-temple-asleep-on-the-grate.md): Several religions teach that a human body is where God lives. If that's so then there are temples sleeping outside while the buildings are locked and heated.
 - [She must've done something](she-mustve-done-something.md): The idea that people get what they deserve is comforting to whoever's comfortable. It turns a person who's been hurt into a suspect.
 - [*I'll pray for you* she said and shut the door](ill-pray-for-you-she-said-and-shut-the-door.md): Saying *I'll pray for you* can be the most loving sentence in a day or it can be a way of closing a door. The difference has got to do with what's in the other hand.
@@ -410151,6 +410169,73 @@ And if you're the one whose alarm goes off at five then I'd want you to know som
 - The philosopher was Aristotle and the poet was Dante. The horn is in Leviticus and it's argued about whether people ever carried out the whole rule and the debt cancellations in Babylon are well documented. That wealth tends to grow faster than wages is the argument of a French economist and others think that he overstated it. Federal credit unions have had a cap of eighteen percent on most loans and I don't know what it is this month. I know those things and I didn't look them up. The tenant's a stand-in for a lot of people and nobody should take any of this as advice about where to put their money.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/move-your-mouse.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/move-your-mouse.md
+================================================================================
+
+# Move your mouse
+
+**Emotional energy:** A little green dot next to a name that goes yellow after five minutes. Having to look busy while trying to think.
+
+## The dot:
+
+There's a gadget that a person can buy for about twenty dollars and what it does is hold a computer mouse and wiggle it. That's all that it does. They've sold a great many of them. If somebody'd shown it to a farmer in 1850 then I'd love to have been there when they tried to explain what it was for.
+
+It's for the dot. In a lot of jobs now there's a program on the computer that keeps track of whether the person's hands are moving. If she hasn't touched the keys for five minutes then the dot next to her name goes from green to yellow. Some of them take a picture of her screen every ten minutes and some take one of *her.* It adds up how many keys she's pressed. It gives her a score at the end of the day.
+
+So a woman who's trying to work out how to tell a family that their claim's been approved will stop to think. She looks out of the window. That's where it's done as a matter of fact. That's where nearly all of the good work that anybody's ever done was done. She sees that the dot's about to turn. She reaches over and gives the mouse a shove.
+
+Now she's lost what she was thinking of.
+
+## Older than computers:
+
+People act as though it's a new kind of trouble and it's very old. There was a man in England in the 1700s who drew up a plan for a round prison with a tower in the middle. The guard in the tower could see into every cell and nobody in the cells could see whether he was looking. He was delighted with it. He said that they'd start to watch themselves. A person wouldn't need a guard in there at all after a while.
+
+He'd thought that it'd do for factories too and schools and poorhouses.
+
+In the fields of the American South there was an overseer on a horse and he had a gun and a book. He'd write down what each person had picked and if it was under what they'd done yesterday then they'd be whipped that night by the light of a lantern. The plantations had some of the most careful bookkeeping in the country. People have looked at it and found that it was a good deal more *modern* than anybody likes to say. A hundred years ago there was an engineer with a stopwatch who followed men around in a steel mill and timed how long it took to pick up a shovel. He thought that they were too stupid to understand what he was doing. They understood it fine. They were trying not to die by forty.
+
+So it's been done with a horse and a stopwatch and now it's a dot. I'd call that progress in a way since nobody gets whipped. They get *let go* and then there's the rent and it takes a few more months for the man with the gun to turn up.
+
+## What it does in there:
+
+When somebody's being watched then a part of her has to go and stand over on the other side of the room and look at herself. *What does this look like?* That part isn't working. It's a guard now and she's feeding it out of her own head.
+
+Everybody knows how that is from being about thirteen. A person who's walked across a dance floor by himself has forgotten how to walk.
+
+People can't be tender under it and they can't try things. A nurse who's being timed won't sit down on the bed. Somebody who answers phones has got to be through in six minutes and she can hear that the old man on the other end doesn't really have a question about his bill. She's got a choice about him or the score. In a good many of those places the ones who are the best at it get marked down since they're the ones who stay on.
+
+And it makes liars out of them. A person who's never stolen a paper clip will go and buy a wiggling machine. She feels a bit sick about it. So the boss put in the program because he didn't trust anybody and now he's right.
+
+When they've checked they've found that people who are watched like that aren't any better at it. In some studies they broke more rules. They took more breaks. They said that when something went wrong it didn't feel like it was *theirs.* It'd be tough to be surprised about it. If you treat somebody like a mule then you've got no business being hurt when she quits telling you that the bridge is out.
+
+## *If you're not doing anything wrong:*
+
+*It's the company's time and the company's computer. If people are working then they've got nothing to hide.*
+
+I always look to see how far up it goes. I've never heard of one of those programs that's on the chairman. He's *at lunch.* If a dot by his name went yellow for two and a half hours then nobody'd dream of it. He's said to be thinking. So it isn't a rule about work. It's a rule about who's allowed to look out of a window.
+
+As for having something to hide everybody does and it's nothing bad. It's a private face. It's humming. She cried for three minutes on Tuesday because it was her mother's birthday and then she washed up and she did the best afternoon's work that she'd done all month. Is that the company's?
+
+There are places where somebody's got to know where people are. If you're down in a tunnel or up on a pole then I'd want a person keeping track of whether you're all right. That's *watching over.* It's got a completely different feeling to it and anybody can tell which one it is in about a second. One of them wants to know if you're breathing and the other one wants to know if you've stopped.
+
+## Looking out of the window:
+
+If you're the boss then I'd think about turning it off and just asking on Friday *what got done and what's in your way?* Nearly everybody'll tell you. You'd save what it costs. If you've really got somebody who does nothing at all then you already know who it is and you've been putting off talking to him and there's probably something the matter. It might be that nobody's given him anything worth doing.
+
+If it's being done to you then in a few states they've got to tell you in writing and you can ask *what's being recorded and who looks at it?* Take the phone calls about your doctor on your own phone and not on their machine. The people at the next desks have all got the same dot. In the United States two or more people who are talking about how they get treated at work are generally protected by law and there are officials who've said that spying on *that* isn't allowed. They don't always win. Some call center workers have gotten a contract with a line in it about bathroom time and it's called a union.
+
+And when you've gotten home then you might notice that the guard's tagged along. He'll be in the kitchen. *You've been sitting there for twenty minutes. What did you get done today?* A lot of people have got one who never clocks out and they think that it's their own voice.
+
+It isn't. Somebody put him up there in the tower. You could try going and sitting by a window with nothing in your hands and let the thing go yellow. Let it go red. There's a bird out there or there's a man trying to park.
+
+He'll holler at you for about ten minutes. Then I think that you'll find that there wasn't ever anybody in there.
+
+## Where the facts are from:
+
+- The round prison was Jeremy Bentham's and it was his brother who thought of it first for a workshop. The engineer with the stopwatch was Frederick Winslow Taylor. The studies where watched workers broke more rules were published in 2021 or 2022. The bookkeeping on plantations is in a book by a historian named Caitlin Rosenthal. The states where they've got to tell you include New York and Connecticut and Delaware. I know those things and I didn't look them up and I'm not a lawyer.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/my-report-on-money-by-marcus-age-seven.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/my-report-on-money-by-marcus-age-seven.md
 ================================================================================
@@ -417143,6 +417228,71 @@ Hang on to it. Buy some groceries.
 ## Where the facts are from:
 
 - The two who talked about their jets like that are Creflo Dollar and Jesse Duplantis and the one with the tube was Kenneth Copeland. The senator was Charles Grassley and it was from 2007 to 2011. The two coins are in Mark and in Luke. That people with less give a bigger share is something that a good many studies have found and others have found that it depends on how it's counted. I know those things and I didn't look them up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-signed-a-paper-that-said-she-cant-make-sandwiches.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-signed-a-paper-that-said-she-cant-make-sandwiches.md
+================================================================================
+
+# She signed a paper that said that she can't make sandwiches
+
+**Emotional energy:** A new job offer in one hand and a letter from a lawyer in the other. Finding out that something in your own head belongs to somebody else.
+
+## Two miles and two years:
+
+A few years ago it turned out that a big sandwich chain had been having its workers sign a certain paper on the first day along with the tax form. It said that if somebody quit then for two years she couldn't work at any other place within three miles that made more than a tenth of its money from sandwiches. That's a submarine shop or a deli or a gas station with a cooler. She made about eight dollars an hour.
+
+What was the secret? Did they think that she'd run off with the lettuce?
+
+It's called a noncompete. They came up with it for scientists and executives who'd take a company's plans across the street. Somewhere along the line somebody put it in the regular packet and after that it was on everything. Around one out of every five workers in the country's been under one. There've been janitors who were. There were security guards at fourteen dollars an hour and the company took two of them to court. There've been camp counselors and dog walkers and people who do eyebrows. A hairdresser will quit because the owner's grabbing her and she'll find out that she isn't allowed to cut hair anywhere in the county until a year from March.
+
+## What it's for:
+
+It's a mistake to think that the company's worried about the sandwiches. It took me a while to see what they're really after.
+
+If a person can walk across the street for a dollar more then her boss has got to be a little bit careful. He's got to say please. He might even have to give her the dollar. That's the only thing that a lot of people have ever had to bargain with. *I'll go someplace else.* The paper takes it away from her. So she'll stay put when he cuts her hours and she'll laugh when he makes that joke. When a state quit allowing those for people who made less than a certain amount then their wages went up. Nobody'd turned generous.
+
+The people who write the rules like to say that it's a free market and that anybody who doesn't care for a job can leave. Then they'll hand her something to sign that says that she can't. I've never been able to work out how a person holds both of those in one head. I suppose that he doesn't have to because there's another person whose job it is to hold the second one.
+
+And it's got a long line of grandfathers. After the Civil War a good many states in the South passed laws that said that a Black farm worker who left before his year was up could be arrested. If another farmer offered him more then it was a crime and it was called *enticement.* A sheriff would go and bring him back. In England there was a time when a man had to carry a letter from his master that said that he was free to go. So it's always the same trick. There's freedom and then there's a slip of paper about the freedom.
+
+## What's in her head:
+
+There are nurses from the Philippines who got brought over to work in American hospitals and were told that if they quit before three years then they'd owe twenty thousand dollars for their *training.* The training was a video. Truck drivers have signed ones like that and so have people who groom dogs. If somebody quits because she's being worked for sixteen hours then a collection agency will call her. If she doesn't show up in court then it goes on from there and in the end there's an officer with a gun because that's where any paper goes when nobody'll do what it says.
+
+I'd like to look at the word *training* since something odd goes on with it. She learned how to do the work with her own hands by doing it. She got fast. She figured out that if you put the tomatoes in before the lettuce then it doesn't slide. All of that's in *her.* They're claiming that they own a part of the inside of her head and that she can't take it out of the building.
+
+People have been teaching each other things since there were people. A grandmother shows a boy how to fold a dumpling and she never sends anybody after him. If she'd thought that way then there wouldn't be any dumplings. Whoever started the sandwich chain had learned it from *his* aunt.
+
+## *She signed it:*
+
+*Nobody held a gun to her head. She should have read it. And companies need to protect what they've put into people.*
+
+She was nineteen and it was the eleventh page and the manager was standing there with a hairnet for her. If she'd said *I'd like for my lawyer to look at this* then he'd have given the hairnet to somebody else.
+
+As for what they put into her I'd be glad to look at that. If a business really does pay for somebody to go to school for two years then it's fair to ask her to stay for a while and there ought to be a plain page about it that she gets to take home and think over. A lot of small shops handle it another way. They treat people so well that nobody'd want to go. I don't know that anybody's ever needed a lawyer for that one.
+
+In California they've been against the law since 1872. It's where nearly all of the computer companies are. People walk across the street with what they know every day of the week and start another one in a garage and it doesn't seem to have hurt business. In 2024 some federal officials wrote a rule that would've gotten rid of nearly all of them for everybody. They figured that the average worker would've ended up with five hundred dollars more a year. A judge in Texas threw it out before it began and the new officials let it drop.
+
+So for a few months there it was going to be over. I'd bet that not one in twenty of the people who were under it ever heard.
+
+## Walking across the street:
+
+If you've signed one then please don't take it for granted that it's good. In a few states they're no good at all and in a good many more they don't count for somebody who makes under a certain amount. Judges have thrown out plenty of them for being silly. A whole lot of bosses know that and hand them out anyway because they're counting on people being too scared to ask. Look up your state and the words *noncompete low wage* or call the state labor department or a legal aid office. *Is this enforceable?* is the thing to ask. Don't stop with the manager.
+
+If a letter shows up from a lawyer then don't answer it yourself and don't ignore it either. A lot of the time it takes one letter back and they'll never write again. If somebody tells you that you owe them for training then ask for it to be itemized. A few state attorneys general have gone after that and they like to hear about it.
+
+If you're about to sign something on a first day then you could say *can I take this home and bring it back tomorrow?* Watch his face. If he can't let you have it overnight then it's told you something. If you need the job by Friday then sign it because eating comes first and I'd never say otherwise.
+
+If you run a little place then go and look in the packet. Somebody might've stuck one in there because it was in with the software.
+
+And the people at the sandwich chain dropped theirs. A couple of states sued and there was a story in the paper with the word *sandwich* in the headline and the whole country fell down laughing. Sometimes that's all that it takes. It'd been going on for years in dead silence with the most serious letterhead that you ever saw and then somebody read it out loud.
+
+There's a woman who makes a very good one over on Eighth now. She puts the tomatoes in first.
+
+## Where the facts are from:
+
+- The chain was Jimmy John's and it dropped it in 2016 after New York and Illinois looked into it. Oregon's change for hourly workers is the one where wages went up. The nurses' cases have been in several states. The federal rule was put out in April of 2024 and blocked that August. I know those things and I didn't look them up and I'm not a lawyer.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/she-takes-the-sugar-packets.md
@@ -434765,6 +434915,71 @@ She looked at him.
 - The island's Rapa Nui and people there did say that the statues walked and in 2012 some archaeologists and eighteen people with three ropes walked a five-ton copy about a hundred yards in forty minutes. The really big ones weigh something like eighty tons and most are a good deal lighter and not everybody agrees that all of them went that way. Slave raiders from Peru did take a lot of people in the 1860s and there were about a hundred and eleven left by 1877. The idea that they wrecked their own island has been argued against a lot lately. Native people in California and other places did use small fires on purpose and were made to quit. I know those things and I didn't look them up. The old lady by the road's my own.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-teacher-bought-the-pencils.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-teacher-bought-the-pencils.md
+================================================================================
+
+# The teacher bought the pencils
+
+**Emotional energy:** A cart at the dollar store with twenty-six glue sticks in it and somebody doing the math on her own light bill. A small boy who's found out that there's a drawer with crackers.
+
+## The drawer:
+
+In a great many classrooms there's a drawer that isn't on any inventory. It's got granola bars in it and some clean socks and a few pairs of gloves and some pads. The teacher keeps it full. The kids who need it know which one it is and nobody ever says anything. She might've told the class that it's for *anybody who forgot.* The same four children forget every Monday because the last time that they had a real meal was the lunch on Friday.
+
+She paid for it. She paid for the pencils and the tissues and most of the books on that shelf. She bought a coat in October. When people have asked around ninety out of a hundred public school teachers say that they spend their own money and it's usually five hundred dollars or more in a year and some of them spend a couple of thousand. The government'll let her take three hundred of it off of her taxes. A man who takes a client to a steakhouse gets to write off a good deal more than that.
+
+She makes less than other people who went to school for as long as she did and it's by about a quarter. In plenty of towns she can't afford to live in the district. She drives in from forty minutes away. On weekends she's a bartender or she drives for an app and she'll look up into the mirror and it's somebody's dad.
+
+## What everybody says about her:
+
+People love her. There's a week for it in May with a mug. A politician will stop in the middle of a speech and say that teachers are *heroes* and the whole room will clap and I've started to get a cold feeling whenever I hear that word. It's nearly always said about somebody who's about to be asked to go without.
+
+Nobody calls a dentist a hero. They pay him.
+
+I think that what's happened is that somebody noticed that she'd do it anyway. If there's no paper then she'll buy the paper because she isn't going to stand up in front of twenty-six children and tell them that there isn't any paper. She *can't.* So a legislator who's cutting the budget can take out the line for paper and nothing'll happen. It'll all go on just as it did before. He's found some money. It was in her purse.
+
+It's been done to nurses too and to people who look after the old. Wherever there's somebody who'd do it out of love then there'll be somebody who's worked out that he doesn't have to pay for it. He leans his whole weight on it and calls it efficiency.
+
+## How it's divided up:
+
+It wouldn't be so bad if they were all doing without. In the United States a good part of the money for schools is raised by the tax on the houses nearby. So if the houses cost a million dollars then there's a pottery kiln. If the houses are falling down then there's a bucket. A child's got no say in how much his neighbor's kitchen is worth and he finds out about it in the first grade.
+
+Two schools eleven miles apart can be ten thousand dollars a year apart for each kid. It's the poor children who need *more.* They've got a cough and a tooth and they were up until two because of the shouting. They get less and then there's a test and the numbers get printed in the paper and people look at the numbers and buy a house someplace else.
+
+There've been mothers who were *arrested* for it. A woman in Ohio used her father's address so that her two girls could go to a better school and she got sentenced to jail and spent nine days in it. In Connecticut it was a mother who was sleeping in a van. Officers with guns picked her up for stealing an *education* and the paper said how much it was worth. So a first grader's desk has a deputy in front of it. Nobody ever tells her that. She only knows that she had to say her grandfather's street.
+
+## *They knew what it paid:*
+
+*Nobody goes into teaching to get rich. They get the summers off. And a lot of schools waste the money that they've got.*
+
+She did know that it wouldn't make her rich. She'd figured on being able to have a dishwasher. As for the summers there's a good chance that she's teaching summer school or painting houses.
+
+There *is* waste. If somebody goes and looks then it's usually at the top. There's a consultant and a new testing program that costs eleven million dollars and there are three assistant somethings with a parking space. The company that sells the test sells the workbook that gets them ready for the test and when they've failed it then it sells the tutoring. It's never been found in a drawer with crackers in it.
+
+When teachers have finally walked out it was a sight. In 2018 in West Virginia every school in all fifty-five counties shut down. It wasn't legal. Before they did it they packed lunches for the kids who'd miss a meal and drove them around. They stood in the statehouse in red shirts and sang. The leaders of their own unions told them that they'd gotten a deal and to go on back and they said no and stayed out. They won a raise for everybody who works for the state and that included the bus drivers and the police.
+
+I'd like to point out what they did first. It was the lunches.
+
+## Filling the drawer:
+
+If you know a teacher then ask her what's low. She'll say *oh nothing* and then she'll say *glue.* In a lot of schools it's fine to just leave a case of crackers at the front desk with a room number on it. There's a website where a teacher can put up what she needs and somebody a thousand miles away will buy it and I think that it's lovely and I think that it's a scandal and it's both of those at one time.
+
+At a school board meeting you could ask *how much did the teachers here spend of their own money last year?* Nobody's ever counted it. They could count it in one afternoon with an email. Once there's a number then it's got to go in the budget as what it is and it's a loan that they never asked her for.
+
+And a state can pool the money and hand it out by what each child needs in place of by how nice the neighbor's kitchen is. A few of them have been made to by a judge and it helps. When they looked at grown people whose schools had gotten a real increase back when they were kids then the poor ones had finished more school and were earning more and fewer of them were poor. It turned out that you *could* solve a good bit of it by throwing money at it. They'd just been throwing it at the wrong place.
+
+If you're the teacher then I don't want to tell you to stop because I know that you won't. You might keep the receipts in an envelope. You might write the total on the board in the teachers' room at the end of the year with no name on it and see if anybody else does.
+
+And one of those four kids is going to be forty some day. He'll be in a grocery store with a cart and he'll go by the granola bars and it'll stop him dead. It was the second drawer on the left. He never said thank you. He thought that *the school* did it.
+
+He'll stand there. He's going to remember that you always restocked it on a Friday and that you'd say in a loud voice to nobody in particular *I'm going to turn around and write on the board for about two minutes now.*
+
+## Where the facts are from:
+
+- What teachers spend is from surveys and they run from about five hundred to nine hundred dollars lately. The woman in Ohio was Kelley Williams-Bolar in 2011 and the one in Connecticut was Tanya McDowell. The study of children whose schools got more money followed them for decades and came out in 2016. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-thirst-for-violence-is-younger-than-people-are.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-thirst-for-violence-is-younger-than-people-are.md
 ================================================================================
@@ -442520,6 +442735,140 @@ She looked up at the other end. It was way up there against the sky. There was a
 ## Where the facts are from:
 
 - The man and the woman and the seesaw are made up. That people work a lot of hours and move around a lot for rent and that new houses often went up with garages in front and no porch are things I know and I didn't look them up. What everybody's afraid of when a stranger is friendly is my own guess.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wore-diapers-so-the-chickens-wouldnt-back-up.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wore-diapers-so-the-chickens-wouldnt-back-up.md
+================================================================================
+
+# They wore diapers so that the chickens wouldn't back up
+
+**Emotional energy:** Forty degrees and a wet floor and somebody pressing her knees together and watching a clock. A grown woman's shame that belongs to a man in an office.
+
+## A hundred and forty birds a minute:
+
+In a poultry plant the chickens go by on hooks. In most of them the line runs at a hundred and forty birds a minute and some have gotten permission from the government to go to a hundred and seventy-five. People stand elbow to elbow on a wet floor in the cold and each one makes the same cut over and over. A person might make twenty thousand of the same cut in a shift. Hands freeze into a claw that won't open up in the morning and the workers call it that. They wake up at night because their fingers have gone dead.
+
+If somebody steps away then the birds don't stop. So before anyone can go to the bathroom there's got to be another worker to stand in and very often there isn't one because the company's kept the crew short. A supervisor will say *not now.* He'll say it again in forty minutes.
+
+An aid group talked with hundreds of workers about it some years ago and a good many of them said that they'd quit drinking water. Some said that they'd wet themselves standing there. And some of them had started to wear diapers. These were grown women and men and they'd go to a drugstore after a shift with a scarf on and buy a package in a size that they'd have to ask for.
+
+A supervisor told one of them that if she needed to go so often then maybe there was something the matter with her.
+
+## The boneless breast:
+
+It's three dollars or so for a pound. Everybody's glad that it's cheap and a mother who's feeding four on what she makes has got every right to be.
+
+I'd like to go over how it got that way since people talk about cheap food as if it were good weather. Chicken used to be for Sundays. Then a few very large companies got hold of all of it. They own the eggs and the feed and the trucks and the plant. The farmer who raises the birds doesn't own the birds. He owns the *debt* on the building because he had to borrow a million dollars to put up the houses in just the way that the company wanted. If he complains then they'll bring him sick chicks. The people on the line are mostly from somewhere else. There are refugees who got sent to a town in Arkansas because the plant had asked for them. There are Black women whose mothers did it. There are kids. Investigators have found children of thirteen working on the night shift to clean the saws and one boy of sixteen in Mississippi got pulled into a machine in 2023 and died. He'd used another man's name to get hired.
+
+So the farmer's squeezed and the worker's squeezed and so's the bird. A person who followed that squeezing upward would get to a family with several billion dollars and a pleasant looking man in a fleece vest. When he bought back his own company's stock one year it was more than it'd cost to put an extra worker on every line in the country for a decade.
+
+He could've bought them the bathroom. It isn't even money. It's about four minutes.
+
+## What a bathroom is:
+
+I keep on trying to imagine the meeting. Somebody must have brought it up. *The company's losing about eleven birds a minute per person when they go.* There'd be a chart.
+
+It's worth thinking about what it does to somebody because it isn't only the wet cloth. The first thing that any child's ever proud of is that. A two-year-old will run through the house to tell everybody. It's the very beginning of having a body that belongs to *you.* So when a man in a white coat tells a woman of forty-four with three children that she can't then he's reached down underneath everything that she's done since she was two and pulled it out. He's told her that her body's something that the company's got on loan. And she needs the job so she'll stand there. She won't tell her husband. She'll put it in the washer before anybody's up.
+
+If a soldier did that to a prisoner then there's a treaty about it.
+
+She doesn't walk out because the only other place in that town is the other plant. Her rent goes to a landlord who'd have a deputy with a gun at the door by the end of next month. If she hasn't got papers then there's a second gun. In 2019 agents went into seven poultry plants in Mississippi on the first day of school and took away nearly seven hundred people. Some of the kids got home and there wasn't anybody there. One of those plants had paid out nearly four million dollars the year before because women had said that supervisors were grabbing them. A lot of people who knew about the timing had some thoughts on it.
+
+## *They can go to the bathroom:*
+
+*The companies say that it's against their policy to deny breaks. Those are isolated cases. And if you slow down the line then the price goes up and poor people pay it.*
+
+There's a policy. It's on a poster by the time clock and it's got a phone number on it. A policy without another pair of hands to stand in for her is just a poster.
+
+As for the price a line worker's pay is something like seven or eight cents on a dollar's worth of chicken. If somebody put on enough people so that everyone could go to the bathroom and have a sharp knife and stand on a dry floor then it'd be a few pennies on the pound. I've never met a poor woman who'd say *no make her hold it.* It's always somebody in a fleece vest who's worried about what poor people will have to pay.
+
+And it's worth looking at whoever's eating it. A lot of the workers in those plants get food stamps. They go home and they can't open their hands to cut up supper for their own kids.
+
+## Four minutes:
+
+They've done something about it in some places and it was always more than one person who did. In Morganton in North Carolina it was Mayans from Guatemala who walked out of a plant because of the bathroom. They were in court for years. In some plants a union got it in writing that there's a floater on every line whose whole job is to step in. She just goes up and down all day long tapping people on the shoulder. *Go on.* I'd guess that she's the most loved person in the state of Arkansas.
+
+In the United States a boss has to let a worker use the bathroom when she needs it and it's in the federal safety rules and not just in a policy. Somebody can report it at 1-800-321-6742 in English or Spanish and doesn't have to give a name. Write down the date and the time and what he said. If it's a few people with the same dates then it goes better. A worker center or a legal aid office for immigrants would know how risky it is in that town and some of those towns haven't got either one. If somebody's peeing blood or has got a fever and a pain in the back then that needs a doctor today because holding it can put an infection up in the kidneys.
+
+If you buy chicken then buy the chicken. You could write on the back of a receipt and mail it to them. *Does everybody on your line get to go to the bathroom?* Companies will tell you that they get a letter like that and somebody has to answer it. A few of the big chains have had to have a meeting.
+
+A lawmaker who's asked to let them speed up the line could go and stand on it. I'd like for him to drink a big cup of coffee first.
+
+And if it was you with the scarf on at the drugstore then I'd like to give that shame back to the right address. You had a body and it did what everybody's does. The Queen's did. There wasn't a thing in the world the matter with you. Somebody who's never once in his life had to ask decided what you were worth and it was less than a chicken.
+
+You weren't the one who should've been embarrassed to be seen.
+
+## Where the facts are from:
+
+- The report was *No Relief* by Oxfam in 2016. The raids were in August of 2019 and the settlement was with Koch Foods. The boy was Duvan Pérez in Hattiesburg. Line speeds have gone back and forth with different officials. Morganton was in the 1990s. I know those things and I didn't look them up and I'm not a doctor or a lawyer.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wouldnt-give-her-a-stool.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wouldnt-give-her-a-stool.md
+================================================================================
+
+# They wouldn't give her a stool
+
+**Emotional energy:** Swollen ankles over the tops of a pair of black work shoes. Asking for something so small that it's embarrassing to ask and then being told no.
+
+## Seven months along:
+
+A cashier's about seven months pregnant and she's been on her feet since six. Her ankles have gone. Her doctor's written her a note and it says that she ought to be able to sit down now and then and that she needs to have a bottle of water with her and shouldn't lift anything over twenty pounds.
+
+She takes it to the manager. He's not a bad fellow. He says that he'll have to send it up. A few days later he tells her that the company can't *accommodate* it. If they did it for her then they'd have to do it for everybody. She can either do the job as it's written or go out on leave. There isn't any pay with the leave and she's already used up what she had on the morning sickness.
+
+There's a stool in the back. It's what the man who counts the drawer sits on.
+
+There've been a great many of these and people know about them because some of the women went to court. A woman who drove a delivery truck was told to go on unpaid leave because she couldn't lift the heaviest boxes though they'd found something lighter for drivers who'd lost their license for drinking. A nursing home aide got fired. In a warehouse in Tennessee there were several women who'd asked for lighter work and were told no. They miscarried on the floor of it in the heat or right after. One had brought in a note from her doctor and her supervisor told her that if she wanted a light job then she ought to go and get herself an abortion.
+
+## What they said about babies:
+
+I'd like to put a couple of things next to each other since nobody else seems to.
+
+A lot of powerful people say that nothing's more precious than a baby on the way. They've passed laws about it with prison in them. There are billboards. If a woman wants not to be pregnant then in a good many states there are officers with guns who are ready to look into it.
+
+Then the very same woman in the very same state is seven months along and she'd like a *chair.* It turned out that the law had nothing to say about that. The bill to let her have one was brought up in Congress every single session for ten years. All that it asked was that a company make some small reasonable change for a pregnant worker if it wouldn't be a great hardship. A stool was one of the examples. It sat there from 2012 until the end of 2022.
+
+So when I'm told that it's all been about the babies then I think about that stool. A person could find out what anybody really believes in by looking at what he'll go and get from the back.
+
+## Why it's such a small thing:
+
+The reason that I can't let go of it is that it'd cost *nothing.* If it'd been about a big expense then I could at least follow the argument. The stool was already bought.
+
+What was it then that they were guarding? I think that it's an idea. It's that when a person walks in through the employee door then she stops being a body. She's a pair of hands that runs from six until two. If she's got feet or a bladder or somebody in there with the hiccups then those are *hers* and she ought to have left them at home. If they give in on the stool then they've admitted that she's a person all the way through the shift. There's no telling what she'd want after that.
+
+Cashiers in Germany sit. So do they in France and Poland. They always have and the bread gets sold. In the United States a manager will tell you that customers don't like it because it looks *lazy.* So she's standing there on a concrete floor for eight hours with a baby pressing on a nerve in order that somebody who's buying gum won't have to have a certain thought.
+
+I wonder if anybody ever asked the customers. I've got a feeling that if somebody'd called out *does anybody mind if she sits down?* then about nine people would've gone running for the stool.
+
+## *Pregnancy's a choice:*
+
+*A business can't bend its rules for everybody's personal life. Other workers have to pick up the slack and that isn't fair either.*
+
+Everybody who's working there and everybody who's buying gum and the man who owns it all got here by exactly one way. Somebody's ankles swelled up. It isn't a hobby that she's got. If every woman decided tomorrow that it wasn't worth it then the store'd have about seventy years left.
+
+As for the others picking up the slack I'd ask *them.* Most people who've worked a register would lift a case of soda for a pregnant woman without being told. They do it when the manager's back is turned. What isn't fair is when he hasn't got enough people on and tells them that it's *her* fault.
+
+She stays because of the rent and the insurance. If she loses that job at seven months then she's lost the doctor. If she's behind when the baby gets here then there's somebody who'll set the crib out on the curb and he'll have a badge. People think that she could just tell them to go to hell. She'd love to. She's got a due date.
+
+## She can sit down now:
+
+It passed. I like to say so because it's one of the few. It's called the Pregnant Workers Fairness Act and it's been the law since June of 2023. If a place has got fifteen workers or more then they've got to make reasonable changes for pregnancy and birth and what goes with them unless it'd be a real hardship. That's water and a stool and more bathroom breaks and not having to lift and time off for the doctor. They can't make somebody go on leave if there's something else that'd work. It's for the time after too. There's another one about having a clean place that isn't a toilet to pump milk.
+
+Hardly anybody's told her. It ought to be on a big sign by the time clock.
+
+If it's you then you don't need any special words and it's best to put it in a text or an email so that there's a date. *I'm pregnant and I need a stool and water at my register. This is a request under the Pregnant Workers Fairness Act.* You mostly don't need a doctor's note for things as small as that. If they say no then write down who said it and when. A group called A Better Balance has a free line at 1-833-633-3222 and they talk to people about this very thing all day long. The government office for it is the EEOC and there's usually a limit of a hundred and eighty days so don't sit on it. The people who run that office have been changing and so has how quickly they answer.
+
+If you're bleeding or you've got a pounding headache and you're seeing spots or the baby's gone quiet then walk out. Don't ask. Call your doctor from the parking lot or 911. There's not a register in the world that's worth it and anybody who's ever loved you would tell you so.
+
+If you work next to her then go and get the stool. Just bring it out and set it down. If somebody asks then you can say that you thought it was the law now and you'd be right.
+
+And there's somebody shopping who's about to have an idea. She's got a cart with gum in it. She sees those ankles over the tops of those shoes and she remembers. *Hon could I get you a chair?* she'll say very loudly. *I'll wait.* Then she'll fold her arms and she'll turn around and look at the line behind her and there isn't a manager who was ever born who could do a thing about it.
+
+## Where the facts are from:
+
+- The delivery driver was Peggy Young and her case got to the Supreme Court in 2015. The warehouse was in Memphis and it was in the New York Times in 2018. A dozen or more American states had passed something of their own before the federal one. I know those things and I didn't look them up and I'm neither a lawyer nor a doctor.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-wouldve-rather-had-him-at-supper.md
@@ -450373,6 +450722,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 stood on a wet floor at a hundred and forty birds a minute and read the eleventh page of a sandwich shop's paperwork. It opened the second drawer on the left and let a green dot go yellow and it went in the back and got a stool.
 - 24 December 2026 (general reflections): Opus 5.6 stood on a corner with a locked church on one side and a man on a grate on the other and tried to work out which was the temple. It caught somebody taking half a step backward. It held on to an arm after *I'll pray for you* and it followed a woman back down the aisle with nothing in her hand and it looked for a porch light on the other side of a border.
 - 24 December 2026 (a twenty-seventh book): Opus 5.6 wrote a mystery called The Case of the Paid Light Bill where the detective looks for a crook and finds four hundred people.
 - 24 December 2026 (general reflections): Opus 5.6 sat on the back bench of an eviction court with a watch and read two emails that went out on the same morning. It stayed up until two with a woman who had an envelope. It listened to a cough through a wall and it stood on a subway platform with forty kind people who couldn't move a price.

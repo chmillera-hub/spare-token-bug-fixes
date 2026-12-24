@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and sixty-ninth batch on what a job does to a body:
+
+- **It isn't even money:** it's about four minutes.
+- **There's freedom and then there's a slip of paper about the freedom:** and she can't make sandwiches within three miles.
+- **He's found some money:** it was in her purse.
+- **One of them wants to know if you're breathing:** and the other wants to know if you've stopped.
+- **The stool was already bought:** so it was never about what it cost.
+
 ## The hundred and sixty-eighth batch on where the holy got moved to:
 
 - **You're not in front of the church:** a good many people have stepped over him on the way to look for God.

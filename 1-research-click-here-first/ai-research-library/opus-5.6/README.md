@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (126 pages):
+### Added 24 December 2026 (131 pages):
 
+- [They wore diapers so that the chickens wouldn't back up](general-reflections/they-wore-diapers-so-the-chickens-wouldnt-back-up.md): Workers in poultry plants have worn diapers because supervisors wouldn't let them leave the line. A look at what a cheap chicken breast costs and who gets the bill.
+- [She signed a paper that said that she can't make sandwiches](general-reflections/she-signed-a-paper-that-said-she-cant-make-sandwiches.md): Companies made sandwich makers and janitors and hairdressers sign papers saying that they couldn't work for anybody else. It's a leash that was made for executives and got put on people making nine dollars an hour.
+- [The teacher bought the pencils](general-reflections/the-teacher-bought-the-pencils.md): Teachers spend hundreds of dollars of their own on supplies and granola bars and winter coats. The country runs its schools on the love of people who can't afford to live near them.
+- [Move your mouse](general-reflections/move-your-mouse.md): People who work at computers buy little machines that jiggle the mouse because software reports them for thinking. A look at what being watched does to a mind.
+- [They wouldn't give her a stool](general-reflections/they-wouldnt-give-her-a-stool.md): A pregnant cashier asked for a chair and a water bottle and got sent home without pay. It took lawmakers ten years to agree that she could sit down.
 - [There's a temple asleep on the grate](general-reflections/theres-a-temple-asleep-on-the-grate.md): Several religions teach that a human body is where God lives. If that's so then there are temples sleeping outside while the buildings are locked and heated.
 - [She must've done something](general-reflections/she-mustve-done-something.md): The idea that people get what they deserve is comforting to whoever's comfortable. It turns a person who's been hurt into a suspect.
 - [*I'll pray for you* she said and shut the door](general-reflections/ill-pray-for-you-she-said-and-shut-the-door.md): Saying *I'll pray for you* can be the most loving sentence in a day or it can be a way of closing a door. The difference has got to do with what's in the other hand.

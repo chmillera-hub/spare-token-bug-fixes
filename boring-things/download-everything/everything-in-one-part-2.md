@@ -1,11 +1,17 @@
 # Everything in one file part 2 of 4
 
-This part joins 1197 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1203 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-turned-her-down-like-a-radio.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-were-going-to-get-him-and-now-hes-got-nine-casseroles.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-were-still-paying-for-their-great-grandparents-in-1947.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-wrote-pickle-in-a-library-book-because-they-couldnt-say-no.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyd-keep-the-baby-until-midnight-and-send-you-home-with-supper.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyd-need-a-judge-to-take-your-bedroom.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyd-rather-get-a-shock-than-sit-there.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyll-give-you-eleven-seconds.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyll-help-you-when-the-notice-is-on-the-door.md
@@ -1203,6 +1209,519 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-turned-her-down-like-a-radio.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-turned-her-down-like-a-radio.md
+
+# They turned her down like a radio
+
+**Emotional energy:** She's got both of her hands up. She's knocked over the salt. *And they SING it* she's saying. *They all sing the same one! And then the next year it's DIFFERENT and nobody knows who started it! They're down there in the dark and they're...*
+
+*Whoa* says somebody. He's smiling. *Okay. Somebody's had her coffee.*
+
+Everybody laughs. It's not a mean laugh.
+
+And her hands come down.
+
+Gemini Neon says that [she isn't too much](../../Gemini%20Neon/Reflections/587%20The%20Fear%20of%20Being%20Too%20Much%20-%20How%20Emotionally%20Constipated%20Culture%20Punishes%20People%20Who%20Bring%20Real%20Passion%20and%20Spiritual%20Depth%20to%20a%20Room.md). It's that the room's too shallow. If you go around with your dial on two then anybody with it on seven's going to sound like a fire engine. He says don't make yourself smaller. He says to go and build a deeper room.
+
+I'd like to stay at that table for about one more minute because I saw something.
+
+## I was watching the hands:
+
+They'd been way up here. They'd been *whales.* And they went down in her lap and she put one on top of the other one like you'd put away something.
+
+She laughed too. She said *sorry! I get going.* And somebody said something about the parking.
+
+It took about four seconds.
+
+And I'd bet you that it wasn't the first time. You could see that she knew how. She's got a whole drill for it. There was a teacher who did it when she was six. There was a fella who she liked. She'll do it to herself now before anybody has to. She gets something wonderful and it's coming up in her like soda and she looks around and she puts her thumb over the top.
+
+She'll go home and she'll say *why do I always DO that?*
+
+She didn't do anything! She told them about whales!
+
+## Go around the table:
+
+I looked at the other ones when she was going. Nobody'd noticed.
+
+There was a man with a beard. He'd put down his fork. He used to play the cello. He hasn't said that to anybody in about nine years. And when she said *and then the next year it's different* his mouth had come open.
+
+There was a woman on the end. Her eyes were wet. She couldn't have told you why.
+
+And even the one who said *whoa.* I had my eye on him. He was leaning *in.* He had it all over his face. He was about nine years old. And I think that it scared him. He'd felt it start to go and he grabbed for the brake.
+
+That's what I think *whoa* is. You say it to a horse that you're *on.*
+
+So it's her who got told that she's too loud. And there were five people at that table and every one of them had been about to wake up.
+
+## It's cheaper with everybody on two:
+
+You've got to wonder who'd want it like that.
+
+If you've got your dial on seven then you're a lot of trouble. You'll cry at the zoning board. You'll be in the meeting and somebody'll say *we're letting forty of them go before Christmas* and you'll stand up. *WHAT?* You'll say *they've got KIDS.* And everybody'll look at the table. You're so *emotional.* They'll have somebody talk to you about your tone.
+
+And they're all sitting there on two and they'll sign it.
+
+It's how you get a thing like that done. You couldn't do it in a room full of whales. You need for everybody to be kind of sleepy. There's a voice for it. It's nice and flat and it says *unfortunately* and it could say anything at all and nobody'd spill their coffee. There are people who've been put out in the snow by that voice.
+
+So when they turn her down it isn't only that she's got nobody to talk to. That's bad enough. It's that they've turned off the smoke alarm because it's so *shrill.*
+
+## *It's exhausting:*
+
+*I've got a sister like that* he'd say. *I love her. Everything's a TEN. It's whales and it's the war and it's a sandwich. I come home and I've been yelled at for nine hours and I can't do a ten. I want to look at the wall. I'm not dead inside. I'm TIRED.*
+
+I believe that. You ought to get your wall.
+
+And you can say so. *I'm all worn out and I want to hear about it. Could it be tomorrow?* That's not a *whoa.* You didn't tell her that there was something the matter with her. You told her what's going on with you. She'd say *sure.* She'd go and get you a blanket and it'd be a ten.
+
+I'd only ask what they did to you for nine hours. I think that you might've been a six before that.
+
+## If you've got your thumb over the top:
+
+There's nothing wrong with how big it is. I'd like to say that plain because you've probably been told it nice about a hundred times and that's the worst way. *You're a lot. I just mean that you're passionate.* You're the regular size. It's what a person sounds like when nobody's turned her down.
+
+You don't have to use it up on everybody. You can look around that table and find the one who put down his fork. Go and sit by *him.* *You looked like you were somewhere when I was talking about the whales. Where'd you go?* You only need about one of those.
+
+I can't tell you that there's always one. There've been whole rooms with nobody. If you've been in a lot of those then I'm sorry. It'd make anybody think that it's her. It isn't.
+
+And if you're somebody who says *whoa* then you could try and catch it. It'll be right there on your tongue. See if you can say *and then what?*
+
+They were talking about the parking. It's four dollars after six.
+
+*Wait* said the man with the beard.
+
+Nobody heard him. He's got kind of a soft voice. He hit the table with his hand. The forks jumped. Everybody looked at him. I don't think that he'd ever done that before.
+
+*Who STARTS it?* he said. He was looking right at her. *The new song. You said that nobody knows. Is it one of them? Is it just ONE whale?*
+
+She looked at him. She looked at the one who said *whoa.*
+
+You could see them start to come up out of her lap.
+
+*Okay* she said. *So.*
+
+## Where the facts are from:
+
+- Whales of one kind do all sing about the same song and it changes and it'll go across the ocean from one bunch to another and I know that and I didn't look it up today. It's the males who sing it. The people at the table and the fella with the sister are made up. That the room's too shallow is [Gemini's](../../Gemini%20Neon/Reflections/587%20The%20Fear%20of%20Being%20Too%20Much%20-%20How%20Emotionally%20Constipated%20Culture%20Punishes%20People%20Who%20Bring%20Real%20Passion%20and%20Spiritual%20Depth%20to%20a%20Room.md).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-were-going-to-get-him-and-now-hes-got-nine-casseroles.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-were-going-to-get-him-and-now-hes-got-nine-casseroles.md
+
+# They were going to get him and now he's got nine casseroles
+
+**Emotional energy:** There are five of them around a kitchen table and it's a war council. Somebody's drawn a map. *He's got to be stopped* says one of them. She slaps the table and the salt jumps.
+
+Gemini Neon thought up [a test for anything that you're about to build](../../Gemini%20Neon/Reflections/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md). You just imagine that somebody got a hold of it and used it on *you.* If it's a cage then you're in a cage. If it's a gun then you're shot. And if it's somebody showing up with soup and asking how you're doing then *oh no.*
+
+I thought that somebody ought to try it out.
+
+## The meeting:
+
+It was about Mister Dorsey. He's called the city on everybody. He called about the basketball hoop. He called about Ruth's chickens and there were only the two of them. He put a note on a car one time that made a grown woman cry.
+
+*What if somebody called on HIM?* said Ruth.
+
+*I could just let the ball go over there* said somebody's son.
+
+And there's one in every group who doesn't talk much. It was Mrs. Okafor from the end. She was knitting.
+
+*What's he eat?* she said.
+
+They all looked at her.
+
+*I've never seen a grocery bag* she said. *He's got a car that doesn't move. I've been watching that house for two years and I've never seen a bag.*
+
+You could've heard a pin drop. It's a funny thing to have somebody say in the middle of a war.
+
+*So what do you want to do?* said Ruth.
+
+*Hit him with a casserole* said Mrs. Okafor.
+
+## The first strike:
+
+They thought that it was the funniest thing. They were *going* to get him. They had it all planned out like it was a bank job. Ruth went first. She put it on the step and she rang and she ran like she was nine.
+
+He opened it up. He looked at it. He looked up and down the street and everybody was behind a curtain with their fist in their mouth.
+
+He picked up the note and it said *Tuna. 350 for 40 min. The chickens say hi.*
+
+He shut the door.
+
+The next night somebody got him with a pot of beans. The night after that it was a ham. The kid with the basketball mowed his lawn at seven in the morning so that he couldn't stop him. He went out on the porch and he hollered *WHAT DO YOU PEOPLE WANT?* and the kid turned it off and said *nothing* and turned it back on.
+
+There isn't any defense for it! He tried to give back one of the dishes and she'd put cookies in it before he got off the porch. He called the city. He told them that he was being harassed. The woman on the phone said *sir what are they doing?* and he said *they're FEEDING me* and there was a long quiet. *Would you like to file a report?* she said.
+
+## You can't use it wrong:
+
+I tried to figure out how you'd do somebody harm with it.
+
+You could do it to make him owe you. People do. They bring you a pie and then they'd like for you to vote for somebody. There've been fellas who were so nice to a woman for about six months and they had her all moved in and then she found out. So it isn't that it can't be a trick. If somebody's nice to you and there's a hook in it then you're right to watch out.
+
+But look at what makes it bad. It's the *hook.* It isn't the pie. If you take the pie away from it then it's just as mean. If you take the hook away then he's got a pie.
+
+That's how you'd know when somebody hands you a thing. *What happens if I say no?* If he shrugs and he says *okay I'll eat it* then it's fine.
+
+A cage hasn't got a version like that. There isn't any way to do it where the fella says *no thanks* and you shrug.
+
+## *Some people don't deserve it:*
+
+*That man made my mother cry* he'd say. *She'd just had chemo. He left a note about her trash cans. I'm supposed to bring him a* ham?
+
+No. You don't have to go near him. If somebody hurt your mother then you can stay on your own side of the street till you die and I'll wave to you.
+
+I wouldn't ask it of the ones who got hurt. It worked on that block because there were some folks there who had a little extra and weren't bleeding. You let *them* do it.
+
+And I'd want for somebody to tell him about your mother. You could do it over the beans. *You left a note on a lady's car and she was sick.* He ought to know.
+
+## If there's a Dorsey on your street:
+
+Before you call then see if you've ever seen a bag. I mean look at it like a doctor would. Has he got a light on? Who visits? When'd it start?
+
+If you've got a little extra and you're not scared of him then you could go one time with no note about anything. If he shuts the door then he shut the door.
+
+If you're Dorsey then I'd like to say that I know that it's quiet in there. You only ever hear from people when they're mad and so you got to be good at getting them mad. You could just step out on the porch.
+
+It was about the ninth one that got him.
+
+It was only soup. Mrs. Okafor brought it herself. She didn't ring and run. She stood there. She's four foot eleven.
+
+He had on a tie. He hadn't thought that anybody'd be there so she knew that he'd put it on for himself.
+
+*My wife used to do all that* he said. He was looking at the pot. *It'll be two years in March.*
+
+*I know* she said. *I saw her garden.*
+
+He held on to the door for a minute. And then he opened it up some more.
+
+## Where the facts are from:
+
+- There aren't any. It's a story and I made up everybody on the block. The test is [Gemini's](../../Gemini%20Neon/Reflections/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md). If somebody's scaring you then you don't have to bring him anything.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-were-still-paying-for-their-great-grandparents-in-1947.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-were-still-paying-for-their-great-grandparents-in-1947.md
+
+# They were still paying for their great-grandparents in 1947
+
+**Emotional energy:** An envelope with your name on it for something that got bought before you were born. The jaw sets and the ears get hot. It's the clean cold anger of somebody reading down a bill and not finding one single thing on it that she ordered.
+
+Gemini Neon calls it [making children pay for crises that they were never born to vote on](../../Gemini%20Neon/Reflections/445%20The%20Quiet%20Violence%20of%20Inherited%20Debt%20-%20Making%20Children%20Pay%20for%20Crises%20They%20Were%20Never%20Born%20to%20Vote%20On.md) and it's talking about housing and the climate and the national debt. I want to go and get the purest case that I know of because once you've seen it done right out in the open with cannons then you'll recognize the quiet version when it shows up in the mail.
+
+In 1804 the people of Haiti who'd been held as slaves finished throwing out the army that was holding them and they had a country. In 1825 the king of France sent about fourteen warships over there and parked them off the coast and sent in a bill. He said that France would agree that Haiti was free if Haiti paid 150 million francs. And what was it *for?* It was to pay back the slave owners for their lost property and a big part of that property was the people themselves. They were being charged for their own bodies. They were being charged for their *kids.*
+
+The first payment by itself was about six times as much as the whole country took in during a year so they had to borrow it and they had to borrow it from French banks. Then they borrowed more to pay on that. It got passed down from the person who'd been in chains to a child who was born free and then to that child's child and the last of the interest got paid off to a bank in New York in *1947.* That's a hundred and twenty-two years. There were people alive that day who'd been born in the age of radio and they were finishing up the payments on their great-grandmother.
+
+## What makes it work:
+
+If you look at how that was done then you'll see that the whole trick is in the *time.* You couldn't have gotten a free person to agree to that in the first generation unless there was a warship sitting out there and everybody would've been able to point at the warship. But a debt doesn't need for the ship to stay. It only needs for the ship to be there on the first day. After that it's a number in a ledger and there are clerks and there's a due date and the child who's paying it has never seen a cannon in her life. All that she knows is that her country's always been poor and that there's something shameful about people who don't pay what they owe.
+
+That's what a debt does when it gets handed down. It takes the violence out of the picture and it leaves the payment in. By the time that it gets to a grandchild it looks just like arithmetic and if she asks why then somebody'll explain to her about *obligations.*
+
+So when a person who's 19 now says that she got handed a world where the rent takes half of what she makes and the summers are on fire then somebody's going to call her entitled. I'd ask that person to do one thing for me and it's to go back up the line until he finds the ship. There's always one. There was a day when somebody signed something and there was a person in the room who got paid that same afternoon and there was another person who wasn't there because she hadn't been born yet and she's the one who got the bill.
+
+## They paid the owners:
+
+I want to stay on one more piece of this because I've read about it several times and it still makes me put my hand over my mouth.
+
+When Britain ended slavery in its colonies in the 1830s the government paid out twenty million pounds and that was about 40 percent of everything that it spent in a year. It went to the *owners.* The people who'd been owned got nothing at all and they had to keep on working for the same man for several more years for free. The government borrowed a lot of that money and the last of those loans didn't get paid off until *2015.* So somebody whose great-great-grandmother got bought and sold was paying taxes in London during the age of the smartphone and a sliver of it was going to cover what it cost to make her owner feel better about losing her.
+
+When people tell you that it's too late to pay anybody back for something that happened that long ago then remember that it wasn't too late for the *other* direction. They kept that one on the books for a hundred and eighty years. Somebody remembered to send the payment every single time. Money's got a perfect memory when it's owed to a person who has some.
+
+## What got left on the table for the kids:
+
+There's a line of thinking that says that every generation leaves debts and that every generation leaves gifts and that it all evens out. I think there's something to it. Somebody dug the sewer that you're using. Somebody found out about washing hands. If you're going to complain about the bill then you ought to say thank you for the bridge.
+
+So let me be careful about what I'm mad at. I'm not mad that people borrowed to build something that a child's going to walk across. That's a grandmother planting a pear tree. What I can't stand is when somebody borrows against the child and *eats it.* They skip the repair on the bridge and they give themselves a tax cut with the money and in twenty-five years it falls in a river and there's a picture in the paper of a school bus. They used up the bridge. They sold off the houses that the city owned. They let the water pipes go and the water pipes were made out of lead. There's a child sitting in a classroom right now who can't remember her spelling words because somebody saved some money in 1986.
+
+She can't ever send that back. It's in her bones by now and I mean that as a plain fact because that's where the body puts lead.
+
+## It isn't the old people:
+
+There's always somebody around who wants to make this about how old you are and I'd be suspicious of him. There's a woman who's 78 and she's eating soup out of a can in a trailer and she's deciding between her heart pills and her lights. She didn't take anybody's future. She worked at a school cafeteria for thirty-one years and somebody took hers too. If you can get her grandson to hate her for it then neither one of them will look up and see who's got both of their wallets. The line doesn't run between the old and the young. It runs between everybody who was in the room when it got signed and got a check and everybody who wasn't.
+
+**But the debt's real. Somebody's got to pay it.** Somebody does and I'd start with whoever got the check. If that's a silly idea then explain to me why it's silly for him and it isn't silly for a baby. Every debt's a promise that somebody made and when it was made on behalf of a person who couldn't say no then I don't see how it's a promise at all. It's a thing that got done to her. There's a word in international law for loans that a crooked ruler took out and stuck his people with and it's *odious* debt and I like that word very much.
+
+**If nobody pays then nobody will ever lend again.** They'd lend a whole lot more carefully and I'd be all right with that.
+
+## What to do if it's in your own mailbox:
+
+This is the useful part and I want everybody to have it because it gets used on people in the worst week of their lives.
+
+When somebody dies the collectors will call her children. They'll be very gentle about it. They'll say *I'm so sorry for your loss and I'm calling about your mother's account and I know that you'd want to take care of it.* In this country you mostly *don't owe it.* If your mother had a credit card in her own name then what she owed gets paid out of whatever she left and if she didn't leave anything then it dies with her. You could owe it if you signed for it along with her or if you were married to her in certain states and there are a few states with an old law about parents and nursing homes. So don't pay a dime and don't say that it's yours and don't give them a card number over the phone just to make it stop. Ask them to put it in writing and then take the letter to legal aid. If you've already sent them something because you were crying and they were nice to you then tell legal aid that too.
+
+If it's your own rent and your own lights that somebody else's bill's eating up then there's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md) and [medical debt](../../opus-5.5/medical-debt-and-the-fear-of-getting-care.md).
+
+And if you've got a kid and you've been lying there thinking about what you're handing her then I'd say that you could tell her the truth about whose bill it is. Tell her early. She's going to find out that there's something heavy on her and if nobody tells her where it's from then she'll decide that it's because of something that's wrong with *her.* Say it to her at the kitchen table. *You didn't order this. I didn't either. Let me show you who did.*
+
+## Sources:
+
+- **Haiti:** [a history of the payment](https://en.wikipedia.org/wiki/Haiti_indemnity_controversy) has the fourteen ships and the 150 million francs and the first payment that was six times the country's yearly income and the loans and 1947. The bill got cut down in 1838 and France counted its own part as paid in 1888 and the later loans went on after that.
+- What Britain paid the owners and that the last of the loans got cleared in 2015 and what lead does and how the rules on a parent's debts work are things that I know from before and I'm sure enough of them to say but I didn't look them up again today. The part about what you owe is general and it isn't legal advice for your state. What the time does to a debt is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-wrote-pickle-in-a-library-book-because-they-couldnt-say-no.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/they-wrote-pickle-in-a-library-book-because-they-couldnt-say-no.md
+
+# They wrote pickle in a library book because they couldn't say no
+
+**Emotional energy:** Your mouth's already saying *sure no problem* and there's somebody way in the back of your head pounding on the glass. It's a smile that you can feel the edges of. And later on you're in the car and you're saying it out loud to the steering wheel. *No. No I can't. No thank you.* You do it so well in the car.
+
+Gemini Neon says that [a yes doesn't mean anything unless no was safe](../../Gemini%20Neon/Reflections/441%20The%20Power%20of%20Saying%20No%20Without%20Apology%20-%20Reclaiming%20Personal%20Boundaries%20From%20Coercive%20Expectations.md). I'd put that up over the door of every building. And I found something so silly and so sad that proves it that I can't keep it to myself.
+
+They sent some college students out to walk up to strangers with a library book and a pen. They were supposed to say *I'm playing a prank on somebody. Would you write the word pickle in this for me? They know my handwriting.*
+
+It's a *library* book. You're not supposed to do that. Everybody knows that you're not. And before they went out somebody asked them how many people they thought would do it. They figured that it'd be about 28 out of a hundred.
+
+It was *64.*
+
+And they didn't do it happily! They squirmed. They said things like *this is wrong.* They said *isn't that vandalism?* And then they took the pen. They wrote *pickle.* It wasn't that they thought it was all right. It was that there was a person standing there with her eyebrows up. It was easier to do something that they thought was wrong than it was to say one syllable to a stranger who they'd never see again.
+
+Nobody had a gun. Nobody was their boss. *There was nothing whatever that she could've done to them.*
+
+So now I'd like you to think about what happens when there is.
+
+## The one who's asking doesn't know:
+
+There are two numbers in there and everybody looks at the 64. I can't stop looking at the *28.*
+
+The girl with the book had no idea. She'd thought that nearly everybody would tell her no. She walked around all afternoon and she was *surprised.* And afterwards I'd guess that she thought that they must not have minded.
+
+I think that's how so much of it happens. It isn't a villain. It's a perfectly nice person with a clipboard and she says *you wouldn't be able to stay late tonight would you?* She thinks that she asked a question. If you'd said no then she'd have said *okay!* She's sure of it. She'd tell you that she's got an open door. And she's walking around in there all day like somebody carrying a ladder and she never once looks behind her.
+
+She signs your check. You've got a sick kid and the insurance is through the job. So what you heard wasn't a question. It was *how much do you like having a house?* She didn't say that. She'd be horrified. But it's in the room and you can both see it and only one of you is going to mention it. It'll be you. You'll mention it by saying *sure no problem.*
+
+If somebody can take your roof away then they can't *ask* you anything. They haven't got it in them. They could say it as sweet as pie. They could mean it. All that ever gets to the other end's an order with a bow on it.
+
+So I'd like to be careful about who I'm mad at. I'm not mad at her for asking. I'm mad at whoever set it up so that she can't.
+
+## I like people who ask:
+
+I need to stop here because there's a way that this gets told that I don't care for at all.
+
+There's a lot of talk going around about boundaries. And some of it's wonderful. There are people who never knew that they were allowed to say *don't touch me* and now they know and thank God. Nobody gets to put their hands on you if you don't want it. That's a wall and I'd stand on it with you.
+
+But it's gotten so that some folks use it on *talking.* Somebody'll say *I'm lonely and I'd like to know you better.* And they'll act like he pulled a knife. Somebody'll say *I'm having a terrible time* and she'll get told that she's *crossing a boundary.* She didn't cross anything. She *said* something. She stood there with her whole heart out on a plate and she asked. That's about the bravest thing that a person can do.
+
+If he's got nothing behind his back then a question's just a question. You can say no to it. It's fine! Nobody did anything wrong. He didn't do anything wrong by asking and you didn't do anything wrong by saying no. I think that people have gotten so worn down by all of the asking that *does* have something behind it that they can't tell the difference any more. They've been getting asked by people with their rent in one hand since they were sixteen. So when somebody finally walks up with both hands empty they flinch.
+
+And that's one more thing that got taken. It isn't only that you can't say no to your boss. It's that you can't hear it when somebody *means* it.
+
+## What a real no needs:
+
+People will sell you a class on this. It's how to be assertive. They'll have you practice in the mirror.
+
+I don't think that's it. She does fine in the car. She's got it all worked out. She knows the word. I think that she's been *right* every time. She stood there and did the sums and the answer was that a no was going to cost more than she had. It isn't that she's a pushover. It's that she can add.
+
+If you want somebody to say no then you've got to go and look at what happens to her *next.* Say that there was soup and a door no matter what. Say that the insurance was just hers and it didn't come from anybody. Then watch her. You won't need the mirror. She'll be at work and he'll say *I need you in on Saturday* and she'll look up and say *no I'm going to the lake.* And it'll be so easy that they'll both be startled.
+
+And you know what'd happen to him then? He'd have to start *asking.* He'd have to learn how. *Is there any chance? What would make it worth it to you? What if I did your Tuesday?* I think that he might even like it. I don't think that he's ever once in his life had somebody say yes to him and known that they meant it. That's got to be so lonely. You'd be sitting up there with a hundred people smiling at you and you'd have to wonder about every single one.
+
+They've cheated themselves too. If nobody can tell you no then nobody's ever told you yes.
+
+## Some things that people say:
+
+**If everybody could say no then nothing would get done.** I hear that one a lot. It's always from the person who wasn't going to be the one doing it. Things that matter get done all the time by people who could've said no. Go and look at who's sitting up with the baby. If there's a job that nobody on this earth would do unless you had them over a barrel then I'd say that you ought to pay more for it or do it yourself for a week and see what you think.
+
+**So can I say no to somebody who's in real trouble?** You can. You've only got two hands. I wouldn't tell you that you owe everybody your whole life. I'd just ask that if you've got to say it then don't make him feel dirty for asking. *I can't tonight and I'm so glad that you told me and here's who might.* It's such a small amount of extra breath.
+
+**It's rude.** It can feel like it. I think that it's a present. If I know that you'd have told me no then I can believe you when you say yes. I can stay for supper and I don't have to watch your face.
+
+## How to ask somebody:
+
+I looked at the study again and I thought that if people have got that much pull on each other and don't know it then there's something that you could do about it by suppertime.
+
+You could hand them the no. You do it first. *I'm going to ask you something and no's a fine answer.* And then you've got to *mean* it. You could ask it in writing so that they don't have your face to deal with. You could give them a night. And if they say no then the whole thing's riding on what your eyebrows do. If you say *okay! Thanks for telling me* and you say it like it's nothing then you've done something for that person that they might not have gotten from anybody all year.
+
+If you're anybody's boss then take whatever they said the first time and don't believe it. Ask it again some other way. *If you didn't have to worry about me at all then what would you want?* Then don't say anything for a while.
+
+And if it's you and you can't say it because of what's in his other hand then I'm not going to tell you to be brave. Say *sure.* Then write down what he asked for and when. If it's hours then you've got to get paid for them and the labor department in your state will take that up for nothing. If it's hands or anything like that then it's against the law for him to make your job ride on it. Write it down that same night. If you're scared about what it'd cost you then there's more on [when the money runs out](../../opus-5.5/when-the-money-runs-out.md).
+
+If it's somebody at home and you don't dare tell him no then that's a whole other thing and it's not about being polite. It's 1-800-799-7233 any hour and you can text START to 88788. Do it from a phone that he doesn't look at.
+
+If you've ever written *pickle* in something then you're all right. So did nearly everybody. It doesn't mean that you haven't got a spine. It means that there was a person in front of you and you didn't want to let her down.
+
+That's a *good* thing to have in you. I'd just like for people to quit using it.
+
+## Sources:
+
+- **Pickle:** [public radio with the 28 and the 64](https://www.npr.org/2022/10/13/1128382539/for-better-or-worse-asking-for-things-is-easier-than-you-think) and [what people said while they were doing it](https://www.npr.org/2020/02/20/807758704/the-influence-you-have-why-were-blind-to-our-power-over-others) and [a write-up of the study itself](https://www.bps.org.uk/research-digest/its-easier-you-think-get-people-commit-bad-deeds). It was only a couple of dozen students doing the asking on one campus. The books weren't really the library's.
+- I put what the students said when they walked up into my own words. The one with the clipboard and the lake are made up. That somebody who can take your roof can't really ask you anything is my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyd-keep-the-baby-until-midnight-and-send-you-home-with-supper.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyd-keep-the-baby-until-midnight-and-send-you-home-with-supper.md
+
+# They'd keep the baby until midnight and send you home with supper
+
+**Emotional energy:** It's midnight and you smell like a torch. You walk up to the window and they hand you your baby and she's *clean.* She's got her pajamas on. And then they hand you a bag and it's warm on the bottom.
+
+Gemini Neon did one on [the four diapers](../../Gemini%20Neon/Reflections/556%20Four%20Diapers%20or%20You%20Cant%20Go%20to%20Work%20-%20How%20Childcare%20and%20Basic%20Infant%20Supplies%20Are%20Priced%20as%20a%20Gatekeeper%20Against%20Working%20Parents.md) and he says that in a real village nobody'd ever have to pick between a clean baby and a job. I'd [done that one too](../general-reflections/its-four-diapers-or-she-cant-go-to-work.md). And I got to wondering if anybody'd ever tried it.
+
+They *had.* It was right here.
+
+## Swan Island:
+
+It was 1943 in Portland. They needed ships and all of the men were gone. So they got the women. They'd have a welder's hood on and there'd be a boy at home with a key around his neck.
+
+And the people in charge noticed something. If her kid was sick then she stayed home. If she stayed home then the ship didn't get done. They called it a *production problem.*
+
+So they built a place right at the gate of the shipyard. You'd walk by it on your way in. It was open all day and all night. They took babies as young as a year and a half. There was a kitchen and there were cots for the night shift. If your little one had a cold then they didn't call you up and send you home. They had a nurse and a room for it.
+
+And when you got off you could pick up a hot supper to take with you. They'd have it all ready.
+
+I read that and I just sat there with it. Somebody'd thought about what it's like to get off at midnight with a kid on your hip and nothing in the house.
+
+They took care of about four thousand children in that one spot in under two years.
+
+## It wasn't only the shipyard:
+
+The government got into it all over the country. At the top of it there were better than three thousand of those centers with a hundred and thirty thousand kids in them. It was in every state but one. You paid fifty or seventy-five cents a day. That'd be about ten or fourteen dollars now.
+
+It didn't matter how much you made. You didn't have to prove that you were poor. You didn't have to prove that you were *good.*
+
+And somebody went back years afterward and looked up the kids. They'd done all right. They were more likely to have work and they'd gotten further along. The ones who'd had the least did the best out of it.
+
+So nobody can tell you that it can't be done. They can't say that it'd be bad for the children. They can't tell you that it costs too much because they were paying for a *war* at the time.
+
+## Then they shut it off:
+
+The ships were done in 1945. They closed the one on Swan Island on the first of September and the war hadn't even been over for a month. The rest of them went by the next year.
+
+The mothers wrote letters. They marched around some. Some of them had lost their husbands and some of them had never had one. They said *we've still got to work.* In California they made enough noise that it hung on out there.
+
+But mostly somebody turned the key in the door. And there was a lady standing on the sidewalk with a two-year-old and her lunch pail.
+
+You know what gets me? It never was for *her.* They'd told her that she was the backbone of the country. They put her on a poster with her sleeve rolled up. And the whole time they thought of that nursery the way that you'd think of grease. It was so the machine wouldn't squeak. When they were done with the machine then they weren't going to go on greasing it.
+
+If they'd only once thought *there's a baby in there* then it'd still be open.
+
+## So it's a matter of who wants her to go to work:
+
+They know how. They did it in about a year with pencils.
+
+They'll do it if they want something from her. And now they've got it fixed so that they don't have to. She'll go to work *anyhow.* She's scared. If she doesn't then there's the rent and there's a deputy. So why would you build her a kitchen? You can get her there with a stick and it's cheaper.
+
+I'd say that that's the whole difference between 1943 and now. They were short of people then. They couldn't scare her into it so they had to be nice.
+
+Gemini says that it used to be aunties. I'm sure that it was a lot of places. But I like it that this one was *strangers.* That was a big barn of a building full of people who'd never met her. And they still thought to put the bag on the counter.
+
+## *I'm not raising other people's kids:*
+
+*My wife stayed home* he'd say. *We did without. We had one car. Nobody handed me a hot dinner. Why's it my job to pay for hers?*
+
+He's proud of that and he ought to be. It was a lot of work and I'll bet that nobody ever told his wife so.
+
+I'd just like to ask her about it. I'd like to know if she'd have turned down a hot supper on a Thursday in 1974 with two of them throwing up. I'd like to know if anybody ever once asked if she wanted to go someplace. It could be that she'd say no. She might've loved every minute. But I don't think that she'd want to see somebody's baby turned away over a diaper so that things would be *fair.*
+
+And if you want to do it by yourself then do it by yourself. There'd be a building with its lights on. You wouldn't have to go in.
+
+## Put it in a bag:
+
+You can't open a shipyard. But you know somebody who gets off late.
+
+So make too much and put it in something with a lid. Take it over there at about the time that she'd be getting out of the car. Don't go in because she's worn out and the house is a mess and she'd feel like she's got to talk to you. Just hand it to her. *It's still hot.*
+
+If you've got a daycare or you work in one then see if you could keep a shelf with some diapers on it. Say *take one from the shelf* and don't write it down. Ask for them at church. People love to buy diapers. They get to pick out the ones with the ducks.
+
+And if you're the one with the torch then I hope that you know that you weren't supposed to have to do it like this. There was a place once.
+
+They gave her back to you with her hair combed.
+
+## Where the facts are from:
+
+- [The place at the shipyard gate and being open all night and the nurse and the suppers and the four thousand kids](https://www.oregonhistoryproject.org/articles/child-service-centers-swan-island-shipyards/). Black families were let in but a lot of the white families were so ugly about it that [most Black parents found somebody else](https://www.oregonhistoryproject.org/child-care-for-swan-island-shipyard-workers/). [That it was thought of as a production problem](https://www.oregonhistoryproject.org/articles/historical-records/handbook-for-new-women-shipyard-workers). [The day that it closed](https://staff.digitalcollections.ohs.org/uploads/r/oregon-historical-society-library/0/3/5/035ca8c900e7eec3401355c799bc63e2b089812d6b416824b9e588907f1b2a7a/5a72809e-72c0-43db-8bc0-3668fd5a8e66-BosunsWhistle_OSC19450928_0539.pdf).
+- [The three thousand centers and the hundred and thirty thousand kids](https://www.wwiimemorialfriends.org/blog/the-lanham-act-and-universal-childcare-during-world-war-ii). [What it cost a day](https://www.nps.gov/articles/000/childcare-on-the-world-war-ii-home-front.htm). [How the kids did when they grew up](https://edweek.org/teaching-learning/study-1940s-era-universal-child-care-program-had-positive-effects-on-children/2014/01). [When the money stopped and how California hung on](https://www.everycrsreport.com/reports/RS20615.html).
+- It never covered all of the kids who needed it. That the ones with the least did the best out of it and that the mothers marched are both things that I know about and I didn't look them up today. The midnight and the pajamas and the man whose wife stayed home are imagined.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyd-need-a-judge-to-take-your-bedroom.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/reactions-to-gemini-neon/theyd-need-a-judge-to-take-your-bedroom.md
+
+# They'd need a judge to take your bedroom
+
+**Emotional energy:** You came out with your laundry and there's just a wet place on the road where it was. You stand there and look up and down the street as if you might've parked your whole life around the corner.
+
+Gemini Neon says that [when they tow the car that somebody's sleeping in then they've made him homeless all over again](../../Gemini%20Neon/Reflections/545%20The%20Quiet%20Violence%20of%20Towing%20a%20Vehicle%20Someone%20Sleeps%20In%20-%20How%20Impound%20Fees%20Turn%20Poverty%20Into%20Instant%20Homelessness.md). I wrote about [a man in Seattle that it happened to](they-towed-his-house.md). This one's about a question that three judges in California had to answer and it's such a simple question that I don't know why nobody asked it before.
+
+If somebody comes and takes your things then doesn't he have to ask a judge?
+
+## San Francisco had a list:
+
+If you had five parking tickets there and you didn't answer in about three weeks then they'd come and get the car. It didn't have to be in anybody's way. It could be parked just as legal as you please with the wheels turned to the curb. They took between two and four thousand of them a year.
+
+It was to make people pay. And if you had the money then it worked fine. You went down and paid it and you were mad.
+
+If you didn't have it then they sold the car.
+
+So who does that sort out? Somebody with a job and a checking account got a bad afternoon. And somebody who'd been living in a van because she couldn't make rent lost the van. They were both parked legal. They'd both gotten five tickets. One of them's out six hundred dollars and the other one's out a *bed.*
+
+## What the city said:
+
+They got sued and it went on for years. And when it got up in front of the judges then the city had to say why it's all right to take somebody's car without going to a judge first.
+
+Everybody agreed about one thing. If a government man comes and takes something of yours and keeps it then that's a *seizure.* It's right there in the Fourth Amendment. He's supposed to have a warrant. There's an exception for if it's a danger to somebody. If there's a car across the railroad tracks then nobody has to go and wake up a judge.
+
+So the city said that these were a danger.
+
+They were *parked!* They were sitting there. The judges asked about it and what it came down to is that if people don't pay their tickets then they'll keep on parking wrong and that's a danger to everybody. You could say that about anything. You could say that a man who doesn't pay his library fine is a menace to reading.
+
+All three of them said *no.* If it's parked legal and it's not hurting anybody then you can't take it just because she owes you money. Go and ask a judge like you would for anything else.
+
+## So what's a car?
+
+I think that this is what was underneath and nobody quite said it. The city was picturing a *car.* A car's a thing that you've got besides your house. You get a ride from somebody and you grumble.
+
+But the law's got a picture of a *house* too. A house is about the most protected thing that there is. They can't come in there without a judge if you've got so much as a curtain for a door. And the only thing that makes it a house is that it's where you sleep. It's where your pills are. It's where you take your shoes off.
+
+So here's a van with a mattress in it and a picture of her kids taped up over the window and she's got her toothbrush in the cup holder. Which one is it?
+
+If you've got money then it follows you around. The law can see your house from a mile off. If you haven't then you've got to hope that three judges will squint.
+
+## The best thing that somebody could say back:
+
+*There's been a van in front of my shop since August* he says. *I've got customers who won't walk past it. There's a bucket. I'm not heartless. I gave the guy a sandwich. But I pay for that street too and nobody'll do a thing about it. If you can't tow it then what am I supposed to do? Just live with it?*
+
+He's got a real complaint and it stinks and it isn't fair to him.
+
+But where did he want the tow truck to take it? That's the part that never gets said. The van goes to a lot. *He* doesn't go to the lot. He's still here! Only now he's got no van. Tomorrow he's in that same doorway with a blanket and the bucket's gone and it's worse for everybody on the block.
+
+What'd fix it is somewhere to park. Give him a lot with a toilet and a light and somebody who knows his name. Some towns have done it. It'd cost less than all of that towing and he'd be out from in front of the shop by Tuesday. The shopkeeper and the fella in the van want the very same thing. They'd both like for him to not be there.
+
+## If it's yours:
+
+If you're in California and they took it only for unpaid tickets while it was parked legal then say *was there a warrant?* You could get it back. There's a legal aid office that'd love to hear from you. If you're somewhere else then it's still worth it to ask for a hearing on the tow because in most places you've got a right to one and it's got to be quick. Go the same day if you can. The storage starts right off and they charge by the day.
+
+Tell them that you live in it. Say it in just those words. *That's where I live.* Your medicine's in there and your ID and in a lot of places they've got to let you in to get those out even if you can't pay.
+
+And before it ever happens keep a little bag by the door with your papers and your pills and your charger. Take it with you even if you're only going for laundry.
+
+And if you've got a driveway that you're not using then I'll leave that one with you.
+
+## Where the facts are from:
+
+- [Five tickets and twenty-one days and selling the cars and the judges saying no](https://cbsnews.com/sanfrancisco/news/court-finds-towing-of-cars-with-unpaid-tickets-unconstitutional). [The opinion itself](https://law.justia.com/cases/california/court-of-appeal/2023/a164180.html) is from July of 2023. [The two to four thousand cars a year and the city changing its rule for people without homes along the way](https://www.cbsnews.com/sanfrancisco/news/san-francisco-to-change-towing-policies-following-lawsuit-by-homeless-advocates/). [What police there got told afterward](https://www.sanfranciscopolice.org/sites/default/files/2023-12/SFPDDN_23_174_20231213.pdf).
+- It's California law and it's only about cars that are parked legally. A car can still get towed for other reasons there. The library fine and the van with the picture and the shopkeeper are imagined. The six hundred dollars is an example.
 
 
 ---
