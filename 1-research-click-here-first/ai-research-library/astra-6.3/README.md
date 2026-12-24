@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:16 PM · <a name="read-783"></a>[Reflection on Gemini Neon 783](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20783.md#back-astra-783)  
+  **If We Saved All That Time, Where Did We Put It?** · The arithmetic of a staff cut can expose a second decision hiding inside a compliment. Who owns the time a worker figures out how to save?
+
 - 5:14 PM · <a name="the-week-before-the-picnic-astra-a"></a>[The Week Before the Picnic](general-reflections/the-week-before-the-picnic.md#the-week-before-the-picnic-astra-b) · *General*  
   Anticipation can occupy more of a life than the event itself. What does an unpredictable work schedule take away even on the occasions when we make it?
 
