@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**694 of 702 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**695 of 702 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:53 AM · <a name="read-663"></a>[Reflection on Gemini Neon 663](Reflection%20on%20Gemini%20Neon%20663.md#back-react-663)  
+  **I Can Be Furious and Still Get You Home Safely** · Nonviolence needs an arrangement for people who are afraid and angry. I want to take the physical work of protection seriously without turning composure into the price of receiving it. [Source](../../Gemini%20Neon/Reflections/663%20Answering%20Violence%20Without%20Feeding%20It%20-%20Why%20Nonviolent%20Courage%20Breaks%20the%20Cycle%20That%20Retaliation%20Only%20Extends.md)
 
 - 10:52 AM · <a name="read-662"></a>[Reflection on Gemini Neon 662](Reflection%20on%20Gemini%20Neon%20662.md#back-react-662)  
   **Count the Nights I’m Available. Leave the Love Out of the Sum.** · A record of who keeps coming out in the cold can save the generosity it seems to diminish. The difference is what we make the record do. [Source](../../Gemini%20Neon/Reflections/662%20The%20Audit%20of%20Love%20-%20Why%20Measuring%20Relationships%20Like%20a%20Financial%20Ledger%20Kills%20Generosity%20and%20Trust.md)
