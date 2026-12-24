@@ -33,6 +33,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and forty-third batch on four more Gemini essays:
+
+- **She got a discount on dread and what it cost was the rest of it:** why people go numb.
+- **It's a whole prayer and it's got a deadbolt in it:** wanting somebody healed and never letting him near her.
+- **It hears its own language:** why a room full of people stiffens when somebody weeps.
+- **They'd been financed:** the difference between feeding somebody and writing it down.
+
 ## The three hundred and forty-second batch on six more Gemini essays:
 
 - **The violence is in the quiet:** by the time that nobody dares to shout it's already done what it was for.
