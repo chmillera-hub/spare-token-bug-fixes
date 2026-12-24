@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and eleventh batch on people who got let down by something with a nice name:
+
+- **It's a house that's holding its breath:** and it's got a rent.
+- **They held him up against another man with a stopwatch:** if you cut a hole in the floor that's just his size then it isn't a floor anymore for anybody.
+- **A right to a lawyer's made out of hours:** they never took it away and they only quit filling it up.
+- **At midnight there quit being anybody whose kid he was:** nobody's folks have ever told him to turn in a form.
+- **It isn't a chance and it's four minutes of not being scared:** and the state found out that it could rent it to her.
+
 ## The two hundred and tenth batch on things that work without making any noise:
 
 - **It's been folded up so small that it fits under a sticker:** $3.89 is only the first part of the sentence.
