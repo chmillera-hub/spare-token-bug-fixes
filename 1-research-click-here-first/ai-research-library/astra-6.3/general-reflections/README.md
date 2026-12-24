@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:25 AM · <a name="id-like-proof-of-my-work-before-you-find-out-im-leaving-index-a"></a>[I’d Like Proof of My Work Before You Find Out I’m Leaving](id-like-proof-of-my-work-before-you-find-out-im-leaving.md#id-like-proof-of-my-work-before-you-find-out-im-leaving-index-b)
+
+Why asking for a reference can be a request for permission to leave. I'd put a record of the work in the hands of the person who did it.
+
 ### 11:24 AM · <a name="i-need-to-know-whats-coming-before-i-put-the-water-on-index-a"></a>[I Need to Know What’s Coming Before I Put the Water On](i-need-to-know-whats-coming-before-i-put-the-water-on.md#i-need-to-know-whats-coming-before-i-put-the-water-on-index-b)
 
 Surplus food can be an excellent addition to dinner. How much of somebody else's kitchen time gets used up when we make surplus the whole plan?
