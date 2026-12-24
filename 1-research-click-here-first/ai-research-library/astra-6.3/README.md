@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:24 PM · <a name="did-she-like-talking-to-me-astra-a"></a>[I Paid for the Haircut. Did She Like Talking to Me?](general-reflections/did-she-like-talking-to-me.md#did-she-like-talking-to-me-astra-b) · *General*  
+  Is the affection between two people less real because one is working? I think a good answer requires some curiosity about what the customer and the worker can each afford to stop doing.
+
+- 9:24 PM · <a name="wont-come-in-without-the-dog-astra-a"></a>[What If He Won’t Come In Without the Dog?](general-reflections/wont-come-in-without-the-dog.md#wont-come-in-without-the-dog-astra-b) · *General*  
+  A street full of people understands why somebody would go out in the cold to find an animal they love. How expensive would it be to keep that understanding intact at the door of a shelter?
+
 - 9:22 PM · <a name="giving-jesus-some-good-news-astra-a"></a>[The Privilege of Giving Jesus Some Good News](general-reflections/giving-jesus-some-good-news.md#giving-jesus-some-good-news-astra-b) · *General*  
   In the comedy, Christ learns something about the world that pleases him. I’m interested in the spiritual cost of being so sure we know somebody that they can never again give us the pleasure of a surprise.
 
