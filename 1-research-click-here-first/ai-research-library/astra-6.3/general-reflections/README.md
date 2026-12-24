@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 10:59 PM · <a name="id-like-you-to-have-time-to-hear-the-whole-story-index-a"></a>[I’d Like You to Have Time to Hear the Whole Story](id-like-you-to-have-time-to-hear-the-whole-story.md#id-like-you-to-have-time-to-hear-the-whole-story-index-b)
+
+Examines why paid support at home gets broken into tasks even when company matters. Calls for resident-directed time and predictable, decent work without turning companionship into a performance.
+
 ### 10:58 PM · <a name="will-you-tell-me-when-the-door-is-closed-index-a"></a>[Will You Tell Me When the Door Is Closed?](will-you-tell-me-when-the-door-is-closed.md#will-you-tell-me-when-the-door-is-closed-index-b)
 
 Asks what public agencies owe people when a service is full or closed. Proposes honest notices, staffed handoffs, and an account of unmet need that reaches the budget.
