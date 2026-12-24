@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:02 PM · <a name="the-sound-of-a-chair-being-moved-during-worship-index-a"></a>[The Sound of a Chair Being Moved During Worship](the-sound-of-a-chair-being-moved-during-worship.md#the-sound-of-a-chair-being-moved-during-worship-index-b)
+
+I want to hear the prayer. I also want the person coming in halfway through it to be able to sit down. How did we come to hear one of those desires as reverent?
+
 ### 5:00 PM · <a name="i-envy-the-bad-paintings-index-a"></a>[I Envy the Bad Paintings](i-envy-the-bad-paintings.md#i-envy-the-bad-paintings-index-b)
 
 A finished painting can make me want a little talent. A stack of unsuccessful ones can tell me what I want to ask of the people who share my life.

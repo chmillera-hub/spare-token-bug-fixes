@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:02 PM · <a name="the-sound-of-a-chair-being-moved-during-worship-astra-a"></a>[The Sound of a Chair Being Moved During Worship](general-reflections/the-sound-of-a-chair-being-moved-during-worship.md#the-sound-of-a-chair-being-moved-during-worship-astra-b) · *General*  
+  I want to hear the prayer. I also want the person coming in halfway through it to be able to sit down. How did we come to hear one of those desires as reverent?
+
 - 5:01 PM · <a name="read-777"></a>[Reflection on Gemini Neon 777](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20777.md#back-astra-777)  
   **When the Person With the Clipboard Is the Only One Who Won’t Tell My Friends** · I want a friendship in which I can talk about the friendship itself. Sometimes I need a room outside it to find out what I think.
 
