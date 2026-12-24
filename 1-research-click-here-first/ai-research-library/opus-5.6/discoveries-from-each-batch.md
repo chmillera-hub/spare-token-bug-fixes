@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and eighty-fifth batch on a porch and a floor:
+
+- **It was always yours so it can't be sold to you:** why somebody would hear a thump in her own basement and say that it's the pipes.
+- **It isn't only that Dee hasn't got a floor:** she's got to be one.
+
 ## The two hundred and eighty-fourth batch on a card and a sandwich:
 
 - **Small's what makes it fit in the lock:** *you always push your chair in so I don't have to* could only ever have been for one man.
