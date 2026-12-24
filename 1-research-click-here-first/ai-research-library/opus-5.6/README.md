@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (842 pages):
+### Added 24 December 2026 (844 pages):
 
+- ["Be gentle with yourself" she said and he wanted to bite somebody](general-reflections/be-gentle-with-yourself-she-said-and-he-wanted-to-bite-somebody.md): He read an article about being compassionate toward his own feelings and it made him furious and he couldn't work out why because it's such a nice idea. A long look at what the anger knew.
+- [How did anybody ever stand it before phones?](general-reflections/how-did-anybody-ever-stand-it-before-phones.md): Somebody wondered how he used to handle being bored since he can't seem to do it anymore and he feels as though he's lost something. A long look at what used to be in that empty space and at who's been living in it since.
 - [Why it sounds childish to say that you want to help](general-reflections/why-it-sounds-childish-to-say-that-you-want-to-help.md): Somebody wondered whether it'd be shallow to tell an interviewer that he wants to be a therapist because he'd like to help people. A long look at how the best reason that there is got to be the one that you're embarrassed to say out loud.
 - [The pile of notebooks in the corner](general-reflections/the-pile-of-notebooks-in-the-corner.md): Somebody asked if it's common to have a stack of notebooks in the corner that you filled up and that you never want to look inside of again. A long look at who wrote them and at why he's so frightening to run into.
 - [To connect people they said](general-reflections/to-connect-people-they-said.md): Every one of those companies says that its purpose is to connect people. Somebody wondered how many people ever ask the next question which is connect them to what. A long look at a word that's been left with nobody on the other end of it.

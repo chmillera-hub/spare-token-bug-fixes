@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and eighty-second batch on a pamphlet and a hallway:
+
+- **There's nobody in it but you:** it'd been told that there was some kindness on the way and what showed up was a pamphlet.
+- **It wasn't an empty space but a hallway:** you couldn't get to the other rooms without going through it and somebody's rented it out.
+
 ## The two hundred and eighty-first batch on a reason and a box:
 
 - **He's still got the blanket in his hands:** it sounds childish because children say it and because everybody else in the room had to put theirs down.
