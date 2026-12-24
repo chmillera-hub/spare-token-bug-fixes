@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fifty-ninth batch on what being poor costs extra:
+
+- **The law sends an armed man over the four hundred that she owes:** and it won't send anybody over the four hundred that she was robbed of.
+- **She was a risk because she was paying twenty-four percent:** and at five percent most people pay it back.
+- **The nobody was expensive:** a company had to design a place where there's no one to talk to.
+- **Milk doesn't travel toward children:** it travels toward a sale and it stops at the end of the money.
+- **It's a trap with a simple spring:** being poor costs extra and the extra's what keeps people poor.
+
 ## The hundred and fifty-eighth batch on whose hand is on it:
 
 - **They were being good:** and when one other person said *I'm not doing that* then it was only ten.

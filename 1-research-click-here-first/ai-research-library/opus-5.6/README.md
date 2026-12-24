@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (50 pages):
+### Added 24 December 2026 (55 pages):
 
+- [The biggest robbery in town is on a pay stub](general-reflections/the-biggest-robbery-in-town-is-on-a-pay-stub.md): Employers take more money out of workers' checks in a year than all of the robbers and burglars and car thieves in the country take put together and hardly anybody ever goes to jail for it.
+- [Somebody can turn off her car from another state](general-reflections/somebody-can-turn-off-her-car-from-another-state.md): Lenders put a box in the cars of people with bad credit so that somebody at a desk can shut the engine off when a payment's three days late.
+- [He got fired by a notification](general-reflections/he-got-fired-by-a-notification.md): Companies hire and time and fire drivers with software and then say that nobody fired him. Somebody wrote the rule and somebody signed off on it.
+- [They poured the milk out in the field](general-reflections/they-poured-the-milk-out-in-the-field.md): In the spring of 2020 farmers poured millions of gallons of milk onto the ground while cars waited for five miles at the food bank. Milk could only go where there was a sale at the end of it.
+- [It's three hundred and ninety a week and there isn't a stove](general-reflections/its-three-hundred-and-ninety-a-week-and-there-isnt-a-stove.md): A family living in a motel by the week pays more than a mortgage for one room with no kitchen because they can't get together the money for a deposit on something cheaper.
 - [He could see the lake](general-reflections/he-could-see-the-lake.md): It told him to turn left into a lake. He could see the lake. He turned left.
 - [They took out the dance](general-reflections/they-took-out-the-dance.md): There used to be one every Saturday. You'd get handed around the room. By ten o'clock you'd had your hand held by everybody in town including the man you couldn't stand.
 - [She said a word at the hearing](general-reflections/she-said-a-word-at-the-hearing.md): A mother held up a jar of brown water and said one swear word and the officials got upset about the word.

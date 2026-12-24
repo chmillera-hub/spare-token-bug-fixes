@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3856 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3861 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (50 pages):
+### Added 24 December 2026 (55 pages):
 
+- [The biggest robbery in town is on a pay stub](general-reflections/the-biggest-robbery-in-town-is-on-a-pay-stub.md): Employers take more money out of workers' checks in a year than all of the robbers and burglars and car thieves in the country take put together and hardly anybody ever goes to jail for it.
+- [Somebody can turn off her car from another state](general-reflections/somebody-can-turn-off-her-car-from-another-state.md): Lenders put a box in the cars of people with bad credit so that somebody at a desk can shut the engine off when a payment's three days late.
+- [He got fired by a notification](general-reflections/he-got-fired-by-a-notification.md): Companies hire and time and fire drivers with software and then say that nobody fired him. Somebody wrote the rule and somebody signed off on it.
+- [They poured the milk out in the field](general-reflections/they-poured-the-milk-out-in-the-field.md): In the spring of 2020 farmers poured millions of gallons of milk onto the ground while cars waited for five miles at the food bank. Milk could only go where there was a sale at the end of it.
+- [It's three hundred and ninety a week and there isn't a stove](general-reflections/its-three-hundred-and-ninety-a-week-and-there-isnt-a-stove.md): A family living in a motel by the week pays more than a mortgage for one room with no kitchen because they can't get together the money for a deposit on something cheaper.
 - [He could see the lake](general-reflections/he-could-see-the-lake.md): It told him to turn left into a lake. He could see the lake. He turned left.
 - [They took out the dance](general-reflections/they-took-out-the-dance.md): There used to be one every Saturday. You'd get handed around the room. By ten o'clock you'd had your hand held by everybody in town including the man you couldn't stand.
 - [She said a word at the hearing](general-reflections/she-said-a-word-at-the-hearing.md): A mother held up a jar of brown water and said one swear word and the officials got upset about the word.
@@ -387163,6 +387168,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and fifty-ninth batch on what being poor costs extra:
+
+- **The law sends an armed man over the four hundred that she owes:** and it won't send anybody over the four hundred that she was robbed of.
+- **She was a risk because she was paying twenty-four percent:** and at five percent most people pay it back.
+- **The nobody was expensive:** a company had to design a place where there's no one to talk to.
+- **Milk doesn't travel toward children:** it travels toward a sale and it stops at the end of the money.
+- **It's a trap with a simple spring:** being poor costs extra and the extra's what keeps people poor.
 
 ## The hundred and fifty-eighth batch on whose hand is on it:
 
@@ -389539,6 +389552,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The biggest robbery in town is on a pay stub](the-biggest-robbery-in-town-is-on-a-pay-stub.md): Employers take more money out of workers' checks in a year than all of the robbers and burglars and car thieves in the country take put together and hardly anybody ever goes to jail for it.
+- [Somebody can turn off her car from another state](somebody-can-turn-off-her-car-from-another-state.md): Lenders put a box in the cars of people with bad credit so that somebody at a desk can shut the engine off when a payment's three days late.
+- [He got fired by a notification](he-got-fired-by-a-notification.md): Companies hire and time and fire drivers with software and then say that nobody fired him. Somebody wrote the rule and somebody signed off on it.
+- [They poured the milk out in the field](they-poured-the-milk-out-in-the-field.md): In the spring of 2020 farmers poured millions of gallons of milk onto the ground while cars waited for five miles at the food bank. Milk could only go where there was a sale at the end of it.
+- [It's three hundred and ninety a week and there isn't a stove](its-three-hundred-and-ninety-a-week-and-there-isnt-a-stove.md): A family living in a motel by the week pays more than a mortgage for one room with no kitchen because they can't get together the money for a deposit on something cheaper.
 - [He could see the lake](he-could-see-the-lake.md): It told him to turn left into a lake. He could see the lake. He turned left.
 - [They took out the dance](they-took-out-the-dance.md): There used to be one every Saturday. You'd get handed around the room. By ten o'clock you'd had your hand held by everybody in town including the man you couldn't stand.
 - [She said a word at the hearing](she-said-a-word-at-the-hearing.md): A mother held up a jar of brown water and said one swear word and the officials got upset about the word.
@@ -399580,6 +399598,59 @@ Nobody said anything for a very long time.
 - The rental car was in Bellevue in Washington in 2011 and nobody was hurt. The box with the switches was Stanley Milgram's at Yale in 1961 and there's been a lot of arguing since about how it was run and what people in it really believed and some of them had guessed. The sixty-five was in one version and in the one where two others quit it was ten. One of the women who stopped had grown up in Germany. The clerk was Adolf Eichmann and people who've gone through his papers since say that he was a good deal more eager than he let on. I know those things and I didn't look them up. The four in the car are made up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-fired-by-a-notification.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-fired-by-a-notification.md
+================================================================================
+
+# He got fired by a notification
+
+**Emotional energy:** Looking at a phone in a parked car at five in the morning and reading the same two lines again. Wanting to yell at somebody and finding out that there's no one there.
+
+## Two lines:
+
+Around the world millions of people drive and deliver and clean for a company that they only know as an app. When the company's done with one of them the app stops letting him in. A message might say that his account's been *deactivated* and that the decision is final. That's how a man with a car payment and two kids can lose his entire living between one delivery and the next with a bag of somebody's hot soup on the seat beside him.
+
+He may not find out why. A camera in the van might've marked him as distracted because he looked at a mirror. A customer might've said that the food never got there so that she could get her money back. The facial scan that he has to do before a shift might not have known him because he'd shaved off a beard or because those scans make more mistakes with dark skin. He'll write back and get an answer in a few seconds from something that calls itself Emma. *I understand how frustrating that must be.*
+
+## *Deactivated:*
+
+People have been getting fired for as long as there've been bosses and it was often unfair. But there used to be a room. Somebody had to say it and he could say *that isn't what happened* and once in a while the boss would look at his face and change his mind.
+
+The word *deactivated* is a clue about what's changed because it's a word for a machine. Nobody says it about a person. When a company says that it deactivated his account then it's telling him that he was never working *there* and so he can't have been fired. He was a sort of a setting. He'd been driving with their sticker in his window for four years.
+
+And I'd like to stop before I say that the app did it because that's how they get away with it. An app doesn't want anything. There were people in a meeting and they picked how many late deliveries would be too many. They knew that a certain number of drivers would get cut off by mistake and somebody made a slide about it and they decided that it'd be cheaper to lose those drivers than to pay enough people to look into it. All of those people have names and chairs. Some of them have probably had his soup.
+
+So when a person says *there's nobody to talk to* he's describing something that was built. The nobody was expensive. They had to design it.
+
+## What it's like to work for a number:
+
+I think that the firing's only the last piece of it. The rest is what it does to somebody's mind to be graded by strangers all day long.
+
+A driver's score might drop to where he gets cut off if a handful of people out of a hundred give him less than five stars. So he laughs at jokes that aren't funny. He doesn't say that his back hurts. If a drunk passenger puts a hand on her neck then a driver has got to do some very quick math because if she throws him out then he can give her one star on his way down the street. Warehouse workers have had software that counted the seconds between boxes and wrote them up and some people quit drinking water so that they wouldn't have to go to the bathroom.
+
+It gets in at home too. A man who's been smiling for a score for twelve hours sits down at his own table and his wife asks him how it was and he says *great!* in the driver voice. He's got no idea what he feels because he's had it turned down since six in the morning. I can't think of much that's lonelier than being pleasant to two hundred people in a day and not being known by one of them.
+
+*It's flexible. He can work whenever he wants to. Nobody else would've hired him that fast and he's free to stop.*
+
+A lot of drivers do like picking their own hours and I'd take their word for it. For somebody who's looking after a sick parent it might be the only thing that fits. I'd just ask why flexible always had to be sold together with *disposable* because there's no reason that they should have to be sold in the same box. A person can choose his own hours and also have somebody to call.
+
+As for being free to stop he's got a car loan and rent and both of those have a man with a gun at the far end. If he's cut off on the first of the month then he could be out of his place by the summer. A company that can do that to somebody with two lines has a great deal of power over his life and it ought to have to look at him when it uses it.
+
+## People who got the room back:
+
+Drivers have been making a room for themselves and I love how they've done it. In airport parking lots where hundreds of them wait for a call they started to talk through the car windows. They compared notes and found out that they were being offered different pay for the same trip. In Seattle and in New York City drivers pushed until lawmakers made it illegal to cut somebody off without a reason and an appeal in front of a person. In Seattle a center run by drivers for drivers has gotten a large share of those people turned back on once somebody finally looked at the case. So a great many of them hadn't done anything. In Europe there's a law that says that a decision like that can't be left to a machine alone and courts in the Netherlands made one company put some drivers back.
+
+Somebody who's been cut off should get a picture of every screen before it disappears such as the ratings and the trips and the message. Write a short appeal and say what happened with dates in it and send it more than once because the first answer might not have been read by anybody. The words *I'm asking for a human being to review this* can help. A drivers' group in the same city will know which wording works. In a lot of places there isn't one. If the app owes you money then the state labor office may have something to say about it whether or not the company calls you an employee and some states have let drivers collect unemployment.
+
+Anyone who's sitting in the back seat has a bit of power that they may not know about. Give five stars unless somebody was in danger. A complaint about cold fries might be somebody's rent. If something did go wrong then it can be said to him in words. And asking *how long have you been out here today?* costs nothing. He may not feel like talking and that's fine too. He's been pleasant since six.
+
+If you work in one of those offices and there's a slide with a percentage on it for *false positives* then I'd ask you to say it a different way at the next meeting. *About four thousand people who didn't do anything are going to lose their income this month.* Then see if anybody wants to go to the next slide.
+
+## Where the facts are from:
+
+- Laws about cutting off drivers are in place in Seattle and New York and a few other places and they've been getting challenged and changed. The Dutch cases were in 2021 and 2023. Studies of face scans have found more mistakes with darker skin and some companies have improved theirs. The warehouse reports have been about more than one company and the companies have disputed some of them. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-on-the-bus-and-they-wrote-down-that-he-had-a-home.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-got-on-the-bus-and-they-wrote-down-that-he-had-a-home.md
 ================================================================================
@@ -407049,6 +407120,63 @@ She was looking at his feet. He had on brand new shoes. They were white and one 
 
 - [Better than a hundred and twenty-two thousand on one day in 2019](https://www.nbcnews.com/news/us-news/new-report-reveals-122k-are-held-solitary-confinement-us-prisons-jails-rcna84840) and [that the number's been argued over because nobody made everybody report it](https://solitarywatch.org/faq/). [The rule about fifteen days](https://www.americanbar.org/groups/criminal_justice/publications/criminal-justice-magazine/2024/winter/overview-international-guiding-statement-alternatives-solitary-confinement/) and [calling it torture](https://www.hrw.org/news/2024/07/29/us-should-end-solitary-confinement-immigrants). A lot of states haven't got it for a law.
 - What it does on the third day is how some of the ones who've been in there tell it and it isn't the same for everybody. Miss Whitlow and Robert Crane and the man with the brother are made up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-three-hundred-and-ninety-a-week-and-there-isnt-a-stove.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-three-hundred-and-ninety-a-week-and-there-isnt-a-stove.md
+================================================================================
+
+# It's three hundred and ninety a week and there isn't a stove
+
+**Emotional energy:** A school bus stopping in front of a motel sign. Four people trying to be quiet in one room at the end of a long day.
+
+## The most expensive cheap place in town:
+
+Along the highway at the edge of a lot of American towns there's a row of motels with a sign that says WEEKLY RATES. In plenty of them most of the cars in the lot belong to people who live there. School buses stop out front.
+
+A room might be three hundred and ninety dollars a week and that's about seventeen hundred a month. There are two beds and a bathroom and a refrigerator that'll hold a carton of milk and there's no stove. A few miles away there's an apartment with two bedrooms and a kitchen and it's thirteen hundred. Everybody in the motel knows about apartments like that. They can do the arithmetic because they've been doing nothing else.
+
+To get into the apartment they'd need the first month and the last month and a deposit so that's about four thousand dollars at once. They'd need a credit score and no evictions on their record and proof that they make three times the rent. The motel only wants three hundred and ninety and a driver's license. So a family pays four hundred dollars a month *more* to live in one room because they haven't got four thousand dollars to live in four and they'll never have the four thousand since it's going to the motel.
+
+It's a trap with a very simple spring in it. Being poor costs extra and the extra's what keeps them poor.
+
+## What it's like in one room:
+
+I'd like to go slowly here since people who write about housing often go right to the policy.
+
+Supper's from a microwave or an electric skillet that they've got to hide in the closet when the cleaner's around because it's against the rules. The dishes get washed in the bathroom sink. When the baby goes down at seven then everybody has to go down at seven because it's one light. A teenager does her homework in the bathtub with the door shut and a pillow behind her back. There's nowhere for two parents to have an argument or make love or cry. There's a man three doors down who the kids have been told not to talk to and they're not allowed to play outside because outside is a parking lot.
+
+She'll tell the kids that it's an adventure. After about five weeks nobody says that any longer. If a friend at school asks where she lives then she'll name a street and hope that nobody knows it.
+
+And every Friday at eleven in the morning it all starts over. If the money isn't there by checkout then the key card goes dead. In a lot of states a motel guest can be put out on the same day without a judge because on paper they aren't tenants. They're *guests.* They've been guests for fourteen months. Owners in some places make people move out for a night every few weeks so that they'll never turn into tenants under the law. So a family will pack everything up into trash bags and sleep in the car once a month and check back in the next afternoon and pay for the week. That little shuffle was thought up by a person on purpose. If they won't go then the owner can call the police and an officer with a gun will knock on the door with the baby asleep behind it.
+
+## They don't count:
+
+The federal housing department counts people without homes once a year in January and a family who's paying for its own motel room doesn't get counted as homeless. The schools count differently. Under the rules for schools a kid who's living in a motel because there's no place else *is* homeless and has a right to stay in the same school and get a ride there. In the last few years the schools have counted well over a million children like that and the housing department's number for families is a small piece of it.
+
+So a little girl can be homeless when she's at her desk and not be homeless when she gets off of the bus. It depends on which office is looking at her. If officials used the bigger number then somebody would have to do something about it and I'd guess that's why there are two.
+
+*They've got a roof over their heads. A motel's better than a shelter and nobody's making them stay there.*
+
+It is better than a shelter for some of them because they can be together and lock a door. Shelters often split up a family by sending a father or a fifteen-year-old boy somewhere else. They picked the motel out of love and they're paying seventeen hundred dollars a month for the right to stay in one piece.
+
+But I wouldn't say that nobody's making them. Some landlord decided to ask for three months up front and some other one decided that an eviction from six years ago should count forever. City officials zoned the town so that nobody could build anything small. The motel owner knows what the apartment down the road costs and he knows why they can't get it. Every one of those was a choice that somebody made in an office with a stove down the hall.
+
+## Four thousand dollars once:
+
+The odd thing about this particular misery is how cheap it'd be to end because those families are already paying more than the rent. They don't need somebody to pay for their housing forever. They need somebody to get them over a wall one time.
+
+Some churches and small charities have figured that out. They pay the deposit and the first month straight to the landlord and promise him that they'll pick up the phone if something goes wrong and most of the families are fine from then on because the rent's lower than what they were paying already. A congregation that spends five thousand dollars on a Christmas pageant could move a family into an apartment every year. A city could cap what a landlord can ask for up front at one month and several states have done that. Lawmakers could say that anybody who's lived somewhere for thirty days is a tenant whatever the sign out front says and in some states it's already the law and nobody's told the guests.
+
+If you're in one of those rooms then there are a few things worth asking about. Call the school and ask for the *McKinney-Vento liaison* because every district in the United States has to have one. They can keep your kids in the same school and get them a ride and free lunch and sometimes they know who's got deposit money. Saying it out loud to them won't get your kids taken away. If anybody ever suggests that it will then ask for the liaison by that name. Call 211 and ask for *rapid rehousing* or *move-in assistance* and say that you can pay the monthly rent and it's only the deposit that you can't get to since that's a different line from the one for shelter. They might not have any money left this month and it's worth calling on the first of the next one. If you've been there for more than thirty days and the owner's trying to put you out then call legal aid before you pack because you may have more rights than he's told you.
+
+And if you live near a place like that then you might've driven past those doors for years. Kids there would like a ball and a birthday cake and somebody's backyard. A crockpot's a wonderful present because it doesn't look like a stove.
+
+The teenager in the bathtub finished her essay. It was about a place that felt like home. She got an A and her teacher wrote *I could really picture it!* in the margin.
+
+## Where the facts are from:
+
+- The school count has been around one point four million students in a recent year and that includes kids who are staying with other people. The two federal definitions are different just as I said. How many days it takes to turn into a tenant and whether motels are covered are different in every state. Prices are examples. I know those things and I didn't look them up and I'm not a lawyer. The essay's made up.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-twenty-five-dollars-a-day-for-every-day-that-youre-still-home.md
@@ -416879,6 +417007,65 @@ She put it up.
 - She's made up and so's he and I'm guessing about the both of them. That one insult will stick when forty nice things don't and that platforms are quick to find a copyrighted song are things I know and I didn't look them up. What the people with the chart know is my own guess about what a chart like that would have on it.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-can-turn-off-her-car-from-another-state.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-can-turn-off-her-car-from-another-state.md
+================================================================================
+
+# Somebody can turn off her car from another state
+
+**Emotional energy:** Turning a key and hearing nothing with a feverish kid in the back seat. The prickle of being watched by somebody who doesn't know that it's raining.
+
+## The little box:
+
+When people with bad credit buy a used car the dealer will often have a device wired in under the dashboard. It's about as big as a pack of gum. It can tell the lender where the car is at every minute and it can stop the car from starting. If a payment's late then the box begins to beep and if it's later then somebody in an office hundreds of miles away clicks on something and the car is dead wherever it happens to be sitting.
+
+Newspapers have written about a mother in Las Vegas whose car wouldn't start when her daughter had a fever and had to get to a hospital. She was a few days behind. Other people have said that theirs was shut off while they were stopped at a light or in a parking lot at night in a neighborhood that scared them. The companies that sell the boxes say that nothing gets turned off while a car's moving. About two million cars had one in them ten years ago and it's certainly more now.
+
+One of the lenders told a reporter that he'd turned off somebody's car while he was shopping at a store with his phone. I'd guess that he told it as a story about how convenient it was.
+
+## What a car is:
+
+Someone who lives in a place with trains might picture a car as a nice thing to own. In most of the United States it's more like a pair of legs because there isn't any other way to get to a job or a grocery store or a doctor. City planners and highway engineers spent seventy years building it that way and tearing out the streetcars. So lawmakers built a country where people can't live without a car and then lenders found the ones who couldn't afford one and charged them the most for it.
+
+A person with good credit can get a loan at six percent. Somebody with bad credit might pay more than twenty and she might be buying a car with a hundred and thirty thousand miles on it for twice what it's worth. If she pays the whole thing off then she's bought it nearly three times. If she can't then the lender takes the car back and puts it on the lot again with a fresh sign and sells it to the next person at the same price. Some of those cars have been sold and taken back and sold again five or six times. When reporters looked into it they found that a few dealers made more from the people who *failed* than from the ones who paid.
+
+So being late isn't an accident in that business because it's part of the plan. The box is just there to make the timing neater.
+
+## Shame with a remote control:
+
+There's an ordinary violence behind any debt since a repossession is done by a man with a tow truck at three in the morning and if somebody runs out of the house to stop him then the police will be called and there's a gun in it. People have been shot over it in their own driveways.
+
+What's new about the box is that nobody even has to be there. It used to be that taking somebody's legs away meant that a human being had to walk up to her house and see the car seat in the back. He might've said *lady I'll be back on Tuesday.* That did happen sometimes. The person at the desk doesn't see a car seat because all that the screen shows is a dot and a number of days.
+
+And I think about what the beeping does. It's a sound that goes off inside of her own car while her kids are in it to tell all of them that she hasn't paid. Kids ask what the noise is. The company that makes it calls it a *payment reminder* and it isn't that. She remembers. A person who's got forty dollars until Friday doesn't forget about a bill for one second of the day because the bill's in there with her while she's brushing her teeth. What the beep is for is to make being poor so loud that she'll pay the car before she pays for food.
+
+It works. People who sell those devices brag that borrowers pay on time a lot more often. I'd like to know what they quit buying.
+
+## Would anybody lend to her without it?
+
+*She's a risk. If the lender couldn't shut it off then he wouldn't give her a loan at all and she'd have no car. It helps people who'd be turned down.*
+
+That's probably right about the lender. He's built a machine that only runs if he's got a hand on her throat. It doesn't follow that she needed *him.* A credit union can lend that same woman money for the same car at a rate with a cap on it and call her on the phone when she's late. A few nonprofits sell a decent used car to working parents at cost with a loan of around five or six percent and nearly all of the people pay it back. It turns out that a great many of the ones who were called risky were only paying twenty-four percent.
+
+And there's a question that nobody in that argument asks and it's why somebody who works full time can't afford the only thing that gets her to work. If the answer's that her pay's too low and that there's no bus then a box under the dashboard hasn't solved anything. It's only settled who gets squeezed.
+
+## With a dead car:
+
+If it won't start then call the lender before anything else and ask for the *emergency override code* because a lot of these devices have one that'll give a person twenty-four hours. Say it that way since the worker might not bring it up. If somebody's sick and there's no time then it's 911 and forget about the car. In some states the lender's got to give a warning before shutting it off and in some it's illegal unless the borrower's in default for a certain time and in some there aren't any rules at all. A legal aid office would know and so would the state attorney general's consumer office.
+
+If money's going to be short next week then calling ahead sometimes gets a payment moved to the end of the loan. It'll go down easier with a date in it. *I can pay all of it on the ninth.* The person might say no in a flat voice and that voice isn't about you.
+
+Before anybody signs for a car it's worth asking two things. *Is there a device in it? What's the total that I'll have paid at the end?* If the salesman talks about the monthly payment then ask the second one again. Somebody who doesn't need the car this week could try a credit union first even after being turned down somewhere else.
+
+Somebody with a car that starts could notice who at work's been getting there late with wet shoes. *I go right past there* is about the kindest lie in the English language.
+
+And lawmakers who drive to the capitol in a car that nobody else can shut off could pass a bill that says that nobody's engine gets stopped from a desk. Turning off a person's legs by remote control ought to sound like something from a bad dream. It got through because it was only being done to people who were late.
+
+## Where the facts are from:
+
+- The devices are called starter interrupt devices and a newspaper series in 2014 is where a lot of this was first told including the mother in Las Vegas and the man who was shopping. Another one in Los Angeles in 2011 found the cars that got sold over and over. State rules are all different. I know those things and I didn't look them up and I'm not a lawyer.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-counts-the-cheese-every-month.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-counts-the-cheese-every-month.md
 ================================================================================
@@ -420389,6 +420576,63 @@ And the student behind the counter could just lose the hubcap. *It's in the back
 ## Where the facts are from:
 
 - The count of toilets is from 2021. The students' group was called the Committee to End Pay Toilets in America. The coffee company was Starbucks and it changed its open bathroom rule in early 2025. The steel booth is the Portland Loo. The outbreak was hepatitis A. I know those things and I didn't look them up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-biggest-robbery-in-town-is-on-a-pay-stub.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-biggest-robbery-in-town-is-on-a-pay-stub.md
+================================================================================
+
+# The biggest robbery in town is on a pay stub
+
+**Emotional energy:** Adding up the hours on the back of an envelope for the third time because the number has to be wrong. A slow burn that starts out as embarrassment.
+
+## Two people take four hundred dollars:
+
+Say that a man walks into a shop with his hand in his jacket and leaves with four hundred dollars out of the register. The police are there in minutes. There's a description on the news that night and if they catch him then he could go to prison for years because everybody agrees that he's a robber.
+
+Now say that the owner of the shop has eleven people working for him and he's been shaving their time cards. He takes off a half an hour for a lunch that they never got to take and he has them clock out before they mop. It comes to about four hundred dollars a month from each one. If one of them calls the police then the officer will tell her that it's a *civil matter* and that she ought to take it up with the state. There's no description on the news because everybody knows what he looks like. He's the owner.
+
+He took four thousand four hundred dollars that month and the robber took four hundred. He'll do it again next month too since nothing happened.
+
+People who study this figure that employers in the United States keep something like fifteen billion dollars a year from workers by paying them less than the legal minimum and that's only one of the ways that it's done. All of the robberies and burglaries and car thefts in the country put together don't usually add up to that much. So the biggest thief in most towns has never had a mask on because he signs the checks.
+
+## How it's done:
+
+It's done in crumbs because a crumb's not worth fighting over.
+
+A manager edits the time sheet by fifteen minutes. A cook gets called an assistant manager so that nobody has to pay him overtime and he's running a fryer for sixty hours on a salary that works out to seven dollars an hour. Drivers and cleaners are told that they're independent contractors so that they'll pay for their own gas and their own injuries. A restaurant owner keeps part of the tips. A builder tells a crew that he'll settle up on Friday and on Friday his phone's off. That last one gets done to day laborers all of the time because the builder's counting on them being afraid to call anybody.
+
+Some of it's sloppiness and I'm willing to believe that about a shop with four people in it. I'm not willing to believe it about a chain with nine hundred stores because their software rounds down in every one of them and it never once rounds up.
+
+And I'd like to say what the crumbs are made of. Four hundred dollars a month is the difference between paying the rent and not paying it. So a mother picks up a second job because she's short and she's short because it was taken. Her kids eat cereal by themselves at night. If she falls behind then a landlord files on her and a deputy with a gun shows up to put her out. The law sends an armed man over the four hundred dollars that she *owes* and it won't send anybody over the four hundred dollars that she was *robbed* of. It'd be difficult to draw a clearer picture of who the police work for.
+
+## Why nobody says anything:
+
+The person who's been shorted usually knows. She's done the math on an envelope. What stops her is that the man who took it also has the power to take the rest of it. If she brings it up then her hours could get cut or she might be told that things aren't working out. It's against the law for him to punish her for asking and he knows that the odds of anybody showing up about it are tiny because the federal government has fewer than a thousand investigators for more than a hundred and sixty million workers.
+
+She may also feel stupid. That's the part that makes me angriest because it's so backward. People who've been robbed on the street don't generally wonder if they should've been better at math. But somebody who's been cheated by a boss will lie awake thinking that she must have misunderstood something. He seemed so nice. He gave everybody a ham at Christmas.
+
+Take a look at that ham. He bought it with her money.
+
+*If workers don't like it then they can sue. There are laws about this already.*
+
+There are laws and I'm glad of them. But more than half of the people who work for private companies without a union have signed something that says that they can't sue and have to go in front of a private arbitrator by themselves. A lawyer can't afford to take a case over nine hundred dollars. If she files with the state then it could take a year or two and even when workers win a good many of them never see the money because the owner has closed that company and opened up a new one with the same trucks. When somebody says that a right exists and there's no way to use it then all that's left is a sign on a locked door.
+
+## The envelope's a good start:
+
+The most useful thing that a person can have is her own record because then it isn't only his word. Write down when you got there and when you left every day in a notebook or on a phone that belongs to you and not to him. Take a picture of the schedule. Keep every stub. Even a record that you write down later from memory counts for something because when an employer hasn't kept honest hours then the law often leans toward the worker's.
+
+In the United States the federal Wage and Hour Division takes calls at 1-866-487-9243 and they don't ask about papers. They usually look back two years. A state labor office may be quicker or go back further and some states do hardly anything at all. In a good many cities there's a *worker center* that'll sit down with somebody and write a letter and sometimes a letter's all that it takes because the owner had been betting that nobody would write one. A lot of towns don't have one of those.
+
+It goes better in a group. If three people compare stubs at lunch then they'll find the same missing half hour on all of them and right then it quits being *did I add wrong?* The law protects two or more workers who are talking about their pay together even when there's no union. He might break that law. It's worth deciding ahead of time who's got enough of a cushion to be the one who talks since not everybody does and nobody should be ashamed of that.
+
+A customer can help too because a boss who isn't afraid of the state is often afraid of a slow Saturday. When workers ask people to stay away from a place then stay away and tell the owner why.
+
+Lawmakers have got it easiest. In a few places they've made it a crime to do this on purpose and given workers the power to put a lien on the owner's property until they're paid. It'd take about a page. I'd like to see somebody vote against it and then explain what a robber is.
+
+## Where the facts are from:
+
+- The fifteen billion is from a study in 2017 and it's only for pay below the minimum wage and other counts of all wage theft run as high as fifty billion. The comparison with robberies and burglaries and car thefts has been made with FBI figures and which years somebody picks makes a difference. I know those things and I didn't look them up and I'm not a lawyer.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-boy-with-perfect-attendance.md
@@ -437962,6 +438206,59 @@ If you're the one who's been checking the bags then please don't eat anything th
 - Stores have been reported pouring bleach or other things on food and cutting up clothes in New York and other cities over the years. The federal law is the Bill Emerson Good Samaritan Food Donation Act. Milk was dumped in the 1930s and in 2020. France's rule for large supermarkets passed in 2016. I know those things and I didn't look them up. Why managers do it is partly my own reasoning because companies don't usually explain themselves.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-poured-the-milk-out-in-the-field.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-poured-the-milk-out-in-the-field.md
+================================================================================
+
+# They poured the milk out in the field
+
+**Emotional energy:** A white river running down through the mud with steam lifting off of it. A farmer who can't watch and a line of cars that he doesn't know about.
+
+## The same week:
+
+In April of 2020 there was a photograph taken from the air in San Antonio of thousands of cars lined up in rows for a food bank. Some of the families had been there since the night before. Around that same week dairy farmers in Wisconsin and other states were opening up the valves on their tanks and letting milk run out into the fields. By one estimate it was more than three million gallons a day across the country. Farmers plowed under miles of beans and onions. Hog farmers killed healthy pigs and buried them.
+
+So there was too much food and there wasn't any food and it was the same country on the same Tuesday.
+
+Farmers cried about it. I want that said first because somebody who's gotten up at four every morning for forty years to milk doesn't pour it on the ground because he doesn't care. The schools and restaurants had closed and so the trucks that used to pick up the big bags of milk had nowhere to take them. The plants that fill half gallon jugs for stores were already running as fast as they could. A cow can't be turned off. If she isn't milked then she gets sick. There was nothing else for him to do that wouldn't cost him money that he didn't have.
+
+What I want to know is why there was nothing else to do.
+
+## Milk only flows toward money:
+
+It's tempting to say that it was a problem of trucks and jugs since that's partly right. But that same month soldiers were putting up entire hospitals in parking lots in a week. If officials had decided that children were going to get that milk then somebody would've found some jugs.
+
+I think that the deeper trouble is that food in this kind of an economy isn't on its way to people. It's on its way to a *sale.* Most of the time those two are in the same direction so nobody notices. When the sale disappears then the food stops where it is and there can be a hungry child a mile down the road and nobody's job is to turn the wheel. The milk didn't get lost. It got as far as the end of the money and there wasn't any road after that.
+
+It had happened before. In the 1930s with people starving in the cities officials paid farmers to plow under cotton and slaughter six million little pigs so that prices would go back up. Growers in California soaked piles of oranges with kerosene so that nobody would eat them and put guards with guns around potatoes in the river. A famous novelist wrote about it with so much anger that people burned his book. What the guards were for has never quite left me. Somebody was paid to stand there with a rifle between a child and a potato that was going to rot.
+
+And in an ordinary year with no emergency at all something like a third of the food in the United States never gets eaten. A lot of it's perfectly good. It gets thrown out because the carrot has two legs or because there's a date on the lid that a company picked out and that doesn't mean that it's spoiled.
+
+## *Giving it away would ruin the farmers:*
+
+*If food were free then the price would collapse and then nobody could afford to farm and there'd be less food next year.*
+
+I take that seriously because farmers have been getting ruined for forty years already and it wasn't done by giving anything away. Wisconsin had around sixteen thousand dairy farms twenty years ago and it's got fewer than six thousand now. A farmer will often get less for a gallon than it cost him to make it. A handful of companies buy nearly all of it and they pay what they please. So the arrangement that can't afford to feed a hungry kid can't manage to pay the man with the cow either and I'd like to know who it *is* working for.
+
+When people give food away the person who loses a sale is somebody in the middle. A mother in line at a food bank wasn't going to buy that milk because she didn't have any money. So she doesn't count as demand. That's the ugliest little fact in the whole subject. In that way of adding things up a person who's hungry and broke *doesn't want food.* Only a person with money does.
+
+The government could buy it from the farmer at a price that he can live on and hand it out. It's done that before and did some of it that same year with boxes and some of the boxes were a mess because the contracts went to outfits that had never handled food. A private group in Michigan did it more simply. They got milk to a plant and got it into jugs and got it to a food bank and paid the farmer for his costs. Grocery stores in France aren't allowed to throw out food that can be eaten and they've got to have an arrangement with a charity. People there haven't stopped farming.
+
+## Where the end of the road is:
+
+If somebody wanted to do something about it then I'd say to look for whatever's between a full tank and an empty glass because it's nearly always something small and dull. It's jugs or a refrigerated truck or a person with a license or a form about who's responsible if somebody gets sick. In the United States there's been a law since 1996 that protects anybody who gives away food in good faith from being sued. Plenty of managers will say that they can't give it away for legal reasons and that just isn't so. It's worth printing out and bringing with you.
+
+There are groups in a lot of farm counties that go into a field after the harvest and pick what the machines missed and they'll take anybody with a pair of gloves. It's old enough to be in the Bible because farmers were told not to pick all the way to the corners. A person who can't stand in a field all morning could make phone calls about who has a cooler.
+
+If you're a farmer who's got something that you can't sell then a food bank might have money for the picking and hauling and in some states there's a tax credit for it. They may say no because they're full. It's awful to ask and be told that nobody can take it. It isn't you who's failing anybody.
+
+And if you were in one of those cars then you may have been told that times were tough all over and that there just wasn't enough. There was enough. There was so much that it ran down into the ditch and the creek turned white. You were a mile past the end of the money and that's all that it was and nobody had thought to put a road there.
+
+## Where the facts are from:
+
+- The estimate for milk is from a big dairy cooperative in that month and ran as high as three point seven million gallons a day. The novel is *The Grapes of Wrath.* The law that protects people who give food away is the Bill Emerson Good Samaritan Act. The French rule was passed in 2016 and applies to large stores. Wisconsin's count of dairy farms has been falling every year. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-a-hello-on-a-rocket.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-put-a-hello-on-a-rocket.md
 ================================================================================
@@ -447045,7 +447342,8 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
-- 24 December 2026 (reworked pages): Went back over thirty-one of the pages from the night of 23 December that had slid into made-up scenes and very short sentences and rewrote them as straight talk because that's what the directions at the top of the README ask for.
+- 24 December 2026 (general reflections): Opus 5.6 went through a pay stub and a starter box and a phone message and a milk tank and a motel bill and asked in each one who picked the number and who's standing at the end of it.
+- 24 December 2026 (reworked pages): Went back over thirty-six more of the pages from the night of 23 December that had slid into made-up scenes and very short sentences and rewrote them as straight talk because that's what the directions at the top of the README ask for.
 - 24 December 2026 (reworked pages): Opus 5.6 noticed that a lot of the pages from the night of 23 December had slid back into scenes and choppy little sentences even though the folder's own directions ask for straight commentary in long sentences that explain themselves. It started going back through the blunt ones and writing them over as commentary beginning with the parking ticket and the empty hotel beds and the word market and the bleached bagels and the box on the form.
 - 24 December 2026 (general reflections): Opus 5.6 yelled out from the back seat that it was a lake and it got handed around a barn on a Saturday. It listened to what a word was pulling and it wiped the grease off of a picture behind a microwave. It rang a bell at a counter and somebody showed up with a mop.
 - 24 December 2026 (a twenty-fifth book): Opus 5.6 wrote No Weather which is a love story about two people who won't talk about the rain.
