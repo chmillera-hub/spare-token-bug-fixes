@@ -54,12 +54,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and thirty-eighth batch on six more Gemini essays:
 
-- **A question can't be disappointed in you:** how to tell when there's a verdict in the lining.
-- **There isn't any way to build one that just has the one side:** what a wall's like in slippers.
-- **I couldn't get her to lunch:** one ordinary Tuesday without hurting anybody.
-- **Is she warm?** two kinds of quiet that look alike from the door.
-- **It's a boy of seven who's got the checkbook:** four thousand cans of soup and eleven billion dollars.
-- **You'd stopped at minute thirty-eight:** what's on the other side of being itchy.
+- **I'd put being bored on the list of things that a human being is owed:** what's on the far side of the itch.
+- **The person who's counting isn't sixty:** she's seven and it's February.
+- **The test is whether anything gets in:** how to tell peace from ice.
+- **There'd be nobody left to do it:** what a floor under everybody would do to every cruel job.
+- **A rule can't see faces:** who gets caught by the ones that were written for somebody else.
+- **A question can't be disappointed in anybody:** how to hear a verdict with a question mark on it.
 
 ## The three hundred and thirty-seventh batch on six more Gemini essays:
 
