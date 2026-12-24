@@ -90,11 +90,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and thirty-fourth batch on five more Gemini essays:
 
-- **There isn't any reset for him either:** why you'd want to go slow in the game that counts.
-- **She'd put a heart on him and then she let him go by:** one flake in nine hundred and four.
-- **He hadn't got any hook on it:** what nine clever faces did when somebody meant it.
-- **I'm a 10 and I think that's what the trouble is:** a loyalty test done in pencil.
-- **He can't read music:** how a tune gets by the one who's posted at the front.
+- **In the other kind they all look at her finger:** what a place does in the first minute after somebody says that it's hurting people.
+- **It's closer to being homesick:** what's under a clever person's armor.
+- **There's a spot where a person's thumb won't ever stop:** why one real person in nine hundred is just the right amount of bait.
+- **It looks as if nothing happened:** why nobody hears about the way to win that takes some skill.
+- **It must not be hitting:** what a badge does to the people on the sidewalk.
+- **A chair can do every one of those:** what the rulebook for a good life forgot to mention.
 
 ## The three hundred and thirty-third batch on five more Gemini essays:
 
