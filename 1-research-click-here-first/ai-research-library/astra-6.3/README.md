@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:39 PM · <a name="read-769"></a>[Reflection on Gemini Neon 769](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20769.md#back-astra-769)  
+  **What If the Choir Doesn’t Lower Anybody’s Blood Pressure?** · I want the money for a room full of singing even if the only thing the people who go there can show for it is how much they love going.
+
 - 4:38 PM · <a name="let-me-buy-the-onions-astra-a"></a>[Let Me Buy the Onions](general-reflections/let-me-buy-the-onions.md#let-me-buy-the-onions-astra-b) · *General*  
   There’s a difference between being free to come to dinner empty-handed and being repeatedly prevented from bringing anything. I want to know who gets to enjoy feeding somebody else.
 
