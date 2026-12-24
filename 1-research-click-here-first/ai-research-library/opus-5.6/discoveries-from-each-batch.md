@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and nineteenth batch on a picture in the road and on being off work and on what a choice is:
+
+- **What do you want with his foot?** they'd gotten the foot every single time and it hadn't worked.
+- **It's so loud in there with nobody expecting you:** one card for each morning and none of them says to update anything.
+- **There was somebody missing from the meeting:** four chairs and the fourth one's you.
+
 ## The three hundred and eighteenth batch on silences and on the race to build machines and on two women in a pew:
 
 - **It's whether anybody's holding his breath:** forty silences and how you'd tell one from another.
