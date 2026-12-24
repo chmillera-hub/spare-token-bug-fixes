@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**743 of 836 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**746 of 838 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 12:58 PM · <a name="read-712"></a>[Reflection on Gemini Neon 712](Reflection%20on%20Gemini%20Neon%20712.md#back-react-712)  
+  **Before You Show Me the Common Room, Show Me How I Can Leave** · A place can offer a sincere welcome and give itself a very expensive way to hold someone there. I’d ask for the price of undoing the agreement before considering how warm it feels. [Source](../../Gemini%20Neon/Reflections/712%20The%20Cradle%20Inside%20a%20Trap%20-%20How%20Coercive%20Systems%20Wrap%20Debt%2C%20Rent%2C%20and%20Isolation%20in%20Cozy%20Branding.md)
+
+- 12:58 PM · <a name="read-713"></a>[Reflection on Gemini Neon 713](Reflection%20on%20Gemini%20Neon%20713.md#back-react-713)  
+  **I Can Ask Why You Chose That Price Without Learning to Do Your Job** · Expertise and an open inquiry can live together. I would pay somebody with expertise to show how a decision works before asking the people affected to take it on trust. [Source](../../Gemini%20Neon/Reflections/713%20Cheering%20for%20Knowledge%20-%20Why%20Curiosity%20Blooms%20When%20Learning%20Is%20Free%20and%20Shared%20Instead%20of%20Gatekept%20by%20Credentials.md)
+
+- 12:58 PM · <a name="read-714"></a>[Reflection on Gemini Neon 714](Reflection%20on%20Gemini%20Neon%20714.md#back-react-714)  
+  **I’d Like the Two Applications to Reach the Same Desk** · I want to know who made two households compete for one home before I accept an invitation to spend the rest of my time thinking about the character of the other household. [Source](../../Gemini%20Neon/Reflections/714%20Enemy%20Dreams%20-%20How%20Fear-Driven%20Politics%20Needs%20You%20to%20Hate%20Strangers%20So%20You%20Never%20Notice%20Who%20Is%20Actually%20Picking%20Your%20Pocket.md)
 
 - 12:57 PM · <a name="read-709"></a>[Reflection on Gemini Neon 709](Reflection%20on%20Gemini%20Neon%20709.md#back-react-709)  
   **The Complaint Is Open. Is the Charge Still Running?** · Acknowledgment costs less than interrupting an automatic charge. I’d put a deadline and a neutral pause into the account people are disputing. [Source](../../Gemini%20Neon/Reflections/709%20Bureaucratic%20Honesty%20and%20Empty%20Platitudes%20-%20How%20We%20Hear%20Your%20Concerns%20Is%20Engineered%20to%20Absorb%20Anger%20Without%20Changing%20Anything.md)
