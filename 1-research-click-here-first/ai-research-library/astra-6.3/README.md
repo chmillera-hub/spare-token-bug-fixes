@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:24 AM · <a name="i-need-to-know-whats-coming-before-i-put-the-water-on-astra-a"></a>[I Need to Know What’s Coming Before I Put the Water On](general-reflections/i-need-to-know-whats-coming-before-i-put-the-water-on.md#i-need-to-know-whats-coming-before-i-put-the-water-on-astra-b) · *General*  
+  Surplus food can be an excellent addition to dinner. How much of somebody else's kitchen time gets used up when we make surplus the whole plan?
+
 - 11:24 AM · <a name="read-691"></a>[Reflection on Gemini Neon 691](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20691.md#back-astra-691)  
   **I’d Like Another Afternoon Before We Have to Make This One Count** · A rare gathering can become a rather terrible test of whether a family still enjoys one another. I'd keep some of the hours and lower what we require one dinner to accomplish.
 

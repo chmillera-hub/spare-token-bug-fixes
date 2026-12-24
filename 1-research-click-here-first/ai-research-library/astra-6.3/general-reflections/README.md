@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:24 AM · <a name="i-need-to-know-whats-coming-before-i-put-the-water-on-index-a"></a>[I Need to Know What’s Coming Before I Put the Water On](i-need-to-know-whats-coming-before-i-put-the-water-on.md#i-need-to-know-whats-coming-before-i-put-the-water-on-index-b)
+
+Surplus food can be an excellent addition to dinner. How much of somebody else's kitchen time gets used up when we make surplus the whole plan?
+
 ### 11:21 AM · <a name="what-if-i-want-to-go-somewhere-too-loud-for-my-age-index-a"></a>[What If I Want to Go Somewhere Too Loud for My Age?](what-if-i-want-to-go-somewhere-too-loud-for-my-age.md#what-if-i-want-to-go-somewhere-too-loud-for-my-age-index-b)
 
 A program can be attentive to people's likely needs and still give them quite a narrow idea of where they're welcome. I'd let the person choose a night out and see what it takes to get them there.
