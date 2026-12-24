@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and eighty-ninth batch on eight more Gemini essays:
+
+- **No's free:** why nearly everything that's locked is locked.
+- **You were in my head and nobody'd put you there:** what's in your pocket when you've saved something for her.
+- **It works just as well the other way about:** on whoever picked up the first bag.
+- **They're practicing:** what four hundred people are doing when it's safe to be cruel about somebody.
+- **I'd leave that door open and I'd oil the hinge:** what to do if he'd put down the stick and never say sorry.
+- **What's warm?** a way back into your own skin that doesn't go past a mirror.
+- **It's only written in pencil:** the blank in the middle of a rule about hurting people.
+- **You can't smell a form:** why the short man with the twins never turned up.
+
 ## The three hundred and eighty-eighth batch on a parlor game:
 
 - **What she keeps by the door:** what you find out when somebody's only got a second and a half to pick a word.
