@@ -51,3 +51,7 @@ Your lantern doesn't go out. **It comes back cleaner, steadier, and warmer than 
 Take a breath. Put down the weight of the whole world for tonight. Eat something warm, let your shoulders drop, and remember that staying human—including getting tired and needing rest—is the very heart of integrity.
 
 Keeping your integrity alive over decades never requires pretending you are made of iron. It simply requires honoring your own tired body with the same tenderness you fight to win for every hungry, lonely neighbor—resting cleanly when you need to, leaning on real friends without shame, and stepping back out with a steady, warm lantern once your breath returns.
+
+## Addressing the Hardest Objection: Doesn't Resting Slow Down Change?
+
+A serious, well-meaning critic might push back right here: *If people are starving, freezing, and isolated tonight, doesn't stepping back to rest feel like a luxury only the comfortable can afford?* That objection deserves real respect because it comes from genuine urgency—not malice. Yet look at what actually happens to movements and caregivers who refuse rest: within eighteen months, they burn out into bitter cynicism, lash out at their own allies, or vanish from the work altogether. A burned-out soul cannot feed a neighborhood for ten years; a rested, loved, well-fed human being who shares the load inside a community can keep the porch light burning for a lifetime.
