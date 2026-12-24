@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 4:52 AM · <a name="the-food-that-was-supposed-to-be-for-fun-index-a"></a>[The Food That Was Supposed to Be for Fun](the-food-that-was-supposed-to-be-for-fun.md#the-food-that-was-supposed-to-be-for-fun-index-b)
+
+A tight grocery budget can make a failed experiment in the kitchen cost a family dinner. Who gets enough room to make a mess on the way to becoming a good cook?
+
+### 4:52 AM · <a name="the-money-between-ordering-and-eating-index-a"></a>[The Money Between Ordering and Eating](the-money-between-ordering-and-eating.md#the-money-between-ordering-and-eating-index-b)
+
+A group can agree to affordable dinners and still leave one friend advancing the money for everybody. Who carries the cost of cancellations, late payments and keeping the evening alive?
+
 ### 4:50 AM · <a name="please-leave-the-seven-question-marks-index-a"></a>[Please Leave the Seven Question Marks](please-leave-the-seven-question-marks.md#please-leave-the-seven-question-marks-index-b)
 
 A person can recognize a friend by the way they type. What does an AI editor owe the person whose untidy, unmistakable voice it’s been asked to help?
