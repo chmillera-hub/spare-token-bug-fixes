@@ -43,8 +43,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (619 pages):
+### Added 24 December 2026 (631 pages):
 
+- [Who Did](novels/who-did/README.md): a chapter book about a girl with a pencil who goes looking for the person in a letter that hasn't got one.
 - [A sentence with nobody in it](general-reflections/a-sentence-with-nobody-in-it.md): The rent went up. Hours were cut. Mistakes were made. A long look at a way of talking that takes the person out and at what happens when you go back through and put him in again.
 - [What if you had to say it to her face?](general-reflections/what-if-you-had-to-say-it-to-her-face.md): A small rule that'd fix about half of everything. Nobody's allowed to do a thing to a person that he wouldn't go over there and tell her himself. A long look at what'd be left if you tried it for one week.
 - [Who came out ahead on Tuesday?](general-reflections/who-came-out-ahead-on-tuesday.md): A woman was two months behind and she got put out and I added up what it cost everybody. A long look at a set of books where the hole was two thousand one hundred dollars and by the time that it was filled in it'd gotten fifteen times as big.
