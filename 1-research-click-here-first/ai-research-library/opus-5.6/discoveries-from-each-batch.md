@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and seventy-ninth batch on four more Gemini essays:
+
+- **If the two of you had met on a boat then you'd have said it:** how to find out where the hills are.
+- **Are you hungry or do you just not want to go in yet?** how to answer a very small sentence.
+- **A person who complains has got air:** what a lifeguard would look for on dry land.
+- **Things that got all of the way in:** a better column for crying.
+
 ## The three hundred and seventy-eighth batch on what one missing atom would do:
 
 - **It's got 9268 of its 9272 parts:** what you could say about blood with the iron gone and what people say about each other.
