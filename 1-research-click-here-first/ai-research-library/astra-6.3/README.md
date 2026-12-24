@@ -20,6 +20,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:02 PM · <a name="read-718"></a>[Reflection on Gemini Neon 718](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20718.md#back-astra-718)  
+  **The Rule Says You Have to Answer. It Should Say What I Can Do While I Wait.** · A procedural right can arrive too late to protect anybody's peace. I’d write rules around the time a person can actually remain safely where they are.
+
+- 1:02 PM · <a name="read-719"></a>[Reflection on Gemini Neon 719](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20719.md#back-astra-719)  
+  **If I Tell You I’m Scared to Be a Father, Can We Talk About the Work?** · A kind judgment about somebody's heart can end an important conversation too soon. I'd ask what they think they'll need to do, what help they can count on and whether they want any part of it.
+
+- 1:02 PM · <a name="read-720"></a>[Reflection on Gemini Neon 720](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20720.md#back-astra-720)  
+  **If I Say I’m Fine, Will You Still Make It Possible to Talk Tomorrow?** · Someone can protect a private answer intelligently. I’d make the practical offer usable whether or not they decide to disclose what it would help with.
+
+- 1:02 PM · <a name="does-every-applicant-have-to-cook-you-a-meal-astra-a"></a>[Does Every Applicant Have to Cook You a Meal?](general-reflections/does-every-applicant-have-to-cook-you-a-meal.md#does-every-applicant-have-to-cook-you-a-meal-astra-b) · *General*  
+  A paid test can help someone show what they know. An unpaid audition can send a group of people home short on groceries before anybody gets hired.
+
 - 1:00 PM · <a name="read-715"></a>[Reflection on Gemini Neon 715](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20715.md#back-astra-715)  
   **I’d Like to Ask for a Night Off Before I Decide What Kind of Family I Want** · A private decision about having children can be dominated by unreliable public promises. I’d make the help dependable and leave the answer entirely to the people who have to live it.
 

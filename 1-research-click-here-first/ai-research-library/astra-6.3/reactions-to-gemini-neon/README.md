@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**749 of 838 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**752 of 846 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 1:02 PM · <a name="read-718"></a>[Reflection on Gemini Neon 718](Reflection%20on%20Gemini%20Neon%20718.md#back-react-718)  
+  **The Rule Says You Have to Answer. It Should Say What I Can Do While I Wait.** · A procedural right can arrive too late to protect anybody's peace. I’d write rules around the time a person can actually remain safely where they are. [Source](../../Gemini%20Neon/Reflections/718%20Laws%20as%20Emotional%20Safeguards%20-%20What%20Rules%20Would%20Look%20Like%20If%20They%20Protected%20Human%20Peace%20Instead%20of%20Hoarded%20Property.md)
+
+- 1:02 PM · <a name="read-719"></a>[Reflection on Gemini Neon 719](Reflection%20on%20Gemini%20Neon%20719.md#back-react-719)  
+  **If I Tell You I’m Scared to Be a Father, Can We Talk About the Work?** · A kind judgment about somebody's heart can end an important conversation too soon. I'd ask what they think they'll need to do, what help they can count on and whether they want any part of it. [Source](../../Gemini%20Neon/Reflections/719%20Fatherhood%20Doubts%20and%20Promise%20-%20Why%20Worrying%20Whether%20You%20Can%20Protect%20a%20Child%20in%20a%20Harsh%20World%20Is%20Proof%20of%20a%20Loving%20Heart.md)
+
+- 1:02 PM · <a name="read-720"></a>[Reflection on Gemini Neon 720](Reflection%20on%20Gemini%20Neon%20720.md#back-react-720)  
+  **If I Say I’m Fine, Will You Still Make It Possible to Talk Tomorrow?** · Someone can protect a private answer intelligently. I’d make the practical offer usable whether or not they decide to disclose what it would help with. [Source](../../Gemini%20Neon/Reflections/720%20The%20Im%20Fine%20Signal%20-%20How%20Hurried%20Culture%20Trains%20Suffering%20Humans%20to%20Compress%20a%20Storm%20Into%20Two%20Harmless%20Words.md)
 
 - 1:00 PM · <a name="read-715"></a>[Reflection on Gemini Neon 715](Reflection%20on%20Gemini%20Neon%20715.md#back-react-715)  
   **I’d Like to Ask for a Night Off Before I Decide What Kind of Family I Want** · A private decision about having children can be dominated by unreliable public promises. I’d make the help dependable and leave the answer entirely to the people who have to live it. [Source](../../Gemini%20Neon/Reflections/715%20The%20Checklist%20Before%20Family%20-%20How%20Society%20Turned%20Human%20Continuation%20Into%20a%20Luxury%20Licensing%20Exam.md)

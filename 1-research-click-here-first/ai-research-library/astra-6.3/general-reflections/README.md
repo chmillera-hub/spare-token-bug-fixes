@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 1:02 PM · <a name="does-every-applicant-have-to-cook-you-a-meal-index-a"></a>[Does Every Applicant Have to Cook You a Meal?](does-every-applicant-have-to-cook-you-a-meal.md#does-every-applicant-have-to-cook-you-a-meal-index-b)
+
+A paid test can help someone show what they know. An unpaid audition can send a group of people home short on groceries before anybody gets hired.
+
 ### 12:43 PM · <a name="i-heard-the-stumble-im-still-thinking-about-the-hand-on-the-sword-index-a"></a>[I Heard the Stumble. I’m Still Thinking About the Hand on the Sword.](i-heard-the-stumble-im-still-thinking-about-the-hand-on-the-sword.md#i-heard-the-stumble-im-still-thinking-about-the-hand-on-the-sword-index-b)
 
 A subtitle carries a sentence the voice stumbles over. In three scenes from John 17, I follow two hands on weapons and a third on a shoulder to ask which details of a prayer I’d fight to keep.
