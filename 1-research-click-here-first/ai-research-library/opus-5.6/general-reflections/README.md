@@ -2,6 +2,12 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [My report on money by Marcus age seven](my-report-on-money-by-marcus-age-seven.md): He got a check plus. He also got a note home. He'd like to know who said that the paper wins.
+- [Reviews of the bench on Ninth Street](reviews-of-the-bench-on-ninth-street.md): 4.1 stars out of 212 reviews. Somebody took a star off for pigeons. Somebody else says that it saved his life.
+- [Annual performance review of a mother](annual-performance-review-of-a-mother.md): Employee has not taken a lunch since 2017. Employee was asked to describe her five-year plan and fell asleep.
+- [They held a funeral for a fish](they-held-a-funeral-for-a-fish.md): He cost a dollar nine. His name was Captain Business. The grown-ups thought that it'd be cute and then the five-year-old started to talk.
+- [It's pronounced](its-pronounced.md): He's been answering to the wrong name for nineteen years because it was easier for everybody. Then somebody asked him to say it slow.
+- [He only tells the one about the horse](he-only-tells-the-one-about-the-horse.md): Everybody at the home has heard it. They leave when he starts. There's an aide who sat through it a hundred times before she heard what he was asking.
 - [The seven day forecast for the kitchen on Dale Street](the-seven-day-forecast-for-the-kitchen-on-dale-street.md): There's a front coming in from the bedroom. Highs in the low twenties by the sink. A man in a tie explains what's been building since 2019.
 - [The grudge is thirty-one years old and it sleeps in the good chair](the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md): It was eleven inches of fence. He's kept it fed since 1995. It's gotten big and it doesn't like company.
 - [Homesick for a place she never lived](homesick-for-a-place-she-never-lived.md): She gets it when she sees a yellow window from a train. She's never been in that house. She wants to go home to it.

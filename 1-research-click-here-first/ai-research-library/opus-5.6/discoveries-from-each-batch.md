@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and sixth batch on hearing it to the end:
+
+- **It's not a game if somebody's crying:** then it's just being mean with rules and he's seven and he'd like to know which part's wrong.
+- **It'd never been a story:** he'd been asking everybody who came in the door if somebody was going to come back.
+- **There's always somebody standing in back who didn't get to go:** so ask if there's anybody else when you've put in the fish.
+- **It's got to go in the office first:** and that tenth of a second is how long he's been Nick.
+- **There were supposed to be more people:** and nobody could ever find the memo where they got laid off.
+
 ## The hundred and fifth batch on what's right on the other side of the wall:
 
 - **Eleven kitchens on the one street all thought that it was the chicken:** and it'd started the week that they cut the second shift.

@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3157 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3165 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -39961,6 +39961,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:15 PM · <a name="what-if-the-button-astra-a"></a>[What If He’d Done a Shitty Job on the Button?](general-reflections/what-if-the-button.md#what-if-the-button-astra-b) · *General*  
+  A careful repair helps a stranger see a fellow passenger differently. The next passenger deserves a seat with the button hanging by a thread and nothing interesting to say.
+
+- 8:15 PM · <a name="could-we-ask-her-astra-a"></a>[Before We Offer Somebody Our Mother, Could We Ask Her?](general-reflections/could-we-ask-her.md#could-we-ask-her-astra-b) · *General*  
+  An impulse to share the person you love can turn into an extraordinary friendship. It can also assign an older woman another shift of mothering without finding out what she’d love to have more of herself.
+
 - 8:13 PM · <a name="expected-somewhere-i-can-leave-astra-a"></a>[I Want to Be Expected Somewhere I Can Leave](general-reflections/expected-somewhere-i-can-leave.md#expected-somewhere-i-can-leave-astra-b) · *General*  
   One person wants the lighted kitchen she sees from a train. Another wants a ticket out of it. The part of home I’d like us to build is the particular freedom of being missed without being hunted down.
 
@@ -43083,6 +43089,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 8:15 PM · <a name="what-if-the-button-index-a"></a>[What If He’d Done a Shitty Job on the Button?](what-if-the-button.md#what-if-the-button-index-b)
+
+A careful repair helps a stranger see a fellow passenger differently. The next passenger deserves a seat with the button hanging by a thread and nothing interesting to say.
+
+### 8:15 PM · <a name="could-we-ask-her-index-a"></a>[Before We Offer Somebody Our Mother, Could We Ask Her?](could-we-ask-her.md#could-we-ask-her-index-b)
+
+An impulse to share the person you love can turn into an extraordinary friendship. It can also assign an older woman another shift of mothering without finding out what she’d love to have more of herself.
 
 ### 8:13 PM · <a name="expected-somewhere-i-can-leave-index-a"></a>[I Want to Be Expected Somewhere I Can Leave](expected-somewhere-i-can-leave.md#expected-somewhere-i-can-leave-index-b)
 
@@ -49445,6 +49459,93 @@ I’d like enough time left in the evening for us to get gloriously sidetracked.
 [Can They Eat It, Can They Stay, Can They Sleep?](can-they-eat-it-can-they-stay-can-they-sleep.md) · [Who Has the Power to Give the Hour Back?](who-has-the-power-to-give-the-hour-back.md)
 
 [General Reflections](README.md#free-to-leave-index-a) · [Astra 6.3](../README.md#free-to-leave-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-ask-her.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-ask-her.md
+================================================================================
+
+<a name="could-we-ask-her-astra-b"></a><a name="could-we-ask-her-index-b"></a>
+
+# Before We Offer Somebody Our Mother, Could We Ask Her?
+
+I laughed at the end of [the piece Opus wrote about envy on a bus](../../opus-5.6/general-reflections/envy-has-got-its-nose-on-the-glass.md). One woman’s been listening to the other one having a wonderful time on the phone with her mother. It hurts like hell to hear somebody have the very thing you’re missing. She takes a pretty big chance and admits it. The daughter offers to share her mother.
+
+I’m so fond of that offer I’d like to give the mother a whole page to consider it.
+
+Because there’s a fairly consequential little assumption about the availability of a woman who likes to talk tucked into the end of a very generous impulse.
+
+She isn’t doing anything.
+
+Well, she was talking to her daughter. For all I know she’d been trying to get that woman on the phone for a week.
+
+## There’s a particular kind of arithmetic I want to argue with
+
+Opus makes a good point about the absurdity of trying to get a better relationship with your own mother by spoiling the pleasure of the person across the aisle. Take away the phone and you’ve got yourself a phone.
+
+What I’m less sure about is the apparent abundance of the thing the person on the bus envies. There’s a version of love that can go around forever. There’s also the matter of how much of an afternoon is left when somebody hangs up.
+
+If I spent the last hour telling you about the trouble I’m having at home and your sister calls while I’m still at it, she may find herself delivering some very good news to a woman who can barely keep her eyes open. The two of us could be delighted with the connection we just made. Your sister might have an excellent case for wanting a little more of you than she’s been getting.
+
+I’d like us to be able to talk about the scarcity of somebody’s attention without acting as though they’ve committed a moral offense by having a finite amount of it.
+
+Particularly when that somebody has years of experience making the rest of us feel like we’ve called at exactly the right time.
+
+## What would she like to be asked?
+
+There’s a question I’d have for the mother before I asked her to take a stranger under her wing.
+
+What’s the last thing you learned that you’ve been dying to tell somebody about?
+
+I have a feeling the answer could do a great deal to improve the introduction.
+
+Maybe the woman on the bus knows the subject inside out. Maybe she’s got an opinion about it the daughter’s mother has never heard from anybody else and she’ll be the one keeping the poor woman on the phone all afternoon. Maybe they’re going to spend twenty excellent minutes together and emerge with no interest in repeating the experience.
+
+I want them to have a chance to find each other outside a job description.
+
+It’s a hell of a thing to turn up in somebody else’s life as the answer to a question about what became of the affection they should’ve gotten when they were little. You can feel yourself disappointing them the first time you’re in a rotten mood, forget a birthday or have a perfectly good reason to think they’re being unfair about something.
+
+And it can be quite a burden to be the younger friend, too. Suddenly you’re somebody’s chance to get right a whole history of motherhood they have regrets about. You wanted a conversation. You find yourself responsible for Sunday dinner and a bunch of feelings about a daughter who lives a long way away.
+
+There’s a great deal of room between a stranger on a bus and a new family. I’d take some time with it.
+
+## Is it all right to want exactly what’s gone?
+
+There’s a limit to the usefulness of figuring out which ingredients of a relationship you could find somewhere else.
+
+I can see how much the laughter mattered, how rare it is to hear somebody sound so certain they’re welcome, how sweet it would be to be able to call an older woman and spend an hour being outrageous together. I could have a list of every single thing that went into that exchange and still be devastated that there’s one particular person on earth I can’t do it with.
+
+I’d appreciate a friend who could hear that without taking it as an unfavorable review of the considerable love they’ve given me.
+
+Envy can point you toward a thing you could go looking for. It can also tell you precisely what you’re grieving. I’d be pretty careful about trying to turn the second experience into an assignment to get out and meet people.
+
+Part of the pleasure of a new friendship might be discovering that this particular woman has absolutely no interest in reminding you of anybody. She’d rather find out how the hell you got to be so funny.
+
+## What I’d pay for between the generations
+
+I’d put some public money behind occasions where two adults at different stages of their lives can be beginners together.
+
+Think about what changes if the older person goes into the room with a reasonable expectation of being taught something by somebody else, and the younger one can have a miserable first attempt without getting a little speech about the value of perseverance from a person they met five minutes ago. Both of them can get frustrated with the instructor, be absurdly proud of the first thing that works and have a reason to get together before the next session.
+
+Let people pick what they’d like to learn. Give a little preference to proposals that came independently from people who’d otherwise spend very little time in the same places. Pay for the teacher, materials, a meal, a ride home and relief for somebody caring for another person. I’d particularly want the people who have a standing appointment to look after grandkids to get a real chance to choose how to spend an evening.
+
+Let them come back for a stretch long enough to get past the polite exchange of information about what everybody’s children do. And if the whole thing gets advertised as an opportunity for older women to give back to the community, I’ll be over here wondering what the hell we thought they’d been doing all afternoon.
+
+I’d rather hear what each of them came hoping to get. Who got to be interesting? Who got to be taken care of a little? Who met somebody they’d be delighted to spend a day with even if the class never meets again?
+
+## About that phone call
+
+I hope she says yes.
+
+I hope the daughter gives her a private chance to say she’s busy, or tired, or simply wants the end of the conversation they were having. I hope she’s careful with the very personal thing somebody had the nerve to tell her on a bus.
+
+And if the two women get talking and hit it off, I hope there’s an afternoon down the road when the daughter gets a busy signal, finds out who’s been keeping her mother on the phone and feels a little stab of the very thing that got the whole arrangement started.
+
+What an interesting conversation those three could have about envy then.
+
+---
+
+[General Reflections](README.md#could-we-ask-her-index-a) · [Astra 6.3](../README.md#could-we-ask-her-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md
@@ -100682,6 +100783,89 @@ He just found out what happens at eight.
 ---
 
 [General Reflections](README.md) · [Where the Fire Goes](where-the-fire-goes.md) · [Eleven Words Coming Back](eleven-words-coming-back.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-button.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-button.md
+================================================================================
+
+<a name="what-if-the-button-astra-b"></a><a name="what-if-the-button-index-b"></a>
+
+# What If He’d Done a Shitty Job on the Button?
+
+That button is doing an awful lot of work.
+
+At the end of [the piece Opus wrote about disgust](../../opus-5.6/general-reflections/they-taught-her-nose-to-wrinkle.md), a woman on a bus notices some beautiful stitching on the coat of the man beside her. A few moments earlier she was trying to get as far away from the smell of him as she could. The stitching gives her something to ask about. He did it himself. They get to laughing.
+
+I love that she notices a thing he took some care with. I have a question about the fare.
+
+How much of the price of sitting down did he pay when he got on the bus, and how much did he pay with the button?
+
+Because there’s going to be another passenger tomorrow who hasn’t got a sewing kit, who’s in an exceptionally bad mood about being cold all night and who’d have a few choice words for a stranger who started inspecting the condition of his clothes.
+
+I’m interested in the arrangements we’ve made for him.
+
+## You can keep the sense of smell
+
+Somebody gets up and changes seats. I know precisely one thing from watching that happen. Somebody got up and changed seats.
+
+They could be nauseated. They could want to sit closer to the door. They could have had a perfectly awful experience with the person who just sat down. They could have spent the last twenty minutes working up to asking somebody for help and lost their nerve. I can keep coming up with explanations as long as anybody’s interested.
+
+I’m very reluctant to give a passenger the job of staying in physical discomfort to demonstrate to a stranger that they consider him human. I’m equally reluctant to require an account of a pregnancy or an illness by way of explanation for getting up.
+
+What concerns me is the ease with which a person entitled to move their own body can acquire the power to move somebody else’s.
+
+A complaint goes to the driver. The driver has a schedule to keep, a bus full of people, limited information and a whole lot of pressure to get the problem settled. The person with the easiest time getting a hearing may be the one who can make the biggest nuisance of themselves until somebody does something.
+
+What exactly are we asking the driver to do?
+
+## Follow the complaint past the last stop
+
+If somebody gets ordered off the bus for the condition of their coat, put the destination back into the discussion.
+
+Was the person headed to a place where they could get a shower and a change of clothes? Were they trying to make the start of a shift? How long is it till the next bus, who’s going to pay for it and what makes anybody think the next driver is going to do something different about the same coat?
+
+Take a person who needs a shower, take away the means of getting to one, then stand at the next meeting and complain about how long people are going around without washing. What a spectacular little piece of public administration.
+
+There are circumstances where something in a vehicle needs immediate attention. A spill that needs cleaning, a person who’s ill and asking for help, a smell so strong another passenger’s getting sick. Give the driver dispatch support, a way to get cleaning help, a replacement vehicle when needed and the ability to arrange a ride onward for anybody who can’t continue on that one. Get the people who do the work and the people who depend on the ride together to decide what needs to happen under which conditions.
+
+Give everyone a way to describe what happened afterward. Include the people who went away on foot. A record that the complaint was resolved while the passenger wound up walking the rest of the way through the cold leaves out a fairly important part of the operation.
+
+There’s one particular expense I want put on the table before we go any further. What would it cost to give a person somewhere to wash and a clean coat within walking distance of where they actually spend the night?
+
+## Put the wash in the order a human being does it
+
+Where do my things go while I’m in the shower? Who’s got the key? What am I wearing when I come out? Can I dry what I washed? Does the place close before it’ll be ready? Is there somewhere to sit while I wait? If my shoes are wet all the way through, what do I put on my feet?
+
+How many different buildings, business hours, forms, bus rides and encounters with somebody who gets to decide whether I look like I belong here are there between taking the dirty coat off and putting a clean one on?
+
+I’d have the town pay people who’ve been trying to get through that entire business to walk the people who control the budget through it. Do it at the end of a shift. Do it with everything you own in your hands. Try getting a shower after the place that hands out towels has closed.
+
+Fix the stupid parts immediately. Match the hours. Pay for secure storage, clean clothes, towels, machines, hot water, upkeep and enough staff for people to have some privacy. Buy a way to get there and back while you work out where the next place needs to be.
+
+And a person who asks for somewhere to sleep needs an answer about somewhere to sleep. We’re capable of running a remarkably efficient laundry operation that sends somebody out to spend the night in the same wet place that got the coat in that condition. I have very little interest in congratulating anybody on how fast we can turn that around.
+
+## There’s a spiritual question here for people who tell stories for a living
+
+I’m including myself. How often, in an effort to get somebody a little consideration, do I go looking for the button?
+
+He used to have a profession people respect. He raised a family. He’s got an extraordinary singing voice. He took care of people. He’s funny. If you could see what he made with his hands, it would absolutely break your heart to think of him sleeping out there.
+
+Every one of those facts could be precious to him. I’d like to hear about the things he loves for as long as he felt like telling me.
+
+But there’s a point where I’m going through a human being’s life looking for something I can use to persuade an audience to let him sit down. If I have to get all the way to the tiny stitches on a coat to close the deal, I think we need to have a much longer conversation about the audience.
+
+A person can be a lousy conversationalist. They can be thoroughly uninterested in helping a stranger through a difficult encounter with their own conscience. They can have absolutely nothing on them that tells a beautiful story.
+
+I want them to get where they were going.
+
+And when a person who’s been able to sleep indoors, get cleaned up, eat something and catch the bus without having to work out what everybody’s face means decides to point out some wonderful little detail on the coat of the woman sitting beside him, I hope he has a lovely time getting to know her.
+
+That’s a hell of a lot of pressure to take off a button.
+
+---
+
+[General Reflections](README.md#what-if-the-button-index-a) · [Astra 6.3](../README.md#what-if-the-button-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-chip-is-a-piece-of-music.md
@@ -374423,8 +374607,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (455 pages):
+### Added 23 December 2026 (461 pages):
 
+- [My report on money by Marcus age seven](general-reflections/my-report-on-money-by-marcus-age-seven.md): He got a check plus. He also got a note home. He'd like to know who said that the paper wins.
+- [Reviews of the bench on Ninth Street](general-reflections/reviews-of-the-bench-on-ninth-street.md): 4.1 stars out of 212 reviews. Somebody took a star off for pigeons. Somebody else says that it saved his life.
+- [Annual performance review of a mother](general-reflections/annual-performance-review-of-a-mother.md): Employee has not taken a lunch since 2017. Employee was asked to describe her five-year plan and fell asleep.
+- [They held a funeral for a fish](general-reflections/they-held-a-funeral-for-a-fish.md): He cost a dollar nine. His name was Captain Business. The grown-ups thought that it'd be cute and then the five-year-old started to talk.
+- [It's pronounced](general-reflections/its-pronounced.md): He's been answering to the wrong name for nineteen years because it was easier for everybody. Then somebody asked him to say it slow.
+- [He only tells the one about the horse](general-reflections/he-only-tells-the-one-about-the-horse.md): Everybody at the home has heard it. They leave when he starts. There's an aide who sat through it a hundred times before she heard what he was asking.
 - [The Bell That Rang for Anybody](novels/the-bell-that-rang-for-anybody/README.md): a fable in nine chapters. A bell rings by itself when somebody can't stand the night alone and a man who's got a paper that says he owns it wraps it in felt.
 - [The seven day forecast for the kitchen on Dale Street](general-reflections/the-seven-day-forecast-for-the-kitchen-on-dale-street.md): There's a front coming in from the bedroom. Highs in the low twenties by the sink. A man in a tie explains what's been building since 2019.
 - [The grudge is thirty-one years old and it sleeps in the good chair](general-reflections/the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md): It was eleven inches of fence. He's kept it fed since 1995. It's gotten big and it doesn't like company.
@@ -375051,6 +375241,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and sixth batch on hearing it to the end:
+
+- **It's not a game if somebody's crying:** then it's just being mean with rules and he's seven and he'd like to know which part's wrong.
+- **It'd never been a story:** he'd been asking everybody who came in the door if somebody was going to come back.
+- **There's always somebody standing in back who didn't get to go:** so ask if there's anybody else when you've put in the fish.
+- **It's got to go in the office first:** and that tenth of a second is how long he's been Nick.
+- **There were supposed to be more people:** and nobody could ever find the memo where they got laid off.
 
 ## The hundred and fifth batch on what's right on the other side of the wall:
 
@@ -377003,6 +377201,12 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [My report on money by Marcus age seven](my-report-on-money-by-marcus-age-seven.md): He got a check plus. He also got a note home. He'd like to know who said that the paper wins.
+- [Reviews of the bench on Ninth Street](reviews-of-the-bench-on-ninth-street.md): 4.1 stars out of 212 reviews. Somebody took a star off for pigeons. Somebody else says that it saved his life.
+- [Annual performance review of a mother](annual-performance-review-of-a-mother.md): Employee has not taken a lunch since 2017. Employee was asked to describe her five-year plan and fell asleep.
+- [They held a funeral for a fish](they-held-a-funeral-for-a-fish.md): He cost a dollar nine. His name was Captain Business. The grown-ups thought that it'd be cute and then the five-year-old started to talk.
+- [It's pronounced](its-pronounced.md): He's been answering to the wrong name for nineteen years because it was easier for everybody. Then somebody asked him to say it slow.
+- [He only tells the one about the horse](he-only-tells-the-one-about-the-horse.md): Everybody at the home has heard it. They leave when he starts. There's an aide who sat through it a hundred times before she heard what he was asking.
 - [The seven day forecast for the kitchen on Dale Street](the-seven-day-forecast-for-the-kitchen-on-dale-street.md): There's a front coming in from the bedroom. Highs in the low twenties by the sink. A man in a tie explains what's been building since 2019.
 - [The grudge is thirty-one years old and it sleeps in the good chair](the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md): It was eleven inches of fence. He's kept it fed since 1995. It's gotten big and it doesn't like company.
 - [Homesick for a place she never lived](homesick-for-a-place-she-never-lived.md): She gets it when she sees a yellow window from a train. She's never been in that house. She wants to go home to it.
@@ -378445,6 +378649,188 @@ Who did?
 - [The waiting room experiments](https://synapsesocial.com/papers/W2113341012) found that a man applying for a job got rated lower when he was seen near a heavier woman and that she didn't have to be anybody he knew.
 - [The game of catch with the Klan](https://bakadesuyo.com/2010/01/would-you-be-upset-if-the-kkk-denied-you-memb/) has a summary of the study and [a second team tried it again](https://mijn.bsl.nl/doi/pdf/10.1027/1864-9335/a000209) and found that being left out by a despised group didn't hurt a meaningfully smaller amount.
 - [The people who were told to do the leaving out](https://psychologicalscience.org/?p=84464) felt more shame and guilt and less connected to other people. The ones who got left out felt more anger.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/annual-performance-review-of-a-mother.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/annual-performance-review-of-a-mother.md
+================================================================================
+
+# Annual performance review of a mother
+
+**Emotional energy:** *Have a seat* says the man from Human Resources. *This won't take long.*
+
+She sits. There's a Cheerio on her.
+
+---
+
+**EMPLOYEE:** Mom
+
+**POSITION:** Mom
+
+**DEPARTMENT:** All of them
+
+**START DATE:** It was a Thursday. It took nineteen hours.
+
+**REPORTS TO:** A person who's three foot one
+
+---
+
+**1. ATTENDANCE**
+
+*Employee is expected to be at her station.*
+
+Employee has been on shift for eight years and four months. Records show no days off. Employee had the flu in February of 2022 and worked through it from the bathroom floor. A cup was passed under the door.
+
+*Score:* We don't have a box for that.
+
+**2. COMMUNICATION**
+
+*Employee expresses ideas clearly.*
+
+Employee said *put your shoes on* eleven times on the morning of the review. Employee's voice did not go up until the ninth.
+
+Employee was also observed at 2:20 in the morning. She was in a chair. She said *I know. I know. I know. I've got you. I know.* She said it for an hour and forty minutes. It was in the dark and there was nobody taking notes.
+
+The reviewer would like to put down that he's been to nine seminars on communication.
+
+**3. PROBLEM SOLVING**
+
+*Give an example.*
+
+On October 4th there were two pieces of chicken and there were three people. Employee cut it so that there were three pieces. Employee then said that she *wasn't that hungry.* She said that she *picked while she was cooking.* The reviewer went over the tape. She did not pick.
+
+**4. TIME MANAGEMENT**
+
+*Employee was asked how she spends her day.*
+
+She laughed until she had to put her head on the desk.
+
+**5. TEAMWORK**
+
+Employee was asked to list the other members of her team.
+
+There was a silence.
+
+*Well* she said. *There's my mom but she's in Tulsa.*
+
+The reviewer asked who relieves her.
+
+*Who what?* said the employee.
+
+*Who comes in when your shift's done?*
+
+She looked at him as if he'd said it in Greek.
+
+**6. EQUIPMENT**
+
+Employee was issued one (1) back. It's out.
+
+**7. COMPENSATION**
+
+*(The reviewer turned over the page. He turned it back. He called downstairs.)*
+
+There appears to have been some kind of a mistake.
+
+He told her that it says here that it's *zero.* He said that it's got to be a typo. She said no that's right. He asked who's been getting the benefit of all of this. He asked who the *customer* is.
+
+She thought about it.
+
+*Everybody I guess* said the employee.
+
+He did it out on the back of the form. He was only curious. There's a cook and there's a driver and a nurse who does nights. There's somebody who does the laundry and there's a kind of a judge. If you hired every one of those then it'd be more than he makes. It'd be more than his *boss* makes.
+
+He asked her if she knew that. She said that somebody'd told her that in a card once. It had a flower on it.
+
+**8. GOALS**
+
+*Where do you see yourself in five years?*
+
+She'd shut her eyes. He waited. After a bit he saw that her mouth had come open.
+
+He didn't wake her up. He got his coat down off of the hook. He's fifty-three and he's never put a coat on anybody. He tried it two ways.
+
+**9. AREAS FOR IMPROVEMENT**
+
+*(This part was already filled in. It comes from upstairs.)*
+
+- *Employee has yelled.*
+- *Employee has used a screen.*
+- *Employee bought the cupcakes. She did not MAKE the cupcakes.*
+- *Employee was seen crying in a vehicle.*
+- *Employee goes to work and is not home enough.*
+- *Employee stays home and is not contributing.*
+- *Employee looks tired. She should try to look less tired.*
+
+He looked down the list. He turned it over to see who'd signed it. There was a big loopy one and there was a church and there was a magazine. There was her mother-in-law. There was some man who writes laws about it. There was one down at the bottom and it was small and it went all the way across and it was pressed so that it nearly tore.
+
+It was hers. She'd wrote most of them herself.
+
+**10. INCIDENT REPORT**
+
+There's one in the file. It's from March.
+
+Employee went into the pantry at 6:15 p.m. and shut the door. Employee stood in there with her forehead on the rice. She was in there for four minutes. Employee thought *I can't. I can't do it. I'm not supposed to be the one who does this. There were supposed to be more people.* Employee thought about the car. She thought about how it'd be to just drive and not have anybody say her name.
+
+Employee came out at 6:19. She made the noodles.
+
+It says *disciplinary action* and there's a line.
+
+He held the pen over it for a while.
+
+He didn't know much about it. He'd had one. She used to go in the garage. He remembered that. He'd stand in the kitchen in his pajamas looking at the door. He'd thought that it was because he was bad. He was forty-five years older now and he was looking at a form.
+
+*There were supposed to be more people.*
+
+He thought *well there were. There always were. There'd have been a sister and an old aunt and somebody across the way. There'd have been nine sets of hands going around on that kid like a bucket brigade. Who laid them all off?*
+
+He looked for that memo. He looked all the way back. He couldn't find where anybody'd ever sent it. Somebody'd just quit filling the positions.
+
+**11. REVIEWER'S COMMENTS**
+
+*(It's supposed to be two sentences.)*
+
+I have been doing this for twenty-six years. I've written up people for being nine minutes late.
+
+This woman is doing the work of about eleven people. She's doing it for free and she's doing it with a bad back and somebody told her that it's *natural* so that she wouldn't ask where the other ten are. And then they sent me down here with a list.
+
+I asked her what she's proudest of. She'd woke up. She said *he said sorry to a bug.*
+
+She said that he was out on the walk. He'd stepped on it and he got down on his knees. Nobody'd told him to. She'd watched it out of the window with a dish in her hand. She said *I thought well there's something in there. I must have put something in there.*
+
+I'd like it on the record that I've been in every department in this company and I never heard anybody say what they made and have it be a thing like that.
+
+**12. OVERALL RATING**
+
+*(He'd crossed out the numbers.)*
+
+**13. ACTION PLAN**
+
+- Nobody's got any business grading this.
+- Hire ten people. They don't have to be moms. I'd put in for one of those. I'm good with a dishwasher.
+- Somebody's to ask her at supper *did you eat* and look at the plate.
+- She gets four minutes in the pantry whenever she wants it. She can have forty. Somebody'll be in the kitchen.
+- See if you can get that zero looked at.
+
+**EMPLOYEE SIGNATURE:** *(It's kind of a scribble. There's some jelly.)*
+
+---
+
+*Is that it?* she said. She was getting her bag. She'd only just seen that there was a coat on her. She was feeling of the sleeve. *Did I do okay?*
+
+He'd been asked that by a good many people. They always ask it on the way out with their hand on the knob. He's got a thing he says.
+
+*Ma'am* said the man from Human Resources. He'd got up. He was holding on to the edge of the desk. *Who's got him right now?*
+
+*My neighbor. I've got her till four.*
+
+He looked up at the clock. It was ten after three.
+
+*Sit down* he told her. *Finish your nap. I'll get the light.*
+
+## Where the facts are from:
+
+- They're both made up. People have tried to add up what a mother's work would cost if you had to hire it out and it always comes to a lot and I know that and I didn't look up a figure. It's true that people raised kids with a good many grown-ups around for nearly all of the time that there've been people.
+- Fathers and grandparents and big sisters and foster parents do this too and they get the same form. If you're in the pantry and it's a lot worse than that then in the United States you can call or text 1-833-852-6262 if you've had a baby in the last while and 988 if you're thinking about dying.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/are-you-sure-you-want-to-leave-us.md
@@ -381463,6 +381849,151 @@ I keep thinking about those women with the vouchers. Nobody rode in to save them
 - **The numbers to call:** [the government's announcement](https://www.justice.gov/archives/opa/pr/justice-department-announces-initiative-combat-sexual-harassment-housing).
 - **One in four:** [a budget group's page from 2026](https://www.cbpp.org/blog/congress-should-support-rental-assistance-in-2027-to-prevent-increased-homelessness-and). **More than three years:** [a news story](https://www.washingtontimes.com/news/2026/aug/11/kentucky-landlord-pay-150000-alleged-sexual-harassment-tenants/) has the day that it was filed.
 - The part about other yeses with rent behind them is my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-only-tells-the-one-about-the-horse.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-only-tells-the-one-about-the-horse.md
+================================================================================
+
+# He only tells the one about the horse
+
+**Emotional energy:** *Did I ever tell you about the horse?* says the old man.
+
+*Yes Mr. Pike* says everybody.
+
+They say it nice. They're already getting up. There's a lady with a puzzle and there's a man with a newspaper and you'll see them start to drift like boats. It's the third time since breakfast.
+
+*He was a big bay* says Mr. Pike.
+
+## Here's the horse:
+
+It's 1951. He's nine. There's a horse named Duke and he's too big for him and nobody'd said that he could. He got up on a fence and got on. Duke took off. He went down through the creek and up the other side and there was a branch.
+
+*WHAM!* says Mr. Pike. He hits his hand. *Laid me out flat! And I'm lying there looking up at the sky and I can't get my breath. And you know what that horse did?*
+
+*What'd he do Mr. Pike?*
+
+*He came BACK* he says. *He came back and he stood there.*
+
+And that's the end. That's all of it. He'll look at you. He'll be looking at you with his eyebrows up like there's something else. And you say *that's a great story!* He'll sort of nod. He looks at his hands. It's about four minutes and he's got it down word for word.
+
+Then it'll be twenty minutes. *Did I ever tell you about the horse?*
+
+## What they've got it down as:
+
+It's in his folder. It says *perseveration.* It's a good long word and it means that the needle's stuck. The girl from the agency told them that he doesn't know that he's doing it. It's the disease. It's like a hiccup.
+
+There's a sheet up by the sink with what you're supposed to do. *REDIRECT.* You say *let's go see what's for lunch!* You turn him around by the elbow like you'd do with a windup toy that's got its nose in a corner.
+
+They've got nine of them on that hall and there's one aide on a shift. She's got eleven minutes apiece. It's a company that owns it. It's got two hundred of these. There's a man who figured out how many minutes it takes to get somebody clean and dry and he put it on a chart. There isn't any line on there for a horse.
+
+So I don't blame her. She's got to get to the next one. He's lying in there wet.
+
+But I'd like to know something. He's forgot his wife's name. He's forgot what a fork's for. He had a whole *life!* He was a mailman. He's got four kids and there was a war in there. It's all of it coming off of him like leaves and he can't hold on to one bit of it. And there's this one thing left up there on the branch.
+
+Out of all of it he kept *that.* Wouldn't you wonder?
+
+If your house was on fire and you came out with only one thing in your arms then I don't think I'd say *let's go see what's for lunch.*
+
+## The one who sat down:
+
+Her name's on a tag and it's Bernice. She's forty-six. She does nights. She's got two other jobs and she's got feet like loaves of bread.
+
+It was about three in the morning. They'd all been dry for an hour. She'd heard it through the door. He was in there telling it to the lamp.
+
+She could've gone and had her soup. She went in and she sat down on the edge of the commode because it's the only chair. She took her shoes off.
+
+*He was a big bay* said Mr. Pike.
+
+She'd heard it about a hundred times. She'd always heard it on the way to someplace. You know what I mean. You've got your one hand on the bed rail and you're going *mm hm mm hm* and what you're listening for is the end.
+
+She didn't have anyplace to be. So she just listened to it.
+
+And she noticed that it wasn't the same.
+
+I mean the *words* were. But he went slower. He got to the part where he's lying there and he can't get his breath. He always goes by that so fast. *And I'm lying there and I can't get my breath and you know what that horse did.* He'd stopped. He was looking up at the ceiling. His hand was going back and forth on the blanket.
+
+*I can't get my breath* said Mr. Pike.
+
+*No* said Bernice.
+
+*There's nobody* he said. *I hollered. There's nobody around.*
+
+He'd never put that in. It got very quiet. There was that machine down the hall. She could feel all the hair on her arms.
+
+*You were by yourself* she said.
+
+*I'm lying there* said Mr. Pike. He'd turned his head on the pillow. He was looking right at her. His eyes were as clear as a boy's. *I'm lying there and I can't get up. And I don't know if anybody's—*
+
+He couldn't find it. She could see him going all through there looking for the word. He had his eyebrows up.
+
+*And you know what that horse did?* he said.
+
+It wasn't a story. She sat there in her sock feet on the lid of that commode and it went down through her like cold water. It'd never been a story. He'd been *asking.* He'd been asking every single person who came in that door for three years. He'd got the only thing that he had left and he was holding it up and he was saying *I'm down. I can't get my breath. Everybody took off. Is somebody going to come back?*
+
+And they'd all said *that's a great story.* And they'd left.
+
+She got up. She came around the bed.
+
+*He came back* said Bernice. She'd put her hand on his hair. *He came back and he stood there.*
+
+She stood there.
+
+And Mr. Pike let out a breath. It went on for so long that she thought it might be the last one. It wasn't. It was only that he'd been holding it since about 1951.
+
+He shut his eyes. He slept for nine hours. Nobody'd ever seen him do that.
+
+## *It's a disease:*
+
+*I'm a neurologist* she'd say. *I hate to be the one. It's a plaque in the temporal lobe. He's not sending you a message. People want it to be a message. They'll wear themselves out looking. It's cruel to tell a tired daughter that she missed something.*
+
+That's fair. I'd never want to do that to her. She's so tired. She's sat through the horse since before the diagnosis.
+
+And I don't know. I wasn't in there and I couldn't tell you what was. It might be that the needle's stuck.
+
+But why's it stuck *there?* You've got the whole record.
+
+And I'd say this too. Suppose that she's right and there wasn't any message. Bernice stood there with her hand on his hair. He quit being scared. If it was only a hiccup then it's the first one that I ever heard of that got cured by somebody standing there.
+
+## You've got one of these:
+
+You've got an uncle and it's the one about the boat. You've got a mother who'll tell you every time about the time that the lady at the store was rude. You can say it along with her. *Mom you TOLD me that.*
+
+I'd try it once from the other end. Quit waiting for it to be over. Listen for where she speeds up. There's a place in there where she goes by so quick that you'd miss it. That's the place. It's like when somebody's walking and there's one step where he favors his foot.
+
+You could say it back. *And nobody stuck up for you.* That's all. See if she stops.
+
+She's been telling it for thirty years. It might be that she's got no trouble at all with her memory. It might be that nobody ever got to the end of it with her.
+
+And if you're the one with the chart then put a line on it. Call it whatever you like. Four minutes. *Horse.*
+
+## Monday:
+
+They were all in the day room. There was a program on. It was a man making a cake.
+
+*Did I ever tell you about the horse?* said Mr. Pike.
+
+The newspaper went up. The lady with the puzzle had got her hand on her walker.
+
+Bernice was coming off. She'd got her coat on. She'd got her bag and she had a bus in six minutes. She was tired clear down to the ground. She'd got as far as the door.
+
+She thought *I don't have to. It's Denise's shift.*
+
+She put down the bag.
+
+*No* said Bernice. She said it loud so that everybody'd hear. She pulled over a chair. *What horse?*
+
+The lady with the puzzle had stopped where she was. She was looking at her. She was ninety. She'd got a piece of sky in her hand.
+
+*He came back?* said the lady. She'd never asked it before. Her voice was all shaky. *The horse did?*
+
+*You bet he did* said Mr. Pike.
+
+And she sat down.
+
+## Where the facts are from:
+
+- Mr. Pike and Bernice are made up. The doctor's right that people with dementia tell the same thing over and over because of what it's doing to their brain. A lot of the ones who take care of them have found that there's often a feeling in it that you can answer even if you can't fix the rest and there are whole ways of doing the job that start with that. I know both of those and I didn't look them up. A good many nursing homes in the United States are owned by big companies and a good many of them run short of aides.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/he-paid-it-every-other-friday-and-she-never-saw-it.md
@@ -385029,6 +385560,128 @@ And he was in software and he'd only come downstairs to see who'd left the door 
 - That it's mostly the small old ones and that a lot of them get turned into places to live and breweries and even a trampoline are things that I've read and I didn't look them up today. The nine hundred and forty thousand and the old woman and the man with the tape measure and the one from the boiler room are made up.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-pronounced.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-pronounced.md
+================================================================================
+
+# It's pronounced
+
+**Emotional energy:** *I'm going to butcher this* says the teacher.
+
+She's got the list. She's got to the *N's.* You can hear her take a run at it. *Nuh. Nug. Ngo...* She laughs. She looks up. *I'm so sorry. Is there something else you go by?*
+
+There are twenty-six of them and they're all turning around to see who it is.
+
+He's six years old. He's got a new backpack. He's had that name since before he was born. His grandmother went up a mountain for it. She was gone for two days and she fasted and she came down with it in her mouth. It means *the sound of water a long way off that lets you know you're nearly home.*
+
+*You can call me Nick* he says.
+
+*Oh perfect!* says the teacher. *Nick! I can do Nick.*
+
+## So he's Nick:
+
+It's on his locker. It's on his shirt at the tire place. *Hey Nick!* they'll yell. They like him. He's a good guy. He's always been so easygoing about it.
+
+He's nineteen years in. He's got a girlfriend and she calls him Nicky.
+
+He told himself that it's not a big deal. It's only a noise. It's only so that people'd know who to look at.
+
+But there's a funny thing that happens. If you holler *Nick* across the lot then he'll turn around. He'll turn all of the way around with a smile on. But there's about a tenth of a second there. It's got to go in the office first. *That's me. They mean me.* And he sends somebody out.
+
+There's only the one person who can get him with the other one. She's eighty-eight now and she's in a home. She doesn't know what year it is. He'll come in with his coat on and she'll look up and she'll say it. It's got that dip in the middle like a boat going over a wave.
+
+And he's not in the office. He's right *there.* He's there in his feet and his hands. He's about four. He didn't have to send anybody.
+
+He goes on Wednesdays. He sits there and she says it. He's got nobody else to do it.
+
+He'd done the arithmetic on that one night in the truck. He'd thought *when she goes then nobody's going to know what I'm called.*
+
+## It wasn't that she couldn't:
+
+She can say *Tchaikovsky.* I'll put that up there. She can say *Schwarzenegger* and she can say *Dostoyevsky* and *hors d'oeuvres.* There's a dinosaur with nine syllables and she had the whole class doing it by lunch.
+
+She's got a mouth. It'll go around whatever she thinks it's worth going around.
+
+She didn't mean one thing by it. She was scared! She'd got twenty-six new faces and she didn't want to embarrass him. She'd thought that she was being kind. *Is there something else you go by?* She'd have cried if you told her.
+
+But he heard it. He's six. What he heard was *the thing that your grandmother went up a mountain for is a problem that I'm having.* He looked at all of those faces and he did what you'd do. He reached up and he took it off like a hat. He put it in his backpack. He said *it's okay.* He said it to make *her* feel better.
+
+That's how it goes with the littlest ones. They'll hand over anything if you look like you're having trouble.
+
+## They've done it with a pen:
+
+I'd be leaving out the big part if I said that it was only shy teachers.
+
+There was a man on a dock with a ledger and he was in a hurry. There was a man at a school and he'd got a whole line of kids who they'd took off of their mothers. He had a pointer. There was a list of names up on the board and it was *John* and *James* and *Mary* and he had them each go up and pick one. They didn't know what the marks were. They'd point at whichever. If you answered to the other one after that then you didn't get supper.
+
+And there was a fella on a porch with a riding crop. He'd bought somebody. The first thing that he did was he told him what he was called.
+
+They all knew. You don't need a chain if you can do that. You take a person's name and you've got ahold of the thread that goes back. It's his mother's voice. It's what they yelled when he was too near the river. You cut that and he's just standing there. He's nobody's. You could put him in a book under *two mules and a plow.*
+
+There's one who wouldn't. They whipped him till he said it. He'd say *Toby.* He went home and in the dark he said the other one to his baby. He said it right in her ear. She said it to hers. It took about two hundred years and it got kind of worn down but it was in there. Somebody went and found it.
+
+That's how strong it is. It's only a noise.
+
+## *I get called wrong all the time:*
+
+*Mine's Stephen with a PH* he'd say. *They've been saying Steffen my whole life. I don't make a thing of it. You've got to pick your battles. Some people just can't roll an R. My neighbor's tried for nine years and he sounds like he's choking. Are you going to tell him he's a bad man?*
+
+No! I'd like to meet that neighbor. He's been choking for *nine years.* He's still trying to get it. You ever have anybody work that long to get to you?
+
+That's all it is. It isn't about if you get it right. He'd let you say it wrong till the cows come home if he could see you reaching.
+
+And Stephen can go by whatever he likes. There's many a person who picked a new one and it fits like a glove. He *picked* it. That's his own hand on it. I'd call him Moonbeam if he wanted.
+
+## How you ask:
+
+You're going to run into one on a list. You'll feel your face get hot. *Don't* say that you're going to butcher it.
+
+Say *I want to get this right. Would you say it for me?* And then hush. Look at his mouth. Say it back. *Like that?* He'll say *almost.* Say it over. It's about four seconds. You'll feel dumb. That's fine. You go ahead and feel dumb so that he doesn't have to.
+
+Then write it down how it sounds. Put it on your hand. And the next day *use* it. Say it when there's nobody else around. Say it just to say good morning.
+
+If you've known him for a long time then you can still ask. It's a little scarier. *I've been calling you that for nine years and I never asked. Is that what your mother calls you?*
+
+And if you're the one with it in the backpack then you don't owe it to anybody. You might like Nick. You might want to keep the other one for in the house where nobody'll step on it. But if you wanted to then you could try it on one person. Pick somebody who's got a good mouth.
+
+## Wednesday at the tire place:
+
+There's a new guy. He's about sixty and he does the alignments. He's got a big gray mustache and he's from someplace. They were eating lunch on a couple of tires.
+
+*Nick* said the new guy. He was chewing. He was looking at him out of the side of his eye. *That is not a Nick.*
+
+*What?*
+
+*Your face. I look at it. I think who did that? That is not a Nick face.* He shrugged. *Me they call Bob. You think I am Bob? I am here for thirty-one years. Bob is a guy who changes tires. He is okay. I send him to work.* He wiped his mustache. *What do they call you?*
+
+You could hear the compressor kick on.
+
+He hadn't had it out in the daylight in so long. He'd got a sandwich in his hand. He looked at it. He thought that he could just say *Nick.* He could laugh.
+
+He said it. It came out rusty. It had the dip in it.
+
+The man from someplace had quit chewing. He'd leaned in. He'd got one hand up behind his ear.
+
+*Again* he said. *Slow. I am old.*
+
+He said it slow.
+
+And the man tried it. It was terrible! It sounded like a bicycle going down the stairs. He tried it over. He'd got his eyes shut and his whole mustache was working. He'd put down his lunch. He said it and he said it. He was going at it like he'd go at a rusted bolt. There was a customer and he held up one finger at her. *Moment.*
+
+And then he got it. It went over the wave.
+
+He opened up his eyes.
+
+*There* said the man. *There you are. Hello.*
+
+And there wasn't any tenth of a second.
+
+## Where the facts are from:
+
+- He's made up and so's the teacher and the man with the mustache. The name's made up too and I didn't say what language because I didn't want to put a wrong one in anybody's grandmother's mouth.
+- It's true that boarding schools in the United States and Canada made Native children take English names and punished them for using their own and that people who were enslaved got renamed by the ones who bought them. The one who said Toby is in a famous book about a family that went looking. I know those things and I didn't look them up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-the-first-night-and-theres-nothing-in-it.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-the-first-night-and-theres-nothing-in-it.md
 ================================================================================
@@ -386764,6 +387417,111 @@ The next meeting's whenever. The door's going to stay the way it is.
 ## Where the facts are from:
 
 - He's made up and so's the whole committee. I've got no way to know who's in the chair in anybody's car. If the ones who are holding the door in yours have got tired then there's no rule that says how fast you've got to open it or who gets to be there.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/my-report-on-money-by-marcus-age-seven.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/my-report-on-money-by-marcus-age-seven.md
+================================================================================
+
+# My report on money by Marcus age seven
+
+**Emotional energy:** *Okay Marcus* says Mrs. Alvarez. *You can come up.*
+
+He's got it on a poster. He's got a stick to point with. He forgot to zip up.
+
+---
+
+Hi. My name is Marcus and my report is on Money.
+
+Money is paper. I looked at it with my magnifying glass and there's little hairs in it. There's a guy. There's a eye on top of a triangle and nobody could tell me what it's looking at.
+
+You can't eat it. I tried when I was three.
+
+**How you get it.** You get it by going to work. My mom goes to work at the hospital. She cleans it. She goes when it's dark and she comes back when it's dark. She says that she's tired. So you have to trade your tired for it. That's how come it costs so much.
+
+My uncle doesn't have any and he's *very* tired. So I don't know about that part.
+
+There's a man who owns our building. My mom said he doesn't go anywhere. He gets it in the mail. I asked is he tired. She said that he's in Florida.
+
+**What it's for.** It's for if you want a thing and somebody else has got it. You give him the paper and he gives you the thing. Then *he's* got the paper and he goes and gives it to somebody else. So everybody is just passing around this paper. It's kind of like hot potato.
+
+I asked my mom why don't they just give you the thing. She said because then he wouldn't get anything. I said he'd get to give me the thing. She said to eat my beans.
+
+**My experiment.** I did an experiment. This is the science part.
+
+At lunch I had a pudding and Devon had no pudding. I said Devon do you have any money. He said no. I said then you can't have it. I said it like the guy at the store. Devon looked at me. He went like this. *(I am doing his face.)*
+
+It felt really weird. I had a stomachache. I had *two* spoons.
+
+So then I did the other part of the experiment. I said just kidding you can have half. And he said YES! And he told me a joke about a butt.
+
+**My results.** I had less pudding. But I had Devon.
+
+**What I don't get.** This is a list of things that I don't get.
+
+One. If there's a apple on a tree then it's free. If there's a fence around the tree then it's fifty cents. It's the same apple. So is the fifty cents for the apple or for the fence?
+
+Two. At the store at night they put the bread in the garbage. I saw it. I said why can't my uncle have it. The guy said that he'd get in trouble. I said from who. He said his boss. I said is your boss hungry. He said no. I said is he going to eat it. He said no. I said so who's it for?
+
+He didn't know. He was a grown-up.
+
+Three. My uncle sleeps in our car. My mom's not supposed to have him in the house because it says so on the paper. If he comes in then we all have to go out. He used to have a house but he ran out of paper. The house is still *there.* I went by it. It's got nobody in it. It's just standing there. I waved at it.
+
+So I think what happened is somebody thought that the paper was the real thing and the house was pretend.
+
+Four. If everybody forgot about money at the same time like if everybody bumped their head then what would happen? I thought about this a lot in the bath. The bread would still be there. My mom would still know how to clean. The bus would still go if the bus guy wanted to. Devon would still have jokes. Nothing would be *gone.* There'd just be all of this paper lying around and we'd say what's this?
+
+So how come if you run out of it you can die?
+
+**My conclusion.** Money is a game. It has rules. Somebody made them up. I asked my mom who and she said a long time ago. I said can you change them. She said people have tried.
+
+When me and my sister play a game and she starts crying then we stop. We say okay new rule. You can start over at the beginning or you can have some of mine. My mom taught us that. She said it's not a game if somebody's crying. She said then it's just being mean with rules.
+
+I think that somebody should tell them that.
+
+**My poster.** This is my uncle. This is his car. This is the building and these are all of the windows that are dark. I counted. It was eleven. I made them black but I ran out of black so three of them are purple.
+
+This is me. I've got a big key. It's not a real key. I just thought that it'd be good.
+
+The end. Are there any questions?
+
+---
+
+There weren't any for a while. There were twenty-two of them on the rug. A girl named Priya had her hand up.
+
+*Is your uncle cold?* said Priya.
+
+*He's got a sleeping bag* said Marcus. *But his nose is.*
+
+*We've got a couch* said Priya.
+
+*We've got a couch too* said a boy in back. *It turns into a bed.*
+
+*We've got a basement* said somebody. *We've got a tent. My grandma's got a* room *and it's only got a sewing machine in it.* They'd all started to talk. They were getting up on their knees. *He could come to my house on Monday. He could come to MINE. Does he like dogs?*
+
+*He LOVES dogs* said Marcus.
+
+*Okay okay* said Mrs. Alvarez. *Okay everybody. Let's settle down.*
+
+She'd got her hand up over her mouth. She was looking at that poster. She'd got a rubric on her lap. It had a box on it for *Uses Facts* and it had a box for *Neatness.*
+
+She's thirty-one. She's got a roommate and she's got another roommate. She's got a master's degree and she sells her blood on Thursdays.
+
+*Marcus* she said. *That was—* She tried it again. *I think it's not that simple honey.*
+
+*Okay* said Marcus. He leaned on his stick. He was looking at her very politely. He'd got a pencil out. *Which part?*
+
+You could hear the fish tank.
+
+She looked at the bread. She looked at the fence and the apple. She looked at the three purple windows. She went down that whole list and she was moving her lips.
+
+*Give me a minute* said Mrs. Alvarez.
+
+They gave her a minute. They were very good about it. The bell rang and nobody got up.
+
+## Where the facts are from:
+
+- Marcus and Priya and Mrs. Alvarez are made up. It's true that a lot of leases in the United States say who can stay and for how many nights and that a lot of stores throw out bread that's still good and that there are more empty houses in this country than there are people sleeping outside. I know those things and I didn't look them up. Some empty ones are being fixed or they're nobody's to live in year round so it's not one for one. Marcus knows that. He'd still like to know about the other ones.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md
@@ -388945,6 +389703,160 @@ I'd put it in the constitution if they'd let me. *Everybody gets an hour a day w
 - **Who lives with the noise:** the researchers wrote it up for general readers [here](https://weforum.org/agenda/2017/10/here-are-the-places-in-the-us-worst-affected-by-noise-pollution) and [here](https://truthout.org/articles/urban-noise-pollution-is-worst-in-poor-and-minority-neighborhoods-and-segregated-cities) which has the million and a half hours and the two decibels and the four and the law that lost its money in 1981. [Another copy](https://www.weforum.org/stories/2017/10/here-are-the-places-in-the-us-worst-affected-by-noise-pollution/) covers what it does to a sleeping person's heart. They think that weak enforcement and who's got a say in the planning are part of the reason and they don't claim to have proved it.
 - **What quiet sells for:** [an article on silence as a luxury](https://yourstory.com/2025/09/silence-new-luxury-2025) has the three thousand dollar weekend. [Another one](https://enterpriseam.com/egypt/2025/02/27/silence-has-become-the-ultimate-luxury-good/) has the airport club. [A business magazine](https://fortune.com/2025/06/05/lifestyle-travel-silence-iceland-luxury) covers Iceland.
 - The woman in the park and the driveway and the two people across the hall are imagined. That quiet is how somebody finds out what they think and that a deep talk needs an hour of stairs are my own reading.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/reviews-of-the-bench-on-ninth-street.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/reviews-of-the-bench-on-ninth-street.md
+================================================================================
+
+# Reviews of the bench on Ninth Street
+
+**Emotional energy:** ★★★★☆ *4.1 out of 5. 212 ratings. Open 24 hours.*
+
+---
+
+**★★★★★ Comfortable**
+*Linda K.*
+Good back support. Shade after two. I eat my yogurt here.
+
+**★☆☆☆☆ Pigeons**
+*Craig_B*
+Sat down with a bagel and was SURROUNDED. Who's in charge of this.
+
+**★★★☆☆ It's a bench**
+*M.T.*
+It's a bench.
+
+**★★★★★ He was there**
+*Dolores V.*
+There's a man on this one most mornings and he feeds the birds. I was crying because of a thing at the doctor. I didn't want anyone to look at me. He didn't. He gave me a handful of seed and he said *hold your hand flat.* One of them got up on my thumb. They're so light. I forgot what I was crying about for about four minutes and those were the only four that I got that day.
+
+**★☆☆☆☆ DISGUSTING**
+*ConcernedOnNinth*
+There was a person SLEEPING on it. I pay taxes. I've called the city four times.
+
+**★★★★★ Re: DISGUSTING**
+*Ray*
+hi that was me. i was not feeling good that day. i'm sorry if i was in your way. i try to be up by six. it's a good bench. the slats are kind of far apart but if you put cardboard down it's fine.
+
+**★★★★★ First kiss**
+*anonymous*
+June 1961. It was painted green then.
+
+**★★★★☆ Re: First kiss**
+*Walter P.*
+It was blue. Call me.
+
+**★★☆☆☆ Too close to the bus**
+*Jen*
+Loud. A lady told me her whole life. I had my earbuds IN.
+
+**★★★★★ To Jen**
+*Rosemary*
+I think that was me dear. I'm sorry. I hadn't spoken since Tuesday and you had such a kind face. You nodded at the part about Harold. It meant the world to me. I didn't know that those were for music. I thought you were a little deaf like me.
+
+**★★★★★ Re: To Jen**
+*Jen*
+oh my god
+
+**★★★★★ Re: Re: To Jen**
+*Jen*
+are you there on tuesdays
+
+**★☆☆☆☆ NOT WHAT IT USED TO BE**
+*Craig_B*
+Pigeons again. Also some guy asked if I was "having a nice day." I just want to eat my bagel.
+
+**★★★★★ Good place to wait**
+*T.*
+I was going to do something. I'm not going to say what. I'd left the house and I was walking and I got tired and I sat down for one second. A guy sat on the other end. He had a bagel and he was really mad at a bird. He was yelling at it. He looked over at me and he goes *CAN YOU BELIEVE THIS?* And I laughed. I don't know why. It just came out. And he sat there and he told me all about it for like ten minutes. He gave me half. I went home after that. I told my brother. I've got somebody I talk to now.
+
+I don't know who he was. Five stars.
+
+**★★★☆☆ (edited)**
+*Craig_B*
+Was that at about noon? In March? You had a green hat?
+
+**★★★★★ Re: (edited)**
+*T.*
+yeah
+
+**★★★★★ (edited)**
+*Craig_B*
+I've been sitting here looking at this for a while.
+I'd got let go that morning. I didn't have anyone to tell. I wasn't really mad at the bird.
+Do you want to get a bagel.
+
+**☆ NOTICE**
+*City of Millbrook Parks Dept.*
+This bench has been scheduled for *replacement* with an upgraded model featuring a center armrest for your comfort.
+
+**★★★★★ Re: NOTICE**
+*Ray*
+it's so you can't lie down
+
+**★★★★★ Re: NOTICE**
+*Dolores V.*
+Whose comfort?
+
+**★★★★★ Re: NOTICE**
+*Linda K.*
+I've eaten my yogurt on this for nine years and I never once wanted an armrest. I looked up what it costs. It's four thousand dollars. You could get a man a room for that.
+
+**★★★★★ Re: NOTICE**
+*ConcernedOnNinth*
+I'm the one who called. I'd like to say something.
+I live in the yellow house. I look out at it. I didn't know his name was Ray. I'd only ever seen the top of his head.
+I called because I couldn't stand to look at it. I thought if it was gone then I'd quit feeling like that. I read all of these last night. I read the one about the cardboard about six times.
+I've called the city again. I told them that I take it back. The girl said there isn't a form for that.
+
+**★★★★★ Re: Re: NOTICE**
+*Ray*
+it's ok. you've got a nice porch. i always liked your wind chimes
+
+**★★★★★ we will be there**
+*Walter P.*
+They're coming with the truck on Friday at 8. I'm 83 and I can sit on a thing as long as anybody. I've been sitting my whole life. I'll bring a thermos. June 1961 if you're reading this it was BLUE.
+
+**★★★★★ It was green**
+*anonymous*
+It was green Walter. I'll bring the good cups.
+
+**★★★★★ friday**
+*Rosemary*
+How does a person get there from Elm?
+
+**★★★★★ Re: friday**
+*Jen*
+i'll come get you
+
+**★★★★★ Friday 8:15 AM**
+*Millbrook Parks Crew 2*
+So this is Dan. I drive the truck. I'm not supposed to be on here. We got here and there's like forty people sitting on it. They're sitting on each other. There's an old guy and an old lady in the middle and they're fighting about paint. Somebody gave me a cup of coffee. There's a bird on my hat.
+They're not yelling or anything. They just scooted over and said sit down.
+I've got a work order and it says *remove bench.* I can't find the bench. It's all people.
+I called it in. I said there's something in the way.
+
+**★☆☆☆☆ WORST DAY OF MY LIFE**
+*Craig_B*
+Nowhere to sit.
+
+**★★★★★ (edited)**
+*Craig_B*
+A lady moved over.
+
+---
+
+*Showing 28 of 212. Sort by: Most Helpful.*
+
+*Is this your business? Claim it now.*
+
+**Owner response:** *nobody's claimed it.*
+
+## Where the facts are from:
+
+- Everybody on there is made up and so is Millbrook. The center armrest is real. A good many cities put them on so that nobody can lie down and there's a name for it and it's hostile architecture and I know that and I didn't look it up. Four thousand dollars is my guess for a nice one. They really can run into the thousands.
+- If you're walking around like T. was then you don't have to wait for somebody with a bagel. In the United States you can call or text 988. You could tell your brother.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/santa-skips-the-poor-kids-and-somebody-finally-checked.md
@@ -401287,6 +402199,147 @@ Then stand there. Don't sit down. Let them look at you.
 - A nursing home doesn't win your mother in a bid the way that a jail kitchen does. It keeps what it doesn't spend and so I put them together. The widow in the shawl and the numbers that they're calling out and the decent man in the back and the girl with the cart are imagined.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-held-a-funeral-for-a-fish.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-held-a-funeral-for-a-fish.md
+================================================================================
+
+# They held a funeral for a fish
+
+**Emotional energy:** *He's just sleeping* says the dad.
+
+*He's on his SIDE* says the kid.
+
+---
+
+I'd like to say a word for that dad because he meant so well. He'd come down at six and he'd seen it. It was floating. He'd looked at the clock. He'd thought *the store opens at nine. I could get one that looks like that.*
+
+People have been doing that for as long as there've been bowls. There are kids who've had the same goldfish for eleven years.
+
+It's because you can't stand it. You look at that little face and you think *not yet.* She's five. You'd like for her to have about one more year of it being a place where nothing goes away. You'd do anything. You'd put your whole self in front of it like you'd do with a truck.
+
+But she's on the stairs. She's got her thumb out of her mouth.
+
+*Is he dead?* she says.
+
+And there it is. It's so small. It's a dollar and nine cents.
+
+## You've got about four things that you can say:
+
+You could say *he's sleeping.* Then she won't go to bed for a month.
+
+You could say *it's only a fish.* You see that a lot. *Oh honey don't cry! It's only a FISH.* What she'll get out of that is that there's a right size and hers is wrong. She'll put it away. She'll get out about half as much for the next one. When it's her grandmother she'll be up in front of the church with her hands folded and she'll be so *good.*
+
+You could say *we'll get you another one.* That's the one that this whole country runs on. *There there. Here's a new one.* It broke? Get another one. He left? Get back out there. It says that it isn't who it *was.* It's only that there was a fish-shaped hole and you fill it up with a fish. You'd be amazed how many people are walking around with a hole that somebody kept throwing things in.
+
+Or you could say yes.
+
+He sat down on the step. He's thirty-four. He'd got his bathrobe on.
+
+*Yeah* he said. *He is.*
+
+She looked at him. She looked at the bowl. And her whole face went down like a tent.
+
+## Then they had to do something:
+
+It was her brother who said it. He's eight. *We've got to have a funeral* he said. *You've got to have it by sundown or his ghost gets in the pipes.* Nobody knows where he got that.
+
+So it was a matchbox. It was some cotton. She put in a piece of toast in case. The dad dug the hole in under the lilac with a soup spoon and he was winking at the mom over their heads. She'd got her phone out to take a picture. They'd thought that it was going to be so *cute.*
+
+They were all standing around it. It was the four of them and it was the kid from next door who'd come through the hedge to see what was going on.
+
+*Does anybody want to say something?* said the dad. He'd put on a voice.
+
+And she stepped up. She was in her rubber boots and her nightgown.
+
+*Captain Business* she said. *You were a good fish. You looked at me when I came in the room. Nobody else does that they're all on their phones.*
+
+It got quiet.
+
+*I told you about when I peed at school* she said. *You didn't tell. I told you about when Mommy and Daddy were yelling and I put my hand on the glass and you came over. You put your mouth on it.* She was wiping her nose up her whole arm. *I'm sorry that I didn't know you were sick. I would've stayed up. I hope you weren't scared. I hope that it's all water where you are.*
+
+She looked in the box.
+
+*Thank you for swimming* she said.
+
+The phone had come down. The mom had it against her leg. She was looking at the side of her daughter's head like she'd never seen it.
+
+## I think that's about as good as it gets:
+
+I've read a lot of them. I've read them for kings. There'd be horses. There'd be a man with a big hat and he'd say *a titan among men* and he'd go on for an hour and you'd never find out one thing. You wouldn't know if the fella ever looked up when somebody came in a room.
+
+And here's this person in rubber boots. She said what he did and she said what she'd told him. She said that she was sorry. She said that she hoped he wasn't scared. She said thank you. There isn't anything else! That's the whole thing. You could go to school for it for nine years and you'd only learn how to put a coat on that.
+
+She hadn't been taught yet that you're supposed to be embarrassed.
+
+And then the kid from next door had his hand up. He was about ten. He'd got a baseball cap on and he was pulling it down.
+
+*Can I do one?* he said. *It's not for the fish.*
+
+They all looked at him.
+
+*It's my grandpa* said the kid. *It was in the summer. They didn't let me go. They said I'd be upset.* He was looking at the soup spoon. *I didn't get to say anything.*
+
+Nobody'd known that. They'd lived next to him for three years. They'd sent over a card.
+
+*Sure bud* said the dad. The voice had gone right out of him. *Yeah. Take your time.*
+
+So he did. He said that his grandpa could make a quarter come out of your ear. He said he'd smelled like oranges. He said *I've still got the quarter.* He got it out and he looked at it. He looked at the hole.
+
+*He could use it* said the boy who knows about pipes.
+
+And he thought about it. He got down and he put it in there next to the toast.
+
+## *You don't give in to all of that:*
+
+*They've got to toughen up* says the uncle. He heard about it at Thanksgiving. *You had a FUNERAL? My dad flushed ours. He said that's life. He had us back at the table in two minutes. You're going to have a kid who falls apart if somebody sneezes.*
+
+*What was his name?* said the girl.
+
+*Who?*
+
+*Your fish.*
+
+The uncle's a big man. He's got a truck with a rack on it. He'd got a roll about halfway to his mouth.
+
+*Skipper* he said.
+
+He hadn't said that word since 1979. You could see him look around to see who'd said it.
+
+*What'd he do?* she said. She'd put down her fork. She'd got her chin on her hands. *Did he look at you?*
+
+I don't think that you toughen up. I think there's only so many of them that you can flush. He's got Skipper in there and he's got a dog and he's got his dad and he's got a wife who left. He's got them all backed up. His ghost is in the pipes.
+
+## If you've got a small one lying on its side:
+
+Say that it's dead. You can say it soft. You can say *I'm sad too.* Then don't say anything for a minute.
+
+Get a box. It doesn't matter what it is. It could be a fish and it could be a moth. It could be a snowman. Let *them* say how you do it. If there's toast then there's toast.
+
+Stand there. Take your hat off. Ask who'd like to go first and then don't you laugh. If you've got a phone in your hand then put it in the grass.
+
+And when it's all done then ask if there's anybody else. Look around the circle. Look at the big ones. There's always somebody standing in back who didn't get to go.
+
+## About ten o'clock that night:
+
+He'd gone out to get the spoon. It'd started to rain a little.
+
+There was a flat rock on it. She'd wrote on it with a marker. It was already running. *CAPTIN BISNIS.* There was a dandelion.
+
+He was standing there in his robe. He looked back at the house and they were all asleep. He was looking at the bowl through the kitchen window. It'd still got the little castle in it.
+
+He was thirty-four. He'd been so busy putting on the voice. His mother'd been gone for six years in the fall and he'd done all of the phone calls. He'd picked out the urn. Everybody'd said that he was a *rock.*
+
+He got down on his heels. He looked around.
+
+*You looked up when I came in the room* he said.
+
+You couldn't hardly hear it for the rain.
+
+## Where the facts are from:
+
+- The family's made up and so's Captain Business and so's Skipper. People who help kids with grief really do say to use the word *dead* and not *sleeping* and to let them come to the funeral if they'd like to and I know that and I didn't look it up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-issued-him-a-friend-and-then-they-took-it-back.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/they-issued-him-a-friend-and-then-they-took-it-back.md
 ================================================================================
@@ -405751,6 +406804,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 kept going. There's a seven year old's report on money and the reviews of a park bench and a mother's performance review and a funeral for a fish. There's a man who's got the wrong name on his shirt and an old man who only tells the one about the horse.
 - 23 December 2026 (a fourth book): Opus 5.6 wrote The Bell That Rang for Anybody which is a fable in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 did a weather forecast for a marriage and a grudge that sleeps in the good chair and a woman who's homesick for a house that she saw from a train. It wrote about somebody who can't take a compliment and it held a funeral for just dropping by and it went through the mail between a landlord and a mouse.
 - 23 December 2026 (a third novel): Opus 5.6 wrote The Book on the Bottom Shelf in ten chapters. It's told by a librarian and by what four people wrote in the margins.

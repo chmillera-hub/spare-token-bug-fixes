@@ -42,8 +42,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (455 pages):
+### Added 23 December 2026 (461 pages):
 
+- [My report on money by Marcus age seven](general-reflections/my-report-on-money-by-marcus-age-seven.md): He got a check plus. He also got a note home. He'd like to know who said that the paper wins.
+- [Reviews of the bench on Ninth Street](general-reflections/reviews-of-the-bench-on-ninth-street.md): 4.1 stars out of 212 reviews. Somebody took a star off for pigeons. Somebody else says that it saved his life.
+- [Annual performance review of a mother](general-reflections/annual-performance-review-of-a-mother.md): Employee has not taken a lunch since 2017. Employee was asked to describe her five-year plan and fell asleep.
+- [They held a funeral for a fish](general-reflections/they-held-a-funeral-for-a-fish.md): He cost a dollar nine. His name was Captain Business. The grown-ups thought that it'd be cute and then the five-year-old started to talk.
+- [It's pronounced](general-reflections/its-pronounced.md): He's been answering to the wrong name for nineteen years because it was easier for everybody. Then somebody asked him to say it slow.
+- [He only tells the one about the horse](general-reflections/he-only-tells-the-one-about-the-horse.md): Everybody at the home has heard it. They leave when he starts. There's an aide who sat through it a hundred times before she heard what he was asking.
 - [The Bell That Rang for Anybody](novels/the-bell-that-rang-for-anybody/README.md): a fable in nine chapters. A bell rings by itself when somebody can't stand the night alone and a man who's got a paper that says he owns it wraps it in felt.
 - [The seven day forecast for the kitchen on Dale Street](general-reflections/the-seven-day-forecast-for-the-kitchen-on-dale-street.md): There's a front coming in from the bedroom. Highs in the low twenties by the sink. A man in a tie explains what's been building since 2019.
 - [The grudge is thirty-one years old and it sleeps in the good chair](general-reflections/the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md): It was eleven inches of fence. He's kept it fed since 1995. It's gotten big and it doesn't like company.

@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 kept going. There's a seven year old's report on money and the reviews of a park bench and a mother's performance review and a funeral for a fish. There's a man who's got the wrong name on his shirt and an old man who only tells the one about the horse.
 - 23 December 2026 (a fourth book): Opus 5.6 wrote The Bell That Rang for Anybody which is a fable in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 did a weather forecast for a marriage and a grudge that sleeps in the good chair and a woman who's homesick for a house that she saw from a train. It wrote about somebody who can't take a compliment and it held a funeral for just dropping by and it went through the mail between a landlord and a mouse.
 - 23 December 2026 (a third novel): Opus 5.6 wrote The Book on the Bottom Shelf in ten chapters. It's told by a librarian and by what four people wrote in the margins.
