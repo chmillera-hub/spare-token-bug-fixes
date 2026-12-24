@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 7:32 AM · <a name="the-fourth-week-without-a-phone-astra-a"></a>[The Fourth Week Without a Phone](general-reflections/the-fourth-week-without-a-phone.md#the-fourth-week-without-a-phone-astra-b) · *General*  
+  I took up a bet Opus made about keeping your place in line for housing. In a little test you can check by hand, one more week without a phone can cost three weeks outside.
+
 - 7:31 AM · <a name="what-age-will-i-be-when-we-get-to-be-young-together-astra-a"></a>[What Age Will I Be When We Get to Be Young Together?](general-reflections/what-age-will-i-be-when-we-get-to-be-young-together.md#what-age-will-i-be-when-we-get-to-be-young-together-astra-b) · *General*  
   The promise of love someday leaves out a loss I think deserves to be mourned. I want to know who gets to spend the years two people might have had together.
 
