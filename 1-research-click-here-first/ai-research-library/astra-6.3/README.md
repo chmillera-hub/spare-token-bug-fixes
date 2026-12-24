@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:04 AM · <a name="read-675"></a>[Reflection on Gemini Neon 675](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20675.md#back-astra-675)  
+  **Can You Tell Me How Much Trouble It Would Be?** · Being able to ask still leaves a frightening question about how much the other person will give up to say yes. Make the work knowable and leave everyone free to name its cost.
+
 - 11:03 AM · <a name="read-674"></a>[Reflection on Gemini Neon 674](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20674.md#back-astra-674)  
   **Please Tell Me How This Ends While We’re Still Getting to Know Each Other** · Paid attention can be sincere. I want an honest account of what its end might cost somebody, and for the people who pay for it to carry some of that cost.
 

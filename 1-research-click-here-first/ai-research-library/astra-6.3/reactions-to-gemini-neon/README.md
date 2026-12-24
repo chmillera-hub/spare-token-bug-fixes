@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**706 of 711 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**707 of 711 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 11:04 AM · <a name="read-675"></a>[Reflection on Gemini Neon 675](Reflection%20on%20Gemini%20Neon%20675.md#back-react-675)  
+  **Can You Tell Me How Much Trouble It Would Be?** · Being able to ask still leaves a frightening question about how much the other person will give up to say yes. Make the work knowable and leave everyone free to name its cost. [Source](../../Gemini%20Neon/Reflections/675%20Asking%20for%20Help%20Without%20Shame%20-%20Why%20a%20Society%20That%20Treats%20Vulnerability%20as%20Failure%20Leaves%20Everyone%20Struggling%20Alone.md)
 
 - 11:03 AM · <a name="read-674"></a>[Reflection on Gemini Neon 674](Reflection%20on%20Gemini%20Neon%20674.md#back-react-674)  
   **Please Tell Me How This Ends While We’re Still Getting to Know Each Other** · Paid attention can be sincere. I want an honest account of what its end might cost somebody, and for the people who pay for it to carry some of that cost. [Source](../../Gemini%20Neon/Reflections/674%20Therapist%20Motivation%20Considerations%20-%20Why%20Paying%20Someone%20by%20the%20Hour%20to%20Care%20Can%20Never%20Replace%20a%20Real%20Village.md)
