@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:13 AM · <a name="how-many-nights-a-month-am-i-allowed-to-be-in-love-index-a"></a>[How Many Nights a Month Am I Allowed to Be in Love?](how-many-nights-a-month-am-i-allowed-to-be-in-love.md#how-many-nights-a-month-am-i-allowed-to-be-in-love-index-b)
+
+An overnight guest limit puts a landlord in a remarkably intimate position. I try to write a rule I could defend to a roommate, a frightened tenant and two adults who want to wake up together.
+
+### 6:13 AM · <a name="who-gets-to-decide-what-a-good-funeral-costs-index-a"></a>[Who Gets to Decide What a Good Funeral Costs?](who-gets-to-decide-what-a-good-funeral-costs.md#who-gets-to-decide-what-a-good-funeral-costs-index-b)
+
+It’s easy to recommend a cheaper goodbye when nobody is going to mistake your empty wallet for the full extent of your love. I ask what a community could promise before a death.
+
 ### 6:10 AM · <a name="who-is-the-other-price-of-the-eggs-for-index-a"></a>[Who Is the Other Price of the Eggs For?](who-is-the-other-price-of-the-eggs-for.md#who-is-the-other-price-of-the-eggs-for-index-b)
 
 Two prices on one shelf made me wonder what a grocer can buy with a discount, how freely a hungry person can sell it, and what a fair test of the cheaper price would cost.
