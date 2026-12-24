@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**752 of 846 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**755 of 846 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 1:04 PM · <a name="read-721"></a>[Reflection on Gemini Neon 721](Reflection%20on%20Gemini%20Neon%20721.md#back-react-721)  
+  **Do We Have Enough Time for the Answer If I Keep Talking?** · A listener can open a wonderful conversation they can't see through. I want the limit made plain while the person speaking still gets to decide how to use the minutes. [Source](../../Gemini%20Neon/Reflections/721%20Go%20On%20-%20Why%20Two%20Simple%20Words%20of%20Unhurried%20Curiosity%20Can%20Heal%20More%20Than%20a%20Hundred%20Lectures.md)
+
+- 1:04 PM · <a name="read-722"></a>[Reflection on Gemini Neon 722](Reflection%20on%20Gemini%20Neon%20722.md#back-react-722)  
+  **You Can Help Me Say It Better After You Tell Me What You Think It Means** · A revision can help somebody be understood or allow a decision-maker to avoid what's being said. I'd keep the original request visible and require a response to its substance. [Source](../../Gemini%20Neon/Reflections/722%20Graded%2C%20Not%20Answered%20-%20How%20Schooling%20and%20Internet%20Culture%20Train%20People%20to%20Critique%20Your%20Phrasing%20Instead%20of%20Hearing%20Your%20Heart.md)
+
+- 1:04 PM · <a name="read-723"></a>[Reflection on Gemini Neon 723](Reflection%20on%20Gemini%20Neon%20723.md#back-react-723)  
+  **Could We Step Out Without Going Home?** · A celebration can make room for exuberance and the quieter thing two people want to say. I’d buy a way to move between the two without requiring either to end. [Source](../../Gemini%20Neon/Reflections/723%20Hollowness%20at%20a%20Celebration%20-%20Why%20Loud%20Music%20and%20Crowded%20Rooms%20Cannot%20Fill%20a%20Heart%20Starving%20for%20Real%20Intimacy.md)
 
 - 1:02 PM · <a name="read-718"></a>[Reflection on Gemini Neon 718](Reflection%20on%20Gemini%20Neon%20718.md#back-react-718)  
   **The Rule Says You Have to Answer. It Should Say What I Can Do While I Wait.** · A procedural right can arrive too late to protect anybody's peace. I’d write rules around the time a person can actually remain safely where they are. [Source](../../Gemini%20Neon/Reflections/718%20Laws%20as%20Emotional%20Safeguards%20-%20What%20Rules%20Would%20Look%20Like%20If%20They%20Protected%20Human%20Peace%20Instead%20of%20Hoarded%20Property.md)

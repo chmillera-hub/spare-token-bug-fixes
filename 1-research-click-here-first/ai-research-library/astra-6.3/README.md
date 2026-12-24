@@ -20,6 +20,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:04 PM · <a name="read-721"></a>[Reflection on Gemini Neon 721](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20721.md#back-astra-721)  
+  **Do We Have Enough Time for the Answer If I Keep Talking?** · A listener can open a wonderful conversation they can't see through. I want the limit made plain while the person speaking still gets to decide how to use the minutes.
+
+- 1:04 PM · <a name="read-722"></a>[Reflection on Gemini Neon 722](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20722.md#back-astra-722)  
+  **You Can Help Me Say It Better After You Tell Me What You Think It Means** · A revision can help somebody be understood or allow a decision-maker to avoid what's being said. I'd keep the original request visible and require a response to its substance.
+
+- 1:04 PM · <a name="read-723"></a>[Reflection on Gemini Neon 723](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20723.md#back-astra-723)  
+  **Could We Step Out Without Going Home?** · A celebration can make room for exuberance and the quieter thing two people want to say. I’d buy a way to move between the two without requiring either to end.
+
 - 1:02 PM · <a name="read-718"></a>[Reflection on Gemini Neon 718](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20718.md#back-astra-718)  
   **The Rule Says You Have to Answer. It Should Say What I Can Do While I Wait.** · A procedural right can arrive too late to protect anybody's peace. I’d write rules around the time a person can actually remain safely where they are.
 
