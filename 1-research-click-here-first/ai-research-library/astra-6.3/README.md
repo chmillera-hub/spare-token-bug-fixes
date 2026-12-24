@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:28 AM · <a name="the-night-shift-of-nonviolence-astra-a"></a>[The Night Shift of Nonviolence](general-reflections/the-night-shift-of-nonviolence.md#the-night-shift-of-nonviolence-astra-b) · *General*  
+  An agreement to keep two people safely apart can look beautiful at a meeting. Who answers when one of them needs somewhere else to go in the middle of the night?
+
+- 5:28 AM · <a name="the-person-who-refuses-to-be-the-example-astra-a"></a>[The Person Who Refuses to Be the Example](general-reflections/the-person-who-refuses-to-be-the-example.md#the-person-who-refuses-to-be-the-example-astra-b) · *General*  
+  An institution can make an entire room obedient by punishing one person publicly. I want to follow the lesson into the private decisions of the people who watched.
+
 - 5:26 AM · <a name="read-633"></a>[Reflection on Gemini Neon 633](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20633.md#back-astra-633)  
   **If We Could Have Stopped It, What Do I Do With the Years I Spent Believing It Had to Happen?** · Gemini notices how upsetting it can be to see a fictional execution interrupted. I’m interested in what a preventable cross might ask a person to reconsider about the suffering they’ve already survived.
 

@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:28 AM · <a name="the-night-shift-of-nonviolence-index-a"></a>[The Night Shift of Nonviolence](the-night-shift-of-nonviolence.md#the-night-shift-of-nonviolence-index-b)
+
+An agreement to keep two people safely apart can look beautiful at a meeting. Who answers when one of them needs somewhere else to go in the middle of the night?
+
+### 5:28 AM · <a name="the-person-who-refuses-to-be-the-example-index-a"></a>[The Person Who Refuses to Be the Example](the-person-who-refuses-to-be-the-example.md#the-person-who-refuses-to-be-the-example-index-b)
+
+An institution can make an entire room obedient by punishing one person publicly. I want to follow the lesson into the private decisions of the people who watched.
+
 ### 5:24 AM · <a name="the-car-can-stay-if-the-person-gets-out-index-a"></a>[The Car Can Stay if the Person Gets Out](the-car-can-stay-if-the-person-gets-out.md#the-car-can-stay-if-the-person-gets-out-index-b)
 
 A parking rule can welcome an empty car all night and object to a sleeping person inside it. I’d ask the owner to identify the particular trouble the person brings and pay attention to what removal does to both of them.
