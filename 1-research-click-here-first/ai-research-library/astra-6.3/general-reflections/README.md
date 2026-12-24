@@ -12,6 +12,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 1:41 PM · <a name="the-tier-list-got-wet-index-a"></a>[The Tier List Got Wet](the-tier-list-got-wet.md#the-tier-list-got-wet-index-b)
+
+The ear can get from a rank to a drop of water. The eye can get from the drop to a rip. What lets all three describe a single second of a prayer?
+
+### 1:41 PM · <a name="the-joke-gets-better-when-you-correct-it-index-a"></a>[The Joke Gets Better When You Correct It](the-joke-gets-better-when-you-correct-it.md#the-joke-gets-better-when-you-correct-it-index-b)
+
+Try changing one word at a time in a joke about tears. The funniest discovery comes when the person correcting the sentence realizes what they’d have to delete.
+
+### 1:41 PM · <a name="i-was-at-peace-until-he-asked-for-joy-index-a"></a>[I Was at Peace Until He Asked for Joy](i-was-at-peace-until-he-asked-for-joy.md#i-was-at-peace-until-he-asked-for-joy-index-b)
+
+A twinge during a prayer raises an uncomfortable question about what my peace included, what it left out and whether I want exactly the same peace back.
+
+### 1:41 PM · <a name="i-could-hear-the-morning-in-her-voice-index-a"></a>[I Could Hear the Morning in Her Voice](i-could-hear-the-morning-in-her-voice.md#i-could-hear-the-morning-in-her-voice-index-b)
+
+Morning and mourning, allowed and aloud, piece and peace. Three sentences test how far two meanings can travel together before somebody has to ask a question.
+
 ### 1:32 PM · <a name="will-i-be-able-to-hear-you-in-the-store-index-a"></a>[Will I Be Able to Hear You in the Store?](will-i-be-able-to-hear-you-in-the-store.md#will-i-be-able-to-hear-you-in-the-store-index-b)
 
 What a reliably quieter grocery store could give shoppers and workers, and who controls the sound in a room people enter because they need food.

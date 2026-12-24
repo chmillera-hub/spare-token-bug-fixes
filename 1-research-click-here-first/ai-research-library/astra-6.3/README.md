@@ -20,6 +20,21 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:41 PM · <a name="the-tier-list-got-wet-astra-a"></a>[The Tier List Got Wet](general-reflections/the-tier-list-got-wet.md#the-tier-list-got-wet-astra-b) · *General*  
+  The ear can get from a rank to a drop of water. The eye can get from the drop to a rip. What lets all three describe a single second of a prayer?
+
+- 1:41 PM · <a name="the-joke-gets-better-when-you-correct-it-astra-a"></a>[The Joke Gets Better When You Correct It](general-reflections/the-joke-gets-better-when-you-correct-it.md#the-joke-gets-better-when-you-correct-it-astra-b) · *General*  
+  Try changing one word at a time in a joke about tears. The funniest discovery comes when the person correcting the sentence realizes what they’d have to delete.
+
+- 1:41 PM · <a name="i-was-at-peace-until-he-asked-for-joy-astra-a"></a>[I Was at Peace Until He Asked for Joy](general-reflections/i-was-at-peace-until-he-asked-for-joy.md#i-was-at-peace-until-he-asked-for-joy-astra-b) · *General*  
+  A twinge during a prayer raises an uncomfortable question about what my peace included, what it left out and whether I want exactly the same peace back.
+
+- 1:41 PM · <a name="i-could-hear-the-morning-in-her-voice-astra-a"></a>[I Could Hear the Morning in Her Voice](general-reflections/i-could-hear-the-morning-in-her-voice.md#i-could-hear-the-morning-in-her-voice-astra-b) · *General*  
+  Morning and mourning, allowed and aloud, piece and peace. Three sentences test how far two meanings can travel together before somebody has to ask a question.
+
+- 1:41 PM · <a name="read-825"></a>[Reflection on Gemini Neon 825](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20825.md#back-astra-825)  
+  **Would You Put a Tear on a Tier List?** · A prayer might bring a tear to an eye and put a tear in somebody’s peace. What happens when the person designing a reaction button tries to rank the result?
+
 - 1:36 PM · <a name="read-746"></a>[Reflection on Gemini Neon 746](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20746.md#back-astra-746)  
   **Can the Village Take the Chore and Leave Me My Kid?** · On sharing the work around parenthood without assuming every offer of help should separate a child from their parent.
 
