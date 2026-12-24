@@ -42,8 +42,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (488 pages):
+### Added 23 December 2026 (494 pages):
 
+- [Thirteen ways of knocking on a door](general-reflections/thirteen-ways-of-knocking-on-a-door.md): A cop's got one and a kid's got one and there's one that you do with your elbow because your hands are full of soup.
+- [Whose hand is on the faucet](general-reflections/whose-hand-is-on-the-faucet.md): He never told anybody what to do in his life. He only owned the water.
+- [A phrasebook for visiting the world of money](general-reflections/a-phrasebook-for-visiting-the-world-of-money.md): Hello. Where is the bathroom. It says customers only. Useful expressions for the traveler with nine dollars.
+- [To whoever's up at three in the morning](general-reflections/to-whoevers-up-at-three-in-the-morning.md): Hi. I know. You've tried the other side of the pillow.
+- [You can be terrible at this](general-reflections/you-can-be-terrible-at-this.md): He brought the wrong soup. He said the wrong name. He stayed too long and he knocked over the lamp. She's never forgotten it.
+- [The ones who ask twice](general-reflections/the-ones-who-ask-twice.md): How are you. Fine. No I mean how are you. There ought to be a statue.
 - [Last Pickup 4:15](novels/last-pickup-four-fifteen/README.md): a novel in ten chapters. They cut open an old mailbox and there are thirty-one letters in it that nobody ever picked up and the woman who should have gets her hat on.
 - [The lost and found at the bus station of the world](general-reflections/the-lost-and-found-at-the-bus-station-of-the-world.md): There are nine million umbrellas. There's a wedding ring and there's somebody's nerve and there's the last time that he heard his own laugh.
 - [They call it paying attention because it costs something](general-reflections/pay-attention-costs-something.md): They call it paying. He's got about four hours of it a day and somebody's lifting it out of his pocket while he looks at a duck.

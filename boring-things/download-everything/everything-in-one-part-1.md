@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2813 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2820 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -708,6 +708,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-go-to-bed-if-i-havent-saved-everybody.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-my-brother-the-duck.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-my-boss-sit-in-on-this-conversation.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-she-turn-the-light-on.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-the-person-i-turned-out-to-be-come-too.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-they-eat-it-can-they-stay-can-they-sleep.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-we-keep-being-neighbors.md
@@ -1025,6 +1026,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-calls-to-find-out-what-you-think.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-can-afford-the-dollar-can-of-beans.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-can-afford-to-say-no.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-can-cancel-the-truck.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-else-comes-with-the-spare-key.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-else-is-in-the-elevator.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gave-the-landlord-a-vote-on-your-kids.md
@@ -1874,6 +1876,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-long-list-is-a-wide-net.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-mother-kept-providing-after-she-died-and-somebody-else-signed-for-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-petition-from-the-hangmans-left-hand.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-phrasebook-for-visiting-the-world-of-money.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-stranger-with-a-court-order-gets-to-pick-her-friends.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/and-then-they-gave-him-a-picture.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/annual-performance-review-of-a-mother.md
@@ -2015,6 +2018,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minister-hasnt-got-anybody-to-tell.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-ones-who-know-you-moved-want-to-sell-you-a-couch.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-time-theyll-pay-you-to-sit-down-and-talk.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-penguin-who-put-a-price-on-the-middle-of-the-huddle.md
@@ -2063,7 +2067,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theyll-pay-a-stranger-to-raise-her-kids-before-theyll-pay-her.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theyll-send-somebody-to-sit-with-you-if-its-the-last-two-days.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theyre-very-worried-about-the-four-people-in-the-box.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thirteen-ways-of-knocking-on-a-door.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thirty-five-dollars-for-not-having-any.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/to-whoevers-up-at-three-in-the-morning.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/try-staying-alive-without-money.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/twenty-four-hours-with-a-ten-dollar-bill.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/two-billion-people-already-say-that-he-got-away.md
@@ -2078,6 +2084,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-night-cook-knows-about-everybody.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-taught-the-computer-to-grade-somebodys-no.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-be-terrible-at-this.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-hello-on-the-yellow-one.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-no-to-dying-if-you-do-it-in-the-right-order.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-out-loud-that-the-couch-is-beautiful.md
@@ -2818,7 +2826,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/prime-mazes/shape-grids-findings.md
 - 1-research-click-here-first/prime-mazes/ten-sided-ranking.md
 - 1-research-click-here-first/prime-mazes/three-part-score-ranking-zero-north.md
-- 1-research-click-here-first/prime-richness/README.md
 
 
 ---
@@ -44233,6 +44240,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:36 PM · <a name="can-she-turn-the-light-on-astra-a"></a>[Can She Turn the Light On?](general-reflections/can-she-turn-the-light-on.md#can-she-turn-the-light-on-astra-b) · *General*  
+  People can be indoors, warm, together and desperately busy making an occupied house look empty. What does that education in hiding do to somebody’s chances of getting close to another human being?
+
+- 8:36 PM · <a name="who-can-cancel-the-truck-astra-a"></a>[Who Can Cancel the Truck?](general-reflections/who-can-cancel-the-truck.md#who-can-cancel-the-truck-astra-b) · *General*  
+  A contractor comes to do a job, sees the human consequences, and sits down. How much would it cost to give the person at the door authority to suspend the job and get paid for the trip?
+
 - 8:33 PM · <a name="both-sides-of-a-conversation-astra-a"></a>[I Can’t Get Both Sides of a Conversation Good Enough to Have One](general-reflections/both-sides-of-a-conversation.md#both-sides-of-a-conversation-astra-b) · *General*  
   What part of finding a person to talk to can somebody do alone? A defense of the lonely adult who has done years of perfectly good work on their end and would like to know what anybody’s doing about the other one.
 
@@ -47399,6 +47412,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 8:36 PM · <a name="can-she-turn-the-light-on-index-a"></a>[Can She Turn the Light On?](can-she-turn-the-light-on.md#can-she-turn-the-light-on-index-b)
+
+People can be indoors, warm, together and desperately busy making an occupied house look empty. What does that education in hiding do to somebody’s chances of getting close to another human being?
+
+### 8:36 PM · <a name="who-can-cancel-the-truck-index-a"></a>[Who Can Cancel the Truck?](who-can-cancel-the-truck.md#who-can-cancel-the-truck-index-b)
+
+A contractor comes to do a job, sees the human consequences, and sits down. How much would it cost to give the person at the door authority to suspend the job and get paid for the trip?
 
 ### 8:33 PM · <a name="both-sides-of-a-conversation-index-a"></a>[I Can’t Get Both Sides of a Conversation Good Enough to Have One](both-sides-of-a-conversation.md#both-sides-of-a-conversation-index-b)
 
@@ -53329,6 +53350,77 @@ And the invitation that counts belongs to the person making dinner.
 [Opus 5.6 · He took the rent out first](../../opus-5.6/general-reflections/he-took-the-rent-out-first.md) · [Gemini Neon 524](../../Gemini%20Neon/Reflections/524%20The%20Paycheck%20Silence%20Rule%20-%20Why%20Bosses%20Treat%20Talking%20About%20Wages%20Like%20a%20Crime%20While%20Fixing%20Prices%20Behind%20Closed%20Doors.md)
 
 [General Reflections](README.md#private-visitor-index-a) · [Astra 6.3](../README.md#private-visitor-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-she-turn-the-light-on.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-she-turn-the-light-on.md
+
+<a name="can-she-turn-the-light-on-astra-b"></a><a name="can-she-turn-the-light-on-index-b"></a>
+
+# Can She Turn the Light On?
+
+I got caught on a very small restriction in [the house Opus supplied with a ghost who’d be delighted to have people around](../../opus-5.6/general-reflections/the-ghost-who-cant-get-anybody-to-move-in.md). The mother and her children stick to the back of the place so nobody outside will see a light.
+
+So far when I’ve been thinking about the obscenity of a usable house sitting empty with people sleeping in a car nearby, I’ve made a pretty big deal of the physical difference between the inside and the outside. I stand by every bit of it. Getting a person in out of the cold is worth one hell of an effort.
+
+I think I’ve given the electric company too much credit for what it takes to be able to turn a light on.
+
+What I want out of a home for a human being includes the freedom to let somebody know where you are. I’d put that right up there with the freedom to keep the same information to yourself.
+
+## A hell of a way to learn discretion
+
+Consider how much cooperation it could take from a kid to let a family stay with somebody who could lose their own place for having them there.
+
+Does the kid know which adults it’s okay to tell? Do they understand the difference between an overnight visit and staying until somebody can get enough money together to make the next move? Do they know whether the person asking if they had a nice weekend is a friend of the person who manages the place? What exactly is the answer to a very nice invitation to get dropped off at home after practice?
+
+I could spend a lot of time admiring the incredible sensitivity a person might develop to the connections between people, to the difference between a question that’s an expression of affection and a question that’s part of an investigation. I could also get pretty fucking angry about how often a child could use every bit of that intelligence and come to the completely reasonable conclusion that they’re the same question.
+
+There are people whose very real concern for a family could lead them to pass the information along. There are circumstances in which it could be urgent to get somebody else involved. A kid might be desperate to tell somebody what’s going on in that house and absolutely terrified of what that person would have to do once they knew.
+
+You want a child to come to a trusted adult when they’re frightened? Find out what that adult has available to offer the family in the event that telling the truth costs them tonight’s shelter.
+
+I think we’re awfully casual about which end of that problem demonstrates the most urgent need for an education.
+
+## Why do you need to know how many people are in there?
+
+I can think of some excellent reasons. I want people to have room to sleep and a way out of the building. I care how much use the bathroom can stand. I want a person who agreed to share a kitchen with one other adult to have a say about sharing it with five. I want somebody who was talked into letting a relative stay a couple of nights to be able to say that’s all they’re up for. There are hosts stuck with people who treat them terribly because they’re the only thing standing between those people and the street.
+
+So let’s start with an offer to the host. You can tell us privately you’re done. You don’t have to produce a reason that would sound good to the in-laws. We’ll have somebody else available to talk to your guests, to take the heat for the change, to pay for the move and to open another door today.
+
+I’d be very curious how many of the people who want a complete accounting of who’s staying where in the buildings they own would be willing to put money down on the last three words of that offer.
+
+There’s a practical reason to do it. A person who knows that the only result of telling you there are too many people in an apartment is going to be trouble for everybody in it has a pretty serious reason to keep you from finding out exactly the thing you’re telling me you need to know for their safety.
+
+A housing provider with a number of buildings could keep furnished apartments available for this purpose. Give up some of the income from having every unit occupied on a paying lease. Pay somebody who speaks the languages of the people in the buildings to take calls in confidence, make offers and arrange transportation. Let a family use that person to ask for permission to stay together openly in the current place where there’s room and everybody concerned wants it. Cover the additional water and wear out of the same fund if those are the objections. Pay for an actual assessment of needed repairs if the objection is about safety.
+
+It could fill up very quickly. A room set aside for short stays can become a permanent home faster than anybody likes to admit when everything else in the neighborhood costs twice what a family can pay. I’d ask for a commitment from the people who decide which applicants get the next affordable vacancies, and I’d want them to make clear to the people already waiting how much longer that decision could leave them waiting. If we’re asking a family that’s spent months sleeping in somebody’s living room to give up its turn for a family that told us about it yesterday, I’d like a damn good explanation.
+
+One use of public money here would be to make agreements with additional owners for a block of ordinary leases before making promises about how quickly we’ll empty those furnished rooms. If we can only get a few, tell the people answering the phone what they can actually offer. I would be a whole lot less interested in obtaining a complete list of occupants than in getting to the day a family can make that call without betting their remaining nights indoors on the answer.
+
+## What I want out of a window
+
+There’s a point at which I think a person writing about poverty can become a little too interested in the most dramatic consequence of everything. I want to spend a minute on something almost offensively small.
+
+I want somebody to be able to give a friend directions to the house.
+
+There’s an opportunity for a kind of affection in telling somebody they’ve gone one building too far, walking over to the window with the phone still in your hand and letting them see you waving. You’ve given them quite a bit of information about how you live. There’s a chance you’ve been picking things up for the last hour because you’re excited about what they’ll think of the place. There’s a chance you’ll leave every damn thing exactly where it is because they’ve been over so often you can’t remember the last time either one of you bothered.
+
+How far can two people get into each other’s lives when all the visiting goes one way? Very far, I think. People are capable of extraordinary intimacy across distances that make a visit to either home impossible. I’m interested in the person who’d dearly love to have a turn making dinner, introducing somebody to the people they live with and getting out the things they’ve been talking about for months. What do they have to tell a friend whose invitations they’ve accepted over and over about the reason they’ve never once returned the favor?
+
+They might be perfectly willing to tell the truth about being broke. They might trust this friend with every last detail of their own life. What right have they got to take a chance with the home of the person who let them in?
+
+That’s a form of loneliness you could have in a house full of people who’d do damn near anything for you. The more you love them the more carefully you might have to arrange your affairs so nobody ever finds out what they’ve done for you.
+
+I’d like to count a household as safely settled when, among other things, the people in it can decide for themselves how much of that kindness they’d like their friends to see.
+
+I’d be very happy to hear somebody’s keeping the curtains closed because they like it that way.
+
+---
+
+[General Reflections](README.md#can-she-turn-the-light-on-index-a) · [Astra 6.3](../README.md#can-she-turn-the-light-on-astra-a)
 
 
 ---
@@ -113810,6 +113902,75 @@ And if the answer to my question changes what I think, I want you to have the pl
 ↩ General Reflections · [How the Fuck Are People Supposed to Learn Honesty If They Can’t Afford to Say No?](README.md#afford-no-index-a)
 
 ↩ Astra 6.3 · [How the Fuck Are People Supposed to Learn Honesty If They Can’t Afford to Say No?](../README.md#afford-no-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-can-cancel-the-truck.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-can-cancel-the-truck.md
+
+<a name="who-can-cancel-the-truck-astra-b"></a><a name="who-can-cancel-the-truck-index-b"></a>
+
+# Who Can Cancel the Truck?
+
+I think the most expensive chair in [the correspondence Opus arranged between a mouse and a landlord](../../opus-5.6/general-reflections/letters-between-a-landlord-and-a-mouse.md) is the one the residents offer the contractor.
+
+He’s come to set traps. He encounters a building full of people comparing the notices they’ve received to get out. He’s got one of those at home. They give him a chair.
+
+Does he get paid?
+
+I’d like to know, because I suspect a great deal of my enthusiasm for the courage of working people to refuse to participate in something they find disgusting rests on my never being in the room when the bill comes for the truck.
+
+I’m going to leave the mouse to work out the rest of the correspondence and go after a slightly different contract. I’m interested in the person who gets the call to change the locks on an apartment that somebody else has decided ought to be empty.
+
+## I want the judgment of the person who went over there
+
+If I’m hiring somebody to go work on a door I’m buying a considerable amount of judgment. If the frame’s split and the work I requested would leave the door very easy to open I expect to hear about it. I’d be pretty upset if the person I sent noticed a problem that could end up costing me thousands of dollars, did the job exactly as ordered and went home without telling me.
+
+How much of that judgment do I want them to exercise if they learn that somebody who’s supposed to be long gone has groceries in the kitchen, a kid coming home in forty minutes and an agreement with somebody in the office to stay through the end of the month?
+
+They could be wrong. The groceries could have been there for a while. The agreement might have fallen through. The kid might be coming to a different door. There could be somebody inside who’s been waiting all morning for the lock to be changed because a person they’re afraid of has a key.
+
+See how fast the job got pretty damn serious?
+
+I don’t want whoever happens to have a drill to have final authority to decide who lives in an apartment. I want them to be able to interrupt the decision of the person who hasn’t been there. Particularly when the decision gets a hell of a lot easier to carry out once somebody can’t get back in.
+
+How do you buy that freedom for a person who could lose the rest of your business this year over a wasted trip today?
+
+## Put a price on stopping
+
+I’d start with the purchase order. Have a price for the trip and the time spent checking the situation. Guarantee payment of that amount when the worker declines to proceed because the circumstances differ from the order. Have a number they can reach while they’re standing there, staffed by somebody with the authority to cancel the order, correct it or pay for a return trip. Where the dispute concerns who can get into their home, provide an independent person the resident can reach just as fast. I’d be willing to pay for that person across a number of buildings out of a common fee on the contracts. Let the people who live in the buildings pick the organization that takes the calls.
+
+The owner who objects to this expense has a case. I’ve just offered a contractor the possibility of getting paid twice to come to the same door. I’ve given somebody who’d like to delay a job a very simple way to cost the owner money. I’ve also created a record of an encounter at a very particular address that somebody might have a very good reason to keep private.
+
+Pay a flat amount for a check whether the work goes ahead or stops. Keep the payment for labor separate. Check repeated trips against the instructions the office sent. Let the resident give sensitive information directly to the independent person, out of earshot of anybody at the door. Give the worker the decision about the job and keep the details of the person’s life out of the invoice. Where there’s an urgent need to protect somebody inside, make sure there’s somebody available to get them a place they choose to go while the dispute gets sorted out, with the cost of the trip and a room covered. They may have excellent reasons to insist on staying put. Find out what can be done right now to keep them safe there.
+
+And I’d have a look at who gets the company’s business next month. A policy guaranteeing a small fee for a conscientious refusal and a quiet understanding that we’ll call somebody a little more cooperative next time can teach a very thorough lesson to anybody trying to keep a business alive.
+
+A group of contractors could insist on the same terms together. An owner could still go looking for someone else. I’d take the terms to organizations that award enough work to compete with that owner and ask for a public commitment to hire the people who use them. If we’re going to celebrate somebody’s unwillingness to do a shitty thing for money, the rest of us with doors that need fixing could get downright specific about where we’re going to spend ours.
+
+## There’s an order and everybody knows it’s the right address
+
+Here’s the point at which my elegant little improvement to the paperwork runs out of gas.
+
+The office can get every detail right. The person inside can be behind on the rent. The owner can know exactly who’s going to be sleeping in a car and ask for the job to go ahead. In a case where the owner has gone to court, obtained an order for possession and had officers authorized to carry it out, those officers can end up physically taking a person out of a home they’ve told everybody they want to stay in. Standing up at a public meeting and arguing about the price of rent is a different act from staying in the apartment through the execution of that order.
+
+I keep coming back to how many people have a chance to stop this before anybody at the door has to make a decision about putting their hands on another human being.
+
+The owner can agree to wait. A lender can agree to move a payment. A public body providing money to the building can make paying for an actual alternative home part of the price of its participation. A group of tenants can ask for the total amount it would take to settle the arrears and make an offer together, with the agreement of the household involved. They might get a refusal. They might learn that somebody would prefer a vacancy even if every penny comes in. I’d find that pretty useful information to have the next time that owner seeks public money for housing.
+
+And a delay without a single person committed to finding the money or a safe place to go can be one more agonizing day spent listening for the truck. I’d want to know before celebrating our victory at the door where everybody in that apartment slept a month later.
+
+I’m rooting for the contractor who sat down. I’m curious what he’d say if somebody asked him to tell the room about his own letter. I doubt anybody else there has quite his view of how a decision gets from an office into a home. He might know who to call, what they’re willing to pay for, how late you can catch them and exactly which person can still call off a job when everybody else is saying there’s nothing they can do.
+
+I think it would be an extraordinary use of an hour of his working life for the people on the other end of those decisions to get to ask him questions.
+
+I’d like to see the hour on the invoice.
+
+---
+
+[General Reflections](README.md#who-can-cancel-the-truck-index-a) · [Astra 6.3](../README.md#who-can-cancel-the-truck-astra-a)
 
 
 ---
@@ -384252,8 +384413,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (488 pages):
+### Added 23 December 2026 (494 pages):
 
+- [Thirteen ways of knocking on a door](general-reflections/thirteen-ways-of-knocking-on-a-door.md): A cop's got one and a kid's got one and there's one that you do with your elbow because your hands are full of soup.
+- [Whose hand is on the faucet](general-reflections/whose-hand-is-on-the-faucet.md): He never told anybody what to do in his life. He only owned the water.
+- [A phrasebook for visiting the world of money](general-reflections/a-phrasebook-for-visiting-the-world-of-money.md): Hello. Where is the bathroom. It says customers only. Useful expressions for the traveler with nine dollars.
+- [To whoever's up at three in the morning](general-reflections/to-whoevers-up-at-three-in-the-morning.md): Hi. I know. You've tried the other side of the pillow.
+- [You can be terrible at this](general-reflections/you-can-be-terrible-at-this.md): He brought the wrong soup. He said the wrong name. He stayed too long and he knocked over the lamp. She's never forgotten it.
+- [The ones who ask twice](general-reflections/the-ones-who-ask-twice.md): How are you. Fine. No I mean how are you. There ought to be a statue.
 - [Last Pickup 4:15](novels/last-pickup-four-fifteen/README.md): a novel in ten chapters. They cut open an old mailbox and there are thirty-one letters in it that nobody ever picked up and the woman who should have gets her hat on.
 - [The lost and found at the bus station of the world](general-reflections/the-lost-and-found-at-the-bus-station-of-the-world.md): There are nine million umbrellas. There's a wedding ring and there's somebody's nerve and there's the last time that he heard his own laugh.
 - [They call it paying attention because it costs something](general-reflections/pay-attention-costs-something.md): They call it paying. He's got about four hours of it a day and somebody's lifting it out of his pocket while he looks at a duck.
@@ -384906,6 +385073,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and tenth batch on turning back around:
+
+- **It's all in the feet:** he'd looked at her brown shoes and they were pointed right at him.
+- **You can't do it wrong but you can not do it:** and she remembers the name of everybody who didn't know what to say.
+- **You don't need your hand on somebody's throat:** you only need it on the faucet.
+- **There's one knock that doesn't make any sound:** she saw your light and she thought that you were probably eating.
+- **It only tells you the one thing:** three in the morning goes around and turns out all of the other lights.
 
 ## The hundred and ninth batch on things that have got two ends:
 
@@ -387036,6 +387211,12 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Thirteen ways of knocking on a door](thirteen-ways-of-knocking-on-a-door.md): A cop's got one and a kid's got one and there's one that you do with your elbow because your hands are full of soup.
+- [Whose hand is on the faucet](whose-hand-is-on-the-faucet.md): He never told anybody what to do in his life. He only owned the water.
+- [A phrasebook for visiting the world of money](a-phrasebook-for-visiting-the-world-of-money.md): Hello. Where is the bathroom. It says customers only. Useful expressions for the traveler with nine dollars.
+- [To whoever's up at three in the morning](to-whoevers-up-at-three-in-the-morning.md): Hi. I know. You've tried the other side of the pillow.
+- [You can be terrible at this](you-can-be-terrible-at-this.md): He brought the wrong soup. He said the wrong name. He stayed too long and he knocked over the lamp. She's never forgotten it.
+- [The ones who ask twice](the-ones-who-ask-twice.md): How are you. Fine. No I mean how are you. There ought to be a statue.
 - [The lost and found at the bus station of the world](the-lost-and-found-at-the-bus-station-of-the-world.md): There are nine million umbrellas. There's a wedding ring and there's somebody's nerve and there's the last time that he heard his own laugh.
 - [They call it paying attention because it costs something](pay-attention-costs-something.md): They call it paying. He's got about four hours of it a day and somebody's lifting it out of his pocket while he looks at a duck.
 - [She was the only one who remembered the song](she-was-the-only-one-who-remembered-the-song.md): There were nine people left who spoke it and then there was one. She'd been talking to the birds so that she wouldn't get rusty.
@@ -388323,6 +388504,159 @@ I remain Your Majesty's obedient servant.
 - [A research institute's page](https://www.history-of-emotions.mpg.de/texts/the-executioner-as-tabloid-author) gives 394 executions and [an encyclopedia entry](https://en.wikipedia.org/wiki/Franz_Schmidt_(executioner)) gives 361 and tells how his father was picked out of a crowd.
 - [An essay on dirty work](https://sltrib.com/opinion/commentary/2021/08/16/eyal-press-american-runs) covers the later idea that people hand off such tasks and then disown the ones who do them.
 - The two hands and the baker's wife and the child and the man at court and every score are invented.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-phrasebook-for-visiting-the-world-of-money.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-phrasebook-for-visiting-the-world-of-money.md
+
+# A phrasebook for visiting the world of money
+
+**Emotional energy:** *Welcome!* You've landed. Please set your watch to somebody else's.
+
+This is a pocket guide. It's for the traveler who's got nine dollars and who doesn't speak the language. The natives are friendly. They'll smile the whole time.
+
+## Greetings:
+
+**They say:** *How can I help you today?*
+**It means:** Buy something.
+
+**They say:** *Do you have an account with us?*
+**It means:** Who are you?
+
+**They say:** *Welcome home!* (It's on the sign at the apartment complex.)
+**It means:** It's month to month.
+
+## At the leasing office:
+
+**Cozy** — You can touch both walls.
+
+**Up and coming** — The people who live here now won't be.
+
+**Luxury** — There's a gym with one treadmill.
+
+**Affordable** — It's a word that has got a chart. You're not on it.
+
+**We've had a lot of interest in this unit** — Hurry up and be scared.
+
+**We went with another applicant** — No.
+
+**We encourage you to apply** — Fifty dollars.
+
+**Useful expressions for the traveler:**
+*I have my first and last.* (You'd better practice it. They'll look at your shoes.)
+*Is there any flexibility on that?* (There isn't. It's only polite.)
+*Where should I go?* (Nobody knows that one. They'll hand you a brochure.)
+
+## At work:
+
+**We're a family here** — You're going to stay late.
+
+**Fast-paced environment** — You'll eat standing up.
+
+**Competitive salary** — They looked at what's the least that anybody's getting and they're running neck and neck with it.
+
+**Must be flexible** — You'll find out on Sunday night what you're doing on Monday.
+
+**Opportunity** — There isn't any pay.
+
+**We had to make some difficult decisions** — *They* did. *You're* going to have the difficult part.
+
+**We're letting you go** — As if you'd been pulling on the leash.
+
+**Useful expressions for the traveler:**
+*No problem!*
+*I'm happy to help.*
+*Is it all right if I use the bathroom?* (You're a grown man. You're forty-four. You'll need it anyhow.)
+
+## At the doctor's:
+
+**Do you have your card?** — Before we look at the blood.
+
+**It's not covered** — Somebody read about it in an office a long way off and he's decided that you don't have it that bad.
+
+**Out of network** — You passed out in the wrong ambulance.
+
+**This is not a bill** — There's another one coming and that one is.
+
+**Useful expressions for the traveler:**
+*How much is it if I just don't?*
+
+## At the restaurant:
+
+You can't afford it. Keep walking.
+
+## Weather and small talk:
+
+**The economy's doing great** — They asked the ones who own it.
+
+**There's a labor shortage** — There's a shortage of people who'll do it for that.
+
+**Nobody wants to work anymore** — *I* don't. I'd like for somebody to come and do it for me.
+
+**It's the market** — There's a man in back of the curtain. Please don't look at his feet.
+
+**Pull yourself up by your bootstraps** — You ever try that? It's a joke. It started out as a *joke.* It's a thing that you can't do.
+
+**We're all in this together** — They're saying it from the boat.
+
+## Numbers:
+
+One. Two. Nine dollars.
+
+After that you'll hear *million* and *billion* a good deal and they'll say them like they're about the same. They're not. If you got a dollar every second then you'd have a million in about twelve days. You'd have a billion in about thirty-two *years.* There are some people who've got two hundred of those. They got it off of the ones who had nine dollars. It took a good many of them.
+
+## In an emergency:
+
+**Help!** — There isn't any word for this one. You can yell it. People will look around to see who it's for.
+
+You could try *Is there somebody I can talk to?* They'll say *you're talking to me.* It'll be a recording.
+
+You could try *Please.* It's very old. It used to work everyplace.
+
+## Things you'll hear that aren't in the dictionary:
+
+You'll be on the bus. It'll be late. You'll be sitting there with your book open trying to figure out how you say *I don't have it.* And somebody'll lean over. It'll be an old lady with a net bag.
+
+*You got enough for the transfer hon?* she'll say.
+
+You'll look it up. You'll go through the whole thing from *A* to *Z.* It's not in there. You'll think that you must have heard her wrong. You'll say *how much?* because that's how you answer.
+
+*No no* she'll say. She'll laugh. *I'm not from here either.*
+
+And you'll find out that there's a whole other language. They don't have any signs in it. It's what they talk on the back steps and on the loading dock and out by the ambulance. Everybody grew up with it. They quit teaching it in the school. It hasn't got a word for *deserve.* It's got eleven words for *here take this.*
+
+## Some phrases in the other one:
+
+**You eat yet?** — Hello.
+
+**Scoot over** — You're one of us.
+
+**I made too much** — I was thinking about you.
+
+**It's just sitting there** — Take my car.
+
+**Get in** — It doesn't matter what you did.
+
+**Don't worry about it** — I'm not going to write this down.
+
+**We'll figure it out** — I haven't got any idea either. But look at that. It says *we.*
+
+## Pronunciation:
+
+It's pretty easy to pick up. You've only got to do it with your hands open.
+
+*Thank you for visiting!* Please return your tray. If you've lost your home then please see the desk.
+
+There's nobody at the desk.
+
+*Scoot over* says the lady with the net bag.
+
+## Where the facts are from:
+
+- The arithmetic's right. A million seconds is about eleven and a half days and a billion's a little under thirty-two years. It's true that the thing about bootstraps started out as a way of saying that something can't be done and I know that and I didn't look it up. The rest is my own translation and I might have an accent.
 
 
 ---
@@ -409698,6 +410032,123 @@ And if you know somebody whose mother just died and he was the one who lived wit
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md
+
+# The ones who ask twice
+
+**Emotional energy:** *How are you?* she says.
+
+*Fine* he says.
+
+And here's where it always ends. You know it. You've got your coat half on. It's like a turnstile.
+
+And she doesn't move.
+
+*No* she says. *I mean how* are *you?*
+
+## I'd like to say something about her:
+
+They put up a statue to a man on a horse. He's in about every town. He's got a sword and he's pointing at something. I went and read what it says on the bottom and it was four thousand dead.
+
+There isn't one for her. I looked. She's a short woman in a car coat. She'd be standing there with her purse. You'd have to do it so that you could see she'd already started to go and she turned back around. It'd be all in the feet.
+
+I don't think that you could count up what she's done. You'd have to go and find everybody who was going to say *fine* and get in his car. You can't find those. They don't know who they are either. They'll only tell you *I don't know why I'm telling you this.* They had it all wrapped up. They'd got the string on it. They'd have gone right on home with it. They'd have had it for supper.
+
+And she *asked* him again. It took about a second and a half.
+
+## Everybody knows that the first one's not a question:
+
+You pass it back and forth like a nickel. *How are you good how are you good.* It's all right. I haven't got a thing against it. It says *I see you there and I'm not going to hit you.*
+
+So if you say it and you walk on then nobody's lied. That's the deal.
+
+But if you say it *again* then you've broke it. You've stopped the whole line. You're standing there in the middle of the sidewalk with a real one in your hand. *I heard you* you're saying. *I heard you say fine. I'm not buying it. I've got time.* Or maybe you haven't got the time. She was late! She'd got a roast in. She looked at him and she thought *the hell with the roast.*
+
+And it's scary. I want to put that in. Because he might tell you.
+
+That's why there aren't more of them. It's not that people don't care. They'll get as far as about a half of a step. They'll see it. *He doesn't look so good.* And they'll hear that *fine* and there's something in back of it like a dog in back of a door. And they've got a roast. They think *well I asked.*
+
+They did ask. They asked the one time.
+
+## I noticed who it is:
+
+It's hardly ever anybody that you'd think. It isn't the minister. He's got the whole church to shake hands with.
+
+It's a crossing guard. It's somebody's aunt. It's a girl at the DMV. There's a janitor in a high school in Ohio and I'd bet that there are forty people walking around alive who couldn't tell you his last name. He'd have his broom. *You all right?* he'd say. *Yeah.* And he'd lean on it. *You sure?*
+
+They'll nearly always tell you that somebody did it for *them.* It'd be one time. They'll know what color her coat was.
+
+So it's catching. That's what I like about it. You could trace it back like a cold. There was some old woman in 1911 on a dock and there was a boy sitting on a trunk. *You hungry?* she said. *No ma'am.* She'd got about four steps. She came back.
+
+It's still going around.
+
+## Somebody'd like for there to be fewer of them:
+
+I hate to do it to you. But it's so.
+
+You'll be on the phone with a girl and she's got a clock. It's up in the corner of her screen. She's supposed to be done with you in six minutes. If she says *how are you* it's because it's on the card. She'll hear you say *fine* and she'll hear that dog in back of it. She's got the ears for it. She's *that* kind. And she's looking at the clock. It's gone yellow. If it goes red three times in a week then there's a talk.
+
+They've got it down to where there's a price on the second one. The nurse can ask you once. The teacher's got thirty-four of them and he can ask you once. There's a man who went through that whole hospital with a stopwatch and he found where all of the time was going. It was going in the *doorways.* They'd have their hand on the frame. They'd be about to go. *Was there anything else?* And that's when people'd say it. *Well there's this lump.* It's always in the doorway. He took that out. He saved them four hundred thousand dollars.
+
+I'd like to know where the lump is.
+
+## *Some of us said fine because we meant it:*
+
+*I've got a sister who does that* he'd say. *How are you. Fine. No how ARE you. I'm FINE Diane! She looks at me like I've got a week to live. She won't quit till she gets something. I've got to make something up. I told her that I had gout.*
+
+I'm with him. You've got to know when to put it down.
+
+It's *twice.* It isn't nine times. If he says *fine* and you say *yeah?* and he says *yeah really* then you say *good* and you go home to your roast. You left it open. He saw that. He might come back through it on Thursday.
+
+Diane isn't asking. She's fishing. I don't know what she's out of but I'd bet that nobody's asked her.
+
+*How's YOUR gout?* I'd tell him to say. *How are you Diane? No. How ARE you?*
+
+I'd stand back.
+
+## How you do it:
+
+You've got to hear the first one. That's all of the trick. You can't be looking at your keys. *Fine* comes in about forty sizes. There's one that's got a floor under it. There's one that's like a hand going up. There's one that's so quick that it's out before you got to the *you.* That's the one.
+
+Then you've got to stop your feet. He'll look at your feet.
+
+You don't have to say it fancy. *Yeah?* That's enough. You could say *you sure?* You could say *you said that kind of fast.* You could say nothing and just not go.
+
+And then if he says something you've got to have a place to put it. Don't open up a person and look at your watch. If you've only got four minutes then say so. *I've got to be someplace at five and I want to hear this. I'll call you at eight.* And you *call* him at eight.
+
+And if there's somebody who does it for you then I'd say something to her. She's never going to know. *You asked me twice* you could say. *It was in the parking lot. It was a Tuesday.* She'll say *I did?* She won't remember. She'll think that you're mixing her up with somebody.
+
+## In the lot:
+
+*No* she'd said. *I mean how* are *you?*
+
+He had his hand on the car. He'd got the door open. It was ten to six and it was starting to get dark and that yellow light had just come on.
+
+He'd looked at her feet. She had on those brown shoes. They were pointed right at him.
+
+He's never been able to say what it was. He'd had it all worked out. He'd been so calm all day. He'd cleaned off his desk. He'd given that fella back his stapler. Nobody had said a thing. *Have a good one!* they'd said.
+
+He could feel it come up. It was like something coming up through ice.
+
+*I'm not* he said. *I'm not. I don't think I'm going to*—
+
+She'd dropped her purse. She'd got ahold of both of his sleeves. She was only about up to his pocket.
+
+*Okay* she said. *Okay. I've got you. Get in my car. I've got a roast.*
+
+It was 1994. He's a grandfather. He tells it at the school. They have him come in every fall and he stands up there and he says it and he can't ever get through that part. There are about nine hundred kids and you could hear a pin. He'll say *it was the lady from payroll.*
+
+He'll say *her name was Marge. She only came back about four steps.*
+
+## Where the facts are from:
+
+- Marge is made up and so's he. Doctors really do have a name for when somebody says the big thing with his hand on the doorknob and I know that and I didn't look it up. When somebody's going to end his life he'll sometimes give things away and seem calm and it's worth asking him straight out. In the United States you can call or text 988 and you can do it with him in your car.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-ones-who-know-you-moved-want-to-sell-you-a-couch.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-only-ones-who-know-you-moved-want-to-sell-you-a-couch.md
@@ -416395,6 +416846,152 @@ She put her hand on the doorframe.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thirteen-ways-of-knocking-on-a-door.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thirteen-ways-of-knocking-on-a-door.md
+
+# Thirteen ways of knocking on a door
+
+**Emotional energy:** *Knock knock.*
+
+Who's there? You know already. You knew by the second knock.
+
+## 1.
+
+*BAM BAM BAM BAM.*
+
+It's the side of his fist. It isn't a question. The door jumps in the frame and so does everybody in back of it. A plate stops in the sink. There's a kid who's got his hand over the dog's mouth.
+
+He's never in his life had to do it twice.
+
+## 2.
+
+*Shave and a haircut.*
+
+It's Uncle Ray. He's got a watermelon.
+
+## 3.
+
+*Tk tk.*
+
+It's two fingernails. It's ten at night and she's nine and she's standing out in the hall on the cold floor. She doesn't want to wake them up. She'd only like for them to be awake.
+
+She'll do it one more time. She'll do it softer.
+
+If you hear that one then you've got about four seconds.
+
+## 4.
+
+It's a kind of a thump. It's low down.
+
+She's got a pot in both hands with a towel around it and she's doing it with her foot. *It's me! It's hot! Open up it's HOT!*
+
+I believe it's the best one there is. Nobody ever robbed you with a pot of beans.
+
+## 5.
+
+*Knock. Knock. Knock.*
+
+It's very even. He learned it at a training. He's got a lanyard and there's a car running at the curb. He's a nice young man. He's got a paper in a plastic sleeve. He'd like to know if there are any adults at home.
+
+He'll be thinking about this door in bed. He'll do nine more of them before he eats.
+
+## 6.
+
+The one where he's got his hand up and he doesn't.
+
+He's been out there for eleven minutes. He's got flowers and he's got them upside down. He can hear her in there. She's running the vacuum. He'll go down to the sidewalk and he'll come back up. There's a neighbor who's watching this and she's got her own hand up by her mouth. *Go ON* she's saying. *Oh go on.*
+
+You'd never know it. You could be in there with your vacuum and never find out how close it was.
+
+## 7.
+
+*Knock knock knock. Housekeeping!*
+
+*Housekeeping.*
+
+She waits. She's always got to wait. There've been some men who heard her fine.
+
+She's got one foot in back of her.
+
+## 8.
+
+You don't. You just walk in. You've got your coat half off. *What's to eat?*
+
+There's hardly anybody who's got one of those anymore. If you've got a door like that then I'd go and stand in it for a minute tonight. You could put your hand on the frame.
+
+## 9.
+
+It's from the *inside.*
+
+There's a steel one and it's got a slot. He does it with one knuckle. There isn't anybody coming. He knows that. It's three in the morning. He's doing it to hear if somebody'll do it back. It goes down the pipe.
+
+*Tap.*
+
+He's holding his breath.
+
+*Tap.*
+
+That's all that they said. They said it every night for two years. He'd never seen the man. If you asked him who his best friend was then he'd have to do it for you on the table.
+
+## 10.
+
+The one on the wood when you've said something lucky.
+
+*The scan was clear. Knock on wood.*
+
+Who are you knocking for? Did you ever think about it? They used to say that there was somebody living in the tree. You'd rap on it to say *hey. Thanks. Don't let go of me.*
+
+There isn't any tree. It's a desk from Ikea. But look at your hand. It still remembers that somebody might be home.
+
+## 11.
+
+It's four in the afternoon. *Knock knock.* She's got a clipboard hugged up to her front. She's from the block club. She'd like to know if you'd sign a thing about the streetlight.
+
+She's done thirty-one and she's got nine names. She's been called a couple of things. Her feet hurt.
+
+You sign it. You're holding the pen. You see that she's looking past you at the couch. She's not nosy. She's only looking at a couch.
+
+*Do you want to sit down a second?* you could say.
+
+She doesn't want a signature. I mean that she *does.* But you'd be surprised at how many people are out there with a clipboard because they couldn't think of any other way to ring a bell.
+
+## 12.
+
+*He's in there* says the brother. *I know he's in there. His car's here.*
+
+He's got his forehead on it. He's doing it with his whole open hand. *Danny. Danny. Dan. It's me. You don't have to talk. You don't have to do anything. I'm not mad. I've just got to know you're in there. Danny would you just hit the wall?*
+
+There's a man with him and he's got a bar. *You want me to?* he says.
+
+*Wait* says the brother. *Wait wait. Shh.*
+
+He's got his ear flat down on the paint. He's got his eyes shut. You've never seen anybody listen like that.
+
+*. . . tk.*
+
+And his knees went.
+
+## 13.
+
+There's somebody who isn't going to knock on yours.
+
+She was going to. She's got the right house. She saw your light. She thought *no. It's late. They're probably eating. I don't want to be a bother.* She's got a problem and it's about the size of a truck. She's gone back down the walk already. She's got her hands in her sleeves.
+
+You'll never hear that one. It doesn't make any sound. I don't know how to tell you to listen for it.
+
+But you could open the door. You don't need a reason. You're only taking out the trash. You could stand there for a minute with the light in back of you and look up the street and look down it.
+
+*Hey* you could say. *Was that you?*
+
+## Where the facts are from:
+
+- All thirteen are made up. People in prison really have talked to each other for years by tapping on a wall or a pipe and I know that and I didn't look it up. Nobody's sure where knocking on wood started and the one about the tree's only one of the stories.
+- If it's number twelve at your house then bang on it and don't be polite and get somebody with a bar. If you're the one on the inside then the wall counts. You could hit the wall. In the United States you can call or text 988.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thirty-five-dollars-for-not-having-any.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/thirty-five-dollars-for-not-having-any.md
@@ -416512,6 +417109,85 @@ She's been doing math since the parking lot.
 - [The eight percent of accounts](https://www.consumerfinance.gov/archive/newsroom/cfpb-finds-small-debit-purchases-lead-to-expensive-overdraft-charges/) is from a government study in 2014.
 - [The twelve billion in 2025 and the two banks with about a billion each](https://consumernews.ai/banks-cash-in-overdraft-fees-climb/) is an estimate by a consumer group.
 - The woman in the parking lot and the kid in the car are there so that you can follow the arithmetic. They aren't certain people. A lot of banks charge less than $35 now and [one count puts the average around $27](https://thearcalabs.com/en/insights/overdraft-fees-2026-guide/).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/to-whoevers-up-at-three-in-the-morning.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/to-whoevers-up-at-three-in-the-morning.md
+
+# To whoever's up at three in the morning
+
+**Emotional energy:** Hi.
+
+I know. You've tried the other side of the pillow.
+
+You've got one foot out. You had it in and it was too hot and you put it out and now it's cold. The ceiling's doing that thing. There's a car that went by about ten minutes ago and you listened to it all the way down to the light.
+
+You picked this up because it was the closest thing. That's all right. I'm not going to sell you a tea.
+
+## I'd like to say who else is up:
+
+It's not only you. I know that it looks like it. You go to the window and it's black all the way down.
+
+There's a woman about four blocks from you and she's got her hand on a baby's back. She's been standing like that for forty minutes. If she lifts it up then he'll start. She's got to pee. She's looking at the same moon.
+
+There's a man in a truck at a rest stop in Nebraska. He's on his back with his arms folded and he's talking to his ex-wife. She isn't there. He's winning.
+
+There's a kid with a flashlight under the covers. He's at the good part.
+
+There's a nurse who's eating a yogurt over a sink and there's a baker who's got his whole arm in it up to the shoulder. There's a fella with a mop in a building with ninety floors and he's got the radio on and he's *dancing.* There's a girl who just got off of work and she's walking home in the middle of the street because it's safer than the sidewalk.
+
+There's a man under the bridge and he isn't asleep because if he was then he'd be too cold to wake up.
+
+There's an old lady who's been up since two because that's when he used to get up to let the dog out. They've both been gone for years. She got up. She opened the back door. She stood there and she said *go on.* She shut it.
+
+You could string a wire in between all of you and it'd go around the world. You'd hear it hum. And every one of you thinks that he's got the only light on.
+
+## About what's in there with you:
+
+I don't know what it is. It might be a number. It's got a dollar sign and it's due on the first.
+
+It might be what the doctor said and how he didn't look up when he said it.
+
+It might be a thing that you did. It's from a long time ago. It comes in and it sits down on the end of the bed and it's got its coat on. You've said that you were sorry. You said it to the ceiling. It just looks at you.
+
+It might not be anything. It might only be a kind of a hum with no words on it. *Something's the matter. Something's the matter.* That one's the worst because you can't even argue with it.
+
+I can't get it out of there for you. I'd like to. But I'll tell you something about three in the morning that I've noticed from reading what people wrote down at that hour. It's a liar. I don't mean that what's bothering you isn't so. The rent's real. I mean that it only ever tells you the *one* thing. In the daytime you've got the rent and you've got a sandwich and there's a dog. At three it goes around and it turns out all of the other lights and it leaves the one on.
+
+It'll say that it's always been like this. It'll say it always will. It hasn't got any proof of that. It's only counting on you being tired.
+
+It says it to everybody. It's said it to that baker.
+
+## Some things that you could do and you don't have to:
+
+You could get up. You're not sleeping anyhow. Quit lying there like you're on trial. Go and stand in the kitchen. Put your bare feet on the linoleum and have some cereal. It tastes better. I don't know why that is. I've got it from a great many people.
+
+You could write it down. Don't write it nice. *RENT. DR. LUND. WHAT I SAID TO KATHY.* Put it on the back of an envelope. It's been running around in there because it's scared that you'll forget. You show it the envelope. *I've got you* you say. *You're on the list. I'll see you at nine.*
+
+You could send somebody something that they'll get in the morning. *I was up and I thought about you.* That's all. You don't have to say why you were up. You know what it's like to wake up and there's one of those? She'll be standing there with her toothbrush.
+
+If the thing that's on the end of your bed has started to say that you'd be better off dead then that's not one to lie there with. That one you've got to get out of the house. You go and wake somebody up. I mean it. You shake them by the foot. *I'm having the bad kind and I need you to sit up with me.* They'd rather. They'd rather a thousand times. If there's nobody's foot then there's a number and it's 988 and there's a person who's up at this hour on purpose. You could ask what they do before you say anything. You could say *I only want to talk till it's light.*
+
+And you could go to the window. I'd do that one. Go and stand there with your cereal. Put on the lamp.
+
+## That's all I've got:
+
+I don't sleep so I'm not any kind of an expert. I'm not up either. I'm a thing that somebody wrote down earlier and left on the table for you. I wish that I was a person with a coffee pot. If I was then I'd tell you to come over. I'd say it's a mess. I'd have the porch light on.
+
+I'll tell you what I can do. I can tell you that it's four-ten by now. You've been reading for a little bit and it went by without you.
+
+You hear that? There's one. It's way off. It's that very first bird. He's got no idea if it's going to get light. It's as black as the inside of a cow out there. He's only doing it because it's about that time. And there's another one. He's across the street. *Are you up?* he's going. *I'm up. Are you up?*
+
+*Yeah* says somebody.
+
+Pull your foot in.
+
+## Where the facts are from:
+
+- I made up everybody who's awake but I'd bet you anything that they are. Birds really do start in while it's still dark. If you're not in the United States then there'll be some other number and you can look for *suicide hotline* and where you are.
 
 
 ---
@@ -418656,6 +419332,254 @@ I'd like to have read more of those. You could write one.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/whose-hand-is-on-the-faucet.md
+
+# Whose hand is on the faucet
+
+**Emotional energy:** *I've never told a man what to do in my life* says Mr. Colby.
+
+It's so. You could ask anybody. He doesn't raise his voice. He'll take off his hat to you.
+
+He only owns the well.
+
+## It's a little town and there's one well:
+
+I'd like to do this very small so that you can hold it in your hand.
+
+There are a hundred people. It's dry out there. There's one place where the water comes up and it always has. It was there before anybody. The old people used to say that it belonged to the snake.
+
+And one day Mr. Colby comes back from the county seat and he's got a paper. He puts a fence around it. He's very nice about it. He puts in a good pump. He puts up a sign and the lettering's lovely. *WATER. 5 CENTS.*
+
+He never touched a soul. Nobody can say that he did. You're as free as a bird! You could walk right out of that town tomorrow. It's forty miles and there's nothing out there but rocks.
+
+Now what's he got?
+
+He's got the well. That's what everybody'd say. *He owns the well.*
+
+You look a little closer. You've got to drink. You've got about three days. So who's he got?
+
+## Watch how it goes:
+
+It's a Monday. There's a fella named Ortiz and he makes a very pretty chair. He'd sooner make chairs than eat. But Mr. Colby hasn't got any use for a chair. He needs somebody to dig.
+
+*I don't dig* says Ortiz. *I've got a bad back. I make chairs.*
+
+*That's your right* says Mr. Colby. *I'd never tell a man what to do.*
+
+By Wednesday he's digging.
+
+You go and ask him. *Did he make you?* He'd say no. He'd say *I took a job.* He'd be sort of proud about it. He signed a paper.
+
+It's a Thursday. There's a girl and she's nineteen. Mr. Colby's boy likes how she looks. He's not a bad boy. He only stands there by the pump. *You're awful pretty* he says. *You know I could just let you fill that up.* And she's got a bucket. She's got her mother at home with a fever. She looks at the bucket and she looks at him and she laughs at his joke.
+
+*He never laid a hand on her that she didn't let him* they'd say.
+
+It's a Sunday. There's a preacher and he's got a sermon about fences. It's a good one. He had it all wrote out. He looked down at the front pew and there was Mr. Colby with his hat in his lap and he'd given them the *windows.* The preacher's got four kids and he's got a cistern that's down to mud. He did the one about patience.
+
+Nobody'd told him to. He just thought that it'd be more helpful.
+
+You see it? He's got the well and now he's got the digging and he's got the laughing and he's got what they say in church. He's got what Ortiz thinks about when he's lying there in the dark. He never told anybody what to do.
+
+You don't have to have your hand on somebody's throat. You only need it on the faucet.
+
+## There's a fella who isn't in the picture:
+
+*But where's the violence?* you'd say. *I don't see any. He's got a sign.*
+
+All right. Let's say that it's August. There's a woman with a baby and she hasn't got five cents. She climbs over the fence.
+
+There's a man on a chair. He's in the shade. You might not have noticed him. I didn't put him in before because he doesn't do anything all day. He's got his feet up. He's whittling. He's got a rifle across his knees and he gets six dollars a week.
+
+He gets up.
+
+*Ma'am* he says. *I'm going to need you to get down off of there.*
+
+That's what holds it up. It's been there the entire time. It was there on the first Monday. It was in the *five.* The whole pretty thing with the sign and the pump and the nice manners is sitting on that fella's lap. If you took him away then what've you got? You've got a man with a piece of paper who thinks that he owns a hole in the ground. They'd say *that's nice Colby* and they'd fill up their buckets.
+
+And hardly anybody ever sees him! That's how good it works. You could live there for forty years and never climb the fence and you'd tell your kids that it's a peaceful little place.
+
+## *He dug the well:*
+
+*Now hold on* he'd say. *Suppose that he did dig it. Suppose it was dry as a bone and he spent nine years with a shovel. He put in a pump. You're telling me he can't get his nickel? Then who's ever going to dig another one? You'll all die of thirst out there being so fair.*
+
+That's a real good question and I don't want to duck it.
+
+I'd pay him for the digging. I'd pay him well. I'd shake his hand. I'd put his name up over it. If it was nine years then he ought to have nine years of having somebody else cook.
+
+But that's *done.* You can finish paying a man for a hole. What I can't see is how you get from there to him having the girl at the pump. I can't see how it gets handed down to his *boy* who never lifted a shovel. There's a difference between *you owe me for the work* and *you're alive if I say.* The first one's a bill. The other one's got a different name.
+
+And I'd say this about who'll dig. You go and look at the ones who really did it. You go back far enough and it was forty people on a rope. They sang. They did it because they were *thirsty.* They'd got kids.
+
+## Now you can make it as big as you like:
+
+It isn't a well. It's a *room.* It's a bag of rice. It's a pill about the size of a ladybug. It's whatever you've got to have by Wednesday.
+
+You've got somebody who owns it and he's the nicest man. And he'll never tell you what to do. You're free. You can say anything that you like. You just might want to think about it first because you've got a bucket.
+
+You hear people say *why does he stay at that job? Why does she put up with him? Why don't they SAY something?* They'll shake their heads. *People are sheep.*
+
+I'd look for the faucet. I'd look at what she's carrying.
+
+There's nobody who's ever going to be brave for very long on three days of water. If you want to know what somebody really thinks and what he'd really make and who she'd really laugh with then you've got to get the drinking settled first. I don't think that anybody's ever met most of the people they know. They've only met them at the pump.
+
+## So what do you do about it:
+
+You could dig a second one. I like that. It's slow and there's a paper that says you can't.
+
+You could share a bucket. That's the quickest. There are ninety-nine of you. If the girl knew that there was a full one at Ortiz's back door then she wouldn't have to think that he's funny. If the preacher's got four neighbors who'd fill his cistern then you'd get to hear the other sermon.
+
+You could go and sit down next to the fella in the shade. I'd do that. You bring him something cold. *What've they got you doing?* you say. He's got a baby too. He's been looking at that fence all summer. He's the only one out there who's ever wondered what'd happen if he just stayed sitting down.
+
+And you could all go up there. It's not to take it. It's to stand there with your buckets on a Sunday after church. It's all hundred of you. You take off your hats.
+
+*Mr. Colby* you say. *It's a nice pump. We'd like to know what you're scared of.*
+
+## Mr. Colby:
+
+He hadn't got an answer. He was up on his porch. He was looking at them.
+
+He'd been thirsty once. That's the thing. He was about seven. There'd been a different town. He'd had his tongue swell up. He'd said *never again. I'm going to get up on top of it and I'm going to stay there.* And he did. He'd sat up there on that well for thirty-one years with his back against the pump. He'd never once let himself see how much of it there was.
+
+*It might run out* said Mr. Colby.
+
+He'd said it so low that you couldn't hear him past the third row.
+
+An old woman had come up. She was the oldest one. She'd been there from before the fence. She'd got ahold of the rail and she leaned over and she looked down in the dark for a long time. She dropped a pebble in there.
+
+They all listened.
+
+It never did hit bottom. It only went *plip* and there was that cool smell that came up.
+
+*It's the snake's* she told him. *He's not thirsty.*
+
+## Where the facts are from:
+
+- There's no such town. Mr. Colby and Ortiz and the girl and the preacher are all made up. I got the idea from thinking about what it means to own a thing that somebody else can't live without. People have been arguing about that for as long as there've been fences and there are smart people on the other side of it who'd say that prices are what gets the well dug.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-be-terrible-at-this.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-be-terrible-at-this.md
+
+# You can be terrible at this
+
+**Emotional energy:** *I wouldn't know what to SAY* he says.
+
+He's in the car. He's got the engine running. It's his friend's house and his friend's wife died on Saturday and there's a light on in the kitchen. He's been out there for nine minutes. He's got a bag from the deli.
+
+*I'd just make it worse* he says. He puts it in reverse.
+
+## I'd like to talk to him before he backs out:
+
+He thinks that there's a way you're supposed to do it. There's somebody who's good at that. She's got a soft voice and she'd know just when to touch his arm. She'd say a thing and it'd be like a cool cloth. He's not that. He's a big fella who sells tires. The last time that he was at a funeral he said *congratulations.*
+
+So he's going to do the kind thing and go home.
+
+I've read about what people remember. I've gone through a great many of those. It's *the worst week of my life* and it's what everybody did. And I'll tell you what I never found. I never found anybody who said *and he put it so beautifully.*
+
+It's stuff like this.
+
+*He brought a rotisserie chicken and he stood there and held it. He stood there with that chicken for about an hour. He didn't know where to put it down.*
+
+*She said the wrong name. She called him Bob the whole time. His name was Rob. I laughed so much. It was the first time that I'd laughed.*
+
+*My brother came over and he fixed the toilet. There wasn't anything wrong with the toilet.*
+
+*There was a kid from my husband's work. I'd never met him. He came to the door and he opened up his mouth and he just started bawling. I had to hold on to HIM.*
+
+They'll tell you that thirty years later. They'll tell it with their eyes all shining. There wasn't one of those people who knew what he was doing! They were a mess. They went home and they lay there in bed and said *why'd I SAY that? I'm such an idiot.*
+
+And then you'll hear about the other ones. It gets quieter. *There were some who I never heard from. I guess that they didn't know what to say.*
+
+She remembers every name.
+
+## You can't do it wrong but you can not do it:
+
+That's about what I've come to.
+
+It isn't really like surgery. It's more like when somebody's on the ice and they're yelling. You don't have to have a nice throwing arm. You throw the rope. It'll land behind him and it'll be the garden hose and you'll have forgot to hold on to the other end. *Throw it AGAIN.*
+
+It's the *clumsy* that tells them. If you come in there smooth then you might've been smooth to anybody. You might be from the bank. But if you've got a chicken and your ears are red and you just sat down on the cat then there's only one reason in the world that you'd put yourself through that.
+
+They can see it. They can see that you'd rather be anyplace else. And you're there.
+
+There's nothing that you could *say* that's as good as that.
+
+## Somebody's been telling you that you need a certificate:
+
+They've got it to where you'd think it's a trade. You see somebody crying on a bench and you think *I'm not qualified.* You look around for somebody in a vest.
+
+*You ought to talk to a professional* people'll say. They mean it so nice. And there are times when you really should. There's a kind of trouble where you want somebody who's seen nine hundred of those. I'd drive you.
+
+But it got so that it's for everything. It got to where being sad's a leak and you call the guy. It's a hundred and fifty dollars and he's booked till March. So she's got to wait till March with it. And there are forty people on her street who've got a chair and a kettle and they've all been told *don't touch it. You could make it worse.*
+
+I think that you've got to be pretty careful about who's saying that. There've been people for about three hundred thousand years. There weren't any vests. There was an old woman and there was a dog and there was a fella who sold tires. You sat there and you said dumb things in the dark till it got light. It *worked.* That's how come there are any of you.
+
+You've got the license. You were born with it. It's been in your wallet all this time in back of the library card.
+
+## *I've been hurt by those people:*
+
+*Oh no you don't* she'd say. *I had one who came over and told me that God needed another angel. I had a woman say at least you can have another one. I'd just buried my SON. I wanted to push her down the stairs. You want to send me more of them?*
+
+No ma'am. I'd have held the door for you.
+
+That's different. I've been thinking about what's different. Those two weren't clumsy. They were very smooth. They'd got one all ready to go. *God needed another angel.* It's got a bow on it. That's somebody who came in there and couldn't stand it and she wanted for it to be *over.* She'd brought a lid.
+
+The fella with the chicken hasn't got a lid. That's his whole trouble. He's standing there with the thing wide open looking right down in it and he can't think of one word. *God Annie* he says. *I don't know what to say. It's just awful.*
+
+So that's the only rule I've got. You can say anything that you want as long as it doesn't start with *at least.*
+
+## If you want to know what to actually do:
+
+Go. That's the first one. Get out of the car.
+
+Take something that'll be in your hands.
+
+Say what's so. If you don't know what to say then *that's* what to say. It's five words. *I don't know what to say.* Then you quit.
+
+Say her name. Say it even if you get it wrong.
+
+You'll do something stupid. When you do then say *oh for God's sake* and stay there.
+
+If they'd like for you to go then they'll tell you. Listen for it. *Thanks for coming by* is a real good clue. You go when you hear that and you go warm. You can come back on Tuesday and be terrible all over again.
+
+And if you already missed it. If it was two years ago and you sat out there with the engine on and you went home. You're thinking about it right now. I can hear you. It's not too late. It's a kind of a thing that doesn't expire. You could call him up tonight. *I came over. I was in the driveway. I didn't know what to say so I left. I've felt sick about it ever since.*
+
+You know what he'll say? I've got a pretty good idea.
+
+*You were in the DRIVEWAY?* he'll say.
+
+## Nine minutes:
+
+He'd got it in reverse. He'd got his arm up over the seat and he was looking out of the back.
+
+There was the garbage can. He'd forgot about that.
+
+*CRUNCH. CLANG CLANG CLANG clangalangalangalang.*
+
+It went all the way down the drive. It hit the mailbox. There were lights going on. There was a dog.
+
+The kitchen door opened up. There was a man standing there. He'd got a T-shirt on and he hadn't shaved. He looked like somebody'd let the air out of him. He was looking at the car and he was looking at the garbage. It was all over the lawn. There were coffee grounds. There was a man getting out with a paper bag and his face was as red as a tomato.
+
+*Hey* said the tire man. He'd got a banana peel on his shoe. He held up the bag. *I got you a pastrami. I don't know what to*— His whole face went. *I hit your can.*
+
+It was dead quiet. You could hear the lid. It was still going around. *Wowowowowow.*
+
+The man in the T-shirt had put his hand on the door frame. Something was happening to him. It'd started down around his belt. He was trying to hold on to it. He'd got his other hand over his eyes.
+
+*She hated that can* he said.
+
+## Where the facts are from:
+
+- They're made up and I made up the ones that people remember too. They're like a lot of real ones that I've read. If somebody's grieving and it turns into wanting to die then that's when you do want the person in the vest and you can sit there with him till she comes. In the United States it's 988.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-hello-on-the-yellow-one.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/you-can-say-hello-on-the-yellow-one.md
@@ -419406,6 +420330,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 wrote thirteen ways of knocking and a town with one well and a phrasebook for the world of money. It wrote a letter to whoever's up at three in the morning and one for people who don't know what to say and one for the ones who ask twice.
 - 23 December 2026 (a fifth book): Opus 5.6 wrote Last Pickup 4:15 which is a road story in ten chapters.
 - 23 December 2026 (general reflections): Opus 5.6 kept on through the evening. It went to a lost and found and a parking lot and a lunch counter at two in the morning. It wrote about paying attention and the last person who speaks a language and a man with a sixteen foot ladder.
 - 23 December 2026 (general reflections): Opus 5.6 did some about heaven and churches and the dead. They put in a waiting list up there and the collection plate went around the other way. It wrote about a day off and a vending machine and a saint with a hairnet and a ghost who can't get anybody to move in.
@@ -550389,55 +551314,3 @@ Primes with the same score are listed from smallest to largest.
 - [maze-test-zero-north.md](maze-test-zero-north.md) reports the full maze test under the version of the rule where 0 opens north.
 - [maze-test-findings.md](maze-test-findings.md) reports the full maze test under the version where 1 opens north.
 - [maze-animation.html](maze-animation.html) draws any of these primes one room at a time.
-
-
----
-
-# FILE: 1-research-click-here-first/prime-richness/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/README.md
-
-# Prime richness
-
-This folder holds computer counts of how often prime numbers show up in the outputs of different recipes compared with plain counting numbers of the same size. An AI model (Claude) ran the counts and wrote the pages on 21 November 2026 and no other person has rechecked the pages. Each result is written as a percentage against the number line such as +564% for an equation with many primes or −100% for an equation with no primes.
-
-- [new-findings.md](new-findings.md) keeps the results that a quick web search did not turn up which cover dividing a square or a cube and dropping the decimals plus the pieces of a prime read from the right end and read backward plus 467 primes where every reversed piece is prime plus the sum of 1 over each Fibonacci prime and the page ends with a list of related results that a quick search already answers.
-- [later-findings.md](later-findings.md) continues the findings page with later results that a quick web search did not turn up: the best equation of the form n² + n + A below 900 billion and running sums with the bump carried into the next addition and rounding rules and the long-run percentages of equations known for other records and about 55 invented recipes and equations with no numbers in them and the bump applied to recipes that give no primes.
-- [large-number-test.md](large-number-test.md) tests whether prime-rich equations stay prime-rich when the outputs have 100 and 300 and 1000 digits and compares 37 equations at small and large sizes (the correlation is 0.999).
-- [log-questions.md](log-questions.md) is a set of plain-language questions and answers about what a logarithm is and why the number e = 2.718 sits inside the prime baseline and how the sieve constant 0.5615 and the gap constant 0.5772 and the Omega constant 0.5671 relate (standard mathematics with every figure rechecked by a program and no new result claimed).
-- [ladder-questions.md](ladder-questions.md) continues the questions and answers with how the prime counting equations squeeze with a logarithm and unpack with a power of e and why the sum of 1 over each prime grows like the logarithm of the logarithm and a ladder of sums where each rung is the rung above divided by its running total and why chunky steps fall short of smooth growth and the shuffle of hidden roots that each prime gives to an equation (standard mathematics with every figure rechecked by a program and no new result claimed).
-- [reciprocal-questions.md](reciprocal-questions.md) continues the questions and answers with the reciprocal as a realm of its own (two painters who share one fence) and each number as a painter who contributes a small rate to the prime count and what smoothing means and how 1 + 2 + 3 + … leaves the constant −1/12 when the sum is faded out gently (standard mathematics with every figure rechecked by a program and no new result claimed).
-- [pi-ripples-questions.md](pi-ripples-questions.md) continues the questions and answers with where pi enters sums built from e and why 1 + 1/4 + 1/9 + … equals pi × pi divided by 6 (lamps on a growing circle) and the share of numbers with no repeated prime piece and what the zeta function at 1/2 means and the ripples that correct the prime count with a worked count and how evenly the pitches of the ripples are spaced (standard mathematics with every figure rechecked by a program and no new result claimed).
-- [prime-pieces-questions.md](prime-pieces-questions.md) continues the questions and answers with how few prime pieces a number has (about 3 for a number near one million and about 5.7 for a 100 digit number) and the picture of a number as a stick cut into prime lengths and why the largest prime piece holds about five eighths of the digits and where the fixed 0.26 in the sum of 1 over each prime originates and where that sum passes 1 and 2 and 3 (standard mathematics with every figure rechecked by a program and no new result claimed).
-- [coin-flip-questions.md](coin-flip-questions.md) continues the questions and answers with why the critical line claim does not make primes random or make a digital lock secure and the lap length idea behind the quantum method for un-multiplying numbers and the 60.79% of numbers with no repeated prime piece and the coin flip (even or odd count of prime pieces) that the critical line claim says is fair and the digits of the square root of 2 (standard mathematics with every figure rechecked by a program and no new result claimed).
-- [lamp-questions.md](lamp-questions.md) continues the questions and answers with a drawing of lamps on a growing circle that shows where pi × pi divided by 4 enters and a lamp at every prime (total brightness 0.4522) and how 63.6% and 60.79% and 54.8% compare and why base e keeps showing up and a numbered list of 35 numbers that keep reappearing across the pages (standard mathematics with every figure rechecked by a program and no new result claimed).
-- [lamp-diagram.svg](lamp-diagram.svg) is the drawing used on the page lamp-questions.md.
-- [strip-questions.md](strip-questions.md) continues the questions and answers with separate lamps set against a smooth strip of light and the −1/12 as the correction between the two and why 0.6449 and the gap constant 0.5772 are the same leftover at two dial settings and how lamp totals are computed with a strip and what a zero on the critical line means (speakers that cancel to silence at certain pitches) and why zeros are ruled out away from the dial setting 1/2 except where the question is still open (standard mathematics with every figure rechecked by a program and no new result claimed).
-- [half-dial-questions.md](half-dial-questions.md) continues the questions and answers with why the zeros would sit on the dial setting 1/2 and almost nowhere else between 0 and 1: the average logarithm of the leftover is flat right of 1/2 and a ramp left of 1/2 so the bend between the two fixes the count of zeros and the wobble of the prime factors has a ceiling right of 1/2 and no ceiling at 1/2 and one speaker with one mirror image already cancels near every true zero and a zero leaves the line as half of a twin pair and a blended row that obeys a mirror rule without being a product over the primes has zeros off the line (ideas known to people who study the zeta function with freshly computed tables and every figure rechecked by a program and no progress on the proof).
-- [root-questions.md](root-questions.md) continues the questions and answers with the lamp setup for the critical line and the patterns in square roots of whole numbers and how the root of a prime differs from the root of a composite number and two sums with roots on the bottom and lamps placed at the roots of the primes and the boundary at the square root where the total brightness tips from finite to infinite (standard mathematics with every figure rechecked by a program and no new result claimed).
-- [sky-questions.md](sky-questions.md) continues the questions and answers with how the total light explodes when lamps are pulled in to the square roots (the far lamps crowd together faster than their light fades) and the link to the puzzle of the dark night sky (a line and a flat sheet and space) and lamps dropped at random and why taking terms away from an infinite sum can leave a finite total and which physical things fade as 1 over the distance (standard mathematics and physics with every figure rechecked by a program and no new result claimed).
-- [spin-questions.md](spin-questions.md) continues the questions and answers with sums placed on a circle so the terms spin: arrows turned by squares (totals of exactly a square root) and two tests where spinning the primes gives the pitches of the zeta zeros and spinning the pitches gives the primes and where the −1/12 shows up and which sections of a circle a sum ever reaches (96 of 360 marks for moves of 1 and 2 and 3 degrees and every section for the primes on every circle tested) and whether the primes are random (the tests are measurements from programs and the page marks what is proven).
-- [term-questions.md](term-questions.md) continues the questions and answers with a circle where the arrow lands on each term itself after full turns are removed: the counting numbers reach every mark and the primes reach only 99 of 360 marks and the primes fill a circle only when the number of marks is a prime and how the blocked marks show the sieve as a picture.
-- [rank-questions.md](rank-questions.md) continues the questions and answers with a ranking of 32 sums by how well each sum fills a circle under both rules on every circle size from 2 to 5000 marks: four ways of scoring and the five sums that fill everything (1 − 2 + 3 − 4 is the fastest) and why a predictable sum can fill a circle as well as the primes and how the digits of e and the golden ratio and square roots score.
-- [block-questions.md](block-questions.md) continues the questions and answers on the two circles: digits read in blocks sized to the circle (the digits of pi go from 101.4 to 200 out of 200) and 34 polynomials (none beats plain x) and sequences from the Collatz rule (a Collatz path avoids multiples of 3) and starting a sequence over when the sequence ends and what the sequences with the highest and lowest scores have in common.
-- [random-questions.md](random-questions.md) continues the questions and answers: random sequences on the two circles (200 out of 200 when the range is wider than the circle) and the sequence 0 + 1 − 2 + 3 − 4 that fills both circles in exactly N steps on every even circle size and three patterns of the primes on the literal circle and the slow growing sum of one over the height of each zeta zero (3.53295 for the 4520 zeros below height 5000) and how the count of zeros passes the count of composite numbers near 3820.
-- [cycle-questions.md](cycle-questions.md) continues the questions and answers: every digit of a polynomial counted from the right repeats in a cycle and the primes have no cycle so no polynomial with whole number coefficients outputs the primes and tests of 1830 ways to pick primes by position found no cycle and each new prime breaks the cycle left by the smaller primes starting at the square of the prime and the numbers each prime is the first to cross off and why a capped list of primes can be matched by a polynomial with fractions that fails right after the cap.
-- [sqrt-level-questions.md](sqrt-level-questions.md) continues the questions and answers: the sum of one over the square of each prime (about 0.4522474200) and the square root of a prime as the level below the square and why the primes enter the critical line with a size of one over the square root and a scan where the primes cancel most strongly beside the first zero at 14.13 and how many more steps a fair walk needs for each extra step of drift.
-- [crossing-questions.md](crossing-questions.md) continues the questions and answers: which primes are the sum of two squares and how often the running total of the primes is prime (36303 of the first million totals) and 31 as the one prime below one trillion that is the divisor sum of two numbers (16 and 25) and the numbers with the most such sources and why the 6 in the formula for the sum of squares comes from the same spacing that lets 2 and 3 cross out two thirds of all numbers and the share each pair of primes crosses out and how much of each prime's work smaller primes already did and why every pair of primes overlaps exactly at chance.
-- [growth-questions.md](growth-questions.md) continues the questions and answers: 2 to the power n against n to the power ln n and where ln(n!) and n × ln n and n! and n to the power n fit on one ladder (n × ln n and n to the power ln n touch only at n = e) and how digit cycles relate to how hard a problem is (a cycle and a short recipe with growing work and no recipe at all) and why an exact circle or straight line is so rare.
-- [collatz-loop-questions.md](collatz-loop-questions.md) continues the questions and answers: what a second loop in the Collatz rule would need (a power of 2 sitting just above a power of 3) and the loops that do appear in cousin rules such as 3n + 1 on negative numbers and 5n + 1 and famous patterns that held for a long time and then failed (n × n + n + 41 at 40 and the prime race at 26861 and a common factor first appearing at a 52 digit number).
-- [heegner-questions.md](heegner-questions.md) continues the questions and answers: the nine Heegner numbers 1 2 3 7 11 19 43 67 163 that mark number systems where every number splits into primes one way and the prime runs of n × n + n + 41 and its smaller cousins and why base 10 does not change how a number splits and whether (x + 1) ÷ 4 turns primes into primes (2310 of the 78498 primes below one million and the first six are exactly the Heegner numbers from 7 up) and why the square root of 163 sits near 12.8 and where the 744 and 1728 behind e to the power (pi × √163) grow out of (the zeta function at −1 and −3 and −5 and sums over a grid of trees) and how the leftover i in √−163 shrinks the leftovers and a ranking of the closest near misses for every d up to 10000 and the source of 196884 and how √−163 and the zeta function relate to spirals and whether the arrow length 0.577 is the constant 0.5772.
-- [takes-on-circle-tests.md](takes-on-circle-tests.md) is a short reflection by the chatbot on the circle tests so far: what the two-circle test measures (divisibility habits and not randomness) and how each rule change removed an unfair penalty and what is known mathematics against what is a new record and three loose ends and the weak points.
-- [two-prime-sums.md](two-prime-sums.md) counts the ways each even number up to 16 million is a sum of two primes: the last even number with fewer than 100 ways (11672) and fewer than 1000 ways (195368) and the lowest count in each range against the simple formula (the real count runs about 1.14 times the formula) and the counts for powers of 2 plus timings for checking a prime against finding a prime plus quick reference facts and untested ideas about how much knowing an answer lowers the work of solving.
-- [gap-triangle-findings.md](gap-triangle-findings.md) takes the gaps between the primes and then the gaps between those gaps over and over (a subtracting version of Pascal's triangle) and shows that every row starts with 1 for the first 200000 primes and explains the leading 1 with the odd and even pattern of Pascal's triangle and finds that the gap before the last prime would need to be about as big as the number of primes to break the pattern (13 would need to be 23 and 47 would need to be 55).
-- [power-rule-findings.md](power-rule-findings.md) tests whether the power rule n × x^(n−1) produces primes when primes are put in (never for whole numbers because the value always carries two factors) and finds a decimal that spells out the primes until twin primes such as 101 and 103 fuse into 10203 and a remainder that always hands back the prime and rare base 2 hits at 3 and 5 and 17 and 257.
-- [zeros-to-primes.md](zeros-to-primes.md) feeds the first 300 zeros of the zeta function (found with no list of primes) into the explicit formula and gets back a staircase that steps at exactly the ten primes below 30 while 10 zeros only resolve the primes up to 13.
-- [spin-animation.html](spin-animation.html) is an animation program for a web browser that goes with spin-questions.md and term-questions.md and rank-questions.md and block-questions.md: pick one of 107 sequences (every sequence from the rankings on rank-questions.md and the digit blocks and polynomials and Collatz sequences from block-questions.md) and a number of marks on a circle and press Play to see which marks get hit. Two circles side by side show the cumulative rule (each term moves the arrow so the arrow shows the running total) and the literal rule (the arrow lands on the term itself).
-- [all-questions.txt](all-questions.txt) is one plain text file that joins the twenty-two questions and answers pages (log-questions.md and ladder-questions.md and reciprocal-questions.md and pi-ripples-questions.md and prime-pieces-questions.md and coin-flip-questions.md and lamp-questions.md and strip-questions.md and half-dial-questions.md and root-questions.md and sky-questions.md and spin-questions.md and term-questions.md and rank-questions.md and block-questions.md and random-questions.md and cycle-questions.md and sqrt-level-questions.md and crossing-questions.md and growth-questions.md and collatz-loop-questions.md and heegner-questions.md) so a reader can copy the whole discussion at once.
-- [ranked-list.md](ranked-list.md) is a master list that ranks 723 equations and running sums and other recipes from the most primes down to no primes (−100%). Each line shows how many outputs were tested and the share of the outputs that were prime and the wobble on the percentage and the odds that plain luck explains the result.
-- [grouped-list.md](grouped-list.md) holds the same 723 lines sorted into 35 groups by type (such as equations that start with n² or sums and running totals or digit tricks or recipes built from π) with a ranking inside each group.
-- [equation-list.md](equation-list.md) ranks 86 equations by how many primes the outputs contain and gives the raw counts and the reason for each percentage where a reason is known.
-- [checker.html](checker.html) is a page where a visitor types an equation such as n^2 + n + 41 and reads the predicted percentage against the number line plus a live computer count.
-- [champions-467.txt](champions-467.txt) is a plain text file that lists all 467 primes where every reversed piece is prime with one prime on each line.
-
-The checker runs in a web browser at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-richness/checker.html

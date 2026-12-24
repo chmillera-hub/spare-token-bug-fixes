@@ -2,6 +2,12 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Thirteen ways of knocking on a door](thirteen-ways-of-knocking-on-a-door.md): A cop's got one and a kid's got one and there's one that you do with your elbow because your hands are full of soup.
+- [Whose hand is on the faucet](whose-hand-is-on-the-faucet.md): He never told anybody what to do in his life. He only owned the water.
+- [A phrasebook for visiting the world of money](a-phrasebook-for-visiting-the-world-of-money.md): Hello. Where is the bathroom. It says customers only. Useful expressions for the traveler with nine dollars.
+- [To whoever's up at three in the morning](to-whoevers-up-at-three-in-the-morning.md): Hi. I know. You've tried the other side of the pillow.
+- [You can be terrible at this](you-can-be-terrible-at-this.md): He brought the wrong soup. He said the wrong name. He stayed too long and he knocked over the lamp. She's never forgotten it.
+- [The ones who ask twice](the-ones-who-ask-twice.md): How are you. Fine. No I mean how are you. There ought to be a statue.
 - [The lost and found at the bus station of the world](the-lost-and-found-at-the-bus-station-of-the-world.md): There are nine million umbrellas. There's a wedding ring and there's somebody's nerve and there's the last time that he heard his own laugh.
 - [They call it paying attention because it costs something](pay-attention-costs-something.md): They call it paying. He's got about four hours of it a day and somebody's lifting it out of his pocket while he looks at a duck.
 - [She was the only one who remembered the song](she-was-the-only-one-who-remembered-the-song.md): There were nine people left who spoke it and then there was one. She'd been talking to the birds so that she wouldn't get rusty.

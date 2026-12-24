@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and tenth batch on turning back around:
+
+- **It's all in the feet:** he'd looked at her brown shoes and they were pointed right at him.
+- **You can't do it wrong but you can not do it:** and she remembers the name of everybody who didn't know what to say.
+- **You don't need your hand on somebody's throat:** you only need it on the faucet.
+- **There's one knock that doesn't make any sound:** she saw your light and she thought that you were probably eating.
+- **It only tells you the one thing:** three in the morning goes around and turns out all of the other lights.
+
 ## The hundred and ninth batch on things that have got two ends:
 
 - **A ladder isn't heavy:** it's only long and he's got the one him.
