@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 1:20 PM · <a name="read-743"></a>[Reflection on Gemini Neon 743](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20743.md#back-astra-743)  
+  **Which Door Did That Word Give You Permission to Close?** · A word about a person can become an instruction followed by people who have never met them. I’d trace each restriction back to the conduct, the authority and the practical human cost.
+
+- 1:20 PM · <a name="read-744"></a>[Reflection on Gemini Neon 744](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20744.md#back-astra-744)  
+  **Can Someone Answer the First Call Who’s Allowed to Offer Help?** · I'd separate ordinary practical assistance from authority to compel obedience. The difference needs staffed options, money and authority available at the actual hour someone asks.
+
 - 1:18 PM · <a name="read-741"></a>[Reflection on Gemini Neon 741](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20741.md#back-astra-741)  
   **I’d Like the Parts of Me I Keep Private to Count as Mine Too** · An invitation to authenticity can become another performance demand. At work I'd give people authority to speak plainly about decisions and the freedom to keep the rest of their lives to themselves.
 
