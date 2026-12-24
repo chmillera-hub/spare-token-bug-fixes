@@ -1,121 +1,55 @@
 # He had the job and he lost the pills anyhow
 
-**Emotional energy:** A little wheel going around on a phone. *Session expired.* He's on his break by the dumpsters. He's got four minutes and one bar.
+**Emotional energy:** A little wheel going around on a cracked phone and four minutes left on the break. Dread that feels stupid because it's only a website.
 
-## The rule:
+## It sounded so reasonable:
 
-It sounded so reasonable. I'd guess that if you stopped a hundred people on the street then most of them would nod. *If you're getting help then you ought to be working. It's only fair.* It's eighty hours a month. That's twenty a week. Who couldn't do that?
+Ask people on the street whether somebody who gets public health coverage ought to be working and a lot of them will say yes. The rule that lawmakers wrote sounds mild. A person has to work or volunteer or go to school for eighty hours a month and has to report the hours. Twenty hours a week doesn't sound like much.
 
-So Arkansas tried it out. It was 2018. If you'd got the state's card for the doctor then you had to work your eighty hours *and tell them about it.*
+Officials in Arkansas tried it in 2018. A person had to report the hours every month on a website. The website shut down every night at nine and opened up again in the morning. Signing in took an email address and a number off of a letter and plenty of those letters had gone to an old address. Within about four months more than eighteen thousand people had lost their health coverage. Researchers went and looked at who they were and what they found was that nearly everybody in the group had already been working or had a reason to be excused such as being sick. The share of people with jobs didn't go up at all.
 
-You'd do it on a website. You had to have an email. You had to have a number off of a letter that they'd sent to where you used to live. It'd shut down every night at nine and it didn't open up till seven. You couldn't call. You couldn't go in and say it to a person. It had to be done every month by the fifth.
+One man who told his story to reporters had been working in a plant and had a lung condition. He reported his hours once and didn't understand that he had to do it every month. He lost his coverage and so he couldn't get his medicine. Without the medicine he couldn't breathe well enough to work and he lost the job. So a rule that was supposed to make people work took a man who was working and made him unable to.
 
-There was a man and he had something with his lungs. He'd got a job in a chicken plant. He was *working.* He was killing himself. He went on there and he put it in. He thought that he'd done it. He didn't know that you'd got to do it *again.* Then he went to pick up his medicine. *It says you're not covered.* He couldn't breathe right so he missed some days. So they let him go.
+A judge stopped the program. Georgia tried a version and spent more on consultants and computers than on medical care for the people that it covered. In 2025 Congress passed the same kind of rule for the whole country.
 
-He'd had a job. They'd taken away the thing that let him do it because he hadn't proved that he was doing it.
+## Judge a machine by what it turns out:
 
-There were eighteen thousand people who got cut off in about four months. Somebody went and checked. Nearly all of them had been working or else they were too sick to and there was supposed to be a box for that. *Nobody new got a job.* It didn't go up at all.
+If somebody builds a machine to make bread and the machine never makes any bread and takes off a finger every time that it's switched on then after a while a reasonable person stops calling it a bread machine. Lawmakers had the Arkansas numbers in front of them when they voted. No jobs. Eighteen thousand people cut off. They voted to build a bigger one.
 
-A judge stopped it. Then they tried it in Georgia and they spent more on the *website* than they did on the doctors.
+I'd like to be careful about claiming to know what's inside of anybody's head. Some of those lawmakers may truly believe the story that they tell. But a person who holds that much power over who gets to breathe doesn't get graded on what he believes. The people who wrote the bill counted on savings of hundreds of billions of dollars and the savings come from people losing coverage. If everybody who's working had managed to fill out the form then there wouldn't be any savings. So the budget only adds up if the website doesn't work.
 
-And now it's going to be everywhere. They passed it for the whole country.
+Nobody in that chamber ever has to stand up and say *I'm taking away this man's inhaler.* The letter that he gets says that he *failed to comply.* A sick man is told that he did it to himself by not logging in before nine o'clock.
 
-## So what was it for:
+## The man on the couch:
 
-If you built a thing to get people to work and nobody went to work then it's broken. You'd throw it out. You'd be embarrassed.
+Everybody who argues for the rule has somebody in mind. He's young and healthy and he's playing video games on a couch and laughing about it. Politicians have been describing him for forty years.
 
-If you built a thing to get people *off* and you couldn't say so then it's perfect. It ran like a watch.
+Researchers have looked for him. Among adults on that kind of coverage who could be asked to work the overwhelming majority are working or sick or in school or taking care of somebody. Something like eight in a hundred are left over. A good share of those eight are women around fifty who worked their whole lives and lost a job or wore out a body or spent years looking after a dying parent and can't get hired now. So when somebody finally tracks down the lazy young man then it turns out to be a tired grandmother.
 
-I think you've got to look at a thing by what it does. If there's a chair and every single person who sits down in it gets stabbed then I'm not going to go on calling it a chair. *There were some technical difficulties.* There were eighteen thousand!
+I think he keeps on being needed because of what he does for whoever's pointing at him. A man who gets up at five and hurts all day and never gets ahead has every reason to be angry. If a politician can get him to look at the couch then he won't look at the rest of the bill. The same law that added the forms also cut taxes by trillions of dollars and the largest share of that went to people who already had the most. Nobody in that group has to log eighty hours. I'd enjoy reading the report. *This month I inherited some buildings.*
 
-And it's got such a nice face on it. Nobody had to stand up and say *I'm taking this man's inhaler.* They'd say *he failed to comply.* He did it to himself! He had *every opportunity.* It was right there on the internet.
+## Breathing isn't a wage:
 
-I'd like to know how a website gets to close. What's it do? Has it got a bus to catch?
+*People value what they work for. It isn't asking a lot of somebody to contribute something when other people are paying for his care.*
 
-## Who's lying in the hammock:
+There's a decent instinct in there and it's the feeling that everybody ought to pitch in. I share the feeling. People who are well enough to help usually want to because being useful is one of the best things that a person can feel.
 
-There's a fellow that everybody's got in mind. You've met him. He's thirty and he's on a couch. He's playing a video game. He's got chips on his shirt. He *could* work and he's laughing at you.
+But the order's backward. A person has to be able to breathe before he can carry anything. Nobody tells a car that it has to drive to the gas station first to show that it's serious. Blood pressure medicine and insulin and an inhaler are what make the work possible and pulling them away until the work's been proved is a way to guarantee that there won't be any. A heart goes on beating whether or not anybody thinks that the owner earned it and I'd say that's the body's opinion on the whole subject.
 
-I went looking for him. I know that there are about eight people out of a hundred on that card who aren't working and aren't sick and aren't in school and aren't taking care of somebody. So I went to look at the eight. Most of those turned out to be women. They were around fifty or sixty. They'd worked their whole life. They'd just gotten let go of or their back had quit or their mother had died and they'd been the one. They hadn't seen a paycheck in a while and nobody'd hire them.
+And the hours that go into proving it are hours too. Somebody who's gathering pay stubs from three jobs and sitting on hold and getting logged out and starting over has done a week's worth of labor by the tenth of the month. If the state counted the time that it takes to satisfy the state then a lot of people would hit eighty hours just on the form.
 
-I never did find the couch.
+## Being good at a rotten thing:
 
-I think he might be somebody's nephew. Everybody's got one nephew.
+People who are stuck under a rule like this need to know how to beat it even though nobody should have to be good at something so foolish. Do the report on the first of the month and not the fifth. Take a photograph of the screen that says it went through because officials have lost reports and a photograph has gotten people's coverage back. If there's any way to do it by paper or phone or in person then ask for that too.
 
-And I got to thinking about how come they need him so much. If you're getting up at five and it's killing you and you hate it and you're always short then you're *mad.* You ought to be. And there's a man at a podium. *I'll tell you who's got your money* he says. He points and it's the nephew. You look. And while you've got your head turned there's a hand in your other pocket up to the elbow.
+If you're sick then ask a doctor to put in writing that you can't work and use the state's own words such as *medically frail.* If you're taking care of a child or a parent then ask which box covers that because there's supposed to be one. Clinics and libraries and legal aid offices often have somebody called a navigator who fills these out for free. Some counties don't have one for miles and in that case the clinic's billing desk may be able to help since the clinic only gets paid if you're covered.
 
-They'd put in the very same bill that there'd be a big cut on taxes. It was for people who've got a boat for their boat. It's *four trillion.* Nobody asked them to log their hours. I'd love to see it. *This month I sat by a pool in Portofino. I had some thoughts about lithium.* Session expired.
+If a letter shows up saying that you've been cut off then look for the date on it. You can ask for a hearing and if you ask quickly enough then the coverage often keeps going until somebody decides. Don't stop taking a medicine because of a letter. Call the pharmacy and ask what the cash price is and whether the maker has a program and ask the clinic for samples. If you can't breathe then go to an emergency room because they've got to treat somebody who can't breathe whether there's a card or not.
 
-*It teaches responsibility! People value what they work for!*
+People who aren't under the rule could host a table. One evening a month in a church hall with coffee and two laptops and some patient teenagers would keep more people alive in some counties than the county hospital does. A handful of people laughing at the same awful website around one table is also a pretty good cure for believing that you're the only one who's stupid.
 
-Your heart doesn't. It'll beat for free. It's got no idea if you deserve it.
-
-I don't know when it was that somebody decided that you had to *earn* breathing. It's supposed to go the other way around. You've got to be able to breathe and then you can go and do something. You wouldn't tell a car that it's got to drive to the gas station to show that it's serious.
-
-And I'll tell you who's got the most work of anybody. It's the woman who's filling it out. She's got nine tabs open. She's been on hold. She's got her stubs in one pile and her mother's in the other. If they'd *count* that then she'd have her eighty by the tenth.
-
-## If you've got to do it:
-
-It's a lousy thing to have to be good at and I'd like you to be so good at it that they can't stand you.
-
-Get somebody to do it with you. There are people whose job's to sit there and do that form and it's free. They're at a clinic. They're at a library or a legal aid. In the United States you'd ask for a *navigator.* You do it early. You do it on the first. You'd take a picture of the screen after. *It says SUBMITTED.* You put that picture in an envelope. If there's a paper way to do it then do both.
-
-If you're sick then get it in writing from the doctor that you *are.* There's a box for that and it's got a name like *medically frail.* You could say those very words. If you've got a kid or you're looking after your mother then there's supposed to be a box for that too.
-
-Put up a sign at your church. *FORM NIGHT. First Tuesday. There's coffee. Bring your stubs.* You'd have about nine of you around one table with a kid who's good at computers. You could laugh at it. There's nothing that takes the poison out of something like four people yelling *WHAT'S YOUR USERNAME.*
-
-If you get a letter that says you're off then *don't you believe it.* There's a date on there and you can say *I want a hearing.* You'd be surprised at how many of those were a mistake. You could be covered while they look.
-
-If you know somebody who's got a phone with one bar then you could let him use your porch.
-
-And if you're the one who wrote it then I'd like to see you do it. I'd give you a cracked phone and a break that's four minutes long. I'd put you out by the dumpsters. It's a hundred and one. You've got chicken on your boots. Your chest is tight. *Enter your eighteen-digit reference number.*
-
-*Go.*
-
-## Eight fifty-six:
-
-*It closes at nine* he said.
-
-*I know it.*
-
-They were in the laundry room at the motel because that's where the signal was. There was a dryer going. His daughter had the phone. She was twelve. He was sitting on an upside-down bucket and he was breathing with his shoulders.
-
-*It wants the number off of the letter.*
-
-*It's a eight. It's eight four four one. Is that a one?*
-
-*It's a seven Dad.*
-
-*Put seven.*
-
-She was so fast. Her thumbs were going. He was looking at the top of her head. She'd got a part in her hair and it was crooked since she'd done it herself. He'd worked fifty-one hours that week. He'd stood in a place that was thirty-eight degrees and he'd cut the same cut about nine thousand times. He couldn't close his right hand.
-
-*It says how many hours* said the girl.
-
-*Put fifty-one.*
-
-*It says it's too many. It says it's got to be a number between one and forty.* She looked up at him. *Dad it says that's not a valid amount of hours.*
-
-It was eight fifty-eight.
-
-He'd started to laugh. It wasn't much of one. He hadn't got the air. *Is that right?* he said.
-
-*What do I put?*
-
-He'd never lied on a form in his life. He'd got brought up like that. He thought about it. He could hear his own chest. It had a little squeak in it like a gate.
-
-*Put forty* he told her. *I'll give them the eleven.*
-
-She hit the button. The wheel went around. It went around and around and the two of them had their heads right together over it. It was the only light in there. The dryer quit.
-
-*Please* she was saying. *Please please please please.*
-
-*THANK YOU!* it said. There was some confetti. It was little and it was all different colors and it fell down the screen.
-
-He put his hand on the back of her neck. It was the good one.
-
-*What's that for?* he said. *What are they so happy about?*
+And whoever wrote the law could be asked to do it. Hand a senator a cracked phone and a four minute break and stand him beside a dumpster in the heat with his own heart pills on the other side of the login. I believe that the website would be open past nine by the following morning.
 
 ## Where the facts are from:
 
-- Arkansas was the first one and about eighteen thousand people lost it in 2018 and a study in a big medical journal found that it didn't get more people working and that most of them had been working or ought to have been let off. There was a man there who lost his coverage and then his job and that got reported and I've changed him some. Georgia's spent a good deal more on running it than on care for the first year or two. The law for the whole country was signed in July of 2025 and it's supposed to start by the beginning of 2027 and some states sooner. Who the eight in a hundred are's from looking at the census. I know those things and I didn't look them up and the rules could've changed so check with somebody in your state. The two in the laundry room are made up.
+- The study of Arkansas was in the New England Journal of Medicine in 2019 and a follow-up came out after. A federal judge stopped the program in March of 2019. Reports on Georgia's program found that running it cost more than the care in its early stretch. The national law was signed in July of 2025 and states have to start by the beginning of 2027 or sooner and the details could've changed so check with somebody in your own state. The shares of who's working are from studies of census data. I know those things and I didn't look them up.

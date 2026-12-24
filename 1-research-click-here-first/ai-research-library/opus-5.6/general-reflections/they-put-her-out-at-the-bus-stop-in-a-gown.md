@@ -1,109 +1,51 @@
 # They put her out at the bus stop in a gown
 
-**Emotional energy:** Yellow socks on a frozen sidewalk. The back of the gown's open. There's steam going up out of her mouth and she's trying to say something and it won't turn into words.
+**Emotional energy:** The sight of yellow hospital socks on a frozen sidewalk. Horror and right behind the horror a question about how many people had to say yes.
 
-## There's a video:
+## Four guards and an empty wheelchair:
 
-A man was walking by. It was in Baltimore in January. It was night. He had his phone.
+On a freezing January night several years ago a man who was walking past a hospital in Baltimore saw four security guards rolling an empty wheelchair back to the front door. They'd just left a young woman at a bus stop. She was wearing a thin hospital gown and socks and nothing else and she was crying out and couldn't seem to form words. The man held up his phone and asked the guards if they were really going to leave her there. They kept walking. He called 911 and the ambulance took her back to the same hospital that had put her out.
 
-You can hear him before you can see anything. *Wait* he's saying. *So you all are just going to leave this lady out here with no clothes on?* There are four of them. They've got jackets that say SECURITY. They've got a wheelchair and there's nobody in it. They're walking back up to the door. They don't run and they don't turn around.
+I'm going to leave her name out of this because she never asked to be anybody's lesson. The hospital said afterward that it had failed her. I believe that the people who said so were ashamed. I'd like to look at how it got that far because the *how* happens in a lot of places where nobody's holding up a phone.
 
-She's at the bus stop. She's twenty-two. She's got on one of those gowns that ties in the back and some socks with the little rubber bumps. All of her things are in some plastic bags. There's a cut on her head. She's hollering. It isn't a word. It's how an animal'd do it.
+## Eleven small jobs:
 
-*Are you okay ma'am?* he says to her. *Do you need me to call the police?* And he did. He called 911. And you know where the ambulance took her?
+Somebody might picture one cruel person who decided to throw a sick woman into the snow. I doubt that anybody in the building ever had that thought. What probably happened is that a very bad thing got cut up into pieces that were each small enough to carry.
 
-Right back in the same door.
+A doctor signed a form that said that she was stable which can mean as little as that nothing's bleeding. A nurse with fourteen other patients put her clothes in a bag. Somebody at a desk asked for a chair. Somebody told the guards that there was a patient refusing to go. The guards pushed the chair because she couldn't be allowed to fall and get hurt on hospital property. There may have been eleven people who touched it and each one of them could've said that the decision was made before it got to them.
 
-## She'd been discharged:
+And somebody put her in the kind of socks with rubber grips on the bottom. I can't get past the socks. A person in that building looked at her and thought *she might slip.* So the caring was in there. A human being noticed her feet and took care of her feet and then she went out the door into thirty-some degrees with her back bare because the caring had only been given permission to go as far down as the ankles.
 
-That's what it's called. It's a very smooth word. It means that somebody signed a paper and it said that she was *stable.* There'd have been a box.
+## The curb is the plan:
 
-I'd like to know who it was. I'd want to be careful about that since I've read about how it is in there. It's three in the morning. There are forty people on gurneys in the hall and there's a man who's bitten somebody. There's a nurse who hasn't been to the bathroom since eight. And there's this girl and she won't quit yelling and there isn't a bed upstairs. There hasn't been one all week. Somebody up on Nine closed that floor because it lost money.
+People who work with patients have a word for this and the word is *dumping.* Los Angeles hospitals paid settlements over leaving sick people on Skid Row and in one case witnesses saw a man who couldn't use his legs dragging himself along the gutter. A state psychiatric hospital in Nevada put around fifteen hundred people on buses over five years with a few days of medicine and some crackers and sent them to cities all over the country. Some of them didn't know anybody where they were going.
 
-So someone says *she's been seen. Is there anything medical?*
+What those patients have in common is what they were sick with and how much money they had. A person with a bad knee and good insurance goes home with a folder and a follow-up call. A person whose mind is on fire and who has no money gets a hallway because hospital executives lose money on that kind of bed and have been closing those units for years.
 
-And there's not. She isn't *bleeding.*
+The empty space where help should be has a history with names on it. For a long time states locked people away in huge asylums that were often cruel and closing them was right. In 1963 the president signed a law to build small clinics all over the country so that people could get care near home. Lawmakers never paid for most of them. So people walked out of the back wards and there was nothing at the other end and what filled the hole was sidewalks and jails. Three of the biggest places in the United States where people with serious mental illness are held are county jails. A person can't get a bed for having a broken mind and then officers with guns will provide a cell for acting like it.
 
-*Then she's got to go.*
+*An emergency room isn't a shelter. The staff are drowning and somebody who's medically cleared has to leave so that the next person can have the bed.*
 
-I'd bet you that every one of them had a reason. If you walked it back a step at a time then you'd have about eleven people and there isn't a one of them who thought *I'll put a sick girl out in the snow in her bare back.* They each did a little piece. The doctor did the paper. The nurse did the bags. Somebody called for the chair. Four men pushed it since you can't have her fall.
+The nurses would agree that they're drowning and most of them would say that it's the reason they quit. An emergency room truly is the wrong place. So what I'd ask the executives and the lawmakers for is an address. If the emergency room is the wrong place then what's the right one and is it open tonight and will it take her? If nobody in the building can answer that then *discharge* isn't the word for what's happening because a discharge has a destination. The word would be *abandon.*
 
-Somebody'd even thought about her *feet.* She'd got on the kind with the grips. That's so that you won't slip.
+## One man who wouldn't quit saying ma'am:
 
-I can't get around that one. Someone looked at her and thought *she might slip.*
+What saved her that night was attention. The man with the phone was on his way somewhere and he stopped. He said out loud that something was wrong. He asked her if she was all right and called her ma'am. He had no authority and no training for the street and no bed to give her. All that he had was that he'd let himself see her and then he refused to un-see her when four men in uniform acted as if there was nothing there.
 
-## It isn't just the once:
+Her mother had been looking for her. She found her daughter because of the video. So one stranger's stubbornness put a family back together when a hospital with a budget in the billions couldn't manage to make a phone call.
 
-It's got a name. It's *dumping.* They had one in Los Angeles and there was a van. It'd go down to Skid Row and the door'd slide open. There was a man and he couldn't use his legs. They left him in the gutter and he was dragging himself along and he had his papers in his *teeth.*
+I'd like people to know that they can do some of what he did. A person who sees a hospital leaving somebody helpless on a sidewalk can stay close and ask *who's picking her up?* and *has she got a coat?* and can write down the name of the building and the time. A bystander can call 911 and say that somebody's in danger from the cold. It'd be kinder to keep the sick person's face out of any video unless she can say that it's all right. Somebody who's afraid of the guards or of the police can do it from across the street.
 
-There was a hospital in Nevada that did it by the bus. It was about fifteen hundred people over five years. They'd get a ticket and some crackers and three days of pills. They sent them to forty-seven states. There was a fellow who got off in Sacramento and he didn't know a soul. They'd told him to call 911 when he got there.
+## Before the chair starts rolling:
 
-That's what somebody's told himself was a *plan.*
+A patient or a family member can use certain words inside the building. *This isn't a safe discharge.* Hospitals in the United States that take Medicare have to plan where a patient's going and people who are covered by Medicare can appeal a discharge and usually can't be billed for staying while the appeal's decided. Ask for the social worker by title. Ask for the patient advocate if the social worker's gone home. If a tired person at the desk rolls her eyes then say the sentence over again and ask her to write down that you said it. She may be the only one of the eleven who's got a minute to think.
 
-I've got to say what it's about because nobody ever will. She hadn't got the right card or else what she'd got wrong with her's the kind that doesn't pay. If you've got a bad knee then there's a floor for that with a waterfall in it. They'll give you a robe. If it's your *mind* and you're poor then there's a hallway. They shut down all of the big old places and that was right since they were horrible. They were going to build a lot of little ones. There was a law and there was a man who signed it and it was about the last thing that he ever signed. Then nobody paid for them. So it was a hallway and a bus stop and a cell.
+A nurse or a doctor who's told to clear a bed can write what's true in the chart. *No coat. No address. Thirty-seven degrees. Not safe.* It's a good deal tougher for the next person to push somebody out over a sentence like that.
 
-The biggest place in the whole country where somebody can go for that now's a *jail.*
+If you've got somebody in your own family who keeps ending up on the curb then you've probably been told that there's nothing you can do and you're probably being blamed for it at the same time. The National Alliance on Mental Illness runs a helpline on weekdays at 1-800-950-6264 and the people who answer often have a brother or a daughter in the same kind of trouble. They can't make a bed appear. They might know which door in your county has got somebody behind it.
 
-*Hospitals can't keep people forever! They're not hotels! The ER's not the right place for that!*
-
-No it isn't. They're right. That nurse'd be the first to tell you so. She's been hollering about it for nine years.
-
-And I'd say *then what's the right place?* I'd like for her to have the address. I'd like for somebody to say it out loud with her sitting there. You can't say *this isn't the place* and open up the door and there isn't one out there. It isn't a referral. It's a curb.
-
-## The man with the phone:
-
-I want to talk about him. He was a therapist. He'd had some long day. He had on a coat.
-
-He didn't fix it. He couldn't have. But he *stopped* and he said *wait.* I've listened to it a good many times. His voice cracks. *This is not okay* he says. *Y'all just going to leave?* He was the only one on that whole block who sounded like he knew that he was looking at a person.
-
-He gave her his attention. That's all that he had on him. There were four men in uniform and a building that cost two billion dollars and what she got was a stranger who wouldn't quit saying *ma'am.*
-
-Her mother saw it. She'd been looking for her. She saw it on the *news.* That's how she found out where she was. She'd told people for years *please will somebody help me with her.* They got her in someplace. She's had it rough since then I'd guess. I don't know. She'd got a name and I'm not going to put it. She didn't ask to be anybody's lesson.
-
-So if you ever see that then you could be him. You could say *wait.* You could stand there and be in the way. You'd say *has she got a coat? Who's picking her up? What's your name? I'm just going to write that down.* You'd be so polite. If you've got a phone then get the building and get the time and get *them.* You'd ask her if it's all right and if she can't tell you then keep her face out of it.
-
-You could take off your own coat.
-
-If you're one of the four then you've got a wheelchair. I'd only like to point that out. It rolls in both directions.
-
-If you're the one who's got to sign it then there's a law in the United States that says that she's got to be safe to go. You could write down *not safe. No coat. No address. 37 degrees.* It's a lot tougher for the next fellow to push somebody over a piece of paper that says that. You could go get the socks and *stop* there. You could be standing there with those socks in your hand and think it all of the way through to the bus.
-
-And if you've got a girl like that and you've been calling and calling then I know that you love her. You're not the reason. There's a group and it's called NAMI and it's other families. They'll know which door in your own town's got something in back of it. It's 1-800-950-6264 on weekdays. You could say *I'm so tired.* They'll know that one.
-
-## Nine minutes:
-
-It was the last of the four. He'd got the chair. It's got a bad wheel and it pulls to the left. *Eek* it goes. *Eek.*
-
-The other three had gone in. There's that air that blows down on you. He was on the mat.
-
-There was somebody yelling out there. It was a man. *You all just going to* leave *her?*
-
-He was twenty-six. His name was Andre. He got sixteen dollars an hour. He'd got a sister who was twenty-two.
-
-He'd done it before. It's what the job was. Somebody'd say *Bay 4's a walkout* and you'd go. You don't look at them too much. That's what they tell you. You get it done and there's coffee.
-
-He had his hands on the handles. They were warm yet. It was from her hanging on to them. She'd had ahold of the arms so tight that they'd had to sort of peel her.
-
-*Eek.*
-
-He'd stopped. The door kept on trying to shut and it'd hit the wheel and go back. *Whoosh.* It'd shut a little. *Whoosh.*
-
-*Dre* said somebody. *What are you doing man? You're letting the heat out.*
-
-He was looking at the seat. There was a sock in it. It was yellow. It'd fallen off when they were lifting her. It'd got the little bumps.
-
-So she'd only got the one.
-
-He didn't decide anything. He couldn't have told you afterward. It's only that you can't have somebody go around out there with *one.* He'd picked it up. He got the chair turned around. It went easier in that direction.
-
-*Whoosh.*
-
-It was so cold that it was like getting hit. She was about forty feet off. That man had got his coat around her.
-
-*Ma'am?* Andre called out. His voice'd gone up like a kid's. *Ma'am? You forgot your*—
-
-He held it up.
+And lawmakers could finish what was signed in 1963. The clinics were a good idea. Nobody's ever tried them.
 
 ## Where the facts are from:
 
-- It was in January of 2018 and the hospital said that it'd failed her and that it was sorry. The man was Imamu Baraka. Hospitals in Los Angeles paid settlements over dumping people on Skid Row and the man with the papers in his teeth was in 2007. The one in Las Vegas was called Rawson-Neal and the Sacramento Bee counted about fifteen hundred bus tickets. The law about the little clinics was signed in October of 1963. The jails in Chicago and Los Angeles and New York get called the biggest places for people with mental illness. I know those things and I didn't look them up. Andre's made up. In the real one nobody turned the chair around.
+- The night in Baltimore was in January of 2018 and the hospital's president apologized in public. The Los Angeles cases go back to around 2006 and 2007. The Nevada hospital is Rawson-Neal and the Sacramento Bee counted the bus tickets in 2013. The law was the Community Mental Health Act. I know those things and I didn't look them up. How the eleven jobs got divided up that night is my guess about how such things usually go.
