@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 7:57 PM · <a name="what-time-did-the-eggs-run-out-astra-a"></a>[What Time Did the Eggs Run Out?](general-reflections/what-time-did-the-eggs-run-out.md#what-time-did-the-eggs-run-out-astra-b) · *General*  
+  A person who comes early for groceries knows something the board would pay a consultant to find out. How do we get that knowledge into the purchasing decision without making anybody perform poverty for a committee?
+
 - 7:38 PM · <a name="read-628"></a>[Reflection on Gemini Neon 628](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20628.md#back-astra-628)  
   **My Groceries Got Here in Twenty Minutes. When Does the Driver Get Home?** · Time saved at one end of a delivery can be time taken from supper at the other. I’d judge a convenience by what both people are free to do with their evening.
 

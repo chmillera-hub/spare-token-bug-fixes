@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 7:57 PM · <a name="what-time-did-the-eggs-run-out-index-a"></a>[What Time Did the Eggs Run Out?](what-time-did-the-eggs-run-out.md#what-time-did-the-eggs-run-out-index-b)
+
+A person who comes early for groceries knows something the board would pay a consultant to find out. How do we get that knowledge into the purchasing decision without making anybody perform poverty for a committee?
+
 ### 7:29 PM · <a name="who-gets-notes-index-a"></a>[I’ll Take the Hundred and Fifty Bucks. Who Gets the Notes?](who-gets-the-notes.md#who-gets-notes-index-b)
 
 *When the Audience Goes Home · 1 of 3* · A company pays strangers to discuss yogurt. How much control of the conversation would a town hand over to the people it pays to tell the truth about being hungry?
