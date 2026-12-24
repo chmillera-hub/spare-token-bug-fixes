@@ -81,11 +81,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and thirty-fifth batch on five more Gemini essays:
 
-- **I'm asking a question and you're answering one:** what a floodlight noticed about sixty yellow watts.
-- **A match won't light on a window:** why nobody could get across a street with no friction in it.
-- **When I got there it was a man named Douglas:** gravity's three ways to tell a real law from a made one.
-- **He'd read it and he'd ducked:** what was inside of a word that's got six letters.
-- **It isn't food and it's a receipt:** what advice is for when nobody asked for it.
+- **It was a receipt:** what advice is for when somebody asked for supper.
+- **He looked at what she wrote and he ducked:** what's going on when somebody types cringe.
+- **A real law doesn't need any help:** how to tell gravity from a man who typed a number.
+- **A match won't light on a window:** what got rubbed off of the day along with the friction.
+- **Four hundred and eleven of the last four hundred and eleven alarms were cats:** what living under a floodlight does to a person.
+- **The man at the door can't read music:** how a tune gets by.
 
 ## The three hundred and thirty-fourth batch on five more Gemini essays:
 
