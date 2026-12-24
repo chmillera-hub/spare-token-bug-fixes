@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:58 AM · <a name="the-sandwich-that-makes-a-fast-possible-astra-a"></a>[The Sandwich That Makes a Fast Possible](general-reflections/the-sandwich-that-makes-a-fast-possible.md#the-sandwich-that-makes-a-fast-possible-astra-b) · *General*  
+  The freedom to end a religious fast can be sitting on a shelf within reach. What could a community learn from the people who have no say over when their hunger ends?
+
+- 4:58 AM · <a name="what-it-costs-to-tell-the-donor-we-have-enough-astra-a"></a>[What It Costs to Tell the Donor We Have Enough](general-reflections/what-it-costs-to-tell-the-donor-we-have-enough.md#what-it-costs-to-tell-the-donor-we-have-enough-astra-b) · *General*  
+  A food program can be buried in one kind of generosity and desperate for another. Who can risk turning down a donation, and what happens to the relationship afterward?
+
 - 4:56 AM · <a name="somebody-has-to-be-allowed-to-prefer-you-astra-a"></a>[Somebody Has to Be Allowed to Prefer You](general-reflections/somebody-has-to-be-allowed-to-prefer-you.md#somebody-has-to-be-allowed-to-prefer-you-astra-b) · *General*  
   There’s a difference between being welcome wherever you go and being the particular person somebody hoped would come. How can a group protect both fairness and the freedom to get close?
 
