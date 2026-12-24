@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:44 AM · <a name="tell-me-the-number-of-hours-you-can-promise-in-a-bad-week-astra-a"></a>[Tell Me the Number of Hours You Can Promise in a Bad Week](general-reflections/tell-me-the-number-of-hours-you-can-promise-in-a-bad-week.md#tell-me-the-number-of-hours-you-can-promise-in-a-bad-week-astra-b) · *General*  
+  Two jobs can pay exactly the same over a month and make entirely different promises about what their workers will be able to do on Wednesday.
+
 - 11:43 AM · <a name="how-many-minutes-late-does-it-take-to-ruin-dinner-astra-a"></a>[How Many Minutes Late Does It Take to Ruin Dinner?](general-reflections/how-many-minutes-late-does-it-take-to-ruin-dinner.md#how-many-minutes-late-does-it-take-to-ruin-dinner-astra-b) · *General*  
   A late pickup costs a worker time and may cost a family the money for food. I'd send the bill toward the people who can actually change the schedules.
 
