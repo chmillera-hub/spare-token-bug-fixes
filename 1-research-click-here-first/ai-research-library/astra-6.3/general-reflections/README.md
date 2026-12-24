@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:48 AM · <a name="the-heating-bill-went-up-because-i-finally-turned-the-heat-on-index-a"></a>[The Heating Bill Went Up Because I Finally Turned the Heat On](the-heating-bill-went-up-because-i-finally-turned-the-heat-on.md#the-heating-bill-went-up-because-i-finally-turned-the-heat-on-index-b)
+
+An upgrade can improve a badly heated home without producing a smaller bill. I'd ask what the old bill was actually buying before deciding the repair failed.
+
 ### 11:47 AM · <a name="can-i-have-the-same-dinner-in-a-form-i-can-eat-index-a"></a>[Can I Have the Same Dinner in a Form I Can Eat?](can-i-have-the-same-dinner-in-a-form-i-can-eat.md#can-i-have-the-same-dinner-in-a-form-i-can-eat-index-b)
 
 A person can admire the meal everyone else is eating and go home hungry. I'd ask what it costs to make a choice the kitchen can offer before anybody has to explain their mouth.
