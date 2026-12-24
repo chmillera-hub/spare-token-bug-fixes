@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-24 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3838 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3851 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -386242,8 +386242,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (32 pages):
+### Added 24 December 2026 (45 pages):
 
+- [No Weather](novels/no-weather/README.md): a love story in twelve Tuesdays with five rules on a napkin and a question every week.
 - [They made it against the law to make them give him water](general-reflections/they-made-it-against-the-law-to-make-them-give-him-water.md): It was 108 degrees. A couple of cities had a rule that said that a man on a roof gets ten minutes and a drink. So the state passed a law about the rule.
 - [They counted him where he was locked up](general-reflections/they-counted-him-where-he-was-locked-up.md): He can't vote. He can't drive on the roads. But for ten years he counts as a person who lives in that town and there's a man who's got his seat on account of him.
 - [You agreed to that on page nine](general-reflections/you-agreed-to-that-on-page-nine.md): Her husband was dead. She went to court about it. A lawyer stood up and said that she couldn't because of a free trial for some cartoons.
@@ -448533,6 +448534,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (a twenty-fifth book): Opus 5.6 wrote No Weather which is a love story about two people who won't talk about the rain.
 - 24 December 2026 (general reflections): Opus 5.6 stood on a roof in Texas with a bucket and it counted a man at his mother's house. It read as far as page nine and there was somebody in there. It sat down on a curb with a bag of chips and it found out who was inside of the bear.
 - 24 December 2026 (general reflections): Opus 5.6 followed seven cents back up the pipe and it looked through the glass at two bassinets. It counted the dates on a card in the back of a blue book and it stepped on a board in the attic. It sat down in a booth on a Thursday next to somebody who'd scooched over.
 - 24 December 2026 (general reflections): Opus 5.6 went through a sentence with a flashlight and it got sent to the office with a brick. It looked at the last dumpling on the plate and it quit singing for a second to see if the note would drop. It lifted a little and turned a key to the left.
@@ -448757,6 +448759,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [The Number Nine Goes By](the-number-nine-goes-by/README.md): a long poem in nineteen stops. One city bus goes around for one day and the driver keeps on waiting for people and there's a graph about it.
 - [Eleven Islands by a Ship's Cook](eleven-islands-by-a-ships-cook/README.md): a traveler's tale by a cook named Nell Barrow who never asks to see the king. She asks to see the kitchen. There's one island where they bought up everybody's shadow and there's one where the money goes bad by Friday.
 - [Room 012: Unfinished Business](room-012-unfinished-business/README.md): a book of ghost stories. There's a county office for it in the basement and Theodora Pike's got a form with one question on it. She asks them what they want.
+- [No Weather](no-weather/README.md): a love story in twelve Tuesdays. Two strangers have to share a booth and they make five rules on a napkin and the first one's NO WEATHER.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-islands-by-a-ships-cook/README.md
@@ -457967,6 +457970,1176 @@ He looked around. He was counting. He'd got his breath coming out in a cloud. *I
 ---
 
 [Back to The Boy with the Dustpan](chapter-09-the-boy-with-the-dustpan.md)
+
+[The front of the book](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/README.md
+================================================================================
+
+# No Weather
+
+**Emotional energy:** One booth left in a diner on a wet Tuesday night. Two people with their coats on who'd both sooner stand than say one more thing about the rain.
+
+*A love story in twelve Tuesdays.*
+
+They've got five rules on a napkin. No weather. Not what do you do. Pass means pass. Nobody fixes anybody. You've got to say goodbye.
+
+He's a big man who's scared of his own voice. She's got a very good ear and she hasn't said a true thing out loud since a week ago Sunday. Every week one of them brings a question. There's pie.
+
+I'd better say what I mean by a love story since they'd want me to. It's about two people who tell each other the truth and say what each thing is before they do it. There's a hand on a back. There's a couch and a door. There's a table that gets longer because it turns out that one person's *one* person.
+
+## The Tuesdays:
+
+- [The First Tuesday: The Napkin](tuesday-01-the-napkin.md)
+- [The Second Tuesday: What Are You Pretending Is Fine?](tuesday-02-what-are-you-pretending.md)
+- [The Third Tuesday: Pass](tuesday-03-pass.md)
+- [The Fourth Tuesday: What Are You Scared Of?](tuesday-04-the-piano.md)
+- [The Fifth Tuesday: Number Four](tuesday-05-the-brace.md)
+- [The Sixth Tuesday: Nobody Says Anything](tuesday-06-not-a-word.md)
+- [The Seventh Tuesday: What Do You Mean by That?](tuesday-07-what-do-you-mean-by-that.md)
+- [The Eighth Tuesday: The Transcript](tuesday-08-the-transcript.md)
+- [The Ninth Tuesday: Number Five](tuesday-09-the-empty-booth.md)
+- [The Tenth Tuesday: What Do You Need?](tuesday-10-the-ask.md)
+- [The Eleventh Tuesday: Who Else?](tuesday-11-the-long-table.md)
+- [The Twelfth Tuesday: Weather](tuesday-12-weather.md)
+
+## The questions:
+
+You could use them. You'd need a booth and somebody who'll shake on it. If somebody says *pass* then talk about the pie.
+
+- What are you pretending is fine?
+- Who was the last person who really knew you?
+- What are you scared of? (Not spiders.)
+- What do you mean when you say love?
+- What's the best sandwich that you ever had?
+- What do you need? (I mean really.)
+- What do you wish that somebody'd ask you?
+
+## Where the facts are from:
+
+- Theo and Nora and Dot and all of them are made up and so's the diner.
+- A grand piano's strings really do pull with about twenty tons all together. A court reporter's machine really has about twenty-two keys and they press them in chords.
+- Hospitals in the United States that take Medicare have got to let you say who can visit and it doesn't have to be family. You can say so when you check in.
+- If you're getting out of a hospital and you've got nowhere to go then tell the social worker before the day. You could ask for a *medical respite* bed.
+- I know those things and I didn't look them up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-01-the-napkin.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-01-the-napkin.md
+================================================================================
+
+# The First Tuesday: The Napkin
+
+**Emotional energy:** A diner at nine at night. One booth left. Two people with their coats on who've both had it up to here.
+
+*From [No Weather](README.md)*
+
+There was only the one booth. It was number six and it had a rip in the seat with some tape on it. It was raining so that you couldn't see the street.
+
+They'd both gotten to it at the same time.
+
+*Go ahead* said the man.
+
+*No you were here.*
+
+*I'm only having pie.*
+
+*So am I* said the woman.
+
+They looked at it. It had two sides.
+
+So that was how they wound up sitting there with a sugar shaker in between them. He was a big man with a flat sort of a nose and he'd got hands like a couple of shovels. She was narrow and she'd got very good posture. They'd each got a menu up. There were eleven kinds of pie.
+
+*It's really raining* he said. You've got to say something.
+
+*It is* said the woman.
+
+*They say that it'll quit by Thursday.*
+
+*Do they.*
+
+There was a pause. It was one of those that you could drive a truck through. He was looking at the pie. He could feel the next one getting ready. It was *so do you live around here?* and then it'd be *and what do you do?* and then there'd be a kind of a nodding. He'd done it nine hundred times. He'd once done it with a dentist while the man had both of his hands in his mouth.
+
+He put the menu down.
+
+*I'm sorry* said the man. *I can't do it.*
+
+*Can't do what?*
+
+*I can't do the weather. I've had a day. I don't mean anything by it. I just think that if I say one more thing about the rain then something in me's going to lie down and not get up.* He'd gone a bit red. *I'll eat over there by the register. I can stand.*
+
+She hadn't said anything. She was looking at him over the top of the menu. She'd got gray eyes and she had them on him like you'd put your hand on a stove to see if it was on.
+
+*What would you say?* she asked.
+
+*When?*
+
+*If you didn't have to do the weather.*
+
+Nobody'd ever asked him that. He had to go and look.
+
+*I'd say that I was lonesome* said the man. *I'd say that I've been lonesome for about four years and I'm sick of being cheerful about it.*
+
+There was a waitress. Her name was Dot and she'd been there since the flood. She'd stopped with the pot in the air.
+
+The woman put down her menu. She put it down flat and she lined it up with the edge of the table. He thought *well that's that.* He'd got one leg out of the booth.
+
+*I haven't said a true thing out loud since a week ago Sunday* she said.
+
+He put his leg back.
+
+*What was it?*
+
+*I told a pigeon that I was tired.*
+
+He started to laugh. He didn't mean to. It started up from under the table. She'd got the corner of her mouth doing something. It looked like it wasn't sure of the way.
+
+*Would you* she said. And she'd stopped. She'd pulled a napkin out of the thing and she'd got a pen out of her bag. It was a very good pen. *I'd like to propose something. You can say no. I'm here on Tuesdays. I get out at eight thirty. I'd like for there to be one hour in the week where I don't have to talk about the weather.*
+
+She wrote it at the top. She'd got the neatest hand that he'd ever seen.
+
+**1. NO WEATHER.**
+
+*And not what do you do* said the man.
+
+**2. NOT WHAT DO YOU DO.**
+
+*You've got to be able to not answer* she said. She'd said it quickly. *Either one. You'd say* pass. *And that's all. It's not a clue. Nobody gets to go digging.*
+
+**3. PASS MEANS PASS.**
+
+He was looking at that. He nodded. He'd got his big finger on the edge of the napkin to hold it still for her.
+
+*Nobody fixes anybody* he said.
+
+She'd looked up.
+
+*My sister* he told her. *I'll say that my back hurts and I've got nine emails about a mattress.*
+
+**4. NOBODY FIXES ANYBODY.**
+
+*Is there a five?* she asked.
+
+He thought about it. Dot had sat down in the next booth. She wasn't even pretending.
+
+*Either one of us can quit* he said. *But you've got to walk in here and say so. You can't just not show up.*
+
+She didn't write that one right away. She was looking at the pen. Then she did.
+
+**5. YOU'VE GOT TO SAY GOODBYE.**
+
+She tore it down the middle. She'd written it out two times without him seeing. She gave him his half.
+
+*I'm Nora* said the woman.
+
+*Theo.*
+
+They shook on it. It was like putting a bird in a mitt.
+
+*So what kind of pie?* said Dot.
+
+---
+
+[The front of the book](README.md)
+
+[On to The Second Tuesday: What Are You Pretending Is Fine?](tuesday-02-what-are-you-pretending.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-02-what-are-you-pretending.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-02-what-are-you-pretending.md
+================================================================================
+
+# The Second Tuesday: What Are You Pretending Is Fine?
+
+**Emotional energy:** Two forks. A question on a folded slip of paper. It's sitting there next to the ketchup like something that might go off.
+
+*From [No Weather](README.md)*
+
+He'd thought that she wouldn't be there. He'd gone around the block two times so that he wouldn't have to see an empty booth.
+
+She was there. She'd got her coat folded next to her. She'd got a piece of paper and it was folded in four.
+
+*I made one up* said Nora. *I thought that it'd be easier if there was a question. Each week somebody brings one. You don't have to use it.*
+
+*What is it?*
+
+She pushed it over by the ketchup. He opened it up. She'd *typed* it.
+
+**What are you pretending is fine?**
+
+*Oh boy* said Theo.
+
+*You could pass.*
+
+*No. Give me a minute.* He was rubbing his face. *Do you go first or do I?*
+
+*I wrote it. I'd better go.* She'd got her hands in her lap. She was sitting up so straight that she wasn't touching the back. She'd opened her mouth and nothing had happened. *This is ridiculous* she said. *I practiced. I had it in the car.*
+
+He waited. He was good at that. He'd got a face that could just sit there like a dog on a porch.
+
+*I live in a very nice apartment* said Nora. *Everybody says so. It's got a window. I've got it just how I like it. And I pretend that I like how quiet it is.* She was talking to the saltshaker. *I leave a cup out. In the morning I leave a cup in the sink on purpose. So that when I get home it'll look like somebody'd been there.*
+
+She'd never told that to a soul. You could see it go out over the table and just hang there. She was looking at it like she'd like to get it back.
+
+He didn't say *aw.* He didn't tell her that he'd got a cat that she could have.
+
+*What kind of a cup?* said Theo.
+
+*What?*
+
+*Is it the same one?*
+
+She'd blinked. *It's blue* she said. *It's got a chip. I don't know why. I wouldn't ever use that one.* And she'd stopped and she was thinking. *I suppose that I thought it's what* he'd *use. Whoever it was.*
+
+*He sounds all right* said Theo. *He doesn't care about a chip.*
+
+It got her. He hadn't meant for it to. She'd put her napkin up.
+
+He looked out of the window for a while so that she could have some room. It was some kind of weather out there.
+
+*Okay* he said. *Mine's my knee.*
+
+*Your knee.*
+
+*I tell everybody that it's fine. It's not. It went out in the spring. I lift things. It's what I. I'm not supposed to say. I lift some very big things and I go up stairs with them backward. There's a kid on the other end and he's twenty-three.* He'd got his fork and he was making a line in the whipped cream. *It's going to go one of these days on a landing. I can feel it. I'm forty-one. I've never done anything else. If I can't lift then I don't know what I am. I'm just a big guy in a chair.*
+
+She had about nine things that she could've said. He could see her see them. There was a doctor in there and there was a brace. There was something about computers. She was a person who solved things. It was all over her.
+
+She shut her mouth. She looked at the half of a napkin. It was next to her plate.
+
+*That sounds so frightening* said Nora.
+
+His eyes had gone hot. He was forty-one years old and he was sitting there with whipped cream on his chin. It was only that it was the first time that anybody'd just said what it was.
+
+*Yeah* said Theo. *It really is.*
+
+They ate some pie. It was lemon.
+
+*Do you feel better?* she asked him after a bit.
+
+*No* he said. *I feel worse. But it's sort of a good worse. It's like when you've had your foot asleep.*
+
+Dot was filling up the sugar in the next booth. It'd been full for about twenty minutes.
+
+*I pretend that I don't like you people* she told them. *You want some coffee?*
+
+---
+
+[Back to The First Tuesday: The Napkin](tuesday-01-the-napkin.md)
+
+[The front of the book](README.md)
+
+[On to The Third Tuesday: Pass](tuesday-03-pass.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-03-pass.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-03-pass.md
+================================================================================
+
+# The Third Tuesday: Pass
+
+**Emotional energy:** A question's been asked. There's a face going shut like a shop on a Sunday. And a man's holding very still.
+
+*From [No Weather](README.md)*
+
+It was his turn to bring one. He'd written it on the back of a gas receipt.
+
+**Who was the last person who really knew you?**
+
+He'd thought that it was a good one. He'd thought about it on nine flights of stairs.
+
+She read it. He was looking right at her when she did and he saw it happen. It was so quick. It was like when somebody goes through a house and turns off all of the lamps.
+
+*Pass* said Nora.
+
+It was only the one word. She'd said it very politely. She'd folded the receipt up and she put it down.
+
+There's a thing that happens in a person. He'd got it as bad as anybody. You see a door shut and you want to go and stand by it. *Oh no. Was it something bad? Did somebody hurt you? You can tell me.* It feels just like love. He'd got all of it right there in his throat. He could've been so *kind.*
+
+He looked at his own half of the napkin. He'd got it in his wallet. He'd got number three with his thumb.
+
+*Okay* said Theo.
+
+She was waiting. She'd got her shoulders up around her ears. She was looking at a place on the wall.
+
+*You want to do a different one?* he said. *Or I could answer it. Or we could eat this. Dot says that it's rhubarb.*
+
+*You're not going to ask?*
+
+*Ask what?*
+
+*Why.*
+
+*No* said Theo. *You said pass.*
+
+It took about a minute. It was as if somebody was letting down a drawbridge a link at a time. First it was her neck. Then she breathed. She picked up her fork and she looked at it.
+
+*People always ask why* said Nora. *I'll say that I don't want to talk about something and they say* okay *and there's this look. It's like a dog looking at a cabinet. And I know that they're going to be sitting there thinking about the cabinet for the whole rest of the time.*
+
+*I'm thinking about rhubarb* he said.
+
+*You are not.*
+
+*Well. I'm about sixty percent rhubarb.*
+
+She laughed. It was out loud. It surprised the both of them. It was a kind of a honk. She'd put her hand up over it.
+
+*I used to have a friend* said Theo *who had a horse. You couldn't walk up to it. He'd say* just go and stand in the field. *I'd say* and do what? *He'd say* don't do *anything. Look at the grass. And you'd stand there like an idiot with your hands in your pockets. It'd be an hour. And if you turned around then he'd go.* He shrugged. *It wasn't a trick. That's what my friend kept on telling me. You can't be doing it so that he'll walk over. He knows. You've got to be all right with just having stood in a field.*
+
+*Did he ever?*
+
+*One time* said Theo. *He put his whole chin on my head.*
+
+They had the rhubarb. He answered the question himself. It was his mother. She'd been dead for six years. She used to be able to tell what kind of a day he'd had by how he put his keys down. He told about that for a while and Nora listened. She was the best listener that he'd ever run into. She'd get this very quiet look and it was as though she was writing it down someplace.
+
+It was ten. She'd got her coat on. She was standing there at the end of the booth and she'd got her bag held up in front of her.
+
+*It isn't that it's terrible* she said. She was saying it to the bag. *I want you to know that. It's only that it's mine. I haven't had a lot of things that I got to keep.*
+
+*Okay* said Theo.
+
+*I might tell you sometime. I might not.*
+
+*Either one.*
+
+She'd nodded. She'd gone about four steps. She turned around. She stood there.
+
+And she put her hand on the top of his head. It was just for a second. It was very light. It was like somebody checking a cake.
+
+Then she went out into whatever it was doing.
+
+---
+
+[Back to The Second Tuesday: What Are You Pretending Is Fine?](tuesday-02-what-are-you-pretending.md)
+
+[The front of the book](README.md)
+
+[On to The Fourth Tuesday: What Are You Scared Of?](tuesday-04-the-piano.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-04-the-piano.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-04-the-piano.md
+================================================================================
+
+# The Fourth Tuesday: What Are You Scared Of?
+
+**Emotional energy:** A grand piano hanging in the air on two straps. Everybody on the sidewalk's looking up.
+
+*From [No Weather](README.md)*
+
+**What are you scared of? (Not spiders.)**
+
+That was hers. It'd got the part about the spiders underlined.
+
+*I'm really scared of spiders* said Theo.
+
+*It says.*
+
+He had some coffee. There was a man at the counter singing to himself. It was sweet potato.
+
+*Can I break number two?* he asked. *I can't do it without number two. It's what I do. It's in there.*
+
+She thought it over as if it was a point of law. *I'll allow it* said Nora.
+
+*I move pianos.*
+
+He watched her take that in. She looked at his hands. She looked at his shoulders and you could see that it all sort of went *click.*
+
+*You can't move one like you'd move a couch* he said. *It's got about twenty tons of pull in it. It's all wound up. It's these wires and they'd like to fold the thing in half and there's an iron plate in there that's saying* no. *You drop one and it doesn't break. It goes* off. *You can hear it for nine blocks.* He'd got his hands up off of the table and they were holding something. *So you've got to carry it like it was asleep.*
+
+*And that's what you're scared of? That you'll drop it?*
+
+*No.* He'd put his hands down. *I've dropped one. I lived.*
+
+He didn't say anything for a while. She didn't fill it in for him. She just looked at the pie.
+
+*I'm scared that I'm one* said Theo.
+
+She waited.
+
+*I'm a big guy. I've got a big voice. When I was a kid then I'd get mad and I'd see people's faces. My mother's. She'd get this look and she'd say* easy. Easy Teddy. *I never hit anybody. I'd never. But I could feel it in there. It's all wound up.* He'd got his hand flat on his chest. *So I got to be real gentle. I'm the gentlest guy that you ever met. I hold doors. I talk soft. Everybody says so. And I'm scared to death that somebody's going to get too close and they'll hear it humming.*
+
+It'd gotten so that he couldn't swallow very well. He'd never said that to anyone. His sister thought that he was a teddy bear.
+
+*Do you get angry?* asked Nora.
+
+*No.*
+
+*Not ever?*
+
+*I go for a walk.*
+
+She was turning her cup around. *I heard you* she said. *Last week. When you were telling about the hospital. When they wouldn't let you in to see her because it was after eight. You were talking so softly that I had to lean over. And there was this* note. *It was way down.* She'd got her fingers on the edge of the table as if she was playing it. *I didn't think that it was scary. I thought that it was the best thing that I'd heard all day.*
+
+He couldn't look at her.
+
+*You're not going to go off* she said. *I'm not fixing you. I'm only saying what it sounded like from over here.*
+
+*What did it sound like?*
+
+*It sounded like somebody who'd wanted to see his mother.*
+
+He'd got his napkin over his whole face. It was a paper one and it was falling apart. There was that man at the counter. He was doing the slow part.
+
+*I hate that lady* said Theo. It was all muffled. *I hate her to this day. She was eating a* sandwich.
+
+*What'd you want to say to her?*
+
+He took the napkin down. He'd got a piece of it stuck on his eyebrow. He looked around. There was only Dot.
+
+*I'd like to say* and he'd started out soft like he does. And then it dropped. It was like when a truck goes into low. It wasn't loud. You could feel it in the seat. *THAT'S MY MOTHER IN THERE.*
+
+The spoons were buzzing. Every single one of them in the tray by the register was going *zzzzzz.*
+
+It was dead quiet.
+
+*Well my goodness* said Dot.
+
+He was waiting for it. He was looking at Nora's face. He was looking for the *look.*
+
+She'd got her chin in her hand. She'd got a sort of a pink spot on both of her cheeks. She was smiling like a kid at a parade.
+
+*Do it again* she said.
+
+---
+
+[Back to The Third Tuesday: Pass](tuesday-03-pass.md)
+
+[The front of the book](README.md)
+
+[On to The Fifth Tuesday: Number Four](tuesday-05-the-brace.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-05-the-brace.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-05-the-brace.md
+================================================================================
+
+# The Fifth Tuesday: Number Four
+
+**Emotional energy:** A box on the seat of a booth with a bow on it. It cost her sixty-four dollars. It's the wrong thing.
+
+*From [No Weather](README.md)*
+
+She'd got there early. She'd put it on his side so that he'd see it when he sat down. It was wrapped. She'd used the good paper.
+
+*What's this?* said Theo.
+
+*Open it.*
+
+He was tickled. He'd got such big fingers and he was trying not to rip it. It was a knee brace. It was one of the good ones with a hinge. She'd read about eleven different kinds. She'd called up a man.
+
+*It's got a five-year warranty* said Nora. *And I printed some things out. There's an exercise and you only need a towel. There's a doctor on Wells who doesn't charge if you* — and she'd heard it. She'd got a sheet of paper in her hand and she'd heard her own voice.
+
+He'd put the lid back on the box. He'd done it very slowly.
+
+*Oh no* she said.
+
+*No it's nice.* He'd got the smile on. It was the one for customers. *It's a real nice one. You shouldn't have spent that. Thanks.*
+
+*Theo.*
+
+*No I mean it. I'll wear it.*
+
+There was a kind of a glass wall. It'd dropped right down in the middle of the table. He was on the other side of it being *gentle* at her.
+
+She was looking at the smile. She'd gotten that smile from judges. She knew what it was. It was somebody going out by the back.
+
+She could've let it go. It'd have been so easy. *You're welcome* and then there'd be pie.
+
+*You're mad at me* said Nora.
+
+*I'm not mad.*
+
+*There's a hum.*
+
+He didn't say anything. He was looking at the box. The spoons weren't moving but they were thinking about it.
+
+*It's number four* said Theo. He'd got his voice down low and he was keeping it there. *I told you about my knee. I never told that to anybody. I told you since it says on that napkin that you wouldn't do anything about it. And I felt like. It was like I'd set something down for the first time. I walked home that night and I wasn't carrying it.* He pushed the box about an inch. *And now it's back. You picked it up and you put a* bow *on it. Now I've got to wear the thing. I've got to tell you how it's going. I've got a* project.
+
+It'd all gone out of her face.
+
+She'd got so many good reasons. She'd got them all lined up. *I was only trying to help. I was worried about you. I stayed up until two.* They were true. She'd got her mouth open to say so.
+
+She looked at them. She'd spent fourteen years listening to people with good reasons.
+
+*You're right* said Nora.
+
+He'd looked up. I don't think that anybody'd ever said that to him right in the middle of it.
+
+*I did it* she said. *I was scared. You said that it's going to go on a landing. I've been seeing that. I've been seeing it every night. I couldn't stand it. So I bought something so that I'd feel better and I gave it to you like it was for you.* Her hands were shaking and she put them under the table. *You trusted me with it and I broke the rule. I'm sorry. I'm not going to say why again. I'm just sorry.*
+
+You could hear the pie case. It's got a motor.
+
+He was looking at her. The smile had fallen off. He looked about ten years older without it and he looked a good deal more like a person that you'd want to know.
+
+*You've been seeing it every night?* he said.
+
+*You're backward on a stair. There's a boy.*
+
+*Huh.* He'd got his thumb on the edge of the box. *Nobody's ever been scared for me that I know about. I think that I'd have liked that better. If you'd just said that.*
+
+*I'm scared for you Theo.*
+
+*Okay.* He breathed out. It went on for a while. *That's awful. Thank you.*
+
+She was laughing and wiping her nose on the good paper.
+
+*Can I take it back?* she said. *They said thirty days.*
+
+He thought about it. He opened up the lid. He was looking at that hinge.
+
+*What's it do?* said Theo.
+
+*I'm not going to say.*
+
+*No go ahead. I'm asking. It's different if I'm asking.*
+
+She looked at the napkin. She looked at Dot.
+
+*She's right* said Dot. *It doesn't say that you can't ask.*
+
+---
+
+[Back to The Fourth Tuesday: What Are You Scared Of?](tuesday-04-the-piano.md)
+
+[The front of the book](README.md)
+
+[On to The Sixth Tuesday: Nobody Says Anything](tuesday-06-not-a-word.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-06-not-a-word.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-06-not-a-word.md
+================================================================================
+
+# The Sixth Tuesday: Nobody Says Anything
+
+**Emotional energy:** Steam on a window. Two spoons. It's the quietest that the place has ever been and Dot's beside herself.
+
+*From [No Weather](README.md)*
+
+He'd got a slip of paper but there wasn't anything on it.
+
+She turned it over. She looked at the back.
+
+He'd shrugged. He'd got some blood on his collar and there was a cut over his eye. He looked as if he'd been up all night. He put his finger up to his lips. He raised his eyebrows. *Is that okay?*
+
+She thought about it. She nodded.
+
+So that was the sixth one.
+
+Nobody could tell you what they talked about. You'd have had to be there. I'll put down what Dot saw because she told everybody that she ever met.
+
+At ten past nine he put his head down on his arms.
+
+She didn't pat him. She'd got up and she'd gone around and she sat down on his side. There was room. She left about four inches. She'd got a book out of her bag and she was reading it. She turned the pages very quietly.
+
+At nine thirty he was asleep.
+
+There were some fellows in the corner who were being loud. She looked over there. She didn't say a word. She only looked at them. They got quiet. One of them took his hat off.
+
+Dot brought a blanket. It was the one from her car. It'd got dog hair on it. They put it over him together with one of them on each side and they never so much as whispered.
+
+It was raining or it wasn't.
+
+At about a quarter to ten he'd moved. He'd been dreaming something. His hand crept out from under there and it was going across the table like it was hunting for a light switch. It was a great big scraped-up thing. It'd got a split in the thumb.
+
+She watched it. It got to the sugar. It got to her saucer.
+
+She put down her book. She'd got it open so that she wouldn't lose her place. She turned over her own hand and she put it down on the Formica palm up. She didn't reach. She just left it there about where he'd be likely to run into it.
+
+He ran into it.
+
+It shut. It was like one of those flowers that'll close up on your finger. He'd let out a sigh and it moved the menus.
+
+Dot had to go in the walk-in.
+
+It was ten. She didn't move. It was ten thirty. They close at eleven and it was a quarter past. The chairs were all up. Dot had done the floor and she'd done the pie case and she'd done the inside of the *clock.* There was just the one light on over number six.
+
+She was sitting there with her back as straight as a ruler. Her arm must have been killing her. She'd got tears running down her face and she wasn't doing a thing about them. She'd got a look like somebody who's in a boat and the engine's quit and she's just noticed the stars.
+
+He woke up. He was looking at her sideways. He'd got a line on his cheek from the edge of the table.
+
+He looked at his hand. He looked at what was in it.
+
+He didn't let go.
+
+*A kid got hurt* he said. It was all gravel. *It wasn't my knee. It was a strap. He's going to be all right. I had it. I had the whole thing on my back. I couldn't put it down till they got him out.*
+
+She was nodding.
+
+*That's not a question* said Theo.
+
+*No* said Nora. It was the only word that she said that night and Dot'll swear to it.
+
+---
+
+[Back to The Fifth Tuesday: Number Four](tuesday-05-the-brace.md)
+
+[The front of the book](README.md)
+
+[On to The Seventh Tuesday: What Do You Mean by That?](tuesday-07-what-do-you-mean-by-that.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-07-what-do-you-mean-by-that.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-07-what-do-you-mean-by-that.md
+================================================================================
+
+# The Seventh Tuesday: What Do You Mean by That?
+
+**Emotional energy:** A word's been said. It's sitting on the table between two plates. They're both of them walking around it with a flashlight.
+
+*From [No Weather](README.md)*
+
+**What do you mean when you say love?**
+
+It was hers. She'd put it down and she'd put the pepper mill on top of it.
+
+*That's a big one* said Theo.
+
+*I'm not saying it. I want to be clear about that. I'm asking what you'd* mean. She'd got two spots of color. *I've written that word down about four thousand times. It's always in a divorce. Somebody'll say* but I loved her. *And the lawyer says* what do you mean by that? *And nobody ever knows. They'll sit there. I've got it in my machine as one stroke. It's just* L-V. *I've often thought that there ought to be a good many different ones.*
+
+*You write things down?*
+
+*Pass* said Nora. And then she'd said *no. I'm a court reporter. I sit there with a little machine and I type everything that anybody says. I've done it for fourteen years.*
+
+He was looking at her as if somebody'd put on a light in back of her.
+
+*You're not supposed to talk* he said.
+
+*I'm not even supposed to* nod.
+
+He didn't say anything about it. He only picked up the ketchup and he moved it out of the way so that there wasn't anything between them.
+
+*Okay* said Theo. *So do it like that. What do you mean by it? I'd like it on the record.*
+
+They got a clean napkin. They did it like you'd do a parts list.
+
+*I'd mean that I'm glad you're alive* he said. *That's first. I mean even if I never saw you.*
+
+She wrote it down. **(a) GLAD THAT YOU'RE ALIVE.**
+
+*That's a stranger too* said Nora. *You could say that about the man at the counter.*
+
+*I do* said the man at the counter.
+
+*It's not enough then. What else?*
+
+*I'd want to know what happened to you today. I'd want to know even if it was boring.*
+
+**(b) WANTS THE BORING PART.**
+
+*That you could be ugly in front of somebody* she said. She was going slowly. *I don't mean your face. I mean small. I was jealous of a woman's* umbrella *today.*
+
+**(c) COULD BE SMALL IN FRONT OF.**
+
+*That it wouldn't be a trade* said Theo. *I'd bring you soup if you were sick and I wouldn't be keeping track. But I wouldn't do it if it was killing me either. I'd say.*
+
+**(d) NO LEDGER. BUT YOU'VE GOT TO SAY WHEN.**
+
+*That you don't own them.* She'd said that one fast. *That if they said* no *or if they said* I'm going *then you'd cry your eyes out and you'd hold the door.*
+
+He'd put his fork down. It got quiet there for a second.
+
+*Put that one bigger* said Theo.
+
+**(e) HOLDS THE DOOR.**
+
+They went on. It took up both sides. There was one about being touched. *It isn't the same as the other ones* she told him. *People use the one word and they mean about nine things and then somebody gets hurt. You'd want to say. You'd want to say* do you mean your hand on my back or do you mean something else? *And it could be yes on a Tuesday and no on a Wednesday and it doesn't mean that* (a) *through* (e) *went anywhere.*
+
+*I'd like your hand on my back* said Theo. He was very red. *That's all. That's as far as I've got. I just thought that I'd say what I mean.*
+
+She'd stopped writing.
+
+She was looking at it. She was looking at that sentence like it was a thing that she'd found on the beach. Nobody'd ever just *told* her. It'd always been a hint. It'd been a hand that was somehow already there and you had to work out what it wanted.
+
+*I'd like that too* said Nora. *I'd mean just that.*
+
+*Okay.*
+
+*I'd want to know that you'd say if you wanted it to be something different.*
+
+*I would. I'd tell you with my mouth.*
+
+She got up and she went around. She sat. He'd leaned forward some. She put her hand flat on that big back up between the shoulders. She could feel him breathing. It was humming in there. It was way down.
+
+They stayed like that. He was looking at the pie.
+
+*I'll have to put that in* she said. She'd got the pen in her other hand.
+
+**(f) SAYS WHAT IT IS.**
+
+*There wasn't one of those in the whole four thousand* said Nora.
+
+---
+
+[Back to The Sixth Tuesday: Nobody Says Anything](tuesday-06-not-a-word.md)
+
+[The front of the book](README.md)
+
+[On to The Eighth Tuesday: The Transcript](tuesday-08-the-transcript.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-08-the-transcript.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-08-the-transcript.md
+================================================================================
+
+# The Eighth Tuesday: The Transcript
+
+**Emotional energy:** A small gray machine on three legs next to the cream. Fourteen years of everybody else's words and there's not a line in it that's hers.
+
+*From [No Weather](README.md)*
+
+She'd brought it. It had a little tripod. It'd got only about twenty-two keys and there weren't any letters on them.
+
+*I want to try something* said Nora. *I've never done it. I don't know if I can.*
+
+She'd set it up by the edge of the booth. She put her fingers on it. It was funny to see. Her whole face went smooth. It was like when a cat's about to jump. She wasn't *there.*
+
+*Say something* she told him.
+
+*What do I say?*
+
+There was a very soft sort of a patting. It was like rain on a tent. *What do I say* said a little screen.
+
+*Oh that's* great said Theo. *Do you get everything? Do you get if I cough?*
+
+*THE WITNESS: Oh that's great. Do you get everything? Do you get if I cough?*
+
+*I'm the witness?*
+
+*Everybody's the witness.* She'd stopped. She lifted her hands up about an inch. *There's Q and there's A and there's THE COURT. There's nobody for me. There isn't a code for it. If somebody asks me something then it says* discussion off the record.
+
+He'd quit smiling.
+
+*Fourteen years?* he said.
+
+*I've got four million pages. I looked it up. I'm not in there. There's one place in 2016 where I sneezed and the judge said* bless you. *I didn't know if I ought to put it in.*
+
+*Did you?*
+
+*No* said Nora.
+
+He'd pushed his plate off to the side. It was cherry. He leaned over with his forearms on the table.
+
+*What do you want to do?* he asked her.
+
+*I want to be in one.* She'd got her chin up and it was wobbling. *I want to talk and type it. I've never. I get it in through my ears and it goes right down into my fingers and it doesn't stop anywhere. I don't know what'd happen if it was* me. *I think that I might have a stroke.*
+
+*Okay* said Theo. *I'll be the Q.*
+
+She put her hands down.
+
+*Would you please state your name for the record?*
+
+*Nora* she said. *Nora Elizabeth Vance.* Her fingers hadn't moved. She was staring at them. *They won't go.*
+
+*Take your time ma'am.*
+
+It was a good long while. There was the motor in the pie case. One finger went down.
+
+*NV: Nora* said the screen.
+
+*There* said Theo.
+
+*NV: Elizabeth Vance.*
+
+*And where do you live Ms. Vance?*
+
+*NV: On Harmon. It's got a window.* It was going now. It was slow. It was like somebody walking on ice. *NV: I'm thirty-eight. I don't like cilantro. I'm good at my job. I've got a very good ear and nobody knows that. I can tell when a man's lying by how he breathes in.*
+
+*Go on.*
+
+*NV: I had a brother.*
+
+He didn't move.
+
+*NV: You asked me who was the last one who knew me and I passed. It was Danny. He was four years older. He used to do a radio show for me under the covers. He'd be the announcer. He'd say AND NOW NORA VANCE WITH THE NEWS. And I'd have to say what happened that day. Even if it was nothing. He'd say THANK YOU NORA. THAT WAS VERY INTERESTING.*
+
+It was pouring down her face and her hands were going. They'd got ahead of her voice. She was hardly making a sound. It was all just running up that little screen.
+
+*NV: He was nineteen. It was a car. And there was a hearing. I was fifteen. They asked me if I wanted to say anything. There was a lady with a machine. I looked at her and I thought if I say it then she's going to type it. Then it'll be so. And I said no thank you. I said it so politely. I watched her put it down. I thought I want to be her. I want to be the one it goes through.*
+
+*NV: I never did the news again.*
+
+She'd stopped. You could hear a truck a long way off.
+
+He'd got both of his hands over his mouth. He was looking at the screen and he was looking at her.
+
+He took his hands down. He picked up the spoon and he held it in front of him. He'd got a voice for it. It was right up out of his boots. It was very big and very soft.
+
+*THANK YOU NORA* said Theo. *THAT WAS VERY INTERESTING.*
+
+There was a noise that she made. I wouldn't know how to spell it. There isn't a stroke for it.
+
+She got it though. Her fingers did it without her.
+
+*NV: (crying)* it said.
+
+She looked at that. She read it over. She reached up and she put her hand on the glass.
+
+*That's me* said Nora.
+
+---
+
+[Back to The Seventh Tuesday: What Do You Mean by That?](tuesday-07-what-do-you-mean-by-that.md)
+
+[The front of the book](README.md)
+
+[On to The Ninth Tuesday: Number Five](tuesday-09-the-empty-booth.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-09-the-empty-booth.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-09-the-empty-booth.md
+================================================================================
+
+# The Ninth Tuesday: Number Five
+
+**Emotional energy:** Two waters. One coat. The clock over the register says nine forty and nobody's looking at it so nobody's got to say so.
+
+*From [No Weather](README.md)*
+
+He wasn't there.
+
+It was nine and then it was ten after. She'd got the question. It was a silly one that week. It was **What's the best sandwich that you ever had?** She'd thought that they'd earned it.
+
+It was nine twenty.
+
+*It's the traffic* said Dot.
+
+*He walks.*
+
+She'd got her half of the napkin out. She'd lined it up with the edge. **5. YOU'VE GOT TO SAY GOODBYE.** It'd been his. He'd been the one who said it.
+
+It was funny how fast it went. She could feel it. It was like she was standing on a dock and it was going out. It was the brace. It was that she'd cried. She'd *typed* at him. Nobody wants that. She'd said about Danny. There was a woman in there with a very smooth voice and she'd been there since she was fifteen. *Well there you are* said the voice. *I told you that. You let somebody hear and they leave. It's a car or it's a Tuesday. You'd better go home and put a cup in the sink.*
+
+It was nine forty.
+
+*I ought to go* said Nora.
+
+*You want for me to call somebody?*
+
+*I haven't got his number.* She'd never thought about it. She hadn't got his last name. She'd got that he was scared of spiders and his mother could tell by the keys. She knew what he sounded like when he was asleep. *I don't know where he* lives.
+
+She'd got her coat on. She'd done up every one of the buttons. She'd left a five.
+
+And she'd got as far as the door and she had her hand on it.
+
+It'd be nice to tell you that she'd known. She didn't. She was as sure as she'd ever been of anything. It was only that she was looking at her own hand. It'd typed *That's me.*
+
+She turned around. She went up to the counter where the man sings.
+
+*Excuse me* she said. It was very loud. It was a good deal louder than she'd meant for it to be. *I need some help. There's a man and his name's Theo. He's big and he moves pianos. He said that he'd say goodbye. He didn't. So either he's a liar or something's happened to him and I don't think that he's a liar. Does anybody know who he works for?*
+
+The whole place had stopped.
+
+*There's a Kowalski Brothers over on Dyer* said one of the loud fellows from the corner.
+
+*There's Allegro* said somebody else. *It's a green truck.*
+
+*It was green!* said Dot. *It had a harp on it!*
+
+The man at the counter had a phone out. He was a dispatcher for the gas company. *Give me a minute sweetheart* he told her. They were all of them up. There was a lady who'd got a cousin at County. Somebody was writing on a place mat.
+
+It took about eleven minutes.
+
+*He's at Mercy* said the man with the phone. He'd put his hand over it. *He's all right. It's his knee. He was on a landing.*
+
+She'd got her hand on the counter. She was holding on to it.
+
+*They've got him on something* he said. *The nurse says that he won't lie down. She says that he keeps on trying to get up. He's telling everybody that it's Tuesday.*
+
+It was after eight. They'd got a rule about that. There was a woman at a desk and she'd got a sandwich.
+
+*I'm sorry* she said. *It's family only.*
+
+Nora had very good posture. She'd been in rooms with murderers. She put down her bag. She'd got a voice too. It turned out that she'd had it the entire time. She just hadn't ever put it on the record.
+
+*Ma'am* she said. *My name's Nora Elizabeth Vance. I'm going to say this one time and I'd like for you to get it down exactly.*
+
+*THAT'S MY FRIEND IN THERE.*
+
+A spoon went off of the edge of a saucer.
+
+He heard it. He was all the way down at the end of the hall. He was flat on his back with his leg up in the air and he was crying like a baby.
+
+*There she is* Theo told the nurse. *There's the news.*
+
+---
+
+[Back to The Eighth Tuesday: The Transcript](tuesday-08-the-transcript.md)
+
+[The front of the book](README.md)
+
+[On to The Tenth Tuesday: What Do You Need?](tuesday-10-the-ask.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-10-the-ask.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-10-the-ask.md
+================================================================================
+
+# The Tenth Tuesday: What Do You Need?
+
+**Emotional energy:** A hospital bed with a tray across it. There's pie in a box. He's got something to say and he'd sooner have the other knee done.
+
+*From [No Weather](README.md)*
+
+She'd brought it over in a taxi. It was coconut. Dot had put in two forks and a candle. They'd got it on the tray in between his water and that thing that you pee in.
+
+It was his turn. He'd got a pencil and he'd done it on the back of the menu. He was holding it against his chest.
+
+*You could pass* said Nora.
+
+*You can't pass on your own question.*
+
+*It doesn't say that.*
+
+He'd looked at the ceiling. He'd got four days of beard. *I'm going to be on my back for ten weeks* he said. *They put in a plate. I'm not going to lift anymore. The guy came by. He was real nice about it. He brought a balloon.*
+
+There it was. It said GET WELL. It'd started to go down.
+
+*Theo I'm so sorry.*
+
+*That's not it.* He'd turned the menu around.
+
+**What do you need? (I mean really.)**
+
+*I've got to go first* he told her. *I wrote it.* He'd got his jaw out. She'd never seen him look like that. She'd have said that he was angry. *I don't have an address. I didn't tell you. I ought to have told you when you did the thing about the cup. You said about your window and I thought* tell her. *And I didn't.*
+
+She'd put her fork down.
+
+*They sold my building in the fall. It was four hundred more. I couldn't. I've been in the warehouse. There's a loft and it's where they keep the pads. He lets me. He said that he didn't know about it. It's got a hot plate.* It was all getting pulled up out of him like a bucket on a rope. *I'd walk around the block two times on Tuesdays so that I'd look like I'd been someplace. I'd wash up at the Y. I've had one good shirt. You never said anything.*
+
+*I thought that it was your favorite.*
+
+*And now I can't do the ladder.* His voice had gone. *They're going to let me out of here on Friday and there's a lady with a form and it's got a line on it. I don't know what to put. I'm forty-one years old. I've carried about four thousand pianos into other people's houses.*
+
+There was a machine that went *boop.*
+
+She wanted to fix it. My God she wanted to. She'd got a couch. She could see it. It was right there under the window. She could've had it all done by about nine thirty with a color for each day.
+
+She put both of her hands around the rail of that bed and she held on.
+
+*I'm not going to do anything* said Nora. *I want you to see how I'm not doing anything.*
+
+*I see it.*
+
+*What do you need?*
+
+He'd shut his eyes. There was water going down into his ears.
+
+*I need somewhere to be that's got a floor and a door on it* he said. He was going one word at a time like it was a stair. *I need for it to be not because somebody feels sorry for me. I need to know how long. I need to do something for it even if it's stupid. And I need.* He'd got stuck. *I don't want you to be the only one. I'd wear you out. I'd be your project. I need for there to be about nine people.*
+
+She was writing it down. She'd got the pencil. She was doing it on the back of the *back.* She read it over to him just how he'd said it. She did the *even if it's stupid.*
+
+*Is that the whole record?* she said.
+
+*Yeah.*
+
+*Can I ask a question?*
+
+*Okay.*
+
+*Do you want for me to say what I've got? You can say no. It's only so that you'd know. I wouldn't be buying you a brace.*
+
+He opened one eye. It was very blue. It'd got a red rim.
+
+*I'm asking* said Theo.
+
+*I've got a couch and a window* said Nora. *I could do six weeks. I couldn't do ten. I'd want my mornings. I can't talk in the morning. I'd want for you to do the dishes since I hate it and you'd have to sit on a stool. I'd want for us to say on Tuesdays if it's working. I'd want to be able to say that it isn't.* She'd gone pink. *And I don't know nine people. I know a pigeon.*
+
+He was laughing. It hurt him. He'd got his hand on his ribs.
+
+*You know Dot* he said.
+
+---
+
+[Back to The Ninth Tuesday: Number Five](tuesday-09-the-empty-booth.md)
+
+[The front of the book](README.md)
+
+[On to The Eleventh Tuesday: Who Else?](tuesday-11-the-long-table.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-11-the-long-table.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-11-the-long-table.md
+================================================================================
+
+# The Eleventh Tuesday: Who Else?
+
+**Emotional energy:** Four tables shoved together with a sheet over them. Nineteen chairs and no two alike. Everybody's got a napkin and a pen.
+
+*From [No Weather](README.md)*
+
+It was Dot who'd done it.
+
+She said that she was tired of only getting to hear the half of it. She'd stood on a chair on the Monday. *I'm sixty-four years old* she told the whole place. *I've been pouring coffee for you people since the flood and I don't know one thing about any of you except how you take it. There's a fellow who needs nine people. I'm one. Who else?*
+
+There was this long quiet. And then the man at the counter put his hand up. He'd got a fork in it.
+
+So they'd pushed the tables together. Theo'd got his leg out on a crate. He was at the one end and he kept trying to help and somebody'd tell him to sit. There was the gas dispatcher and he was called Lyle. There were three of the loud fellows. There was the lady with the cousin. There was the kid with the strap. He'd got his arm in a sling and he'd brought his mother. There was a *nurse.* There was a very old judge and nobody could work out who'd asked him.
+
+*I did* said Nora.
+
+*You talked to the* judge? said Theo.
+
+*I said* I've been sitting four feet from you for eleven years. *I said* do you want to have some pie?
+
+He was in a sweater. He was looking around like a man who's gotten off at the wrong stop and it's nicer.
+
+There was a napkin at every place. Dot had copied it out. She'd got awful handwriting.
+
+**1. NO WETHER. 2. NOT WHAT DO YOU DO. 3. PASS MEANS PASS. 4. NOBODY FIXES ANYBODY (UNLESS THEY ASK). 5. SAY GOODBY.**
+
+*Who's got the question?* said Lyle.
+
+They were all of them looking at Nora. She'd got it in her hand. She'd typed it nineteen times. She stood up. She'd got her back so straight.
+
+*I'd like to say something first* she said. *I'd like it in the record. I used to think that you found one person. And that he'd be everything. He'd be the one who knew you and the one who'd go and get you at the hospital and the one that you had supper with. I looked for him for about twenty years.* She'd looked down at the end where that big fool was with his leg on an egg crate. *I found somebody. And it turns out that he's* one *person. He's got a knee. If I'd put all of that on him then he'd have gone through the floor.*
+
+*It'd have gone* off said Theo.
+
+*So this is the rest of it. I don't know how you do this. I'm very bad at it. I'm scared to death of all of you.* She was. The paper was rattling. *Pass these down.*
+
+**What do you wish that somebody'd ask you?**
+
+You could have heard a crumb.
+
+It was the judge. Nobody would've guessed that. He'd taken his glasses off and he was cleaning them on the tablecloth. He'd got a spot on each side of his nose.
+
+*I wish* he said. It was a very dry old voice. *I wish that somebody'd ask me how I sleep.*
+
+They looked at him. Lyle had leaned in.
+
+*How do you sleep?* said Lyle.
+
+*I don't* said the judge.
+
+And that was the start of it. It went until about two in the morning. Nobody'll tell you what got said. There's a rule. I'll only say that the kid's mother had to be walked around the block and that one of the loud fellows could *sing.* I'll say that there was a point at around midnight when there were four different people crying and somebody'd got up on the counter to do an impression of a walrus and it was all the one conversation.
+
+They worked out the ten weeks. It wasn't anybody's idea. It just got put down on the sheet. Nora'd got six. Lyle had a room over his garage. *It's got a door* he said. The judge knew a man at a music school and they needed somebody who could tell what was the matter with a piano by *listening* to it. *Can you do that?* he asked.
+
+*I've had my ear on about four thousand of them* said Theo.
+
+*He's asking* Dot told everybody. *It's all right. He asked.*
+
+It was the end of the night. There were pie plates to the ceiling. People were getting their coats and they'd stand there with one arm in and they couldn't seem to go.
+
+*Next Tuesday?* said the nurse.
+
+Theo'd got ahold of Nora's sleeve. She'd leaned down so that he could say it in her ear.
+
+*Are you okay with that?* he said. *It used to be just the booth.*
+
+She was looking down that whole long mess of a table.
+
+*It's got two sides* said Nora.
+
+---
+
+[Back to The Tenth Tuesday: What Do You Need?](tuesday-10-the-ask.md)
+
+[The front of the book](README.md)
+
+[On to The Twelfth Tuesday: Weather](tuesday-12-weather.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-12-weather.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-12-weather.md
+================================================================================
+
+# The Twelfth Tuesday: Weather
+
+**Emotional energy:** It's started to snow. A big round table light. Two people in a booth with their foreheads almost on the glass.
+
+*From [No Weather](README.md)*
+
+There wasn't anybody else yet. It was ten to nine. The rest of them would be there by half past. Dot was in the back swearing at the oven.
+
+They'd got number six.
+
+He'd got a cane. He'd got a job and it was three days a week and they'd given him a key. He was over Lyle's garage. He'd moved out on the last day of the sixth week just when he'd said. She'd cried and she held the door.
+
+He'd got a blue cup there. She'd given it to him. It was the one with the chip.
+
+*Whose turn is it?* said Nora.
+
+*It's yours.*
+
+*I haven't got one.* She'd turned out her bag. She'd got gum. *I had it on the bus. I must've left it. I had a really good one.*
+
+*You could wait for the others.*
+
+*I could.*
+
+It was quiet. It was a good kind. They'd gotten so that they had about eleven kinds and this one was the kind that's like a dog asleep. He'd got his bad leg out along the seat and she'd got her hand on his ankle. She'd said what it was and he'd said that he'd like that.
+
+She was looking out of the window. He was looking at her look.
+
+Something went by the streetlight. It was only the one. It was about as big as a dime and it was taking its time.
+
+There was another one.
+
+She'd sat up. She'd got her breath on the glass and she rubbed a place.
+
+*Theo* she said.
+
+*What?*
+
+She was biting her lip. She'd got the napkin right there by her plate. It'd gotten so soft that you could nearly see through it. It'd got lemon on it and rhubarb.
+
+*I want to break number one* said Nora.
+
+He'd put down the cup. He was very serious about it.
+
+*It's your rule* he said. *I'd allow it.*
+
+*It's* snowing.
+
+He leaned over. He'd got to put his hand flat on the table to do it. They were both up against that cold window with their heads together.
+
+It was. It'd really started. It was all of them now. It was falling past the light so thick and so slow that you'd have thought it was the street going up. It was on the newspaper boxes. It'd gotten on the awning and on some fellow's hat. There wasn't a sound out there. It was putting a white line along the top of every single thing there was as if somebody wanted to be sure that you'd seen it.
+
+*Would you look at that* said Theo.
+
+*It's really snowing* she said.
+
+*They say that it'll go till Thursday.*
+
+*Do they.*
+
+She'd started to laugh and it was the honk. She'd got tears in her eyes. He'd got his whole face up next to hers and he was grinning like an idiot.
+
+You see it was never the weather. You could've told them that. It's a perfectly good thing to talk about. It's just about the oldest one that there is. *Did you see? Is it getting on you too?* It was only that they'd always had to say it *instead.*
+
+They hadn't got anything that they weren't saying. So it was just snow.
+
+*It's sticking* said Nora.
+
+*It's good packing snow.*
+
+*I haven't got any boots.*
+
+*I'll carry you* said Theo.
+
+*You will not.*
+
+*No* he said. *I'll walk slow though.*
+
+There was stamping. There was a lot of cold air and here was Lyle with a pan. Here was the judge in a hat with ear flaps. Here was the kid and his mother and somebody that they'd never seen before who was hanging back on the mat with his collar turned up. He'd got a look on him. You'd know it anywhere.
+
+He was dripping. He was looking at that long table and all of those chairs. He was looking for something to say.
+
+*Boy* said the man. *It's really something out there.*
+
+They'd all of them turned around. There were nineteen people and every one of them had a napkin.
+
+*Is it?* said Nora. She'd got up. She was going to him with her hand out and her eyes were shining like a couple of lamps. *Get in here. Sit down. Tell me what it's like.*
+
+---
+
+[Back to The Eleventh Tuesday: Who Else?](tuesday-11-the-long-table.md)
 
 [The front of the book](README.md)
 

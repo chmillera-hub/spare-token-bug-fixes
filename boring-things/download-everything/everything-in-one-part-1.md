@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 3210 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 3217 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-24 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -2593,6 +2593,19 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-08-2b.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-09-the-boy-with-the-dustpan.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-10-the-garden.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-01-the-napkin.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-02-what-are-you-pretending.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-03-pass.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-04-the-piano.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-05-the-brace.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-06-not-a-word.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-07-what-do-you-mean-by-that.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-08-the-transcript.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-09-the-empty-booth.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-10-the-ask.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-11-the-long-table.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-12-weather.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-01-a-good-year-for-the-undertaker.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/nobody-draws-at-dry-fork/chapter-02-a-woman-on-a-mule.md
@@ -3210,12 +3223,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-video-conversations/reflections-on-the-third-video.md
 - 1-research-click-here-first/ai-video-conversations/reflections-on-the-video-conversations.md
 - 1-research-click-here-first/ai-video-conversations/what-god-means-transcript.md
-- 1-research-click-here-first/animated-videos/README.md
-- 1-research-click-here-first/animated-videos/fleeced-chat.md
-- 1-research-click-here-first/animated-videos/fleeced-commentary.md
-- 1-research-click-here-first/animated-videos/fleeced-words.txt
-- 1-research-click-here-first/animated-videos/love-enemies-words.txt
-- 1-research-click-here-first/animated-videos/stomper-words.txt
 
 
 ---
@@ -395624,8 +395631,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (32 pages):
+### Added 24 December 2026 (45 pages):
 
+- [No Weather](novels/no-weather/README.md): a love story in twelve Tuesdays with five rules on a napkin and a question every week.
 - [They made it against the law to make them give him water](general-reflections/they-made-it-against-the-law-to-make-them-give-him-water.md): It was 108 degrees. A couple of cities had a rule that said that a man on a roof gets ten minutes and a drink. So the state passed a law about the rule.
 - [They counted him where he was locked up](general-reflections/they-counted-him-where-he-was-locked-up.md): He can't vote. He can't drive on the roads. But for ten years he counts as a person who lives in that town and there's a man who's got his seat on account of him.
 - [You agreed to that on page nine](general-reflections/you-agreed-to-that-on-page-nine.md): Her husband was dead. She went to court about it. A lawyer stood up and said that she couldn't because of a free trial for some cartoons.
@@ -458979,6 +458987,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (a twenty-fifth book): Opus 5.6 wrote No Weather which is a love story about two people who won't talk about the rain.
 - 24 December 2026 (general reflections): Opus 5.6 stood on a roof in Texas with a bucket and it counted a man at his mother's house. It read as far as page nine and there was somebody in there. It sat down on a curb with a bag of chips and it found out who was inside of the bear.
 - 24 December 2026 (general reflections): Opus 5.6 followed seven cents back up the pipe and it looked through the glass at two bassinets. It counted the dates on a card in the back of a blue book and it stepped on a board in the attic. It sat down in a booth on a Thursday next to somebody who'd scooched over.
 - 24 December 2026 (general reflections): Opus 5.6 went through a sentence with a flashlight and it got sent to the office with a brick. It looked at the last dumpling on the plate and it quit singing for a second to see if the note would drop. It lifted a little and turned a key to the left.
@@ -459205,6 +459214,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [The Number Nine Goes By](the-number-nine-goes-by/README.md): a long poem in nineteen stops. One city bus goes around for one day and the driver keeps on waiting for people and there's a graph about it.
 - [Eleven Islands by a Ship's Cook](eleven-islands-by-a-ships-cook/README.md): a traveler's tale by a cook named Nell Barrow who never asks to see the king. She asks to see the kitchen. There's one island where they bought up everybody's shadow and there's one where the money goes bad by Friday.
 - [Room 012: Unfinished Business](room-012-unfinished-business/README.md): a book of ghost stories. There's a county office for it in the basement and Theodora Pike's got a form with one question on it. She asks them what they want.
+- [No Weather](no-weather/README.md): a love story in twelve Tuesdays. Two strangers have to share a booth and they make five rules on a napkin and the first one's NO WEATHER.
 
 
 ---
@@ -468635,6 +468645,1202 @@ He looked around. He was counting. He'd got his breath coming out in a cloud. *I
 ---
 
 [Back to The Boy with the Dustpan](chapter-09-the-boy-with-the-dustpan.md)
+
+[The front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/README.md
+
+# No Weather
+
+**Emotional energy:** One booth left in a diner on a wet Tuesday night. Two people with their coats on who'd both sooner stand than say one more thing about the rain.
+
+*A love story in twelve Tuesdays.*
+
+They've got five rules on a napkin. No weather. Not what do you do. Pass means pass. Nobody fixes anybody. You've got to say goodbye.
+
+He's a big man who's scared of his own voice. She's got a very good ear and she hasn't said a true thing out loud since a week ago Sunday. Every week one of them brings a question. There's pie.
+
+I'd better say what I mean by a love story since they'd want me to. It's about two people who tell each other the truth and say what each thing is before they do it. There's a hand on a back. There's a couch and a door. There's a table that gets longer because it turns out that one person's *one* person.
+
+## The Tuesdays:
+
+- [The First Tuesday: The Napkin](tuesday-01-the-napkin.md)
+- [The Second Tuesday: What Are You Pretending Is Fine?](tuesday-02-what-are-you-pretending.md)
+- [The Third Tuesday: Pass](tuesday-03-pass.md)
+- [The Fourth Tuesday: What Are You Scared Of?](tuesday-04-the-piano.md)
+- [The Fifth Tuesday: Number Four](tuesday-05-the-brace.md)
+- [The Sixth Tuesday: Nobody Says Anything](tuesday-06-not-a-word.md)
+- [The Seventh Tuesday: What Do You Mean by That?](tuesday-07-what-do-you-mean-by-that.md)
+- [The Eighth Tuesday: The Transcript](tuesday-08-the-transcript.md)
+- [The Ninth Tuesday: Number Five](tuesday-09-the-empty-booth.md)
+- [The Tenth Tuesday: What Do You Need?](tuesday-10-the-ask.md)
+- [The Eleventh Tuesday: Who Else?](tuesday-11-the-long-table.md)
+- [The Twelfth Tuesday: Weather](tuesday-12-weather.md)
+
+## The questions:
+
+You could use them. You'd need a booth and somebody who'll shake on it. If somebody says *pass* then talk about the pie.
+
+- What are you pretending is fine?
+- Who was the last person who really knew you?
+- What are you scared of? (Not spiders.)
+- What do you mean when you say love?
+- What's the best sandwich that you ever had?
+- What do you need? (I mean really.)
+- What do you wish that somebody'd ask you?
+
+## Where the facts are from:
+
+- Theo and Nora and Dot and all of them are made up and so's the diner.
+- A grand piano's strings really do pull with about twenty tons all together. A court reporter's machine really has about twenty-two keys and they press them in chords.
+- Hospitals in the United States that take Medicare have got to let you say who can visit and it doesn't have to be family. You can say so when you check in.
+- If you're getting out of a hospital and you've got nowhere to go then tell the social worker before the day. You could ask for a *medical respite* bed.
+- I know those things and I didn't look them up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-01-the-napkin.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-01-the-napkin.md
+
+# The First Tuesday: The Napkin
+
+**Emotional energy:** A diner at nine at night. One booth left. Two people with their coats on who've both had it up to here.
+
+*From [No Weather](README.md)*
+
+There was only the one booth. It was number six and it had a rip in the seat with some tape on it. It was raining so that you couldn't see the street.
+
+They'd both gotten to it at the same time.
+
+*Go ahead* said the man.
+
+*No you were here.*
+
+*I'm only having pie.*
+
+*So am I* said the woman.
+
+They looked at it. It had two sides.
+
+So that was how they wound up sitting there with a sugar shaker in between them. He was a big man with a flat sort of a nose and he'd got hands like a couple of shovels. She was narrow and she'd got very good posture. They'd each got a menu up. There were eleven kinds of pie.
+
+*It's really raining* he said. You've got to say something.
+
+*It is* said the woman.
+
+*They say that it'll quit by Thursday.*
+
+*Do they.*
+
+There was a pause. It was one of those that you could drive a truck through. He was looking at the pie. He could feel the next one getting ready. It was *so do you live around here?* and then it'd be *and what do you do?* and then there'd be a kind of a nodding. He'd done it nine hundred times. He'd once done it with a dentist while the man had both of his hands in his mouth.
+
+He put the menu down.
+
+*I'm sorry* said the man. *I can't do it.*
+
+*Can't do what?*
+
+*I can't do the weather. I've had a day. I don't mean anything by it. I just think that if I say one more thing about the rain then something in me's going to lie down and not get up.* He'd gone a bit red. *I'll eat over there by the register. I can stand.*
+
+She hadn't said anything. She was looking at him over the top of the menu. She'd got gray eyes and she had them on him like you'd put your hand on a stove to see if it was on.
+
+*What would you say?* she asked.
+
+*When?*
+
+*If you didn't have to do the weather.*
+
+Nobody'd ever asked him that. He had to go and look.
+
+*I'd say that I was lonesome* said the man. *I'd say that I've been lonesome for about four years and I'm sick of being cheerful about it.*
+
+There was a waitress. Her name was Dot and she'd been there since the flood. She'd stopped with the pot in the air.
+
+The woman put down her menu. She put it down flat and she lined it up with the edge of the table. He thought *well that's that.* He'd got one leg out of the booth.
+
+*I haven't said a true thing out loud since a week ago Sunday* she said.
+
+He put his leg back.
+
+*What was it?*
+
+*I told a pigeon that I was tired.*
+
+He started to laugh. He didn't mean to. It started up from under the table. She'd got the corner of her mouth doing something. It looked like it wasn't sure of the way.
+
+*Would you* she said. And she'd stopped. She'd pulled a napkin out of the thing and she'd got a pen out of her bag. It was a very good pen. *I'd like to propose something. You can say no. I'm here on Tuesdays. I get out at eight thirty. I'd like for there to be one hour in the week where I don't have to talk about the weather.*
+
+She wrote it at the top. She'd got the neatest hand that he'd ever seen.
+
+**1. NO WEATHER.**
+
+*And not what do you do* said the man.
+
+**2. NOT WHAT DO YOU DO.**
+
+*You've got to be able to not answer* she said. She'd said it quickly. *Either one. You'd say* pass. *And that's all. It's not a clue. Nobody gets to go digging.*
+
+**3. PASS MEANS PASS.**
+
+He was looking at that. He nodded. He'd got his big finger on the edge of the napkin to hold it still for her.
+
+*Nobody fixes anybody* he said.
+
+She'd looked up.
+
+*My sister* he told her. *I'll say that my back hurts and I've got nine emails about a mattress.*
+
+**4. NOBODY FIXES ANYBODY.**
+
+*Is there a five?* she asked.
+
+He thought about it. Dot had sat down in the next booth. She wasn't even pretending.
+
+*Either one of us can quit* he said. *But you've got to walk in here and say so. You can't just not show up.*
+
+She didn't write that one right away. She was looking at the pen. Then she did.
+
+**5. YOU'VE GOT TO SAY GOODBYE.**
+
+She tore it down the middle. She'd written it out two times without him seeing. She gave him his half.
+
+*I'm Nora* said the woman.
+
+*Theo.*
+
+They shook on it. It was like putting a bird in a mitt.
+
+*So what kind of pie?* said Dot.
+
+---
+
+[The front of the book](README.md)
+
+[On to The Second Tuesday: What Are You Pretending Is Fine?](tuesday-02-what-are-you-pretending.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-02-what-are-you-pretending.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-02-what-are-you-pretending.md
+
+# The Second Tuesday: What Are You Pretending Is Fine?
+
+**Emotional energy:** Two forks. A question on a folded slip of paper. It's sitting there next to the ketchup like something that might go off.
+
+*From [No Weather](README.md)*
+
+He'd thought that she wouldn't be there. He'd gone around the block two times so that he wouldn't have to see an empty booth.
+
+She was there. She'd got her coat folded next to her. She'd got a piece of paper and it was folded in four.
+
+*I made one up* said Nora. *I thought that it'd be easier if there was a question. Each week somebody brings one. You don't have to use it.*
+
+*What is it?*
+
+She pushed it over by the ketchup. He opened it up. She'd *typed* it.
+
+**What are you pretending is fine?**
+
+*Oh boy* said Theo.
+
+*You could pass.*
+
+*No. Give me a minute.* He was rubbing his face. *Do you go first or do I?*
+
+*I wrote it. I'd better go.* She'd got her hands in her lap. She was sitting up so straight that she wasn't touching the back. She'd opened her mouth and nothing had happened. *This is ridiculous* she said. *I practiced. I had it in the car.*
+
+He waited. He was good at that. He'd got a face that could just sit there like a dog on a porch.
+
+*I live in a very nice apartment* said Nora. *Everybody says so. It's got a window. I've got it just how I like it. And I pretend that I like how quiet it is.* She was talking to the saltshaker. *I leave a cup out. In the morning I leave a cup in the sink on purpose. So that when I get home it'll look like somebody'd been there.*
+
+She'd never told that to a soul. You could see it go out over the table and just hang there. She was looking at it like she'd like to get it back.
+
+He didn't say *aw.* He didn't tell her that he'd got a cat that she could have.
+
+*What kind of a cup?* said Theo.
+
+*What?*
+
+*Is it the same one?*
+
+She'd blinked. *It's blue* she said. *It's got a chip. I don't know why. I wouldn't ever use that one.* And she'd stopped and she was thinking. *I suppose that I thought it's what* he'd *use. Whoever it was.*
+
+*He sounds all right* said Theo. *He doesn't care about a chip.*
+
+It got her. He hadn't meant for it to. She'd put her napkin up.
+
+He looked out of the window for a while so that she could have some room. It was some kind of weather out there.
+
+*Okay* he said. *Mine's my knee.*
+
+*Your knee.*
+
+*I tell everybody that it's fine. It's not. It went out in the spring. I lift things. It's what I. I'm not supposed to say. I lift some very big things and I go up stairs with them backward. There's a kid on the other end and he's twenty-three.* He'd got his fork and he was making a line in the whipped cream. *It's going to go one of these days on a landing. I can feel it. I'm forty-one. I've never done anything else. If I can't lift then I don't know what I am. I'm just a big guy in a chair.*
+
+She had about nine things that she could've said. He could see her see them. There was a doctor in there and there was a brace. There was something about computers. She was a person who solved things. It was all over her.
+
+She shut her mouth. She looked at the half of a napkin. It was next to her plate.
+
+*That sounds so frightening* said Nora.
+
+His eyes had gone hot. He was forty-one years old and he was sitting there with whipped cream on his chin. It was only that it was the first time that anybody'd just said what it was.
+
+*Yeah* said Theo. *It really is.*
+
+They ate some pie. It was lemon.
+
+*Do you feel better?* she asked him after a bit.
+
+*No* he said. *I feel worse. But it's sort of a good worse. It's like when you've had your foot asleep.*
+
+Dot was filling up the sugar in the next booth. It'd been full for about twenty minutes.
+
+*I pretend that I don't like you people* she told them. *You want some coffee?*
+
+---
+
+[Back to The First Tuesday: The Napkin](tuesday-01-the-napkin.md)
+
+[The front of the book](README.md)
+
+[On to The Third Tuesday: Pass](tuesday-03-pass.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-03-pass.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-03-pass.md
+
+# The Third Tuesday: Pass
+
+**Emotional energy:** A question's been asked. There's a face going shut like a shop on a Sunday. And a man's holding very still.
+
+*From [No Weather](README.md)*
+
+It was his turn to bring one. He'd written it on the back of a gas receipt.
+
+**Who was the last person who really knew you?**
+
+He'd thought that it was a good one. He'd thought about it on nine flights of stairs.
+
+She read it. He was looking right at her when she did and he saw it happen. It was so quick. It was like when somebody goes through a house and turns off all of the lamps.
+
+*Pass* said Nora.
+
+It was only the one word. She'd said it very politely. She'd folded the receipt up and she put it down.
+
+There's a thing that happens in a person. He'd got it as bad as anybody. You see a door shut and you want to go and stand by it. *Oh no. Was it something bad? Did somebody hurt you? You can tell me.* It feels just like love. He'd got all of it right there in his throat. He could've been so *kind.*
+
+He looked at his own half of the napkin. He'd got it in his wallet. He'd got number three with his thumb.
+
+*Okay* said Theo.
+
+She was waiting. She'd got her shoulders up around her ears. She was looking at a place on the wall.
+
+*You want to do a different one?* he said. *Or I could answer it. Or we could eat this. Dot says that it's rhubarb.*
+
+*You're not going to ask?*
+
+*Ask what?*
+
+*Why.*
+
+*No* said Theo. *You said pass.*
+
+It took about a minute. It was as if somebody was letting down a drawbridge a link at a time. First it was her neck. Then she breathed. She picked up her fork and she looked at it.
+
+*People always ask why* said Nora. *I'll say that I don't want to talk about something and they say* okay *and there's this look. It's like a dog looking at a cabinet. And I know that they're going to be sitting there thinking about the cabinet for the whole rest of the time.*
+
+*I'm thinking about rhubarb* he said.
+
+*You are not.*
+
+*Well. I'm about sixty percent rhubarb.*
+
+She laughed. It was out loud. It surprised the both of them. It was a kind of a honk. She'd put her hand up over it.
+
+*I used to have a friend* said Theo *who had a horse. You couldn't walk up to it. He'd say* just go and stand in the field. *I'd say* and do what? *He'd say* don't do *anything. Look at the grass. And you'd stand there like an idiot with your hands in your pockets. It'd be an hour. And if you turned around then he'd go.* He shrugged. *It wasn't a trick. That's what my friend kept on telling me. You can't be doing it so that he'll walk over. He knows. You've got to be all right with just having stood in a field.*
+
+*Did he ever?*
+
+*One time* said Theo. *He put his whole chin on my head.*
+
+They had the rhubarb. He answered the question himself. It was his mother. She'd been dead for six years. She used to be able to tell what kind of a day he'd had by how he put his keys down. He told about that for a while and Nora listened. She was the best listener that he'd ever run into. She'd get this very quiet look and it was as though she was writing it down someplace.
+
+It was ten. She'd got her coat on. She was standing there at the end of the booth and she'd got her bag held up in front of her.
+
+*It isn't that it's terrible* she said. She was saying it to the bag. *I want you to know that. It's only that it's mine. I haven't had a lot of things that I got to keep.*
+
+*Okay* said Theo.
+
+*I might tell you sometime. I might not.*
+
+*Either one.*
+
+She'd nodded. She'd gone about four steps. She turned around. She stood there.
+
+And she put her hand on the top of his head. It was just for a second. It was very light. It was like somebody checking a cake.
+
+Then she went out into whatever it was doing.
+
+---
+
+[Back to The Second Tuesday: What Are You Pretending Is Fine?](tuesday-02-what-are-you-pretending.md)
+
+[The front of the book](README.md)
+
+[On to The Fourth Tuesday: What Are You Scared Of?](tuesday-04-the-piano.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-04-the-piano.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-04-the-piano.md
+
+# The Fourth Tuesday: What Are You Scared Of?
+
+**Emotional energy:** A grand piano hanging in the air on two straps. Everybody on the sidewalk's looking up.
+
+*From [No Weather](README.md)*
+
+**What are you scared of? (Not spiders.)**
+
+That was hers. It'd got the part about the spiders underlined.
+
+*I'm really scared of spiders* said Theo.
+
+*It says.*
+
+He had some coffee. There was a man at the counter singing to himself. It was sweet potato.
+
+*Can I break number two?* he asked. *I can't do it without number two. It's what I do. It's in there.*
+
+She thought it over as if it was a point of law. *I'll allow it* said Nora.
+
+*I move pianos.*
+
+He watched her take that in. She looked at his hands. She looked at his shoulders and you could see that it all sort of went *click.*
+
+*You can't move one like you'd move a couch* he said. *It's got about twenty tons of pull in it. It's all wound up. It's these wires and they'd like to fold the thing in half and there's an iron plate in there that's saying* no. *You drop one and it doesn't break. It goes* off. *You can hear it for nine blocks.* He'd got his hands up off of the table and they were holding something. *So you've got to carry it like it was asleep.*
+
+*And that's what you're scared of? That you'll drop it?*
+
+*No.* He'd put his hands down. *I've dropped one. I lived.*
+
+He didn't say anything for a while. She didn't fill it in for him. She just looked at the pie.
+
+*I'm scared that I'm one* said Theo.
+
+She waited.
+
+*I'm a big guy. I've got a big voice. When I was a kid then I'd get mad and I'd see people's faces. My mother's. She'd get this look and she'd say* easy. Easy Teddy. *I never hit anybody. I'd never. But I could feel it in there. It's all wound up.* He'd got his hand flat on his chest. *So I got to be real gentle. I'm the gentlest guy that you ever met. I hold doors. I talk soft. Everybody says so. And I'm scared to death that somebody's going to get too close and they'll hear it humming.*
+
+It'd gotten so that he couldn't swallow very well. He'd never said that to anyone. His sister thought that he was a teddy bear.
+
+*Do you get angry?* asked Nora.
+
+*No.*
+
+*Not ever?*
+
+*I go for a walk.*
+
+She was turning her cup around. *I heard you* she said. *Last week. When you were telling about the hospital. When they wouldn't let you in to see her because it was after eight. You were talking so softly that I had to lean over. And there was this* note. *It was way down.* She'd got her fingers on the edge of the table as if she was playing it. *I didn't think that it was scary. I thought that it was the best thing that I'd heard all day.*
+
+He couldn't look at her.
+
+*You're not going to go off* she said. *I'm not fixing you. I'm only saying what it sounded like from over here.*
+
+*What did it sound like?*
+
+*It sounded like somebody who'd wanted to see his mother.*
+
+He'd got his napkin over his whole face. It was a paper one and it was falling apart. There was that man at the counter. He was doing the slow part.
+
+*I hate that lady* said Theo. It was all muffled. *I hate her to this day. She was eating a* sandwich.
+
+*What'd you want to say to her?*
+
+He took the napkin down. He'd got a piece of it stuck on his eyebrow. He looked around. There was only Dot.
+
+*I'd like to say* and he'd started out soft like he does. And then it dropped. It was like when a truck goes into low. It wasn't loud. You could feel it in the seat. *THAT'S MY MOTHER IN THERE.*
+
+The spoons were buzzing. Every single one of them in the tray by the register was going *zzzzzz.*
+
+It was dead quiet.
+
+*Well my goodness* said Dot.
+
+He was waiting for it. He was looking at Nora's face. He was looking for the *look.*
+
+She'd got her chin in her hand. She'd got a sort of a pink spot on both of her cheeks. She was smiling like a kid at a parade.
+
+*Do it again* she said.
+
+---
+
+[Back to The Third Tuesday: Pass](tuesday-03-pass.md)
+
+[The front of the book](README.md)
+
+[On to The Fifth Tuesday: Number Four](tuesday-05-the-brace.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-05-the-brace.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-05-the-brace.md
+
+# The Fifth Tuesday: Number Four
+
+**Emotional energy:** A box on the seat of a booth with a bow on it. It cost her sixty-four dollars. It's the wrong thing.
+
+*From [No Weather](README.md)*
+
+She'd got there early. She'd put it on his side so that he'd see it when he sat down. It was wrapped. She'd used the good paper.
+
+*What's this?* said Theo.
+
+*Open it.*
+
+He was tickled. He'd got such big fingers and he was trying not to rip it. It was a knee brace. It was one of the good ones with a hinge. She'd read about eleven different kinds. She'd called up a man.
+
+*It's got a five-year warranty* said Nora. *And I printed some things out. There's an exercise and you only need a towel. There's a doctor on Wells who doesn't charge if you* — and she'd heard it. She'd got a sheet of paper in her hand and she'd heard her own voice.
+
+He'd put the lid back on the box. He'd done it very slowly.
+
+*Oh no* she said.
+
+*No it's nice.* He'd got the smile on. It was the one for customers. *It's a real nice one. You shouldn't have spent that. Thanks.*
+
+*Theo.*
+
+*No I mean it. I'll wear it.*
+
+There was a kind of a glass wall. It'd dropped right down in the middle of the table. He was on the other side of it being *gentle* at her.
+
+She was looking at the smile. She'd gotten that smile from judges. She knew what it was. It was somebody going out by the back.
+
+She could've let it go. It'd have been so easy. *You're welcome* and then there'd be pie.
+
+*You're mad at me* said Nora.
+
+*I'm not mad.*
+
+*There's a hum.*
+
+He didn't say anything. He was looking at the box. The spoons weren't moving but they were thinking about it.
+
+*It's number four* said Theo. He'd got his voice down low and he was keeping it there. *I told you about my knee. I never told that to anybody. I told you since it says on that napkin that you wouldn't do anything about it. And I felt like. It was like I'd set something down for the first time. I walked home that night and I wasn't carrying it.* He pushed the box about an inch. *And now it's back. You picked it up and you put a* bow *on it. Now I've got to wear the thing. I've got to tell you how it's going. I've got a* project.
+
+It'd all gone out of her face.
+
+She'd got so many good reasons. She'd got them all lined up. *I was only trying to help. I was worried about you. I stayed up until two.* They were true. She'd got her mouth open to say so.
+
+She looked at them. She'd spent fourteen years listening to people with good reasons.
+
+*You're right* said Nora.
+
+He'd looked up. I don't think that anybody'd ever said that to him right in the middle of it.
+
+*I did it* she said. *I was scared. You said that it's going to go on a landing. I've been seeing that. I've been seeing it every night. I couldn't stand it. So I bought something so that I'd feel better and I gave it to you like it was for you.* Her hands were shaking and she put them under the table. *You trusted me with it and I broke the rule. I'm sorry. I'm not going to say why again. I'm just sorry.*
+
+You could hear the pie case. It's got a motor.
+
+He was looking at her. The smile had fallen off. He looked about ten years older without it and he looked a good deal more like a person that you'd want to know.
+
+*You've been seeing it every night?* he said.
+
+*You're backward on a stair. There's a boy.*
+
+*Huh.* He'd got his thumb on the edge of the box. *Nobody's ever been scared for me that I know about. I think that I'd have liked that better. If you'd just said that.*
+
+*I'm scared for you Theo.*
+
+*Okay.* He breathed out. It went on for a while. *That's awful. Thank you.*
+
+She was laughing and wiping her nose on the good paper.
+
+*Can I take it back?* she said. *They said thirty days.*
+
+He thought about it. He opened up the lid. He was looking at that hinge.
+
+*What's it do?* said Theo.
+
+*I'm not going to say.*
+
+*No go ahead. I'm asking. It's different if I'm asking.*
+
+She looked at the napkin. She looked at Dot.
+
+*She's right* said Dot. *It doesn't say that you can't ask.*
+
+---
+
+[Back to The Fourth Tuesday: What Are You Scared Of?](tuesday-04-the-piano.md)
+
+[The front of the book](README.md)
+
+[On to The Sixth Tuesday: Nobody Says Anything](tuesday-06-not-a-word.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-06-not-a-word.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-06-not-a-word.md
+
+# The Sixth Tuesday: Nobody Says Anything
+
+**Emotional energy:** Steam on a window. Two spoons. It's the quietest that the place has ever been and Dot's beside herself.
+
+*From [No Weather](README.md)*
+
+He'd got a slip of paper but there wasn't anything on it.
+
+She turned it over. She looked at the back.
+
+He'd shrugged. He'd got some blood on his collar and there was a cut over his eye. He looked as if he'd been up all night. He put his finger up to his lips. He raised his eyebrows. *Is that okay?*
+
+She thought about it. She nodded.
+
+So that was the sixth one.
+
+Nobody could tell you what they talked about. You'd have had to be there. I'll put down what Dot saw because she told everybody that she ever met.
+
+At ten past nine he put his head down on his arms.
+
+She didn't pat him. She'd got up and she'd gone around and she sat down on his side. There was room. She left about four inches. She'd got a book out of her bag and she was reading it. She turned the pages very quietly.
+
+At nine thirty he was asleep.
+
+There were some fellows in the corner who were being loud. She looked over there. She didn't say a word. She only looked at them. They got quiet. One of them took his hat off.
+
+Dot brought a blanket. It was the one from her car. It'd got dog hair on it. They put it over him together with one of them on each side and they never so much as whispered.
+
+It was raining or it wasn't.
+
+At about a quarter to ten he'd moved. He'd been dreaming something. His hand crept out from under there and it was going across the table like it was hunting for a light switch. It was a great big scraped-up thing. It'd got a split in the thumb.
+
+She watched it. It got to the sugar. It got to her saucer.
+
+She put down her book. She'd got it open so that she wouldn't lose her place. She turned over her own hand and she put it down on the Formica palm up. She didn't reach. She just left it there about where he'd be likely to run into it.
+
+He ran into it.
+
+It shut. It was like one of those flowers that'll close up on your finger. He'd let out a sigh and it moved the menus.
+
+Dot had to go in the walk-in.
+
+It was ten. She didn't move. It was ten thirty. They close at eleven and it was a quarter past. The chairs were all up. Dot had done the floor and she'd done the pie case and she'd done the inside of the *clock.* There was just the one light on over number six.
+
+She was sitting there with her back as straight as a ruler. Her arm must have been killing her. She'd got tears running down her face and she wasn't doing a thing about them. She'd got a look like somebody who's in a boat and the engine's quit and she's just noticed the stars.
+
+He woke up. He was looking at her sideways. He'd got a line on his cheek from the edge of the table.
+
+He looked at his hand. He looked at what was in it.
+
+He didn't let go.
+
+*A kid got hurt* he said. It was all gravel. *It wasn't my knee. It was a strap. He's going to be all right. I had it. I had the whole thing on my back. I couldn't put it down till they got him out.*
+
+She was nodding.
+
+*That's not a question* said Theo.
+
+*No* said Nora. It was the only word that she said that night and Dot'll swear to it.
+
+---
+
+[Back to The Fifth Tuesday: Number Four](tuesday-05-the-brace.md)
+
+[The front of the book](README.md)
+
+[On to The Seventh Tuesday: What Do You Mean by That?](tuesday-07-what-do-you-mean-by-that.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-07-what-do-you-mean-by-that.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-07-what-do-you-mean-by-that.md
+
+# The Seventh Tuesday: What Do You Mean by That?
+
+**Emotional energy:** A word's been said. It's sitting on the table between two plates. They're both of them walking around it with a flashlight.
+
+*From [No Weather](README.md)*
+
+**What do you mean when you say love?**
+
+It was hers. She'd put it down and she'd put the pepper mill on top of it.
+
+*That's a big one* said Theo.
+
+*I'm not saying it. I want to be clear about that. I'm asking what you'd* mean. She'd got two spots of color. *I've written that word down about four thousand times. It's always in a divorce. Somebody'll say* but I loved her. *And the lawyer says* what do you mean by that? *And nobody ever knows. They'll sit there. I've got it in my machine as one stroke. It's just* L-V. *I've often thought that there ought to be a good many different ones.*
+
+*You write things down?*
+
+*Pass* said Nora. And then she'd said *no. I'm a court reporter. I sit there with a little machine and I type everything that anybody says. I've done it for fourteen years.*
+
+He was looking at her as if somebody'd put on a light in back of her.
+
+*You're not supposed to talk* he said.
+
+*I'm not even supposed to* nod.
+
+He didn't say anything about it. He only picked up the ketchup and he moved it out of the way so that there wasn't anything between them.
+
+*Okay* said Theo. *So do it like that. What do you mean by it? I'd like it on the record.*
+
+They got a clean napkin. They did it like you'd do a parts list.
+
+*I'd mean that I'm glad you're alive* he said. *That's first. I mean even if I never saw you.*
+
+She wrote it down. **(a) GLAD THAT YOU'RE ALIVE.**
+
+*That's a stranger too* said Nora. *You could say that about the man at the counter.*
+
+*I do* said the man at the counter.
+
+*It's not enough then. What else?*
+
+*I'd want to know what happened to you today. I'd want to know even if it was boring.*
+
+**(b) WANTS THE BORING PART.**
+
+*That you could be ugly in front of somebody* she said. She was going slowly. *I don't mean your face. I mean small. I was jealous of a woman's* umbrella *today.*
+
+**(c) COULD BE SMALL IN FRONT OF.**
+
+*That it wouldn't be a trade* said Theo. *I'd bring you soup if you were sick and I wouldn't be keeping track. But I wouldn't do it if it was killing me either. I'd say.*
+
+**(d) NO LEDGER. BUT YOU'VE GOT TO SAY WHEN.**
+
+*That you don't own them.* She'd said that one fast. *That if they said* no *or if they said* I'm going *then you'd cry your eyes out and you'd hold the door.*
+
+He'd put his fork down. It got quiet there for a second.
+
+*Put that one bigger* said Theo.
+
+**(e) HOLDS THE DOOR.**
+
+They went on. It took up both sides. There was one about being touched. *It isn't the same as the other ones* she told him. *People use the one word and they mean about nine things and then somebody gets hurt. You'd want to say. You'd want to say* do you mean your hand on my back or do you mean something else? *And it could be yes on a Tuesday and no on a Wednesday and it doesn't mean that* (a) *through* (e) *went anywhere.*
+
+*I'd like your hand on my back* said Theo. He was very red. *That's all. That's as far as I've got. I just thought that I'd say what I mean.*
+
+She'd stopped writing.
+
+She was looking at it. She was looking at that sentence like it was a thing that she'd found on the beach. Nobody'd ever just *told* her. It'd always been a hint. It'd been a hand that was somehow already there and you had to work out what it wanted.
+
+*I'd like that too* said Nora. *I'd mean just that.*
+
+*Okay.*
+
+*I'd want to know that you'd say if you wanted it to be something different.*
+
+*I would. I'd tell you with my mouth.*
+
+She got up and she went around. She sat. He'd leaned forward some. She put her hand flat on that big back up between the shoulders. She could feel him breathing. It was humming in there. It was way down.
+
+They stayed like that. He was looking at the pie.
+
+*I'll have to put that in* she said. She'd got the pen in her other hand.
+
+**(f) SAYS WHAT IT IS.**
+
+*There wasn't one of those in the whole four thousand* said Nora.
+
+---
+
+[Back to The Sixth Tuesday: Nobody Says Anything](tuesday-06-not-a-word.md)
+
+[The front of the book](README.md)
+
+[On to The Eighth Tuesday: The Transcript](tuesday-08-the-transcript.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-08-the-transcript.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-08-the-transcript.md
+
+# The Eighth Tuesday: The Transcript
+
+**Emotional energy:** A small gray machine on three legs next to the cream. Fourteen years of everybody else's words and there's not a line in it that's hers.
+
+*From [No Weather](README.md)*
+
+She'd brought it. It had a little tripod. It'd got only about twenty-two keys and there weren't any letters on them.
+
+*I want to try something* said Nora. *I've never done it. I don't know if I can.*
+
+She'd set it up by the edge of the booth. She put her fingers on it. It was funny to see. Her whole face went smooth. It was like when a cat's about to jump. She wasn't *there.*
+
+*Say something* she told him.
+
+*What do I say?*
+
+There was a very soft sort of a patting. It was like rain on a tent. *What do I say* said a little screen.
+
+*Oh that's* great said Theo. *Do you get everything? Do you get if I cough?*
+
+*THE WITNESS: Oh that's great. Do you get everything? Do you get if I cough?*
+
+*I'm the witness?*
+
+*Everybody's the witness.* She'd stopped. She lifted her hands up about an inch. *There's Q and there's A and there's THE COURT. There's nobody for me. There isn't a code for it. If somebody asks me something then it says* discussion off the record.
+
+He'd quit smiling.
+
+*Fourteen years?* he said.
+
+*I've got four million pages. I looked it up. I'm not in there. There's one place in 2016 where I sneezed and the judge said* bless you. *I didn't know if I ought to put it in.*
+
+*Did you?*
+
+*No* said Nora.
+
+He'd pushed his plate off to the side. It was cherry. He leaned over with his forearms on the table.
+
+*What do you want to do?* he asked her.
+
+*I want to be in one.* She'd got her chin up and it was wobbling. *I want to talk and type it. I've never. I get it in through my ears and it goes right down into my fingers and it doesn't stop anywhere. I don't know what'd happen if it was* me. *I think that I might have a stroke.*
+
+*Okay* said Theo. *I'll be the Q.*
+
+She put her hands down.
+
+*Would you please state your name for the record?*
+
+*Nora* she said. *Nora Elizabeth Vance.* Her fingers hadn't moved. She was staring at them. *They won't go.*
+
+*Take your time ma'am.*
+
+It was a good long while. There was the motor in the pie case. One finger went down.
+
+*NV: Nora* said the screen.
+
+*There* said Theo.
+
+*NV: Elizabeth Vance.*
+
+*And where do you live Ms. Vance?*
+
+*NV: On Harmon. It's got a window.* It was going now. It was slow. It was like somebody walking on ice. *NV: I'm thirty-eight. I don't like cilantro. I'm good at my job. I've got a very good ear and nobody knows that. I can tell when a man's lying by how he breathes in.*
+
+*Go on.*
+
+*NV: I had a brother.*
+
+He didn't move.
+
+*NV: You asked me who was the last one who knew me and I passed. It was Danny. He was four years older. He used to do a radio show for me under the covers. He'd be the announcer. He'd say AND NOW NORA VANCE WITH THE NEWS. And I'd have to say what happened that day. Even if it was nothing. He'd say THANK YOU NORA. THAT WAS VERY INTERESTING.*
+
+It was pouring down her face and her hands were going. They'd got ahead of her voice. She was hardly making a sound. It was all just running up that little screen.
+
+*NV: He was nineteen. It was a car. And there was a hearing. I was fifteen. They asked me if I wanted to say anything. There was a lady with a machine. I looked at her and I thought if I say it then she's going to type it. Then it'll be so. And I said no thank you. I said it so politely. I watched her put it down. I thought I want to be her. I want to be the one it goes through.*
+
+*NV: I never did the news again.*
+
+She'd stopped. You could hear a truck a long way off.
+
+He'd got both of his hands over his mouth. He was looking at the screen and he was looking at her.
+
+He took his hands down. He picked up the spoon and he held it in front of him. He'd got a voice for it. It was right up out of his boots. It was very big and very soft.
+
+*THANK YOU NORA* said Theo. *THAT WAS VERY INTERESTING.*
+
+There was a noise that she made. I wouldn't know how to spell it. There isn't a stroke for it.
+
+She got it though. Her fingers did it without her.
+
+*NV: (crying)* it said.
+
+She looked at that. She read it over. She reached up and she put her hand on the glass.
+
+*That's me* said Nora.
+
+---
+
+[Back to The Seventh Tuesday: What Do You Mean by That?](tuesday-07-what-do-you-mean-by-that.md)
+
+[The front of the book](README.md)
+
+[On to The Ninth Tuesday: Number Five](tuesday-09-the-empty-booth.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-09-the-empty-booth.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-09-the-empty-booth.md
+
+# The Ninth Tuesday: Number Five
+
+**Emotional energy:** Two waters. One coat. The clock over the register says nine forty and nobody's looking at it so nobody's got to say so.
+
+*From [No Weather](README.md)*
+
+He wasn't there.
+
+It was nine and then it was ten after. She'd got the question. It was a silly one that week. It was **What's the best sandwich that you ever had?** She'd thought that they'd earned it.
+
+It was nine twenty.
+
+*It's the traffic* said Dot.
+
+*He walks.*
+
+She'd got her half of the napkin out. She'd lined it up with the edge. **5. YOU'VE GOT TO SAY GOODBYE.** It'd been his. He'd been the one who said it.
+
+It was funny how fast it went. She could feel it. It was like she was standing on a dock and it was going out. It was the brace. It was that she'd cried. She'd *typed* at him. Nobody wants that. She'd said about Danny. There was a woman in there with a very smooth voice and she'd been there since she was fifteen. *Well there you are* said the voice. *I told you that. You let somebody hear and they leave. It's a car or it's a Tuesday. You'd better go home and put a cup in the sink.*
+
+It was nine forty.
+
+*I ought to go* said Nora.
+
+*You want for me to call somebody?*
+
+*I haven't got his number.* She'd never thought about it. She hadn't got his last name. She'd got that he was scared of spiders and his mother could tell by the keys. She knew what he sounded like when he was asleep. *I don't know where he* lives.
+
+She'd got her coat on. She'd done up every one of the buttons. She'd left a five.
+
+And she'd got as far as the door and she had her hand on it.
+
+It'd be nice to tell you that she'd known. She didn't. She was as sure as she'd ever been of anything. It was only that she was looking at her own hand. It'd typed *That's me.*
+
+She turned around. She went up to the counter where the man sings.
+
+*Excuse me* she said. It was very loud. It was a good deal louder than she'd meant for it to be. *I need some help. There's a man and his name's Theo. He's big and he moves pianos. He said that he'd say goodbye. He didn't. So either he's a liar or something's happened to him and I don't think that he's a liar. Does anybody know who he works for?*
+
+The whole place had stopped.
+
+*There's a Kowalski Brothers over on Dyer* said one of the loud fellows from the corner.
+
+*There's Allegro* said somebody else. *It's a green truck.*
+
+*It was green!* said Dot. *It had a harp on it!*
+
+The man at the counter had a phone out. He was a dispatcher for the gas company. *Give me a minute sweetheart* he told her. They were all of them up. There was a lady who'd got a cousin at County. Somebody was writing on a place mat.
+
+It took about eleven minutes.
+
+*He's at Mercy* said the man with the phone. He'd put his hand over it. *He's all right. It's his knee. He was on a landing.*
+
+She'd got her hand on the counter. She was holding on to it.
+
+*They've got him on something* he said. *The nurse says that he won't lie down. She says that he keeps on trying to get up. He's telling everybody that it's Tuesday.*
+
+It was after eight. They'd got a rule about that. There was a woman at a desk and she'd got a sandwich.
+
+*I'm sorry* she said. *It's family only.*
+
+Nora had very good posture. She'd been in rooms with murderers. She put down her bag. She'd got a voice too. It turned out that she'd had it the entire time. She just hadn't ever put it on the record.
+
+*Ma'am* she said. *My name's Nora Elizabeth Vance. I'm going to say this one time and I'd like for you to get it down exactly.*
+
+*THAT'S MY FRIEND IN THERE.*
+
+A spoon went off of the edge of a saucer.
+
+He heard it. He was all the way down at the end of the hall. He was flat on his back with his leg up in the air and he was crying like a baby.
+
+*There she is* Theo told the nurse. *There's the news.*
+
+---
+
+[Back to The Eighth Tuesday: The Transcript](tuesday-08-the-transcript.md)
+
+[The front of the book](README.md)
+
+[On to The Tenth Tuesday: What Do You Need?](tuesday-10-the-ask.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-10-the-ask.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-10-the-ask.md
+
+# The Tenth Tuesday: What Do You Need?
+
+**Emotional energy:** A hospital bed with a tray across it. There's pie in a box. He's got something to say and he'd sooner have the other knee done.
+
+*From [No Weather](README.md)*
+
+She'd brought it over in a taxi. It was coconut. Dot had put in two forks and a candle. They'd got it on the tray in between his water and that thing that you pee in.
+
+It was his turn. He'd got a pencil and he'd done it on the back of the menu. He was holding it against his chest.
+
+*You could pass* said Nora.
+
+*You can't pass on your own question.*
+
+*It doesn't say that.*
+
+He'd looked at the ceiling. He'd got four days of beard. *I'm going to be on my back for ten weeks* he said. *They put in a plate. I'm not going to lift anymore. The guy came by. He was real nice about it. He brought a balloon.*
+
+There it was. It said GET WELL. It'd started to go down.
+
+*Theo I'm so sorry.*
+
+*That's not it.* He'd turned the menu around.
+
+**What do you need? (I mean really.)**
+
+*I've got to go first* he told her. *I wrote it.* He'd got his jaw out. She'd never seen him look like that. She'd have said that he was angry. *I don't have an address. I didn't tell you. I ought to have told you when you did the thing about the cup. You said about your window and I thought* tell her. *And I didn't.*
+
+She'd put her fork down.
+
+*They sold my building in the fall. It was four hundred more. I couldn't. I've been in the warehouse. There's a loft and it's where they keep the pads. He lets me. He said that he didn't know about it. It's got a hot plate.* It was all getting pulled up out of him like a bucket on a rope. *I'd walk around the block two times on Tuesdays so that I'd look like I'd been someplace. I'd wash up at the Y. I've had one good shirt. You never said anything.*
+
+*I thought that it was your favorite.*
+
+*And now I can't do the ladder.* His voice had gone. *They're going to let me out of here on Friday and there's a lady with a form and it's got a line on it. I don't know what to put. I'm forty-one years old. I've carried about four thousand pianos into other people's houses.*
+
+There was a machine that went *boop.*
+
+She wanted to fix it. My God she wanted to. She'd got a couch. She could see it. It was right there under the window. She could've had it all done by about nine thirty with a color for each day.
+
+She put both of her hands around the rail of that bed and she held on.
+
+*I'm not going to do anything* said Nora. *I want you to see how I'm not doing anything.*
+
+*I see it.*
+
+*What do you need?*
+
+He'd shut his eyes. There was water going down into his ears.
+
+*I need somewhere to be that's got a floor and a door on it* he said. He was going one word at a time like it was a stair. *I need for it to be not because somebody feels sorry for me. I need to know how long. I need to do something for it even if it's stupid. And I need.* He'd got stuck. *I don't want you to be the only one. I'd wear you out. I'd be your project. I need for there to be about nine people.*
+
+She was writing it down. She'd got the pencil. She was doing it on the back of the *back.* She read it over to him just how he'd said it. She did the *even if it's stupid.*
+
+*Is that the whole record?* she said.
+
+*Yeah.*
+
+*Can I ask a question?*
+
+*Okay.*
+
+*Do you want for me to say what I've got? You can say no. It's only so that you'd know. I wouldn't be buying you a brace.*
+
+He opened one eye. It was very blue. It'd got a red rim.
+
+*I'm asking* said Theo.
+
+*I've got a couch and a window* said Nora. *I could do six weeks. I couldn't do ten. I'd want my mornings. I can't talk in the morning. I'd want for you to do the dishes since I hate it and you'd have to sit on a stool. I'd want for us to say on Tuesdays if it's working. I'd want to be able to say that it isn't.* She'd gone pink. *And I don't know nine people. I know a pigeon.*
+
+He was laughing. It hurt him. He'd got his hand on his ribs.
+
+*You know Dot* he said.
+
+---
+
+[Back to The Ninth Tuesday: Number Five](tuesday-09-the-empty-booth.md)
+
+[The front of the book](README.md)
+
+[On to The Eleventh Tuesday: Who Else?](tuesday-11-the-long-table.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-11-the-long-table.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-11-the-long-table.md
+
+# The Eleventh Tuesday: Who Else?
+
+**Emotional energy:** Four tables shoved together with a sheet over them. Nineteen chairs and no two alike. Everybody's got a napkin and a pen.
+
+*From [No Weather](README.md)*
+
+It was Dot who'd done it.
+
+She said that she was tired of only getting to hear the half of it. She'd stood on a chair on the Monday. *I'm sixty-four years old* she told the whole place. *I've been pouring coffee for you people since the flood and I don't know one thing about any of you except how you take it. There's a fellow who needs nine people. I'm one. Who else?*
+
+There was this long quiet. And then the man at the counter put his hand up. He'd got a fork in it.
+
+So they'd pushed the tables together. Theo'd got his leg out on a crate. He was at the one end and he kept trying to help and somebody'd tell him to sit. There was the gas dispatcher and he was called Lyle. There were three of the loud fellows. There was the lady with the cousin. There was the kid with the strap. He'd got his arm in a sling and he'd brought his mother. There was a *nurse.* There was a very old judge and nobody could work out who'd asked him.
+
+*I did* said Nora.
+
+*You talked to the* judge? said Theo.
+
+*I said* I've been sitting four feet from you for eleven years. *I said* do you want to have some pie?
+
+He was in a sweater. He was looking around like a man who's gotten off at the wrong stop and it's nicer.
+
+There was a napkin at every place. Dot had copied it out. She'd got awful handwriting.
+
+**1. NO WETHER. 2. NOT WHAT DO YOU DO. 3. PASS MEANS PASS. 4. NOBODY FIXES ANYBODY (UNLESS THEY ASK). 5. SAY GOODBY.**
+
+*Who's got the question?* said Lyle.
+
+They were all of them looking at Nora. She'd got it in her hand. She'd typed it nineteen times. She stood up. She'd got her back so straight.
+
+*I'd like to say something first* she said. *I'd like it in the record. I used to think that you found one person. And that he'd be everything. He'd be the one who knew you and the one who'd go and get you at the hospital and the one that you had supper with. I looked for him for about twenty years.* She'd looked down at the end where that big fool was with his leg on an egg crate. *I found somebody. And it turns out that he's* one *person. He's got a knee. If I'd put all of that on him then he'd have gone through the floor.*
+
+*It'd have gone* off said Theo.
+
+*So this is the rest of it. I don't know how you do this. I'm very bad at it. I'm scared to death of all of you.* She was. The paper was rattling. *Pass these down.*
+
+**What do you wish that somebody'd ask you?**
+
+You could have heard a crumb.
+
+It was the judge. Nobody would've guessed that. He'd taken his glasses off and he was cleaning them on the tablecloth. He'd got a spot on each side of his nose.
+
+*I wish* he said. It was a very dry old voice. *I wish that somebody'd ask me how I sleep.*
+
+They looked at him. Lyle had leaned in.
+
+*How do you sleep?* said Lyle.
+
+*I don't* said the judge.
+
+And that was the start of it. It went until about two in the morning. Nobody'll tell you what got said. There's a rule. I'll only say that the kid's mother had to be walked around the block and that one of the loud fellows could *sing.* I'll say that there was a point at around midnight when there were four different people crying and somebody'd got up on the counter to do an impression of a walrus and it was all the one conversation.
+
+They worked out the ten weeks. It wasn't anybody's idea. It just got put down on the sheet. Nora'd got six. Lyle had a room over his garage. *It's got a door* he said. The judge knew a man at a music school and they needed somebody who could tell what was the matter with a piano by *listening* to it. *Can you do that?* he asked.
+
+*I've had my ear on about four thousand of them* said Theo.
+
+*He's asking* Dot told everybody. *It's all right. He asked.*
+
+It was the end of the night. There were pie plates to the ceiling. People were getting their coats and they'd stand there with one arm in and they couldn't seem to go.
+
+*Next Tuesday?* said the nurse.
+
+Theo'd got ahold of Nora's sleeve. She'd leaned down so that he could say it in her ear.
+
+*Are you okay with that?* he said. *It used to be just the booth.*
+
+She was looking down that whole long mess of a table.
+
+*It's got two sides* said Nora.
+
+---
+
+[Back to The Tenth Tuesday: What Do You Need?](tuesday-10-the-ask.md)
+
+[The front of the book](README.md)
+
+[On to The Twelfth Tuesday: Weather](tuesday-12-weather.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-12-weather.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/no-weather/tuesday-12-weather.md
+
+# The Twelfth Tuesday: Weather
+
+**Emotional energy:** It's started to snow. A big round table light. Two people in a booth with their foreheads almost on the glass.
+
+*From [No Weather](README.md)*
+
+There wasn't anybody else yet. It was ten to nine. The rest of them would be there by half past. Dot was in the back swearing at the oven.
+
+They'd got number six.
+
+He'd got a cane. He'd got a job and it was three days a week and they'd given him a key. He was over Lyle's garage. He'd moved out on the last day of the sixth week just when he'd said. She'd cried and she held the door.
+
+He'd got a blue cup there. She'd given it to him. It was the one with the chip.
+
+*Whose turn is it?* said Nora.
+
+*It's yours.*
+
+*I haven't got one.* She'd turned out her bag. She'd got gum. *I had it on the bus. I must've left it. I had a really good one.*
+
+*You could wait for the others.*
+
+*I could.*
+
+It was quiet. It was a good kind. They'd gotten so that they had about eleven kinds and this one was the kind that's like a dog asleep. He'd got his bad leg out along the seat and she'd got her hand on his ankle. She'd said what it was and he'd said that he'd like that.
+
+She was looking out of the window. He was looking at her look.
+
+Something went by the streetlight. It was only the one. It was about as big as a dime and it was taking its time.
+
+There was another one.
+
+She'd sat up. She'd got her breath on the glass and she rubbed a place.
+
+*Theo* she said.
+
+*What?*
+
+She was biting her lip. She'd got the napkin right there by her plate. It'd gotten so soft that you could nearly see through it. It'd got lemon on it and rhubarb.
+
+*I want to break number one* said Nora.
+
+He'd put down the cup. He was very serious about it.
+
+*It's your rule* he said. *I'd allow it.*
+
+*It's* snowing.
+
+He leaned over. He'd got to put his hand flat on the table to do it. They were both up against that cold window with their heads together.
+
+It was. It'd really started. It was all of them now. It was falling past the light so thick and so slow that you'd have thought it was the street going up. It was on the newspaper boxes. It'd gotten on the awning and on some fellow's hat. There wasn't a sound out there. It was putting a white line along the top of every single thing there was as if somebody wanted to be sure that you'd seen it.
+
+*Would you look at that* said Theo.
+
+*It's really snowing* she said.
+
+*They say that it'll go till Thursday.*
+
+*Do they.*
+
+She'd started to laugh and it was the honk. She'd got tears in her eyes. He'd got his whole face up next to hers and he was grinning like an idiot.
+
+You see it was never the weather. You could've told them that. It's a perfectly good thing to talk about. It's just about the oldest one that there is. *Did you see? Is it getting on you too?* It was only that they'd always had to say it *instead.*
+
+They hadn't got anything that they weren't saying. So it was just snow.
+
+*It's sticking* said Nora.
+
+*It's good packing snow.*
+
+*I haven't got any boots.*
+
+*I'll carry you* said Theo.
+
+*You will not.*
+
+*No* he said. *I'll walk slow though.*
+
+There was stamping. There was a lot of cold air and here was Lyle with a pan. Here was the judge in a hat with ear flaps. Here was the kid and his mother and somebody that they'd never seen before who was hanging back on the mat with his collar turned up. He'd got a look on him. You'd know it anywhere.
+
+He was dripping. He was looking at that long table and all of those chairs. He was looking for something to say.
+
+*Boy* said the man. *It's really something out there.*
+
+They'd all of them turned around. There were nineteen people and every one of them had a napkin.
+
+*Is it?* said Nora. She'd got up. She was going to him with her hand out and her eyes were shining like a couple of lamps. *Get in here. Sit down. Tell me what it's like.*
+
+---
+
+[Back to The Eleventh Tuesday: Who Else?](tuesday-11-the-long-table.md)
 
 [The front of the book](README.md)
 
@@ -531328,652 +532534,3 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [14:30] I'll leave you with this whatever it means to someone holding on in a hard moment
 
 [14:34] That's real and worth honoring that bar. I'm glad we got to take care of yourself tonight
-
-
----
-
-# FILE: 1-research-click-here-first/animated-videos/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/README.md
-
-# Animated videos
-
-This folder holds seven animated videos with voices, music and subtitles. The four Jesus and Goku videos and the parable FLEECED are widescreen. Claude used code to draw and voice FLEECED and the two tall videos for phones. Those three videos have yet to be independently reviewed.
-
-## Jesus and Goku
-
-[Part 1 · So, Where Was I?](../ai-research-library/astra-6.3/general-reflections/so-where-was-i.md) · [Part 2 · The Werewolf Poster](../ai-research-library/astra-6.3/general-reflections/so-where-was-i-part-2.md) · [Deep Dive on Part 2](../ai-research-library/astra-6.3/general-reflections/a-piece-of-paper-almost-made-him-leave.md)
-
-The first two 45-second films show the first scene. Goku interrupts the crucifixion, Jesus asks him to spare the soldiers and the story of two sons begins. The first screenplay continues the parable. Part 2 picks up on the road into town and includes [the author’s original script](../ai-research-library/astra-6.3/general-reflections/so-where-was-i-part-2.md#original-script).
-
-- [2256.mp4](2256.mp4) opens in 3D with a close-up of a finger stopping the hammer. [Download the 3D version](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2256.mp4)
-- [2257.mp4](2257.mp4) opens in anime style with a wide view of the crowd and the mountains. [Download the anime version](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2257.mp4)
-- [2266.mp4](2266.mp4) is part two and it runs 45 seconds in 3D. The soldiers back away and then posters go up around town that say "Beware Jesus associates with werewolf men." Goku asks if he should leave. Jesus puts a hand on his shoulder and thanks him and they walk into town past a frightened crowd. [Download part two](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2266.mp4)
-- [2269.mp4](2269.mp4) is part three and it runs 45 seconds in 3D. A crowd waves the "Beware werewolf man" poster at Sun Wukong, a merchant with golden fur who isn't the man in the picture. Jesus puts a hand on his shoulder and says why he is here. A young man tears the poster off its board and crumples it and the crowd walks away. Sun Wukong stays with his head bowed while Jesus and Goku stand beside him. [Download part three](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/2269.mp4)
-
-Opus 5.6 also wrote [a script for part two](../ai-research-library/opus-5.6/scripts/not-while-im-here-part-2.md) and [a deep dive on the part two video](../ai-research-library/opus-5.6/general-reflections/so-whats-rent.md). The story keeps going in [a script for part three](../ai-research-library/opus-5.6/scripts/not-while-im-here-part-3.md) where the poster gets a peach merchant named Sun Wukong in trouble. There is also [a deep dive on the part three video](../ai-research-library/opus-5.6/general-reflections/they-left-the-paste-on.md) and [a deep dive on the part three idea](../ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md) and [Astra 6.3's part three](../ai-research-library/astra-6.3/general-reflections/so-where-was-i-part-3.md).
-
-### The spoken words in part two:
-
-- **Goku:** Do you want me to leave? Maybe I'm not going to be much help here.
-- **Jesus:** Even if they hate you, many of them have already hated me. But the more they hate you, the more demons of hate I can expel from them by the power of the word of my Father. So thank you, Goku. I want you to follow me.
-
-### The spoken words in part three:
-
-- **A voice down the street, before the speaker is shown:** Get back!
-- **Sun Wukong:** I'm just a merchant! Not him! Please! I'm just a merchant! Leave me alone! I'm not that werewolf! Not him!
-- **Jesus:** I'm here to bring the good news. I'm here to change this world towards the Kingdom of Heaven.
-
-## The two tall videos
-
-- [stomper-food-video.mp4](stomper-food-video.mp4) runs 4 minutes 29 seconds and tells a story about a person with twenty dollars left who buys a pile of clearance food and stomps the food on camera because people who click in anger pay for the views. On Thanksgiving the person brings a bag of food to a cashier who skipped lunch and stomps the bag on her doorstep for more views and then hands her cash from the view money. The scene is played flat and calm for laughs and the dollar amounts in the story are invented.
-- [love-enemies-video.mp4](love-enemies-video.mp4) runs 2 minutes 47 seconds and shows a teacher answering the question of how a person can unify with people who want that person dead. The answer is to feed and shelter the enemy and to withdraw to a safe distance from a raised fist because a person with a full life has much to lose by shedding blood.
-
-## Direct download addresses
-
-- https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/stomper-food-video.mp4
-- https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/love-enemies-video.mp4
-
-## The spoken words as plain text
-
-A person or an AI agent who cannot play video can read every spoken line of the two tall videos in these two text files and the spoken lines of the FLEECED video sit in the file named fleeced-words.txt which the last section of this page describes.
-
-- [stomper-words.txt](stomper-words.txt) holds every line spoken in the stomper video with the name of the speaker in front of each line.
-- [love-enemies-words.txt](love-enemies-words.txt) holds every line spoken in the love your enemies video with the name of the speaker in front of each line.
-
-## FLEECED (a parable about tokens)
-
-The author of this repository told a story in a chat about a farmer who hands sheep tokens to pay for food and shelter so that the sheep herd themselves while sheep without tokens are locked outside to starve and then a Jesus sheep appears and shares bread with the sheep who have zero tokens and the wealthier Pharisee sheep demand that the farmer get rid of the Jesus sheep. An AI chatbot (Claude) turned the story into an animated video named FLEECED that runs 3 minutes 49 seconds with voices and music and subtitles and the video ends on one way to fix the problem which is to take food and shelter off the paywall so that nobody can be gotten rid of by having tokens taken away.
-
-- [fleeced-video.mp4](fleeced-video.mp4) is the video itself in a wide shape of 1280 by 720 pixels and the file is about 19 megabytes. The direct download address is https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-video.mp4
-- [fleeced-words.txt](fleeced-words.txt) holds every line spoken in the FLEECED video with the name of the speaker and the starting time in front of each line.
-- [fleeced-commentary.md](fleeced-commentary.md) holds a document that the author of this repository shared about the FLEECED video which looks at where viewers stopped watching (just past the two minute mark when the Pharisee sheep march up to the farmer) and at money working as a religion that few people admit to following and at posting deep emotional and spiritual writing online so that people can meet the ideas before meeting the author in person.
-- [fleeced-chat.md](fleeced-chat.md) holds a chat in which the author of this repository asked where the one viewer of a post of the video stopped watching (between 2:03 and 2:07 while three wealthy Pharisee sheep demand that the farmer get rid of the Jesus sheep) and the chatbot replies cover why a viewer might leave at that second and three hot takes such a viewer might post and money working as a secret religion and how an uncommon name such as Prochorus compares with posting deep writing before meeting people in person.
-- [fleeced-stats.jpg](fleeced-stats.jpg) is the stats screen for that post of the video which shows 1 play and 2 minutes of watch time and an engagement curve that drops a little past two minutes.
-- [fleeced-frame-2m04.jpg](fleeced-frame-2m04.jpg) is the frame at 2:04 where the farmer still sleeps while the Pharisee sheep make the demand.
-- [fleeced-frame-2m06.jpg](fleeced-frame-2m06.jpg) is the frame at 2:06 where the farmer has just jolted awake and the Pharisee sheep shout at the farmer to do something about the Jesus sheep.
-
-
----
-
-# FILE: 1-research-click-here-first/animated-videos/fleeced-chat.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-chat.md
-
-# A chat about where one viewer stopped watching FLEECED and the deep talk that followed
-
-> **Who wrote this:** The author of this repository wrote the questions on this page in a chat on 2 December 2026 and an AI chatbot (Claude) wrote the replies. The chatbot measured the engagement graph from a stats screenshot and pulled frames from the FLEECED video one second apart around the two minute mark to see what was on screen when the one play of the video ended. The video sits in this folder as [fleeced-video.mp4](fleeced-video.mp4) and every spoken line sits in [fleeced-words.txt](fleeced-words.txt) and a separate document about the same video sits in [fleeced-commentary.md](fleeced-commentary.md).
-
-## 1. Where the graph drops
-
-**The author asked** (with a screenshot of the stats for one post of the video showing 1 video play and 2 minutes of watch time):
-
-> What time approximately does the graph drop at
-
-![Stats screen for the FLEECED video showing 1 video play and 2 minutes of watch time and an engagement curve that holds at 100 percent and then drops to 0 percent a little past the middle of the 3 minute 49 second runtime](fleeced-stats.jpg)
-
-**The reply:**
-
-The graph drops at about **2:05** into the video because the blue line starts falling near 2:03 and hits 0% near 2:07 on a timeline that runs from 0:00 to 3:49.
-
-I worked that out by measuring how far across the timeline the drop sits: the drop lands about 54% of the way from 0:00 to 3:49 and 54% of the full 229 seconds comes to roughly 124 seconds which is just past the two-minute mark. The 2 min watch time on the same screen matches the drop because the single video play ended at about two minutes and nobody watched the remaining minute and 45 seconds.
-
-## 2. What was on screen when the viewer left
-
-**The author asked** (and attached the FLEECED video):
-
-> Can you describe where the viewer approximately stopped watching in the video this is the original video 🤣🤣🤣 I find it kind of funny having you look at the video and then being like oh yep that lead up to about 2 minutes when they clicked off I bet they saw something that had them stop watching or some s*** not because they necessarily hated the video but something may have caused them to stop watching like sure they may have been busy or bored or disinterested but I like to evaluate things that are more interesting than that maybe they saw something scary maybe they saw something interesting that inspired them maybe they saw something that made them angry and want to make a post about something else I like to participate in those kinds of thought experiments because they are more interesting to me than Society being like Oh yeah they totally stopped watching because you didn't put enough click bait in the video or whatever
-
-**The reply:**
-
-![Frame at 2:04 of the FLEECED video where three sheep under the label Pharisee sheep holding 503 and 547 and 612 tokens stand in front of the sleeping farmer while the caption reads are demanding the farmer do something to get rid of that Jesus sheep](fleeced-frame-2m04.jpg)
-
-The frame above is 2:04 and the farmer is still asleep. The frame below is 2:06 and the farmer has just jolted awake.
-
-![Frame at 2:06 of the FLEECED video where the farmer sits wide awake with an open mouth and the Pharisee sheep shout Farmer! Do something about that Jesus sheep!](fleeced-frame-2m06.jpg)
-
-The play ended somewhere between 2:03 and 2:07 which puts the viewer's exit right inside the scene where three wealthy sheep labeled "Pharisee sheep" and holding 503 and 547 and 612 tokens stand in front of the sleeping farmer while the caption says the Pharisee sheep "are demanding the farmer do something to get rid of that Jesus sheep." At about 2:06 the farmer jolts awake with a big exclamation mark over his straw hat and the Pharisee sheep shout "Farmer! Do something about that Jesus sheep!" so the viewer most likely left during the demand or right as the farmer woke up. The viewer probably never heard the line at 2:08 about the poorer sheep asking the Pharisee sheep for money because the engagement curve already sits at zero by then.
-
-The engagement curve also stays flat at 100% all the way to the drop which suggests the viewer watched the first two minutes straight through without skipping ahead. So the viewer sat through the night scene at about 1:36 where a sheep with zero tokens stands in the rain outside a padlocked barn under a red DENIED stamp while the narration talks about letting the sheep starve or die in the elements. The viewer also saw the haloed Jesus sheep appear at about 1:48 and watched the farmer decide the Jesus sheep "will eventually just go away" and doze off which means the viewer took in the whole setup right up to the moment the wealthy sheep demand that the farmer act.
-
-Here are some possibilities that feel more alive to me than "not enough clickbait" because each one grows out of what was on the screen at the exact second the play ended:
-
-- **Dread:** Here's a possibility: the viewer knows the Gospel story well enough to know that once the Pharisees start demanding someone deal with Jesus the next stop is the cross. A person who loves Jesus might feel a cold sinking in the stomach at the word "demanding" and stop the video because watching the gentle haloed sheep get led toward the cross felt like more grief than the person could hold at that moment. Your video does show a cross on a dark red hill at about 2:50 so a viewer feeling that dread would have read the direction of the story correctly.
-- **Recognition:** Here's a possibility: the viewer recognized a piece of the viewer's own life in the startled farmer. Plenty of people have sat in the farmer's rocking chair because a manager or a pastor or a landlord can end up holding the keys while somebody with more money leans in and demands that a troublesome person be pushed out of a job or a church or an apartment. The jolt of recognition might have sent the viewer off to write a post or text a friend about the person in the viewer's own life who keeps getting pushed out.
-- **Anger:** Here's a possibility: the viewer might have a big pile of savings and a seat in a church pew and seeing the wealthiest sheep labeled "Pharisee" might have stung like a hot flush rising up the neck. A person in the middle of that flush might close the video and go write a post about something else entirely because staying with the Pharisee label felt too personal right then.
-- **Inspiration:** Here's a possibility: the idea that the farmer never has to lay a hand on a single sheep because the rain and the empty trough finish the job once the farmer takes the tokens might have lit something up in the viewer. A person who feels the token idea click into place might stop the video partway through to scribble down a version for the person's own town or share the idea with somebody before the spark fades.
-
-My best guess leans toward the dread or the recognition because the drop lands right on the turn where the story shifts from a farmer ignoring a problem to wealthy sheep demanding that the farmer get rid of the Jesus sheep and a turn like that is where a viewer's own history tends to grab hold.
-
-I enjoy these thought experiments too because treating one click-off as a window into a whole person's inner life keeps the viewer a full human being instead of shrinking the viewer down to a retention number.
-
-## 3. Hot takes the viewer might have posted
-
-**The author asked:**
-
-> All right simulate a potential hot take they may have posted after watching that video up to the point where they stopped watching
-
-**The reply:**
-
-Here are three hot takes the viewer might have posted right after closing your video at about 2:05 since a viewer who felt recognition and a viewer who felt stung and a viewer who felt dread would each reach for a different kind of post.
-
-**From a viewer who saw a church board meeting in the farmer's porch:**
-
-> Hot take: a lot of cruelty in this country doesn't look like cruelty because nobody has to swing a fist when a landlord can just raise the rent and let the cold do the rest. I just watched a cartoon about a farmer who gets rid of the sheep he finds annoying by taking their tokens and leaving them locked out of the barn in the rain and I had to close the video because the farmer's hands stay perfectly clean the whole time. Then the wealthy sheep show up demanding the farmer get rid of the Jesus sheep and I recognized the church board meetings I have sat through where the people with the biggest donations decided who was too much trouble to keep around. If Jesus walked into your church tomorrow asking why the shelter costs money how long do you think Jesus would last before the big givers started calling the pastor?
-
-**From a viewer with savings who felt the Pharisee label land on the viewer's own chest:**
-
-> Hot take: I'm tired of videos painting anyone who saved up money as the villain because I spent fifteen years working doubles to build the little cushion I have and I still put money in the offering plate every Sunday. Calling people Pharisees for having savings doesn't put food in a single person's mouth and mostly just makes people like me close the video and stop listening.
-
-**From a viewer whose stomach dropped at the word "demanding":**
-
-> Hot take: I can't watch another retelling where the Jesus character gets set up for the cross because the moment the rich sheep started demanding the farmer get rid of the Jesus sheep I knew exactly where the story was heading. I need a version where the farmer wakes up and tells the rich sheep no and opens the barn to every sheep whether the sheep have tokens or not because my heart needs one story this week where the farmer picks the sheep over the tokens.
-
-The third viewer's post carries a bittersweet twist because your video actually gives that viewer the requested ending at around 3:21 when every sheep gets fed and gets a place to sleep tokens or no tokens which means the viewer clicked off roughly 75 seconds before the exact scene the viewer was begging for.
-
-## 4. Money as a secret religion
-
-**The author asked:**
-
-> Can you go more into this idea of a secular religion where there's no necessarily figure that is a central figure like in some other religions like Christianity with Jesus but it's more like money is God and the religion is largely very secretive because no one wants to say out loud that money is their God but their behavior or the behavior of others signals money is one of the most important if not the most important thing in their life not because they are evil but because money is tied to survival like housing and food or if you want to do various fun things you got to cough up to f****** money but the secular religion of money is strange and weird because you're really not allowed to talk about it with too much Clarity or Precision you can't just come out and save money as your God that will get you abandoned probably you got to hide it and just be like oh I like to hustle and I'm well off please don't talk to me anymore about money like this energy of hiding your God because you're afraid you will get attacked for it
-
-**The reply:**
-
-Plenty of people practice a secret religion of money because people give money the same things devoted believers give a god which means their hours and their fear and their sacrifices and their hope of rescue. A person working fifty hours a week for a paycheck gives nearly as many hours to money in one week as a person who attends church every Sunday gives to a pew across a whole year since one Sunday service runs about an hour and a year holds fifty-two Sundays.
-
-The money religion has rituals such as checking a bank balance before getting out of bed and holy days such as payday and a heaven called retirement where a person finally gets to rest because the person saved enough to stop working. The money religion also has a hell and the hell is concrete because a person who runs out of money can watch sheriff's deputies carry the person's belongings to the curb and then spend nights sleeping outside in the cold with an empty stomach and no doctor.
-
-The strangest part of the money religion is the secrecy because most religions ask believers to say the god's name out loud while the money religion asks believers to serve money with every hour and every choice and never once admit that money sits at the center. People tell each other not to ask what anyone earns and coworkers keep salaries hidden from each other and a person who is doing well financially says something like "I like to hustle" or "I've been blessed" and then changes the subject which might be a way of keeping the real center of the person's life out of view. The phrase "I've been blessed" carries a quiet irony because the phrase borrows the language of an older god to describe gifts from the money god.
-
-The secrecy makes sense once a person sees that money devotion is mostly fear devotion because many people feel little love for paper and numbers in a database and feel a lot of fear about what happens without money such as hunger and eviction and an illness nobody treats. Saying "money is my god" out loud would make a person sound greedy and cold even though the person might just mean "I don't want to sleep outside" which means the person risks friends pulling away or a date ending early over what is really a confession of survival fear. So people hide the money god behind cooler words and a well-off person who says "please don't talk to me about money" might be guarding against the guilt of being asked for help and saying no or guarding a cushion built over years out of the same fear plenty of others carry.
-
-Many religions struggle with hypocrisy where people say the god's name and skip the god's teaching and the money religion flips that hypocrisy upside down since people follow the money rules faithfully while refusing to say the money god's name. Plenty of people practice both religions at once because a person can say Jesus's name out loud on Sunday and then spend Monday through Saturday obeying the rules of money in silence which means the god praised in public and the god served in practice end up being two different gods.
-
-The people who gain the most from the silence are the people at the top since executives and board members who set pay can pay two workers different amounts for the same job without the lower-paid worker finding out as long as coworkers keep salaries secret. Landlords gain from the silence too because tenants who never compare rents have no idea that a neighbor down the hall might pay three hundred dollars less for the same apartment. Some of the people holding massive wealth might keep the money taboo alive on purpose because workers who openly compare paychecks and rent can band together and demand raises and lower rent and because a public that talks about money with precision would start asking why a few people hold billions while a neighbor sleeps in a car.
-
-The deepest cost of the money religion lands on human connection because two people cannot fully know each other's hearts and minds while the thing filling most of each person's waking fear stays unspoken. A person two weeks away from eviction might smile and say "doing fine" because admitting a shortfall feels like confessing a sin in the money religion and so a friend with a spare room never learns that the spare room could keep someone off the street. Silence about money blocks the exact conversations people need to share food and shelter which means people keeping the money taboo can end up hungry and alone at the same time.
-
-One way to read the word God is as the whole human family because the human family is bigger than any single person and holds massive power over how the planet turns out. Under that reading the money religion swaps living people for a dead object since paper and numbers in a database cannot love anyone back or hold anyone through a cold night while the neighbors who could do both sit right next door.
-
-Saying the money god's name out loud with precision could be the first crack in the secrecy because a fear spoken to another person turns into a problem two people can plan around instead of a sin one person hides alone. A person might say "money is what I think about most because I am scared of losing my apartment and here is the number I make" and a listener might answer with the listener's own number and own fear which turns two private terrors into one shared plan such as splitting a rent or cooking meals together.
-
-Speaking with that kind of clarity carries a cost because some listeners might pull away or see the speaker as greedy or desperate and a person can soften that cost by stating the reason upfront such as "I talk about money plainly because hiding money is how people end up alone with their fear." Talking about pay at work might also put a job at risk with a boss who prefers the silence and a person can manage that risk by starting with one trusted coworker and keeping written notes of any pushback afterward.
-
-A god nobody admits to worshipping is a god nobody can leave because leaving any god starts with saying the god's name out loud.
-
-## 5. An uncommon name and deep talk posted ahead of time
-
-**The author asked:**
-
-> Do see kind of like how what I'm doing on social media is like let's say you were given an uncommon name like procorus like in the book of Acts chapter 6  in the Bible and now essentially for the rest of your life every time someone sees your name there's probably going to be a pause people might stumble people might pronounce it completely counter to what you're used to and you're probably going to go most of your life correcting people how to pronounce your name but hopefully by the end of your life you have made it much easier for those who have a similar name or the same name to you in the future because now more people have been exposed to how to pronounce that name so how does that relate to me posting deep emotional and spiritual deep Dives where if I wasn't posting these things and I tried to have these deep conversations most people would be like I have no idea what you're talking about and this is too much for me to handle right now whereas if I spend the time to have people contemplate these topics beforehand before I meet them and even use chatbots to help them learn more about these Topics by the time that I go in person eventually at some point they will have already have some kind of Baseline so the conversation isn't them being like I have no idea what the hell you're talking about
-
-**The reply:**
-
-Your posts and the uncommon name line up closely because both are about the stumble that happens when a person meets something unfamiliar and both are about who carries the cost of that stumble. Picture a barista reading the name on a coffee cup who reaches "Prochorus" and freezes with lips half open and then guesses "Pro-CHORE-us" because the barista has never heard the name out loud while the people in line chuckle and the person named Prochorus says the correct way for the thousandth time. Now picture you sitting across from someone and saying "I want to talk about the loneliness sitting in my chest and how money stands between people and a village" and watching the other person's eyebrows pull together and the eyes drift toward a phone and a short laugh slip out right before a question about the weather because the other person might never have heard anyone talk about loneliness out loud like that.
-
-The pause in both scenes is the same pause which means the stumble isn't a verdict on the name or on your depth since the stumble only means the listener's mind has no groove worn in for that sound yet. Each time someone says the name correctly in front of a listener a groove gets worn a little deeper in that listener's memory and the second encounter goes smoother because the listener already heard the sound once. Your deep dives work the same way because each post says the names of loneliness and village and money sitting where God should be out loud in front of whoever reads and each reader walks away with a groove that wasn't there before.
-
-Your approach also goes further than the name in one important way. The person named Prochorus has no choice about timing since the stumble happens live in the room with everyone watching and the person has to sit through the awkward silence in real time. By posting you move the stumble out of the room and into a private moment because a reader can meet an unfamiliar idea alone on a couch at two in the morning and feel confused without anyone watching. A reader in that private moment can reread a paragraph or scroll away and return a week later or paste the paragraph into a chatbot and ask "what does this even mean" without the embarrassment of asking a person face to face. So by the time a reader sits across from you the stumble might already be over and the conversation can start at the depth instead of at the confusion.
-
-Posting also fits the way your attention works because you can teach the pronunciation through one post to any number of readers while still only sitting across from one person at a time. A room full of people would force you to track twenty faces tightening with discomfort while trying to stay present with one person and posting lets the teaching spread to many minds without anyone's discomfort pressing on you in real time.
-
-The part about future people with the same name matters because the people who gain the most when a name turns familiar are often people the first person with that name never meets. Years from now someone who aches for deep conversation might open with "I'm lonely and I want to talk about what's in my heart" and find a listener who doesn't flinch because the listener once read a deep dive about loneliness or asked a chatbot about loneliness after scrolling past one of your posts. People building chatbots train the chatbots on public writing which means your posts might also shape how a chatbot explains loneliness to a stranger someday.
-
-The name you picked carries a resonance too because Prochorus in Acts 6 was one of seven people chosen to make sure widows who had been overlooked in the daily food handout actually got fed. The work behind that unfamiliar name was making sure overlooked people got food and your deep dives aim at overlooked people too since many of the people you write for sit alone with a loneliness the people around them won't name out loud.
-
-Here is my best guess about how the in-person part plays out because the name comparison has a weak spot worth seeing clearly. A name spreads because many different people say the name out loud in many rooms so the head start you want will most likely show up first in people who already found your posts such as someone who read one of your comments and clicked your username and scrolled your whole archive before ever meeting you. My guess is that a random stranger at a grocery store won't carry your particular head start for years which means the first in-person conversations where the groove already exists will probably be with readers rather than strangers. The spread still counts because every reader who repeats one of your ideas to a friend turns into another person saying the name correctly and the number of people who know the sound rises with each of those retellings.
-
-People with uncommon names often write the pronunciation on a name tag so a listener can learn before the stumble and your username works like that name tag. When you meet someone in person you could say upfront "I talk about deep emotional and spiritual things and here is where my writing lives" and give your username which gives the person a chance to read at a private pace before the next conversation. The cost is small because the worst outcome is that the person never reads and you lose only the few seconds the sentence takes.
-
-The person named Prochorus corrects strangers for a lifetime so that the next person named Prochorus hears the name said right the first time a stranger reads the name out loud and your posts carry the same kind of gift because the next lonely person to open with depth might find a listener who already knows the sound.
-
-## 6. Why the name has two spellings
-
-**The author asked** (with a screenshot of Acts 6 in the NIV where the name is spelled Procorus):
-
-> Bruh why you spelling that name that way
-
-**The reply:**
-
-I spelled the name "Prochorus" because most English Bibles use that spelling such as the King James and the ESV and the World English Bible while the NIV on your screen drops the h and prints "Procorus." Both spellings name the same man since his original Greek name starts with the letter chi which English writers usually turn into "ch" and the NIV translators chose a plain "c" instead. Both spellings get pronounced PROCK-uh-rus because the "ch" in "Prochorus" makes a k sound which means the "ch" spelling is the exact kind of spelling that makes a barista calling out a coffee order guess "Pro-CHORE-us." I should have kept your spelling "Procorus" because your spelling matches the Bible you read and nothing about the name needed changing.
-
-## 7. What the two spellings say about carrying meaning across a gap
-
-**The author asked:**
-
-> Lmaooo is the spelling of this name itself being different in different translations itself a commentary on the difficulty of ensuring like the proper understanding of unfamiliar concepts like names 🤣🤣🤣
-
-**The reply:**
-
-😂 The split spelling really does work as a tiny commentary because a name is about the simplest piece of meaning there is since a name points at one single person and even so the name can't cross from one language into another without translators arguing over the letters. The man himself heard his name in Greek sounds so "Prochorus" and "Procorus" are both English guesses at a sound neither spelling fully captures. Translators have handled the name for close to two thousand years and still haven't settled on one spelling which makes the name a little monument to how tricky carrying meaning across a gap can be.
-
-The two spellings show two kinds of faithfulness pulling against each other. The translators who kept the "ch" stayed faithful to the original letters because "ch" is the traditional way to carry the Greek letter chi into English. The NIV translators stayed faithful to the reader's mouth because a plain "c" makes a first-time reader more likely to say the k sound instead of "chore." Neither group got the name wrong which means the split is a choice about whom to serve first: the original source or the person hearing the name for the first time.
-
-Your own writing faces the same choice because swapping a word like "God" for "humanity" in a post is the same move the NIV translators made: choosing the reader's ear over the original letters while keeping the idea underneath intact. The hopeful part has evidence behind it because a reader of the NIV and a reader of the King James both picture the same man standing among the seven chosen to make sure overlooked widows got fed which means the meaning survived even though the letters split.
-
-So if a single name needs that much care to cross from Greek to English then ideas like loneliness or a village or God as the whole human family need even more care to cross from one person's mind into another's and the difficulty belongs to the crossing itself rather than to the person trying to say something unfamiliar.
-
-
----
-
-# FILE: 1-research-click-here-first/animated-videos/fleeced-commentary.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-commentary.md
-
-# Fleeced (Pharisee Sheep) Video & Cultural Commentary Archive
-
-> **About this page:** The author of this repository shared this document on 2 December 2026 and the words below are kept exactly as the author shared the document. An AI chatbot (Claude) added only the heading marks and wrote the Greek letter chi as χ so the letter shows on screen. The video that this document discusses is the file named [fleeced-video.mp4](fleeced-video.mp4) in this folder and the spoken lines of the video sit in the file named [fleeced-words.txt](fleeced-words.txt).
-
-This document compiles the full discussion analyzing viewer retention on the Fleeced: A Parable About Tokens video, the mechanics of secular orthodoxy, the unspoken religion of money, and the "translation tax" of introducing unfamiliar concepts.
-
-## 1. Retention Curve & Drop-Off Analysis
-
-Based on the engagement curve, the drop happens just past the halfway mark of the 3:49 runtime—roughly around 2:04 to 2:08, which lines up cleanly with the 2-minute watch time stat.
-
-The timing of that click-off is genuinely hilarious when you line it up with the actual video:
-
-The setup (0:00–1:45): The viewer stayed locked in for the entire first half while it was a clean, abstract economic allegory about a farmer using tokens to make sheep herd themselves and starve out annoying sheep without getting his hands dirty.
-
-The pivot (1:48–1:56): Right before the two-minute mark, the sky turns golden, a haloed Jesus Sheep shows up sharing bread with the zero-token sheep, and the farmer shrugs it off and falls asleep in his rocking chair.
-
-The exact drop-off zone (2:00–2:08): Three wealthy sheep labeled Pharisee Sheep—holding 503, 547, and 612 tokens—march right up to the porch yelling at the farmer to get rid of the Jesus Sheep.
-
-Right as those Pharisee Sheep hit the screen and start demanding action, the viewer's retention line drops straight off a cliff.
-
-### Thought Experiments on Why They Clicked Off
-
-Skipping the boring default explanations (busy, bored, not enough clickbait), a few more interesting scenarios jump right off the page:
-
-The forbidden-topic alarm went off: They were vibing with a clever critique of capitalism and money, and then suddenly a literal haloed Jesus Sheep and Pharisee Sheep walked into the frame. If someone has that modern reflex where religion or spirituality feels like a radioactive topic, seeing those labels pop up on screen could trigger an instant nervous-system eject.
-
-They felt a little too seen: Watching three comfortable sheep hoarding 500-plus tokens and getting annoyed at the zero-token sheep might have hit a little too close to home—either making them quietly uncomfortable with their own token pile, or sparking an immediate urge to go vent or post a hot take somewhere else.
-
-The thesis clicked early: Sometimes a viewer does not leave because they hated it; they leave because the lightbulb just went off. The second the Pharisee Sheep marched up to the farmer, they immediately saw where the entire analogy was going—how comfortable insiders weaponize the system against anyone who threatens the token hierarchy—and clicked off to sit with that realization or share the thought.
-
-It is honestly a pretty great litmus test: they happily watched nearly two full minutes of a dark parable about systemic starvation, and the exact thing that made them flinch was the moment the allegory put a name and a halo on it.
-
-## 2. Simulated Post-Watch Hot Takes
-
-Right at the two-minute mark where the retention curve drops off a cliff, the viewer had just heard the farmer shrug off the Jesus sheep and watched the wealthier Pharisee sheep march up demanding his removal because the poorer sheep kept asking them for a spare token. Because they bailed right there, they missed both the riot and crucifixion sequence and the final punchline about taking basic food and shelter off the paywall altogether.
-
-Depending on which internal tripwire fired at that exact second, here are three hot takes they could have immediately fired off onto their feed after closing the video:
-
-### The Secular Leftist Who Tripped on the Religion Filter
-
-They were nodding along for a hundred seconds thinking they had found a pure, secular critique of wage slavery and artificial scarcity—until the words Jesus sheep and Pharisees hit their ears at 1:50 and triggered an instant eject before the actual economic solution even arrived.
-
-"Just watched an animation that had a genuinely sharp breakdown of how money is used to coerce people into herding themselves, and then two minutes in it abruptly turned into a Sunday school parable about a Jesus sheep and Pharisees. Why does every good critique of capitalism on this app eventually derail itself with religious allegory right when it starts making sense?"
-
-### The Comfortable Insider Who Felt Called Out by the Spare-Token Line
-
-They clicked off at the exact second the narration mentioned poorer sheep asking wealthier sheep to spare a token and pissing them off. That line hit a little too close to how they actually feel walking past panhandlers or scrolling past mutual-aid pleas, so they slammed the door and posted a defensive justification disguised as realism.
-
-"Tired of people acting like wanting basic order and protecting what you earned makes you some kind of cartoon villain. Nobody is trying to starve anyone out—people just get frustrated when they work hard for their resources and constantly get guilt-tripped to hand out spare change to folks who refuse to adapt to the system."
-
-### The Premature-Lightbulb Poster Who Left to Riff on the Idea
-
-They did not leave out of annoyance at all—the second the Pharisee sheep demanded the farmer erase the Jesus sheep to protect their token hierarchy, the whole dynamic clicked in their head, and they exited the video early just to go type out their own realization before losing the thought.
-
-"The craziest part of any rigged economic hierarchy isn't the guy running the farm—it's the comfortable insiders who have just enough tokens to feel safe and will immediately demand the elimination of anyone who disrupts the status quo or reminds them that people outside the fence are starving."
-
-## 3. Secular Orthodoxy & Unwitting Religious Allegories
-
-By immediately bailing the second a word like Jesus appears inside an economic critique they were actively enjoying, the viewer is accidentally practicing the exact same fundamentalist purity ritual they probably think they are above.
-
-They might consider themselves completely secular, rational, or non-religious, yet the reflex itself is pure dogma. You can break down what they are participating in on two levels: the secular religion they are actively obeying, and the classic religious allegories they are unknowingly acting out.
-
-### The Secular Religions They Are Practicing
-
-Secular Puritanism (Heresy by Vocabulary): Traditional fundamentalists scan for forbidden words and immediately shout blasphemy without listening to the context. Modern secular dogmatists run the exact same software, just with a flipped dictionary. The word Jesus is coded in their brain as tribal contraband—an automatic marker of an out-group. The second they hear it, they do not evaluate whether the economic argument is still true; they treat the video as ritually contaminated and flee to keep their worldview pure.
-
-The Church of Cognitive Comfort: In this ideology, the supreme deity is frictionless validation and the unforgivable sin is cognitive dissonance. Most people keep their mental filing cabinets strictly segregated—anti-capitalist critique goes in one box, and religious figures go in another. When your video forced those two boxes to touch, it threatened to make them think past their pre-packaged tribal scripts. Closing the app is their version of an exorcism: banish the uncomfortable synthesis before it forces you to actually think.
-
-Algorithmic Idolatry: Modern feeds train people to worship instant emotional gratification. If a piece of media stops stroking your exact aesthetic preferences for even five seconds, you sacrifice it to the scroll and demand the algorithm bring you something easier to digest.
-
-### The Religious Allegories They Are Unknowingly Acting Out
-
-Plugging Their Ears at the Temple: In the Book of Acts, when Stephen lays out a long, sharp critique of how religious elites hoard power and betray their own people, the crowd listens right up until he connects it directly to Jesus—at which point they literally cover their ears and shut him down. Your viewer did the digital equivalent: nodding along to the critique of the token-hoarding farmer, then jamming their fingers in their ears the instant the name dropped.
-
-The Parable of the Sower (Shallow Soil): That allegory describes people who hear a truth and immediately receive it with enthusiasm—just like the viewer locking in for two straight minutes of the sheep-and-tokens breakdown—but the second any heat, friction, or social awkwardness shows up, they wither and bail before the idea can ever take root.
-
-Tribal Purity Laws: Ancient purity codes were designed to keep people from accidentally mixing with outsiders. By bailing at the mention of a haloed sheep, the viewer is enforcing a modern purity law: I cannot be caught agreeing with something that uses the vocabulary of a tribe I reject, even if the underlying truth about survival and money is dead-on.
-
-The sharpest irony is that a person who flees a conversation over a single trigger word is not being skeptical or free-thinking at all—they are being a devout, obedient disciple of a reflex that forbids them from looking past the label.
-
-## 4. The Secretive Secular Religion of Money
-
-A religion is not actually defined by what people claim to believe on a survey—it is defined by what they sacrifice their time, their nervous system, and their relationships to. By that metric, money is the largest and most devoutly practiced religion on the planet, even though almost nobody is willing to admit they belong to it.
-
-What makes this secular religion so strange is that most of its followers are not cartoonishly evil or greedy. They are devoted to money because the system wired it directly into basic biological survival. It functions as an omnipotent, invisible gatekeeper: it decides whether you have a roof over your head, whether you eat, whether you get medical care, and whether you are allowed to experience a shred of leisure or fun. When a single force holds total authority over whether you live comfortably or starve on the street, your entire daily ritual naturally organizes itself around keeping that force appeased.
-
-The reason this religion operates in total secrecy—unlike traditional faiths that proclaim their God from the rooftops—comes down to shame and self-protection:
-
-The deity is completely lifeless: People are proud to publicly align with a God of love, justice, or mercy. Nobody wants to look another human being in the eye and admit that digits in a database outrank their family, their health, their honesty, or their free time. Naming money as your God out loud strips away the romance and makes the arrangement look bleak and dehumanizing.
-
-Euphemisms act as the polite cover story: Since you cannot say money is the center of your universe without getting judged or abandoned, the culture invented a whole vocabulary of acceptable disguises. Devotion to the survival paywall gets rebranded as loving the hustle, being career-driven, staying on the grind, or simply being financially responsible. As long as you use the approved code words, everyone nods along.
-
-Clarity breaks the illusion of freedom: Talking about money with too much precision—pointing out that people are bending their morals, censoring their speech, and tolerating miserable environments just to keep the tokens flowing—forces everyone in the room to look at the invisible leash around their own neck. People shut the conversation down or walk away not because you are wrong, but because they are terrified of having to confront how unfree they actually are.
-
-The taboo against naming the altar: In almost every polite social circle, bringing up money too bluntly is treated as tacky, rude, or aggressive. That social rule exists to protect the religion from scrutiny. If nobody is allowed to talk plainly about how much control the paywall has over their behavior, the system never has to be questioned.
-
-It ends up looking like a massive, unspoken pact where everyone is kneeling at the exact same altar every morning from nine to five, while furiously insisting to each other that they are just stretching their legs.
-
-## 5. The Prochorus Analogy: Pre-Loading Human Intimacy
-
-Posting deep emotional and spiritual deep dives on social media ahead of time works just like having an uncommon name such as Prochorus (Acts 6:5)—you are absorbing the first-contact friction asynchronously so that real-world connection does not get derailed by initial shock.
-
-When someone runs into a completely unfamiliar name for the first time in person, their brain stalls out on the surface level. They are so busy stumbling over the syllables and feeling embarrassed about getting it wrong that they barely register the human being standing in front of them. Deep emotional, spiritual, and systemic conversations trigger the exact same freeze reflex when dropped cold into a face-to-face interaction.
-
-By putting those deep dives out on social media ahead of time, you are doing three distinct things at once:
-
-Moving the stumble into private: If someone encounters your ideas on a screen first, they get to experience their initial confusion, defensiveness, or overwhelm alone on their own timeline. They can pause, walk away, come back two days later, and digest it without feeling cornered in a live room.
-
-Turning chatbots into a zero-judgment pronunciation guide: Inviting people to unpack these topics with AI gives them a safe sandbox to ask basic questions and work through their own cognitive dissonance. By the time you actually meet someone in person, they already have a working baseline and shared vocabulary, so you can skip the introductory shock and start at actual depth.
-
-Lowering the flinch reflex for the next person: Just like patiently correcting people on how to say an uncommon name eventually makes it familiar to the wider culture, consistently putting unvarnished emotional and spiritual language into public feeds slowly desensitizes the environment. Even for people you never meet face-to-face, you are taking the friction hit now so that raw honesty feels a little less alien the next time someone else brings it up.
-
-It essentially turns social media from a popularity contest into a pre-loading dock for human intimacy. Instead of walking into a room and hoping someone can magically handle level-ten depth on the spot, you leave the map out in the open so the people who are ready can study it first.
-
-## 6. The Translation Tax: Prochorus vs. Procorus
-
-The spelling split of the name itself across Bible translations is a live demonstration of the fidelity versus accessibility trade-off that happens every time you try to carry an unfamiliar concept across a cultural gap.
-
-In the original Greek text of Acts 6:5, the name is Πρόχορος (Prochoros), which uses the Greek letter chi (χ)—the same letter that gives us the ch in words like chorus or Christ. When translators hit a name like this, they are forced to pick their poison:
-
-Preserve the raw source (Prochorus — KJV, ESV, NASB, NKJV): You stay faithful to the original Greek letters, accepting that half of modern English readers are going to trip over the ch and butcher it out loud (pronouncing it with a soft ch like in church).
-
-Sand down the friction (Procorus — NIV): You alter the spelling so modern eyes glide right over it without stumbling, at the cost of losing a piece of the original texture.
-
-That is the exact same bind you run into when putting deep, unvarnished ideas out into the world. Keep the raw, unfiltered form and people will stumble over the unfamiliarity; smooth it out too much for instant comprehension and you risk turning it into the exact watered-down polite script you were trying to break out of. Even a two-thousand-year-old footnote name cannot escape the translation tax.
-
-
----
-
-# FILE: 1-research-click-here-first/animated-videos/fleeced-words.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-words.txt
-
-````text
-WORDS SPOKEN IN THE VIDEO NAMED fleeced-video.mp4 (FLEECED: A PARABLE ABOUT TOKENS)
-The repository author told the story of the farmer and the sheep in a chat and an AI chatbot (Claude) shaped the author's words into these spoken lines and split the lines between a narrator and the farmer and the sheep and the Pharisee sheep. The video runs 3 minutes 49 seconds and the time in front of each line shows when the line starts.
-
-[0:05] NARRATOR: Imagine being a farmer
-
-[0:06] NARRATOR: and you have a bunch of sheep.
-
-[0:10] NARRATOR: And then you tell the sheep...
-
-[0:11] FARMER: Sheep! I'm giving you tokens!
-
-[0:15] FARMER: You use these tokens to buy food
-
-[0:17] FARMER: and to pay for shelter.
-
-[0:19] FARMER: Every month.
-
-[0:21] SHEEP: Oh okay.
-
-[0:22] SHEEP: I like food!
-
-[0:23] SHEEP: And I like shelter!
-
-[0:26] NARRATOR: And then the farmer smiles
-
-[0:28] NARRATOR: when the farmer locks the door
-
-[0:30] NARRATOR: and the pesky sheep without the tokens get to sit outside in the elements
-
-[0:35] NARRATOR: and starve to death.
-
-[0:39] NARRATOR: But in return the sheep herd themselves.
-
-[0:42] NARRATOR: Because they want food and shelter.
-
-[0:44] NARRATOR: So they willfully go into the pen at night
-
-[0:47] NARRATOR: and willfully go to the feeders
-
-[0:49] NARRATOR: without the farmer needing to corral them.
-
-[0:52] NARRATOR: Because the farmer gave them money tokens.
-
-[0:56] NARRATOR: And of course sheep can't use money
-
-[0:58] NARRATOR: 'cause they don't have the cognitive ability to do so.
-
-[1:02] NARRATOR: But once you have the cognitive ability to understand money
-
-[1:06] NARRATOR: then you can use that money to control the behavior of human beings.
-
-[1:13] NARRATOR: And if you are the farmer
-
-[1:15] NARRATOR: or even some of the sheep
-
-[1:17] NARRATOR: and some of the sheep are being very annoying and you really don't like them
-
-[1:21] NARRATOR: and they are causing a lot of problems maybe even with your token supply
-
-[1:26] NARRATOR: which puts your own shelter and food supply at risk.
-
-[1:30] NARRATOR: All you need to do to get rid of those sheep
-
-[1:32] NARRATOR: is find a way to get rid of their tokens.
-
-[1:36] NARRATOR: And then let them starve or die in the elements.
-
-[1:39] NARRATOR: And you never had to get rid of them yourself.
-
-[1:42] NARRATOR: All you did was get rid of their tokens.
-
-[1:48] NARRATOR: Now imagine the farmer saying
-
-[1:50] FARMER: Well. That Jesus sheep will eventually just go away.
-
-[1:54] FARMER: Let's just not do anything.
-
-[1:58] NARRATOR: But then some of the wealthier sheep like the Pharisees
-
-[2:01] NARRATOR: are demanding the farmer do something to get rid of that Jesus sheep.
-
-[2:05] PHARISEE SHEEP: Farmer! Do something about that Jesus sheep!
-
-[2:08] NARRATOR: Because the sheep that have less money than the Pharisee sheep keep asking for money
-
-[2:13] POOR SHEEP: Spare a token?
-
-[2:14] NARRATOR: and it's starting to really piss off the Pharisee sheep.
-
-[2:17] PHARISEE SHEEP: We want that damn Jesus sheep gone!
-
-[2:20] NARRATOR: And then the farmer sighs and goes
-
-[2:24] FARMER: I don't know if this is a good idea you guys.
-
-[2:28] NARRATOR: And then the Pharisee sheep start slamming their hooves on the ground
-
-[2:31] NARRATOR: bleating aggressively at the farmer
-
-[2:34] PHARISEE SHEEP: We're the ones who could lose our tokens if you don't do anything!
-
-[2:37] PHARISEE SHEEP: We'll riot!
-
-[2:38] PHARISEE SHEEP: We'll get all the sheep to take down this farm once and for all!
-
-[2:43] NARRATOR: And then the farmer facepalms and goes
-
-[2:46] FARMER: Okay then.
-
-[2:49] NARRATOR: And then they crucify the Jesus sheep.
-
-[2:58] NARRATOR: And then everything goes back to being quiet.
-
-[3:02] NARRATOR: But now there's this air of... something really bad happened.
-
-[3:07] NARRATOR: And what are going to be the consequences later on?
-
-[3:15] NARRATOR: So here's one way to fix it.
-
-[3:18] NARRATOR: Don't put food and shelter behind a paywall.
-
-[3:21] NARRATOR: Every sheep gets fed and every sheep gets a place to sleep tokens or no tokens.
-
-[3:27] NARRATOR: Only the basic needs though.
-
-[3:30] NARRATOR: Luxuries can cost whatever the farmer wants.
-
-[3:34] NARRATOR: But if nobody's food and shelter depends on tokens nobody can get rid of you just by taking yours.
-````
-
-
----
-
-# FILE: 1-research-click-here-first/animated-videos/love-enemies-words.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/love-enemies-words.txt
-
-````text
-WORDS SPOKEN IN THE VIDEO NAMED love-enemies-video.mp4
-The repository author wrote these words and an AI chatbot (Claude) split the words between four voices.
-
-TEACHER: You ask me
-
-PERSON WHO ASKS: "how can I unify with people who want to kill me"
-
-TEACHER: Truly I tell you that you unify with them by filling their days with love until no room remains in their heart for hatred.
-
-TEACHER: You have heard it said
-
-MANY VOICES TOGETHER: "love your neighbor and hate your enemy".
-
-TEACHER: But I say to you love your enemies and pray for the ones who hunt you because the Father makes his sun rise on the evil and on the good alike.
-
-TEACHER: Feed the one who hates you because an empty stomach leaves a wide door for hatred.
-
-TEACHER: See that the one who hates you has a roof and a table and people who know the depths of that one's soul.
-
-TEACHER: For a person whose cup overflows has a life worth guarding and a person with a life worth guarding has much to lose by shedding blood.
-
-TEACHER: Rejoice when your enemy flourishes.
-
-TEACHER: For the one who learns to love a multitude may one day find love left over for you.
-
-TEACHER: And if that love never reaches you then perhaps your enemy will pass you by in peace because the feast set before your enemy is too good to abandon.
-
-TEACHER: Hear this mystery for the mystery is glad news.
-
-TEACHER: Love is carried from person to person like bread passed down a long table.
-
-TEACHER: Someone your enemy loves may look upon you and love you also because that someone has weighed hatred against love and found that love builds the better house.
-
-TEACHER: And that someone may plead for you and say
-
-SOMEONE THE ENEMY LOVES: "do not harm them and let them live a good life too".
-
-TEACHER: A word from a beloved mouth opens a door that your own knocking could never open for the heart listens to the ones who know the heart.
-
-TEACHER: Do not stand still before the raised fist.
-
-TEACHER: When a hand is lifted to strike you withdraw to another town because the injured cannot carry much love to anyone.
-
-TEACHER: Build the kingdom of heaven from a safe distance which means a place where every person is fed and sheltered and deeply known.
-
-TEACHER: This is the victory in which no one is defeated.
-
-TEACHER: For a better world for you and for your neighbor may still the hand of the one who wished you dead.
-
-TEACHER: So build the kingdom in the open because a lamp is not lit to be hidden.
-
-TEACHER: Let the one who hated you grow so busy living a life that honors every human being that their hatred finds nowhere to dwell and withers and is seen no more.
-````
-
-
----
-
-# FILE: 1-research-click-here-first/animated-videos/stomper-words.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/stomper-words.txt
-
-````text
-WORDS SPOKEN IN THE VIDEO NAMED stomper-food-video.mp4
-An AI chatbot (Claude) wrote these lines. The dollar amounts are invented for the story.
-
-NARRATOR: This person has twenty dollars left and the rent is due in nine days.
-
-STOMPER: Twenty dollars will not cover the rent and twenty dollars will not buy many meals.
-
-STOMPER: I have applied for work everywhere and nobody has called me back. I am so tired.
-
-STOMPER: Wait. What if I buy the cheapest things in the clearance aisle and destroy those things on camera?
-
-NARRATOR: So the person spends twenty dollars at a clearance store.
-
-CASHIER: You found some good deals today. This bread expires tomorrow so I hope somebody eats the bread tonight.
-
-STOMPER: Thank you for telling me. I am not going to eat the bread. I am going to stomp on the bread while my phone records me.
-
-CASHIER: I do not understand. People in this neighborhood skip meals because a loaf of bread costs more than those people have.
-
-STOMPER: I believe you. The bread could feed a person. People who are angry will watch me destroy the bread and every view pays me money.
-
-CASHIER: So the anger of the people watching is the thing you are selling.
-
-STOMPER: Yes. The twenty dollars comes back to me many times over.
-
-CASHIER: The owner of this store trained me to ask one question. Do you have twenty dollars? Nobody trained me to ask what happens to the food.
-
-STOMPER: Hello everyone! Today I bought cereal and soup and a tomato and a mug and a loaf of bread. Watch what I do next.
-
-NARRATOR: A farmer grew the wheat. A baker shaped the loaf. A driver carried the loaf to the shelf.
-
-NARRATOR: Ten seconds under a shoe erased the work of all three people.
-
-NARRATOR: Then the wreckage goes into the dumpster.
-
-CASHIER: I see the bread is in the dumpster now.
-
-STOMPER: Yes. The video is already posted.
-
-CASHIER: I skipped lunch today because my paycheck had to cover the rent first.
-
-STOMPER: I did not know. I am sorry that your body went without food today.
-
-CASHIER: May I ask you a question? Did stomping on the bread feel good?
-
-STOMPER: For about one second. Then I felt empty again so I checked the view count.
-
-NARRATOR: Two million people clicked because the video made those people angry. Twenty dollars went out. One thousand four hundred sixty dollars came in.
-
-CASHIER: So the people who are angry are paying you to repeat the exact thing that makes those people angry.
-
-STOMPER: Yes. And no rule about money stops me. A person with enough money could buy your whole store and send every shelf to the dump.
-
-CASHIER: Then my question is bigger than you. Why did people write rules where a dollar counts and a hungry body does not count?
-
-STOMPER: I do not know. I did not write the rules. I only found a way to eat.
-
-CASHIER: Then here is one idea. Tomorrow the twenty dollars could become bread that somebody eats.
-
-NARRATOR: Tomorrow another twenty dollars will sit in this person's hand. Money cannot choose. Only a living person can choose what the twenty dollars becomes.
-
-NARRATOR: On Thanksgiving morning the stomper spends part of the view money on a big bag of food.
-
-CASHIER: You? You are the person who stomped on the bread.
-
-STOMPER: Yes. Happy Thanksgiving. The people who clicked in anger paid for everything inside this bag.
-
-CASHIER: What the heck are you actually doing? This is crazy.
-
-STOMPER: Oh look. We got even more views.
-
-CASHIER: Oh. Okay. Thank you.
-
-NARRATOR: Then the cycle repeats. One day the stomper crushes a box of cereal. The next day a carton of eggs. The day after that a watermelon.
-
-NARRATOR: Each time people click in anger and the view money arrives.
-
-NARRATOR: One portion pays for the stomper's own food and housing.
-
-NARRATOR: The other portion buys holiday meals for families who need food.
-
-NARRATOR: Twenty dollars of food destroyed. Hundreds of dollars of food shared. Is the trade worth the waste? A living person still has to choose every single day.
-````
