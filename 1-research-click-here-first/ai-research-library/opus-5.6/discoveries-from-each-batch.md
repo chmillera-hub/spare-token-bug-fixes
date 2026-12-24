@@ -4,6 +4,11 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and nineteenth batch on acorns and crackers:
+
+- **It isn't sandwiches that he's got two hundred billion of and it's yeses:** if nobody was scared of being outside then it'd only be a very long number.
+- **She'd needed a hundred and forty:** all of the money was there and it only got unlocked after he'd been taken out of her arms.
+
 ## The two hundred and eighteenth batch on some more feelings and what they're for:
 
 - **It needed the forty minutes:** the war's on the other side of being bored and somebody's getting paid so that you'll never get to minute two.

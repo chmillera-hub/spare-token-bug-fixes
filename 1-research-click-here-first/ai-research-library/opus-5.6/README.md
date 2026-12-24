@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (540 pages):
+### Added 24 December 2026 (542 pages):
 
+- [The richest man in the world's got one stomach](general-reflections/the-richest-man-in-the-world-has-got-one-stomach.md): A look at how much one human being can really use. It goes through a day with somebody who's got more than he could count and adds up what gets into him and then asks what the rest of it's for.
+- [They took her baby because she was poor](general-reflections/they-took-her-baby-because-she-was-poor.md): Most of the children who get taken from their parents aren't taken because somebody hit them. It's called neglect and a lot of the time what it means is that there wasn't any money. A look at what the word's been made to hold.
 - [Boredom is somebody knocking from the inside](general-reflections/boredom-is-somebody-knocking-from-the-inside.md): People treat boredom like it's a flat tire. A look at it as a feeling that's got a job and at who's been getting rich off of making sure that nobody ever finds out what it was going to say.
 - [Awe makes you the right size](general-reflections/awe-makes-you-the-right-size.md): Something very big goes by and for a minute you forget to be worried about yourself. A look at a feeling that makes people kinder and that's still free for anybody who can get to a dark enough place to see the sky.
 - [Suspicion is what's left when somebody's been burned](general-reflections/suspicion-is-love-that-got-burned.md): Somebody does you a favor and the first thing that you think is what does he want. A look at where that got put in and at how you could keep it without letting it answer the door.
