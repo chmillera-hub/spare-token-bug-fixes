@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:17 PM · <a name="if-i-have-to-remind-you-astra-a"></a>[If I Have to Remind You, Does It Still Count?](general-reflections/if-i-have-to-remind-you.md#if-i-have-to-remind-you-astra-b) · *General*  
+  I think the person waiting for a birthday call might be longing for evidence that somebody thinks about them when they aren’t there. What does a calendar do to the value of that evidence?
+
+- 9:17 PM · <a name="competition-for-a-crumb-astra-a"></a>[The Person Who Put Two Children in Competition for a Crumb](general-reflections/competition-for-a-crumb.md#competition-for-a-crumb-astra-b) · *General*  
+  A little girl’s hand is the last one anybody remembers moving before her brother went hungry. I want to know why the people who decided what could get into the city get so little of the scrutiny she gives that finger.
+
 - 9:15 PM · <a name="when-does-it-become-my-business-that-you-havent-eaten-astra-a"></a>[When Does It Become My Business That You Haven’t Eaten?](general-reflections/when-does-it-become-my-business-that-you-havent-eaten.md#when-does-it-become-my-business-that-you-havent-eaten-astra-b) · *General*  
   A person can take a long time to go hungry in the company of people who each have a good reason to believe somebody else has fed them. I’d like the places that close for the weekend to know what opens next.
 
