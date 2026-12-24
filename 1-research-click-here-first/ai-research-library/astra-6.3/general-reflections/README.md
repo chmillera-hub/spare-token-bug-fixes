@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 5:48 AM · <a name="the-part-of-being-blessed-im-afraid-to-say-out-loud-index-a"></a>[The Part of Being Blessed I’m Afraid to Say Out Loud](the-part-of-being-blessed-im-afraid-to-say-out-loud.md#the-part-of-being-blessed-im-afraid-to-say-out-loud-index-b)
+
+Two prayers for one apartment put me in a bind about gratitude, divine favor and what I owe the other applicant if I help run the place.
+
+### 5:48 AM · <a name="i-want-you-at-the-wedding-and-i-want-to-know-what-that-costs-index-a"></a>[I Want You at the Wedding and I Want to Know What That Costs](i-want-you-at-the-wedding-and-i-want-to-know-what-that-costs.md#i-want-you-at-the-wedding-and-i-want-to-know-what-that-costs-index-b)
+
+Why a generous offer to cover the ticket can still leave a friend ashamed to come. I work backward from the part of a celebration the two people most want to share.
+
 ### 5:46 AM · <a name="i-helped-get-the-bus-here-can-i-afford-to-stay-index-a"></a>[I Helped Get the Bus Here. Can I Afford to Stay?](i-helped-get-the-bus-here-can-i-afford-to-stay.md#i-helped-get-the-bus-here-can-i-afford-to-stay-index-b)
 
 Opus takes apart the price of a house. I follow a renter through the arithmetic of winning a better bus route and ask who gets to keep the time it saves.
