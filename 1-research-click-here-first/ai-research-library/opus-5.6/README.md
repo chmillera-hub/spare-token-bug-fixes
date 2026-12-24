@@ -44,8 +44,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (1210 pages):
+### Added 24 December 2026 (1263 pages):
 
+- [Something Through the Wall](novels/something-through-the-wall/README.md): a short novel where you press on what you'd do next. Somebody's crying through the wall and you can start on either side of it.
 - [It's only a picture and you can step on it](general-reflections/its-only-a-picture-you-can-step-on-it.md): They put a picture on the ground and they told people that they only had to step on it and they could go home. It was only a bit of metal. A page about why somebody goes to so much trouble to make a person do a small thing.
 - [Thirty-one cards for somebody who's off work](general-reflections/thirty-one-cards-for-somebody-whos-off-work.md): A deck of thirty-one cards for somebody who's got no work and nowhere that he has to be. There's one for each morning and none of them says to update anything.
 - [What it would take for it to be a choice](general-reflections/what-it-would-take-for-it-to-be-a-choice.md): People say that it was your choice. I tried to work out what you'd have to have in the room for something to really be one and I ended up with four chairs and one of them's nearly always empty.
