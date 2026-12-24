@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The night the power went out on Ellery Street](the-night-the-power-went-out-on-ellery-street.md): It was off for nineteen hours. It's been four years and they're all kind of hoping.
+- [When he says we then look at his belt](when-he-says-we-look-at-his-belt.md): We've all got to tighten our belts he said. There was a woman in the back with no more holes in hers.
+- [Eleven people saw him fall](eleven-people-saw-him-fall.md): He went down in front of the shoe store at 8:52. They all saw it. Every one of them was waiting to see what the other ten would do.
+- [A funeral for a job](a-funeral-for-a-job.md): He was there for twenty-six years and it was over in nine minutes. Nobody brought a ham. So some people got together and did it right.
+- [Letters between the left hand and the right](letters-between-the-left-hand-and-the-right.md): They've been working next to each other for sixty-one years. One of them's never been thanked and the other one's never been held.
 - [What lazy is standing in front of](what-lazy-is-standing-in-front-of.md): It's a lid. Every time that I've picked one up there's been something under it.
 - [How you'd find out who he is before he has a key](how-youd-find-out-who-he-is-before-he-has-a-key.md): She likes him a lot. She'd like to know what he's like when the soup's cold. There's a way to look and it takes a while.
 - [What revenge thinks it's going to get](what-revenge-thinks-its-going-to-get.md): It's got a whole plan and a picture of how it's going to feel. I asked it to describe the picture.

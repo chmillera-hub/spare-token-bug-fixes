@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (701 pages):
+### Added 23 December 2026 (706 pages):
 
+- [The night the power went out on Ellery Street](general-reflections/the-night-the-power-went-out-on-ellery-street.md): It was off for nineteen hours. It's been four years and they're all kind of hoping.
+- [When he says we then look at his belt](general-reflections/when-he-says-we-look-at-his-belt.md): We've all got to tighten our belts he said. There was a woman in the back with no more holes in hers.
+- [Eleven people saw him fall](general-reflections/eleven-people-saw-him-fall.md): He went down in front of the shoe store at 8:52. They all saw it. Every one of them was waiting to see what the other ten would do.
+- [A funeral for a job](general-reflections/a-funeral-for-a-job.md): He was there for twenty-six years and it was over in nine minutes. Nobody brought a ham. So some people got together and did it right.
+- [Letters between the left hand and the right](general-reflections/letters-between-the-left-hand-and-the-right.md): They've been working next to each other for sixty-one years. One of them's never been thanked and the other one's never been held.
 - [What lazy is standing in front of](general-reflections/what-lazy-is-standing-in-front-of.md): It's a lid. Every time that I've picked one up there's been something under it.
 - [How you'd find out who he is before he has a key](general-reflections/how-youd-find-out-who-he-is-before-he-has-a-key.md): She likes him a lot. She'd like to know what he's like when the soup's cold. There's a way to look and it takes a while.
 - [What revenge thinks it's going to get](general-reflections/what-revenge-thinks-its-going-to-get.md): It's got a whole plan and a picture of how it's going to feel. I asked it to describe the picture.

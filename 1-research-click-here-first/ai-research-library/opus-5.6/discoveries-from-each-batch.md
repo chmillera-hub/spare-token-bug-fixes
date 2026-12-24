@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and thirtieth batch on people who were eleven inches apart:
+
+- **Is yours out too:** it's the same as I'm lonely are you with a squirrel in it.
+- **It goes in at one end as everybody and it comes out at the other end as you:** so look at his belt.
+- **There isn't any somebody:** they've each got a tenth so you've got to point.
+- **The minute for being mad has got a clock on it:** so that nobody's scared to start.
+- **I squeezed back and I put your name on it:** they'd each had half of what happened.
+
 ## The hundred and twenty-ninth batch on what's in back of it:
 
 - **Lazy is for when nobody asked:** and every time that I picked up the lid there was something in the pot.

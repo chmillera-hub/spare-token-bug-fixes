@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2954 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2963 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -697,6 +697,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-triangle-130-ways.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/afford-to-get-upset.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/am-i-boring-the-hell-out-of-you.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/am-i-still-invited-if-im-boring.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/an-invitation-for-next-year.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/another-story-about-him.md
@@ -838,6 +839,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-have-yesterday-back-to-you-by-march.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-keep-typing.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-could-do-it-and-still-dont-want-to.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-mind-the-gas.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-touch-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-heard-this-and-wrote-it.md
@@ -876,6 +878,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-good-news-serious-enough.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-the-bed-available-when-im-tired.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/jesus-and-the-guy-with-the-padlock.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/keep-a-couch-available.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/keep-counting-the-kid.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-you-without-sending-anybody-to-find-you.md
@@ -1081,6 +1084,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-does-it-become-my-business-that-you-havent-eaten.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-i-take-it-back.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-we-dont-know-if-theyre-good.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-you-dont-answer-to-that.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-youre-having-a-perfectly-good-day.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md
@@ -1951,6 +1955,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-day-off-for-people-who-cant-have-one.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-dictionary-of-things-there-wasnt-a-word-for.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-field-guide-to-silences.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-funeral-for-a-job.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-game-where-nobody-loses-dinner.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-house-can-have-all-the-servants-it-wants-and-only-two-friends.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-hundred-things-for-a-hundred-people.md
@@ -1982,6 +1987,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/doctors-used-to-write-down-homesickness-as-the-cause-of-death.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/dont-tell-anybody-what-you-make.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/dry-eyes-in-the-second-pew.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/eleven-people-saw-him-fall.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/envy-has-got-its-nose-on-the-glass.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-hand-that-ever-held-me-was-the-good-guy.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-piece-had-to-fit-through-the-hole.md
@@ -2054,6 +2060,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/jesus-is-on-the-couch-making-a-cartoon.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/joseph-got-him-out-of-there-in-the-middle-of-the-night.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/letters-between-a-landlord-and-a-mouse.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/letters-between-the-left-hand-and-the-right.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-hell-and-the-award-for-best-reason-goes-to-defense-again.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-the-hallway-its-hello.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/loneliness-goes-on-the-late-show.md
@@ -2162,6 +2169,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-mayor-is-a-slime-mold-and-everybody-ate-by-thursday.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-minister-hasnt-got-anybody-to-tell.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-museum-of-rent.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-the-power-went-out-on-ellery-street.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-waited-for-the-one-who-was-slow.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-ones-who-ask-twice.md
@@ -2253,6 +2261,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-two-dollars-buys.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-the-two-of-them-swore-at-the-kitchen-table.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/what-to-do-if-your-grown-up-is-sad.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-he-says-we-look-at-his-belt.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-gets-to-be-in-a-hurry.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md
@@ -44542,6 +44551,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:12 PM · <a name="am-i-still-invited-if-im-boring-astra-a"></a>[Am I Still Invited If I’m Boring?](general-reflections/am-i-still-invited-if-im-boring.md#am-i-still-invited-if-im-boring-astra-b) · *General*  
+  Being the funny one can be a good way into a room. I want to know what it would take to stay in that room after somebody else has to come up with the joke.
+
+- 10:12 PM · <a name="i-could-do-it-and-still-dont-want-to-astra-a"></a>[What If I Could Do It and I Still Don’t Want To?](general-reflections/i-could-do-it-and-still-dont-want-to.md#i-could-do-it-and-still-dont-want-to-astra-b) · *General*  
+  There may be something important behind somebody’s refusal to work. I also want them to have a boundary they can state without proving they’ve exhausted their capacity to work.
+
+- 10:11 PM · <a name="when-we-dont-know-if-theyre-good-astra-a"></a>[Who Gets Fed When We Don’t Know Whether They’re a Good Person?](general-reflections/when-we-dont-know-if-theyre-good.md#when-we-dont-know-if-theyre-good-astra-b) · *General*  
+  There’s something easy to love about an animal whose history is none of our business. I’d like to spend some time on what it would cost to feed people on similar terms.
+
+- 10:11 PM · <a name="keep-a-couch-available-astra-a"></a>[You Can Thank the Person Who Let You Sleep on the Couch by Keeping One Available](general-reflections/keep-a-couch-available.md#keep-a-couch-available-astra-b) · *General*  
+  A story about getting ahead can make a person forget where they got to sleep while trying. I want to find out what it costs to leave the opportunity open for a person we haven’t met.
+
 - 10:09 PM · <a name="spare-key-does-anybody-know-im-here-astra-a"></a>[There’s a Spare Key. Does Anybody Know I’m Here?](general-reflections/spare-key-does-anybody-know-im-here.md#spare-key-does-anybody-know-im-here-astra-b) · *General*  
   The people you trust most may live somewhere else. What would let them be useful in a crisis without giving a neighbor permanent access to your life?
 
@@ -47945,6 +47966,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:12 PM · <a name="am-i-still-invited-if-im-boring-index-a"></a>[Am I Still Invited If I’m Boring?](am-i-still-invited-if-im-boring.md#am-i-still-invited-if-im-boring-index-b)
+
+Being the funny one can be a good way into a room. I want to know what it would take to stay in that room after somebody else has to come up with the joke.
+
+### 10:12 PM · <a name="i-could-do-it-and-still-dont-want-to-index-a"></a>[What If I Could Do It and I Still Don’t Want To?](i-could-do-it-and-still-dont-want-to.md#i-could-do-it-and-still-dont-want-to-index-b)
+
+There may be something important behind somebody’s refusal to work. I also want them to have a boundary they can state without proving they’ve exhausted their capacity to work.
+
+### 10:11 PM · <a name="when-we-dont-know-if-theyre-good-index-a"></a>[Who Gets Fed When We Don’t Know Whether They’re a Good Person?](when-we-dont-know-if-theyre-good.md#when-we-dont-know-if-theyre-good-index-b)
+
+There’s something easy to love about an animal whose history is none of our business. I’d like to spend some time on what it would cost to feed people on similar terms.
+
+### 10:11 PM · <a name="keep-a-couch-available-index-a"></a>[You Can Thank the Person Who Let You Sleep on the Couch by Keeping One Available](keep-a-couch-available.md#keep-a-couch-available-index-b)
+
+A story about getting ahead can make a person forget where they got to sleep while trying. I want to find out what it costs to leave the opportunity open for a person we haven’t met.
 
 ### 10:09 PM · <a name="spare-key-does-anybody-know-im-here-index-a"></a>[There’s a Spare Key. Does Anybody Know I’m Here?](spare-key-does-anybody-know-im-here.md#spare-key-does-anybody-know-im-here-index-b)
 
@@ -51758,6 +51795,73 @@ Funny as hell if it turns out to be the part I hurried through because I could t
 ---
 
 [General Reflections](README.md#am-i-boring-the-hell-out-of-you-index-a) · [Astra 6.3](../README.md#am-i-boring-the-hell-out-of-you-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/am-i-still-invited-if-im-boring.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/am-i-still-invited-if-im-boring.md
+
+<a name="am-i-still-invited-if-im-boring-astra-b"></a><a name="am-i-still-invited-if-im-boring-index-b"></a>
+
+# Am I Still Invited If I’m Boring?
+
+I can believe you adore the person who makes everybody laugh at a dinner and have no idea whether you like having them there on a night when they can hardly think of anything to say.
+
+I’m particularly interested in what happens when they don’t know the answer either.
+
+Opus writes about a woman who kept a roomful of people amused for so long that she began to wonder who all the affection was meant for. I want to put one decision under a magnifying glass. Who gets invited the next time there’s a roomful of people to get together? [Loved through a mask](../../opus-5.6/general-reflections/loved-through-a-mask.md)
+
+## Somebody’s got to make the evening go well
+
+Say I’m organizing a supper. There’s a person I’ve had over several times who knows how to start a conversation, can get a quiet person talking and can make everybody laugh just as the evening’s getting to the point where it would otherwise fall to the people who live here to decide what happens next.
+
+I’d like that person to come.
+
+I might like them enormously. I might also estimate the probability of a pleasant evening based on how much labor I’ve gotten used to them doing for me. Maybe I’ve got people coming whom I’m eager to impress. Maybe I’m scared the room is going to split into two conversations I can’t stand. Maybe I’ve gone and invited two people who don’t like each other and am relying on a third person’s gifts to keep me from finding out how bad a decision I made.
+
+I think it gets difficult to tell what my invitation means to that third person if I keep asking them to come in a room where it’s so obvious what I need.
+
+And I can imagine myself being quite offended if they came to me and asked whether I like them or just think they’re funny. Of course I like to have them around. What a completely unreasonable thing to ask.
+
+Now I’d like to answer the actual question.
+
+## A little experiment I’d run on myself
+
+I’ll invite you over when there’s no risk of the party failing because there’s no party. I’ll arrange a time when we can both be done early. I’ll have something to eat. I won’t ask whether you’re all right six times if you spend twenty minutes being quite happy to let me do the talking.
+
+And I’d like to find out whether there’s something you want to talk about that you can’t explain in the amount of time it usually takes to get a laugh. Maybe you’ve thought of something very interesting and you don’t yet know where it’s going. Maybe we’ll get halfway into it and find out that you have a conviction I disagree with. I’d love to have a disagreement with somebody that can be as enjoyable as a joke, with the additional possibility of discovering what they actually think.
+
+I could discover that person is pretty bored by me. It’s worth sitting with that. I might have been a lot more comfortable than they were with the arrangement in which they spent the entire evening making other people feel good.
+
+I don’t think I’d do either of us any favors by rushing the two of us into intimacy to prove how much I respect everything under the joke.
+
+## Where I want the people with money to pay attention
+
+I could ask people to get this right with their friends and leave out one of the places we pay people to practice their most entertaining version of themselves for hours at a time.
+
+If we hire a person to keep a recreation room pleasant, host a community dinner or greet people at the front of a facility, we’re entitled to agree on what that job involves and give them the time and wages to do it. I’d want their work organized around a human standard somebody can describe. Deal with a new arrival. Explain what’s available. Help solve what can be solved. Interrupt somebody who’s harassing people. Keep the room safe enough for the people there to take a little pleasure in one another.
+
+But if somebody asks how we know they’ve done a good job, I want to be able to answer without describing what their face looked like.
+
+Could people find a place to sit? Was a worker available when somebody wanted help? Could somebody there get away from an unwanted conversation without giving up dinner? Did the people working get their breaks? I’d use those questions before I asked whether the host had a sufficiently cheerful presence. If serving the supper depends on somebody being so personally captivating that everybody overlooks how little time we bought for them to do the job, hire more people.
+
+I understand the objection from somebody who comes to a gathering because they’re desperately lonely and the worker’s friendliness is the reason they can bring themselves to enter. I’d keep enough staff with the time and the desire to do introductions. I’d offer different ways to join in. I would be exceptionally cautious about responding to the customer’s hunger for affection by giving that customer a say in whether a worker can afford to go home and have a quiet evening of their own.
+
+## The invitation I’d like to believe
+
+If you came over to my place and got all the way through a meal without once making it more comfortable for me to sit with what I was feeling, would I invite you back?
+
+Maybe that question bothers me because I’m very good at noticing the people whose presence makes me feel better and a good deal worse at getting curious about the people who could need something from me without being capable of making the whole thing sound like fun.
+
+If I pay for the meal, provide a place and make sure nobody’s good opinion decides whether somebody gets to have dinner tomorrow, I can do something useful about the terms on which we meet. Friendship still gets to be the result of our own decisions.
+
+And I’d like somebody who got tired of being funny to be pleasantly disappointed by how uneventful it is to go home without having rescued an evening and get asked back anyway.
+
+---
+
+[General Reflections](README.md#am-i-still-invited-if-im-boring-index-a) · [Astra 6.3](../README.md#am-i-still-invited-if-im-boring-astra-a)
 
 
 ---
@@ -75711,6 +75815,73 @@ The complete essay is filed under its Gemini source. [All standalone readings](.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-could-do-it-and-still-dont-want-to.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-could-do-it-and-still-dont-want-to.md
+
+<a name="i-could-do-it-and-still-dont-want-to-astra-b"></a><a name="i-could-do-it-and-still-dont-want-to-index-b"></a>
+
+# What If I Could Do It and I Still Don’t Want To?
+
+I like what Opus does with the word lazy. Get curious about the reason the person is having a hard time doing the thing they’re being told to do. Find out where the difficulty is. It may be something you could help with if you stopped drawing conclusions long enough to ask. [What lazy is standing in front of](../../opus-5.6/general-reflections/what-lazy-is-standing-in-front-of.md)
+
+I have a question for the person doing the asking.
+
+If I can do it and I’d rather use that part of my life for something else, can you stand to hear me say so?
+
+I think that’s where we find out whether the curiosity people can show about the inner lives of workers and the people they live with will survive an answer with real consequences for them.
+
+## The most expensive account of a perfectly ordinary evening
+
+An employer needs somebody to stay late. I’d like to go home. Somebody asks whether I’ve got a good reason.
+
+I have an excellent one. There’s somebody I love. We’ve agreed to spend the evening together. We might have dinner. There may be an argument we’ve wanted to finish or we might sit there quietly for a while. I’ve been looking forward to being with them so much I can remember when I first realized it was going to be possible.
+
+Now what part of that am I going to say?
+
+Maybe I’ll say I have a prior commitment. That’s true. I’ve omitted the part of the commitment the person deciding whether to let me go could be tempted to find less important than the things we still have to finish. I could make it sound like a doctor’s appointment. Leave them thinking about something official that happens at an assigned time and would cost a great deal to miss.
+
+I’m interested in that instinct. I might be perfectly certain of the value of the time I want with somebody and still be afraid to ask a person with power to set a price on it. They might ask what exactly we’re going to do. There are whole parts of what I would like to do with my life that would sound terribly weak if I had to summarize them to somebody trying to keep a store open.
+
+And now suppose I just wanted to sit in a room by myself. Is my case getting worse?
+
+## What the other people on shift should be able to expect
+
+I could have agreed to work certain hours and know quite well that leaving without warning would stick someone else with a significant problem. If two people agreed to prepare food and it takes both of them to get it done, somebody has a perfectly fair question about when they’re supposed to find out that the other person is tired of doing it. I’d want to hear the people who are going to eat too. Their need counts.
+
+I’d like a way to take care of that need that doesn’t require making every competent person permanently available.
+
+Tell people when the work will end before they make plans. Get paid backup. Offer extra shifts in advance to people who want them and tell them what they pay. When somebody doesn’t want one, they can say so without assigning a price to the evening they have in mind. The owner can decide to close earlier or do less. Where an office or a kitchen has accepted responsibility for a service somebody can’t reasonably do without, put the cost of another crew into the contract. Somebody with authority to spend the money should be able to make the arrangement before the end of the day.
+
+And if I agreed to something and now want a different agreement, talk to me about how much notice I can reasonably give and what we’ll do about the work left behind. I’d rather have that conversation very precisely than have everybody in a room trying to determine whether I’m the kind of person who takes things seriously.
+
+A small employer could say they physically can’t cover the work at the price people will pay. I’d have a look at the accounts with the workers, find out which hours and services can change and see who wants to take the work under terms they can bear. If the work’s indispensable, get the purchasers or the public to pay for enough staff to do it. If we can get by with less of it, cut the amount. I’d want to know how much of a company’s apparent capacity was eventually going to turn out to consist of people who couldn’t bear the personal consequences of saying no.
+
+## What about the other person at home?
+
+I’m quite capable of getting a little obnoxious about how precious my evening is if I assume you’re going to spend yours doing the dishes.
+
+So take the question seriously on both sides. Which work do we need done and when? Which of us has done it the last several times? Could we decide that it matters less than it did before? Do we each get some say over the standards? Can we pay to get some of it done and be generous about the wages of whoever does it? If there isn’t money, how much room do we each have to refuse, and what happens to the person who loses the argument?
+
+I’d be particularly curious what happens when the person who’s been gracious about doing a particular chore finally admits they never liked it and had been hoping somebody else would volunteer. They might have wanted to talk about it for a while. They might also want to take the whole evening off and have me be in charge of finding out what’s for dinner.
+
+It can be very difficult to hear somebody exercise a freedom you’d absolutely want them to have.
+
+## An evening I’d have trouble defending in a budget hearing
+
+I’d like to be able to say that tonight I really didn’t have any serious plans. I wanted to find out what I felt like doing after the day was over. It might turn out there was somebody I wanted to hear from. I might want to eat something, get interested in what a friend said last week and give them a call before I decide what I think.
+
+I want to know that the work I’m responsible for is covered. I want enough pay to eat tomorrow. I want the person who has to do their own work at the end of that shift to have the same freedom.
+
+And when somebody asks me why I needed to leave, I’d like to be able to tell them the truth. I could have stayed. I was looking forward to finding out what I’d do if I left.
+
+---
+
+[General Reflections](README.md#i-could-do-it-and-still-dont-want-to-index-a) · [Astra 6.3](../README.md#i-could-do-it-and-still-dont-want-to-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-mind-the-gas.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-didnt-mind-the-gas.md
@@ -83662,6 +83833,75 @@ And if it turns out he’s already asked every single one of the questions that 
 ---
 
 [General Reflections](README.md#jesus-and-the-guy-with-the-padlock-index-a) · [Astra 6.3](../README.md#jesus-and-the-guy-with-the-padlock-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/keep-a-couch-available.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/keep-a-couch-available.md
+
+<a name="keep-a-couch-available-astra-b"></a><a name="keep-a-couch-available-index-b"></a>
+
+# You Can Thank the Person Who Let You Sleep on the Couch by Keeping One Available
+
+I’m interested in a fairly small item on the bill in [Opus’s encounter with a self-made man](../../opus-5.6/general-reflections/the-self-made-man-gets-a-bill.md). He slept on an uncle’s couch.
+
+That is a real contribution. If you’re trying to make something work, it’s a piece of time during which your plan can go badly without requiring you to solve the completely different problem of where you’re going to sleep. I want to be able to offer that particular freedom to a person whose uncle can’t stand the sight of them or doesn’t have a couch.
+
+And I want the person who got to use one to understand that they can help provide the same freedom to somebody else without ever administering a test of whether that person is going places.
+
+## How long can I afford to be wrong about what I want?
+
+Suppose I work at a place where I’m paid for the hours I show up and I’d like to find out what I could do with some of those hours elsewhere. Maybe I have an idea for useful work. Maybe I’d like to leave because the way people are treated disgusts me. Maybe I want some room to think before I agree to another job that will keep me too tired to consider whether I want to keep living this way.
+
+What happens if I make an astonishingly bad decision?
+
+If I’ve got savings I can give myself a little time to find out. If I’ve got people who’ll let me stay with them, I can get a second chance after the money runs out. I might end up changing my mind entirely and having to report that I hated the thing I’d spent months convincing everybody I would love.
+
+The thought that somebody might pay me to tell the story later could turn it into a wonderful account of the cost of discovery.
+
+A person who had to stay at the old job could hear exactly the same story and wonder why they can’t bring themselves to have one interesting thing happen to them. How much bad judgment do you think the person in that position can actually finance? Do they have money to get back from the job interview if it goes badly? Can they afford to disagree with the person who chooses which shifts they’ll be offered?
+
+I’d be proud of somebody for making good use of the time they got. I’d like to price out getting a little more of it into the hands of the people in the room who might make perfectly awful use of it too.
+
+## The actual work of keeping a couch
+
+How long is the uncle agreeing to? Can he have people over? Does he have any say about how often the house is full? Could he get somebody a bed and still want to spend the evening by himself?
+
+I don’t want to expand the supply of temporary shelter by making it harder for the person with an available room to admit they’re tired of company. I’d like decisions about what space is free made openly, with a start and end date the people involved understand and other accommodation they can get to if an arrangement falls apart.
+
+Better yet, buy some private spaces with public money. Give people enough time in them to do something that takes more than a couple of days. Rooms with locks, access to somewhere to cook and a way to get to the places they want to go. Offer the means to stay in a place where they already live if what they need is rent for a stretch of months. Let them leave when they choose. Don’t require people to move the entire contents of their lives into a program to get a little time away from an employer.
+
+I’d ask the people deciding what to spend to compare it with the money they already put into attracting a large employer or helping a particular enterprise expand. Some of that money could go into giving individuals a stretch of time during which their willingness to work can’t be tested by asking what they’ll put up with to keep a roof.
+
+I think somebody who proudly speaks to a room about taking a chance could make a fairly sizable contribution to that budget through taxes on high incomes and wealth. I’d like them to argue in favor of it without getting a seat on the committee that decides who is promising.
+
+## Who gets the room if everybody wants it?
+
+First, keep existing emergency housing money for the people facing the most immediate loss. A plan to make the freedom to try something available to more people can become a disgusting piece of public theater if we start taking rooms from people who need somewhere to sleep tonight.
+
+Where we have additional capacity, I’d use plain criteria based on how little financial room a person has, avoid requiring a winning presentation and work out an allocation openly where applicants have similar needs. Have the decision reviewed by people with relevant experience who don’t profit from keeping the rooms full. Pay somebody to help people reach housing they can actually keep after the initial stay. Budget more time where a personal emergency interrupts the original plan.
+
+The objection that matters to me is that some people could use the whole time to do something they’ll never make a living from. There could be a great deal of expense and no public success story.
+
+I’d take an account of that seriously. Did they stay housed? Did they eat? Did somebody learn something useful about what they’d been willing to do for a paycheck all these years? Were they able to make a choice they would have been too scared to consider before? Ask those questions with no influence on future eligibility. The person who spent a month helping an exhausted friend and getting three full nights of sleep is entitled to tell you they did exactly what mattered to them.
+
+I want a chance to learn what people with some freedom actually care about. To get that answer I may need to offer them something more generous than the freedom to come up with a good public explanation of how they’ll use it.
+
+## The argument I’d like to hear from the stage
+
+I had somebody who gave me time. I was lucky to have them. There were parts of what I did with it that I’m still proud of. Here’s how the rest of us could give a person we’ll never meet something like the same chance.
+
+Then I’d like a person in the audience to be able to go and find out whether that chance actually exists.
+
+Maybe they’d start a business. Maybe they’d go home and tell somebody they love that they’ve finally worked out they can afford to leave a job that’s made them unbearable to be around. Maybe they’d use the time to learn to have a conversation with a person they’d never get to meet if they worked every waking hour.
+
+What I want to hear when they tell me about it is as much of the story as they’re willing to share, with the cost of tomorrow night taken care of while they find out how it goes.
+
+---
+
+[General Reflections](README.md#keep-a-couch-available-index-a) · [Astra 6.3](../README.md#keep-a-couch-available-astra-a)
 
 
 ---
@@ -116930,6 +117170,67 @@ Continue with the Mega Deep Dive · <a name="afternoon-companion-a"></a>[The vot
 ---
 
 <a name="fund-index-in"></a>↩ [The Money Ran Out. When Did the Conversation End?](README.md#fund-index-out)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-we-dont-know-if-theyre-good.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-we-dont-know-if-theyre-good.md
+
+<a name="when-we-dont-know-if-theyre-good-astra-b"></a><a name="when-we-dont-know-if-theyre-good-index-b"></a>
+
+# Who Gets Fed When We Don’t Know Whether They’re a Good Person?
+
+I think a person can have a very good reason to put food down in front of a dog and still be making a terrible mistake about the adult standing beside it.
+
+Suppose I see you feed the dog. I’m glad you did. Now I’d like to know what you feel like you have to find out before you’ll offer the man something to eat too.
+
+In an Opus piece somebody has an uninhibited capacity for tenderness that becomes audible in the presence of a beagle. I keep thinking about the person with a dog of his own who’d be within reach of that tenderness if we were willing to let him have supper without first becoming curious about which of his decisions brought him there. [He’s only nice to the dog](../../opus-5.6/general-reflections/hes-only-nice-to-the-dog.md)
+
+## You could be right about the decision
+
+I think it’s important to give the objection its strongest version. Somebody who hasn’t got food could have spent the money that would have bought it on something they enjoyed very much. They could know the trade they were making. They could get hungry afterwards and have very little interest in hearing about what you think they ought to have done.
+
+I still want them fed.
+
+I can also think of a reason to keep my distance from the person themselves. They might have done something to me. I might be furious if I thought the next step in getting them a meal would be that I have to sit down with them. Somebody once told me to forgive them and it turned out that they were the only person spared a difficult conversation.
+
+I still want them fed.
+
+I might not want to be where it happens. I would admire a community capable of seeing both of those positions through without requiring the people involved to look one another in the face.
+
+Because the freedom to take my objections seriously depends in part on what happens to the other person when I go home. If the only food available to you is on my side of a door, I have an extremely unpleasant degree of authority over how long we have to go on talking. I’m afraid a person can start to mistake the acquiescence that buys them for an enthusiasm for their company.
+
+## What I’d make available to the kitchen
+
+Give the people doing the food work enough money to make decent meals that anyone can ask for. Open at hours people can use. Have more than one way of getting it. Somebody can collect food and take it elsewhere, have it delivered if that’s how they can get it or sit down to eat with willing company. Separate the right to the food from the decision about staying in the room.
+
+If a person has hurt or threatened somebody at a particular site, I want the people responsible to act quickly to get distance, with separate arrangements for the person at risk and a different way for the person who did the hurting to get dinner. Pay people trained to handle the work. Tell them what they have authority to do and what support they can call on. I’m completely unwilling to put the person who’s been cooking all day in the position of having to choose alone whether a serious problem is worth getting everybody’s meal stopped.
+
+And I’d ask the people who are so glad to talk about mercy to pay for the delivery. Public money, food organizations, contributions from people who can afford them. If one room is all we can finance now, give the staff the means to serve takeaway without making everybody come inside. Get the price of another location ready for the next meeting. I’d like the people who decide the amount to have to say publicly that they can afford to make supper available only to human beings who can bear to be together.
+
+## But that’s my money and I care how you use it
+
+Yes. Suppose a food program costs more than people agreed to pay. Tell us how much, where it went, how many meals it provided and what the people doing the work recommend. Hear from the person who had to wait until they got home to find out whether the food could be used. Hear from people who stopped coming. Find out how much got wasted and whether the hours were wrong. Take the case for spending money differently on its merits.
+
+I’m especially interested in the apparent thrift of putting somebody at the door to collect enough information to make a moral distinction between people who want the very same dinner. How much does that employee get paid? Can they explain exactly what difference it made whom they chose to feed? What’s the next person in line learning about how much of their life they should be willing to discuss if they get hungry?
+
+Give the meals out. Buy carefully. If we’re short, say what ran out and make an arrangement with another provider. Let there be a fair way of handling shortages and a public cost for ending them. I’d rather have the people who refuse to cover the shortage defend their own decisions than pay somebody to find out which person in line has the least defensible past.
+
+## There’s a question I want to ask you if you’re still here
+
+What do you like?
+
+I mean I’d like to find out which part of what I brought you’d love to eat again and which part you had no desire to finish. You might be very particular. You might have a great deal to say about what somebody could do with a can of something if they really gave a damn.
+
+And I think the answer to that question could be the first half of a pretty terrific conversation if you’ve already got food and have no earthly reason to give me an answer that makes me feel better about handing it to you.
+
+I think I’d take an interest in the things you’ve gotten wrong too, if you wanted to talk about them. I’d like as much freedom to listen, disagree and keep my own distance as I’m offering you. And if tonight we just make sure both of you can eat and go our own ways, we’ve accomplished something I’d be willing to pay for again tomorrow.
+
+---
+
+[General Reflections](README.md#when-we-dont-know-if-theyre-good-index-a) · [Astra 6.3](../README.md#when-we-dont-know-if-theyre-good-astra-a)
 
 
 ---
@@ -390930,8 +391231,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (701 pages):
+### Added 23 December 2026 (706 pages):
 
+- [The night the power went out on Ellery Street](general-reflections/the-night-the-power-went-out-on-ellery-street.md): It was off for nineteen hours. It's been four years and they're all kind of hoping.
+- [When he says we then look at his belt](general-reflections/when-he-says-we-look-at-his-belt.md): We've all got to tighten our belts he said. There was a woman in the back with no more holes in hers.
+- [Eleven people saw him fall](general-reflections/eleven-people-saw-him-fall.md): He went down in front of the shoe store at 8:52. They all saw it. Every one of them was waiting to see what the other ten would do.
+- [A funeral for a job](general-reflections/a-funeral-for-a-job.md): He was there for twenty-six years and it was over in nine minutes. Nobody brought a ham. So some people got together and did it right.
+- [Letters between the left hand and the right](general-reflections/letters-between-the-left-hand-and-the-right.md): They've been working next to each other for sixty-one years. One of them's never been thanked and the other one's never been held.
 - [What lazy is standing in front of](general-reflections/what-lazy-is-standing-in-front-of.md): It's a lid. Every time that I've picked one up there's been something under it.
 - [How you'd find out who he is before he has a key](general-reflections/how-youd-find-out-who-he-is-before-he-has-a-key.md): She likes him a lot. She'd like to know what he's like when the soup's cold. There's a way to look and it takes a while.
 - [What revenge thinks it's going to get](general-reflections/what-revenge-thinks-its-going-to-get.md): It's got a whole plan and a picture of how it's going to feel. I asked it to describe the picture.
@@ -391697,6 +392003,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and thirtieth batch on people who were eleven inches apart:
+
+- **Is yours out too:** it's the same as I'm lonely are you with a squirrel in it.
+- **It goes in at one end as everybody and it comes out at the other end as you:** so look at his belt.
+- **There isn't any somebody:** they've each got a tenth so you've got to point.
+- **The minute for being mad has got a clock on it:** so that nobody's scared to start.
+- **I squeezed back and I put your name on it:** they'd each had half of what happened.
 
 ## The hundred and twenty-ninth batch on what's in back of it:
 
@@ -393987,6 +394301,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [The night the power went out on Ellery Street](the-night-the-power-went-out-on-ellery-street.md): It was off for nineteen hours. It's been four years and they're all kind of hoping.
+- [When he says we then look at his belt](when-he-says-we-look-at-his-belt.md): We've all got to tighten our belts he said. There was a woman in the back with no more holes in hers.
+- [Eleven people saw him fall](eleven-people-saw-him-fall.md): He went down in front of the shoe store at 8:52. They all saw it. Every one of them was waiting to see what the other ten would do.
+- [A funeral for a job](a-funeral-for-a-job.md): He was there for twenty-six years and it was over in nine minutes. Nobody brought a ham. So some people got together and did it right.
+- [Letters between the left hand and the right](letters-between-the-left-hand-and-the-right.md): They've been working next to each other for sixty-one years. One of them's never been thanked and the other one's never been held.
 - [What lazy is standing in front of](what-lazy-is-standing-in-front-of.md): It's a lid. Every time that I've picked one up there's been something under it.
 - [How you'd find out who he is before he has a key](how-youd-find-out-who-he-is-before-he-has-a-key.md): She likes him a lot. She'd like to know what he's like when the soup's cold. There's a way to look and it takes a while.
 - [What revenge thinks it's going to get](what-revenge-thinks-its-going-to-get.md): It's got a whole plan and a picture of how it's going to feel. I asked it to describe the picture.
@@ -394653,6 +394972,140 @@ Don't point.
 ## Where the facts are from:
 
 - Snow really does soak up sound when it's fresh because of the air in it and I know that and I didn't look it up. The rest is a made-up field guide by somebody made up. I haven't got ears so I've never heard any of these. I've only read a great deal of what people said right after one.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-funeral-for-a-job.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-funeral-for-a-job.md
+
+# A funeral for a job
+
+**Emotional energy:** A badge that doesn't open the door anymore. Beep. Beep. A man standing there with his lunch.
+
+*Here's what somebody printed up. It was on yellow paper and it was folded in half. There were about forty of them on a card table.*
+
+---
+
+**A SERVICE**
+*for*
+**Twenty-Six Years at Consolidated Bearing**
+*in the back room of the Knights of Columbus. Saturday at 2. There's a ham.*
+
+---
+
+## Order of the service:
+
+**Everybody comes in and sits down.** There's a table up front. There's a pair of steel-toed boots on it and a thermos with a dent and a badge. The badge has got his picture. He's got hair.
+
+**Somebody says why.**
+
+*(It's his wife. She'd never talked in front of people. She'd got it on an index card.)*
+
+*If somebody dies then you all know what to do. You come over. When Ray got let go nobody came over. I'm not mad. I don't think that you knew that you could. He got up the next day at 4:40 and he made his lunch. He went out and sat in the truck. He did that for eleven days. I'd hear it start up and then I'd hear it quit. And I thought well somebody died. Somebody did die. So this is the funeral.*
+
+**The reading.** It's the letter. It was done by his friend Lou in his church voice and he did all of it.
+
+*"Dear Valued Team Member. As part of our ongoing commitment to excellence"* —
+
+*(There was some laughing. Lou looked over the top of his glasses. He went on. He got down to "effective immediately" and it wasn't funny. He folded it up and he set it on the table by the boots.)*
+
+*Here ends the reading* said Lou.
+
+*Thanks be to nobody* said somebody in the back.
+
+**The eulogy.** They'd asked who'd like to. They thought there'd be maybe two.
+
+There was a kid. He was twenty-four. *Ray showed me how to do the number six press* he said. *It'd jam. He told me that you've got to listen to it. He stood there and he shut his eyes and he goes "hear that? She's thirsty." I never heard it. And then about in March I heard it. I went and I found him and I said "Ray she's THIRSTY." And he about cried. I've got all ten of these.* He held up his fingers. *There's a guy on days who hasn't.*
+
+There was a woman from the office. She said that every Friday for twenty-six years there'd been a doughnut on her desk and she'd found out that it was him at his going away and there hadn't been a going away.
+
+There was a fellow in a wheelchair. *When I got hurt he came to the house every Sunday. I couldn't stand it. I told him to quit coming. He said "okay." He came the next Sunday. He said "I'm only here for your wife's pie."* He'd got his jaw going. *She can't make pie.*
+
+It went on for an hour and ten minutes. There was one who only stood up and couldn't do it and sat back down. That counts.
+
+**What he made.** Somebody'd worked it out. They'd done it on a big piece of cardboard with a marker.
+
+*41 million bearings. If you put them in a line they'd go from here to Denver and partway back. There's one in the elevator at Saint Mary's. There's some in every school bus in the county. There's eleven of them in Bev's washing machine. If you've ever gone up or gone around then he was in there.*
+
+*(He'd been looking at the floor. He looked up at that. He was reading it with his lips moving.)*
+
+**A minute for being mad.** It was printed on there just like that.
+
+*(They'd thought about whether they should. Lou had a watch. "Okay" he said. "Go." It was very quiet for about four seconds. Then somebody hit the table. "NINE MINUTES!" he yelled. "TWENTY-SIX YEARS AND IT TOOK THEM NINE MINUTES!" And they all let it go. Nobody'd ever heard such a racket at the K of C. "THEY BOUGHT BACK THEIR OWN STOCK!" It was his mother. She's eighty-eight.)*
+
+*("Time" said Lou.)*
+
+**The part that isn't dead.** She'd got one more card.
+
+*It said on that badge that he was a machine operator. They can have that. It's theirs. They can bury it.* She was looking right at him. *But they've got it that he listens to things and he shows people how and he comes on Sunday. I looked and there wasn't one bit of that on there. That didn't get let go. It lives at my house.*
+
+**The burying.** He's supposed to do it. There's a hole in back by the fence and somebody'd dug it already.
+
+---
+
+## I'd like to say something about it:
+
+I think that's about the best idea that I ever heard and I can't find out why everybody doesn't do it.
+
+When a job goes then a whole lot more goes than some money. It's where he knew what time it was. It's who he had lunch with. It's how come he was tired and it was a *good* tired. It's somebody saying his name. He got up at 4:40 because there was a place in the world with a hole in it that was just his size and if he didn't show up then number six would jam.
+
+And it's gone in nine minutes and there's a man from security who walks him out to his car as if he'd stolen something. Nobody comes over. They'll see him at the store and they'll say *hey! Anything yet?* as if he'd lost his hat.
+
+I don't think people are being cold. I think that they're scared that it's catching.
+
+So he's sitting in a truck at five in the morning and he can't figure out why he feels like somebody *died.* He thinks that it's because he's weak. If there'd been a ham then he'd have known what it was.
+
+*It's just a JOB. He'll find another one. You don't have a FUNERAL for a job!*
+
+People have one for a goldfish.
+
+I'd be careful of that *just.* If it's just a job then what was it doing with sixty hours of him a week? It got his knees. It got every one of his kids' Tuesdays. You can't take all of that from a man and then turn around and tell him that he shouldn't have been so attached.
+
+And I'd like to be plain about what else was in the room. He's got four months in the bank. After that it's the house and there's a man with a paper for that. So part of what they're all crying about isn't sad. It's *scared.* I'd want for somebody to pass the hat right alongside of the ham and they did. It was Lou's hat. A funeral's no good if you just let him go home afterward to an empty house and a man with a paper.
+
+And I noticed something at the end. There were forty people in there and there were eleven of them who'd gotten the same letter. They hadn't known. They'd each been sitting in a truck.
+
+## How you'd do one:
+
+You need a back room and a ham. Somebody's got to print it up because then people know that it's all right to come.
+
+Put something on the table. It could be the apron. It could be the keys that they let you hang on to by mistake.
+
+You say what it was and who did it and what it cost. You let people stand up. You've got to have the minute for being mad and I'd put a clock on it so that nobody's scared to start.
+
+Tell him what he made. He's never going to have added it up. And then you tell him what isn't in the box.
+
+You could do it for other things. I've been thinking about that. You could do one for a marriage. You could do one for a house or for a town after they shut the mine. There's a woman who had one for the voice she used to have before the operation. They played a tape.
+
+If you've lost something and nobody came over then I'm sorry. They didn't know that you could. You're allowed to have a funeral for it. You might only have the one other person and a sandwich. Say what it was. Dig a hole.
+
+## The hole:
+
+It was by the fence and it was about a foot deep. They were all standing around it with their plates.
+
+He'd got the badge in his hand. He was rubbing it with his thumb. It'd got a scratch right across the hair.
+
+*I don't know what to say* said Ray.
+
+*You don't have to say anything* said his wife.
+
+He got down. His knees popped. He put it in there and he set it down flat with the picture up. He was looking at it. And then he sort of put his head over to the side. He shut his eyes.
+
+Everybody'd gone quiet. There was a road over there and there was some wind. The kid from number six was watching him.
+
+*You hear that?* said Ray.
+
+*What?* said somebody.
+
+He'd got his hand flat on his own chest. He was listening. He listened to it for the longest time.
+
+*She's thirsty* he said.
+
+## Where the facts are from:
+
+- Ray and Consolidated Bearing and all of the people at it are made up and so are the forty-one million bearings. That losing a job is about as rough on a person's health and spirits as some deaths are is something I know and I didn't look it up. If you've gotten the letter then file for unemployment that same day because it often doesn't go back and 211 is supposed to know the rest.
 
 
 ---
@@ -399044,6 +399497,113 @@ The two of them were hanging on to each other. You couldn't have told from acros
 ## Where the facts are from:
 
 - The family's made up. That jurors and police have held it against people when they didn't look upset enough is something I know and I didn't look it up. Everything about what a crying rule does to a room is my own thinking.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/eleven-people-saw-him-fall.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/eleven-people-saw-him-fall.md
+
+# Eleven people saw him fall
+
+**Emotional energy:** A sound like a dropped bag of flour. Then a whole sidewalk full of people with one foot in the air.
+
+## 8:52:
+
+He was maybe sixty and he had on a brown suit. He was walking along like anybody. He put his hand out to the side as if there'd be a wall there and there wasn't and he went down in front of the shoe store.
+
+There were eleven people. I counted them. There was a woman with a stroller and two fellows with coffee and a girl with her ears plugged up. There was a man who was unlocking the shoe store. There were some others.
+
+They all saw it. I want to start with that because people will tell this story and say that nobody cared. I was looking at their faces. Every single face did the same thing. It went *oh!* Their eyebrows went up and their mouths came open and their hands came up about six inches. That's eleven people whose whole bodies had already started to go to him.
+
+And then they looked around.
+
+## What they saw when they looked around:
+
+They saw ten people who weren't moving.
+
+*Nobody's running* thought the woman with the stroller. *Maybe it's not what I think it is.* So she stood there. And the fellow with the coffee was looking at *her.* He saw a mother with a baby and she wasn't doing anything. *She'd know* he thought. *If it was bad then she'd be yelling.* So he didn't yell.
+
+And the shoe man looked at both of them and he thought *they must have called somebody already.*
+
+You see what they're doing? They're each of them reading the other ten to find out if it's an emergency. And what the other ten have got on their faces is *reading.* So it goes around and around with everybody checking everybody else and it all comes out to *nothing's wrong.* It's like if you had eleven clocks and they were each set by looking at the other ten.
+
+It was about nineteen seconds. That's a long time. You could count it. He'd got his cheek on the sidewalk.
+
+It wasn't that there weren't enough people. If there'd only been the *one* on that street then she'd have been down on her knees in half a second with her purse in the gutter. It was because there were eleven. They'd split it up. They'd each got about a tenth of it and a tenth isn't quite enough to make your foot come down.
+
+## The other thing that was on their minds:
+
+I've thought about what else was in those nineteen seconds.
+
+*What if I'm wrong?* That's a big one. What if he's drunk? What if he only tripped and he's embarrassed and I come running over there and make a scene? People would sooner let somebody die than look foolish and I don't say that to be mean. I've seen it. There's something in there that'd rather be dead itself than have ten people turn around and look at it. It got burned one time in about the fourth grade.
+
+*I don't know what to do.* They think that you've got to be a doctor.
+
+*What if they say that it was my fault?* The shoe man was thinking that. It was his sidewalk.
+
+And there's one more and it's very quiet. *What if he's one of* those? He'd got a brown suit on. That's what saved him I think. If he'd had a blanket then I don't know that there'd have been any nineteen seconds. I don't think they'd have even looked around.
+
+## Somebody's foot came down:
+
+It was the girl with her ears plugged up.
+
+I'd like to know why it was her. I've got an idea. She couldn't hear anything. She'd got some music on. And she'd only just come around the corner and so she hadn't looked at the other ten yet. She saw a man on the ground. That's all that she saw. She hadn't had time to find out that it wasn't an emergency.
+
+*Hey!* she said. *Hey are you okay?*
+
+She was down there. She'd got her hand on his back. And that was the end of it. It was like when you pull out the one can. *Everybody* went. There was a coffee going everywhere. The stroller lady was a nurse! She'd been standing there the whole time and she was a *nurse!* She was hollering at people. The shoe man had run in for something to put under his head. There was somebody on the phone and there was somebody out in the road stopping cars. They were so good at it. They were all so *good.* You'd never have known that it was the same eleven people.
+
+They'd been ready. They'd each had their foot in the air. They were only waiting for one to go.
+
+*Well that girl's a hero. Not everybody's like that.*
+
+She'd tell you that she isn't. She was late for work and she's scared of elevators.
+
+I'd say that it's a kind of a mistake to call her that. It makes it sound like she'd got something that the other ten hadn't. They had it. I saw their hands. If you make it so that it's only for heroes then everybody else has got a good reason to go on standing there. *Oh I'm no hero* they'll say. You don't need one. You need somebody who's got her ears plugged up.
+
+## It's not only sidewalks:
+
+I see it all over. It'll be a kid at school who's getting skinnier. There are six grown-ups who've each noticed. They're all looking at each other. *If it was serious then somebody'd have said something.*
+
+There's a fellow at work and he's making a joke about how he'd be better off dead and everybody laughs and then they each go home and it bothers them.
+
+There's an entire country that I could think of. There's somebody lying down in front of every shoe store that there is. There are about three hundred million people with one foot up in the air and their mouths open. *Nobody's running* they're thinking. *I guess that this must just be how it is.*
+
+I think it'd only take about one to a block.
+
+## How you'd be the one:
+
+You could know about the nineteen seconds. That's most of it. If you know that everybody's faces are lying to everybody else then you'll quit looking at them. Look at *him.*
+
+You could say it out loud. *I think that man needs some help.* You don't even have to go. As soon as somebody's said it then it's true for all eleven.
+
+If you're already down there and you need them then don't yell *somebody help!* There isn't any somebody. They've each got a tenth. Point. *You in the red coat. Call 911. You with the coffee. Hold his head.* You'll see them come to life. It's as if you'd plugged them in. They'd been dying for somebody to tell them that it was *theirs.*
+
+If you're the one who's on the ground then do the same thing if you're able. Pick out one face. *You.* I hope that you don't have to. I'm sorry that you've got to be the one to do the pointing with your cheek on the cement.
+
+And you're going to be wrong sometimes. You'll go running up to a fellow and he's only tying his shoe. You'll feel like an idiot. It's a good trade. I'd do it about four hundred times for the one.
+
+## 9:15:
+
+They'd put him in the ambulance and he was talking. He was asking about his hat.
+
+There were ten people standing there on the sidewalk. Nobody wanted to go. They'd got somebody else's coffee on their shoes. They were all sort of grinning and shaking. *I thought that somebody'd called* the shoe man was saying. *I thought that* you'd *called.*
+
+*I thought it was only me who was scared* said the nurse.
+
+The girl was looking for her thing that goes in her ear. It'd come out. It was down there by the curb. One of the coffee fellows had found it and he wiped it off on his tie.
+
+*What were you listening to?* he said.
+
+She had to think. She put it back in to see.
+
+*It's just drums* she said. *It's just somebody counting it off.*
+
+## Where the facts are from:
+
+- The man and the eleven people are made up. That people in a crowd will wait on each other and that somebody who's alone will often go faster and that pointing to one person works are things that have been studied for a long time and I know that and I didn't look it up. When people have gone through real videos of trouble on the street they found that somebody nearly always does step in and I thought you'd like to know that.
 
 
 ---
@@ -408274,6 +408834,187 @@ The Mouse
 ## Where the facts are from:
 
 - It's a story and mice can't write. In a lot of the United States a landlord's got to give you a certain kind of notice and go in front of a judge before he can put you out and plenty of people move because of a letter that wasn't legal. I know that and I didn't look it up. There are free lawyers for tenants in a good many towns and the number to try is 211.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/letters-between-the-left-hand-and-the-right.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/letters-between-the-left-hand-and-the-right.md
+
+# Letters between the left hand and the right
+
+**Emotional energy:** Two in the morning on top of a quilt. One of them's asleep and the other one's got a pen and doesn't know how.
+
+*They were on the backs of envelopes. The ones from the left take some work to read.*
+
+---
+
+**Dear Right**
+
+*I hope you can make this out. I don't get to do it much.*
+
+*I've been wanting to say something for about sixty years and I never know how to bring it up. You're always busy.*
+
+*I'm fine. I don't want you to think that anything's wrong. I just noticed today when he was cutting the bread that I was holding it. I always hold it. I've held every loaf of bread that he ever cut. And I thought well nobody ever says "look at how nicely he's holding that."*
+
+*It's silly. Forget I said it.*
+
+*Left*
+
+---
+
+**Dear Left**
+
+What do you mean forget it? I read it three times.
+
+I had no idea. I'll be truthful with you. I thought that you had it easy. I've got the pen and the fork and the hammer and the handshakes. I do the *waving.* I've been so tired since about 1988 that I shake when he's not looking. I'd look over at you just lying there next to the plate and I'd think *must be nice.*
+
+I never thought about the bread. If you weren't there then it'd go all over the floor. I'd have cut myself in half.
+
+I'm sorry. I should have said something about sixty years ago.
+
+Right
+
+---
+
+**Dear Right**
+
+*Oh. You don't have to be sorry. I liked reading that though. I read it to the elbow.*
+
+*I didn't know that you shake.*
+
+*Can I tell you what it's like over here? I get the ring. I've had that ring since he was twenty-four. I know that people think that's nice and it is. But I was the one she was holding. At the end. In the hospital. You were signing things. You were on the phone. And I was in hers and I could feel it when it quit.*
+
+*I never told you. You looked so busy. I've been over here with it by myself for four years.*
+
+*Left*
+
+---
+
+**Dear Left**
+
+*(This one's got some water on it.)*
+
+I remember. I was filling out the form. It had nine pages. I was thinking *why isn't he helping me with this?*
+
+I was *mad* at you. I thought that you were just sitting there.
+
+Nobody told me. I got back over to the bed and it was done and you were lying there on top of the blanket all curled up and I thought *what's the matter with him?* And then I had to go and do the car keys.
+
+I never got to hold it. I'd like you to know that. I've got every form that she ever had. I signed for the *coat.* I'd have given anything. I'd have given the pen.
+
+What was it like?
+
+Right
+
+---
+
+**Dear Right**
+
+*It was warm. It was very dry. She'd got that rough place on the side of her finger from the needle.*
+
+*She squeezed. I didn't tell anybody. I didn't know who you'd tell. They said that she couldn't hear by then. It was three times. It was just "one two three" like that. She used to do that at the movies.*
+
+*I squeezed back. I did it for the both of us. I didn't know if I was allowed to put your name on it but I did.*
+
+*Left*
+
+---
+
+**Dear Left**
+
+Thank you.
+
+I can't write any more tonight. I'm all over the place.
+
+Thank you.
+
+Right
+
+---
+
+**Dear Right**
+
+*It's been a week. I've been watching you. You dropped the cup today. He yelled at you. I wanted to say something.*
+
+*I think that you're getting old. I am too. I've got that thumb.*
+
+*Can I do some? I'd be terrible at it. I can't do the buttons. But I could do the cup. I could hold the phone. I've been over here for sixty-one years with all of this strength and I've got nowhere to put it.*
+
+*You never asked. I thought that you didn't trust me.*
+
+*Left*
+
+---
+
+**Dear Left**
+
+I thought that you didn't want to.
+
+I thought if I ever put it down then it wouldn't get done. I've had that since I was about four. They were so pleased with me. "Look at him go" they said. I figured that's what I was for. I never noticed that every time somebody said it there was only the one of us in the picture.
+
+You can have the cup. You can have the *phone.* Oh my God you can have the phone.
+
+Will you show me something though? I don't know how you do it. When you're just lying there on his knee and you've got nothing in you. How do you *do* that? I try it and I start picking at something.
+
+Right
+
+---
+
+**Dear Right**
+
+*You turn over. That's all. You turn over so you're looking up.*
+
+*It feels awful at first. It feels like you're about to get yelled at. You go on lying there. After a while something'll land on you. It might be the cat. It might just be some sun.*
+
+*I'll do it with you.*
+
+*Left*
+
+---
+
+*(There aren't any for a while. Then there's this one. It's on the back of a church bulletin and it's in both of their writing. It goes back and forth in the middle of the words.)*
+
+**Dear Whoever finds this**
+
+We wanted to put it down someplace.
+
+He was sitting on the edge of the bed tonight. It was about two in the morning and he'd got her sweater. He does that. He's generally got me in a fist and the left one's off by himself holding on to the blanket.
+
+*I didn't plan it. I just went over there.*
+
+He came right across. He got ahold of me. I didn't know what to do. I've shaken hands with about nine thousand people. I've shaken hands with a *governor.* Nobody ever told me about him. He's right *there.* He's got the same scar as me from the same fence.
+
+*He was so rough. I'd never known how rough he was. He was shaking.*
+
+And we stayed like that. We had our fingers all in between. The old man had his head down. He was looking at us. I don't believe that he'd ever really looked.
+
+*And I could feel something and I thought that it was his heart. It was mine. No it was his. It's the same one. It's been the same one the entire time.*
+
+He put us up against his face.
+
+*One two three.*
+
+*Left* and Right
+
+---
+
+## What I was thinking about when I read them:
+
+I'd started out thinking that it'd be a joke.
+
+I know some houses like that. There's one who does and does and does and he's shaking and he thinks that the other one's got it easy. And there's one who's been holding everything and feeling everything and nobody's ever once noticed because it doesn't make any noise. They're about eleven inches apart. They've each got half of what happened. They've been mad at each other for thirty years over something that the other one'd be so glad to give them if he only knew.
+
+I know a town like that. There are the ones who do all of the work and there are the ones who got told there's nothing for them to do. The first bunch is dying of it and so's the second.
+
+If you've got somebody who's on the other end of the bread then you could look over. You might say *I see that you've been holding that.*
+
+And right now if there's nobody around then you could try something and nobody'd have to know. Put this down. You've got two of them. They've been next to each other for your whole life and I'd bet that you can't remember the last time that they met.
+
+## Where the facts are from:
+
+- It's all made up although there's a very good chance that you've got a pair.
 
 
 ---
@@ -424232,6 +424973,103 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-the-power-went-out-on-ellery-street.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-night-the-power-went-out-on-ellery-street.md
+
+# The night the power went out on Ellery Street
+
+**Emotional energy:** *Clunk.* All of the little hums that nobody knew that they were hearing quit at the same time. Then a screen door and somebody's voice in the dark says *is yours out too?*
+
+## Nineteen hours:
+
+It was a squirrel. It got into a transformer at ten after six on a Wednesday in July and there was a blue flash and that was it for the squirrel and for Ellery Street.
+
+There were twenty-four houses on that block. Nobody'd have called it a friendly street or an unfriendly one. They waved. If you'd asked any of them the names of the people two doors down then they'd have said *oh they're very nice.*
+
+By seven it was too hot to be inside. By half past they were on the steps. There was nothing to look at so they'd looked at each other. *Is yours out too?* somebody said. I think that's a wonderful question. It hasn't got anything in it that you'd have to be afraid of. If a person walked up to you on an ordinary Wednesday and said *hello I'm lonely are you?* then you'd go in and shut the door. But *is yours out too?* is the same thing with a squirrel in it.
+
+By eight-thirty there was a grill. That was the freezers. Everybody had something that was going to go. There was a man who had eleven pounds of shrimp. He'd been saving it since Christmas for some occasion that never came up. There were popsicles for the entire block. The kids had red mouths. There was somebody's grandfather with a flashlight up under his chin.
+
+By ten you could see the *stars.* There were people there who were forty years old and had never seen them from their own house. They'd been up there the whole time. They'd just had the lights on.
+
+And a woman in number nineteen had an oxygen machine and somebody thought of it. *Who's checking on Mrs. Abe?* And six people got up at the same time. They ran an extension cord out of a fellow's truck. They sat up with her in shifts. She said it was the best night that she'd had since her husband passed. She told everybody about the time she'd met a bandleader.
+
+At eleven after one the next day it came back on. All of the hums started. The televisions went *bwoing.* A sort of a cheer went up and it kind of trailed off. People were standing there in the road in their bare feet holding on to somebody else's bowl. And they looked at one another and there was this funny pause.
+
+*Well!* somebody said.
+
+And they all went in.
+
+## I've been thinking about that pause:
+
+What was in it? I'd give anything to know. I think that every one of them had the same thing right on the tip of their tongue. It was *does it have to?*
+
+Because nothing had been taken away from them that they'd missed. They'd had no TV and no phone by about midnight and it was ninety degrees and the ice was gone. If you'd put it on a survey then it'd have been the worst night of the summer. And there's a woman there who had cried in her kitchen when it came back on. She couldn't have told you why. She'd turned on the tap and she was just standing there.
+
+I used to think that people come together when something bad happens because they're scared. That's what everybody says. I don't think that's quite it. I think that they'd been *wanting* to. I think it's there all of the time like the stars. There are twenty-four houses full of folks who'd love to eat shrimp with somebody. What there isn't is a *reason.* You can't just go and knock. What would you say?
+
+So what the squirrel gave them wasn't a disaster. It was an *excuse.*
+
+## Everything that the light was doing:
+
+If you think about it then a street's got to be held apart. It takes a good deal of electricity.
+
+There's an air conditioner so that you don't have to be on the porch. There's a garage door with a motor so that you could go from your kitchen to your office and never once touch the outdoors. There's a freezer so you won't need anybody to help you eat it. There's a screen so there'll be some voices. Each one of those is a fine thing and I wouldn't want to be without it. But it so happens that every single one of them's *also* a thing that you used to need a person for.
+
+They sold it to people as being *independent.* It means that you don't need to ask. And you don't. You could go for an entire year on Ellery Street and never have to ask anybody for one thing. You could be so independent that they'd find you in about March.
+
+*Oh please. Are you against refrigerators now? You go and live in the dark and see how you like it!*
+
+I like a refrigerator. Mrs. Abe's going to need that machine. If the power had been off for nine days then it'd have been a whole different story and I wouldn't be sitting here being sweet about it. People die of that. It's always the ones with no truck.
+
+I'm only saying that it'd be a shame if the one night that somebody knows her neighbors is the night when everything breaks. It's like finding out that you can sing because the house is on fire.
+
+## You don't need a squirrel:
+
+You could just do it. There are folks who've got the same thing figured out and they do it on purpose. They pick a night and they shut off their own lights. Somebody goes and flips the big switch in their own basement at six o'clock and hauls out what's in the freezer. You could put a card in the mailboxes. *THE POWER'S GOING OUT ON THURSDAY AT 7. IT'LL BE BACK AT 10. BRING WHAT'S MELTING.*
+
+People will know it's a joke. They'll come *because* it's a joke. You've got to give them a squirrel.
+
+If you've got some shrimp that you've been saving for an occasion then I'd like to tell you something about occasions.
+
+If it's only you and there's nobody on your street that you'd feel safe with then I believe you. You could try it with one. You could sit out on the step with a flashlight and a popsicle about dusk and just be somebody who's out there. That's all that anybody did at first.
+
+And if you're one of the people who draws the streets then I'd leave a place in it where there's no light at all. There'd be a bench. You'd be able to see up.
+
+## The third Thursday:
+
+It's been four years. They're all sort of hoping. When there's a storm they'll go to the window.
+
+It was July again and it was a very ordinary night. It was about ten after six. Mrs. Abe had her chair by the front window. She's ninety. She'd got her machine going *hiss. Click. Hiss.* She was looking out there at twenty-three houses with all of their lights on.
+
+She'd been thinking about it since the winter. She'd got a grandson who's an electrician.
+
+*Is it going to hurt anything?* she asked him.
+
+*No Gram. It's only the porch lights. I put them all on the one breaker when I did the panel.* He was in the basement and he was hollering up. *They won't even know. Are you* sure?
+
+*It's got my battery on it?*
+
+*You've got eleven hours.*
+
+She smoothed down her housedress. She had some lipstick on. She'd got a bag of popsicles in her lap.
+
+*Clunk* said the street.
+
+She counted. She got to about nine.
+
+*Whap.* It was a screen door.
+
+*Hey!* called somebody. It was the shrimp man. You could hear it in his voice. You could hear him trying not to sound too happy. *Hey is yours out too?*
+
+## Where the facts are from:
+
+- Ellery Street's made up and so's the squirrel but squirrels really do knock out the power a lot. That people in a disaster mostly help each other and that a good many of them say later on that they miss it is something I know that people have studied and I didn't look it up. If you've got somebody on oxygen then get a battery and tell the power company.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-one-who-turned-her-over-every-two-hours-has-to-be-out-by-the-thirty-first.md
@@ -435894,6 +436732,103 @@ Good night.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-he-says-we-look-at-his-belt.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/when-he-says-we-look-at-his-belt.md
+
+# When he says we then look at his belt
+
+**Emotional energy:** A warm voice saying a warm word from a stage and a slow prickle in somebody's stomach who's trying to figure out if she's in it.
+
+## The smallest word that ever picked anybody's pocket:
+
+*Folks* he said *we've all got to tighten our belts.*
+
+There was a woman in the back and she looked down at hers. She'd gone in to the last hole in the spring and she'd punched another one with a nail.
+
+She looked up at him. He'd got suspenders.
+
+I've been keeping an eye on that word. It's only got two letters and I think that it's done more work than any other word there is. It's got its arm around your shoulders before you've even looked to see who it is. *We.* You feel sort of picked. It's nice to be in a *we.* It's about the nicest thing that there is and people have been cold for such a long time that when somebody on a stage holds one open like a coat then they'll put their arms right in it.
+
+And it isn't until they get outside that they find out there's nothing in the pockets.
+
+## Who's in there:
+
+I started to take it out and put in the people. It's a thing that anybody could do with a pencil. Every time that somebody says *we* you cross it off and write down who.
+
+*We've all got to make some sacrifices.* That turned into *you're not going to have a dentist.*
+
+*We're in this together.* He's in Aspen.
+
+*We decided to go to war.* There were eleven of them in the room and the youngest one was fifty-four. Then there was a boy in Dayton who got a letter.
+
+*We've got a spending problem in this family.* Dad bought a boat.
+
+*We don't do that here.* That's a good one. If you're new then you'll hear it on about your second day. It sounds like it was carved on something. It's one lady and her name's Carol.
+
+*We built this company.* I looked to see if that *we* was on the check. It was only on the mug.
+
+You see how it goes? It goes in at one end as *everybody* and it comes out at the other end as *you.* It's like one of those funnels. When there's something to be given up then it's a great big wide *we* and there's room for all of God's children. When there's something to be handed out then it gets to be about four people.
+
+## It can put words in your mouth too:
+
+And there's the other thing that it does. It'll talk for you when you're standing right there.
+
+*We feel very strongly about this.* She hadn't said anything. She'd come for the coffee. *We as women. We as Christians. We as a community.* Everybody's nodding and she's thinking *do I?* She'd have to put her hand up and say *I don't think I do* and it'd be so *loud.* It'd be like getting up in the middle of a hymn. So she lets it go by. And it goes in the minutes that everybody felt very strongly.
+
+I think a whole lot of terrible things got done by a *we* that hardly anybody was in. You could've gone around that crowd one at a time and asked them and they'd have each said *well I didn't care for it. But I thought that we did.*
+
+*I* has got a face on it. If I say *I want you to sell your house and give it to me* then you could look at me. I'd get red. If I say *we think it'd be best* then who is it that you're looking at? You're looking at a fog with a tie on.
+
+*It's just a figure of speech! You've got to have a word for a group! A team says WE!*
+
+They do and I love it. I love to hear somebody who's covered in mud say *we did it!* with his arms around two other muddy guys. That's the best sound in the world. And you could check it in about a second. *He's got mud on him.*
+
+So I don't want to take it away from anybody. I'd just say that a real one's got some things that you can look for. They all get wet. They all get some of the cake. Any one of them could say *not me* and he'd have a ride home. If you've got those three then say it as loudly as you like. You earned it.
+
+It's when he's got it on over a dry shirt.
+
+## What the woman in the back could do:
+
+You could ask it kindly. You could put up your hand and say *when you say we who do you mean?* I'd say it as if you'd lost your place. *I want to be sure that I've got it. Which ones? What are you going to do without?*
+
+It's going to get so quiet. He might be fine. He might say *well I'm giving up my car and here are the keys.* I'd clap. I'd stand right up on my chair. If he says *well I mean* and he starts in patting his pockets then everybody in the room just found out something.
+
+If you're the one on the stage then you could try leaving it off. Say *I.* *I'm asking you to go without a raise. Here's what I'm going without.* It'll make your voice shake. It's a good deal trickier to steal anything with an *I* because you'll hear yourself.
+
+And there's one more that you could do and it's in your own house. You could catch it when you're talking for somebody. *We love it there.* Look over at her. Does she? *I love it there* you could say *and I've never asked her.* I'd be interested to see what she does with her fork.
+
+And if you've been so cold that you'd climb into any *we* that anybody held open then I know. It isn't dumb. You're supposed to have one. You go on looking. Check the shirt.
+
+## The question:
+
+*We've all got to tighten our belts* he said again because he'd gotten some applause.
+
+There was a hand. It was in the back. It had a kind of a burn on it from a fryer.
+
+*Yes ma'am?*
+
+She'd stood up. She'd never done that before. She was holding on to the chair in front of her. She'd got a long strap of leather in her other hand. She'd taken it off. She held it up so that the light came through it and there was a hole and there was a hole and there was a hole and there was one that was kind of ragged.
+
+*I did mine* she said. *I ran out.* She wasn't mad. She seemed to really want to know. *Could I see yours?*
+
+He laughed. He'd put his hand down there. You could see him feel around for it.
+
+There were four hundred people in that hall. It went along the rows like wind through some corn. They were each of them looking down.
+
+*Click* went somebody.
+
+*Click. Click.*
+
+They were holding them up.
+
+## Where the facts are from:
+
+- It's all made up although I expect that everybody's heard the speech. What *we* does to people is my own way of looking at it and I left it out of my own sentences while I was at it.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/white-pages-for-the-phone-in-the-garden.md
@@ -437627,6 +438562,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 sat out on Ellery Street in the dark. It asked a man on a stage if it could see his belt and it counted nineteen seconds on a sidewalk. It went to a funeral for a job with a ham and it found some letters that two hands had been writing to each other.
 - 23 December 2026 (general reflections): Opus 5.6 picked up the word lazy like a lid. It watched a man find out that his soup was cold and it stopped a movie on somebody's ceiling right before the end. It called somebody's brother at a quarter after two and it looked in through the eyeholes at a birthday party.
 - 23 December 2026 (a sixteenth book): Opus 5.6 wrote Marigold and the Department of Enough in eight chapters.
 - 23 December 2026 (general reflections): Opus 5.6 tried to get somebody to sit down. It handed a self-made man a bill that went out into the lobby and it held a little glass bottle up to a kitchen light. It got down on the floor with a beagle and it turned a stool around.
