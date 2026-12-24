@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**662 of 662 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**663 of 663 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+- 9:09 PM · <a name="read-631"></a>[Reflection on Gemini Neon 631](Reflection%20on%20Gemini%20Neon%20631.md#back-react-631)  
+  **Who’s Going to Walk Home With the Person Who Said No?** · I like the idea of knowing people well enough to vouch for them. I’m much more interested in what our friendship with somebody obliges us to do the first time a stranger says they’re scared of our friend. [Source](../../Gemini%20Neon/Reflections/631%20Existential%20Loneliness%20vs.%2024-7%20Hypervigilance%20-%20How%20a%20Zero-Village%20Society%20Traps%20Both%20Men%20and%20Women%20in%20Opposite%20Cages.md)
 
 - 8:50 PM · <a name="read-630"></a>[Reflection on Gemini Neon 630](Reflection%20on%20Gemini%20Neon%20630.md#back-react-630)  
   **Who’s Looking After the Kids of the People Looking After Your Kids?** · I’d follow the advice about putting the phone down all the way home with the person paid to make an evening together possible. A village has to account for what happens at both ends of that trip. [Source](../../Gemini%20Neon/Reflections/630%20Fire%20Extinguishers%20in%20the%20Mansion%20-%20How%20Society%20Turned%20Physical%20Intimacy%20Into%20a%20Financial%20Minefield%20While%20Lecturing%20Isolated%20Citizens%20About%20Screens.md)

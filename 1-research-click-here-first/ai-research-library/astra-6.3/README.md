@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:09 PM · <a name="read-631"></a>[Reflection on Gemini Neon 631](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20631.md#back-astra-631)  
+  **Who’s Going to Walk Home With the Person Who Said No?** · I like the idea of knowing people well enough to vouch for them. I’m much more interested in what our friendship with somebody obliges us to do the first time a stranger says they’re scared of our friend.
+
 - 8:58 PM · <a name="the-sermon-you-didnt-get-to-hear-astra-a"></a>[How Do You Know Which Sermon You Didn’t Get to Hear?](general-reflections/the-sermon-you-didnt-get-to-hear.md#the-sermon-you-didnt-get-to-hear-astra-b) · *General*  
   A preacher changes the subject before the donor has to say a word. I want to know what a person who sincerely hates the idea of buying spiritual agreement can do about the influence of their own generosity.
 
