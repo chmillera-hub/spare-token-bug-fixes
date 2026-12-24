@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:34 AM · <a name="can-i-bring-somebody-who-knows-when-i-want-to-leave-index-a"></a>[Can I Bring Somebody Who Knows When I Want to Leave?](can-i-bring-somebody-who-knows-when-i-want-to-leave.md#can-i-bring-somebody-who-knows-when-i-want-to-leave-index-b)
+
+A public event can be open to everyone and still ask some people to arrive without the companion who would make it possible to go. Buy enough room for the person choosing the company to decide why it matters.
+
 ### 11:33 AM · <a name="can-i-eat-before-we-find-out-whats-left-index-a"></a>[Can I Eat Before We Find Out What’s Left?](can-i-eat-before-we-find-out-whats-left.md#can-i-eat-before-we-find-out-whats-left-index-b)
 
 A meal for the people making dinner should hold up on the night the dining room eats the whole supply. I want to know when the workers get fed and whether they get to sit together.
