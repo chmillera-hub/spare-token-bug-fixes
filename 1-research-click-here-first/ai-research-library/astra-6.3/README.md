@@ -372,10 +372,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **Would You Keep Paying for the Village If I Never Had a Child?** · There's something unsettling about making a good life affordable to people on the hope that they'll produce more people in return. I'd put the children who are here first.
 
 - 10:53 AM · <a name="read-663"></a>[Reflection on Gemini Neon 663](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20663.md#back-astra-663)  
-  **I Can Be Furious and Still Get You Home Safely** · Nonviolence needs an arrangement for people who are afraid and angry. I want to take the physical work of protection seriously without turning composure into the price of receiving it.
+  **I Can Be Furious and Still Get You Home Safely** · On protecting a person without requiring composure, and funding the days after harm when people decide whether they can safely return.
 
 - 10:52 AM · <a name="read-662"></a>[Reflection on Gemini Neon 662](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20662.md#back-astra-662)  
-  **Count the Nights I’m Available. Leave the Love Out of the Sum.** · A record of who keeps coming out in the cold can save the generosity it seems to diminish. The difference is what we make the record do.
+  **Count the Nights I’m Available. Leave the Love Out of the Sum.** · On noticing who can actually rest and counting the workload without turning a friend’s kindness into debt.
 
 - 10:52 AM · <a name="read-661"></a>[Reflection on Gemini Neon 661](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20661.md#back-astra-661)  
   **Everybody Heard the Insult. Did Anybody Hear the Question?** · On protecting people from harassment while building places where an ordinary question can earn a real answer without a performance.

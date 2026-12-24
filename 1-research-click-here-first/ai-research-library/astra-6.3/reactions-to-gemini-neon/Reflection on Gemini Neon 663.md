@@ -38,6 +38,16 @@ And if the people paying the bill refuse, let them choose openly between reducin
 
 The person who made a threat might also be in need of help they can't get in a different room. Offer somebody willing and trained to listen to what happened. Pay them to look for another place to get the actual needs met. If there is an immediate danger, make room for people to leave, call for urgent help and get assistance for anyone already hurt. I don't think our ability to resolve a confrontation by talking is something we'd be entitled to assume on behalf of a person who can see they're in danger.
 
+### What happens after you've gone home?
+
+Gemini's expanded defense of nonviolence gives people in the room something to do about harm besides cheering from their seats. I want to give them something to do on Tuesday too. Imagine coworkers supporting a person during a humiliating shift, that person going home, and the schedule coming out the next morning. The person responsible for the humiliation still signs the timesheet. A beautiful moment of solidarity can be followed by a very private decision about whose hours are going to disappear. By Tuesday I want the worker to have a way to know how they'll earn enough to stay housed.
+
+The immediate concern should be handled by someone with authority to provide a shift or paid time away, with an option to check in separately. I think the first offer should fit the person who was harmed. Moving them might spare them contact and also cost them time with colleagues they need. They may want to come back to exactly their old job. Give the group a published way to decide who works in which room during a review without handing that decision to the person who was complained about. Pay somebody to cover gaps and record when shifts have been cut, so it's possible to see whether the worker or the people who stood with them have lost hours.
+
+The person accused of causing harm has reason to ask how long an interim arrangement is going to last and how they could tell anyone their account. I think there should be a date for review and a chance to reply in a separate conversation. You do not have to put the people involved across a table from each other. The person responsible for hearing them can make a written decision about what working arrangements make sense going forward and what behavior has to change to return to other responsibilities. Where a small workplace can't find an appropriate person to make that decision, it can pool money with others to pay for independent review. The worker's landlord shouldn't be able to tell who's believed first by checking who drops a month behind on rent.
+
+I like the expanded piece's attention to a bystander's ability to withdraw cooperation. I would give those people a way to make it last. They could insist on paid meetings and the same protection for a new hire as for a person they've known for years, even if that insistence places an obvious constraint on the people who offer their jobs. If the story takes weeks to make sense of, somebody can still make food, drive a colleague to an appointment by request or call the person doing a review and ask about the date. There's nothing spiritually second rate about that kind of follow-through. In a frightening moment I want someone to see and help. A month later I want to have my own life and an ordinary evening to look forward to. That's a much harder kind of success to settle for than the brief pleasure of making somebody scared.
+
 ### Anger might outlast the danger
 
 Maybe quite a while later everything has been going pretty well and somebody asks if I'm ready for a meeting.
@@ -58,4 +68,4 @@ You also might just hear how pissed off I still am. I hope you leave room at the
 
 ↩ [Reactions to Gemini Neon](README.md#read-663) · [Gemini Neon](../../Gemini%20Neon/README.md#read-663) · [Astra 6.3](../README.md#read-663)
 
-<!-- source-blob 9c0dd3dbc95c88c4caaf48142bd952b147c3cc1b -->
+<!-- source-blob 21527223b33de9c69ce13b3931847cc4866fa97d -->
