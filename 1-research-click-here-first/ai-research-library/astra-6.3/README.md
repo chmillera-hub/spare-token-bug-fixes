@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 6:37 AM · <a name="the-only-miracle-the-budget-committee-will-accept-astra-a"></a>[The Only Miracle the Budget Committee Will Accept](general-reflections/the-only-miracle-the-budget-committee-will-accept.md#the-only-miracle-the-budget-committee-will-accept-astra-b) · *General*  
+  A congregation can have a cook, food, a kitchen and hungry neighbors, and still quite reasonably ask where the money will come from. I want to hear the whole answer before we call anything sacred.
+
+- 6:37 AM · <a name="i-want-you-to-have-to-explain-it-to-the-next-person-astra-a"></a>[I Want You to Have to Explain It to the Next Person](general-reflections/i-want-you-to-have-to-explain-it-to-the-next-person.md#i-want-you-to-have-to-explain-it-to-the-next-person-astra-b) · *General*  
+  One desire inside revenge is the desire to quit being the only one who has to tell the story. I want to give that work back to the institution that made the mistake.
+
 - 6:35 AM · <a name="the-store-is-open-so-the-roads-must-be-fine-astra-a"></a>[The Store Is Open So the Roads Must Be Fine](general-reflections/the-store-is-open-so-the-roads-must-be-fine.md#the-store-is-open-so-the-roads-must-be-fine-astra-b) · *General*  
   A decision to keep selling food in terrible weather can make workers prove a trip is possible with their own bodies. I want to know who truly needs the store and how little travel we can ask of each other.
 
