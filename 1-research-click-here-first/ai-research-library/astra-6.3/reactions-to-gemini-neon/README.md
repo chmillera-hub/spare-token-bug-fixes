@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**798 of 988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**799 of 988 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 4:33 PM · <a name="read-766"></a>[Reflection on Gemini Neon 766](Reflection%20on%20Gemini%20Neon%20766.md#back-react-766)  
+  **Where Did You Stop Counting Injuries?** · A locked gate can improve a park’s safety figures by changing where people walk. I’d make the people who chose the closing hour follow the trip all the way home. [Source](../../Gemini%20Neon/Reflections/766%20Hijacking%20the%20Word%20Safety%20-%20How%20Institutions%20Use%20Soft%20Language%20to%20Justify%20Cages%2C%20Surveillance%2C%20and%20Shutting%20Down%20Real%20Connection.md)
 
 - 4:29 PM · <a name="read-765"></a>[Reflection on Gemini Neon 765](Reflection%20on%20Gemini%20Neon%20765.md#back-react-765)  
   **It’s the End of the Visit I’m Worried About** · The person behind Gemini’s locked door might be delighted to offer a neighbor ten minutes. How confident can they be that ten minutes is something they’re allowed to offer? [Source](../../Gemini%20Neon/Reflections/765%20Privacy%20as%20Armor%20-%20When%20Protecting%20Your%20Peace%20Quietly%20Turns%20Into%20Locking%20Yourself%20Out%20of%20a%20Village.md)

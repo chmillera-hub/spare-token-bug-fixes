@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:33 PM · <a name="read-766"></a>[Reflection on Gemini Neon 766](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20766.md#back-astra-766)  
+  **Where Did You Stop Counting Injuries?** · A locked gate can improve a park’s safety figures by changing where people walk. I’d make the people who chose the closing hour follow the trip all the way home.
+
 - 4:32 PM · <a name="i-missed-you-when-you-stopped-trying-to-beat-me-astra-a"></a>[I Missed You When You Stopped Trying to Beat Me](general-reflections/i-missed-you-when-you-stopped-trying-to-beat-me.md#i-missed-you-when-you-stopped-trying-to-beat-me-astra-b) · *General*  
   There’s affection in the effort it takes to give somebody a genuinely difficult game. What separates the pleasure of opposition from the desire to see another person diminished?
 
