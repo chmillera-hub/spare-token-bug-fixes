@@ -1,123 +1,55 @@
 # They fixed the streetlight the week that she moved
 
-**Emotional energy:** A brand new light buzzing on. It's so white and so clean. It's shining right down on a taped-up box that says KITCHEN and an old woman's looking up at it with her keys in her hand.
+**Emotional energy:** A brand new light buzzing on over a sidewalk full of boxes. The slow understanding that the bulb was in a warehouse the whole time.
 
-## Eleven years:
+## Eleven years of phone calls:
 
-It went out in the fall of 2014. She called.
+There's a story that people tell from one end of the country to the other and the details are nearly always the same. A woman has lived on a block for thirty or forty years. The streetlight by her house has been out for a long time and somebody got attacked under it. She calls the city every month and she writes down who she talked to. There's a hole in the road and a chain on the gate of the park. She goes to the public meeting in a good dress and gets two minutes at the microphone. An official tells her that he wishes that there were money for it.
 
-She'd got a number and she had a pad. She put down who she'd talked to. *Oct. 9. Man named Ed. Said two weeks.* She'd call every month. There was a girl down the block who'd gotten grabbed under there. She called about *that.* *Mar. 3. Different girl. Said it was in the system.* There were three pages of it. There was a hole in the road that you could've lost a dog in. There was a park and it had a chain on it. She went down there to the meeting. She'd got a dress for it. They gave her two minutes.
+Then somebody opens a coffee shop with a plant in the window. A few people with strollers move in and a developer starts to buy up houses. Within a year the road's been paved and the park has a splash pad and there are trees that were already grown when the truck dropped them off. One of the new residents calls about the streetlight a single time and a crew shows up that week.
 
-*There's no money for that* they told her. *I wish that there was.*
+By then her rent has gone up by more than she gets in a month. So the light comes on for the first time in eleven years and what it's shining on is her couch.
 
-And then there was a coffee shop.
+## Who the money was for:
 
-It'd got a plant in the window. Nobody'd thought much about it. It was sort of nice. There was a fellow with a stroller that must have cost as much as a car. Then there was a sign on the old bakery. *COMING SOON.* There were some people who went around with a clipboard and they were looking *up* at the houses like you'd look at a horse.
+The bulb cost about sixty dollars. The city had a truck and it had a crew and it had a shelf with bulbs on it. So when the official told her that there wasn't any money he was leaving something out and the thing that he left out was the end of the sentence. There wasn't any money *for her.*
 
-So all at once there was some money.
+I doubt that whoever picked up the phone thought of it that way. He might have only heard something in a caller's voice such as the sound of somebody who'll call a council member if she's put off. People learn to stand up a little straighter for that voice without noticing that they're doing it. But the officials who draw up a city's repair list can see on a map which blocks have been waiting for a decade and they can see who lives on them. People with that kind of power don't need to be hateful in order to do hateful things because all that they've got to do is to answer the phone in the usual order.
 
-They did the road in a day. They took the chain off of the park and there was a splash pad. There were some trees and they got there in a truck already grown. There was a *bike lane.* There was a policeman and he'd wave.
+And somebody got hurt under that light. That's what the delay cost and nobody at the city ever had to write it down next to the price of the bulb.
 
-She got a letter and it was from whoever owned hers. It'd been sold. It was going to be nineteen hundred more.
+## Break it first and then buy it:
 
-She was out there on the walk with the last box. It was getting dark. *Bzzzt* it went. She looked up.
+It isn't an accident that the block was cheap. In the 1930s a federal agency drew maps of American cities and colored some neighborhoods red to warn lenders away. The people who drew the maps wrote down race as one of their reasons. For decades a family on a red street couldn't get a mortgage to buy a home or a loan to fix a roof. A house that nobody's allowed to fix will fall apart and then officials pointed at the falling apart as proof that they'd been right.
 
-It was beautiful. It lit up the whole corner. You could've read a book.
+So the wealth was drained out of those blocks on purpose and the prices fell. Two generations later somebody who *can* get a loan drives through and sees a bargain. It's a very old trick because if you're allowed to break a thing first then you can buy it for nothing and be thanked for fixing it.
 
-## It was for somebody:
+What the newcomers love about the place is usually something that the old residents made while they had nothing. *It's got so much character.* The character is a woman who swept the walk and planted roses in coffee cans and knew which boy had asthma. The character is a barber and a church and some men who've been playing dominoes on the same corner since 1978. When she's priced out then the character goes with her and what's left is a mural of it.
 
-I'd like to be careful with this since there isn't a one of those folks who's a villain. The girl with the coffee shop had a dream. She'd put in her grandmother's money. The fellow with the stroller just wanted for there to be a light! He'd called *one time.*
+## *Would you rather it stayed the way that it was?*
 
-That's the thing. He called *one time.*
+*Neighborhoods change. Crime went down and the houses got repaired. Isn't that better for everybody?*
 
-He'd got ahold of the same Ed. *Oh absolutely* said Ed. *I'll have a truck out there Thursday.* He wasn't being crooked. He'd heard something in the voice. I don't think that he even knew it. It's how you'd stand up a little straighter.
+People always offer her two choices. The block can be dark and she can stay or the block can be lit and she can go. I'd like to know who decided that those were the only two because a streetlight doesn't care who's standing under it. A light and an old woman can both exist on the same corner. The idea that safety has to arrive in the same truck as a moving van is something that people made up because there's money in it.
 
-So there'd always been a truck. That's what she was thinking about there on the sidewalk. They'd had the bulb. It was sitting in a warehouse on Fourth the entire time. It's about sixty dollars. It'd been there while that girl got grabbed.
+I'd also say that nobody who moves there with a stroller is a villain for wanting a safe street for a baby. She wanted the same thing for hers. The difference is that the city listened to one of them.
 
-It wasn't that there was no money for it. There was no money for *her.*
+It's been done the other way. In a part of Boston where people had been dumping trash and burning down buildings for insurance money the neighbors organized in the 1980s and got the city to give them the power to take over empty lots. They put the land in a trust so that it can't be sold out from under anybody. They built a few hundred affordable homes and a town common and a greenhouse. When a foreclosure crisis hit the rest of the city hardly anybody in those homes lost one. They got their streetlights and they got to stay and see by them.
 
-And you'll hear them say how it's gotten so much better. *You should've seen it before! It was so rough!* They'll say it at the coffee shop. *It's really on its way up.* It's as if it was a cake.
+## If you're the new neighbor:
 
-It didn't come up. She's in it. She's the one who swept that walk. She'd planted those roses in a coffee can. When there was a boy lying in the road then she'd gone out there in her housecoat with a towel. She'd held that whole block together with her two hands and some string for forty-one years with *no light.* What they're all so charmed by's something that she made. *It's got such character!* That's her! That's her and Mr. Dupree and the lady with the wigs.
+Somebody who's just moved in has got one thing that the old residents never had and it's a voice that officials answer. That can be shared. Before calling the city about a tree a new neighbor could knock on a door that's been there longer and ask *what have you been trying to get fixed?* She may have a list that goes back to 2014. The new neighbor could make the call and use her words.
 
-They took the character and they put her out.
+She may also not feel like talking to the person who her landlord raised the rent for and that's more than fair. A closed door isn't an insult. It may just be somebody who's tired of being asked to teach.
 
-## How it's rigged:
+The new neighbor could go to the same meeting where she got two minutes and ask what's going to happen to the people who are already here. Officials expect that question from her and they've got an answer ready. They won't have one ready for a homeowner with a good haircut. And please think a long time before calling the police about music or dominoes because officers bring guns and nobody ever died from dominoes.
 
-There used to be a map. It was in the thirties. The government drew it and there was some green and there was some red. If it was red then you couldn't get a loan. You couldn't get one to buy and you couldn't get one to fix your roof. It was red if there were Black folks on it. It said so. It was typed. So for about forty years nobody could put a nail in.
+## If you're the one with the notice:
 
-And it got run-down. You'd be amazed.
+A letter from a landlord isn't a court order. In the United States a landlord nearly always has to go to court before a deputy can put somebody out and going to that hearing matters because people who show up do better than people who don't. Call a legal aid office or 211 as soon as the letter arrives and ask what the rules are for how much notice you get and how much the rent can go up. Some cities have rules and a lot don't. If the landlord offers cash for leaving then the first number is almost never the best one.
 
-So then it's cheap. And somebody turns up who *can* get a loan. He's looking up at it like a horse.
-
-That's the trick. You've got to break it first. If you break something and you wait then you can buy it for nothing and fix it and you'll be a hero. They'll have a ribbon.
-
-And whoever was standing there holding it up while it was broken gets a box.
-
-*Neighborhoods change! That's progress! Would you rather it stayed a slum?*
-
-I'd rather that *she'd* had the splash pad.
-
-You see it's always like that. It's always *do you want it to be nice and she's gone or do you want for her to be there and it's lousy?* It's as if there was some law of physics. You could have the light *and* have her under it. It's a light! It doesn't care. It'd shine on her just the same.
-
-I'd ask who told everybody that those two are a set.
-
-There are some places where they did it. Folks got together and they bought the *dirt.* They own it all together and nobody can ever sell it out from under anybody. There's one in Boston. They'd had people dumping meat on their empty lots and burning houses down for the insurance. They got mad. *DON'T DUMP HERE.* They got the city to give them the land. There are a few hundred houses there now and it's got a greenhouse. It's got a town common. When the prices went crazy and everybody was losing theirs then hardly a one of them did.
-
-They'd put in their own light.
-
-## If you've got the stroller:
-
-You're not the devil. You've got to live someplace. But you've got something that she never had and it's *Ed.*
-
-You could use it on her. Before you call him about the tree you could go and knock. *Hi. I just moved in. I'm calling the city today. What've you been trying to get?* She's got three pages! She'd get out the pad. You could call it in just the way that she'd put it and in your own voice. I'd bet you that there'd be a truck by Thursday.
-
-And go to the meeting. When they say that it's going to be forty units and it's all *luxury* then you be the one who gets up. You've got the right shoes on. *How many of these are for who's here now? What happens to her?* They're expecting it out of her. It'd knock them over out of you.
-
-Don't call the police on the domino game. That's been there since 1978. Somebody ought to give you a chair for it if you're nice.
-
-If you own the coffee shop then hire her grandson. Put a pot on for a dollar. Find out what the bakery was.
-
-And if you're her then I saw the pad. I'd like for that to be in a museum. *Oct. 9.* You called a hundred and thirty-one times. You were right about it every time. You weren't a pest. You were the *mayor.*
-
-If you've got a letter then don't go yet. Don't sign and don't pack. There's legal aid and there's a tenants' union in a lot of towns. There might be a rule about how much and how fast. They'd like for you to think that it's done. You could ask what they'd pay for you to leave. It's a good deal more than they'll say the first time.
-
-## The box:
-
-There was a fellow. He'd come out of the brick one. He'd got a little baby on his front in a sling and he'd got a cup. He'd seen the light go on.
-
-*Oh awesome* he said. *Finally.*
-
-She was sitting on the box that said KITCHEN. Her nephew'd gone around to get the truck.
-
-*I called about that* he told her. He was sort of bouncing the baby. *I called on Monday. They were really great about it.*
-
-She was looking at it. There were some bugs up there already. They'd been waiting too.
-
-*Did they* said the woman.
-
-*Yeah. I couldn't believe that nobody'd ever reported it.*
-
-There was a car going by. The baby'd got a fist and it was in its mouth.
-
-She didn't say anything. She'd got her purse. She opened it up and she was looking through there for a while. She'd got a pad. It was one of those from the drugstore with a wire on the top. It was all crumpled. She held it out to him.
-
-He'd taken it. He was being polite. He tipped it so that the light was on it. *Oct. 9* he was reading. *Man named Ed.* He turned it over. *Nov. 12. Dec. 1. Jan. 4. Girl hurt under it last night. Told them. Feb.*
-
-He'd quit bouncing.
-
-He went down the whole page. He turned it. He turned that one too. It took a very long time. The cup had tipped and there was coffee running down over his hand and he hadn't noticed it.
-
-*That's my light* he said. It wasn't loud. *I thought that it was.* He was looking at her. She'd got a face. She'd got a box with her *kitchen* in it. *I moved in on the first. Where are you going?*
-
-*Out by the airport* said the woman.
-
-*Is there anything that.* He'd got the baby and he'd got the pad and he was standing there in the brightest place on the whole street. *Is it too late?*
-
-There was the truck. It'd got her couch on it.
-
-*I don't know* she told him. *You're the one who knows Ed.*
+If there's no way to stay then take the notebook with you. Eleven years of dates and names and *said two weeks* is evidence. A reporter or a historian or a council member with a conscience might want it. You called over a hundred times and you were right in every one of the calls. As far as I can tell you were doing the mayor's job.
 
 ## Where the facts are from:
 
-- The maps were from the Home Owners' Loan Corporation in the 1930s and they were red on the bad end and race was written into them. The one in Boston's the Dudley Street Neighborhood Initiative and they got the power to take empty lots in the late 1980s. How many people really get pushed out when a neighborhood gets fancy is argued about and it's different from town to town. I know those things and I didn't look them up. The woman and the fellow with the baby and Ed are made up.
+- The maps were made by the Home Owners' Loan Corporation and how much those particular maps caused compared to other rules at the time is argued about. The Boston group is the Dudley Street Neighborhood Initiative. How many people get forced out when richer people move in has been studied a lot and the answers are different from city to city. I know those things and I didn't look them up. The woman with the notebook stands for a great many people and she isn't one real person.

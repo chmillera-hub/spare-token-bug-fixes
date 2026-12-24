@@ -1,107 +1,53 @@
 # The only store for eleven miles is a dollar store
 
-**Emotional energy:** A yellow sign on a long gray road. Fluorescent tubes. She's got a can in each hand and she's turning them over to see if either one of them ever met a plant.
+**Emotional energy:** A yellow sign on a long gray road. The tired feeling of turning over a can to see if there's anything in it that ever grew.
 
-## What's in there:
+## A candle that smells like an apple:
 
-I went up and down the aisles. There's a lot of it. There's a wall of chips and a wall of pop. There's some candy the size of your arm. There's a cooler and it's got lunch meat in it that's in the shape of a circle. There's a can that says *STEW.* There's laundry soap and it's in a very small bottle.
+In a lot of small towns and in a good many city neighborhoods the only store that anybody can get to is a dollar store. There are chips and pop and candy and lunch meat in the shape of a circle. There's canned stew. In most of those stores there isn't a fresh vegetable. A person who's been told by a doctor to fill half of her plate with greens can stand in the aisle holding the doctor's drawing of a plate and the closest thing to an apple is a candle.
 
-There isn't an apple. I looked. There's a candle and it's apple.
+Two companies run most of these stores and there are close to forty thousand of them in the United States and for several years new ones were opening at a rate of about three a day. People drive past the yellow signs so often that the signs start to look like weather. Somebody picked every one of those corners.
 
-It's the only store that there is. It's eleven miles to the next one and there's no bus. There's a lady and she's got the sugar. The doctor gave her a sheet and it's got a drawing of a plate on it. *Half of your plate should be vegetables.* She'd brought it with her. She's standing there with it in her hand in front of the circles.
+## What the soap was for:
 
-*Have you got any greens?* she asked.
+There's usually a grocery store in the before part of the story. A family owned it. The grocer knew who was short that week and wrote it in a book.
 
-The girl's by herself in there. There's only ever the one. She's doing the register and she's doing the truck. There's a stack of boxes up to the ceiling and it's blocking the fire door. She's twenty.
+A small grocery makes hardly anything on lettuce because lettuce goes bad. The grocer can afford to sell lettuce because of the soap and paper towels and dog food which don't spoil and carry a better profit. When a dollar store opens across the road it doesn't compete on lettuce. It takes the soap. The grocer loses maybe a quarter or a third of his sales and it's the part that was paying for the rest. So he cuts the butcher's hours and stops carrying good fruit and then people say that the place has gone downhill. In a year or two he closes. Studies of small towns have found that the odds of losing the local grocery go up after a dollar store opens.
 
-*There's lime* she said. *It's a pop.*
+So nobody ever voted against vegetables. The vegetables died because somebody from out of town bought the thing that had been keeping them alive.
 
-## There used to be one:
+I'd like to be clear about who that somebody is. Executives at these companies hire people to look for places that are too poor and too small for a big supermarket to bother with. One of the chief executives told a newspaper some years ago that the economy was going on creating more of the company's core customer. He was describing people who were getting poorer. He was right about it and it was *good news* because he sells umbrellas and he'd noticed that it was raining. I don't know how somebody says that at breakfast and then goes on eating.
 
-It was called Hudson's. It was a grocery and it was right there. There was a wooden floor. He'd got a butcher. If you were short then he'd put you in a book. He gave the ends to somebody's dog. He bought his tomatoes off of a man named Clyde. He sponsored the *Little League.*
+## It costs a lot to not have nine dollars:
 
-Then the yellow sign went up across the road. It's not that they beat him on food. They didn't have any. They beat him on the *soap.* They got the paper towels and the soap and the dog food. That's where a grocer makes his living. He's hardly got a nickel in the lettuce. It goes bad on him. He could only afford to sell it to you because of the soap.
+The stores feel cheap and that's the most important thing that they sell. A little bottle of laundry soap might be a dollar and a quarter and have eight loads in it. The big bottle at a warehouse store costs a good deal more all at once and works out to less than half as much for each load. A person who's got four dollars until Friday can't buy the big bottle. So she buys the little one over and over and by the end of the year she's paid about twice as much for clean clothes as a surgeon has.
 
-He lost about a third. He let the butcher go. He quit carrying the good peaches. People said *Hudson's isn't what it was.*
+She isn't bad at math. She did the math and the math said that four is less than nine. People who've got money often talk about poor people as though they need a class in budgeting when a woman like that could teach the class. She's being charged extra for not having extra. The companies didn't invent anything new since all that they did was to notice how many people had only four dollars and to make a package for each of them.
 
-It took fourteen months.
+And when she runs through the four before Friday then she's hungry and after enough years of circle meat and pop she's got diabetes and after enough years of diabetes without steady care somebody loses a foot. A person can follow a straight line from a site map in a corporate office to an operating table. Nobody on that line ever raised a hand to her.
 
-They'd known that it would. They'd got a *map.* There's a man in an office and he's got pins. They're looking for a place that's too small and too poor for the big box to bother with. They said it to the folks who own the stock. They were pretty cheerful. A few years back one of the bosses told a newspaper that the economy was making more of their customers all the time.
+## Do people want vegetables?
 
-I read that three or four times. He's *right.* He's selling umbrellas and he's happy about the rain.
+*These stores go where nobody else will. They're providing a service to people who'd otherwise have nothing at all.*
 
-There's more of them now than there are of the clown and the coffee put together. They open about three a day.
+There's something to that because a place to buy toilet paper within walking distance is worth having and some people are glad that the store's there. But the claim that there's no demand for fresh food gets made by people who've never offered any. When towns have opened a real produce stand with prices that people could pay then there's often a line. It's also true that dropping a cooler of kale into a neighborhood doesn't change much by itself because a woman with two jobs and a hot plate doesn't have an hour to cook. A person who's been fed one way for twenty years will need some time.
 
-## It isn't a dollar:
+So the lack of an appetite was *made.* Her grandmother may have had half an acre and two hundred jars in the cellar. That land got bought up and it's in corn now and nobody can eat that kind of corn because it's grown to make syrup for the pop.
 
-And that's the other thing. It's not cheap! It only looks like it.
+And one worker's usually alone in the store. She's running the register and unloading the truck and there are boxes stacked in front of the emergency exit. Federal inspectors have fined the largest of these companies millions of dollars for blocked exits because a fire in a store like that would kill people. Workers have been robbed and some have been shot because a cash drawer with one person guarding it is easy to rob. Executives know that number too.
 
-You get a little bottle of soap. It's a dollar and a quarter. It's got eight washes in it. If you'd got nine dollars on you then you could go to the big place and get one that's got ninety. She hasn't got nine dollars. It's Thursday. She's got four.
+## Towns that said no and towns that started over:
 
-So she buys the little one. She'll buy it eleven times. If you did it out then she's paying about twice for her soap what a doctor pays. She pays it for milk. She pays it for flour in a bag as big as your hand.
+Council members in Tulsa passed a rule in 2018 that limited new dollar stores in one part of the city unless they carried fresh food because the area had them on every corner and no supermarket. A grocery that neighbors helped to start opened there a few years later. Dozens of other cities and counties have passed something like it. In a few small towns in Kansas the residents or the city itself took over the grocery after it closed or burned and ran the store like a library. High school students have run them in other towns. Some of those stores have failed because running a grocery is brutal. Some have been open for over a decade.
 
-It costs a whole lot to not have nine dollars. That's the entire business! They didn't invent a thing. They went around and found everybody who'd got four and they made a *package* for it.
+A few households could do something smaller with one truck and one Saturday morning by driving to a produce market with a shared list and splitting up the boxes on a porch. People call it a buying club and it only works if somebody has a truck and a free Saturday and that's a real limit.
 
-*They're providing a service! They go where nobody else will. If people wanted fresh vegetables then they'd buy them!*
+If you're the one in the aisle with the doctor's drawing in your hand then you haven't failed at anything. You came. Canned vegetables are fine and rinsing them gets a lot of the salt off. So are frozen ones if there's a freezer. Beans and eggs and peanut butter and oats will do your blood sugar more good than the circles will. In the United States 211 can say whether there's a mobile pantry that stops near you and some clinics can write a prescription for vegetables that a program pays for. A lot of clinics can't. It's worth asking the doctor the question that the drawing left out. *Where did you think that I'd get this?*
 
-They'd have to see one.
+If you're the worker who's alone in there with the boxes then the blocked door isn't your fault. You can report it to federal safety inspectors at 1-800-321-6742 and you don't have to give your name.
 
-They like to say that. *There's no demand.* I'd like to see somebody demand a peach from a girl with nine boxes. They tested it in some towns. They put in some real food and they had somebody cook it out front and the line went around the block. And it's true too that you can't just put a cooler of kale in and leave. She works two jobs. She's got a hot plate. If you've had the round meat for twenty years then a turnip's a very strange thing to have looking at you.
-
-But I'd like for somebody to say that *that got done to her.* She wasn't born wanting STEW. Her grandmother had a half an acre. She put up two hundred jars.
-
-There's an acre right there. It's across the road. It's all in corn and it isn't the kind that you can eat. It goes to make the *pop.*
-
-## Getting an apple in:
-
-There are some towns that quit. They passed a rule that said that you can't put up another one of those within a mile unless it's got some real food in it. Tulsa did. There was a woman on the council and she'd grown up there and there wasn't a store on her side of the city. Then they got a grocery and it's one that the folks around there helped to put in.
-
-There's a little town in Kansas and their store burned down. So they started one up and it belongs to the *town.* It's like a library. There's a man there who drives to get the bananas. There've been some that are run by the high school. The kids do the books.
-
-You could do something smaller. Nine people could go in together. It's one truck and one Saturday. You'd go to the market in the city with a list and you'd be home by noon with forty boxes and split it up on somebody's porch. It's a *buying club.* It's about half of what she's been paying.
-
-If you've got a garden and it's August and you've got zucchini that you're leaving in people's cars then take it to the dollar store. I'm serious. Put it on the bench outside with a sign. *FREE. IT'S A SQUASH. YOU CUT IT UP AND FRY IT.*
-
-If you're the girl by yourself in there with the boxes then none of this is you. You shouldn't have to be in there alone. They get robbed. The fire door's blocked and you've told them. You could tell the government people and it's called OSHA and they've fined them a lot for that very thing. It's 1-800-321-6742 and they don't say who called.
-
-And if you've got the sheet from the doctor in your hand then I'd like to go back there and holler at him. He ought to have asked where you shop. It's not that you won't. You're standing there with it. You *came.*
-
-If there's frozen then get the frozen. It's just as good for you. If there's canned then get it in water and rinse it off. Rinse the beans. There's peanut butter. There's eggs sometimes. You're doing it right.
-
-## Lime:
-
-*It's a pop* said the girl.
-
-The old woman was looking at her paper. It'd got a carrot on it with a smile.
-
-*My grandma used to have greens* said the girl. She didn't know how come she'd said it. She'd got a box knife. *She'd do them with a ham bone.*
-
-*Whose are you?*
-
-*I'm a Tubbs.*
-
-*You're Oralee's?* She'd put the paper down on the belt. She'd got ahold of the girl's sleeve. *Honey I know those greens. She got the seed off of* me! *They grew up by that pump house. They'd be back every spring whether you wanted them or not. She used to say that you couldn't kill them with an ax.*
-
-*Which pump house?*
-
-*It's out in back of here! It's right in back of this building. It was all her place. It's where they put the* parking.
-
-The girl was looking at her. She looked up at the camera and she looked at the boxes. There were nine of them. There was a sign. *DO NOT LEAVE REGISTER UNATTENDED.*
-
-There wasn't anybody in there but the two of them and a humming noise.
-
-She put the knife down.
-
-They had to climb over some cartons to get to that back door. It took a shoulder. It hadn't been opened since the summer. There was a dumpster and there was some blacktop and there was a fence. It had a lot of bags blown up against it.
-
-And there was a crack. It ran along where the pavement quit. It was March.
-
-She'd gotten down on her hands and knees. She was moving the bags out of the way.
-
-It was about as big as a half-dollar. It was the brightest thing on that whole road. It'd grown right up through the *tar.*
-
-*Well there you are* said the old woman.
+And a county commissioner who's about to approve another yellow sign because it brings in a little sales tax could ask the company one thing before the vote. *What did the last town have before you got there?*
 
 ## Where the facts are from:
 
-- There are close to forty thousand dollar stores in the United States and for a few years they were opening more than three a day. A study in 2023 or so found that when one goes in then a small-town grocery's more likely to shut. The head of one of them said something like that to the Wall Street Journal in 2017. Tulsa passed its rule in 2018. The town in Kansas is Erie and there's another called St. Paul. The biggest one's been fined millions for blocked doors and boxes. Not every one of them's got no produce and one chain's been putting it in some stores. I know those things and I didn't look them up. Mr. Hudson and the girl and the old woman are made up.
+- The two companies are Dollar General and the one that owns Dollar Tree and Family Dollar. The remark about core customers was in the Wall Street Journal in December of 2017. The studies of rural groceries are from around 2022 and 2023. Some of the stores carry produce now and one of the companies has been adding it. The Kansas towns include St. Paul and Erie. Prices are examples. I know those things and I didn't look them up and the phone number is for OSHA.

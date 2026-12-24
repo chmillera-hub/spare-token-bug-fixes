@@ -1,115 +1,53 @@
 # There's a curtain on the airplane
 
-**Emotional energy:** Row 31. His knees are in his chin. And way up at the front there's a *clink.* It's a real glass. There's a smell like warm bread and a hand reaches out and pulls something shut.
+**Emotional energy:** Knees jammed against a seat back and the smell of warm bread from somewhere up ahead. A silly little piece of cloth and a surprising amount of rage.
 
-## A pound of cloth:
+## One tube:
 
-I got interested in that curtain. It isn't much. It's sort of blue and it's got little hooks. You could blow on it.
+Everybody on an airplane is in the same metal tube and the tube is six miles up. The people in the front and the people in the back will land at the same moment and if something goes wrong then they'll die at the same moment. Partway down the aisle there's a curtain. A flight attendant pulls it shut after takeoff and from then on a person with a child who has to go to the bathroom right now will stand in a line of nine people at the back while an empty bathroom sits up front with a little green sign lit up over the door.
 
-It isn't for the engine. It doesn't hold anything up. If somebody was lying in the aisle turning purple then nobody'd say *well he's on the other side of it.* But you're sitting back there with your knees in your ears and a girl reaches up and goes *shhhhk* and there it is. It's as good as a wall. There are two hundred people and they'd every one of them sooner wet their pants than walk through that.
+The curtain weighs about a pound. Nobody's guarding it. Two hundred people could walk through it whenever they wanted to and hardly anybody ever has.
 
-*In consideration of the first class passengers.*
+I find that fascinating because it's a very clean example of something that's usually too big to see. What's holding the curtain shut isn't on the curtain. It's in the two hundred people. They learned a long time ago which side of a rope they belong on and they learned it so well that a mother will let a three-year-old cry before she'll touch a piece of cloth.
 
-Everybody's in the very same tube. It's six miles up. It's going to the same place. If the thing goes down then it all goes down together and the *front* gets there first.
+## It makes both sides worse:
 
-It's just that somebody's got a cookie.
+Some people studied several million flights to find out when passengers blow up. They looked at incidents where somebody threatened a crew member or got violent. Having a first class section was tied to nearly four times as many incidents in the back of the plane. When passengers had to walk through first class on the way to their seats then the number went up again.
 
-## They tried taking it away:
+The part that I wouldn't have guessed is what happened up front. Making everybody walk through was tied to something like twelve times as many incidents *in first class.* The ones who had the big seats and the warm towels got angrier.
 
-There were some people who studied it. They'd looked at millions of flights and they were looking for when somebody loses his mind. It's when a fellow throws a punch or he tries to open the door. It goes up if you're late. It goes up if it's hot.
+I can only guess at the reason. A person who's been told that he's above the people behind the cloth has to keep checking whether it's so. He can hear them back there. There's a baby. If somebody came through the curtain then what would be left of the difference? So he can't rest because he's lying in a flat bed and guarding it. Being raised up over other people sounds like a prize and it turns out to have a job attached and the job is to be nervous forever.
 
-If there's a first class on there then it goes up by about four times. And if you've got to *walk through it* to get to your seat then it's double that. You've gone right by them. They've got their shoes off already. There's a fellow with a warm towel. He doesn't look up.
+Meanwhile the ones who had to file past the big seats got shown what they weren't having. People in a crowded room with nothing to compare it to will mostly put up with being crowded together. People who've just walked past a man with his shoes off and a glass of wine feel the crowding as an insult because it's become a message about what they're worth.
 
-And here's the part that I'd have never guessed. It goes up in the front too. It goes up by about twelve times when everybody's got to walk past. It's the ones with the *towels.* They're the ones who're losing it.
+## Thin on purpose:
 
-I've thought about how come. I think that when somebody's told all day long that he's better than whoever's behind the cloth then he's got to keep on *checking.* He can hear them back there. There's a baby. What if somebody comes through? He starts to think that it's holding him up. And it weighs a pound.
+Once a person's noticed the cloth then it shows up all over. Some hospitals have a floor for rich patients with wood paneling and a chef. New York City approved an apartment tower a while back where the tenants with cheaper apartments were given a separate entrance on another street. In London some children in a housing development could see a playground from their windows and weren't allowed in because their parents had the cheaper units. Theme parks sell a pass to skip the line and so the regular line slows down whenever somebody walks past it. There's a door in some schools with *gifted* on it.
 
-He's never relaxed. He's got a bed that goes flat and he's lying there with one eye open.
+I notice how flimsy the dividers tend to be. It's a rope or a sticker or a wristband or a different color of card. If somebody had to build a real wall between the rich kids and the other kids then a council would have to vote on the wall and somebody would have to stand up and say what it was for. A rope doesn't need a reason. A rope can be called a *perk.*
 
-## Where else there's one:
+And a thin divider teaches people to do the dividing themselves. Nobody has to drag the mother back to Row 31 because she won't ever leave it. She'll do the work of keeping herself in her place and she'll feel embarrassed for having looked.
 
-You could go around and count them.
+If she did walk through then sooner or later there'd be somebody with a gun at the end of it. A passenger who won't obey a crew member can be met at the gate by officers. That's how a pound of cloth turns out to be anchored to the ground like everything else. But the officers almost never have to show up because the manners get there first.
 
-There's a hospital and there's a floor with a harp. There's a kid who goes to the same school as another kid and there's a door in between the two hallways and it says *GIFTED.* There's a building in New York and there was a place for the regular people to go in around at the *side.* They called it the poor door. It's the same address! There's one in London and it's a playground. It's behind a wall and there were some kids who could look at it through the window but they weren't on the list.
+## *They paid for that:*
 
-There's a line for if you've got the app. It goes fast. There's a line for if you haven't.
+*First class passengers paid four or five times as much and their tickets help keep the cheaper seats cheap. If anybody could wander up there then nobody would buy one.*
 
-I noticed that it's nearly always so *thin.* It's a rope. It's a sticker. It's a girl with an earpiece. It's because if you had to build a real wall then somebody'd have to say what it's for. You do it with a rope and it's only a *perk.*
+That's true about the money and I don't want to pretend that it isn't. I also don't mind if somebody saves up for a big chair. A man who buys his mother a good seat because she's eighty-eight and has never been on a plane is doing something lovely and I'd hold the curtain for her.
 
-And what it's made out of's *you.* That's what I came to. It's you not getting up. There's no lock on that thing. It's got two hundred people sitting there holding it shut with nothing but good manners.
+What I'd separate out is comfort and need. A wider seat is a comfort. A bathroom for a three-year-old who's about to wet himself is a need. When an airline takes something that a body can't do without and puts it behind a price then the airline isn't selling luxury anymore. It's selling the sight of a child being refused. And if a person looks around at rent and medicine and water then it's the same move on a much larger airplane. There's plenty of room for some people to have nicer things. The trouble starts when what makes the front of the plane feel special is that somebody in the back can't have what everybody needs.
 
-*People paid for that! They paid four times as much! If anybody could just walk up there then why would anyone buy it?*
+A person could sort nearly every argument about money with that one question. *Is this a towel or is this a toilet?*
 
-They did pay. I'd never say to go up and sit on his lap.
+## Asking and offering:
 
-If you want the bread then buy the bread. I don't mind if there's a big chair and somebody saved up for it. There was a fellow who did it for his mother since she was eighty-eight and she'd never been on a plane. She'd got her good gloves on. She kept the little salt. I'd hold the curtain for *her.*
+A parent on a plane can simply ask. *He's three and he can't wait. Could he use the front one?* A lot of flight attendants will look over a shoulder and say *go quickly* because they don't enjoy guarding a toilet either. If somebody says no in a cold voice then the coldness belongs to the rule and the parent didn't do anything shameful by asking.
 
-I'm only asking about the *bathroom.* I'm asking about when it's something that a person can't do without. There's one up there and it's empty. It's got a flower in it. And there are nine people in a line in the back and there's a little boy who's doing a dance.
+A person in the front seats has an easier job. Turning around and saying *let him use this one because I don't mind* takes about four seconds and it's got a kind of magic in it since the entire barrier is being kept up on that person's behalf and nobody ever asked if he wanted it. He might like children. He might be bored to death. There've been passengers who traded a first class seat with a tired soldier or a mother and said later that the ride in the back was the best flight that they'd ever had because somebody fed them.
 
-At some point it quits being that you've got something nice. It gets to be that you've got to watch him dance.
-
-## The dance:
-
-You could go and ask. *Excuse me. He's two. Can he use the front one?* A lot of the time then she'll look over her shoulder and she'll say *go. Go quick.* She hates that curtain more than you do. She's got to stand there.
-
-If you're the one up in front then you could say it. You'd have to turn your head. *Let him come up here. I don't mind.* It's about the easiest thing that you'll ever do. You've got no idea how much of it's being done on your account. There's a whole crew of people running around making sure that you'll never have to see a kid pee. Did you *ask* for that? You might like kids.
-
-You could give away your towel. You could trade. I read about a fellow who had the big seat and he saw a soldier going by. He was about nineteen. He'd got up. *You're in 2A* he said. *What are you in?* It was 34E. It's by the toilet and it doesn't go back. He said that it was the best flight that he'd ever been on. There was a grandmother who fed him a tamale.
-
-He'd never have met her! He'd have had a warm nut.
-
-If you're in 31 then there's a whole planeful of people right there. I'd look around. That one's got gum. There's a fellow who'll hold the baby. Nobody back there's got a curtain. You're in each other's *laps.* You could say *I've got half of a sandwich.* I've heard of some flights that got stuck on the runway for nine hours. By about the sixth hour in the back then they'd got a card game and somebody was braiding hair. In the front they'd all put their masks on.
-
-And if it's your job to pull it then I don't know. You could get it halfway and it could stick.
-
-## Row 31:
-
-It was the red-eye. The lights were down. There were nine in the line.
-
-He was three. His name was Malik. He'd been so good. He'd been a rabbit and he'd been a truck. He was holding on to himself with both hands and he was going up and down.
-
-*Two more minutes baby* his mother said. She'd said it nine minutes ago. There was somebody in there who was sick. You could hear it.
-
-*I can't Mama.*
-
-*I know it.*
-
-You could see right up the whole length of the aisle. It was all dark and there were a lot of feet. There was the curtain at the end and there was a yellow light around the edges. There was a little green sign up over it. It said VACANT.
-
-*There's one right* there said Malik.
-
-*That's not for* she said. And she'd stopped. She was looking at how he was looking up at her. She'd been about to tell him. She was thirty-one. Somebody'd told her once. She'd been about that big. She could remember the *carpet.*
-
-What was it that you say? *That's not for who?*
-
-*All right* she said.
-
-She got him up on her hip. She went. There was a woman in 22 who put her hand on her arm. *They won't let you honey.* She kept on. She went by the wing. She'd got her chin up and she'd got her shower shoes on. There was that cloth. It was moving a little.
-
-Her hand was up. She'd got two fingers on it. Her heart was going like a hammer. It's *cloth.* It's just some cloth.
-
-*Shhhhk.*
-
-It was so quiet up there. There was a man in 3C and he'd got his bed all flat. He'd been lying there with his eyes wide open. He was sixty and he owned some buildings. He sat right up. They were looking at each other.
-
-She'd got a whole speech.
-
-*Pee pee* said Malik.
-
-It was a very long second. There was a flight attendant who'd come around the corner with a coffeepot. She'd got her mouth open.
-
-The man in 3C was looking at that boy. He'd got his hands in his lap just like that. His whole face was scrunched up. He'd *known* a boy who used to do that. It'd been in the back of a Dodge and his father wouldn't stop.
-
-*Well for God's sake* he said to all of them. He'd got the blanket off and he was standing there in his socks. He'd reached over and got ahold of the handle and he pulled it open. *GO! Go go go! What are you all looking at? The man's got to* go!
-
-You could hear it from Row 9. It went on for a very long time. It's a little metal room.
-
-*Ahhhhhhh* said Malik.
-
-There was somebody laughing in the dark. It was on that side of it and then it was on this side of it. It went all the way back to the galley.
-
-Nobody'd shut the curtain.
+And the people in Row 31 have each other. That's what the curtain hides from both sides. There's gum back there and somebody who'll hold the baby and an old man with half of a sandwich. When flights have been stuck on a runway for hours then by the end of it the people in the back have usually learned one another's names and in the front everybody's got a mask over their eyes. I know which end of the plane I'd call rich.
 
 ## Where the facts are from:
 
-- It was in a science journal in 2016 and they looked at several million flights. Having a first class was tied to nearly four times as many incidents in the back and walking through it was tied to about twice as many in the back and nearly twelve times in the front. Some folks have argued with how they figured it. The poor door was in New York in 2014 and the playground was in London in 2019 and they changed it after people found out. I know those things and I didn't look them up. Malik and the man in 3C are made up.
+- The study of incidents on planes was published in 2016 in a science journal and looked at several million flights by one airline and other researchers have questioned how some of the numbers were worked out. The separate entrance in New York was in the news in 2014 and the city changed its rules after. The London playground was in the news in 2019 and the developer opened it up. I know those things and I didn't look them up. What people in first class are feeling is my guess.

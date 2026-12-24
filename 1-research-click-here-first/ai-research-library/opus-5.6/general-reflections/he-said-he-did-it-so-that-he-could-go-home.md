@@ -1,87 +1,59 @@
 # He said that he did it so that he could go home
 
-**Emotional energy:** A pen on a chain. A man in a hurry's holding down the corner of the paper for him. *Just there. And there. And initial there.* He can smell outside on the man's coat.
+**Emotional energy:** The smell of outside on a lawyer's coat and a pen on a chain. The panic of somebody who's being offered his own front door in exchange for a lie.
 
-## Pick a door:
+## Two doors:
 
-I want you to try this. You're twenty-two. You were on a corner. There was a fellow who'd got robbed and he said that it was a tall one in a gray sweatshirt. You're a tall one in a gray sweatshirt.
+Suppose that the police pick up a twenty-two-year-old because he's tall and he's wearing a gray sweatshirt and somebody who got robbed described a tall man in a gray sweatshirt. He didn't do it because he was across the street buying a sandwich. A judge sets bail at three thousand dollars and he has eighty. So he stays in jail and after nineteen days he's lost his job because he missed nineteen shifts and his mother's taking care of his little girl.
 
-It wasn't you. You were getting a sandwich.
+His public defender may have more than a hundred other clients and so there's about ten minutes to talk. The lawyer explains that there are two doors. If he says that he's innocent then he waits in jail for a trial that could be more than a year away and if the jury gets it wrong then he's facing fifteen years. If he says that he's guilty then he can go home on Tuesday.
 
-They've got you in there now. The bail's three thousand dollars. You've got eighty. It's a big room and it's loud all night long and there's a man in there who's been looking at you. You've been in there for nineteen days. You've missed nineteen days of work so you haven't got a job. Your mother's got your little girl.
+He says *but I didn't do it* and the lawyer says *I believe you* and they're both telling the truth. Neither one of those truths opens a door.
 
-And here's a fellow in a wrinkled suit. He's your lawyer. He's got a hundred and forty of you. He's a good man and he's got eleven minutes. He'd say that there are two doors.
+People who've never been inside of a jail are nearly always sure that they'd never confess to something that they didn't do. I believe that they mean it because I don't think that they can picture the room. A person in there hears screaming all night and can't get a doctor and doesn't know who's watching him sleep and all the while a daughter's birthday is getting closer on the calendar.
 
-*Door One.* You say that you didn't do it. You get a trial. It'll be about fourteen months. You'll wait in here. If they get it wrong then it's fifteen years.
+## The trial that almost nobody gets:
 
-*Door Two.* You say that you did it. You sign right there. You can go home on *Tuesday.*
+Movies have trained everybody to picture a courtroom with twelve jurors in it. About ninety-five out of every hundred felony convictions in the states come from a guilty plea and in the federal courts it's closer to ninety-eight. So the courtroom with the jury is almost a museum piece. What really happens is a conversation in a hallway where a prosecutor and a defense lawyer trade numbers. A justice on the Supreme Court said in so many words that bargaining isn't something off to the side of American criminal justice because it *is* American criminal justice.
 
-*But I didn't do it* you said.
+Officials need it to run that way because there aren't enough judges or courtrooms or jurors for even a small share of the people who get charged. If everybody who was arrested in one city asked for a trial in the same month then the whole thing would seize up by the end of the second week. So the people in charge are leaning on a bet that nobody will ask for what the Constitution promises. The way to win the bet is to make asking terrifying.
 
-*I believe you* he said. He really did. He was rubbing his eyes. *I'm only telling you what's behind the doors.*
+That's what the fifteen years is for. A prosecutor can stack one charge on top of another until the total is so large that two years starts to look like a kindness. Then a judge asks the defendant whether anybody has threatened him or promised him anything in exchange for the plea and the defendant has to say *no sir.* Everybody in the room knows that he was threatened with fifteen years and promised Tuesday. If he says so out loud then the deal's off. So the very first thing that the court requires from him is a lie about whether he's been forced to lie.
 
-So what'd you do?
+If a man in an alley held somebody's arm and said *sign this or I'll take fifteen years of your life* then any judge in the country would tear up the paper. The only thing that's different in the hallway is the necktie.
 
-I've asked about it. Everybody's got their chin up. *I'd never say that I did something that I didn't.* I believe that they believe it. They've never smelled that room.
+## What he signed away:
 
-## Nearly all of them:
+He walks out on Tuesday and picks up his daughter and for one night everything's fine because he can smell her hair. He was told that it was only probation.
 
-I'd thought that it was like on the television. There'd be a jury and somebody'd stand up. He'd be sweating.
+Nobody had time to tell him the rest. The conviction will be on his record for every job and every apartment. He may not be allowed to live at his mother's if she's in public housing. He could lose the right to vote and in some states he'd have to pay off every fee before he gets it back. If he was born in another country then the plea could get him deported. If the police pick him up again for being tall then the prosecutor will start from a higher number because now he's got a record.
 
-There isn't any. It's about ninety-five out of a hundred that never see one. It might be ninety-eight. There's no jury. There's hardly a judge. It's a hallway. It's two people in a hallway with a coffee going *what'll you give me?* It's a *swap meet.* Somebody on the highest court there is said so himself. He said that it isn't some little thing on the side of the system. It *is* the system.
+And there's something that doesn't show up on any list. He had to stand in front of a judge with his mother in the second row and say out loud that he took a man's wallet. She knew that he hadn't. He watched her listen to him say it. It's in the transcript as his own words and his daughter will be able to look it up when she's twelve. The state didn't only punish him because the state made him the author of it.
 
-They've got to do it like that. If everybody who'd got arrested asked for his trial then the whole thing would fall right over by Thursday. There aren't enough chairs. So it's all standing on a bet that he won't ask.
+Meanwhile whoever really took the wallet is walking around because the case is closed and nobody's looking. The man who got robbed sleeps a little better at night over a story that isn't so.
 
-And what's he scared of? It isn't the truth. It's *fifteen.* They'll put the big number down on the table first. They'll load it up. It's this and it's this *and* it's this. They don't even think that they could prove it. It's so that when they say *two* then it'll look like a present.
+*Innocent people don't plead guilty. If he hadn't done something then he'd have fought it.*
 
-If a man came up to you in an alley and he said *sign this or I'll take fifteen years of your life* then you'd know what that was. It'd be on the news. He'd have a mask on. You could show it to any judge and he'd say *well that's no good. He signed it because he was scared!*
+People who've been cleared by blood tests and other proof have been counted for more than thirty years and something like one in five of them had pleaded guilty. Some of them pleaded guilty to killing somebody. A few were teenagers who were told that it was a plea or an execution. So innocent people do it often enough that there's a list and the list only has the ones who somehow got found out.
 
-This one's got a tie. The judge'll ask you one thing. He's got to. *Has anybody forced you or threatened you or made you any promises?*
+## Fear is doing the work that evidence was supposed to do:
 
-And you say *no sir.*
+I keep on going back to how much of this depends on a room. When people are allowed to wait for trial at home then a good many cases get dropped because it turns out that there was never much there. Prosecutors didn't have proof. What they had was a mattress on a floor and a man who missed his kid.
 
-You've got to say it or you don't get the Tuesday.
+So poverty is being used as evidence. A person with three thousand dollars gets to be innocent until somebody proves otherwise. A person with eighty dollars gets to be guilty by Tuesday. Judges and lawmakers have known that for decades because public defenders have been telling them in writing and there are places that have mostly gotten rid of cash bail and people there show up for court anyway.
 
-## What it was that he signed:
+I'd like to be careful not to make every defense lawyer and prosecutor into a villain because some of them go home sick about it. But a prosecutor has got the power to take fifteen years off of somebody's life with a pen and so a prosecutor has no right to a guess about guilt that he hasn't checked. A sentence that's only offered to scare somebody out of a trial ought to be called what it is and what it is is a threat.
 
-So he went home. He hugged his little girl so that she squeaked.
+## What helps before anybody signs:
 
-It was only six months of a fellow that he had to go and pee in a cup for. That's what he'd thought. It was *over.*
+Anybody who's been arrested in the United States can say *I want a lawyer and I'm not going to answer questions* and then stop talking. Being innocent is no reason to skip that because innocent people talk themselves into trouble by trying to be helpful. A person can ask to have the consequences spelled out before signing anything. *Is this a felony? What happens to my housing? What happens to my papers? What happens with my kids?* If the lawyer doesn't know then the person can ask for time to find out and sometimes a judge will give it.
 
-It's on every form for the rest of his life. He can't live at his mother's since it's that kind of housing. He can't vote in some places. He can't get the grant for school. If he'd been born somewhere else then they could come and put him on a plane. Nobody'd *said* that. There wasn't time. It's written on the back in gray.
+Some cities have a bail fund that'll put up the money for a stranger. A lot of places have none and then the family's stuck with a bondsman who keeps ten percent for good. It's worth one call to the public defender's office to ask because they'd know.
 
-And there's the other thing and I think it's worse. He'd *said* it. He had to stand up there in front of his mother with her hat on and say it out loud. *I took the man's wallet.* She knew that he hadn't. He watched her face while he did it. It's in the record with his name on it. When she's twelve and she looks him up then that's what'll be there. It'll be in quotes.
+Any member of the public can sit in the back of most courtrooms. On an ordinary morning a visitor can watch dozens of people plead guilty in about the time that it takes to eat a sandwich. Groups that do court watching write down what they see and judges have been known to slow down when somebody in the third row has a notebook. If somebody gets a jury summons and can manage to go without losing the rent then a juror is one of the only things in the building that can't be traded for something.
 
-They didn't just lock him up. They made him write it himself.
-
-There've been a good many who got proved innocent later on with their blood or something. About one in five of those had *pleaded guilty.* They'd said that they did it. There was a boy in there and it was for *killing* somebody. He said yes. He was sixteen. They'd told him it was that or the needle.
-
-*Innocent people don't plead guilty! If he didn't do it then he's got nothing to worry about!*
-
-I'd like to live in the place where that fellow lives. It sounds lovely.
-
-And meanwhile the one who took the wallet's in a gray sweatshirt and he's having a sandwich. Nobody's looking for him. It's *solved.*
-
-There's a man who got robbed and he'll never know. They told him that they'd gotten the fellow. He sleeps better. I'd feel bad telling him.
-
-## If you're in the hallway:
-
-You'd want to say *lawyer.* You say it first and you say it before you say one other thing. *I want a lawyer. I'm not going to talk.* Then you don't talk. You could be as nice as you like about it. You aren't being rude. It doesn't matter that you didn't do it. It matters *more.*
-
-If they put a paper down then you can ask. *What else happens to me if I sign this? Is it a felony? What about where I live? What about my papers? What about my kid?* You could say it again if he doesn't know. *I'd like for somebody to find out before I sign.*
-
-If there's a bail fund in your town then that's what it's for. They'll put up the money. If he's home then he can wait. When folks get to wait at home then a whole lot of those cases just fall down by themselves. It turns out that there wasn't anything there. It was only the *room* that was doing it.
-
-You could go and sit in the back of a courtroom. Anybody can. It's Tuesday morning. Go and watch forty people do it in two hours. *No sir. No sir. No sir.* They call it court watching and somebody writes it down. You'd be amazed how a judge sits up when there's a lady in the third row with a notebook.
-
-If you get called for a jury then *go.* You're about the only thing in there that they can't swap for.
-
-And if you signed one then I know that you had to. You weren't lying. You were *paying.* It was what it cost to get back to her. There was a man holding your kid out over a railing and he said *say it.* You said it. I'd have said it.
-
-You could tell her. You could tell her before she looks it up. *I want you to know what's going to be on there and I want you to know what happened.* I bet that she'll look at you for a good long time.
-
-You were getting a sandwich.
+And if you're a person who signed one then you weren't confessing. You were paying a ransom to get back to somebody who needed you. You might want to tell her what happened before she finds the other version because the other version has your name on it and it isn't yours.
 
 ## Where the facts are from:
 
-- About ninety-five out of a hundred of the felony convictions in the states and about ninety-eight in the federal courts in the United States are from pleas. It was Justice Kennedy who said that it is the system and he was quoting somebody. The National Registry of Exonerations has found that somewhere around a fifth to a quarter of people who got cleared had pleaded guilty. When people can't make bail they do plead guilty more. I know those things and I didn't look them up. The one with the sandwich is made up and I put him together out of a lot of them. I'm not a lawyer and a public defender or legal aid would know what goes where you are.
+- The Supreme Court line is from *Missouri v. Frye* in 2012 and the justice was quoting two law professors. The National Registry of Exonerations keeps the count of people who've been cleared and the share who'd pleaded guilty is somewhere between a fifth and a quarter. Studies in several cities have found that people who can't make bail plead guilty more often than similar people who can. I know those things and I didn't look them up. I'm not a lawyer. The young man with the sandwich stands for a great many people.

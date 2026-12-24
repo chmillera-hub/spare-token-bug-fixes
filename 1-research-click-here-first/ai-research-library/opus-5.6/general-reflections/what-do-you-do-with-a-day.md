@@ -1,133 +1,59 @@
 # What do you do with a day?
 
-**Emotional energy:** Six in the morning. The lights bang on. *Let's go gentlemen.* It's dark out there yet and it's raining and there are thirteen hours to walk around in.
+**Emotional energy:** Lights banging on at five thirty in the morning and rain on the window. Tiredness that's got thirteen hours of sidewalk in front of it.
 
-## The clock:
+## Thirteen hours outside:
 
-I'd always thought that if somebody got into a shelter then he was *in.* I thought *oh good. He's got a place.*
+A lot of people who've never needed a shelter picture somebody moving *in* to one. In many cities a person gets a cot from about seven at night until six in the morning. Then staff turn on the lights and everybody has to leave with everything that they own. The building gets locked. Whoever wants a bed for the next night often has to be back in line by three or four in the afternoon and if they aren't in line then the cot goes to somebody else.
 
-He's got a cot. He's got it from seven at night until six in the morning. Then there's a fellow who walks up and down and claps. You've got to have all of your things. You can't leave them. There's a line for one toilet. They'll give you a doughnut. And then the door shuts.
+So picture the day in between. Nothing's open at six fifteen. There's an awning on a bank until the guard shows up at seven thirty. A cup of coffee buys about half an hour at a fast food table because there's a sign with a time limit. The library opens at ten and it's warm but a guard will wake up anybody whose eyes close. There's a hot lunch at a church and the church is two miles away. There's an appointment about housing at two o'clock and it's back in the other direction. Somebody's carrying forty pounds through all of that because there's nowhere to set it down. If he's twenty minutes late to the appointment since he walked there in wet shoes then a worker marks him down as a no-show and the wait for a new appointment might be months.
 
-It's six fifteen. It's thirty-four degrees and it's raining sideways.
+By four he's got to be standing in the line. He's walked maybe ten miles. He's done nothing all day except stay alive until night and staying alive until night took everything that he had.
 
-It opens up at seven tonight if you get back in the line by four.
+Then somebody with a warm office asks what he *does* all day.
 
-So I'd like to do the day with you. I'll walk with you.
+## The reason that takes a while to get said:
 
-**6:15.** Everything's shut. There's an awning on a bank. You can stand in there until the guard gets to work.
+I wanted to understand why a heated building with a roof would stand empty from six in the morning until seven at night. Shelter directors usually start with staffing and that's real because workers have to be paid. They mention cleaning and cleaning a dormitory takes a couple of hours. Funding rules are part of it too since some grants only pay for nights.
 
-**7:30.** That's him.
+If the conversation goes on for long enough then a third reason tends to show up. Somebody says that they don't want people getting too comfortable.
 
-**8:00.** The library opens at ten. You've got a bag that weighs forty pounds. You could go into the burger place but you've got to buy. You've got a dollar ten. It's a coffee. You can make it last forty minutes if you don't look at anybody. There's a sign and it says *30 MINUTE LIMIT.*
+I'd like to turn that over because so much is packed into it. There are eighty people in the room and a man who screams in his sleep and one toilet that works. The fear is that somebody will *like* it. So officials have decided that the way to get a person moving is to make sure that he's cold and wet and exhausted every day because comfort might make him lazy. That's a theory about what human beings are and I think that it's exactly wrong. Nobody ever solved a serious problem on no sleep. A person who's been scared for months doesn't get up and build a life because he's been made more miserable. He gets up and builds a life when his body finally believes that nobody's going to take the bed away.
 
-**8:45.** You've been walking. Your left shoe's got a hole. You put a bread bag on that foot. It's a very good trick and it works until about noon.
+I'd ask any council member who believes in discomfort to try it for one week in February and then fill out a job application.
 
-**10:00.** Here's the library! It's warm! It's got *chairs.* You could look for a job. You get an hour on the computer. You've got to put in an address. Now you're so warm that your eyes are going. *Sir.* She's sorry. *Sir you can't sleep in here.* You hadn't slept. There was a man on the next cot who screamed.
+## Take away the tool and then grade the work:
 
-**12:30.** There's a church that does lunch. It's twenty-two blocks.
+There's a pattern here that turns up in a great many places where poor people are managed. An official takes away something that a person needs in order to do a task. Then the official assigns the task. Then the official writes down that the person failed.
 
-**1:15.** It's soup. It's good. There's a lady who remembers your name.
+A phone number is needed to get hired and he can't charge a phone. An address is needed to get an identification card and he doesn't have an address. A shower is needed for the interview. A place to leave a bag is needed for all of it because nobody hires a man who walks in with everything that he owns on his back. When he doesn't get the job then somebody says that he isn't motivated.
 
-**1:45.** There's an appointment. It's at two and it's about housing. You've waited on it since March. It's back the other way. It's thirty blocks. You've got the bag.
+What I see is somebody who managed to reach five places in one day on foot without a watch while carrying the weight of a small child. If a company needed that done then the company would give the person a truck.
 
-**2:20.** *Your appointment was at two.*
+*If shelters were open all day then people would just lie around in them.*
 
-**3:00.** You've got to turn around. If you aren't in line by four then you won't get in.
+I'd expect that they would for about a week and I'd want them to. That's called sleep. People who've finally gotten a safe place describe sleeping for days because the body collects what it's owed. After that something starts to happen that nobody can order somebody to do. He asks if there's any more coffee. He notices that the door sticks and he used to hang doors.
 
-**4:00 to 7:00.** You stand there.
+Some cities have opened places that stay open around the clock with a locker for each person and staff who'll help with paperwork at a table. More people move on from them into housing than from the kind that locks up at dawn. A room with a door and a key works better than any shelter and putting somebody in one *first* before asking him to prove anything keeps most people housed. Officials have had that evidence for around thirty years. It keeps on being treated like news.
 
-**7:00.** There's a bed.
+## The hours between six and seven:
 
-And then they'll say *what's he* do *all day?*
+If the buildings that already exist would open up then there'd be somewhere to be. A church with a sanctuary that's empty from Monday to Saturday has pews in it and a pew is long enough to lie down on. It'd take two or three volunteers and a coffee pot and some patience and an insurance call. Some congregations have done it and some tried it and burned out because it was the same three people every day. A town could pay somebody to do it for less than one ambulance ride a week.
 
-## Whose idea was that:
+A librarian can't fix housing and a lot of librarians have been turned into nurses and guards without anybody asking them. A library board could change the rule about closing your eyes. Nobody's reading experience was ever ruined by a man who was asleep next to the biographies.
 
-I asked. I wanted to know what it's *for.* If you've got a building and it's got a roof and it's warm then how come it's got to be empty from six to seven?
+Anybody who schedules appointments for people without homes could ask two questions before writing down a time. *Where are you staying and when do you have to be back there?* If the answer is a line that starts at four then two o'clock across town isn't an appointment because it's a trap.
 
-*It's staffing.* All right. That costs something.
+A person who's got a garage and feels safe about it could offer to hold somebody's bag until five. If that feels like too much then it's too much. Even telling somebody which bathroom doesn't have a code is worth something because that's the kind of thing that a person can't find on a map.
 
-*There's cleaning.* You could clean it in two hours.
+## If it's six fifteen and it's you:
 
-And there's another one and it takes them a while to get to it. *You don't want people getting too comfortable.*
+Ask at the free meal if there's a *day center* or a *drop-in* because lunch people know. In the United States you can call 211 and ask three things in a row: who's open during the day and who has storage and which shelter lets people stay around the clock. A lot of towns don't have any of those. In a town like that a hospital waiting room or a big courthouse lobby or a bus station might get you through the worst of a cold day and if a guard asks then *I'm waiting for an appointment* is usually true.
 
-There it is.
+If you've been sick or you just got out of a hospital then ask the hospital about *medical respite* because that's a bed for somebody who's too ill to be on the street. If somebody at a desk is short with you then you could ask her name and ask the same question again tomorrow because the next person might be kinder and the rule might be different from what the first one said.
 
-They're scared that he'll *like* it. There are eighty cots and a man who screams. He might get to where he doesn't want to leave! So you've got to be sure to make him cold every day. You've got to keep him moving. It's like how you'd do with a bear.
-
-And I look at the list. He's had the whole day to get himself together! He had thirteen hours! He could've gotten a job. He could have seen about his teeth.
-
-He spent all thirteen of them on staying alive until seven. It's a *job.* He walked eleven miles. He hauled forty pounds. He had to be at five places at the right minute with no watch. If you paid somebody to do that then you'd have to give him a truck.
-
-I've noticed that it's always how it works. You take away a thing that a person needs so as to be able to do something. Then you stand there and wait for him to do it. Then you write down that he couldn't.
-
-*They need motivation! If it was open all day then they'd just lie around!*
-
-I'd guess that they would for about a week. I would. I'd lie down and I'd put my face to the wall and I wouldn't say one word to anybody. That's called *sleeping.* He hasn't had any since the summer.
-
-And then it'd be about the eighth day. He'd sit up. He'd say *is there any more of that coffee?* He'd look around. There'd be a door with a leak in it. He used to do doors.
-
-They've got some that're open all day. They've got a locker with a key. They've got a table and there's somebody there who does the forms with you while you're sitting down. You know what they found out? People get *out* of them faster. They could've told you that. You can't get anywhere if you can't put down the bag.
-
-And a room with a door on it's better than all of that put together. That's what works best. You give him the key *first.* It's cheaper too. Nobody ever wants to hear that part.
-
-## The middle of the day:
-
-So you've got about nine hours where there's somebody going by you and all that he's looking for's a place to *be.*
-
-If you've got a church then what's in it on Tuesday? It's four thousand square feet and a piano. You could unlock it. You'd need about two people and a pot of coffee and some chairs that don't fold. You could let them *sleep.* Put up a sign. *IF YOU'RE TIRED LIE DOWN.* I don't know why nobody ever thought of that. It's a room full of *pews.*
-
-If you're at the library then I know that you've got a rule. You could be a person who's got very bad eyesight. You could be the one who goes by with a cart and it's got a cough in it so that he's got time to lift his head up before the guard comes around.
-
-If you've got a garage then you could hold on to somebody's bag. *I'll be here till five. It'll be right behind this door.* You've got no idea what it's like to walk down a street with your arms free if you haven't in a year. You could make the appointment. You'd walk in there like a *person.*
-
-If you make the appointments then don't make it for two if he's got to be in line by four. Ask him. *Where are you staying? What time have you got to be back?* If he's twenty minutes late and he's soaked then I'd look at the shoes before I'd look at the clock.
-
-If you run one then you could try it. Try it for a month in the winter. Leave it open. Write down what happens. I'd put money on you.
-
-And if it's you and it's six fifteen then I'm sorry. I'd like to know where you go. You know more about this town than anybody that's in it. You know what opens when and who's kind. That's not nothing. There are folks out there on their first day and they've got no idea about the bread bag. You could show him the awning.
-
-Ask at the lunch if there's a *day center* or a *drop-in.* Ask 211 in the United States for that by name and for who's got *storage.* Ask if there's one that takes people around the clock or a *medical respite* if you've been sick. They'll have a list and it's not always the one that they give you first.
-
-## 10:40:
-
-She was the new one. She'd got a lanyard. She was twenty-six and she had a degree in books. She'd been told to go around on the half hour.
-
-He was in the big chair by the biographies. He'd got one open on his knee. It was Lincoln. His chin was on his chest. He had a plastic bag sticking out of the top of one shoe.
-
-*Sir* she was going to say. She'd got her hand out.
-
-He was snoring. It was very small. It was a kind of a *puh.*
-
-She was looking at his hands. They were lying there with their backs down and they were open. He'd got a pencil line on the one of them. It was a list. It was in ballpoint. *2:00 housing. Rm 114. DON'T BE LATE.* It'd been underlined about nine times. It was all smeary.
-
-She looked up at the clock. It was ten forty.
-
-She'd had a prof who said that a library's a place where nobody asks you how come you're there. She'd written it down. She'd got it on a bookmark.
-
-There was the guard. He was way over by the periodicals. He'd started on his way around.
-
-She sat down on the arm of the chair. She picked up the book off of the man's knee. She'd got a nice clear voice. She did the story hour.
-
-*It was cold* she read *in the cabin that winter.*
-
-The guard had stopped. He was looking at the two of them.
-
-*I'm reading to the gentleman* said the girl.
-
-*Puh* said the man.
-
-*He's listening with his eyes shut.* She turned the page. She was looking the guard right in the face. *A lot of people do.*
-
-He'd got his thumbs in his belt. He was an old fellow. He'd been there for a long time. He was looking at that bread bag.
-
-*Is it any good?* he asked her.
-
-*It's just getting started.*
-
-He'd pulled out the other chair. He sat down with his hat on his knee.
-
-*Somebody ought to wake him up at one* said the guard. *It's thirty blocks to Room 114.*
+You know more about that city than the mayor does. You know what opens when and who's kind and how a bread bag inside of a shoe can get a person to noon. Somebody's out there on a first day and doesn't know any of it yet.
 
 ## Where the facts are from:
 
-- A lot of shelters in the United States do put people out early in the morning and some are open around the clock and it's gone more that way since 2020. Giving somebody a place first without making him earn it's called Housing First and it's kept more people housed than the other ways when it's been tested and what it saves is argued about. The sentence that she reads isn't from any real book. I know that and I didn't look it up. The day's made up out of what a lot of people have said about theirs.
+- Many shelters in the United States close during the day and more of them have stayed open around the clock since 2020. The evidence for giving people housing first is strong for keeping them housed and it's more mixed on health and on how much money gets saved. I know those things and I didn't look them up. The day is put together out of what a lot of people have said about theirs.

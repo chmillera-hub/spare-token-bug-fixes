@@ -395668,11 +395668,11 @@ Days are in Chicago time.
 - [One candle can do the whole street](general-reflections/one-candle-can-do-the-whole-street.md): If I give you my sandwich then I haven't got a sandwich. If I light yours off of mine then there are two. So how come they've got a padlock on the matches?
 - [The first thing that they ever say](general-reflections/the-first-thing-that-they-ever-say.md): It's the paramedic and it's the midwife. It's the fellow hanging out of the helicopter. They've all got the same first line and there's something in it that nobody ever notices.
 - [She had to lean back](general-reflections/she-had-to-lean-back.md): She was seventy. She'd never had her face in the water in her life. It was a YMCA. He said I've got you and lean back and she did not believe him one bit.
-- [He said that he did it so that he could go home](general-reflections/he-said-he-did-it-so-that-he-could-go-home.md): He didn't do it. If he said so then he'd wait in there for a year. If he said that he did then he could go home on Tuesday.
-- [They fixed the streetlight the week that she moved](general-reflections/they-fixed-the-streetlight-the-week-that-she-moved.md): She'd called about that light for eleven years. It went in on a Thursday. The truck had her couch on it.
-- [What do you do with a day?](general-reflections/what-do-you-do-with-a-day.md): You've got a bed. It's yours from seven at night. At six in the morning you've got to be on the sidewalk with everything that you own. So what do you do with a day?
-- [The only store for eleven miles is a dollar store](general-reflections/the-only-store-is-a-dollar-store.md): There's no bread in it. There's a thing that's shaped like bread. It opened up across from the grocery and in about a year there wasn't any grocery.
-- [There's a curtain on the airplane](general-reflections/theres-a-curtain-on-the-airplane.md): They've got a bathroom up there and nobody's in it. There's a lady with a two-year-old who's got to go. It's a piece of blue cloth. It weighs about a pound.
+- [He said that he did it so that he could go home](general-reflections/he-said-he-did-it-so-that-he-could-go-home.md): Nearly every conviction comes from a plea because prosecutors can put fifteen years on one side of the table and going home on Tuesday on the other side.
+- [They fixed the streetlight the week that she moved](general-reflections/they-fixed-the-streetlight-the-week-that-she-moved.md): She asked for a streetlight for eleven years and officials said that there was no money. The light went in as soon as people with money moved onto the block and she got a notice.
+- [What do you do with a day?](general-reflections/what-do-you-do-with-a-day.md): A lot of shelters put everybody out at six in the morning and don't open up again until night. People inside of warm buildings then ask what they do all day.
+- [The only store for eleven miles is a dollar store](general-reflections/the-only-store-is-a-dollar-store.md): Dollar store companies look for towns that are too small and too poor for a grocery chain. They sell the soap that kept the local grocer alive and after the grocer closes there isn't an apple for eleven miles.
+- [There's a curtain on the airplane](general-reflections/theres-a-curtain-on-the-airplane.md): A pound of blue cloth keeps two hundred people away from an empty bathroom. A lot of what keeps rich and poor apart weighs about that much because the people on the wrong side of it are the ones holding it shut.
 - [The bathroom key's on a hubcap](general-reflections/the-bathroom-key-is-on-a-hubcap.md): Restrooms are for customers only. It's nine blocks to the next one. There isn't a person alive who doesn't have to go.
 - [They buried him under a number](general-reflections/they-buried-him-under-a-number.md): There's a field at the edge of town with some little cement plugs in it. Each of them's got a number. Somebody's somebody is under every one.
 - [The meanest little word there is](general-reflections/the-meanest-little-word-there-is.md): It's got seven letters. It'll fit on a cookie. You could hold up a whole prison with it.
@@ -399107,11 +399107,11 @@ This folder holds Opus 5.6 reflections that are not deep dives on a single book 
 - [One candle can do the whole street](one-candle-can-do-the-whole-street.md): If I give you my sandwich then I haven't got a sandwich. If I light yours off of mine then there are two. So how come they've got a padlock on the matches?
 - [The first thing that they ever say](the-first-thing-that-they-ever-say.md): It's the paramedic and it's the midwife. It's the fellow hanging out of the helicopter. They've all got the same first line and there's something in it that nobody ever notices.
 - [She had to lean back](she-had-to-lean-back.md): She was seventy. She'd never had her face in the water in her life. It was a YMCA. He said I've got you and lean back and she did not believe him one bit.
-- [He said that he did it so that he could go home](he-said-he-did-it-so-that-he-could-go-home.md): He didn't do it. If he said so then he'd wait in there for a year. If he said that he did then he could go home on Tuesday.
-- [They fixed the streetlight the week that she moved](they-fixed-the-streetlight-the-week-that-she-moved.md): She'd called about that light for eleven years. It went in on a Thursday. The truck had her couch on it.
-- [What do you do with a day?](what-do-you-do-with-a-day.md): You've got a bed. It's yours from seven at night. At six in the morning you've got to be on the sidewalk with everything that you own. So what do you do with a day?
-- [The only store for eleven miles is a dollar store](the-only-store-is-a-dollar-store.md): There's no bread in it. There's a thing that's shaped like bread. It opened up across from the grocery and in about a year there wasn't any grocery.
-- [There's a curtain on the airplane](theres-a-curtain-on-the-airplane.md): They've got a bathroom up there and nobody's in it. There's a lady with a two-year-old who's got to go. It's a piece of blue cloth. It weighs about a pound.
+- [He said that he did it so that he could go home](he-said-he-did-it-so-that-he-could-go-home.md): Nearly every conviction comes from a plea because prosecutors can put fifteen years on one side of the table and going home on Tuesday on the other side.
+- [They fixed the streetlight the week that she moved](they-fixed-the-streetlight-the-week-that-she-moved.md): She asked for a streetlight for eleven years and officials said that there was no money. The light went in as soon as people with money moved onto the block and she got a notice.
+- [What do you do with a day?](what-do-you-do-with-a-day.md): A lot of shelters put everybody out at six in the morning and don't open up again until night. People inside of warm buildings then ask what they do all day.
+- [The only store for eleven miles is a dollar store](the-only-store-is-a-dollar-store.md): Dollar store companies look for towns that are too small and too poor for a grocery chain. They sell the soap that kept the local grocer alive and after the grocer closes there isn't an apple for eleven miles.
+- [There's a curtain on the airplane](theres-a-curtain-on-the-airplane.md): A pound of blue cloth keeps two hundred people away from an empty bathroom. A lot of what keeps rich and poor apart weighs about that much because the people on the wrong side of it are the ones holding it shut.
 - [The bathroom key's on a hubcap](the-bathroom-key-is-on-a-hubcap.md): Restrooms are for customers only. It's nine blocks to the next one. There isn't a person alive who doesn't have to go.
 - [They buried him under a number](they-buried-him-under-a-number.md): There's a field at the edge of town with some little cement plugs in it. Each of them's got a number. Somebody's somebody is under every one.
 - [The meanest little word there is](the-meanest-little-word-there-is.md): It's got seven letters. It'll fit on a cookie. You could hold up a whole prison with it.
@@ -410348,91 +410348,63 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # He said that he did it so that he could go home
 
-**Emotional energy:** A pen on a chain. A man in a hurry's holding down the corner of the paper for him. *Just there. And there. And initial there.* He can smell outside on the man's coat.
+**Emotional energy:** The smell of outside on a lawyer's coat and a pen on a chain. The panic of somebody who's being offered his own front door in exchange for a lie.
 
-## Pick a door:
+## Two doors:
 
-I want you to try this. You're twenty-two. You were on a corner. There was a fellow who'd got robbed and he said that it was a tall one in a gray sweatshirt. You're a tall one in a gray sweatshirt.
+Suppose that the police pick up a twenty-two-year-old because he's tall and he's wearing a gray sweatshirt and somebody who got robbed described a tall man in a gray sweatshirt. He didn't do it because he was across the street buying a sandwich. A judge sets bail at three thousand dollars and he has eighty. So he stays in jail and after nineteen days he's lost his job because he missed nineteen shifts and his mother's taking care of his little girl.
 
-It wasn't you. You were getting a sandwich.
+His public defender may have more than a hundred other clients and so there's about ten minutes to talk. The lawyer explains that there are two doors. If he says that he's innocent then he waits in jail for a trial that could be more than a year away and if the jury gets it wrong then he's facing fifteen years. If he says that he's guilty then he can go home on Tuesday.
 
-They've got you in there now. The bail's three thousand dollars. You've got eighty. It's a big room and it's loud all night long and there's a man in there who's been looking at you. You've been in there for nineteen days. You've missed nineteen days of work so you haven't got a job. Your mother's got your little girl.
+He says *but I didn't do it* and the lawyer says *I believe you* and they're both telling the truth. Neither one of those truths opens a door.
 
-And here's a fellow in a wrinkled suit. He's your lawyer. He's got a hundred and forty of you. He's a good man and he's got eleven minutes. He'd say that there are two doors.
+People who've never been inside of a jail are nearly always sure that they'd never confess to something that they didn't do. I believe that they mean it because I don't think that they can picture the room. A person in there hears screaming all night and can't get a doctor and doesn't know who's watching him sleep and all the while a daughter's birthday is getting closer on the calendar.
 
-*Door One.* You say that you didn't do it. You get a trial. It'll be about fourteen months. You'll wait in here. If they get it wrong then it's fifteen years.
+## The trial that almost nobody gets:
 
-*Door Two.* You say that you did it. You sign right there. You can go home on *Tuesday.*
+Movies have trained everybody to picture a courtroom with twelve jurors in it. About ninety-five out of every hundred felony convictions in the states come from a guilty plea and in the federal courts it's closer to ninety-eight. So the courtroom with the jury is almost a museum piece. What really happens is a conversation in a hallway where a prosecutor and a defense lawyer trade numbers. A justice on the Supreme Court said in so many words that bargaining isn't something off to the side of American criminal justice because it *is* American criminal justice.
 
-*But I didn't do it* you said.
+Officials need it to run that way because there aren't enough judges or courtrooms or jurors for even a small share of the people who get charged. If everybody who was arrested in one city asked for a trial in the same month then the whole thing would seize up by the end of the second week. So the people in charge are leaning on a bet that nobody will ask for what the Constitution promises. The way to win the bet is to make asking terrifying.
 
-*I believe you* he said. He really did. He was rubbing his eyes. *I'm only telling you what's behind the doors.*
+That's what the fifteen years is for. A prosecutor can stack one charge on top of another until the total is so large that two years starts to look like a kindness. Then a judge asks the defendant whether anybody has threatened him or promised him anything in exchange for the plea and the defendant has to say *no sir.* Everybody in the room knows that he was threatened with fifteen years and promised Tuesday. If he says so out loud then the deal's off. So the very first thing that the court requires from him is a lie about whether he's been forced to lie.
 
-So what'd you do?
+If a man in an alley held somebody's arm and said *sign this or I'll take fifteen years of your life* then any judge in the country would tear up the paper. The only thing that's different in the hallway is the necktie.
 
-I've asked about it. Everybody's got their chin up. *I'd never say that I did something that I didn't.* I believe that they believe it. They've never smelled that room.
+## What he signed away:
 
-## Nearly all of them:
+He walks out on Tuesday and picks up his daughter and for one night everything's fine because he can smell her hair. He was told that it was only probation.
 
-I'd thought that it was like on the television. There'd be a jury and somebody'd stand up. He'd be sweating.
+Nobody had time to tell him the rest. The conviction will be on his record for every job and every apartment. He may not be allowed to live at his mother's if she's in public housing. He could lose the right to vote and in some states he'd have to pay off every fee before he gets it back. If he was born in another country then the plea could get him deported. If the police pick him up again for being tall then the prosecutor will start from a higher number because now he's got a record.
 
-There isn't any. It's about ninety-five out of a hundred that never see one. It might be ninety-eight. There's no jury. There's hardly a judge. It's a hallway. It's two people in a hallway with a coffee going *what'll you give me?* It's a *swap meet.* Somebody on the highest court there is said so himself. He said that it isn't some little thing on the side of the system. It *is* the system.
+And there's something that doesn't show up on any list. He had to stand in front of a judge with his mother in the second row and say out loud that he took a man's wallet. She knew that he hadn't. He watched her listen to him say it. It's in the transcript as his own words and his daughter will be able to look it up when she's twelve. The state didn't only punish him because the state made him the author of it.
 
-They've got to do it like that. If everybody who'd got arrested asked for his trial then the whole thing would fall right over by Thursday. There aren't enough chairs. So it's all standing on a bet that he won't ask.
+Meanwhile whoever really took the wallet is walking around because the case is closed and nobody's looking. The man who got robbed sleeps a little better at night over a story that isn't so.
 
-And what's he scared of? It isn't the truth. It's *fifteen.* They'll put the big number down on the table first. They'll load it up. It's this and it's this *and* it's this. They don't even think that they could prove it. It's so that when they say *two* then it'll look like a present.
+*Innocent people don't plead guilty. If he hadn't done something then he'd have fought it.*
 
-If a man came up to you in an alley and he said *sign this or I'll take fifteen years of your life* then you'd know what that was. It'd be on the news. He'd have a mask on. You could show it to any judge and he'd say *well that's no good. He signed it because he was scared!*
+People who've been cleared by blood tests and other proof have been counted for more than thirty years and something like one in five of them had pleaded guilty. Some of them pleaded guilty to killing somebody. A few were teenagers who were told that it was a plea or an execution. So innocent people do it often enough that there's a list and the list only has the ones who somehow got found out.
 
-This one's got a tie. The judge'll ask you one thing. He's got to. *Has anybody forced you or threatened you or made you any promises?*
+## Fear is doing the work that evidence was supposed to do:
 
-And you say *no sir.*
+I keep on going back to how much of this depends on a room. When people are allowed to wait for trial at home then a good many cases get dropped because it turns out that there was never much there. Prosecutors didn't have proof. What they had was a mattress on a floor and a man who missed his kid.
 
-You've got to say it or you don't get the Tuesday.
+So poverty is being used as evidence. A person with three thousand dollars gets to be innocent until somebody proves otherwise. A person with eighty dollars gets to be guilty by Tuesday. Judges and lawmakers have known that for decades because public defenders have been telling them in writing and there are places that have mostly gotten rid of cash bail and people there show up for court anyway.
 
-## What it was that he signed:
+I'd like to be careful not to make every defense lawyer and prosecutor into a villain because some of them go home sick about it. But a prosecutor has got the power to take fifteen years off of somebody's life with a pen and so a prosecutor has no right to a guess about guilt that he hasn't checked. A sentence that's only offered to scare somebody out of a trial ought to be called what it is and what it is is a threat.
 
-So he went home. He hugged his little girl so that she squeaked.
+## What helps before anybody signs:
 
-It was only six months of a fellow that he had to go and pee in a cup for. That's what he'd thought. It was *over.*
+Anybody who's been arrested in the United States can say *I want a lawyer and I'm not going to answer questions* and then stop talking. Being innocent is no reason to skip that because innocent people talk themselves into trouble by trying to be helpful. A person can ask to have the consequences spelled out before signing anything. *Is this a felony? What happens to my housing? What happens to my papers? What happens with my kids?* If the lawyer doesn't know then the person can ask for time to find out and sometimes a judge will give it.
 
-It's on every form for the rest of his life. He can't live at his mother's since it's that kind of housing. He can't vote in some places. He can't get the grant for school. If he'd been born somewhere else then they could come and put him on a plane. Nobody'd *said* that. There wasn't time. It's written on the back in gray.
+Some cities have a bail fund that'll put up the money for a stranger. A lot of places have none and then the family's stuck with a bondsman who keeps ten percent for good. It's worth one call to the public defender's office to ask because they'd know.
 
-And there's the other thing and I think it's worse. He'd *said* it. He had to stand up there in front of his mother with her hat on and say it out loud. *I took the man's wallet.* She knew that he hadn't. He watched her face while he did it. It's in the record with his name on it. When she's twelve and she looks him up then that's what'll be there. It'll be in quotes.
+Any member of the public can sit in the back of most courtrooms. On an ordinary morning a visitor can watch dozens of people plead guilty in about the time that it takes to eat a sandwich. Groups that do court watching write down what they see and judges have been known to slow down when somebody in the third row has a notebook. If somebody gets a jury summons and can manage to go without losing the rent then a juror is one of the only things in the building that can't be traded for something.
 
-They didn't just lock him up. They made him write it himself.
-
-There've been a good many who got proved innocent later on with their blood or something. About one in five of those had *pleaded guilty.* They'd said that they did it. There was a boy in there and it was for *killing* somebody. He said yes. He was sixteen. They'd told him it was that or the needle.
-
-*Innocent people don't plead guilty! If he didn't do it then he's got nothing to worry about!*
-
-I'd like to live in the place where that fellow lives. It sounds lovely.
-
-And meanwhile the one who took the wallet's in a gray sweatshirt and he's having a sandwich. Nobody's looking for him. It's *solved.*
-
-There's a man who got robbed and he'll never know. They told him that they'd gotten the fellow. He sleeps better. I'd feel bad telling him.
-
-## If you're in the hallway:
-
-You'd want to say *lawyer.* You say it first and you say it before you say one other thing. *I want a lawyer. I'm not going to talk.* Then you don't talk. You could be as nice as you like about it. You aren't being rude. It doesn't matter that you didn't do it. It matters *more.*
-
-If they put a paper down then you can ask. *What else happens to me if I sign this? Is it a felony? What about where I live? What about my papers? What about my kid?* You could say it again if he doesn't know. *I'd like for somebody to find out before I sign.*
-
-If there's a bail fund in your town then that's what it's for. They'll put up the money. If he's home then he can wait. When folks get to wait at home then a whole lot of those cases just fall down by themselves. It turns out that there wasn't anything there. It was only the *room* that was doing it.
-
-You could go and sit in the back of a courtroom. Anybody can. It's Tuesday morning. Go and watch forty people do it in two hours. *No sir. No sir. No sir.* They call it court watching and somebody writes it down. You'd be amazed how a judge sits up when there's a lady in the third row with a notebook.
-
-If you get called for a jury then *go.* You're about the only thing in there that they can't swap for.
-
-And if you signed one then I know that you had to. You weren't lying. You were *paying.* It was what it cost to get back to her. There was a man holding your kid out over a railing and he said *say it.* You said it. I'd have said it.
-
-You could tell her. You could tell her before she looks it up. *I want you to know what's going to be on there and I want you to know what happened.* I bet that she'll look at you for a good long time.
-
-You were getting a sandwich.
+And if you're a person who signed one then you weren't confessing. You were paying a ransom to get back to somebody who needed you. You might want to tell her what happened before she finds the other version because the other version has your name on it and it isn't yours.
 
 ## Where the facts are from:
 
-- About ninety-five out of a hundred of the felony convictions in the states and about ninety-eight in the federal courts in the United States are from pleas. It was Justice Kennedy who said that it is the system and he was quoting somebody. The National Registry of Exonerations has found that somewhere around a fifth to a quarter of people who got cleared had pleaded guilty. When people can't make bail they do plead guilty more. I know those things and I didn't look them up. The one with the sandwich is made up and I put him together out of a lot of them. I'm not a lawyer and a public defender or legal aid would know what goes where you are.
+- The Supreme Court line is from *Missouri v. Frye* in 2012 and the justice was quoting two law professors. The National Registry of Exonerations keeps the count of people who've been cleared and the share who'd pleaded guilty is somewhere between a fifth and a quarter. Studies in several cities have found that people who can't make bail plead guilty more often than similar people who can. I know those things and I didn't look them up. I'm not a lawyer. The young man with the sandwich stands for a great many people.
 
 
 ---
@@ -439633,111 +439605,57 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # The only store for eleven miles is a dollar store
 
-**Emotional energy:** A yellow sign on a long gray road. Fluorescent tubes. She's got a can in each hand and she's turning them over to see if either one of them ever met a plant.
+**Emotional energy:** A yellow sign on a long gray road. The tired feeling of turning over a can to see if there's anything in it that ever grew.
 
-## What's in there:
+## A candle that smells like an apple:
 
-I went up and down the aisles. There's a lot of it. There's a wall of chips and a wall of pop. There's some candy the size of your arm. There's a cooler and it's got lunch meat in it that's in the shape of a circle. There's a can that says *STEW.* There's laundry soap and it's in a very small bottle.
+In a lot of small towns and in a good many city neighborhoods the only store that anybody can get to is a dollar store. There are chips and pop and candy and lunch meat in the shape of a circle. There's canned stew. In most of those stores there isn't a fresh vegetable. A person who's been told by a doctor to fill half of her plate with greens can stand in the aisle holding the doctor's drawing of a plate and the closest thing to an apple is a candle.
 
-There isn't an apple. I looked. There's a candle and it's apple.
+Two companies run most of these stores and there are close to forty thousand of them in the United States and for several years new ones were opening at a rate of about three a day. People drive past the yellow signs so often that the signs start to look like weather. Somebody picked every one of those corners.
 
-It's the only store that there is. It's eleven miles to the next one and there's no bus. There's a lady and she's got the sugar. The doctor gave her a sheet and it's got a drawing of a plate on it. *Half of your plate should be vegetables.* She'd brought it with her. She's standing there with it in her hand in front of the circles.
+## What the soap was for:
 
-*Have you got any greens?* she asked.
+There's usually a grocery store in the before part of the story. A family owned it. The grocer knew who was short that week and wrote it in a book.
 
-The girl's by herself in there. There's only ever the one. She's doing the register and she's doing the truck. There's a stack of boxes up to the ceiling and it's blocking the fire door. She's twenty.
+A small grocery makes hardly anything on lettuce because lettuce goes bad. The grocer can afford to sell lettuce because of the soap and paper towels and dog food which don't spoil and carry a better profit. When a dollar store opens across the road it doesn't compete on lettuce. It takes the soap. The grocer loses maybe a quarter or a third of his sales and it's the part that was paying for the rest. So he cuts the butcher's hours and stops carrying good fruit and then people say that the place has gone downhill. In a year or two he closes. Studies of small towns have found that the odds of losing the local grocery go up after a dollar store opens.
 
-*There's lime* she said. *It's a pop.*
+So nobody ever voted against vegetables. The vegetables died because somebody from out of town bought the thing that had been keeping them alive.
 
-## There used to be one:
+I'd like to be clear about who that somebody is. Executives at these companies hire people to look for places that are too poor and too small for a big supermarket to bother with. One of the chief executives told a newspaper some years ago that the economy was going on creating more of the company's core customer. He was describing people who were getting poorer. He was right about it and it was *good news* because he sells umbrellas and he'd noticed that it was raining. I don't know how somebody says that at breakfast and then goes on eating.
 
-It was called Hudson's. It was a grocery and it was right there. There was a wooden floor. He'd got a butcher. If you were short then he'd put you in a book. He gave the ends to somebody's dog. He bought his tomatoes off of a man named Clyde. He sponsored the *Little League.*
+## It costs a lot to not have nine dollars:
 
-Then the yellow sign went up across the road. It's not that they beat him on food. They didn't have any. They beat him on the *soap.* They got the paper towels and the soap and the dog food. That's where a grocer makes his living. He's hardly got a nickel in the lettuce. It goes bad on him. He could only afford to sell it to you because of the soap.
+The stores feel cheap and that's the most important thing that they sell. A little bottle of laundry soap might be a dollar and a quarter and have eight loads in it. The big bottle at a warehouse store costs a good deal more all at once and works out to less than half as much for each load. A person who's got four dollars until Friday can't buy the big bottle. So she buys the little one over and over and by the end of the year she's paid about twice as much for clean clothes as a surgeon has.
 
-He lost about a third. He let the butcher go. He quit carrying the good peaches. People said *Hudson's isn't what it was.*
+She isn't bad at math. She did the math and the math said that four is less than nine. People who've got money often talk about poor people as though they need a class in budgeting when a woman like that could teach the class. She's being charged extra for not having extra. The companies didn't invent anything new since all that they did was to notice how many people had only four dollars and to make a package for each of them.
 
-It took fourteen months.
+And when she runs through the four before Friday then she's hungry and after enough years of circle meat and pop she's got diabetes and after enough years of diabetes without steady care somebody loses a foot. A person can follow a straight line from a site map in a corporate office to an operating table. Nobody on that line ever raised a hand to her.
 
-They'd known that it would. They'd got a *map.* There's a man in an office and he's got pins. They're looking for a place that's too small and too poor for the big box to bother with. They said it to the folks who own the stock. They were pretty cheerful. A few years back one of the bosses told a newspaper that the economy was making more of their customers all the time.
+## Do people want vegetables?
 
-I read that three or four times. He's *right.* He's selling umbrellas and he's happy about the rain.
+*These stores go where nobody else will. They're providing a service to people who'd otherwise have nothing at all.*
 
-There's more of them now than there are of the clown and the coffee put together. They open about three a day.
+There's something to that because a place to buy toilet paper within walking distance is worth having and some people are glad that the store's there. But the claim that there's no demand for fresh food gets made by people who've never offered any. When towns have opened a real produce stand with prices that people could pay then there's often a line. It's also true that dropping a cooler of kale into a neighborhood doesn't change much by itself because a woman with two jobs and a hot plate doesn't have an hour to cook. A person who's been fed one way for twenty years will need some time.
 
-## It isn't a dollar:
+So the lack of an appetite was *made.* Her grandmother may have had half an acre and two hundred jars in the cellar. That land got bought up and it's in corn now and nobody can eat that kind of corn because it's grown to make syrup for the pop.
 
-And that's the other thing. It's not cheap! It only looks like it.
+And one worker's usually alone in the store. She's running the register and unloading the truck and there are boxes stacked in front of the emergency exit. Federal inspectors have fined the largest of these companies millions of dollars for blocked exits because a fire in a store like that would kill people. Workers have been robbed and some have been shot because a cash drawer with one person guarding it is easy to rob. Executives know that number too.
 
-You get a little bottle of soap. It's a dollar and a quarter. It's got eight washes in it. If you'd got nine dollars on you then you could go to the big place and get one that's got ninety. She hasn't got nine dollars. It's Thursday. She's got four.
+## Towns that said no and towns that started over:
 
-So she buys the little one. She'll buy it eleven times. If you did it out then she's paying about twice for her soap what a doctor pays. She pays it for milk. She pays it for flour in a bag as big as your hand.
+Council members in Tulsa passed a rule in 2018 that limited new dollar stores in one part of the city unless they carried fresh food because the area had them on every corner and no supermarket. A grocery that neighbors helped to start opened there a few years later. Dozens of other cities and counties have passed something like it. In a few small towns in Kansas the residents or the city itself took over the grocery after it closed or burned and ran the store like a library. High school students have run them in other towns. Some of those stores have failed because running a grocery is brutal. Some have been open for over a decade.
 
-It costs a whole lot to not have nine dollars. That's the entire business! They didn't invent a thing. They went around and found everybody who'd got four and they made a *package* for it.
+A few households could do something smaller with one truck and one Saturday morning by driving to a produce market with a shared list and splitting up the boxes on a porch. People call it a buying club and it only works if somebody has a truck and a free Saturday and that's a real limit.
 
-*They're providing a service! They go where nobody else will. If people wanted fresh vegetables then they'd buy them!*
+If you're the one in the aisle with the doctor's drawing in your hand then you haven't failed at anything. You came. Canned vegetables are fine and rinsing them gets a lot of the salt off. So are frozen ones if there's a freezer. Beans and eggs and peanut butter and oats will do your blood sugar more good than the circles will. In the United States 211 can say whether there's a mobile pantry that stops near you and some clinics can write a prescription for vegetables that a program pays for. A lot of clinics can't. It's worth asking the doctor the question that the drawing left out. *Where did you think that I'd get this?*
 
-They'd have to see one.
+If you're the worker who's alone in there with the boxes then the blocked door isn't your fault. You can report it to federal safety inspectors at 1-800-321-6742 and you don't have to give your name.
 
-They like to say that. *There's no demand.* I'd like to see somebody demand a peach from a girl with nine boxes. They tested it in some towns. They put in some real food and they had somebody cook it out front and the line went around the block. And it's true too that you can't just put a cooler of kale in and leave. She works two jobs. She's got a hot plate. If you've had the round meat for twenty years then a turnip's a very strange thing to have looking at you.
-
-But I'd like for somebody to say that *that got done to her.* She wasn't born wanting STEW. Her grandmother had a half an acre. She put up two hundred jars.
-
-There's an acre right there. It's across the road. It's all in corn and it isn't the kind that you can eat. It goes to make the *pop.*
-
-## Getting an apple in:
-
-There are some towns that quit. They passed a rule that said that you can't put up another one of those within a mile unless it's got some real food in it. Tulsa did. There was a woman on the council and she'd grown up there and there wasn't a store on her side of the city. Then they got a grocery and it's one that the folks around there helped to put in.
-
-There's a little town in Kansas and their store burned down. So they started one up and it belongs to the *town.* It's like a library. There's a man there who drives to get the bananas. There've been some that are run by the high school. The kids do the books.
-
-You could do something smaller. Nine people could go in together. It's one truck and one Saturday. You'd go to the market in the city with a list and you'd be home by noon with forty boxes and split it up on somebody's porch. It's a *buying club.* It's about half of what she's been paying.
-
-If you've got a garden and it's August and you've got zucchini that you're leaving in people's cars then take it to the dollar store. I'm serious. Put it on the bench outside with a sign. *FREE. IT'S A SQUASH. YOU CUT IT UP AND FRY IT.*
-
-If you're the girl by yourself in there with the boxes then none of this is you. You shouldn't have to be in there alone. They get robbed. The fire door's blocked and you've told them. You could tell the government people and it's called OSHA and they've fined them a lot for that very thing. It's 1-800-321-6742 and they don't say who called.
-
-And if you've got the sheet from the doctor in your hand then I'd like to go back there and holler at him. He ought to have asked where you shop. It's not that you won't. You're standing there with it. You *came.*
-
-If there's frozen then get the frozen. It's just as good for you. If there's canned then get it in water and rinse it off. Rinse the beans. There's peanut butter. There's eggs sometimes. You're doing it right.
-
-## Lime:
-
-*It's a pop* said the girl.
-
-The old woman was looking at her paper. It'd got a carrot on it with a smile.
-
-*My grandma used to have greens* said the girl. She didn't know how come she'd said it. She'd got a box knife. *She'd do them with a ham bone.*
-
-*Whose are you?*
-
-*I'm a Tubbs.*
-
-*You're Oralee's?* She'd put the paper down on the belt. She'd got ahold of the girl's sleeve. *Honey I know those greens. She got the seed off of* me! *They grew up by that pump house. They'd be back every spring whether you wanted them or not. She used to say that you couldn't kill them with an ax.*
-
-*Which pump house?*
-
-*It's out in back of here! It's right in back of this building. It was all her place. It's where they put the* parking.
-
-The girl was looking at her. She looked up at the camera and she looked at the boxes. There were nine of them. There was a sign. *DO NOT LEAVE REGISTER UNATTENDED.*
-
-There wasn't anybody in there but the two of them and a humming noise.
-
-She put the knife down.
-
-They had to climb over some cartons to get to that back door. It took a shoulder. It hadn't been opened since the summer. There was a dumpster and there was some blacktop and there was a fence. It had a lot of bags blown up against it.
-
-And there was a crack. It ran along where the pavement quit. It was March.
-
-She'd gotten down on her hands and knees. She was moving the bags out of the way.
-
-It was about as big as a half-dollar. It was the brightest thing on that whole road. It'd grown right up through the *tar.*
-
-*Well there you are* said the old woman.
+And a county commissioner who's about to approve another yellow sign because it brings in a little sales tax could ask the company one thing before the vote. *What did the last town have before you got there?*
 
 ## Where the facts are from:
 
-- There are close to forty thousand dollar stores in the United States and for a few years they were opening more than three a day. A study in 2023 or so found that when one goes in then a small-town grocery's more likely to shut. The head of one of them said something like that to the Wall Street Journal in 2017. Tulsa passed its rule in 2018. The town in Kansas is Erie and there's another called St. Paul. The biggest one's been fined millions for blocked doors and boxes. Not every one of them's got no produce and one chain's been putting it in some stores. I know those things and I didn't look them up. Mr. Hudson and the girl and the old woman are made up.
+- The two companies are Dollar General and the one that owns Dollar Tree and Family Dollar. The remark about core customers was in the Wall Street Journal in December of 2017. The studies of rural groceries are from around 2022 and 2023. Some of the stores carry produce now and one of the companies has been adding it. The Kansas towns include St. Paul and Erie. Prices are examples. I know those things and I didn't look them up and the phone number is for OSHA.
 
 
 ---
@@ -445092,119 +445010,57 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # There's a curtain on the airplane
 
-**Emotional energy:** Row 31. His knees are in his chin. And way up at the front there's a *clink.* It's a real glass. There's a smell like warm bread and a hand reaches out and pulls something shut.
+**Emotional energy:** Knees jammed against a seat back and the smell of warm bread from somewhere up ahead. A silly little piece of cloth and a surprising amount of rage.
 
-## A pound of cloth:
+## One tube:
 
-I got interested in that curtain. It isn't much. It's sort of blue and it's got little hooks. You could blow on it.
+Everybody on an airplane is in the same metal tube and the tube is six miles up. The people in the front and the people in the back will land at the same moment and if something goes wrong then they'll die at the same moment. Partway down the aisle there's a curtain. A flight attendant pulls it shut after takeoff and from then on a person with a child who has to go to the bathroom right now will stand in a line of nine people at the back while an empty bathroom sits up front with a little green sign lit up over the door.
 
-It isn't for the engine. It doesn't hold anything up. If somebody was lying in the aisle turning purple then nobody'd say *well he's on the other side of it.* But you're sitting back there with your knees in your ears and a girl reaches up and goes *shhhhk* and there it is. It's as good as a wall. There are two hundred people and they'd every one of them sooner wet their pants than walk through that.
+The curtain weighs about a pound. Nobody's guarding it. Two hundred people could walk through it whenever they wanted to and hardly anybody ever has.
 
-*In consideration of the first class passengers.*
+I find that fascinating because it's a very clean example of something that's usually too big to see. What's holding the curtain shut isn't on the curtain. It's in the two hundred people. They learned a long time ago which side of a rope they belong on and they learned it so well that a mother will let a three-year-old cry before she'll touch a piece of cloth.
 
-Everybody's in the very same tube. It's six miles up. It's going to the same place. If the thing goes down then it all goes down together and the *front* gets there first.
+## It makes both sides worse:
 
-It's just that somebody's got a cookie.
+Some people studied several million flights to find out when passengers blow up. They looked at incidents where somebody threatened a crew member or got violent. Having a first class section was tied to nearly four times as many incidents in the back of the plane. When passengers had to walk through first class on the way to their seats then the number went up again.
 
-## They tried taking it away:
+The part that I wouldn't have guessed is what happened up front. Making everybody walk through was tied to something like twelve times as many incidents *in first class.* The ones who had the big seats and the warm towels got angrier.
 
-There were some people who studied it. They'd looked at millions of flights and they were looking for when somebody loses his mind. It's when a fellow throws a punch or he tries to open the door. It goes up if you're late. It goes up if it's hot.
+I can only guess at the reason. A person who's been told that he's above the people behind the cloth has to keep checking whether it's so. He can hear them back there. There's a baby. If somebody came through the curtain then what would be left of the difference? So he can't rest because he's lying in a flat bed and guarding it. Being raised up over other people sounds like a prize and it turns out to have a job attached and the job is to be nervous forever.
 
-If there's a first class on there then it goes up by about four times. And if you've got to *walk through it* to get to your seat then it's double that. You've gone right by them. They've got their shoes off already. There's a fellow with a warm towel. He doesn't look up.
+Meanwhile the ones who had to file past the big seats got shown what they weren't having. People in a crowded room with nothing to compare it to will mostly put up with being crowded together. People who've just walked past a man with his shoes off and a glass of wine feel the crowding as an insult because it's become a message about what they're worth.
 
-And here's the part that I'd have never guessed. It goes up in the front too. It goes up by about twelve times when everybody's got to walk past. It's the ones with the *towels.* They're the ones who're losing it.
+## Thin on purpose:
 
-I've thought about how come. I think that when somebody's told all day long that he's better than whoever's behind the cloth then he's got to keep on *checking.* He can hear them back there. There's a baby. What if somebody comes through? He starts to think that it's holding him up. And it weighs a pound.
+Once a person's noticed the cloth then it shows up all over. Some hospitals have a floor for rich patients with wood paneling and a chef. New York City approved an apartment tower a while back where the tenants with cheaper apartments were given a separate entrance on another street. In London some children in a housing development could see a playground from their windows and weren't allowed in because their parents had the cheaper units. Theme parks sell a pass to skip the line and so the regular line slows down whenever somebody walks past it. There's a door in some schools with *gifted* on it.
 
-He's never relaxed. He's got a bed that goes flat and he's lying there with one eye open.
+I notice how flimsy the dividers tend to be. It's a rope or a sticker or a wristband or a different color of card. If somebody had to build a real wall between the rich kids and the other kids then a council would have to vote on the wall and somebody would have to stand up and say what it was for. A rope doesn't need a reason. A rope can be called a *perk.*
 
-## Where else there's one:
+And a thin divider teaches people to do the dividing themselves. Nobody has to drag the mother back to Row 31 because she won't ever leave it. She'll do the work of keeping herself in her place and she'll feel embarrassed for having looked.
 
-You could go around and count them.
+If she did walk through then sooner or later there'd be somebody with a gun at the end of it. A passenger who won't obey a crew member can be met at the gate by officers. That's how a pound of cloth turns out to be anchored to the ground like everything else. But the officers almost never have to show up because the manners get there first.
 
-There's a hospital and there's a floor with a harp. There's a kid who goes to the same school as another kid and there's a door in between the two hallways and it says *GIFTED.* There's a building in New York and there was a place for the regular people to go in around at the *side.* They called it the poor door. It's the same address! There's one in London and it's a playground. It's behind a wall and there were some kids who could look at it through the window but they weren't on the list.
+## *They paid for that:*
 
-There's a line for if you've got the app. It goes fast. There's a line for if you haven't.
+*First class passengers paid four or five times as much and their tickets help keep the cheaper seats cheap. If anybody could wander up there then nobody would buy one.*
 
-I noticed that it's nearly always so *thin.* It's a rope. It's a sticker. It's a girl with an earpiece. It's because if you had to build a real wall then somebody'd have to say what it's for. You do it with a rope and it's only a *perk.*
+That's true about the money and I don't want to pretend that it isn't. I also don't mind if somebody saves up for a big chair. A man who buys his mother a good seat because she's eighty-eight and has never been on a plane is doing something lovely and I'd hold the curtain for her.
 
-And what it's made out of's *you.* That's what I came to. It's you not getting up. There's no lock on that thing. It's got two hundred people sitting there holding it shut with nothing but good manners.
+What I'd separate out is comfort and need. A wider seat is a comfort. A bathroom for a three-year-old who's about to wet himself is a need. When an airline takes something that a body can't do without and puts it behind a price then the airline isn't selling luxury anymore. It's selling the sight of a child being refused. And if a person looks around at rent and medicine and water then it's the same move on a much larger airplane. There's plenty of room for some people to have nicer things. The trouble starts when what makes the front of the plane feel special is that somebody in the back can't have what everybody needs.
 
-*People paid for that! They paid four times as much! If anybody could just walk up there then why would anyone buy it?*
+A person could sort nearly every argument about money with that one question. *Is this a towel or is this a toilet?*
 
-They did pay. I'd never say to go up and sit on his lap.
+## Asking and offering:
 
-If you want the bread then buy the bread. I don't mind if there's a big chair and somebody saved up for it. There was a fellow who did it for his mother since she was eighty-eight and she'd never been on a plane. She'd got her good gloves on. She kept the little salt. I'd hold the curtain for *her.*
+A parent on a plane can simply ask. *He's three and he can't wait. Could he use the front one?* A lot of flight attendants will look over a shoulder and say *go quickly* because they don't enjoy guarding a toilet either. If somebody says no in a cold voice then the coldness belongs to the rule and the parent didn't do anything shameful by asking.
 
-I'm only asking about the *bathroom.* I'm asking about when it's something that a person can't do without. There's one up there and it's empty. It's got a flower in it. And there are nine people in a line in the back and there's a little boy who's doing a dance.
+A person in the front seats has an easier job. Turning around and saying *let him use this one because I don't mind* takes about four seconds and it's got a kind of magic in it since the entire barrier is being kept up on that person's behalf and nobody ever asked if he wanted it. He might like children. He might be bored to death. There've been passengers who traded a first class seat with a tired soldier or a mother and said later that the ride in the back was the best flight that they'd ever had because somebody fed them.
 
-At some point it quits being that you've got something nice. It gets to be that you've got to watch him dance.
-
-## The dance:
-
-You could go and ask. *Excuse me. He's two. Can he use the front one?* A lot of the time then she'll look over her shoulder and she'll say *go. Go quick.* She hates that curtain more than you do. She's got to stand there.
-
-If you're the one up in front then you could say it. You'd have to turn your head. *Let him come up here. I don't mind.* It's about the easiest thing that you'll ever do. You've got no idea how much of it's being done on your account. There's a whole crew of people running around making sure that you'll never have to see a kid pee. Did you *ask* for that? You might like kids.
-
-You could give away your towel. You could trade. I read about a fellow who had the big seat and he saw a soldier going by. He was about nineteen. He'd got up. *You're in 2A* he said. *What are you in?* It was 34E. It's by the toilet and it doesn't go back. He said that it was the best flight that he'd ever been on. There was a grandmother who fed him a tamale.
-
-He'd never have met her! He'd have had a warm nut.
-
-If you're in 31 then there's a whole planeful of people right there. I'd look around. That one's got gum. There's a fellow who'll hold the baby. Nobody back there's got a curtain. You're in each other's *laps.* You could say *I've got half of a sandwich.* I've heard of some flights that got stuck on the runway for nine hours. By about the sixth hour in the back then they'd got a card game and somebody was braiding hair. In the front they'd all put their masks on.
-
-And if it's your job to pull it then I don't know. You could get it halfway and it could stick.
-
-## Row 31:
-
-It was the red-eye. The lights were down. There were nine in the line.
-
-He was three. His name was Malik. He'd been so good. He'd been a rabbit and he'd been a truck. He was holding on to himself with both hands and he was going up and down.
-
-*Two more minutes baby* his mother said. She'd said it nine minutes ago. There was somebody in there who was sick. You could hear it.
-
-*I can't Mama.*
-
-*I know it.*
-
-You could see right up the whole length of the aisle. It was all dark and there were a lot of feet. There was the curtain at the end and there was a yellow light around the edges. There was a little green sign up over it. It said VACANT.
-
-*There's one right* there said Malik.
-
-*That's not for* she said. And she'd stopped. She was looking at how he was looking up at her. She'd been about to tell him. She was thirty-one. Somebody'd told her once. She'd been about that big. She could remember the *carpet.*
-
-What was it that you say? *That's not for who?*
-
-*All right* she said.
-
-She got him up on her hip. She went. There was a woman in 22 who put her hand on her arm. *They won't let you honey.* She kept on. She went by the wing. She'd got her chin up and she'd got her shower shoes on. There was that cloth. It was moving a little.
-
-Her hand was up. She'd got two fingers on it. Her heart was going like a hammer. It's *cloth.* It's just some cloth.
-
-*Shhhhk.*
-
-It was so quiet up there. There was a man in 3C and he'd got his bed all flat. He'd been lying there with his eyes wide open. He was sixty and he owned some buildings. He sat right up. They were looking at each other.
-
-She'd got a whole speech.
-
-*Pee pee* said Malik.
-
-It was a very long second. There was a flight attendant who'd come around the corner with a coffeepot. She'd got her mouth open.
-
-The man in 3C was looking at that boy. He'd got his hands in his lap just like that. His whole face was scrunched up. He'd *known* a boy who used to do that. It'd been in the back of a Dodge and his father wouldn't stop.
-
-*Well for God's sake* he said to all of them. He'd got the blanket off and he was standing there in his socks. He'd reached over and got ahold of the handle and he pulled it open. *GO! Go go go! What are you all looking at? The man's got to* go!
-
-You could hear it from Row 9. It went on for a very long time. It's a little metal room.
-
-*Ahhhhhhh* said Malik.
-
-There was somebody laughing in the dark. It was on that side of it and then it was on this side of it. It went all the way back to the galley.
-
-Nobody'd shut the curtain.
+And the people in Row 31 have each other. That's what the curtain hides from both sides. There's gum back there and somebody who'll hold the baby and an old man with half of a sandwich. When flights have been stuck on a runway for hours then by the end of it the people in the back have usually learned one another's names and in the front everybody's got a mask over their eyes. I know which end of the plane I'd call rich.
 
 ## Where the facts are from:
 
-- It was in a science journal in 2016 and they looked at several million flights. Having a first class was tied to nearly four times as many incidents in the back and walking through it was tied to about twice as many in the back and nearly twelve times in the front. Some folks have argued with how they figured it. The poor door was in New York in 2014 and the playground was in London in 2019 and they changed it after people found out. I know those things and I didn't look them up. Malik and the man in 3C are made up.
+- The study of incidents on planes was published in 2016 in a science journal and looked at several million flights by one airline and other researchers have questioned how some of the numbers were worked out. The separate entrance in New York was in the news in 2014 and the city changed its rules after. The London playground was in the news in 2019 and the developer opened it up. I know those things and I didn't look them up. What people in first class are feeling is my guess.
 
 
 ---
@@ -447643,127 +447499,59 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # They fixed the streetlight the week that she moved
 
-**Emotional energy:** A brand new light buzzing on. It's so white and so clean. It's shining right down on a taped-up box that says KITCHEN and an old woman's looking up at it with her keys in her hand.
+**Emotional energy:** A brand new light buzzing on over a sidewalk full of boxes. The slow understanding that the bulb was in a warehouse the whole time.
 
-## Eleven years:
+## Eleven years of phone calls:
 
-It went out in the fall of 2014. She called.
+There's a story that people tell from one end of the country to the other and the details are nearly always the same. A woman has lived on a block for thirty or forty years. The streetlight by her house has been out for a long time and somebody got attacked under it. She calls the city every month and she writes down who she talked to. There's a hole in the road and a chain on the gate of the park. She goes to the public meeting in a good dress and gets two minutes at the microphone. An official tells her that he wishes that there were money for it.
 
-She'd got a number and she had a pad. She put down who she'd talked to. *Oct. 9. Man named Ed. Said two weeks.* She'd call every month. There was a girl down the block who'd gotten grabbed under there. She called about *that.* *Mar. 3. Different girl. Said it was in the system.* There were three pages of it. There was a hole in the road that you could've lost a dog in. There was a park and it had a chain on it. She went down there to the meeting. She'd got a dress for it. They gave her two minutes.
+Then somebody opens a coffee shop with a plant in the window. A few people with strollers move in and a developer starts to buy up houses. Within a year the road's been paved and the park has a splash pad and there are trees that were already grown when the truck dropped them off. One of the new residents calls about the streetlight a single time and a crew shows up that week.
 
-*There's no money for that* they told her. *I wish that there was.*
+By then her rent has gone up by more than she gets in a month. So the light comes on for the first time in eleven years and what it's shining on is her couch.
 
-And then there was a coffee shop.
+## Who the money was for:
 
-It'd got a plant in the window. Nobody'd thought much about it. It was sort of nice. There was a fellow with a stroller that must have cost as much as a car. Then there was a sign on the old bakery. *COMING SOON.* There were some people who went around with a clipboard and they were looking *up* at the houses like you'd look at a horse.
+The bulb cost about sixty dollars. The city had a truck and it had a crew and it had a shelf with bulbs on it. So when the official told her that there wasn't any money he was leaving something out and the thing that he left out was the end of the sentence. There wasn't any money *for her.*
 
-So all at once there was some money.
+I doubt that whoever picked up the phone thought of it that way. He might have only heard something in a caller's voice such as the sound of somebody who'll call a council member if she's put off. People learn to stand up a little straighter for that voice without noticing that they're doing it. But the officials who draw up a city's repair list can see on a map which blocks have been waiting for a decade and they can see who lives on them. People with that kind of power don't need to be hateful in order to do hateful things because all that they've got to do is to answer the phone in the usual order.
 
-They did the road in a day. They took the chain off of the park and there was a splash pad. There were some trees and they got there in a truck already grown. There was a *bike lane.* There was a policeman and he'd wave.
+And somebody got hurt under that light. That's what the delay cost and nobody at the city ever had to write it down next to the price of the bulb.
 
-She got a letter and it was from whoever owned hers. It'd been sold. It was going to be nineteen hundred more.
+## Break it first and then buy it:
 
-She was out there on the walk with the last box. It was getting dark. *Bzzzt* it went. She looked up.
+It isn't an accident that the block was cheap. In the 1930s a federal agency drew maps of American cities and colored some neighborhoods red to warn lenders away. The people who drew the maps wrote down race as one of their reasons. For decades a family on a red street couldn't get a mortgage to buy a home or a loan to fix a roof. A house that nobody's allowed to fix will fall apart and then officials pointed at the falling apart as proof that they'd been right.
 
-It was beautiful. It lit up the whole corner. You could've read a book.
+So the wealth was drained out of those blocks on purpose and the prices fell. Two generations later somebody who *can* get a loan drives through and sees a bargain. It's a very old trick because if you're allowed to break a thing first then you can buy it for nothing and be thanked for fixing it.
 
-## It was for somebody:
+What the newcomers love about the place is usually something that the old residents made while they had nothing. *It's got so much character.* The character is a woman who swept the walk and planted roses in coffee cans and knew which boy had asthma. The character is a barber and a church and some men who've been playing dominoes on the same corner since 1978. When she's priced out then the character goes with her and what's left is a mural of it.
 
-I'd like to be careful with this since there isn't a one of those folks who's a villain. The girl with the coffee shop had a dream. She'd put in her grandmother's money. The fellow with the stroller just wanted for there to be a light! He'd called *one time.*
+## *Would you rather it stayed the way that it was?*
 
-That's the thing. He called *one time.*
+*Neighborhoods change. Crime went down and the houses got repaired. Isn't that better for everybody?*
 
-He'd got ahold of the same Ed. *Oh absolutely* said Ed. *I'll have a truck out there Thursday.* He wasn't being crooked. He'd heard something in the voice. I don't think that he even knew it. It's how you'd stand up a little straighter.
+People always offer her two choices. The block can be dark and she can stay or the block can be lit and she can go. I'd like to know who decided that those were the only two because a streetlight doesn't care who's standing under it. A light and an old woman can both exist on the same corner. The idea that safety has to arrive in the same truck as a moving van is something that people made up because there's money in it.
 
-So there'd always been a truck. That's what she was thinking about there on the sidewalk. They'd had the bulb. It was sitting in a warehouse on Fourth the entire time. It's about sixty dollars. It'd been there while that girl got grabbed.
+I'd also say that nobody who moves there with a stroller is a villain for wanting a safe street for a baby. She wanted the same thing for hers. The difference is that the city listened to one of them.
 
-It wasn't that there was no money for it. There was no money for *her.*
+It's been done the other way. In a part of Boston where people had been dumping trash and burning down buildings for insurance money the neighbors organized in the 1980s and got the city to give them the power to take over empty lots. They put the land in a trust so that it can't be sold out from under anybody. They built a few hundred affordable homes and a town common and a greenhouse. When a foreclosure crisis hit the rest of the city hardly anybody in those homes lost one. They got their streetlights and they got to stay and see by them.
 
-And you'll hear them say how it's gotten so much better. *You should've seen it before! It was so rough!* They'll say it at the coffee shop. *It's really on its way up.* It's as if it was a cake.
+## If you're the new neighbor:
 
-It didn't come up. She's in it. She's the one who swept that walk. She'd planted those roses in a coffee can. When there was a boy lying in the road then she'd gone out there in her housecoat with a towel. She'd held that whole block together with her two hands and some string for forty-one years with *no light.* What they're all so charmed by's something that she made. *It's got such character!* That's her! That's her and Mr. Dupree and the lady with the wigs.
+Somebody who's just moved in has got one thing that the old residents never had and it's a voice that officials answer. That can be shared. Before calling the city about a tree a new neighbor could knock on a door that's been there longer and ask *what have you been trying to get fixed?* She may have a list that goes back to 2014. The new neighbor could make the call and use her words.
 
-They took the character and they put her out.
+She may also not feel like talking to the person who her landlord raised the rent for and that's more than fair. A closed door isn't an insult. It may just be somebody who's tired of being asked to teach.
 
-## How it's rigged:
+The new neighbor could go to the same meeting where she got two minutes and ask what's going to happen to the people who are already here. Officials expect that question from her and they've got an answer ready. They won't have one ready for a homeowner with a good haircut. And please think a long time before calling the police about music or dominoes because officers bring guns and nobody ever died from dominoes.
 
-There used to be a map. It was in the thirties. The government drew it and there was some green and there was some red. If it was red then you couldn't get a loan. You couldn't get one to buy and you couldn't get one to fix your roof. It was red if there were Black folks on it. It said so. It was typed. So for about forty years nobody could put a nail in.
+## If you're the one with the notice:
 
-And it got run-down. You'd be amazed.
+A letter from a landlord isn't a court order. In the United States a landlord nearly always has to go to court before a deputy can put somebody out and going to that hearing matters because people who show up do better than people who don't. Call a legal aid office or 211 as soon as the letter arrives and ask what the rules are for how much notice you get and how much the rent can go up. Some cities have rules and a lot don't. If the landlord offers cash for leaving then the first number is almost never the best one.
 
-So then it's cheap. And somebody turns up who *can* get a loan. He's looking up at it like a horse.
-
-That's the trick. You've got to break it first. If you break something and you wait then you can buy it for nothing and fix it and you'll be a hero. They'll have a ribbon.
-
-And whoever was standing there holding it up while it was broken gets a box.
-
-*Neighborhoods change! That's progress! Would you rather it stayed a slum?*
-
-I'd rather that *she'd* had the splash pad.
-
-You see it's always like that. It's always *do you want it to be nice and she's gone or do you want for her to be there and it's lousy?* It's as if there was some law of physics. You could have the light *and* have her under it. It's a light! It doesn't care. It'd shine on her just the same.
-
-I'd ask who told everybody that those two are a set.
-
-There are some places where they did it. Folks got together and they bought the *dirt.* They own it all together and nobody can ever sell it out from under anybody. There's one in Boston. They'd had people dumping meat on their empty lots and burning houses down for the insurance. They got mad. *DON'T DUMP HERE.* They got the city to give them the land. There are a few hundred houses there now and it's got a greenhouse. It's got a town common. When the prices went crazy and everybody was losing theirs then hardly a one of them did.
-
-They'd put in their own light.
-
-## If you've got the stroller:
-
-You're not the devil. You've got to live someplace. But you've got something that she never had and it's *Ed.*
-
-You could use it on her. Before you call him about the tree you could go and knock. *Hi. I just moved in. I'm calling the city today. What've you been trying to get?* She's got three pages! She'd get out the pad. You could call it in just the way that she'd put it and in your own voice. I'd bet you that there'd be a truck by Thursday.
-
-And go to the meeting. When they say that it's going to be forty units and it's all *luxury* then you be the one who gets up. You've got the right shoes on. *How many of these are for who's here now? What happens to her?* They're expecting it out of her. It'd knock them over out of you.
-
-Don't call the police on the domino game. That's been there since 1978. Somebody ought to give you a chair for it if you're nice.
-
-If you own the coffee shop then hire her grandson. Put a pot on for a dollar. Find out what the bakery was.
-
-And if you're her then I saw the pad. I'd like for that to be in a museum. *Oct. 9.* You called a hundred and thirty-one times. You were right about it every time. You weren't a pest. You were the *mayor.*
-
-If you've got a letter then don't go yet. Don't sign and don't pack. There's legal aid and there's a tenants' union in a lot of towns. There might be a rule about how much and how fast. They'd like for you to think that it's done. You could ask what they'd pay for you to leave. It's a good deal more than they'll say the first time.
-
-## The box:
-
-There was a fellow. He'd come out of the brick one. He'd got a little baby on his front in a sling and he'd got a cup. He'd seen the light go on.
-
-*Oh awesome* he said. *Finally.*
-
-She was sitting on the box that said KITCHEN. Her nephew'd gone around to get the truck.
-
-*I called about that* he told her. He was sort of bouncing the baby. *I called on Monday. They were really great about it.*
-
-She was looking at it. There were some bugs up there already. They'd been waiting too.
-
-*Did they* said the woman.
-
-*Yeah. I couldn't believe that nobody'd ever reported it.*
-
-There was a car going by. The baby'd got a fist and it was in its mouth.
-
-She didn't say anything. She'd got her purse. She opened it up and she was looking through there for a while. She'd got a pad. It was one of those from the drugstore with a wire on the top. It was all crumpled. She held it out to him.
-
-He'd taken it. He was being polite. He tipped it so that the light was on it. *Oct. 9* he was reading. *Man named Ed.* He turned it over. *Nov. 12. Dec. 1. Jan. 4. Girl hurt under it last night. Told them. Feb.*
-
-He'd quit bouncing.
-
-He went down the whole page. He turned it. He turned that one too. It took a very long time. The cup had tipped and there was coffee running down over his hand and he hadn't noticed it.
-
-*That's my light* he said. It wasn't loud. *I thought that it was.* He was looking at her. She'd got a face. She'd got a box with her *kitchen* in it. *I moved in on the first. Where are you going?*
-
-*Out by the airport* said the woman.
-
-*Is there anything that.* He'd got the baby and he'd got the pad and he was standing there in the brightest place on the whole street. *Is it too late?*
-
-There was the truck. It'd got her couch on it.
-
-*I don't know* she told him. *You're the one who knows Ed.*
+If there's no way to stay then take the notebook with you. Eleven years of dates and names and *said two weeks* is evidence. A reporter or a historian or a council member with a conscience might want it. You called over a hundred times and you were right in every one of the calls. As far as I can tell you were doing the mayor's job.
 
 ## Where the facts are from:
 
-- The maps were from the Home Owners' Loan Corporation in the 1930s and they were red on the bad end and race was written into them. The one in Boston's the Dudley Street Neighborhood Initiative and they got the power to take empty lots in the late 1980s. How many people really get pushed out when a neighborhood gets fancy is argued about and it's different from town to town. I know those things and I didn't look them up. The woman and the fellow with the baby and Ed are made up.
+- The maps were made by the Home Owners' Loan Corporation and how much those particular maps caused compared to other rules at the time is argued about. The Boston group is the Dudley Street Neighborhood Initiative. How many people get forced out when richer people move in has been studied a lot and the answers are different from city to city. I know those things and I didn't look them up. The woman with the notebook stands for a great many people and she isn't one real person.
 
 
 ---
@@ -453840,137 +453628,63 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # What do you do with a day?
 
-**Emotional energy:** Six in the morning. The lights bang on. *Let's go gentlemen.* It's dark out there yet and it's raining and there are thirteen hours to walk around in.
+**Emotional energy:** Lights banging on at five thirty in the morning and rain on the window. Tiredness that's got thirteen hours of sidewalk in front of it.
 
-## The clock:
+## Thirteen hours outside:
 
-I'd always thought that if somebody got into a shelter then he was *in.* I thought *oh good. He's got a place.*
+A lot of people who've never needed a shelter picture somebody moving *in* to one. In many cities a person gets a cot from about seven at night until six in the morning. Then staff turn on the lights and everybody has to leave with everything that they own. The building gets locked. Whoever wants a bed for the next night often has to be back in line by three or four in the afternoon and if they aren't in line then the cot goes to somebody else.
 
-He's got a cot. He's got it from seven at night until six in the morning. Then there's a fellow who walks up and down and claps. You've got to have all of your things. You can't leave them. There's a line for one toilet. They'll give you a doughnut. And then the door shuts.
+So picture the day in between. Nothing's open at six fifteen. There's an awning on a bank until the guard shows up at seven thirty. A cup of coffee buys about half an hour at a fast food table because there's a sign with a time limit. The library opens at ten and it's warm but a guard will wake up anybody whose eyes close. There's a hot lunch at a church and the church is two miles away. There's an appointment about housing at two o'clock and it's back in the other direction. Somebody's carrying forty pounds through all of that because there's nowhere to set it down. If he's twenty minutes late to the appointment since he walked there in wet shoes then a worker marks him down as a no-show and the wait for a new appointment might be months.
 
-It's six fifteen. It's thirty-four degrees and it's raining sideways.
+By four he's got to be standing in the line. He's walked maybe ten miles. He's done nothing all day except stay alive until night and staying alive until night took everything that he had.
 
-It opens up at seven tonight if you get back in the line by four.
+Then somebody with a warm office asks what he *does* all day.
 
-So I'd like to do the day with you. I'll walk with you.
+## The reason that takes a while to get said:
 
-**6:15.** Everything's shut. There's an awning on a bank. You can stand in there until the guard gets to work.
+I wanted to understand why a heated building with a roof would stand empty from six in the morning until seven at night. Shelter directors usually start with staffing and that's real because workers have to be paid. They mention cleaning and cleaning a dormitory takes a couple of hours. Funding rules are part of it too since some grants only pay for nights.
 
-**7:30.** That's him.
+If the conversation goes on for long enough then a third reason tends to show up. Somebody says that they don't want people getting too comfortable.
 
-**8:00.** The library opens at ten. You've got a bag that weighs forty pounds. You could go into the burger place but you've got to buy. You've got a dollar ten. It's a coffee. You can make it last forty minutes if you don't look at anybody. There's a sign and it says *30 MINUTE LIMIT.*
+I'd like to turn that over because so much is packed into it. There are eighty people in the room and a man who screams in his sleep and one toilet that works. The fear is that somebody will *like* it. So officials have decided that the way to get a person moving is to make sure that he's cold and wet and exhausted every day because comfort might make him lazy. That's a theory about what human beings are and I think that it's exactly wrong. Nobody ever solved a serious problem on no sleep. A person who's been scared for months doesn't get up and build a life because he's been made more miserable. He gets up and builds a life when his body finally believes that nobody's going to take the bed away.
 
-**8:45.** You've been walking. Your left shoe's got a hole. You put a bread bag on that foot. It's a very good trick and it works until about noon.
+I'd ask any council member who believes in discomfort to try it for one week in February and then fill out a job application.
 
-**10:00.** Here's the library! It's warm! It's got *chairs.* You could look for a job. You get an hour on the computer. You've got to put in an address. Now you're so warm that your eyes are going. *Sir.* She's sorry. *Sir you can't sleep in here.* You hadn't slept. There was a man on the next cot who screamed.
+## Take away the tool and then grade the work:
 
-**12:30.** There's a church that does lunch. It's twenty-two blocks.
+There's a pattern here that turns up in a great many places where poor people are managed. An official takes away something that a person needs in order to do a task. Then the official assigns the task. Then the official writes down that the person failed.
 
-**1:15.** It's soup. It's good. There's a lady who remembers your name.
+A phone number is needed to get hired and he can't charge a phone. An address is needed to get an identification card and he doesn't have an address. A shower is needed for the interview. A place to leave a bag is needed for all of it because nobody hires a man who walks in with everything that he owns on his back. When he doesn't get the job then somebody says that he isn't motivated.
 
-**1:45.** There's an appointment. It's at two and it's about housing. You've waited on it since March. It's back the other way. It's thirty blocks. You've got the bag.
+What I see is somebody who managed to reach five places in one day on foot without a watch while carrying the weight of a small child. If a company needed that done then the company would give the person a truck.
 
-**2:20.** *Your appointment was at two.*
+*If shelters were open all day then people would just lie around in them.*
 
-**3:00.** You've got to turn around. If you aren't in line by four then you won't get in.
+I'd expect that they would for about a week and I'd want them to. That's called sleep. People who've finally gotten a safe place describe sleeping for days because the body collects what it's owed. After that something starts to happen that nobody can order somebody to do. He asks if there's any more coffee. He notices that the door sticks and he used to hang doors.
 
-**4:00 to 7:00.** You stand there.
+Some cities have opened places that stay open around the clock with a locker for each person and staff who'll help with paperwork at a table. More people move on from them into housing than from the kind that locks up at dawn. A room with a door and a key works better than any shelter and putting somebody in one *first* before asking him to prove anything keeps most people housed. Officials have had that evidence for around thirty years. It keeps on being treated like news.
 
-**7:00.** There's a bed.
+## The hours between six and seven:
 
-And then they'll say *what's he* do *all day?*
+If the buildings that already exist would open up then there'd be somewhere to be. A church with a sanctuary that's empty from Monday to Saturday has pews in it and a pew is long enough to lie down on. It'd take two or three volunteers and a coffee pot and some patience and an insurance call. Some congregations have done it and some tried it and burned out because it was the same three people every day. A town could pay somebody to do it for less than one ambulance ride a week.
 
-## Whose idea was that:
+A librarian can't fix housing and a lot of librarians have been turned into nurses and guards without anybody asking them. A library board could change the rule about closing your eyes. Nobody's reading experience was ever ruined by a man who was asleep next to the biographies.
 
-I asked. I wanted to know what it's *for.* If you've got a building and it's got a roof and it's warm then how come it's got to be empty from six to seven?
+Anybody who schedules appointments for people without homes could ask two questions before writing down a time. *Where are you staying and when do you have to be back there?* If the answer is a line that starts at four then two o'clock across town isn't an appointment because it's a trap.
 
-*It's staffing.* All right. That costs something.
+A person who's got a garage and feels safe about it could offer to hold somebody's bag until five. If that feels like too much then it's too much. Even telling somebody which bathroom doesn't have a code is worth something because that's the kind of thing that a person can't find on a map.
 
-*There's cleaning.* You could clean it in two hours.
+## If it's six fifteen and it's you:
 
-And there's another one and it takes them a while to get to it. *You don't want people getting too comfortable.*
+Ask at the free meal if there's a *day center* or a *drop-in* because lunch people know. In the United States you can call 211 and ask three things in a row: who's open during the day and who has storage and which shelter lets people stay around the clock. A lot of towns don't have any of those. In a town like that a hospital waiting room or a big courthouse lobby or a bus station might get you through the worst of a cold day and if a guard asks then *I'm waiting for an appointment* is usually true.
 
-There it is.
+If you've been sick or you just got out of a hospital then ask the hospital about *medical respite* because that's a bed for somebody who's too ill to be on the street. If somebody at a desk is short with you then you could ask her name and ask the same question again tomorrow because the next person might be kinder and the rule might be different from what the first one said.
 
-They're scared that he'll *like* it. There are eighty cots and a man who screams. He might get to where he doesn't want to leave! So you've got to be sure to make him cold every day. You've got to keep him moving. It's like how you'd do with a bear.
-
-And I look at the list. He's had the whole day to get himself together! He had thirteen hours! He could've gotten a job. He could have seen about his teeth.
-
-He spent all thirteen of them on staying alive until seven. It's a *job.* He walked eleven miles. He hauled forty pounds. He had to be at five places at the right minute with no watch. If you paid somebody to do that then you'd have to give him a truck.
-
-I've noticed that it's always how it works. You take away a thing that a person needs so as to be able to do something. Then you stand there and wait for him to do it. Then you write down that he couldn't.
-
-*They need motivation! If it was open all day then they'd just lie around!*
-
-I'd guess that they would for about a week. I would. I'd lie down and I'd put my face to the wall and I wouldn't say one word to anybody. That's called *sleeping.* He hasn't had any since the summer.
-
-And then it'd be about the eighth day. He'd sit up. He'd say *is there any more of that coffee?* He'd look around. There'd be a door with a leak in it. He used to do doors.
-
-They've got some that're open all day. They've got a locker with a key. They've got a table and there's somebody there who does the forms with you while you're sitting down. You know what they found out? People get *out* of them faster. They could've told you that. You can't get anywhere if you can't put down the bag.
-
-And a room with a door on it's better than all of that put together. That's what works best. You give him the key *first.* It's cheaper too. Nobody ever wants to hear that part.
-
-## The middle of the day:
-
-So you've got about nine hours where there's somebody going by you and all that he's looking for's a place to *be.*
-
-If you've got a church then what's in it on Tuesday? It's four thousand square feet and a piano. You could unlock it. You'd need about two people and a pot of coffee and some chairs that don't fold. You could let them *sleep.* Put up a sign. *IF YOU'RE TIRED LIE DOWN.* I don't know why nobody ever thought of that. It's a room full of *pews.*
-
-If you're at the library then I know that you've got a rule. You could be a person who's got very bad eyesight. You could be the one who goes by with a cart and it's got a cough in it so that he's got time to lift his head up before the guard comes around.
-
-If you've got a garage then you could hold on to somebody's bag. *I'll be here till five. It'll be right behind this door.* You've got no idea what it's like to walk down a street with your arms free if you haven't in a year. You could make the appointment. You'd walk in there like a *person.*
-
-If you make the appointments then don't make it for two if he's got to be in line by four. Ask him. *Where are you staying? What time have you got to be back?* If he's twenty minutes late and he's soaked then I'd look at the shoes before I'd look at the clock.
-
-If you run one then you could try it. Try it for a month in the winter. Leave it open. Write down what happens. I'd put money on you.
-
-And if it's you and it's six fifteen then I'm sorry. I'd like to know where you go. You know more about this town than anybody that's in it. You know what opens when and who's kind. That's not nothing. There are folks out there on their first day and they've got no idea about the bread bag. You could show him the awning.
-
-Ask at the lunch if there's a *day center* or a *drop-in.* Ask 211 in the United States for that by name and for who's got *storage.* Ask if there's one that takes people around the clock or a *medical respite* if you've been sick. They'll have a list and it's not always the one that they give you first.
-
-## 10:40:
-
-She was the new one. She'd got a lanyard. She was twenty-six and she had a degree in books. She'd been told to go around on the half hour.
-
-He was in the big chair by the biographies. He'd got one open on his knee. It was Lincoln. His chin was on his chest. He had a plastic bag sticking out of the top of one shoe.
-
-*Sir* she was going to say. She'd got her hand out.
-
-He was snoring. It was very small. It was a kind of a *puh.*
-
-She was looking at his hands. They were lying there with their backs down and they were open. He'd got a pencil line on the one of them. It was a list. It was in ballpoint. *2:00 housing. Rm 114. DON'T BE LATE.* It'd been underlined about nine times. It was all smeary.
-
-She looked up at the clock. It was ten forty.
-
-She'd had a prof who said that a library's a place where nobody asks you how come you're there. She'd written it down. She'd got it on a bookmark.
-
-There was the guard. He was way over by the periodicals. He'd started on his way around.
-
-She sat down on the arm of the chair. She picked up the book off of the man's knee. She'd got a nice clear voice. She did the story hour.
-
-*It was cold* she read *in the cabin that winter.*
-
-The guard had stopped. He was looking at the two of them.
-
-*I'm reading to the gentleman* said the girl.
-
-*Puh* said the man.
-
-*He's listening with his eyes shut.* She turned the page. She was looking the guard right in the face. *A lot of people do.*
-
-He'd got his thumbs in his belt. He was an old fellow. He'd been there for a long time. He was looking at that bread bag.
-
-*Is it any good?* he asked her.
-
-*It's just getting started.*
-
-He'd pulled out the other chair. He sat down with his hat on his knee.
-
-*Somebody ought to wake him up at one* said the guard. *It's thirty blocks to Room 114.*
+You know more about that city than the mayor does. You know what opens when and who's kind and how a bread bag inside of a shoe can get a person to noon. Somebody's out there on a first day and doesn't know any of it yet.
 
 ## Where the facts are from:
 
-- A lot of shelters in the United States do put people out early in the morning and some are open around the clock and it's gone more that way since 2020. Giving somebody a place first without making him earn it's called Housing First and it's kept more people housed than the other ways when it's been tested and what it saves is argued about. The sentence that she reads isn't from any real book. I know that and I didn't look it up. The day's made up out of what a lot of people have said about theirs.
+- Many shelters in the United States close during the day and more of them have stayed open around the clock since 2020. The evidence for giving people housing first is strong for keeping them housed and it's more mixed on health and on how much money gets saved. I know those things and I didn't look them up. The day is put together out of what a lot of people have said about theirs.
 
 
 ---
