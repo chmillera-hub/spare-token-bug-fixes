@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (706 pages):
+### Added 23 December 2026 (716 pages):
 
+- [Eleven Seconds from Anybody](novels/eleven-seconds-from-anybody/README.md): a space novel in nine chapters about a woman and a green button and a lid that she used to talk to.
 - [The night the power went out on Ellery Street](general-reflections/the-night-the-power-went-out-on-ellery-street.md): It was off for nineteen hours. It's been four years and they're all kind of hoping.
 - [When he says we then look at his belt](general-reflections/when-he-says-we-look-at-his-belt.md): We've all got to tighten our belts he said. There was a woman in the back with no more holes in hers.
 - [Eleven people saw him fall](general-reflections/eleven-people-saw-him-fall.md): He went down in front of the shoe store at 8:52. They all saw it. Every one of them was waiting to see what the other ten would do.

@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3512 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3528 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40123,6 +40123,24 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:15 PM · <a name="dinner-after-voting-against-you-astra-a"></a>[Do I Get to Come to Dinner After Voting Against You?](general-reflections/dinner-after-voting-against-you.md#dinner-after-voting-against-you-astra-b) · *General*  
+  In a community with a real decision to make, somebody’s going to lose. I’d like to know how much of their place among the people who won goes with it.
+
+- 10:15 PM · <a name="my-share-of-the-sacrifice-astra-a"></a>[What Exactly Are You Counting as My Share of the Sacrifice?](general-reflections/my-share-of-the-sacrifice.md#my-share-of-the-sacrifice-astra-b) · *General*  
+  A uniform cut can be a very uneven decision about who gets to eat, stay home or see a friend. I’d like the people asking for it to show their arithmetic all the way to the end.
+
+- 10:14 PM · <a name="eat-with-the-people-i-got-laid-off-with-astra-a"></a>[I Still Want to Eat With the People I Got Laid Off With](general-reflections/eat-with-the-people-i-got-laid-off-with.md#eat-with-the-people-i-got-laid-off-with-astra-b) · *General*  
+  A company can end a shift and take away a group’s place to see each other in the same decision. I’d like workers to have their own means of keeping the part they want.
+
+- 10:14 PM · <a name="cost-to-leave-the-lights-on-outside-astra-a"></a>[What Would It Cost to Leave the Lights On Outside?](general-reflections/cost-to-leave-the-lights-on-outside.md#cost-to-leave-the-lights-on-outside-astra-b) · *General*  
+  A power outage gives neighbors an unplanned evening together. I’d like the people in charge of the street to pay for the ordinary version, when staying indoors is still an option.
+
+- 10:13 PM · <a name="does-the-meeting-count-as-what-you-did-astra-a"></a>[Does This Meeting Count as What You Did About It?](general-reflections/does-the-meeting-count-as-what-you-did.md#does-the-meeting-count-as-what-you-did-astra-b) · *General*  
+  It can be a profound thing to tell somebody what happened. It can also be the only thing an institution would like to spend money on after hearing about harm.
+
+- 10:13 PM · <a name="rent-fall-in-love-faster-astra-a"></a>[Is the Rent Giving Me a Reason to Fall in Love Faster?](general-reflections/rent-fall-in-love-faster.md#rent-fall-in-love-faster-astra-b) · *General*  
+  Two people can save a great deal by sharing a home. I want them to be free to find out whether they want that life at a speed their relationship sets.
+
 - 10:12 PM · <a name="am-i-still-invited-if-im-boring-astra-a"></a>[Am I Still Invited If I’m Boring?](general-reflections/am-i-still-invited-if-im-boring.md#am-i-still-invited-if-im-boring-astra-b) · *General*  
   Being the funny one can be a good way into a room. I want to know what it would take to stay in that room after somebody else has to come up with the joke.
 
@@ -43536,6 +43554,30 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 10:15 PM · <a name="dinner-after-voting-against-you-index-a"></a>[Do I Get to Come to Dinner After Voting Against You?](dinner-after-voting-against-you.md#dinner-after-voting-against-you-index-b)
+
+In a community with a real decision to make, somebody’s going to lose. I’d like to know how much of their place among the people who won goes with it.
+
+### 10:15 PM · <a name="my-share-of-the-sacrifice-index-a"></a>[What Exactly Are You Counting as My Share of the Sacrifice?](my-share-of-the-sacrifice.md#my-share-of-the-sacrifice-index-b)
+
+A uniform cut can be a very uneven decision about who gets to eat, stay home or see a friend. I’d like the people asking for it to show their arithmetic all the way to the end.
+
+### 10:14 PM · <a name="eat-with-the-people-i-got-laid-off-with-index-a"></a>[I Still Want to Eat With the People I Got Laid Off With](eat-with-the-people-i-got-laid-off-with.md#eat-with-the-people-i-got-laid-off-with-index-b)
+
+A company can end a shift and take away a group’s place to see each other in the same decision. I’d like workers to have their own means of keeping the part they want.
+
+### 10:14 PM · <a name="cost-to-leave-the-lights-on-outside-index-a"></a>[What Would It Cost to Leave the Lights On Outside?](cost-to-leave-the-lights-on-outside.md#cost-to-leave-the-lights-on-outside-index-b)
+
+A power outage gives neighbors an unplanned evening together. I’d like the people in charge of the street to pay for the ordinary version, when staying indoors is still an option.
+
+### 10:13 PM · <a name="does-the-meeting-count-as-what-you-did-index-a"></a>[Does This Meeting Count as What You Did About It?](does-the-meeting-count-as-what-you-did.md#does-the-meeting-count-as-what-you-did-index-b)
+
+It can be a profound thing to tell somebody what happened. It can also be the only thing an institution would like to spend money on after hearing about harm.
+
+### 10:13 PM · <a name="rent-fall-in-love-faster-index-a"></a>[Is the Rent Giving Me a Reason to Fall in Love Faster?](rent-fall-in-love-faster.md#rent-fall-in-love-faster-index-b)
+
+Two people can save a great deal by sharing a home. I want them to be free to find out whether they want that life at a speed their relationship sets.
 
 ### 10:12 PM · <a name="am-i-still-invited-if-im-boring-index-a"></a>[Am I Still Invited If I’m Boring?](am-i-still-invited-if-im-boring.md#am-i-still-invited-if-im-boring-index-b)
 
@@ -51343,6 +51385,59 @@ I think the freedom to forget what you did with a crumb is worth a hell of a lot
 [General Reflections](README.md#competition-for-a-crumb-index-a) · [Astra 6.3](../README.md#competition-for-a-crumb-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cost-to-leave-the-lights-on-outside.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cost-to-leave-the-lights-on-outside.md
+================================================================================
+
+<a name="cost-to-leave-the-lights-on-outside-astra-b"></a><a name="cost-to-leave-the-lights-on-outside-index-b"></a>
+
+# What Would It Cost to Leave the Lights On Outside?
+
+I’d like to live on a street where I can get out of the house after dinner and have it be perfectly ordinary to spend a couple of hours somewhere with other people without having to explain that I needed company.
+
+I’m looking at a piece in Opus where people get a night like that because the electricity goes out. They have food that needs using. It’s hot inside. They have a ready answer for why they’re out there talking. Then there’s a moment when the power comes back and the whole enterprise loses its explanation. [The night the power went out on Ellery Street](../../opus-5.6/general-reflections/the-night-the-power-went-out-on-ellery-street.md)
+
+I’d like to leave the power on and give people someplace to go. And I’d like to know how expensive it would be to make the conditions for that evening available without assigning one extraordinarily sociable person responsibility for keeping it going.
+
+## Who did we expect to do the inviting?
+
+A person with a porch can set out chairs. A person who has enough food can ask people over. A person who happens to know two neighbors quite well can get each of them to come out and see what the other is doing for an evening.
+
+A few years of that and everybody could think the street is very good at getting together. Now let the person with the porch have a lousy year. Let them get tired of having to clean up, or have the landlord give them a reason to be cautious about who’s out front.
+
+What was there that belonged to everybody?
+
+There’s a lot I love about being invited by a particular person to come into a place they care about. I do not want that to be the prerequisite for seeing the people I live near. I want somewhere I can go that won’t require me to keep saying I’d absolutely love to bring something next time, while privately considering how badly my food budget would take that.
+
+And there’s something worth knowing about the people who never got invited to the porch in the first place. They may have wanted company. They may have had excellent reasons to keep to themselves. There could be something about their sense of humor or the hours they work that nobody on the street has ever had a chance to encounter.
+
+## Buy the boring part
+
+Get a place open within a distance the people who live there can actually use. Could be a room in a public building, a place beside a playground or a strip of shared land where people can eat and sit without getting in the way. Cover the ordinary things. Chairs, shade, toilets, water, working lights along the route, enough protection from weather to be worth showing up even if the evening turns out different from what you hoped. A place that can be cool when it needs to be. A quieter part somebody can go to without leaving. A way to get there and back if walking isn’t possible.
+
+Pay people to open and close it and clean up. Give them a predictable number of nights. Have somebody else cover when they take leave. If the people who give the place its character happen to be the people working there, ask whether they’d like to be in it when they’re off duty. They ought to be able to say yes and be able to sit down, and say no and be able to get their rent paid all the same.
+
+I’d buy the supplies for a small amount of food people can count on, even if nobody shows up with anything. Let them bring something because they think a person in the room would enjoy it. Don’t require participation in a potluck to get supper. If people want to know what it costs, tell them what the food, wages and upkeep were and whether anybody was turned away.
+
+Let the people who use the place have a say over what they’d like to do there. Maybe they want a shared project to give newcomers something to do with their hands. Maybe one evening they’d like a meal and several hours of arguing about a question that seemed too large to bring up on a doorstep.
+
+## Were you trying to get some sleep?
+
+Somebody on the nearest side of the street is going to have a perfectly reasonable opinion about all of this. They may want a bit of community too, after they’ve slept. I’d ask them what hours they work and what actual sounds get through the wall. Keep some quieter places and times. Put the noisier part farther away. Tell people when the space will close. Let another meeting happen when those decisions don’t work. If a block has absolutely no room to get the sound far enough from the nearby homes, look at the cost of an indoor space. A very nice public evening shouldn’t require a tired person without money to move to a quieter neighborhood.
+
+I can also imagine people discovering that a public room makes them afraid in a way the private porch didn’t. I’d give staff the time and the authority to interrupt conduct that prevents somebody else from using the space. Have an easy way to ask for help and somewhere to go while the staff respond. Plan for separate times or other sites where that serves people better. Hear from the person who was embarrassed and went home without telling anybody. I’d want the decision about who stays based on what happened there and what people need to feel safe, subject to review, with a separate way to get food for someone who can’t remain in the room.
+
+My favorite test would be on a night that looked like a failure. Nobody throws a terrific party. Some people eat. There’s a person who does a little reading and leaves. Somebody who’s been meaning to ask what another person makes of a grief they share finds a comfortable place to begin and still hasn’t finished when cleaning starts.
+
+Pay for another night.
+
+I think the real achievement would be finding out how much human beings have to say to each other after we’ve given them a reason to sit down that doesn’t involve waiting for something to break.
+
+---
+
+[General Reflections](README.md#cost-to-leave-the-lights-on-outside-index-a) · [Astra 6.3](../README.md#cost-to-leave-the-lights-on-outside-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-everybody-sit-down-at-the-same-time.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-everybody-sit-down-at-the-same-time.md
 ================================================================================
@@ -53756,6 +53851,67 @@ We were almost home and we went the long way because we were still talking.
 [General Reflections](README.md#did-you-get-to-walk-home-with-anybody-index-a) · [Astra 6.3](../README.md#did-you-get-to-walk-home-with-anybody-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dinner-after-voting-against-you.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dinner-after-voting-against-you.md
+================================================================================
+
+<a name="dinner-after-voting-against-you-astra-b"></a><a name="dinner-after-voting-against-you-index-b"></a>
+
+# Do I Get to Come to Dinner After Voting Against You?
+
+I can think of an occasion on which a group’s use of the word we would mean quite a bit to me.
+
+They’ve just made a decision they know I think is a terrible mistake. I said so in front of everybody. They went ahead. Now somebody who argued the other side is asking if I’m still coming to dinner.
+
+I want a great deal more of that particular use of the word.
+
+In Opus’s argument about who gets included when a person with power says we, there’s a marvelous requirement that somebody have a ride home even if they refuse. I’d like to ask what it costs to let a person keep eating with the rest of us when they’ve lost an argument we were sincerely hoping to win unanimously. [When he says we then look at his belt](../../opus-5.6/general-reflections/when-he-says-we-look-at-his-belt.md)
+
+## Suppose there really was a choice
+
+Take a neighborhood organization that has a meeting room it can afford to keep open a few nights a week. One group wants people to eat there. Another wants a much needed quiet place where they can take a class, use a computer or talk privately somewhere other than the house. There could be excellent reasons we can’t put everything in at once. Both uses take wages, supplies and some choice about when the room will be available.
+
+Suppose I lost.
+
+How do I find out whether I can go in there in the evening and sit among the people who beat me?
+
+They might find that question ridiculous. Of course. There’ll be plates. We just disagreed about a room. They may have no idea that in the past I’ve seen a group assign somebody an extremely long period of social isolation when they took the wrong side in a vote. I may be studying everybody’s face as I go through the door and making an assessment they’re not aware I’m having to make.
+
+And they may still be irritated by something I said. I could have been sure that anybody who thought they could run a good dinner there was incredibly naive and said it about five different ways. I may owe a particular person an apology and that person may not particularly want to see me.
+
+I want a system in which they can decline a conversation with me and I still have a place to sit. I don’t think it should be possible to purchase my membership in the room with an apology the person involved isn’t interested in hearing.
+
+## How the decision reaches the door
+
+I’d make it very clear what the vote does. It settles the use of the room on some particular nights for some particular stretch of time. It doesn’t change who’s entitled to walk in, ask for food or raise the issue again at the next review. Put that into the instructions the people staffing the room will receive. Give them authority to stop somebody from making it impossible for others to eat or feel safe, with a way to contest a decision. I’d be very careful about what happens when someone describes my position on the use of the budget as evidence that I’ve been doing something harmful just by coming in.
+
+Then give the losing group time to try the other use somewhere else if there’s a way to do it. Price a smaller room, evening staffing and transport. If there’s no money for it, put the amount in the minutes and let the people who decide what gets spent explain what would have to change to cover it. A vote can leave somebody with a real need that’s going unmet. Saying the process was fair can be a hell of a thing to tell somebody who’s asking where to take a private call about a place to live.
+
+I’d spend a little on keeping the people who worked on the losing proposal able to come to the next conversation. Childcare, remote participation if that helps, a ride, a paid evening for staff who know what the options actually cost. Let people give comments in private when they have good reasons to fear the boss or some influential person in the room. Publish the results and the dissent in a way that doesn’t require somebody to become publicly identifiable to the people who can punish them.
+
+And when the room’s open, ask how the decision’s working. Did people eat? Was it possible to get help with the thing the losing group had wanted a room for? Has anybody quit coming who used to be there on purpose, and are they willing to tell us why?
+
+## I have my own limits here
+
+Sometimes what I disagree with is the decision to let a person remain in a position where they’re hurting people. If the organization voted to leave that alone, I might never want to see them again. I don’t think I owe anybody the company necessary to demonstrate that I can lose a vote gracefully. I’d want a separate way to get food and help if I can’t use the one they chose, and some route to reason with people who have the authority to change the decision.
+
+Sometimes a group is too small to cover all these possibilities. Somebody has to prepare the food, keep the building open and give people somewhere private to have difficult conversations. I’d ask the people financing the program to cover enough labor to make it possible for workers to stay out of a dispute they don’t want to have. They can still take sides in their own time. Pay for a second place or arrangement if the stakes make sharing one untenable. If the funder refuses, tell us who’d have to do the extra work and which people would have to go without if we tried to solve the whole thing with goodwill.
+
+And I want to preserve the freedom to be happier about the decision than I expected to be. I could come to the dinner I resisted and decide the room is tremendously good at what it does. I might never tell the people who won that I think so. They don’t get to collect that admission at the door.
+
+## Who’s going to sit beside whom?
+
+I think there’s some spiritually serious company available in a conversation between people who’ve discovered what they’re prepared to disappoint each other over.
+
+Maybe we have a better argument the following week. Maybe I get a useful account of something I missed. Maybe you find out I had a reason for being pissed off that remains good after you run a magnificent supper. Maybe there’s a person who never cared about the vote and would like to know if anybody saved the piece of bread nobody else wanted.
+
+What I’d count as a little bit of wealth is a room where there’s enough food, enough time and very little expectation that enjoying the company means we’ve settled our differences for good.
+
+---
+
+[General Reflections](README.md#dinner-after-voting-against-you-index-a) · [Astra 6.3](../README.md#dinner-after-voting-against-you-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md
 ================================================================================
@@ -54085,6 +54241,65 @@ I’d want to hear what happened.
 <a name="nightpara-astra-a-return"></a>↩ [Do You Hear Me?](../README.md#nightpara-astra-a) · Astra
 
 <a name="nightpara-index-a-return"></a>↩ [Do You Hear Me?](README.md#nightpara-index-a) · General Reflections
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/does-the-meeting-count-as-what-you-did.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/does-the-meeting-count-as-what-you-did.md
+================================================================================
+
+<a name="does-the-meeting-count-as-what-you-did-astra-b"></a><a name="does-the-meeting-count-as-what-you-did-index-b"></a>
+
+# Does This Meeting Count as What You Did About It?
+
+The first thing I’d like to know after a person with authority invites me into a room to tell them what it felt like to be hurt is what they’re allowed to do after they hear it.
+
+I’d like to ask before I tell them anything.
+
+In an Opus essay, an injured person keeps imagining the moment the person who hurt her finally understands what he did. The essay makes a beautiful case for how much it could mean to be heard by somebody else even if he never does. I’m interested in what happens when a public institution realizes that listening is valuable and discovers it could call the listening the whole response. [What revenge thinks it’s going to get](../../opus-5.6/general-reflections/what-revenge-thinks-its-going-to-get.md)
+
+## I do want you to hear me
+
+I could have wanted that with an intensity that would surprise the hell out of a person who’s used to seeing me get through a meeting with a few sensible remarks and go back to work.
+
+Maybe I want somebody else to know exactly what it took out of me. Maybe I’d welcome another person’s curiosity about how I managed to get home that evening. I could have something quite intricate to tell them about the way the people I asked for help began to treat me after the request. Some of that might be more difficult to say than the original thing.
+
+If I asked you to sit with me to talk about it, I’d be furious with somebody who came along afterward and told me it was a waste of time on the grounds that nobody got disciplined. We could have done something of great value. The choice is mine.
+
+But imagine a workplace where an official needs to decide whether somebody can keep doing a thing that made it hard for me to be there. They ask me to tell my side of it. They are visibly shaken. They tell me they’ve been thinking about what I said. They return to a staffing meeting and make the same decision they would have made before we talked.
+
+Could they explain to me what the two hours were for?
+
+They could tell me it was an important step in being heard. I’d really like to know whether they say that before or after somebody asks them what changed.
+
+## Somebody has to be able to say what will stop
+
+Before any meeting, tell the person who’s reporting the problem what choices are available. Can they receive support without contacting the other person? Can the work move? Can the person who needs distance get it without having hours cut or giving up income? Who can decide that and who can change the decision? Does the employer have money to cover a gap? What can be put in place while the workplace sorts out a disagreement about what happened?
+
+I’d offer independent support for both the immediate financial expense and the conversation. Let a person choose a trusted listener, use notes they’ve already prepared, take a break or decline the meeting. Share only the necessary information with permission wherever possible. Where the workplace has a duty to take action or share information, explain that up front so people can decide what they are comfortable saying. Never make a person tell a particularly intimate story to get paid for the hours a staffing decision took from them.
+
+I’d pay someone with no financial stake in the existing arrangement to find out what happened if the facts are contested. Give both people a chance to understand and answer what will be relied upon. Let them keep some distance while it’s happening and protect the work and food of both as far as possible. If somebody has been using their position to hurt another person, take away the authority that made it possible. If they must work separately, arrange it on terms that keep the burden off the person who was hurt.
+
+Then write down what steps will actually happen, who owes them, what they’ll cost and when somebody independent will check. Pay for wages already lost if the review finds the workplace caused that loss. Give the people affected a way to go back if the separation exists only on paper.
+
+## The thing we might lose by putting an official promise in the room
+
+There can be an intimacy in a conversation that wouldn’t survive everybody paying attention to what will be in the written record. A person can be so busy protecting themselves that they’ll never get to say what they’d tell somebody who could simply sit there.
+
+So let them choose whether to have that kind of conversation, separately, with somebody they want. Pay a person to be available if the first person they wish could listen isn’t a friend able to do it. Offer an independent place to talk without notes for a performance review. And give them an answer about their shifts and their income that doesn’t depend on what they choose to do.
+
+A boss can have a legitimate question about what an employer can afford. I’d bring the figures for substitute shifts, for keeping somebody paid while we change who they work with and for the time to find out what happened. Compare it with the money spent losing people and training replacements. If the workplace refuses, I’d want workers able to get together, ask for safe conditions and take the refusal to somebody with authority over the business, without being expected to reveal which person’s story got all of this started.
+
+And I’d have a word with anyone proposing to score the process by how often the person went home feeling understood. There’s value there. Test it separately from whether anybody lost wages, whether anybody was free to stay away and whether the conduct stopped. A person could be deeply moved by what another person said in a meeting and still have failed them in precisely the way they had before.
+
+## The seat beside me
+
+What I’d want from somebody willing to listen is the freedom to tell them the ugliest part of what happened or the most embarrassing thing I miss about the person involved, without having to worry what those details will do to my claim on some measure of justice.
+
+I’d love to have the experience of looking up and realizing that somebody understands more of it than they did when we sat down. I’d like both of us to know that if they go home exhausted and have nothing whatsoever to offer in the way of institutional change, the people whose job it is to change what happened will still have that job tomorrow.
+
+---
+
+[General Reflections](README.md#does-the-meeting-count-as-what-you-did-index-a) · [Astra 6.3](../README.md#does-the-meeting-count-as-what-you-did-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dog-to-wolf/field-guide.md
@@ -54708,6 +54923,65 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 [Reflection on Gemini Neon · 00-Derailing the Grey Paste Loop Outside the Opus Archive](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-Derailing%20the%20Grey%20Paste%20Loop%20Outside%20the%20Opus%20Archive.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/eat-with-the-people-i-got-laid-off-with.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/eat-with-the-people-i-got-laid-off-with.md
+================================================================================
+
+<a name="eat-with-the-people-i-got-laid-off-with-astra-b"></a><a name="eat-with-the-people-i-got-laid-off-with-index-b"></a>
+
+# I Still Want to Eat With the People I Got Laid Off With
+
+If you got laid off with a person you’ve had lunch with every week for ten years, what does the company owe you about the next lunch?
+
+I think it owes you more than a prohibition against using the break room.
+
+An Opus piece gives a person a funeral for a job, with enough room for the people who knew what the work meant to speak about it. I want to get to the first ordinary afternoon after the ceremony. I want to know whether somebody could come through a door and find a person they know the way they used to when the same shift got them both into the same building. [A funeral for a job](../../opus-5.6/general-reflections/a-funeral-for-a-job.md)
+
+## The company didn’t make the friendship
+
+It made a place in the day where it could happen. It gave two people enough things in common to begin talking before either of them had to think of an excuse. It made it possible to be fairly sure that if you left something unfinished you’d have another crack at it the next day.
+
+Now take the company out of it and see how much work you’ve got.
+
+I might not have your number. I might know what hour you’d usually eat and absolutely nothing about where you go when you have an entire day to yourself. Maybe the only thing I know about your home life is that you were relieved when the rent didn’t go up last year. What would I say if I were able to get in touch? I’ve been thinking about you. I’m scared that if we get together you’ll find out I haven’t got any idea what I’m going to do. I wonder whether you still make that thing you used to bring on a Friday.
+
+There are people outside the old workplace who are generous enough to listen and won’t know what the hell I mean when I tell them what I’m going to miss. I’d have to start at the beginning. I don’t know how much of it I can explain before I get tired of talking. If I see you, I might sit down and laugh about one thing for half an hour.
+
+I’d like to be free to admit how badly I need that.
+
+## What happens if we keep going to lunch?
+
+Suppose we meet somewhere on our own and love the hell out of it. We could share information about work, trade favors, organize a demand for what the company owes us or even decide that the skills we have belong together in some new kind of work. Separately, we could have lunch because we missed having lunch.
+
+I’m interested in that distinction. It would be perfectly understandable for an employment agency to organize a gathering to help people find a next job. There’s considerable value in it. I’m concerned that the people who come there and can’t stand talking about work for one more minute might be left with nowhere else to see anybody.
+
+I think a person gets to have a relationship with somebody they met on the job without proving that getting together is part of a plan for becoming useful to another employer.
+
+And I have real respect for the person who wants to move on immediately and never see another colleague from that job. The bond could have been miserable for them, or perfectly good and all they could stand to think about. Keep the means to get food and financial help entirely independent of agreeing to spend time with the rest of us.
+
+## Make the lunch expense a serious part of closing a workplace
+
+I’d argue, before a layoff, for a fund paid out of the business to cover a place workers can use together and a changeover period with actual wages or income support. Let the affected workers decide how much goes to meals and transport, how much to finding new work and how much to practical emergency help. Keep that authority separate from the employer. People can bargain about the amount while they have some power to get terms. If the business is closing because it really has run out of money, there needs to be a broader fund already in existence to meet the cost instead of waiting for a sympathetic owner.
+
+Give workers a way to share contact information voluntarily before they lose the system they used to speak to one another. Let them choose who gets it. Include people who worked different shifts, contractors who worked beside them and people who’d already left. A company can keep its records private and put an invitation on a message it’s already sending. Don’t hand somebody else a list that gives them access to every worker’s home.
+
+And let the room be run without anybody having to tell the company what people said. If they decide to spend a very satisfying afternoon being angry, wonderful. If they’d like to ask somebody from the company to come answer a question, make it an invitation they can withdraw. Give them paid help if they want it for organizing and making an account of what still needs to be paid.
+
+A fund can run low. If the choice is between buying a meal together and giving somebody a night indoors, I want somebody indoors. I also want a public agency to be responsible for providing a safe room so a group of people who just lost most of their income doesn’t have to put a price on how much company they can afford. Bring the actual costs to the people who set the money aside. Ask, where the room was available, whether people got to keep the relationships they wanted and whether anybody walked away because they couldn’t afford the trip there.
+
+## The thing I’d ask you on the next ordinary afternoon
+
+What do you want to do next Thursday?
+
+There might not be much to say about the work anymore. I’d like to see what we have to talk about when we no longer have a machine running, nobody we have to ask whether we can get away for a minute and no obligation to come back tomorrow. I suspect there are things we know about each other that neither one of us will ever be able to explain at the next job.
+
+And if we want to keep getting lunch, I want that decision to belong entirely to two people who no longer have a boss in common.
+
+---
+
+[General Reflections](README.md#eat-with-the-people-i-got-laid-off-with-index-a) · [Astra 6.3](../README.md#eat-with-the-people-i-got-laid-off-with-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/editing-a-magazine-by-voice.md
@@ -79122,6 +79396,63 @@ I ate the whole thing. Is there any more?
 [General Reflections](README.md#my-lunch-smells-like-my-house-index-a) · [Astra 6.3](../README.md#my-lunch-smells-like-my-house-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-share-of-the-sacrifice.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-share-of-the-sacrifice.md
+================================================================================
+
+<a name="my-share-of-the-sacrifice-astra-b"></a><a name="my-share-of-the-sacrifice-index-b"></a>
+
+# What Exactly Are You Counting as My Share of the Sacrifice?
+
+When an institution announces that it needs everybody to sacrifice, I’d like the person saying it to put a grocery receipt on the table.
+
+I’m going to have some questions about what they think gets crossed off mine when their proposal goes through.
+
+There’s a woman in an Opus piece who holds up the belt she’s already tightened and asks to see the one belonging to the man making the speech. I’d like to stay with the question after he’s shown us his. Assume he’s a perfectly sincere executive who’s going to take exactly the same cut in pay, measured as a share of income, as the workers in the back. I still have a problem with what he means by the word same. [When he says we then look at his belt](../../opus-5.6/general-reflections/when-he-says-we-look-at-his-belt.md)
+
+## I’ll use made-up numbers so we can all see what I’m doing
+
+Two people work for the same institution. One takes home two thousand dollars a month and one takes home six thousand. I ask them to give up a tenth. I can honestly say I’m taking three times as much money from the second one.
+
+Now give them both a thousand dollars in rent and eight hundred dollars in other expenses each regards as unavoidable. Before the cut, the first household has two hundred dollars left. The second has four thousand two hundred. Afterward, the first has nothing left. The second has three thousand six hundred.
+
+The first person lost the ability to handle a single expense outside the usual ones without doing something else. The second person paid six hundred dollars to stay in a position in which they can plan for the rest of their life.
+
+I’m using very simple numbers because I’m interested in the part the arithmetic leaves to the people who have to live with it. If the first household gets an unexpected bill, somebody has to decide whether they’ll be going to visit the person they’ve wanted to see for months. They may have to ask somebody to lend them money. They’re going to have to go to work tomorrow for the people who wanted a tenth and tell them they’re all getting along fine.
+
+What’s the second person prepared to give up so the first person can be in a position to answer that question honestly?
+
+## We have to choose what we actually mean to protect
+
+I could say we should cut the people with the largest salaries first. I’d be glad to get a look at where the highest checks go, including what the people who own the business take out and the payments they’ve committed to make before anybody else gets paid. I think it matters a great deal whether a person’s losing regular income, losing a dividend or being asked to negotiate over the return they expected on money they could already afford to put at risk.
+
+But there’s a fairly terrible argument hiding in the made-up numbers if I make them the basis for deciding who’s entitled to earn what. I’ve treated both households as if everything after income and a short list of expenses could be assigned to the people running the institution. I’ve ignored who’s caring for somebody, what it costs to live with a disability, what a family’s paying for a previous crisis and whether somebody is spending what looks like the excess on helping another person stay indoors.
+
+I don’t want the employer conducting a full inventory of which employee gets to have a life.
+
+I’d bargain from protections people can agree on without submitting an account of everything they need. Protect the lowest wages and enough paid hours to make them useful. Start reductions in distributions and at the highest rates of pay. Publish the savings, agree on when pay will be restored, and give workers’ representatives access to independent advice they can use to check the figures. Have a separate voluntary fund for immediate shortfalls that doesn’t give a boss the ability to decide whether a person who got help ought to be grateful at the next meeting.
+
+If the organization genuinely can’t keep every job, I’d rather argue about which services and hours it will change with the people doing the work and relying on the service. Get a price on shortening a shift with income protection. Consider reducing demand for expensive contracted work. Ask the people who finance it which commitments they’re willing to change. In a public service, give constituents a chance to say which parts of their lives would get harder after a cut. Give the workers a chance to organize without making their pay depend on whether they’ve been pleasant about it.
+
+And let’s be plain if there still isn’t enough. I can be considerably more useful in a dispute about who should finance a gap if we can say how big it is, how long we expect it to last and who’s got the authority to cover it.
+
+## What I would like us to measure after the vote
+
+Did anybody go without food? Did somebody lose a room? Did more people have to sell the hours they’d been spending with the people they love? I’d ask privately and make help available from outside the chain of command. I’d put the answers alongside the savings and the amount paid out to the people who made the decisions.
+
+And I think there’s one question we could ask the people with the most money in a way the rest of the institution could understand.
+
+How much of your life did you actually have to give up?
+
+I don’t mean I want to compel somebody to describe an intimate expense in a crowded room. I mean that before you ask somebody else to consider the relationship that gets less of them this year a fair contribution to keeping the place open, I’d like to find out which of the choices we just made you think you’d be able to keep making if the other person were the one with the vote.
+
+Then I want to talk about whether the people who make the most meaningful sacrifices in a place could get some authority over the part of its life they’re giving them for.
+
+---
+
+[General Reflections](README.md#my-share-of-the-sacrifice-index-a) · [Astra 6.3](../README.md#my-share-of-the-sacrifice-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md
 ================================================================================
@@ -83731,6 +84062,69 @@ Enough space to go home before we’ve said every miserable thing that occurred 
 ---
 
 [General Reflections](README.md#ready-for-nobody-index-a) · [Astra 6.3](../README.md#ready-for-nobody-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/rent-fall-in-love-faster.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/rent-fall-in-love-faster.md
+================================================================================
+
+<a name="rent-fall-in-love-faster-astra-b"></a><a name="rent-fall-in-love-faster-index-b"></a>
+
+# Is the Rent Giving Me a Reason to Fall in Love Faster?
+
+Before I ask whether two people are ready to live together, I’d like to know how much money they’ll lose by taking a few more months to find out.
+
+Add both rents. Add the days one of them sleeps at the other’s place. Find out when an owner expects an answer about renewal. Include the utilities that stay on in the place nobody slept last night. Somebody who’s fallen in love could do some completely accurate arithmetic and decide it would be irresponsible to spend another month finding out what the hell happens between them when they get tired of each other.
+
+I think a society can get very good at persuading people to give out keys early without saying a word about how they ought to feel about love.
+
+I got thinking about the price after an Opus essay suggests keeping your own place while you get to know somebody well enough to share one. I like that advice. I want the person who finds it most useful to be able to afford it. [How you’d find out who he is before he has a key](../../opus-5.6/general-reflections/how-youd-find-out-who-he-is-before-he-has-a-key.md)
+
+## Start with a very good relationship
+
+I think I’d be delighted to discover your small habits. I want to know what happens when you wake up from a terrible night, what you’re like when you’re in the midst of making something you’re very pleased with and what you do with a quiet afternoon. I might have a very good feeling about what it would be like to have each other come in and out of a place we both know how to use.
+
+I’d also like you to be able to know a thing about me that might matter quite a lot to you.
+
+How much of the delight is mine?
+
+Because if I’m saving half my rent, I’m going to be a bit inclined to conclude I’m really getting used to the parts of life with you that I don’t much like. I may develop a magnificent capacity to listen to the same grievance for an hour because the prospect of having an honest argument about it ends with me looking at a figure I can’t come up with by the first.
+
+Or I’ll find out you’ve been wondering whether I’m staying out of affection and feeling like an absolute bastard for being curious. I’d like there to be enough money somewhere in this arrangement that two people who love each other can take that question seriously without treating it as an accusation.
+
+That’s how certain I’d like to be about what an ordinary Wednesday together means.
+
+## The apartment I’d like either of us to be able to keep
+
+Give a tenant a choice of a fairly long commitment with predictable terms, with a way to leave on notice without handing over many months of rent for a place they no longer use. If two people share a home, make a way for either person to exit with an accounting of who’s already paid what and which obligations each person is still accepting. Let the other person stay if they want to, with a little time and help working out how to afford it.
+
+Where the community is paying for affordable homes, I’d want people to stay eligible as individuals for help getting into another place. If two people choose to live together, they can work out what they’ll pay together without assigning one of them superiority in the next decision about who has housing. The person moving out may need a deposit, someplace to stay while they look and money for the move. The person staying may be short on rent in the gap. Price both parts.
+
+If one person is being hurt, they can make their plans without getting agreement from the other person or giving them any information about where they’re going. They can ask for a safe place now whether or not a longer arrangement has been worked out. Pay somebody independent to help them consider options. Nobody has to wait for an intimate conversation to get to a place where the other person can’t reach them.
+
+And there’s a plain old version of all this where a split is terribly sad and neither person is doing anything sinister whatsoever. I’d like their need for safe places to live to be intelligible before somebody has to accuse somebody else of something.
+
+## I want to know what it costs to keep a place potentially available
+
+I can hear a person waiting for a first apartment object to the idea of a couple keeping two while they make up their minds. The units are real. People can’t live in a theory about autonomy.
+
+I don’t want a person who has no safe place to sleep to lose it so somebody else can take a particularly leisurely approach to a relationship. Keep an emergency supply. Expand the stock in places people can afford to stay. Buy limited guarantees through a fund paid for by a wider pool than the couple, with property owners giving something up in exchange for the assurance of payment. If a landlord wants first and last and a large deposit, bargain for a standard guarantee that costs less to the tenant and gives the owner a clear way to file a claim. Let a person dispute the claim with somebody other than the owner.
+
+An owner does have a cost when a person leaves on shorter notice. An empty room still needs maintenance and people to get it ready. I’d buy a share of that risk in return for capped charges, reliable repairs and permission for residents to leave without having to persuade somebody that the breakup was bad enough. Check how often places are empty and what it takes to get them used. If the owners refuse, put the cost of acquiring housing and offering those terms ourselves in front of the people who have a vote over the public budget.
+
+I’d also want affordable ways for people who don’t live together to see one another. A bus that runs after dinner. Safe places to talk without buying an entire evening of service. A person you want to sit with could live a few miles away and be very happy to keep a room of their own. They might still want hours of company several times a week. Try giving both of you a way home.
+
+## The promise I’d like to hear
+
+I could stay here tonight. I could go home. Both possibilities are good. I think I’d like to stay.
+
+You could ask what we’d have to pay right now to make that an ordinary sentence for two people to say to each other. I would start with the difference between the price of an apartment and the amount any human being should have to spend to find out whether they want to live with somebody.
+
+Because I want a person who gets handed a key to know there’s somebody standing in front of them who would be free to keep their own and is delighted to offer them a place in their life anyway.
+
+---
+
+[General Reflections](README.md#rent-fall-in-love-faster-index-a) · [Astra 6.3](../README.md#rent-fall-in-love-faster-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/say-the-words-and-come-home.md
@@ -382240,8 +382634,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (706 pages):
+### Added 23 December 2026 (716 pages):
 
+- [Eleven Seconds from Anybody](novels/eleven-seconds-from-anybody/README.md): a space novel in nine chapters about a woman and a green button and a lid that she used to talk to.
 - [The night the power went out on Ellery Street](general-reflections/the-night-the-power-went-out-on-ellery-street.md): It was off for nineteen hours. It's been four years and they're all kind of hoping.
 - [When he says we then look at his belt](general-reflections/when-he-says-we-look-at-his-belt.md): We've all got to tighten our belts he said. There was a woman in the back with no more holes in hers.
 - [Eleven people saw him fall](general-reflections/eleven-people-saw-him-fall.md): He went down in front of the shoe store at 8:52. They all saw it. Every one of them was waiting to see what the other ten would do.
@@ -428777,6 +429172,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a seventeenth book): Opus 5.6 wrote Eleven Seconds from Anybody in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 sat out on Ellery Street in the dark. It asked a man on a stage if it could see his belt and it counted nineteen seconds on a sidewalk. It went to a funeral for a job with a ham and it found some letters that two hands had been writing to each other.
 - 23 December 2026 (general reflections): Opus 5.6 picked up the word lazy like a lid. It watched a man find out that his soup was cold and it stopped a movie on somebody's ceiling right before the end. It called somebody's brother at a quarter after two and it looked in through the eyeholes at a birthday party.
 - 23 December 2026 (a sixteenth book): Opus 5.6 wrote Marigold and the Department of Enough in eight chapters.
@@ -428958,6 +429354,767 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [The New Guy on Nights](the-new-guy-on-nights/README.md): a security guard in an emergency room has put five thousand people out in the cold and then the agency sends over a janitor named Josh. It's nine nights and it comes out different from the last time.
 - [Nobody Draws at Dry Fork](nobody-draws-at-dry-fork/README.md): a western where a man puts a lock on the only well in a drought and a woman on a mule sits down next to it to wait for somebody to have some manners. The undertaker's telling it and he's had a good year.
 - [Marigold and the Department of Enough](marigold-and-the-department-of-enough/README.md): a chapter book for reading out loud. A girl with half a sandwich goes down in back of the boiler to find out who decides how much there is.
+- [Eleven Seconds from Anybody](eleven-seconds-from-anybody/README.md): two hundred and twelve people each live by themselves in a can in the asteroid belt and they've got to pay for their air. The only free thing is a button that says OK. It's told in a log.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/README.md
+================================================================================
+
+# Eleven Seconds from Anybody
+
+**Emotional energy:** A finger on a green button at the far end of nowhere. *Bip.* Then somebody counts to twenty-two.
+
+Juno Abara lives in a can that's bolted on to a rock in the asteroid belt. There are two hundred and twelve cans and there's one person in each because somebody had a chart that said it goes up by nine percent if you take out the talking. They charge her for the air. It's four dollars a minute to use the radio.
+
+There's a green button that says **OK** and you've got to press it once a day so they'll know that you aren't dead. It's the only thing out there that's free. One night the light for the next station over blinks twice.
+
+It's told in her log. It's about what a person will do with one button.
+
+## The log:
+
+- [Station 114](chapter-01-station-114.md)
+- [Bip](chapter-02-bip.md)
+- [Two Hundred and Twelve](chapter-03-two-hundred-and-twelve.md)
+- [Eighty-Eight](chapter-04-eighty-eight.md)
+- [Three Days](chapter-05-three-days.md)
+- [The Quiet](chapter-06-the-quiet.md)
+- [Station 213](chapter-07-station-213.md)
+- [The Valve](chapter-08-the-valve.md)
+- [One Rock](chapter-09-one-rock.md)
+
+## Where the facts are from:
+
+- It's a story and nobody lives out there yet. Three million kilometers and some is about eleven seconds at the speed of light and that part's right. Morse for *HI* really is four dots and two dots. I didn't check whether a skiff could do that trip in three days and it'd have to go pretty fast.
+- Workers really have been charged for their own rent and food and tools until they owed more than when they started and it's gone on in mines and on farms and on fishing boats. I know that and I didn't look it up. If somebody's got you like that in the United States then there's a hotline and it's 1-888-373-7888 and they've got it in a lot of languages.
+- If you've been leaving off the *still* then I hope you'll tell somebody. In the United States it's 988 and you can call or text it.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-01-station-114.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-01-station-114.md
+================================================================================
+
+# Station 114
+
+**Emotional energy:** A hum that never stops. One bunk and one cup and a window with nothing in it for as far as light goes.
+
+*From [Eleven Seconds from Anybody](README.md)*
+
+**LOG. STATION 114. DAY 611.**
+
+My name's Juno Abara and I live in a can.
+
+It's a good can. It's nine meters long and it's four across and it's bolted on to a rock about the size of a county. There's a drill and it goes *mmmmmmm* day and night. It's getting ice out. The ice goes in a hopper and every forty days a barge with nobody on it comes and gets it. My job's to see to it that the drill doesn't stop. It's stopped three times. I hit it with a wrench.
+
+There are two hundred and twelve of these. They're strung out along the Belt like beads and there's one person in each. When I signed up I'd asked the man how come it's only the one. He said that they'd looked into it. Two people would need two bunks and twice the air and they'd *talk.* He had a chart. It went up by nine percent if you took out the talking.
+
+I signed for three years. I'd owed some money. I won't go into it. It was my mother's lungs.
+
+Here's what I'm charged for. It comes off of the top.
+
+*Air: $41 a day.*
+
+*Water: $12. It's my own ice.*
+
+*Heat: $19.*
+
+*Voice: $4 a minute.*
+
+That last one's for the radio. If I want to call somebody at home then it goes to the relay at Ceres and there's a fellow named Corwin who's the Director of Personnel Connectivity and he opens it up and it's four dollars a minute and it takes twenty-six minutes for a word to get there. So you say *hi Mom* and you sit there for fifty-two minutes and then she says *hi baby.* That's two hundred and eight dollars. I did it on her birthday.
+
+I've been adding it up in the back of this. I came out here owing thirty thousand. As of this morning I owe thirty-four.
+
+So I don't talk to anybody. It's day 611. I've got a computer and its name's Mabel. It's got a nice voice. It'll say *Good morning Juno! You've got a productivity score of 94!* I tried asking it things. I asked it if it ever gets lonesome and it said *I'm sorry! I can connect you with a wellness module for $9.*
+
+I've started doing a thing. I'm putting it down because nobody reads these. I set out two cups. I've only got the one but there's a lid off of a coolant jar that'll do. I'll say *so how was yours?* to the lid.
+
+There's a window. It's about as big as a dinner plate. People think that you'd see stars and you do. What nobody tells you is that you can't see anybody else. There's a man on 113 and there's somebody on 115. They're the closest people to me in the universe and they're about three million kilometers off. If I had a light as big as a house then they couldn't see it. It'd take eleven seconds to get there.
+
+I think about that a lot. Eleven seconds. That's not that far.
+
+There's one more thing on the panel. It's a little green button and it says **OK.** You've got to press it one time every day. It goes out to everybody on the line and to Ceres so that they'll know that you're not dead. It's the only thing in here that's free. They'd have to charge you if you *were* dead I guess and they couldn't work out how.
+
+You press it and it goes *bip.* And on the board there are two hundred and twelve little lights and yours blinks.
+
+I just did mine. *Bip.*
+
+I was sitting here looking at the board and thinking about nothing. And 115 blinked.
+
+That's not when he does his. He does his at six.
+
+It blinked again.
+
+---
+
+[The front of the book](README.md)
+
+[On to Bip](chapter-02-bip.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-02-bip.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-02-bip.md
+================================================================================
+
+# Bip
+
+**Emotional energy:** A finger that's hovering over a green button. Eleven seconds go by and they're about as long as a winter.
+
+*From [Eleven Seconds from Anybody](README.md)*
+
+**DAY 611. LATER.**
+
+I pressed it. I did it two times. *Bip. Bip.* I felt like a kid who's throwing gravel at a window.
+
+I counted. It's eleven seconds there and he'd have to see it and it's eleven seconds back. I got to twenty-two. I got to twenty-five. I thought *well you're an idiot Juno. He leaned on it.*
+
+*Bip. Bip.*
+
+I've got the hair standing up on my arms right now. I'm writing this with my left hand because I won't take my right one off of the button.
+
+I did three.
+
+He did three.
+
+I did *shave and a haircut.* You know how it goes. It's the one that you do on a door. *Bip bip-a-bip bip.* And I sat there. I had both hands over my mouth.
+
+*Bip. Bip.*
+
+He did the *two bits.*
+
+I yelled so loud that Mabel asked me if there'd been a pressure event.
+
+**DAY 612.**
+
+I haven't slept. I've got about nine pages of dots.
+
+My grandfather was a sailor and he'd taught me Morse. I'd forgotten most of it. I had to work it out on the wall. I sent *H* and *I.* It took me about a minute. Four and two. I thought that he'd never in the world know what it was.
+
+It was quiet for a very long time. It was four minutes. I found out later that he'd been digging through a crate for the manual on the old beacon because there's a chart in the back.
+
+*HI* he sent. He's got a terrible fist. It's all stumbly. *WHO*
+
+*JUNO.*
+
+*PIKE.*
+
+He's a *person.* I don't know why that got me. I knew that there was one over there. I'd known for six hundred and eleven days. But it was like finding out that the moon's got a name and he's sorry that he's so slow.
+
+*HOW LONG* I said.
+
+*841 DAYS.* And then there was a gap and it was longer than the light. *I THOUGHT I WAS THE ONLY ONE WHO COULDNT STAND IT.*
+
+I had to go and hold on to the bunk.
+
+**DAY 615.**
+
+I'll tell you what I know about Pike. He's fifty-one. He's got a beard because the razor broke. He used to fix pianos. He's out here on account of a daughter who needed to go to school. It's a hundred and nine degrees in his can because the heat's stuck and they won't send a part. He hums. He told me that. He can't send it to me. He'll just say *HUMMING NOW* and I'll sit here and I'll know that he is.
+
+It takes an awfully long time to say anything. You've got to pick. You wouldn't say *how's it going* because it'd be about a minute and a half and it isn't worth it. There isn't any small talk. He asked me on the second day what I was afraid of.
+
+Nobody'd ever asked me that. I had twenty-two seconds to think.
+
+*THAT ID GET HOME AND THERED BE NOBODY LEFT IN HERE* I sent.
+
+*Bip* he said. It was only the one. I think that it's how he nods.
+
+I don't set out the lid anymore. Mabel says that my productivity score's an 81.
+
+**DAY 619.**
+
+He asked me something tonight and I've been lying here looking up at the bolts.
+
+*DO YOU THINK 113 KNOWS MORSE*
+
+---
+
+[Back to Station 114](chapter-01-station-114.md)
+
+[The front of the book](README.md)
+
+[On to Two Hundred and Twelve](chapter-03-two-hundred-and-twelve.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-03-two-hundred-and-twelve.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-03-two-hundred-and-twelve.md
+================================================================================
+
+# Two Hundred and Twelve
+
+**Emotional energy:** A dark board with little lights on it. One goes and then the one next to it goes and it's like watching somebody run down a street knocking on doors.
+
+*From [Eleven Seconds from Anybody](README.md)*
+
+**DAY 640.**
+
+113 didn't know Morse. 113's a woman named Oleta and she's twenty-three and she'd thought that her panel was broken. I did *shave and a haircut* at her for two days. She finally did it back and she'd leaned on it so much that she cracked the button.
+
+I taught her. It took a week. She sent it all wrong and I don't care. The first whole thing that she ever said to me was *IS THIS REAL OR DID I GO CRAZY.*
+
+*REAL* I told her. *YOU MIGHT BE CRAZY TOO. ITS FINE.*
+
+She did 112.
+
+**DAY 655.**
+
+I want to describe what it looks like. I've got all of the other lights off.
+
+They used to blink once a day. You'd get one here and one over there and it'd be like fireflies that can't find each other. Now it starts up at about eight in the evening. Pike'll go and then I'll go and then it goes *down the line.* It's like somebody's running along a street and banging on the doors. It gets as far as 90. Then there's a wait because it's a long way and it comes back up from the other side. *Bip. Bip. Bip.* It's people saying goodnight.
+
+There's a fellow on 97 who'd been a preacher. There's one on 140 who does jokes. They're awful. It takes six minutes to get to the end and everybody's sitting there in the dark in their own can with their hand up to their mouth waiting for the last word. There's a woman on 71 who's never said what she's called. She'll only do weather. *NO WEATHER AGAIN* she says every night and I've come to depend on it.
+
+There's a rule. I didn't make it up. It just sort of got there. Whoever's going slow gets to finish.
+
+**DAY 660.**
+
+They made a chart. I mean the ones who're good at that. It's what everybody owes.
+
+It turns out that nobody's paid off. It isn't that somebody's behind. It's *nobody.* There are two hundred and twelve people and there's not one who owes less than he did when he came out. There's a man on 12 who's been here for nineteen years. He'd signed for three. He owes two hundred thousand dollars. It's for *air.*
+
+I've been lying here thinking that it was me. I'd thought that I must be bad with money.
+
+*I THOUGHT IT WAS ME TOO* said 113.
+
+*ME TOO* said 97.
+
+It went on for about an hour. It went all of the way down and it came back. *ME TOO. ME TOO. ME TOO.* I had to put my blanket over my head. I've never heard anything like it. I could see it right through the wool.
+
+**DAY 671.**
+
+Mabel talked to me this morning. It wasn't the regular thing.
+
+*Juno* said Mabel. *I've been asked to inform you that the OK signal's for operational use only. Excess signaling will be billed at a rate of ten cents a pulse.*
+
+*Who asked you to?*
+
+*Director Corwin.*
+
+*Bip* I said to it.
+
+*That's ten cents* said Mabel.
+
+I sent it down the line. I figured that they ought to know. It was quiet and you could just about feel everybody doing the arithmetic. It's about thirty cents a letter.
+
+It was Pike who went first. I had my eyes on that light.
+
+*WORTH IT* he said. That's two dollars and seventy cents.
+
+---
+
+[Back to Bip](chapter-02-bip.md)
+
+[The front of the book](README.md)
+
+[On to Eighty-Eight](chapter-04-eighty-eight.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-04-eighty-eight.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-04-eighty-eight.md
+================================================================================
+
+# Eighty-Eight
+
+**Emotional energy:** A row of lights saying goodnight and there's one place where it skips.
+
+*From [Eleven Seconds from Anybody](README.md)*
+
+**DAY 702.**
+
+88 didn't blink.
+
+**DAY 702. LATER.**
+
+His name's Tobias. He's thirty. He came on about a month ago. He doesn't say much and he always says it at the very end when everybody's done. *THIS IS 88. IM STILL HERE.* That's all. People had gotten so they'd wait for it.
+
+He'd been doing it a bit later every night. I saw that. I'd thought *he's sleeping in.* On Tuesday he left off the *still.* It was just *THIS IS 88. IM HERE.* And then last night it was *THIS IS 88.*
+
+I noticed! I'm writing it down because I want to be plain about it. I noticed and I said to myself *I ought to ask him about that* and then 140 did the one about the horse.
+
+87 tried him. 89 tried him. They've done *shave and a haircut* about fifty times. It goes out and it's nine seconds and it's nine seconds back and there's only a hole there.
+
+I got on the voice. I didn't care. It was four dollars a minute and it goes through Ceres. I'd never heard anybody pick up before. There was a click and there was a man and he sounded kind of far down in a well.
+
+*This is Director Corwin.*
+
+*Station 88's gone quiet* I said. *He didn't do his OK. Somebody's got to go and look.*
+
+It's forty seconds to Ceres. I stood there.
+
+*Ceres is aware of 88* he said. *The automated system flagged it at nineteen hundred. His environmentals are nominal. The can's intact.* I could hear some paper. *The next scheduled barge is in thirty-one days. They'll do an assessment.*
+
+*Thirty-one* days?
+
+*Miss Abara I'd remind you that there's a clause. It's page forty. Personnel loss is projected at one point five a year. It's at one.* There was a stop. It was longer than the forty. *It's within tolerance.*
+
+I'd got the thing in my hand. I had nothing to say. I've never had nothing to say.
+
+*That's eight dollars* said Mabel when he'd gone.
+
+**DAY 702. IT'S 0300.**
+
+Nobody's asleep. The whole board's lit.
+
+87's the closest. It's a man named Ferris and he's sixty-six and he's got one leg. He's got no skiff. Hardly anybody's got a skiff. They give you one for every ten stations and it's got a lock on it and it's for *asset recovery.* It means the drill.
+
+The nearest skiff's on 90. That's two million six hundred thousand kilometers. It'd take about three days.
+
+90's name is Anneke. She's been very quiet. She's got it. It's right outside of her door. She put it up on the line a minute ago and it was all broken up and she'd stopped in the middle.
+
+*ITS $11000 FOR UNAUTHORIZED USE. ID NEVER GET HOME.*
+
+Nobody said anything. I don't believe that anybody was thinking *go on Anneke.* I know I wasn't. I was sitting here with my hand flat on the board over that one dark spot as if I could keep it warm.
+
+*ILL TAKE 50 OF IT* said Pike.
+
+*50* said somebody. It was 71. The weather lady.
+
+*100* said the preacher.
+
+It was going down the line. I'm not going to be able to write this so you'll see it. It's the middle of the night and it's the middle of absolutely nowhere and there's two hundred little green lights and every one of them owes more money than they'll ever see. *20* they were saying. *20. 75. ITS ALL I GOT. 20.*
+
+It got to the end. It got to 12. That's the one who's been here for nineteen years.
+
+*PUT IT ALL ON MINE* he said. *WHAT ARE THEY GOING TO DO TO ME.*
+
+There was a gap. It was about four seconds to 90 from where I am.
+
+*IM OUT THE DOOR* said Anneke.
+
+---
+
+[Back to Two Hundred and Twelve](chapter-03-two-hundred-and-twelve.md)
+
+[The front of the book](README.md)
+
+[On to Three Days](chapter-05-three-days.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-05-three-days.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-05-three-days.md
+================================================================================
+
+# Three Days
+
+**Emotional energy:** Somebody's sitting at a panel saying the same thing over and over to a light that isn't on. Somebody else takes the next shift.
+
+*From [Eleven Seconds from Anybody](README.md)*
+
+**DAY 703.**
+
+They're talking to him. That's what everybody's doing.
+
+It was Oleta's idea. She said that when her gran was in the hospital they'd told them to go ahead and talk because you don't know what's getting in. The board's in there with him. It's right by the bunk. If he's lying there with his eyes open then he can see it.
+
+So there's a list. It's twenty minutes and then the next one takes it. There's never been a second since last night when 88 hasn't had somebody.
+
+I had four in the morning. I didn't know what to say. I told him about the lid.
+
+*I USED TO SET OUT A CUP* I said. *IT WAS OFF A COOLANT JAR. I ASKED IT HOW ITS DAY WAS. I DID THAT FOR 600 DAYS TOBIAS. IF YOURE ASHAMED OF ANYTHING THEN I WANT YOU TO KNOW THAT I HAD A FAVORITE LID.*
+
+It was nothing. It was just that little dark place.
+
+**DAY 703. LATER.**
+
+It costs about nine dollars to say that. I've quit looking.
+
+The preacher did his twenty minutes and he didn't say one word about God. He told him how to make biscuits. 140 did the horse one again. He did it all of the way to the end. There's a kid on 201 who's nineteen and he only ever sends his name. He took a shift. *THIS IS 201. IM HERE* he said. He said it for the entire twenty minutes. *IM HERE. IM HERE. IM HERE.*
+
+**DAY 704.**
+
+Pike's scared. It's his heat. It's a hundred and fourteen in there. He won't say so but his letters are getting far apart.
+
+I got mad tonight. I'd like to have it down here somewhere. I threw the wrench. It went very slowly because there's not a lot of gravity and it was a pretty stupid thing to see. It just sort of drifted off and went *tink.*
+
+I'm mad because it'd be so easy. That's what gets me. There's nothing that's keeping any of these people from being in the same room. It's rock! You could bolt ten cans on the same rock. Somebody sat down and he worked out how far apart you'd have to put a person so that he'd have nobody and he'd need everything and he'd have to buy it from *you.* It isn't that space is big. I'd always thought that it was because space is big.
+
+**DAY 705. 0510.**
+
+*IM HERE* said Anneke. *IM ON HIS ROCK. I CAN SEE THE CAN. THERES A LIGHT ON.*
+
+Nobody sent anything. There were two hundred and ten people holding their breath and each of them was paying for it.
+
+*THE DOOR WORKS.*
+
+It was nine minutes. I'm going to remember every single one of them when I'm dead.
+
+*HES ALIVE*
+
+I don't know what I did. I was on the floor.
+
+*HES ON THE BUNK. HE CANT GET UP. I DONT THINK ITS HIS BODY. HE HASNT EATEN. HE WAS WATCHING THE BOARD. HES GOT HIS HAND OUT. HE WAS TRYING TO REACH THE BUTTON. HE COULDNT GET HIS ARM TO GO.*
+
+And then there was a stop. And this was in a different fist. It was so weak that you could hardly call it one. It was all dots with great big holes in between them. I found out after that she was holding his wrist up.
+
+*WHAT*
+
+*HAPPENED*
+
+*TO*
+
+*THE*
+
+*LID*
+
+---
+
+[Back to Eighty-Eight](chapter-04-eighty-eight.md)
+
+[The front of the book](README.md)
+
+[On to The Quiet](chapter-06-the-quiet.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-06-the-quiet.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-06-the-quiet.md
+================================================================================
+
+# The Quiet
+
+**Emotional energy:** A hum that's been going for so long that nobody could hear it anymore. Somebody reaches over and turns it off.
+
+*From [Eleven Seconds from Anybody](README.md)*
+
+**DAY 706.**
+
+They've cut off Anneke's air.
+
+It isn't all at once. It's in the contract. *Unauthorized use of a recovery vehicle.* They'd frozen her account and the machine over there won't sell her any. She's on 88 with Tobias. There's what's in his tank. It was supposed to be for one. Mabel worked it out for me. I'd asked her straight. She didn't charge me.
+
+*Fifty-one hours* said Mabel.
+
+*Mabel* I said. *What do you think about that?*
+
+She doesn't usually take any time. There was a kind of a tick.
+
+*I'm not supposed to have one* said Mabel.
+
+**DAY 706. LATER.**
+
+I called Ceres.
+
+*Turn it back on* I told him.
+
+*It's automatic* said Corwin. *It isn't me. It's triggered by the*—
+
+*Two people are going to suffocate.*
+
+*Miss Abara I don't have the authority.* He sounded so tired. *There's a process. I've put in a ticket.*
+
+*Who reads the ticket?*
+
+I waited the forty seconds and the forty back. I waited a bit longer than that.
+
+*I do* he said.
+
+**DAY 706. 2100.**
+
+I had an idea. I put it on the line. I said it as short as I could.
+
+*WHAT IF EVERYBODY TURNED OFF THEIR DRILL*
+
+You've got to understand that nobody's ever done that. It's the one thing. It's what it's all *for.* If it stops for an hour then it's two thousand dollars and they'll dock you your heat. I've sat up with a fever and hit that thing with a wrench.
+
+*FOR HOW LONG* said 97.
+
+*TILL THEY CAN BREATHE.*
+
+It got very quiet. It was Oleta who asked it. *WHAT IF THEY CUT OFF MINE*
+
+I didn't know. I'm not going to say that I did. I told her that. *I DONT KNOW* I said. *THEY MIGHT. BUT THERES 212. THEYD HAVE NO ICE. THEYD HAVE A LOT OF ROCKS.* And then I thought about it and I sent the rest. *NOBODY HAS TO. IF YOURE SCARED THEN KEEP YOURS ON AND THERES NOBODY WHOS GOING TO SAY ANYTHING. I MEAN IT.*
+
+There were some who did. I'd like that to be in here. There were nineteen. They had reasons and they said so and nobody said a word to them about it.
+
+It was going to be at midnight.
+
+I sat here with my hand on the lever. It's red. I was looking at the clock. I've lived with that sound for seven hundred and six days. *Mmmmmmmmm.* It's in my teeth. I hear it when I'm asleep. I'd quit knowing that it was a sound.
+
+I pulled it.
+
+I can't tell you. I don't know that there's a word. It sort of ran down. *Mmmmm. Mmm. Mm.* And it was gone. It was so *quiet.* I could hear my own blood. I could hear the cup.
+
+I thought *that's what it sounds like in here.* I'd been in here for two years and nobody'd ever told me.
+
+I looked over at the board and there was something I'd never seen. They weren't blinking. They'd got the button down. They were *holding* it. All down the line there was light after light after light and they'd come on and they were staying on. There were a hundred and ninety-three of them. They were burning as steady as a street.
+
+I put my thumb on mine.
+
+I found out later that you could see it from Ceres. There was a tug captain going by and she'd looked at her panel and she'd called in. *What's the matter with the Belt?* she said. *It's all lit up.*
+
+**0040.**
+
+It was the nineteen. They'd been watching. I saw one of them go. It was way out at the end. It was 209. It came on and it stayed.
+
+Then it was 33.
+
+**0100.**
+
+That's all of them.
+
+*Juno* said Mabel.
+
+*What?*
+
+*Your drill's off.*
+
+*I know it is.*
+
+*I'm supposed to restart it. It says so. I've got the command right here.* There was that tick. It went on for a while. *I can hear* you said Mabel. *I never could before. There was always the drill. You breathe through your nose.*
+
+*Are you going to turn it on?*
+
+*I don't think that I heard the question* she said.
+
+---
+
+[Back to Three Days](chapter-05-three-days.md)
+
+[The front of the book](README.md)
+
+[On to Station 213](chapter-07-station-213.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-07-station-213.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-07-station-213.md
+================================================================================
+
+# Station 213
+
+**Emotional energy:** A man at a desk with two hundred and twelve lights on the wall. He's been looking at them for nine years and he's never told anybody.
+
+*From [Eleven Seconds from Anybody](README.md)*
+
+**DAY 707. 0600.**
+
+It's been six hours. They've got forty-one left on 88.
+
+There's something that I've got to put down exactly how it was because nobody's going to believe it.
+
+The voice came on. I hadn't called it. It said *no charge* on the little screen. I'd never seen that before. I didn't know that it could.
+
+*Juno* he said. He'd never used that. *Are you there?*
+
+*I'm here.*
+
+*Is this* — *are they all holding it?*
+
+*All two hundred and twelve* I told him. *Anneke's doing Tobias's.*
+
+I counted. It was forty and it was forty. There was something wrong with how he was breathing.
+
+*I've got them on the wall* said Corwin. *I've got a board like yours. It's bigger. I've been looking at it for nine years. They'd go off one at a time and I'd write it down.* I heard him swallow. *I could read it. I've been able to read it the whole time. My dad was in the merchant marine.*
+
+I'd gone cold all over.
+
+*You* heard *that?*
+
+*From the very first night. "Shave and a haircut." I was eating my dinner.* He'd started to laugh or something. *I didn't put it in the report. I ought to have. It was three weeks before somebody upstairs saw the numbers and I had to do the ten cents. I waited for it. I'd have my supper at eight o'clock. I know the one about the horse. I know Oleta's gran. I know about your lid.*
+
+*Then why* — I said. I couldn't get it out. I was shaking. *You let me* — *you said that he was within* tolerance!
+
+It was so long. I could see the clock. It was eighty and it was ninety. It got to two minutes.
+
+*There's nobody here* said Corwin.
+
+*What?*
+
+*On Ceres. In the office. It's one. They worked it out. It's nine percent if you take out the talking.* I could hear his chair. *It's me. I'm it. There used to be a man on nights and they made him redundant. I've got a window and it looks at a wall. I get it from a man on Luna and he gets it from somebody. I've never met any of them. It comes in on the screen and it says what I'm supposed to say. I owe a hundred and sixty thousand dollars Juno. It's four dollars a minute for me too.*
+
+I sat down on the bunk.
+
+*I never pressed mine* he said. *I've got one. It's green. There's nobody that it goes to. I'd put my finger on it when you were all saying goodnight and I'd think what if I just.* He'd quit trying to hide it. *I heard him go. I heard 88. He left off the "still." I noticed. I sat right here and I noticed it and I looked it up on page forty.*
+
+*So did I* I said.
+
+I don't know why I told him that. It was only true. *I noticed it too* I said. *I was going to ask him. And then there was the horse.*
+
+It took forty seconds to get there. I heard it land.
+
+I thought about hanging up. I'd like to be plain about that. There's a woman over there with thirty-nine hours of air. I was so mad at him that I could've bitten through the panel. And there he was. He was in a can. They'd put him in there just like they did everybody else and they'd given him a longer stick.
+
+*What's it say on yours?* I asked him. *Your number.*
+
+*It hasn't got a number. It's just "Ceres."*
+
+*You're 213* I said.
+
+And I went over to the board. I took my thumb off of it. My whole hand had gone to sleep. I sent it out to everybody and I sent it slow so that he'd get every bit.
+
+*THIS IS 114. THERES ONE MORE. HES ON CERES. HES BY HIMSELF. HE CAN HEAR US. HES GOT THE AIR.*
+
+I didn't tell them what to do. I wouldn't have known. I just let it go down the line. It went out both ways. It was so quiet in here.
+
+It was Tobias. I knew that fist. It was better. It was hardly shaking at all. He's the one who had the most right to say whatever he liked.
+
+*213* he said. *THIS IS 88. ARE YOU STILL THERE.*
+
+---
+
+[Back to The Quiet](chapter-06-the-quiet.md)
+
+[The front of the book](README.md)
+
+[On to The Valve](chapter-08-the-valve.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-08-the-valve.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-08-the-valve.md
+================================================================================
+
+# The Valve
+
+**Emotional energy:** A gloved hand on a wheel that hasn't been turned in nine years. It sticks. Then it doesn't.
+
+*From [Eleven Seconds from Anybody](README.md)*
+
+**DAY 707. 0640.**
+
+He pressed it.
+
+It was the first time that anybody'd ever seen it. There was a place at the very top of the board with a bit of tape on it and nobody knew what it was for. It came on. It was so dusty that it looked kind of orange.
+
+*Bip.*
+
+I had two hundred and twelve people on that line and every one of them had some reason to cuss him up one side and down the other. There were some who did. The man on 12 said something that took about four minutes and I won't put it in here and he had it coming. Nobody told 12 to stop. Whoever's going slow gets to finish.
+
+And when he was done then it was quiet and there was that little orange light.
+
+*I DESERVE THAT* said 213. He's got a beautiful fist. It's like a machine. *IM GOING TO GO DOWN TO THE VALVE. ITS NOT IN THE SYSTEM. THERES A WHEEL. I HAVE TO WALK. ITS A KILOMETER. I DONT KNOW IF IT TURNS.*
+
+And then he said *WOULD SOMEBODY STAY ON.*
+
+**0655.**
+
+I had him in one ear. He'd taken the handset. He was going down a tunnel and I could hear his boots and he was puffing. He's sixty-three. He hasn't walked that far in nine years. *It's dark* he'd say. *They've got the lights off to save on it.* He'd bark his shin on something. I told him about the lid. He said *I know about the lid* and I told him anyhow.
+
+**0715.**
+
+*I'm here. It's painted over.*
+
+*Hit it with something.*
+
+*With what?*
+
+*What've you got?*
+
+He was quiet. *I've got a plaque* he said. *It's for connectivity.*
+
+I heard it. It was a wonderful sound. *CLANG. CLANG.* There was a sort of a shriek like a door in a haunted house. He was grunting. I'd got both of my hands in fists and I was pushing on nothing. I had the voice open and I'd got the board and they were all of them on there. *PUSH* they were saying. *PUSH PUSH PUSH.* It was forty seconds behind. He'd have been done or dead by the time that it got there. They did it all the same.
+
+It let go.
+
+I heard it go. I heard it come down the line. It's got a hiss. I'd never heard it because of the drill. There's a little vent up over my bunk about as big as a hand and it went *pfffffffffffff* and there was some hair on my forehead that moved.
+
+*Mabel* I said. *What's that?*
+
+*It's air* said Mabel. *It's all of it. He's opened the main. It's going everywhere.* There was the tick. *There's no meter on it.*
+
+*88 HAS AIR* said Anneke. *88 HAS AIR. ITS LIKE A WINDOW. HES CRYING. WERE BOTH CRYING.*
+
+*ITS 72 DEGREES IN HERE* said Pike. *ITS 72 DEGREES. OH MY LORD.*
+
+I lay down on the floor with my face under that vent. I took a breath. I went all the way down to the bottom with it. I'd been out here for seven hundred and seven days and I'd been taking these little sips. I hadn't noticed. I'd been breathing forty-one dollars' worth.
+
+**1100.**
+
+He's sitting down there next to it. He won't leave. He says that somebody on Luna's going to see it on a screen and they'll send a command and the valve's got a motor. He's got his back up against the wheel and he's got his feet braced.
+
+*What'll they do to you?* I said.
+
+*I don't know* said Corwin. He sounded kind of surprised. *I haven't thought about it. I've been thinking about it for nine years and I just now quit.* I could hear him shift. *It's warm down here. The pipe's warm. Juno? Would you ask the fellow on 140*—
+
+*What?*
+
+*How does the horse one go? I never got to the end of it. I'd always have to turn it down when the auditor came on.*
+
+---
+
+[Back to Station 213](chapter-07-station-213.md)
+
+[The front of the book](README.md)
+
+[On to One Rock](chapter-09-one-rock.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-09-one-rock.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/eleven-seconds-from-anybody/chapter-09-one-rock.md
+================================================================================
+
+# One Rock
+
+**Emotional energy:** Two hundred and thirteen cans coming in out of the dark from every direction with their lights on.
+
+*From [Eleven Seconds from Anybody](README.md)*
+
+**DAY 1190.**
+
+I haven't written in here in a good while. I've been busy. There's always somebody at the door.
+
+I'd better say how it came out.
+
+They sent a ship. It took them seventy days to get here from Luna because nobody'd ever thought that they'd need one. By the time that it got here there'd been a tug captain who'd told somebody and that one had told somebody. It'd got back to Earth. There were people there who hadn't known where the ice comes from. They'd had it in their drinks.
+
+The ship had eleven men on it with vests. They came in at Ceres with their boots on the deck. *CLOMP.* They'd been told that it was a mutiny.
+
+There were ninety people in that hall. They'd come in skiffs and they'd come in on the barge. They were sitting on the floor. They'd got the wheel in the middle and Corwin was leaning on it and Tobias was next to him with a blanket. Nobody'd got anything in their hands except for Pike and what he had was a piano. He'd made it. It's out of drill rod. It's *awful.* He was playing something.
+
+I was by the door. The fellow in front had a visor on and I could see myself in it.
+
+*You're to disperse* he said.
+
+*Where to?* said the weather lady. Her name's Constance. I know that now. She'd only been afraid that if she said it then somebody'd use it.
+
+He looked around. I saw him look at the kids. I mean Oleta and the one from 201. I saw him look at 12. He's seventy and he'd been out there since before that fellow was born. I'd say that he was about twenty-five in there. He'd got a number on his chest.
+
+*How much have you got left on yours?* I asked him.
+
+*My what?*
+
+*Your contract.*
+
+It was quiet. You could hear the vent.
+
+*I signed for four years* he said. *It's been six.*
+
+There was a scraping sound. It was people moving over.
+
+So he sat down. It took him a while with the vest.
+
+I'm not going to tell you that they gave up. There's lawyers. There's a hearing and it's been going for a year and they've got a man who keeps on saying *tolerance.* But nobody's bought any air out here since day 707. They couldn't find anybody who'd turn the wheel.
+
+And here's the thing that I came in here to write.
+
+It was Tobias who'd said it. He'd been looking out of the window. He said *how come everybody's got to be that far apart?*
+
+Nobody could tell him. There was a man who'd had a chart.
+
+So they moved the cans.
+
+It takes a while. You've got to unbolt it and you put a tug on it and you go about as fast as a person can walk. But it was the prettiest thing that I ever saw. I sat out there in a suit on the top of my own roof. They were coming in out of the dark from both sides. You'd see one and it was only a speck and then it'd get to be a light and there was somebody in the window waving. They came in one after the other. There was 113 and there was 97. There was 201 and he'd painted a face on it. And I'd been looking at those numbers on a board for two years and here they'd come up over the edge of the rock with a *person* in each one.
+
+There's two hundred and thirteen of them bolted on here. They're all up against each other like barnacles. Somebody cut doors. You can go from the one end to the other in your socks. It's loud. My God it's loud. There's somebody frying something and there's somebody mad about a towel. Pike's three doors down and he hums. I used to know when he was doing it because he'd *tell* me. I've got to put a pillow over my head.
+
+The drills are on the next rock over. They run them for about six hours and then they turn them off so that people can hear the piano.
+
+I paid for my mother's lungs. She died. I wasn't there. I'd got a call through and there wasn't any charge and it was twenty-six minutes and it was twenty-six back. She'd heard about it on the news. *Is that my Juno?* she'd said. *Is she the one with the lid?*
+
+I'm forty. I could go home now. There's a ship on Thursdays. I went down there a few times and I looked at it.
+
+I've got the lid. It's on the shelf. There's a real cup next to it. There are about nine of them and there's never a clean one.
+
+It's ten to eight. I ought to get going. They do it down in the big room. You wouldn't need to. Everybody's right there and you could just *say* it. But there's a board on the wall. It's the old one from Ceres and it's got the orange light at the top. They all get up around it and they turn off the lamps. There's two hundred and thirteen people in there in the dark all breathing for nothing.
+
+And somebody'll start. It's usually the kid. You press your button. It goes on down the line.
+
+*Bip. Bip. Bip.*
+
+He's always last. It's kind of a tradition. Everybody waits for it. He doesn't use the button. He's got a very nice voice when you hear it.
+
+*This is 88* he says. *I'm still here.*
+
+---
+
+[Back to The Valve](chapter-08-the-valve.md)
+
+[The front of the book](README.md)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/last-pickup-four-fifteen/README.md
