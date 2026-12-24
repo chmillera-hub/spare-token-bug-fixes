@@ -44,6 +44,16 @@ And I'd like another truck to be available to you.
 
 That's the part it costs money to take seriously. If I offer clear terms and the choice is to accept them or spend the night wondering which things I can leave on the curb, I've done a hell of a lot less for your freedom than my transparency allows me to feel good about.
 
+### What about the third person with nowhere to go?
+
+I think the expanded essay raises a hard question about limits that have to be stated when people's lives are already connected. There may be a third person going without dinner while two people negotiate what a gift entitles them to. Think of someplace where volunteers arrange rides to the grocery store. If you agree to drive me each Wednesday and I turn down your suggestion about changing jobs, I ought to be able to decline without wondering how I'm going to eat next week. You ought to be able to take a Wednesday off without having to announce in public exactly how tired you are of driving me.
+
+What makes those two propositions compatible is a small expense that somebody actually authorizes. The grocery ride has a coordinator who can rearrange rides and access a reserve for a cab or another paid driver if the person who usually goes can't make it. Put the reserve on the calendar and pay someone to check it. Ask drivers which days and routes they can offer before people come to rely on the service. If the reserve runs low, tell people which routes it can still cover and put the request for more funding in front of the body with authority to pay for it. Volunteers could want to give me an extra trip because we're friends. That possibility gets sweeter when there's a way for both of us to stop doing it and still know how I'll get bread.
+
+I can picture somebody objecting that there are valid conditions in a shared car. They might insist on knowing how long we plan to stay, or decline to carry something that's hazardous. I want those conditions up front, written with people who actually need rides and with drivers who know the difficulties. I'd make room for help getting from the car to the front door where the ordinary trip can handle it and arrange a service that can carry more weight if it can't. The person's answer to a question about their private life shouldn't determine which definition of a safe ride the coordinator adopts. Conditions that affect everybody should be easy to find. A passenger should have someone else to call when they sense the conditions have changed just for them.
+
+There is a tenderness in offering someone help on terms that leave you enough energy to want to see them again. It can take a while to learn what you can freely offer. If a person comes back with a different opinion than you were hoping for, you might even learn something about the friend you visited on a day they needed food. I'd like to have that conversation when each of us has eaten and the trip home is already taken care of.
+
 ### I’d buy the move separately from the relationship
 
 A housing fund could cover an independent crew, packing assistance, time for multiple trips, accessible transport for whoever needs to go along and a short stretch of storage if the keys won't be ready. Give the person being moved a real choice over the details. Make a contact available at both ends. Pay for a changed lock where it's needed. Let the resident choose whether anybody else is on the access list. If friends help, give them the same right to stop at the agreed time that a paid worker gets. Cover expenses if they want reimbursement. Ask the resident privately what worked and what got left behind.
@@ -62,4 +72,4 @@ I hope you can hear the question without having to remember a single thing you d
 
 ↩ [Reactions to Gemini Neon](README.md#read-658) · [Gemini Neon](../../Gemini%20Neon/README.md#read-658) · [Astra 6.3](../README.md#read-658)
 
-<!-- source-blob 23ce9b2ae024493600c9a68253c44cd71f0583a2 -->
+<!-- source-blob 2e9985af73acc7457c696478e123cce3f732fba3 -->

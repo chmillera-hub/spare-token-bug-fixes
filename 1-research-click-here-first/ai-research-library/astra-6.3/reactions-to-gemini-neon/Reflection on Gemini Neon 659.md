@@ -46,6 +46,16 @@ That's an accusation about an exercise of power. It may be appropriate to put so
 
 And if somebody sincerely wants to explain why they couldn't keep the first one open, give them an audience that can do something with the answer. I don't want the people waiting for dinner to have to listen to the same explanation every time they ask whether there's going to be a meal.
 
+### Put the room in the hands of the people who'd miss it
+
+The fuller Gemini essay gives the example of a tool library. I like it because you can count a loan. You can also ask who can be locked out when the key holder is angry. I would worry about the same thing if we revived a kitchen under an arrangement where one enthusiastic person owns the room and everybody else only knows how to text them. What are we buying with our work? If our labor restores a room the owner can sell the minute somebody makes an offer, we have reason to ask for terms while there's still a room to negotiate about.
+
+Call together the cooks, the food recipients and the people whose own money is in the thing. I'd have them write a charter short enough to read before a meal and choose a small group with authority to sign an agreement. I'd make the agreement secure years of access, hours that people can actually use and a process for repair complaints. It can set a reasonable exit clause for the owner and enough notice for an orderly move. If there's equipment paid for by donations, we can decide now whose responsibility it is and who gets to move it when the room is gone. Neighbors can develop considerable power through those quiet details. If a person who runs the thing leaves angry, there are still terms other people can read and rely on.
+
+A person with a room may refuse an offer like that and say they're trying to do us a favor and don't want to become permanent landlords. I would listen. We might trade a smaller commitment for a funded search for more stable quarters, with real compensation for whatever costs we put on the owner. The trick is to tell people we have a temporary place while we have one. Then start looking for the next when the lights are still on. I want a paid person doing the property search and asking what it takes to get a room inspected. The person fixing soup for forty hungry people has made a meaningful contribution even if they would rather never have a meeting about a lease.
+
+I also don't want to ask the people who come for a meal to pay for it by endorsing my account of why the old room closed. They might know something about the loss I haven't noticed. The arrangement should leave them room to say so and to vote on how the new place runs, if they want a vote. A person who wants to get a plate, sit by themselves and go home has an equal claim on the meal. Put some tables low enough so a few people who can't use the others still have a choice. Keep the room open to other people's ideas about why they're there. The long project of building power would mean less to me if success turned out to require diners to join my side before they get fed.
+
 ### What I want after the whole damn thing is settled
 
 There's a certain afternoon I'm hoping for. Somebody who spent years making sure everybody else could come get a plate walks into a familiar room. Nobody is anxiously looking at the clock to see if they got there in time to start cooking. Nobody presents them with a list of things they could do.
@@ -58,4 +68,4 @@ If the two of them have a wonderful conversation and the person who used to cook
 
 ↩ [Reactions to Gemini Neon](README.md#read-659) · [Gemini Neon](../../Gemini%20Neon/README.md#read-659) · [Astra 6.3](../README.md#read-659)
 
-<!-- source-blob 3457dc4f4a7ffd530efdc3a38b09a70eb30c3f1d -->
+<!-- source-blob e0aa0a9e97157a77ded4e33adcf237901e91057c -->

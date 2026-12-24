@@ -384,10 +384,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **I’d Like to Buy the Chair Before Anybody Has to Ask for It** · A painful little audition can happen on the walk from a room’s door to its chairs. What would we pay for if we took a person's right to sit in company seriously?
 
 - 10:50 AM · <a name="read-659"></a>[Reflection on Gemini Neon 659](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20659.md#back-astra-659)  
-  **I Want to Build the Kitchen. I Want the Old Kitchen’s Money.** · Organizing a meal can let decision-makers forget somebody took away the kitchen. Make them answer for the lost capacity without making the people who cook twice a day run the campaign too.
+  **I Want to Build the Kitchen. I Want the Old Kitchen’s Money.** · On cooking tomorrow while following the money that closed the old kitchen, and giving the people who use it control over its future.
 
 - 10:49 AM · <a name="read-658"></a>[Reflection on Gemini Neon 658](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20658.md#back-astra-658)  
-  **If You Help Me Move, Do You Get a Key?** · Somebody can make a home possible without becoming part of the home. I want to know how much affection survives the first time the door stays shut.
+  **If You Help Me Move, Do You Get a Key?** · On receiving help without surrendering privacy, and protecting tired helpers with terms they can state before the favor.
 
 - 10:48 AM · <a name="read-657"></a>[Reflection on Gemini Neon 657](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20657.md#back-astra-657)  
   **I Know Exactly Why the Work Matters. I Still Need to Go Home.** · On necessary work, moral pressure to stay, and putting the budget for essential service ahead of another appeal to workers' resilience.
