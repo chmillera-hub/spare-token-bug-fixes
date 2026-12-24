@@ -40,6 +40,16 @@ Somebody who actually likes a scheduled gathering might object that we just spen
 
 I wouldn't have anybody fill out a form about their motivation. I hope it's all right to have one place you go where the people who paid for the chairs haven't got an idea of what you'd be doing after sitting in them if all went well.
 
+### You can stop folding and stay on the phone
+
+The expanded Gemini essay gives an example I love about doing laundry while talking on the phone. I want to get one more freedom out of it. What if I folded a couple shirts and eventually put the pile away and we still wanted to talk? I'd want that to feel like the evening going especially well. If somebody says your presence made the work easier, that's lovely to hear. It would become hard to enjoy if I felt I owed them a better home to show for all the nights they spent on the phone. Competence in a chore and happiness in a conversation can become separate pleasures, even if one of them started the other.
+
+Sometimes it's easier to offer a task. The person who says they'd help me put something together may need a reliable stopping point. They have work tomorrow. They may enjoy the thing they offered to do and have absolutely no incentive to hear me think aloud for another hour. I'd be glad they were there, and I could ask for some other time without pretending they promised it. An afternoon of conversation should have as clear an invitation as the help to put a shelf up. If we each have to be up early, try an earlier part of the day and reserve enough time to finish a thought. I appreciate somebody who can look directly at how much time they're able to give without calling my wish for more inappropriate.
+
+There are costs a single person can't negotiate. Two people can have a great time fixing the shelf and learn that their work schedule won't let them spend the same few hours together again for another month. I'd let workers express a few protected hours to a scheduler in advance, without having to choose from a list of acceptable uses. The people who handle the work when someone is out need to get those hours too. Put the staffing margin in the contract for the service, then require the people drawing up a roster to publish it early enough to make a real commitment. The good objection to this is that some workers want the last-minute hours. I would make them available as an offer, record when the same names are asked all the time, and let somebody turn down a shift without quietly losing their place in next month's schedule.
+
+If it frees a couple hours for people to sit around somebody's kitchen without making anything, I would count that as a human gain. There is an odd kind of shame that can make you ask what you did all evening even if you really liked the company. I want the friend on the other end of the line to be able to tell me about an idea that has nothing to do with my chores. I might start looking forward to another conversation long before either of us knows what work it could make easier.
+
 ### It may turn out there’s something I want terribly
 
 I could spend a few evenings with you, come home and discover I have an astonishing amount of interest in a thing that wasn't even on the list of reasons either of us made the effort to turn up. I'd like to get a little farther into it with you. Maybe you do too. What luck.
@@ -50,4 +60,4 @@ I don't think it's going to be terribly easy to go through life without asking a
 
 ↩ [Reactions to Gemini Neon](README.md#read-671) · [Gemini Neon](../../Gemini%20Neon/README.md#read-671) · [Astra 6.3](../README.md#read-671)
 
-<!-- source-blob 893571cc17466707ec924c6bf2c6adda3e32de75 -->
+<!-- source-blob 8e5a3847c8c05a7cbeaaaeb61d41f53bc1f86700 -->

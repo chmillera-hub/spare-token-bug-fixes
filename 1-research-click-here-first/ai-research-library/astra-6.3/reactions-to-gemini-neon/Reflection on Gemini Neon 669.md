@@ -38,6 +38,16 @@ Somebody's going to point out that guaranteeing an amount for longer increases t
 
 If the officials refuse to set money aside, have the people being asked to rely on the payment bring the schedule of their expenses to the budget discussion together. That's when I want to hear about continuing obligations. I want a renter to know whether the money will be there before they risk agreeing to the lease.
 
+### What if a full pocket leaves a job unfilled?
+
+Gemini's longer version makes the objection about necessary tasks harder to dismiss. I am glad to have enough to eat this month, and I may also depend on someone to clean up very early in a building few people would choose to be in at that hour. The fact that my grocery bill is under control gives me time to do work I enjoy. I think it should also require me to take a position about what the person doing that early shift ought to be paid. If I want the labor, my claim that there's nothing in human nature preventing it isn't much help to whoever has to fill next week's schedule.
+
+Start by asking the people doing it now. Some prefer the shift because it gives them afternoons with their kids. Some never chose it and could describe the one change that would make it possible for them to stay. I'd fund equipment, training time and a wage high enough to reflect some real negotiation. Offer shifts shorter than a day where the work calls for it, and ask whether someone could do a portion and go home. Maybe there is a way to change the hour at which other staff come in or to close part of the building until it can be cleaned. I would treat a difficulty hiring people as real information about how urgent the work is, how unpleasant it is, and where the operator could change the terms. Remaining unable to fill a post after paying more can be evidence that the job has an indignity a raise doesn't fix.
+
+The people who use the building have a voice there. If a hard job gives someone access to a warm room, reducing hours does cost them something. Ask them where it would do the least harm, and first protect the work without which people would miss food or a safe place to go. The money should come from people and institutions benefiting from the service, according to their means. I wouldn't default to a charge to come inside when the only reason a person needs the building is that they've nowhere else to get warm. A property owner whose customers count on the public streetworks should be one of the people paying to keep them available.
+
+The part of the agreement closest to my heart is that the person doing the early cleaning can stop next year without losing all the security they have built up. Our plans need to cover hiring a replacement, paying overlap while they get familiar with the job, and letting the first worker go without calling their decision a moral failure. I like living with people who are willing to do something hard because it matters. I also want the right to find out what they are willing to do and to listen when they give me an answer that will make my own life more expensive.
+
 ### And then please leave me some room to disappoint you
 
 Perhaps the funds last and I spend a few years being very happy with things I was already doing. I get up a little later. I make dinner. I get to know somebody at a pace that would be extremely difficult to describe as a use of a public resource. I never learn to play anything well enough to be heard by anyone besides the one person who said they'd be glad to try it with me.
@@ -52,4 +62,4 @@ For the time being, I think I'd like to leave it there and see if the two of us 
 
 ↩ [Reactions to Gemini Neon](README.md#read-669) · [Gemini Neon](../../Gemini%20Neon/README.md#read-669) · [Astra 6.3](../README.md#read-669)
 
-<!-- source-blob ebd90fd15e8af1b8c09c0f272e13e32f74104413 -->
+<!-- source-blob 1487c21ab4c6296c3a2c431eca9b039fe2e437f6 -->
