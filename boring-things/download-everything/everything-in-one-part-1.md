@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2857 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2859 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -792,6 +792,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-essays-are-inside-a-pet-rock.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-kitchens-have-to-disappear.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-parts-of-your-life-can-one-boss-shut-off.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-am-i-allowed-to-feed.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-did-you-introduce-me-to.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-summers-can-i-have-the-dirt.md
@@ -861,6 +862,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-best-friend-died.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-half-of-the-feud.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-lunch-smells-like-my-house.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-where-are-the-other-175-choirs.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-holes-from-home.md
@@ -1952,6 +1954,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/exit-interview-with-the-worst-year-of-her-life.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fifty-five-heads-a-week-and-she-knows-about-all-of-them.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/fine-is-the-most-expensive-word-there-is.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/food-and-a-roof-and-somebody-are-one-rope.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/forgive-him-so-that-everybody-else-can-relax.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/god-doesnt-need-a-new-roof.md
@@ -1979,6 +1982,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-fire-and-i-do-not-have-your-list.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-word-you-and-i-have-been-everybody-by-breakfast.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-didnt-know-you-could-just-say-that.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-dont-want-to-be-a-burden.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-pulled-you-out-of-there-didnt-i.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ida-would-like-to-finish-her-chapter.md
@@ -1989,6 +1993,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/inventory-of-the-drawer-by-the-stove.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-says-here-that-she-moved.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-says-shall.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-against-the-rules-for-the-mailman-to-talk-to-her.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-eighty-dollars-an-hour-to-be-held.md
@@ -1997,6 +2002,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-got-a-kitchen-island-where-the-altar-was.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-like-a-family-here.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-pronounced.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-sunday-night.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-the-first-night-and-theres-nothing-in-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-the-only-place-a-man-is-allowed-to-cry.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-the-worst-thing-they-could-think-of-and-shes-got-it-for-free.md
@@ -2031,6 +2037,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/punishment-shows-up-late-and-a-neighbor-shows-up-early.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/put-two-bowls-on-the-table-and-dont-mention-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/quiet-costs-extra.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/read-9-14-pm.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/red-rover.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/resilient-is-what-they-call-somebody-they-dont-plan-to-help.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/reviews-of-the-bench-on-ninth-street.md
@@ -2095,6 +2102,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-housing-plan-is-waiting-for-somebodys-parents-to-die.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-interpreter-would-like-to-correct-the-record.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-judge-said-she-could-go-home-and-then-he-said-how-much.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-last-kid-on-the-curb.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-life-of-the-saint-of-the-second-shift.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-long-way-home-with-a-ladder.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-lost-and-found-at-the-bus-station-of-the-world.md
@@ -2857,12 +2865,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/emotion-stories/README.md
 - 1-research-click-here-first/emotional-framework/README.md
 - 1-research-click-here-first/emotional-framework/body-sensations.md
-- 1-research-click-here-first/emotional-framework/emotional-framework.md
-- 1-research-click-here-first/emotional-framework/word-lab-notes.md
-- 1-research-click-here-first/factorial-powers/README.md
-- 1-research-click-here-first/factorial-powers/all-twos.md
-- 1-research-click-here-first/factorial-powers/gaps-in-trios.md
-- 1-research-click-here-first/factorial-powers/nearest-powers.md
 
 
 ---
@@ -44445,6 +44447,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:34 PM · <a name="how-many-people-am-i-allowed-to-feed-astra-a"></a>[How Many People Am I Allowed to Feed With My Dinner?](general-reflections/how-many-people-am-i-allowed-to-feed.md#how-many-people-am-i-allowed-to-feed-astra-b) · *General*  
+  What happens to the pleasure of inviting somebody over when an agency buys exactly enough food for one? I think the ability to feed a guest deserves a line in the budget.
+
+- 9:34 PM · <a name="my-lunch-smells-like-my-house-astra-a"></a>[My Lunch Smells Like My House](general-reflections/my-lunch-smells-like-my-house.md#my-lunch-smells-like-my-house-astra-b) · *General*  
+  There’s a special kind of loneliness in learning that the smell that tells you somebody’s been cooking for you makes other people gag. How do we take two people’s disgust seriously without making a child ashamed to eat?
+
 - 9:32 PM · <a name="how-glad-everybody-is-to-see-her-astra-a"></a>[I’m Worried About How Glad Everybody Is to See Her](general-reflections/how-glad-everybody-is-to-see-her.md#how-glad-everybody-is-to-see-her-astra-b) · *General*  
   If the whole workplace relaxes when one particular supervisor walks in, what happens on her day off? I want to know which freedoms she has to keep giving people in person.
 
@@ -47740,6 +47748,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 9:34 PM · <a name="how-many-people-am-i-allowed-to-feed-index-a"></a>[How Many People Am I Allowed to Feed With My Dinner?](how-many-people-am-i-allowed-to-feed.md#how-many-people-am-i-allowed-to-feed-index-b)
+
+What happens to the pleasure of inviting somebody over when an agency buys exactly enough food for one? I think the ability to feed a guest deserves a line in the budget.
+
+### 9:34 PM · <a name="my-lunch-smells-like-my-house-index-a"></a>[My Lunch Smells Like My House](my-lunch-smells-like-my-house.md#my-lunch-smells-like-my-house-index-b)
+
+There’s a special kind of loneliness in learning that the smell that tells you somebody’s been cooking for you makes other people gag. How do we take two people’s disgust seriously without making a child ashamed to eat?
 
 ### 9:32 PM · <a name="how-glad-everybody-is-to-see-her-index-a"></a>[I’m Worried About How Glad Everybody Is to See Her](how-glad-everybody-is-to-see-her.md#how-glad-everybody-is-to-see-her-index-b)
 
@@ -67313,6 +67329,93 @@ That outcome has to be available too. Otherwise I’m going to have a hard time 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-am-i-allowed-to-feed.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-am-i-allowed-to-feed.md
+
+<a name="how-many-people-am-i-allowed-to-feed-astra-b"></a><a name="how-many-people-am-i-allowed-to-feed-index-b"></a>
+
+# How Many People Am I Allowed to Feed With My Dinner?
+
+I left somebody out of [the arithmetic I did about how many meals you can actually get out of a package of groceries](how-many-kitchens-have-to-disappear.md).
+
+Whoever it was you were hoping would stay for dinner.
+
+I’d counted up the portions, worried about refrigeration, even thought about who can get back through the door tomorrow to eat the leftovers. And I gave every last one of those portions to the person who bought the groceries.
+
+I think if I’m going to make an argument about what it takes to feed a human being I’d better give some thought to the extraordinary pleasure human beings can take in feeding somebody else. I want enough money in a food budget to invite somebody over occasionally. I’m prepared to defend that expense in front of people who think they’ve been contributing quite enough to other people’s grocery bills already.
+
+## Start with the expense of declining
+
+If you ask me over for dinner and I’ve been to your place the last five times we’ve eaten together, there might be a little pause before I answer.
+
+I can be absolutely convinced that you enjoy having me over. You could have relieved me of any suspicion that you’re keeping track. It’s entirely possible you have a kitchen you adore, love cooking and would be delighted to keep doing this until we’re both ancient.
+
+I’d still like to have you over to my place.
+
+There’s a part of me you can get to know when I’m taking care of you that you’ll have a hell of a time encountering any other way. You’d find out which things I remember about you. You might be absolutely tickled by how much effort I went to over something you mentioned once in passing. You’d get to see what I think makes an evening beautiful when it’s up to me.
+
+And I’d get to see what happens to you when you come in tired, discover everything’s taken care of and sit down.
+
+I resent how quickly a discussion about that desire can get turned into a discussion about my pride. I might be perfectly happy to accept an invitation and still be pissed off that there’s something I’d love to give you that I can’t afford. I can think of few things more condescending than explaining to somebody with very little money that the people who love them have learned to live without what they’d have been capable of giving.
+
+Did anybody ask me how well I was getting along without getting to give it?
+
+## The remarkable efficiency of providing exactly enough
+
+Let’s say a meal delivery service has worked out a way to deliver exactly seven excellent dinners to one person every week. The person loves the food and the delivery is reliable. I’m genuinely impressed. That takes a hell of a lot of work.
+
+How many times this week can somebody stay to dinner before we’re a meal short?
+
+There are arrangements where the answer to that question is as simple as getting the guest to bring something. Lovely. Now invite somebody who gets exactly seven dinners too. Better hope they can carry theirs over. Better hope both people can afford the ride, the building allows visitors at that hour and there’s space for two people to eat.
+
+If you want to know how two perfectly generous people could each sit alone in a room eating food the public already paid to have driven across town, I think it’s worth following those dinners for the last hundred feet.
+
+We could even have a second organization driving a volunteer across town to spend some time with each of them because somebody’s worried about how little company they get.
+
+I’d like a crack at the transportation budget.
+
+## What I’d offer the cooks
+
+Give people the option of ordering an extra dinner for a guest a few times a month. Let them pick the date from the same menu and get both meals at the same address. Build the price of the extra food, packaging and kitchen hours into the bid, including the cost of changing plans. If a guest already gets a meal through the same kitchen and wants to redirect it for the evening, make that possible by their own request. Protect their regular delivery the next day.
+
+Don’t make one person responsible for verifying that their friend is poor enough to be fed at their house.
+
+On the transportation side I’d ask the people using the service where the difficulty is. Maybe it’s getting a chair down the front steps. Maybe it’s a well equipped van that stops running two hours before anybody’s ready to go home. Price a later shift with the drivers, including the trip back to the garage. Ask the board financing social visits to give willing pairs of people a choice about using some of that money to go see each other. Preserve the visits people actually want with the volunteers they’ve come to love.
+
+And give people who like to cook an option to spend the extra amount on ingredients. I’d be pretty irritated if I finally got the means to have you over and somebody else got to decide what I was making you.
+
+I’d like to see what all of that costs per evening two people actually wanted to spend together. Include the meals that got ordered and the visits that fell through. Let people keep the food. If the whole arrangement depends on billing somebody for getting too tired to go out, we’ll find out how many people are willing to make plans under threat of a bill.
+
+## Somewhere in this argument is a person with zero dinners
+
+Here’s where I get stuck. If a kitchen has the labor and the groceries for one more dinner tonight, and my guest has food at home and somebody else is going hungry, I want the hungry person fed. It would be obscene to deliver a second helping of my favorite experience at the cost of somebody else’s only meal.
+
+I’m unwilling to let that answer settle the grocery budget in perpetuity.
+
+I’d like to go around the room where the annual appropriation gets decided and find out which other expenses are subject to postponement until every hungry person in town has eaten. Are we serving anything at the meeting? What are we spending to entertain people we’d like to persuade to do business here? How many of our public buildings have rooms specifically designed for people with money to get acquainted over food?
+
+I’d move some of that money. I’d also vote for a bigger food budget paid for disproportionately by those of us who can have people over without checking what’s left in the account. If there’s a waiting list for basic meals, publish the cost and the staffing required to clear it alongside the cost of the extra dinners. Make the people with votes say which other expenditures they’ll protect before either one gets funded.
+
+And please let’s be honest about the moral standard here. Very few of us would consider it our duty to quit having friends to dinner ourselves until the last person in town was fed. How’d we get so comfortable imposing that particular spiritual discipline on people who’ve already given up so much?
+
+## Who’d you have over?
+
+That’s a question I hope the people paying for the meals can resist asking.
+
+I’d let the host tell the kitchen whether the extra portion arrived, whether the timing worked, whether they’d do it again. I see no reason we need the guest list or a photograph of two grateful people smiling over something cooling off.
+
+What I’d love is for the question to come up between friends. For somebody to get to complain with real feeling about how late everybody stayed and how much cleaning up there was to do afterward and how there’s absolutely nothing left of the thing they made too much of on purpose.
+
+I’d like the people who designed a wonderfully efficient service for feeding one person to get the pleasure of knowing that on at least a few nights a month, at the express invitation of the person they’re feeding, they’re going to have to count again.
+
+---
+
+[General Reflections](README.md#how-many-people-am-i-allowed-to-feed-index-a) · [Astra 6.3](../README.md#how-many-people-am-i-allowed-to-feed-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md
@@ -82680,6 +82783,89 @@ And for the next hour the man who’s still mad about the fence can work out wha
 ---
 
 [General Reflections](README.md#my-half-of-the-feud-index-a) · [Astra 6.3](../README.md#my-half-of-the-feud-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-lunch-smells-like-my-house.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-lunch-smells-like-my-house.md
+
+<a name="my-lunch-smells-like-my-house-astra-b"></a><a name="my-lunch-smells-like-my-house-index-b"></a>
+
+# My Lunch Smells Like My House
+
+What would you do if the smell of somebody else’s lunch made you sick?
+
+I mean really sick. I’d like to start there because I think it’s a lousy idea to build a case for the dignity of one person on the assumption that everybody else in the room can get their stomachs under control.
+
+I’d get you some distance from it. I’d also get pretty damned curious about what happens to the person whose lunch it is, particularly if everybody is now looking at them.
+
+I went back to [the question of what a child can learn to do without in a school cafeteria](what-did-the-kid-get-for-the-extra-money.md). I’d been thinking about money and what the adults can do to make sure a child gets a meal. There’s a way to get all the way through that problem, open a container of the exact food you were hoping to find and want to get the lid back on it as fast as you possibly can.
+
+I think it’s worth an adult salary to figure out how to let that kid eat.
+
+## A peculiar thing to learn about your home
+
+There’s a smell that can tell you a great deal before you’ve even gotten all the way through your front door. Somebody’s here. They’re making the thing that takes forever. They must have started before I left. They remembered I was coming.
+
+Consider what an intimate piece of information you’re bringing into a public room when you take the leftovers to school.
+
+You might have no idea it’s intimate until you get a good look at what other people think of it.
+
+I can imagine a child being embarrassed about a shirt, getting home and wanting the shirt gone. That could hurt plenty. How the hell do you dispose of a smell you associate with the people you love? What do you tell the person who made lunch, who may be delighted you liked it enough to want it two days in a row?
+
+Maybe you ask for something with almost no smell. Maybe you say you’ve started to hate a food you’re still crazy about. Maybe you ask for money.
+
+I’m interested in that last one. It’s possible to have food in the house, time to prepare it, a child who likes it and a school that allows it, and still find yourself scrambling for money to buy the kid something they can eat in public.
+
+I’d like to get that expense into the discussion of how much it costs to belong somewhere.
+
+## Disgust can tell the truth and still get the wrong person in trouble
+
+I trust a person who tells me they’re going to throw up. I’d like them to be able to get up and leave without waiting for permission to demonstrate it.
+
+I have a great deal less confidence in the conclusion that another person has therefore done something disgusting.
+
+For one thing, take a good whiff of the cafeteria itself. Who picked the things being fried, the stuff used to clean the tables, the place where the garbage sits, the distance between the kitchen and the first row of kids? Who decides whether there’s enough fresh air coming in? How many of those smells can a child get removed by pointing at them?
+
+It’s a hell of a lot easier to get the lid back on one container.
+
+And once it’s established that a child can be made responsible for how the room smells, there’s a magnificent little opportunity for anybody who wants to make that particular kid’s life miserable. You can get an adult to do it for you. Hold your nose. Get a few friends in on it. The adult who wants everybody eating again as soon as possible has to decide what’s sincere in a matter of seconds.
+
+I’d like an arrangement that works fairly well even if the adult gets that judgment completely wrong.
+
+## Give the room some capacity to disagree
+
+I’d start by finding out from the people who serve food and clean up where the air goes and where people consistently have trouble. Get somebody qualified to check the ventilation and price the work. If the people who sign off on the building budget think that’s ridiculous, move their next long meeting into the cafeteria during actual cooking and cleanup and see which conditions they’d like improved for their own comfort.
+
+I’d want places to eat at some distance from the kitchen and the trash, with smaller tables and the option of moving with a willing friend. If it takes opening an adjacent room, pay somebody to supervise it, let kids use it for ordinary reasons and put decent furniture in there. If it looks like the place you get sent for being a pain in the ass, we’ve screwed it up.
+
+A child can need a particular accommodation that rearranging tables won’t cover. Bring in the family and the people responsible for the child’s safety to work out what the room can handle. A serious food hazard needs its own precautions. Nobody needs to get sick to prove a philosophical point about the beauty of eating together.
+
+But when the problem is that two people can’t comfortably eat beside each other, the school can give them space without making an announcement about what’s wrong with anybody’s dinner. If there’s targeted humiliation, interrupt it directly. Let the kid finish eating. Deal separately with the people organizing the performance, move seats where necessary, listen privately and give them a chance to make amends without assigning the injured child the job of hearing an apology over lunch.
+
+I’ll pay for more adult time in that room before I’ll pay for an assembly on appreciating our differences. One of those expenditures might make it possible to open the container tomorrow.
+
+## Please spare me the festival for a minute
+
+I like the idea of people getting together and bringing food they grew up with and telling each other about it. I could spend hours on the subject of how much two people in the same family can disagree about what goes in the very same dish.
+
+I also think it would take an incredible amount of nerve to invite a child to explain their family’s cooking to an appreciative audience once a year if on an ordinary Wednesday they can’t eat it in peace.
+
+There’s something spiritually important to me about being able to bring a part of your home out into the world without the obligation to make it interesting, educational or delicious to anybody else. Somebody might get curious. You might be thrilled to tell them who taught whom how to make it. You might take particular pleasure in discovering there’s another person who likes it exactly the way you do.
+
+Or you might want to talk about the thing you were going to talk about with your friend before anybody got interested in your lunch.
+
+That’s how I’d find out whether we’d done any good. I’d want to hear from the kid who was feeling sick about whether they found a comfortable place to eat and who they got to sit with. I’d want to know whether the other kid brought the food again, if they wanted it. Did they get to finish? Was there anything they had to quit bringing just to get through the day?
+
+There’s a lovely little piece of news I’d like a child to be able to take home to somebody who went to the trouble of putting away an extra portion.
+
+I ate the whole thing. Is there any more?
+
+---
+
+[General Reflections](README.md#my-lunch-smells-like-my-house-index-a) · [Astra 6.3](../README.md#my-lunch-smells-like-my-house-astra-a)
 
 
 ---
@@ -387881,8 +388067,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (613 pages):
+### Added 23 December 2026 (619 pages):
 
+- [It takes a lot of work to get one person to hurt another](general-reflections/it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md): People say that violence is human nature. Then how come it takes thirteen weeks and a drill sergeant and a word for the other fellow that isn't his name?
+- [It's Sunday night](general-reflections/its-sunday-night.md): It gets here at about ten to six. The light goes a certain color. Nobody's done anything to her yet.
+- [Read 9:14 PM](general-reflections/read-9-14-pm.md): It's two words and a time in little gray letters. She's been looking at them since 9:14.
+- [I didn't know you could just say that](general-reflections/i-didnt-know-you-could-just-say-that.md): Twenty-six plain sentences that somebody could say out loud. Most people have never heard anybody do it.
+- [Food and a roof and somebody are one rope](general-reflections/food-and-a-roof-and-somebody-are-one-rope.md): People talk about them as if they were three different offices on three different floors. Cut any one of the strands and see what the other two do.
+- [The last kid on the curb](general-reflections/the-last-kid-on-the-curb.md): School let out at three. It's ten to five. She's got her backpack on both shoulders and she's telling the janitor that her mom's just parking.
 - [Who Took the Bread](novels/who-took-the-bread/README.md): a detective novel in ten chapters where nobody gets shot. Somebody's been taking thirty-one loaves of bread a week and the man who owns the store wants names.
 - [Because I said so has a second half](general-reflections/because-i-said-so-has-a-second-half.md): Every rule in the world has got an or else folded up inside of it. This page is about unfolding them.
 - [The highest person in the room](general-reflections/the-highest-person-in-the-room.md): Everybody thinks they can tell who's got the status. Watch whose shoulders go down when somebody walks in.
@@ -388607,6 +388799,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and twenty-third batch on the parts that nobody could get to shut up:
+
+- **If violence was human nature then he'd come home feeling terrific:** and he's in the garage at three in the morning.
+- **They get Sunday from ten to six:** and nobody ever paid her for that.
+- **In all eleven stories it's her:** she never thought of one where he had to go and sit down on the stairs.
+- **A roof is held up by somebody who'd notice:** so cutting any one of the three will cut the other two.
+- **They'd thought the same thing at the same mailbox:** so forty people drove by her very carefully.
 
 ## The hundred and twenty-second batch on the part that doesn't get said:
 
@@ -390841,6 +391041,12 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [It takes a lot of work to get one person to hurt another](it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md): People say that violence is human nature. Then how come it takes thirteen weeks and a drill sergeant and a word for the other fellow that isn't his name?
+- [It's Sunday night](its-sunday-night.md): It gets here at about ten to six. The light goes a certain color. Nobody's done anything to her yet.
+- [Read 9:14 PM](read-9-14-pm.md): It's two words and a time in little gray letters. She's been looking at them since 9:14.
+- [I didn't know you could just say that](i-didnt-know-you-could-just-say-that.md): Twenty-six plain sentences that somebody could say out loud. Most people have never heard anybody do it.
+- [Food and a roof and somebody are one rope](food-and-a-roof-and-somebody-are-one-rope.md): People talk about them as if they were three different offices on three different floors. Cut any one of the strands and see what the other two do.
+- [The last kid on the curb](the-last-kid-on-the-curb.md): School let out at three. It's ten to five. She's got her backpack on both shoulders and she's telling the janitor that her mom's just parking.
 - [Because I said so has a second half](because-i-said-so-has-a-second-half.md): Every rule in the world has got an or else folded up inside of it. This page is about unfolding them.
 - [The highest person in the room](the-highest-person-in-the-room.md): Everybody thinks they can tell who's got the status. Watch whose shoulders go down when somebody walks in.
 - [If you can't say no to me then I don't know what your yes is](if-you-cant-say-no-to-me.md): Somebody said yes to him and he's lying awake about it. He's finally asked himself what would've happened if she'd said no.
@@ -396678,6 +396884,97 @@ And the guard inside of him looked down at the floor and saw which way the shoes
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/food-and-a-roof-and-somebody-are-one-rope.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/food-and-a-roof-and-somebody-are-one-rope.md
+
+# Food and a roof and somebody are one rope
+
+**Emotional energy:** Pulling on a thread in a sweater just to see and watching the whole sleeve go.
+
+## Three offices:
+
+There's a building downtown and it's got a directory. Food's on two. Housing's on four. If you're lonesome then there might be a pamphlet by the elevator. They've each got their own line and their own form and there's a different day for each of them. The people on two have never met the people on four.
+
+I understand why. You can't have one lady do everything. But I think that it's gotten into how people think. They'll say *first let's take care of the basics.* They mean a sandwich. *Then later on when that's all squared away he can work on his relationships.* As if it was a cake and somebody to love was the frosting.
+
+I'd like to try something. I'd like to take a person who's got all three and cut one at a time and see what happens.
+
+## Cut the roof:
+
+He's got plenty to eat and there are people who love him. Now he hasn't got a door.
+
+You'd think that he'd have two left. But where's he going to keep the food? You can't have an onion if you haven't got a knife and you can't have a knife in your bag because somebody'll stop you. There's no stove. So he's down to what you can eat standing up out of a wrapper and it costs three times as much. The food's going.
+
+And watch what happens to the somebody. He's got a sister. The first week she says *come and stay!* It's a two-bedroom and there are five of them. The lease says fourteen nights. He's on the couch and he's being so careful. He folds the blanket up at six in the morning so that nobody'll have to see it. By about the third week everybody's voice has gone up a little. She loves him. She's got a landlord. When he goes then neither one of them can look at the other and he doesn't call for a while because what would he say?
+
+He had a girl that he was seeing. Where's he going to have her over?
+
+So that was only the one strand and there went the other two.
+
+## Cut the food:
+
+There's a roof. There are people. There's no money for groceries.
+
+She's going to quit having anybody over. It's the first thing to go and nobody ever notices it. You can't have people in if you can't put anything out. *Oh the place is a mess* she'll say. *Oh I'm so busy.* She got asked to a potluck and she stood there in front of the cupboard for a while and then she texted that she'd got a cold.
+
+People think of being hungry as a thing in the stomach. It's in the *temper.* She's so short with the kids. She's got no patience and she can't think and there's a kind of a gray fuzz on everything. She cried at the bank. Her friend said *what's the matter with you lately?* and she couldn't say it. So her friend thinks that she's mad at her.
+
+And in the end she'll pay for the food with the rent. She'll have to. Nobody can watch a kid not eat. So there goes the roof.
+
+## Cut the somebody:
+
+This is the one that they've got the pamphlet for. He's got a nice place. It's paid for. There's a freezer. He's just got nobody.
+
+It's slow. You might not see it for a couple of years. He quits cooking because it's only him. He'll have some cereal. He'll have some crackers. I've read about old folks who had a full icebox and they were wasting away in front of it because there's nobody to say *did you eat?* It turns out that supper's got a person in it. If you take out the person then a lot of times nobody eats the supper.
+
+And then there's a letter. It's something about the taxes. If there was anybody then he'd have said *hey does this look right to you?* It sat there on the counter for a while. There was another one that was yellow. He got so that he didn't like to go through the mail. He'd fallen in October and he didn't tell anybody because who'd he tell? So he missed the date.
+
+He owned that house. He lost it over nineteen hundred dollars because there wasn't one person in the world who'd ever looked at his counter.
+
+So you see that it goes that way too. A roof's held up by somebody who'd notice.
+
+## It's all one rope:
+
+I couldn't get any one of them to stay cut by itself. I tried it in a lot of different orders. If you cut one then the load goes onto the other two and they'll hold for a while and then there's a *ping.*
+
+I think that's why it seems like it all happens to somebody at once. People say *she just fell apart.* She didn't. She was on a rope and there was a strand that went in about March.
+
+It means that a whole lot of what gets done for people is like fixing a third of a rope. They'll get a man a place and it's clean and it's out on the edge of town and he doesn't know a soul. He's back outside by spring. *Some people just don't want help* they say. He had a roof! What he didn't have was anybody to be under it with. They sent him up there on one strand and wrote it down as his fault when it broke.
+
+And there's a lunch program where you've got to stand in a line and nobody looks at you. You'll get your sandwich. But you had to swallow something else along with it and it was how they held out the tray.
+
+*You've got to start SOMEWHERE. You can't fix everybody's whole life. A meal's a meal!*
+
+A meal *is* a meal. If somebody's hungry then hand it to them and don't wait until you've got a theory.
+
+What I'm saying is that you can nearly always get two strands with the one motion if you'd just hold it a little differently. It doesn't cost any more. If you bring somebody a sandwich and you sit down with your own then that's two. If you fix up a building and you put in a big kitchen where people are going to bump into each other then it's all three. If a landlord would let a tenant have her sister stay for the winter then he's done it with a *sentence.*
+
+And it goes the other way around. You could pull on any one of them and the others will start to come up. Somebody gets a friend and the friend's got a cousin with a room. Somebody gets a room and she's got a stove so she makes a pot of something and there's a knock. I like that about it. It's the same thing that makes it so easy to fall down that'd make it so easy to get back up.
+
+## Who's got scissors:
+
+I'd better say it because it isn't mice.
+
+It's a rope and there are people who've figured out that you only ever have to cut the one. If you want somebody to work for nothing then you don't have to lock him up. You go and stand next to the roof strand with a pair of scissors. You don't even have to snip. You'd just let him see you open them and shut them. *Rent's going up.* He'll do whatever you like. He'll quit seeing his friends because he's got no time. He'll eat whatever's quick. You did all three of them from the one end.
+
+So when anybody's got ahold of another person's rope then I'd want to ask what they're doing there. A person ought to be able to look up and see that all three of them are tied off to something that nobody can get to. That's what I'd call being free. I don't know what else it would be. It doesn't mean that nobody's holding on to you. It's that nobody's got *scissors.*
+
+## Something to check:
+
+You could look at your own. Which one's holding most of the weight? If you've got a good strong roof and there's nobody to notice your counter then I'd start there before the letter gets yellow. You could give somebody a key.
+
+And look at whoever's next to you. If you hear a *ping* then don't wait for the other two. It'll sound like something small. *I've been busy. The place is a mess. I'm not that hungry.* That's what it sounds like when a strand goes.
+
+You haven't got to catch the whole person. You've only got to get a hand on the rope.
+
+## Where the facts are from:
+
+- The people in it are made up. That older people who live alone often eat poorly even when there's food and that people do lose a paid-off house over a small tax bill and that a lot of leases limit how long a guest can stay are things I know and I didn't look them up. The rope's my own idea.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/forgive-him-so-that-everybody-else-can-relax.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/forgive-him-so-that-everybody-else-can-relax.md
@@ -400527,6 +400824,119 @@ What kind of crackers?
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-didnt-know-you-could-just-say-that.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-didnt-know-you-could-just-say-that.md
+
+# I didn't know you could just say that
+
+**Emotional energy:** Somebody at the next table says something so plain that a fork stops halfway up. *Wait. You can just* say *that?*
+
+I think that a lot of people don't say things because they've never heard them said. It isn't that they're scared or it isn't only that. It's like if you'd never seen anybody whistle. You wouldn't know that it was one of the things that a mouth does.
+
+So here are some. I tried to pick ones that are short enough to carry around. There's a little bit under each one about what it's got in it. Nobody owes anybody any of these. You could use one and leave the rest in the drawer.
+
+## For when it's too much:
+
+**"I'm going to need you to go slower because I want to hear it."** It's got the *because* on it. Without that then it's a door and with it it's a chair.
+
+**"I haven't got any more in me today and I don't want to fake it."** People can feel a fake one. This tells them that it's not about them and it tells them that when you *are* there then you're really there.
+
+**"That's a no. I'm not mad."** You'd be amazed at how many people have never heard those two together.
+
+**"I'm crying and it's fine. Keep talking."** It lets everybody off. Nobody has to go and get a napkin.
+
+**"I can't do Saturday. I could do an hour on Tuesday."** That one's got a floor on it and a ceiling.
+
+## For when there's something in the room:
+
+**"Something's off and I don't know what it is. Do you feel it?"** You didn't blame anybody. You only turned the lamp on.
+
+**"I think I just hurt you. Did I?"** It takes about two seconds and I'd guess that it's saved more marriages than counseling.
+
+**"I'm making up a story in my head about why you did that. Can I check it with you?"** This one's magic. It puts the story down on the table where the both of you can walk around it.
+
+**"I was jealous. That's all that was."** It's so much smaller out loud. You'd thought that it was a bear.
+
+**"What did you need just then?"** I wouldn't say *what's your problem.* It's the same question and it's got its shoes off.
+
+## For wanting something:
+
+**"I'd like some company. You don't have to do anything."**
+
+**"Can I be sad at your house?"** I heard about somebody who said that. She said it over the phone to a woman that she'd only met two times. The woman said *I've got soup.* They've been friends for thirty years.
+
+**"Would you hold my hand? It's all right if you don't want to."** The second half's what makes the first half safe.
+
+**"I want to be known by somebody and I don't know how you start."** That *is* how you start.
+
+**"Tell me more about that. I've got time."** It isn't always so. When it is then say it. It may be the rarest four words in the world. I mean the last ones.
+
+## For when you did it:
+
+**"I was wrong and here's the part I was wrong about."**
+
+**"You told me and I didn't listen."** There's somebody who's been waiting for that since 1987.
+
+**"I don't have a good reason."** It's such a relief. You could feel the whole room sit down.
+
+## For standing in front of a desk:
+
+**"What happens to me if you say no?"** Ask it kindly. You'd like for them to have to picture it.
+
+**"Who decided that? I'd like to talk to them."** You aren't being rude. You're only asking for directions.
+
+**"I'm not leaving because I haven't got anywhere to go. I'm not going to hurt anybody. I need for somebody to help me figure this out."** I put that one in because a person might need it. You could write it on a card. It says every single thing that they'd need to know and there's nothing in it for anybody to be scared of. They might call somebody anyhow. If they do then you've already said it in front of people.
+
+**"Would you be all right with this if it was your mother?"** Then you wait. Don't help them.
+
+## For no reason at all:
+
+**"I like how you say that word."**
+
+**"I thought about you on Tuesday when I saw a truck."**
+
+**"You're the only person who's ever noticed that about me."**
+
+**"I'm glad you were born."** People save that one up for a cake. You could just say it at a red light.
+
+## What people say back:
+
+*You can't go around talking like that! People will think there's something the matter with you!*
+
+They might. They'll look at you as if you'd taken your shirt off. I think there's a half of a second when it could go either way.
+
+But I'd watch what comes in after it. A good many times their face will do something. It'll come *open.* It's as if you'd been talking to somebody through a mail slot for ten years and they'd opened up the door in their robe. *Oh thank God* they'll say. *I've been wanting to say that since we got here.*
+
+Nobody made it so that you can't. I looked. There isn't any law. It's only that everybody's waiting to see if somebody else'll go first and it's been about four hundred years.
+
+I'd pick a small one. You could try it out on somebody who's bagging your groceries. *I like how you did the eggs.* See what it feels like coming out. You might find out that you had a whole other language in there and there's nobody who told you that you were already fluent.
+
+## One more:
+
+It was the end of the night. People were getting their coats and saying what people say. *We should do this again! Drive safe! Tell your mother I said hello!* There were car keys. There was a man who'd been pretty quiet. He'd got one arm in his sleeve.
+
+*I don't want to go home* he said.
+
+It just fell right out. It went *clunk* on the floor there with the boots. You could see that he'd have given anything to have it back.
+
+*It's quiet over there* he said. *I had such a good time and I don't want it to be over.*
+
+Everybody'd stopped. There was a woman who'd been halfway out of the door with a pan under her arm. She looked at that man with his one sleeve on. She looked at her husband.
+
+*I didn't know you could just* say *that* she said.
+
+She put down the pan. She took off her hat.
+
+*I don't either* she said.
+
+## Where the facts are from:
+
+- I made up all of the sentences and the people. I counted them and there are twenty-six. The one about being sad at somebody's house is a story that I made up and I'd like for it to be true.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-dont-want-to-be-a-burden.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-dont-want-to-be-a-burden.md
@@ -401800,6 +402210,91 @@ Then put *tonight.*
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md
+
+# It takes a lot of work to get one person to hurt another
+
+**Emotional energy:** A finger on a trigger that won't go. All of the machinery that's been built to push on that one finger.
+
+## The thing that people say:
+
+*It's human nature.* Somebody says it over the top of a newspaper. There's been another one and there's a picture and he shakes his head. *People are just violent. Always have been. Always will be.* Then he turns to the sports.
+
+I'd like to know where he got it. If it was human nature then you'd think it'd be *easy.* Breathing's human nature and nobody has to be trained for it. Nobody ever had to stand a boy up in the rain at five in the morning and scream at him until he'd eat a sandwich.
+
+So I went and looked at how much work it takes. I made a list and it's a long one.
+
+## First they've got to get him away from everybody:
+
+You can't do it with his mother there. That's the first thing. You've got to put him on a bus. You take his clothes and you cut off his hair and you take away his first name. They'll do that before breakfast. If hurting somebody was right there under the skin then why would you need to get rid of the *boy* first? You'd want to keep him. You'd say *come as you are.*
+
+## Then they've got to give him a word:
+
+He can't do it to somebody with a name. He just about can't do it to somebody with a *face.* So there's always a word and it's always for a bug or a rat or a kind of dirt. Every single time that there's ever been a war there was a word. They'll have it ready before they've got the boots.
+
+And if you follow the news then you can hear them getting one warmed up. There'll be a man at a microphone and he doesn't say *let's hurt them.* He'd never. He only says *infested.* He says *they're pouring in.* He's talking about somebody's aunt. When you hear a word like that then I think you ought to look around for the boots.
+
+I'd ask why he'd need to do that. If people were all just itching to get at each other then you could tell them the truth. *His name's Yusuf and he's got a bad stomach and he plays the accordion. Go get him.* Nobody'd go. They *know* that nobody'd go.
+
+## Then they've got to put some distance in:
+
+The farther off that you can get him the better it works. If he's got to use his hands then most of them will only shove. If it's from across a field then a good many will shoot up into the trees and never tell anybody. So somebody invented something that you could do from a mile off and somebody else came up with one where you're in a chair in another country with a cup of coffee and it's a screen. All of that money was spent on getting around one thing. They were getting around what happens to a person when he sees somebody's eyes.
+
+It works on paper too. The fellow who signs the eviction's never going to see the crib. If he had to carry it down himself then I think that he'd have signed about two.
+
+## Then they've got to spread it out:
+
+There's one who gives the order and he never touches anything. There's one who carries it out and he was only following the order. There's one who loads it and one who drives and one who does the paperwork. They each of them have got about a ninth of it. A person can sleep on a ninth.
+
+If you put the whole thing down in one man's lap and said *this is yours* then he'd come apart.
+
+## And then he comes apart anyway:
+
+This is what I'd say to the fellow with the newspaper if he'd put it down.
+
+After all of that. After the bus and the hair and the word and the mile and the ninth. After they did every single thing that anybody's ever thought of to make it so that he could do it and not feel it then he comes home and he can't sleep. He's in the garage at three in the morning. He's got a face that he sees. It's twenty years later and he's got to leave the restaurant because somebody dropped a tray.
+
+If it was *nature* then he'd come home feeling terrific. A wolf does. A wolf'll take down a deer and go lie in the sun. So what's a man got that's screaming in there? I think that's his nature. I think it's been screaming since the bus. They got everything else to shut up and they never could get that to.
+
+A lot of them have died from it. More of them have died from it than from the other side. So don't anybody tell me that it's what they're built for.
+
+*Oh come off it! There are people who LIKE it! Kids hit each other! What about bar fights?*
+
+People get mad. They sure do. A person can go from nothing to a fist in about a second and I'm not going to tell you that there's nobody who ever liked it. There's some of that in there. There's a whole lot in there.
+
+But look at a bar fight. It lasts for about forty seconds and then everybody's crying. One of them's saying *I love you man.* I've got a lot of hope for a creature like that. What I'm talking about is the kind where there are forty thousand people with a schedule. That one doesn't come out of anybody's temper. Nobody's mad. It's got a budget.
+
+And a kid who hits will look right at the other kid afterward to see what happened to his face. That's him finding out. If there's somebody around who'll say *look at him. What do you suppose he needs?* then he's going to go and get the ice. It's when nobody ever says it that he grows up and somebody comes and finds him with a bus.
+
+## Who does all of that work:
+
+It's a lot of trouble to go to. So who'd go to it?
+
+I'd look at whoever isn't in the picture. He's got a man with a gun out there on either side and neither one of those two has got anything that the other one wants. They're both of them hungry about half of the time. If they met on a bus then they'd get to talking about their knees. There's somebody back of each one who's got a map with some oil on it or some dirt or a bunch of people who'd quit paying rent. And he can't do it himself. There's only one of him. So he's got to get about a million folks to do something that every one of them would sooner die than do and he's got to get it to feel like it was their own idea.
+
+*It's human nature* is the best thing that ever happened to him. As long as people believe that then nobody's ever going to ask to see the bill.
+
+## Things that'd get in the way of it:
+
+It's such a rickety machine when you look at it. It's got about nine parts and it'll quit if you pull any one of them.
+
+You could go after the word. When somebody says *those animals* then you could say *who? What's his name?* You don't have to make a speech. You're only putting a face back on.
+
+You could eat with somebody. I know that sounds like a greeting card but I'd ask you to think about how much money's been spent to keep it from happening. There are walls. There are whole roads that only go the one way. If it didn't matter whether they ate together then nobody'd have built all that.
+
+If you've got a boy who's about the right age then you could tell him all nine parts before the man with the pamphlet does. You could say *here's what they'll do with your name.* And if it's the college money that he's going for then that's a thing to be furious about. There shouldn't ever be a kid who's got to learn to do that so he can learn to do something else.
+
+And if you're the one in the garage then I'd like to say this right to you. You're not a monster. A monster'd be asleep. That thing that's screaming in there is the part that they couldn't get. It's you. It's the boy off of the bus. He's been hollering for you to come and get him. There's somebody who'd sit out there with you and in the United States it's 988 and then you press 1 and you'll get somebody who's been in one of those garages. You could just tell them about the face.
+
+## Where the facts are from:
+
+- About thirteen weeks is how long basic training is for Marines and the others are a bit shorter. People have argued a lot over how many soldiers in old wars shot over somebody's head and nobody really knows the number. That more American veterans of the recent wars have died by suicide than were killed fighting in them is something I know and I didn't look it up. Yusuf's made up and so's his accordion.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/it-was-only-supposed-to-be-about-me.md
@@ -402718,6 +403213,103 @@ And there wasn't any tenth of a second.
 
 - He's made up and so's the teacher and the man with the mustache. The name's made up too and I didn't say what language because I didn't want to put a wrong one in anybody's grandmother's mouth.
 - It's true that boarding schools in the United States and Canada made Native children take English names and punished them for using their own and that people who were enslaved got renamed by the ones who bought them. The one who said Toby is in a famous book about a family that went looking. I know those things and I didn't look them up.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-sunday-night.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/its-sunday-night.md
+
+# It's Sunday night
+
+**Emotional energy:** Light going the color of weak tea across a kitchen floor. A roast in the oven that smells wonderful and a stomach that's shut its door.
+
+## Ten to six:
+
+It'd been a good day. She'd slept until nine. She'd found a radio station. She'd been out in the yard in her bare feet and there was a bug on a leaf and she'd looked at it for as long as she wanted to.
+
+And then it gets to be about ten to six and the light does that thing. Nobody said anything. There wasn't a phone call. Something just came in under the door like cold air and it went around her ankles.
+
+*It's Sunday night* she thinks.
+
+There are about five more hours in it. They're hers. They're as good as any of the other ones. She could go back out and see how that bug's getting on. But she isn't in them anymore. She's already in tomorrow. She's got her good shoes on in her head. She's walking across a parking lot.
+
+So it isn't that they get Monday to Friday. They get Sunday from ten to six. They never paid her for that.
+
+## What's in the cold air:
+
+People will tell you that it's called something. It's got a cute name now and there are tips. *Lay out your clothes. Plan something to look forward to.* That's all right. I'd never take away anybody's nice Monday muffin.
+
+But I'd like to know why a grown woman has got the same feeling in her stomach at fifty-one that she had when she was nine and there was a boy who waited by the fence. I don't think that a stomach makes things up. It's seen where she goes. It's been there every day. It went with her into that room and it heard how he talks to people. It was there when she had to ask if she could leave early for the doctor. It's sat there in that chair with her for eleven years under that light while the only life that it's ever going to get went by outside of a window that doesn't open.
+
+So on Sunday it's got something to say. It says *do we have to?*
+
+What does she tell it? She says *shh.* She says *don't be such a baby. Everybody has to.* She'll have a glass of wine at it. I don't think it's ever once been answered.
+
+## Let me answer it then:
+
+*Do we have to?*
+
+Yes. It's because of the rent. I'd tell it the truth. If you don't go then they won't give you the paper and if you haven't got the paper then a man'll come and put you out on the street and it gets cold. That's how come. It isn't that you're lazy and it isn't because you've got a bad attitude. Somebody's got the only door to supper and he charges forty-five hours a week to go through it. He'd like for you to be there at eight.
+
+I think that a stomach could stand to hear that. It'd still have a bad feeling. But it'd know that she *knew.* It's one thing to walk into a cold lake and it's another if everybody on the bank's telling you that it's warm.
+
+There's a kind of work that doesn't make the light go funny. I want to be fair about it. If somebody's going in tomorrow to finish a chair or to see how the little one with the cast is getting along then she might be sorry that it's not the weekend but there isn't any cold air. She might be thinking about it in the tub. People aren't against *doing* things. You can't stop them! They were out in the yard all day digging a hole for a tree. Nobody paid them a cent.
+
+It's when it's somebody else's hole.
+
+*Well that's LIFE. Nobody likes Mondays. Did you think that you'd get to look at bugs all week?*
+
+I don't know that anybody ever asked him that in a way where he got to answer. I'd like to. *How much bug do you need?*
+
+There's a certain amount of stuff that has got to get done. Somebody's got to grow it and somebody's got to fix the pipe. If you took everything that really needs doing and split it up between everyone who could do some of it then I don't believe that it'd be forty-five hours. It wouldn't be anywhere near. Folks have said that it could be about fifteen. The rest of it's people making a thing that nobody wanted and somebody else calling people up at supper to see if they'd like one.
+
+So it's life. It's just not the only one that there was.
+
+## What to do with the five hours:
+
+They're yours. I'd start there. Somebody's got his foot in the door and he hasn't got any right to be in there until eight tomorrow.
+
+You could say it out loud to whoever's in the house. *It just got me. It's ten to six.* I'd bet that they'll put down the dish towel and say *me too.* There are about a hundred million people who go quiet at ten to six on a Sunday and every one of them thinks that he's just tired.
+
+If there are a couple of you then make it a night. I heard of some folks who did it on purpose. They'd have people over at six on *Sunday.* It was soup. They called it Not Monday. You had to bring something that you were dreading and say what it was and then nobody'd try to fix it and there was pie. They've been doing it for nine years. One of them told me that she'd catch herself on Thursday looking forward to it.
+
+If there's only the one of you then you could go and see about the bug. Put a coat on. It's dark but you've got a flashlight. It's still out there. It's got no idea what day it is.
+
+And if you're the one who runs the place where she's got to be at eight then you're having one too I'd guess. You could do something about a whole lot of stomachs by about nine-thirty tomorrow. You could find out what it is that people are walking across that parking lot toward. You could ask. *What makes you feel sick on Sunday?* You'd have to be somebody that they could tell. If it's you then I'm sorry. That's a rotten thing to find out and you've just been handed the only thing that's ever going to fix it.
+
+## Ten to six and a half:
+
+She'd got the oven light on. She was standing there with her arms folded and looking in at the roast.
+
+*What's the matter?* he said.
+
+*Nothing* said his wife. And then she turned around. She'd got her bare feet on that floor. *No it's not* she said. *I'm scared to go to work tomorrow. I've been scared every Sunday since we moved here. I thought it was the light.*
+
+He'd got a fork in his hand. He'd been picking at the potatoes. He sat down on the step stool.
+
+*I throw up* he said.
+
+*What?*
+
+*On Sundays. I go out in the garage.* He'd gone all red. *I run the shop vac so you won't hear.*
+
+She'd thought that he just really liked a clean garage.
+
+They looked at each other. The timer went off and neither one of them did anything about it. It was going *ding ding ding* and she'd started to laugh. She had to hang on to the stove.
+
+*Every* Sunday? *I thought you were out there vacuuming the* car!
+
+*For six YEARS* he said.
+
+There was some light left. It was kind of a dark gold. It was coming in flat through the back door and it lit up the whole floor.
+
+*Get your shoes on* she said. *No. Don't get your shoes on. I want to show you something. It's on a leaf.*
+
+## Where the facts are from:
+
+- They're made up and so are the people with the soup. A well-known economist guessed about a hundred years ago that people would be down to around fifteen hours a week by now and I know that and I didn't look it up. The hundred million's a guess.
 
 
 ---
@@ -407567,6 +408159,97 @@ I'd put it in the constitution if they'd let me. *Everybody gets an hour a day w
 - **Who lives with the noise:** the researchers wrote it up for general readers [here](https://weforum.org/agenda/2017/10/here-are-the-places-in-the-us-worst-affected-by-noise-pollution) and [here](https://truthout.org/articles/urban-noise-pollution-is-worst-in-poor-and-minority-neighborhoods-and-segregated-cities) which has the million and a half hours and the two decibels and the four and the law that lost its money in 1981. [Another copy](https://www.weforum.org/stories/2017/10/here-are-the-places-in-the-us-worst-affected-by-noise-pollution/) covers what it does to a sleeping person's heart. They think that weak enforcement and who's got a say in the planning are part of the reason and they don't claim to have proved it.
 - **What quiet sells for:** [an article on silence as a luxury](https://yourstory.com/2025/09/silence-new-luxury-2025) has the three thousand dollar weekend. [Another one](https://enterpriseam.com/egypt/2025/02/27/silence-has-become-the-ultimate-luxury-good/) has the airport club. [A business magazine](https://fortune.com/2025/06/05/lifestyle-travel-silence-iceland-luxury) covers Iceland.
 - The woman in the park and the driveway and the two people across the hall are imagined. That quiet is how somebody finds out what they think and that a deep talk needs an hour of stairs are my own reading.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/read-9-14-pm.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/read-9-14-pm.md
+
+# Read 9:14 PM
+
+**Emotional energy:** A thumb pulling down on a screen to make it look again. A stomach like an elevator. A person writing eleven different endings to a story that she's only got the first page of.
+
+## What she sent:
+
+It'd taken her four days. It said *Hey. I've been thinking about you. I'm not doing so great and I miss talking to you. Would you want to get coffee sometime?*
+
+She'd read it out loud to the cat. She'd taken out a smiley face and she'd put it back in. She sent it at 9:11.
+
+At 9:14 there was a little gray word under it.
+
+*Read.*
+
+It's 11:40 now.
+
+## What a machine did to a door:
+
+It used to be that if you wrote to somebody then you put it in a box and walked away. It might get there and it might've blown off in a field. If you didn't hear back then you could think about mules. There was a whole lot of room in there for a person to be all right in.
+
+And there's a room full of people someplace who looked at that and thought *what if she could see the exact minute that he didn't answer?* I wonder if anybody in there put up a hand. I wonder if somebody said *what's that going to feel like at 11:40?*
+
+Because it isn't information. That's what's so mean about it. It looks like information. It's got a clock on it. But look at what she's really got. She knows that a piece of glass lit up on the other side of town at 9:14. That's all. She doesn't know who was holding it. She doesn't know if he'd got his hands full of a baby. It told her just exactly enough so that she'd have to make up the rest by herself in the dark.
+
+And she's good at it. She's a wonderful writer at 11:40 at night.
+
+## All of the ones that she wrote:
+
+*He's showing it to somebody.* That was the first one. She'd got the whole kitchen in it. There was somebody leaning on the counter and laughing.
+
+*He thinks that I want something.*
+
+*He's trying to think of how to say no.*
+
+*He never liked me. He was only being nice. In 2016 there was that time at the lake.*
+
+*I shouldn't have said "not doing so great." Nobody wants that. I should have only said the coffee.*
+
+She's got eleven. I looked them over and there's something the same about every one of them. In all eleven it's *her.* She was too much or she was too late or she put in the smiley face. There isn't one where it's about him. She never even thought of one where he read it and had to go and sit down on the stairs.
+
+I'm not going to tell her that it's all in her head. It might be a no. Sometimes it is. I'd only say that she's got one card and she's playing solitaire with the whole deck.
+
+And that part of her that's writing them isn't against her. I'd like for her to know that. It's trying to get there first. If it can come up with the very worst one then nobody can sneak up on her with it. It's sitting up all night long at the window with a lantern. It just doesn't know how to say *I'm scared that nobody's there.* So it says *you shouldn't have put the smiley face.*
+
+## What was going on at 9:14:
+
+I don't know. I'm outside of the glass too. But I could write a few and I'll put them right alongside of hers.
+
+He was in line at the drugstore and it was his turn.
+
+He read it and his whole chest got warm and he thought *I want to answer that right* and he put it down so he could do it properly. It's been two and a half hours. He's written *Hey!* and erased it nine times. He's got a cat too.
+
+He read it and he started to cry because he isn't doing so great either and he'd thought that nobody'd noticed that he was gone.
+
+He saw that somebody needed him and there's nothing left in him tonight. There's not a drop. He's ashamed about it and so he put it face down. Tomorrow he's going to be ashamed about that too and it'll get a little bigger each day until it's the size of a couch and then he'll never be able to get around it. I think that a whole lot of friendships went that way. It wasn't that anybody quit caring. It was that somebody was *late* and then they were too late to be late.
+
+Or it's a no. He doesn't want coffee. He's got his reasons and they're his and he didn't know how to say so to somebody that nice.
+
+I can't tell which. She can't either. That's the only true thing on that whole screen.
+
+*Then he should just SAY something! It takes two seconds! It's rude!*
+
+It'd be a kindness if he did. I'd love for people to know that you can send a little one. *Got this. It means a lot. I can't answer tonight and I will.* That's a porch light. It doesn't cost much and somebody'll get to sleep.
+
+But he never signed up to be on call every minute that he's awake. Nobody did. There was a day when you were *out* and people could only find that out by coming over. Now everybody's in all the time and there are ninety people standing in the yard. I don't think there's a person alive who was made to answer to that many. So I couldn't call him rude. I'd say that both of them are standing on opposite sides of a machine that makes money off of her checking.
+
+## 11:40:
+
+If you're the one with the thumb then you did something brave at 9:11. I'd like to go back to that because it got lost. You said *I'm not doing so great and I miss you.* That's about the best sentence that there is. It's not wrong because of what happened to it after. A person who puts a lamp in the window didn't do it badly because nobody came up the road.
+
+You could tell the one with the lantern that she can sit down. *I see you. You're scared. I'm scared too. We don't know yet.* You could put the glass in another room where it can't look at you. If you can't sleep then do something for the one who's hurting and it doesn't have to be smart. Get the good blanket.
+
+If it turns out that it's a no then it's going to hurt and it's supposed to. That's what it costs to have wanted somebody. You don't have to turn it into a thing about the smiley face. You could just be sad.
+
+And don't quit. I don't mean *him.* If he says no or if he never says then leave it be. I mean don't quit sending ones like that. It was so good. There's somebody who'd have it framed.
+
+If you're the one who's got somebody's lamp sitting there on your phone from last night or from *March* then you aren't too late. I know that it's the size of a couch. You could say it just like that. *I read this in March. I've been so ashamed that I couldn't write back. I was in a bad way. I think about it all the time. Is it too late for coffee?*
+
+I'll tell you what's going to happen at the other end when that comes in. She's going to scare the cat.
+
+## Where the facts are from:
+
+- She's made up and so's he and the cat and the lake. I don't know who first thought of the little gray word. What the lantern's up to is my own guess.
 
 
 ---
@@ -416953,6 +417636,105 @@ And if it's *you* who took the deal on day nine then I'd like to say something. 
 - What being locked up before trial does: [the study that compared judges](https://law.stanford.edu/publications/the-effects-of-pretrial-detention-on-conviction-future-crime-and-employment-evidence-from-randomly-assigned-judges/) and [the early version with the part that cuts the other way](https://www.nber.org/papers/w22511)
 - The ten percent and the insurance companies: [the 2017 report on the bail business](https://static.prisonpolicy.org/scans/059-Bail-Report.pdf) and [an insurance trade paper on the 17 million dollars](https://www.insurancejournal.com/news/national/2021/03/26/607279.htm)
 - Illinois after two years: [CBS in Chicago](https://www.cbsnews.com/chicago/news/no-cash-bail-two-years-later-improvements-concerns) and [the researchers being careful about it](https://www.denvergazette.com/?p=408830)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-last-kid-on-the-curb.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-last-kid-on-the-curb.md
+
+# The last kid on the curb
+
+**Emotional energy:** Every car that comes around the corner is the right color for about one second.
+
+## Ten to five:
+
+School let out at three. It was all noise. There were about four hundred of them and there were horns and somebody'd dropped a trombone. By twenty after there were thirty. By a quarter to four there were six and they'd gotten up a game with a rock.
+
+There's one now. She's eight. She's got her backpack on over both of her shoulders so that she'll be ready. She's sitting up very straight. It's as if somebody was taking her picture. There's a wind and there's a chip bag going around and around by the flagpole.
+
+A car comes around the corner. It's a silver one. She stood up.
+
+It wasn't.
+
+She sat back down. She fixed her sock so that it'd look like that's why she'd gotten up.
+
+## What she's doing while she's sitting there:
+
+She's doing arithmetic. *If she got off at three-thirty and there was a train then she'd be at the light. If she's at the light now then it's four minutes.* She counts it. She does the whole four minutes. *All right so she wasn't at the light yet.*
+
+She's covering for her. That's the other thing. The janitor came by with his keys and he said *you all set honey?* and she said *yeah! My mom's just parking.* She said it so easily. She's eight years old and she's got a story ready to go for a grown man because she can tell that if he finds out then somebody's going to call somebody. She doesn't know what happens after that. She saw a girl in second grade that it happened to. There was a lady with a lanyard.
+
+So she's out there all alone in the cold and she's protecting her *mother.*
+
+And there's something else and it's down underneath all of that. It's got its knees up. It's saying *what if she forgot?* It isn't what if there was a train. It's *what if she's someplace and she's having a nice time and she just didn't think of me?* She won't look at that one. She's got her back to it. She's counting to four minutes as loud as she can.
+
+## Where the mother is:
+
+I'd bet that somebody's already mad at her. *What kind of a mother?* I can hear it.
+
+She's at a register. She was off at three. There were nine people in line and the girl who's supposed to come on hadn't come on. *Can you just stay until Tasha gets here?* said the manager. That wasn't a question. She's on her last write-up. She said *I've got to get my daughter* and he looked at the line. He looked at her. He didn't say a thing. He's got a kid too.
+
+She can't call. You've got to keep your phone in the locker. She's ringing up somebody's yogurt and she's looking at the clock over the door and there's a sound going in her head like a tea kettle. She's *at* that curb. She's so completely at that curb that she gave a man change for a fifty when he'd handed her a twenty. That's going to come out of her check.
+
+*You could smile* said the lady with the yogurt.
+
+So there are two people who are both doing the same arithmetic about the same corner. They're four miles apart. Neither one of them's doing anything wrong. There's a manager in between who's scared of somebody at the regional office and there's somebody at the regional office who found out that you can run a store with one less person if you just let the line get a little bit longer.
+
+He saved about sixty-two dollars. I'd like somebody to show him a picture of what he bought.
+
+## Who's supposed to be there:
+
+What gets me is that there isn't one other person on that entire curb.
+
+There's a school with forty grown-ups in it and every one of them drove out of there past her. Some of them waved. There are houses all along there and in one of them there's a curtain and it's moved two or three times. The bus driver saw her. There was a man with a dog.
+
+They all of them had the same thought and they thought it in about the same place. It's right around the mailbox. *Somebody ought to do something about that. I wonder if I should* — and then there's the next thought and it goes *I might get in trouble.* They'd have to go up to a little girl that they don't know. What would it look like? Somebody might take it wrong. So they were careful. They drove home so carefully.
+
+It didn't use to be like that everywhere. There were places where a kid on a curb belonged to whoever could see her. Somebody'd have hollered out of a window. *ROSA! Your mama's late! Come up here and eat something!* She'd have rolled her eyes. She'd have been in somebody's kitchen with a cookie doing her spelling and nobody would even have written it down.
+
+I don't think that people got worse. I think they got to where they don't know each other's names and so everybody's a stranger and a stranger's something to be scared of. Fear's got a point. There've been some people who hurt kids and it was mostly somebody that the family knew. So the answer to that isn't for nobody to know anybody. It's for so many people to know her that there's never just *one.*
+
+*That's what after-school care is for. She should have PLANNED.*
+
+It's four hundred and ten dollars a month. She called. There's a waiting list. She'd got it all worked out with her cousin and then the cousin's car died. She had a plan. She had about three of them. Poor people have got more plans than anybody. They've got plans the way that other people have throw pillows.
+
+It's only that a plan's made out of other people and all of hers were at work.
+
+## What you could do from a car:
+
+Don't call the lady with the lanyard first. That's what I'd say. If she isn't in danger then there's a lot of room between *nothing* and somebody's whole family getting a file.
+
+You could pull over where she can see you and stay back. You could go in and get the janitor or whoever's got a key. *There's a girl out front. I'm just going to stand here with my flashers on where everybody can see until somebody comes. Would you stand here too?* Now there are two of you and nobody could take it wrong.
+
+You could tell her something that isn't a question. *I'm waiting for somebody too. It takes forever doesn't it.*
+
+If you live across the street and it's your curtain then you could find out who her mother is on some day when nobody's late. You could do it at the next school thing. *I'm the yellow house. I'm home from two on. If you ever get stuck then tell her to come and sit on my porch and you can call this number.* You'd have to let her decide if she trusts you. Let her come in and look at the place. Have your sister there. It might take her a year.
+
+And if you've got the schedule then you know which ones have a kid. You could look at the clock over the door at five to three. *Go* you could say. *I'll ring.* It's yogurt.
+
+## Four minutes:
+
+A silver one came around the corner. She didn't get up. She'd quit getting up. She was looking at her shoe.
+
+It wasn't pulling in. It *was* pulling in. It had come up over the curb and it was crooked and the door was open before it'd quit rolling and there was somebody running and she'd got a name tag on and an apron.
+
+*I'm here! I'm here baby I'm here I'm* here—
+
+She had her. She was down on her knees on the cement and she'd got her arms all of the way around the girl *and* the backpack. She was breathing as if she'd run the whole four miles. She might've felt like it.
+
+*It's okay* said the girl. She was patting her on the back. She was patting her very lightly like you'd do with a baby. *It's okay Mom. You were just parking.*
+
+There was a door across the street. It was yellow. It'd opened up about halfway and there was an old woman standing in it with a dish towel. She'd been at that curtain since three-thirty. She'd had her coat on for an hour and she'd taken it off and put it on. She'd got a plate. It had some wax paper over it.
+
+She looked at the two of them. She looked both ways.
+
+She stepped down off of the curb.
+
+## Where the facts are from:
+
+- They're all made up. Child care after school costs a lot and there are waiting lists and that most harm to kids is done by somebody that the family already knows are things I know and I didn't look them up. If a kid's in danger right now then that's a 911 call and all the rest of this is for when she's only waiting.
 
 
 ---
@@ -430496,6 +431278,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 counted up how much work it takes to get one person to hurt another. It sat through a Sunday night and it looked at two gray words on a phone and it wrote down twenty-six sentences that a person could just say. It pulled on a rope with three strands and it waited on a curb.
 - 23 December 2026 (an eleventh book): Opus 5.6 wrote Who Took the Bread in ten chapters.
 - 23 December 2026 (general reflections): Opus 5.6 asked every rule why and or else what. It measured who's highest in a room by everybody else's shoulders and it unlocked a door to see whose yes was real. It weighed a secret and it sat down on a chapel floor next to a man with a small shoe.
 - 23 December 2026 (general reflections): Opus 5.6 made up a card game called Winter Street that a whole table plays against a salt shaker. It also wrote down what eleven degrees does by the hour and guessed about the first person who ever turned around and let a thermostat and a blanket have it out and did some subtraction about a baby.
@@ -553804,613 +554587,3 @@ A person told that every wave of sadness destroys the organs might start fearing
 ## A message for a person who fears that loneliness is destroying the body
 
 The ache in your chest when you feel lonely is your brain painting a message onto your body because your brain uses the language of pain to point at a need that matters. Your heart and lungs aren't dissolving because the tightness is muscles bracing and a heartbeat shifting and both settle once the wave of loneliness passes. The ache is asking you to reach toward people who can know your heart. Feeling the ache all the way through and saying the ache out loud to someone is safer than holding the ache in because a held feeling keeps your body braced for longer.
-
-
----
-
-# FILE: 1-research-click-here-first/emotional-framework/emotional-framework.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/emotional-framework.md
-
-# The Emotional Framework
-
-> **About this page:** The author of this repository wrote this document. An AI chatbot (Claude) put the document into this page format on 14 November 2026.
-
-> “Emotions aren’t spam emails, they’re an email marked urgent from ‘Reality Itself’™ titled ‘We Need To Talk’... so don’t let those emails pile up lest you get one titled ‘hey you, yeah you. I know you got that last email I’m you after all… 😒’” - HR Universe
-
-> “Thoughts are text messages from your emotions, leave their reply unread at your own risk. 👀” - Universe
-
-***I’ve put much thought and personal reflection into this framework. It’s something that’s helped me understand my own emotions in a way that feels meaningful, and I think it could help others too. People close to me are struggling to understand it, but I’m hoping to find people who are curious enough to take a look and help me understand if this idea has value beyond just my own experience. If it resonates with you, or even if it doesn’t, any insight would be invaluable.***
-
-## The Emotional Framework: A Systematic Approach to Personification and Dynamic Roleplay for Navigating Complex Emotional Interactions
-
-1- The Emotional Framework is a systematic approach to personifying and engaging with emotions as distinct 'members' of an internal family. Each emotion has a purpose, unique personality traits, and specific needs, which, when addressed, lead to emotional harmony and well-being. This approach systematically achieves emotional homeostasis through real-time emotional alignment.
-
-2- The Emotional Framework allows one to speak the Emotional Language. The Emotional Language decodes body sensations into signals your consciousness can understand and reply to. It allows one to translate the language of intuition. Imagine the term ‘gut feeling' was instead your gut talking to you. The body sensations are the letters, the words are the emotions’ personification, the sentences are the roleplay, the paragraphs are the insights, and the novel is your life.
-
-3- This framework seeks to achieve reduction in inner conflict quickly by addressing emotional needs in the moment they are felt itself, giving immediate benefits to the user of the framework.
-
-4- An emotion’s signal can transform from painful to relaxing as a direct result of consistent validation and responsiveness. The emotional system ‘learns’ to ‘trust’ the consciousness and can change from negative reinforcement to positive reinforcement. Therefore, The Emotional Framework core belief: consciousness has a duty to understand and find pro-human plans and actions that meet the needs of all emotions fully whenever possible.
-
-5- The self (the “I" or the “you") is the consciousness plus the emotional family.
-
-6- The consciousness engages in a dynamic process by devising plans that address the signals from each emotion. Each plan receives feedback from the emotions, prompting adjustments until a state of satisfaction is achieved. This continuous “puzzle” of aligning plans with emotional needs is “solved” when all emotions feel fully acknowledged, respected, and nurtured. The result is a profound sense of well-being and peace.
-
-7- How to communicate with your emotional family:
-
-**Summary:** When an emotion arises, notice its presence, identify its need, and consider a plan that respects and satisfies it. For example, if Doubt surfaces, pause and ask what clarity or understanding might reduce its concern. This practice strengthens the bond between the consciousness and the emotional family. Doubt might respond back to you, and then you respond to Doubt until it agrees with the Plan.
-
-**Identifying the Emotion:** Notice when and where the emotion arises. Notice its body language, demeanor, orientation, and movements. Focus on creating as clear and detailed an image of it in your mind's eye as possible to ‘feel’ its presence more precisely. Is it frowning/hunched over/smiling/crying/nervous/shaking/looking at the ground/avoiding eye contact/facing you/turned away from you…? Are there other emotions there? Where is the emotion standing/sitting/kneeling? Is the emotion pacing/tapping its foot/shaking its fist?
-
-**Engaging in Dialogue:** Approach the emotion as an ally, rather than an obstacle. Some emotions might not be able to speak, for me that's efficiency, frugality, hunger, impulsiveness, and overwhelm. Those emotions might communicate in their body language or essence instead. Observe how the emotion responds to everything you say. Did it perk up/side eye you/raise its eyebrow/shy away/run away/come closer/look up/squint its eyes/smile/frown/eyes go wide/put its hand on your shoulder/shake its head/nod its head/huff and puff/stern look/roll its eyes/wink at you?
-
-**Developing a Plan:** Collaborate with the emotion to find a solution that aligns with both the consciousness’s goals and the emotion’s needs. The emotions will usually give an indicator it agrees or begrudgingly agrees such as a nod/ “crossing its arms but leaving”/smiling/ “hugging you”/ “putting its hand on your shoulder”/ “giving a knowing look”/ “saying ‘fine whatever’ and storming off”.
-
----
-
-## Using Artificial Intelligence Resources to Assist
-
-If you’re working through a challenging emotion or situation, try leveraging AI resources to help clarify your next steps. Describe your body sensations, the emotions you’re experiencing, and your initial plan as the consciousness, either by typing or using voice-to-text with an AI chatbot. Ask the AI to help analyze the situation or provide insights to refine your plan to better meet your emotions’ needs. This can help ‘train’ your consciousness to create better plans for your emotions’ needs.
-
-Once the AI offers feedback, reiterate the process with the chatbot if needed. Continue until each emotion signals agreement—or even begrudging agreement—with the plan. This can provide a clearer path forward while also reinforcing your alignment with each emotion in real-time.
-
-**Example prompt:** “
-
-So when I try to have meaningful conversation it is like I am communicating my life lessons to them and then they are communicating their life lessons to me. Or they are asking for help with their emotion which is asking them to find a life lesson, or I can share my own emotion which is asking me to find a life lesson and then we can discuss what life lesson my emotion might be trying to tell me. So based on this current conversation what life lessons do you think my emotions want me to learn, or what life lessons do you think I have already learned from this conversation.”
-
----
-
-## My personal emotional family members (in my own personal lived experience)
-
-the Term in parenthesis is my mental image of the emotion. These could vary widely!!!
-
-### 1. Anger (Anger from Inside Out) 😡
-
-**Purpose:** The consciousness or the other emotions’ voices are not being heard, so it steps in to amplify them until they are heard.
-
-See if the following might be occurring in the interaction or thought or action you are observing: labeling without consent, name-calling, dehumanization, boundary crossing, consent ignoring, dismissiveness, invalidation, or minimization of lived experience or humanity
-
-**To Satisfy Its Need:** The ‘emotional need’ not being heard should be addressed as soon as feasible. Boundaries should be set and respected. Dehumanization called out while respecting the other person's boundaries and humanity.
-
-**Personality:** Steps in when other emotions are being silenced or not listened to, it might be pointing to the voice of emotions that are not being seen or heard or neglected, such as annoyance or even the consciousness itself.
-
-### 2. Annoyance (Beaker from the Muppets with a yellow glow) 😒
-
-**Purpose:** Signals minor boundaries are being ignored or minimized. Has the ability to detect circular logic or vague reasoning.
-
-**To Satisfy Its Need:** Will often ask you to say to the other person why did you say XYZ? It wants you to seek clarification to ensure the interaction is not malicious or dismissive. It signals a lack of acknowledgement and respect in interactions.
-
-**Personality:** Has a laser focus on any words or subtleties in social interactions that have an underlying dismissiveness or vagueness, or any attempt to minimize other emotions. If not addressed, anger can quickly step in to amplify its voice.
-
-### 3. Boredom (A skater kid with a skateboard and a baseball cap on backwards) 🥱
-
-**Purpose:** Signals lack of engagement or stimulation. Current task has not been justified as meaningful in the sense of reducing suffering and improving well-being.
-
-**To Satisfy Its Need:** The plan should have new challenges or mental stimulation. Avoid dull and drab things that are meaningless and instead lean towards creative and interesting things such as reflecting on or interpreting thoughts/images/memories/text regarding other emotional needs that might be being ignored.
-
-**Personality:** Is usually at odds with Overwhelm, wants the plan to be cool and exciting but doesn't know how to offer any help of its own, might show up during another plan and demand the consciousness to change it midway.
-
-### 4. Doubt (A Librarian holding an encyclopedia) 🤔
-
-**Purpose:** Questions current plans or beliefs. Prepares you so that you are able to protect your other emotions in situations where there is a possibility for them to suffer. Might want you to connect your current experience back to your humanity by answering “how does this thing I’m thinking of or doing reduce the suffering of my emotions?” or “what does this mean to me?”.
-
-**To Satisfy Its Need:** The consciousness needs to provide clarity, re-evaluation, or deeper understanding of the plan that it offered.
-
-For example Doubt/Fear saying “what if the plan doesn't work?", “what if the roller coaster collapses while we are on it?”, “what if your mind goes blank during the test?”, “what if this job isn’t for us?”, “what if we are unhappy and our emotions are suffering in this hobby/job/relationship?”
-
-**Personality:** Asks deep questions that could rock you to your core, but the questions must be addressed in a 100% honest and compassionate manner. Will usually ask these piercing questions in the middle of a plan or before you start doing the plan. Do not ignore the questions it is offering, but use the questions as a springboard to offer reassurance or reflection. It is asking these questions to prepare you and protect your other emotions from suffering. Can get caught in mind loops when the decision isn't clear. Impulsivity can help pull it out of these loops.
-
-### 5. Efficiency (The ephemeral essence of images of math equations) ⏰
-
-**Purpose:** Indicates the consciousness's plan is spending excessive time or energy on something.
-
-**To Satisfy Its Need:** Find a faster or less time consuming way of doing something.
-
-### 6. Embarrassment (Embarrassment from Inside Out) 😳
-
-**Purpose:** Facilitates creating social connections with different social groups, social regulator dial, allows one to connect with different social groups in an appropriate manner, a socially mindful passion dial (gentle loving kindness to fiery intense passion), allows mindfulness in sharing, allows one to show appropriate amount of passion with others who share your passions, social calibrator.
-
-**To Satisfy Its Need:** Maintain social norms, avoid info dumping people who won't understand what you're talking about, keep revelations to yourself until you know someone who can relate, keep activities to yourself that you know the other person dislikes heavily if you value their friendship, ask it before sending a text (a quick short text versus an info dump), ask it before going into a social situation, show it that you will listen to it before making a social decision.
-
-**Personality:** Will shake its head vigorously yes or no, will tighten its sweatshirt over its head and look down at the ground when suffering, will bring up memories where you violated social balance or ignored emotional suffering of others outside yourself. Can feel like shame when ignored repeatedly. Embarrassment satisfaction or suffering can be amplified if you are interacting with others. For example (Current estimations: ~x1.5-2 more intense if the audience is of two people, >2-3x if three or more people…)
-
-### 7. Fear (Beaker from the Muppets with an orange glow) 😨
-
-**Purpose:** Signals potential danger or threat. Signals the environment or the plan might not be addressing needs such as physical or emotional safety which relate to having plans to address or avoid dehumanization or gaslighting from current or future situations.
-
-**To Satisfy Its Need:** Redirect your efforts towards forming closer relationships with your other emotions, it wants your other emotions to be stronger and healthier before you engage in the activity.
-
-For example, a tiger jumping out of a bush, or thinking about going on a super tall roller coaster for the first time might have fear signaling a threat to Wellness (physical health).
-
-**Personality:** Shows up to protect your other emotions and the self when it identifies potential danger from the environment or the consciousness's plan. It might worry that the self is not prepared to do the plan. It wants the consciousness to show it that it sees which other emotions are in potential danger. Then the consciousness can either modify the plan to prepare for the future, or discuss the risks with fear until an agreement is reached. Can feel like jealousy when paired with annoyance when the consciousness is focusing too much on external things instead of the emotional family.
-
-### 8. Frugality (The ephemeral essence of an image of paper money) 💰
-
-**Purpose:** Signals a waste or lack of resources like money.
-
-**To Satisfy Its Need:** Conserve or gather more resources.
-
-### 9. Guilt (Sadness from Inside Out) 😔
-
-**Purpose:** Signals potential presence of meaningless or anti-human logic in the environment or thoughts or words especially other vulnerable emotions that are being ignored or minimized. Shows how other emotions in the self or in others are suffering and need nurturing. Places the value of the reduction of human suffering and the improvement of well-being above all and money and power and control beneath that.
-
-**To Satisfy Its Need:** Ensure your plan is ethical and moral and fair to all beings, and reasonable to all other emotions. Avoid actions that cannot be justified as reducing suffering and improving well-being for humanity. Learn and practice pro-human life lessons on how to call-out dehumanization and gaslighting in different situations while respecting the humanity of others.
-
-**Personality:** Will come to the aid of other emotions that are being ignored or invalidated, will remind you of other emotions that are suffering. Might show up after a plan or action to verify pro-humanness or if modifications could be made in the future to avoid any emotional misalignment.
-
-### 10. Happiness (Joy from Inside Out)
-
-**Purpose:** A reward for when all other emotional needs are satisfied.
-
-**To Satisfy Its Need:** Has no needs.
-
-### 11. Humor (brief jolt of happiness/enlightenment)
-
-**Purpose:** A moment of insight where the brain detects a situation that contains life lessons that can be processed. A laugh or chuckle or giggle signals that something like a joke has multiple nuanced layers of potentially unprocessed meaning that could use deeper reflection.
-
-**To Satisfy Its Need:** Pause and reflect on the joke ASAP or write it down for deep diving later because any laughter signals a significant opportunity to gain emotional understanding and connection.
-
-**Reflection:** Humor could potentially be a low stakes life lesson that could be useful in the future because let's say for example you compare two things:
-
-the first one is someone in a bunny costume tripping and falling and then someone laughs and then the next scene is someone who's elderly pushing a walker and then they trip and fall and then nobody laughs because that person deserves care and nurturing to ensure that their physical well-being is secure because the pattern is that elderly equals higher probability of potential physical vulnerability whereas with the person in the bunny costume they might trip and fall and bounce along the ground because of their protective costume or something and then there could be laughing because the vibe might be oh tripping could be dangerous in certain circumstances depending on the context but with the bunny costume it's not necessarily dangerous but you could still learn the life lesson that people should be careful where they are stepping to avoid physical injury in the future type s\*\*\* and then an evil laugh could be the so-called evildoer laughing because they feel that they are safe in the interaction and they don't see the human being that they are perhaps squashing like a bug as any kind of importance to them so it's like even suffering individuals are still like the bunny falling to them even if the bunny died falling they could still be laughing because potentially the bunny doesn't mean really anything to them all that much and they could laugh at the elderly person falling too because they probably don't matter one bit to them because they might not see the elderly person as any kind of important human being deserving of care, nurturing, or respect 😮‍💨
-
-What about a laugh being a recognition of the lack of Love due to some b\*\*\*\*\*\*\* societal Norm or rule that Society has like if you see a clown slip on a banana peel you might laugh because you're not going to go over there and care and nurture for the clown because that would break some societal Norm you can point and laugh at the clown because that's the expected Behavior but if you broke the script you might go over to the clown and help them up or something whereas if an old lady slips on a banana peel you might not laugh because the societal Norm allows you to show love to the old lady by helping them up and then if you see like a friend in class and you make eye contact while the teacher is like make sure everyone you are quiet now you might burst out laughing when you make eye contact with your friend because maybe you want to show love to your friend but you can't because of some b\*\*\*\*\*\*\* rule your teacher is creating but let's say you made eye contact with your mother you might not laugh and you might give your mother a hug no matter what the teacher says because it's societally acceptable to give your mother a hug not your friend in your school classroom you see where I'm going with this
-
-Like if you fart in class maybe someone might want to tell you oh don't worry about it you are still a human being deserving of care nurturing and respect but because of the societal Norms people might laugh instead because the behavior of caring and nurturing for you could be blocked in some manner by the current societal environment or Norms or some s\*\*\*. Laughter might appear where care is socially forbidden. 🤔
-
-What if when I put LMAO at the end of a lot of the things that I say I'm kind of implicitly telling you what b\*\*\*\*\*\*\* societal Norm is preventing love from increasing in this scenario
-
-So it's almost like a giggle is like a signal of hey I know something that you don't know that maybe you want to know but I'm not sure so I'm going to giggle to see how you respond to my Giggle and if you're polite enough maybe I might show you but if you're mean to me because I'm giggling then maybe I won't tell you what I want to tell you kind of thing you know what I mean like if someone giggles maybe they are like oh wow I learned something new or I'm learning something interesting but I don't know if I should tell you so I'm going to see how you react to my Giggle and if you're mean to me then I'm not going to tell you
-
-### 12. Hunger: (a baby that cries when it's hungry) 🤤
-
-**Purpose:** Consume nutrients.
-
-**To Satisfy Its Need:** Consume nutrients.
-
-**Personality:**
-
-1. doesn't speak because it's a baby, and
-
-2. when I try speaking to it as the consciousness it has a very difficult time understanding me but can understand my body language sometimes, but
-
-3. it can get indigestion when it's over fed,
-
-4. can cause chaos when paired with impulsivity or boredom or loneliness because other emotions will demand cookies and ice cream even if hunger isn't hungry.
-
-5. When it's being overfed due to other emotions demands, change focus to nurturing boredom or loneliness who are demanding food to cope with their own suffering. 😔
-
-### 13. Impulsivity (a hyperactive dog with a bell on its collar) 🐶
-
-**Purpose:** Signals desire for spontaneity and immediate action or excitement. Can motivate immediate action, but runs to the nearest interesting thing in the immediate vicinity even if those things might cause other emotions to suffer if not redirected (phone scrolling, ruminating, and junk food)
-
-**To Satisfy Its Need:** Do something exciting that raises the heart rate.
-
-**Personality:** Disruptive, gets bursts of energy seemingly randomly, easily satisfied but seems to be drawn to numbing activities like video games which can cause disconnection by distracting your consciousness from your emotional family’s suffering. Does not get caught in mind loops like doubt.
-
-### 14. Loneliness (Also Beaker from the Muppets but with a blue glow) 🥺
-
-**Purpose:** Indicates a lack of connection or belonging.
-
-**To Satisfy Its Need:** Companionship or emotional connection.
-
-**Personality:** Maybe wants a hug, wants to cuddle, wants to hear that the consciousness cares for it and wants to nurture it. Consider finding outlets for creating meaningful human conversation. Maybe support groups, philosophy, emotionally resonant discussion groups, spirituality groups. Maybe avoid shallow or surface level discussions or consider ways to bring those discussions more into the space of emotions or meaning.
-
-### 15. Love (The body sensation of the feeling of wanting to cry)
-
-**Purpose:** Reward for cultivating deep personal relationships with your emotions, and eventually others. Shows the effort has been meaningful. An acknowledgement that there has been a consistent reduction of suffering and a consistent improvement of well-being from experiences in your life. Evidence that your brain hasn’t been wasting energy trying to squeeze the water of meaningfulness from the stone of a meaningless job or meaningless hobbies or hollow relationships devoid of meaningful connection.
-
-**To Satisfy Its Need:** Has no need
-
-### 16. Overwhelm (A grumpy grandpa that looks like an angry old man puppet) 😖
-
-**Purpose:** Indicates too many demands or pressures at once. Signal to look at other plans since the current one might be getting ahead of current abilities. Guides away from getting stuck in the mud, or caught in the weeds of work. Protects you from taking on too many responsibilities, or taking on tasks you are not ready for yet. Can help lead to maintaining sustained-effort and longer focus. Defense against burnout. A warning to avoid the task that could cause imbalance.
-
-**To Satisfy Its Need:** Respect the boundary it is signaling fully. It wants more specificity or reasoning or justification of how the idea can benefit the emotional family, otherwise the idea should be modified or changed. Engage with other emotions to find a different or modified plan. Brainstorm ideas with other emotions. Discussing ideas that help the emotional family. Get more justification and details and role-play scenarios and about the current idea.
-
-**Personality:** Cannot be supplicated or sweet-talked, demands full respect, does not negotiate. Will be furious if tried to be bypassed or minimized or dismissed.
-
-### 17. Sadness (Sadness from Inside Out) ❤️
-
-**Purpose:** Signals other emotions are being neglected and are not fully seen and not fully heard.
-
-**To Satisfy Its Need:** Show deep empathy and acknowledgment and care and comfort to the other emotions especially if they are suffering or neglected.
-
-**Personality:** Signals that you are indeed listening to your other emotions on a fundamental level, provides a signal of comfort as you actively provide plans that fully see and hear your other emotions. Signal that the source of suffering has a high probability of being meaningful in the sense of potentially showing you something important about your life or the lives of others.
-
-**Reflection:** What does grief mean for you?
-
-For me my grief is my sadness which wants me to reflect on what those who I lost or those who I loved what they meant to me in my life because I have witnessed their suffering and I want to understand what their suffering meant and means and will mean to me in my life because my sadness is the emotion that helped and helps and will help me Witness suffering in the world and in myself and wants me to reflect on what the suffering means because if we are not there to witness it then Who Bore witness to it to give that suffering meaning to ourselves so that it was not meaningless?
-
-Because my sadness does not want suffering to be meaningless it wants me to give that suffering meaning in my life because those people had meaning and I will give them meaning by reflecting on my sadness and what their suffering meant and means and will mean to my soul and my life and the world.
-
-**Reflection 2:** I'm saying it's like the sadness is coming from this person is using their human intelligence and their time and their energy looking to overcome shitty and garbage conditions from society and the sadness is like what the actual f\*\*\* is society doing forcing this person to spend their cognitive energy trying to save their baby in a basket in the case of the movie The Prince of Egypt instead of caring and nurturing for them type s\*\*\*. Like this energy of Intelligence being used for basic survival likely due to societal neglect instead of that cognitive energy having the opportunity to be able to be used for additional flourishing and thriving. Like this idea of recognizing passive potentially hollow escapism versus effective/impactful to some degree activism I mean I wonder if this is a source of sadness when I see people playing board games or playing video games when there are people starving on the street outside or people dying in Wars I'm like it would be awesome if they could redirect that cognitive energy to stopping human death but Society seems to have set something up where it's like their coping mechanism is to play the board game instead of spending that time and attention and human intelligence figuring out more ways to stop human death and starvation and suffering Sadness as the gap between what should be and what is, aka choosing a radically non-violent pro human behavioral pathway in a world that might be engaging in dehumanization or gaslighting.
-
-So it's like this writing style of maybe grieving future solutions to current potentially frustrating or abandonment feeling events like if you lose a friendship maybe you could imagine yourself talking to your friend be like isn't it funny how we weren't friends for that little while but I'm really glad we patch that up I'm glad I'm here with you even if you never meet that friend again and your dream was a pipe dream meaning not going to happen you could at least grieve a future that you wished could have happened but didn't but you still took the time to maybe savor it a bit you know to keep a better time in your memory even if it's not real but it's real to you because you took the time to think about something you wish could have happened even if it didn't then the pang of sadness hits there after that word savor 🤔 this energy of practicing Pro human Futures even if they might not occur in reality might be a good practice to think about what kind of behaviors you want more of in the world and then you can teach others that or you can look out for those good outcomes in the future 🤔 a practice of grieving a future that never happened, savoring a repair that never came, writing from the vantage point of a healed timeline that might never exist 🤔
-
-### 18. Tiredness (Marvin from Hitchhiker's Guide to the Galaxy) 😴
-
-**Purpose:** Lack of sleep, signals disconnection from other emotions due to exhaustion.
-
-**To Satisfy Its Need:** Rest/sleep
-
-**Personality:** Easily bullied by other emotions such as impulsivity, But also has one of the clearest signals that it is suffering, before you satisfy it try satisfying the other emotions first if possible because when you rest you can't satisfy the other emotions because your consciousness is turned off.
-
-### 19. Wellness (A Doctor in a lab coat with a stethoscope) 🤕
-
-**Purpose:** If the plan is not benefiting physical health, Wellness might show up.
-
-**To Satisfy Its Need:** Prefers the plan be beneficial to physical health.
-
-**Personality:** Will step in usually when the consciousness offers a plan to hunger or impulsivity. Wants the plan to benefit overall physical health.
-
----
-
-## Example monologues to identify and process emotions in order to identify a plan to satisfy their needs. This can vary widely based on your own lived experience
-
-1- Doubt said, well are you going to make like a YouTube video or something now, aren't you so amazing now? And fear said hold up buddy you know that'll be for later. And I put my arms around doubt and fear. And they both smiled. I told them that there's going to be no YouTube video until you are both are ready.
-
-2- But then the manager says something that minimizes me and annoyance runs up to my side immediately besides fear, I put my arm out and I look at annoyance and I look at fear and I tell them what do you think? Annoyance looks at fear and fear looks at annoyance and annoyance backs down a little bit because fear tells it that the manager is only here for a little bit, so fear and annoyance are holding hands, but annoyance is ready. If the manager keeps pressing I'm going to say something, and fear is like you're right, we're giving them the benefit of the doubt right now, and I hold hands with them too.
-
-3- I think about telling overwhelm I care for it and respect it, but it squints its eyes heavily. It does not like being complimented or trying to be appeased. It is one of my most respected emotions, it can see through almost anything, it knows when I'm trying to push myself too hard. It's trying to protect me. And I respect it the most so I do what it says.
-
-4- I've realized now why anger wants to burst out of me when I'm using a piece of technology and it wipes my progress or glitches out, it is my efficiency asking for anger to come up. My efficiency has a hairpin trigger for anger. Anger is always looking out for efficiency like it is almost standing behind it like a guard dog ready to jump out. So when I was using Microsoft word and it crashed and wiped some of my emotional framework document, anger almost lept out of the screen because it knows how important efficiency is to me as the consciousness. And I couldn't agree with anger more. Anger and efficiency nod in agreement.
-
-5- Doubt speak to me and says, what if we can't control impulsivity? That dog keeps running around. We even went disc golfing earlier. What can we do? We can't go outside because it is late and we are in the apartment. I tell doubt that it has been difficult for me to think about how to talk to impulsivity. I see impulsivity running around the living room, its bell going ding ding ding. Doubt is covering her ears. I want to pet impulsivity but it’s moving too fast. I don't want to force impulsivity to do anything. I love him, but I want to be closer to him. I don't want to control him, but I don't know if he can be controlled. I'm not sure what impulsivity wants, but he wants something. It seems like he has unlimited energy, so I do. What do I do with this energy when I'm in my apartment? What is outside for impulsivity when it is dark? I ask doubt if we should do some pushups, and doubt says yes. Impulsivity's ears perk up. It loves that idea, it wants to burn some energy. I can see it, I will help it. I look for overwhelm or boredom and they are nowhere to be found. I go do some pushups. Impulsivity watches me, it is slobbering all over the place. Doubt sits on the couch petting impulsivity.
-
-6- My friend asks me to play disc golf, but my hips hurt from playing pickleball the other day. I look at wellness and can see their concern. They don't want me to hurt my hips more. I tell wellness that I won't run during disc golf and I will walk slower than usual. I will wear my comfortablest shoes and I will not go disc golfing again for a week after this at least. Wellness begrudgingly agrees but says if I don't follow through they'll be back.
-
-7- Doubt asks me, it's really really windy out, shouldn’t we warn our friend that maybe we shouldn't play disc golf? And I tell doubt that, I think it would be funny to see how our discs do, don't you think? Doubt says but what if we don't have fun if it's really windy out? What if our friend does want to cancel but we need to ask him first? Maybe we should ask him then if he still wants to play? Embarrassment comes out and says if we ask if he wants to still play he might think that we don't want to play. So I ask embarrassment, what if we joke about it and say are you okay playing disc golf still with it being really windy, it might be funny to watch our discs fly around everywhere. Embarrassment squints its eyes and crosses its arms and says I guess that's okay. I ask doubt and she says but we already played when it was windy out, he is probably okay with it being windy so there might not be any need to ask. Embarrassment points to doubt and nods. I say okay, I won't ask him, I will just go play disc golf with him unless he messages me first. Doubt and embarrassment nod.
-
-8- My friend suggested I play video games here or there to relax instead of working on my board game project all the time, so I asked my emotional family what they thought, boredom shrugged and said it likes working on board games because it is brand new territory, whereas video games are more like consuming media not creating media, and I asked impulsivity, but it just randomly appears I can't control it, I asked anyone else and nobody came up. So I thought to tell my friend all of this, but embarrassment put his hand on my shoulder, and looked at me, and I could tell that he wanted me to keep all that to myself, so I told my friend yeah I might play a video game but I have to be in the mood first.
-
-9- I get to the library and open my laptop and think about writing a short script for a youtube short video about my emotions. My overwhelm comes up and is giving me a stern look and shaking its head. Impulsivity also shows up and starts running around slobbering. So I think about taking impulsivity for a walk, and overwhelm sternly nods and says it's not going anywhere until I walk him. I ask efficiency if it is okay with this because I just got to the library 5 minutes ago. Efficiency says it's fine with it because we are only 5 minutes away from the discgolf course, not like 30 minutes or whatever. So I close my laptop even though I only got to the library 5 minutes ago, and go play discgolf and impulsivity is excited, and overwhelm walks back into my subconscious.
-
----
-
-## Personal reflections on morality, society after becoming aware of this framework
-
-(this is purely my opinion and not backed by empirical evidence!)
-
-### 1. Why does my friend not follow my advice? Why does my friend say they will do one thing then do another? Why do they lie to me about the quality of my advice then fall off the rails? Why are they not following the advice that medical and psychology experts agree is the best?:
-
-**Me:** I can bet some have trouble understanding why their friends don't follow their advice. Or why friends might even lie to them about how their ideas are good and they will follow their advice then the friend immediately falls off the rails. It all depends on who in the interaction can understand their emotional needs in a nuanced manner. If the advice-giver doesn’t understand the emotional needs of the advice-receiver then the plan and the solutions the advice-giver gives have a high chance of missing the mark on one or more of their friend’s emotional needs. In fact, the advice-giver might feel their friend is ignoring them or being overly-emotional or over-thinking things when they see their friend’s resistance. But for someone who understands the nuance in emotional needs, it is highly probable the resistance to advice from the advice-receiver is due to miscommunication. The advice-receiver does not realize the advice-giver is merely offering a potential plan to their consciousness, and that plan could be fundamentally flawed for the advice-receiver. But if the advice-receiver does not know how to interpret their emotional signals they might conclude they are a failure or defective for not being able to follow the seemingly ‘good’ advice of their caring friend. Or even they might feel like their emotional needs are being dismissed or ignored by the advice-giver. So each party here is both right and wrong. Someone who is skilled at interpreting nuanced emotional needs should lead with a disclaimer that the advice they are about to give is a potential plan that is open to refinement, interpretation, or dismissal, and all are valid at the same time because it is up to the advice-receiver to pass the plan (the advice) past their emotional needs to gauge how the plan satisfying them. Then the advice-receiver may communicate to the advice-giver where their advice is conflicting with this emotion or that emotion, and a dialogue can be created where the plan is modifying or discarded. But when both parties do not understand the nuanced way emotional needs interaction, it can be a recipe for disaster.
-
-**AI-assisted-rephrasing:** Why doesn’t my friend follow my advice? “I can imagine many of us have faced moments where a friend doesn’t follow our advice—or even tells us they’ll try it, only to later go off track. It can feel frustrating, especially when the advice we gave seems solid or even aligns with expert guidance. But this disconnect often has less to do with stubbornness or resistance and more to do with understanding and meeting nuanced emotional needs.
-
-If the advice-giver doesn’t fully grasp the emotional landscape of the advice-receiver, there’s a high chance that their well-intentioned guidance will miss one or more emotional needs. The advice-receiver might feel like they’re defective or a failure for not being able to follow seemingly ‘good’ advice, especially when they can’t pinpoint why it doesn’t sit right. They might also feel their needs are being ignored or dismissed, causing hidden resistance to surface as they struggle to meet their own emotional requirements.
-
-For someone skilled in interpreting emotional nuances, it’s helpful to lead with a disclaimer: advice is simply a potential plan and is open to refinement, adaptation, or even dismissal. This approach reminds the advice-receiver that their response is valid, and encourages them to check how the advice aligns with their own needs. By inviting them to evaluate the advice with their unique emotional context in mind, a dialogue can emerge where each party learns what adjustments are needed for the plan to feel genuinely supportive. But when both parties lack an understanding of these emotional nuances, it often leads to misunderstanding and frustration. The advice-giver might see their friend’s struggle as ‘overthinking,’ while the advice-receiver might internalize feelings of inadequacy. When advice-giving is a collaborative process that respects individual emotional needs, it becomes a conversation rather than a directive—allowing both people to better understand each other’s perspectives and needs.
-
-### 2. Doubt says, how do you respond to someone who says, "but I don't care about guilt or fear anymore, I've conquered them and I've never felt better!".
-
-**Me:** Maybe I should say that I'm glad to see them feeling so good. I thank them for telling me this. From my own experiences I have buried guilt and fear, and in my life when they showed up I never figured out how to work with them. I see that you've found a way to conquer them by burying them. I see you don't have to worry about their suffering anymore. I myself have noticed that fear and guilt for myself are powerful allies that have shone a light for me to help guide me. I am speaking to those who feel their presence and cannot bring themselves to harm them. I want those people to know there is another path, a path that is not just accepting fear and guilt's presence but listening close and working with them and allowing them to help align you towards empowerment. I'm not saying you are not empowered, I'm glad you found a way to conquer them. I'm also saying for anyone who feels fear or guilt the first reaction of hating them could be misguided, in fact those emotions have the capacity to guide you in a profound way.
-
-**AI-assisted-rephrasing:** I’m genuinely glad to hear you’re feeling so good, and I appreciate you sharing your experience with me. It sounds like you’ve found a sense of empowerment in conquering guilt and fear, which is a powerful achievement. From my own experiences, I know how tempting it can be to bury guilt and fear, especially when their presence feels overwhelming. At times, I tried to do the same, but eventually, I found that these emotions held insights that I hadn’t expected—they became powerful allies, guiding me toward deeper self-understanding and even strength.
-
-I’m speaking here to those who still feel guilt and fear in their lives and are uncertain about how to approach them. For anyone in that place, I’d like to share that there’s another path, one that involves working with these emotions rather than viewing them solely as obstacles. Fear and guilt, when listened to closely, can reveal important truths about what we value or what we need to protect. In my experience, accepting and dialoguing with these emotions can lead to a profound alignment with oneself—a different form of empowerment, perhaps. I’m not suggesting that your way isn’t valid or that you haven’t found empowerment; rather, I’m offering an alternative approach for those who feel conflicted about these emotions and want to explore another way. For anyone struggling with guilt or fear, sometimes our initial reaction to suppress them can keep us from seeing the powerful guidance they may offer.
-
-### 3. Advice about emotions itself can be harmful, neutral, or good.
-
-If I want to recommend someone to find assistance with their emotions, I want to let them know do not ignore your annoyance or anger, please do not allow the advice you receive about your emotions to dismiss any part of you, and please consider calling out dismissal, minimization, or invalidation of your emotions as soon as you can and remind the source of advice of your boundaries so that they are respected. So my friend was like, do I call out dismissiveness after the interaction? I tell him to try not to, try to call it out in the middle of their sentence the second they say the word that shows dismissiveness. If they tell you to be quiet then that in and of itself is dismissiveness. You are the recipient of the advice and the advice is there to help you, not minimize or dismiss you. But if they answer your question with depth and honesty and offer to explain anything they are saying in any level of depth you require to understand it, then you know they are likely your ally, not a barrier to healing. If the source of the advice says yes I will explain but let me continue, you say no, you say they are going to explain why they said that exact word now or you are strongly considering ending the conversation, because having a part of yourself dismissed will hinder you to being fully present and vulnerable. Because by calling out any dismissiveness you are more likely to be able to be more present and more vulnerable. I mean, some people think it's like rocket science what I'm saying, but I could tell you I would have the most loving and productive relationship with someone offering me advice if for example they just wrote down exactly what they said, I circle the word that was dismissive, they come up with a plan to change the phrasing and ask for my input, and I agree, and they say if they say something dismissive like that that I need to call them out because they want me to feel comfortable, then I would feel amazingly heard and would love to have a productive conversation with them. I would feel love in my heart if they for example said let me write down every word I say that's dismissive and I'll put an equal sign to the word I'll change it to in the future, and I'll bring this list in every time, I might even hang it up on my wall and every time I say something dismissive I'll get up right away and write a new word down so that I'm learning to better understand you, I think that would make my heart melt I might even start crying with tears of joy for them. I could even see myself laughing myself into tears seeing the advice giver catch themselves mid-sentence, get up with an exaggerated groan saying here we go again with a smile on their face, then write down another word by themselves on the list, I might laugh myself silly after that. 🙂
-
-**AI-assisted-rephrasing:** “Advice about Emotions: Harmful, Neutral, or Good? Advice about emotions can be profoundly supportive, neutral, or even harmful, depending on how it’s delivered and received. If I’m recommending that someone seek help with their emotions, I want them to know: don’t ignore your feelings of annoyance or anger. Please don’t allow the advice you receive about your emotions to dismiss any part of you. If you sense any dismissal, minimization, or invalidation of your emotions, consider addressing it as soon as possible to re-establish your boundaries and ensure they’re respected. When my friend asked, ‘Should I call out dismissiveness after the conversation?’ I told him to try calling it out right in the moment, the second a dismissive word is used. If they respond with ‘Be quiet’ or similar dismissive language, that’s a signal in itself. As the recipient of advice, you’re entitled to full respect, and the advice should support, not diminish, your experience. On the other hand, if the advice-giver responds with depth and a willingness to explain their words in a way that makes sense to you, that’s a positive sign. It indicates that they’re likely your ally, not a barrier to your growth. If they say something like, ‘I’ll explain later, but let me continue for now,’ you can let them know that addressing your concerns in real-time is crucial to maintaining your full presence in the conversation. Because by calling out dismissiveness in the moment, you create space for vulnerability and connection.
-
-It might sound complicated, but I know I’d have the most open, loving connection with an advice-giver who, for example, wrote down the exact words they used and invited me to mark anything that felt dismissive. If they then offered to change the phrasing and asked for my feedback, I’d feel truly seen and valued. Imagine if they said, ‘Let’s keep a list of any words that felt off, with alternative phrases we can use in the future.’ If they even made a point of updating it during our conversations, getting up with a laugh and a groan each time they catch themselves—that would make my heart feel understood. I could picture myself laughing with them, feeling grateful to be with someone who truly cared about honoring my emotional experience.” 🙂
-
-### 4. What a feeling of hollowness or the abyss or the void might indicate
-
-> **Who wrote this:** The author of this repository supplied the idea in this section from lived experience on 28 November 2026 and an AI chatbot (Claude) wrote the wording.
-
-**What the sensation can feel like:** A hollow chest or a sense of standing at the edge of an abyss or a void and the sensation can show up in the middle of a birthday party or a holiday meal or a vacation when everything on the surface looks pleasant.
-
-**Possible purpose:** In my lived experience hollowness indicates a gap. On one side of the gap a person is empathizing with suffering which can be the person's own suffering or the suffering of others. On the other side of the gap the person wants to speak that suffering out loud and the environment suppresses the speaking. The suppression works through predicted threats of abandonment or of being shut out by a group or of being labeled as mentally unwell for bringing the subject up.
-
-**When the gap is widest:** The gap is widest around clear human suffering that people nearby treat as unmentionable. Examples are human beings held in cages against their will anywhere in the society the person belongs to and police officers or soldiers touching people without consent and food and housing being kept behind a price so that a person without money can go without meals or sleep outside. The suffering does not need to be within sight because knowing that the suffering is happening somewhere in the same society can weigh on a person in any room. A person may stay silent about those subjects because a manager could fire the person which means lost rent money and lost food money or because friends and family could stop talking to the person which means isolation.
-
-**A common dismissal:** One form the suppression takes is a question such as "are the prisoners in the room with us right now" followed by "then let's focus on the party because this room is for joy and not for sadness." That reply treats suffering as though suffering stops existing when it is out of sight which resembles the early stage of life in which a toy seems to vanish once a blanket covers the toy. What is behind the wall in this case is a human being held in a cage against that person's will who may be met with deadly force for trying to walk out. A wall blocks the view of that person and does not end that person's pain and the person in the cage and the person at the party live under the same rules in the same society.
-
-**To satisfy its need:** The sensation asks for the person to get out into the open whatever the person is thinking about the suffering and to be heard. No part of the subject is off the table. The person can describe the pain or talk about ways to repair the harm or ways to free people or ways to bring justice to people which means making things right for the people who were harmed or ways to advocate for the humanity of every person involved. The speaking can start at any point because a person does not have to hold a finished plan before saying the first sentence. Saying one plain sentence to someone who will listen can begin to close the gap such as "part of me is enjoying today and part of me is troubled that people are locked in cages right now." Writing the sentence down or saying the sentence aloud while alone is a first step when no listener is available yet.
-
-**Which family members may be standing nearby:** Sadness may be present because the suffering matters to the person. Loneliness may be present because nobody in the room knows what the person is carrying. Fear may be present because Fear is predicting punishment for speaking. Doubt may be asking whether the person is the one with the problem since everyone else appears content. Naming each one and asking what each one needs can turn one large empty sensation into several smaller signals that each have a plan.
-
-**An example of a short dialogue:**
-
-Hollowness: "Everyone is smiling and I feel empty."
-
-Consciousness: "I notice you. What are you seeing that nobody here is saying?"
-
-Hollowness: "People are suffering somewhere in the society I belong to and I am not allowed to mention the suffering."
-
-Consciousness: "You are allowed to tell me. I will not shut you out for saying so. Let's find one person or one page where those words can be spoken."
-
-**A note on the cost of speaking:** Speaking can cost a person an invitation or a friendship. One way to manage that cost is to try the sentence first with the one person most likely to listen and to notice who leans in because being known by one person may ease hollowness more than being accepted by a room that requires silence.
-
----
-
-## Example Emotion Reference List
-
-Use a list of emotions to explore and identify what you’re feeling, or consult other emotion lists available online. If you’re uncertain, try describing your active situation to an AI and ask it to help identify the emotion based on what you’ve shared. This can help you give a name to the specific body sensation you’re experiencing.
-
-19 emotions: Anger 😡, Annoyance 😒, Boredom 🥱, Doubt 🤔, Efficiency ⏰, Embarrassment 😳, Fear 😨, Frugality 💰, Guilt 😔, Happiness, Humor, Hunger 🤤, Impulsivity 🐶, Loneliness 🥺, Love, Sadness ❤️, Overwhelm 😖, Tiredness 😴, Wellness 🤕
-
-
----
-
-# FILE: 1-research-click-here-first/emotional-framework/word-lab-notes.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/word-lab-notes.md
-
-# Building sentences from emotion word groups:
-
-> **About this page:** One AI model (Claude) wrote this deep dive and built the [Emotion Word Lab](emotion-word-lab.html) on 4 December 2026 from a document of emotion word groups that the author of this repository wrote. The author's document gives each emotion two poles and a list of words for each pole and also holds a humor math model and lists of primal words and poisoned words. The strength labels on the lab's sample sentences are the chatbot's guesses and no other person has rechecked the page yet.
-
-Play the lab at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/emotional-framework/emotion-word-lab.html
-
-The lab has three parts:
-
-- **Build:** sample sentences for eleven emotions that lean toward either pole at a gentle or a strong level. A reader rates how strongly each sentence leaned and the lab tracks how far the ratings land from the aimed strength.
-- **Scan:** a reader pastes any sentence or comment and the lab lights up every charged word and shows which emotions the sentence leans on.
-- **Humor math:** the author's banana peel scene and clown scene and self-insult scene as tappable beats so a reader can watch the total land below or inside or past the author's 30 to 40 point keyhole.
-
-The lab's lists leave out names of real people and war and weapon words so the sample sentences never cheer harm toward anyone. That means the guardian side of Anger runs on words such as duty and honor and justice and vigilance.
-
-## What the word groups build:
-
-The author's notes give each emotion two poles: Anger's guardian against pushover and Annoyance's seeking clarity against digging into vagueness and Boredom's sacred against copy-paste and Fear's safety against danger. Each pole has its own words. The word groups work like levers so a sentence becomes a recipe: pick the emotion and pick the pole and then decide how strongly to pull by choosing how many charged words to stack.
-
-The author's note that "and" and "the" and "is" carry no feeling until emotional words sit nearby explains the rest of the recipe. Generic words are the empty space between the levers. A sentence with one charged word in twenty plain ones feels gentle while a sentence packed with charged words hits like a wave.
-
-The Fear samples in the lab show the difference. "There's a small sudden noise and I hesitate" holds two danger words and lands soft. "Alone in total darkness on the edge of a precipice I froze wide-eyed as snakes and spiders moved closer" stacks seven danger words so Fear's alarm has nowhere to rest.
-
-## Why stacking works on a person:
-
-Each emotion in the author's emotional family scans the world for its own signals so each word acts like a cue that the emotion has learned matters. Fear listens for darkness and being alone because those cues once meant danger to a person's mind and body. Boredom listens for copy-paste and factory because those words mean the meaning got stripped out of something that should feel sacred. Piling several cues in one direction tells the listening emotion that the signal is real and not a fluke so the emotion responds more strongly.
-
-## Words that pull on several emotions at once:
-
-Some words sit on more than one emotion's list and the scanner shows this. ALONE pulls Fear toward danger and pulls Embarrassment toward breaking the social bond at the same moment. CARE soothes Fear and supports Wellness together. The author's note that swear words act like a tactical nuke fits the same pattern because a swear word amplifies whatever emotions sit nearby all at once. A sentence builder that knows these overlaps can aim at two family members with one word or can warn a writer that one careless word just set off three alarms.
-
-## Humor as a measured swing:
-
-The author's humor math says a moment turns funny when the target emotion swings about 30 to 40 points so a smaller swing earns a side-eye and a larger swing feels too real. The lab runs the banana peel scene with the author's own numbers. With two people watching the friend's side-eye doubles through Embarrassment and the total lands at minus 40 inside the keyhole which matches the author's hand-worked total.
-
-The clown scene works the same way. The clown drops Anger by 40 and the clown's deadpan seriousness adds 10 back so the total lands at minus 30. If the clown turns violent then Anger climbs back up and the total sinks to minus 10 which kills the joke. So a humorous sentence is built in two moves: load one pole with words to set the scene and then flip with a beat from the other pole that is sized to land the swing inside the keyhole.
-
-## Aimed strength against felt strength:
-
-The Build tab saves the strength the chatbot aimed for next to the strength a reader felt and shows the average gap. If several people rated the same sentences then the gaps would show which words in the author's groups pull harder or softer than expected so the lists could be tuned with real felt numbers instead of guesses.
-
-Researchers already keep word lists that rate each word's emotion and strength and one older text generator used such a list so a person could [choose the intensity of the emotion in its generated sentences](https://aclanthology.org/2020.coling-main.251.pdf). The author's lists differ in two ways that matter. The author's groups are organized around what each emotion needs so the words describe whether the need is being met or threatened. The author's groups also include gestures and tone such as side-eye and a 5 percent nod and a quiet calm voice which is closer to how a person actually reads a whole moment and not a single word.
-
-## Primal words and poisoned words:
-
-The author's notes split words into primal words that still carry full charge such as care and seen and heard and protect and poisoned words that society has watered down such as positivity and self-love. A sentence builder aiming for depth should reach for primal words because a watered-down word reads like a greeting card and the listening emotion tunes out. That gives one more lever beyond strength: the freshness of the words themselves.
-
-## The care inside the tool:
-
-The author's notes also describe how some people push someone's emotions down by 1 or 2 percent at a time with small dismissive phrases until the person feels worn down without knowing why. The same levers that build a caring sentence can build a sneaky one. That is why the Scan tab matters as much as the Build tab because a person can paste a comment like "suck it up and smile more" and see the dismissive levers lit up in plain view which lets the person name the pattern and ask the speaker to stop.
-
-Used with care the lab could become a way to write sentences that tend each family member's need such as words of clarity for an Annoyance that is rising from vague advice or words of safety and togetherness for a Fear that is standing on the edge alone.
-
-The author's [Emotional Framework](emotional-framework.md) names nineteen emotions and the word group document covers eleven of them so word groups for Loneliness and Sadness and Guilt would let the lab build and test sentences for the emotions the author writes about most.
-
-
----
-
-# FILE: 1-research-click-here-first/factorial-powers/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/README.md
-
-# Factorial powers
-
-This folder holds computer searches about factorials (such as 5! = 5 × 4 × 3 × 2 × 1 = 120) and perfect powers (such as 5² = 25 and 2³ = 8) which an AI model (Claude) ran on 30 November 2026 from questions that the author of this repository proposed one at a time. No other person has rechecked the pages and the program files sit in boring-things/research-program-files/factorial-powers-scripts.
-
-- [all-twos.md](all-twos.md) shows the equation 2! + 2 = 2² where every number is a 2 and explains why 2 is the one positive whole number where adding the number to itself and multiplying the number by itself give the same result and adds the all-threes partner 3! + 3 = 3².
-- [gaps-in-trios.md](gaps-in-trios.md) lists the 38 whole numbers up to 100 million that cannot be written as three or fewer different powers (the largest is 26375) and shows how each one is reached by adding or subtracting a small number.
-- [nearest-powers.md](nearest-powers.md) lists the nearest perfect power to every factorial from 0! to 25! (the smallest n in x! + n = y² first with positive n and then with any power and then with negative n) and a streak where the smallest n is itself a perfect square from 4! to 16! except 12!.
-- [pairs-of-powers.md](pairs-of-powers.md) writes each factorial from 0! to 25! as two powers added together with the smallest bases (such as 4! = 2³ + 2⁴ and 9! = 6⁷ + 288²) and explains why most factorials from 7! upward have no such pair.
-- [plus-n-squares.md](plus-n-squares.md) covers the open problem x! + 1 = y² and shows why the equation x! + n = y² can be fully settled when n is not a perfect square and lists every solution found for square n from 1 to 900.
-- [trios-of-powers.md](trios-of-powers.md) shows that every factorial from 4! upward is a sum of different powers of 2 and that every factorial from 4! to 300! needs three powers or fewer and gives one three-power form for each factorial up to 25!.
-
-
----
-
-# FILE: 1-research-click-here-first/factorial-powers/all-twos.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/all-twos.md
-
-# Two factorial plus two equals two squared
-
-> **About this page:** An AI chatbot (Claude) wrote this page on 30 November 2026 during a chat about the equation x! + n = y² (a factorial plus a number landing on a perfect square). The author of this repository found the all-twos result funny and asked for the result to be kept here. No other person has rechecked the page.
-
-2! + 2 = 2²
-
-Every number in the equation is a 2 because the equation comes from the smallest positive number n that turns the factorial 2! into a perfect square. The factorial 2! means 2 × 1 so 2! equals 2. Adding 2 gives 4 and 4 is 2 squared which means the whole equation reads 2 + 2 = 4 = 2 × 2.
-
-## Why the number 2 can pull this off
-
-The number 2 is the one positive whole number where adding the number to itself gives the same result as multiplying the number by itself. A short proof shows this because a + a = a × a means 2a = a² and dividing both sides by a (when a is not zero) leaves a = 2. Zero also passes since 0 + 0 = 0 × 0 = 0 but zero passes because every expression with zero collapses to nothing.
-
-The number 2 keeps returning 4 at every step up the ladder of operations because each operation built by repeating the previous one comes back to the previous operation applied once to 2 and 2. Repeated adding gives 2 + 2 = 4 and repeated multiplying gives 2 × 2 = 4 and raising to a power gives 2² = 4 and stacking a tower of two 2s as powers also gives 4.
-
-The factorial adds one more trick because 2! = 2 which makes 2 one of only two numbers whose factorial equals the number itself (1 is the other since 1! = 1). So in 2! + 2 = 2² the factorial leaves 2 unchanged and then the adding and the squaring land on the same 4 because 2 is the number where adding and multiplying and powering all agree.
-
-## The all-threes partner
-
-The equation x! + x = x² has exactly two whole-number solutions which are x = 2 and x = 3 because the algebra below leaves no room for any other number.
-
-2! + 2 = 2² because 2 + 2 = 4
-3! + 3 = 3² because 6 + 3 = 9
-
-Moving x to the other side gives x! = x² − x = x × (x − 1) and since x! also equals x × (x − 1)! dividing both sides by x leaves (x − 1)! = x − 1. Only 1 and 2 have a factorial equal to the number itself (1! = 1 and 2! = 2) because every number from 3 upward has a bigger factorial (3! = 6 and 4! = 24) which means x − 1 must be 1 or 2 and so x must be 2 or 3. The small cases fail on their own terms because 0! + 0 = 1 while 0² = 0 and 1! + 1 = 2 while 1² = 1.
-
-The all-twos equation and the all-threes equation share one source because the factorial of the number just below (1! for x = 2 and 2! for x = 3) equals that smaller number itself and that single fact collapses each equation into matching digits.
-
-## Where the all-twos equation sits among its neighbors
-
-The page [nearest-powers.md](nearest-powers.md) ranks every factorial from 0! to 25! by the smallest positive number n that makes x! + n a perfect square. The all-twos equation ranks second because three factorials need only n = 1 to reach a square (4! + 1 = 5² and 5! + 1 = 11² and 7! + 1 = 71²) and 2! is the only factorial in that range that needs n = 2.
-
-The page [pairs-of-powers.md](pairs-of-powers.md) adds a cousin where every base is a 2 because 4! = 24 = 8 + 16 = 2³ + 2⁴.
-
-
----
-
-# FILE: 1-research-click-here-first/factorial-powers/gaps-in-trios.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/gaps-in-trios.md
-
-# Whole numbers that cannot be written as three powers or fewer
-
-> **About this page:** An AI chatbot (Claude) ran this search on 30 November 2026 in a chat with the author of this repository and the author of this repository proposed both questions on the page (which numbers fail and how close each failing number gets with a small n added or subtracted). No other person has rechecked the search and the chatbot did not run a web search to check whether the lists are already published. The program files sit in boring-things/research-program-files/factorial-powers-scripts (gaps_search.py and gaps_nearest.py).
-
-The rules match the page [trios-of-powers.md](trios-of-powers.md) because every base is 2 or more and every power is 2 or more and no power value is used twice (so 2² added a hundred times is not allowed). A search of every whole number up to 100 million found exactly 38 numbers that cannot be written as a sum of three or fewer such powers:
-
-1 2 3 5 6 7 10 11 14 15 18 19 22 23 26 30
-46 54 55 86 87 102 103 111 118 119 147 151 167
-335 1391 1455 1607 1679 1775 1991
-25887 26375
-
-- Nothing fails between 26375 and 100 million and the chatbot's guess is that 26375 is the last failure because large numbers have so many cubes and higher powers below them that a failure would need every option to miss at once but the guess has no proof.
-- Every failure from 151 upward leaves remainder 7 after division by 8 which is the form the proven three-square theorem blocks so three squares can never reach those numbers and each of those numbers also misses every combination that includes a cube or a higher power.
-- Small numbers fail because few powers sit below them (only 4 and 8 and 9 and 16 and 25 and 27 sit under 30) and with no repeats allowed many small numbers have no combination that lands exactly. For example 30 fails because 4 + 25 = 29 and 4 + 8 + 16 = 28 both fall just short.
-- Requiring exactly three powers (not one or two) adds 26 more failures for 64 in all with 26375 still the largest. The full list for exactly three is 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 22 23 24 25 26 27 30 31 32 34 35 36 41 43 46 54 55 58 59 64 86 87 91 96 102 103 111 118 119 128 130 147 151 167 223 335 1391 1455 1607 1679 1775 1991 25887 26375.
-
-## How close each failing number gets
-
-Every failing number from 7 upward sits 1 away from a number that works which means n is always +1 or −1 there. Each form below uses the fewest powers and then the smallest bases and both directions are shown when both tie:
-
-1 = 2² − 3
-2 = 2² − 2
-3 = 2² − 1
-5 = 2² + 1
-6 = 2² + 2 or 2³ − 2
-7 = 2³ − 1
-10 = 3² + 1
-11 = 2² + 2³ − 1
-14 = 2² + 3² + 1
-15 = 2⁴ − 1
-18 = 2³ + 3² + 1
-19 = 2² + 2⁴ − 1
-22 = 2² + 2³ + 3² + 1
-23 = 2³ + 2⁴ − 1
-26 = 5² + 1 or 3³ − 1
-30 = 2² + 5² + 1 or 2² + 3³ − 1
-46 = 3² + 6² + 1 or 2² + 2⁴ + 3³ − 1
-54 = 2² + 7² + 1
-55 = 2³ + 2⁴ + 2⁵ − 1
-86 = 2² + 3⁴ + 1
-87 = 2³ + 2⁴ + 2⁶ − 1
-102 = 2² + 2⁴ + 3⁴ + 1
-103 = 2² + 10² − 1
-111 = 2² + 5² + 3⁴ + 1 or 2⁴ + 2⁵ + 2⁶ − 1
-118 = 6² + 3⁴ + 1
-119 = 2² + 2⁴ + 10² − 1
-147 = 5² + 11² + 1 or 3³ + 11² − 1
-151 = 5² + 5³ + 1 or 3³ + 5³ − 1
-167 = 3² + 2⁵ + 5³ + 1 or 2³ + 2⁵ + 2⁷ − 1
-335 = 3³ + 2⁶ + 3⁵ + 1 or 2⁴ + 2⁶ + 2⁸ − 1
-1391 = 6² + 5⁴ + 3⁶ + 1 or 5³ + 3⁵ + 2¹⁰ − 1
-1455 = 10² + 5⁴ + 3⁶ + 1 or 5³ + 11³ − 1
-1607 = 2⁵ + 3⁵ + 11³ + 1 or 2³ + 40² − 1
-1679 = 2² + 7³ + 11³ + 1 or 2⁷ + 2⁸ + 6⁴ − 1
-1775 = 5³ + 5⁴ + 2¹⁰ + 1 or 2⁴ + 2⁵ + 12³ − 1
-1991 = 5³ + 29² + 2¹⁰ + 1 or 7³ + 5⁴ + 2¹⁰ − 1
-25887 = 10³ + 21³ + 5⁶ + 1 or 92² + 132² − 1
-26375 = 3⁶ + 21³ + 2¹⁴ + 1 or 2¹⁰ + 6⁵ + 26³ − 1
-
-- The number 6 is the one failure past 3 that needs a step of 2 because both neighbors 5 and 7 also fail which leaves 4 and 8 as the nearest numbers that work.
-- The forms with −1 often come out in pure powers of 2 because most large failures leave remainder 7 after division by 8 so adding 1 gives a multiple of 8 with few 1s in its binary digits (for example 335 + 1 = 336 = 256 + 64 + 16 which gives 335 = 2⁴ + 2⁶ + 2⁸ − 1).
-- The last two failures 25887 and 26375 each have a working number on both sides which means the gaps in this world of three powers are single isolated numbers.
-
-
----
-
-# FILE: 1-research-click-here-first/factorial-powers/nearest-powers.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/nearest-powers.md
-
-# The nearest perfect power to each factorial from 0! to 25!
-
-> **About this page:** An AI chatbot (Claude) computed every number on this page on 30 November 2026 in a chat with the author of this repository and the author of this repository proposed each version of the question (positive n first and then any power and then negative n). No other person has rechecked the numbers and the chatbot did not run a web search to check whether the lists are already published. The program files sit in boring-things/research-program-files/factorial-powers-scripts (nearest_power_above.py and nearest_power_both_sides.py).
-
-## Smallest positive n that makes x! + n a perfect square
-
-0! + 3 = 2²
-1! + 3 = 2²
-2! + 2 = 2²
-3! + 3 = 3²
-4! + 1 = 5²
-5! + 1 = 11²
-6! + 9 = 27²
-7! + 1 = 71²
-8! + 81 = 201²
-9! + 729 = 603²
-10! + 225 = 1905²
-11! + 324 = 6318²
-12! + 39169 = 21887²
-13! + 82944 = 78912²
-14! + 176400 = 295260²
-15! + 215296 = 1143536²
-16! + 3444736 = 4574144²
-17! + 26167684 = 18859678²
-18! + 114349225 = 80014835²
-19! + 255004929 = 348776577²
-20! + 1158920361 = 1559776269²
-21! + 11638526761 = 7147792819²
-22! + 42128246889 = 33526120083²
-23! + 191052974116 = 160785623546²
-24! + 97216010329 = 787685471323²
-25! + 2430400258225 = 3938427356615²
-
-Ranking the same lines from the smallest n to the largest mostly follows the order of x because bigger factorials sit where squares are spaced farther apart. Two places break the order which are 9! (n = 729 ranks below 10! and 11!) and 24! (a smaller n than 23!) because each factorial lands at an essentially random spot between two neighboring squares.
-
-## A streak where n is itself a perfect square
-
-For every x from 4 to 16 except 12 the smallest n is itself a perfect square (1 and 1 and 9 and 1 and 81 and 729 and 225 and 324 and then 288² and 420² and 464² and 1856²). A perfect-square n = k² means x! splits into two factors that differ by exactly 2k such as 8! = 192 × 210 which gives 8! + 9² = 201² because 201 sits halfway between 192 and 210.
-
-Small factorials are packed with divisors which makes two factors near the square root of x! likely to sit close together and in that case the next square above x! is exactly the square of the midpoint between those factors. The streak breaks for good at 17! (every x from 17 to 25 has a non-square smallest n) because keeping the streak would need two factors within roughly the fourth root of x! of each other and divisors stop clustering that tightly as factorials grow. The value n = 1 is the extreme end of the same streak because n = 1 needs two factors exactly 2 apart.
-
-## Allowing any whole-number power of 2 or more
-
-A power of 1 is left out because a power of 1 would make every number a perfect power and n = 1 would win for every factorial. Allowing cubes and higher powers changes the list in only two places:
-
-3! + 2 = 2³ (n drops from 3 to 2 because 8 sits closer above 6 than the square 9)
-6! + 9 = 3⁶ (n stays 9 but 729 is 27² and 9³ and 3⁶ at once)
-
-Every other line stays a square because cubes and higher powers spread out far faster than squares so the nearest perfect power above a large factorial is almost always a square.
-
-For 8! the number 81 cannot drop lower under any power because the nearest perfect power of each kind above 40320 sits much farther away: squares need n = 81 (201² = 40401) while cubes need n = 2555 (35³ = 42875) and fourth powers need n = 10305 (15⁴ = 50625) and fifth powers need n = 18729 (9⁵ = 59049) and sixth powers need n = 6336 (6⁶ = 46656) and seventh powers need n = 37805 (5⁷ = 78125) and the next higher powers need n = 25216 (4⁸ = 2¹⁶ = 65536).
-
-## Allowing negative n (the n closest to zero)
-
-0! + 0 = 1²
-1! + 0 = 1²
-2! − 1 = 1²
-3! + 2 = 2³ (tied with 3! − 2 = 2²)
-4! + 1 = 5²
-5! + 1 = 11²
-6! + 9 = 3⁶
-7! + 1 = 71²
-8! + 81 = 201²
-9! − 476 = 602²
-10! + 225 = 1905²
-11! + 324 = 6318²
-12! − 4604 = 21886²
-13! + 82944 = 78912²
-14! + 176400 = 295260²
-15! + 215296 = 1143536²
-16! + 3444736 = 4574144²
-17! − 11551671 = 18859677²
-18! − 45680444 = 80014834²
-19! + 255004929 = 348776577²
-20! + 1158920361 = 1559776269²
-21! − 2657058876 = 7147792818²
-22! − 24923993276 = 33526120082²
-23! − 130518272975 = 160785623545²
-24! + 97216010329 = 787685471323²
-25! + 2430400258225 = 3938427356615²
-
-- Negative n helps for ten factorials and the biggest gains are at 9! (476 beats 729) and 12! (4604 beats 39169).
-- No factorial past 1! can reach n = 0 because a prime between x/2 and x appears exactly once in x! and a perfect power of any kind needs every prime to appear a matching number of times (a multiple of 2 or 3 and so on). That makes n = 1 or n = −1 the best possible result from 2! upward which means 2! − 1 = 1² and 4! + 1 = 5² and 5! + 1 = 11² and 7! + 1 = 71² sit at the closest possible spot.
-- From 9! to 25! the sign of n splits seven negative and ten positive because each factorial lands either in the upper half or the lower half of the gap between two squares in a way that behaves close to random.

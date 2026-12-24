@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and twenty-third batch on the parts that nobody could get to shut up:
+
+- **If violence was human nature then he'd come home feeling terrific:** and he's in the garage at three in the morning.
+- **They get Sunday from ten to six:** and nobody ever paid her for that.
+- **In all eleven stories it's her:** she never thought of one where he had to go and sit down on the stairs.
+- **A roof is held up by somebody who'd notice:** so cutting any one of the three will cut the other two.
+- **They'd thought the same thing at the same mailbox:** so forty people drove by her very carefully.
+
 ## The hundred and twenty-second batch on the part that doesn't get said:
 
 - **If the or else is a lot bigger than the why then it's a giant:** a rule that loves you has the two of them about the same size.

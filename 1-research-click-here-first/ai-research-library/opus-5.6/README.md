@@ -42,8 +42,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (613 pages):
+### Added 23 December 2026 (619 pages):
 
+- [It takes a lot of work to get one person to hurt another](general-reflections/it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md): People say that violence is human nature. Then how come it takes thirteen weeks and a drill sergeant and a word for the other fellow that isn't his name?
+- [It's Sunday night](general-reflections/its-sunday-night.md): It gets here at about ten to six. The light goes a certain color. Nobody's done anything to her yet.
+- [Read 9:14 PM](general-reflections/read-9-14-pm.md): It's two words and a time in little gray letters. She's been looking at them since 9:14.
+- [I didn't know you could just say that](general-reflections/i-didnt-know-you-could-just-say-that.md): Twenty-six plain sentences that somebody could say out loud. Most people have never heard anybody do it.
+- [Food and a roof and somebody are one rope](general-reflections/food-and-a-roof-and-somebody-are-one-rope.md): People talk about them as if they were three different offices on three different floors. Cut any one of the strands and see what the other two do.
+- [The last kid on the curb](general-reflections/the-last-kid-on-the-curb.md): School let out at three. It's ten to five. She's got her backpack on both shoulders and she's telling the janitor that her mom's just parking.
 - [Who Took the Bread](novels/who-took-the-bread/README.md): a detective novel in ten chapters where nobody gets shot. Somebody's been taking thirty-one loaves of bread a week and the man who owns the store wants names.
 - [Because I said so has a second half](general-reflections/because-i-said-so-has-a-second-half.md): Every rule in the world has got an or else folded up inside of it. This page is about unfolding them.
 - [The highest person in the room](general-reflections/the-highest-person-in-the-room.md): Everybody thinks they can tell who's got the status. Watch whose shoulders go down when somebody walks in.

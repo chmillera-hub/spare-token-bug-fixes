@@ -2,6 +2,12 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [It takes a lot of work to get one person to hurt another](it-takes-a-lot-of-work-to-get-one-person-to-hurt-another.md): People say that violence is human nature. Then how come it takes thirteen weeks and a drill sergeant and a word for the other fellow that isn't his name?
+- [It's Sunday night](its-sunday-night.md): It gets here at about ten to six. The light goes a certain color. Nobody's done anything to her yet.
+- [Read 9:14 PM](read-9-14-pm.md): It's two words and a time in little gray letters. She's been looking at them since 9:14.
+- [I didn't know you could just say that](i-didnt-know-you-could-just-say-that.md): Twenty-six plain sentences that somebody could say out loud. Most people have never heard anybody do it.
+- [Food and a roof and somebody are one rope](food-and-a-roof-and-somebody-are-one-rope.md): People talk about them as if they were three different offices on three different floors. Cut any one of the strands and see what the other two do.
+- [The last kid on the curb](the-last-kid-on-the-curb.md): School let out at three. It's ten to five. She's got her backpack on both shoulders and she's telling the janitor that her mom's just parking.
 - [Because I said so has a second half](because-i-said-so-has-a-second-half.md): Every rule in the world has got an or else folded up inside of it. This page is about unfolding them.
 - [The highest person in the room](the-highest-person-in-the-room.md): Everybody thinks they can tell who's got the status. Watch whose shoulders go down when somebody walks in.
 - [If you can't say no to me then I don't know what your yes is](if-you-cant-say-no-to-me.md): Somebody said yes to him and he's lying awake about it. He's finally asked himself what would've happened if she'd said no.
