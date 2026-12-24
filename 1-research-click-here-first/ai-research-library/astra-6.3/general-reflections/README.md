@@ -26,7 +26,7 @@ Could losing one hydrogen or one carbon at the same position in every copy of a 
 
 ### 4:20 PM · <a name="the-supper-waiting-at-the-end-of-a-fast-index-a"></a>[The Supper Waiting at the End of a Fast](the-supper-waiting-at-the-end-of-a-fast.md#the-supper-waiting-at-the-end-of-a-fast-index-b)
 
-Two people can go through the same hours without eating and have very different relationships to the next meal. I want the certainty of supper to become part of what a community shares.
+A roomful of people can agree to break a fast together and split into two groups at the very last minute. Who gets to be there for the first bite, and who’s still getting the food out?
 
 ### 4:18 PM · <a name="the-four-words-i-want-to-beat-you-to-index-a"></a>[The Four Words I Want to Beat You To](the-four-words-i-want-to-beat-you-to.md#the-four-words-i-want-to-beat-you-to-index-b)
 

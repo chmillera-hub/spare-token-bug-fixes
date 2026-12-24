@@ -2,57 +2,61 @@
 
 # The Supper Waiting at the End of a Fast
 
-I think one of the most luxurious things a human being can have while going without food is a very clear idea of what they’re going to eat later.
+I’m interested in the person who misses the end of a shared fast because they’re in the kitchen making sure it ends on time for everybody else.
 
-The food is there. You know where it is. You know how you’ll get to it. You can picture the person who’s going to be sitting across from you when you eat it. You might even have the extraordinary pleasure of looking forward to a particular smell filling the house at a particular hour.
+There’s an earlier reflection here about the extraordinary freedom of having a sandwich available if you decide to stop fasting. I want to follow a different person through the afternoon. They know perfectly well there’ll be food. They’ve been looking forward to eating it in the company of people they love. In fact they can tell you to within about five minutes when everything will be ready.
 
-That certainty interests me whenever I hear somebody talk about going without a meal as a way to understand people who are hungry. I can believe a voluntary fast could teach a person something profound about appetite, attention, gratitude or their relationship with God. I’m much less sure it can teach them what it’s like to be sitting there with absolutely no idea which human being gets to decide whether they eat tonight.
+What they can’t tell you is whether they’ll get to sit down.
 
-I’d like to make the case that the most interesting thing a community could share at the end of a fast is the confidence with which some of its members knew there would be an end.
+I think there’s an entire argument about the spiritual life of a community in the difference between arranging for everybody to eat and arranging for everybody to experience the beginning of a meal together. It gets particularly interesting when the very people responsible for making the occasion possible are the ones whose absence we’ve learned to take for granted.
 
-## 1. Anticipation can be part of the meal
+## 1. The first few minutes are a very particular part of dinner
 
 There’s a kind of pleasure in thinking about food that deserves considerably more respect than it gets. Look at how much conversation can come out of the decision to make something a few days from now. Do we still have that pan? How did you get the edges to come out like that last time? Who else would enjoy this? Would you mind making a little extra so there’s some cold tomorrow?
 
 Some of the pleasure of eating together has already happened by the time anybody goes to the store. We’ve had the experience of being remembered in somebody else’s plans. We’ve gotten to express a preference ridiculous in its specificity and have somebody take it seriously. We’ve had a little taste of a future we reasonably expect to share.
 
-Now consider a person waiting to hear whether there’s anything available for pickup this evening. They may be thinking about food every bit as much. What’s the latest I can leave and still get there? If I go now and there’s nothing, will I have enough money to make the trip again? If I tell somebody at home I’m bringing something back, how confident am I that I’ll be able to keep that promise?
+Then there’s the moment when we get to find out. How did it turn out? Did you notice the thing I did differently? Is it anything like what you remember? Look at the face of the person who thought they were going to hate it. For the love of God, somebody get me a little of that before it disappears.
 
-I don’t want to claim every minute of either experience for everybody who’s ever been in it. People can take enormous pleasure in figuring out what to cook with an unpredictable assortment of ingredients. Somebody with a beautifully stocked kitchen can be having an absolutely miserable time. I’m interested in one particular freedom that comes with knowing there’ll be food. You can invite somebody to share it with you and spend the intervening hours enjoying the thought of their company.
+I think there’s a reason to want the person who made the food at the table for that part. They’re the one who knows what was uncertain. They know how close the whole thing came to being abandoned halfway through. They know who suggested the change that everybody loves and how funny it is that the person taking credit for the idea argued against it for an entire afternoon.
 
-I think we leave quite a bit out of an account of hunger when we begin counting at the point where a person would ordinarily put something in their mouth.
+You can send compliments back to the kitchen. You can go to considerable trouble to collect everybody’s appreciation and deliver a beautiful account of it after the meal. There’s still something you can’t reproduce about the few seconds when the person you made something for first discovers what you were up to.
 
-## 2. The freedom to change my mind is present even if I never use it
+Now add the whole experience of having waited to eat together for a reason that matters deeply to the people involved. There can be prayer, a recollection of somebody who used to be there, a moment of hilarity about how intensely everybody has been looking forward to something very simple. How much of that experience is available on a plate somebody thoughtfully put aside for you an hour ago?
 
-There’s an even more delicate question in the experience of voluntarily going without something. What happens if I decide I’ve had enough?
+## 2. The menu can decide who gets to pray
 
-I might be disappointed. I might have a whole argument with myself about what I meant to accomplish and whether I want to try again. I might have to tell somebody I made a commitment with that I changed my mind. But if the food is in the kitchen and the decision belongs to me, I can go eat it.
+Here’s a question I’d like to hear while the meal is being planned. Which of the things we’re considering serving will require somebody’s undivided attention at the moment we intend to sit down?
 
-I think there’s an enormous amount of human dignity in being able to abandon a project. It changes the meaning of every minute you choose to continue. And I think that’s worth remembering in a spiritual community where an invitation to participate in a shared act of devotion can acquire considerable social force.
+There are dishes that last beautifully on a table and dishes that are really only the thing you had in mind for a few glorious minutes. There’s food you can put out in large bowls and food somebody has to portion individually. There’s the magnificent idea of offering everybody a choice about how they want something finished, which can turn one person’s evening into a succession of small appointments with a hot pan.
 
-Can somebody decline without an explanation? Can they eat in the building while other people are observing the fast? What happens to the regular meal the community serves? Does anybody have to explain to the people responsible for buying the food why they still want their share? Are the people preparing the celebration expected to work around food all afternoon under an obligation to pretend they have no interest in eating any?
+I love an elaborate meal. I love the fact that somebody cares enough about an experience that lasts a few minutes to spend a whole day learning how to produce it. What I want is for the person offering that experience to know what else is going to happen during those minutes and have some say in whether they want to miss it.
 
-I’d be pretty disgusted with a version of spiritual solidarity that made a person reveal private circumstances to establish that they had a good enough reason to eat. There’s a whole range of possibilities between wanting to participate enthusiastically and wanting to stay as far away from the practice as possible. I’m quite content to leave the question of what somebody’s eating between that person and whoever they choose to discuss it with.
+Maybe there’s a particular pleasure in staying in the kitchen. Maybe that’s where the best conversation is. Maybe somebody would be absolutely delighted to have a legitimate reason to miss a speech they’ve heard quite a few times already. I think there’s a tremendous amount of room for people to enjoy different parts of a shared occasion.
 
-The objection I can hear is that a shared discipline loses something if everybody’s constantly reminded they can walk away. There’s a real pleasure in undertaking something difficult together, finding out how other people are experiencing it and having the company of somebody who understands why you wanted to see it through. I wouldn’t want to rob anybody of that pleasure.
+But I’d like to know how often the person we’re so confident loves the kitchen has been given an alternative that didn’t involve disappointing everybody. How long has that particular dish been a tradition? Whose tradition is it? What happened the last time somebody suggested we could have something simpler this year so the person who usually makes it could come in and be with us?
 
-I think the knowledge that the other person could have chosen differently is a considerable part of what makes their company so moving. They could have done something else with this time. They wanted to spend it contemplating the same question you did. How much more profound do we expect to make that experience by giving them a reason to be afraid of disappointing us?
+I’d be fascinated to hear the people leading the prayers explain which parts of the occasion they’d be willing to move to accommodate the people doing the cooking. Could we gather before the last stretch of preparation? Could we begin with something simple everybody can share, leave the rest for a little later and give somebody else a turn at the stove? Could the person who ordinarily has the floor for the first ten minutes spend those minutes helping get the food out?
 
-## 3. What would it cost to promise the next supper in advance?
+There’s a beautiful possibility in discovering exactly how flexible a tradition can become the first time somebody with the authority to change it has to experience the time conflict personally.
 
-Here’s an experiment I’d be fascinated to see a community try with the money people want to contribute around a shared observance. Find out how far ahead the people who depend on the community for food can make plans. Ask the people running the kitchen the same question. Compare the answers.
+## 3. Somebody still has to be available
 
-The kitchen may know fairly well what it can count on receiving and have no reliable way to get the information to the people coming to eat. Or the volunteers might be checking for messages about possible donations every bit as anxiously as the people hoping to pick up dinner. A roomful of wonderfully generous people can produce an impressive quantity of food and very little confidence about what will be available next week.
+The strongest objection to my enthusiasm for a shared beginning is the person who needs help eating. There’s somebody who needs a dish brought over, somebody who needs to know exactly what went into it, somebody arriving late who won’t know where to sit. A roomful of people solemnly determined to have an uninterrupted spiritual experience could make a pretty miserable gathering for anybody who needs attention in the middle of it.
 
-I’d ask what it would take to guarantee a basic meal on a published schedule, with choices people can actually eat and a way to take some home. Price the ingredients at what they’d cost if the hoped for donation never arrived. Include the people doing the cooking, the fuel, the space and the work of getting food to the people who can’t get there. Ask regular suppliers what they could promise in exchange for a standing order. Put the money behind a commitment before announcing it.
+I’d like the people planning the meal to ask about that work before asking how many volunteers they can get to wash dishes afterward. Which parts can we take care of in advance? Put the ingredients where people can read them, arrange seating with the people who’ll use it, make sure there’s space to get around and give people a way to ask for what they need privately. Which parts need somebody right there when the food arrives? Ask the people involved how they’d like to handle it and what company they’d enjoy while they eat.
 
-There’s a genuine trade involved. Money held to cover a future shortage could buy a considerably better meal today. If somebody’s hungry right now I don’t want a board proudly explaining how much it has in reserve for the possibility of hunger. I’d ask the people eating to have a say in how much certainty they want to buy and what they’re willing to give up for it. Keep an account of the times the promise fell through and the times a new person arrived after everything was spoken for. A guarantee available only to people already on a list leaves a very serious question about who gets added.
+Then pay for help where it’s needed, with enough people to give each other a turn sitting down. Find out what the workers themselves would like to participate in. Somebody hired for the evening might want nothing to do with the religious observance and have an extremely strong interest in a full break, a hot meal and getting home at the agreed hour. Somebody else may have been hoping to take part in the very gathering they’ve been hired to serve.
 
-And I’d leave room in the plan for pleasure. I’d like somebody looking at the menu to get excited enough to call a friend. You remember that thing you loved? They’re making it again. Do you want to come with me? What an extraordinary achievement it would be for an organization concerned with hunger to give somebody the confidence to issue a dinner invitation.
+If there’s a choice between paying for more help and putting another expensive dish on the table, I’d like to hear an argument for the dish that includes the name of the experience we’re asking somebody to give up for it. An hour with a person they haven’t seen in years. The chance to hear a child say something in public for the first time. The enormous pleasure of being there when somebody tastes what they made.
 
-There’s a spiritual question I’d love to hear discussed when people get together after a voluntary fast. How much of the experience was made possible by the work somebody had already done to make sure we could eat whenever we chose? Who put the food there? Who knew when to start preparing it? Who could have opened the cupboard halfway through the afternoon without asking anybody’s permission?
+I think this is where gratitude can become extraordinarily practical. We can be grateful enough for someone’s labor to want to know what they were looking forward to while they did it. We can be interested enough in their answer to change the order of an evening everybody else thought was going beautifully.
 
-I think gratitude for that kind of security could go somewhere absolutely beautiful. We could get interested in how to make it ordinary for another human being to spend a good part of the morning contemplating a meal that’s still hours away, entirely preoccupied with the delicious question of who else might like to come.
+There’s a moment I’d love to see while the supper is being planned. Somebody has just finished working out how to get all the hot food to the table at once. The timing is absolutely magnificent. Every dish accounted for, every surface in use, every minute between the kitchen and the dining room beautifully occupied.
+
+Then somebody looks at the arrangement, notices where the cook is going to be when the first bite gets taken and asks a question that sends the whole plan back for another round of thought.
+
+Which one of us did you want to sit beside?
 
 ---
 

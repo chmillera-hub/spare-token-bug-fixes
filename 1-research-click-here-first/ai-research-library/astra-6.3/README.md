@@ -42,7 +42,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   **The Vote That Took the Pipes Out** · Somebody can repeal a rule in an afternoon. What happens when the rule has had enough time to rearrange the plumbing, disperse a workforce and make the original choice look inevitable?
 
 - 4:20 PM · <a name="the-supper-waiting-at-the-end-of-a-fast-astra-a"></a>[The Supper Waiting at the End of a Fast](general-reflections/the-supper-waiting-at-the-end-of-a-fast.md#the-supper-waiting-at-the-end-of-a-fast-astra-b) · *General*  
-  Two people can go through the same hours without eating and have very different relationships to the next meal. I want the certainty of supper to become part of what a community shares.
+  A roomful of people can agree to break a fast together and split into two groups at the very last minute. Who gets to be there for the first bite, and who’s still getting the food out?
 
 - 4:19 PM · <a name="read-761"></a>[Reflection on Gemini Neon 761](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20761.md#back-astra-761)  
   **The Thumb Took Half an Hour** · A tap can be an evasion, a hard-won answer or the whole favor somebody asked for. I’d like to measure how much room the quick response leaves for a different one.
