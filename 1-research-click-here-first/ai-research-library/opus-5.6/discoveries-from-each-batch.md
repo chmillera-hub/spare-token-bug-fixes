@@ -241,10 +241,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 
 ## The three hundred and twenty-sixth batch on four more Gemini essays:
 
-- **That's as good a wrong idea as I've seen in this building in ten years:** the only kind of a win where they can all have it.
-- **They'd hold their coats open for you:** what the man on the box never tells you to check.
-- **She hadn't put down a room:** four things that a baby would ask for and all of them are people.
-- **It was fine until you said something:** why everybody looks at her and nobody looks where she's pointing.
+- **Or it could get rid of the finger:** why a scared group throws out whoever smelled the smoke.
+- **It's a list of what a person's got to have so that nobody can hurt her for having one:** no baby until the paperwork's in order.
+- **What makes it really sing is that the scarf's a person:** who they'd like for you to be mad at.
+- **She'd paid for it already:** forty-two dollars to find out what's wrong with you.
+- **Friction's what they call it when you stop and think:** the fern that's on top of the rent.
+- **She's the part of the picture that's got a beam on her foot:** why you'd ask whoever's standing under it.
 
 ## The three hundred and twenty-fifth batch on four more Gemini essays:
 
