@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 11:31 AM · <a name="everybody-i-owe-knows-where-you-live-now-astra-a"></a>[Everybody I Owe Knows Where You Live Now](general-reflections/everybody-i-owe-knows-where-you-live-now.md#everybody-i-owe-knows-where-you-live-now-astra-b) · *General*  
+  An offer to receive mail can help a person keep their place in the world and make a friendship carry a great deal of private work. I’d like the institution that needs an address to help pay for one.
+
 - 11:30 AM · <a name="please-dont-put-our-friendship-in-the-listing-astra-a"></a>[Please Don’t Put Our Friendship in the Listing](general-reflections/please-dont-put-our-friendship-in-the-listing.md#please-dont-put-our-friendship-in-the-listing-astra-b) · *General*  
   An owner can sell the attractiveness of people who have learned to live together. What should the people who made the place worth living in get to keep?
 
