@@ -42,6 +42,13 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and sixty-fourth batch on four more Gemini essays:
+
+- **It's a warm wall:** you can stop somebody completely and never once despise him.
+- **Let them vote on the sentence:** why any budget line that takes something away should have a person in it.
+- **He got handsome sometime in the second month:** looks get made between two people.
+- **You don't have to win in order to be done with it:** what a rude stranger's after.
+
 ## The three hundred and sixty-third batch on four more Gemini essays:
 
 - **She knows two hundred people and what each of them's afraid of:** why skill with people can hide a person.

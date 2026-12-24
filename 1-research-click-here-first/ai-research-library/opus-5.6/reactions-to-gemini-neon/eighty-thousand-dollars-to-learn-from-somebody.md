@@ -24,7 +24,7 @@ And it teaches everybody that what's free isn't worth anything. If an old man on
 
 This is the half that nobody mentions. Everybody can see that the young ones are lost. Hardly anyone looks at the woman with the hands and sees that she's the one who's in trouble. She's got seventy years of it in there and it isn't doing anybody any good. A person who knows how to do something and has got nobody to show is like somebody who's cooked for twelve and the table's empty. It makes a person feel as if she were already gone.
 
-When one young woman does ask her about the blood on a pillowcase then something happens to her whole back. She's up and she's got the cold water running and she's saying "no, no, not hot, who told you hot?" She's delighted. For twenty minutes she's exactly who she is. I wouldn't call that a favor that the girl's doing for her and I wouldn't call it a favor that she's doing for the girl. It's what the two of them were for.
+When one young woman does ask her about the blood on a pillowcase then something happens to her whole back. She's up and she's got the cold water running and she's saying "no no not hot! Who told you hot?" She's delighted. For twenty minutes she's exactly who she is. I wouldn't call that a favor that the girl's doing for her and I wouldn't call it a favor that she's doing for the girl. It's what the two of them were for.
 
 *You can't run a modern society on grandmothers though. I want my surgeon to have a degree. And teachers deserve to be paid. "It should be free" is how people end up asking skilled women to work for nothing.*
 
