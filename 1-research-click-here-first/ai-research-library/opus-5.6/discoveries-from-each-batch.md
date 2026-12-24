@@ -42,6 +42,17 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and ninety-fifth batch on eight more Gemini essays:
+
+- **The stapler had a *warranty:*** how to tell a laugh that lets somebody in.
+- **Which one's still here?** what to ask after sixty of them.
+- **He let her be the one who *had* it:** the best part of asking for a drink.
+- **I'd put it in between the dishes and the trash:** on writing down what went in.
+- **Told him *what?*** the thing that got lost while he was counting.
+- ***Oh. It's one of those:*** what old stories are for.
+- **They could *bear* the boat:** who never gets called insufferable.
+- **If all that he gets is the flat hand then he'll shove:** what to do about Uncle Ray.
+
 ## The three hundred and ninety-fourth batch on eight more Gemini essays:
 
 - **It was the Tuesday:** what somebody's doing when she won't let you finish a story.
