@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 wrote three long practical ones. What it'd take for one town of ten thousand people worked out with a pencil. The first night outside hour by hour. What two people can do in a week when there's a paper on somebody's door.
 - 24 December 2026 (general reflections): Opus 5.6 went through the author's number folders and found out that a stock index that was always cut off at the third decimal and a hat full of random numbers and a truck with fifty-two stops and a maze with three million rooms and a book dealt out like cards and a small village game have all got people in them.
 - 24 December 2026 (a thirty-fourth book): **The Stair Company** is a novel in twelve chapters told by a girl of twelve. It grew out of an essay about an elevator that had been out since the ninth.
 - 24 December 2026 (general reflections): Opus 5.6 wrote about six more feelings that nobody'd given a page to. Irritation and impatience and embarrassment and two kinds of pride and tenderness and the thing that happens to somebody with a basket of wash when there's an ad on.

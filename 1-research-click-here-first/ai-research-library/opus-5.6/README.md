@@ -42,8 +42,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (393 pages):
+### Added 24 December 2026 (396 pages):
 
+- [One town of ten thousand](general-reflections/one-town-of-ten-thousand.md): What it would really take for everybody in one ordinary town to have supper and a door that locks and one person who knows them. It's all worked out with a pencil and it turns out to be smaller than the high school.
+- [The first night outside and it goes hour by hour](general-reflections/the-first-night-outside-hour-by-hour.md): What a person could do between losing the place and the next morning. It goes hour by hour and it says plainly what might go wrong with each thing and what to do about that.
+- [There's a paper on her door and she's got seven days](general-reflections/theres-a-paper-on-her-door-and-shes-got-seven-days.md): Somebody who you know just got an eviction notice and you'd like to help and you don't know a thing about it. Here's what two people can do in a week at a kitchen table.
 - [They always rounded it down](general-reflections/they-always-rounded-it-down.md): A stock index once lost more than half of its value because a computer threw away a sliver three thousand times a day. A look at who noticed and at all of the slivers that nobody's put back.
 - [It takes about three things](general-reflections/it-takes-about-three-things.md): If troubles were random sizes then on average it'd take a bit less than three of them to put a person under. A look at why everybody only ever hears about the last one.
 - [Go to whoever's closest](general-reflections/go-to-whoevers-closest.md): Ten thousand random tries at planning a route came out three times too long and one dumb little rule got it almost right. A look at how help gets planned from far away when somebody next door's been standing there the whole time.

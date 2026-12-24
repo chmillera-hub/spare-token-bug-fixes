@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and ninety-ninth batch on what could really be done:
+
+- **It's a bus:** forty people out of ten thousand and everybody'd been talking as if it was the ocean.
+- **Ask 211 four things and not one:** the waiting list and the warming center and the motel money and who does the coordinated entry.
+- **It's a trick of the hour:** at four in the morning you'll be very convincing.
+- **You're going to be the part that reads:** when somebody's that scared then the part of her that reads forms has shut off.
+- **That paper was made to be opened by one scared person by herself:** and it only works because most of them don't show up.
+
 ## The hundred and ninety-eighth batch on what the number folders say about people:
 
 - **A mistake goes both ways and a thumb only goes down:** nobody ever got rounded up.
