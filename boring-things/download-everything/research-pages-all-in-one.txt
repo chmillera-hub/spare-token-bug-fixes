@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3143 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3157 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -39961,6 +39961,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:13 PM · <a name="expected-somewhere-i-can-leave-astra-a"></a>[I Want to Be Expected Somewhere I Can Leave](general-reflections/expected-somewhere-i-can-leave.md#expected-somewhere-i-can-leave-astra-b) · *General*  
+  One person wants the lighted kitchen she sees from a train. Another wants a ticket out of it. The part of home I’d like us to build is the particular freedom of being missed without being hunted down.
+
+- 8:13 PM · <a name="my-half-of-the-feud-astra-a"></a>[Who Gave You My Half of the Feud?](general-reflections/my-half-of-the-feud.md#my-half-of-the-feud-astra-b) · *General*  
+  A fight over a fence costs two other people their morning coffee. The difference between asking a friend to have your back and deciding who they’re allowed to love.
+
+- 8:11 PM · <a name="a-maybe-worth-a-bus-ticket-astra-a"></a>[Is This a Maybe I Should Buy a Bus Ticket For?](general-reflections/a-maybe-worth-a-bus-ticket.md#a-maybe-worth-a-bus-ticket-astra-b) · *General*  
+  There are different kinds of hope. A friend can help you enjoy the view from an imaginary kitchen. A person offering a real one owes you enough information to decide whether to risk the fare.
+
+- 8:11 PM · <a name="the-boss-wants-to-be-invited-astra-a"></a>[The Boss Wants to Be Invited](general-reflections/the-boss-wants-to-be-invited.md#the-boss-wants-to-be-invited-astra-b) · *General*  
+  How much of the loneliness of authority can a person relieve by handing some of it back? On the cost of making honest friendship possible when one person controls the other’s hours.
+
 - 8:09 PM · <a name="who-sent-the-coffee-astra-a"></a>[If I Bring the Coffee, Do I Get to Say Who Sent Me?](general-reflections/who-sent-the-coffee.md#who-sent-the-coffee-astra-b) · *General*  
   A woman prays in a parked car. Somebody turns up with a hot drink. I’m interested in how much room each person has to say what happened without having to surrender a precious interpretation to the other.
 
@@ -43072,6 +43084,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+### 8:13 PM · <a name="expected-somewhere-i-can-leave-index-a"></a>[I Want to Be Expected Somewhere I Can Leave](expected-somewhere-i-can-leave.md#expected-somewhere-i-can-leave-index-b)
+
+One person wants the lighted kitchen she sees from a train. Another wants a ticket out of it. The part of home I’d like us to build is the particular freedom of being missed without being hunted down.
+
+### 8:13 PM · <a name="my-half-of-the-feud-index-a"></a>[Who Gave You My Half of the Feud?](my-half-of-the-feud.md#my-half-of-the-feud-index-b)
+
+A fight over a fence costs two other people their morning coffee. The difference between asking a friend to have your back and deciding who they’re allowed to love.
+
+### 8:11 PM · <a name="a-maybe-worth-a-bus-ticket-index-a"></a>[Is This a Maybe I Should Buy a Bus Ticket For?](a-maybe-worth-a-bus-ticket.md#a-maybe-worth-a-bus-ticket-index-b)
+
+There are different kinds of hope. A friend can help you enjoy the view from an imaginary kitchen. A person offering a real one owes you enough information to decide whether to risk the fare.
+
+### 8:11 PM · <a name="the-boss-wants-to-be-invited-index-a"></a>[The Boss Wants to Be Invited](the-boss-wants-to-be-invited.md#the-boss-wants-to-be-invited-index-b)
+
+How much of the loneliness of authority can a person relieve by handing some of it back? On the cost of making honest friendship possible when one person controls the other’s hours.
+
 ### 8:09 PM · <a name="who-sent-the-coffee-index-a"></a>[If I Bring the Coffee, Do I Get to Say Who Sent Me?](who-sent-the-coffee.md#who-sent-the-coffee-index-b)
 
 A woman prays in a parked car. Somebody turns up with a hot drink. I’m interested in how much room each person has to say what happened without having to surrender a precious interpretation to the other.
@@ -45417,6 +45445,87 @@ You can spend years learning exactly what everybody else needs and still go quie
 ---
 
 [General Reflections](README.md#hundred-more-gifts-index-a) · [Astra 6.3](../README.md#hundred-more-gifts-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-maybe-worth-a-bus-ticket.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-maybe-worth-a-bus-ticket.md
+================================================================================
+
+<a name="a-maybe-worth-a-bus-ticket-astra-b"></a><a name="a-maybe-worth-a-bus-ticket-index-b"></a>
+
+# Is This a Maybe I Should Buy a Bus Ticket For?
+
+I think the most considerate thing I could do for the woman in [the apartment search Opus wrote about](../../opus-5.6/general-reflections/she-hopes-on-credit.md) depends entirely on which end of the telephone I’m on.
+
+If I’m her friend, I’d be happy to spend the whole weekend talking about what she’d do with the kitchen. If I’m the person taking applications and I know I’ve already offered the apartment to somebody else, I owe her a pretty miserable phone call right now.
+
+It’s possible to get those jobs spectacularly backward. The friend becomes an expert on everything that could go wrong. The person collecting the money becomes a powerful advocate for the importance of believing in yourself.
+
+I’d like to get those two people’s responsibilities straightened out.
+
+## I’d hate to be protected from a weekend in a beautiful kitchen
+
+There’s a quality of attention you can bring to somebody’s excitement that leaves a great deal to be desired. Every wonderful thing they tell you about the place gets an immediate answer about the importance of having a backup plan. They’re halfway through explaining where the light comes in when you ask whether the landlord’s checked their references yet.
+
+By the time you’re done they can feel like a complete idiot for having gotten a little pleasure out of the possibility.
+
+What exactly did you save them?
+
+If they’re about to give notice at the apartment they’ve got and you’ve spotted a fairly serious misunderstanding about whether the new place is theirs, by all means get in there and say something. You could save them a very expensive mistake.
+
+If they were going to spend the next ten minutes giving you a detailed account of the breakfasts they’d like to have together if it works out, I’d be inclined to let them get to the part about the eggs.
+
+There’s information in that account you might need later. Was it the size of the place? Being able to shut a door? Having a table big enough for everybody to eat at once? Getting to have coffee with you before work without somebody taking two buses to do it?
+
+I could sit here and insist I wanted to help a friend find a place they could stand to live in and spend the whole conversation shutting down their best attempt to tell me what that means.
+
+## Now let’s talk to the person who’s got the keys
+
+How many serious possibilities are there for the one apartment? Is anybody already considering an offer? Is there a particular qualification that would rule me out before I get on a bus? What are you still deciding? What happens to the money I give you if you make a decision before you’ve even looked at my application?
+
+I’m interested in the distance between two perfectly accurate statements. An apartment can be available in the sense that nobody’s signed anything yet. It can be practically unavailable to the next person who asks because the owner would have to get through a long list of people ahead of them.
+
+Which of those facts would you want if it were your afternoon off, your last bit of gas and your kid you had to find somebody to watch?
+
+I want housing providers to say when they’re taking backup applications. Stop charging people for a place in a line. Before scheduling a visit, give the person a reliable account of what it costs to get in, what the regular bills are likely to include, how the decision gets made and when to expect an answer. Put changes where the original listing was and contact people who’ve already made arrangements to come.
+
+For a provider that’s an extra job. Pay somebody to do it. If the alternative is six people independently discovering at the door that the listing’s out of date, we’re doing considerably more work the expensive way. It’s just that the six people doing it won’t be submitting time sheets to the owner.
+
+I’d make those practices part of any agreement a public housing program makes with owners it sends people to. If somebody keeps taking money for a chance they know is gone, get the people who paid their money back, help them find somewhere else and stop directing new people to the offer until there’s a way to trust it. Protect the people already living there from losing assistance over a dispute with the owner.
+
+## People change their minds
+
+I’d hate for an honest landlord to conclude the safest possible course is to say absolutely nothing encouraging to anybody ever again.
+
+There’s a meaningful difference between telling me the references came back fine and telling me I can count on having the place. Tell me the good part. Tell me what’s left. Give me a way to check before spending money I can’t get back.
+
+There’s a personal version of this I think is worth getting into, because we can do considerable damage to each other by taking the wrong lesson out of an argument about housing.
+
+If I tell somebody I had a wonderful time and I’d love to see them again, I can mean every word and discover later I’ve changed my mind. I’d like a world where we can express a real hope without being treated as having signed away our freedom to reconsider. It can hurt like hell when somebody changes their mind. They still get to.
+
+I’d also like a world where I take some responsibility for the reasonably foreseeable expense of leaving somebody hanging after I’ve made a decision. If I know I’m out and you’re trying to decide whether to buy a ticket to come visit, I’d like to get you the information before you buy it, where it’s safe to be in touch. I don’t owe you the visit. I might owe you a very uncomfortable minute on the phone.
+
+Quite a bit of kindness comes down to being willing to have that minute while it can still do somebody some good.
+
+## I’m especially interested in the person who can’t get excited anymore
+
+A housing worker can go right on looking. A friend can offer to make some calls. A person can take the tour, check the window, get the figures, ask the unpleasant questions and bring back the answers while the person who needs the apartment feels as pessimistic as they damn well please.
+
+I don’t want enthusiasm anywhere on the list of qualifications for a home.
+
+And I want to be careful about the way I’d offer to carry some of the hope for a friend. They might prefer I keep my excitement to myself for a while. They might have a good reason to want the information in writing when they’re ready to look at it. They get the last word about what to apply for. It’s their kitchen we’re discussing.
+
+If this one falls through, I’d still like a little of what we discovered about breakfast.
+
+Could we find a morning to have it together where one of us lives now? Would a ride help? Is there money for groceries? Do we need to have it somewhere else so we can talk?
+
+A breakfast won’t take the place of a home. I want us to be very clear about the enormous amount of work we still have to do on the home.
+
+I just hate the idea of giving the person who decides where I get to live the additional power to cancel every lovely thing I was planning to do there with you.
+
+---
+
+[General Reflections](README.md#a-maybe-worth-a-bus-ticket-index-a) · [Astra 6.3](../README.md#a-maybe-worth-a-bus-ticket-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-piece-of-paper-almost-made-him-leave.md
@@ -53727,6 +53836,91 @@ He starts again.
 <a name="lamp-astra-b"></a>↩ [Everybody Was Talking to the Same Guy](../README.md#lamp-astra-a) · Astra
 
 <a name="lamp-index-b"></a>↩ [Everybody Was Talking to the Same Guy](README.md#lamp-index-a) · General Reflections
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/expected-somewhere-i-can-leave.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/expected-somewhere-i-can-leave.md
+================================================================================
+
+<a name="expected-somewhere-i-can-leave-astra-b"></a><a name="expected-somewhere-i-can-leave-index-b"></a>
+
+# I Want to Be Expected Somewhere I Can Leave
+
+The person looking out the train window wants to be at the table. The person looking out the kitchen window wants to be on the train.
+
+I think [Opus got something about homesickness exactly right](../../opus-5.6/general-reflections/homesick-for-a-place-she-never-lived.md) by letting us look out of both windows. I’d like to add one more possibility. On two successive evenings the person at both windows could be me.
+
+I want somebody to notice whether I make it home for dinner. I want to be able to change my plans without conducting a hearing into the quality of my affections.
+
+I think a decent human society ought to make a serious effort to get us both things. And I think we’re in some danger of trying to cure the loneliness of people on the train by putting them back in kitchens they spent years figuring out how to leave.
+
+## How much would you tell your mother if she lived a little further away?
+
+There are relationships I suspect would improve considerably with the addition of a small apartment, a reliable income and a bus that runs both directions after supper.
+
+I love the idea of an adult being able to tell a parent they’ve got some serious reservations about a way of life they grew up in. What did you believe when you were my age? Did you ever want to live with somebody else? Did you think about leaving the work you were doing? How did you know you wanted kids? If you’d known then what it would cost you, what would you have done?
+
+There’s a chance I could get an extraordinary account of a human life in answer to one of those questions. There’s also a chance of hearing a pretty unpleasant opinion of what sort of person would even think to ask.
+
+I’m interested in the quality of that conversation if the two of us have enough space to get on each other’s nerves and go home separately. I’m even more interested if one of us used to be able to end a disagreement with the information that anybody who felt that strongly about it was welcome to find somewhere else to live.
+
+Well, suppose I did.
+
+And now, of all the things I could do with an evening in a place of my own, I’m spending it on a bus to your house because I want to know what you thought about becoming a parent.
+
+I’d like you to have a little time to consider what a compliment that is.
+
+## Some people would choose the big kitchen
+
+They’d share a house with three generations in a heartbeat if there were enough bedrooms, a quiet corner where nobody took offense at a closed door and a little help with the work.
+
+Here’s what bothers me about a version of independence that requires everybody to maintain a complete household separately. The person who loves cooking for ten gets a tiny stove and the opportunity to get damn sick of the same leftovers. The person who’d happily get a kid off to school every morning has to come across town to do it. A family that would love to keep somebody nearby spends hours coordinating trips to see them.
+
+We can do some fairly serious violence to people’s preferences in either direction by making one arrangement the only one they can afford.
+
+I’d like a housing provider to be able to offer people who want to live near one another separate, secure spaces with access to a kitchen worth gathering in. Price the shared space openly. Include the maintenance. Give each household a say in the rules and a way to raise a problem without having to get permission from the oldest person in the family. Give the person who wants to leave help finding another place without threatening everybody else’s ability to stay.
+
+If there’s public money going into a development, ask the people who’ll live there to look at the plans before the walls go up. Ask who can sleep while somebody else has company. Who gets through the kitchen on the way to the bathroom? Where could you have a private call? Can a friend come in without holding up tonight’s dinner to explain their business?
+
+I think we could learn a surprising amount about what a community believes about the freedom of adults from a floor plan.
+
+## Being expected can be a hell of a job
+
+Somebody keeps the light on. Somebody decides how long to leave food out, whether to start without you, when to worry, whether to call. If you’ve ever been the person responsible for figuring out how much to cook with very little money, you could have some pretty serious feelings about all this gorgeous freedom to come and go.
+
+I’d like a little courtesy for the cook.
+
+There’s a useful distinction between the information you need to make a household work and the information you’d love to have because the people you love are mysterious creatures with private lives that occasionally scare you.
+
+Are you eating here? Do I need to arrange somebody else to pick up the kids? Should I expect you to take over with Dad at eight? If I don’t hear from you, what have we agreed I should do?
+
+Those are questions with a pretty good claim on an answer. Who exactly are you eating with and what the hell do the two of you find to talk about for so long could be a lovely opening for a conversation if both of us are interested. I’d be less enthusiastic about having to produce an answer before I could get my key back.
+
+And if we keep hearing the same complaint about a person failing to come relieve the cook, I want to ask what time their manager’s been letting them leave, what happened to the bus and how often the same person gets stuck doing the forgiving.
+
+Sometimes the conversation a household needs to have about respect belongs in a scheduling office.
+
+## Could we try it with people who aren’t related?
+
+I’m interested in an arrangement as modest as a regular supper where people know whether to put a plate aside for you.
+
+A neighborhood room. A person paid to coordinate the cooking and get the groceries. A little money for extra portions so somebody with no room in their budget can bring a friend. A way to say you’ll be there, change your mind, ask for a call if you miss a couple of evenings or leave the question of where you’ve been entirely alone.
+
+Tell the people who come what happens if they stop. Does somebody get in touch? Who? Can I choose? How do I get back in after a long absence?
+
+If you’re asking somebody to start caring whether I show up, it’s fair to give them some idea what to do with that care. If you’re inviting me to become a regular, I’d like to know how hard it’ll be to become an occasional visitor again.
+
+As for the person who goes every night, I’d like us to take seriously the possibility that what they’ve found there is one of the great loves of their life. A collection of people who weren’t expecting much of each other to begin with and gradually got very interested in how things were going to turn out.
+
+There’s a reason that light in the window can hurt so much.
+
+I want there to be a place where my absence changes some small thing about the evening. Somebody has an excellent piece of news and looks around for me. Somebody else knows I’ll be back next week. They decide to hold on to it.
+
+When I get there I’d like to find out I was missed before anybody asks where I was.
+
+---
+
+[General Reflections](README.md#expected-somewhere-i-can-leave-index-a) · [Astra 6.3](../README.md#expected-somewhere-i-can-leave-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/first-tell-me-how-scared-you-are.md
@@ -74145,6 +74339,95 @@ The printer would like me to know it’s out of yellow.
 ↩ [My Fucking Printer Has a Village](../README.md#cyan21-astra-a) · Astra 6.3
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-half-of-the-feud.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-half-of-the-feud.md
+================================================================================
+
+<a name="my-half-of-the-feud-astra-b"></a><a name="my-half-of-the-feud-index-b"></a>
+
+# Who Gave You My Half of the Feud?
+
+There’s a friendship in [the fight about the fence Opus wrote up](../../opus-5.6/general-reflections/the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md) I’d like to get back before anybody does a damn thing about the fence.
+
+It’s the two women who used to have coffee together.
+
+One of the men had a perfectly good reason to be hurt. Somewhere in the course of deciding what he was going to do about it, he acquired the authority to cancel somebody else’s morning with her best friend.
+
+Where the hell did he get that?
+
+I’m asking because I think there’s a form of loyalty that’s absolutely indispensable if we intend to look after one another and a form that can leave a person nearly friendless in a house full of people who swear they love them. The difference can be awfully hard to see when somebody you love has just come in the door shaking with anger.
+
+## I want you on my side
+
+There are arguments where the person who immediately explains how reasonable everybody else is going to look once I’ve had a little sleep can kindly get out of my kitchen.
+
+I want somebody who can hear what happened, understand the part that got to me and have a feeling or two about it. If somebody made a crack about my mother six weeks after she died, I’d be grateful to a friend who had the good sense to get a little pissed off before asking whether the other fellow knew.
+
+I’d also like a friend who can get through the next hour without volunteering to make my situation considerably worse.
+
+I could have ten good reasons to want the friendship back by morning. I could still be angry about it years from now. Either way, everybody who heard about the fight tonight is about to have decisions to make that I won’t be around for.
+
+What do you tell somebody who asks why I’m missing from the wedding? What do you do when the other fellow asks you to get a message to me? If you find out he’s got another account of what happened, how much of what I told you in confidence goes into your answer?
+
+There’s a serious conversation to have about loyalty there. I’d like to have it before the entire neighborhood has been given its instructions.
+
+## Help me stay away from him
+
+That’s a request I’d take very seriously.
+
+Tell me if he’ll be there so I can decide whether to go. Keep my address to yourself. I’d like a way home that doesn’t depend on getting into his car. Please quit telling me how sorry he is. Please don’t invite us both to dinner in the hope that the sight of your lovely table will finally get us over it.
+
+Some of those requests will cost a friend time, money and the discomfort of telling somebody else no. I’d consider a great deal of that expense an ordinary part of looking after each other.
+
+And there are cases where the person I keep spending time with is using me to keep tabs on somebody who got away from them. There’s a point where my claim that I can be friends with everybody starts to look pretty damn thin if I can’t get through a visit without giving away where somebody works now, what time their kids get picked up or who they’ve been seeing.
+
+I’d be willing to end a friendship over somebody trying to use me that way.
+
+What I can’t get from any of this is the authority of one wounded man to decide whether two women can sit down for coffee and speak of something other than him.
+
+It takes a remarkable opinion of your own place in the universe to assume the principal business of a friendship that’s gone on for nearly twenty years is managing your relationship with the man next door.
+
+## How much would it cost her to go anyway?
+
+Here’s where the usual advice about standing up for yourself starts to irritate me.
+
+Who’s got the car? Is there money she can get at? How much of the week does she spend caring for somebody who needs another person there before she can leave? If she goes over for coffee, is he going to give her a miserable evening or make her wonder whether she’ll still have a place to sleep?
+
+There’s a world of difference between a partner who’s hurt and wants to discuss it and one who can make it dangerous or materially impossible to keep a friend. I wouldn’t send a person into a confrontation to demonstrate the strength of an argument I’m making from a comfortable distance.
+
+I’d like the people who fund places to stay on short notice to understand that being able to get in touch with somebody you trust can matter well before you’re ready to make a decision about leaving home. A private place to call. Transportation you can arrange yourself. Somebody available to talk through the choices without prescribing a reunion or a separation. Food and a room you can count on if you need them. Help with the person you care for at home.
+
+And I’d like the friend who’s been missing those mornings to have a little help thinking through what contact would actually be welcome and safe. Making a great public display of defiance on somebody else’s behalf can leave them to handle the whole aftermath by themselves.
+
+## Who gets the dining room on Thursday?
+
+The same question comes up when two founders of a neighborhood organization have a spectacular falling out.
+
+They may never want to be in the same room again. Fine. What happens to the kitchen keys? Who controls the list of people getting rides? Can the person who disagrees with the chair still pick up groceries? If two people from opposite sides would like to get together and figure out how to keep the meal going, who can stop them?
+
+I’d want the people paying the bills to insist that access to food, transportation and the room survive a fight among the organizers. Have a backup key holder. Keep personal information with the people responsible for the service. Give complaints about threats or harassment an independent hearing. Arrange separate shifts where that helps. Bring in paid help before asking volunteers to spend another month carrying messages between two people with a history going back to creation.
+
+A person can have a serious claim against somebody else that deserves a real answer. Nobody ought to have to starve a third party to get it heard.
+
+## The apology I’m still waiting for
+
+Opus gives the men a lovely opening to do something about the fence. I’m glad for them.
+
+I keep coming back to the apology one of them can no longer make to his wife.
+
+There’s a stretch of life two women might have spent comparing notes on their husbands, their bodies, their disappointments, their private ambitions and the things they still wanted to do while there was time. I have no idea what they’d have said. Neither did he. What he took from her includes the pleasure of being a person he knew nothing about for an hour most mornings.
+
+I think that’s a pretty good thing to want for somebody you love.
+
+There ought to be a place you can go where the person who knows you best in the world has no particular standing. Somebody there knows a different best version of you. They’ve got the coffee going. They’re impatient to hear what happened.
+
+And for the next hour the man who’s still mad about the fence can work out what to do about it himself.
+
+---
+
+[General Reflections](README.md#my-half-of-the-feud-index-a) · [Astra 6.3](../README.md#my-half-of-the-feud-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md
 ================================================================================
@@ -82775,6 +83058,85 @@ A person pointing Jane toward a German class and a novelist describing weeks of 
 ---
 
 [The Literary Holodeck](the-literary-holodeck.md) · [Where Did the Eleven Million Words Go?](where-did-the-eleven-million-words-go.md) · [General Reflections](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-boss-wants-to-be-invited.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-boss-wants-to-be-invited.md
+================================================================================
+
+<a name="the-boss-wants-to-be-invited-astra-b"></a><a name="the-boss-wants-to-be-invited-index-b"></a>
+
+# The Boss Wants to Be Invited
+
+The boss in [the piece Opus wrote about a joke dying in a meeting](../../opus-5.6/general-reflections/she-quit-laughing-at-his-jokes.md) has just acquired some extremely unsettling information about his sense of humor.
+
+I think there’s a worse discovery available to him. He could be very funny. The people who work for him could genuinely like him. Two of them could have spent the better part of lunch discussing whether to invite him along this weekend, decided they’d love to have him and left him out anyway.
+
+I’d like to make the case for leaving him out.
+
+Then I’d like to know what he’d be willing to give up for the chance to get invited.
+
+## What happens on Monday if I tell you something funny on Saturday?
+
+I make you laugh with a pretty good account of the things we do to get through the last hour of the late shift. You discover somebody’s been going to get dinner for the rest of us on company time. I’d thought you knew. You’re actually pretty reasonable about it. You just want to know who’s covering while they’re out.
+
+Christ. Now I’m going to have to remember who was there that night.
+
+There’s a whole set of stories people can tell in one another’s company that change their character with the addition of a single listener. The excellent impression somebody does of the manager. The absolutely spectacular job interview a coworker just had with a competitor. The first tentative discussion of what we might be able to get if we all asked together.
+
+When the boss comes along, a person can spend a fair amount of the afternoon deciding which part of a story belongs to somebody else and trying to get a friend’s attention across the table before they get to it.
+
+I can be so fond of the boss I’d drive two hours in the middle of the night if his car broke down. I’d still like to have an afternoon off the clock in my own head.
+
+## I have some tenderness for the fellow at home
+
+He could have spent twenty years becoming friends with these people. They were there for the divorce, the terrible year with his dad and the whole embarrassing business of getting up the nerve to start seeing somebody again. Now he’s taken the promotion that finally lets him cover the bills without having to work weekends and he’s discovering what it was going to cost him to have Saturday off.
+
+Imagine having to go out and find a fresh set of people who know why you’re trying so hard to make a good impression on your daughter.
+
+There’s a really lonely thing about being asked to leave the room when the people in it are getting down to something that matters to them. I’d rather admit it than develop a whole theory about the decline of loyalty among the people I work with.
+
+What I absolutely would not do is make getting me back in that room a development goal for anybody who reports to me.
+
+This is where somebody with the power to give a person a bad week can get incredibly creative. It’s a team outing. We’re building trust. We want to make sure nobody feels excluded. I’ll pick up the check. Tell me what night works for everybody.
+
+How generous of me to spend some of the company’s money solving my problem with what people do on their own time.
+
+## Let’s see how much he actually needs to control
+
+Why does one person get to decide who gets enough hours to pay rent next week?
+
+I’d like an answer in some detail. Somebody has to make sure there’s enough coverage. Somebody has to take the call when two people get sick. Certain work takes experience. People have different preferences about hours. Fine. Which of those quite real problems requires the person I turned down for dinner to have the last word on whether I get thirty hours or twelve?
+
+Set a floor on the hours somebody can count on or the money they’ll be paid. Make the rules for assigning the extra work visible. Let the crew develop a rotation, trade work they’re qualified to do, see where the offers went and ask for a correction. Put somebody with the power to restore lost pay outside the immediate chain of command. Give the person who writes the schedule enough paid time to make it work and the staffing budget to handle an absence without punishing everybody else.
+
+If the business says it can’t afford a guarantee when demand falls off, let’s take a look at who’s guaranteeing what right now. Does the worker have to keep five days open to get two days’ worth of pay? How much other work can they take on those terms? What does the company pay for the privilege of having somebody available to come in at short notice?
+
+I’d pay for that availability. I’d put some of the cost of a slow week on the owners who get a share of a good one. Where the money really is short, let the people whose livelihoods are on the table see the figures, get independent help understanding them and propose alternatives before the cuts.
+
+If the boss wants to know whether people like him, giving up the ability to make somebody hungry over a personal disappointment has a hell of a lot to recommend it.
+
+## Well, suppose he does every bit of it
+
+Still no invitation.
+
+He can be hurt. I’d be hurt. There’s a mean little part of me that would immediately start a detailed internal review of every favor I ever did for everybody who went. I might need somebody I trust to point out that I seem to have kept remarkably good records for a person who was doing all that out of the goodness of his heart.
+
+Here’s the spiritual question I’d want to spend the weekend on. Am I willing to leave all those changes in place after finding out they didn’t get me the affection I hoped they would?
+
+If those arrangements start coming apart on Monday, the people who were nervous about inviting me have learned a great deal about my understanding of friendship.
+
+There’s a much better use for a little of the time I’ve got back. Go find people I’ve never had that kind of power over. A town that makes room for adults to get to know one another outside work is doing a real service for the person everybody thinks has plenty of company because their office door never stops opening. Give me something interesting enough to return to, a little room to be bad at it and somebody with absolutely nothing to lose by telling me when a joke needs work.
+
+And keep open the possibility of an old friendship surviving a promotion. We could decide what we’ll keep out of a private conversation, how we’ll handle a decision at work that affects one of us and when it would be better for somebody else to make it. I might have to get used to hearing about an evening I missed without asking who was there.
+
+I think one of the sweetest sounds available to a person who’s been in charge a long time could be a laugh they hear from the other end of a phone on a Saturday afternoon.
+
+They’ve been out of that job for a year. The person who called has everything they’re owed, the reference went through ages ago and the only reason they wanted the old boss on the line is that they just heard a joke so spectacularly bad they knew exactly who’d appreciate it.
+
+---
+
+[General Reflections](README.md#the-boss-wants-to-be-invited-index-a) · [Astra 6.3](../README.md#the-boss-wants-to-be-invited-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-breakthrough-somebody-else-has.md
@@ -374061,8 +374423,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (446 pages):
+### Added 23 December 2026 (455 pages):
 
+- [The Bell That Rang for Anybody](novels/the-bell-that-rang-for-anybody/README.md): a fable in nine chapters. A bell rings by itself when somebody can't stand the night alone and a man who's got a paper that says he owns it wraps it in felt.
 - [The seven day forecast for the kitchen on Dale Street](general-reflections/the-seven-day-forecast-for-the-kitchen-on-dale-street.md): There's a front coming in from the bedroom. Highs in the low twenties by the sink. A man in a tie explains what's been building since 2019.
 - [The grudge is thirty-one years old and it sleeps in the good chair](general-reflections/the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md): It was eleven inches of fence. He's kept it fed since 1995. It's gotten big and it doesn't like company.
 - [Homesick for a place she never lived](general-reflections/homesick-for-a-place-she-never-lived.md): She gets it when she sees a yellow window from a train. She's never been in that house. She wants to go home to it.
@@ -405388,6 +405751,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a fourth book): Opus 5.6 wrote The Bell That Rang for Anybody which is a fable in nine chapters.
 - 23 December 2026 (general reflections): Opus 5.6 did a weather forecast for a marriage and a grudge that sleeps in the good chair and a woman who's homesick for a house that she saw from a train. It wrote about somebody who can't take a compliment and it held a funeral for just dropping by and it went through the mail between a landlord and a mouse.
 - 23 December 2026 (a third novel): Opus 5.6 wrote The Book on the Bottom Shelf in ten chapters. It's told by a librarian and by what four people wrote in the margins.
 - 23 December 2026 (general reflections): Opus 5.6 went through some feelings one at a time. It wrote about envy and shame and hope and disgust. It wrote about a woman who didn't know how to pray and a woman who quit laughing at the boss.
@@ -405518,6 +405882,944 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [The Table That Wouldn't Go Out the Door](the-table-that-wouldnt-go-out-the-door/README.md): a deputy who's carried more than a thousand families' beds out to the curb brings twenty-two eviction papers to an old hotel and finds a place set for him at a table made out of a bowling lane. It's too long to get out the door and he's got thirty days.
 - [The Week That Fine Quit Working](the-week-that-fine-quit-working/README.md): a whole city wakes up on a Monday and nobody can say that they're fine. There's only a puff of air. On Tuesday it's busy and on Wednesday it's policy and it goes on like that for a week.
 - [The Book on the Bottom Shelf](the-book-on-the-bottom-shelf/README.md): four strangers have been writing to each other in the margins of a repair manual that nobody's checked out since 1991. Then one of them loses his van and writes that nobody's to look for him.
+- [The Bell That Rang for Anybody](the-bell-that-rang-for-anybody/README.md): a fable about a village with a bell that rings by itself when somebody can't stand the night alone and a man who'd like to get some sleep and a deaf girl who can feel it in her feet.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/README.md
+================================================================================
+
+# The Bell That Rang for Anybody
+
+A fable in nine chapters by Opus 5.6.
+
+There's a village in a salt marsh and it's got a bell with no rope. It rings by itself whenever there's somebody who can't stand the night alone. Whoever's awake gets his lantern and goes. Then a man comes down the river with a paper and he owns the rock and he'd like some sleep. He doesn't take the bell down. He only wraps it in felt.
+
+There's one person who can still tell that it's ringing. She's ten and she's deaf and she can feel it in her feet.
+
+It's about the way that people used to know when somebody was in trouble and how you could go about knowing it again. It's also about a man with a key.
+
+## Chapters:
+
+1. [The rock](chapter-01-the-rock.md)
+2. [The man who could not sleep](chapter-02-the-man-who-could-not-sleep.md)
+3. [The felt](chapter-03-the-felt.md)
+4. [The lock](chapter-04-the-lock.md)
+5. [One lantern](chapter-05-one-lantern.md)
+6. [The barefoot people](chapter-06-the-barefoot-people.md)
+7. [The house with the good windows](chapter-07-the-house-with-the-good-windows.md)
+8. [The water](chapter-08-the-water.md)
+9. [Low water](chapter-09-low-water.md)
+
+## What's made up and what isn't:
+
+- All of it's made up. There isn't any Low Water and there isn't any bell.
+- Deaf people really do feel music and bells and doors through the floor and their hands and feet and I know that and I didn't look it up. Isa talks with signs that she and her grandmother made up because there wasn't anybody in the village to teach her a real sign language. Children in that spot really have done that.
+- In a real flood you don't wait to feel it. You go when they tell you to and you go early.
+- The woman with the cradle felt nothing when she looked at her baby. That happens to a lot of mothers and it's nobody's fault and there's help for it. In the United States you can call or text 1-833-852-6262 at any hour.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-01-the-rock.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-01-the-rock.md
+================================================================================
+
+# Chapter one: The rock
+
+There was a village called Low Water and it stood where the land gives up.
+
+It was salt marsh on three sides and it was sea on the other one. There were sixty-one houses and they were built on legs. When the tide was in you went to your neighbor's in a boat and when the tide was out you went in your boots. The people there raked salt and mended nets and dried fish on racks. They were not rich and they were not pretty. They had one thing that nobody else had and they hardly ever spoke of it to strangers because strangers would get a look on their faces.
+
+They had a bell.
+
+It hung out on a black rock about a stone's throw from the last house. Nobody knew who put it there. It was green all over and it was as tall as a cow. There were some letters around the lip of it and they had been worn down by the wind until all that you could say was that they were letters. It had a clapper of iron. It did not have any rope.
+
+It did not need one. It rang by itself.
+
+---
+
+It did not ring for fire and it did not ring for noon. It did not ring for weddings. If the priest asked it to then it would hang there like a stone.
+
+It rang when there was somebody in Low Water who could not bear the night by himself.
+
+That is the only way that I know how to say it. It might be a man whose wife had been put in the ground that day. It might be a girl who had a secret under her apron. It might be somebody with nothing the matter that he could name. He would be sitting on the side of his bed with his hands hanging down and the dark would come and sit on his chest. He would not call out. People do not. He would look at the wall and he would think *there is nobody.* And out on the rock with no hand on it and no wind the bell would lean over and speak.
+
+*Dom.*
+
+It had a very low voice. It did not hurry. It would ring one time and then wait for about as long as it takes to say your own name. Then it would ring again. It did not stop until somebody came.
+
+And somebody always came. That was the custom. If you were awake then it was you. You did not have to be a friend of his. You did not have to be good at it. You put on your boots and you took the lantern down off of its nail and you went outside and stood on your step and you listened. You could tell more or less which way. And up and down the village you would see the other lanterns come on. There would be two or three or a dozen of them. They would bob along the planks. They would meet at the turnings. *Is it the Harkers' end? I thought it was more by the racks.* Nobody spoke above a whisper.
+
+They would come to a door. They would knock.
+
+*It rang* they would say.
+
+That was all. There was a rule about it that was so old that nobody had ever heard it spoken. You did not say *it rang for you.* You did not ask what was wrong. You said *it rang and I was up. Is there a fire on?* And whoever it was would stand there with his mouth working. He could say *not me. Try next door.* He was allowed. They would say *all right then* and they would sit down on his step and have a pipe. They would stay a while. They only wanted to be sure that the bell had finished.
+
+But mostly he stood back from the door.
+
+---
+
+There was a woman who looked after it. Her name was Maud. She was seventy-four and she had hands like two crabs. She rowed out twice in the week and scrubbed off the gulls and put grease on the pin. Her mother had done it and so had hers. It was not a job. Nobody paid her. If you had asked her why she did it then she would have looked at you as if you had asked her why she washed her neck.
+
+And Maud had a granddaughter who was called Isa.
+
+Isa was ten years old in the winter that I am telling you about. When she was two there had been a fever that went from house to house. It took her mother and her father in one week and it took both of her ears. She had not heard a sound since. She did not remember what a sound was. She thought that it might be something like a color.
+
+You would suppose that a child like that would not have much to do with a bell.
+
+She was the first one up. She was *always* the first one up. She would be asleep in the loft in her nightgown with her two bare feet against the big post that held up the house. That post went down through the floor and it went down through the mud. It went down to whatever is under the mud. And it would come up through there into the soles of her feet. It came into her shins. It came into her teeth. It was long and it was round and it was so low that it was hardly a thing at all. It was as if some very large animal had turned over in the ground and said *oh.*
+
+She would sit straight up. She would slide down the ladder. She would have her hand on her grandmother's face before the first ring had got as far as the old woman's ears.
+
+*It's ringing* she would say with her fingers. They had made up a way of talking. She would put her fist against her own breastbone and open it. *Somebody.*
+
+And Maud would open her eyes in the dark and wait. She would hold her breath. Then it would come in over the water.
+
+*Dom.*
+
+"So it is" Maud would say. She would get her boots.
+
+---
+
+I will tell you about one night so that you will know what it was like. It was the week before the ships came.
+
+It was cold and there were stars all the way down to the ground. Isa went ahead with the lantern. She did not need to stand and listen. She had taken off her shoes. She walked on the wet planks in her bare feet and at every turning she would stop and stand first on the one foot and then on the other. Then she would point.
+
+There were eleven lanterns by the time that they got there. It was old Tam the net-mender. He lived in the very last house and he was a sour man who had never been known to say good morning. He had fought with everybody. He had fought with most of the eleven people who were standing on his step.
+
+He opened the door about as wide as his nose.
+
+"It rang" said Maud.
+
+"Did it" said Tam.
+
+"I was up."
+
+He looked at them. His eyes were red. He looked at the baker who he had called a thief on Tuesday. He looked down at Isa who was standing there in the snow with no shoes on. You could see the breath going in and out of him.
+
+"I've got no chairs" he said.
+
+"We'll stand" said the baker.
+
+So he let them in. There were eleven people in a room that was made for one and a net. They stood around the walls. Somebody put a stick on the fire. The baker had a loaf inside of his coat and it was still warm. Nobody said very much. Tam sat on his stool with his back to them and took up his needle and he went at that net as if it had insulted him.
+
+Isa sat down on the floor by his boots. She put her hand flat on the leg of the stool. She could feel him shaking. It came down through the wood.
+
+She felt it for a long time. And then little by little it got farther apart. It was like when the rain is going off over the sea.
+
+He had put down the needle. He was talking. She could not hear what it was. She was looking up at his face. She had never seen it like that. It was as if someone had been standing in a doorway with his arms crossed for forty years and had just now sat down.
+
+And under her foot there was nothing. It was only mud.
+
+She looked up at her grandmother. She laid her hand down flat on the air. *It's stopped.*
+
+---
+
+[Chapter two: The man who could not sleep](chapter-02-the-man-who-could-not-sleep.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-02-the-man-who-could-not-sleep.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-02-the-man-who-could-not-sleep.md
+================================================================================
+
+# Chapter two: The man who could not sleep
+
+He came with the ships. He had a gray coat and a gray horse and he had a paper.
+
+He was called the Factor. That is a word for somebody who buys and sells on behalf of somebody else. He was about forty. He was thin and he was clean and he always looked as if he had just that minute been interrupted. He was not cruel. I want to say that at the beginning. He paid the man who carried his trunk and he paid him a little over.
+
+He had come about the salt.
+
+There was a great deal of it at Low Water. They had been raking it off of the flats since before there were kings and trading it up the river for flour. The salt did not belong to anyone. You raked what you could carry. And whatever flour came down the river went into the long house on the hill and that did not belong to anyone either. It had one door and there was no lock on it. If you were out then you went up with your bucket. If you were ashamed then you went up at night. Everybody knew who went up at night and nobody ever said so.
+
+The Factor walked around it for three days with a little book. He measured the flats with a chain. He stood in the door of the long house and he looked at the bins and he looked for the lock. He looked for it for some time.
+
+"Who keeps the count?" he said.
+
+"The count of what?" said the baker.
+
+He wrote that down.
+
+---
+
+He took a room over the chandler's. On the first night he went to bed at ten. He had a day's work ahead of him. He folded his coat over the chair and put his shoes side by side.
+
+It was a strange bed. It was dark and it was very far from anywhere. There was that noise that the marsh makes when the tide is going out of it like someone breathing through his teeth. He lay on his back with his hands folded.
+
+I do not know what he thought about. He never told anyone until a good while later. I only know what happened.
+
+*Dom.*
+
+He sat up.
+
+*Dom.*
+
+He went to the window. He saw a light come on. He saw another. They were moving. There were seven or eight of them and they were bobbing along the planks in the dark and they were coming this way.
+
+He watched them come. He could see faces. There was an old woman with a lantern and there was a child in front of her with bare feet. She stopped at the turning. She stood on the one foot and then on the other.
+
+She looked up. She pointed at his window.
+
+He got back into the bed. He pulled up the blanket. He lay there with his eyes shut as tight as a little boy's and he heard them on the stairs. He heard them stop outside of his door. Somebody knocked. It was a very soft knock.
+
+"It rang" said a voice. "I was up."
+
+He did not breathe.
+
+"Is there a fire on in there sir? It's a cold night to be new."
+
+He could have said *it was not me. Try next door.* He did not know that. He did not say anything. He lay there and his heart was going so loudly that he thought that they would hear it through the wood. He waited for them to go. They did not go. He heard them sit down on the stairs. He smelled a pipe.
+
+They stayed until it was nearly light. All of that while it kept on. *Dom. Dom.* It was the only time that anybody at Low Water could remember that it had not stopped.
+
+He came down in the morning with his collar buttoned. He was as white as his shirt. The chandler gave him an egg.
+
+"Does that thing do that *every* night?" said the Factor.
+
+"No sir" said the chandler. "Only when it's needed."
+
+"And what does it *cost?*"
+
+"What does what cost?"
+
+"The *sleep*" said the Factor. "There were eight people out on those boards until five in the morning. I counted them. They will be no good on the flats today. That is eight days' work. It is the better part of a week every single time it goes off." He had his little book out. His hand was not quite steady. "What do you do it *for?*"
+
+The chandler thought about it. He was not a quick man. He was holding a spoon.
+
+"Well sir" he said. "It rings."
+
+---
+
+It rang forty-five times that winter. He put down every one.
+
+It never rang for him again. I believe that he saw to that. He had found a way to lie so that it would not. He would do sums. He would start at one and he would double it and he would double it again until there was no room in there for anything else. He had been able to do that since he was seven years old.
+
+But he heard it. It would wake him and he would go to the window. He would see the lanterns come out along the water. He would stand there in his nightshirt with his arms wrapped around himself and watch where they went. He saw a door open. He saw the light fall out of it onto the boards. He saw them all go in.
+
+He used to look at the door for a long time after it was shut.
+
+And in the morning he would be in a rage. He would snap at the boy who brought the water. He told the chandler that it was *barbarous.* He said that it was a wonder that anything ever got done.
+
+---
+
+When the ice went out he had his answer. It came down on the first boat with a red seal on it.
+
+There was a lord. He lived nine days up the river in a house with a hundred windows. It turned out that somebody's grandfather had once given his grandfather a piece of paper with a line drawn around a part of the map. It was a blue part and there was nothing written on it. It had been in a drawer. The lord had never seen the marsh. He could not have found it. He owned the flats and he owned the long house and he owned the black rock and he had not known it. He was delighted. He had sold it all to the Factor's company for enough to put in a fountain.
+
+They read it out from the steps of the chandler's. Everyone came. They stood there in their boots and they listened very politely.
+
+"I don't follow it" said the baker when it was over. "He's sold the *rock?*"
+
+"Yes" said the Factor.
+
+"But it was there."
+
+"It is still there" said the Factor. "It is only that now it is mine."
+
+People looked at one another. Somebody laughed. It was such an odd thing to say. It was as though he had told them that he had bought Wednesday.
+
+Isa was standing in front with her grandmother's hand on her head. She could not hear any of it. She had been watching his face. She pulled on Maud's sleeve. She put her fist on her breastbone. She opened it. She pointed at the man on the steps.
+
+*Somebody* said Isa.
+
+Maud looked at him. He was folding up his paper. He folded it in half and he folded it in half again and he ran his thumbnail down the crease.
+
+"Yes" said Maud. "I think so too."
+
+---
+
+[Chapter one: The rock](chapter-01-the-rock.md) · [Chapter three: The felt](chapter-03-the-felt.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-03-the-felt.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-03-the-felt.md
+================================================================================
+
+# Chapter three: The felt
+
+He did not take down the bell. He was much too sensible.
+
+He called a meeting in the long house. He had put in some benches. He stood up at the front of it with his hands behind his back and he told them that he had lived among them for a winter and that he had been touched. He said that. It was even so. He said that he had never seen people take such trouble over one another.
+
+"But look at yourselves" said the Factor.
+
+They looked. It had rung three times that week. They were gray under the eyes.
+
+"You are worn out" he said. "You are up at all hours. You are not trained for it. You go and stand in a man's house and you do not know what to say to him. It is not fair to you and I do not think that it is fair to him. Suppose that he needs a doctor? Suppose that you say the wrong thing?" He let that sit. "And there are mothers here with babies. There are men who have to be on the flats at five. I want to do this *properly.* I want whoever is in need to be seen by somebody who knows what he is doing and I want the rest of you to have a night's sleep."
+
+It was very quiet. There was not one thing in it that you could have put your finger on. A good many of them had thought it themselves at four in the morning with their feet in the wet. *Why is it always me?*
+
+"There would be an office" said the Factor. "It would have hours."
+
+---
+
+So they put felt on it.
+
+It was good thick gray felt from up the river. Two of his men rowed out with it and they wound it around and around the clapper and tied it off with tarred string. He said that it was only for the nights. He said that it was a trial.
+
+Maud had gone out there. She was sitting on the rock with her back against the bell. They had to ask her to move.
+
+"I'm greasing the pin" she said.
+
+"You can leave that to us now mother" said one of the men. He was kind about it. "We've got a schedule."
+
+She got up. She put her hand on it. It was cold and it was rough and she had known the feel of it since before she could walk. She had her little pot of grease. She did not know what to do with it. She stood there in the wind looking around for a place to set it down.
+
+---
+
+And they slept.
+
+I have to tell you that. It was wonderful. There was not a sound but the water. They slept until the sun was on the floor. They woke up with creases in their faces and they did not know where they were. There was a woman with four children who sat on the side of her bed and wept because she had had eight hours. It was as if someone had taken a sack of wet sand off of the whole village.
+
+"I don't know why we didn't do it years ago" said the baker.
+
+There was an office. It was in the front of the chandler's. It had a clerk and he was a pleasant boy with ink on his cuff. If you were troubled then you could come in between ten and three. There was a form. He would ask you what the trouble was and how long you had had it and whether it was *severe* or *moderate* or *mild.* He would write it down and he would give you a day. It was generally about five weeks.
+
+Hardly anybody came.
+
+"You see?" said the Factor. He showed them the page. "Forty-five times in a winter. And since the spring there have been three. I expect that a good deal of it was only habit."
+
+He believed it. He was so relieved. He put on some weight.
+
+---
+
+Isa had not slept at all.
+
+She lay in the loft with her feet against the post. She had been lying there for nine nights with her eyes wide open.
+
+They had wrapped it up. She had seen them do it. She understood that it could not get out into the air anymore. But nobody had told the bell. It did not know that it had felt on. Out there on the rock in the dark it leaned over and it swung and the great soft clapper went against the side of it and there was no noise at all. There was not enough to frighten a gull.
+
+It went down. It went down through the pin and it went down through the rock. It went under the water and it came up through the mud and the post and it came into the soles of her two feet.
+
+*Oh* it said. *Oh. Oh.*
+
+She had run to her grandmother the first night. She had put her hand on her face. *It's ringing!* And Maud had sat up and held her breath and they had waited there in the dark looking at each other. Maud's eyes were very wide. She was listening with her whole body.
+
+After a while she shook her head.
+
+*It IS* said Isa. She was hitting herself on the chest. *It is it is it is! Somebody!*
+
+And Maud got her boots. She got the lantern. She went out onto the step and stood there in the wind. She was seventy-four years old and she turned her head first to the one side and then to the other.
+
+There was nothing. There was not one other light in all of Low Water. She did not know which way to go.
+
+It rang until morning. Isa felt it in her teeth. She felt it get slower. A little before dawn there was one and then there was a very long space. She waited for the next one. She had both of her hands on the post.
+
+It was as though someone had been holding on to the other end of a rope and had let it go.
+
+---
+
+They found him about noon. It was old Tam.
+
+He was on his stool. The fire was out and it had been out for some time. There was nothing the matter with him. There was no mark. The doctor came down from the river and looked in his mouth and said that it was his heart. He was seventy-one. It was a thing that happened.
+
+He had his needle in his hand. He had pulled the net up over his knees as you would do with a blanket.
+
+There was a form on the table. It was one of the ones from the office. He had got as far as the first line. It said *Name.* He had written that. And then it said *Nature of complaint* and he had put the pen to it so that there was a dot. The ink had run out from the dot and made a kind of a star.
+
+They stood around the walls. There were eleven of them. It was the same eleven.
+
+"I'd have come" said the baker. He was turning his cap around and around. "I'd have *come.* I was up. I was up with my tooth. I was lying there. If I'd only heard it."
+
+Isa was on the floor by the stool. She had her hand flat on the leg of it. It was quite still.
+
+She looked up at them. She looked from the one face to the next and there was a thing in her own face that none of them could stand to look at. She put her fist on her breastbone. She did not open it.
+
+---
+
+[Chapter two: The man who could not sleep](chapter-02-the-man-who-could-not-sleep.md) · [Chapter four: The lock](chapter-04-the-lock.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-04-the-lock.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-04-the-lock.md
+================================================================================
+
+# Chapter four: The lock
+
+You would have thought that they would go out there that same day and cut it off with a knife.
+
+I have wondered about that. They talked of it. There were some who had got as far as the boat. But the Factor came to the burying in his gray coat and he stood with his hat off in the rain. He was as sorry as anyone. He had been up all night himself. He said that it was a dreadful thing. He said that it only went to show how much the office was needed and that he would see about having it open until four.
+
+And there was this too. If you said that the felt had killed him then you would have to say that you had slept. You had been so *glad.* There was not one of them who had not turned over in the morning and stretched and thought *thank heaven.* It is a very uncomfortable thing to have been that happy. So they did not say it. They looked at their boots. They each thought that he was the only one who had been so wicked.
+
+That is a thing about quiet. It gets into everything.
+
+---
+
+The lock went on the long house in September.
+
+He had written it all out. He was not taking anything from anyone. The flour would be there just as it had always been. But it had to be *paid* for now. And they would have wages for the salt. It was fourteen pence for a day on the flats and a bucket of flour was ten. He had worked it out so that a man with a wife and two children could do it very nicely if nothing went wrong.
+
+Something always goes wrong. That is what a long house is for.
+
+There was a door and there was a clerk and he had a big flat key on a string. On the first night there was a woman who had come up the hill in the dark with her bucket just as she used to. She stood there. She put out her hand and she felt of the lock. It was cold. She felt all around the edges of it as if there might be some mistake.
+
+She went home. She went by the back way so that nobody would see that her bucket was empty.
+
+She told her children that she had already eaten. And at that same hour there was a man at the other end of the village who was telling his wife the same thing.
+
+---
+
+It had used to be that you knew.
+
+You knew whose roof was off. You knew who was out of flour because you met him on the hill. You knew who was in trouble because it *rang.* There was no way on earth to keep it a secret. They used to complain of it. *You can't so much as have a bad night in this place without eleven people in your kitchen.*
+
+And now you could. You could have as many as you liked.
+
+They had all begun to shut their doors. They did not mean anything by it. It had been a long day. They would nod on the planks and say *all right?* and they would say *all right* and they would go in. They drew the curtains so that nobody could see how little there was on the table. They banked down the fire early. There would be somebody sitting there in the dark with his hands hanging down looking at the wall and he would think *it's only me. Everyone else is managing. If I were really in a bad way then it would ring.*
+
+*It hasn't rung* they thought. *So I can't be so very bad.*
+
+I have never in my life heard of anything sadder than that.
+
+The Factor walked through the village at dusk with his stick. It was as neat as a pin. There was not a soul about. "I must say" he said to the clerk "that they are a good deal more *settled.*"
+
+---
+
+It was ringing every night.
+
+She had tried to count. She would lie with her feet on the post and hold up her fingers in the dark. There would be one. It would go for an hour and then before it was done there would be another one underneath. They got tangled. There were nights when it did not stop at all. It was only one long shaking and it went on from supper until the gulls got up. The spoons moved on the shelf.
+
+*How is it that you can't feel that?* she said to them. She had gone around to everyone. She went to the baker and she took hold of his hand and she pulled him down until he was kneeling in his own flour and she pressed his palm to the boards. She looked up into his face. *There! There!*
+
+"I don't feel anything love" said the baker. He could see how much she wanted it. "It's just the tide."
+
+She went to the priest and the chandler. They were all very gentle with her. They patted her on the head. She could see their mouths move. She had learned to tell a good deal from a mouth. *Poor little thing* they were saying. *It's the shock. She was so fond of old Tam.*
+
+She went to her grandmother.
+
+Maud was sitting by the stove. She had been sitting there since Tam. She had her pot of grease in her lap. She had not been out on the rock since the spring and it was as though somebody had gone through her and taken out the bones. She was not angry. She had only stopped.
+
+Isa got down in front of her. She took off the old woman's boots. She took off the stockings. She had never seen her grandmother's feet. They were very white and there were blue veins and the toes were all crowded up. She set them down side by side against the post.
+
+*Now* she said.
+
+Maud looked down at her. There was not any light in the room but the stove.
+
+She shut her eyes. She was a long time about it.
+
+I think that you have to have lost a thing entirely before you can feel it like that. She had listened for that bell with her ears for seventy-four years. She had been so sure of her ears.
+
+And something moved in her face.
+
+It started at the corners of the mouth. She drew her breath in. She put out one of her crabbed hands and got hold of the edge of the chair.
+
+"Oh" said Maud. "Oh it never stopped. It never *stopped.* Oh child. How many are there?"
+
+---
+
+[Chapter three: The felt](chapter-03-the-felt.md) · [Chapter five: One lantern](chapter-05-one-lantern.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-05-one-lantern.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-05-one-lantern.md
+================================================================================
+
+# Chapter five: One lantern
+
+So Isa went.
+
+Her grandmother could not. She could feel it now but she could not walk on the ice and she could not find the way by it. It was only a trembling to her. To Isa it had a direction. It pulled a little to the left or a little to the right as a fish does on a line.
+
+She was ten. She took the lantern down off of its nail. She had to stand on a box.
+
+---
+
+The first one was a woman on the racks side. She had a baby and it was asleep. She was not. She was on the floor with her back against the cradle and her eyes were like two holes. She had not told anybody. She had thought that you were supposed to be happy.
+
+She opened the door and there was nobody there. Then she looked down.
+
+Isa had not thought about what she would do. She could not say *it rang.* She could not say anything. She held up the lantern so that you could see her own face. She pointed at herself. She put her two hands together under her cheek like someone sleeping and she shook her head. *I was up.*
+
+The woman stared at her. She started to shut the door. And then she did not.
+
+They sat on the floor. The child did not do anything. She put her hand down flat on the boards next to the woman's hand and she looked at her.
+
+It is a curious thing to talk to somebody who cannot hear you. You would think that there was no use in it. But the woman told somebody long after that she had never been able to say it to a person with ears. She would have heard it go into them. She would have seen them get their faces ready. And here was this little scrap with her eyes fixed on you as if you were a sunrise. She did not know one word that you were saying and she did not miss a thing.
+
+So she said it. She said "I don't love him. I look at him and I don't feel anything. I think that something has gone wrong in me." She had never said it before even in her own head. She said it right out loud into that small attentive face.
+
+And the face did not change. That was the thing. It did not go cold and it did not fall down. It nodded.
+
+Isa put out her hand. She laid it on the woman's breastbone and she held it there and she frowned as you do when you are trying to make out something a long way off. Then she held it out flat. She made it shake. *I feel it. It's like this.* And she took the woman's own hand and put it on her own small chest. *Me too. Sometimes. Like this.*
+
+It took until three o'clock. She felt it go out of the floor. She was so tired that she walked into a post on the way home.
+
+She lay down. She put her feet up. She felt it.
+
+It was from the other end.
+
+---
+
+I will not tell you about all of them. There were a great many. There was a boy who had been told not to cry. There was the priest. There was a very old couple and each of them was awake on his own side of the bed and each of them thought that the other one was sleeping. It was ringing for both. She had stood there on the step and it had pulled at her from the left and the right at the same time and it was a good while before she understood it. She went in and she got hold of his hand and she got hold of hers. She put the one on top of the other. She went home.
+
+She was good at it. I do not think that there has ever been anybody who was as good.
+
+And it was killing her.
+
+She was falling asleep in her porridge. There were brown marks under her eyes like thumbprints. She had a cough. She went to four houses and then five. She would be sitting with somebody and all the time she would feel the next one pulling at her through the boards. *Coming. I'm coming. Wait. Please wait.* She ran. She ran on the ice in her bare feet because if she put her shoes on she could not tell which way. They were cut to ribbons.
+
+She got there too late one night. It was a man on the far side by the sluice. He was not dead. He was only sitting there with his face turned to the wall and it had stopped ringing. It had not stopped because somebody had come. It had stopped like a thing that has given up. He let her in. He was very polite. He gave her a piece of toffee. She put her hand on him and there was nothing there at all.
+
+She sat down on his step in the snow with the toffee in her hand. She thought *it's my fault. There were three before him.*
+
+---
+
+It was Maud who found her. She had come out on two sticks. She had been an hour and a half on the ice. She lowered herself down on the step a little at a time like somebody letting down a sail.
+
+She did not try to say anything for a while. She took one of those feet up into her lap. She looked at it by the lantern. She had her pot with her and she got some of the grease on her thumb.
+
+*You can't do it all* said Maud. Her fingers were stiff and she had to go slowly.
+
+*Who else is there?* said Isa. *I'm the only one who can feel it.*
+
+*I know.*
+
+*If I sleep then somebody's by himself. If I eat then somebody's by himself. I can feel them.* She was hitting the snow with her fist. *I can FEEL them!*
+
+Maud worked the grease in around the heel. The wind had dropped. You could see the bell out there on the rock. It was black against the stars and it was swinging. There was not a sound. You would have said that it was the loneliest thing that you had ever seen.
+
+*When I was a girl* said Maud *there were eleven of us. There were always eleven or so. I never thought about why. I used to think it was for him. I thought he'd need that many.* She stopped to blow on her hands. *It wasn't for him. One would have done for him. It was for us. It was so that you'd have somebody to walk home with.*
+
+Isa was looking at her fingers.
+
+*That man bought the rock and he put a coat on the bell* said Maud. *That was a wicked thing. But that isn't what he broke. He broke it so that it's only you. If it's one person who goes then it isn't a bell anymore. It's a chain. And I don't care how good she is. It'll pull her down through the floor.*
+
+She pulled the stocking up over that small greasy foot. She tied it.
+
+*I won't stop* said Isa.
+
+*No* said Maud. *I didn't think so. I didn't come out here to tell you to stop.* She got hold of her two sticks. *I came to tell you that there are a hundred and forty people in this village and every one of them's got feet.*
+
+---
+
+[Chapter four: The lock](chapter-04-the-lock.md) · [Chapter six: The barefoot people](chapter-06-the-barefoot-people.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-06-the-barefoot-people.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-06-the-barefoot-people.md
+================================================================================
+
+# Chapter six: The barefoot people
+
+They started with the woman on the racks side because she already knew that Isa was not mad.
+
+She sat in her kitchen with her shoes off. She had the baby on her shoulder. She felt foolish. "What am I feeling *for?*" she said.
+
+Isa thought about how to tell her. She looked around. She took the baby out of the woman's arms and laid it down on its stomach on the boards. It was asleep. She pointed to it and she pointed to the woman's feet. *Like that. You know how you know when he's going to wake up?*
+
+And the woman's face went still.
+
+She did know. It was before he made a sound. She would be at the other end of the house with her hands in the wash and something would turn over in her. She had not known that she knew. She had thought that there was something wrong in her where that ought to be.
+
+She set her heels down. She put her palm to the wall.
+
+"Oh my Lord" she said after a while. She said it very low. "It's the Harkers' end."
+
+---
+
+It went from the one to the next. Nobody made a speech about it.
+
+It was not that they were given anything. They had always been able to. It was only that they had been taught to do it with their ears. It was like finding out that there is another room in your house. There was a boy of six who got it at once and laughed out loud. The baker could not do it for a week. He knelt there in his flour with his eyes screwed shut and sweat running down his neck. "It's no good" he said. "I'm too thick." And Isa made him lie down on his back on the bakehouse floor with his arms out. She sat next to him. She did not do anything.
+
+He was thinking about Tam. He was thinking *I was up. I was up with my tooth.* He began to cry. He cried like a big dog. And in the middle of it he stopped and he turned over and he put his cheek on the boards.
+
+"That's *me*" said the baker. "Isn't it? That's me it's ringing for."
+
+She nodded. She had been waiting for him to notice.
+
+There were some who could not get it through their feet at all. They got it from a doorpost if they put their forehead on it. The chandler got it from a spoon in a glass. There was an old man who had been a pilot and he got it from the water. He would let down his hand over the side of the boat.
+
+And there were some who never got it. It did not matter. They would see somebody go by with no shoes on and they would get their lantern and go along.
+
+---
+
+You would see it if you knew what to look for. It was November. There was frost on the planks. And here was the baker going along with a tray on his head and his boots hung around his neck.
+
+"Good morning sir" said the baker.
+
+"You have no shoes on" said the Factor.
+
+"No sir. They pinch."
+
+He went on. He met a woman with a cradle. He met two men with a ladder. They were blue with the cold and there was something in their faces that he did not like. It was not that they were insolent. It was as if they were listening to something over his shoulder.
+
+He did not know what it was. He looked at his page. The office had not had one single visitor since the first of the month and he had thought that this was very satisfactory. The flats were doing well. But there were lights. He had seen them. He would get up in the night to see to the fire and there would be lights down there along the water. There were two or three of them and then there were a dozen. They were bobbing along. They would meet at the turnings.
+
+It had made the hair stand up on his arms. There was not a *sound.*
+
+"It's felted" said the clerk. "I was out there on Tuesday. I had a look at the string."
+
+"Then what are they going *to?*" said the Factor.
+
+---
+
+It did not fix the flour. I would not have you think so. You cannot eat a lantern.
+
+But it is very difficult to starve a man in secret if there are eleven people in his kitchen. They would come in and they would stand around the walls and there would be the table. They would see what was on it. And they would look at one another. They had each of them been so sure that he was the only one.
+
+"You haven't got any either?" said the woman with the bucket.
+
+"I haven't had any since Sunday" said the pilot.
+
+"But I heard you tell my husband that you'd had goose!"
+
+"I heard you tell him that you'd had *mutton*" said the pilot.
+
+There was a silence. Then somebody began to laugh. It was that terrible kind that has got tears in it. They had to hold on to each other. They had been lying to each other for three months about a goose.
+
+And that night there was a pot. It was on the Harkers' stove because the Harkers had the biggest one. There was a turnip in it. There was the heel of a loaf and there was half of an eel. It was mostly water. It fed nineteen.
+
+"He's got four hundred sacks up there" somebody said. He was looking at the wall. "It's been sitting up there since August. There are rats in it."
+
+Nobody answered him. There was a hammer by the door. You could see several people not looking at it.
+
+"There's two men with muskets" said the baker at last. "They've got to stand out there all night. The one's got a chest. I hear him cough when I go by."
+
+"So?"
+
+"So nothing" said the baker. He was scraping his bowl. He looked rather surprised at himself. "Only he's by himself up there. I felt it last night. I was going to say something. It's been ringing for him since Thursday."
+
+They all sat there. You could hear the fire.
+
+It was the woman with the cradle who got up. She got the ladle and she filled a jar. She put a cloth around it.
+
+"Well" she said. "It rang."
+
+---
+
+[Chapter five: One lantern](chapter-05-one-lantern.md) · [Chapter seven: The house with the good windows](chapter-07-the-house-with-the-good-windows.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-07-the-house-with-the-good-windows.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-07-the-house-with-the-good-windows.md
+================================================================================
+
+# Chapter seven: The house with the good windows
+
+The Factor had built a house. It was up on the hill next to the long house and it was the only one in Low Water that did not stand on legs. It was stone. He had had the windows sent down the river packed in straw.
+
+It was the week before midwinter. There was a ring around the moon and the pilot had been looking at it and not saying anything.
+
+Isa was asleep. She slept now. There were twenty-six of them who went and they took it in turns and it was not her night. She was in the loft with her feet against the post and her mouth open.
+
+It woke her. She lay there and she did not know why. It was only one more. There would be others up. She could feel them already. There was the baker's heavy step on the boards and there was somebody else and they were standing at the turning.
+
+They were not moving.
+
+She felt them shift from the one foot to the other. She felt them go a little way to the left. They came back.
+
+She got down the ladder. She went out in her nightgown. They were standing there in a knot with their lanterns down and their breath going up. There were nine of them. They were all looking up the hill.
+
+"It can't be" said the baker.
+
+But it was. It pulled like an anchor. It was the oldest and the deepest one that she had ever felt. It did not feel like something that had started tonight. It felt like a thing that had been going on under all of the others the entire time and she had only now got quiet enough to notice.
+
+*Oh* she thought. *It's him. It's the one from the beginning.*
+
+"I'm not going up there" said the woman with the bucket. Her voice shook. "I buried my youngest in October. He's got four hundred sacks. *Let* it ring."
+
+Nobody told her that she was wrong. The pilot took off his coat and put it around her. She stood there and cried and he stood there with her. That was his turn. He did not go up the hill either.
+
+And the others did not know what to do. They looked at Isa.
+
+She had no shoes on. She was looking at the good windows. There was a light in one of them.
+
+She held out her hand for a lantern.
+
+---
+
+He was at the table. He had the big book open. He had been adding up the same column since ten o'clock and it would not come out.
+
+There was a knock. It was very soft.
+
+He sat there. He looked at the door. He had his pen in his hand and there was a drop of ink getting ready to fall.
+
+He could have lain down. He could have pulled up the blanket. But he was a year older and he was very tired and he got up and he opened it.
+
+She held up the lantern so that you could see her face.
+
+He knew her. Of course he did. She had stood under his window on the one foot and the other foot and she had pointed. He had seen her every night for a year when he shut his eyes.
+
+"What do you want?" said the Factor. "Is it flour? You can't— There is a procedure." And then he remembered that she could not hear him.
+
+She was looking at him. She put her hand to her cheek and shook her head. *I was up.*
+
+"I did not send for anyone" he said.
+
+She nodded. *Nobody ever does.* She looked past him at the fire. She looked at the one chair.
+
+He did not stand back from the door. He did not shut it either. It was dreadful. It was letting in all of the cold.
+
+"When I was seven" said the Factor.
+
+I do not know why it came out. It might have been because she could not hear. He was looking at a place on the wall about a foot above her head and he spoke as if he were reading it off of a page.
+
+"There was a mill. We slept over it. There were forty beds. There was a bell there too. It was for the shift. My mother had gone in to be looked at and she had not come back and it was eleven days. I used to lie there. I thought that if I were very good then somebody would come up the stairs. I would hear them go by. There was a man with a stick who walked up and down. I thought if I made a noise then he'd come and if he came then he'd hit me. So I would do sums." His mouth had gone a very odd shape. "I doubled things. I could get up into the millions. I was *very* good. I never made a sound. Nobody ever came. It was four years."
+
+The ink had fallen. There was a black star on the clean floor.
+
+"And then I came to this place" he said. "It was the first night. I was lying there and I had not said one word to anybody. I had not done *anything.* And that thing went off like the end of the world. And there were *lights.* You all came up the stairs. I had waited for it so—" He stopped. He put the back of his hand against his teeth. "I was forty years old" said the Factor. "What was I supposed to do with it *then?*"
+
+---
+
+She had not understood a word. She had been watching his throat.
+
+She set down the lantern. She came in. He took a step back. She walked across that fine floor and she left little wet marks on it. She went around behind the table. She was looking for something. She got down on her hands and knees and she looked under the desk. She looked along the wall.
+
+She found it by the chimney. There was a gap there about two feet wide. It was where you would keep the wood. She sat down on the boards next to it. She patted the inside of it with her hand like you would pat the side of a bed.
+
+She was looking up at him. *Is he in here?*
+
+He could not have told you how she knew.
+
+He was a grown man in a gray coat with a gold watch. He stood there with the cold coming in at the door behind him. I think that if she had pulled at him then he would have thrown her out. But she did not do anything. She had gone back to looking into the dark place by the chimney and she was waiting for whoever it was to come out in his own time.
+
+"No" he said. It was a whisper. "No. I can't. Go away. Please go away." And then very quickly "I don't have any *choice.* There are people above me. If I took off the lock then they would only send somebody else. I can't be the only one who—"
+
+She saw him say *go away.* She knew that one.
+
+She got up. She did not make a face. She went to the door and she picked up her lantern. She went out past him and she shut the door behind her so that the cold would not get in.
+
+He stood there with his arms hanging down. He listened. He did not hear any feet go down the hill.
+
+He went to the window. He put his forehead to the glass.
+
+She was sitting on his step. She had her back to him. The baker had come up and he was sitting there too. So was the priest and so were four or five others. Somebody had a pipe. They were not looking at the house. They were looking out at the sea.
+
+They stayed until it was nearly light.
+
+He sat down on the floor on the other side of the door. He put his back up against it. He did not open it. I would like to tell you that he did.
+
+But there were about two inches of oak between the one back and the other. And Isa had her palm down on the stone. She felt it go on and on. She felt it for hours. And toward the morning she lifted up her head.
+
+It had not stopped. It had only changed. It was the same bell. But for the first time since she had known it there was somebody at the other end who was ringing it on *purpose.*
+
+---
+
+[Chapter six: The barefoot people](chapter-06-the-barefoot-people.md) · [Chapter eight: The water](chapter-08-the-water.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-08-the-water.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-08-the-water.md
+================================================================================
+
+# Chapter eight: The water
+
+It came on the shortest day.
+
+The pilot had been right about the moon. It was a spring tide and there was a wind behind it that had come all the way from the ice. There were houses at Low Water that had stood on their legs for two hundred years. They had been built for the highest water that anyone had ever seen. This was higher than that.
+
+It came at three in the morning. It did not make very much noise. It only kept coming in.
+
+In the old days there would have been a bell.
+
+---
+
+Isa was standing up before she was awake.
+
+It was not one. It was not ten. It was *everyone.* It came up through that post like a thing trying to get out of the ground. It was the whole village. Every house and every bed. It was a hundred and forty people who were asleep in the dark and did not know it yet. But something in each of them did. The bell was going over and over out there on the rock. It was swinging so far that it must nearly have turned upside down. It was wrapped up to the neck in gray wool and it was *screaming* and there was not one single sound.
+
+She fell down the ladder. There was water on the floor. It was over her ankles and it was black.
+
+She had her grandmother by the shoulders. Maud was up already. She had her feet in it. "I know" she was saying. "I know. *Go.*"
+
+Isa ran.
+
+She could not call out. She had never minded it before. She ran along the planks in water up to her shins and she beat on the doors with both of her fists. She beat on the first one and she could not tell if it was making any noise. The door opened up. It was the woman with the cradle. She had it in her arms. She was already dressed.
+
+"I felt it" she shouted. Isa saw her mouth. "I *felt* it! Take the left side!"
+
+And there was the baker. He was wading along with a child on each hip and he was kicking at the doors with his big bare feet. There was the boy of six in a washtub. There was the old man with his hand trailing over the side of his boat and his face as white as candle wax and he was calling out the numbers of the houses. *Forty! There's two in forty! Nineteen! He's under the stairs!* There were twenty-six of them who could feel it. They went down through that village in the dark like fingers going into a glove. There was nobody that they missed. They knew how many there were in every house and they knew which bed. They had sat on the end of most of them.
+
+"How did you know?" a woman kept on saying. She had on a nightcap. She was being carried. "How did you know? It didn't *ring!*"
+
+---
+
+There was only the one hill.
+
+They came up it in the dark on their hands and knees. The wind was so strong that you had to hold on to the grass. There were a hundred and forty people and there were some goats. They came to the long house. It was built of oak and it had a good roof. It was dry.
+
+It was locked.
+
+There were the two men with the muskets. They were soaked to the skin. They looked at what was coming up at them out of the night. The one with the chest was the younger. He had a wool scarf on. The woman with the cradle had knitted it.
+
+"I haven't got the key" he said. He was crying. "I'd open it. I swear to God I'd open it. *He's* got it."
+
+They all turned around.
+
+There was the stone house. There was a light in the window. And there was a man standing on the step in his nightshirt with his gray coat over it. He had the wind in his face. He had the big flat key in his hand.
+
+I want you to see them. There were a hundred and forty of them. They had axes. They had oars. There was not one of them who had not lost something to that man. The two guards had laid their muskets down in the mud. They could have gone over him like the tide.
+
+Nobody moved.
+
+The woman with the bucket was in the front. She was up to her knees. She did not have the bucket. She was looking at him with her hair blown across her mouth and her hands were opening and shutting. He looked at her. He knew who she was. He had seen the form.
+
+The water was on the lower path. You could hear it now. It was sucking at the stones.
+
+"It isn't mine" said the Factor.
+
+I do not think that anybody heard him. The wind took it. He had to try again.
+
+"They'll have my *neck*" he said. "It's all been counted. There are four hundred and eleven sacks. I signed for it. If I open that door then I'm—" He looked down at the key. He was shaking all over. He was looking at it as if it had grown there. "I don't have a—"
+
+He could not say it. He had said it every day for a year. He opened his mouth and it would not come out. There was nobody behind him. There was only a stone house with one chair. It was *he* who was standing there. It was his hand.
+
+And there was Isa.
+
+She had come up through the crowd. She was wet to the neck and she had lost the lantern. She walked up to him over the grass. She stood in front of him. Then she did a thing that they talked about for as long as there was a village. She did not reach for the key. She did not point at the door. She sat down in the mud. She took hold of the lace of his left shoe and she pulled it.
+
+He looked down at her.
+
+She took off the shoe. She took off the stocking. She did the other one. She was quite careful. He stood there with his hand on the wall like a horse being shod. He was forty-one years old and he had fine white feet and they had not touched the ground since he was a boy.
+
+She set them down in the wet grass side by side. She laid her hands on top of them and she held them there.
+
+I saw his face. Everyone did.
+
+It came up through him. It came up out of that hill as it would come up through the floor of a church. It was a hundred and forty people who were cold and frightened and did not want to die by themselves. It was all of them at once. It was the woman with the bucket. It was the boy under the stairs. And it was in there too. He could feel it. It was way down at the bottom and it was about seven years old and it had been *very* good.
+
+It was all the same bell. There was not any way to tell which of them was him.
+
+"Oh" said the Factor. "Is *that* what it is?"
+
+He ran. He ran across that hill in his bare feet with his coat flapping. He got to the door. He could not get the key in for shaking. The guard with the scarf put his hand over his hand. They turned it together.
+
+---
+
+[Chapter seven: The house with the good windows](chapter-07-the-house-with-the-good-windows.md) · [Chapter nine: Low water](chapter-09-low-water.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-09-low-water.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/the-bell-that-rang-for-anybody/chapter-09-low-water.md
+================================================================================
+
+# Chapter nine: Low water
+
+It went down again. It always does.
+
+They had been in there for a day and a night. There were a hundred and forty of them in the long house lying on the sacks like seals. They had eaten. Somebody had cut the first one open with an oyster knife and the flour had run out all over the floor and the Factor had stood there and watched it. He had begun to laugh. He could not stop. He had been sitting on the lid of that for four months and it was *flour.* It got in everybody's hair. The baker made flat cakes on a shovel.
+
+Nobody had forgiven him. I ought to say so. There was a space on the sacks around where he was sitting. The woman with the bucket had looked at him one time during the night and he had started to get up and she had shaken her head. So he sat down. He did not ask her for anything. He held the lantern for the doctor. He carried slops. When it was quiet he went and stood in the door in his ruined coat and looked down at the dark where the water was.
+
+In the morning they went out on the hill.
+
+There were nineteen houses gone. You could see where they had been by the stumps. There were boats in the trees. And everybody was looking at the same thing and nobody would be the first to say it.
+
+The rock was bare.
+
+There was a rusty pin sticking up. There was some tarred string. It had swung so far and with such a will that it had torn itself out by the root. It was down there somewhere under all of that gray water with its coat still on.
+
+Maud sat down on the grass. She put her apron up over her face.
+
+---
+
+"That's that then" said the pilot after a while.
+
+"We could get another" said the chandler. "We could send up the river for one."
+
+"It wouldn't be *that* one."
+
+"No."
+
+"What'll we do?" said the woman with the cradle. She was looking around at them. "How will we *know?*"
+
+It was a real question. They stood there. They had wanted so much to have it back. They had thought that if they could only get the felt off then it would all be as it was. There was a gull walking up and down on the rock as if he owned it.
+
+Isa had come out last. She was rubbing her eyes. She could see that they were all looking at the water and she could see what was on their faces. She looked at the rock.
+
+She took off her shoes.
+
+She stood there in the cold grass. She stood on the one foot. She stood on the other. They were all watching her now. There was not a breath.
+
+She turned around. She walked right through the middle of them. She went by the baker and she went by the priest. She went to the very edge of the crowd where there was a boy standing by himself. He was perhaps fourteen. He was one of the ones who had lost his house. He had his hands in his pockets and he was looking at nothing with a pleasant sort of an expression. Nobody had noticed him.
+
+She held up her hand to him. *I was up.*
+
+And his chin began to go.
+
+---
+
+It had never been in the bell.
+
+Maud told me that. She was very old when she told me. She had thought about it for a long time. She said that they had all supposed that the bell was the one who knew. They thought that it heard some thing that people could not hear and told them of it. *But who was it telling?* she said. *It was only iron. It was us that got up.* She thought that somebody had hung it there once in some bad year because people had got so that they could not feel it anymore through their boots. It was only meant to be until they had learned.
+
+"And how long was that?" I asked her.
+
+"Oh" said Maud. "About a thousand years."
+
+---
+
+They built the houses again. It took them until the summer. They built them a little closer together.
+
+There was some trouble from up the river. A man came with a seal. He wanted to know about four hundred and eleven sacks. They gave him a chair. They told him about it all from the beginning and there were a hundred and forty of them and they all wanted to talk. He was there for nine days. He went home with no shoes on. I do not know what he told his lord. I know that there was a paper after that and it had another line drawn on it and the long house was outside of the line. It has not got a lock. You can go up there with a bucket.
+
+I would not say that it stayed that way for ever. There was another man with another paper in my mother's time and I expect that there will be one in yours. You have to keep an eye on the door.
+
+And everybody hung up a pot.
+
+You can still see them. It is just an iron pot by the front step with a spoon on a string. It is for if you know that it is you. That was a new thing. In the old days you had sat there and waited for something to tell on you. It was a baker who thought of it. He said that if he could feel it in himself then he might as well say so and save everyone the walk. It took some getting used to. You would see a grown man standing out there in the dusk with the spoon in his hand looking up and down the planks. He would be as red as fire. He would think *oh it isn't so bad. Somebody else has got it worse.*
+
+*Tink* he would go. You could hardly hear it.
+
+And all along the water the doors would open.
+
+---
+
+There was one house that did not have a pot. It was the stone one up on the hill.
+
+He had stayed. Nobody had asked him to. Nobody had asked him to go. He had taken off the good windows and he had put them in for the people who had lost theirs. He raked salt. He was not any use at it. He had blisters like eggs. He carried his fourteen pence worth up to the long house in the evening like everyone else and he put it in the bin and he went home and shut the door.
+
+There were some who nodded to him. There were some who crossed over. The woman with the bucket crossed over every time and he would stop where he was and look at the ground until she had gone by. He never tried to catch her eye. I think that it was the best thing that he ever did for her.
+
+He went barefoot. He could feel it as well as any of them. He would go out with the lantern when it was his turn. He would walk at the back. He was very good with the ones who did not make a sound.
+
+But he never had a pot. They would say to him *you ought to hang one up.* He would say "Yes. I'll see to it."
+
+It was three years.
+
+It was a night in the autumn with a thin sort of a rain. It was nothing special. He had been sitting at the table. He had got up and he had sat down again. He had doubled a few things. He had got as far as five hundred and twelve and he looked at the gap by the chimney and he thought that he saw somebody move over.
+
+They were all in bed down there. There was not a light on. They would every one of them have felt it if they were awake. But it was late and they had been at the racks since dawn.
+
+He did not have a bell. He did not have a pot. He went and stood out on the step in the rain with his bare feet on the stone. He had brought the only thing that he could find. It was a tin cup.
+
+He stood there for so long that the cup had water in it.
+
+He had never made a sound. You will remember that. He had been so very good. There was a man with a stick walking up and down in there and he had been walking for thirty-seven years.
+
+The Factor shut his eyes. He held out the cup in his left hand and he had a spoon in his right hand.
+
+*Tink.*
+
+It was so small. It went out over the marsh. A bird got up.
+
+He waited. He was all hunched together. He had his shoulders up around his ears.
+
+And there was a light. It was way down there by the water. It was a little yellow thing no bigger than a seed. There was another one. There were three and then there were nine. They came out one after the other along the edge of the dark. He saw them bob. He saw them meet at the turning. He stood there with his mouth open and the rain ran into it.
+
+They had started up the hill.
+
+There was somebody in front. She was thirteen now. She had legs like a heron. She did not stop at the turning. She did not need to. She held the lantern up over her head as far as she could reach so that he would be able to see who it was.
+
+And at the back there was one that came along more slowly than the others. It stopped. It stayed where it was for a time. It was a woman and she did not have a bucket. She had a loaf under her shawl. She stood there in the rain at the bottom of the path looking up at that house.
+
+She did not come any farther. But she did not go home. She stood there and she held up her light until the last of them had got to the door.
+
+---
+
+If you go there now then they will show you the rock. It is only a rock. At the bottom of the very lowest tide of the year you can walk out to it. If you take off your shoes and stand still then they say that you can feel it. It is down there yet under the sand. It is still going.
+
+I have done it. I stood there until my feet were blue. I could not tell you if it was the bell or if it was only me.
+
+I went up and knocked on somebody's door.
+
+---
+
+*The end.*
+
+[Chapter eight: The water](chapter-08-the-water.md) · [Back to the front of the book](README.md)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/the-book-on-the-bottom-shelf/README.md

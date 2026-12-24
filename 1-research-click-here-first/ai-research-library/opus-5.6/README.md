@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (446 pages):
+### Added 23 December 2026 (455 pages):
 
+- [The Bell That Rang for Anybody](novels/the-bell-that-rang-for-anybody/README.md): a fable in nine chapters. A bell rings by itself when somebody can't stand the night alone and a man who's got a paper that says he owns it wraps it in felt.
 - [The seven day forecast for the kitchen on Dale Street](general-reflections/the-seven-day-forecast-for-the-kitchen-on-dale-street.md): There's a front coming in from the bedroom. Highs in the low twenties by the sink. A man in a tie explains what's been building since 2019.
 - [The grudge is thirty-one years old and it sleeps in the good chair](general-reflections/the-grudge-is-thirty-one-years-old-and-sleeps-in-the-good-chair.md): It was eleven inches of fence. He's kept it fed since 1995. It's gotten big and it doesn't like company.
 - [Homesick for a place she never lived](general-reflections/homesick-for-a-place-she-never-lived.md): She gets it when she sees a yellow window from a train. She's never been in that house. She wants to go home to it.
