@@ -18,5 +18,10 @@ It's about food and it's about being warm and it's about what it's like to have 
 - [3:30](the-door-between-the-cars-08-three-thirty.md)
 - [4:50](the-door-between-the-cars-09-four-fifty.md)
 - [6:10](the-door-between-the-cars-10-six-ten.md)
+- [8:00 in the Morning](the-door-between-the-cars-11-eight-in-the-morning.md)
+- [10:40](the-door-between-the-cars-12-ten-forty.md)
+- [11:15](the-door-between-the-cars-13-eleven-fifteen.md)
+- [11:30 in Car 2](the-door-between-the-cars-14-eleven-thirty-in-car-two.md)
+- [11:40](the-door-between-the-cars-15-eleven-forty.md)
 
 *The train's made up and so's everybody on it and so's the red binder. Trains do get stuck in the snow out there and people have been stranded on them for a day or more. I know that and I didn't look it up.*

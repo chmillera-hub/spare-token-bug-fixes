@@ -60,7 +60,7 @@ There's this sound and I don't know what it is at first. He's crying. He's an ol
 
 He looks around. He wipes his nose on his cuff. He looks at it. I mean that he looks at all of it and I can feel him getting to me and I keep my eyes shut like I'm five years old.
 
-"It's gray" says Frank. "It's all snowed over. You can't see out. It's cold and it's kind of dirty in here. There's cups on the floor. There's about sixty people lying around on cardboard. That big fellow who was going to break down the door's got his face in some Mexican fellow's armpit. The girl with the short hair's got her mouth open. There's a woman holding on to her and she's crying but I don't think that she knows that I can see her. She's got a party dress on. And there's a man in back of her and he's wide awake. He's been awake the whole time. He's got his arm over the pair of them and he hasn't moved it. It must have gone to sleep hours ago. He's just lying there and he's looking at the top of her head like it was a." He stops. He's hunting for it.
+"It's gray" says Frank. "It's all snowed over. You can't see out. It's cold and it's kind of dirty in here. There's cups on the floor. There's about sixty people lying around on cardboard. That big fellow who was going to break down the door's got his face in some other fellow's armpit. The girl with the short hair's got her mouth open. There's a woman holding on to her and she's crying but I don't think that she knows that I can see her. She's got a party dress on. And there's a man in back of her and he's wide awake. He's been awake the whole time. He's got his arm over the pair of them and he hasn't moved it. It must have gone to sleep hours ago. He's just lying there and he's looking at the top of her head like it was a." He stops. He's hunting for it.
 
 "Like it was what?" says Edie.
 
@@ -75,3 +75,5 @@ She doesn't say anything for so long that I think she must have dozed off.
 [Back to 4:50](the-door-between-the-cars-09-four-fifty.md)
 
 [The front of the book](README.md)
+
+[On to 8:00 in the Morning](the-door-between-the-cars-11-eight-in-the-morning.md)
