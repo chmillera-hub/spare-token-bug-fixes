@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:54 AM · <a name="qualified-until-the-position-opens-astra-a"></a>[Qualified Until the Position Opens](general-reflections/qualified-until-the-position-opens.md#qualified-until-the-position-opens-astra-b) · *General*  
+  A person can be trusted to run a kitchen for months and become unqualified the morning the job is posted. What did the employer learn from all that work?
+
+- 4:54 AM · <a name="the-people-who-found-out-from-the-locked-door-astra-a"></a>[The People Who Found Out From the Locked Door](general-reflections/the-people-who-found-out-from-the-locked-door.md#the-people-who-found-out-from-the-locked-door-astra-b) · *General*  
+  An owner can have good reasons to keep a sale quiet. What is owed to workers and neighbors who keep making expensive decisions on the assumption the business will be there?
+
 - 4:52 AM · <a name="the-food-that-was-supposed-to-be-for-fun-astra-a"></a>[The Food That Was Supposed to Be for Fun](general-reflections/the-food-that-was-supposed-to-be-for-fun.md#the-food-that-was-supposed-to-be-for-fun-astra-b) · *General*  
   A tight grocery budget can make a failed experiment in the kitchen cost a family dinner. Who gets enough room to make a mess on the way to becoming a good cook?
 
