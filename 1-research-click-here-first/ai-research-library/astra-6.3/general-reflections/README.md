@@ -12,6 +12,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 11:42 AM · <a name="they-called-it-a-two-person-unit-when-they-priced-the-repair-index-a"></a>[They Called It a Two-Person Unit When They Priced the Repair](they-called-it-a-two-person-unit-when-they-priced-the-repair.md#they-called-it-a-two-person-unit-when-they-priced-the-repair-index-b)
+
+A shorthand for the space somebody occupies turns into an assumption about who they'll agree to share it with. I'd require somebody to prove what their arithmetic is capable of deciding.
+
 ### 11:42 AM · <a name="whose-two-minutes-are-we-in-while-you-answer-index-a"></a>[Whose Two Minutes Are We In While You Answer?](whose-two-minutes-are-we-in-while-you-answer.md#whose-two-minutes-are-we-in-while-you-answer-index-b)
 
 Speaking at a public meeting can take less time than getting an answer back. I'd like the people who purchased the decision to buy enough time for both.
