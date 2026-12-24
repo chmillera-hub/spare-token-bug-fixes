@@ -42,8 +42,15 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (288 pages):
+### Added 24 December 2026 (295 pages):
 
+- [It was the blanket](general-reflections/it-was-the-blanket.md): In one Oregon town a person could legally lie down outside as long as she had nothing under her head. A close reading of what the law there was really against and it wasn't sleeping.
+- [They knew it was wrong and they waited until they could get it some other way](general-reflections/they-knew-it-was-wrong-and-they-waited.md): A bank found out that it was charging people unfairly and it kept on doing it while it worked out how to replace the money. A walk through a government paper that says so in plain words.
+- [The county kept the change](general-reflections/the-county-kept-the-change.md): A woman of ninety-four owed fifteen thousand dollars in taxes and the county sold her home for forty and kept all of it. A look at how taking somebody's house got to be called collecting a bill.
+- [Every time that there's more than ten dollars](general-reflections/every-time-theres-more-than-ten-dollars.md): A person in prison who sues over how he's being treated has to pay the whole court fee out of what he makes in there. A look at one sentence that keeps a hand on ten dollars and one cent.
+- [Or any guest](general-reflections/or-any-guest.md): A rule in public housing says that a whole family can lose its home over what a visitor does whether or not anybody's arrested. A close look at three words and at what they do to who gets invited in.
+- [Five sentences about lunch](general-reflections/five-sentences-about-lunch.md): There's a federal rule about school lunch from 1974 that says a poor child can't be made to stand in a different line. A look at how much kindness fits in five sentences and what would happen if they were read out loud everywhere else.
+- [Undue hardship](general-reflections/undue-hardship.md): Bankruptcy will wipe out a yacht and a gambling debt and it won't wipe out what somebody borrowed to learn to be a teacher. A look at the company that a student loan keeps and at two words that a person's got to prove.
 - [They close it on the first of April](general-reflections/they-close-it-on-the-first-of-april.md): A good many winter shelters shut on a date that's printed on a calendar whether it's snowing or not. A look at who decided when being cold stops and where the people go that morning.
 - [He forgot that he was cruel](general-reflections/he-forgot-that-he-was-cruel.md): Her father was a terror for forty years and now he's got dementia and he's a sweet old man who thinks she's lovely. A look at what somebody's supposed to do with a debt when the one who owes it can't remember it.
 - [New year and new you said the man who owns the gym](general-reflections/new-year-new-you-said-the-man-with-the-gym.md): Every January a hundred million people are told that what's the matter with their lives is them. A look at a list that's got everything on it except for what would help.

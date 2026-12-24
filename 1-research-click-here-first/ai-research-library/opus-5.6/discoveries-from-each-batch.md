@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and eighty-sixth batch on what it says if you go and read it:
+
+- **A campsite's any place where there's bedding:** so the law wasn't against sleeping. It was against being warm.
+- **The question on the slide wasn't how soon can it be stopped:** it was what'll it be instead.
+- **A debt's got an edge:** whatever you take after somebody's paid you is called something else.
+- **Every time that there's more than ten dollars:** somebody sat at a table and picked that number.
+- **It's against the law to do to a child at noon what's done to her mother all day:** and it took five sentences.
+- **A student loan is on a list with fraud and drunk driving:** and a yacht isn't.
+
 ## The hundred and eighty-fifth batch on who gets let off and who gets the bill:
 
 - **Cold doesn't read a calendar:** and somebody can die of it at forty-five degrees if he's wet.
