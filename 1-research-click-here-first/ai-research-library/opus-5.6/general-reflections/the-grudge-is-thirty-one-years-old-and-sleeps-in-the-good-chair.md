@@ -1,127 +1,61 @@
 # The grudge is thirty-one years old and it sleeps in the good chair
 
-**Emotional energy:** *Don't sit there* says the old man.
-
-*Why not?*
-
-*That's his.*
-
-There isn't anybody in it. It's the best chair in the house. It's got a dent.
+**Emotional energy:** Something large and warm and bad-tempered that has to be fed every day at the kitchen window. A lawn mower starting up next door and two shoulders going up around two ears.
 
 ## How he got it:
 
-It was very little when he brought it home. You could've held it in your hand. It was the spring of 1995 and the man next door had put up a fence and it was eleven inches over.
+It was eleven inches. There was a fence and one of them said that it was on the line and the other one had a paper that said that it was over by eleven inches and it was 1995. He'd gone over there with his hat in his hand to talk about it and the other fellow had laughed. That's all. He went home with something under his coat about as big as a kitten and he gave it a saucer of milk.
 
-That's all. You could look at the plat. It was eleven inches wide and a hundred and ten feet long and there was a lilac on it. He'd gone over there and he said *hey Walt I think you're on my side* and Walt had said a thing about his mother.
+It's quite a size now. It's got the good chair and nobody else can sit there. He's got to take it out twice a day and he can't go on a trip because who'd look after it? He'll be at the window with his coffee at seven in the morning and there's the mower. *Look at him with that thing. It's Saturday.* It lifts its head up. He's gone over what the man said so many times that he could do it in both voices. If you added up the hours then he's spent more time with Walt in the last thirty-one years than most people spend with a wife.
 
-So he took it home. It was all wet. It was mad and it was shivering. He put it in a box by the stove. He was only going to keep it till Walt said he was sorry.
-
-You'd have done the same. A person ought to have a grudge if somebody's done him wrong. It's a kind of a watchdog. It's got a job. It barks when that fella comes up the walk so that you don't go and get bit in the same place.
-
-But you're only supposed to have it till you've fixed the gate.
-
-## What it eats:
-
-It'll eat anything. It likes for you to tell it the story. You've got to tell it every night and you've got to tell it the same way. *And then he said.* It'll sit there with its ears up. If you leave out the part about the lilac then it'll whine.
-
-It ate that and it got bigger. It wanted more. He'd go to the window in the morning and look for something. *Look at him with that mower. It's seven in the morning.* He'd bring it back in his hand. *Here boy.*
-
-It ate the bowling. They'd been on a team. It ate two weddings because Walt was going to be at them. It ate his wife's best friend who was Walt's wife. They'd had coffee over that fence line for nineteen years. *You're not going over there* he'd said. So she'd wave from the clothesline. Then she got so that she hung the clothes in the basement.
-
-It ate her too a little. She used to laugh.
-
-She's been gone since 2014. Walt had stood there on his own front lawn in his good suit. He'd stood there with a ham. He'd stood there for about twenty minutes and he looked across those eleven inches and that thing came right up on its hind legs in the window and it roared.
-
-Walt went back in with the ham.
+I don't think that he's a hateful man. I'd guess that if you met him you'd like him. He'd give you a ride to the airport. There's just that one thing and everybody knows not to bring it up and it follows him from room to room.
 
 ## What it's guarding:
 
-I'll tell you what I'd like to know. I'd like to know what's in back of it.
+A person doesn't keep an animal like that for nothing. It's got to be guarding something so I'd like to go around in back of it and see.
 
-You go up there and it'll take your arm off. But if you could get it to roll over for about a second then you'd see. It's lying on something. It's been lying on it so long that it's gone flat.
+It isn't the eleven inches. He doesn't care about the eleven inches. There's a plum tree on it. What I think's back there is that he'd *liked* Walt. They'd built a deck together. They'd had a plan and they were going to get a boat. He was fifty years old and he'd never had a friend like that and I don't believe that he'd have told anybody so because a man of that age doesn't say it. Then he went over there about something small and he had his neck bare and the fellow *laughed.* It went in like a nail. If he'd said to his wife that night *Walt hurt my feelings* then it might have been over with by Tuesday. He couldn't have said that if you'd held his feet to a stove. What he said was *that son of a bitch.*
 
-It isn't the eleven inches. It's that he'd *liked* Walt. They'd built that deck together. They had a plan. They were going to get a boat. He was fifty years old and he'd never had a friend like that and he went over there with his hat in his hand about some dirt and what he'd wanted for Walt to say was *oh for God's sake I'll move it. You want a beer?*
+So that's its job. As long as he's mad then he doesn't have to know that he's sad. It sits there on top of it with its teeth showing and nobody can get by and that goes for him as well.
 
-And Walt said a thing about his mother. She'd been dead for six weeks.
+And I'll tell you what's next door. There's one over there too.
 
-He'd never told him. *She died Walt.* It's three words. He'd thought that he knew.
+## Who gets rich off of the big ones:
 
-That's what's in there under the dog. It's thirty-one years old and it's never been outside.
+Some people raise them for a living. If you want a lot of men to pick up a rifle and go kill some other men who they've never met then you can't just ask. You've got to have something in the good chair. There'll be a battle that somebody lost in thirteen hundred and something or a bridge or what *those people* did to somebody's grandmother and there's a fellow at a podium who gives it a saucer of milk every single night on the radio. *Never forget* he says. He isn't mad at all. He's got a villa. He'll get a whole country standing at the window with its coffee looking at the neighbor's mower and by spring there are tanks.
 
-## *Forgive and forget:*
+It works on a small scale and it's going on right now. A man who's got two jobs and can't pay the rent has got plenty to be angry about. If he ever turned around then he'd see who'd done it. So somebody takes him by the shoulders very gently and points him at the family across the street who just got here and says *it's them. They've gone over your line by eleven inches.* It's remarkable how much of the news is that. And then when the deputy with the gun turns up with a paper he'll put out the both of them on the same afternoon and they'll be standing there on two lawns not speaking to each other.
 
-They told him that at church. They've got it on a banner.
+## Forgive and forget:
 
-*I'm not going to* he said. *He never said he was sorry. You want me to go over there and tell him it's all right? It isn't all right.*
+*Life's too short. You've got to let go of these things. Holding a grudge is like drinking poison and waiting for the other person to die.*
 
-And he had them there. He's got every right to it. There's nobody who can come along and tell you to open your hand. There are things that people do that you'd never want to let them near you again and I'd help you build the fence. There's a woman who's got one about her uncle and it's saved her life. I'd buy it a steak.
+I don't care for that one. It's true enough about the poison but it's nearly always said by somebody who's tired of hearing about it. When a person tells you to let go of it then what he hears is that it didn't happen or that it wasn't anything. And some of them are right to be there. If somebody did a real harm to you and he's never said so and he'd do it again then I wouldn't call that a grudge. That's a *dog* and it's doing its job and it ought to go on lying across the door. Nobody gets to tell you to call it off.
 
-I wouldn't say *forgive.* That's his word and he can do what he likes with it.
+You can tell which kind you've got. If you took it away then would you be in any danger? If you would then keep it. If all that'd happen is that you'd miss somebody so badly that you couldn't stand up then it's the other one.
 
-I'd only ask him who's got who on the leash. When's the last time that he went anywhere? He can't go to the diner because Walt's there on Thursdays. He can't sit on his own back step. He's eighty-one. He sleeps on the *couch* because it's got the bed. Walt's over there watching a ball game. He's got a bad hip. He's got eleven inches of dead grass that he's mowed for thirty-one years and he's never once enjoyed it.
+And you can't kill it and I wouldn't try. If you say *I'm over it* then it'll only go down in the basement and you'll hear it at night.
 
-You could have a grudge that's right. You could have one that's a hundred percent right and it could still be eating your supper.
+## What you do with it:
 
-## Somebody got rich off of the big ones:
+I'd quit feeding it is all. When it gets up and goes to the window then don't go with it. You could say *I know. I know he did. Lie down.* It'll whine. If somebody brings up the fence at supper then pass the potatoes. It can live for quite a long time on nothing so you'd need some patience.
 
-This was only the two of them. It was a lilac.
+Then look at what's in back of it when it's asleep. You could try saying it out loud to nobody. *He was my best friend and he laughed at me.* It'll sound so small. You'll feel about nine years old. I'd bet you a dollar that it opens one eye.
 
-But you know there are people who'll *breed* them. They'll go to a whole country and they'll say *you remember what they did to your grandfather?* They'll bring one around on a chain. *They're the ones who took your eleven inches. It wasn't us.* And they'll toss it something every night on the television. It gets so big that it won't fit in the house. And then one day they'll open up the gate and point.
+If you wanted to go over there then I can't tell you how that'd turn out. He might shut the door. You wouldn't have to say anything about the fence and I'd leave the paper at home. You're both eighty-one. You could say *I've been thinking about that deck.*
 
-And there's two boys and they're nineteen and they're lying out there in a field. The one's got a picture of his mother in his hat. So's the other one. They'd have got a boat.
+If you're somebody who loves him then don't say *oh for heaven's sake Harold.* He's heard that. I'd ask about before. *What was Walt like?* He'll say *he's a jackass.* *No I mean back then.* It might be quiet for a bit. *He could fix anything* he'll say and he won't look at you. *He had this laugh.*
 
-The fella who brought it around on the chain is up at the lake. He never had one of his own. He doesn't even like dogs.
+It was a Thursday and there wasn't any mower. He'd noticed it about ten after seven. He had his coffee and it was a dry morning and the grass was up and there was nothing. It got to be eight. He'd gone to the window four times. The thing in the good chair had its ears up. It got to be nine and there was a car over there with a cross on the side of it and somebody was getting out with a bag.
 
-## So what do you do with it:
+He stood there. He had hold of the curtain. He'd have thought that he'd be glad.
 
-You can't shoot it. It lives in your chest.
+*Ruth* he said. *Where's my hat?*
 
-You could quit feeding it for a day. It'll holler. You'll be standing at that window and he'll come out with the mower and you could go in the other room. That's all. You aren't saying that it's all right. You're only not getting up.
+He went out of the back door and he didn't go around. There was a place where a board had been loose for about twenty years. He'd known about it. He put his shoulder to it and it wasn't any trouble at all.
 
-You could let somebody see it. I don't mean the story. It's got that by heart. I mean tell the part that you leave out. *I'd wanted a boat.* See what it does with that. It won't know what that is. It never got that before.
-
-And if you're *Walt* then you know who you are. You've known the whole time. You've got the ham. You could go over there and you don't have to go in. You could stand on your side. *I said a rotten thing in 1995 and I've thought about it every day since. You don't have to say anything back.* And don't ask him if he forgives you. That's just asking him to do one more thing.
-
-You could move the fence.
-
-## Thursday:
-
-There's a noise. It's a kind of a *whunk.* It's seven in the morning.
-
-*What's he doing now?* said the old man. He got up. It got up too and it was as big as a cow and it was leaning on him so that he could hardly get to the window.
-
-Walt was out there. He was eighty-two. He'd got a robe on and he'd got a post-hole digger. He'd got the one post up already. It was lying in the grass. He was going at the next one and he had to stop and hang on to it and breathe. *Whunk.*
-
-He wasn't looking at the house. He had his back to it.
-
-The old man stood there. It was growling so that the glass shook. *And then he said* he told it. It was only out of habit. *And then he said.*
-
-He saw that there was something on the grass by the first hole. It was in a bucket. It'd got burlap around the bottom of it and it was about two feet high and there were some leaves.
-
-It was a lilac.
-
-It was quiet. He looked down. It had its head over on one side. It was looking up at him.
-
-*She died Walt* said the old man to the window. It fogged up the glass. *It was in March. It was six weeks before.*
-
-He'd never said it out loud. He could feel something get down off of his chest. It went *click click click* across the floor on its old toenails. It went over there and it looked at the good chair for a while.
-
-And it lay down on the rug.
-
-He couldn't find his shoes. He went out there in his slippers. It was wet. He got to where the line was and he stopped and he stood there. Walt had quit digging.
-
-*You're going to kill yourself* said the old man.
-
-*Probably* said Walt.
-
-*You've got to get the bar in under it. You're lifting with your back.*
-
-*I haven't got a bar* said Walt. He was looking at the dirt.
-
-The old man looked at the hole. He looked at that lilac. He pulled his robe up tight.
-
-*I've got one in the garage* he said.
+It didn't go with him. It got as far as the step and it lay down in the sun.
 
 ## Where the facts are from:
 
-- It's a made-up fence. It's true that a good many leaders have got people ready for a war by telling them about some old wrong over and over and I know that and I didn't look it up.
+- It's a made-up fence. That a good many leaders have gotten people ready for a war by telling them about some very old wrong over and over is something that I know and I didn't look it up.

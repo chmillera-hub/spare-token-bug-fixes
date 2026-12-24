@@ -1,109 +1,63 @@
 # Rain runs off of dry ground
 
-**Emotional energy:** Somebody's finally being nice to him and he can feel it hitting the outside of him and rolling off. There's a panic in there. *Why can't I feel it? It's what I wanted.*
+**Emotional energy:** A whole casserole and a hug and a speech arriving on somebody at the same time and his face going perfectly blank. Two hands holding on to the edge of a sink with the water running.
 
 ## The first good rain:
 
-You'd think that when there's been a drought and it finally pours then the ground would drink it right up. It's so thirsty! It's been cracking open with its mouth to the sky since last March.
+You'd think that if it hadn't rained in eleven months and then it poured then the ground would drink it right up. It doesn't. It'll run off. When dirt's been dry for long enough then it gets so that it won't take water. It beads up on it the way that it would on a waxed car and it all goes down the road and takes out a bridge. Somebody could go out there the next morning after a flood and scratch down about two inches with a stick and it'd be as dry as flour.
 
-It doesn't. If it's been dry for long enough then the top of it bakes. It gets a crust on it like a pot. The rain comes down in sheets and it hits that and it *runs.* It goes down the hill and it fills up the road and it takes out somebody's chicken house. There's water everywhere. There's a flood. And you could go out there after and stick a shovel in and turn it over and two inches down it's dust.
+Any gardener could tell you what to do about it. You don't turn on the hose. You go out with a can with small holes in it and you give it about a cup and you wait. It looks like it isn't doing a thing. You go around again in an hour. After a few days of that it begins to go dark and then all of a sudden it'll take as much as you've got.
 
-Farmers call it hardpan or they'll say that it's gone hydrophobic. That means it's scared of water.
-
-And if you didn't know any better then you'd look at that field and say *well I gave it plenty. It just didn't want it.*
+I bring it up because I'm not really talking about dirt.
 
 ## Him:
 
-He'd been by himself for about nine years. I don't mean a monk. He'd got a job. I mean that nobody'd touched him on purpose. Nobody'd said his name as if it was good news.
+There's a man who hasn't had anybody be good to him in about nine years. He's gotten used to it the way that you'd get used to a limp. Then somebody moves in next door or she starts at his job and she's got a big warm heart and she can see that he's by himself and she just *pours.* There's a casserole. She says that she was thinking about him. She puts her hand on his arm and tells him what a good man he is and that he's having Thanksgiving with her and she won't take no for an answer.
 
-And then there was somebody. She worked downstairs. She was funny and she liked him and she'd *say* so. *I was thinking about you* she'd say. She brought him a sweater. She put her hand on the side of his face.
+He stands there. His face doesn't do anything. He says *thanks* and it's as flat as a board. He's looking at the dish. What's going through his mind is something like *that's so nice of her* as though he were reading about it in a magazine and right in back of that there's *what does she want?* and in back of that it's *she'll quit by Easter.* It isn't getting in. It's all running down the front of him.
 
-It's everything that he'd ever wanted. He used to lie there and picture just exactly that. And he's sitting there with her hand on his face and he can't feel it. It's like she's touching a mask of him. He's thinking *that's so nice of her* as though he was reading about it. He's thinking *what does she want?* He's thinking *she'll quit by Easter.* He says *thanks* and it comes out as flat as a board.
+She goes home and cries. *I've poured myself out for that man and it's like he doesn't even care.* She'd be amazed if she could see through the wall. He's in the bathroom with the tap on so that nobody'll hear and he's got a hold of the sink with both hands.
 
-She took her hand back.
+## People get blamed for it:
 
-She's hurt. She'd say so to her sister. *I've poured myself out for that man and it's like he doesn't even care.* And he's in the bathroom with the water running and he's got both of his hands on the sink. He's looking in the mirror. *What's WRONG with you?* he's saying. *You finally got it! You ungrateful* —
+It gets put down as a flaw in him. *He's cold. He's got walls up. You try to help some people and they just don't want it.* When it's a child then it's worse. A family'll take in a boy of eight who's been moved six times and they give him a room with a ship on the wall and a puppy and he breaks the ship. He bites. He says that he hates them. They've had about four hundred gallons of love saved up for him for years and it's gone all over the floor and somebody says to a caseworker that it *isn't a good fit.* Then he's put into a car with a trash bag. He'd known that it was going to happen. He'd only wanted it over with.
 
-There's nothing wrong with him. He's hardpan.
+People say it about whole neighborhoods. Somebody'll bring in nine million dollars in one year and a ribbon and some balloons after sixty years of nothing and there's nobody to hold on to it. It runs right through and out. In two years there's an empty building with a mural on it and there's a man at a microphone who says *you see? You can't help those people.* He'd never ask how it got so dry. There were sixty years in which every single thing that might've soaked in was taken up the road. The bank wouldn't lend there. The deputy with the gun was there on the first of the month and there wasn't a street where the same family got to stay for long enough to put down a root and it's *roots* that let the water in.
 
-It was too much rain on ground that'd quit expecting any. It isn't that he doesn't need it. It's *because* he needs it that badly.
+So it's not that he doesn't need it. It's what needing it for that long does.
 
-## People get blamed for it all the time:
+## You can't save somebody who doesn't want it:
 
-I see it over and over once I'd learned the word.
+*I've got my own life. I can't stand there with a little can for two years. If I'm nice to somebody and he can't even smile then I'm done.*
 
-There's a kid who got taken out of a bad house and put in with some lovely people and they've got a room for him with a race car. They hug him. He bites. *He's been given everything!* they say.
-
-There's a man who's been sleeping outside for six years and somebody hands him a key. He's got a bed. He sleeps on the floor next to it. In about a week he's back out by the bridge. *See? You can't help them.*
-
-There's a soldier who's home. There's a woman who's out of that marriage and there's a nice fellow who brings her flowers and she's waiting for him to throw them.
-
-And whoever it was that showed up with the hose is standing there in a puddle feeling like a fool. They don't mean any harm. They'd seen how cracked it was. They figured that if it was that dry then you'd better give it a *lot.*
-
-I think the worst of it's how the person feels who's the field. He watched it all run off. He *saw* it. He's thinking *that was my rain. That was it. It isn't ever going to rain again and I didn't get one drop of it in.*
-
-*Well how many chances is somebody supposed to get? You can't just keep on giving to a person who doesn't take it!*
-
-You don't have to. If you're out of water then you're out of water. She's allowed to be tired and she's got a right to go home and dry off. I'd never tell her that she's got to stand there.
-
-I'm only saying not to write it down as *didn't want it.* You could write down *too fast.*
+You're allowed to be done and nobody's got to be anybody's rain. I'd only ask that you don't do the whole cloud and *then* be done. It's the worst thing for it. If you pour and he can't take it and you leave then what he's learned is that it'll run off every time and the ground gets a bit more like brick on top. If you've only got a cup in you then a cup's exactly the right size. Nobody ever told people that. They think that if they can't be somebody's whole family then they'd better not say hello.
 
 ## How you do it:
 
-There's a way and any old farmer could tell you.
+Small and then go away and then do it again. I'd make it something that he wouldn't even have to call kind. *I had an extra one of these.* Set it down and don't stand there because if you wait to see it go in then he's got to do something with his face. Say about four words. Then tomorrow you could say four more.
 
-You go *slow.* You don't open up the hose. You put it on so low that you can hardly see it and you lay it down right there next to the plant and you walk away. It's a drip. It's just a *drip.* It'll sit there on the crust and it looks like it isn't doing anything. In about an hour there's a dark spot as big as a quarter. You don't stand there tapping your foot. It's going in.
+Do it on the same day every time if you can. What makes the difference isn't how much there is. It's that it's *Thursday* again. There's something in him that's counting and he'd be ashamed for you to know it. *She'll quit by Easter.* All right. It's the week after Easter. There's half of a sandwich in some wax paper on the top of his toolbox.
 
-Then you do it again tomorrow. It's got to be tomorrow. It can't be one great big Saturday and nothing for a month. The ground's got to find out that it's going to *keep on.*
-
-So with him you'd say *hey* and you'd go on to your desk. The next day you'd say *hey. Cold out.* You leave half of a sandwich and you don't look to see. You wouldn't put your hand on his face. You'd bump him with your elbow going by. It's so small that it doesn't set off anything. There's nothing there for him to have to deserve.
-
-And you could break up the top a little if he'll let you. It isn't with a pickax. It's with a *question.* *What was it like up there?* You'd do about an inch and leave it.
-
-You could put something over it so that it doesn't bake again. That's mulch. That's having the rent paid. That's a door that locks. If he's getting a drip from you and he's got the sun beating on him the rest of the day from somebody who's going to put him out on the first then it'll never get down past the crust. You've got to get some shade on him.
-
-It takes about a season. There's going to be a day when it rains and you'll be standing there under the eave. You're expecting it to go right down the road. And it doesn't. It just goes *in.* There's a smell. You know the one.
+If he throws it back at you then don't take it for an answer. When the boy breaks the ship then what he's asking is *now? Is it now?* You could say *not now. I'm mad about the ship and you're having spaghetti.* You might have to say that forty times. I won't tell you that it always works because there've been some very good people who did all of that and he left anyhow and it might've gone in at some depth where nobody'd ever see it.
 
 ## If you're the ground:
 
-You're not cold and you're not ungrateful and you didn't miss it.
+Then I'd like to tell you that you aren't cold. You've been thinking so for years because somebody hands you something and you don't feel it. You stand there and look at the thing that you've wanted more than anything and it might as well be happening to a chair. You go home and think *there's something dead in me.*
 
-You got dry. Anything would. You put up a crust because the wind was taking the good part of you off by the handful and you'd have blown away. That's what it was *for.* It was a good crust.
+It isn't dead. It's *dry.* Those look just the same from on top. If you go down a couple of inches then there's seed in there and some of that can lie around for a hundred years and be fine.
 
-If somebody's being nice to you and you can't feel it then you could tell her. It'd be the bravest thing. *I can't feel this yet. I want to. It's not you. Could you do it a little less and for longer?* I'd bet that she'd put down the hose. She might even laugh.
+You could tell people. *I'm not good at this. I might look like I don't like it. Don't stop.* It's about the bravest sentence that I can think of and whoever's got a watering can would be so glad to have it. You don't need to take the whole Thanksgiving. You could say *I can't do the dinner. Could I stop by for pie and stand on the porch?* If somebody puts her hand on your arm and you can't feel it then don't fight with yourself. Just notice where it is. *That's a hand.* It'll be on there for two seconds and that's enough for one day.
 
-You could do some for yourself. I mean about a teaspoon. You could say one nice thing to yourself and don't try to believe it. Just set it there on top and go wash your face. You could stand in the shower and feel one square inch of your own shoulder.
+It's been going on since the fall. There's a man who eats his lunch by himself on a loading dock and there's a woman who works two doors down. She's never said very much. She'll go by at about a quarter past twelve and there'll be half of something and she'll set it next to him on the cement. *Too much mustard* she'd say. Then she'd go on. He'd never looked up.
 
-And the rain that went by isn't gone. I looked that up too. It ran down to the river and it went out to the sea and it went back up. It's going around. It's up there right now over somebody's else's field and it'll be back.
+It was a Thursday in April and it was egg salad. She'd already gone past him.
 
-## The sandwich:
+*My mother used to put celery in it* he said.
 
-It was a Tuesday. It'd been about four months. She'd quit doing the thing with his face. She'd told him why she was mad and he'd stood there and he'd said *I couldn't feel it. I saw it. I saw it go by.* She'd thought about that all night.
+She stopped. She didn't turn around too fast.
 
-So she didn't do much. She'd say *hey.* There'd be half of a something on his desk. She'd started going by a little closer than she had to.
-
-He was at the window. He had it in his hand. It was egg salad. He was looking out at the parking lot and he wasn't thinking about anything. She'd come up on his left side to look too. There was a truck stuck.
-
-*He's never going to make that* said the woman.
-
-*No.*
-
-Her shoulder was up against his arm. It was only about there. She was looking at the truck.
-
-He chewed. He swallowed it.
-
-He quit moving. He'd gone completely still like somebody who's heard something out in the yard at night.
-
-It was *warm.* It was about as big as a quarter. It was right there on the outside of his arm through his shirt. He didn't look down. He was afraid that if he looked at it then it'd run off.
-
-It was going in.
-
-He couldn't have told you how long it was. The truck got out. Somebody honked.
-
-*What?* she said. She'd looked up at him. *What's the matter? Is it the egg?*
-
-*No* he said. His whole face had cracked open like a creek bed and there was water going down every bit of it. *No. It's good. It's good egg.*
+It had gone dark about an inch down.
 
 ## Where the facts are from:
 
-- Very dry soil really can shed water and a light slow watering really does work better on it than a flood. Hardpan's more often the word for a packed layer that's farther down and I've used it the loose way that people do. I know that and I didn't look it up. That kids who've been hurt will often push away the first people who are good to them is something that foster parents get told. The two at the window are made up.
+- Very dry dirt really can shed water and a slow light watering really does work better on it than a flood. That children who've been hurt will often push away whoever's good to them is something that foster parents get told. Some seeds have sprouted after hundreds of years. I know those things and I didn't look them up.

@@ -1,89 +1,67 @@
 # They took the doll out of his hands
 
-**Emotional energy:** A small boy going *shh shh shh* to something wrapped in a dish towel. Then a big hand that comes down out of the air and isn't even angry.
+**Emotional energy:** A small boy patting something on the back and looking up to see why it's gotten quiet. A big man standing in a delivery room with his arms out in front of him like a forklift.
 
 ## What he was doing:
 
-He was three. It was his cousin's and it had one eye that stuck. He'd got it up against his shoulder and he'd put a dish towel under its chin because he'd seen that somebody does that. He was walking up and down the kitchen floor. *Shh shh shh* he was saying. *You're okay. You had a bad dream.*
+He was three and he'd found it at his cousin's. He'd put it up against his shoulder and he was going from one foot to the other and he was patting it and he was humming. Nobody'd shown him. He'd seen it done and it must have looked to him like the most important thing that a person could be in charge of. He had his cheek down on the top of its head.
 
-Nobody taught him that. I mean that nobody sat him down. He'd been *held* and he was passing it on. It was about the smartest thing that anybody in that house did all day.
+His uncle laughed. He didn't mean one thing by it. *What are you raising over there?* he said to the boy's father and his father's ears went red and he got down and said *here you go bud. Here's a truck.* He took it out of his arms. It took about four seconds and it was done very nicely.
 
-And his uncle laughed. That's all. He had a beer. *What are you raising over there?* he said to the boy's father and his father's ears went red. He got up. He wasn't rough. He took it out of his hands and put a truck in them. *Here you go bud* he said. *Here's a truck.*
+The boy looked at his hands. He looked around at all of their faces. He couldn't have told you what he'd learned and he'd learned it so well that he'd never need to be told again. It was that there was a thing that he'd been doing with his entire heart and it was wrong and he ought not to be seen with it.
 
-The boy looked at the truck. He looked at where his shoulder was. It was cold there.
-
-He was three so he couldn't have told you what he'd found out. I'll say it for him. He'd found out that there's a thing in him that wants to take care of somebody and it's embarrassing.
+He drove the truck. He made the noise. They were all so pleased.
 
 ## What a truck's for:
 
-I like trucks. I've got nothing against one. If he'd wanted the truck then I'd say *vroom.*
+I like trucks. I'd want every girl on earth to have one. I'd only like to look at what goes along with each of those because a toy's practice for something.
 
-But think about what he got to practice from there on. He got to practice crashing. He practiced *I'm bigger* and *I win* and *you're dead.* He got a sword and a gun and a guy with a gun. There were about eleven thousand hours of that. By the time that he was ten he was very good at it. He could throw anything. He could take a punch.
+If you've got a doll then you've got somebody who's *upset.* That's the whole game. She's crying and you don't know why and you've got to try things. Is she cold? Is she hungry? You rock her and it doesn't work so you sing. You're asking yourself all day long *what's it like to be her?* A lot of little girls will put in some thousands of hours at that by the time that they're ten. Then they sit around in a circle on a rug and say *are you mad at me? You look like you're mad.* It drives everybody crazy and it's like watching somebody practice the violin.
 
-And his cousin went on having the doll. She had about seven years of learning how you hold up the head. She learned how to guess what somebody needs when they can't say it. She practiced on her friends. They'd sit there in a circle on the rug and go *are you mad at me? You look like you're mad.* He walked by the door and he thought that they were wasting their time.
+A truck hasn't got any feelings. You can crash it. When it's broken then you either fix it or you get another one and it never once looks at you. So for those same thousands of hours he's learning about ramps. Nobody'd planned it. They'd only wanted to spare him from being laughed at. But if you take two people and give one of them ten years of violin and give the other one none and then you put them on a stage together when they're thirty then you oughtn't to stand there and say that women are just *naturally* musical.
 
-So then they're grown. She's thirty-one and she's exhausted because everybody in the world brings her their babies. And there's him. He's thirty-three and he's got no idea why he's so lonesome. He's got friends. They've got a boat. If you asked him the name of any of their mothers then he'd have to think.
+## The day that they hand it back:
 
-They tell him that men just aren't good at that sort of thing. They say it's how they're wired.
+She's so small. She's got a hat on. The nurse says *here you go Dad!* and there it is in his arms and it weighs seven pounds and he's gone as stiff as a plank. He's got his elbows stuck out. Everybody laughs. *Look at him! He looks like he's holding a bomb!* He laughs as well.
 
-I saw how he was wired. He was in the kitchen with a dish towel.
+He's thirty-three years old and there's something going on under his shirt that he hasn't got any word for. His hands know. They'd known when he was three. There's a way that they want to go and it's *up* against the shoulder and the cheek goes there and you go from one foot to the other. And he can't. It's as if somebody'd be along in a minute to take her.
 
-## The day they hand it back:
-
-Here's the part that makes me so mad.
-
-There's a hospital. It's four in the morning. There's a nurse and she's got something in a striped blanket and she comes around the bed and she puts it in his arms. *Here you go Dad!* she says.
-
-And he's stiff as a plank. He's got his elbows out. He's scared to breathe. Everybody laughs. *Look at him! He looks like he's holding a bomb!* His wife's looking at him from the bed and she's thinking *is he going to be able to do this?* He's thinking so too. He's got a lump in his throat about the size of a fist and he'd like to say something and what he says is *she's got a good grip.*
-
-They took it away from him thirty years ago and they told him that it wasn't his. They gave him no more practice at it than you'd give a dog at the piano. And now they've handed him one that's *alive* and they're standing around waiting to see if he'll drop it.
-
-If he doesn't know what to do then he'll do what he knows how to do. He'll go and get some overtime. He'll be so good at that. He'll do it for eighteen years and she's going to say at his funeral that he was a wonderful provider and she never really knew him.
-
-*Boys and girls are different! You can't make a boy play with dolls! Let boys be boys!*
-
-I'm not making him. He'd *picked it up.* That's the entire thing that I'm trying to say. It was somebody else who couldn't let a boy be a boy.
-
-There may be some difference. I'd leave that to people who've had about forty of them. But I'd say that whatever a boy is he starts out as somebody who was carried around for a year and thought that it was the best idea that anybody ever had. If you see him trying it out then he's not turning into something. He's *being* something.
-
-And I don't think that his father wanted to hurt him. He'd had one taken out of *his* hands. You could see it in his ears. He thought *they'll eat him alive out there* and he wasn't wrong. There's a schoolyard. So he did it himself first and he did it as gently as he could. I'd bet that nearly every man who ever did that was trying to protect somebody.
+So he hands her back. *You're better at it* he says. She *is* better at it since she's had the practice and she'll go right on getting better because he keeps on handing her back. In about eleven years she's going to be screaming at him in a kitchen that he's never here. He'll be thinking *I put a roof on for you! I drove all night!* They'll both be right. He brought her everything that you could get with a truck.
 
 ## What somebody gets for it:
 
-I always want to know who it's good for.
+I don't believe that it's only uncles. It's worth a great deal to some people for a man to be like that. If he'd kept on asking *what's it like to be her?* then you'd have had a terrible time getting him to do about half of what gets asked of men.
 
-If you've got a whole lot of men who don't know how to hold anybody and don't know that they're lonesome then you've got about the best workers in the world. They'll stay late. There's nobody that they're dying to get home to because they never found out how you get home to somebody. You could send them someplace with a gun. You could sell them nearly anything. They've got a cold spot on the shoulder and they'll buy a truck to put on it.
+You couldn't very well give him a gun and send him to stand in a doorway while a woman carries out her crib. He'd look at the baby. His shoulder would remember. So somebody'd better have gotten hold of him when he was about three. It's the same if you need a fellow to go down in a hole for sixty hours a week and never say that he misses his kids or if you need a few hundred thousand of them to climb up out of a trench. The first thing that they do at boot camp is to yell at him for *nurturing* anything. Somebody'd already done most of the work.
 
-It wouldn't work on a fellow who'd got somebody asleep on his neck. You couldn't get him to go anywhere.
+And look at what it does for whoever's paying. There's one person who's home with the baby for nothing since it's supposed to be so *natural* for her and there's another one who won't ever ask to go home early. You've got two people for the price of about one and a half and not one of the four of them's happy if you count the kids.
 
-## If you've got a three-year-old and an uncle:
+## Boys and girls are just different:
 
-You could just leave him be. That's most of it. If somebody laughs then you could say *he's practicing. He's really good at it.* You say it to the uncle and you say it so the boy can hear.
+*My son turned everything into a gun. I gave him a doll and he used it for a hammer. You can't force it. It's biology.*
 
-If you're a father and your ears went red then sit down on the floor. Say *what's her name? Is she sleeping?* You could ask if you can hold her. He'll show you. He's going to say *you've got to put your hand here.* Let him teach you. You might've been waiting to find out for about thirty-five years.
+Some do and I'd let him hammer. I'd never want somebody to take the truck out of a boy's hands and give him a doll. That's the very same thing with the colors turned around. There may well be some difference in there to begin with and people have argued about how much for as long as there've been people.
 
-If you're thirty-three and you've got a real one and you feel like it's a bomb then you're not bad at it. You're *new.* You got robbed. You've got to get your hours in just like anybody. Take the two a.m. one. Take it when nobody's watching you. You'll find out that it's in there. It's in your shoulder.
+I'm only talking about the one who'd *already picked it up.* Nobody'd forced him. If it were all biology then you wouldn't have had to laugh.
 
-And if you haven't got anybody to hold and you've got that cold place then I'd like for you to know what it is. You aren't weak and there's nothing gone wrong. It's a boy in a kitchen. He's been standing there looking at a truck.
+## If you've got one:
 
-## 2 a.m.:
+If you see him doing it then for God's sake leave him alone. Or you could go over there and whisper. *Is she asleep? What's her name? Do you need anything?* He'll put his finger up to his lips. You've just told him that he's good at it. If there's an uncle then you could get in between. You don't have to make a speech. *He's putting her down for her nap. Keep your voice down.* I'd love to see his face. And then I'd hand *him* the bottle.
 
-She'd been at it for an hour. She was purple. He'd tried the swing and he'd tried the bottle and he'd driven her around the block. His wife was asleep finally. He'd got the light off so that it wouldn't wake her up. He was walking up and down in his socks.
+If you're the one who did the laughing then you could get down on the rug yourself. You've got it in you. I'd bet that somebody took one from you.
 
-He didn't know what else to do. He was so tired that he'd quit thinking. He had her up on his shoulder. He'd reached out for something to put under her chin and it was on the handle of the stove. It was a dish towel.
+If you're standing there with your elbows out then don't give her back. I know that everything in you says to. Tell them to all go out and get some coffee and shut the door. Take off your shirt. Put her up there where it's warm. She doesn't know that you're bad at it. She's never had anybody else. She thinks that this is what a father is and that it's got hair on it. You'll do it wrong and she'll holler and you'll try something else and that's all that anyone ever did. You're only about nine thousand hours behind and she's going to be up all night.
 
-He heard somebody.
+It's two in the morning. Everybody's asleep. He's in the hall in his shorts with no lights on and she's been going for an hour. He's tried the bottle. He's tried the other thing. He's so tired that he's quit thinking about it.
 
-*Shh shh shh* he was saying. *You're okay. You had a bad dream.*
+His weight goes over on to his left foot. Then it goes onto his right.
 
-It was his own voice. It was sort of high. It didn't sound like him. It sounded like somebody that he used to know.
+There's something that he's humming and he couldn't tell you where he got it. His hand's going on her back and it's just about the right size. She's hiccupped. She's let out a long breath all down his neck.
 
-He stood still. Her breath was going in and out against his neck. She'd stopped. She'd got a fistful of his shirt.
+He's got his cheek on the top of her head.
 
-He was looking at the floor in front of the sink. There was some light on it from the street. He felt as though if he turned around quick enough then he'd see him.
-
-*Oh* he said. *There you are.*
+He looks up at the end of the hall. There isn't anyone there.
 
 ## Where the facts are from:
 
-- They're made up. What I say about where the hours go is only my own guess at the arithmetic. Little boys do play at taking care of babies if there's one around and nobody stops them and I know that and I didn't look it up.
+- Little boys do play at taking care of babies if there's one around and nobody stops them. How much of what's different about boys and girls was there from the start is something that people go on arguing about. I know those things and I didn't look them up. The boy and his uncle are made up.

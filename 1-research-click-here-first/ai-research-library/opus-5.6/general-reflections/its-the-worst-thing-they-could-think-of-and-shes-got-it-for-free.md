@@ -1,96 +1,54 @@
 # It's the worst thing they could think of and she's got it for free
 
-**Emotional energy:** *CLANG.* It's a gray door and it's got a slot in it. He can stand in the middle and touch both sides. There's a light and it doesn't go off. He's going to be in there for twenty-two hours and then he'll get two in a cage by himself and then it's twenty-two more.
-
-He hears the feet go off down the hall. He waits till he can't hear them. And he says his own name out loud. It's just to see if it still works.
-
-They'd already had everything else. I want you to think about that. He was already in *prison.* They had his shoelaces and they had his name and they had about thirty years. And he did something. He hit somebody or he had a phone or he looked at the wrong fella. And they sat down and thought *what else can you take off of a man who's got nothing?*
-
-And they found one more thing.
-
-It's you. It's *anybody.*
+**Emotional energy:** A tray going through a slot in a door and a hand that doesn't touch the hand on the other side of it. An old woman on a quiet street who's setting out her cup.
 
 ## They know what it does:
 
-There were better than a hundred and twenty thousand people in one of those on a given day the last time that somebody added it all up.
+Suppose that you'd already taken everything from a man. He hasn't got his freedom or his own clothes and he can't choose when to turn out the light. Then he breaks a rule. What's left that you could take? They thought about that for a good while a couple of hundred years ago and somebody thought of it and it's *other people.* You put him in a room about the size of a parking space for twenty-three hours a day and nobody talks to him. The food's put through a slot. He's got a blanket. Nobody's laid a hand on him.
 
-There's a rule about it that nearly the whole world signed on to. It says that you can't do that to somebody for more than fifteen days in a row. After that it's *torture.* They put it in the same drawer with the other things. Nobody's laid a hand on him! He's fed. He's got a blanket. There's not a mark. And it's *torture.*
+On one day in 2019 there were better than a hundred and twenty thousand people in one of those in the United States. Some had been in there for a week and some for twenty years. The ones who've gotten out will tell you about it. It'd be about the third day for a good many of them that the walls start to do something. They'll talk to an ant. They'll holler just to hear if there's somebody. Men have cut themselves so that a nurse would have to hold on to their arm.
 
-It starts on about the third day. He'll talk to a bug. He'll pace. He'll hear somebody and there isn't anybody. He'll get so that he can't stand for it to be over. When they do let him out then he'll flinch if you say good morning. There are some who never do get all the way back.
+There's a rule that a lot of the world signed on to and it says that after fifteen days it's torture. It doesn't say that it's *like* torture. Nobody had to lay a finger on him for it to get into the same drawer with the other things. They've all sat down with doctors and agreed that if you keep a human being away from other human beings for more than two weeks then you're doing something to him that nobody ought to do to a dog.
 
-They don't argue about it anymore. You could ask the warden. He'd tell you. *That's what it's FOR.*
-
-So I'd like for you to hold on to that. There's a whole government that'll tell you straight out that having nobody's about the worst thing you can do to a human being. It's the bottom of the box. They keep it for the ones who they're the most scared of.
+So it's *known.* That's what I'd like for you to hang on to.
 
 ## Elm Street:
 
-It's a yellow house. There's a bird feeder.
+There's a woman on a street like that and she's eighty-one. Her sister died in March. It's a very nice house. She washes one cup and one plate. The last time that anybody touched her was a fellow who fitted her for some shoes and that was in June. She goes out to get the paper at the same time that the man across the way does so that he'll lift up his hand. If he's gone on a trip then she won't have used her voice in nine days.
 
-She's eighty-one. She taught second grade for thirty-four years. She had about nine hundred of them. She taught them how to tie their shoes. She never hit anybody. She had a library card.
+It's the same thing. I don't mean that it reminds me of it. I mean that if you'd hooked the both of them up to a machine then it'd be going on in the same places. It wears out the heart and it does something to sleep and to the part that remembers and there are people who've looked at the numbers and think that it's about as bad for a body as smoking most of a pack a day. He got it for hitting somebody with a tray. She got it for outliving her sister.
 
-She's in there by herself for about twenty-three and a half. She goes out for the paper. She talks to the bird. She'll say her own name sometimes and it's just to see.
+If you'd knocked on her door and said *ma'am who did this to you?* then she'd have looked over her shoulder. She'd have been embarrassed. *Oh nobody* she'd say. *It's just how it worked out.*
 
-It's been six years. It's twenty-one hundred and ninety days.
-
-It's supposed to be fifteen.
-
-And there isn't any lawyer. Nobody's going to write a report on Elm Street. If you went down there and you knocked on the door and you said *ma'am who did this to you?* then she'd look behind you. She'd say *oh nobody. It's just how it worked out.*
-
-I had to go and walk around the block when I'd put those two next to each other. It's the very same *thing.* It does the same thing to your heart and it does the same thing to your head. They did it to him on purpose because they knew how much it hurts. And they did it to her and they didn't even *notice.*
-
-I couldn't tell you which one's worse.
+He's got it better in one way and I had to think for a long time before I'd write that down. He knows that somebody did it to him. He can be mad. There's a lawyer someplace with his name in a folder. She thinks that it's *her.*
 
 ## Nobody turned the key:
 
-That's what they'll say. *She's not locked in. She can go anyplace she likes.*
+I went looking for who did it to her anyhow because a sentence that a hundred thousand people are serving doesn't just drift down out of the sky. There was somebody who shut the little store on the corner and somebody who took the bus off of that street in 2009 since it only had six riders. The church got sold and it's a gym. Her nieces had to move to where the jobs are because a man closed a plant. When the last of the old families on the block got a notice then there was a deputy with a gun there and a truck and she'd stood at the window and watched them go. They'd brought her tomatoes for nineteen years. It's a rental now and the car's got different plates every weekend.
 
-All right. Let's go. It's four miles to anything. They took her license. The bus quit. It's thirty dollars. Her sister's dead and her street's all rentals now and it turns over every year because of what they want for it. She doesn't know who lives next door. She used to know everybody. She *taught* everybody. They had to go someplace else to work.
+Every one of those was a person at a desk. Not one of them ever heard of her. If somebody'd written *solitary confinement* on top of the paper then I don't believe that any of them would've signed it. What it said on top was *underperforming.*
 
-You could stand there in that yellow kitchen and you could put your hand on the wall. It's a real nice wall. It's got a calendar on it. And I'll tell you that there's a slot in the door and it's where the bills come through.
+So there are nine or ten hands on that key and each of them turned it by about a quarter of an inch.
 
-Somebody shut it. It was about forty people and they each only pushed it an inch. There was one who closed the school. There was one who sold the block. There was one who looked at the bus and saw that there were only about nine people on it. I'd bet you that every one of them would be sick to his stomach if you showed him what's inside. They'd say *I only did the bus.*
+## Don't you compare them:
 
-The warden's got to sign for his. It's got a number and a date on it.
+*One's in a concrete box and he's losing his mind. The other one could go to the library any time that she wants. She's got a phone. It's an insult to put those two next to each other.*
 
-## *Don't you compare them:*
+It isn't the same room and I'd never say so. She's got a window and some birds and nobody screaming down the hall. If you were to ask either one of them to trade then I know who'd run. He ought to be let out of there tonight.
 
-*My brother was in the hole for eleven months* he'd say. *He came home and he couldn't sit at a table. He ate standing up in the bathroom with the door locked. Don't you tell me it's the same as some old lady with a bird feeder. She's got a window. She can open the damn door. Nobody's going to beat her for it.*
-
-I had that coming. I'm sorry about your brother.
-
-It isn't the same. He couldn't get out and he had a light in his eyes and there was somebody who *wanted* it to hurt. I was so busy making my point that I went right over the top of him. If I had one key then I'd use it on his first.
-
-I'd only say that it's the same *knife.* That's how come I put them side by side. If somebody says that it's not such a big deal when a person's by herself then you could take them down that hall. *What'd you say that this was for?* They can't have it be a torture in the one building and only too bad in the other one.
-
-And you'd have to open up the both of them.
+I only put them together because everybody knows that the first one's cruel and nobody's ever said it about the second. And when somebody says that she *could* go to the library then I'd like for you to think about what he said when he'd been in there for a few years and they opened the door. He couldn't. He stood there. If you've had nobody for long enough then the door doesn't look like a door. It isn't a lock that does that.
 
 ## Say somebody's name:
 
-That's what the fella in there does it for. He's keeping it warm.
+You could write to one of them. I mean the one in the box. There are groups that'll give you a name and it takes a stamp and there've been men who said that they'd read the same page every night for two years because it had their own name on it in somebody's handwriting. You don't have to know what he did. You could tell him what you had for supper.
 
-If you know somebody who's in one of those then *write.* It might be the only thing that comes through the slot. It doesn't have to be good. Tell him about the weather. Tell him about a dog. There are folks who'll give you a name and an address if you haven't got one.
+And then do the other one because she's closer. She's got a name on her mailbox. Get the paper yourself some morning at 7:10 and don't just lift up your hand. Go across. *I've lived here for six years and I don't even know your name and I'm ashamed of it.* She's going to say it's all right. She'll tell you what it is. Then use it. Say it back to her when you go because there's a good chance that nobody's said it out loud since March. You'll see something happen to her that they've got a word for in there. When they bring a man out after a long time and he's standing in the yard and somebody touches him on the back then his whole skin jumps and they say that he's *waking up.*
 
-If you know somebody on Elm Street then you've got to do about the same thing. You could go up there and knock and say it right out loud. *Miss Whitlow?* You could be one of the nine hundred. *It's Bobby Crane. You taught me how to tie my shoes.*
+If it's you on Elm Street then I'd like to say to you what somebody ought to have said a long time ago. You didn't do anything. You've been given the worst thing that they could think of and you've been polite about it. You're allowed to be furious. I'd holler. I'd open up the front door and stand there on the step in my robe and holler just to hear if there's somebody.
 
-If you're the one who says it to see if it works then I want to tell you something. You didn't do anything. I looked. It's the same thing that they'd have to have a hearing for.
-
-She was at the sink. She was washing the one cup.
-
-There was a knock. She looked at the clock. It's never anybody.
-
-She got the door open on the chain. It was a big man. He was about fifty and he had gray in his beard. He had on a clean shirt and it still had the creases in it from the store. He was standing way back from the door. He was looking all around like there was too much sky.
-
-*Miss Whitlow?* he said. His voice was all rusty. He'd hardly used it. *I don't guess you'd know me. I've been away. I was in a place where there wasn't anybody.* He had to stop. *I used to go through your whole class. I'd start in the front row. I'd do everybody's name. I'd do what they had for lunch. I did it every day. You were always up there by the board.*
-
-She'd put her hand on the chain.
-
-*You had a cat pin* he said.
-
-She was looking at his feet. He had on brand new shoes. They were white and one of them had come undone.
-
-*Robert Crane* said Miss Whitlow. She'd got the chain off. *You come here and put that foot up.*
+There is. He's across the way. He's got one hand on his paper and he's looking right at you.
 
 ## Where the facts are from:
 
 - [Better than a hundred and twenty-two thousand on one day in 2019](https://www.nbcnews.com/news/us-news/new-report-reveals-122k-are-held-solitary-confinement-us-prisons-jails-rcna84840) and [that the number's been argued over because nobody made everybody report it](https://solitarywatch.org/faq/). [The rule about fifteen days](https://www.americanbar.org/groups/criminal_justice/publications/criminal-justice-magazine/2024/winter/overview-international-guiding-statement-alternatives-solitary-confinement/) and [calling it torture](https://www.hrw.org/news/2024/07/29/us-should-end-solitary-confinement-immigrants). A lot of states haven't got it for a law.
-- What it does on the third day is how some of the ones who've been in there tell it and it isn't the same for everybody. Miss Whitlow and Robert Crane and the man with the brother are made up.
+- What it does on the third day is how some of the ones who've been in there tell it and it isn't the same for everybody.
