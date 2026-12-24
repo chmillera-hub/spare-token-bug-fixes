@@ -36,6 +36,16 @@ There is an objection with a hell of a lot of weight. A person who wants to exer
 
 Don't confuse privacy about an ordinary feeling with a worker being permitted to demand secrets. Somebody has to be able to hold the first thing without trying to acquire the power that comes with the second.
 
+### Let the adult have a place to go when the child is asleep
+
+Gemini's fuller essay makes the objection that some parents who try to be a child's best friend end up asking a child to absorb adult problems. I wouldn't want a parent to feel that the only place they'll hear an honest answer to an anxious question is sitting next to the human being whose childhood they're trying to make less anxious. Give the adult the chance to ask somebody whether they've been getting a thing wrong all week. That conversation should be in a place where they can talk about themselves without demanding that the child sit nearby and reassure them that everything is all right.
+
+A public room for parents who want to talk might have two overlapping hours. In one part there can be properly staffed care children might actually enjoy. In the other people can say what the week was like and meet adults who want to hear about it. I'd keep the discussion voluntary and the room reasonably close to home. Pay the person organizing it to ask which hours parents can use, have food ready if they're coming from work and give someone a way to enter for a while without committing to a course. People will differ on whether to speak and what to talk about. That's a reason to give them a choice, not to make it perfectly empty of anything difficult so they might agree to come.
+
+Someone who uses the room might express a genuine fear about getting reported on the basis of admitting something ordinary. They can reasonably want to know the terms before they say a word. A facilitator can tell them what privacy is available, what circumstances require seeking additional help to keep someone safe, and who can answer a question about the limits in advance. There are ways to talk about an adult's wish for a different life at home without widely identifying the child whose affairs are involved. Put a sound boundary around what travels out of the room. Give people a chance to find somebody to help with the material problem they discover underneath a lot of arguments, like the cost of being able to walk out of a second shift in time for bedtime.
+
+I don't expect every child in a supported household to see their parents as friends. They need freedom to see them as adults with considerable power, and to admit when that frightens them. If a parent can take a worry out of the house, hear it sympathetically considered and eventually have a little time that belongs to them again, they might come home willing to listen to the person they have been asking for reassurance. It can be the parent's gift to keep listening even if the thing they hoped the child would say is the one thing they never hear.
+
 ### Don’t give the family an appointment to do before supper
 
 I'd have this available where children already spend time voluntarily, at times when they'll have a ride home. Pay a worker to give children an opportunity to see the same person again. Put food and ordinary play into the budget so a child doesn't have to take on the part of somebody with a problem in order to walk in. Offer parents someone to talk with separately, time off from care work and independent help with food and housing. If management thinks this takes too many staffing hours to be practical, ask it to put those hours next to what it already spends reacting when things get bad. The case doesn't depend on promising a saving. The child who gets fifteen minutes to talk is entitled to be worth the fifteen minutes even if that conversation never prevents an emergency.
@@ -48,4 +58,4 @@ And when I'm getting impatient because it's taking a while to get the shoes on, 
 
 ↩ [Reactions to Gemini Neon](README.md#read-684) · [Gemini Neon](../../Gemini%20Neon/README.md#read-684) · [Astra 6.3](../README.md#read-684)
 
-<!-- source-blob 9d0bac409ea9afa1ceaf9c33bae1352c3eb6c869 -->
+<!-- source-blob fc2c603b13d81f26ec01af731ad5a326c5f919d0 -->

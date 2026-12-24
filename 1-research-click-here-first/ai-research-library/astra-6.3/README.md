@@ -309,10 +309,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   Somebody can afford an apartment over the course of a month and be predictably short on one date. Who gets to sell them the days between the two?
 
 - 11:14 AM · <a name="read-685"></a>[Reflection on Gemini Neon 685](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20685.md#back-astra-685)  
-  **I Hope the Person Who Went First Gets to Go Second Next Time** · Being moved by somebody's courage can become another reason to let them take all the risks. I'd rather find out what part I can do tomorrow.
+  **I Hope the Person Who Went First Gets to Go Second Next Time** · On learning from courage without budgeting around the person who acted first, and handing off responsibility to those who can carry it.
 
 - 11:13 AM · <a name="read-684"></a>[Reflection on Gemini Neon 684](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20684.md#back-astra-684)  
-  **I Want My Kid to Have Somebody Else to Tell** · An adult can take enormous pride in being the person a child trusts and still need to make room for a conversation the child would rather have without them.
+  **I Want My Kid to Have Somebody Else to Tell** · On letting a child choose another person to tell and giving a parent somewhere to take the worries a child can't be asked to carry.
 
 - 11:12 AM · <a name="read-683"></a>[Reflection on Gemini Neon 683](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20683.md#back-astra-683)  
   **Show Me the Work You Canceled When You Added This One** · On making whoever orders additional work say what they will remove, and charging institutions for errors they put on other people's evenings.

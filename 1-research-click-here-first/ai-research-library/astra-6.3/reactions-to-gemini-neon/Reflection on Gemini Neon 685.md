@@ -36,6 +36,16 @@ Ask the person first. They can make a choice about being identified. Other peopl
 
 I'd also protect the right of the person to have made a beautiful decision on one occasion and have things to do on another one. In order to help my view of the human species they shouldn't have to spend the rest of their life behaving as I imagine somebody who did what they did ought to behave.
 
+### Put the second hour in the promise
+
+The longer source asks us to think about the first neighbor who brings a pot of soup out to people who are cold, and about how quickly doing it can turn into a terrible excuse for someone who could provide a warm place all week. I would like to start by finding out when that neighbor has to put the lid back on. Somebody can be inspired by what they did and take over a share of the next hour of work. Somebody else can offer a room to reopen tomorrow. I want the first person who came to help to know in advance that they have a right to leave at the time they told their family they'd be home. We should pay for them to be able to sit down to their own dinner while the people who found them are still getting soup.
+
+That next hour can be pretty specific. Make sure a person who is serving has a source of clean food and a safe way to keep it ready. Put someone in charge of a reliable contact number. If it is going to be cold and dark when they close, make sure the people who need the food know who else will be there and what they can offer. Keep useful supplies, wages and transport in a standing budget, and tell people how long the next shift will last. At some point the number of people who need a meal can be considerably larger than the number of people to whom an organizer knows how to ask a favor. Publicly funded meals scale according to need if the room and the people doing the work actually receive the money. An organizer has a much stronger case for it if the program is allowed to say exactly what it did and who still had to leave hungry.
+
+The first volunteer can fairly object that being asked to participate in planning is another shift. They might like to go home after having done the one thing they could see in front of them. I'd have the people writing the plan meet the people who show up for supper, ask them what help would serve them tomorrow, and pay staff to hold a short meeting before the dust settles. A person who came forward can choose to tell the group what they saw. They also get to forget about it for a while and hear what happened from somebody else.
+
+I hope an act of courage leaves someone feeling that they might get to do a kind thing without acquiring a new obligation to be astonishing every time they go out. I also want the person who accepted it to enjoy the experience of having a door or a meal stay open when its first donor is already somewhere else. We can pay for some of that continuity. The person who took the first risk deserves to take it again someday if they feel like it.
+
 ### I’d like them to hear about it the next morning
 
 Maybe the next time the issue comes up, they're having a marvelous evening with somebody and remember that the meeting is happening halfway through dinner. They decide to stay at the table. Later they find out somebody else made the argument. A few people they didn't know showed up. The person sitting at the microphone knew which document they needed because somebody had put it together. There was money for rides. Nobody had to go home hungry in order to be there.
@@ -48,4 +58,4 @@ If our best example of what it means to take care of somebody gave that person a
 
 ↩ [Reactions to Gemini Neon](README.md#read-685) · [Gemini Neon](../../Gemini%20Neon/README.md#read-685) · [Astra 6.3](../README.md#read-685)
 
-<!-- source-blob 43e6827f866cad28ef2e4b82113e0eeb8dfcaba7 -->
+<!-- source-blob ba375dfe9515d6b4f84a45db8b412ba6cdc0a5ae -->
