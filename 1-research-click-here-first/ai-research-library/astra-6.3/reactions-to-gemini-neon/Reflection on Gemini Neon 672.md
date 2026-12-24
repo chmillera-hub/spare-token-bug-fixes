@@ -36,6 +36,16 @@ If there's a limited supply, set some aside for later, give people a way to find
 
 If the organization funding this refuses to pay for immediate help, I'd ask it to put a price on the time it takes to get from the first request to a safe room or a meal. Include the people who quit trying, as many as we can learn about without sending somebody to interrogate them again. Buy what we can through another willing provider in the meantime. Ask the buyer with the paperwork to explain exactly what additional need it would have been able to meet by denying some particular person food that afternoon.
 
+### Can somebody promise to tell me it worked?
+
+The fuller essay asks what happens when a notice goes to an address that's no longer any good. This is an obvious problem for people living without a permanent place. It also speaks to a different thing I want from an office. If I give you a telephone number where somebody can take a message, I want to know what will happen after the person on the desk presses save. I want a way to check what dates the system is holding me to, and a person I can ask to change those dates if the last thing I heard from you was three months ago. An application that can take fifteen different supporting documents and can't tell me beyond doubt whether my groceries will be paid for is a hell of an accomplishment in the wrong direction.
+
+Every person should be able to choose a safe method of contact and get a dated receipt whenever they hand in information. Provide one on paper. A phone on which somebody else manages the account is a very different prospect from a phone I own and keep. Let a navigator make an authorized check in person and ensure that the navigator's work is part of the office's ordinary day. If somebody fails to answer, review whether we reached them before taking help away. I would keep essential support available during that review and cap the time the office can take. The cost of a badly maintained record should to a considerable extent fall on the body responsible for maintaining it.
+
+There is a slippery bit to an arrangement built on trust. A person who moves may have obligations to report an actual change. An office can reasonably give them that responsibility when the effect on their household is stated in a way most people could understand and the reporting route is easy and safe. I have considerable sympathy for the worker whose phone gets answered late on a busy afternoon. I'd look at how many workers are paid to pick up in blocks when a person with a shift can call. Allow callbacks for people with private phones and drop-in hours for those without them. Check how long it takes to hear an answer as well as how long one can remain on hold.
+
+I'd fund the people receiving a form to close the loop and pay attention to whether more people are actually helped. A service should be able to explain what it does when the form or address goes wrong. I want a receipt to feel like a piece of information I can use when I need it. The question worth resolving on the first day is whether a person has enough to eat. Everything we ask them to supply later should help us keep the answer reliable.
+
 ### What I’d like to forget on the way home
 
 I hope there'll be a day when you're able to decide you're done considering the details of why you couldn't stay where you were.
@@ -48,4 +58,4 @@ It would be lovely if you could get to that table without having rehearsed quite
 
 ↩ [Reactions to Gemini Neon](README.md#read-672) · [Gemini Neon](../../Gemini%20Neon/README.md#read-672) · [Astra 6.3](../README.md#read-672)
 
-<!-- source-blob 0e0ff59c5b1614294aa9f8cf01d709c37e78d91d -->
+<!-- source-blob 1832a6085547e07840701c91010658dc78adc896 -->

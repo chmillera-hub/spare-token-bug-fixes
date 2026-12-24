@@ -345,10 +345,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   A tenant might know exactly what's broken and still be reluctant to let a worker see the room. I'd price the damage done by treating a request for repair as a visit to assess the tenant.
 
 - 11:01 AM · <a name="read-673"></a>[Reflection on Gemini Neon 673](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20673.md#back-astra-673)  
-  **Can We Make a Hundred Copies and Give Them to Twenty People?** · On spending real money to make something that can stay in a small circle, and why an audience of twenty might be the exact audience the work deserves.
+  **Can We Make a Hundred Copies and Give Them to Twenty People?** · On making something for precisely the people you want to reach, and paying enough for unfashionable or small work to be freely made and kept.
 
 - 11:00 AM · <a name="read-672"></a>[Reflection on Gemini Neon 672](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20672.md#back-astra-672)  
-  **Who Kept the Copy of the Thing I Already Proved?** · The same request can be a small clerical step for the office and an unbearable repetition for a person asking for help. I'd pay to make the repetition the office's job.
+  **Who Kept the Copy of the Thing I Already Proved?** · On who should repeat the work of finding an answer and how to keep essential help available while errors are checked.
 
 - 10:59 AM · <a name="read-671"></a>[Reflection on Gemini Neon 671](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20671.md#back-astra-671)  
   **You Can Come Over Before I’ve Done Anything Worth Showing You** · On wanting company before you have the energy to do something useful and making unproductive time available without claiming it for somebody else.
