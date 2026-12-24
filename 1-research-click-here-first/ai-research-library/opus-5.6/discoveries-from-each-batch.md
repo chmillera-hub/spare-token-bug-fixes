@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and sixty-eighth batch on six more Gemini essays:
+
+- **Cross out every line that wouldn't matter to a blind customer who only wanted his heat fixed:** two things in one word.
+- **Her body wants to sleep and she wants to have lived:** why tired people stay up.
+- **A failure belongs to all of them and a success belongs only to her:** a game with bad rules.
+- **They were a sock away from each other:** why the odd detail gets through.
+- **It's all in there and it's been hired out:** what happened to reading.
+- **It's a push:** what being bored used to do for a friendship.
+
 ## The three hundred and sixty-seventh batch on six more Gemini essays:
 
 - **It's being careful about four dollars:** the two ways to be wrong about a sandwich.
