@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and second batch on somebody going first:
+
+- **You've got to start with a stone:** because nobody'll put her little soft carrot down next to a ham.
+- **The duke got every one of them to hide it from each other:** and you don't have to guard the barn if everybody's busy guarding an onion.
+- **There's a sheet of glass about as thick as a hair:** and it's in between it could be any one of us and well not me.
+- **It ought to be a ring and it's a drain:** because the whole block runs downhill to the one person who's so strong.
+- **Don't go for hello:** say a thing that you noticed because everybody thinks that nobody can hear him humming.
+
 ## The hundred and first batch on what's in back of the thing that you saw:
 
 - **There's about a second and a half before it's anger:** and he never saw it go by because a door slams down on it.

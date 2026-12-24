@@ -42,8 +42,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (411 pages):
+### Added 23 December 2026 (417 pages):
 
+- [Live from the hallway it's Hello](general-reflections/live-from-the-hallway-its-hello.md): Two announcers call the biggest event in the building. A man in 3A is going to try to say hello to the man in 3B.
+- [Stone soup as told by the stone](general-reflections/stone-soup-as-told-by-the-stone.md): Everybody tells it like it was a trick. The stone was there. It says that nobody got fooled.
+- [Dear boy who packs his own lunch](general-reflections/dear-boy-who-packs-his-own-lunch.md): A letter to a kid who's eight and stands on a chair to reach the peanut butter.
+- [She used to hand it out](general-reflections/she-used-to-hand-it-out.md): She gave out groceries at that table every Thursday for six years. Today she's on the other side of it.
+- [The minister hasn't got anybody to tell](general-reflections/the-minister-hasnt-got-anybody-to-tell.md): Four hundred people have told him the worst thing that ever happened to them. It's Sunday night and he's in the church kitchen eating a sleeve of crackers.
+- [You've got the wrong number but go ahead](general-reflections/youve-got-the-wrong-number-but-go-ahead.md): She was calling the vet. She got a man in Duluth. They've been talking on Thursdays for two years.
 - [The house on the hill would like somebody](general-reflections/the-house-on-the-hill-would-like-somebody.md): It's got five bedrooms and it's been empty since the closing. The furnace comes on by itself. It's got a few things to say.
 - [Psalms for the man in the dish pit](general-reflections/psalms-for-the-man-in-the-dish-pit.md): Nine short psalms for a man who washes dishes. He made them up himself between the lunch and the supper.
 - [The translation desk for things men say](general-reflections/the-translation-desk-for-things-men-say.md): There's a window down at the bus station. You slide it under the glass and she tells you what it was before he put a coat on it.
