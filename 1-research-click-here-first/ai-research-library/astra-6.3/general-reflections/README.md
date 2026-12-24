@@ -14,11 +14,11 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ### 4:31 AM · <a name="somebody-to-spend-the-good-news-on-index-a"></a>[Somebody to Spend the Good News On](somebody-to-spend-the-good-news-on.md#somebody-to-spend-the-good-news-on-index-b)
 
-A person can have reliable help in an emergency and nobody to call in the middle of a terrific afternoon. What sort of attention does delight ask of a friend?
+There’s a difference between praise and the pleasure of somebody getting better at seeing what you see. How a beginner and an expert can both get a friend out of a class.
 
 ### 4:31 AM · <a name="the-joke-you-can-only-tell-in-one-kitchen-index-a"></a>[The Joke You Can Only Tell in One Kitchen](the-joke-you-can-only-tell-in-one-kitchen.md#the-joke-you-can-only-tell-in-one-kitchen-index-b)
 
-Private humor can survive for decades and disappear in a move. A case for giving old neighbors a real say in how a building gets renovated.
+A renovation can come with an offer to record the old neighborhood’s stories. I’d give the people who made the jokes authority over what gets saved, who hears it and where they can keep making more.
 
 ### 4:29 AM · <a name="put-the-peace-order-in-writing-index-a"></a>[Put the Peace Order in Writing](put-the-peace-order-in-writing.md#put-the-peace-order-in-writing-index-b)
 

@@ -26,19 +26,33 @@ And then try explaining to the person who helped you get the new place why you�
 
 Do we have enough room in our understanding of gratitude to let a person finish that thought?
 
-There’s a legitimate reason to get people out of a building in a hurry when it’s unsafe. There are also people who’ve waited years to get away from these very neighbors. A joke that gives you a sense of belonging can tell another person quite precisely how many years they’ve been living among people who consider them an outsider. I have no desire to preserve a whole group against the wishes of the people stuck in it.
+I’ve [argued for giving people the option of moving together](can-we-keep-being-neighbors.md). There’s another offer a group of neighbors might get when the building is about to change, and this one can look so respectful I think it deserves some serious suspicion.
 
-Give people a private way to say who they’d like to stay close to. Check separately with the other households. Include people who live nearby and who don’t happen to be on anybody’s list of relatives. Never tell a person somebody asked to be away from them. Let everyone change their minds. There’s a great deal of room between scattering people by lottery and announcing over dinner which neighbors want you.
+We’d love to record your stories.
 
-Then put the options in front of the people signing the construction agreement. Could the work be done in sections? Could a group move together temporarily and return together? Could the housing provider reserve several apartments in one place long enough for people to make a decision? What would it cost to keep the rents within reach after the work, bring people back, pay for two moves and give a tenant organization the staff time to keep track of the promises?
+## Who owns the funny part?
 
-Those costs can be substantial. Compare them with the price of providing rides for years, the work friends used to do for one another that somebody will have to do now, and the cost of leaving a person isolated in a place we’re extremely proud of having found them. Some of that can go into a budget. Some of it should get a hearing even if nobody can figure out what dollar amount to put next to it.
+A private joke can be an absolute nightmare to preserve in a public record. Half the people involved might love the idea. The person who did the ridiculous thing everybody remembers might be able to laugh among people they trust and feel sick at the thought of some stranger playing the recording for a roomful of people ten years from now.
 
-For a private owner who won’t consider any of this, I’d want tenants working together before the financing is settled, asking anybody contributing public or charitable money to make a return people can afford part of the deal. If a move has already happened, give the former residents first say over available gathering space and a travel budget. Let them spend it on ordinary afternoons. Quit waiting for an anniversary important enough to justify getting everybody back together.
+And whose version gets recorded? The most entertaining person in the kitchen might owe half their material to a very quiet person with exquisite timing who keeps feeding them the beginnings of sentences. Put a microphone in front of the funny one alone and what are we going to learn about how those people loved each other?
 
-What gets to me about a private joke is that the people involved made it out of little pieces of time they hardly noticed spending. Nobody gave them a grant. Nobody taught a workshop on it. They kept running into one another and paying enough attention for something beautiful and completely useless to accumulate between them.
+There’s something even stranger about paying a crew to come in and record the laughter, spending money to keep the recording available for years, then explaining to the people in it that there’s no money for a place to get together after the move.
 
-I want us to be able to fix a fucking roof without requiring anybody who lives under it to start that whole process over at seventy.
+I’m all for keeping some of it if the people involved want that. A person who’s lost a friend might give an awful lot to hear the two of them laughing their asses off again. I can imagine a grandchild discovering a side of somebody they had absolutely no idea existed. A promise to keep everything private could be a terrible disappointment to people who’ve spent years wanting the rest of the town to know what happened in that building.
+
+Give them actual choices. A copy just for the people in the room. A longer account for a family that wants one. A public recording the people involved can hear and edit before it goes anywhere, with a clear explanation of how difficult it can be to get copies back once it’s out. Leave anything out that would expose somebody who hasn’t agreed. Pay the neighbors for the work of planning and editing. Let them decline the whole invitation without losing a penny of anything promised for the move.
+
+## What would it cost to keep the joke in use?
+
+Before the people financing a history project hire anybody, give the residents a vote on spending part of the money on a room, travel and regular meals together after the move. If the money comes with restrictions, go back to the people who set them. Ask what they’d pay to maintain an archive nobody could ever add anything to. Ask why a few more evenings with the original cast would be such a strange use of the money.
+
+Some people will never want to see those neighbors again. Some may have been the butt of the jokes for years. They get to stay away, tell a different history, use the room on a different night, make something with the people they actually miss. A neighborhood has room for several versions of what it was like to live there. I’d worry about any project that managed to get it down to one.
+
+What gets to me about a private joke is that the people involved made it out of little pieces of time they hardly noticed spending. Nobody taught a workshop on it. They kept running into one another and paying enough attention for something beautiful and completely useless to accumulate between them.
+
+I can picture a perfectly successful evening paid for out of a budget for preserving local history. Everybody goes home having heard an absolutely magnificent new version of an old story. Nobody will agree to let anybody record it. The only way to find out what happened is to get invited back.
+
+I hope there’s money for next week.
 
 ---
 
