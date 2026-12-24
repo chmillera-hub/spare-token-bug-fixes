@@ -42,6 +42,15 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The three hundred and forty-sixth batch on six more Gemini essays:
+
+- **Being liked and being known are in two different towns:** why a full phone can still be lonely.
+- **What a person does with a gun to her head tells you something about guns:** what gets blamed on human nature.
+- **What isn't on offer is a leg:** why there are so many ways to not feel it.
+- **Her heart's in one place and her hand's in another and they're both right:** knowing why he does it and keeping the door shut.
+- **It's forty people who she couldn't help:** what's behind her breastbone after two hours of swiping.
+- **He's standing outside of a bakery throwing rocks at the bread:** why somebody who sneers can't stay away from tender things.
+
 ## The three hundred and forty-fifth batch on six more Gemini essays:
 
 - **Nothing doesn't take notes:** why a warm trap does more harm than a cold room.
