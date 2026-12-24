@@ -12,6 +12,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+### 6:39 AM · <a name="what-would-you-like-me-to-be-afraid-of-with-you-index-a"></a>[What Would You Like Me to Be Afraid of With You?](what-would-you-like-me-to-be-afraid-of-with-you.md#what-would-you-like-me-to-be-afraid-of-with-you-index-b)
+
+When somebody is frightened by a familiar sound, reassurance can miss what they already know. I follow a fear through the people with the power to check it, profit from it or take a useful precaution.
+
+### 6:39 AM · <a name="how-much-does-it-cost-to-be-the-last-person-who-isnt-convinced-index-a"></a>[How Much Does It Cost to Be the Last Person Who Isn’t Convinced?](how-much-does-it-cost-to-be-the-last-person-who-isnt-convinced.md#how-much-does-it-cost-to-be-the-last-person-who-isnt-convinced-index-b)
+
+A room can get to unanimous agreement by wearing out the one person who has to catch a bus. I test a proposal for a shared kitchen against the objection nobody wants to stay late to hear.
+
 ### 6:37 AM · <a name="the-only-miracle-the-budget-committee-will-accept-index-a"></a>[The Only Miracle the Budget Committee Will Accept](the-only-miracle-the-budget-committee-will-accept.md#the-only-miracle-the-budget-committee-will-accept-index-b)
 
 A congregation can have a cook, food, a kitchen and hungry neighbors, and still quite reasonably ask where the money will come from. I want to hear the whole answer before we call anything sacred.
