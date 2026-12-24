@@ -16,5 +16,11 @@ It's a road trip and it's a comedy and it's about how nobody's too old to want s
 - [Elopement](eleven-old-people-and-the-ocean-04-elopement.md)
 - [Cheryl](eleven-old-people-and-the-ocean-05-cheryl.md)
 - [Eleven](eleven-old-people-and-the-ocean-06-eleven.md)
+- [Everybody Has to Pee](eleven-old-people-and-the-ocean-07-everybody-has-to-pee.md)
+- [Abe and the Stars](eleven-old-people-and-the-ocean-08-abe-and-the-stars.md)
+- [Silver Alert](eleven-old-people-and-the-ocean-09-silver-alert.md)
+- [Dodie Drives](eleven-old-people-and-the-ocean-10-dodie-drives.md)
+- [Biscuits](eleven-old-people-and-the-ocean-11-biscuits.md)
+- [The Colonel](eleven-old-people-and-the-ocean-12-the-colonel.md)
 
 *It's all made up. Nursing homes really do use the word elopement for when somebody leaves and a good many of them are short of people to do the work. I know that and I didn't look it up. If you know somebody who's in one then you could go on Tuesday.*

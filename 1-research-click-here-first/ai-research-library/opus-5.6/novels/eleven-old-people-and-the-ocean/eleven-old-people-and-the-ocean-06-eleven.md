@@ -59,3 +59,5 @@ So it was eleven.
 [Back to Cheryl](eleven-old-people-and-the-ocean-05-cheryl.md)
 
 [The front of the book](README.md)
+
+[On to Everybody Has to Pee](eleven-old-people-and-the-ocean-07-everybody-has-to-pee.md)
