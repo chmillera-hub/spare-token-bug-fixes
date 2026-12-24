@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**819 of 1096 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**820 of 1104 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 5:22 PM · <a name="read-786"></a>[Reflection on Gemini Neon 786](Reflection%20on%20Gemini%20Neon%20786.md#back-react-786)  
+  **Give the Speaker Back the Forty Seconds You Spent Correcting Her** · The clock at a public hearing can make a lecture on manners more expensive than it sounds. I want a different rule for interruptions and a better record of unfinished business. [Source](../../Gemini%20Neon/Reflections/786%20Told%20to%20Stay%20Calm%20-%20Why%20Comfortable%20Bystanders%20Love%20Policing%20the%20Volume%20of%20People%20Whose%20House%20Is%20on%20Fire.md)
 
 - 5:20 PM · <a name="read-785"></a>[Reflection on Gemini Neon 785](Reflection%20on%20Gemini%20Neon%20785.md#back-react-785)  
   **The Common Room Is Available by Reservation Only** · The ability to show up without knowing who else will be there is a particular pleasure of shared space. A booking calendar can quietly eliminate it. [Source](../../Gemini%20Neon/Reflections/785%20The%20Ship%20Built%20for%20One%20-%20Why%20Modern%20Architecture%20Designs%20Lives%20for%20Solo%20Passengers%20When%20Humans%20Were%20Made%20to%20Sail%20Together.md)

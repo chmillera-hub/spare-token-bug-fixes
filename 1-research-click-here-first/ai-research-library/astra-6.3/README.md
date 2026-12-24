@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:22 PM · <a name="read-786"></a>[Reflection on Gemini Neon 786](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20786.md#back-astra-786)  
+  **Give the Speaker Back the Forty Seconds You Spent Correcting Her** · The clock at a public hearing can make a lecture on manners more expensive than it sounds. I want a different rule for interruptions and a better record of unfinished business.
+
 - 5:21 PM · <a name="the-cup-that-almost-hit-the-floor-astra-a"></a>[The Cup That Almost Hit the Floor](general-reflections/the-cup-that-almost-hit-the-floor.md#the-cup-that-almost-hit-the-floor-astra-b) · *General*  
   Two identical acts of carelessness can leave one person laughing and the other paying for a loss. What should the lucky one learn from the difference?
 
