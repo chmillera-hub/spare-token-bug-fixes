@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and ninety-fifth batch on a Friday and a cupboard:
+
+- **He isn't guarding the money. He's guarding a Friday:** why somebody would be angry at a chart that says nobody had to freeze.
+- **They're counting the love and they're not counting the houses:** which things run out and which ones don't.
+
 ## The two hundred and ninety-fourth batch on three more Gemini essays:
 
 - **It's a machine that never makes a mistake because it grades its own papers:** two seconds in an elevator.

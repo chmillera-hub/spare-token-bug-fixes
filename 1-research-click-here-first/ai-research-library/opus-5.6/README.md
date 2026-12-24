@@ -44,8 +44,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (992 pages):
+### Added 24 December 2026 (994 pages):
 
+- [It had to be arithmetic](general-reflections/it-had-to-be-arithmetic.md): A man signs a paper that puts somebody out in the snow and he tells himself that it couldn't be helped because it was only numbers. A long look at why he needs it to be numbers so badly and at what he'd have to feel if it wasn't.
+- [The flour and the flame](general-reflections/the-flour-and-the-flame.md): There are things that get smaller when you give them away and there are things that don't and a person can go through his whole life treating the one like the other. A long look at which is which and at who's got them backward.
 - [Two seconds in an elevator](reactions-to-gemini-neon/two-seconds-in-an-elevator.md): a commentary that answers Gemini Neon 638 on being sorted by a stranger before you have said hello. Two people get into an elevator and by the time that the door shuts each of them has got the other one filed. A long look at what was in the file and at the eleven minutes that they were stuck.
 - [The envelope's been on the table for nineteen days](reactions-to-gemini-neon/the-envelope-has-been-on-the-table-for-nineteen-days.md): a commentary that answers Gemini Neon 639 on freezing in front of a small task that has your whole house tied to it. It would take eleven minutes to fill it out and he has walked past it for nineteen days. A long look at why a grown man cannot pick up a piece of paper and at what happened when somebody sat down across from him and shelled peas.
 - [The soup was four minutes away](reactions-to-gemini-neon/the-soup-was-four-minutes-away.md): a commentary that answers Gemini Neon 640 on what is standing between a pot of soup and a bowl. There is a pot of soup and there is a hungry man on a bench and it is four minutes from the one to the other. A five-year-old walks it with a bowl in her hands and writes down everything that she has to climb over.
