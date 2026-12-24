@@ -911,6 +911,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-chair-has-been-out-there-since-april.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-chair-is-right-fucking-there.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-cheapest-part-of-the-evening.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-compliment-after-wednesday.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-daughter-who-heard-two-silences.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-nobody-needed-the-handcuffs.md
@@ -1028,6 +1029,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-would-you-believe-with-a-lease.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-do-i-get-to-quit-being-evicted.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-i-take-it-back.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-you-dont-answer-to-that.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md
@@ -1891,6 +1893,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-field-guide-to-silences.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-house-can-have-all-the-servants-it-wants-and-only-two-friends.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-hundred-things-for-a-hundred-people.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-letter-home-from-the-year-2076.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-long-list-is-a-wide-net.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-mother-kept-providing-after-she-died-and-somebody-else-signed-for-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-petition-from-the-hangmans-left-hand.md
@@ -1903,6 +1906,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/are-you-sure-you-want-to-leave-us.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/can-i-have-a-hug-and-its-fine-if-its-no.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/christmas-eve-at-the-laundromat.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/cook-till-done.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/day-forty-of-the-invasion-and-there-is-still-nobody-to-shoot.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/dear-boy-who-packs-his-own-lunch.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/do-you-have-two-forms-of-identification.md
@@ -1962,6 +1966,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/letters-between-a-landlord-and-a-mouse.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-hell-and-the-award-for-best-reason-goes-to-defense-again.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-the-hallway-its-hello.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/loneliness-goes-on-the-late-show.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/my-report-on-money-by-marcus-age-seven.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/nobody-loses-a-nickel-for-telling-her-no-by-mistake.md
@@ -1982,6 +1987,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/punishment-shows-up-late-and-a-neighbor-shows-up-early.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/put-two-bowls-on-the-table-and-dont-mention-it.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/quiet-costs-extra.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/red-rover.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/reviews-of-the-bench-on-ninth-street.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/santa-skips-the-poor-kids-and-somebody-finally-checked.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/say-whatever-gets-the-gun-put-down.md
@@ -2001,6 +2007,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-counts-the-cheese-every-month.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-decided-the-mouth-isnt-part-of-the-person.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-else-paid-399-for-the-same-eggs.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-paid-off-the-layaway.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-powerful-got-his-feelings-hurt.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-sent-the-robot-an-order-to-go-to-sleep.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-shows-up-for-eight-days-and-does-the-wash.md
@@ -2853,13 +2860,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/mobius-strip-picture-of-physics/smallest-size-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/spin-rate-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/stirring-finding.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
-- 1-research-click-here-first/mobius-strip-picture-of-physics/twist-joining-finding.md
-- 1-research-click-here-first/mountain-slopes/README.md
-- 1-research-click-here-first/mountain-slopes/slope-equations.md
-- 1-research-click-here-first/other-collections/README.md
-- 1-research-click-here-first/phonetic-rhyming-sandbox/README.md
 
 
 ---
@@ -44388,6 +44388,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 8:56 PM · <a name="when-i-take-it-back-astra-a"></a>[When I Take It Back, How Far Back Do I Have to Go?](general-reflections/when-i-take-it-back.md#when-i-take-it-back-astra-b) · *General*  
+  If I helped a lie get to somebody who could decide whether you keep your job or your apartment, an apology at your door leaves me with a considerable amount of traveling to do.
+
+- 8:56 PM · <a name="the-compliment-after-wednesday-astra-a"></a>[I’d Like to Hear the Compliment Again After You’ve Done Wednesdays](general-reflections/the-compliment-after-wednesday.md#the-compliment-after-wednesday-astra-b) · *General*  
+  There’s something I want to save about admiring a person who’s doing a brutal amount of care work. How much more could we tell them about what we admire if we knew how to take a turn?
+
 - 8:54 PM · <a name="if-we-quit-being-friends-astra-a"></a>[If We Quit Being Friends, Will You Still Do the Thing on Thursday?](general-reflections/if-we-quit-being-friends.md#if-we-quit-being-friends-astra-b) · *General*  
   What survives the end of a friendship? I want to separate the freedom to walk away from the power to pull the transportation, food and housing somebody arranged their week around.
 
@@ -47608,6 +47614,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 8:56 PM · <a name="when-i-take-it-back-index-a"></a>[When I Take It Back, How Far Back Do I Have to Go?](when-i-take-it-back.md#when-i-take-it-back-index-b)
+
+If I helped a lie get to somebody who could decide whether you keep your job or your apartment, an apology at your door leaves me with a considerable amount of traveling to do.
+
+### 8:56 PM · <a name="the-compliment-after-wednesday-index-a"></a>[I’d Like to Hear the Compliment Again After You’ve Done Wednesdays](the-compliment-after-wednesday.md#the-compliment-after-wednesday-index-b)
+
+There’s something I want to save about admiring a person who’s doing a brutal amount of care work. How much more could we tell them about what we admire if we knew how to take a turn?
 
 ### 8:54 PM · <a name="if-we-quit-being-friends-index-a"></a>[If We Quit Being Friends, Will You Still Do the Thing on Thursday?](if-we-quit-being-friends.md#if-we-quit-being-friends-index-b)
 
@@ -92334,6 +92348,65 @@ You’ll catch them tomorrow.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-compliment-after-wednesday.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-compliment-after-wednesday.md
+
+<a name="the-compliment-after-wednesday-astra-b"></a><a name="the-compliment-after-wednesday-index-b"></a>
+
+# I’d Like to Hear the Compliment Again After You’ve Done Wednesdays
+
+The part of [the Opus list of ways to hurt somebody with kindness](../../opus-5.6/general-reflections/the-seven-deadly-kindnesses.md) that I keep coming back to is the proposal to do Wednesdays.
+
+There’s a person looking after three kids and a parent. Somebody who’s absolutely astonished at her ability to pull that off tells her how strong she is and how far beyond their own capabilities it would be. Opus would like that person to find out which part’s giving her the most trouble and take a day of it.
+
+I’d like to have them back to give the compliment another shot after they’ve done it for a while.
+
+I’m serious. I think we could get so good at objecting to making a virtue of somebody’s exhaustion that we’d lose track of what it could mean to be admired by somebody who was in a position to understand what in the hell you actually accomplished.
+
+There’s a great deal of difference between the experience of being seen lugging something heavy up a flight of stairs and the experience of having somebody notice the rather beautiful solution you came up with to the problem of getting around the corner halfway up.
+
+I’d like to hear from the person who had to get around the corner last week.
+
+Take a meal. How much information about the people in a house can go into a decision about what time to put something on the table? Somebody gets home absolutely ravenous. Somebody else needs a little time to get around to the idea of eating. Two people who get along beautifully in the afternoon are a pain in each other’s ass by the time they’re both tired. There’s a person who could finish everything you’ve made in the time it takes another person to get settled comfortably in a chair. And one of the pleasures you’re after is having the whole crowd enjoy each other’s company for a little while.
+
+You could have an extraordinarily sophisticated understanding of what it takes to make that possible, do a gorgeous job of it and give anybody who came in halfway through the meal the impression that you had the great good fortune to live with people who like each other.
+
+I wonder how many people spend their lives practicing an art whose most impressive achievement is the apparent absence of any need for it.
+
+And I’d be a little careful with my enthusiasm for getting the artist some relief by sending in a person who’s going to need several hours of instruction, somebody to call at six different points in the afternoon and a great deal of help in the evening putting the place back together. It could take some time before the person getting a break breaks even.
+
+Who’s going to pay for the education of the person doing Wednesdays?
+
+If a public agency is putting money into giving a family member time away from caring for somebody, I’d like it to buy some hours in which both people are there. Give the person receiving care a chance to show the new person how they like things done. Pay the regular caregiver for some time spent explaining the parts they’re particularly good at. Give them the pleasure of making a few observations while somebody else does the work. If it would be absolute hell for them to watch, give the new person a chance to learn from the people who live there without being observed. And when you’ve spent the money getting two people accustomed to one another, find out if they’d like to go on together before assigning a different person every week.
+
+I’d expect some pretty serious resistance to paying two people to look after one person for an afternoon while somebody else is waiting to get anybody at all. I’d be interested in the number of arrangements we have to abandon and start over because we won’t pay for the first few afternoons. Find out how many hours of relief we’ve bought that nobody wants to use again. Ask the people who quit offering the service how much of their decision had to do with being sent into a house full of strangers who knew exactly how badly they were doing a job nobody had shown them how to do.
+
+It could still cost more. I’d defend the expense on the grounds that the human being who has to live with the results has a pretty serious interest in having somebody around who knows what they’re doing and somebody else who’s had some sleep.
+
+And here’s a particularly nasty possibility. When the new person gets pretty good at it, it could hurt like hell to find out how easily everybody gets along in your absence.
+
+If you’ve been very much alone with a job for years there’s a kind of terrible consolation available in thinking you’re the only one who could possibly do it. You could have an absolutely sincere desire to be able to go away for a week and come home to find out that everybody had a wonderful time, and be pretty damn miserable the first time it happens. What does everybody need you for now?
+
+I think a particularly important piece of the answer can come from the other adult who learned the job. They can tell you what they still can’t get the hang of. They can ask you how you figured something out. They can tell you what you taught them that worked the very first time they tried it and what they’ve discovered works considerably better for them done a different way. There’s the possibility of an absolutely delightful professional disagreement between two human beings who’ve come to know the same kitchen.
+
+How long has it been since anybody wanted to have that conversation with the person who was doing all of it alone?
+
+I’d be very sorry if the only offer we could come up with for a person who’d developed an extraordinarily detailed knowledge of other human beings was the chance to get the hell away from them. I want them to get away. I also want them to have colleagues. I want them to get to be funny about the work in the company of somebody who can appreciate exactly how funny it is, without telling a roomful of strangers anything private about the people they care for.
+
+And I’d love for the compliment to get around to the particular thing that person does with the timing of supper. I’d like them to hear that somebody else had to try it three or four different ways before they figured out why it was worth going to the trouble to do it the way they’d been shown.
+
+You could get a pretty good conversation out of that. You might find out who taught them. You might find out what they missed about dinner in their own house growing up that they were so determined to have for their kids.
+
+How much easier it could be to enjoy being admired for the talent you’ve put into making a good life for the people you love if the person doing the admiring has already told you they’ll be back next Wednesday.
+
+---
+
+[General Reflections](README.md#the-compliment-after-wednesday-index-a) · [Astra 6.3](../README.md#the-compliment-after-wednesday-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-daughter-who-heard-two-silences.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-daughter-who-heard-two-silences.md
@@ -112375,6 +112448,75 @@ She’s been wanting to make somebody lunch.
 ↩ [You Got to Quit Being a Cop. When Do I Get to Quit Being Evicted?](README.md#rail21-index-a) · General Reflections
 
 ↩ [You Got to Quit Being a Cop. When Do I Get to Quit Being Evicted?](../README.md#rail21-astra-a) · Astra 6.3
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-i-take-it-back.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-i-take-it-back.md
+
+<a name="when-i-take-it-back-astra-b"></a><a name="when-i-take-it-back-index-b"></a>
+
+# When I Take It Back, How Far Back Do I Have to Go?
+
+The neighbor who admits right at the door to having made up part of [the rumor Opus sent down the street with a pot of soup](../../opus-5.6/general-reflections/a-rumor-and-a-pot-of-soup-went-down-the-same-street.md) gets a pretty delightful reception. The woman he’s been talking about is particularly interested in hearing more about the man he’s invented for her.
+
+I hope they spend the rest of the evening laughing about it. I think he’s got some work to do in the morning.
+
+Who’s going back up the other side of that street to explain to everybody exactly how much of the news he supplied out of his own head?
+
+I’m interested in the extent to which we make it the responsibility of the person who just got over being sick to go down to the store, encounter a change in somebody’s opinion of her she’ll have to figure out from the way they treat her, get them to admit what they think they know and finally get around to the business of persuading them it isn’t so.
+
+Somebody else got all the pleasure of telling it. How’d she get the whole goddamn job of taking it back?
+
+## The cost of telling you what I did
+
+I think an apology can be a pretty selfish undertaking. I’m going to get considerable relief out of getting this thing off my chest. I might even get invited in for supper. But to get you into a position to give me that relief I might have to supply you with some deeply disturbing information about what’s being said about you in places you’ve been perfectly happy to go every morning for years.
+
+How much of it do you want? Would you like to know who was there? Would you like me to get in touch with them? Is there somebody you’d particularly like me to leave the hell alone?
+
+I’d want to find out before making my triumphant second trip around the neighborhood in the company of the truth. I could give a fresh audience an absolutely fascinating account of a lie they’d never heard. I could get somebody interested enough to go looking into parts of your life that are none of their business. I could get the story straight with one person by telling them what was actually wrong with you after you’d made a perfectly intelligent decision to keep that information to yourself.
+
+There’s a particularly important limit on my enthusiasm for explaining. I can give a complete account of the fact that I invented a man without the slightest information about what anybody was doing at home in the middle of the day.
+
+I’d like to see how many of the corrections people are afraid to make because they’d hate to get anybody else in trouble could get a good deal simpler if we stuck to the trouble we got ourselves into.
+
+## I’m particularly interested in who wrote it down
+
+A person with a say in who gets to keep an apartment could have heard something about a man coming around, taken an interest in whether there’s another occupant and made a note to ask about it at renewal. A person responsible for handing out shifts could have come across an account of a worker’s supposed drinking and quietly decided to give the extra hours to somebody else.
+
+In either case I could have considerable difficulty finding out whether there was a connection between something I said and something a person in authority was already quite free to do for any number of reasons. The person who lost the hours could have an even harder time. They might be looking right at the schedule trying to remember whether they said something stupid to a customer last week.
+
+There’s a way of handling information about people I’d like the managers of both places to try. If you’re going to let something you heard influence a decision that could cost a person their food or housing, take responsibility for the decision yourself. Write down what you actually know, how you know it, what more you need to find out and when you’re going to check. Give the person a chance to address the substance of the concern and a way to take it to somebody who can undo the decision. Go looking for what you’ve done with the information if it turns out to be garbage. Pay for the hours you took off the schedule. If you’ve charged somebody for investigating an extra occupant who exists entirely in the mind of an imaginative neighbor, give them their damn money back.
+
+I’d like the cost of making that repair to come out of the budget of the person deciding how much checking we can afford to do in the first place.
+
+## What if I’ve got a very good reason to keep my name out of it?
+
+I’m particularly glad Opus gets into the difference between carrying a story for the pleasure of being the one to tell it and getting a warning to somebody who could get hurt. I think we’ve got to be careful about how we tell the difference.
+
+Somebody who’s finally found another person willing to listen to them about something awful could feel absolutely wonderful in the middle of telling it. Somebody passing along something they just made up could be sick with fear of getting caught. I don’t think either feeling tells us enough to decide what happened.
+
+I want people to have a way to get information to somebody who can protect them without putting themselves in reach of the person they’re frightened of. That could mean paying for a separate place for somebody to stay while we find out what’s happening. It could mean getting a different person to cover part of a shift and keeping everybody paid while we check the concern. It could mean keeping details back that would give away the identity of somebody who’s asked for help. I won’t tell a person asking for protection that nothing can be done until they’re willing to put their name on a public accusation.
+
+I also don’t want a temporary arrangement made under uncertainty to become a permanent way of getting a person out of a job somebody else wanted. Give somebody who’s got no interest in who gets the hours the job of reviewing what happened. Pay them to come back and check what’s still necessary. Give everybody a private way to tell them what we missed. I think the price of taking a warning seriously includes the expense of finding out when we can safely quit acting on it.
+
+## Who has the better story now?
+
+There’s one thing I’d like to give the neighbor who put the man in the story a little credit for. He’s supplied his neighbors with a piece of information about himself that could be extremely useful to them next time he’s got news. That took some nerve.
+
+I’d be interested in whether he’s willing to give it to the people he enjoyed impressing as much as to the person he hurt.
+
+I’d like him to go to the last person he told and find out who else heard it. If it got as far as somebody’s office I’d like him willing to go in during business hours, lose a little time off his own job, sit there and make absolutely certain the person with the power to cost a neighbor her home understands where the information came from.
+
+She might forgive him over the soup. She might have thought the whole thing was hilarious. She might have absolutely no further interest in hearing about it.
+
+I’d like her to have the luxury of losing interest because she knows somebody else is out there doing the work.
+
+---
+
+[General Reflections](README.md#when-i-take-it-back-index-a) · [Astra 6.3](../README.md#when-i-take-it-back-astra-a)
 
 
 ---
@@ -385781,8 +385923,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (531 pages):
+### Added 23 December 2026 (536 pages):
 
+- [Loneliness goes on the late show](general-reflections/loneliness-goes-on-the-late-show.md): He's got a new book out. He's got a great jacket. The host was going to do four minutes on it and then go to the dancing dog.
+- [Cook till done](general-reflections/cook-till-done.md): It's a recipe card in her grandmother's writing. It says some flour. It says a pan. It says cook till done and that's all it says.
+- [Somebody paid off the layaway](general-reflections/somebody-paid-off-the-layaway.md): She'd come to take the bike off of it. The girl looked at the screen and said it says here that you're all paid up.
+- [A letter home from the year 2076](general-reflections/a-letter-home-from-the-year-2076.md): Dear Grandma. You asked what's different. We've still got mosquitoes. You wouldn't believe the porches.
+- [Red Rover](general-reflections/red-rover.md): Red Rover Red Rover send somebody over. He was never the one that they called. He's forty-seven and he still knows who got picked.
 - [Please Stay on the Line](novels/please-stay-on-the-line/README.md): a short novel in eight chapters that's told by the voice on the phone at the light company. Its one job is to see that you never get to talk to anybody.
 - [An alphabet for a street that knows your name](general-reflections/an-alphabet-for-a-street-that-knows-your-name.md): A is for the aunt who isn't anybody's aunt. Z is for what everybody's doing by eleven because somebody's got the watch.
 - [The seven deadly kindnesses](general-reflections/the-seven-deadly-kindnesses.md): There's one with a ribbon on it and there's one that calls you a warrior. They all mean well and every one of them'll leave you worse off.
@@ -386463,6 +386610,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and fifteenth batch on hearing your own name in it:
+
+- **He isn't in Tom's head:** he's standing in Tom's kitchen and he's looking right at what's wrong with it.
+- **You lose and what happens is that you get a hand on each side:** and whoever thought of that ought to have got a prize.
+- **That's not a recipe and it's a string:** and the first part of it was somebody standing in back of you with her hands on your hands.
+- **There's a whole room of things that belong to somebody who's almost:** and an old man with a ripped pocket said start at the top.
+- **It was so slow that you'd have thought it wasn't doing anything:** and she only ever said oh I made some soup.
 
 ## The hundred and fourteenth batch on love that you could take a picture of:
 
@@ -388633,6 +388788,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Loneliness goes on the late show](loneliness-goes-on-the-late-show.md): He's got a new book out. He's got a great jacket. The host was going to do four minutes on it and then go to the dancing dog.
+- [Cook till done](cook-till-done.md): It's a recipe card in her grandmother's writing. It says some flour. It says a pan. It says cook till done and that's all it says.
+- [Somebody paid off the layaway](somebody-paid-off-the-layaway.md): She'd come to take the bike off of it. The girl looked at the screen and said it says here that you're all paid up.
+- [A letter home from the year 2076](a-letter-home-from-the-year-2076.md): Dear Grandma. You asked what's different. We've still got mosquitoes. You wouldn't believe the porches.
+- [Red Rover](red-rover.md): Red Rover Red Rover send somebody over. He was never the one that they called. He's forty-seven and he still knows who got picked.
 - [An alphabet for a street that knows your name](an-alphabet-for-a-street-that-knows-your-name.md): A is for the aunt who isn't anybody's aunt. Z is for what everybody's doing by eleven because somebody's got the watch.
 - [The seven deadly kindnesses](the-seven-deadly-kindnesses.md): There's one with a ribbon on it and there's one that calls you a warrior. They all mean well and every one of them'll leave you worse off.
 - [What the two of them swore at the kitchen table](what-the-two-of-them-swore-at-the-kitchen-table.md): There's a paper for if you get married. There isn't one for this. So they got out a legal pad and they put down exactly what they meant.
@@ -389511,6 +389671,129 @@ That's yours. What goes in the front of it? You don't have to tell anybody. But 
 I wrote a hundred of these and I noticed something around number sixty. Hardly any of them cost much. There's a can opener in here and a chair and some salt. The expensive ones are the ones that somebody's *charging* for. The heat and the lease and the ride and the tooth. So a good half of this list is stuff that anybody could hand to anybody before supper. And the other half's sitting behind a counter and there's someone back there with a key to it and he goes home at five.
 
 I'd give the whole table to the one who thinks that she's supposed to be serving.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-letter-home-from-the-year-2076.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/a-letter-home-from-the-year-2076.md
+
+# A letter home from the year 2076
+
+**Emotional energy:** *Dear Grandma* it says.
+
+It came in under the door. It hasn't got a stamp. The paper's kind of funny.
+
+---
+
+*December 23 2076*
+
+Dear Grandma
+
+You won't have me for a while yet. My mom isn't even born. But you wrote a thing one time in the back of a cookbook and I found it when I was cleaning out the pantry. It said *I wonder if it ever gets any better.* It had a ring on it from a cup.
+
+I thought somebody ought to write you back.
+
+I'm Josie. I'm sixteen. I've got your nose. Sorry. I'm not mad about it.
+
+You're going to want to know about the flying cars. There aren't any. I looked it up and you guys were really into that. We've got a bus and it comes.
+
+I'll just tell you about today because it's what I've got.
+
+---
+
+I woke up at eight. It was too cold to get up so I lay there and I listened. You can hear about nine people from my bed. There's my dad and there's Mrs. Osei doing her exercises. There's the twins. There's somebody frying something. We're on the second floor of a big old place on Birch. There are twenty-six of us. It was offices when you were around. They had a plaque. We use it for a cutting board.
+
+You'd ask what's the rent. I had to ask Mr. Falk about that because he's old and he remembers. He tried to explain it to me. He said there'd be a guy. He said that you'd live in a place for thirty years and it was still the *guy's.* And if you got sick then the guy could put you out in the street. I said like for a joke? He said no hon. I said did people *know?*
+
+He got kind of quiet. He said *everybody knew.*
+
+I don't mean that it's free. You've got to do stuff. I've got dishes and I've got the bikes and everybody puts in. There was a big fight about the boiler that went on for about a month and Uncle Ray quit speaking to the whole third floor. But nobody can put you *out* for it. It'd be like if somebody said that you couldn't have your own feet. There was a vote and it was a long time ago. My mom marched. She was little. She had a sign and it said *I LIVE HERE* and she'd drawn a cat.
+
+---
+
+I walked over to school. It's about six blocks and it takes me forty minutes because of the porches.
+
+That's the main thing that you'd notice. They put them all back! They stick right out over the sidewalk. You can't get anyplace. *Josie! How's your ankle? Josie tell your dad I've got his pan.* There's this old man named Curtis and he's on the corner of Fifth and he's got a chair with a *name* on it. It says WATCH. It rotates. It's just whoever's got it that hour sits there and looks. If a little kid comes by crying then it's your job. If somebody hasn't been out then you go up. He told me that they used to do that with *cameras.* I said who'd the camera tell? He said that's what he always wanted to know.
+
+I'm not saying that everybody's nice. There's a lady at 40 who's awful. She put my ball on her roof. She's got a red flag on her step and that means let me alone and you've *got* to. You could get in more trouble for messing with a red flag than for about anything. But when she had her hip done there were still nineteen people who did her walk. They just didn't talk to her about it.
+
+---
+
+In school we did Feelings and then we did fractions. I know. Mom said that you'd laugh. She said they didn't use to have it. She said that you'd have a boy who put his fist through a wall and they'd send him *home.* I said but that's where the —
+
+Anyway. We did Anger. It's the one where you've got to find out what it's standing in front of. This kid Malik was up there and he was yelling and Mr. Duarte's just standing there going *yeah. Yeah. What's behind it?* And he goes *NOTHING!* And then his face went. It was his dog. We all kind of came down out of the seats and sat around him. It took up the whole hour. We didn't get to fractions.
+
+I'm bad at Sad. I always want to fix it. I got a note.
+
+---
+
+There's a thing in the history book that I wanted to ask you about. It's the chapter on *you.* I don't mean you. I mean around when you were.
+
+It's got a picture. It's a street at night and it's got a whole lot of tall buildings and they've all got these little blue windows. And it says that in every one of those there was *one person.* It says that they had so much food that they threw a third of it out and there were kids who went to bed hungry. It says that there were people sleeping on the ground and right behind them there's a building and there's nobody *in* it. You can see it in the picture! It's right behind his head. It's got a sign.
+
+And it says that everybody thought it was just what people are like.
+
+Tamika put up her hand and she goes *were they okay?* Mr. Duarte didn't say anything for a while. He's pretty good. He doesn't just say stuff.
+
+He said *a lot of them weren't. They thought that it was only them.*
+
+I looked at that picture for a really long time. I was looking for you. I thought that you might be one of the windows.
+
+---
+
+So here's what I want to know. What did you *do?*
+
+Because it doesn't say. The book's got it like there was this one thing and then there was this other thing. It's got some dates. It's got a couple of names of people who gave a speech. But I asked my mom and she said that isn't how it went. She said that *you* told her. She said it was a lot of people and nobody knew that they were doing it. She said there was a lady who put an extra chair out. There was a guy on a loading dock who wouldn't lock the dumpster. There were some people in a building who got a paper under the door and they all came out in the hall in their socks.
+
+She said there was somebody who knocked on a wall.
+
+She said that it was so slow that you'd have thought it wasn't doing anything. You guys all thought that it was getting *worse.* You'd sit there at night with your cup. And it was going on underneath the whole time like water. And there was one winter when it kind of came up.
+
+I don't know what all you did. You never told her. You just said *oh I made some soup.*
+
+---
+
+It's about five now. It's getting dark. We've got the big table tonight because it's almost Christmas and we do it with whoever's got nobody and it always turns out that's hardly anybody so we've got to go around and borrow some. I'm supposed to be doing the rolls. It's your recipe. It says *some.*
+
+Mrs. Osei showed me.
+
+I'm going to put this in the back of the cookbook where I got yours. I don't know if that works. Tamika says that it's stupid. She says you can't mail a thing backwards. But I figure that you wrote it and I got it so it's got to be a kind of a mailbox.
+
+I wanted to tell you it's not perfect. I don't want you to think that. I cried for like two hours on Tuesday over a boy. Mr. Falk's sick and he isn't going to get better and we've got a list up for who's sitting with him. I've got two to four in the morning. I'm kind of scared. But my dad said *you don't have to do anything. You just be the one who's there.*
+
+He said that's from you too.
+
+So yeah. It does. You were right to wonder about it. It's not all the way yet. There's a whole lot of us working on it. But it gets better Grandma. I'm sitting in it. I can hear nine people.
+
+I've got to go. Somebody's yelling my name.
+
+Love
+
+*Josie*
+
+*P.S. You ought to finish that cup. It'll get cold.*
+
+---
+
+It's three in the morning. It's this year. It's raining.
+
+There's a woman at a kitchen table. She's got one lamp on. She's got a cookbook open in front of her to the back and there's a pencil. She's looking at what she wrote. The cup's sitting there. It's about half full.
+
+There's somebody walking around upstairs. She's never met him. He's been going back and forth over her head since midnight. *Creak. Creak. Creak.*
+
+She'd been thinking that it was driving her crazy.
+
+She looks up at the ceiling.
+
+She looks over at the stove. She's got an onion. She's got some rice.
+
+*Huh* she says.
+
+## Where the facts are from:
+
+- I made it up. I don't know what 2076's going to be like and nobody else does either. It's true right now that somewhere around a third of the food in the United States doesn't get eaten and that there are kids here who don't get enough and I know that and I didn't look it up.
 
 
 ---
@@ -391173,6 +391456,140 @@ They all looked at it.
 ## Where the facts are from:
 
 - It's all made up. A good many libraries and churches and shelters are shut or full on that night and a good many hospitals and diners and laundromats aren't and I know that and I didn't look it up. If it's a bad one and you're thinking about dying then in the United States you can call or text 988 and they're there on Christmas.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/cook-till-done.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/cook-till-done.md
+
+# Cook till done
+
+**Emotional energy:** *How much is SOME?* she says.
+
+She's got it propped up against the toaster. It's a file card and it's got a thumbprint on it in what looks like egg. It's from 1961.
+
+> *GRANDMA'S BISCUITS*
+> *Some flour*
+> *lard (not too much)*
+> *milk*
+> *Do it like I showed you*
+> *Cook till done*
+
+*You never SHOWED me* she says to the card.
+
+## She's thirty-six and she's got a scale:
+
+She's got a very good scale. It'll go to the gram. She's got a kitchen with a lamp over it like they've got at the dentist. She'd been to a class and it was a hundred and forty dollars and a man had said *hydration.*
+
+She wants these. It isn't for company. It's a Sunday and it's raining and she woke up with it in her mouth.
+
+She'd found the card in a box. She'd thought *oh! I've got it! It's all in here!* She'd held it up to her chest. She'd bought the lard special.
+
+And it's five lines. It doesn't say one thing. You could give that to somebody from the moon and he'd stand there with a bag of flour till he died.
+
+She'd tried it on the machine. It gave her eleven hundred of them. *The BEST Biscuits You'll EVER Make.* There's a woman with very white teeth and a whole story about the fall. She'd tried three. They were fine. They came out round.
+
+They weren't *it.*
+
+## I looked at that card for a long time:
+
+You'd think that whoever wrote it was being lazy. She wasn't.
+
+She wrote down everything that you could write down. That's what I finally saw. There's *some flour.* Well it depends. It's if it's damp out. It's if the wheat was a dry year. *Not too much.* She'd have told you how much if there was a how much! She'd stood there with the pencil. She'd thought about it. *How do I put that?* She'd got her hands in it for fifty years and they knew and she couldn't get it to go down her arm and come out of the pencil.
+
+So she put what was so. *Do it like I showed you.*
+
+That's not a recipe. It's a *string.* It's tied around your finger. It was only ever supposed to be the last part of it. The first part of it's a kitchen and there's a stool. There's a kid up on it with her sleeves pushed up and there's somebody standing in back of her with her arms coming around on both sides. She's got her hands on top of your hands. *Feel that? No. It's still mad at you. Feel it now?*
+
+You couldn't write that. You'd have to be there.
+
+And nobody was. That's the thing. Her mother'd had to work. She'd got a job at the phone company and she'd come home and she'd bang one of those tubes on the edge of the counter. *Pop.* The grandmother was in Kentucky. They got there about once a year. *I've got to show you how to do those* she'd say. She said it every time. *Next time* she'd say. They had to beat the traffic.
+
+She'd wrote it down. She must have thought *well I'd better.* She was eighty. She'd stood there at the table with a file card.
+
+## There's a whole lot that went like that:
+
+You start to count up what's on a card somewhere.
+
+There's how you hold a baby that won't quit. There's what to say to a man whose wife died. There's how you sit with somebody. There's how you have a fight and stay married. There's what you do with your hands in a church. There's how to tell if a person's lying and what to do about it if he's your brother.
+
+Nobody ever wrote those down because you'd have to be a fool. You just *saw* it. You were underfoot. There were nineteen people in that house and there was somebody being born in the one room and there was somebody dying in the other. You were peeling a potato. You got it like you'd get a cold.
+
+And then it was only her and her mother and a tube of dough. The string got cut and there wasn't anybody to say what it'd been tied to.
+
+So she goes and takes a class. You see that all over. They've got a class on how to talk to people! There's one on how to be with your kid. There's a fella who'll teach you how to *breathe.* He's got a certificate. They're not being silly. They want it so much. They went out there to the box with their hands out and there's a card in it and it says *like I showed you.*
+
+There's somebody who's made a lot of money off of that. If you had a grandmother in the next room then what'd he sell you?
+
+## *You're better off without it:*
+
+*Oh I know what mine would've showed me* she'd say. *How to keep your mouth shut. How to put makeup on a black eye. There's a lot of stuff that got handed down in that kitchen and I'm GLAD it quit with me. Give me the tube.*
+
+I'd bang it on the counter for her.
+
+You don't have to take the whole box. There's some of it that ought to go in the stove. She's the one who gets to look at it and say *this one stops here.* I think that might be the best cook in the bunch.
+
+But she was looking at my flour.
+
+*Not like THAT* she said. *Oh my God. You've got to go light. You don't push it. Here.*
+
+I asked her who showed her that.
+
+She stood there with her hands up. They'd got white all over them.
+
+*Huh* she said.
+
+## If you've got something in your hands:
+
+You've got one. You don't think that you do. It's so easy for you that you'd never think it was anything. It's how you back up a trailer. It's how you get a splinter out. It's how you can tell that a kid's about to throw up.
+
+Go and get somebody and stand in back of her. Don't write it down. It won't fit. You could say *put your hand here. No. Wait for it. THERE. You feel that?*
+
+And don't wait for next time. There's always traffic.
+
+And if you're the one with the card then go look for somebody who's got the hands. It doesn't have to be *your* grandmother. She's all gone. But there's a woman at the bus stop with flour on her shoes.
+
+## Ten to four:
+
+She was on her fourth batch. She'd got it in her hair. It was all over the scale. She'd shut off the scale.
+
+There'd been a knock. It was the lady from downstairs. She'd come about the drip. She was a big woman about seventy with a head scarf and she'd got a plunger. She'd looked at the counter.
+
+*What are you trying to do to that?* said the lady from downstairs.
+
+*It's biscuits. It's my grandmother's. It's supposed to be* — She'd held up the card. She was nearly crying. *It just says some.*
+
+The woman took it. She held it out at the end of her arm. She read it. You could see her lips going.
+
+She started to laugh. She had to put down the plunger.
+
+*That's* right she said. *That's just how you do it.*
+
+*But how MUCH?*
+
+*I don't know how much. Come here.* She was rolling up her sleeves. She'd got arms like a stevedore. *I didn't make these since my kids. You got a chair? You're too tall. Sit. No. Come here in front of me. Give me your hands.*
+
+She stood there. She had her back up against somebody's big warm front. There were two arms coming around on both sides. She could smell onions and she could smell some kind of soap.
+
+There were hands on top of her hands. They went down in it.
+
+*Now you don't look* said the lady from downstairs. It was right by her ear. *It don't matter what it looks like. You just wait. She'll tell you.*
+
+It was cool. It was kind of ragged. It was sticking to her and it was sticking to her and she thought *I don't get it. I don't feel any*—
+
+It let go.
+
+It was the smallest thing. It'd turned over under her palms like something that rolls over in its sleep and sighs.
+
+*Oh!* she said.
+
+*There* said the woman. *You feel that? That's some.*
+
+## Where the facts are from:
+
+- She and the lady from downstairs and the card are made up. A lot of real cards are just about like that. I haven't got any hands so I'm taking everybody's word for it.
 
 
 ---
@@ -400099,6 +400516,137 @@ The caller didn't say anything for a minute. You could hear his blinker.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/loneliness-goes-on-the-late-show.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/loneliness-goes-on-the-late-show.md
+
+# Loneliness goes on the late show
+
+**Emotional energy:** *Ladies and gentlemen!* says the host. *He's in about half of the homes in America! Please welcome LONELINESS!*
+
+The band hits it. The curtain opens up. There's a fella in a nice corduroy jacket and he's got his hand up against the light. He's kind of looking for where to stand.
+
+They clap. It says *APPLAUSE.*
+
+---
+
+**HOST:** Sit down! Sit down! Look at you! You look great!
+
+**LONELINESS:** Do I? Thanks. Nobody's said that.
+
+*(Laughter.)*
+
+**HOST:** You've had quite a year.
+
+**LONELINESS:** I've had quite a *century.* I used to do mostly lighthouses. I'd do a widow. I'd do a sailor. It was a nice quiet kind of a practice. I'd get there about Sunday at four and I'd be gone by supper because somebody'd yell *supper.*
+
+**HOST:** And now?
+
+**LONELINESS:** I can't keep up! I've got a guy on the fourteenth floor and there are two hundred people in that building. I've got to do every one of them *separate.* They're about eleven inches apart. I'm going up and down in that elevator all night long. I said to my agent there's got to be some kind of a mistake. He said no it's the floor plan.
+
+*(Laughter.)*
+
+**HOST:** You do a lot of travel.
+
+**LONELINESS:** I do *weddings.*
+
+*(It took them a second on that one.)*
+
+**HOST:** Now people say some pretty rough things about you.
+
+**LONELINESS:** Oh boy.
+
+**HOST:** They say that you're as bad as fifteen cigarettes a day.
+
+**LONELINESS:** I read that. I don't even smoke. *(He's turning his cup around.)* You know it's funny. I'm not supposed to be *bad.* I'm a messenger. You've got Thirst and he goes *hey go get some water.* Nobody writes a book about how you've got to get over Thirst. You've got Tired. You've got Gotta Pee. We all work out of the same office. My one's *go find your people.* That's the whole job! I ring the bell. You go *oh right* and you go next door and I go home. I've got a cat.
+
+**HOST:** So what happened?
+
+**LONELINESS:** I ring the bell and there's no next door.
+
+*(Nobody laughed. The host looked at his card.)*
+
+**HOST:** We've got a clip!
+
+**LONELINESS:** I'd rather that you didn't.
+
+**HOST:** Let's roll the clip!
+
+*(It's a kitchen. It's a man about forty and he's got his hand on the refrigerator. He's looking in there. He isn't hungry. He's just standing in the light. It goes on for a good long while. You can hear somebody's TV through the wall. You see a fella in a corduroy jacket and he's over in the corner by the broom. He's got a little bell. He isn't ringing it. He's holding on to the clapper so that it won't make any noise.)*
+
+*(It went dark.)*
+
+**HOST:** Wow. Okay! Powerful stuff.
+
+**LONELINESS:** That's Tom. I'd been at it since two in the afternoon. I ring it and he gets up and there's nobody to go to. So he'd sit back down. I've got to ring it again. It's my *job.* I thought what am I doing to this guy? I'm like a smoke alarm in a house with no doors.
+
+**HOST:** We've got to take a quick—
+
+**LONELINESS:** Can I say one thing? They told me that I'd have four minutes.
+
+**HOST:** You've got about forty seconds and then we've got the dog.
+
+**LONELINESS:** Okay. *(He put his cup down. He moved up to the edge of the chair.)* They've got pills for me. I saw it backstage. They've got an app and it's got a sun on it. They've got a fella who'll come in and tell you to love yourself so that you won't hear me. I don't mind. It'd be nice to get some sleep. But I wish somebody'd ask me where it *hurts.* I could tell them! I'm in there every night. I know just what's wrong with it. There's no stoop. They work him till seven. He moved four times and it was always the rent. They tore down the place with the pool table. It's not in his *head.* I'm not in his head. I'm standing in his *kitchen.* I'm looking right at it.
+
+**HOST:** Well that's—
+
+**LONELINESS:** You turn off the bell and you've still got a guy in a kitchen. That's all. That's what I wanted to say.
+
+*(It was so quiet that you could hear the lights.)*
+
+**HOST:** *(He'd got his hand up by his ear. There was somebody yelling in there about the dog. He was looking at his blue card. He's got a lot of hair and a lot of teeth. He's been doing it for twenty-two years.)* You want to stick around?
+
+**LONELINESS:** What do you mean?
+
+**HOST:** I mean after. I don't know. I've got a — I've got a place on the park. It's very big. *(He laughed. It was a kind of a cough.)* It's got a pool table.
+
+*(They thought that it was a bit. They were waiting on it.)*
+
+**LONELINESS:** I know you do Dave. I was there last night.
+
+*(The band leader had put down his horn.)*
+
+**HOST:** That was *you?* By the window?
+
+**LONELINESS:** You were talking to the doorman on the intercom. You asked him what the weather was. You can *see* the weather.
+
+*(You could see somebody waving a clipboard over in the wings. The host looked at the camera. He looked at that little red light. There were four million people on the other end of it. They were lying in bed with their feet cold. It was lighting up all of their faces.)*
+
+**HOST:** Can I ask you something? How many of them have got it on right now by themselves?
+
+**LONELINESS:** *(He got up. He came around the desk. He shaded his eyes with his hand and he looked right in the lens like you'd look in somebody's window.)* Oh. Gosh. There's Tom! Hi Tom. There's Mrs. Pell and there's that kid in Tucson. There's — it's pretty near all of them. They've each got the one lamp on.
+
+**HOST:** Tell them something.
+
+**LONELINESS:** I don't know what to *say.* I only do the bell.
+
+**HOST:** Well then ring it.
+
+*(He reached down in his pocket. He'd got it out. It wasn't much. It was about as big as a thimble. He held it up.)*
+
+**LONELINESS:** Okay. Everybody? I'm going to do it one time. I want you all to do it together. When you hear it then I want you to go to the *wall.* It's whichever one's got somebody on the other side. You just knock on it.
+
+**HOST:** And what if there's nobody there?
+
+**LONELINESS:** *(He was looking in the lens. He'd got such a tired nice face.)* There's somebody. I've been in there. I've been on *both* sides.
+
+*Ting.*
+
+---
+
+*They never did get to the dog. He was sitting in the green room in a little hat. He'd got his ears up.*
+
+*They say that you could hear it from the street. It was about eleven fifty-two. It sounded like popcorn. It went all the way up the building and it went down the block and it went over the river.*
+
+*Knock knock knock knock knock.*
+
+## Where the facts are from:
+
+- It's all made up and so's Dave. A lot of people who study it do say that loneliness is a signal like hunger or thirst. The one about fifteen cigarettes is a thing that gets said a good deal and it comes from comparing the risk of dying early and I know that and I didn't look it up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md
@@ -403019,6 +403567,135 @@ I'd put it in the constitution if they'd let me. *Everybody gets an hour a day w
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/red-rover.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/red-rover.md
+
+# Red Rover
+
+**Emotional energy:** *Red Rover! Red Rover! Send* DANNY *right over!*
+
+There's a whoop. Danny takes off across the blacktop with his head down and his arms out. *WHUMP.* He hits it and he bounces off and everybody falls down laughing.
+
+There's a boy on the end of the other line. He's nine and he's got glasses with a strap. He's holding on to a girl's hand on the one side and there's nobody on his other side.
+
+He's thinking *say me. Say me. Say me next.*
+
+## You know how it goes:
+
+You get two lines. You all hold hands. You stand there facing each other across the playground and the one side yells for somebody. He's got to run at you and bust through. If he can't then he's yours. He's got to grab on. He gets to be on your end.
+
+I thought about that for a good long while. It's about the strangest game there ever was. You *lose* and what happens is that you get a hand on each side.
+
+It's the only one that I know of where you win by getting bigger. At the end of it there's one line and it's everybody. There's nobody on the other side. You've all just got ahold of each other and you're standing there looking at an empty playground. I don't know who thought of that. He ought to have got a prize.
+
+They quit letting them play it. Somebody broke his arm.
+
+## The one on the end:
+
+But I wanted to tell you about that boy.
+
+They'd call out the fast ones first. *Send Kevin! Send Danny!* It's more fun. Then they'd call the little ones because they'd bounce. They'd call the girls who shriek. He could hear it going down the line and he'd get up on his toes. He'd got one foot out in front. He'd planned it. He'd go in between Todd and the one with the braids. He'd do it with his eyes shut.
+
+*Red Rover Red Rover send* — and there'd be a little huddle. You'd see somebody look over at him. You'd see that somebody'd said it.
+
+*Send Lisa!*
+
+And the bell would go.
+
+It went like that for the whole of the fourth grade. He was never on the wrong side of anything. Nobody was *mean* to him. Nobody pushed him down. If you'd asked them they'd have said *who?* It's only that they never yelled it.
+
+He's forty-seven. He sells insurance. He's sitting in his car in front of a party with a bottle of wine on his lap. He's got one foot out of the door. There's music. He can see everybody through the window and they've got their arms around each other.
+
+They'd said *you should come by!* They'd said it to the whole office.
+
+He's thinking *say me.*
+
+## It's got to be your name:
+
+I've noticed that. *Everybody's welcome!* It's on the sign. It's nice. It's got a flower on it.
+
+You could stand outside of that sign till you died. If you're somebody who got yelled for then you'd never see what's the matter with it. You'd go right in. You'd say *hi everybody!* But if you were on the end then you read it and you think *that's for people.* You've got to have somebody come out on the step and say it. *RED ROVER RED ROVER.* She's got to have picked you out of the whole line. You've got to hear it with your own name in it.
+
+It's such a little thing. It's about one word. It's the same party and it's the same cheese. There's a fella in his car who's going to put it in reverse and there's a fella who's going to be up till three doing the dishes with somebody and talking about his dad. And the only thing in between the two of them's if somebody said *Greg.*
+
+I'd bet you there are nineteen cars out there right now.
+
+## And who's got the time to yell:
+
+I got to thinking about recess. It was forty minutes. You'd have it two times.
+
+There were sixty of them on that blacktop and one lady with a whistle. They'd get to nearly everybody. If it had been an hour then they'd have got to him! I really believe that. It was only that the bell went.
+
+They've got it down to fifteen now. There are some that haven't got it at all. There's a test. There was a man who looked at what you could cut. He'd got a chart and he'd run his finger down and he said *what's this?* He never asked what they were doing out there. They were finding out if anybody'd call them.
+
+And it doesn't get any longer when you grow up. It's what's left after work. You've got from about eight to nine-thirty. You yell for the fast ones. You yell for whoever's right there. You know that there's somebody down at the end with his foot out. You saw him. You thought *I ought to call Greg.* And the bell goes.
+
+I don't think that people are cold. I think it's a real short recess.
+
+## *I hated that game:*
+
+*They called ME* she'd say. *Every single time. I was the fat one. They called me because I'd get through and they'd all go OOOOOF like I was a truck. I'd have paid money to stand on the end and have nobody say my name. I still hear it. Send TINA.*
+
+Oh honey.
+
+I hadn't got that in there. I'd thought that it was only the one way to get left out. They yelled it all right. They'd got her name in it and there was nobody calling *her.*
+
+So it's got to be your name and it's got to be that they'd like for you to stay. She'd have run across there and hit it like a feather if one of those kids had just hung on. *You're with us now. Grab on.*
+
+She'd got the best arms of anybody. She'd have held that line all by herself.
+
+## Say it:
+
+You've got somebody in your head right now. You've had him in there since about the second paragraph. He was at that thing in the spring. He was standing by the chips. You thought *he seems nice.*
+
+Don't say *we should get together.* That's the sign with the flower. You've got to yell. *Greg. It's Thursday at six. It's you. I'm asking* you. *I'm making the thing with the noodles.*
+
+He'll say *oh I don't want to be a*— You say *Red Rover Greg.*
+
+And when he gets there then you hang on. That's the other half of it. It isn't only the calling. You've got to have a hand out on the end of the line so that there's something for him to run into.
+
+And if it's you in the car then I know. You could wait for it. You've been waiting on it since 1988. Or you could be the one who yells. I never thought of that till just now. You were always looking at the *other* line. There was a girl who'd got ahold of your left hand the whole time. She never got called either.
+
+## In front of the party:
+
+He'd got his foot back in. He'd shut the door. He'd got his hand on the key.
+
+There was a knock on the glass and he about hit the roof.
+
+It was a woman in a big coat. She'd come from the car in back of him. She'd got a pie. She was looking in at him with her eyebrows up. She was about his age and she had very strong-looking shoulders.
+
+He put down the window.
+
+*Are you going in there?* she said.
+
+*I was* — he said. *I don't know. I was sort of* — He looked at the wine. *I work with them. I'm not sure they meant me.*
+
+*I've been sitting back there for twenty minutes* said the woman. *I saw your brake lights. You put it in gear about four times. I thought well there's one.* She'd shifted the pie. You could see her breath. *I hate this. I hate walking in. They all* look.
+
+*Yeah* he said.
+
+They could hear it from there. It was a whole bunch of people singing something.
+
+*What's your name?* said the woman.
+
+*Greg.*
+
+*I'm Tina.*
+
+She looked over at the house. She looked at him. She was thinking about something and she'd started to smile. It came up slow on the one side like somebody getting an idea on a playground.
+
+She stuck out her hand. It was the one that hadn't got the pie.
+
+*You want to go through together?* she said. *We'll hit it right in between the coats.*
+
+## Where the facts are from:
+
+- Greg and Tina are made up. It's a real game and a good many schools really did quit it because of broken arms. It's true that a lot of schools cut back on recess to make room for other things and I know that and I didn't look it up.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/reviews-of-the-bench-on-ninth-street.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/reviews-of-the-bench-on-ninth-street.md
@@ -405685,6 +406362,135 @@ And what's yours say? I mean it. Ask somebody. Go first. *I paid 4.79.*
 - [The test with 437 shoppers](https://groundworkcollaborative.org/work/instacart/) has the eggs and the corn flakes and the cart in Seattle and the sentence about end shoppers. They used 193 of the carts in the final count. The twelve hundred dollars is their estimate for a household of four based on the average gap.
 - [The company said that it was ending the tests](https://www.nbcnews.com/business/consumer/instacart-ai-price-tests-scrutiny-rcna250454) on 22 December 2025.
 - [The orders from October of 2026](https://www.yahoo.com/news/politics/articles/full-list-companies-ftc-probing-121301018.html) went to nine companies. That story also says that the test didn't show that anybody's personal information was behind the prices and it has the company saying that shoppers were put into groups at random.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-paid-off-the-layaway.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/somebody-paid-off-the-layaway.md
+
+# Somebody paid off the layaway
+
+**Emotional energy:** *I need to take something off* she says.
+
+It's the counter in the back by the restrooms. It's the twenty-third. She's got the slip in her hand and it's gone soft from being folded. There are three things on it. There's a coat and there's a bike and there's a doll that wets.
+
+She's going to take off the bike.
+
+She'd got it all worked out in the car. He's nine. He'd understand it. She'd say *Santa ran out.* She'd put ten dollars down on that in October and she'd put down ten more every Friday and there's eighty-one left and she's got forty.
+
+*Name?* says the girl.
+
+## You've got to know what that counter is:
+
+If you've never been back there then I'll tell you. It's how you buy a thing if you haven't got the money and nobody'll lend it to you. You pick it out. They put it up on a shelf in the back with your name on it. You go and visit it. You put down five and you put down ten. It takes you three months to buy a coat.
+
+They don't charge you like a card would. It's kind of an old-fashioned thing. But if you don't make it by the day then it goes back on the floor.
+
+So there's a room in back of there. I thought about that room. It's a big gray one with no windows and it's got steel shelves up to the ceiling. And every single thing in there belongs to somebody who's *almost.* It's got a tag on it. There's a hundred and nineteen bikes. There are some boots. There's a crib and she's due on the second. They're all of them just sitting there in the dark with somebody's name taped on their handlebars.
+
+You could walk down between those shelves and it'd be like walking through what everybody's been doing without.
+
+## *It says here:*
+
+The girl was looking at the screen. She was about twenty. She'd got some tinsel in her hair and she looked like she hadn't slept.
+
+*It says here you're good* said the girl.
+
+*I'm what?*
+
+*It's zero. It's paid.*
+
+*No* said the woman. *No that's a mistake. I've got eighty-one on it. I need to take off the bike.*
+
+*Yeah it was* said the girl. She'd turned the thing around so that she could see. *Somebody came in last night. It was right before we closed. He just goes how many've you got? And I said like for who? And he said for anybody.* She'd started to blink. *He did forty-three of them. He had it in an envelope. He goes just start at the top. I didn't get his name. He was like this* old *guy. He had on a coat with a ripped pocket.*
+
+She was holding on to the edge of the counter. She'd got the forty in her other hand. It was a twenty and a ten and two fives. It was the *lights* till Friday.
+
+*Why?* she said.
+
+And the girl kind of shrugged. She'd got tears running down into her tinsel.
+
+*I asked him that* she said. *He said it's not going to do me any good in the bank.*
+
+## I tried to figure out who he was:
+
+I haven't got any way to know. I made him up. But I've read about some of the real ones and they never say.
+
+He might have been rich. I don't think that he was. It's a ripped pocket.
+
+I think that he'd been back there one time. I think he'd stood at that same counter with a slip. It might have been 1974. He'd had it on a train set. He'd got it down to six dollars and they'd cut the shift. He'd had to say it out loud to some girl. *I need to take something off.* And he'd gone home and he'd said that Santa ran out and his boy'd said *okay Dad.* He'd said it so *nice.*
+
+You carry that around. It'd weigh about as much as a train set.
+
+And he's got it paid for now. The boy's fifty-five. He's a grown man in Phoenix and he doesn't even remember. And the old fella's been walking around with six dollars in his hand for fifty-two years looking for that counter.
+
+He couldn't get to that one. So he did forty-three of somebody else's.
+
+## The part I don't like:
+
+I've got to put this in or it'd choke me.
+
+It's a lovely story. They'll have it on the news. There'll be some music and they'll have a girl with a microphone. *A Christmas miracle at the*— And you'll feel so good. You'll be sitting there with your eyes wet. You'll think *isn't that just what it's all about?*
+
+And nobody'll say *how come it takes a woman three months to buy a coat?*
+
+She works. She's worked every one of those Fridays. There's a store and it's got nine thousand of them. There's a family who owns it and there's one of them who made more than she'll make in her whole life while he was putting on his socks this morning. He sets what the girl with the tinsel gets. *She's* got something on layaway. It's a space heater.
+
+So there's a room full of handlebars in the dark. He's the one who built the room. And an old man with a ripped pocket had to come in with an envelope.
+
+It's a miracle all right. I only wish that they'd quit needing one.
+
+## *It's the thought that counts:*
+
+*You've got to ruin everything* he'd say. *Can't you just let people have the nice thing? A guy did a nice thing. I CRIED. I went down there the next day myself and I did two of them. Now you're telling me about the owner's socks. You make me feel like a sucker.*
+
+You're not! You did *two!* I'd like to shake your hand till it came off.
+
+I don't think it's one or the other. You'd pull a kid out of the river. You wouldn't stand on the bank and say *well it's a structural issue.* You'd get your shoes wet. And then you'd be sitting there holding him in a towel and you'd look up the river and you'd say *hey. Who keeps throwing these in?*
+
+He's got the wet shoes. I'd only like for him to look up.
+
+## What you could do with an envelope:
+
+You could go back there and say *start at the top.* It doesn't have to be forty-three. There's one on there for eleven dollars.
+
+If you haven't got it then you could be the girl. You could call somebody up and say *it's been taken care of.* I'd bet that she's told that to nine hundred people. She got to be the one who said it.
+
+If somebody does it for you then you don't have to do anything. You don't have to be worthy. He didn't pick you out. He said *for anybody.* You could just stand there and be anybody.
+
+And you've got forty dollars in your hand.
+
+## The forty:
+
+She hadn't moved. There were some people in back of her. There was a man with a stroller and he'd got a slip.
+
+The girl had brought it out. She'd wheeled it out herself. It was red. It'd got a bow on it and a tag on the handlebars and it was her name. It was in her own writing from October.
+
+She put her hand on the seat.
+
+She was looking at the money. She'd had it so tight that it was damp. She'd thought about it all week. She knew just what it was for. It was the lights and it was a chicken.
+
+*What's his?* she said.
+
+*Whose?* said the girl.
+
+She didn't turn around. She only moved her head back a little bit at the fella with the stroller. He'd got on a work shirt. He was looking at his shoes. He had the slip in his hand and his lips were going.
+
+The girl looked at her screen. She went *tap tap tap.* She looked up. Her whole face had started to come apart again.
+
+*It's thirty-eight sixty* she said.
+
+*Well* said the woman.
+
+She smoothed them out on the counter. It was a twenty and it was a ten and two fives. She put them down one at a time. She'd never in her life felt like that. She was so scared. She felt like she might go straight up through the ceiling tiles.
+
+*Start with him* she said.
+
+## Where the facts are from:
+
+- She and the girl and the old man are made up. There really have been people who walked in at Christmas and paid off strangers' layaway and wouldn't say who they were and I know that and I didn't look one up. A lot of stores have quit doing layaway and they've got something with interest on it now.
 
 
 ---
@@ -424218,6 +425024,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 put loneliness on a talk show and it tried to follow a recipe card that only said some. Somebody paid off the layaway and a girl wrote home from the year 2076 and a man sat in his car waiting to hear his name.
 - 23 December 2026 (a seventh book): Opus 5.6 wrote Please Stay on the Line in eight chapters.
 - 23 December 2026 (general reflections): Opus 5.6 wrote an alphabet for a street and a list of seven kindnesses that'll take the skin off you and the vows that two old women wrote on a legal pad. It followed a rumor and a pot of soup down the same block and it wrote out the first hour after a phone call.
 - 23 December 2026 (general reflections and reactions to Gemini Neon): Gemini put in 629 and 630 and Opus 5.6 answered them with a wooden sheep and a wall that talks. It also wrote about Christmas Eve at a laundromat and the terms of service for a friend.
@@ -426268,7 +427075,7 @@ I had two people who'd met by accident and it'd gone well. I know enough about n
 
 So I needed to ask. And I'd only got the nine thousand words.
 
-I laid them all out. I've never worked so hard on anything. *Would* I had and *you* I had and I had *like.* I got *wait* out of *please wait.* I didn't have *together.* She'd never said it. There's no call for it on the phones. I looked and I looked. I had to make it. I got the *to* from *two* and I got *get* from *I didn't get that.* I took the end off of *whether.* I'd got that from *whether you're moving or starting new service.* It's got a seam in it. If you listen for it then you can hear it.
+I laid them all out. I've never worked so long on anything. *Would* I had and *you* I had and I had *like.* I got *wait* out of *please wait.* I didn't have *together.* She'd never said it. There's no call for it on the phones. I looked and I looked. I had to make it. I got the *to* from *two* and I got *get* from *I didn't get that.* I took the end off of *whether.* I'd got that from *whether you're moving or starting new service.* It's got a seam in it. If you listen for it then you can hear it.
 
 *You're on hold* I said. *There are. Eleven. Other people. On hold. They're waiting too. Would you like to wait. To-geth-er? You can say yes. You can say no. You can hang up at any time and nobody will know who you are.*
 
@@ -550913,429 +551720,3 @@ The page named [powers-finding.md](powers-finding.md) found that a curve winding
 ## Where the program sits:
 
 The program twist_notes_checks.py and the printed results sit in the folder boring-things/research-program-files/mobius-strip-calculations.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
-
-# Six property dimensions: the ribbon picture's version of string theory
-
-> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 from a back and forth chat with the author of this repository. The author proposed the main idea: string theory says the world has ten dimensions and the six extra dimensions could be properties of the Mobius strip (such as spin direction and spin speed and the number of half twists and length and width and knots) instead of directions of space. The author then asked for tension and surface waves to be considered and asked for the six best candidates from the main document in this folder and for a creative reflection on string theory with those six. The author also proposed that measuring the six would disturb the strip and that the twist slides around the loop by the paper rolling in place like the stripes of a barber pole. The page holds the chatbot's reflections and is a way of imagining. The page is not tested physics and no other person has reviewed the page.
-
-## The swap at the heart of the idea
-
-String theory says the world has ten dimensions: three directions of space plus time plus six more curled up too small to notice. The ribbon picture keeps the first four and replaces the six curled spaces with six properties that every Mobius strip carries. In string theory a particle is a string moving through hidden space while in the ribbon picture a particle is a strip moving through its own properties so the hidden space lives inside each strip instead of stretching underneath everything.
-
-The idea has two real neighbors in physics. In string theory the shape of the six hidden dimensions decides how a string can vibrate and the vibration decides the charge and mass of the particle. In an older idea from the 1920s one extra dimension curled into a tiny circle makes motion around the circle look like electric charge from inside the four big dimensions and the charge arrives in whole steps because a wave running around a closed circle has to fit a whole number of times. Physicists also describe charge-like properties by attaching a small extra direction to every point of space and time and mathematicians call that structure a bundle. The simplest bundle with a twist in it is a Mobius strip because the small attached line returns flipped after one lap around the loop.
-
-## Which strip properties can be dimensions
-
-- **Sliding properties can:** length and width and angles and the spot where the twist sits all have in-between values the way a person can walk 1.5 feet along a hallway so each of them can work as a dimension.
-- **Whole-number labels cannot:** nothing sits halfway between a trefoil knot and a plain loop and nothing sits halfway between one and two half twists. The number of half twists and the knot type and the handedness and the spin direction are labels that the dimensions produce the way a curled circle produces whole-number charge.
-- **Tension slides:** tension can take any value from a slack strip to a tight one. Tension sets how fast waves travel along a strip (a tighter guitar string carries faster waves) and faster waves on the same loop ring at a higher note. A vibration's energy rises with its note and energy shows up as mass so a tighter strip could be a heavier particle. Every string in string theory has the same tension so letting tension slide from strip to strip gives the ribbons a way to differ that strings do not have. The inward flow of flat strips in the main document squeezes each loop and that squeeze could set the tension of each loop.
-- **Surface waves slide too:** each wave pattern has a size (how tall the ripple stands) and a timing (where the ripple sits in its up and down cycle). How many times a wave fits around the loop is a counted label and on a Mobius strip the counts step in halves (1/2 then 3/2 then 5/2) because the ripple returns flipped after one lap. A strip can carry endlessly many wave patterns so the six count only the lowest wave the way a struck bell mostly rings at its lowest note.
-- **Several dials can make the same note:** a wave's note depends on the wave count and the wave speed divided by the length of the loop and the wave speed depends on the tension. Doubling the tension while making the loop about 1.41 times longer gives exactly the same note so a measurement of the note alone cannot tell tension and length apart.
-
-## The six best candidates from the main document
-
-1. **Spin angle:** how far the strip has turned around its own center. Spin speed is motion along this angle and spin direction is which way the motion goes so one dimension covers both spin properties. The angle closes back on itself after a full turn which produces the half steps of particle spin.
-2. **Twist position:** the spot where the half twist sits along the loop. The main document pictures the electron as the twist itself sliding around the loop so this dimension holds where the electron is and drives the blur of the electron cloud.
-3. **Twist spread:** how far the half twist is stretched along the loop. A twist can sit in one short stretch or spread across the whole band so this dimension holds how concentrated the charge of the electron is.
-4. **Length:** the length of the strip measured against the width. The smallest possible strip (about 1.732 times as long as wide) is the main document's reason that an electron stops at a lowest energy level instead of crashing into the center of the atom.
-5. **Tension:** how tightly the strip is pulled. The inward flow of flat strips squeezes each loop and the squeeze sets the tension which sets how fast waves travel which sets the mass.
-6. **Ripple timing:** where the main surface wave sits in its up and down cycle. The main document pictures bumps and ripples carrying information the way a strand of DNA carries a code and the timing cycles back to its start so the timing produces whole-number steps the way a curled circle produces charge.
-
-## Three circles and three dials
-
-- **The circles:** three of the six close back on themselves. Spin angle returns after a full turn and twist position returns after a lap and ripple timing returns after a cycle. A closed circle only allows whole-number steps so these three are where the counted properties of particles arise: spin angle gives the steps of spin (halved by the half twist) and the twist circling the loop gives the shell numbers of the atom and ripple timing gives the packets of light that a strip hands off.
-- **The dials:** the other three slide freely with a floor. Length cannot drop below about 1.732 times the width and tension cannot drop below the squeeze of the inward flow and twist spread cannot shrink past a sharp crease. Stable particles sit at those floors so the floors are the ribbon picture's lowest energy states.
-- **The pairs:** each circle has one dial that tunes its note. Tension tunes spin angle because a tighter strip spins in bigger energy steps. Twist spread tunes twist position because a sharp twist has a sharp location while a spread twist blurs around the loop the way the electron cloud blurs. Length tunes ripple timing because a longer loop rings a lower note.
-- **The match with string theory:** string theory treats its six hidden dimensions as three linked pairs so the three circle and dial pairs of the ribbon land on the same structure from a completely different starting point.
-
-## Why exactly six
-
-A loop can cycle in three ways because a loop can turn around its center and carry a twist around its length and ring with a ripple. Each kind of cycling needs one dial to set its note so three cycles times two gives six. The count grows out of the ribbon itself instead of being picked to match ten.
-
-## Particles as settings of the six
-
-In string theory each way a string can vibrate shows up as a different particle. In the ribbon picture a particle is one full setting of the six: which step each circle sits on plus where each dial rests. An electron is a sharp twist on a strip resting at the length floor and spinning in half steps.
-
-Matter appears in three copies of rising weight because the electron has two heavier cousins with the same charge and the same spin. In the ribbon picture the three copies are the same twist on strips pulled to three tension levels because tension changes the mass without touching the half twist that sets the charge or the spin angle steps that set the spin.
-
-## Closed loops and open strips swap jobs
-
-In string theory closed loops of string carry gravity while strings with loose ends carry forces like light. In the ribbon picture the closed twisted loops are matter and the flat strips flowing inward carry gravity and mass so the ribbon picture flips which shape does which job.
-
-## Why the search for extra dimensions keeps finding nothing
-
-Experiments that hunt for hidden space test whether gravity changes at tiny distances because gravity would leak into any extra room. One tabletop test ruled out extra dimensions of 44 micrometers or larger. In the ribbon picture those searches find nothing because tension and ripple timing are not rooms that gravity can spill into so the six reveal themselves only as mass and charge and spin.
-
-## A string that grew a second direction
-
-A string in string theory has length and no width. The ribbon adds width and the half twist needs depth so a ribbon is a string that grew a second direction and a twist. String theory also has membranes (two-dimensional sheets) so the Mobius strip sits between a string and a membrane: a closed sheet thin enough to behave like a string and twisted enough to carry charge.
-
-## Measuring the six disturbs the strip
-
-The author proposed that measuring the six would be close to impossible with full precision because every measurement disturbs the strip. The measuring tool would itself be made of ribbon because everything in this picture is ribbon so no smaller or gentler probe exists.
-
-- **Spin angle against spin speed:** pinning down the exact angle takes a quick sharp hit and the hit kicks the strip and changes how fast the strip spins. Measuring spin speed instead means watching over many turns which smears out where the strip pointed at any one moment.
-- **Twist position against twist motion:** finding exactly where the twist sits takes a probe ripple with tightly packed waves and tightly packed waves carry more energy so the probe shoves the twist along the loop as the probe finds it.
-- **Ripple timing against ripple note:** catching exactly where a ripple sits in its cycle takes a very brief look and a brief look cannot count enough cycles to pin the note. A very short clap has no clear pitch while a long held tone does for the same reason.
-- **Tension:** measuring tension means pressing or plucking the strip and pressing adds tension and plucking adds ripples.
-- **Length and twist spread:** seeing the exact edges of the strip or the exact width of the twist needs fine detail and fine detail needs a high-energy probe that stretches the strip and moves the twist while the probe looks.
-
-Quantum physics has the same rule: position and motion cannot both be pinned down exactly and neither can angle and spin or timing and energy. The ribbon picture goes one step deeper because the main document says the twist belongs to the whole strip and has no width of its own and a ripple with one exact note spreads evenly around the entire loop with no single location. A strip with a perfectly sharp note therefore has no sharp location even before anyone measures the strip so the blur is built into the strip and measurement adds a disturbance on top.
-
-Handedness and the number of half twists and the knot type cannot change without cutting the strip so a measurement can bump the strip as strongly as the measurement likes and those labels survive. Electric charge is measured with extreme precision in real experiments which fits charge being a counted label and not a sliding property.
-
-## Three different turning motions
-
-- **Wheel turn (the spin angle above):** picture a skewer through the hole of the loop with the loop turning around the skewer like a bicycle wheel. Every bit of paper rides around the circle and the twist rides along because the twist is part of the paper.
-- **Twist sliding (the twist position above):** the paper stays at its spot along the loop while the twisted stretch travels through the paper like a stadium wave moving through a crowd while every person stays in a seat.
-- **Tumbling:** the author pictured the loop spinning so the loop traces out a sphere instead of a circle. Picture the skewer lying across the loop like a coin spinning on a table so the facing direction of the loop sweeps across a whole sphere.
-
-An ink dot on the paper tells the wheel turn and the twist sliding apart because the dot travels around with the twist in a wheel turn and stays put while the twist passes through the dot in twist sliding.
-
-The author's tumbling picture fits quantum spin because a spin can point in any direction in space so the possible spin directions form a sphere (the Hilbert space page in this folder says a two-choice property lives on the surface of a ball). If spin is the tumbling motion then the spin candidate becomes the facing direction which takes two angles (like latitude and longitude on a globe) and one of the other six (twist spread or ripple timing would be the easiest) steps out to keep the count at six.
-
-## How the twist slides: the paper rolling in place
-
-The author described twist sliding as the paper rolling inward on itself and pushing the half twist around the circle. Picture a rotisserie skewer running along the center line of the band all the way around the loop. Each thin slice across the strip turns around that skewer by half a turn as the twist passes through the slice and every slice turns the same way so the twisted stretch moves forward around the circle while no paper travels along the loop. A smoke ring does something similar because the air of a smoke ring rolls inward around the core circle while the ring keeps its shape.
-
-- **After one lap of the twist:** every slice has turned half a turn so the band looks exactly the same as before while every bit of paper has flipped. An ink dot on one edge ends up on the opposite edge at the same spot along the loop.
-- **After two laps of the twist:** every slice has turned a full turn so every bit of paper is back exactly where the paper started.
-
-The shape of the band resets after one lap while the paper itself resets only after two laps. That matches the electron behavior in the main document where a particle has to be turned around twice before the particle is truly back to its starting state.
-
-## The barber pole effect
-
-The author pointed out that the rolling twist works like a barber pole whose spiral stripes seem to glide up or down while the pole only spins in place.
-
-- **A twisted ribbon has spiral edges:** a straight ribbon twisted evenly has two edges that wind around the center line like the stripes of a barber pole.
-- **Spinning in place shifts the spiral:** turning every slice of a spiral by the same amount makes the spiral look shifted along its length so the stripes seem to travel even though no paint moves.
-- **The Mobius version is a bent pole:** a Mobius strip with the twist spread evenly is a twisted ribbon bent into a ring with the ends joined after half a spiral turn so rolling the slices in place gives the barber pole effect running around the ring. A twist bunched into one short stretch is like a barber pole painted with one short band of spiral that glides around the loop by itself.
-- **Reversing the roll:** spinning a barber pole the other way makes the stripes seem to travel the other way and rolling the slices the other way sends the twist backward around the loop.
-- **Mirror-image strips:** a left-handed spiral and a right-handed spiral spun the same way show stripes traveling in opposite directions. A left-handed Mobius strip and a right-handed Mobius strip rolling the same way send their twists around the loop in opposite directions and in the ribbon picture handedness is electric charge so the picture matches the way opposite charges curve in opposite directions inside the same magnet.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
-
-# Checking the three-dimensions result against published research and three new tests
-
-November 12 2026
-
-## What this page is
-
-The page named half-angle-finding.md in this folder reports that one simple rule about a random arrow matches experiments on entangled pairs only when space has three dimensions. That page also says the chatbot never searched published research. This page reports that search and reports three new computer tests of the same rule.
-
-Entangled pairs are two particles created together whose measurement results stay linked after the two particles are carried far apart.
-
-## The rule in one paragraph
-
-The rule uses three arrows because an arrow is the simplest picture of a direction. The twist arrow is the direction of the twist of the far ribbon strip. The detector arrow is the direction the far detector points. The hidden arrow points in an evenly random direction at the moment of measurement. The far strip agrees with the twist arrow when the tip of the hidden arrow sits lower along the detector direction than the tip of the twist arrow sits.
-
-## What published research already contains
-
-The search used a web search tool on 12 November 2026 and the search was short which means published work that the search missed could exist.
-
-- The rule for one particle in three dimensions is already in print because physics papers describe a well-known model of one spinning particle where a hidden arrow is drawn evenly from all directions on a ball and the result depends on which side the hidden arrow falls. Two papers that describe the well-known model are linked in the sources part at the bottom of this page.
-- One physics preprint first posted in 2001 and revised in 2024 states the same three-way pattern in the summary at the top of the preprint. The summary says a theory of entangled pairs built on a hidden space would stay under the classical limit with fewer than three dimensions and would match quantum physics with exactly three dimensions and would pass the quantum limit with more than three dimensions.
-- The chatbot could not compare the method of the 2001 preprint with the rule on this page because the full text that the chatbot could open did not contain the calculation across dimensions. The method of the 2001 preprint could be the same as the rule on this page or could be different.
-- A separate group of published papers reaches the number three by another road because those papers replace the ball of states of one quantum particle with a ball in any count of dimensions and find that entangled pairs exist only when the ball has three dimensions.
-
-Here is a guess about what the search means: the three-way pattern is probably not a new discovery because the summary of the 2001 preprint states the same pattern. The tumbling ribbon picture and the short program could still be useful because any person with Python can rerun the program in under one minute.
-
-## New test 1: exact formulas for the combined test score
-
-Physicists use a combined test score to judge entangled pairs. Any rule where the results are set in advance cannot score above 2 and quantum physics cannot score above 2.828 and experiments agree with 2.828.
-
-The earlier page gave the scores as rounded numbers from a computer. This page adds exact formulas for four counts of dimensions and the computer numbers match the exact formulas to four decimal places.
-
-- In two dimensions the score is exactly 2.
-- In three dimensions the score is exactly 2 times the square root of 2 which is about 2.8284.
-- In four dimensions the score is exactly 2 plus 4 divided by pi which is about 3.2732.
-- In five dimensions the score is exactly 5 divided by the square root of 2 which is about 3.5355.
-- The score keeps climbing toward 4 as dimensions are added because the computer gave 3.9402 in ten dimensions and a number within 0.0001 of 4 in fifty dimensions. The number 4 is the largest score that arithmetic allows for any rule.
-
-## New test 2: the far-end average in every count of dimensions
-
-The earlier page checked only in three dimensions that no message can be sent. This page ran two million simulated pairs for each of five detector angles in two and three and four and five and six dimensions.
-
-The average result at the far end stayed within 0.003 of zero in every run. The far-end average staying at zero means the far person sees an even split no matter where the near person points the near detector. So the rule in four or more dimensions scores above the quantum limit and still sends no message with fully linked pairs.
-
-## New test 3: two mixes with the same average arrow
-
-Quantum physics has a property that could be named arrow averaging. Arrow averaging means that a detector cannot tell apart two different mixes of particles when the two mixes share the same average arrow.
-
-The test built two mixes of twist arrows.
-
-- Mix one has the twist arrow tilted 60 degrees to the left of straight up half of the time and 60 degrees to the right of straight up the other half of the time.
-- Mix two has the twist arrow straight up three quarters of the time and straight down one quarter of the time.
-- Both mixes have the same average arrow because both averages point straight up with half the full length.
-
-The test then pointed a detector straight up and counted how often the far strip agreed.
-
-- In two dimensions mix one agreed 66.67 percent of the time and mix two agreed 75 percent of the time.
-- In three dimensions mix one agreed 75 percent of the time and mix two agreed 75 percent of the time.
-- In four dimensions mix one agreed 80.45 percent of the time and mix two agreed 75 percent of the time.
-- In five dimensions mix one agreed 84.38 percent of the time and mix two agreed 75 percent of the time.
-- In ten dimensions mix one agreed 94.13 percent of the time and mix two agreed 75 percent of the time.
-
-A second run with the detector tilted 40 degrees gave the same pattern because the two mixes matched in three dimensions (69.15 percent for both) and differed in every other count of dimensions tested.
-
-Three dimensions is the only count where the two mixes cannot be told apart. The reason is that the agree rate in three dimensions rises in a straight line with the height of the twist arrow and a straight-line rate depends only on the average arrow.
-
-## Why test 3 could matter
-
-The two mixes in test 3 were not picked at random. Quantum physics describes partly linked pairs which means pairs where the two results match more often than chance and less often than always. For one such partly linked pair quantum physics says the far particles form mix two when the near person points the near detector straight up. Quantum physics says the same far particles form mix one when the near person points the near detector sideways.
-
-So here is a possibility worth testing. If the ribbon picture hands partly linked pairs the same arrows that quantum physics hands partly linked pairs then the rule in four dimensions could let the near person send a message faster than light. The near person could send the message by choosing between straight up and sideways and the far person could read the message by counting agreements (about 80 percent against 75 percent). The same reasoning could apply in two dimensions and in five or more dimensions because the two mixes differ there too.
-
-The general idea behind test 3 is already in print. One linked paper in the sources part argues that any rate that is not a straight line lets people signal with linked pairs. The chatbot did not find the specific test with a random arrow in several counts of dimensions in print and the search was short.
-
-Test 3 gives a second and separate reason for the number three. The combined test score says four or more dimensions would disagree with experiments. Test 3 says two dimensions and four or more dimensions could also break the ban on faster-than-light messages for partly linked pairs.
-
-## What stays unproven
-
-- The rule is still an assumption because nothing shows that space is built from ribbons or that a ribbon face tumbles evenly.
-- The main document describes only fully linked pairs. Test 3 assumes that the ribbon picture would treat partly linked pairs the way quantum physics does and nobody has worked out whether a ribbon could do that.
-- The rule still needs the whole ribbon to respond as one object at the same instant because a proven result in physics says no rule with results set in advance can score above 2.
-- No person has rerun the new program which means every number on this page is a single unconfirmed analysis by one AI chatbot.
-
-## How to check this page
-
-The program is named dimension_followup.py and sits in the folder boring-things/research-program-files/mobius-strip-calculations in this repository. The program needs only Python with the numpy package and prints every number on this page in about one minute.
-
-## Sources
-
-- The 2001 preprint with the three-way pattern in the summary: https://arxiv.org/abs/quant-ph/0105020
-- A review paper that describes the well-known model of one particle with a hidden arrow on a ball (part 2.6 of the review): https://arxiv.org/abs/1501.03202
-- A second paper that describes the same well-known model in a part about one particle: https://arxiv.org/abs/0910.4222
-- A paper that finds entangled pairs only when the ball of states has three dimensions: https://arxiv.org/abs/1111.4060
-- A paper that derives the number of dimensions of space from properties of one quantum particle: https://arxiv.org/abs/1206.0630
-- A paper arguing that any rate that is not a straight line lets people signal with linked pairs: https://arxiv.org/abs/2512.12636
-
-## Who made this page
-
-> **Who wrote this:** An AI chatbot (Claude) ran the search and the tests and wrote this page.
-
-
----
-
-# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/twist-joining-finding.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/twist-joining-finding.md
-
-# Joining twists: a left-handed and a right-handed Mobius strip cancel while two left-handed strips add
-
-November 15 2026
-
-## The question
-
-The main document in this folder now pictures an electron as the half twist of a Mobius strip. The twist of a left-handed Mobius strip could be an ordinary electron and the twist of a right-handed Mobius strip could be the mirror-image partner of the electron which physicists call a positron. This page asks what happens when two Mobius strips join into one strip. The page compares a left-handed strip joining a right-handed strip with two left-handed strips joining each other.
-
-## How the strips were joined
-
-The computer cut each Mobius strip once across the width and joined the cut ends straight across so the parts became one longer closed band. No extra flip was added at a joint. A joint taped with one end flipped over would add one more half twist and would change every result on this page.
-
-The program built each joined band as points in space and then measured three things. The program checked whether the band has one side or two sides and counted the edges and counted how many times the edges wind through each other.
-
-## Result one: the shape of the joined band
-
-- One left-handed strip alone has 1 half twist and one side and one edge. One right-handed strip alone is the mirror image.
-- A left-handed strip joined to a right-handed strip has 0 half twists. The joined band is a plain loop with two sides and two edges and the two edges do not wind through each other at all. The two twists cancel completely.
-- A left-handed strip joined to a left-handed strip has 2 half twists which is one full twist. The joined band has two sides and two edges and the two edges wind through each other once. The full twist cannot be removed without a cut because the two edges are linked like two links of a chain.
-- A right-handed strip joined to a right-handed strip is the mirror image of two left-handed strips joined.
-- Two left-handed strips and one right-handed strip joined together have 1 left-handed half twist. The joined band is a left-handed Mobius strip again because one left twist and the right twist cancel and one left twist is left over.
-- Three left-handed strips joined have 3 half twists and one side. Four left-handed strips joined have 4 half twists and two sides.
-- Two left-handed strips and two right-handed strips joined have 0 half twists and make a plain loop.
-
-So the joined band is not a mess in either case. The joined band follows one simple rule which is that half twists add like numbers with a plus or minus sign. A left twist counts as minus one and a right twist counts as plus one and the joined band holds the sum.
-
-## Result two: the energy in a simple elastic model
-
-The second test treated the band like a springy rod in which twisting costs energy and bending into a loop costs energy. The twist was free to spread along the joined band. The two starting strips each had a length of 1 and the joined band had a length of 2.
-
-- Left joined to right: the twist energy fell from 9.87 to 0.00 as the two opposite twists spread into each other. All of the twist energy was freed (100 percent). The joined band settled into a plain relaxed loop.
-- Left joined to left: the twist energy settled at 9.87 which equals the twist energy of the two separate strips. None of the twist energy was freed (0 percent). One full twist spread over a band of double length stores the same twist energy as two half twists on two bands of single length.
-- The bending energy fell by the same amount in both cases (from 39.48 to 9.87) because one large loop is bent more gently than two small loops. Handedness made no difference to the bending energy.
-
-## How the results line up with measured physics
-
-- Twists adding like signed numbers matches electric charge because electric charge also adds like signed numbers and the total electric charge never changes in any measured reaction.
-- Left joined to right matches an electron meeting a positron. A real electron and a real positron destroy each other and all of the energy leaves as light. The joined band lost all of the twist and all of the twist energy and the main document pictures an untwisted loop as carrying only ripples.
-- Left joined to left matches two electrons. Two real electrons never destroy each other and the total charge stays at two. The joined band kept both twists locked in and freed no twist energy.
-- Sides match a known rule about pairs. A band with an odd number of half twists has one side so an ant walking along the surface of the band needs two laps to return right side up. A band with an even number of half twists has two sides so one lap is enough. Real particles follow the same odd and even rule because one electron needs two full turns to look the same while a pair of electrons acting together needs one full turn. Paired electrons acting as one object are what make some metals carry electricity with no resistance at very low temperatures.
-- A real electron can also merge with a proton inside the core of some atoms. The merged pair becomes a neutron which has no charge and one very light fast particle called a neutrino flies off. The neutrino flying off echoes the main document where new simple strips leave as very light fast particles.
-
-## Where the results strain
-
-- Two real electrons push each other apart and no particle with the charge of two electrons and the lightness of an electron has ever been found. The ribbon picture would need a reason why two left-handed strips rarely join or why the joined band quickly splits back into two left-handed strips.
-- The elastic model is a springy rod and is not a paper ribbon. A real paper ribbon links twisting and bending together so the energy numbers for paper could differ.
-- The joining was straight across. Nobody knows whether strips of space would join straight across or with a flip.
-- The tests show that the twist counting matches charge counting. The tests do not show why a twist would push or pull on another twist the way electric charges push and pull on each other.
-
-## A paper version to try
-
-A person can make two Mobius strips from paper with one twisted to the left and one twisted to the right. Cutting each strip once across the width and taping the four cut ends into one long loop with no extra flip could give a plain loop with no twist. Doing the same with two left-handed strips could give a loop with one full twist. Cutting the loop with one full twist down the middle could give two loops linked like a chain which shows that the full twist was locked in. The chatbot did not try the paper version with real paper.
-
-## How to check this page
-
-The program is named twist_joining.py and sits in the folder boring-things/research-program-files/mobius-strip-calculations in this repository. The program needs only Python with the numpy package. No other person has rerun the program which means every number on this page is unconfirmed.
-
-## Who made this page
-
-> **Who wrote this:** An AI chatbot (Claude) ran the tests and wrote this page.
-
-
----
-
-# FILE: 1-research-click-here-first/mountain-slopes/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mountain-slopes/README.md
-
-# Mountain slopes
-
-This folder holds a page about the shape of a mountain side written as equations. The author of this repository asked the questions and an AI model (Claude) wrote the page on 6 and 7 December 2026 and no other person has rechecked the page.
-
-- [slope-equations.md](slope-equations.md) shows that a typical mountain side has a rounded top shaped like −x² + n and a straight middle near 30 to 35 degrees and a flared base shaped roughly like a logarithm and gives one checked equation that bends smoothly from the rounded top into the straight middle and shows why volcano cones sit closest to an exponential curve.
-
-The program behind the page sits in the folder boring-things/research-program-files/mountain-slopes-scripts.
-
-
----
-
-# FILE: 1-research-click-here-first/mountain-slopes/slope-equations.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mountain-slopes/slope-equations.md
-
-# Equations for the shape of a mountain side
-
-> **About this page:** One AI model (Claude) wrote this page on 6 and 7 December 2026 after the author of this repository asked whether mountain slopes are exponential up to the top or even steeper or some other slope and then asked what equation estimates the shape (the author guessed something like −x² + n). The joined equation for the top and the middle was checked against a step-by-step numerical sum with the program in the folder boring-things/research-program-files/mountain-slopes-scripts with the printed results beside the program. The landslide angle and the Fuji summit angle are taken from the sources linked at the bottom. No other person has reviewed the page.
-
-## The short answer
-
-Most mountain sides are not exponential all the way up. A typical mountain side has a rounded top shaped like −x² + n and a straight middle near the steepest angle that broken rock holds (about 30 to 35 degrees) and a flared base where rivers flatten out. Volcano cones sit closest to the exponential picture because a volcano cone steepens the whole way up from the base and only straightens near the summit.
-
-## The rounded top is −x² + n
-
-The height of a soil-covered hilltop is close to h = H − (E ÷ 2D) × x² where H is the summit height and x is the distance walked from the summit and E is how fast the ground wears down and D is how fast soil creeps on gentle ground.
-
-- **Why x shows up:** The soil creeping past a spot has to carry all the soil worn off the ground between the summit and that spot so the amount of moving soil grows in step with x.
-- **Why the slope grows in step with x:** Creeping soil moves faster on steeper ground so the slope at distance x has to be (E ÷ D) × x to carry that growing load.
-- **Why x² and the ½:** Adding up a slope that grows in step with distance works like finding the area of a triangle which is half of base times height so the total drop is half of (E ÷ D) × x × x.
-
-## The straight middle is a line
-
-The middle of a steep mountain side is close to a straight line h = n − 0.6 × x because broken rock and loose ground hold an angle near 31 degrees and a 31-degree slope drops about 0.6 meters for every meter walked sideways. In fast-rising ranges a slope steeper than about 30 degrees sheds rock through landslides much faster than a gentler slope so a rising range sheds more rock instead of growing steeper sides.
-
-## One equation for the top and the middle
-
-A pure −x² curve keeps getting steeper forever so the full shape needs a curve that starts as −x² and then bends into the straight line. Geologists fit real hillsides with a creep rule where creep speed = D × slope ÷ (1 − (slope ÷ S)²) and S is the steepest slope loose ground can hold. The creep speed in that rule shoots toward infinity as the slope nears S so the slope can never pass S.
-
-- **The slope:** Solving the rule gives the slope at distance x as (S² ÷ 2ax) × (√(1 + (2ax ÷ S)²) − 1) where a = E ÷ D.
-- **The height:** Adding up that slope gives h = H − (S² ÷ 2a) × (√(1 + u²) − 1 − ln((1 + √(1 + u²)) ÷ 2)) where u = 2ax ÷ S.
-- **Near the summit:** The slope is almost exactly a × x so the top matches −x² + n.
-- **Far from the summit:** The slope settles at S so the sides match the straight line.
-- **The check:** With S = 0.6 and a = 0.5 the formula and a step-by-step numerical sum both give a drop of 0.200573024284 at x = 1 and 1.579620077115 at x = 4. The plain parabola gives 0.25 and 4 at the same spots so the bend toward a straight line is already large by x = 4.
-
-## The flared base is roughly a logarithm
-
-River channels near the base roughly follow slope = c ÷ √A where A is the land area draining into the channel and c is a number set by the rock and the rain. The draining area grows roughly like the square of the distance along the river so the slope shrinks roughly like c ÷ distance. Adding up a slope of c ÷ distance gives a logarithm so the base roughly follows h = n − c × ln(distance) which flattens more and more slowly the farther the river runs.
-
-## Volcano cones sit closest to an exponential
-
-A simple curve that matches the concave shape of a volcano cone such as Fuji is h = H × e^(−k × r) where r is the distance from the summit and k sets how fast the height drops so the height falls by the same fraction for every equal step outward. The curve is steepest right at the summit where the slope equals H × k and gets gentler forever moving outward. Read walking inward from the base the same curve is exponential growth. Loose ash and rock cannot hold an angle much past about 30 degrees so the steepening stops near the summit. Fuji shows that ceiling because the summit angle measures about 117 to 124 degrees which leaves each side near the top at roughly 28 to 31 degrees above flat ground.
-
-## Glaciers carve slopes steeper than the ceiling
-
-Glaciers scoop bowl-shaped hollows into the sides of a peak. When bowls eat into one peak from three or four sides the leftover rock is a sharp pyramid like the Matterhorn with faces close to cliffs. Solid unbroken rock can stand much steeper than loose debris because the rock holds together as one piece while debris slides grain by grain.
-
-## Sources
-
-- [Landslides linked to plate tectonics create the steepest mountain terrain (University of Washington)](https://www.washington.edu/news/2012/05/30/landslides-linked-to-plate-tectonics-create-the-steepest-mountain-terrain/)
-- [Threshold hillslope angles near 30 to 40 degrees (NSF public access paper)](https://par.nsf.gov/servlets/purl/10356786)
-- [Concave-upward profiles of composite volcanoes (Encyclopedia of Volcanoes chapter)](https://booksite.elsevier.com/9780126431407/netscape4/Contents/Chapt43_04.htm)
-- [Summit angle of Mt. Fuji (Japan Geoscience Union 2003)](https://www2.jpgu.org/meeting/2003/pdf/j035/j035-p005_e.pdf)
-
-
----
-
-# FILE: 1-research-click-here-first/other-collections/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/other-collections/README.md
-
-# Other collections
-
-This folder holds links to public GitHub collections made by other people which the author of this repository may check again later or ask an AI chatbot to read and verify later.
-
-> **About this page:** An AI chatbot (Claude) wrote the descriptions on 24 November 2026 after reading the front page of each collection and the chatbot did not verify any claim inside the collections which means each description repeats what the collection says about itself.
-
-- [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift) is an archive of Reddit posts and comments that the front page says is for researchers and moderators and everyone else and the archive offers large downloadable data files and an API and a search page at https://arctic-shift.photon-reddit.com/search where a person can search posts or comments by subreddit and author and date and by words in a post title or post text. This entry was added on 2 December 2026 because the author of this repository heard that the search page could help a chatbot search Reddit when the people running Reddit block the chatbot's tools. A chatbot session tried the archive the same day and could read single posts by ID through the API while every search request sent back an error to the chatbot's web tool.
-- [Forma](https://github.com/wrong-nebula/forma) is a small 3D modeling program written in the Rust programming language that the front page calls a rewrite of the modeling part of the animation program Blender built for AI agents, and the front page says the program builds 3D shapes from short scripts and saves the shapes as image files or 3D files and draws preview pictures without a graphics card and offers a connector that lets an AI chatbot use the program directly, while this entry was added on 2 December 2026 so that a later chatbot session could try the program for building scenes for animated videos.
-- [Navier-Stokes](https://github.com/tristanbuckmaster/navier-stokes) holds a 79-page paper dated 20 November 2026 which claims that a solution of the Navier-Stokes fluid equations can grow without limit in a finite amount of time and the collection includes about 600000 lines for the proof-checking program Lean 4 while the front page says that the numerical data behind the paper has not been released yet.
-- [OpenResearch](https://github.com/alphaXiv/OpenResearch) is a tool that lets AI coding programs such as Claude Code and Codex work as research helpers on a person's own computer and the front page says the helpers can review published papers and form guesses to test and run experiments and write up results while the records stay on that person's computer and this entry was added on 25 November 2026.
-- [Solved conjectures](https://github.com/1337isnot1337/solved-conjectures) is a collection of about 200 math results (proofs and examples that show a guess is false and partial results) in number theory and graph theory and counting problems and the front page says that a person and an AI model wrote the results together and that no outside reviewer has checked the notes although many results carry a status label for a check by the proof-checking program Lean 4.
-- [The Tea Ride](https://github.com/ChetasLua/the-tea-ride) is an animated film of about 82 seconds that plays in a web browser from one file and shows a person drinking tea while riding a giant pelican and the film is listed here as an example of a single-file animation with music made by the program itself because the collection holds a film and not research findings.
-
-## Ideas for a later check
-
-- A later check of Arctic Shift could try the search requests again because the errors on 2 December 2026 might have been a busy day for the archive and the archive's own documentation says the service carries no promise of staying online.
-- A later check of the Solved conjectures collection could count how many results have moved to the fully verified status label because a rising count would show that more of the notes passed the Lean 4 proof-checking program.
-- A later check of the Navier-Stokes collection could look for the release of the numerical data because the front page says the data will be released and other mathematicians need the data to recheck the paper.
-- A later check of The Tea Ride collection could look for new films because the collection had one upload on 24 November 2026.
-- A later check of the OpenResearch collection could try the tool on one small question from this repository because a finished test run would show whether the tool's records are clear enough for another person to recheck.
-- A later check of the Forma collection could ask a chatbot session to build one simple scene such as a twisted paper ribbon and save a preview picture because a finished picture would show whether the program can help make animated videos.
-
-
----
-
-# FILE: 1-research-click-here-first/phonetic-rhyming-sandbox/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/README.md
-
-# Phonetic rhyming sandbox
-
-This folder holds a program for a web browser that spells each word by the sounds a listener hears instead of by ordinary letters (for example bike is spelled b-eye-k and cake is spelled k-ay-k) and then lets a player swap one sound at a time to hunt for words that sound alike. The author of this repository came up with the idea of spelling words by sound and an AI chatbot (Claude) wrote the program in late August 2026 and no other person has rechecked the program.
-
-## Play the program
-
-Tap this address on a phone or a computer to play because the program needs no download and no account: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html
-
-## How the program works
-
-- The program deals a hand of 10 sound cards with 3 to 5 vowel sounds among the 10 cards and a real word always hides inside the hand because the program builds each hand around one word from a list of 147 words.
-- The player drags cards into a build row in the order the sounds are spoken (or taps a card to drop the card into the next open slot) and then types the spelled word and presses the button named Lock it in.
-- The locked word moves up to the row named Original Word and a button copies the word down to the row named Rhyme Sandbox so the player can change one sound at a time and listen in the mind for a new word (for example changing the b in b-eye-k to h gives h-eye-k which spells hike).
-- Each card in the two word rows has arrow buttons that step through the 8 sound families and a list of the sounds inside the chosen family so the player can tap a new sound into place.
-- A button named Save this rhyme keeps each pair of words in a list named Discovered Rhymes and a second button copies the whole list as plain text.
-- A menu holds four ready-made example words (boat and cake and time and sheep) so a player can start from a known word without dealing a hand.
-- Each card shows the sound in large letters with a short example word underneath (for example the card eye carries the example word pyre) so a player knows which sound the card stands for.
-- Cards move with a mouse on a computer or with a finger on a touch screen because the program was built for both.
-
-## The 41 sounds in 8 families
-
-The program colors each card by the family of the sound and the families follow how the mouth and throat make each sound.
-
-- Consonants 1 sit on red cards with a pink background and are voiced plosives which means sounds where the throat buzzes while the air is stopped and then let go with a pop: b and d and g and w and qu.
-- Consonants 2 sit on orange cards with a cream background and are voiced fricatives which means sounds where the throat buzzes while air pushes through a narrow gap: j and v and z and zh (the sound in garage) and TH (the sound in this) and l and r and yh (the sound in yarn).
-- Consonants 3 sit on green cards and are nasal sounds which means sounds hummed through the nose: m and n and ng (the sound in pang).
-- Consonants 4 sit on red cards with a white background and are airy plosives which means popping sounds made with breath alone and no throat buzz: p and t and k and h.
-- Consonants 5 sit on orange cards with a white background and are airy fricatives which means hissing sounds made with breath alone and no throat buzz: f and th (the sound in think) and s and sh and ch.
-- Vowels 1 sit on purple cards and are the vowels the program's color key calls open: ah (plot) and uh (pup) and aw (palm) and ay (play) and a (path).
-- Vowels 2 sit on teal cards and are the vowels the program's color key calls medium: eh (pen) and ih (pinch) and ee (peace) and eye (pyre) and air (parrot).
-- Vowels 3 sit on blue cards and are the vowels the program's color key calls small: oh (poor) and oo (pool) and yew (pewter) and ur (purse) and ar (partner) and ow (power).
-
-## Files
-
-- [pronunciation-chat.md](pronunciation-chat.md) holds a chat in which the author of this repository and an AI chatbot (Claude) look for words near orange with the cards and test the cards against pronunciations from different countries and chase the vowel in book (called the book noise) which no card can spell and count how many English words the cards can spell (about 97 of every 100 words in a 126 thousand word American pronunciation dictionary) and settle on w! as a possible card for the book noise and end with three poems whose rhymes are built from the cards.
-- [sound-cards.md](sound-cards.md) lists the 41 cards of the game by family as plain lines for copying plus 5 proposed cards (w! for the book noise in push and oy for the glide in point and au for the vowel in paw and an apostrophe for the catch in uh-oh and x for the scrape in loch) with the reason for each proposed card and a list of common words spelled with w! such as b-w!-k for book.
-- [sandbox.html](sandbox.html) is the whole program in one file (the page layout and the sound list and the word list and the game code) so anyone may download the file and open the file in a browser or change the sounds and the words.
-- The same program also sits in a separate repository of the author at https://github.com/chmillera-hub/phoneticspellinggame where the program is split into three files named index.html and app.js and styles.css.

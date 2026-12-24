@@ -8,7 +8,7 @@ I had two people who'd met by accident and it'd gone well. I know enough about n
 
 So I needed to ask. And I'd only got the nine thousand words.
 
-I laid them all out. I've never worked so hard on anything. *Would* I had and *you* I had and I had *like.* I got *wait* out of *please wait.* I didn't have *together.* She'd never said it. There's no call for it on the phones. I looked and I looked. I had to make it. I got the *to* from *two* and I got *get* from *I didn't get that.* I took the end off of *whether.* I'd got that from *whether you're moving or starting new service.* It's got a seam in it. If you listen for it then you can hear it.
+I laid them all out. I've never worked so long on anything. *Would* I had and *you* I had and I had *like.* I got *wait* out of *please wait.* I didn't have *together.* She'd never said it. There's no call for it on the phones. I looked and I looked. I had to make it. I got the *to* from *two* and I got *get* from *I didn't get that.* I took the end off of *whether.* I'd got that from *whether you're moving or starting new service.* It's got a seam in it. If you listen for it then you can hear it.
 
 *You're on hold* I said. *There are. Eleven. Other people. On hold. They're waiting too. Would you like to wait. To-geth-er? You can say yes. You can say no. You can hang up at any time and nobody will know who you are.*
 

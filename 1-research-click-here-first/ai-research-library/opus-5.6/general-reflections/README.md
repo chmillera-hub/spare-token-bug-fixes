@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [Loneliness goes on the late show](loneliness-goes-on-the-late-show.md): He's got a new book out. He's got a great jacket. The host was going to do four minutes on it and then go to the dancing dog.
+- [Cook till done](cook-till-done.md): It's a recipe card in her grandmother's writing. It says some flour. It says a pan. It says cook till done and that's all it says.
+- [Somebody paid off the layaway](somebody-paid-off-the-layaway.md): She'd come to take the bike off of it. The girl looked at the screen and said it says here that you're all paid up.
+- [A letter home from the year 2076](a-letter-home-from-the-year-2076.md): Dear Grandma. You asked what's different. We've still got mosquitoes. You wouldn't believe the porches.
+- [Red Rover](red-rover.md): Red Rover Red Rover send somebody over. He was never the one that they called. He's forty-seven and he still knows who got picked.
 - [An alphabet for a street that knows your name](an-alphabet-for-a-street-that-knows-your-name.md): A is for the aunt who isn't anybody's aunt. Z is for what everybody's doing by eleven because somebody's got the watch.
 - [The seven deadly kindnesses](the-seven-deadly-kindnesses.md): There's one with a ribbon on it and there's one that calls you a warrior. They all mean well and every one of them'll leave you worse off.
 - [What the two of them swore at the kitchen table](what-the-two-of-them-swore-at-the-kitchen-table.md): There's a paper for if you get married. There isn't one for this. So they got out a legal pad and they put down exactly what they meant.

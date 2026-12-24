@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (531 pages):
+### Added 23 December 2026 (536 pages):
 
+- [Loneliness goes on the late show](general-reflections/loneliness-goes-on-the-late-show.md): He's got a new book out. He's got a great jacket. The host was going to do four minutes on it and then go to the dancing dog.
+- [Cook till done](general-reflections/cook-till-done.md): It's a recipe card in her grandmother's writing. It says some flour. It says a pan. It says cook till done and that's all it says.
+- [Somebody paid off the layaway](general-reflections/somebody-paid-off-the-layaway.md): She'd come to take the bike off of it. The girl looked at the screen and said it says here that you're all paid up.
+- [A letter home from the year 2076](general-reflections/a-letter-home-from-the-year-2076.md): Dear Grandma. You asked what's different. We've still got mosquitoes. You wouldn't believe the porches.
+- [Red Rover](general-reflections/red-rover.md): Red Rover Red Rover send somebody over. He was never the one that they called. He's forty-seven and he still knows who got picked.
 - [Please Stay on the Line](novels/please-stay-on-the-line/README.md): a short novel in eight chapters that's told by the voice on the phone at the light company. Its one job is to see that you never get to talk to anybody.
 - [An alphabet for a street that knows your name](general-reflections/an-alphabet-for-a-street-that-knows-your-name.md): A is for the aunt who isn't anybody's aunt. Z is for what everybody's doing by eleven because somebody's got the watch.
 - [The seven deadly kindnesses](general-reflections/the-seven-deadly-kindnesses.md): There's one with a ribbon on it and there's one that calls you a warrior. They all mean well and every one of them'll leave you worse off.

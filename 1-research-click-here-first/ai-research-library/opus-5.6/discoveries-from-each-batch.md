@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and fifteenth batch on hearing your own name in it:
+
+- **He isn't in Tom's head:** he's standing in Tom's kitchen and he's looking right at what's wrong with it.
+- **You lose and what happens is that you get a hand on each side:** and whoever thought of that ought to have got a prize.
+- **That's not a recipe and it's a string:** and the first part of it was somebody standing in back of you with her hands on your hands.
+- **There's a whole room of things that belong to somebody who's almost:** and an old man with a ripped pocket said start at the top.
+- **It was so slow that you'd have thought it wasn't doing anything:** and she only ever said oh I made some soup.
+
 ## The hundred and fourteenth batch on love that you could take a picture of:
 
 - **It's in there fifteen times:** and they never once put down the word.

@@ -1,11 +1,18 @@
 # Everything in one file part 2 of 4
 
-This part joins 911 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 918 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/twist-joining-finding.md
+- 1-research-click-here-first/mountain-slopes/README.md
+- 1-research-click-here-first/mountain-slopes/slope-equations.md
+- 1-research-click-here-first/other-collections/README.md
+- 1-research-click-here-first/phonetic-rhyming-sandbox/README.md
 - 1-research-click-here-first/phonetic-rhyming-sandbox/pronunciation-chat.md
 - 1-research-click-here-first/phonetic-rhyming-sandbox/sound-cards.md
 - 1-research-click-here-first/prime-keyboard/README.md
@@ -917,6 +924,432 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
+
+# Six property dimensions: the ribbon picture's version of string theory
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 from a back and forth chat with the author of this repository. The author proposed the main idea: string theory says the world has ten dimensions and the six extra dimensions could be properties of the Mobius strip (such as spin direction and spin speed and the number of half twists and length and width and knots) instead of directions of space. The author then asked for tension and surface waves to be considered and asked for the six best candidates from the main document in this folder and for a creative reflection on string theory with those six. The author also proposed that measuring the six would disturb the strip and that the twist slides around the loop by the paper rolling in place like the stripes of a barber pole. The page holds the chatbot's reflections and is a way of imagining. The page is not tested physics and no other person has reviewed the page.
+
+## The swap at the heart of the idea
+
+String theory says the world has ten dimensions: three directions of space plus time plus six more curled up too small to notice. The ribbon picture keeps the first four and replaces the six curled spaces with six properties that every Mobius strip carries. In string theory a particle is a string moving through hidden space while in the ribbon picture a particle is a strip moving through its own properties so the hidden space lives inside each strip instead of stretching underneath everything.
+
+The idea has two real neighbors in physics. In string theory the shape of the six hidden dimensions decides how a string can vibrate and the vibration decides the charge and mass of the particle. In an older idea from the 1920s one extra dimension curled into a tiny circle makes motion around the circle look like electric charge from inside the four big dimensions and the charge arrives in whole steps because a wave running around a closed circle has to fit a whole number of times. Physicists also describe charge-like properties by attaching a small extra direction to every point of space and time and mathematicians call that structure a bundle. The simplest bundle with a twist in it is a Mobius strip because the small attached line returns flipped after one lap around the loop.
+
+## Which strip properties can be dimensions
+
+- **Sliding properties can:** length and width and angles and the spot where the twist sits all have in-between values the way a person can walk 1.5 feet along a hallway so each of them can work as a dimension.
+- **Whole-number labels cannot:** nothing sits halfway between a trefoil knot and a plain loop and nothing sits halfway between one and two half twists. The number of half twists and the knot type and the handedness and the spin direction are labels that the dimensions produce the way a curled circle produces whole-number charge.
+- **Tension slides:** tension can take any value from a slack strip to a tight one. Tension sets how fast waves travel along a strip (a tighter guitar string carries faster waves) and faster waves on the same loop ring at a higher note. A vibration's energy rises with its note and energy shows up as mass so a tighter strip could be a heavier particle. Every string in string theory has the same tension so letting tension slide from strip to strip gives the ribbons a way to differ that strings do not have. The inward flow of flat strips in the main document squeezes each loop and that squeeze could set the tension of each loop.
+- **Surface waves slide too:** each wave pattern has a size (how tall the ripple stands) and a timing (where the ripple sits in its up and down cycle). How many times a wave fits around the loop is a counted label and on a Mobius strip the counts step in halves (1/2 then 3/2 then 5/2) because the ripple returns flipped after one lap. A strip can carry endlessly many wave patterns so the six count only the lowest wave the way a struck bell mostly rings at its lowest note.
+- **Several dials can make the same note:** a wave's note depends on the wave count and the wave speed divided by the length of the loop and the wave speed depends on the tension. Doubling the tension while making the loop about 1.41 times longer gives exactly the same note so a measurement of the note alone cannot tell tension and length apart.
+
+## The six best candidates from the main document
+
+1. **Spin angle:** how far the strip has turned around its own center. Spin speed is motion along this angle and spin direction is which way the motion goes so one dimension covers both spin properties. The angle closes back on itself after a full turn which produces the half steps of particle spin.
+2. **Twist position:** the spot where the half twist sits along the loop. The main document pictures the electron as the twist itself sliding around the loop so this dimension holds where the electron is and drives the blur of the electron cloud.
+3. **Twist spread:** how far the half twist is stretched along the loop. A twist can sit in one short stretch or spread across the whole band so this dimension holds how concentrated the charge of the electron is.
+4. **Length:** the length of the strip measured against the width. The smallest possible strip (about 1.732 times as long as wide) is the main document's reason that an electron stops at a lowest energy level instead of crashing into the center of the atom.
+5. **Tension:** how tightly the strip is pulled. The inward flow of flat strips squeezes each loop and the squeeze sets the tension which sets how fast waves travel which sets the mass.
+6. **Ripple timing:** where the main surface wave sits in its up and down cycle. The main document pictures bumps and ripples carrying information the way a strand of DNA carries a code and the timing cycles back to its start so the timing produces whole-number steps the way a curled circle produces charge.
+
+## Three circles and three dials
+
+- **The circles:** three of the six close back on themselves. Spin angle returns after a full turn and twist position returns after a lap and ripple timing returns after a cycle. A closed circle only allows whole-number steps so these three are where the counted properties of particles arise: spin angle gives the steps of spin (halved by the half twist) and the twist circling the loop gives the shell numbers of the atom and ripple timing gives the packets of light that a strip hands off.
+- **The dials:** the other three slide freely with a floor. Length cannot drop below about 1.732 times the width and tension cannot drop below the squeeze of the inward flow and twist spread cannot shrink past a sharp crease. Stable particles sit at those floors so the floors are the ribbon picture's lowest energy states.
+- **The pairs:** each circle has one dial that tunes its note. Tension tunes spin angle because a tighter strip spins in bigger energy steps. Twist spread tunes twist position because a sharp twist has a sharp location while a spread twist blurs around the loop the way the electron cloud blurs. Length tunes ripple timing because a longer loop rings a lower note.
+- **The match with string theory:** string theory treats its six hidden dimensions as three linked pairs so the three circle and dial pairs of the ribbon land on the same structure from a completely different starting point.
+
+## Why exactly six
+
+A loop can cycle in three ways because a loop can turn around its center and carry a twist around its length and ring with a ripple. Each kind of cycling needs one dial to set its note so three cycles times two gives six. The count grows out of the ribbon itself instead of being picked to match ten.
+
+## Particles as settings of the six
+
+In string theory each way a string can vibrate shows up as a different particle. In the ribbon picture a particle is one full setting of the six: which step each circle sits on plus where each dial rests. An electron is a sharp twist on a strip resting at the length floor and spinning in half steps.
+
+Matter appears in three copies of rising weight because the electron has two heavier cousins with the same charge and the same spin. In the ribbon picture the three copies are the same twist on strips pulled to three tension levels because tension changes the mass without touching the half twist that sets the charge or the spin angle steps that set the spin.
+
+## Closed loops and open strips swap jobs
+
+In string theory closed loops of string carry gravity while strings with loose ends carry forces like light. In the ribbon picture the closed twisted loops are matter and the flat strips flowing inward carry gravity and mass so the ribbon picture flips which shape does which job.
+
+## Why the search for extra dimensions keeps finding nothing
+
+Experiments that hunt for hidden space test whether gravity changes at tiny distances because gravity would leak into any extra room. One tabletop test ruled out extra dimensions of 44 micrometers or larger. In the ribbon picture those searches find nothing because tension and ripple timing are not rooms that gravity can spill into so the six reveal themselves only as mass and charge and spin.
+
+## A string that grew a second direction
+
+A string in string theory has length and no width. The ribbon adds width and the half twist needs depth so a ribbon is a string that grew a second direction and a twist. String theory also has membranes (two-dimensional sheets) so the Mobius strip sits between a string and a membrane: a closed sheet thin enough to behave like a string and twisted enough to carry charge.
+
+## Measuring the six disturbs the strip
+
+The author proposed that measuring the six would be close to impossible with full precision because every measurement disturbs the strip. The measuring tool would itself be made of ribbon because everything in this picture is ribbon so no smaller or gentler probe exists.
+
+- **Spin angle against spin speed:** pinning down the exact angle takes a quick sharp hit and the hit kicks the strip and changes how fast the strip spins. Measuring spin speed instead means watching over many turns which smears out where the strip pointed at any one moment.
+- **Twist position against twist motion:** finding exactly where the twist sits takes a probe ripple with tightly packed waves and tightly packed waves carry more energy so the probe shoves the twist along the loop as the probe finds it.
+- **Ripple timing against ripple note:** catching exactly where a ripple sits in its cycle takes a very brief look and a brief look cannot count enough cycles to pin the note. A very short clap has no clear pitch while a long held tone does for the same reason.
+- **Tension:** measuring tension means pressing or plucking the strip and pressing adds tension and plucking adds ripples.
+- **Length and twist spread:** seeing the exact edges of the strip or the exact width of the twist needs fine detail and fine detail needs a high-energy probe that stretches the strip and moves the twist while the probe looks.
+
+Quantum physics has the same rule: position and motion cannot both be pinned down exactly and neither can angle and spin or timing and energy. The ribbon picture goes one step deeper because the main document says the twist belongs to the whole strip and has no width of its own and a ripple with one exact note spreads evenly around the entire loop with no single location. A strip with a perfectly sharp note therefore has no sharp location even before anyone measures the strip so the blur is built into the strip and measurement adds a disturbance on top.
+
+Handedness and the number of half twists and the knot type cannot change without cutting the strip so a measurement can bump the strip as strongly as the measurement likes and those labels survive. Electric charge is measured with extreme precision in real experiments which fits charge being a counted label and not a sliding property.
+
+## Three different turning motions
+
+- **Wheel turn (the spin angle above):** picture a skewer through the hole of the loop with the loop turning around the skewer like a bicycle wheel. Every bit of paper rides around the circle and the twist rides along because the twist is part of the paper.
+- **Twist sliding (the twist position above):** the paper stays at its spot along the loop while the twisted stretch travels through the paper like a stadium wave moving through a crowd while every person stays in a seat.
+- **Tumbling:** the author pictured the loop spinning so the loop traces out a sphere instead of a circle. Picture the skewer lying across the loop like a coin spinning on a table so the facing direction of the loop sweeps across a whole sphere.
+
+An ink dot on the paper tells the wheel turn and the twist sliding apart because the dot travels around with the twist in a wheel turn and stays put while the twist passes through the dot in twist sliding.
+
+The author's tumbling picture fits quantum spin because a spin can point in any direction in space so the possible spin directions form a sphere (the Hilbert space page in this folder says a two-choice property lives on the surface of a ball). If spin is the tumbling motion then the spin candidate becomes the facing direction which takes two angles (like latitude and longitude on a globe) and one of the other six (twist spread or ripple timing would be the easiest) steps out to keep the count at six.
+
+## How the twist slides: the paper rolling in place
+
+The author described twist sliding as the paper rolling inward on itself and pushing the half twist around the circle. Picture a rotisserie skewer running along the center line of the band all the way around the loop. Each thin slice across the strip turns around that skewer by half a turn as the twist passes through the slice and every slice turns the same way so the twisted stretch moves forward around the circle while no paper travels along the loop. A smoke ring does something similar because the air of a smoke ring rolls inward around the core circle while the ring keeps its shape.
+
+- **After one lap of the twist:** every slice has turned half a turn so the band looks exactly the same as before while every bit of paper has flipped. An ink dot on one edge ends up on the opposite edge at the same spot along the loop.
+- **After two laps of the twist:** every slice has turned a full turn so every bit of paper is back exactly where the paper started.
+
+The shape of the band resets after one lap while the paper itself resets only after two laps. That matches the electron behavior in the main document where a particle has to be turned around twice before the particle is truly back to its starting state.
+
+## The barber pole effect
+
+The author pointed out that the rolling twist works like a barber pole whose spiral stripes seem to glide up or down while the pole only spins in place.
+
+- **A twisted ribbon has spiral edges:** a straight ribbon twisted evenly has two edges that wind around the center line like the stripes of a barber pole.
+- **Spinning in place shifts the spiral:** turning every slice of a spiral by the same amount makes the spiral look shifted along its length so the stripes seem to travel even though no paint moves.
+- **The Mobius version is a bent pole:** a Mobius strip with the twist spread evenly is a twisted ribbon bent into a ring with the ends joined after half a spiral turn so rolling the slices in place gives the barber pole effect running around the ring. A twist bunched into one short stretch is like a barber pole painted with one short band of spiral that glides around the loop by itself.
+- **Reversing the roll:** spinning a barber pole the other way makes the stripes seem to travel the other way and rolling the slices the other way sends the twist backward around the loop.
+- **Mirror-image strips:** a left-handed spiral and a right-handed spiral spun the same way show stripes traveling in opposite directions. A left-handed Mobius strip and a right-handed Mobius strip rolling the same way send their twists around the loop in opposite directions and in the ribbon picture handedness is electric charge so the picture matches the way opposite charges curve in opposite directions inside the same magnet.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
+
+# Checking the three-dimensions result against published research and three new tests
+
+November 12 2026
+
+## What this page is
+
+The page named half-angle-finding.md in this folder reports that one simple rule about a random arrow matches experiments on entangled pairs only when space has three dimensions. That page also says the chatbot never searched published research. This page reports that search and reports three new computer tests of the same rule.
+
+Entangled pairs are two particles created together whose measurement results stay linked after the two particles are carried far apart.
+
+## The rule in one paragraph
+
+The rule uses three arrows because an arrow is the simplest picture of a direction. The twist arrow is the direction of the twist of the far ribbon strip. The detector arrow is the direction the far detector points. The hidden arrow points in an evenly random direction at the moment of measurement. The far strip agrees with the twist arrow when the tip of the hidden arrow sits lower along the detector direction than the tip of the twist arrow sits.
+
+## What published research already contains
+
+The search used a web search tool on 12 November 2026 and the search was short which means published work that the search missed could exist.
+
+- The rule for one particle in three dimensions is already in print because physics papers describe a well-known model of one spinning particle where a hidden arrow is drawn evenly from all directions on a ball and the result depends on which side the hidden arrow falls. Two papers that describe the well-known model are linked in the sources part at the bottom of this page.
+- One physics preprint first posted in 2001 and revised in 2024 states the same three-way pattern in the summary at the top of the preprint. The summary says a theory of entangled pairs built on a hidden space would stay under the classical limit with fewer than three dimensions and would match quantum physics with exactly three dimensions and would pass the quantum limit with more than three dimensions.
+- The chatbot could not compare the method of the 2001 preprint with the rule on this page because the full text that the chatbot could open did not contain the calculation across dimensions. The method of the 2001 preprint could be the same as the rule on this page or could be different.
+- A separate group of published papers reaches the number three by another road because those papers replace the ball of states of one quantum particle with a ball in any count of dimensions and find that entangled pairs exist only when the ball has three dimensions.
+
+Here is a guess about what the search means: the three-way pattern is probably not a new discovery because the summary of the 2001 preprint states the same pattern. The tumbling ribbon picture and the short program could still be useful because any person with Python can rerun the program in under one minute.
+
+## New test 1: exact formulas for the combined test score
+
+Physicists use a combined test score to judge entangled pairs. Any rule where the results are set in advance cannot score above 2 and quantum physics cannot score above 2.828 and experiments agree with 2.828.
+
+The earlier page gave the scores as rounded numbers from a computer. This page adds exact formulas for four counts of dimensions and the computer numbers match the exact formulas to four decimal places.
+
+- In two dimensions the score is exactly 2.
+- In three dimensions the score is exactly 2 times the square root of 2 which is about 2.8284.
+- In four dimensions the score is exactly 2 plus 4 divided by pi which is about 3.2732.
+- In five dimensions the score is exactly 5 divided by the square root of 2 which is about 3.5355.
+- The score keeps climbing toward 4 as dimensions are added because the computer gave 3.9402 in ten dimensions and a number within 0.0001 of 4 in fifty dimensions. The number 4 is the largest score that arithmetic allows for any rule.
+
+## New test 2: the far-end average in every count of dimensions
+
+The earlier page checked only in three dimensions that no message can be sent. This page ran two million simulated pairs for each of five detector angles in two and three and four and five and six dimensions.
+
+The average result at the far end stayed within 0.003 of zero in every run. The far-end average staying at zero means the far person sees an even split no matter where the near person points the near detector. So the rule in four or more dimensions scores above the quantum limit and still sends no message with fully linked pairs.
+
+## New test 3: two mixes with the same average arrow
+
+Quantum physics has a property that could be named arrow averaging. Arrow averaging means that a detector cannot tell apart two different mixes of particles when the two mixes share the same average arrow.
+
+The test built two mixes of twist arrows.
+
+- Mix one has the twist arrow tilted 60 degrees to the left of straight up half of the time and 60 degrees to the right of straight up the other half of the time.
+- Mix two has the twist arrow straight up three quarters of the time and straight down one quarter of the time.
+- Both mixes have the same average arrow because both averages point straight up with half the full length.
+
+The test then pointed a detector straight up and counted how often the far strip agreed.
+
+- In two dimensions mix one agreed 66.67 percent of the time and mix two agreed 75 percent of the time.
+- In three dimensions mix one agreed 75 percent of the time and mix two agreed 75 percent of the time.
+- In four dimensions mix one agreed 80.45 percent of the time and mix two agreed 75 percent of the time.
+- In five dimensions mix one agreed 84.38 percent of the time and mix two agreed 75 percent of the time.
+- In ten dimensions mix one agreed 94.13 percent of the time and mix two agreed 75 percent of the time.
+
+A second run with the detector tilted 40 degrees gave the same pattern because the two mixes matched in three dimensions (69.15 percent for both) and differed in every other count of dimensions tested.
+
+Three dimensions is the only count where the two mixes cannot be told apart. The reason is that the agree rate in three dimensions rises in a straight line with the height of the twist arrow and a straight-line rate depends only on the average arrow.
+
+## Why test 3 could matter
+
+The two mixes in test 3 were not picked at random. Quantum physics describes partly linked pairs which means pairs where the two results match more often than chance and less often than always. For one such partly linked pair quantum physics says the far particles form mix two when the near person points the near detector straight up. Quantum physics says the same far particles form mix one when the near person points the near detector sideways.
+
+So here is a possibility worth testing. If the ribbon picture hands partly linked pairs the same arrows that quantum physics hands partly linked pairs then the rule in four dimensions could let the near person send a message faster than light. The near person could send the message by choosing between straight up and sideways and the far person could read the message by counting agreements (about 80 percent against 75 percent). The same reasoning could apply in two dimensions and in five or more dimensions because the two mixes differ there too.
+
+The general idea behind test 3 is already in print. One linked paper in the sources part argues that any rate that is not a straight line lets people signal with linked pairs. The chatbot did not find the specific test with a random arrow in several counts of dimensions in print and the search was short.
+
+Test 3 gives a second and separate reason for the number three. The combined test score says four or more dimensions would disagree with experiments. Test 3 says two dimensions and four or more dimensions could also break the ban on faster-than-light messages for partly linked pairs.
+
+## What stays unproven
+
+- The rule is still an assumption because nothing shows that space is built from ribbons or that a ribbon face tumbles evenly.
+- The main document describes only fully linked pairs. Test 3 assumes that the ribbon picture would treat partly linked pairs the way quantum physics does and nobody has worked out whether a ribbon could do that.
+- The rule still needs the whole ribbon to respond as one object at the same instant because a proven result in physics says no rule with results set in advance can score above 2.
+- No person has rerun the new program which means every number on this page is a single unconfirmed analysis by one AI chatbot.
+
+## How to check this page
+
+The program is named dimension_followup.py and sits in the folder boring-things/research-program-files/mobius-strip-calculations in this repository. The program needs only Python with the numpy package and prints every number on this page in about one minute.
+
+## Sources
+
+- The 2001 preprint with the three-way pattern in the summary: https://arxiv.org/abs/quant-ph/0105020
+- A review paper that describes the well-known model of one particle with a hidden arrow on a ball (part 2.6 of the review): https://arxiv.org/abs/1501.03202
+- A second paper that describes the same well-known model in a part about one particle: https://arxiv.org/abs/0910.4222
+- A paper that finds entangled pairs only when the ball of states has three dimensions: https://arxiv.org/abs/1111.4060
+- A paper that derives the number of dimensions of space from properties of one quantum particle: https://arxiv.org/abs/1206.0630
+- A paper arguing that any rate that is not a straight line lets people signal with linked pairs: https://arxiv.org/abs/2512.12636
+
+## Who made this page
+
+> **Who wrote this:** An AI chatbot (Claude) ran the search and the tests and wrote this page.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/twist-joining-finding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/twist-joining-finding.md
+
+# Joining twists: a left-handed and a right-handed Mobius strip cancel while two left-handed strips add
+
+November 15 2026
+
+## The question
+
+The main document in this folder now pictures an electron as the half twist of a Mobius strip. The twist of a left-handed Mobius strip could be an ordinary electron and the twist of a right-handed Mobius strip could be the mirror-image partner of the electron which physicists call a positron. This page asks what happens when two Mobius strips join into one strip. The page compares a left-handed strip joining a right-handed strip with two left-handed strips joining each other.
+
+## How the strips were joined
+
+The computer cut each Mobius strip once across the width and joined the cut ends straight across so the parts became one longer closed band. No extra flip was added at a joint. A joint taped with one end flipped over would add one more half twist and would change every result on this page.
+
+The program built each joined band as points in space and then measured three things. The program checked whether the band has one side or two sides and counted the edges and counted how many times the edges wind through each other.
+
+## Result one: the shape of the joined band
+
+- One left-handed strip alone has 1 half twist and one side and one edge. One right-handed strip alone is the mirror image.
+- A left-handed strip joined to a right-handed strip has 0 half twists. The joined band is a plain loop with two sides and two edges and the two edges do not wind through each other at all. The two twists cancel completely.
+- A left-handed strip joined to a left-handed strip has 2 half twists which is one full twist. The joined band has two sides and two edges and the two edges wind through each other once. The full twist cannot be removed without a cut because the two edges are linked like two links of a chain.
+- A right-handed strip joined to a right-handed strip is the mirror image of two left-handed strips joined.
+- Two left-handed strips and one right-handed strip joined together have 1 left-handed half twist. The joined band is a left-handed Mobius strip again because one left twist and the right twist cancel and one left twist is left over.
+- Three left-handed strips joined have 3 half twists and one side. Four left-handed strips joined have 4 half twists and two sides.
+- Two left-handed strips and two right-handed strips joined have 0 half twists and make a plain loop.
+
+So the joined band is not a mess in either case. The joined band follows one simple rule which is that half twists add like numbers with a plus or minus sign. A left twist counts as minus one and a right twist counts as plus one and the joined band holds the sum.
+
+## Result two: the energy in a simple elastic model
+
+The second test treated the band like a springy rod in which twisting costs energy and bending into a loop costs energy. The twist was free to spread along the joined band. The two starting strips each had a length of 1 and the joined band had a length of 2.
+
+- Left joined to right: the twist energy fell from 9.87 to 0.00 as the two opposite twists spread into each other. All of the twist energy was freed (100 percent). The joined band settled into a plain relaxed loop.
+- Left joined to left: the twist energy settled at 9.87 which equals the twist energy of the two separate strips. None of the twist energy was freed (0 percent). One full twist spread over a band of double length stores the same twist energy as two half twists on two bands of single length.
+- The bending energy fell by the same amount in both cases (from 39.48 to 9.87) because one large loop is bent more gently than two small loops. Handedness made no difference to the bending energy.
+
+## How the results line up with measured physics
+
+- Twists adding like signed numbers matches electric charge because electric charge also adds like signed numbers and the total electric charge never changes in any measured reaction.
+- Left joined to right matches an electron meeting a positron. A real electron and a real positron destroy each other and all of the energy leaves as light. The joined band lost all of the twist and all of the twist energy and the main document pictures an untwisted loop as carrying only ripples.
+- Left joined to left matches two electrons. Two real electrons never destroy each other and the total charge stays at two. The joined band kept both twists locked in and freed no twist energy.
+- Sides match a known rule about pairs. A band with an odd number of half twists has one side so an ant walking along the surface of the band needs two laps to return right side up. A band with an even number of half twists has two sides so one lap is enough. Real particles follow the same odd and even rule because one electron needs two full turns to look the same while a pair of electrons acting together needs one full turn. Paired electrons acting as one object are what make some metals carry electricity with no resistance at very low temperatures.
+- A real electron can also merge with a proton inside the core of some atoms. The merged pair becomes a neutron which has no charge and one very light fast particle called a neutrino flies off. The neutrino flying off echoes the main document where new simple strips leave as very light fast particles.
+
+## Where the results strain
+
+- Two real electrons push each other apart and no particle with the charge of two electrons and the lightness of an electron has ever been found. The ribbon picture would need a reason why two left-handed strips rarely join or why the joined band quickly splits back into two left-handed strips.
+- The elastic model is a springy rod and is not a paper ribbon. A real paper ribbon links twisting and bending together so the energy numbers for paper could differ.
+- The joining was straight across. Nobody knows whether strips of space would join straight across or with a flip.
+- The tests show that the twist counting matches charge counting. The tests do not show why a twist would push or pull on another twist the way electric charges push and pull on each other.
+
+## A paper version to try
+
+A person can make two Mobius strips from paper with one twisted to the left and one twisted to the right. Cutting each strip once across the width and taping the four cut ends into one long loop with no extra flip could give a plain loop with no twist. Doing the same with two left-handed strips could give a loop with one full twist. Cutting the loop with one full twist down the middle could give two loops linked like a chain which shows that the full twist was locked in. The chatbot did not try the paper version with real paper.
+
+## How to check this page
+
+The program is named twist_joining.py and sits in the folder boring-things/research-program-files/mobius-strip-calculations in this repository. The program needs only Python with the numpy package. No other person has rerun the program which means every number on this page is unconfirmed.
+
+## Who made this page
+
+> **Who wrote this:** An AI chatbot (Claude) ran the tests and wrote this page.
+
+
+---
+
+# FILE: 1-research-click-here-first/mountain-slopes/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mountain-slopes/README.md
+
+# Mountain slopes
+
+This folder holds a page about the shape of a mountain side written as equations. The author of this repository asked the questions and an AI model (Claude) wrote the page on 6 and 7 December 2026 and no other person has rechecked the page.
+
+- [slope-equations.md](slope-equations.md) shows that a typical mountain side has a rounded top shaped like −x² + n and a straight middle near 30 to 35 degrees and a flared base shaped roughly like a logarithm and gives one checked equation that bends smoothly from the rounded top into the straight middle and shows why volcano cones sit closest to an exponential curve.
+
+The program behind the page sits in the folder boring-things/research-program-files/mountain-slopes-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/mountain-slopes/slope-equations.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mountain-slopes/slope-equations.md
+
+# Equations for the shape of a mountain side
+
+> **About this page:** One AI model (Claude) wrote this page on 6 and 7 December 2026 after the author of this repository asked whether mountain slopes are exponential up to the top or even steeper or some other slope and then asked what equation estimates the shape (the author guessed something like −x² + n). The joined equation for the top and the middle was checked against a step-by-step numerical sum with the program in the folder boring-things/research-program-files/mountain-slopes-scripts with the printed results beside the program. The landslide angle and the Fuji summit angle are taken from the sources linked at the bottom. No other person has reviewed the page.
+
+## The short answer
+
+Most mountain sides are not exponential all the way up. A typical mountain side has a rounded top shaped like −x² + n and a straight middle near the steepest angle that broken rock holds (about 30 to 35 degrees) and a flared base where rivers flatten out. Volcano cones sit closest to the exponential picture because a volcano cone steepens the whole way up from the base and only straightens near the summit.
+
+## The rounded top is −x² + n
+
+The height of a soil-covered hilltop is close to h = H − (E ÷ 2D) × x² where H is the summit height and x is the distance walked from the summit and E is how fast the ground wears down and D is how fast soil creeps on gentle ground.
+
+- **Why x shows up:** The soil creeping past a spot has to carry all the soil worn off the ground between the summit and that spot so the amount of moving soil grows in step with x.
+- **Why the slope grows in step with x:** Creeping soil moves faster on steeper ground so the slope at distance x has to be (E ÷ D) × x to carry that growing load.
+- **Why x² and the ½:** Adding up a slope that grows in step with distance works like finding the area of a triangle which is half of base times height so the total drop is half of (E ÷ D) × x × x.
+
+## The straight middle is a line
+
+The middle of a steep mountain side is close to a straight line h = n − 0.6 × x because broken rock and loose ground hold an angle near 31 degrees and a 31-degree slope drops about 0.6 meters for every meter walked sideways. In fast-rising ranges a slope steeper than about 30 degrees sheds rock through landslides much faster than a gentler slope so a rising range sheds more rock instead of growing steeper sides.
+
+## One equation for the top and the middle
+
+A pure −x² curve keeps getting steeper forever so the full shape needs a curve that starts as −x² and then bends into the straight line. Geologists fit real hillsides with a creep rule where creep speed = D × slope ÷ (1 − (slope ÷ S)²) and S is the steepest slope loose ground can hold. The creep speed in that rule shoots toward infinity as the slope nears S so the slope can never pass S.
+
+- **The slope:** Solving the rule gives the slope at distance x as (S² ÷ 2ax) × (√(1 + (2ax ÷ S)²) − 1) where a = E ÷ D.
+- **The height:** Adding up that slope gives h = H − (S² ÷ 2a) × (√(1 + u²) − 1 − ln((1 + √(1 + u²)) ÷ 2)) where u = 2ax ÷ S.
+- **Near the summit:** The slope is almost exactly a × x so the top matches −x² + n.
+- **Far from the summit:** The slope settles at S so the sides match the straight line.
+- **The check:** With S = 0.6 and a = 0.5 the formula and a step-by-step numerical sum both give a drop of 0.200573024284 at x = 1 and 1.579620077115 at x = 4. The plain parabola gives 0.25 and 4 at the same spots so the bend toward a straight line is already large by x = 4.
+
+## The flared base is roughly a logarithm
+
+River channels near the base roughly follow slope = c ÷ √A where A is the land area draining into the channel and c is a number set by the rock and the rain. The draining area grows roughly like the square of the distance along the river so the slope shrinks roughly like c ÷ distance. Adding up a slope of c ÷ distance gives a logarithm so the base roughly follows h = n − c × ln(distance) which flattens more and more slowly the farther the river runs.
+
+## Volcano cones sit closest to an exponential
+
+A simple curve that matches the concave shape of a volcano cone such as Fuji is h = H × e^(−k × r) where r is the distance from the summit and k sets how fast the height drops so the height falls by the same fraction for every equal step outward. The curve is steepest right at the summit where the slope equals H × k and gets gentler forever moving outward. Read walking inward from the base the same curve is exponential growth. Loose ash and rock cannot hold an angle much past about 30 degrees so the steepening stops near the summit. Fuji shows that ceiling because the summit angle measures about 117 to 124 degrees which leaves each side near the top at roughly 28 to 31 degrees above flat ground.
+
+## Glaciers carve slopes steeper than the ceiling
+
+Glaciers scoop bowl-shaped hollows into the sides of a peak. When bowls eat into one peak from three or four sides the leftover rock is a sharp pyramid like the Matterhorn with faces close to cliffs. Solid unbroken rock can stand much steeper than loose debris because the rock holds together as one piece while debris slides grain by grain.
+
+## Sources
+
+- [Landslides linked to plate tectonics create the steepest mountain terrain (University of Washington)](https://www.washington.edu/news/2012/05/30/landslides-linked-to-plate-tectonics-create-the-steepest-mountain-terrain/)
+- [Threshold hillslope angles near 30 to 40 degrees (NSF public access paper)](https://par.nsf.gov/servlets/purl/10356786)
+- [Concave-upward profiles of composite volcanoes (Encyclopedia of Volcanoes chapter)](https://booksite.elsevier.com/9780126431407/netscape4/Contents/Chapt43_04.htm)
+- [Summit angle of Mt. Fuji (Japan Geoscience Union 2003)](https://www2.jpgu.org/meeting/2003/pdf/j035/j035-p005_e.pdf)
+
+
+---
+
+# FILE: 1-research-click-here-first/other-collections/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/other-collections/README.md
+
+# Other collections
+
+This folder holds links to public GitHub collections made by other people which the author of this repository may check again later or ask an AI chatbot to read and verify later.
+
+> **About this page:** An AI chatbot (Claude) wrote the descriptions on 24 November 2026 after reading the front page of each collection and the chatbot did not verify any claim inside the collections which means each description repeats what the collection says about itself.
+
+- [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift) is an archive of Reddit posts and comments that the front page says is for researchers and moderators and everyone else and the archive offers large downloadable data files and an API and a search page at https://arctic-shift.photon-reddit.com/search where a person can search posts or comments by subreddit and author and date and by words in a post title or post text. This entry was added on 2 December 2026 because the author of this repository heard that the search page could help a chatbot search Reddit when the people running Reddit block the chatbot's tools. A chatbot session tried the archive the same day and could read single posts by ID through the API while every search request sent back an error to the chatbot's web tool.
+- [Forma](https://github.com/wrong-nebula/forma) is a small 3D modeling program written in the Rust programming language that the front page calls a rewrite of the modeling part of the animation program Blender built for AI agents, and the front page says the program builds 3D shapes from short scripts and saves the shapes as image files or 3D files and draws preview pictures without a graphics card and offers a connector that lets an AI chatbot use the program directly, while this entry was added on 2 December 2026 so that a later chatbot session could try the program for building scenes for animated videos.
+- [Navier-Stokes](https://github.com/tristanbuckmaster/navier-stokes) holds a 79-page paper dated 20 November 2026 which claims that a solution of the Navier-Stokes fluid equations can grow without limit in a finite amount of time and the collection includes about 600000 lines for the proof-checking program Lean 4 while the front page says that the numerical data behind the paper has not been released yet.
+- [OpenResearch](https://github.com/alphaXiv/OpenResearch) is a tool that lets AI coding programs such as Claude Code and Codex work as research helpers on a person's own computer and the front page says the helpers can review published papers and form guesses to test and run experiments and write up results while the records stay on that person's computer and this entry was added on 25 November 2026.
+- [Solved conjectures](https://github.com/1337isnot1337/solved-conjectures) is a collection of about 200 math results (proofs and examples that show a guess is false and partial results) in number theory and graph theory and counting problems and the front page says that a person and an AI model wrote the results together and that no outside reviewer has checked the notes although many results carry a status label for a check by the proof-checking program Lean 4.
+- [The Tea Ride](https://github.com/ChetasLua/the-tea-ride) is an animated film of about 82 seconds that plays in a web browser from one file and shows a person drinking tea while riding a giant pelican and the film is listed here as an example of a single-file animation with music made by the program itself because the collection holds a film and not research findings.
+
+## Ideas for a later check
+
+- A later check of Arctic Shift could try the search requests again because the errors on 2 December 2026 might have been a busy day for the archive and the archive's own documentation says the service carries no promise of staying online.
+- A later check of the Solved conjectures collection could count how many results have moved to the fully verified status label because a rising count would show that more of the notes passed the Lean 4 proof-checking program.
+- A later check of the Navier-Stokes collection could look for the release of the numerical data because the front page says the data will be released and other mathematicians need the data to recheck the paper.
+- A later check of The Tea Ride collection could look for new films because the collection had one upload on 24 November 2026.
+- A later check of the OpenResearch collection could try the tool on one small question from this repository because a finished test run would show whether the tool's records are clear enough for another person to recheck.
+- A later check of the Forma collection could ask a chatbot session to build one simple scene such as a twisted paper ribbon and save a preview picture because a finished picture would show whether the program can help make animated videos.
+
+
+---
+
+# FILE: 1-research-click-here-first/phonetic-rhyming-sandbox/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/README.md
+
+# Phonetic rhyming sandbox
+
+This folder holds a program for a web browser that spells each word by the sounds a listener hears instead of by ordinary letters (for example bike is spelled b-eye-k and cake is spelled k-ay-k) and then lets a player swap one sound at a time to hunt for words that sound alike. The author of this repository came up with the idea of spelling words by sound and an AI chatbot (Claude) wrote the program in late August 2026 and no other person has rechecked the program.
+
+## Play the program
+
+Tap this address on a phone or a computer to play because the program needs no download and no account: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html
+
+## How the program works
+
+- The program deals a hand of 10 sound cards with 3 to 5 vowel sounds among the 10 cards and a real word always hides inside the hand because the program builds each hand around one word from a list of 147 words.
+- The player drags cards into a build row in the order the sounds are spoken (or taps a card to drop the card into the next open slot) and then types the spelled word and presses the button named Lock it in.
+- The locked word moves up to the row named Original Word and a button copies the word down to the row named Rhyme Sandbox so the player can change one sound at a time and listen in the mind for a new word (for example changing the b in b-eye-k to h gives h-eye-k which spells hike).
+- Each card in the two word rows has arrow buttons that step through the 8 sound families and a list of the sounds inside the chosen family so the player can tap a new sound into place.
+- A button named Save this rhyme keeps each pair of words in a list named Discovered Rhymes and a second button copies the whole list as plain text.
+- A menu holds four ready-made example words (boat and cake and time and sheep) so a player can start from a known word without dealing a hand.
+- Each card shows the sound in large letters with a short example word underneath (for example the card eye carries the example word pyre) so a player knows which sound the card stands for.
+- Cards move with a mouse on a computer or with a finger on a touch screen because the program was built for both.
+
+## The 41 sounds in 8 families
+
+The program colors each card by the family of the sound and the families follow how the mouth and throat make each sound.
+
+- Consonants 1 sit on red cards with a pink background and are voiced plosives which means sounds where the throat buzzes while the air is stopped and then let go with a pop: b and d and g and w and qu.
+- Consonants 2 sit on orange cards with a cream background and are voiced fricatives which means sounds where the throat buzzes while air pushes through a narrow gap: j and v and z and zh (the sound in garage) and TH (the sound in this) and l and r and yh (the sound in yarn).
+- Consonants 3 sit on green cards and are nasal sounds which means sounds hummed through the nose: m and n and ng (the sound in pang).
+- Consonants 4 sit on red cards with a white background and are airy plosives which means popping sounds made with breath alone and no throat buzz: p and t and k and h.
+- Consonants 5 sit on orange cards with a white background and are airy fricatives which means hissing sounds made with breath alone and no throat buzz: f and th (the sound in think) and s and sh and ch.
+- Vowels 1 sit on purple cards and are the vowels the program's color key calls open: ah (plot) and uh (pup) and aw (palm) and ay (play) and a (path).
+- Vowels 2 sit on teal cards and are the vowels the program's color key calls medium: eh (pen) and ih (pinch) and ee (peace) and eye (pyre) and air (parrot).
+- Vowels 3 sit on blue cards and are the vowels the program's color key calls small: oh (poor) and oo (pool) and yew (pewter) and ur (purse) and ar (partner) and ow (power).
+
+## Files
+
+- [pronunciation-chat.md](pronunciation-chat.md) holds a chat in which the author of this repository and an AI chatbot (Claude) look for words near orange with the cards and test the cards against pronunciations from different countries and chase the vowel in book (called the book noise) which no card can spell and count how many English words the cards can spell (about 97 of every 100 words in a 126 thousand word American pronunciation dictionary) and settle on w! as a possible card for the book noise and end with three poems whose rhymes are built from the cards.
+- [sound-cards.md](sound-cards.md) lists the 41 cards of the game by family as plain lines for copying plus 5 proposed cards (w! for the book noise in push and oy for the glide in point and au for the vowel in paw and an apostrophe for the catch in uh-oh and x for the scrape in loch) with the reason for each proposed card and a list of common words spelled with w! such as b-w!-k for book.
+- [sandbox.html](sandbox.html) is the whole program in one file (the page layout and the sound list and the word list and the game code) so anyone may download the file and open the file in a browser or change the sounds and the words.
+- The same program also sits in a separate repository of the author at https://github.com/chmillera-hub/phoneticspellinggame where the program is split into three files named index.html and app.js and styles.css.
 
 
 ---
