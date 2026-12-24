@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The two hundred and seventh batch on who's on the other end:
+
+- **She's only the last thing that it goes through before it lands on a bed:** two women lying awake about each other and a bank with no program at this time.
+- **Item five:** they'd offer beanbags and an app and they wouldn't offer the three hours.
+- **If there's one then it might be him and if there are two then it might be you:** six words and it's not a crank anymore.
+- **This is who was left:** nobody ever hired a cold person.
+- **I'm your backsplash:** a dollar forgets and people have got perfectly good memories.
+- **She sold how she got to work before she sold the ring:** there's something that he hasn't got a column for.
+
 ## The two hundred and sixth batch on what's not on the list:
 
 - **Please don't tell me that she didn't have to die:** somebody caught the hammer in a story and a whole shelf started to slide.

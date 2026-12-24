@@ -43,8 +43,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (459 pages):
+### Added 24 December 2026 (465 pages):
 
+- [The woman who owns one house](general-reflections/the-woman-who-owns-one-house.md): She's got one rental that was her mother's and somebody in it who's four months behind and she can't sleep either. A look at how two frightened people get set against each other while whoever's holding both of their loans is at the lake.
+- [If everybody who was lonely went on strike](general-reflections/if-everybody-who-was-lonely-went-on-strike.md): Suppose that they all sat down on the same day and wouldn't get up until somebody met their terms. A look at what'd be on the list and at how much of the world quits working before noon.
+- [Somebody has to go second](general-reflections/somebody-has-to-go-second.md): Everybody remembers who stood up first and nobody ever remembers who stood up next. A look at why the second one's the one who decides if it was a movement or a crazy person.
+- [The good ones quit first](general-reflections/the-good-ones-quit-first.md): The teacher who cried over a kid and the nurse who stayed late and the caseworker who gave out her own number are the ones who are gone by the third year. A look at how a place can get cold without anybody ever hiring a cold person.
+- [A dollar doesn't remember where it's been](general-reflections/a-dollar-doesnt-remember-where-its-been.md): The same twenty dollar bill can be blood money on Monday and a birthday present on Friday and it looks just the same. A look at what'd happen if money could talk and why it's so useful that it can't.
+- [The order that she sold things in](general-reflections/the-order-that-she-sold-things-in.md): First it was the bread machine and the last thing was the ring. A look at what goes and in what order when a house is being emptied from the inside and at what she put back.
 - [Every kid draws the same house](general-reflections/every-kid-draws-the-same-house.md): Ask a child of five for a house and she'll give you a square with a triangle on it and a door and some smoke and a sun with a face. A look at what's in that picture and what's never in it.
 - [Nobody ever planned a potluck](general-reflections/nobody-ever-planned-a-potluck.md): Forty people turn up with one dish each and nobody was in charge and there's always too much. A look at how a thing works that by every rule of business ought not to and at what'd wreck it.
 - [He used to read the meter](general-reflections/he-used-to-read-the-meter.md): There was a man who walked up to every house in town once a month and looked at a dial and he knew who was sick and whose husband had left. Then somebody put a little radio in the dial. A look at all of the eyes that got taken off of a street.
