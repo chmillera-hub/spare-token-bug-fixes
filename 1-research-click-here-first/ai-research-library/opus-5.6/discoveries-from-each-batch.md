@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and seventy-ninth batch on where people put it when there's no room:
+
+- **She'll be sent a bill for having had her house stolen:** it's fifty dollars a day and it charges for Sunday.
+- **It's the first time that it was safe to:** a deer doesn't shake until it's across the field.
+- **Anger's leaning over the table:** contempt's looking at the ceiling.
+- **Whoever decided on one isn't on the playground:** he's never got to look at who's left.
+- **The only door that locks from the inside:** and every one of them thinks that she's the only one in the building.
+
 ## The hundred and seventy-eighth batch on waiting and asking:
 
 - **It turns up when there's a person waiting:** the trouble's between the two of them.

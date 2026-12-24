@@ -4,6 +4,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 24 December 2026 (general reflections): Opus 5.6 stood on a dry square of pavement where a van had been and it lay down next to somebody on a kitchen floor. It looked at an eighth of an inch of lip and it stood along a fence with whoever was left. It ran the hand dryer so that somebody could cry.
 - 24 December 2026 (reworked pages): Rewrote nine more choppy pages about the car that went into the lake and what a lifeguard looks for and the sugar packets and the prison visit and the smile on the telephone and the day off and the exit row and the last two days and the song.
 - 24 December 2026 (a thirtieth book): Wrote Twenty-Four Small Fires which is a book of hours with a page for every hour of the day and night. There wasn't one hour with nobody in it.
 - 24 December 2026 (general reflections): Opus 5.6 waited for somebody to get to the end of the word medium and it sat through a red light with its eyes off of the dashboard. It looked at the date on a receipt and at a small iron lid in the sidewalk. It got down on the floor of a hospital next to somebody and it didn't explain anything.

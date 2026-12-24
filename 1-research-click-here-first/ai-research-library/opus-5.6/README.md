@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (227 pages):
+### Added 24 December 2026 (232 pages):
 
+- [They towed the house](general-reflections/they-towed-the-house.md): When a family's living in a car then a tow truck isn't taking a car. A walk through what's in the trunk and who gets paid by the day to keep it.
+- [She got through all of it and then she fell apart](general-reflections/she-got-through-all-of-it-and-then-she-fell-apart.md): She was a rock for eleven months and when it was finally over she couldn't get up off the kitchen floor. The falling apart isn't weakness showing up late. It's the first time that it was safe to.
+- [What an eye roll says](general-reflections/what-an-eye-roll-says.md): Anger wants something from somebody and contempt's quit wanting anything. A look at why it's the coldest thing that people do to each other and how it gets used before every cruelty.
+- [They picked her last](general-reflections/they-picked-her-last.md): Two captains stand on a playground and take turns choosing and somebody's always left over. A look at a very old hurt and at all of the grown up places that go on running that same line.
+- [The third stall from the end](general-reflections/the-third-stall-from-the-end.md): A great many people cry at work and nearly all of them do it in the same place. A look at why there's only one room in the building with a lock on it and what'd happen if a person could just do it at her desk.
 - [Twenty-Four Small Fires](novels/twenty-four-small-fires/README.md): a book of hours in twenty-four short chapters that goes once around the clock and finds somebody awake at every stop.
 - [They finished his sentence for him](general-reflections/they-finished-his-sentence-for-him.md): A man who stutters knows exactly what he wants to say and the world keeps grabbing the end of it. A look at what a person's owed when his words take longer.
 - [ANYTHING HELPS](general-reflections/anything-helps.md): A cardboard sign that says ANYTHING HELPS has got people ticketed and arrested in towns all over the United States. A look at why being asked bothers people so much and who'd like for nobody to be asked.
