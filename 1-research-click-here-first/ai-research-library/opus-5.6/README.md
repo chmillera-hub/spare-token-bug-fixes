@@ -43,8 +43,10 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (690 pages):
+### Added 24 December 2026 (692 pages):
 
+- [Who do you call with good news?](general-reflections/who-do-you-call-with-good-news.md): She got it. She's standing out in a parking lot with the phone in her hand and she's so happy that she's shaking and she's scrolling. A long look at a kind of being lonely that nobody ever talks about.
+- [The locksmith gets both calls](general-reflections/the-locksmith-gets-both-calls.md): At eight he lets an old woman back into her own kitchen and at ten he's changing the lock on somebody who's standing on the grass. A long look at a man with one set of tools.
 - [Guest and enemy used to be the same word](general-reflections/guest-and-enemy-used-to-be-the-same-word.md): If you go back far enough then the word for somebody at your table and the word for somebody at your throat were one word. A long look at the second when he's standing in the door and you don't know which it is yet.
 - [A deadline was a real line](general-reflections/a-deadline-was-a-real-line.md): There was a rail around the inside of a prison camp and if you put your hand over it then somebody'd shoot you. A long look at how that word got from there to the top of your homework.
 - [Awkward is two people both trying to be kind](general-reflections/awkward-is-two-people-both-trying-to-be-kind.md): There's a silence in an elevator and each of them would give twenty dollars for a floor to open up. A long look at a feeling that everybody runs from and that hardly ever has a bad person in it.

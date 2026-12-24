@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and fifty-first batch on what's in somebody's hand:
+
+- **It's too big for one:** she'd nearly talked herself out of it by the time that she got home.
+- **It's the same click:** at eight o'clock it means that a person's home and at ten o'clock it means that she isn't.
+
 ## The two hundred and fiftieth batch on two old words:
 
 - **He's not anything yet:** what'd settle it was whether somebody picked up a bowl or a stick.

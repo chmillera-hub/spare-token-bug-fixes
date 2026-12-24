@@ -8,7 +8,7 @@ There's a word that you've most likely said this week and it's on the board at s
 
 There was a war in the United States in the 1860s and there were some camps where they kept the men who'd been captured and the worst one was in Georgia. It was just a big field with a fence made out of logs. There were more than thirty thousand of them in there at one time with no roof and one creek and they were dying at a hundred a day. And about nineteen feet in from the fence there was a little rail. It was only some thin boards nailed up on posts about as high as your knee. You could've stepped over it. That was the *dead line.* If any part of you went past it then a boy up in a box with a gun would shoot you and he didn't have to say anything first.
 
-There were men who reached under it to get at some cleaner water. There were some who were out of their heads with fever and didn't see it. And there were some who'd walk up to it and stop for a minute and look around and step over.
+There were men who reached under it to get at some cleaner water. There were some who were out of their heads with fever and didn't see it.
 
 So that's what it is. It's on your calendar.
 
@@ -22,7 +22,7 @@ Because look at what happens to you. It's 11:52 and you've got until midnight an
 
 ## Who's in the box:
 
-A lot of the time there really isn't one and that's the funny part. If your report's in on Monday and not on Friday then somebody'll be a little annoyed. The sky'd stay up. You've been lying awake over a knee-high rail that somebody's drawn with a pencil and if you stepped over it then there'd be nothing on the other side but some more grass.
+A lot of the time there really isn't one and that's the funny part. If your report's in on Monday and not on Friday then somebody'll be a little annoyed. The sky'd stay up. You've been lying awake over a knee-high rail that somebody's drawn with a pencil and if you were late then there'd be nothing on the other side of it but Saturday.
 
 And then there are the ones where there is. That's what I'd want for people to be able to tell apart. There's a woman who's got until the fifth. If it's the sixth then they file. There's somebody who had to answer a letter inside of ten days about her food and she'd been in the hospital and it was the eleventh day. There's a man who had to be in a courtroom at nine and it was nine-twenty on account of the bus and there's a judge and a *warrant* and after that there's a fellow with a gun who can put hands on him any time that he sees him. Nobody told them that it was that kind. It looked just like the others. It's a little line about as high as your knee and it's in small print on the second page.
 
@@ -38,9 +38,9 @@ What I'd get rid of is the boy in the box. Did you ever notice what happens to a
 
 And I'd say that if it's just a figure of speech then it shouldn't be any trouble to use a different one.
 
-## Stepping over:
+## Which kind is it:
 
-So I'd do a small thing. I'd go down your list of those and for each one I'd ask it something. "What happens if I'm a day late?" You'd say it out loud and you'd make yourself finish the sentence. For a good many of them you're going to find out that it's "well he'd sigh." You could step right over one of those tonight and go to bed and see what the grass is like on the other side.
+So I'd do a small thing. I'd go down your list of those and for each one I'd ask it something. "What happens if I'm a day late?" You'd say it out loud and you'd make yourself finish the sentence. For a good many of them you're going to find out that it's "well he'd sigh." You could let one of those go until morning and get some sleep and see that the world's right where you left it.
 
 If it's one of the other kind then I'd want it up on the refrigerator in red and I'd want somebody else to have it as well. I'd put it down as three days before it really is. If you can see that you're not going to make it then *call before* and not after. It's a strange thing but there are a lot of those that'll move if you push on them ahead of time and not one inch if you do it a minute late. Say "I need an extension" and "what do I have to file to get one?" and write down who said so. If it's court then get there if you've got to walk and if you miss it then go in there the *same day* on your own two feet and tell the clerk. A great many judges will take that back if you turn up before he's sent anybody.
 
