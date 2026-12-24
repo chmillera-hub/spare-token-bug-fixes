@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The ninety-ninth batch on carrying one the other way:
+
+- **Being sorry isn't something to hand to the person who got hurt:** because then he's got one more thing to carry down the stairs.
+- **The ones who've been put out are the ones who'll move over:** and there were five bedrooms on Prospect and nobody in them.
+- **You take the nice away and look at what it was for:** it was so he could eat his lunch.
+- **It's got cracks in it because people used it:** so quit trying to shove it together and give it some room.
+- **What they took out when they made it easy was somebody's face:** because the friction was a person every time.
+- **It isn't the number that they want:** you only have to pick up and say that you're there.
+
 ## The ninety-eighth batch on a half a second:
 
 - **Is yours broke?:** and he'd been moving his lips since 1965.

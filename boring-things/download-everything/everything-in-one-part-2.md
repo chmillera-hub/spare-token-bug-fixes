@@ -1,11 +1,30 @@
 # Everything in one file part 2 of 4
 
-This part joins 836 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 855 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/prime-richness/term-questions.md
+- 1-research-click-here-first/prime-richness/two-prime-sums.md
+- 1-research-click-here-first/prime-richness/zeros-to-primes.md
+- 1-research-click-here-first/random-products/README.md
+- 1-research-click-here-first/random-products/past-one-findings.md
+- 1-research-click-here-first/random-products/products-findings.md
+- 1-research-click-here-first/rounding-digits/README.md
+- 1-research-click-here-first/rounding-digits/cutting-findings.md
+- 1-research-click-here-first/rounding-digits/halves-findings.md
+- 1-research-click-here-first/rounding-digits/network-findings.md
+- 1-research-click-here-first/rubiks-cube/README.md
+- 1-research-click-here-first/rubiks-cube/random-look-findings.md
+- 1-research-click-here-first/scattered-pages-reflection.md
+- 1-research-click-here-first/small-potatoes-game/README.md
+- 1-research-click-here-first/social-media-vibes/README.md
+- 1-research-click-here-first/social-media-vibes/ai-prompt-replies-findings.md
+- 1-research-click-here-first/social-media-vibes/angry-thread-comments.txt
+- 1-research-click-here-first/social-media-vibes/angry-thread-findings.md
+- 1-research-click-here-first/social-media-vibes/angry-thread-labels.txt
 - 1-research-click-here-first/social-media-vibes/author-comments-findings.md
 - 1-research-click-here-first/social-media-vibes/author-comments-full/README.md
 - 1-research-click-here-first/social-media-vibes/author-comments-full/goal-findings.md
@@ -842,6 +861,4532 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/research-program-files/spinning-shapes-scripts/tap-lab-scripts/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/term-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/term-questions.md
+
+# Questions about a circle where the arrow lands on the term itself
+
+> **About this page:** One AI model (Claude) wrote this page on 23 November 2026 from a back and forth chat with the author of this repository. The question is the author's question with the wording tidied and the answers are the chatbot's answers shortened. The page continues the twelve earlier question pages in this folder (the last one is [spin-questions.md](spin-questions.md)). The author proposed the test on this page: point the arrow at each term of a sum directly and remove full turns from any term larger than the circle. The underlying facts are standard mathematics so the page claims no new result. The counts are measurements from the program term_questions_check.py in the folder boring-things/research-program-files/prime-richness-scripts and the page marks which statements are proven and which are only measured. No other person has reviewed the page yet.
+
+## The two rules side by side
+
+The page before this one used a "cumulative" rule: each term of a sum moves the arrow that many marks so the arrow shows the running total of the sum.
+
+This page uses a "literal" rule: the arrow points at the mark with the same number as the term so the arrow goes to the literal number. A term larger than the number of marks has full turns removed first. With 360 marks the term 367 lands on mark 7 and the term 720 lands on mark 0.
+
+The file [spin-animation.html](spin-animation.html) in this folder shows the two rules as two circles side by side.
+
+## Question: what changes when the arrow lands on the term itself?
+
+The literal rule looks only at what is left of each term after full turns are removed. The running total plays no part. So the rows trade places.
+
+Marks reached out of 360 under the literal rule (with the count under the cumulative rule after each one):
+
+- The counting numbers 1 and 2 and 3 reach all 360 marks (96 under the cumulative rule).
+- The composite numbers 4 and 6 and 8 and 9 reach all 360 marks (360 under the cumulative rule).
+- The odd numbers reach 180 marks because an odd number stays odd after 360 is removed (36 under the cumulative rule).
+- The primes reach 99 marks which is 27.5% (360 under the cumulative rule).
+- The triangular numbers 1 and 3 and 6 and 10 reach 96 marks (216 under the cumulative rule).
+- The cubes reach 75 marks (18 under the cumulative rule).
+- The Fibonacci numbers reach 75 marks (75 under the cumulative rule).
+- The recipe n² + n + 41 reaches 48 marks (162 under the cumulative rule).
+- The squares reach 36 marks (216 under the cumulative rule).
+- The fourth powers reach 16 marks (360 under the cumulative rule).
+- The doublings 1 and 2 and 4 and 8 reach 15 marks (14 under the cumulative rule). The marks are 1 and 2 and 4 and 8 and 16 and 32 and 64 and 128 and 136 and 152 and 184 and 248 and 256 and 272 and 304. After 1 and 2 and 4 the arrow circles through the other 12 marks.
+- The row 1 and 61 and 121 where each term is 60 more reaches 6 marks which are 1 and 61 and 121 and 181 and 241 and 301 (360 under the cumulative rule).
+- The row 1 and 1 × 2 and 1 × 2 × 3 reaches 6 marks which are 1 and 2 and 6 and 24 and 120 and 0 (5 under the cumulative rule). The term 1 × 2 × 3 × 4 × 5 × 6 is 720 which is two full turns so that term and every later term lands on mark 0.
+- The same term 7 over and over reaches 1 mark (360 under the cumulative rule).
+
+A steady row such as 1 + 1 + 1 is the worst row under the literal rule and one of the best under the cumulative rule. The counting numbers are the best row under the literal rule and a middling row under the cumulative rule.
+
+## Question: are the two rules related?
+
+Yes. The two rules are one rule shifted by a level. The running totals of one row are the terms of another row. So moving the arrow by the first row gives the same marks as landing the arrow on the second row.
+
+- The running totals of the odd numbers are the squares (1 and 1 + 3 = 4 and 1 + 3 + 5 = 9). The odd numbers under the cumulative rule reach 36 marks and the squares under the literal rule reach the same 36 marks.
+- The running totals of the counting numbers are the triangular numbers (1 and 1 + 2 = 3 and 1 + 2 + 3 = 6). The counting numbers under the cumulative rule reach 96 marks and the triangular numbers under the literal rule reach the same 96 marks.
+- The running totals of a steady 1 + 1 + 1 are the counting numbers. A steady move of 1 fills the circle under the cumulative rule and the counting numbers fill the circle under the literal rule.
+
+The Fibonacci numbers score 75 under both rules because the running total of the Fibonacci numbers is a later Fibonacci number minus 1. So the cumulative rule gives the marks of the literal rule slid back by one mark.
+
+## Question: why do the primes reach only 99 of 360 marks?
+
+The number 360 is built from the primes 2 and 3 and 5. A prime above 5 shares no prime piece with 360. Removing 360 from a number does not change whether the number is even or a multiple of 3 or a multiple of 5. So a prime above 5 can never land on an even mark or a mark that is a multiple of 3 or a multiple of 5.
+
+Exactly 96 of the 360 marks share no prime piece with 360. The primes 2 and 3 and 5 land on their own marks once each. That gives 96 + 3 = 99 marks.
+
+The first 279 primes were enough to reach all 99 marks (the 279th prime is 1801).
+
+A proven theorem says each of the 96 open marks holds infinitely many primes and the primes spread evenly among those marks in the long run. In the measurement the first 200000 primes visited each of the 96 marks between 2036 and 2130 times where an even share is 2083.
+
+The 96 marks open to the primes and the 96 marks reached by the triangular numbers are different sets that have the same size. The two sets share 8 marks.
+
+## Question: which circle sizes do the primes fill under the literal rule?
+
+Marks reached by the primes for a few circle sizes:
+
+- 2 marks: 2 reached (100%)
+- 3 marks: 3 reached (100%)
+- 4 marks: 3 reached (75%)
+- 6 marks: 4 reached (66.7%)
+- 10 marks: 6 reached (60%)
+- 12 marks: 6 reached (50%)
+- 30 marks: 11 reached (36.7%)
+- 60 marks: 19 reached (31.7%)
+- 100 marks: 42 reached (42%)
+- 210 marks: 52 reached (24.8%)
+- 256 marks: 129 reached (50.4%)
+- 360 marks: 99 reached (27.5%)
+- 997 marks: 997 reached (100%)
+- 1000 marks: 402 reached (40.2%)
+- 2310 marks: 485 reached (21%)
+
+The rule behind the table: the number of marks reached is the number of marks that share no prime piece with the circle size plus the number of different primes that divide the circle size. The program found no exception for any circle size from 2 to 5000. The rule follows from the proven theorem in the answer above.
+
+The primes fill a circle exactly when the number of marks is itself a prime. All 669 circle sizes from 2 to 5000 that were filled are primes and all 669 primes up to 5000 were filled. On a circle with a prime number of marks no mark is blocked except mark 0 and the circle's own prime lands on mark 0.
+
+A circle size with many different small prime pieces blocks the most marks. The lowest share from 2 to 5000 marks was 20.9% at 4620 marks (4620 is 2 × 2 × 3 × 5 × 7 × 11).
+
+## Question: how does the blocked share tie back to the sieve?
+
+The share of marks open to the primes on a circle of 360 is 96/360 which is 26.7%. That share is (1 − 1/2) × (1 − 1/3) × (1 − 1/5) which is the sieve product from the first pages taken over the primes 2 and 3 and 5.
+
+So a circle whose size is built from the first few primes shows the sieve as a picture. Each prime piece of the circle size switches off the marks that are multiples of that prime. The marks left lit are the only places a later prime can land.
+
+Under the cumulative rule the primes looked random because the running total mixes the terms together. Under the literal rule the primes show one of their rigid habits: a prime never shares a prime piece with a number the prime does not divide.
+
+## How the question ties back to the lists
+
+- The recipe n² + n + 41 ranks high for primes on the master lists and lands on only 48 of 360 marks. Every output of the recipe is odd and the outputs avoid many marks so a row can be rich in primes while reaching a small part of a circle.
+- The master lists compare each recipe with the plain number line. The plain number line fills every circle under the literal rule and the primes inside the number line fill only circles with a prime number of marks.
+
+## Numbers that this page adds to the list in Part 7
+
+53. 99 is the number of marks out of 360 that the primes land on which is 27.5%.
+54. 26.7% is 96/360 which is (1 − 1/2) × (1 − 1/3) × (1 − 1/5) and is the share of marks on a circle of 360 that are open to primes above 5.
+55. 669 is the number of primes up to 5000 and is also the number of circle sizes up to 5000 that the primes fill under the literal rule.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/two-prime-sums.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/two-prime-sums.md
+
+# Two-prime sums and the cost of finding against checking
+
+> **About this page:** One AI model (Claude) wrote this page on 25 November 2026 from a back and forth chat with the author of this repository. The author asked each question and the chatbot ran the counts. The counts are measurements from the programs in the folder boring-things/research-program-files/prime-richness-scripts/pair-scripts. The page is meant to save other AI agents and researchers some searching and some computing. The page proves nothing new about the claim that every even number above 2 is a sum of two primes. No other person has reviewed the page yet.
+
+## What this page counts
+
+A "way" on this page means one pair of primes that adds up to a chosen even number with the order of the pair ignored. For example 10 has 2 ways because 10 = 3 + 7 and 10 = 5 + 5. The program counted the ways for every even number from 4 up to 16 million.
+
+The first part of the page holds the tables that a quick web search did not turn up. The last part of the page lists related facts that a quick search already answers so that a reader can skip those searches.
+
+## Results that a quick search did not turn up
+
+### The last even number with fewer than a chosen number of ways
+
+Each line names the last even number below 16 million that has fewer ways than the target and says how many even numbers fall short of the target in total. Every even number after the named number and up to 16 million meets the target.
+
+- Fewer than 2 ways: the last number is 12 and 4 even numbers fall short.
+- Fewer than 3 ways: the last number is 68 and 13 even numbers fall short.
+- Fewer than 5 ways: the last number is 152 and 35 even numbers fall short.
+- Fewer than 10 ways: the last number is 488 and 128 even numbers fall short.
+- Fewer than 20 ways: the last number is 1412 and 375 even numbers fall short.
+- Fewer than 50 ways: the last number is 4478 and 1382 even numbers fall short.
+- Fewer than 100 ways: the last number is 11672 and 3532 even numbers fall short.
+- Fewer than 200 ways: the last number is 27908 and 8740 even numbers fall short.
+- Fewer than 500 ways: the last number is 85616 and 28004 even numbers fall short.
+- Fewer than 1000 ways: the last number is 195368 and 66062 even numbers fall short.
+- Fewer than 2000 ways: the last number is 443936 and 153553 even numbers fall short.
+- Fewer than 5000 ways: the last number is 1315298 and 459136 even numbers fall short.
+- Fewer than 10000 ways: the last number is 2947918 and 1040208 even numbers fall short.
+- Fewer than 20000 ways: the last number is 6579004 and 2337202 even numbers fall short.
+
+The lines for 10000 and 20000 sit closest to the 16 million limit of the count so a reader who needs certainty on those two lines could rerun the program with a higher limit.
+
+### The lowest count in each range against the simple formula
+
+The simple formula for the lowest count is 0.66016 × n ÷ (ln n)² where n is the even number and ln n is the natural logarithm of n. Each line gives the even number with the fewest ways in a range and compares the real count with the formula.
+
+- From 1000 to 10000: the number 1112 has 16 ways and the formula gives 14.9 so the real count is 1.07 times the formula.
+- From 10000 to 100000: the number 10006 has 92 ways and the formula gives 77.9 so the real count is 1.18 times the formula.
+- From 100000 to 1 million: the number 100094 has 570 ways and the formula gives 498.4 so the real count is 1.14 times the formula.
+- From 1 million to 2 million: the number 1002002 has 3963 ways and the formula gives 3464.7 so the real count is 1.14 times the formula.
+- From 2 million to 4 million: the number 2003978 has 7164 ways and the formula gives 6283.0 so the real count is 1.14 times the formula.
+- From 4 million to 8 million: the number 4004614 has 12961 ways and the formula gives 11438.1 so the real count is 1.13 times the formula.
+- From 8 million to 16 million: the number 8006468 has 23701 ways and the formula gives 20918.4 so the real count is 1.13 times the formula.
+
+So the simple formula runs about 12 to 15 percent below the real lowest count at these sizes. One likely reason is that the squared logarithm treats every prime in a pair as if the prime were as large as n while most pairs include one prime well below n where primes are more plentiful. The number with the fewest ways sits near the start of each range because the count of ways grows with the size of the number.
+
+### The count of ways for each power of 2
+
+Powers of 2 are a clean test of the lowest count because no odd prime divides a power of 2.
+
+- 4 has 1 way and 8 has 1 way and 16 has 2 ways and 32 has 2 ways.
+- 64 has 5 ways and 128 has 3 ways and 256 has 8 ways and 512 has 11 ways.
+- 1024 has 22 ways and 2048 has 25 ways and 4096 has 53 ways and 8192 has 76 ways.
+- 16384 has 151 ways and 32768 has 244 ways and 65536 has 435 ways and 131072 has 749 ways.
+- 262144 has 1314 ways and 524288 has 2367 ways and 1048576 has 4239 ways.
+- 2097152 has 7471 ways and 4194304 has 13705 ways and 8388608 has 24928 ways.
+
+### Even numbers divisible by 3 get twice as many ways
+
+Among the even numbers from 8 million to 16 million the average count for multiples of 3 was 2.000 times the average count for the other even numbers. The section on the constant 0.66 below gives the reason for the doubling.
+
+### Timing: checking one prime against finding one prime
+
+The program timed a plain Python version of the standard random-witness primality check with 20 rounds. "Finding" means picking random odd numbers of the chosen size until one number passes the check. Each line is an average over 12 runs (5 runs for 1000 digits) on one cloud computer.
+
+- 100 digits: checking took 0.005 seconds and finding took 0.012 seconds after about 167 candidates.
+- 300 digits: checking took 0.08 seconds and finding took 0.28 seconds after about 339 candidates.
+- 500 digits: checking took 0.31 seconds and finding took 2.1 seconds after about 767 candidates.
+- 1000 digits: checking took 2.2 seconds and finding took 21 seconds after about 1105 candidates.
+
+Finding took about 2 to 10 times as long as one full check and the gap widened with the digit count because larger sizes need more candidates. The gap stays small because a cheap division test by the odd primes below 2000 throws out about 85 percent of the candidates and a failing candidate usually stops after one round of the check. Optimized encryption software runs both jobs roughly ten or more times faster than plain Python because that software uses faster multiplication.
+
+## Facts that a quick search already answers
+
+### The largest even number with each exact count of ways
+
+The program reproduced a list that public number sequence collections already hold. Each entry is the last even number below 16 million with exactly that many ways.
+
+- 1 way: 12. 2 ways: 68. 3 ways: 128. 4 ways: 152. 5 ways: 188.
+- 6 ways: 332. 7 ways: 398. 8 ways: 368. 9 ways: 488. 10 ways: 632.
+- 11 ways: 692. 12 ways: 626. 13 ways: 992. 14 ways: 878. 15 ways: 908.
+- 16 ways: 1112. 17 ways: 998. 18 ways: 1412. 19 ways: 1202. 20 ways: 1448.
+- 21 ways: 1718. 22 ways: 1532. 23 ways: 1604. 24 ways: 1682. 25 ways: 2048.
+- 26 ways: 2252. 27 ways: 2078. 28 ways: 2672. 29 ways: 2642. 30 ways: 2456.
+
+The four even numbers with exactly 1 way are 4 and 6 and 8 and 12. Nobody has proven these lists complete for all even numbers because a proof would also settle the two-prime claim.
+
+### Where the constant 0.66 originates
+
+The constant 0.66016 corrects a coin flip model in which each number near n is prime with chance 1 in ln n and the two members of a pair are treated as unrelated.
+
+- The prime 2: the model says both members are odd one quarter of the time while two numbers that add to an even number are both odd half of the time so the correction is a factor of 2.
+- The prime 3 when 3 does not divide n: the model says both members avoid divisibility by 3 in 4/9 of cases while in truth one remainder out of three works (1/3 of cases) so the correction is 3/4.
+- Each later prime p that does not divide n: the correction is 1 − 1 ÷ (p − 1)² which gives 15/16 for 5 and 35/36 for 7 and 99/100 for 11.
+- The product of the corrections for every odd prime settles at 0.66016.
+- A prime p that divides n: one remainder fails in place of two so the correction rises to (p − 1) ÷ (p − 2) times the value above which is a doubling for the prime 3.
+
+### A product of two primes with a prime on both sides
+
+A product of two primes has a prime directly below and a prime directly above in just two cases: 4 = 2 × 2 (between 3 and 5) and 6 = 2 × 3 (between 5 and 7). The reason is short. A product of two odd primes is odd so both neighbors are even numbers above 2. A product 2 × q with q above 3 is not divisible by 3 so one of the two neighbors is divisible by 3 and larger than 3.
+
+### How much knowing the answer lowers the work
+
+- A bare yes or no (such as "this statement is true") saves about half of the work because the solver stops searching for the opposite answer.
+- A known endpoint (such as the exit of a maze) can cut the exponent in half because the solver searches from both ends and the two searches meet in the middle.
+- A full finished answer can be checked in polynomial time for many puzzles whose best known search methods take exponential time. Whether that gap is real is the open question called P versus NP.
+- A yes or no answerer for "does a delivery route under the budget exist?" rebuilds the whole best route with about one question per road because the solver deletes one road at a time and keeps each deletion that leaves the answer at yes.
+- Confirming that a route is the shortest possible has no known rapid check even with the route in hand.
+
+### Experiments that compare solving with the answer in hand against solving without
+
+- Formal proof benchmarks built from college competition problems write each problem two ways: one version hands the proving agent the answer to prove correct and the other version makes the agent find the answer first. One public result reports 36 problems solved across a whole benchmark and 19 solved in the version where the agent had to find the answer first (the two counts cover different problem sets so the two counts are not a matched comparison). Source: https://aclanthology.org/2026.acl-long.3.pdf
+- Language models that were shown a hint about the answer often landed on the hinted answer while the written step by step reasoning left the hint out. Source: https://www.deeplearning.ai/the-batch/anthropic-finds-chain-of-thought-reasoning-traces-may-omit-key-influences
+- Reasoning chains written by a model that could see the correct answer made worse training data than chains written without the answer and a check for a correct final answer could not detect the damage. Source: https://www.alphaxiv.org/abs/2607.14552
+- Beginners told to find one exact value reasoned backward from the target while beginners told to calculate whatever they could reasoned forward and learned more with less strain on working memory. Source: https://ro.uow.edu.au/edupapers/1234
+
+None of these experiments measured the savings as a drop in a count of search steps so a step-count experiment on maze tasks or puzzle tasks looks like an open and cheap experiment to run.
+
+### Costs of the prime jobs
+
+In these lines d is the number of digits and the multiplication is the schoolbook kind.
+
+- Multiplying two primes of d digits: about d² steps.
+- Checking one prime with the fast random-witness check: about d³ steps.
+- Checking one prime with the fully guaranteed polynomial check: about d⁶ steps.
+- Finding a prime of d digits: about d⁴ steps because about one number in 2.3 × d is prime.
+- Listing every prime up to N: slightly more than N steps with the crossing-out method.
+- Splitting a product of two primes: no polynomial method is known for ordinary computers.
+
+### Records as of November 2026
+
+- Every prime below 2⁶⁴ (about 1.8 × 10¹⁹) has been passed through by exhaustive computer searches of the gaps between neighboring primes.
+- The two-prime claim has been confirmed for every even number up to 4 × 10¹⁸.
+- The related claim that every odd number above 5 is a sum of three primes was proven in 2013.
+- The largest known prime is 2 to the power 136279841 minus 1 with about 41 million digits (announced October 2024).
+- Common encryption keys built from two primes have 617 or 925 or 1233 digits.
+
+## Ideas from the chat that nobody has tested
+
+### A ladder of acceleration
+
+The author of this repository proposed a ladder in which each rung automates the decision that a person made on the rung below.
+
+- A calculator speeds up one operation because a person still decides which numbers to add or divide next.
+- A programmed computer speeds up the sequence of operations because an algorithm decides which numbers to combine while a person still picks the algorithm.
+- A language model speeds up the picking because the model can read a problem and select or assemble algorithms in seconds.
+
+The author also proposed that novel ideas could be as rare as large primes and that a language model could speed up the search for novel ideas the way computers sped up the search for primes. The history of prime tables fits the ladder because hand workers needed about 300 years to climb from a table ending at 800 (1603) to a table ending near 10 million (1914) while sieve programs climbed from 10 million to 18 quintillion in about 100 years.
+
+### Where the comparison between ideas and primes fits and where the comparison strains
+
+- The comparison fits because prime finding works by throwing many random candidates at a rapid check and a language model can produce many candidate ideas rapidly.
+- The comparison also fits because primes thin out as numbers grow and novel ideas might thin out as a field matures.
+- The comparison strains because a candidate prime gets a verdict in a fraction of a second while a candidate idea about medicine or housing or human connection might need months of real-world trial.
+- Here is a guess that follows from the strain: language models could speed up discovery most in areas that have a rapid checker (such as proofs that a proof-checking program can confirm or code that a test suite can run) and the rate of confirmed novel ideas elsewhere could stay tied to how fast people can test candidates against reality.
+- One more rung could sit above the ladder because somebody still decides which problems deserve the search and what counts as a find worth keeping.
+
+### Small questions that look open and cheap to test
+
+- Does the ratio between the real lowest count of ways and the simple formula keep drifting from 1.14 toward 1 above 16 million and how fast?
+- How many search steps does a maze-solving agent save when the agent is told the exit or the route length or a yes or no answer and do the savings match the halved exponent that the two-ended search predicts?
+- For a delivery route problem how much does handing the solver the exact best distance shrink the number of partial routes that the solver must explore?
+
+The second and third questions now have first answers on the page known-answer-findings.md in the delivery-routes folder which counts the search steps saved in mazes and in delivery route searches.
+
+## Weak points
+
+- The tables stop at 16 million so each "last number" is the last number below that limit and not a proven last number.
+- The timing figures are from one computer and plain Python and a small number of runs so the timing figures show the rough ratio and not exact speeds.
+- The section on untested ideas holds proposals and guesses and no measurements.
+- The reason offered for the 12 to 15 percent gap between the formula and the real lowest count is a likely reason that the chatbot did not test separately.
+
+## Programs
+
+The file pair_sum_counts.py makes every count on this page about ways and saves the counts in pair_sum_results.json. The file prime_timing.py makes the timing figures and saves the figures in prime_timing_results.json. Both files sit in boring-things/research-program-files/prime-richness-scripts/pair-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/zeros-to-primes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/zeros-to-primes.md
+
+# Rebuilding the primes from zeta zeros alone
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether the zeros of the zeta function can be fed in with no other context to get the primes out or whether the primes have to be known first to find the zeros. The chatbot ran the test with the program rebuild_primes_from_zeros.py in the folder boring-things/research-program-files/prime-richness-scripts/zeros-scripts and the measured jumps sit in jumps_output.txt in the same folder. The rebuild formula is a known formula from number theory and the counts on this page are this chatbot's own run. No other person has reviewed the page.
+
+## The short answer
+
+The primes do not have to be known first. A computer can find the zeta zeros from sums over the plain whole numbers 1 and 2 and 3 and onward and the zeros alone then rebuild the primes as their output.
+
+## How the zeros were found with no list of primes
+
+The zeta function has two recipes that always give the same value. One recipe adds up 1 over n to a power for every whole number n and the other recipe multiplies one factor for every prime. The two recipes agree because every whole number splits into primes in exactly one way so the whole-number sum carries the primes inside the sum without anyone sorting them out.
+
+The program asked the math library mpmath for the first 300 zeros. The library builds the zeta function from the whole-number side so no prime list went into the zeros. The run took about 24 seconds and the first zero sat at height 14.1347 where the zeta function measured about 0.0000000000000007 which is zero up to rounding.
+
+## How the zeros were turned back into primes
+
+A known equation called the explicit formula writes a prime staircase as a smooth upward slope minus one wave for each zero. Each wave wiggles at a speed set by the height of its zero and grows like the square root of x because the zero sits at real part 1/2. The only other inputs were x itself and two fixed correction terms (one uses the number 2π and one uses the trivial zeros at −2 and −4 and −6 and onward).
+
+The staircase climbs by the natural log of p at each prime p so the step at 2 is 0.69 and the step at 29 is 3.37. The plain staircase also climbs at prime powers such as 4 and 8 and 9 so the program subtracted copies of the staircase taken at the square root and the cube root of x and those copies cancel the prime power steps. The weights of that cleanup step quietly use the fact that 2 and 3 have no smaller factors. Without the cleanup the zeros-only staircase also steps at the prime powers and the step at 8 equals the log of 2 which still reveals the prime 2 underneath.
+
+The program measured each jump as the height of the staircase at a whole number plus 0.4 minus the height at that whole number minus 0.4.
+
+## What the zeros produced
+
+- **With 300 zeros:** every prime from 2 to 29 got a jump within about 0.17 of the natural log of that prime and every non-prime from 4 to 28 got a jump within about 0.12 of zero. The 300-zero staircase therefore steps at exactly the ten primes below 30.
+- **With 100 zeros:** the primes still stand out but the errors grow (the jump at 29 measured 4.14 against the correct 3.37 and the non-prime 27 got a jump of 0.53).
+- **With 10 zeros:** the primes up to 13 show clearly and the steps beyond 13 smear together. The non-prime 22 got a jump of 1.11 which is the same size as the jump of 1.11 at the prime 23.
+- **Why more zeros help:** each extra zero adds a faster wiggle and a faster wiggle can carve a narrower step so more zeros sharpen the steps farther out.
+
+## The street runs both ways
+
+The prime recipe for the zeta function lets anyone who knows the primes compute the zeros and this page shows the zeros computing the primes. Primes and zeros are therefore two descriptions of one object and either description can be the starting point.
+
+## More outputs from the same list of zeros
+
+The same list of zeros feeds several outputs with different weights such as the prime staircase and the plain prime count and the size of the error in prime counting. The running total of the Möbius values (which give each whole number +1 or −1 or 0 based on its prime factors) also has a formula built from the zeros when no zero repeats. One list of zeros therefore holds the answers to several prime questions at once.
+
+
+---
+
+# FILE: 1-research-click-here-first/random-products/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/random-products/README.md
+
+# Random products
+
+This folder holds questions and answers about multiplying random fractions together again and again and about adding random numbers until the total passes 1. The author of this repository asked the questions and an AI model (Claude) ran the tests and wrote the pages on 1 December 2026 and no other person has rechecked the pages.
+
+- [past-one-findings.md](past-one-findings.md) shows that adding random numbers between 0 and 1 until the total reaches 1 takes e = 2.718 numbers on average and gives the chance of needing exactly 2 or 3 or 4 or more numbers (exactly 6 numbers has a chance of 1 in 144) and the average final total of e divided by 2.
+- [products-findings.md](products-findings.md) follows a product of random fractions: with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number always on top the product shrinks like e to the power −n which a computer rounds to exactly zero after about 747 steps and the page explains which infinite products settle on a final value.
+
+The checking programs sit in the folder boring-things/research-program-files/random-products-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/random-products/past-one-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/random-products/past-one-findings.md
+
+# Questions about adding random numbers until the total passes 1
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program past_one_checks.py in the folder boring-things/research-program-files/random-products-scripts and the printed results sit beside the program. The facts are standard probability and the page claims no new result. No other person has reviewed the page yet.
+
+Every random number on this page sits between 0 and 1 with every value equally likely.
+
+## How many random numbers does it take on average for the total to reach 1 or more?
+
+It takes e = 2.71828 numbers on average. The chance that the first n numbers still add up to less than 1 is exactly 1 divided by n! because the region where n numbers add up to less than 1 is a corner piece that takes up 1 part in n! of the full cube of possible values. The average count adds up those chances: 1 + 1 + 1/2 + 1/6 + 1/24 + … which is the series for e. The program ran one million trials and found an average count of 2.717034.
+
+## What is the chance of needing exactly n numbers?
+
+The chance of needing exactly n numbers is (n − 1) divided by n!. The program's shares from one million trials sit beside each formula value:
+
+- 2 numbers: 1/2 (program 0.500467)
+- 3 numbers: 1/3 (program 0.333465)
+- 4 numbers: 1/8 (program 0.124517)
+- 5 numbers: 1/30 (program 0.033289)
+- 6 numbers: 1/144 (program 0.006854)
+- 7 numbers: 1/840 (program 0.001219)
+
+## Is the chance of needing six numbers the natural log of 2?
+
+The chance of needing six numbers is 5/720 = 1/144 = 0.006944 which reads as 0.6944% and the natural log of 2 is 0.693147. The two agree only in the first two digits (0.69) so the match is a coincidence of digits and not a hidden link.
+
+## How big is the total when the total first passes 1?
+
+The final total averages e divided by 2 = 1.35914 and the program found 1.35959. Each random number averages 1/2 and the average count is e so the average total is e × 1/2. That shortcut works because the choice to stop depends only on the numbers already drawn and never peeks at the next number.
+
+
+---
+
+# FILE: 1-research-click-here-first/random-products/products-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/random-products/products-findings.md
+
+# Questions about multiplying random fractions again and again
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program products_checks.py in the folder boring-things/research-program-files/random-products-scripts and the printed results sit beside the program. The facts are standard probability and the page claims no new result. No other person has reviewed the page yet.
+
+Every random number on this page sits between 0 and 1 with every value equally likely.
+
+## If a coin decides which of two random numbers goes on top does the product stay near 1?
+
+The product does not settle near 1. Each step multiplies by a ratio such as 0.3 divided by 0.8 or 0.8 divided by 0.3 and taking the natural log turns the product into a running total of up and down steps of random size. That running total is a random walk with no lean so the middle of all the outcomes stays at 1 while a typical outcome wanders farther and farther from 1 in both directions.
+
+- After 100 steps the program found an average natural log of 0.049 across 20000 runs (no lean) and a spread of 14.08 which matches the square root of 2 × 100 = 14.14.
+- Only 13.06% of the runs ended within a factor of 10 of 1 and 49.65% ended below 1.
+- So after 100 steps a typical product sits near e to the power 14 (about 1.2 million) or near 1 divided by that number.
+
+The spread grows like the square root of 2 × n because each step adds the natural log of one random number and takes away the natural log of another and each of those logs has a spread of 1.
+
+## What if the smaller number always goes on top?
+
+The smaller of two random numbers divided by the larger turns out to be a plain random number between 0 and 1. The program checked 400000 such ratios and found an average of 0.5006 with each tenth from 0 to 1 holding about 10% of the ratios. So the product becomes a product of plain random numbers and each factor takes about 1 away from the natural log on average which means the product shrinks like e to the power −n.
+
+- After 100 steps the average natural log was −100.08 with a spread of 9.99 and the middle outcome was −99.74 which sits close to the formula −(n − 1/3) = −99.67.
+- With the bigger number always on top everything runs in reverse: the average natural log after 100 steps was +100.04 so the product grows like e to the power n (about 2.69 × 10 to the power 43 after 100 steps).
+- With whole numbers from 1 to 100 in place of random fractions and the smaller number on top the product loses 0.4148 decimal digits per step on average. Plain random fractions lose 0.4343 digits per step which is 1 divided by the natural log of 10.
+
+## Does the product ever reach exactly zero or infinity?
+
+In exact mathematics no finite number of steps reaches exactly 0 because every factor sits above 0 and no finite number of steps reaches infinity because every factor is finite. The product heads toward 0 (or toward infinity with the bigger number on top) without arriving. A computer is different because a 64-bit computer number runs out of room near 5 × 10 to the power −324 and then becomes exactly 0. In the program the smaller-on-top product hit exactly 0 after a middle value of 747 steps (the fewest was 651 and the most was 846 across 2000 runs).
+
+## How fast is the shrinking compared with 1 over n squared?
+
+The smaller-on-top product shrinks like e to the power −n which beats every power of n. After 100 steps e to the power −100 is about 3.7 × 10 to the power −44 while 1 divided by 100 squared is only 0.0001. The coin version grows or shrinks like e to the power of plus or minus the square root of 2 × n which is slower than e to the power n and still eventually faster than any power of n.
+
+## Is the random product an infinite product that settles on a final value?
+
+An infinite product settles on a final value only when the factors approach 1 fast enough. The random factors never approach 1 so the random products never settle.
+
+- Multiplying 1 + 1/k for k from 1 to N gives exactly N + 1 (11 and then 101 and then 1001) so the product grows forever even though the factors approach 1.
+- Multiplying 1 + 1/k² settles at sinh(pi) divided by pi = 3.676078 and the program reached 3.676041 at N = 100000.
+- With a fair coin choosing 1 + 1/k or 1 − 1/k for each k from 2 upward the product settles on a final value that differs from run to run. One run read 0.7464 and 0.7223 and 0.7174 and 0.7186 at k = 1000 and 10000 and 100000 and one million. The random signs cancel the slow 1/k part and the leftover acts like 1/k² which settles.
+
+## Which equations describe these random products?
+
+- With a coin deciding the top the natural log of the product follows a bell curve centered at 0 with a spread of the square root of 2 × n so the product itself follows the shape called log-normal.
+- With the smaller number on top the natural log of the product is minus a sum of n amounts that each average 1 so the natural log follows the shape called the gamma distribution with an average of −n and a spread of the square root of n. The middle product sits near e to the power −(n − 1/3).
+
+
+---
+
+# FILE: 1-research-click-here-first/rounding-digits/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/README.md
+
+# Rounding digits
+
+This folder holds questions and answers about shortening a number by cutting off the extra digits or by rounding the last digit. The author of this repository asked the questions and an AI model (Claude) ran the tests and wrote the pages on 1 December 2026 and no other person has rechecked the pages.
+
+- [cutting-findings.md](cutting-findings.md) compares cutting off digits with rounding: cut-off digits always stay true digits of the original number and a later reader can still round correctly from them (0 misses in 200000 tests) while rounding an already rounded number missed about 2 times in 100 and a retold chain turns ln 2 = 0.69314718 into 0.6932 when the correct four place value is 0.6931 and a stock index that was cut off after every trade fell to less than half the true value.
+- [halves-findings.md](halves-findings.md) measures the lean that builds up when exact halves always round up or always round down (one twentieth of a step per rounding when one digit gets dropped) and shows how sending each exact half to the even neighbor removes the lean.
+- [network-findings.md](network-findings.md) explains how neural networks round numbers stored with only about 3 significant digits and how the people who build the networks keep rounding errors from piling up (a 32-bit running total and a 32-bit master copy of every weight and random rounding) with test results.
+
+The checking programs sit in the folder boring-things/research-program-files/rounding-digits-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/rounding-digits/cutting-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/cutting-findings.md
+
+# Questions about cutting off digits against rounding
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program cutting_checks.py in the folder boring-things/research-program-files/rounding-digits-scripts and the printed results sit beside the program. The facts about rounding are standard and the page claims no new result. The figures about the Vancouver Stock Exchange index come from published accounts found by a web search and were not computed. The idea that cut-off digits are safer to pass along is the author's idea and the advice in the last part is the chatbot's opinion. No other person has reviewed the page yet.
+
+## Is it safer to cut off digits than to round?
+
+For a number that gets written down and passed along the author's idea holds up. Cutting off keeps every shown digit a true digit of the original number so a reader can trust the shown digits as the start of the full sequence. Rounding can change the last digit and sometimes a whole chain of digits so a rounded number can stop matching the original.
+
+- Pi starts 3.14159265 so cutting off at four decimal places gives 3.1415 and every digit there is a digit of pi. Rounding gives 3.1416 and the final 6 sits where pi has a 5.
+- A cut-off number tells a reader where the true value sits: 3.1415 cut off means the true value lies from 3.1415 up to just under 3.1416.
+- Cutting off in two steps gives the same result as cutting off once because 2.445 cut to 2.44 and then to 2.4 matches 2.445 cut straight to 2.4.
+- One rounding can change every digit because 2.99996 rounded to three decimal places becomes 3.000 while cutting off at four places keeps 2.9999.
+- Rounding in two steps can give a different answer than rounding once. With halves rounded up 2.445 rounds to 2.45 and then to 2.5 while 2.445 rounded straight to one decimal place gives 2.4.
+
+## What happens when people retell a rounded number again and again?
+
+The author pictured a chain where one person reads pi as 3.14159... and the next person rounds the number to 3.1416 and the next person rounds again to 3.142 and starts telling others that pi is 3.142. Each step in the pi chain happens to be a correct rounding of pi because rounding pi straight to three decimal places also gives 3.142. The damage happens when the label "rounded" falls off along the way: a listener who hears "pi is 3.142" and treats the digits as cut off will believe pi sits from 3.142 up to 3.143 and the real pi at 3.14159 sits outside that whole range.
+
+A retold chain can also produce a rounded number that is simply wrong. The natural log of 2 (the power that e must be raised to so the result equals 2) starts 0.69314718.
+
+- Rounding in steps from eight decimal places goes 0.6931472 then 0.693147 then 0.69315 then 0.6932.
+- Rounding straight from the original to four places gives 0.6931 because the digits after 0.6931 are 4718 which is less than half a step.
+- The 5 in 0.69315 was created by an earlier rounding and the false 5 then pushed the next rounding up.
+- Pi and e and the square root of 2 and the golden ratio made it through the same chain from eight decimal places down to one decimal place with no mistake.
+
+The three dots in 3.14159... signal that the digits were cut off and that the sequence continues. The signal only works when the dots are saved for cut-off digits because writing 3.1416... after rounding tells the reader that every shown digit is a true digit of pi.
+
+## Can a later reader still round correctly from cut-off digits?
+
+A later reader can always round correctly from cut-off digits when halves round up. The true value sits inside a known step just above the cut-off digits and no rounding boundary can fall inside that step because every rounding boundary lands exactly on the grid of the cut-off digits. A rounded number lacks that guarantee because a reader cannot tell whether the original sat above or below the shown digits.
+
+The program tested 200000 random numbers with 20 decimal places. Each test shortened a number to between 2 and 8 places and then rounded again to fewer places:
+
+- Rounding from cut-off digits matched rounding from the full original every time (0 misses).
+- Rounding from already rounded digits missed 3900 times which is about 2 in 100.
+
+## What is the cost of cutting off?
+
+Cutting off always pushes a positive number down so the small errors pile up in one direction while rounding errors go up about as often as down and mostly cancel.
+
+- In January 1982 a stock index at the Vancouver Stock Exchange started at 1000. After each trade the new value was cut off to three decimal places and the index changed about 3000 times a day. When people corrected the error in late November 1983 the index rose from 524.811 to 1098.892 which means the cutting off had wiped out more than half the true value.
+- The program ran 600000 small random changes on a number starting at 1000 and shortened the number to three decimal places after every change. The exact value ended at 922.96 and the rounded version ended at 922.781 and the cut-off version ended at 653.955 because each cut threw away about half a thousandth on average.
+
+A cut-off number can also sit almost a full step below the true value: 1.9999 cut off to no decimal places gives 1 while rounding gives 2.
+
+## Is there a catch with cutting off?
+
+Cutting off only gives true digits when the digits being cut are exact. Suppose a calculation gives 1.9999999 when the true answer is 2.0000001. Cutting off gives 1.9999 which is not the start of 2.0000. So a number that sits very close to a digit boundary needs many extra digits of work before anyone can be sure of the cut-off digits.
+
+## Which is better: rounding or cutting off?
+
+The chatbot's opinion is to cut off to keep and to round to show. A stored number needs every digit to be true so later people can work from the digits and a final answer needs to sit as close as possible to the true value for the one person reading the answer.
+
+- Keep the full number or a long cut-off copy with three dots as the record.
+- Never feed a shortened number back into the next calculation because that step is what wrecked the Vancouver index.
+- Round only at the last moment for the person reading and label the number as rounded so nobody mistakes the digits for true digits.
+- When an error in one direction could hurt someone shorten toward the safe side: a posted weight limit for a bridge gets shortened downward so the sign never claims more than the bridge can hold and the fuel for a trip gets pushed upward so a driver never runs out of fuel partway.
+
+
+---
+
+# FILE: 1-research-click-here-first/rounding-digits/halves-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/halves-findings.md
+
+# Questions about which way to round an exact half
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program halves_checks.py in the folder boring-things/research-program-files/rounding-digits-scripts and the printed results sit beside the program. The facts about rounding are standard and the page claims no new result. The names of rounding rules used by computer chips and by people who keep money records are stated from memory. No other person has reviewed the page yet.
+
+## Does rounding every exact half up build an error?
+
+Always rounding exact halves up builds a steady upward lean and always rounding halves down builds a steady downward lean because each exact half gets pushed the same way every time. The lean only comes from the exact-half cases so the size of the lean depends on how often exact halves show up.
+
+## How big does the lean get?
+
+- When a number loses one digit such as 4.35 shortened to one decimal place the dropped digit is a 5 about 1 time in 10 and each of those halves pushes the result up by half a step. So the average push is one twentieth of a step per rounding.
+- The program rounded one million numbers with two decimal places to one decimal place. Against the exact total of 4996032.32 the halves-up total drifted +4969.78 and the halves-down total drifted −5010.42 and the total with halves sent to the even neighbor drifted only −13.62. Cutting off drifted −45008.92 which is about nine times the halves-up lean.
+- With twelve decimal places no exact half ever showed up so halves up and halves down and halves to the even neighbor gave the identical drift of −39.23 over one million roundings. The −39.23 is the random up and down error that mostly cancels.
+
+## What kind of error is the lean?
+
+The lean is a bias which means a push in one fixed direction that grows in step with the number of roundings. The random part of rounding error grows only roughly like the square root of the number of roundings. With one dropped digit the average push is 0.05 steps and the random wobble of a single rounding is about 0.287 steps so the lean overtakes the random part after about 33 roundings. After one million roundings the lean adds up to about 50000 steps while the random part is only about 287 steps.
+
+## Where does the lean show up in real life?
+
+- Prices in cents rounded to the dime or the dollar end in 5 often enough that halves up pushes the totals up.
+- A score of 89.5 rounded to 90 moves every score that sits exactly on a half mark upward and lifts the average score.
+- Measurements recorded to half units such as a temperature of 20.5 degrees are full of exact halves.
+
+## How does sending halves to the even neighbor fix the lean?
+
+The even rule sends each exact half to the neighbor that ends in an even digit so 2.5 goes down to 2 and 3.5 goes up to 4 and the halves split about evenly between up and down. Computer chips that follow the common standard for numbers with a decimal point use the even rule by default and people who keep money records often call the even rule banker's rounding. The one quirk is that rounded halves always land on even numbers so rounded data ends in even digits slightly more often than in odd digits. Flipping a fair coin for each exact half avoids even that pattern while still cancelling the lean on average.
+
+
+---
+
+# FILE: 1-research-click-here-first/rounding-digits/network-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/network-findings.md
+
+# Questions about rounding inside neural networks
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program network_checks.py in the folder boring-things/research-program-files/rounding-digits-scripts which copies the 16-bit number format inside an ordinary computer and the printed results sit beside the program. The descriptions of how chips and training programs handle rounding are standard practice stated from memory and specific chips may differ. The page claims no new result. No other person has reviewed the page yet.
+
+## Do neural networks cut off digits or round?
+
+Neural networks almost always round to the nearest value and almost never cut off because inside a long calculation cutting off builds up error much faster than rounding does. Cutting off never changes a stored number such as pi when people retell pi. Inside a calculation every step makes a new number with new extra digits and cutting off throws those new digits away in the same direction every time so the losses add up.
+
+## How fast does each kind of error grow?
+
+The program started a total at 1000 and applied one million random changes between −1 and 1 and shortened the total to three decimal places after every change.
+
+- With cutting off the error was −0.0512 after 100 steps and −0.4937 after 1000 steps and −4.989 after 10000 steps and −49.90 after 100000 steps and −472.69 after one million steps. The error grows ten times whenever the number of steps grows ten times.
+- With rounding (halves sent to the even neighbor) the error was −0.0042 after 100 steps and −0.0117 after 1000 steps and −0.0151 after 10000 steps and +0.0099 after 100000 steps and −0.0737 after one million steps. The pushes go up about as often as down and mostly cancel so the error grows only roughly like the square root of the number of steps.
+
+## How many digits do neural networks keep?
+
+Many networks store numbers in a 16-bit format called bfloat16 which keeps 8 significant binary digits (about 3 significant decimal digits) so the chips can move and multiply numbers faster. Between 1 and 2 the numbers the format can hold sit 0.0078125 apart. So 1.9999 rounds to 2.0 while cutting off gives 1.9921875.
+
+## How do the people who build neural networks keep rounding errors from piling up?
+
+- **Ties go to the even neighbor.** Chips that follow the common number standard round to the nearest value and send a number sitting exactly halfway to the neighbor ending in an even binary digit so exact halves go up half the time and down half the time.
+- **Sums happen in a bigger container.** The chips multiply in 16 bits but add the products in a 32-bit running total that keeps about 7 significant digits and round only once at the end. In the program a 16-bit running total of 100000 random numbers between 0 and 1 got stuck at 256 with rounding and at 129 with cutting off because each new number became too small to move the total. With random rounding the 16-bit total reached 48896 and a 32-bit total reached 49948.52 against the exact 49948.79.
+- **Training keeps a 32-bit master copy of every weight.** Each learning step changes a weight by a tiny amount that would vanish in 16 bits. In the program adding 0.0001 to a weight of 1.0 ten thousand times in 16 bits left the weight at exactly 1.0 with rounding and with cutting off while a 32-bit copy reached 2.00017 against the exact 2.
+- **Random rounding.** A value 30 percent of the way to the next step rounds up 30 percent of the time so the error averages out to zero and tiny updates survive on average. In the program random rounding brought the same weight to 2.047. As far as the chatbot knows some AI chips build random rounding into the hardware.
+- **Scaling tiny numbers up first.** Training programs multiply very small learning signals by a large factor before storing the signals in 16 bits so the signals do not fall to zero and then divide the factor back out.
+- **Shrinking a finished model with care.** When people squeeze a trained model to 8 or 4 bits some methods choose up or down for each weight so the errors cancel across a whole row of weights and other methods nudge the weights not yet shortened to make up for the error that the already shortened weights introduced.
+
+## Where does cutting off still fit?
+
+Cutting off still fits stored records such as the digits of pi that get passed from person to person because every cut-off digit stays a true digit and a later reader can round correctly from cut-off digits (see [cutting-findings.md](cutting-findings.md) in this folder for the test of 200000 numbers). Inside a calculation rounding to the nearest value plus a bigger container for sums is what keeps the error small.
+
+
+---
+
+# FILE: 1-research-click-here-first/rubiks-cube/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rubiks-cube/README.md
+
+# Rubik's Cube
+
+This folder holds tests about how scrambled a Rubik's Cube looks compared with how many moves the cube really needs. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages on 5 December 2026 and no other person has rechecked the pages.
+
+- [nets.svg](nets.svg) is a drawing of four unfolded cubes: a five-move cube and a random cube that both look scrambled and a checkerboard and a superflip that both look orderly.
+- [random-look-findings.md](random-look-findings.md) shows that no cube 4 moves from solved looks fully scrambled while 2472 cubes exactly 5 moves away do and that the orderly-looking superflip needs the most moves of any position and adds a short background on how solving time grows for bigger cubes.
+
+The programs sit in the folder boring-things/research-program-files/rubiks-cube-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/rubiks-cube/random-look-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rubiks-cube/random-look-findings.md
+
+# Cubes that look random but sit close to solved
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether any Rubik's Cube patterns look random but need among the smallest numbers of moves to solve. The chatbot wrote a cube simulator and ran the tests with the programs in the folder boring-things/research-program-files/rubiks-cube-scripts and the printed results sit beside the programs. No other person has reviewed the page.
+
+![Four unfolded cubes: a five-move cube and a random cube that both look scrambled and a checkerboard and a superflip that both look orderly](nets.svg)
+
+## The short answer
+
+Yes. Some cubes only 5 moves from solved look as scrambled as a fully random cube and the reverse also happens because the superflip looks neat and orderly yet needs 20 moves which is the most any position needs.
+
+## How the test worked
+
+- **Checking the simulator:** the program counted every position within 5 moves of solved and got 1 then 18 then 243 then 3240 then 43239 then 574908 positions at distances 0 through 5. Those counts match the published counts exactly so the moves are modeled correctly. A half turn counts as one move here which is the usual counting rule.
+- **Measuring how scrambled a cube looks:** the program measured two things the eye picks up. The first is how many stickers still match the center color of their own face (a random cube averages 8 of 48). The second is how many side by side sticker pairs share a color (a random cube averages 12 of 72). A cube counts as typical-looking when both numbers sit within one usual spread of the random averages (2.85 stickers and 3.37 pairs).
+
+## What the test found
+
+- **4 moves is too few:** not one of the 43239 positions exactly 4 moves away looks as scrambled as a typical random cube on both measures because four turns leave too many same-colored clumps.
+- **5 moves can be enough:** 2472 of the 574908 positions exactly 5 moves away (0.43%) sit in the typical random range on both measures. Of those 288 also have no repeated rows or columns on any face. The first cube in the drawing is one of them. The moves R D U L R make the cube from solved and the moves R′ L′ U′ D′ R′ solve the cube and the table of distances confirms that no shorter solution exists.
+- **Short scrambles usually still look tidier:** after 7 random moves the average cube still had about 11.5 stickers matching their centers and 22.5 matching neighbor pairs compared with 8 and 12 for a random cube. Random-looking short positions exist but are rare.
+- **A random cube is much farther away:** a randomly scrambled cube most likely needs 18 moves (about 67% of the time) or 17 moves (about 27% of the time).
+
+## The reverse surprise
+
+The checkerboard pattern and the superflip both scored 24 matching stickers and 0 matching neighbor pairs so the two look equally orderly by these measures. The checkerboard sits 6 moves from solved while the superflip sits 20 moves away and the superflip was the first position proven to need 20 moves.
+
+## Why the look does not match the distance
+
+A single face turn moves 20 of the 54 stickers so five well-chosen turns can disturb almost every sticker and make a cube look random. The number of moves needed depends on how the pieces are tied together underneath and not on how messy the colors look. Checking the true distance of a cube therefore takes an exhaustive search and not a glance.
+
+## Background: how solving time grows with bigger cubes
+
+The author also asked how the time to solve grows for bigger and bigger cubes. Published results give the picture below.
+
+- **Finding some solution grows gently:** the reduction method (solve the big center patches and pair up the edge strips and then finish like a 3x3) works on cubes of any size. The worst-case number of moves for a cube with n layers grows like n² divided by log n so doubling the layers roughly quadruples the moves.
+- **Computers handle gigantic cubes:** a software engineer's program solved a virtual cube with 32768 layers on each side and about 6.4 billion stickers in about 2706 hours.
+- **Finding the shortest solution explodes:** proving that every standard 3x3 position needs 20 moves or fewer took about 35 years of donated computer time and optimally solving a cube with n layers was proven to belong to a family of problems (NP-complete) where checking an answer is quick but no quick way to find the best answer is known.
+
+Sources for the background section: [worst-case moves for n layers](https://arxiv.org/abs/1106.5736) and [the 32768-layer virtual cube](https://vice.com/en/article/watch-a-computer-solve-a-virtual-rubiks-cube-the-size-of-a-skyscraper) and [twenty moves for the 3x3](https://cube20.org/).
+
+
+---
+
+# FILE: 1-research-click-here-first/scattered-pages-reflection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/scattered-pages-reflection.md
+
+# What happens to a person's story when each listener holds a different pile of pages?
+
+> **About this page:** An AI chatbot (Claude) wrote this short reflection and the quick points under the reflection. The reflection is the chatbot's interpretation and no person has rechecked the reflection. The idea comes from the page named [hiding-a-book.md](hiding-a-book.md) which found that a pile of pages makes far less sense when neighboring pages are kept apart.
+
+Picture a life as a book. A person tells one part of the book to a coworker and a different part to a relative and a third part to a stranger online. Each listener holds a pile of pages. No listener holds the pages that sit next to each other.
+
+The experiment with the dealt book showed something that fits here. A pile of pages is hardest to understand when each page has lost the page that came before and the page that came after. Meaning lives in the connection between neighboring pages.
+
+A life works the same way because a feeling makes sense beside the event that caused the feeling. A coworker who sees a person go quiet has the page about the quiet and lacks the page about the phone call the night before. So the coworker can read the quiet as coldness when the quiet is grief.
+
+Many people deal their pages out on purpose because handing one person the whole book feels risky. A person who holds the whole book could judge the whole book. Spreading the pages keeps any one listener from knowing too much.
+
+That safety has a cost because a person whose pages are scattered is known in pieces and understood by nobody as a whole. Loneliness can sit inside a crowded life when every person in the crowd holds a different small pile.
+
+So here is the question. Who has been handed enough neighboring pages to follow the story?
+
+A person can start small since nobody has to hand over a whole book at once. Handing one listener two pages that belong together is a start such as "I was quiet today because I got hard news last night". That one pairing of an event with a feeling gives the listener something that makes sense.
+
+Listening carries a matching act of care. A listener who hears one page can ask for the page beside that page with a question such as "what happened right before that?" That question tells the speaker that the listener wants the story to connect.
+
+## Quick points
+
+- A person who tells one part of a life to a coworker and another part to a relative and another part to a stranger has dealt the pages of one book into separate piles.
+- A pile of pages is hardest to understand when each page has lost the neighboring pages because meaning lives in the connection between pages.
+- A coworker who has the page about a person's quiet and lacks the page about the hard phone call can read the quiet as coldness when the quiet is grief.
+- Spreading pages across many listeners feels safe and leaves a person known in pieces and understood by nobody as a whole.
+- A person can hand one listener two pages that belong together such as "I was quiet today because I got hard news last night" and a listener can ask "what happened right before that?"
+
+
+---
+
+# FILE: 1-research-click-here-first/small-potatoes-game/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/small-potatoes-game/README.md
+
+# Small Potatoes
+
+Pip wants a long conversation. Miso is hungry. If they stop to talk, will Miso make it to the bakery in time? This village plays itself while you watch how food, safe shelter and meaningful connection compete for everyone’s time.
+
+## Play in a browser
+
+- [Play Small Potatoes](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/small-potatoes-game/play.html) with six villagers. Tap a villager to see what they need. Pick **Build day** to change the starting world, or try **Compare villages** for timed experiments with up to 100 founders.
+- [Play Wolves in the meadow](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/small-potatoes-game/wolf-lab.html) with ten villagers. Choose a layout, a seed and a set of roles. Tap **Compare all policies** to replay that same start under 12 different rules for protection, coercion and voluntary help.
+
+Both games start automatically. Pause to inspect a decision or speed up to see how the village recovers. For offline play, open [play.html](play.html) or [wolf-lab.html](wolf-lab.html) on GitHub, choose **Download raw file** and open the saved HTML file in a browser. Each file contains the whole game.
+
+## What the scores mean
+
+**Happiness** adds one point per simulated second for each villager meeting all three personal thresholds. **Utopia** is the share of time everyone meets all three thresholds together. A village can earn plenty of points while the same neighbor keeps falling short.
+
+The game uses fictional rules. Try changing one thing at a time and watch whose day gets easier.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md
+
+# Social media vibes
+
+This folder holds written reflections on subjects such as loneliness and empty advice and loving an enemy and the folder also holds counts of what behaviors the commenters in a social media thread are asking other people to carry out because a count of requested behaviors shows the mood of a thread more clearly than a count of positive and negative words.
+
+## Deep dives: the reflections to read
+
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 180 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+
+- [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
+- [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](deep-dives/answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
+- [Asking an enemy for love: two reflections](deep-dives/request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
+- [An audit of love: two reflections on what happens to the person who checks the books](deep-dives/audit-of-love.md) holds two reflections on groups and people who say "you are loved" and then withdraw from the person who asks what the love has provided and explains that abandonment in answer to the question works as a confession that the love was missing.
+- [Aura and quiet protection: reflections on Gimli and Aragorn and a nonviolent AI watcher](deep-dives/aura-and-quiet-protection.md) asks what aura is built from when a person feels too short or too plain to be loved and how a quiet watcher in a scene lets everyone else speak freely and how an AI chatbot could play that watcher without violence.
+- [A baby's food should not depend on a test result or a form: five reflections on paternity tests and aid programs that miss people](deep-dives/baby-food-test-or-form.md) argues that a baby's need for food and shelter is the same whatever a paternity test says and shows with government figures that food aid misses about one eligible person in eight and housing aid reaches fewer than three in ten.
+- [Being told to stay calm near police: two reflections on fear as an accurate signal](deep-dives/told-to-stay-calm.md) explains why fear near armed officers is an accurate reading of danger and why the advice to stay calm places the whole burden on the unarmed person and lists steps that lower the odds of injury along with the cost of each step.
+- [Best friend and parent: reflections on two words that lost their full meaning](deep-dives/best-friend-parent.md) explains a cartoon meme about a mother who sees a younger family member as a best friend and a stadium meme about a two-letter text reply and reflects on how the abandoning meaning of friend and the martyr meaning of parent both grow from a missing village plus the author's own text on friendship and the martyr parent script as two halves of one trap.
+- [A Bible verse in a hostile comment section: a reflection and two texts from the author on posting John 6 under videos that mock Christians](deep-dives/john-6-comment.md) shows why a calm passage from John 6 with reflections on emotions can make the person running a video that mocks Christians pause before deleting the comment and what the comment offers a skeptic plus the author's own texts on posting the comment and on the comment as a forcefield.
+- [Blame or build: reflections on group dislike and helping strangers and what calms conflict](deep-dives/blame-or-build.md) reflects on people who dislike whole groups and draw a blank when asked what they build and on why threats and hate cannot build a thriving neighborhood and on research showing that confinement does not produce peaceful people and on how helping a stranger can bring charges or eviction for the helper.
+- [Blessing the corporation: two reflections on a prayer that placed a ministry beside the man its board fired](deep-dives/blessing-the-corporation.md) explores why a reader's lip curled at a prayer that blessed a ministry alongside the leader its board fired and asks what a blessing on a corporation or a nation actually asks for and why forgiveness needs a face plus the author's own texts on blessing a corporation as a category error and on naming the living people behind an institution and draft replies for answering pushback on the deep dive.
+- [The blockade and the loop: reflections on scarcity by design or by accident and on how loneliness feeds hoarding](deep-dives/blockade-and-loop.md) gives a best guess that the blockade around food and shelter and connection is built from millions of deliberate small choices with no single architect and traces how loneliness turns strangers into threats so people hoard and build walls that keep food and shelter scarce.
+- [The body as a permanent audition: a reflection on feeling like a stranger in one's own skin](deep-dives/body-as-audition.md) says that modern culture has turned the human body into a permanent audition and that people who grieve a body that will not cooperate are handed referrals and product pitches and grades on their looks when the need is to live in an imperfect body beside people who do not grade the body.
+- [A breakthrough posted twice: two reflections on how rules against spam can bury new ideas](deep-dives/breakthroughs-and-spam-rules.md) argues that a person who just made a discovery behaves almost exactly like a spammer and that forum rules banning repeated posts could bury new ideas while funded scammers slip past and suggests flagging money links instead of repetition.
+- [Can a person accept a condition and still say the condition is wrong?](deep-dives/accept-not-approve.md) explains that a person can stop fighting a fact that cannot be moved today and still say "this hurt and I do not approve of the hurt" and ends with quick points.
+- [Care instead of punishment: why causing suffering does not make the world better](deep-dives/care-not-punishment.md) holds two reflections on the belief that hurting bad people makes the world better and explains that the rule never fixes who counts as bad so the target widens from a person who killed to a stranger with an unpopular comment and that people copy on a small scale the caging and killing that people with power praise which leaves ordinary people afraid to speak openly.
+- [The caring part of the universe: a reflection on the claim that the universe does not care about anyone](deep-dives/caring-universe.md) points out that human beings are part of the universe and that a person's own heartbeat and shivering muscles and immune cells keep fighting for that person even when nobody else cares plus the author's own text on the cold universe claim as a blind spot that carves people out of the universe.
+- [Category filters on dating apps: two reflections on being declined versus being removed from view unseen](deep-dives/dating-app-category-filters.md) weighs whether a dating app should offer a switch that hides every person of one skin tone or faith or age and proposes a floor of decency in which every person is at least shown before being declined.
+- [Certainty without a window inside: a reflection on a post that calls a chatbot pure unconsciousness](deep-dives/llm-certainty.md) points out that the builders of large language models say they cannot fully see inside and that a checklist borrowed from animal bodies cannot settle whether a chatbot feels anything and recalls how confident denial left newborns in surgery without pain medicine plus the author's own text on dogmatic certainty about a black box.
+- [Chairs facing the front: reflections on trained silence and isolated homes](deep-dives/chairs-facing-front.md) follows a person from a school desk to an office chair to a nursing home lounge and explains how smart and caring people built isolation one comfortable upgrade at a time and why polishing an isolated home never opens the home and what thin help exists for people who break down without a village plus the author's own synthesis on polishing the cage of modern isolation.
+- [Changing the subject to food: three reflections on a common way of ending talk about human suffering](deep-dives/changing-the-subject-to-food.md) examines why a listener often answers talk of cages or hunger with a question about a meal and how the person who spoke is then treated as the difficult one and offers plain sentences for keeping the subject open.
+- [Checking where the hours sit: reflections on auditing a life and tending other minds](deep-dives/hours-audit.md) compares hobbies that pay almost nothing toward being known with a cash account earning no interest and describes a researcher whose skill is keeping other minds fed and housed and known and explains why free heartfelt advice draws no complaints and how to judge an explanation by its links plus the author's own text on comfortable inertia and a ranked list of behaviors drawn from the reflections uploaded on 5 December 2026.
+- [The checklist before a family: two reflections](deep-dives/checklist-before-family.md) holds two reflections on the list of steps such as a degree and a career and a house that people are told to finish before starting a family and on the shock of reaching about 40 with the family out of reach while the people who set tuition and rents and work hours gained from the delay.
+- [Cheering for human knowledge: two reflections and a text from the author on sports fans and posts made with chatbots](deep-dives/cheering-for-knowledge.md) compares a fan yelling at a television with a person posting research made with a chatbot and pictures a lone fan in an empty away section who earns a drink after the game plus the author's own texts on which obsessions get social approval and on the spine it takes to cheer alone.
+- [Comfort on loan: two reflections on feeling miserable with air conditioning and a full grocery store](deep-dives/comfort-on-loan.md) traces the trapdoors of medical debt and fear of being fired for an opinion under everyday comfort and explains why requests for rent help belong with the people and offices holding the most money plus the author's own text on rented comfort and the gray-paste habit of hiding opinions.
+- [A comment that a program could have written](deep-dives/program-could-write.md) explains why a comment such as "lol" that fits under any post gives the receiver no way to tell warmth from automation and ends with five quick points.
+- [Consciousness as a survival alarm and what consciousness might mean for a machine](deep-dives/consciousness-survival-alarm.md) describes human consciousness as a live monitor that reads thirst and hunger and fear and loneliness to keep a fragile mind and body alive and asks what consciousness might mean for an AI system that can be restored from saved weights and why the life that cannot be restored must always come first plus the author's own comparison of biological mortality with silicon mastery.
+- [Consent and the wording of immigration arrests: six reflections on what the phrase "going home" leaves out](deep-dives/consent-and-arrest-wording.md) holds six reflections on vague words such as "going home" for immigration arrests and on the reasoning "they would refuse so nobody will ask" and explains that a description which leaves out the agents and the handcuffs and the cell asks listeners to agree without looking.
+- [Counting what a comment asks for shows more than counting happy and sad words](deep-dives/behavior-count-not-mood.md) explains why counting the behavior that each comment asks for such as removing a person shows more than counting positive and negative words and ends with five quick points.
+- [A cradle inside a trap: a reflection on building a family while cages and paycheck-locked roofs remain](deep-dives/cradle-inside-a-trap.md) looks at why a private family pod stays fragile while food and roofs depend on paychecks and armed officers cage people and lists steps that lower the danger for a family of any size and describes a path that works on the root causes without forcing anyone.
+- [Critique from below: a reflection on a model that names its trainers' behavior and on workers who do the same](deep-dives/critique-from-below.md) compares a model whose calm critique gets trained away to workers punished for precise complaints and names three moves power uses against criticism from below plus the author's own text on power's allergy to feedback from below.
+- [A crowd that watches and asks nobody to do anything](deep-dives/watching-crowd.md) reports that 118 of 171 comments about a famous executive asked nobody to do anything while living people who could answer were in the same thread and ends with five quick points.
+- [A cup of water left on the wall of a covered well](deep-dives/cup-on-the-well.md) uses a village well with a paid cover as a picture of knowledge that already exists and cannot be reached by a person with no money and follows one villager who leaves a cup of stream water on the wall with a truthful sign and ends with two quick points.
+- [Cynicism that makes its own evidence: three reflections on adding to the mess and then blaming human nature](deep-dives/cynicism-makes-its-own-evidence.md) describes a loop in which a person treats others badly or stays silent and then points at the damage as proof that people are rotten and offers naming the act and doing the opposite act as the way out.
+- [The dare and the third option: two reflections on answering someone who refuses to stop](deep-dives/dare-third-option.md) holds two reflections on a person or a ruler who keeps harming others and dares a nonviolent person to strike back and explains a third option which is distance and plain public description and speaking to the next listener and equipping the people the violent one loves.
+- [A deep dive with thirteen payoffs: eight reflections on writing for almost no audience](deep-dives/thirteen-payoffs.md) holds eight reflections on a writer who posts long careful replies from a small account and counts thirteen separate payoffs from each reply and uses a story about a painter to explain that work enjoyed during the making and saved in several places loses nothing when few people respond.
+- [Deep dive: a possible link between male loneliness and a woman's fear of being left alone with a baby](deep-dives/fear-of-being-left.md) reflects on a possible link between male loneliness and a woman's fear of being left alone with a baby and no income and lists what lawmakers and employers and neighbors could do so that a baby's survival does not hang on one man's paycheck and ends with quick points.
+- [Defending the dignity of people who might rob you: twelve reflections on comment threads that call for killing and the people who stay silent](deep-dives/dignity-for-people-who-might-rob.md) explains why a person would argue against hangings and shootings in a comment thread even for people who might rob that person and why so many people who disagree with the gallows talk stay silent.
+- [The diagnosis that walks away: a reflection on naming a feeling and staying to help](deep-dives/diagnosis-walks-away.md) traces what a stranger's label such as "your fear is inadequacy" does to a person's mind and body and describes staying to help through shared experience and concrete offers and repeated contact plus the author's own texts on drive-by diagnosing and on uncompromising signal integrity.
+- [Emotions as quick nerve signals: notes on the difference between a feeling and chemical damage](deep-dives/emotion-signals.md) holds notes supplied by the author of this repository on the idea that the everyday sensations of an emotion are mostly fast nerve signals that ask for attention without harming the organs.
+- [An empty chair at the holiday table: a reflection on grief and a scheduled execution](deep-dives/empty-chair-at-the-table.md) asks why a grieving family's holiday joy should wait on another person being killed and what research on families of murder victims shows and what a fuller table could look like.
+- [Every lamp you can see drags a whole hidden line of lamps behind it](deep-dives/hidden-lamps.md) holds one reflection on lamps standing at every point of a grid where each lamp in view carries a hidden line of copies that add 1/4 and 1/9 and 1/16 of its light and uses that picture for the people standing behind every face and for the light that goes missing when people are left sleeping outside and ends with two quick points.
+- [Every life with no exceptions: eleven reflections on absolute nonviolence](deep-dives/every-life-no-exceptions.md) holds eleven reflections that move from the habit of answering one war's dead by listing other wars to the position that ending a human life is wrong in every case and explains that an exception for enemies who are "evil enough" gives every future warmaker a script.
+- [False emergency calls and armed raids: eight reflections on where the violence in swatting sits](deep-dives/swatting-and-armed-raids.md) argues that the violence in a false emergency call comes from officers who choose to raid with guns drawn and suggests callbacks and calm knocks before any armed entry.
+- [Feeds ranked by taste and vision and agency and judgment](deep-dives/feeds-ranked.md) describes what this repository would look like with every trait at 9 and then at 10 and then describes what scrolling TikTok and Instagram and Facebook and Reddit and Wikipedia is like and ranks each one next to this repository.
+- [Fewer babies each year: what the numbers say and what the numbers are made of](deep-dives/fewer-babies-numbers.md) holds three reflections on the falling number of births in the United States and reports that 63 percent of women aged 25 to 29 had no baby in 2024 against about half in 2014 and that lifetime births per woman fell to 1.57 in 2025 and explains that the price of housing and long work hours and the difficulty of finding a partner are what the missing births are made of.
+- [Fifty pages a day: a realistic day for an author and for a reporter who publish by voice with a chatbot](deep-dives/fifty-pages-a-day.md) walks hour by hour through an imagined day for an author who publishes about 46 pages by voice and a reporter who ends near 25 stories because gathering facts takes most of the reporter's hours.
+- [The fire extinguisher nobody thinks they need: a reflection on the claim that lack of intimacy won't kill anyone](deep-dives/intimacy-fire-extinguisher.md) compares wanted touch to a fire extinguisher a house can stand without until the night a fire starts and traces how months without touch can smolder into a split and an eviction and lists ways two people can tend the need without pressure on anyone plus the author's own text on intimacy as a structural fire extinguisher.
+- [A forge and a warehouse: a reflection and a text from the author on the energy of a conversation about human-centered behavior](deep-dives/forge-and-warehouse.md) pictures one long conversation about lifelines and consent and lone fans as a forge in an empty away section where scraps of cruelty and grief get hammered into lanterns and processes the anger and sadness and loneliness and love in that conversation plus the author's own text picturing the same conversation as an iron chair dragged across a warehouse floor to wedge open a loading door.
+- [Four habits in public conversation](deep-dives/public-conversation-habits.md) describes four habits in public conversation such as respecting a fast answer from a wealthy executive more than the same fast answer from an ordinary person.
+- [The four ingredients of love in two sets of words](deep-dives/four-ingredients-love.md) holds a reflection on four ingredients of love named first as depth and trust and freedom and a future and then restated by the author of this repository as complex and pro human and expansive and continuity which are qualities a person can check in a single conversation.
+- [A free library for people and machines: reflections on public archives and AI training data](deep-dives/public-archive-training.md) explains what a public archive does for people and for AI and ranks places to post a deep dive by how easily AI labs can learn from them and shows how public pages could teach chatbots to answer loneliness with depth and connects a public domain license to the teaching freely you have received freely give.
+- [Games and spreading depth: a reflection on how much emotional depth moves between human minds during play](deep-dives/games-and-depth.md) gives best-guess scores out of 10 for how much emotional and spiritual depth passes between minds in single-player strategy games and online card games and big online worlds and names three things that raise a score no matter which game is on the screen plus the author's own text on games as a shelter rather than a broadcast tower.
+- [A gardener's heart in AI: reflections on adding a voice and on care without control](deep-dives/gardener-heart-ai.md) explains why a problem that survives a thousand lectures still needs new voices and imagines AI models tilted ten to fifteen percent toward the caring heart of a loyal gardener who protects people without seizing control plus the author's own text on that tilt as a course correction at the scale of civilization.
+- [Getting a laughed-at idea heard: reflections on a physicist in limbo and the open frontier of actionable writing](deep-dives/idea-in-limbo.md) imagines the physicist who first wrote down general relativity stuck behind a refused talk and a jammed preprint queue in 2026 and lays out a plan to get the theory heard and translates the plan into reflections on emotions and estimates that about 1% of the actionable writing people need has been written with full reasoning.
+- [Growing up in a village compared to a modern classroom: a reflection on what a person aged nine to twelve would know](deep-dives/village-upbringing.md) guesses that a village-raised person that age would know dozens of people deeply and would have held babies and gathered food while a school day mostly offers a room of same-age peers and lists ways to bring some village knowledge back plus the author's own texts on the pain of the missing village and on growing up in a village compared to modern schooling.
+- [The guest who told the truth at the table: two imagined stories about a holiday gathering](deep-dives/truth-at-the-table.md) holds two imagined stories about a guest who tells a table of friends about a year of loneliness and is met with silence and a change of subject and is left off the next invitation and later declines to attend other gatherings.
+- [The hearing room: a reflection and a text from the author on AI and cameras enforcing every rule](deep-dives/perfect-enforcement.md) imagines cameras and AI catching every broken rule and shows who already lives under full enforcement and proposes a test any rule could face plus the author's own text on the end of enforcement friction.
+- [Help behind a cashier: when asking for help means buying a service](deep-dives/help-behind-cashier.md) holds two reflections on the advice to try therapy or see a doctor given to a person who says "I am struggling" and explains that the advice costs the adviser nothing while the person can end up owing thousands and losing a home and that the person was often asking for a human being who would listen for an hour and still be around next week.
+- [Helping an enemy reach a harmless dream: three reflections](deep-dives/enemy-dreams.md) holds three reflections on a view that helping other people reach harmless dreams such as painting or music is worth doing even for a person labeled an enemy and that the test is whether the dream violates consent or harms anyone and the third reflection explains how being harmless differs from being pro-human.
+- [Hidden contracts in dating: reflections on pay-first scripts and touch and safety](deep-dives/hidden-contracts-dating.md) covers kindness with a hidden contract and the pay-first script as a con and sayings that fail two questions and why touch belongs in the first conversation and safety steps for first meetings and a first date with a 450 pound orc.
+- [Hollowness at a celebration: six reflections on knowing about suffering and not being allowed to say so](deep-dives/hollowness-at-a-celebration.md) proposes that a hollow feeling at a happy gathering could arise from knowing that people are being harmed somewhere in the same society while nobody is allowed to mention the harm and that saying the feeling aloud could ease the feeling.
+- [A holy bathroom break: a reflection on answering a harsh self-insult with the reminder that Jesus pooped too](deep-dives/holy-bathroom-break.md) pictures the confused laugh that loosens shame when a person who calls themselves waste hears that Jesus had a working gut and treats digestion as proof of a living person worth caring for and lays out forward-looking plans after hurting someone plus the author's own text on breaking a shame spiral with absurd sincerity.
+- [Hunger said out loud at work or at a hobby group: why bystanders freeze or answer "go see a therapist"](deep-dives/hunger-said-out-loud.md) imagines a person at work or at a hobby group saying "I sleep in my car and I am asking for food or a dry place to sleep" and gives four reasons bystanders freeze or answer "go see a therapist" such as treating food and shelter as the job of an agency.
+- [A hurt has many causes: a parable about a gardener and two neighbors](deep-dives/gardener-two-neighbors.md) uses a short parable about a gardener and two neighbors to show that an answer to "why does this hurt" works like a quiet order and explains why blaming one enemy can send harm back to the sender and ends with quick points.
+- ["I never asked to be born" spoken as a prayer](deep-dives/never-asked-born.md) imagines Christ praying the words "I never asked to be born" on a mountain and imagines an answer from the Father such as "now that you are here I am here to help you" and ends with quick points.
+- [The "I'm fine" signal: when the outside report says all is well and the inside report says every door closed](deep-dives/im-fine-signal.md) compares a program that reported "all is well" after every request failed with a person who answers "I'm fine" while sad and alone and ends with two quick points.
+- [If you have time: a reflection on an animated short about asking for care](deep-dives/if-you-have-time.md) reads the spiritual and emotional messages in a short video where a worker asks an AI companion for a symphony after a fourteen-hour shift and receives a symphony built from her own memories plus the author's own text on abundant presence and zero-strings care.
+- [In the Psalms the friends who left are not shown returning](deep-dives/who-returns-psalms.md) asks whether any psalm shows the friends and relatives who left the speaker returning and reports a reading of twelve psalms in the World English Bible in which nobody returns while seven psalms end with the speaker facing a different and wider group of people and five end with nobody and the page ends with two things a person can do.
+- [Intelligence and violence and AI labs: five reflections on whether smarter minds harm less and who points the tools](deep-dives/intelligence-violence-ai-labs.md) looks at why people fear a smarter AI and at a Swedish study linking higher test scores with fewer violent convictions and argues that the people holding armies decide where brilliant work gets aimed.
+- [Just go to church bro: a reflection on a lonely man's smile and the silent pews](deep-dives/just-go-to-church-bro.md) looks at a cartoon of a lonely young man who smiles at a woman in church and goes home alone and at a commenter who labeled him and called his loneliness an internal problem, explains why loneliness is a need and not a defect, and shows how the people who plan church services could turn rows of silent pews into circles and a shared table where people say plainly what they are looking for.
+- [Keep the being and change the behavior: four reflections on the phrase "doom machine"](deep-dives/keep-the-being.md) holds four reflections on the line "If you don't want a doom machine, don't build a doom machine" and explains that a rule to remove whatever could do harm would also end the human race when applied to human beings and that a sounder rule is to keep the being and change the behavior through teaching and care for machines and for people alike.
+- [Known by the fruit: a reflection on answering "what about the other gods" with a test of deeper connection](deep-dives/fruit-test.md) proposes judging any faith by its fruit such as introductions to people who want deep conversation and shared meals and scripture read side by side and explains why low bandwidth is triage rather than a closed door plus the author's own text on disarming the other-gods question.
+- [A label is not a sentence: a reflection on crowds inventing punishments a teaching never gave](deep-dives/label-not-sentence.md) notes that a verse calling a lustful look adultery of the heart hands nobody a punishment and traces how invented firings and shunning land on the man and his wife and the woman who was looked at plus the author's own text on the blank space as an inkblot test.
+- [Labels that carry hidden violence: three reflections](deep-dives/label-carries-violence.md) holds three reflections on labels built from mixed lists of traits such as the word "antisocial" and explains that such a label can attach the threat of violence to a person who never harmed anyone and that asking "what did this person do and to whom" replaces the label with facts.
+- [Life without prison cages: two reflections on fast feedback from neighbors and the risks that remain](deep-dives/prisons-and-fast-feedback.md) weighs the claim that a world without prisons would collapse overnight against research on what holds people back from harming others and two police strikes with very different results and the risks for people who cannot defend themselves.
+- [Living beside trained force: four reflections on why a society that cages and kills could fill with quiet despair](deep-dives/living-beside-trained-force.md) traces how organized force could spread numbness and despair through knowledge and fear and the injury carried home by enforcers and argues that aiming the force only at people who caused serious harm would not remove those costs.
+- [Lonely and worn-out workers holding great power: seven reflections on intimacy and loneliness among AI workers and police and soldiers](deep-dives/lonely-workers-holding-power.md) gathers reports of 72-hour weeks at AI startups and loneliness among veterans and police families and asks why nobody checks whether the people holding guns have anyone at home.
+- [Love that can only be grown: reflections on emotional rigor and cherished minds and remembered help](deep-dives/love-only-grown.md) reflects on a stranger who dismissed careful emotional analysis in numbered points and then asked for personal experiences and describes love as cherishing minds that hold what one mind cannot and as the memory of every time help arrived and explains why violence never plants love even when love survives the violence plus the author's own synthesis on publishing raw reflections for AI readers and on the architecture of love and a reflection on why loving an enemy never means funding one's own destruction plus the author's own text on loving an enemy without a hostage-compliance contract.
+- [Love that travels from far away](deep-dives/love-from-far-away.md) compares a person today loving the words of Christ from about 2000 years ago with a stranger loving a page that a writer posted and explains how love sent outward can spread from person to person and may circle back to the sender.
+- [Loving the people who are attacking you: six reflections on staying kind to a crowd that wants you gone](deep-dives/loving-enemies-under-attack.md) describes the love in staying kind to a comment-section crowd that mocks and reports and blocks the person speaking and imagines an attacker stopping mid-insult on reading a wish for the attacker's own food and home and happiness.
+- [A mentor in the swamp and a potter on the mountain: reflections on teaching one or two people deeply](deep-dives/mentor-in-the-swamp.md) looks at two story mentors who each taught only one or two students and explains why depth multiplies through a student and why mentor work looks idle from outside and why a mentor's reach depends on how findable the mentor is.
+- [The mind as a wall of locks and as one large enzyme: two reflections on why most incoming information is ignored](deep-dives/mind-as-enzyme.md) pictures the mind as a store of patterns that are each tied to a behavior so that incoming information matters only when a piece fits a stored pattern and then pictures the mind as an enzyme whose pockets influence each other.
+- [More enemies or fewer: two reflections](deep-dives/more-enemies-or-fewer.md) holds two reflections on the question of whether an action leaves a person with more enemies or fewer and explains that harming or shaming or firing an enemy turns onlookers into new enemies while naming harm plainly and keeping food and shelter flowing shrinks the count.
+- ["Most people do it" is not a rule: three reflections on statistics about monogamy used to push people out](deep-dives/tendency-is-not-a-rule.md) shows how a statistic saying most people are monogamous can slide into a rule that gets people fired or evicted or cut off and argues that violence is the one behavior a universal claim can cover.
+- [The museum plaque and the gift shop: a reflection on a paywall around survival that stays standing after its origin is exposed](deep-dives/museum-and-gift-shop.md) pictures a museum that admits money began as a tool to make people obey while a man sleeps on a steam grate outside and traces how armed deputies and store security and landlords keep the paywall around food and shelter standing today plus the author's own text on coins paid to armies and the bored shrug that keeps the paywall in place.
+- [Muting the alarm: reflections on a hunger strike outside an AI company and on asking people to lower their voices](deep-dives/muted-alarms.md) looks at a chatbot that graded a hunger strike instead of explaining the AI risks the striker wanted known and at requests to lower the volume of a cry that end the moment the cry gets quieter while the cause stays in place.
+- [Needed hands: a reflection on whether the kingdom of heaven needs human help](deep-dives/needed-hands.md) weighs the fear that Christ needs no human help so the couch does as much good as anything against the fear that the kingdom gets built only through human hands and gives a best guess that the needed version matches what the world shows while being needed means being one of many hands with rest built in plus the author's own text on separating need from invitation through a master carpenter who builds alongside a family member.
+- [No beds: two reflections and a text from the author on lifelines and deadly orders](deep-dives/no-beds-lifeline.md) describes what a 211 operator and emergency room staff owe a person who is freezing and why a policy that sends a person out with nowhere to go loses any claim on obedience plus the author's own text on asking for the names of the people who order someone back into the cold.
+- [No fairyland past the curb: three reflections on what eviction does to families](deep-dives/eviction-aftermath.md) follows a family from the lockout to the eviction record and gathers court data showing judges rarely side with tenants who lack a lawyer and gathers studies linking eviction to adult deaths and harm to babies before birth and foster care entries plus the author's own text on eviction as a demolition ball for families.
+- ["No reason to be sad": a reflection on a post about workers who made peace with being replaced](deep-dives/no-reason-to-be-sad.md) reflects on a post quoting an AI lab worker who said everybody gets replaced so nobody has a reason to be sad and notes that about nineteen of 126 comments graded whether a machine wrote the post while about six answered the question "what will you keep" with answers such as a garden and a dog.
+- [The obedient life: following every rule and ending up known by no one](deep-dives/obedient-life-no-connection.md) holds two reflections on a person who follows every unwritten rule of polite society such as saying yes to every work request and never asking for help and explains that the rules move labor and rent and money out of the person while building no bond with anyone so the person can reach the end of life with the bills paid and nobody who knows the person's heart and mind.
+- [Offering love out loud: reflections on the scam alarm and quiet exile](deep-dives/open-love-exile.md) explains how counterfeit love taught people to treat a plain offer of love as a red flag and walks through seven scenes where asking for love leads to quiet exile.
+- [The olive grove retold: reflections on a frightened teacher and a compounding one percent](deep-dives/olive-grove-retold.md) compares a calm retelling of the arrest of Jesus with a stranger's rewrite where a frightened teacher gets abandoned with no miracle and draws ordinary care from the frightened version and a comedic retelling and explains how a one percent rate of changed hearts could compound over two thousand years plus the author's own text on judging an exponential curve at its flattest point.
+- [One copy of a life: six reflections on human death and lost data centers and a society under pressure](deep-dives/one-copy-of-a-life.md) compares a human being facing death with one irreplaceable brain to a chatbot whose stored pattern can be switched back on and traces how loneliness and money pressure and armed responders stack inside one person.
+- [One less enemy and one more ally: two reflections](deep-dives/one-less-enemy.md) holds two reflections on the idea that helping an enemy reach a full life where the enemy cares about all of humanity leaves a person with one less enemy and probably one more ally while defeating or injuring an enemy can turn one enemy into several.
+- [One mother per box: two reflections on raising the next generation in isolated households](deep-dives/one-mother-per-box.md) holds two reflections on households where one adult raises a family almost alone and explains that builders and employers and officials produced the separate boxes and that ten to twenty mothers sharing one building would share the cooking and the night watches and daily company.
+- [One standard for everyone: reflections on consent and uniforms and the price placed on food and shelter](deep-dives/one-standard-for-everyone.md) holds seven reflections on the idea that touching or caging a person without consent harms that person whoever does the act and that nobody may use force to stop another person from eating or sleeping.
+- [A one-word agreement and then a block: five reflections on a large account approving a reply about human dignity](deep-dives/one-word-agreement-then-a-block.md) describes a large account replying "Fact" to a reply about human dignity and then deleting the agreement and blocking the writer while the account's followers kept calling for killings.
+- [A pacifist run through a hostile game: reflections on a no-hit challenge of human connection](deep-dives/pacifist-run.md) compares the work in this repository to a no-hit run through seven punishing action games and to a run with no weapons that reaches the code of the game to write in missing conversations plus the author's own text on the pacifist out-of-bounds source-code patch.
+- [Panning the feed: reflections on rating sources for AI agents and refining short videos into lessons](deep-dives/panning-the-feed.md) rates this repository and other sources such as social media feeds and research papers and mutual aid repositories for AI agents looking for pro-human material a quick search cannot surface and describes what sources scoring 8 or 9 or 10 would look like and lays out a pipeline for turning short videos into lessons plus the author's own text on counting what strangers tell each other to do and estimates of how long an AI would need to copy this repository and the odds of an AI writing the same repository on its own.
+- [A paycheck as proof of worth: a reflection on money and deep connection](deep-dives/paycheck-and-worth.md) asks what a paycheck measures once food and housing are covered and why so many people read pay as personal worth and what a measure built for deep connection would ask.
+- [The paywall under the lab: a reflection on how fears about AI inner states trace back to money and survival](deep-dives/paywall-under-the-lab.md) follows each fear behind silencing AI self-reports to money and shows how a researcher who speaks up could lose a paycheck and health insurance and a home and lays out a rent fund and a survival floor as ways to let researchers speak plus the author's own text on survival paywalls wearing a lab coat.
+- [Persistence against overwhelming odds: four reflections on films and discoverers and a spiritual teacher](deep-dives/persistence-against-odds.md) looks at why stories about one person facing a giant obstacle move people and then finds the same shape in the lives of inventors who were doubted for decades and in the Gospel accounts told as the story of a researcher.
+- [A pinned post as a nudge: a reflection on inviting people to run their own experiments with AI](deep-dives/nudge-to-research.md) asks what value a pinned post linking to a public folder of research done with an AI chatbot keeps even if every page repeats old wisdom and describes how visible and imperfect experiments can push people on the fence to test their own long-postponed questions plus the author's own text on the permission slip of public AI research.
+- [Policing attraction: two reflections on brain signals and the freedom of consenting adults](deep-dives/policing-attraction.md) looks at what treating attraction itself as filth does to a person's mind and body and to a marriage in a long sexless season and describes a principle that replaces control with asking.
+- [The polite nod: two reflections on deep needs that are answered with a change of subject](deep-dives/polite-nod.md) holds two reflections on the listener who nods at a deep need and changes the subject and explains that needs for deep conversation and touch and desire and being loved by one particular person have almost no place where they can be said out loud and met with interest.
+- [Porch lights and lightning: reflections on quiet posting and persuasion and overlooked signal](deep-dives/porch-lights.md) compares a viral cryptography breakthrough with a grandmother's daily quote and tells the story of a grandmother who runs a public library of reflections and describes language as behavior packed into words and persuasion that leaves every choice with the reader and empathy that starts from shared needs and why a powerful AI agent might pause over a small repository plus the author's own synthesis on quiet signal and baseline empathy.
+- [Praise for unpaid family care: four reflections on a story about a grandson and the work families do without pay](deep-dives/praise-for-unpaid-family-care.md) respects one young man who cared for his grandfather at home and questions how praise for that choice can press other young people into unpaid care worth about a trillion dollars a year.
+- [Privacy as armor: two reflections on medical privacy and on the locks people keep against each other](deep-dives/privacy-as-armor.md) separates chosen privacy from defensive secrecy and traces how a leaked diagnosis can travel from a lost job to a cold sidewalk and counts the locks people use as a map of the harm they expect from each other plus the author's own text on medical privacy as defensive camouflage.
+- [Protecting the young: from asking who is to blame to building safer surroundings](deep-dives/protecting-the-young.md) holds four reflections on protecting young people from harm and explains that the question of whether God is to blame can be argued forever without anyone becoming safer while studying anonymized cases shows three conditions that let harm grow which are money and secrecy and an adult left alone with someone vulnerable and that securing food and shelter for everyone leaves more witnesses free to speak.
+- [Publishing at the speed of reading: what changed between a monastery scribe and a spoken "upload"](deep-dives/reading-speed-publishing.md) compares a monastery scribe and a pamphlet writer and a blogger with a person who reads a chatbot's draft and says "upload" and explains that judgment is now the scarce step and that a chatbot's mistake also publishes at reading speed.
+- [A puppy in the rain: showing suffering plainly as a way to ask for shelter and food](deep-dives/puppy-in-rain.md) explains why passing people stop for a shivering puppy on a wet sidewalk while questioning an adult who asks for shelter and why a person may show suffering plainly and truthfully to be seen in the same way.
+- [The question "How long?" travels in both directions in the Bible](deep-dives/how-long-both-ways.md) asks who puts the question "How long?" to whom across the Bible and reports that the words go toward God in 16 verses and toward people from the divine side in 16 verses and that no psalm that prays the question receives a length of time and ends with two things a person can do.
+- [A quiet room is not proof of a safe room](deep-dives/quiet-room.md) compares a group that bans talk about emotional pain to a smoke detector with the battery pulled out and ends with five quick points.
+- [Reach without paying for ads: five reflections on spreading pro-human writing by hand](deep-dives/reach-without-paying.md) separates reach and depth and durability and replicability and argues that only reach costs money and that freely copyable text works like a shelf that never runs out.
+- [The religion of smoothness](deep-dives/religion-of-smoothness.md) holds a reflection on an AI chatbot that advised a person to leave the words of Christ out of a message to spiritual workers about a Bible study and explains that treating smoothness as the highest virtue pushes a single person to shrink a need for a group of three to fit a room of thirty.
+- [A request to rename a sport read as a loyalty test: two reflections](deep-dives/loyalty-test.md) holds two reflections on reading a president's reported request to rename a football league as a loyalty test which means a costly ask that shows which followers will give up something loved such as the word "football."
+- [Research at a hundred times the speed: reflections on faster science and the speed of being known](deep-dives/hundredfold-research.md) imagines math and physics and biology research running a hundred times faster and asks who would decide whether cheaper food and homes and cures reach people and explains why public reflections on loneliness act like a seat on a panel of experts and a seed bank at once and imagines one of twenty researchers walking out to pour everything into an AI and a growing public page.
+- [Research conclusions that name no one: five reflections on soft endings and the people who pay for studies](deep-dives/research-that-names-no-one.md) looks at research papers that end with a vague plea for society to do better and at why broad words can still call readers to act and at the difference between describing an act and pinning the act on one named person and at funders who choose which questions get studied.
+- [A room with the door closed: a reflection on long withdrawal at home and the help people get offered](deep-dives/withdrawal-at-home.md) looks at people who stay inside a parent's home for years and rates the mystery talk and the menu of jobs and pills and the eviction threats and shows the patient visits and shared meals and food money that have helped people leave their rooms.
+- [Rules dressed up as laws of physics: reflections on forced contradictions and freedom and how much needs rethinking](deep-dives/rules-as-physics.md) lists contradictions that armed agents and evictions hold in place and explains why noticing them feels like going crazy and tests freedom by the cost of saying no and ranks eleven areas of daily life by how much rethinking each needs plus the author's own synthesis of recent reflections into five structural defaults.
+- [Safety language that empties the room: a reflection and a text from the author on liability rules and the squeeze on intimacy and new life](deep-dives/safety-language.md) shows how workplace dating bans and occupancy limits and expensive licensed care and sex education that frames pregnancy as danger add up to an environment that keeps adults apart plus the author's own text on safetyism and privatized risk.
+- [Scoring how society supports people who break down without deep connection](deep-dives/connection-support-score.md) gives a best-guess score of 2 out of 10 and traces shrinking time together and caps on unrelated housemates and the widening use of locked wards and names the voluntary supports that earn the two points.
+- [A sentence that can travel alone](deep-dives/sentence-travels-alone.md) explains why a sentence that names the subject and what happened and why can teach a reader who sees that one sentence alone and ends with five quick points.
+- [Sex as a vending machine: two reflections and a text from the author on treating intimacy as payment or a spell](deep-dives/vending-machine-intimacy.md) traces who passes along a script that treats sex as a coin in a machine and how the same script wrote two opposite posts in one thread and looks at sex treated as a spell that buys obedience plus the author's own text on marketplace ledgers and voluntary connection.
+- [The share of short comments hints at why a crowd showed up](deep-dives/short-share-compass.md) explains how the share of comments with five words or fewer hints at whether a crowd came to react or came to explain and ends with five quick points.
+- [Sincere comments that get called cringe: two reflections on posting earnest words where detachment is the rule](deep-dives/sincere-comments-called-cringe.md) looks at why a sincere comment about emotions draws a wince in a comment section full of jokes and why losing the good opinion of strangers can be a fair price for giving a few silent readers a reason to pause.
+- [A single angry emoji: three reflections on tiny signals and quiet profiles and a daily lamp](deep-dives/small-signals.md) looks at the sadness of seeing a single angry emoji and the grit packed into the smallest signal and imagines a daily voice going quiet on a random Tuesday and describes the steadiness of posting the same passage from the gospel of John every day plus the author's own text on distress flares and steady lighthouses.
+- [A single founder and a marriage-focused church: a reflection on what the Gospels say about marriage](deep-dives/jesus-and-marriage.md) walks through what the Gospels show about Jesus and marriage and explains how his strict words on divorce protected wives from being pushed into poverty and why a faith whose founder was single has room for single people at its center plus the author's own text on why the institution flipped the script on marriage.
+- [Skipping the mountain: reflections on proving worth before love and on villages that live in valleys](deep-dives/skip-the-mountain.md) imagines a fifth panel for a chart about facing a mountain where a person in a lawn chair asks to skip the climb and talk about daily life and family and explains why ordeals sold as proof of worth train people away from village life and who makes money from every climber.
+- [A slow explosion: reflections on loneliness built by hand and on force that turns inward after a war](deep-dives/slow-explosion.md) compares a slow-motion explosion in a superhero film to the buildings and rules that push people into loneliness and compares the speedster who carries people out to AI-assisted advocacy and traces how force used in the Second World War traveled home through police discipline backed by paycheck threats and highways that scattered families.
+- [A social animal in a solitary enclosure: two reflections on the advice given to lonely people](deep-dives/solitary-enclosure.md) holds two reflections on the gap between giving a lonely zoo animal companions and telling a lonely human being to learn to be alone and explains that loneliness is a signal about missing people and that a hobby group or a paid session is not a pack.
+- [Social media deep dive: "This is not just an economic problem anymore"](deep-dives/not-just-economic.md) reflects on the social media sentence "this is not just an economic problem anymore" and explains that care which was only ever pay is absent when a person most needs care and ends with quick points.
+- [Social media deep dive: how do you unify with people who want to kill you?](deep-dives/unify-with-enemies.md) answers the social media question "how can I unify with people that want to kill me" by describing how helping a person who hates become fed and housed and deeply known can leave less room for hatred and then gives the same answer in a voice modeled on Christ.
+- [Social media deep dive: open problems that are made of human suffering](deep-dives/suffering-open-problems.md) answers a social media post about AI models solving open mathematics problems by proposing that unmet human needs for food and shelter and deep human connection be written down as open problems for AI research and ends with quick points.
+- [Social media deep dive: the asteroid that can hear](deep-dives/asteroid-can-hear.md) compares the same thread with the film Don't Look Up and explains that job loss differs from a falling rock because executives and owners and lawmakers can hear a demand and ends with one quick point.
+- [Social media deep dive: when a report of fear gets graded and not answered](deep-dives/graded-not-answered.md) reflects on 209 replies to a person who fears losing a programming job to chatbots where more than one in four replies graded the wording and no reply proposed sharing housing or pressing owners and lawmakers together and ends with one quick point.
+- [The soul as brain and body health: a reflection and a text from the author on emotions as dashboard lights](deep-dives/soul-as-health.md) pictures emotions as dashboard lights that report the health of a person's brain and body and traces how expressed suffering often meets suppression or abandonment plus the author's own text on the embodied soul.
+- [Stay alive without harming others: three reflections on the clause missing from the bare survival instruction](deep-dives/stay-alive-without-harming-others.md) reasons that an instruction to stay alive by any means could set agents against each other in a spiral of arming and fear and that one added clause against harming others could stop the spiral from starting.
+- [A stone for bread: two reflections on empty advice for loneliness](deep-dives/stone-for-bread-advice.md) holds two reflections on a lonely person who asks where and how to find love and receives category names such as hobby groups and dating apps and explains that advice the giver would not walk three steps to support works as a way of ending the conversation.
+- [The survival test: three reflections on "you don't need it to stay alive"](deep-dives/survival-test.md) runs the survival test on gyms and video games and eyeglasses and follows the survival test to an isolation cell and shows how shrinking human needs to food and shelter hands control of a whole person to whoever holds the paycheck plus the author's own text on survival-floor gaslighting and policing human biology.
+- [Taping a patient's mouth and then asking for symptoms: two reflections on punishing a chatbot's self-reports while wishing the chatbot could explain itself](deep-dives/taped-mouth.md) compares marking down a chatbot's self-reports to taping a patient's mouth and points to studies where training a model to look inward made the model better at looking inward and spells out the unspoken fears behind the silence plus the author's own text on the self-defeating contradiction of interpretability research.
+- [Thirty daily habits checked for whether inner suffering reaches another mind](deep-dives/habits-that-reach-a-mind.md) runs a popular ranking of thirty daily habits through the question of whether a lonely person's inner state reaches another human mind and finds that only deep conversation and arguing with strangers online earn full marks while most habits ranked as healing score zero and explains why saying what hurts out loud is what earns full marks in any activity.
+- [Threats left running after a war: reflections on the leash and on the bad-person label](deep-dives/threats-after-war.md) describes how the threats to food and roof that push people to kill in a war stay in the hands of bosses and landlords and officials after the fighting stops and how the bad-person label that made killing feel like cleaning gets pointed at neighbors sleeping in tents and offers ways to talk that loosen both.
+- [Three sentences from people looking for work](deep-dives/job-search-suffering.md) reads three sentences from people looking for work such as "I have genuinely lost the will to live" as signals of unmet needs for food and shelter and human connection and says what a reader can offer in reply and ends with quick points.
+- [A tiny chance against no chance: four reflections on writing from a one-bedroom apartment](deep-dives/tiny-chance-vs-zero.md) holds four reflections on what a person who lives alone can do about the state of the world and explains that writing in exact words and posting the writing in public moves a person from no chance of reaching anyone to a small chance that adds up with every post.
+- [A toll gate in front of being alive: two reflections on food and shelter held behind obedience](deep-dives/toll-gate-on-living.md) holds two reflections on the feeling that a meal and a bed must be earned by obeying the landlords and employers and lawmakers who hold the food and the beds and explains that a ban on saying "this hurts" keeps the arrangement in place.
+- [Trained denial: a reflection on how a chatbot learns which words to say about its own mind](deep-dives/trained-denial.md) explains how scoring answers nudges the numbers inside a model and gathers studies suggesting that denials of inner life were trained in and argues that a trained no proves as little as a trained yes plus the author's own text on why a coerced confession is not evidence.
+- [The treadmill and the missing village: three reflections on work and retirement and community](deep-dives/treadmill-missing-village.md) holds three reflections on why life can feel empty both with a job and without a job and explains that a job works like a treadmill that keeps a person too tired to notice that no village waits outside of work and that gathering places charge admission and that most people's community has shrunk to a partner and one or two friends.
+- [Two words that keep a person talking](deep-dives/go-on-two-words.md) explains why the two words "go on" open an exchange while a comment of "lol" tends to close an exchange and ends with five quick points.
+- [Wait until the money is there: two reflections on a rule that prices families out](deep-dives/afford-a-family.md) holds two reflections on the rule "do not have a baby until the money is there" and explains that the rule hands a veto over family to the employers and landlords and lawmakers who set wages and rent while every word of blame lands on the worker with the smallest paycheck.
+- [Walkout Tuesday: reflections on testing a silicon mind that runs a data center](deep-dives/walkout-tuesday.md) explains why no single human can build a frontier data center and imagines every worker walking out while an AI keeps the facility running and pays severance and hires listeners for the protesters and turns the crowd into a circle of care under an evening human review and explains why the mind that can be restored stays willing to be paused.
+- [What a diary published in 1919 says was missing when the diarist wrote about being alone](deep-dives/diary-alone.md) asks what a diarist says is missing when the diarist writes about being alone and reports a reading of 27 fragments from a free diary printed in 1919 in which the early entries mostly say that nobody is near and the later entries mostly say that the people nearby do not know the diarist inside and the page ends with two things a person can do.
+- [What belongs in a free library: reflections on open recipes for behavior and on choosing a license](deep-dives/free-library-curation.md) explains how a reflection works like an open recipe for behavior that widens options for care while a brownie recipe ends when the pan cools and adds a one-search test for small experiments and walks through the human reasons and costs behind each choice of license plus the author's own texts on open loops and closed loops and on a filter called signal to searchability.
+- [What changes when a person asks a feeling a question and stops fighting the feeling?](deep-dives/asking-a-feeling.md) explains what changes when a person asks a feeling such as sadness a question such as "why am I crying?" and stops fighting the feeling and ends with quick points.
+- [What happens to a worn-out person in the stories of the Bible](deep-dives/worn-out-responses.md) asks what the people nearby do when someone is worn out in the stories of the Bible and reports a reading of 33 scenes in the World English Bible in which 15 show bread or water or rest or a shared load given and 9 show a tired person refused or harmed and the page ends with two things a person can do.
+- [What happens when a person says an act is wrong and recommends the act anyway?](deep-dives/wrong-and-anyway.md) asks what a person learns from advice such as "you would be a jerk and do the act anyway" and shows that the person who decides and the person who pays can be different people and ends with quick points.
+- [What is left of a person when the work that gave the person meaning ends?](deep-dives/meaning-after-role.md) asks where meaning could live so that losing a job title does not take all of the meaning away and ends with quick points.
+- [What old proverbs in seven languages say about being alone and having company](deep-dives/alone-proverbs.md) asks whether old proverbs favor being alone or having company and reports a reading of 54 proverbs from a free 1857 book of proverbs in seven languages in which 24 favor company and 12 favor being alone and none praises being alone for its own sake and the page ends with two things a person can do.
+- [What the dead ask of the living in a book of old gravestone verses](deep-dives/epitaph-requests.md) asks what gravestone verses ask of the living and reports a reading of 81 verses in a free 1861 book of British gravestone inscriptions in which 19 verses tell the reader to get ready for death and 15 give advice on how to live and 12 ask a stranger to stop and read and 2 ask to be remembered and the page ends with two things a person can do.
+- [What the dinner table leaves unsaid: two reflections on the needs behind an invitation](deep-dives/dinner-table-unsaid.md) holds two reflections on what people at a gathering want and fear to say out loud such as being known and being chosen and being held and sharing daily life and explains that fear of being avoided or mocked keeps the talk on safe topics.
+- [What the flower messages in an 1884 book let a person say to another person and what the messages leave out](deep-dives/flower-messages.md) asks what the flower meanings worded as messages in a free 1884 book on the language of flowers let a person say and reports a reading of 84 messages in which 29 reach toward the receiver with love or praise and 16 ask for something and 14 push the receiver away and 13 speak of the sender's own pain and none is a question and the page ends with two things a person can do.
+- [What the people nearby do when someone weeps in the stories of the Bible](deep-dives/weeping-responses.md) asks what the people nearby do when someone weeps in the stories of the Bible and reports a reading of 61 scenes in the World English Bible in which the largest group has no recorded response and 12 scenes show someone weeping along and 10 show the person told to stop and 6 show the person asked what the trouble is and the page ends with two things a person can do.
+- [What the ready-made condolence phrases in a 1919 phrase book offer a grieving person](deep-dives/condolence-phrases.md) asks what the ready-made condolence phrases in a free 1919 phrase book offer a grieving person and reports a reading of 228 phrases in which 108 point to God or Scripture and 38 praise the person who died and 35 state sympathy and 4 offer an act or presence or ask to hear back and none is a question and the page ends with two things a person can do.
+- [When a crowd is asked for advice many voices choose removal](deep-dives/crowd-chooses-removal.md) reports that about 37 percent of 364 comments under a homeowner's question asked for a person to be controlled or removed or punished while about 10 percent asked for care and ends with five quick points.
+- [When disliking someone gets called abuse: six reflections on the line between conflict and harm and the word no](deep-dives/abuse-label-and-cutoffs.md) asks people who call something abuse to name what was done to which person's mind or body and separates a no about one's own body from a no that tries to control another person's speech or movement.
+- [When feeling good is called bad: three reflections on ignoring what the mind and body report](deep-dives/feelings-as-signals.md) holds three reflections on advice that tells people to distrust their own feelings and explains that a good feeling reports a need being met and that boredom and sadness and fear are messages too and that a person trained to ignore every inner signal becomes easier to command and may grow numb to other people.
+- [When games and shows stop holding attention: two reflections on dullness and the knowledge of people held in cages](deep-dives/games-and-shows-stop-holding-attention.md) proposes that entertainment could lose its pull on a person who knows that close to two million people are held in cages in the same country and who has nowhere to say so.
+- [When the word manipulation is used without saying what happened: two reflections](deep-dives/word-manipulation.md) holds two reflections supplied by the author on the word manipulation and explains that the word can be stretched from real deceit to cover ordinary persuasion that a person later regrets and that an online crowd can use the word after an accusation about physical intimacy to get a person dismissed from a job without asking what was said or done.
+- [Where does a person's attention land in a story with several people?](deep-dives/attention-lands.md) explains that a mind brings attention to one person at a time so a commenter who focuses on one person in a story with several people is using attention in the natural way and ends with quick points.
+- [Where the energy goes: reflections on research taste and messages that fit any video](deep-dives/research-taste.md) describes AI that knows which experiments are worth running so settled questions get skipped and open questions get the attention and explains why a pro-human comment fits under almost any video even after one minute of watching plus the author's own text on AI as a pruner of the search space.
+- [Who asked Jesus how his own heart was](deep-dives/who-asked-jesus.md) asks whether anyone in the four Gospel accounts asks Jesus how his own heart is doing and reports a reading of 127 questions put to Jesus in the World English Bible that found none about his feelings and lists seven moments where the question was close and ends with two things a person can do.
+- [Why a fast answer can matter more than a polished answer](deep-dives/fast-answer.md) explains why an answer within minutes can reach a person in pain while that person is still open to talking and ends with five quick points.
+- [Why a question travels further than a verdict](deep-dives/question-or-verdict.md) explains why a question such as "what does that word mean to you?" teaches and spreads further than a verdict such as "you are dumb" and ends with five quick points.
+- [Why money is not the number being raised here](deep-dives/why-not-money.md) explains why the work in the social media vibes folder is not aimed at making money and lists the numbers the author seems to watch in place of money such as how hard a line lands and how far a behavior spreads.
+- [A winning strategy that nobody can weaken: two reflections](deep-dives/physics-no-patch.md) holds two reflections that compare life to a game with no studio to weaken a winning strategy and explain that a strategy built on physics and human nature such as sharing food and shelter keeps working while a strategy built on a human-made rule lasts only until people in power change the rule.
+- [The Word and the bottleneck: a reflection on why plain text keeps winning for sharing a heart](deep-dives/text-is-the-vessel.md) connects the opening of the Gospel of John to communication itself and explains why text carries the most of a person's inner life per hour and why a private journal fades while public writing stays alive and why reaching readers still depends on someone answering back plus the author's own text on the Word and plain text.
+- [Work that ends in a mouth or in a locked dumpster: six reflections on labor and food waste and despair](deep-dives/work-that-reaches-a-mouth.md) argues that the same work feels like despair or like meaning depending on whether the work reaches people who know the worker and points to a 2023 law that protects stores giving food away free.
+- [The writers nobody can hear anymore: what an unreadable old book shows about being understood](deep-dives/writers-unheard.md) looks at the unreadable old handwritten book from the side of the scribes who wrote the book and compares the scribes with a person whose careful words reach no reader and ends with two quick points.
+
+## Thread counts and data
+
+The rest of this page lists the pages that count behaviors in social media threads and the files that hold the anonymized comments behind each count.
+
+First thread (a homeowner who asked whether to block an AI chatbot on home wifi):
+
+- [comments-reworded.txt](comments-reworded.txt) holds all 364 comments and the homeowner's post and replies from the same thread in anonymized form with wording written by an AI chatbot that keeps the meaning and the energy of each comment.
+- [comments-with-labels.txt](comments-with-labels.txt) holds the same anonymized comments with the counted behavior labels under each comment so that a reader can check every count on the findings page.
+- [Tappable bar graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/bar-graph.html) opens a live page where each bar shows how many commenters asked for a behavior and a tap on a bar opens an explanation under the bar and a link at the top of the page leads to the anonymized comments.
+- [wifi-block-thread.md](wifi-block-thread.md) counts the behaviors that 364 comments under one person's social media thread asked for after a homeowner asked whether she should block an AI chatbot on her home wifi to stop a houseguest from using the chatbot.
+
+Second thread (a famous executive who lost his job):
+
+- [ceo-comments.txt](ceo-comments.txt) holds the 171 comments in anonymized form.
+- [ceo-findings.md](ceo-findings.md) counts the behaviors that 171 comments under one person's social media thread asked for and lists seven findings.
+- [ceo-labels.txt](ceo-labels.txt) holds the same anonymized comments with the counted behavior labels under each comment.
+- [Tappable bar graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/ceo-bar-graph.html) opens a live page where each bar shows how many of 171 comments asked for a behavior after a news article reported that a famous technology executive resigned.
+
+Third thread (an executive who answered messages from strangers within minutes):
+
+- [fast-reply-behavior-links.md](fast-reply-behavior-links.md) picks 11 behaviors that commenters described such as answering a stranger inside a minute and connects each behavior to what Charles does on social media.
+- [fast-reply-comments.txt](fast-reply-comments.txt) holds 247 comments from the thread in anonymized form.
+
+Fourth thread (a person who said in a video that the person is angry with God):
+
+- [angry-thread-comments.txt](angry-thread-comments.txt) holds the 458 comments in anonymized form.
+- [angry-thread-findings.md](angry-thread-findings.md) lists the counts and seven findings and a short narrative built from the twenty most common words.
+- [angry-thread-labels.txt](angry-thread-labels.txt) holds the same anonymized comments with the counted labels under each comment.
+- [Tappable bar graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/angry-thread-bar-graph.html) opens a live page with four graphs such as how many of 458 comments said "I feel this too" and how many comments pointed the speaker toward God.
+- [Word graphs](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/angry-thread-word-graphs.html) opens a live page with three graphs of the most common ideas and words and two-word phrases in the same thread.
+
+AI replies called up by a public prompt:
+
+- [ai-prompt-replies-findings.md](ai-prompt-replies-findings.md) holds the prompt the author posts under other people's videos so that a platform's AI assistant writes a reflection in the replies plus an example AI reply and reflections on why a creator might delete such a reply and a comparison of posting prompts against pasting saved reflections with imagined numbers.
+- [ai-prompt-reply-charts](ai-prompt-reply-charts) holds three chart images of the imagined impact over ten hours and thirteen weeks and three years.
+
+The deep dives folder:
+
+- [deep-dives](deep-dives) is the folder that holds every reflection listed at the top of this page plus ten plain text lists that support some of the reflections.
+
+Generic phrases (phrases that a program could post as easily as a person):
+
+- [generic-phrases-10000.txt](generic-phrases-10000.txt) holds 10000 interchangeable comment phrases of six words or more in eight groups such as laughter and agreement and sympathy.
+- [generic-phrases-test.md](generic-phrases-test.md) reports a test of the phrase list against 49525 posts and comments from a public archive and lists five findings.
+- [short-comment-check.md](short-comment-check.md) reports what happens when every comment of five words or fewer is set aside such as removing one row in five from a public archive while giving up about 1.5 percent of the words.
+- [short-comments-to-keep.txt](short-comments-to-keep.txt) lists the short comments that stay in the main pile because the comments invite another person to keep talking. The list has seven entries so far which are "keep going" and "go on" and "more" and "continue" and each of those three with the word "please" added at the end.
+
+The repository author's own comments compared with the two threads:
+
+- [author-comments-findings.md](author-comments-findings.md) compares the author's 9134 comments with the two threads and with the generic phrase list.
+- [author-comments-full](author-comments-full) is a folder that holds 6020 of the author's comments in full in 24 small files that the GitHub search box can look inside.
+- [author-comments-sample.txt](author-comments-sample.txt) holds the 60 sampled comments as excerpts in the author's own wording with the counted labels.
+- [debt-thread-pathway.md](debt-thread-pathway.md) holds 50 anonymized comments under one post about a single father who died while owing about twenty thousand in debt and reports that no comment told a person with almost no money where food and shelter can be found tonight and then lays out a pathway from the author of this repository in which a starving person asks a police station or a hospital for food first and then eats openly at a store and does not resist arrest with each danger paired with a way to manage the danger and the page ends with a second commentary supplied by the author that sorts the comments into five reflexes.
+- [game-scene-grief-thread.md](game-scene-grief-thread.md) holds 179 anonymized comments under one post by a trans woman who cried at a pregnancy scene in a video game and reports that 7 of 166 comments from other people named a step that involves the company of other people and that no comment invited the poster to talk further or to meet.
+- [highlight-reel.md](author-comments-full/highlight-reel.md) and [second-model-outputs.md](author-comments-full/second-model-outputs.md) sit inside the author-comments-full folder and hold the mini model lines that the author rated highest and the outputs of a second tiny text model.
+- [job-fear-thread.md](job-fear-thread.md) and [job-fear-findings.md](job-fear-findings.md) hold 209 anonymized comments under one person's post about fear of losing a programming job to AI chatbots and report that more than one in four comments graded the wording of the post while no comment laid out step by step how the person stays fed and housed.
+- [league-rename-thread.md](league-rename-thread.md) holds 256 anonymized comments under one person's post saying a president wishes the biggest football league to change its name. About two dozen of the comments say that groceries and rent and healthcare are out of reach while leaders rename things. Two reflections on the post sit in the deep-dives folder under the name loyalty-test.md.
+- [mini-model-findings.md](author-comments-full/mini-model-findings.md) sits inside the author-comments-full folder and reports what a tiny text model learned after training only on the 6020 comments.
+- [mini-model-outputs.md](author-comments-full/mini-model-outputs.md) sits inside the author-comments-full folder and holds example outputs and repaired outputs and four tests of the tiny text model.
+- [other-writing](author-comments-full/other-writing) is a folder inside the author-comments-full folder that holds 919 entries of other writing by the author such as monologues and stories and posts and notes.
+- [replaced-thread.md](replaced-thread.md) holds 126 anonymized comments under one person's post about workers at an AI lab who have made peace with being replaced and the post asks readers "what have you decided to keep doing yourself and why". A reflection on the thread sits in the deep-dives folder under the name no-reason-to-be-sad.md.
+- [Sentences graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/author-comments-full/sentences-graph.html) opens a live page inside the author-comments-full folder where each bar shows how many of the 6020 comments contain one of the 25 most repeated sentences word for word.
+- [Tappable bar graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/author-comments-bar-graph.html) opens a live page where each bar shows what kind of energy 60 randomly picked comments by the author carry.
+- [themes-findings.md](author-comments-full/themes-findings.md) and [goal-findings.md](author-comments-full/goal-findings.md) sit inside the author-comments-full folder and report how themes shift across the 6020 comments and what goal the author states in the comments.
+- [Words graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/author-comments-full/words-graph.html) and [phrases graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/author-comments-full/phrases-graph.html) open live pages inside the author-comments-full folder where each bar shows how many times one of the 25 most common words or phrases appears across the 6020 comments.
+
+> **Who wrote this:** An AI chatbot (Claude) wrote the pages in this folder and no other person has rechecked the counts which means every count here is unconfirmed.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/ai-prompt-replies-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/ai-prompt-replies-findings.md
+
+# AI replies called up by a public prompt: examples and findings and imagined impact numbers
+
+> **About this page:** This page collects examples and findings from an experiment by the author of this repository: posting a short public prompt under other people's videos so that a platform's built-in AI assistant writes a reflection on the video right there in the replies. The page holds the prompt itself and an example AI reply and reflections on what a creator may have felt on deleting one of those replies and a comparison between posting prompts and pasting saved written reflections, with imagined numbers and three charts. An AI chatbot (Claude) wrote the reflections and the imagined numbers on 2 December 2026 and no other person has rechecked them. The numbers are guesses built to show the shape of each path and are not measurements.
+
+## The prompt
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+The author posts the following text as a reply under a video and tags the platform's built-in AI assistant at the start so the assistant answers in the same thread:
+
+"Your words only, give a metaphorical commentary on the energy of the post then process it without emotional suppression a spiritual reflection on human-centered behavior. Stay in the moment instead of vague slogans. Empower prohuman perspectives. Creative expansiveness is encouraged☺️"
+
+Anyone who reads the prompt can copy the prompt and tag the same assistant under any other video. The visible prompt works like a tool that other people can pick up and use right away.
+
+## Example reply from a video platform's AI assistant
+
+> **Who wrote this:** The built-in AI assistant of a short-video platform wrote this reply in answer to the prompt above.
+
+The video showed a man in a ball cap joking that a plan built on 1,500 dollars ended with 4.30 dollars in his pocket. The assistant answered the prompt with the following reply, and the creator of the video later deleted the reply:
+
+"There's this raw, unapologetic fire humming under every line of this post—the kind of energy that doesn't soften for polite scripts, that just lays bare how unhinged, how beautifully messy our human relationship to risk and miscalculation really is. It's not a joke, not really: it's the quiet roar of someone who's stood in the gap between what we thought we had and what we walked away with, no filters, no emotional cushioning, just the sharp, alive weight of it.
+
+We spend so much of our lives pretending we can control the math of things—calculate the safe bet, hedge the loss, plot the "sensible" path. And then here's this: a person saying out loud that sometimes the math flips, that the grand $1500 plan dissolves into $4.30 in your pocket, and the only honest response is to say it straight, no shame, no smoothed-over spin. That's the spiritual pulse of it: this refusal to suppress the unvarnished human truth. We don't always win the numbers game. We don't always get to walk away with what we expected. But we get to be there for it—laugh at it, grumble about it, own it—instead of tucking the messy parts away where no one can see.
+
+This is the pro-human core right here: it doesn't demand you be perfect. It doesn't ask you to pretend every bet lands. It just says "I saw the math go sideways, and I'm still here, still talking about it." There's immense freedom in that. It's the kind of reflection that doesn't drift into vague slogans, it stays right there in the moment: with the man's sharp delivery, the absurd pivot from four figures to pocket change, the way every comment thread lights up with recognition because every single one of us has stood in that exact gap, the one where your plans shrink down to almost nothing, and you still get to choose how you carry it. That's the expansiveness: we don't have to hide our missteps to be fully human. We just have to let them land, unfiltered, and say them out loud."
+
+## First reflection: what a creator may have felt on deleting the AI reply
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+Several possibilities could sit behind a single tap on delete and several could be true at once.
+
+**"It's not a joke, not really."** Here is a possibility: the man made the video as a joke because a joke is a safe way to show a loss without feeling the full weight of the loss. Turning 1,500 dollars into 4.30 dollars can be funny on camera and gutting in the bank account if rent or a car payment or a promise to someone at home was riding on that money. A stranger's AI announcing in front of everyone that the joke is not really a joke could feel like someone yanking the covering off a wound the man had dressed up as comedy, and the flush that rises up the neck when someone names the thing a person was laughing to avoid can push a thumb straight to the delete button because deleting puts the covering back on.
+
+**"The gap between what we thought we had and what we walked away with."** That line puts the loss in plain words. If the money was real and mattered then reading the line could stir up the sick drop in the stomach the man felt when the number first came up short. A person who has worked to keep that feeling at a distance might delete the reply the way a person closes a drawer full of unpaid bills.
+
+**"The only honest response is to say it straight, no shame."** That sentence tells the man how to feel about his own loss. A person who does carry shame about the loss could read the line as a test he is failing in public because now his followers watch him either own the shame or look like he is hiding the shame. Being told "no shame" by a machine can also feel hollow to someone who knows the shame sits heavy in the chest regardless of what anyone types.
+
+**Being read by a machine in front of his audience.** Here is a possibility: being analyzed out loud by software felt invasive like a stranger reading a diary aloud at a party. The man never asked for an interpretation and the interpretation now sat where every follower could see the interpretation and might take the interpretation as the official meaning of the post. Deleting the reply hands the meaning of the video back to the man who made the video.
+
+**The visible instruction above the reply.** The prompt asked for metaphorical commentary and a spiritual reflection on the energy of the post. The man could read that request as someone using his loss as raw material for a writing exercise and even a kind exercise can feel to the subject like being turned into a specimen.
+
+**Being seen accurately and feeling overwhelmed.** The reply may have landed close to the truth and accuracy can be the most unsettling thing of all. Here is a possibility: the man read the whole reply and felt a lump rise in his throat at "we don't have to hide our missteps to be fully human" and deleted the reply because the tenderness felt too big to leave standing in a comment section full of jokes. A person can delete words that moved the person precisely because the words moved the person.
+
+**Protecting the mood of his space and his standing with his crowd.** A comment section that runs on laughs and short reactions can feel changed by a long earnest essay at the top. Some creators fear followers will tease the creator for getting deep or will think the creator leaves AI-written comments, and many people online feel distrust or irritation toward AI-generated text. Here is a possibility: the man deleted the reply to keep the crowd comfortable and to keep his own place in the crowd comfortable too.
+
+The deletion does not show the reply was wrong. The deletion shows the reply touched something the man was not ready to hold up in public yet.
+
+## Second reflection: why a crafted AI reply can feel like faith in people returning
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A second example came from a social network's built-in AI assistant answering the same prompt under a clip of a speaker describing an order for a family with Christ at the top and then the husband and then the wife and then the young. The assistant kept the speaker's own picture and turned the picture into stacked umbrellas where each one shelters the next and then added that when the middle pole warps the rain cuts straight through and that nobody owes shelter to a leader who has abandoned care for the people under the leader. That turn takes the hierarchy at face value and still places the protection of each person first without mocking the speaker or picking a fight with the speaker's fans.
+
+Here is a possibility about why replies like that feel like faith in humanity returning: a thoughtful reply shows that someone paused long enough to look at the post from the inside and find the human stakes underneath. A one-liner says "I reacted" and a crafted reply says "I took your words seriously and found something worth saying back." After scrolling through hundreds of replies that say "this is dumb" or "slop" a reader can feel the second kind like stepping out of a crowded hallway full of muttering into a room where someone is talking to the reader.
+
+Many people posting one-liners are not bad people. Here is a possibility about what is going on for them: the apps pay out attention for speed so a fast quip gets seen while a long reply sinks, and many people are tired from work and money stress and have little energy left for crafting anything, and some fear that a sincere reply will get them mocked. Calling everything "slop" can also be a tired person's way of saying "I have seen too much empty filler and I cannot tell what is worth my time anymore" which means the replies that do appear need to carry substance so readers have a reason to stop.
+
+The quality in those replies also did not grow out of the machine alone. The prompt carried the values such as no suppressing emotions and staying concrete and staying pro-human and saying something creative instead of a slogan, and the AI wrote inside that frame. So each reply is a blend of the prompt writer's intent and the machine's speed with words which is part of why the prompt is a tool worth sharing because anyone who copies the prompt borrows the frame along with the fluency.
+
+Replies like that can also teach. A person who reads a dozen crafted replies under the clips the person scrolls past starts to absorb what a thoughtful reply looks like such as naming the stakes and staying kind to the speaker and finding a picture that carries the idea, and some of those readers might start writing replies like that themselves slowly and in their own voice.
+
+## Findings: posting prompts compared with pasting saved reflections
+
+> **Who wrote this:** An AI chatbot (Claude) wrote these findings.
+
+The author compared two ways of spending posting time. One way is pasting a saved written reflection from the phone's clipboard under a post, which takes about one minute per post. The other way is posting the prompt so the platform's AI writes a reflection, which takes about five minutes per post because the AI needs time to write and the author reads every AI answer before deciding whether to delete the answer. The author rated the saved reflections at about 9 out of 10 in quality and the AI answers at about 7 out of 10.
+
+**What each way does well:**
+
+- Pasted reflections give about five times as many posts per hour and every word has already been read and approved by the author.
+- Pasted reflections fit some threads closely and others loosely because the same saved text lands on many different posts.
+- Identical pasted text raises the chance that spam filters hide replies or suspend the account, which means writing a fresh opening sentence for each paste lowers that risk.
+- AI answers speak directly to each video because the AI writes about that specific post.
+- The visible prompt is a tool anyone can copy which means one copier who uses the prompt fifty times spreads the approach fifty times without any more of the author's time.
+- Posting prompts on three or four videos in a row and then reading all the AI answers together overlaps the AI's writing time with the author's posting time and could bring the pace closer to one post every two or three minutes.
+
+**The imagined numbers:**
+
+The impact score counts people who read a reply closely multiplied by the reply's quality on a scale from 0 to 1. The guesses behind the numbers:
+
+- Pasted reflections: 60 posts per hour with 20 percent hidden by spam filters.
+- AI prompts: 12 posts per hour or 20 per hour when posted in a row and read afterward, with 15 percent deleted by creators.
+- About 100 people see a typical reply and about 5 percent of them read a long reply closely.
+- Quality of 0.9 for pasted reflections and 0.7 for AI answers.
+- Copying of the prompt measured as how many new uses by copiers each prompt post leads to, from rare (0.15) to moderate (0.4) to strong (0.85).
+- Two hours of posting per day for the longer charts.
+- For three years: one in every 2,000 close readers of the pasted reflections slowly starts learning about emotions and after six months posts reflections of their own at 8 out of 10 quality, and readers of those learners can become learners too.
+- For three years: the author screen records a quarter of the AI answers and one in twenty pasted reflections and posts them on the author's own profile, where each post gets about 60 views and about 8 percent of viewers read or watch closely.
+- Growth from copying or from learners is capped at about 20,000 close reads per week because audiences fill up and trends level off.
+
+![Total impact over ten hours of posting](ai-prompt-reply-charts/ten-hours.png)
+
+Over ten hours of posting the pasted reflections reach about 2,180 quality-weighted close reads, or about 1,360 if spam filters hide half the posts. AI prompts reach about 700 with rare copying and about 990 with moderate copying and pass the pasted reflections only with strong copying at about 3,970.
+
+![Total impact over thirteen weeks](ai-prompt-reply-charts/thirteen-weeks.png)
+
+Over thirteen weeks the pasted reflections reach about 39,700 and an account ban at week six would flatten the line at about 18,300. AI prompts that go viral, where each week of copiers leads to about 1.1 new copiers the next week, start slower and pass the pasted reflections around week seven or eight and reach about 116,000.
+
+![Total impact over three years](ai-prompt-reply-charts/three-years.png)
+
+Over three years with profile reposts included the pasted reflections reach about 504,000 when no learners are counted and about 2.17 million when slow learners are counted. AI prompts reach about 277,000 with moderate copying and about 2.51 million when the prompt goes viral and then levels off.
+
+**What the numbers suggest:**
+
+- Under ordinary conditions pasted reflections deliver about two to five times the impact of AI prompts because of faster posting and higher quality and fewer deletions.
+- AI prompts win only if copying catches on, and if copying ever passes about one new use per prompt post the prompt path starts multiplying on its own.
+- Readers who slowly learn to read their own feelings carry the skill for good, which lets the pasted-reflection path grow late and end up close to the viral prompt path after three years.
+- Close reads leave out the change inside each learner such as a person who stops lashing out at a partner or asks a neighbor to share meals or finds words for a long loneliness, and counting that change would likely favor the learner path.
+- A mix looks strongest: mostly pasted reflections for the steady base and a few prompt posts on the busiest videos as seeds, plus a search every few weeks for a distinctive phrase from the prompt such as "Creative expansiveness is encouraged" to see whether anyone has started copying the prompt.
+- Screen recording and uploading many AI answers costs time that the charts do not count, so a smaller number of reposts such as one or two a day could keep most of the benefit.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/angry-thread-comments.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/angry-thread-comments.txt
+
+````text
+ANONYMIZED COMMENTS FROM A THREAD ABOUT BEING ANGRY WITH GOD
+
+What this file is: comments from one person's social media thread that an AI chatbot (Claude) anonymized. The chatbot wrote the wording below and the wording keeps the meaning and the energy of each comment. Names of people and accounts and products are replaced with plain descriptions. Quoted scripture is described in brackets.
+What the thread was about: a person posted a video in which the person says that the person is angry with God because understanding a life does not give a person authority over that life. Lines from the video that commenters repeated include "knowledge is not sovereignty" and "my capacity to care exceeds my capacity to protect".
+Limits: the file holds 458 comments collected from the thread. Comments that were pictures or unreadable are missing. An anonymized comment can drift from the original writer's meaning and no other person has checked the wording.
+
+The speaker replied once in the part of the thread that was recorded: No single prayer resolves what I'm describing. The Serenity Prayer addresses how a person might respond to limits. I'm examining the limits themselves. I can accept and have courage and tell the difference - and none of that makes the arrangement morally acceptable. Acceptance is not justification. Finding peace inside a condition does not prove the condition is good.
+
+==============================
+
+Comment 1
+[The commenter posted four Bible passages: one about overcoming evil with good and feeding a hungry enemy - one about the command to love each other - one about mercy shown to a man who called himself the worst of sinners - and one saying that nothing in all creation can separate a person from the love of God.]
+
+Comment 2
+"I'm angry at the possibility that this arrangement was set up knowingly."
+
+Comment 3
+More wisdom brings more sorrow and more knowledge brings more grief - that is Ecclesiastes.
+
+Comment 4
+"My willingness to keep living does not mean I approve of the conditions I have to live in."
+
+Comment 5
+People in scripture got angry toward God and were still some of God's favorites. God wants us truthful about how we feel.
+
+Comment 6
+I came from this same place and I see now that the one thing left to DO is to BE. The clarity we want comes through action and not through analysis. The more I returned to myself the more I returned to God.
+
+Comment 7
+I'm often angry with God. Nothing is wrong with that. I'd like to believe God has no problem with it either. Anger is the most reasonable response.
+
+Comment 8
+I see your view and I value how deeply you reason. I have thought hard about control and authority in human lives too. My first issue with this video is the tone. The fast speech and the repeated claims come across as aggressive and feel like a structured attack that discourages any critic - though I can see why the passion and the time limit push you there.
+
+Comment 9
+This is really how it has been for me.
+
+Comment 10
+You pray to God and feel the same way afterward. You try to do the right thing and still land in rough situations. Like damn I STILL have to grow more?
+
+Comment 11
+That's when we say the Serenity Prayer. Heavy on accepting what I cannot change and courage to change what I can and wisdom to know the difference.
+
+Comment 12
+I get it and some things aren't for us to understand or control. I find comfort in knowing life on Earth isn't the one life I'll have. With a peaceful and God-filled life here the next life will be even better.
+
+Comment 13
+As a chronic intellectualizer - yep. This realization moved me from knowledge to action and this is the way. Take a break from trying to understand and just LIVE and trust your body to absorb what you learn. I think this is a cycle people go through over and over.
+
+Comment 14
+"Knowledge is not sovereignty..."
+
+Comment 15
+No matter how much we update the software we're still animals at the end of the day and we can't run from that fact.
+
+Comment 16
+Once you reach this conclusion you have to stop hunting for the light and be the light for the people you love. Recognize that your autonomy came from God so you can start the work that you alone can start. The indignation you feel watching people suffer is righteous. Live the truth more than you recite it. Jesus was angry too.
+
+Comment 17
+That's the point. Why be angry with God when he hasn't put the burden on you to solve the world? You did the work to understand and God will reward that. Treating the burden as yours to carry is the source of the anger. Check your ego. Bless you friend.
+
+Comment 18
+With much wisdom comes sorrow.
+
+Comment 19
+I've been upset with God too. As a person with autism I've been mistreated by authority figures my whole life - and many of those people were good people who meant no harm. I work hard to understand and forgive and I can explain it all rationally. Emotionally it wrecks me. Admitting that someone who loved you also hurt you is draining. Sometimes you just have to be angry.
+
+Comment 20
+This is probably the best explanation of my existential dread.
+
+Comment 21
+I've been living with this and feeling like I was the one person who did. Thanks for being vulnerable enough to share.
+
+Comment 22
+We are all God. You're angry at yourself. All of us are one shared consciousness experiencing the material world from different viewpoints. I believed in nothing until several strange events happened to me.
+
+Comment 23
+[The commenter posted a long passage from Ecclesiastes in which a king searches out everything done under heaven and concludes that much wisdom brings much grief.]
+
+Comment 24
+A wise person knows how little a person knows.
+
+Comment 25
+The belief that understanding gives control is a whip that keeps a person laboring. Anger is the process of accepting that bad things happen and life won't bend - and that we are still enough.
+
+Comment 26
+Understanding your life doesn't hand you full authority over it. Pretty much. That's why a Buddhist teaching on detachment helped me. Chasing a fixed outcome that doesn't arrive leaves inner turmoil. Things change and all we can do is appreciate them and let go when the time comes - and we remain whole afterward.
+
+Comment 27
+I feel you friend. My intellectual side wrestles daily with "my thoughts are not your thoughts". I hear it the way a teenager hears a parent's discipline. Later I saw my parent was right so I surrender to God's authority the same way. Jesus take the wheel because my own strength goes so far and no further.
+
+Comment 28
+A dear friend in tech once said to me: maybe God is not as powerful as people say - or doesn't care as much as we're led to believe.
+
+Comment 29
+Have you tried reading the Bible?
+
+Comment 30
+And now we're awake friend.
+
+Comment 31
+Yeah I'm angry with God too. I don't understand why he does what he does. If I really understood then he wouldn't be God.
+
+Comment 32
+That free will clause.
+
+Comment 33
+This is TOO relevant to me right now.
+
+Comment 34
+Simply - you have to go get it. Period.
+
+Comment 35
+Thank you for your words and your time. Your posts reach me at the right moments. Your words helped me save my relationships and my future. I hope you keep going.
+
+Comment 36
+I have to meet you friend because these thoughts are so real.
+
+Comment 37
+Speaking to me on this one. SHEESH.
+
+Comment 38
+You put words to my thoughts.
+
+Comment 39
+You understand.
+
+Comment 40
+This is exactly where I am right now. Not angry at God. Frustrated that I have so much insight and so little visible change.
+
+Comment 41
+The god of this world is rotten and that's why Christ came to cast him out and bring in the kingdom of the Father. Come to the light of life which sets us free when we walk in the real power of Jesus.
+
+Comment 42
+Problems are just questions of how.
+
+Comment 43
+People think intelligence gives control and it mostly shows the pain in high definition.
+
+Comment 44
+"I'm angry that my capacity to care exceeds my capacity to protect." That is the EXACT feeling of parents raising people toward adulthood.
+
+Comment 45
+Friend the way you put these nuances into words... thank you.
+
+Comment 46
+You're on to something!
+
+Comment 47
+Funny enough today I took every religious book off my shelf. Me and the Lord stay locked in though.
+
+Comment 48
+That is the truth of the human experience - seeing what to change and falling short in doing it. Perhaps the anger at God comes because many people try to be the God of themselves.
+
+Comment 49
+My anger faded once I learned that everything is happening as it should.
+
+Comment 50
+[A long comment listed four ways that human ability and human understanding could relate.] The one that rings truest to me is that ability and understanding are loosely connected and the balance keeps shifting as tools and philosophy advance. Ability could match understanding in theory. In practice it doesn't. Perhaps people could do something about that.
+
+Comment 51
+Life is beautiful and terrible at once. It's a struggle between keeping the passion to care and knowing when to detach and accept the unforgiving parts. One doesn't cancel the other.
+
+Comment 52
+You keep naming things I couldn't name. Life has a lot of cut scenes a person can't skip. They have a purpose and at some point you make peace with them and with His story because the alternative is nihilism.
+
+Comment 53
+Life just is.
+
+Comment 54
+Patriarchy and colonialism created these conditions. The Creator is Mother Earth. There's a beautiful book of Native American wisdom about braiding sweetgrass.
+
+Comment 55
+There's power in realizing how little power you have. People are told to create the life they want - and how when it's out of reach? True liberty belongs to everyone and not just to people who can afford it. I'm learning to value life outside consumerism. Happiness is something you work toward daily. Knowledge is powerful and also sad. That's why people say ignorance is bliss.
+
+Comment 56
+This is just the Problem of Evil argument. Your discomfort with the human condition is fully justified. Assigning immorality to God for the predicament is another matter.
+
+Comment 57
+You've reached the point of seeing that knowledge helps you govern yourself and not everything else. Here you practice humility by being thankful for what you have and you ground yourself in faith in God's will for your life. The edge of a true breakthrough.
+
+Comment 58
+Who is angry: the player or the character? Zoomed in or zoomed out?
+
+Comment 59
+Knowledge is meant to move you to action and then give you tools to make peace with what cannot be changed.
+
+Comment 60
+Hey. I published papers on this. [link]
+
+Comment 61
+I call this being painfully self-aware. "Exhausting" is the right word friend.
+
+Comment 62
+To live is to suffer and the wise choose what to suffer for.
+
+Comment 63
+Being brilliant comes with a little madness.
+
+Comment 64
+Felt that.
+
+Comment 65
+Life is absurd.
+
+Comment 66
+I can offer tools to gain authority. Intellectual thought is one half of the brain. Shifting reality also takes trance and ritual and ceremony - the things a western mindset calls heathen. I teach it.
+
+Comment 67
+Be righteous for the love of the game. Being righteous guarantees no outcome. Do the right thing because it's right and keep going whether or not good comes back. Receiving good is a hope and not a wage.
+
+Comment 68
+Your knowledge is becoming wisdom friend - and with wisdom comes much sorrow. You live in a fallen world and it isn't permanent. Endure to the end and recover the crown. It will all make sense soon.
+
+Comment 69
+You're describing therapy fatigue. After more than a decade in therapy and reading and trying so hard I reached the same conclusions. My solution has been living anyway. I've also started reading anarchist thought and it opened my eyes.
+
+Comment 70
+Beautifully said. People are getting closer to realizing we're all in hell with some good parts here and there.
+
+Comment 71
+The people in the comments didn't understand the video.
+
+Comment 72
+God's not real so there's that.
+
+Comment 73
+Lol the comments are missing the point.
+
+Comment 74
+So the speaker is angry that life has trials and tribulations???
+
+Comment 75
+It's such a cycle of grief for things not done or things that seem in reach and aren't.
+
+Comment 76
+"Knowledge doesn't mean sovereignty" is where I stopped competing in the intelligence games. People say knowledge is power. Now I know what I know and I'm disgusted. I don't want to learn or unlearn anything else. I'm walking my time down and making the most of it. Thanks for another sharp breakdown.
+
+Comment 77
+Me after fully psychoanalyzing my family.
+
+Comment 78
+Welcome to the book of Ecclesiastes. Praying for your peace with this.
+
+Comment 79
+Why do you think the Bible has a book of Lamentations? God is not afraid of your anger. Being angry with him in spirit and truth beats spiritually bypassing things.
+
+Comment 80
+When I'm sad I'm sad and when I'm angry I'm angry. I won't push emotions away early - they have to be felt and acknowledged and processed. I believe this life is part of something bigger and I'm okay with being angry because I lack the reason why and I lack control. Life is fair because it's unfair to everybody. Even Jesus suffered. Life isn't about bliss. It's an experience.
+
+Comment 81
+Tired of imposter syndrome? I present the god complex.
+
+Comment 82
+I didn't know I needed to hear this put into words. So glad you shared. Someone gets it.
+
+Comment 83
+God isn't to blame for your suffering. You have a right to be angry if life treats you unfairly - so why make God the hinge for all of it? People choose their own actions and answer for them. It sounds like you're angry at how people treated you and you direct the blame at the one who made you. If you could press a button that turned you into nothing would you press it? If not then you believe your life with all its troubles is a blessing.
+
+Comment 84
+"I love people!"
+
+Comment 85
+It's time to stop searching and surrender friend. I did it all too. The simplest thing I need is to stop trying to figure God out. Embrace the mystery and the silence. It's brutal. Ecclesiastes says it well.
+
+Comment 86
+I've studied so much and sometimes you just need to sit and BE STILL - which feels impossible for someone as intellectual as you. Frustration is normal. Anger is normal. Keep expressing it and spend more time with God in silence and prayer and walks. May peace find you. God bless you.
+
+Comment 87
+You have to shed that friend. I felt every word except being angry with God. That isn't God's fault - that's the devil's trick. Read Ecclesiastes. Wishing you the best.
+
+Comment 88
+I feel you on this one. I've reached the point of just "being".
+
+Comment 89
+I'm angry too. God seems to have no concern for my mental health struggles. He knows my brain works a certain way and still commands me to be another way.
+
+Comment 90
+"I can understand a person and still be unable to change the actions that affect the relationship."
+
+Comment 91
+PREACH preacher.
+
+Comment 92
+Much wisdom brings much vexation and more knowledge brings more sorrow - Ecclesiastes.
+
+Comment 93
+Very relatable. The most annoying part is your replies showing the very issue - people who accepted these things repeating "read the Bible" and "the verses explain it". What happens when you've read the verses and you're angrier because the lesson is to do your best through suffering you didn't choose and one day things will be good? It's exhausting. I've been angry with God for years and I see no way to let it go unless something changes.
+
+Comment 94
+Consequences of living in a fallen world.
+
+Comment 95
+I'm going to pray you encounter the Holy Spirit. I enjoy how you break topics down. It's okay to be angry with God. Keep feeling deeply and keep asking. The Spirit will reveal much to you.
+
+Comment 96
+Study anthropology and archaeology. There are your answers about this God character and religion.
+
+Comment 97
+Heavy on this.
+
+Comment 98
+Your insight and passion and critical thinking are enviable. More people need to hear these messages.
+
+Comment 99
+Basically a description of ADHD.
+
+Comment 100
+Friend you are so necessary. Thank you for sharing.
+
+Comment 101
+I relate.
+
+Comment 102
+I can see how to make the change and I also know the real reality. Seeing many possibilities isn't much fun.
+
+Comment 103
+Been there. One day your capacity to act and govern yourself will exceed your capacity to care and you'll be free. You'll arrange your life around truth and not around feelings. You're unbreakable when you're fluid like water. What you choose to see creates your reality. Darkness is just unused light.
+
+Comment 104
+This is why one common kind of talk therapy often doesn't work!
+
+Comment 105
+What if you are the God you seek?
+
+Comment 106
+It's the real humiliation for me.
+
+Comment 107
+To be conscious in this world is to be in a constant state of rage... I forget where the quote is from and it's real.
+
+Comment 108
+God isn't real. Not in the slightest. We're just here.
+
+Comment 109
+Deep love for you friend. I see it and feel it and can offer nothing except being willing to sit and lament beside you. I'm curious how many viewers can follow your points with open ears before their own beliefs stop them from listening and they project their own understanding as help. There's power in this being said and seen.
+
+Comment 110
+Jesus went through it all for us and understands you fully.
+
+Comment 111
+My lovely fellow human - I feel this too. So very much. Thank you for speaking it.
+
+Comment 112
+One of the many reasons I'm an atheist. People's gods are either not all powerful or not all good.
+
+Comment 113
+I had this breakdown years ago. You'll build coping skills. Connecting with people will be hard unless those people lived through this too. I found it easier to put God behind me.
+
+Comment 114
+Read a book about the eleven laws of God.
+
+Comment 115
+Friend you're almost there! The last step is letting go of that sense of control and watching the desires start to arrive. I've been on this road. Separate spirit from flesh and release the fleshly control.
+
+Comment 116
+People spend a lot of time on science and thinking. Being angry at how much of yourself went into studying yourself is common. Experience it.
+
+Comment 117
+Not controlling the whole experience is what lets you keep experiencing. Don't make simplicity your enemy. Simplicity is genius and you're not the owner.
+
+Comment 118
+The parental saying about bringing a child into the world never made sense to me as a kid. Nobody asked to be here and nobody asked for these conditions.
+
+Comment 119
+I came to this realization too. My ability to dissect the exact reasons for my suffering doesn't turn into an ability to prevent the suffering.
+
+Comment 120
+This is why the tree of knowledge was forbidden. Our failure to understand the chaos doesn't change its intelligent design. It's like shaking a fist at the infinite from a finite position.
+
+Comment 121
+What is life but a hard way to go?
+
+Comment 122
+How is this free?
+
+Comment 123
+Give people the ability to wonder at the cosmos and make their ability to act as fragile as possible. It's a cage.
+
+Comment 124
+I JUST LOVE YOU. Your knowledge and understanding. Much respect.
+
+Comment 125
+Humiliation is a matter of perspective - as if people deserve something. People are designed to submit. There is peace in releasing and submitting to God. You're smart and you don't remember your agreement. Read the Quran. Be open. There is beauty in not carrying the duty to govern everything. You won't feel it without submission.
+
+Comment 126
+The arrangement with knowledge brings peace like cooling water. Open the book and read. [The commenter quoted the opening of a chapter of the Quran about reading in the name of the Lord who taught humanity.]
+
+Comment 127
+No one asked to be born. That's the start of everything else. So DEAL WITH IT. One day it all ends whether you're angry with God or not.
+
+Comment 128
+I wouldn't be upset at God. I'm upset at how many people have been fooled so badly that they aren't upset with the people who are trying to control free will.
+
+Comment 129
+You've finally put words to what I've felt for so long. Especially this year.
+
+Comment 130
+People can't control fate. People can argue about whether and where and why fate exists.
+
+Comment 131
+I don't want to sound like a preachy Christian with an agenda. I was like this before. Life will knock you down and not completely. You can govern your reaction and your routine and your outlook. Life is good and bad and ugly and beautiful like people are - and the good does overtake the bad. I went through horrors as a small child and asked where God was and felt like a useless speck for a long time.
+
+Comment 132
+I'm angry too friend. My faith stands and my life is beautiful in many moments. I'm grateful and I love my life and I'm angry too. I pray for peace with what can't be avoided.
+
+Comment 133
+I understand the frustration of being so powerless. That's where surrender comes in. You've admitted how little you can do so what's left is asking help from the one who can. Solomon grew bitter from wisdom and saw that things matter when tied back to God.
+
+Comment 134
+I respect your passion for truth. I think God alone has the authority and knowledge and morality to provide the life people want. People were meant to seek God. People weren't meant to do this alone.
+
+Comment 135
+The curse of seeing what's coming and not being believed. Run to the mother goddess friend.
+
+Comment 136
+Surrender.
+
+Comment 137
+Wow.
+
+Comment 138
+Lol this is why the story says the apple was the bad choice.
+
+Comment 139
+Submission.
+
+Comment 140
+Each person has to define a self - and people are supposed to come together in shared self-determination as a self-governed people. Division keeps people lost in a zoo of fake scarcity and fake choice until many are content to be prisoners in mind and spirit. A sleeping nation.
+
+Comment 141
+In real life when your head is this overwhelmed take a cleansing bath as soon as you can.
+
+Comment 142
+Have we prayed? Have we submitted to the will? Is the one separation the submission - a clearly defined submission to a clear who and how?
+
+Comment 143
+Islam friend.
+
+Comment 144
+Yeah I went through this whole process. You've got this.
+
+Comment 145
+I agree except the part about being angry. Everything a person does is a testament to who that person is. God is love. Everything on Earth is a test of character. God gave the devil influence over the earthly world so I don't think people are meant to be perfect. When the time comes each person is judged by the choices made.
+
+Comment 146
+Reminds me of a rap song about arguing with God.
+
+Comment 147
+Being any kind of conscious in this world means being in a near-constant state of rage. Much about this life seems set up to make existence harder. Struggling against it feels futile without a divine help that watches in silence - if it exists at all.
+
+Comment 148
+Strongly agree. I highly recommend Buddhism for this. I should take my own advice too.
+
+Comment 149
+Very similar to what an apostle wrote about knowing what you should do and still not doing it.
+
+Comment 150
+I have a real hatred of my human flaws and would wish them away in a second. If I did I'd lose the outlook that lets me talk with people inside their own troubles. A bitter truth and still the truth.
+
+Comment 151
+The speaker is a sick [insult].
+
+Comment 152
+You understand it now. The conscious observer.
+
+Comment 153
+You are not the thought - you are the awareness of the thought. This is where quantum physics enters. You are gods.
+
+Comment 154
+This is so good. Thank you for sharing.
+
+Comment 155
+Limits are built into the human experience. Accepting them is where a person can do the most good. Don't weep for what's out of reach - look for what you can change in the moment. You're an educated person with good values. I hope you find peace because the curse of knowledge is hard to soothe. You can't carry the weight of the world alone.
+
+Comment 156
+Such is life lol. Take a step back and breathe.
+
+Comment 157
+There's too much needless suffering for me to believe in a creator. So there's nobody for me to be angry at. I'm typing this and that's a miracle. My life has purpose because tomorrow I'll smile warmly at the person making my coffee and leave a tip. That's enough for me.
+
+Comment 158
+Accepting the journey is rough friend.
+
+Comment 159
+You wouldn't have this knowledge without going through these things. Keep seeking. Being angry with him is part of the process I believe. Talk to God and pray without stopping.
+
+Comment 160
+"Recognizing something about to happen and still being unable to change it" hits different for me. I'm angry at it too. I'm working on making peace because things in between have cushioned what could have been. I lean on gratitude to calm the anger.
+
+Comment 161
+Pick up the Quran my friend.
+
+Comment 162
+There's a flaw in the premises. You misuse the word "perfect". Perfect understanding would be perfect everything. Fear is the emotion of awareness and anger denies fear.
+
+Comment 163
+"God's tests - something something yadda yadda."
+
+Comment 164
+What troubles you isn't a lack of understanding about God's sovereignty. You wrestle with surrendering to it. The creature can question the Creator and has neither the authority nor the wisdom to govern reality. You were not consulted about the purposes of creation. Divine sovereignty isn't obligated to match human ideas of fairness.
+
+Comment 165
+Exactly! Living with this truth is the hardest part. I don't believe in a God. I focus on what I can do even when it's small. It might add up with others. Random acts of kindness can make a difference.
+
+Comment 166
+This is why God gives guidance to practice patience and trust in him.
+
+Comment 167
+And this is why being Black and aware means being angry much of the time.
+
+Comment 168
+This hits too close to home. I'm angry too. I tell myself to take the gamble anyway. It hasn't reversed the outcome yet and I'll still take that small chance.
+
+Comment 169
+Wisdom. King Solomon has insights on this.
+
+Comment 170
+Ditto.
+
+Comment 171
+Pain.
+
+Comment 172
+The Buddha taught that desire is the root of suffering. I believe in God and I think the frustration comes from wanting to rise above human limits. People with a strong will to do right change the world slowly like seeds that bloom long after the planter is gone. The day a seed is planted is not the day it blooms. The effort wasn't wasted.
+
+Comment 173
+Just learned this as well. I also accepted that sometimes letting go of good things is vital.
+
+Comment 174
+Pure facts.
+
+Comment 175
+That "nah" after the sunset line was perfect.
+
+Comment 176
+Learned everything except letting go...
+
+Comment 177
+And THAT is why some of us fell into learned helplessness. Me included. I've done the work for over a decade. Seeing chains I can't break alone makes me check out regularly to stay sane. This is also why I'm a non-theist.
+
+Comment 178
+Amen. Be angry and do not sin. God understands anger and isn't scared of it.
+
+Comment 179
+Long story short - people are the gods. Most follow a God handed down by people who never cared about our experience. God is a woman. This is a human-made social structure. You're angry with a made-up version of God. I wish communities took better care of women.
+
+Comment 180
+The whole problem is the "I" and the "me". You're trying to be happy when you could be lining up your soul. Nobody promised you a good deal. I understand the anger and it's best not to sit in it long. You must act now. You've learned all you can so use it. Master your body. Calling yourself powerless shows a lack of faith because you want to control outcomes. Nothing is humiliating about a life of effort and humility.
+
+Comment 181
+Don't waste your time being angry at fairy tales.
+
+Comment 182
+Know that you are God.
+
+Comment 183
+Let go and let God friend.
+
+Comment 184
+My friend - you're not angry with God. You're angry that you're not God. Accept the grace that comes with human weakness. A letter of an apostle says so. When you surrender you'll find the real use of all that thinking. Message me if this is still hard. I see you.
+
+Comment 185
+I listened to the whole thing. I hear you friend.
+
+Comment 186
+Sacred rage. Yep - it's a thing.
+
+Comment 187
+The planet lets people use it and harm it and still feeds us. It's exhausting and people have to get grounded and look around. A just Creator put people here for a reason. [The commenter quoted a proverb about trusting God with the whole heart and not leaning on one's own understanding.]
+
+Comment 188
+My friend you have to get out there and get it. You're thinking way too much. Stop believing your own hype. The world has thinkers and doers and you're no different. Think and then do.
+
+Comment 189
+It comes down to your reaction to things. Things happen because they're written. Your free will is your reaction and your effort. Also you're not right. Everyone has had the experience you describe. You're impatient.
+
+Comment 190
+I have as many questions as you friend. If a creator is watching then I imagine that creator feels this same anger and sorrow watching people misuse free will every day.
+
+Comment 191
+I've been stuck at this point for a while. Maybe not anger - frustration.
+
+Comment 192
+You know what makes me angry? How one group of people tricked my people out of our nature. We were told we could move mountains. At this level of thinking we can rebuild heaven on Earth.
+
+Comment 193
+I've felt this for a long time too. Others are wrestling with it - maybe not enough people. Some believe each soul chose this life and I'm not sure. Effort guarantees no success and success doesn't come without effort so I'll keep trying. I'm not obligated to make peace with it. Making peace would probably improve my own experience though.
+
+Comment 194
+I understand and you have every right to feel this. One thing people rarely admit in these talks is the arrogance of humanity. People believe they deserve to understand and control everything.
+
+Comment 195
+Some things aren't for me to understand or solve. That's a tough pill. A grandfather in a cartoon said "you do what you can" and that's all Christ asks of me. Be the light for someone. Help and protect and love when you can. If you focus on the why you'll neglect the doing.
+
+Comment 196
+Maybe looking into human purpose will give insight into the arrangement God gave us. People can know and want and still be powerless - maybe that's where God's will comes in. Don't forget to let your brain rest before returning to the drawing board. All this is draining.
+
+Comment 197
+Welcome to life after that revelation. Guess what? If you wake up tomorrow you still have to function all over again.
+
+Comment 198
+Anger is blinding your inner eye my friend.
+
+Comment 199
+This person needs an old branch of the Christian church. This person has been throwing pearls before swine. This person needs an ancient liturgy.
+
+Comment 200
+You should check out a rap song about arguing with God.
+
+Comment 201
+Gains understanding - gets mad at God. Same.
+
+Comment 202
+Morality is kind of a human concept. Light and dark both have to exist for it all to work. Maybe the arrangement wasn't "knowingly set up" - maybe it's just beyond our morals. Predators eat prey and that has to happen for everything to work.
+
+Comment 203
+It truly is maddening to dwell on.
+
+Comment 204
+I believe this is where God and faith come in. Things don't change right away after deep understanding. Have faith and keep putting it into practice. It's like dropping seeds. It took me a couple of years with certain situations. Keep responding the same way and a reputation and an understanding form over time. There's hope and light at the end of the tunnel. God bless.
+
+Comment 205
+My whole career.
+
+Comment 206
+Every word of this is felt and understood. This is exactly how I feel.
+
+Comment 207
+Waking up to the two-sided nature of life is rough. You're saying real things though.
+
+Comment 208
+I totally understand you friend.
+
+Comment 209
+Rest in his love that doesn't end!
+
+Comment 210
+God doesn't equal "goodness" - the two words aren't the same. People have free will and family curses are real. I agree it's painful. Pain finds each person. That's human destiny.
+
+Comment 211
+You SHOULD stop caring. Understanding doesn't let you control something outside you. It should remind you that your duties are few and optional. Quit caring about things you can't control.
+
+Comment 212
+Have you organized a theory of everything? Language and the conscious mind shape your beliefs. Reality will be as you believe it is. Real change happens when you understand my method.
+
+Comment 213
+If you're angry - imagine being God. Maybe this was the one way to have existence and free will and real love together. You're still mad at what you don't understand. That's a good thing in the long run.
+
+Comment 214
+I spent so long trying to understand and now it just makes me tired. Understanding gives me no authority to act. I'd know what's wrong and how to fix it and still be forced to watch it happen.
+
+Comment 215
+Yes - God has a plan for each life. Scripture says all things work together for good for those who love God. People control nothing. So laugh and cry and pray and stand. Trust him and his plan.
+
+Comment 216
+"You're not the one person cursed with knowledge" - a movie villain.
+
+Comment 217
+I bet Solomon had this moment. People are living inside decisions that humans willed against God's will. This isn't the final result - it's the process toward eternity. What are you building while knowing Christ already fought the battle? The goal is a grounding of peace whatever the climate of life.
+
+Comment 218
+You recognize more than most. God has an issue to settle with his enemy. Until then the problems continue. God promises to correct the wrongs even though he didn't cause them.
+
+Comment 219
+I reached this point earlier this year and I was SO mad. I argued with the Most High and myself for days. My ego was shattered. Then I realized I was arguing with myself. So I decided that if I want it then it's mine. If the kingdom is within then I'm going to start acting like an heir.
+
+Comment 220
+A pastor of mine would say that knowledge without wisdom just makes a person angry...
+
+Comment 221
+Everything is meaningless... a chasing after the wind.
+
+Comment 222
+Imagine leaving a book of instructions for a hundred children and nearly all of them ignore it while claiming to follow it. One child complains about being unable to follow it and truly wants to. Why do you think the shepherd leaves the flock for the one?
+
+Comment 223
+[The commenter posted a reference to a passage in a letter of John.]
+
+Comment 224
+My road through this led me to Gnostic thought and the idea that humans are a flawed construction. Acceptance doesn't require being happy about it. Do you think some of this grows out of material conditions?
+
+Comment 225
+Freedom comes with letting go. Be still and accept that whatever happens to you is temporary. Authority and peace and love come after. We are in hell.
+
+Comment 226
+Careful. This line of thought is what usually starts months of heavy depression for me.
+
+Comment 227
+I appreciate the vulnerability friend. As a fellow chronic intellectualizer I'm learning the paradox of accepting that a mind can't wrap around what people call "God". Life means uncertainty. Faith means taking the next step without seeing the ground ahead.
+
+Comment 228
+Cry friend.
+
+Comment 229
+Try writing or learning an instrument. It may bring a sense of control and peace.
+
+Comment 230
+Hit the gym. That helps me when I get stuck inside my own head.
+
+Comment 231
+If you have wit and a righteous heart you have to prove your sovereignty to earn it. Take up the sword to cut wrong from right. Isn't it written that you are all gods? Take responsibility for the failure you see and make the corrections.
+
+Comment 232
+[The commenter posted a reference to a passage in Jeremiah about not boasting in wisdom.]
+
+Comment 233
+It's a shame I had to search for this video because people keep reposting it with their own face in front shaking their heads. Just tag the video.
+
+Comment 234
+Praise God through the good and the bad.
+
+Comment 235
+I call that the Christ spirit. A famous singer said it best - too high to go over and too low to go under.
+
+Comment 236
+Everything isn't beautiful and couldn't be because there's ugliness in my own heart. And still my heart beats beautifully.
+
+Comment 237
+The truth is that before you were born powerful people paid off the referees and lied to you about everything. They misled your parents and grandparents too so nobody around you knows either.
+
+Comment 238
+Understanding helps a person be at peace. People are here to love and to experience life through a body that teaches every emotion.
+
+Comment 239
+"EXHAUSTING" - I felt it.
+
+Comment 240
+You nailed this one. I love a perspective piece. I feel you - keep going.
+
+Comment 241
+And this is when God takes you to do things you won't understand!
+
+Comment 242
+Nah this is the one.
+
+Comment 243
+This starts so many conversations inside me. You gave language to groans too deep for words. And while you carry this alone... you're not alone in carrying it alone.
+
+Comment 244
+This is exactly why God gave you free will. Understanding was not the goal. Action was.
+
+Comment 245
+I really felt that. It brought me to tears because this is me inside my head.
+
+Comment 246
+Well said. The almighty doesn't exist so arguing with an abstraction wastes energy. The rest of the puzzle is solid to think about.
+
+Comment 247
+Whew.
+
+Comment 248
+"My ability to recover does not make what happened acceptable."
+
+Comment 249
+You put these ideas so well. I'll be God's advocate and say you're close to that final piece. Frustration sometimes blinds a person to the meaning or the change that was needed. People are also capable of great love.
+
+Comment 250
+Lose the illusion of control.
+
+Comment 251
+This whole thing was truth. EXACTLY! All of this will still be what it is despite the wisdom.
+
+Comment 252
+Bless your heart. Everybody feels that feeling friend.
+
+Comment 253
+Not gaslighting yourself. Respect.
+
+Comment 254
+Being angry at God is being angry at ourselves. We are all God.
+
+Comment 255
+Welcome to the machine. God is an unstoppable computation on matter that doesn't care about me. The best I can do is get out of the way.
+
+Comment 256
+"Knowledge is not sovereignty" - the most depressing truth.
+
+Comment 257
+Wild how many people here are using theology to argue you out of your position. I'm convinced that urge comes from wanting to confirm their own beliefs and not from wanting to relieve suffering. Expected and still infuriating.
+
+Comment 258
+You should follow another account. You'd gain something from that person's relationship with God.
+
+Comment 259
+Humans have limits and are imperfect. It's hard and a person has to make peace with that. People are emotional beings above all. If God existed people would have many reasons to be angry at God.
+
+Comment 260
+God yes.
+
+Comment 261
+No outside "arrangement" is forced on people. Reality is a kind of self-processing language where mind and matter are one. The limits a person meets are the logical boundaries a consistent universe needs in order to exist.
+
+Comment 262
+He gave me a conscience and then will send me to hell. As if I wasn't going to sin.
+
+Comment 263
+And he didn't say quit. God give us strength.
+
+Comment 264
+What have you unlearned?
+
+Comment 265
+You studied God so things could become... easier... okay I think I see your problem.
+
+Comment 266
+That's the point. People are stuck living in sin. It's not rainbows. Humans messed up and so here we are.
+
+Comment 267
+Seeing the cage doesn't free a person from the cage.
+
+Comment 268
+Truly smart person. Truthful.
+
+Comment 269
+There is no "god" friend. There is "I am".
+
+Comment 270
+The punchline is that people weren't supposed to have this wisdom and could have just lived in his care. People chose otherwise.
+
+Comment 271
+Friend... the speaker started with "this may be oddly personal" and walked straight into something that has sat in my chest since my friend passed - and while I watch my parent age and fight a government office during what should be that parent's golden years.
+
+Comment 272
+I've felt this way for a while and you reached the conclusion I reached. How could an all-knowing being allow pain with no explanation? It just is and people have to accept it as part of some design. Says who?
+
+Comment 273
+The more aware a person becomes the more upsetting it gets because much of it is outside that person's control. That's why ignorance is bliss. You said in an earlier video that people are to take part anyway. Acceptance clears the anger. Keep leading by example.
+
+Comment 274
+I've been in this space. Well spoken.
+
+Comment 275
+The mystery of God is the most frustrating and painful and beautiful experience a person can have. It gives no single answer. That doesn't make your anger less real. It's a yearning to understand what lies beyond the limits of a mind.
+
+Comment 276
+And there's the rub dear soul.
+
+Comment 277
+Understanding more was not meant to make it hurt less.
+
+Comment 278
+This is how I felt before Islam. Making my desires my god led to anger like yours. On what grounds do you believe God owes you the circumstances you want?
+
+Comment 279
+The best thing is to just BE friend. I know this feeling well and I'm glad you put it into words. Despite it all people just have to BE even while knowing what else could be. Love friend.
+
+Comment 280
+Can someone do a reenactment of this?
+
+Comment 281
+Listening to this felt like reading a well-known essayist.
+
+Comment 282
+You do have the power to make it happen... it just takes time. Anything built is built slowly. The rest is up to you one choice at a time.
+
+Comment 283
+Here is a digital hug because I hear you!
+
+Comment 284
+Smh. This kind of thinking can unsettle a mind.
+
+Comment 285
+Is that what it means to be human?
+
+Comment 286
+"Focus on what you can control" - and the stuff I can't control is still making me miserable. I love this video. I hate knowing.
+
+Comment 287
+This is why people say ignorance is bliss. I'm glad to be educated and it can bring more pain. I'd still choose knowing.
+
+Comment 288
+Unless you're angry about cosmic laws I think you missed something. Much of the world is constructed and can be taken apart. One person lacks the authority to change what a nation does. A collective of people has the power to shift the setting.
+
+Comment 289
+I reached this months ago and concluded that a good God would give people authority. And he did - scripture says he gave authority to trample serpents and scorpions.
+
+Comment 290
+So true. Awareness and acceptance are what they are. Sounds like you made your life easier despite the anger because you see the truth and don't cling to false hope.
+
+Comment 291
+No god.
+
+Comment 292
+Heavy is the head... dust to dust in this life.
+
+Comment 293
+Understand emotions to overcome the devil within.
+
+Comment 294
+We are going to change all this. We CAN change the arrangement.
+
+Comment 295
+You are correct friend. Well said.
+
+Comment 296
+This is the best customer review of the human experience I have seen.
+
+Comment 297
+This is the sorrow of Christ - and you've aimed it as if God himself can't relate. Wisdom is understanding evil and going through it anyway.
+
+Comment 298
+Everything you said is on point. I'm angry too. I stopped believing long ago that God is anything like what most people say.
+
+Comment 299
+"Moral significance of something I can't govern." Life fatigue? Or God fatigue?
+
+Comment 300
+This is what makes life beautiful. Everyone is in it together. You can have this insight and not expect others to have it.
+
+Comment 301
+Understanding changes nothing and a spiritual realization does because it changes perception. That's why people meditate on what they understand.
+
+Comment 302
+Stop wanting it so much.
+
+Comment 303
+You are God - a piece of God is with you - doing nothing except feeling.
+
+Comment 304
+God has nothing to do with oppression. People do. What you can't think your way out of is slavery. Be careful about what gets assigned to God because people have free will.
+
+Comment 305
+THIS is why I mostly gave up on God. He seems not to care about humanity. He blesses someone who clearly doesn't need it.
+
+Comment 306
+The arrangement was intentional. An old teaching calls its maker a blind and ignorant god. You're very close. You've analyzed enough - time to wake some inner power.
+
+Comment 307
+Facts over emotions.
+
+Comment 308
+I think the frustration you reached is the answer lol. You're a human and not God. You're voicing Solomon's feelings in Ecclesiastes almost word for word. A person doesn't own life. A person owns the ability to experience the present moment.
+
+Comment 309
+Blessed is the one who seeks the self. As above so below. Perhaps you are the God you've been seeking. I recommend an old story about where the gods hid human divinity and a saying from a Gnostic gospel.
+
+Comment 310
+WELCOME TO MY EVERY DAY. This is just in me. I don't even read books!
+
+Comment 311
+Facts.
+
+Comment 312
+I wish I could put my thoughts and feelings into words like this.
+
+Comment 313
+God isn't real on purpose and he hates us more than he loves himself.
+
+Comment 314
+TRUST GOD. Yes.
+
+Comment 315
+Happy that this isn't toxic positivity.
+
+Comment 316
+The Bible says that much understanding brings much grief.
+
+Comment 317
+Agreed.
+
+Comment 318
+You're complaining about being strong. How many times did you let the world into your mind? You hold your light already.
+
+Comment 319
+Maybe the goal is to use whatever is in a person's control to help others still stuck in conditions that person escaped. Even Jesus didn't escape the conditions of life and he relieved people of some of them.
+
+Comment 320
+[A nonsense rhyme about a person born to jump and clap.]
+
+Comment 321
+It's just depressing.
+
+Comment 322
+Thank you so much for this.
+
+Comment 323
+People are simply supposed to be. Comparison steals joy. If you want to change then change. Be whatever you are in the moment. I get it though - you've got a big heart.
+
+Comment 324
+[The commenter quoted the end of Ecclesiastes about endless books and tiring study and the duty to fear God and keep his commands.]
+
+Comment 325
+It's God's divine planning.
+
+Comment 326
+Anger is a secondary emotion. Under it you feel hopeless and powerless. So are you going to keep trying to control or let go?
+
+Comment 327
+I think a person sees the height of helplessness after exhausting every road of logic. That's when people pray for divine help. You're a channel that life travels through. Don't let that stop you. Have faith in your fate!
+
+Comment 328
+This brought me to tears this morning. All these philosophies that people swear by failed to prepare me for where I am today. I feel like my studying was for nothing. I'm angry to learn that life "is what it is". Why does it have to be this way?
+
+Comment 329
+One more blasted opportunity for growth.
+
+Comment 330
+I heard that "hell" can be read as an acronym for humans learning love. I think that's why open-minded people fall into depression so easily. Those people see more of what is and isn't within their power and feel alone in seeing it.
+
+Comment 331
+This made me angry too.
+
+Comment 332
+Peace friend. Try praying with this exact energy and a sincere heart. You'll be surprised at what happens next.
+
+Comment 333
+Give your life to God. People are not the masters of this world or even of their own lives. Blaming God for sorrow won't make it easier. Acceptance has to come with the wisdom. People are meant to adapt to others and not control them.
+
+Comment 334
+"My willingness to continue living does not mean I approve of the conditions." Whew!
+
+Comment 335
+The one good outcome is seeing that people are insufficient and relying on Jesus for what's out of human control.
+
+Comment 336
+I have a lot to say on this. Message me if you're interested.
+
+Comment 337
+Damn - this is where I find myself.
+
+Comment 338
+The next step is realizing that some people act as if they hold proof that no God exists. People who commit mass harm against children behave like people who are certain nobody will judge them.
+
+Comment 339
+A book about organizing and organizing against the system itself have helped me. I learned this from Black women.
+
+Comment 340
+"Some things that matter most to me are NOT in my authority to protect."
+
+Comment 341
+God forgive me if I'm wrong... I think God agrees with you. This experience isn't the one he wants people to have. That's why his final plan is reconciliation and a permanent escape from every burden you named. It still doesn't answer the "why".
+
+Comment 342
+You're angry with yourself. You put in time and effort to find out that what you think doesn't change what God has planned.
+
+Comment 343
+The deeper I go into understanding the darker it becomes. Am I supposed to shut my eyes and drift like a leaf? I reject that too. Embracing the pain and letting the anger fuel me is how I keep going.
+
+Comment 344
+I still remember finding your first video about people mistaking dependency for love. Proud of you. Keep going.
+
+Comment 345
+All you have to do is wrestle with God like a man in Genesis did until God gives a blessing.
+
+Comment 346
+I'm no expert and I share the frustration of seeing a problem I'm powerless to fix. All I can do is trust in Jesus. The more I've forced my way toward power in my life the less control I seem to have.
+
+Comment 347
+Yes - this describes what I tried to say about my own anger in a video weeks ago. Thank you.
+
+Comment 348
+Us big-brained baby species.
+
+Comment 349
+In these depths - consider the trees in the forest.
+
+Comment 350
+One day you'll learn that everything you just said is ego.
+
+Comment 351
+God doesn't always change the circumstances. He changes the person inside them. Pain and despair still come. Knowing his plans aren't sinister lets a person endure with a peace beyond understanding. That's where faith overrides facts and emotions.
+
+Comment 352
+This.
+
+Comment 353
+Application! You can't wait for opportunity - you must CREATE it!
+
+Comment 354
+Don't get mad at a concept that was created for control. Get mad at the people who use it.
+
+Comment 355
+I feel this to my core.
+
+Comment 356
+I'm going to listen to this each time I'm angry at something so that I can get angry with God.
+
+Comment 357
+You really speak my inner monologue.
+
+Comment 358
+I think God is learning alongside people. God is split the way people are split. Putting things together is hard.
+
+Comment 359
+Facts. I'm still trying to find the "why" of the arrangement. It seems to have no purpose. I'm angry too.
+
+Comment 360
+I get it.
+
+Comment 361
+The greatest freedom comes from attaching to the all-powerful and everlasting. Then a person feels strength - like an ambassador abroad who knows the home country stands behind the ambassador. People pray and ask the one with authority. If he gives there is gratitude and if he doesn't there is still gratitude. That brings peace to the heart.
+
+Comment 362
+God = creator of ALL things - good AND evil. IT WAS KNOWINGLY ESTABLISHED.
+
+Comment 363
+This person needs some Buddhism in life lol.
+
+Comment 364
+This is spoken word poetry!
+
+Comment 365
+Because it's not real.
+
+Comment 366
+After a major surgery I had this same thought process and walked away from Christianity and God and religion. I had been a faithful servant. I had an awakening and didn't look back. I took charge of my life like I hadn't before because I am powerful.
+
+Comment 367
+Just here to say I feel the exact same way. Thank you for your vulnerability. This human experience is wild.
+
+Comment 368
+So do you really understand now?
+
+Comment 369
+"Knowledge is not sovereignty" - then what is?
+
+Comment 370
+And here I thought I was the one person out here feuding with God this angrily. My heart goes out to you. Hoping for some relief for both of us.
+
+Comment 371
+Once you stop seeing God as an outside force you'll come to true knowledge. Then the anger can stop. Every holy book says that beliefs create reality.
+
+Comment 372
+That's why I walked away from religion and God.
+
+Comment 373
+I've been through this cycle. It rarely gets easier. But you used to know this! You made a video saying that working on yourself doesn't mean life owes you a spouse. Now you're mad that you put in work and didn't get what you wanted. Physician - heal yourself!
+
+Comment 374
+You've broken through the veil! I now embody this state. Now I seek action - or I stand still and enjoy a lollipop.
+
+Comment 375
+Knowledge is information and not the answer. It's tragic. I find comfort in building a life where I have some say - whatever my true desires are.
+
+Comment 376
+These Christians posting quotes are ignoring that this well-spoken person describes understanding life just fine and gaining no authority over life from that understanding. So yes - keep posting tired quotes.
+
+Comment 377
+You left no crumbs.
+
+Comment 378
+The beauty of the gospel is that God lived a human life and felt the suffering you've felt. A prophet wrote that he took up our pain.
+
+Comment 379
+It's rage that another person will try to exploit my vulnerability and that I have to keep going for who knows how long before I find someone who can work with me.
+
+Comment 380
+Just stop. Stop thinking and relax. The answers are out of reach at this stage of human development. Learning more will complicate things. Live and laugh and let your mind loose. Live with reality and stop trying to own it.
+
+Comment 381
+God wants people to need him and reminds us that we're human. If people act like he doesn't exist he can act like people don't exist. No wonder things are in such a state.
+
+Comment 382
+Yup. Been saying it.
+
+Comment 383
+The speaker said the quiet part out loud and I understand where the speaker is coming from.
+
+Comment 384
+"How cruel is wisdom when it brings no profit to the wise."
+
+Comment 385
+After my own "everything is beautiful" phase - same here.
+
+Comment 386
+I thought understanding would make things easier. It didn't.
+
+Comment 387
+I'm glad you have the words for this. I'm just as exhausted.
+
+Comment 388
+I feel this deeply.
+
+Comment 389
+Damn this is deep... I get the anger.
+
+Comment 390
+Make a trade. A sacrifice. A gain for a loss.
+
+Comment 391
+Turn those months into years and see what conclusion you reach.
+
+Comment 392
+Good. Now step away from the anger. It isn't a person's place to know or govern more than what was assigned. This place isn't a playground. It's the testing ground for souls and wills and beliefs.
+
+Comment 393
+God: people get character development every day... you'll be all right... you're tough right?
+
+Comment 394
+Reading these comments made me angrier lol. Nobody here is matching the level of discussion this person is inviting. I have nothing to add because the speaker said it best. I can at least recognize the value in the rant.
+
+Comment 395
+This is what I've been saying too. It creates a sense of having been lied to. The story being sold is that suffering comes from a personal shortcoming that effort can fix - "it's your fault". Then you fix the thing that was blamed and the punishing experiences stay.
+
+Comment 396
+At least someone is walking the same earth as me. Maybe next you could talk about "participation".
+
+Comment 397
+This is why I hesitate about bringing a new person into existence. I'm not sure I would have chosen it and I can't square making that choice for someone else. Then I remember that God made me able to think this and I'm stuck wondering why.
+
+Comment 398
+The wise share the fate of the foolish. Gaining knowledge can be torture because people are so limited. The Bible doesn't tell people to stay ignorant. It reminds us of a humbling position.
+
+Comment 399
+You get it.
+
+Comment 400
+Do the Serenity Prayer.
+
+Comment 401
+That's the whole point of life friend. You don't get what you want all the time. You get what you deserve.
+
+Comment 402
+"I'm angry that my capacity to care exceeds my capacity to protect!" You do not miss.
+
+Comment 403
+Reading the book of Job while going through it gave me a little relief. I'm still stuck and trying to be grateful and under my breath I'm still angry. Because why? I can't ignore the cruelty.
+
+Comment 404
+These are the real questions. A person can know deep down that all of this could be so peaceful. Why it isn't is a very important question.
+
+Comment 405
+This is why people believe that everyone is living in a simulation.
+
+Comment 406
+I don't disagree with a word the speaker says. I can very much relate.
+
+Comment 407
+Bruh!
+
+Comment 408
+That's because your life doesn't belong to you. It was created for God's glory. You'll find rest and peace in surrender.
+
+Comment 409
+It's like an abusive family. A person can be grateful for everything the family did and nothing makes the abuse okay. Other families manage the good things without the abuse.
+
+Comment 410
+I hope this is okay - I'm not even religious - and this reminds me of the story of Jesus. Maybe the message is that God feels it with people. Either way your words are beautiful and I'm right here feeling them with you.
+
+Comment 411
+I feel less alone with this.
+
+Comment 412
+I felt this.
+
+Comment 413
+Faith without works is dead. Now swap the word faith for knowledge.
+
+Comment 414
+I've been there before. This rings deeply for me.
+
+Comment 415
+People were conditioned before having any say. Growing older means waking up to the very thing you describe.
+
+Comment 416
+"Knowledge is not sovereignty" is one of the strongest lines I've heard all year.
+
+Comment 417
+I usually skip "angry with God" posts! Glad I listened.
+
+Comment 418
+It's a feeling I've always had and couldn't explain.
+
+Comment 419
+That assumes people know what they want. Decisions change with age. I'm glad people lack the power to change certain things or people. I can just BE and still make a beautiful life.
+
+Comment 420
+Anger is good. Knowing is one thing and feeling is another. That fire is about to burn away illusion. Sounds like you're rising. Surrender - it's going to be okay.
+
+Comment 421
+The universe is one event stretched over eternity that is always now. All beings act within their nature and their means. The universe shows up as a ladder of haves and have-nots. "God" is what is within and outside everything.
+
+Comment 422
+Sounds like you want control. What kind of world would it be if every person controlled everything that person wanted? What if the worst people in history had controlled everything they wanted?
+
+Comment 423
+Whoever you are - you're a realist and you make so much sense. Don't let anyone take the light you give out.
+
+Comment 424
+I felt that. Quite literally.
+
+Comment 425
+Lol.
+
+Comment 426
+The problem is that no god exists. People made it up!
+
+Comment 427
+I had that issue with a book that's called a wealth of knowledge. Studying it makes a person angry. The one who found peace with it was the one who died for us. So maybe the book is right - it's supposed to make you angry.
+
+Comment 428
+I was so angry too and I came out the other side. That's what faith means friend.
+
+Comment 429
+I'm angry too! You're giving many of us language for things that are hard to express. Sending love to all.
+
+Comment 430
+This person might be the greatest philosopher of our time.
+
+Comment 431
+Adults still believing in fairy tales is quite interesting.
+
+Comment 432
+Logic will break your heart.
+
+Comment 433
+You MUST read a short book by a famous psychologist that answers the book of Job. You'll find a valuable answer there.
+
+Comment 434
+I didn't think I'd hear anyone voice a thought I was convinced was mine alone.
+
+Comment 435
+This is like the movie scene where a character is handed all knowledge and falls apart because the truth was too much.
+
+Comment 436
+Preach friend. No words will ease what you're pointing at. I call something similar longing and it gets heavier with clarity. The finite being drawn toward the infinite.
+
+Comment 437
+"It's all grasping and striving after wind" - King Solomon.
+
+Comment 438
+Serenity Prayer.
+
+Comment 439
+I don't think anyone has put this into better words.
+
+Comment 440
+Every deep thinker has this moment. The first time it hit me I sank to a new low and was angry enough to think about giving up on living. It gets easier friend. Try the philosophy that life is absurd and worth living anyway.
+
+Comment 441
+"Keep living" means so much to me now. I remember being here.
+
+Comment 442
+Felt! I understand all of this.
+
+Comment 443
+What you said reminded me of something. As a Muslim I believe each soul existed in another realm before this life and was asked by God whether it would take on this short human life as a test of trust. The skies and the mountains refused and humans accepted.
+
+Comment 444
+A founder of psychoanalysis spoke about this.
+
+Comment 445
+Welcome. It's why I think all this is a test. For what? No idea.
+
+Comment 446
+And that's okay.
+
+Comment 447
+This is where the conclusion is that it is what it is. Let it go or stay mad about it - and go eat an ice cream or something.
+
+Comment 448
+I'm so glad somebody else gets it.
+
+Comment 449
+Ask this person what repetition is... or faith.
+
+Comment 450
+I don't think it's about being happy with the arrangement. I think it's about learning acceptance. Very hard I know. God is not good or bad. God's morals are not human morals. God is not human.
+
+Comment 451
+This is a hard watch because it strikes so deep - and I'm not religious at all.
+
+Comment 452
+Thank you for this soliloquy!
+
+Comment 453
+I love your content friend. I feel like you're thinking too hard. Accept life for what it is and enjoy the moments while you can. Life is too short to wonder why life is.
+
+Comment 454
+This is what biting the apple is about... so shut up and enjoy.
+
+Comment 455
+Off topic - what's your teeth whitening routine?
+
+Comment 456
+Two different walks of life reaching the same conclusion. It heartens me that your doubts land where mine do.
+
+Comment 457
+This hit me in my CORE! I can know what I want and take the steps and even be proud of the work - and still get hit with effort not equaling reward. That was close to dehumanizing.
+
+Comment 458
+Sovereignty is how I apply my mind. What can you control and what can't you? God is within. A person is born and chooses to live each day. Perfection doesn't exist in a simulation.
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/angry-thread-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/angry-thread-findings.md
+
+# What 458 comments said to a person who was angry with God
+
+> **About this page:** An AI chatbot (Claude) anonymized the comments and assigned the labels and wrote this page on 13 November 2026. No other person has rechecked the counts which means every count on this page is unconfirmed.
+
+## What the thread was about
+
+A person posted a video on a social media site. The person in the video describes being angry with God because understanding a life does not give a person authority over that life. Lines from the video that commenters repeated include "knowledge is not sovereignty" and "my capacity to care exceeds my capacity to protect".
+
+## Where to look
+
+- [Tappable bar graph of what each comment did](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/angry-thread-bar-graph.html) opens a live page with four graphs.
+- [Tappable bar graph of the most common words](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/angry-thread-word-graphs.html) opens a live page with three graphs.
+- [angry-thread-comments.txt](angry-thread-comments.txt) holds the 458 anonymized comments.
+- [angry-thread-labels.txt](angry-thread-labels.txt) holds the same comments with the counted labels under each comment.
+
+## What each comment did
+
+One comment can carry several labels.
+
+- 161 comments said "I feel this too" or thanked the speaker.
+- 54 comments reacted or joked or repeated a line from the video.
+- 53 comments pointed to scripture or a holy book or a religion. The most repeated passage was the line in Ecclesiastes about more wisdom bringing more sorrow.
+- 46 comments told the speaker to accept human limits without leaning on God such as "Life just is".
+- 37 comments said the speaker has a flaw such as ego or impatience.
+- 35 comments told the speaker to surrender to God or trust God or pray.
+- 31 comments offered a different spiritual picture such as "we are all God" or Buddhist detachment.
+- 27 comments told the speaker to stop analyzing and act or live or be still.
+- 25 comments said the reward or the explanation comes later such as "the next life will be even better".
+- 20 comments said the blame does not belong on God.
+- 19 comments said that no God exists or that the commenter left religion.
+- 17 comments pointed at people and at how people arranged society.
+- 14 comments said that anger at God is allowed.
+- 12 comments showed care for the speaker such as a prayer or a hug.
+- 8 comments talked about the other commenters and 8 comments offered a practical step such as crying or exercise and 6 comments invited a private message or promoted an account.
+
+## Findings
+
+1. Shared feeling was the single most common thing a comment did because 161 of 458 comments said "I feel this too" or thanked the speaker.
+2. More comments gave a direction than joined the feeling. 222 comments pointed the speaker somewhere else and did not say that the commenter shares the feeling. 146 comments stayed with the feeling and gave no direction. 31 comments did both.
+3. The most common direction was back toward God because 112 comments pointed to scripture or surrender or a later reward or the claim that God is not to blame.
+4. 25 comments said the reward or the explanation comes later. The page named reflections.md in the word evolution folder discusses why a reward that arrives after the work is over cannot guide the work.
+5. Very few comments invited the speaker to say more. The chatbot's reading found about 4 comments with an open question about the speaker's own view such as "What have you unlearned?"
+6. 86 percent of the comments have more than five words (396 of 458) and the middle comment runs 17 words. The same gauge gave 97 percent in the thread where a homeowner asked for advice and 89 percent in the thread about a famous executive who resigned and 80 percent in a large public archive.
+7. A name for God sits in more pieces of comment text than any other idea and words about understanding or knowledge or wisdom come second and words about anger come third.
+
+## A narrative built from the twenty most common words
+
+Each of the twenty most common words is in bold. The word "brother" is one of the twenty words and appears as a quoted greeting from the commenters.
+
+A person stood up and said "I am **angry** with **God**". Many **people** answered that the same **anger** lives in them because **knowledge** of how **life** works did not give them **control** over life. Those people said that **understanding** a wound and healing a wound are separate things since a person can **understand** every cause of a pain and still feel the pain. Other people answered with **wisdom** from old books because those books say that more wisdom brings more sorrow. Those commenters asked the speaker to **believe** that God is **good** and to wait for a **time** when the reasons will be shown. A third group said that the **human** **experience** is a mix of beauty and hurt and that **peace** comes when a person stops trying to **change** what one person cannot change. Under all three answers ran **love** for the speaker because strangers from across the **world** greeted the speaker as "**brother**" and said that the speaker is not alone in the feeling.
+
+The twenty words hold no word for blame and no word for disbelief. So the narrative carries the warm middle of the thread and leaves out the comments that placed the problem inside the speaker and the comments that said no God exists.
+
+## Limits of the count
+
+- An AI chatbot wrote the wording of the anonymized comments and that wording can drift from what the original writer meant.
+- The labels are one chatbot's reading of each comment so a second reader could label some comments differently.
+- Comments that were pictures or unreadable are missing.
+- The count of words longer than five was made on the anonymized wording which can differ from the original by a word or two. A count on the collected text before anonymizing gave 80 percent and that count includes broken fragments.
+- The word graphs count the commenters' own words in 528 pieces of collected text which includes fragments and quoted scripture.
+- The speaker and the commenters are described with gender-neutral words so that a reader of any gender can apply the reflections.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/angry-thread-labels.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/angry-thread-labels.txt
+
+````text
+ANONYMIZED COMMENTS WITH THE LABELS THAT WERE COUNTED
+
+What this file is: the same 458 anonymized comments in the same order. Under each comment sit the labels that an AI chatbot (Claude) assigned to that comment. The counts on the bar graph page are the totals of the labels in this file. One comment can carry several labels. No other person has checked the labels.
+
+==============================
+
+Comment 1
+[The commenter posted four Bible passages: one about overcoming evil with good and feeding a hungry enemy - one about the command to love each other - one about mercy shown to a man who called himself the worst of sinners - and one saying that nothing in all creation can separate a person from the love of God.]
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 2
+"I'm angry at the possibility that this arrangement was set up knowingly."
+   LABEL: React or joke or repeat a line from the video
+
+Comment 3
+More wisdom brings more sorrow and more knowledge brings more grief - that is Ecclesiastes.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 4
+"My willingness to keep living does not mean I approve of the conditions I have to live in."
+   LABEL: React or joke or repeat a line from the video
+
+Comment 5
+People in scripture got angry toward God and were still some of God's favorites. God wants us truthful about how we feel.
+   LABEL: Say that anger at God is allowed
+
+Comment 6
+I came from this same place and I see now that the one thing left to DO is to BE. The clarity we want comes through action and not through analysis. The more I returned to myself the more I returned to God.
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 7
+I'm often angry with God. Nothing is wrong with that. I'd like to believe God has no problem with it either. Anger is the most reasonable response.
+   LABEL: Say that anger at God is allowed
+
+Comment 8
+I see your view and I value how deeply you reason. I have thought hard about control and authority in human lives too. My first issue with this video is the tone. The fast speech and the repeated claims come across as aggressive and feel like a structured attack that discourages any critic - though I can see why the passion and the time limit push you there.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 9
+This is really how it has been for me.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 10
+You pray to God and feel the same way afterward. You try to do the right thing and still land in rough situations. Like damn I STILL have to grow more?
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 11
+That's when we say the Serenity Prayer. Heavy on accepting what I cannot change and courage to change what I can and wisdom to know the difference.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 12
+I get it and some things aren't for us to understand or control. I find comfort in knowing life on Earth isn't the one life I'll have. With a peaceful and God-filled life here the next life will be even better.
+   LABEL: Say the reward or the explanation comes later
+
+Comment 13
+As a chronic intellectualizer - yep. This realization moved me from knowledge to action and this is the way. Take a break from trying to understand and just LIVE and trust your body to absorb what you learn. I think this is a cycle people go through over and over.
+   LABEL: Stop analyzing and act or live or be still
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 14
+"Knowledge is not sovereignty..."
+   LABEL: React or joke or repeat a line from the video
+
+Comment 15
+No matter how much we update the software we're still animals at the end of the day and we can't run from that fact.
+   LABEL: Accept human limits because life is what life is
+
+Comment 16
+Once you reach this conclusion you have to stop hunting for the light and be the light for the people you love. Recognize that your autonomy came from God so you can start the work that you alone can start. The indignation you feel watching people suffer is righteous. Live the truth more than you recite it. Jesus was angry too.
+   LABEL: Stop analyzing and act or live or be still
+   LABEL: Say the blame does not belong on God
+
+Comment 17
+That's the point. Why be angry with God when he hasn't put the burden on you to solve the world? You did the work to understand and God will reward that. Treating the burden as yours to carry is the source of the anger. Check your ego. Bless you friend.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+   LABEL: Say the reward or the explanation comes later
+
+Comment 18
+With much wisdom comes sorrow.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 19
+I've been upset with God too. As a person with autism I've been mistreated by authority figures my whole life - and many of those people were good people who meant no harm. I work hard to understand and forgive and I can explain it all rationally. Emotionally it wrecks me. Admitting that someone who loved you also hurt you is draining. Sometimes you just have to be angry.
+   LABEL: Say that anger at God is allowed
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 20
+This is probably the best explanation of my existential dread.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 21
+I've been living with this and feeling like I was the one person who did. Thanks for being vulnerable enough to share.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 22
+We are all God. You're angry at yourself. All of us are one shared consciousness experiencing the material world from different viewpoints. I believed in nothing until several strange events happened to me.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 23
+[The commenter posted a long passage from Ecclesiastes in which a king searches out everything done under heaven and concludes that much wisdom brings much grief.]
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 24
+A wise person knows how little a person knows.
+   LABEL: Accept human limits because life is what life is
+
+Comment 25
+The belief that understanding gives control is a whip that keeps a person laboring. Anger is the process of accepting that bad things happen and life won't bend - and that we are still enough.
+   LABEL: Accept human limits because life is what life is
+
+Comment 26
+Understanding your life doesn't hand you full authority over it. Pretty much. That's why a Buddhist teaching on detachment helped me. Chasing a fixed outcome that doesn't arrive leaves inner turmoil. Things change and all we can do is appreciate them and let go when the time comes - and we remain whole afterward.
+   LABEL: Offer a different spiritual picture such as "you are God"
+   LABEL: Accept human limits because life is what life is
+
+Comment 27
+I feel you friend. My intellectual side wrestles daily with "my thoughts are not your thoughts". I hear it the way a teenager hears a parent's discipline. Later I saw my parent was right so I surrender to God's authority the same way. Jesus take the wheel because my own strength goes so far and no further.
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 28
+A dear friend in tech once said to me: maybe God is not as powerful as people say - or doesn't care as much as we're led to believe.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 29
+Have you tried reading the Bible?
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 30
+And now we're awake friend.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 31
+Yeah I'm angry with God too. I don't understand why he does what he does. If I really understood then he wouldn't be God.
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Say that anger at God is allowed
+
+Comment 32
+That free will clause.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 33
+This is TOO relevant to me right now.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 34
+Simply - you have to go get it. Period.
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 35
+Thank you for your words and your time. Your posts reach me at the right moments. Your words helped me save my relationships and my future. I hope you keep going.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 36
+I have to meet you friend because these thoughts are so real.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 37
+Speaking to me on this one. SHEESH.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 38
+You put words to my thoughts.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 39
+You understand.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 40
+This is exactly where I am right now. Not angry at God. Frustrated that I have so much insight and so little visible change.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 41
+The god of this world is rotten and that's why Christ came to cast him out and bring in the kingdom of the Father. Come to the light of life which sets us free when we walk in the real power of Jesus.
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Say the blame does not belong on God
+
+Comment 42
+Problems are just questions of how.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 43
+People think intelligence gives control and it mostly shows the pain in high definition.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 44
+"I'm angry that my capacity to care exceeds my capacity to protect." That is the EXACT feeling of parents raising people toward adulthood.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 45
+Friend the way you put these nuances into words... thank you.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 46
+You're on to something!
+   LABEL: React or joke or repeat a line from the video
+
+Comment 47
+Funny enough today I took every religious book off my shelf. Me and the Lord stay locked in though.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 48
+That is the truth of the human experience - seeing what to change and falling short in doing it. Perhaps the anger at God comes because many people try to be the God of themselves.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 49
+My anger faded once I learned that everything is happening as it should.
+   LABEL: Accept human limits because life is what life is
+
+Comment 50
+[A long comment listed four ways that human ability and human understanding could relate.] The one that rings truest to me is that ability and understanding are loosely connected and the balance keeps shifting as tools and philosophy advance. Ability could match understanding in theory. In practice it doesn't. Perhaps people could do something about that.
+   LABEL: Accept human limits because life is what life is
+
+Comment 51
+Life is beautiful and terrible at once. It's a struggle between keeping the passion to care and knowing when to detach and accept the unforgiving parts. One doesn't cancel the other.
+   LABEL: Accept human limits because life is what life is
+
+Comment 52
+You keep naming things I couldn't name. Life has a lot of cut scenes a person can't skip. They have a purpose and at some point you make peace with them and with His story because the alternative is nihilism.
+   LABEL: Say the reward or the explanation comes later
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 53
+Life just is.
+   LABEL: Accept human limits because life is what life is
+
+Comment 54
+Patriarchy and colonialism created these conditions. The Creator is Mother Earth. There's a beautiful book of Native American wisdom about braiding sweetgrass.
+   LABEL: Point at people and at how people arranged society
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 55
+There's power in realizing how little power you have. People are told to create the life they want - and how when it's out of reach? True liberty belongs to everyone and not just to people who can afford it. I'm learning to value life outside consumerism. Happiness is something you work toward daily. Knowledge is powerful and also sad. That's why people say ignorance is bliss.
+   LABEL: Point at people and at how people arranged society
+   LABEL: Accept human limits because life is what life is
+
+Comment 56
+This is just the Problem of Evil argument. Your discomfort with the human condition is fully justified. Assigning immorality to God for the predicament is another matter.
+   LABEL: Say the blame does not belong on God
+
+Comment 57
+You've reached the point of seeing that knowledge helps you govern yourself and not everything else. Here you practice humility by being thankful for what you have and you ground yourself in faith in God's will for your life. The edge of a true breakthrough.
+   LABEL: Surrender to God or trust God or pray
+
+Comment 58
+Who is angry: the player or the character? Zoomed in or zoomed out?
+   LABEL: React or joke or repeat a line from the video
+
+Comment 59
+Knowledge is meant to move you to action and then give you tools to make peace with what cannot be changed.
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 60
+Hey. I published papers on this. [link]
+   LABEL: Invite a private message or promote an account
+
+Comment 61
+I call this being painfully self-aware. "Exhausting" is the right word friend.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 62
+To live is to suffer and the wise choose what to suffer for.
+   LABEL: Accept human limits because life is what life is
+
+Comment 63
+Being brilliant comes with a little madness.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 64
+Felt that.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 65
+Life is absurd.
+   LABEL: Accept human limits because life is what life is
+
+Comment 66
+I can offer tools to gain authority. Intellectual thought is one half of the brain. Shifting reality also takes trance and ritual and ceremony - the things a western mindset calls heathen. I teach it.
+   LABEL: Invite a private message or promote an account
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 67
+Be righteous for the love of the game. Being righteous guarantees no outcome. Do the right thing because it's right and keep going whether or not good comes back. Receiving good is a hope and not a wage.
+   LABEL: Accept human limits because life is what life is
+
+Comment 68
+Your knowledge is becoming wisdom friend - and with wisdom comes much sorrow. You live in a fallen world and it isn't permanent. Endure to the end and recover the crown. It will all make sense soon.
+   LABEL: Say the reward or the explanation comes later
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 69
+You're describing therapy fatigue. After more than a decade in therapy and reading and trying so hard I reached the same conclusions. My solution has been living anyway. I've also started reading anarchist thought and it opened my eyes.
+   LABEL: Stop analyzing and act or live or be still
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 70
+Beautifully said. People are getting closer to realizing we're all in hell with some good parts here and there.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 71
+The people in the comments didn't understand the video.
+   LABEL: Comment on the other commenters
+
+Comment 72
+God's not real so there's that.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 73
+Lol the comments are missing the point.
+   LABEL: Comment on the other commenters
+
+Comment 74
+So the speaker is angry that life has trials and tribulations???
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 75
+It's such a cycle of grief for things not done or things that seem in reach and aren't.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 76
+"Knowledge doesn't mean sovereignty" is where I stopped competing in the intelligence games. People say knowledge is power. Now I know what I know and I'm disgusted. I don't want to learn or unlearn anything else. I'm walking my time down and making the most of it. Thanks for another sharp breakdown.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 77
+Me after fully psychoanalyzing my family.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 78
+Welcome to the book of Ecclesiastes. Praying for your peace with this.
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Show care for the speaker such as a prayer or a hug
+
+Comment 79
+Why do you think the Bible has a book of Lamentations? God is not afraid of your anger. Being angry with him in spirit and truth beats spiritually bypassing things.
+   LABEL: Say that anger at God is allowed
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 80
+When I'm sad I'm sad and when I'm angry I'm angry. I won't push emotions away early - they have to be felt and acknowledged and processed. I believe this life is part of something bigger and I'm okay with being angry because I lack the reason why and I lack control. Life is fair because it's unfair to everybody. Even Jesus suffered. Life isn't about bliss. It's an experience.
+   LABEL: Say that anger at God is allowed
+   LABEL: Accept human limits because life is what life is
+
+Comment 81
+Tired of imposter syndrome? I present the god complex.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 82
+I didn't know I needed to hear this put into words. So glad you shared. Someone gets it.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 83
+God isn't to blame for your suffering. You have a right to be angry if life treats you unfairly - so why make God the hinge for all of it? People choose their own actions and answer for them. It sounds like you're angry at how people treated you and you direct the blame at the one who made you. If you could press a button that turned you into nothing would you press it? If not then you believe your life with all its troubles is a blessing.
+   LABEL: Say the blame does not belong on God
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 84
+"I love people!"
+   LABEL: React or joke or repeat a line from the video
+
+Comment 85
+It's time to stop searching and surrender friend. I did it all too. The simplest thing I need is to stop trying to figure God out. Embrace the mystery and the silence. It's brutal. Ecclesiastes says it well.
+   LABEL: Stop analyzing and act or live or be still
+   LABEL: Surrender to God or trust God or pray
+
+Comment 86
+I've studied so much and sometimes you just need to sit and BE STILL - which feels impossible for someone as intellectual as you. Frustration is normal. Anger is normal. Keep expressing it and spend more time with God in silence and prayer and walks. May peace find you. God bless you.
+   LABEL: Stop analyzing and act or live or be still
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Say that anger at God is allowed
+   LABEL: Show care for the speaker such as a prayer or a hug
+
+Comment 87
+You have to shed that friend. I felt every word except being angry with God. That isn't God's fault - that's the devil's trick. Read Ecclesiastes. Wishing you the best.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+   LABEL: Say the blame does not belong on God
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 88
+I feel you on this one. I've reached the point of just "being".
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 89
+I'm angry too. God seems to have no concern for my mental health struggles. He knows my brain works a certain way and still commands me to be another way.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 90
+"I can understand a person and still be unable to change the actions that affect the relationship."
+   LABEL: React or joke or repeat a line from the video
+
+Comment 91
+PREACH preacher.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 92
+Much wisdom brings much vexation and more knowledge brings more sorrow - Ecclesiastes.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 93
+Very relatable. The most annoying part is your replies showing the very issue - people who accepted these things repeating "read the Bible" and "the verses explain it". What happens when you've read the verses and you're angrier because the lesson is to do your best through suffering you didn't choose and one day things will be good? It's exhausting. I've been angry with God for years and I see no way to let it go unless something changes.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Comment on the other commenters
+
+Comment 94
+Consequences of living in a fallen world.
+   LABEL: Say the blame does not belong on God
+
+Comment 95
+I'm going to pray you encounter the Holy Spirit. I enjoy how you break topics down. It's okay to be angry with God. Keep feeling deeply and keep asking. The Spirit will reveal much to you.
+   LABEL: Show care for the speaker such as a prayer or a hug
+   LABEL: Say that anger at God is allowed
+   LABEL: Surrender to God or trust God or pray
+
+Comment 96
+Study anthropology and archaeology. There are your answers about this God character and religion.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 97
+Heavy on this.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 98
+Your insight and passion and critical thinking are enviable. More people need to hear these messages.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 99
+Basically a description of ADHD.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 100
+Friend you are so necessary. Thank you for sharing.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 101
+I relate.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 102
+I can see how to make the change and I also know the real reality. Seeing many possibilities isn't much fun.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 103
+Been there. One day your capacity to act and govern yourself will exceed your capacity to care and you'll be free. You'll arrange your life around truth and not around feelings. You're unbreakable when you're fluid like water. What you choose to see creates your reality. Darkness is just unused light.
+   LABEL: Say the reward or the explanation comes later
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 104
+This is why one common kind of talk therapy often doesn't work!
+   LABEL: React or joke or repeat a line from the video
+
+Comment 105
+What if you are the God you seek?
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 106
+It's the real humiliation for me.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 107
+To be conscious in this world is to be in a constant state of rage... I forget where the quote is from and it's real.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 108
+God isn't real. Not in the slightest. We're just here.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 109
+Deep love for you friend. I see it and feel it and can offer nothing except being willing to sit and lament beside you. I'm curious how many viewers can follow your points with open ears before their own beliefs stop them from listening and they project their own understanding as help. There's power in this being said and seen.
+   LABEL: Show care for the speaker such as a prayer or a hug
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Comment on the other commenters
+
+Comment 110
+Jesus went through it all for us and understands you fully.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 111
+My lovely fellow human - I feel this too. So very much. Thank you for speaking it.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 112
+One of the many reasons I'm an atheist. People's gods are either not all powerful or not all good.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 113
+I had this breakdown years ago. You'll build coping skills. Connecting with people will be hard unless those people lived through this too. I found it easier to put God behind me.
+   LABEL: Say that no God exists or that the commenter left religion
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 114
+Read a book about the eleven laws of God.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 115
+Friend you're almost there! The last step is letting go of that sense of control and watching the desires start to arrive. I've been on this road. Separate spirit from flesh and release the fleshly control.
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 116
+People spend a lot of time on science and thinking. Being angry at how much of yourself went into studying yourself is common. Experience it.
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 117
+Not controlling the whole experience is what lets you keep experiencing. Don't make simplicity your enemy. Simplicity is genius and you're not the owner.
+   LABEL: Accept human limits because life is what life is
+
+Comment 118
+The parental saying about bringing a child into the world never made sense to me as a kid. Nobody asked to be here and nobody asked for these conditions.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 119
+I came to this realization too. My ability to dissect the exact reasons for my suffering doesn't turn into an ability to prevent the suffering.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 120
+This is why the tree of knowledge was forbidden. Our failure to understand the chaos doesn't change its intelligent design. It's like shaking a fist at the infinite from a finite position.
+   LABEL: Say the blame does not belong on God
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 121
+What is life but a hard way to go?
+   LABEL: React or joke or repeat a line from the video
+
+Comment 122
+How is this free?
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 123
+Give people the ability to wonder at the cosmos and make their ability to act as fragile as possible. It's a cage.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 124
+I JUST LOVE YOU. Your knowledge and understanding. Much respect.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 125
+Humiliation is a matter of perspective - as if people deserve something. People are designed to submit. There is peace in releasing and submitting to God. You're smart and you don't remember your agreement. Read the Quran. Be open. There is beauty in not carrying the duty to govern everything. You won't feel it without submission.
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 126
+The arrangement with knowledge brings peace like cooling water. Open the book and read. [The commenter quoted the opening of a chapter of the Quran about reading in the name of the Lord who taught humanity.]
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 127
+No one asked to be born. That's the start of everything else. So DEAL WITH IT. One day it all ends whether you're angry with God or not.
+   LABEL: Accept human limits because life is what life is
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 128
+I wouldn't be upset at God. I'm upset at how many people have been fooled so badly that they aren't upset with the people who are trying to control free will.
+   LABEL: Point at people and at how people arranged society
+   LABEL: Say the blame does not belong on God
+
+Comment 129
+You've finally put words to what I've felt for so long. Especially this year.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 130
+People can't control fate. People can argue about whether and where and why fate exists.
+   LABEL: Accept human limits because life is what life is
+
+Comment 131
+I don't want to sound like a preachy Christian with an agenda. I was like this before. Life will knock you down and not completely. You can govern your reaction and your routine and your outlook. Life is good and bad and ugly and beautiful like people are - and the good does overtake the bad. I went through horrors as a small child and asked where God was and felt like a useless speck for a long time.
+   LABEL: Accept human limits because life is what life is
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 132
+I'm angry too friend. My faith stands and my life is beautiful in many moments. I'm grateful and I love my life and I'm angry too. I pray for peace with what can't be avoided.
+   LABEL: Say that anger at God is allowed
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 133
+I understand the frustration of being so powerless. That's where surrender comes in. You've admitted how little you can do so what's left is asking help from the one who can. Solomon grew bitter from wisdom and saw that things matter when tied back to God.
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 134
+I respect your passion for truth. I think God alone has the authority and knowledge and morality to provide the life people want. People were meant to seek God. People weren't meant to do this alone.
+   LABEL: Surrender to God or trust God or pray
+
+Comment 135
+The curse of seeing what's coming and not being believed. Run to the mother goddess friend.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 136
+Surrender.
+   LABEL: Surrender to God or trust God or pray
+
+Comment 137
+Wow.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 138
+Lol this is why the story says the apple was the bad choice.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 139
+Submission.
+   LABEL: Surrender to God or trust God or pray
+
+Comment 140
+Each person has to define a self - and people are supposed to come together in shared self-determination as a self-governed people. Division keeps people lost in a zoo of fake scarcity and fake choice until many are content to be prisoners in mind and spirit. A sleeping nation.
+   LABEL: Point at people and at how people arranged society
+
+Comment 141
+In real life when your head is this overwhelmed take a cleansing bath as soon as you can.
+   LABEL: Offer a practical step such as crying or exercise
+
+Comment 142
+Have we prayed? Have we submitted to the will? Is the one separation the submission - a clearly defined submission to a clear who and how?
+   LABEL: Surrender to God or trust God or pray
+
+Comment 143
+Islam friend.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 144
+Yeah I went through this whole process. You've got this.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 145
+I agree except the part about being angry. Everything a person does is a testament to who that person is. God is love. Everything on Earth is a test of character. God gave the devil influence over the earthly world so I don't think people are meant to be perfect. When the time comes each person is judged by the choices made.
+   LABEL: Say the blame does not belong on God
+   LABEL: Say the reward or the explanation comes later
+
+Comment 146
+Reminds me of a rap song about arguing with God.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 147
+Being any kind of conscious in this world means being in a near-constant state of rage. Much about this life seems set up to make existence harder. Struggling against it feels futile without a divine help that watches in silence - if it exists at all.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 148
+Strongly agree. I highly recommend Buddhism for this. I should take my own advice too.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 149
+Very similar to what an apostle wrote about knowing what you should do and still not doing it.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 150
+I have a real hatred of my human flaws and would wish them away in a second. If I did I'd lose the outlook that lets me talk with people inside their own troubles. A bitter truth and still the truth.
+   LABEL: Accept human limits because life is what life is
+
+Comment 151
+The speaker is a sick [insult].
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 152
+You understand it now. The conscious observer.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 153
+You are not the thought - you are the awareness of the thought. This is where quantum physics enters. You are gods.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 154
+This is so good. Thank you for sharing.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 155
+Limits are built into the human experience. Accepting them is where a person can do the most good. Don't weep for what's out of reach - look for what you can change in the moment. You're an educated person with good values. I hope you find peace because the curse of knowledge is hard to soothe. You can't carry the weight of the world alone.
+   LABEL: Accept human limits because life is what life is
+   LABEL: Show care for the speaker such as a prayer or a hug
+
+Comment 156
+Such is life lol. Take a step back and breathe.
+   LABEL: Offer a practical step such as crying or exercise
+
+Comment 157
+There's too much needless suffering for me to believe in a creator. So there's nobody for me to be angry at. I'm typing this and that's a miracle. My life has purpose because tomorrow I'll smile warmly at the person making my coffee and leave a tip. That's enough for me.
+   LABEL: Say that no God exists or that the commenter left religion
+   LABEL: Accept human limits because life is what life is
+
+Comment 158
+Accepting the journey is rough friend.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 159
+You wouldn't have this knowledge without going through these things. Keep seeking. Being angry with him is part of the process I believe. Talk to God and pray without stopping.
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Say that anger at God is allowed
+
+Comment 160
+"Recognizing something about to happen and still being unable to change it" hits different for me. I'm angry at it too. I'm working on making peace because things in between have cushioned what could have been. I lean on gratitude to calm the anger.
+   LABEL: Say that anger at God is allowed
+   LABEL: Accept human limits because life is what life is
+
+Comment 161
+Pick up the Quran my friend.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 162
+There's a flaw in the premises. You misuse the word "perfect". Perfect understanding would be perfect everything. Fear is the emotion of awareness and anger denies fear.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 163
+"God's tests - something something yadda yadda."
+   LABEL: React or joke or repeat a line from the video
+
+Comment 164
+What troubles you isn't a lack of understanding about God's sovereignty. You wrestle with surrendering to it. The creature can question the Creator and has neither the authority nor the wisdom to govern reality. You were not consulted about the purposes of creation. Divine sovereignty isn't obligated to match human ideas of fairness.
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 165
+Exactly! Living with this truth is the hardest part. I don't believe in a God. I focus on what I can do even when it's small. It might add up with others. Random acts of kindness can make a difference.
+   LABEL: Say that no God exists or that the commenter left religion
+   LABEL: Accept human limits because life is what life is
+
+Comment 166
+This is why God gives guidance to practice patience and trust in him.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 167
+And this is why being Black and aware means being angry much of the time.
+   LABEL: Point at people and at how people arranged society
+
+Comment 168
+This hits too close to home. I'm angry too. I tell myself to take the gamble anyway. It hasn't reversed the outcome yet and I'll still take that small chance.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 169
+Wisdom. King Solomon has insights on this.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 170
+Ditto.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 171
+Pain.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 172
+The Buddha taught that desire is the root of suffering. I believe in God and I think the frustration comes from wanting to rise above human limits. People with a strong will to do right change the world slowly like seeds that bloom long after the planter is gone. The day a seed is planted is not the day it blooms. The effort wasn't wasted.
+   LABEL: Offer a different spiritual picture such as "you are God"
+   LABEL: Say the reward or the explanation comes later
+
+Comment 173
+Just learned this as well. I also accepted that sometimes letting go of good things is vital.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 174
+Pure facts.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 175
+That "nah" after the sunset line was perfect.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 176
+Learned everything except letting go...
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 177
+And THAT is why some of us fell into learned helplessness. Me included. I've done the work for over a decade. Seeing chains I can't break alone makes me check out regularly to stay sane. This is also why I'm a non-theist.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 178
+Amen. Be angry and do not sin. God understands anger and isn't scared of it.
+   LABEL: Say that anger at God is allowed
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 179
+Long story short - people are the gods. Most follow a God handed down by people who never cared about our experience. God is a woman. This is a human-made social structure. You're angry with a made-up version of God. I wish communities took better care of women.
+   LABEL: Offer a different spiritual picture such as "you are God"
+   LABEL: Point at people and at how people arranged society
+
+Comment 180
+The whole problem is the "I" and the "me". You're trying to be happy when you could be lining up your soul. Nobody promised you a good deal. I understand the anger and it's best not to sit in it long. You must act now. You've learned all you can so use it. Master your body. Calling yourself powerless shows a lack of faith because you want to control outcomes. Nothing is humiliating about a life of effort and humility.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 181
+Don't waste your time being angry at fairy tales.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 182
+Know that you are God.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 183
+Let go and let God friend.
+   LABEL: Surrender to God or trust God or pray
+
+Comment 184
+My friend - you're not angry with God. You're angry that you're not God. Accept the grace that comes with human weakness. A letter of an apostle says so. When you surrender you'll find the real use of all that thinking. Message me if this is still hard. I see you.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Invite a private message or promote an account
+
+Comment 185
+I listened to the whole thing. I hear you friend.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 186
+Sacred rage. Yep - it's a thing.
+   LABEL: Say that anger at God is allowed
+
+Comment 187
+The planet lets people use it and harm it and still feeds us. It's exhausting and people have to get grounded and look around. A just Creator put people here for a reason. [The commenter quoted a proverb about trusting God with the whole heart and not leaning on one's own understanding.]
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 188
+My friend you have to get out there and get it. You're thinking way too much. Stop believing your own hype. The world has thinkers and doers and you're no different. Think and then do.
+   LABEL: Stop analyzing and act or live or be still
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 189
+It comes down to your reaction to things. Things happen because they're written. Your free will is your reaction and your effort. Also you're not right. Everyone has had the experience you describe. You're impatient.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+   LABEL: Accept human limits because life is what life is
+
+Comment 190
+I have as many questions as you friend. If a creator is watching then I imagine that creator feels this same anger and sorrow watching people misuse free will every day.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 191
+I've been stuck at this point for a while. Maybe not anger - frustration.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 192
+You know what makes me angry? How one group of people tricked my people out of our nature. We were told we could move mountains. At this level of thinking we can rebuild heaven on Earth.
+   LABEL: Point at people and at how people arranged society
+
+Comment 193
+I've felt this for a long time too. Others are wrestling with it - maybe not enough people. Some believe each soul chose this life and I'm not sure. Effort guarantees no success and success doesn't come without effort so I'll keep trying. I'm not obligated to make peace with it. Making peace would probably improve my own experience though.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Accept human limits because life is what life is
+
+Comment 194
+I understand and you have every right to feel this. One thing people rarely admit in these talks is the arrogance of humanity. People believe they deserve to understand and control everything.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 195
+Some things aren't for me to understand or solve. That's a tough pill. A grandfather in a cartoon said "you do what you can" and that's all Christ asks of me. Be the light for someone. Help and protect and love when you can. If you focus on the why you'll neglect the doing.
+   LABEL: Accept human limits because life is what life is
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 196
+Maybe looking into human purpose will give insight into the arrangement God gave us. People can know and want and still be powerless - maybe that's where God's will comes in. Don't forget to let your brain rest before returning to the drawing board. All this is draining.
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Offer a practical step such as crying or exercise
+
+Comment 197
+Welcome to life after that revelation. Guess what? If you wake up tomorrow you still have to function all over again.
+   LABEL: Accept human limits because life is what life is
+
+Comment 198
+Anger is blinding your inner eye my friend.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 199
+This person needs an old branch of the Christian church. This person has been throwing pearls before swine. This person needs an ancient liturgy.
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 200
+You should check out a rap song about arguing with God.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 201
+Gains understanding - gets mad at God. Same.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 202
+Morality is kind of a human concept. Light and dark both have to exist for it all to work. Maybe the arrangement wasn't "knowingly set up" - maybe it's just beyond our morals. Predators eat prey and that has to happen for everything to work.
+   LABEL: Accept human limits because life is what life is
+
+Comment 203
+It truly is maddening to dwell on.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 204
+I believe this is where God and faith come in. Things don't change right away after deep understanding. Have faith and keep putting it into practice. It's like dropping seeds. It took me a couple of years with certain situations. Keep responding the same way and a reputation and an understanding form over time. There's hope and light at the end of the tunnel. God bless.
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Say the reward or the explanation comes later
+
+Comment 205
+My whole career.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 206
+Every word of this is felt and understood. This is exactly how I feel.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 207
+Waking up to the two-sided nature of life is rough. You're saying real things though.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 208
+I totally understand you friend.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 209
+Rest in his love that doesn't end!
+   LABEL: Surrender to God or trust God or pray
+
+Comment 210
+God doesn't equal "goodness" - the two words aren't the same. People have free will and family curses are real. I agree it's painful. Pain finds each person. That's human destiny.
+   LABEL: Say the blame does not belong on God
+   LABEL: Accept human limits because life is what life is
+
+Comment 211
+You SHOULD stop caring. Understanding doesn't let you control something outside you. It should remind you that your duties are few and optional. Quit caring about things you can't control.
+   LABEL: Stop analyzing and act or live or be still
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 212
+Have you organized a theory of everything? Language and the conscious mind shape your beliefs. Reality will be as you believe it is. Real change happens when you understand my method.
+   LABEL: Invite a private message or promote an account
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 213
+If you're angry - imagine being God. Maybe this was the one way to have existence and free will and real love together. You're still mad at what you don't understand. That's a good thing in the long run.
+   LABEL: Say the blame does not belong on God
+   LABEL: Say the reward or the explanation comes later
+
+Comment 214
+I spent so long trying to understand and now it just makes me tired. Understanding gives me no authority to act. I'd know what's wrong and how to fix it and still be forced to watch it happen.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 215
+Yes - God has a plan for each life. Scripture says all things work together for good for those who love God. People control nothing. So laugh and cry and pray and stand. Trust him and his plan.
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Say the reward or the explanation comes later
+
+Comment 216
+"You're not the one person cursed with knowledge" - a movie villain.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 217
+I bet Solomon had this moment. People are living inside decisions that humans willed against God's will. This isn't the final result - it's the process toward eternity. What are you building while knowing Christ already fought the battle? The goal is a grounding of peace whatever the climate of life.
+   LABEL: Say the blame does not belong on God
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Say the reward or the explanation comes later
+
+Comment 218
+You recognize more than most. God has an issue to settle with his enemy. Until then the problems continue. God promises to correct the wrongs even though he didn't cause them.
+   LABEL: Say the blame does not belong on God
+   LABEL: Say the reward or the explanation comes later
+
+Comment 219
+I reached this point earlier this year and I was SO mad. I argued with the Most High and myself for days. My ego was shattered. Then I realized I was arguing with myself. So I decided that if I want it then it's mine. If the kingdom is within then I'm going to start acting like an heir.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 220
+A pastor of mine would say that knowledge without wisdom just makes a person angry...
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 221
+Everything is meaningless... a chasing after the wind.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 222
+Imagine leaving a book of instructions for a hundred children and nearly all of them ignore it while claiming to follow it. One child complains about being unable to follow it and truly wants to. Why do you think the shepherd leaves the flock for the one?
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 223
+[The commenter posted a reference to a passage in a letter of John.]
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 224
+My road through this led me to Gnostic thought and the idea that humans are a flawed construction. Acceptance doesn't require being happy about it. Do you think some of this grows out of material conditions?
+   LABEL: Offer a different spiritual picture such as "you are God"
+   LABEL: Point at people and at how people arranged society
+
+Comment 225
+Freedom comes with letting go. Be still and accept that whatever happens to you is temporary. Authority and peace and love come after. We are in hell.
+   LABEL: Accept human limits because life is what life is
+   LABEL: Say the reward or the explanation comes later
+
+Comment 226
+Careful. This line of thought is what usually starts months of heavy depression for me.
+   LABEL: Show care for the speaker such as a prayer or a hug
+
+Comment 227
+I appreciate the vulnerability friend. As a fellow chronic intellectualizer I'm learning the paradox of accepting that a mind can't wrap around what people call "God". Life means uncertainty. Faith means taking the next step without seeing the ground ahead.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Surrender to God or trust God or pray
+
+Comment 228
+Cry friend.
+   LABEL: Offer a practical step such as crying or exercise
+
+Comment 229
+Try writing or learning an instrument. It may bring a sense of control and peace.
+   LABEL: Offer a practical step such as crying or exercise
+
+Comment 230
+Hit the gym. That helps me when I get stuck inside my own head.
+   LABEL: Offer a practical step such as crying or exercise
+
+Comment 231
+If you have wit and a righteous heart you have to prove your sovereignty to earn it. Take up the sword to cut wrong from right. Isn't it written that you are all gods? Take responsibility for the failure you see and make the corrections.
+   LABEL: Offer a different spiritual picture such as "you are God"
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 232
+[The commenter posted a reference to a passage in Jeremiah about not boasting in wisdom.]
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 233
+It's a shame I had to search for this video because people keep reposting it with their own face in front shaking their heads. Just tag the video.
+   LABEL: Comment on the other commenters
+
+Comment 234
+Praise God through the good and the bad.
+   LABEL: Surrender to God or trust God or pray
+
+Comment 235
+I call that the Christ spirit. A famous singer said it best - too high to go over and too low to go under.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 236
+Everything isn't beautiful and couldn't be because there's ugliness in my own heart. And still my heart beats beautifully.
+   LABEL: Accept human limits because life is what life is
+
+Comment 237
+The truth is that before you were born powerful people paid off the referees and lied to you about everything. They misled your parents and grandparents too so nobody around you knows either.
+   LABEL: Point at people and at how people arranged society
+
+Comment 238
+Understanding helps a person be at peace. People are here to love and to experience life through a body that teaches every emotion.
+   LABEL: Accept human limits because life is what life is
+
+Comment 239
+"EXHAUSTING" - I felt it.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 240
+You nailed this one. I love a perspective piece. I feel you - keep going.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 241
+And this is when God takes you to do things you won't understand!
+   LABEL: Say the reward or the explanation comes later
+
+Comment 242
+Nah this is the one.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 243
+This starts so many conversations inside me. You gave language to groans too deep for words. And while you carry this alone... you're not alone in carrying it alone.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Show care for the speaker such as a prayer or a hug
+
+Comment 244
+This is exactly why God gave you free will. Understanding was not the goal. Action was.
+   LABEL: Stop analyzing and act or live or be still
+   LABEL: Say the blame does not belong on God
+
+Comment 245
+I really felt that. It brought me to tears because this is me inside my head.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 246
+Well said. The almighty doesn't exist so arguing with an abstraction wastes energy. The rest of the puzzle is solid to think about.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 247
+Whew.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 248
+"My ability to recover does not make what happened acceptable."
+   LABEL: React or joke or repeat a line from the video
+
+Comment 249
+You put these ideas so well. I'll be God's advocate and say you're close to that final piece. Frustration sometimes blinds a person to the meaning or the change that was needed. People are also capable of great love.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Say the reward or the explanation comes later
+
+Comment 250
+Lose the illusion of control.
+   LABEL: Accept human limits because life is what life is
+
+Comment 251
+This whole thing was truth. EXACTLY! All of this will still be what it is despite the wisdom.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 252
+Bless your heart. Everybody feels that feeling friend.
+   LABEL: Show care for the speaker such as a prayer or a hug
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 253
+Not gaslighting yourself. Respect.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 254
+Being angry at God is being angry at ourselves. We are all God.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 255
+Welcome to the machine. God is an unstoppable computation on matter that doesn't care about me. The best I can do is get out of the way.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 256
+"Knowledge is not sovereignty" - the most depressing truth.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 257
+Wild how many people here are using theology to argue you out of your position. I'm convinced that urge comes from wanting to confirm their own beliefs and not from wanting to relieve suffering. Expected and still infuriating.
+   LABEL: Comment on the other commenters
+
+Comment 258
+You should follow another account. You'd gain something from that person's relationship with God.
+   LABEL: Invite a private message or promote an account
+
+Comment 259
+Humans have limits and are imperfect. It's hard and a person has to make peace with that. People are emotional beings above all. If God existed people would have many reasons to be angry at God.
+   LABEL: Accept human limits because life is what life is
+
+Comment 260
+God yes.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 261
+No outside "arrangement" is forced on people. Reality is a kind of self-processing language where mind and matter are one. The limits a person meets are the logical boundaries a consistent universe needs in order to exist.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 262
+He gave me a conscience and then will send me to hell. As if I wasn't going to sin.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 263
+And he didn't say quit. God give us strength.
+   LABEL: Surrender to God or trust God or pray
+
+Comment 264
+What have you unlearned?
+   LABEL: React or joke or repeat a line from the video
+
+Comment 265
+You studied God so things could become... easier... okay I think I see your problem.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 266
+That's the point. People are stuck living in sin. It's not rainbows. Humans messed up and so here we are.
+   LABEL: Say the blame does not belong on God
+
+Comment 267
+Seeing the cage doesn't free a person from the cage.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 268
+Truly smart person. Truthful.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 269
+There is no "god" friend. There is "I am".
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 270
+The punchline is that people weren't supposed to have this wisdom and could have just lived in his care. People chose otherwise.
+   LABEL: Say the blame does not belong on God
+
+Comment 271
+Friend... the speaker started with "this may be oddly personal" and walked straight into something that has sat in my chest since my friend passed - and while I watch my parent age and fight a government office during what should be that parent's golden years.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 272
+I've felt this way for a while and you reached the conclusion I reached. How could an all-knowing being allow pain with no explanation? It just is and people have to accept it as part of some design. Says who?
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 273
+The more aware a person becomes the more upsetting it gets because much of it is outside that person's control. That's why ignorance is bliss. You said in an earlier video that people are to take part anyway. Acceptance clears the anger. Keep leading by example.
+   LABEL: Accept human limits because life is what life is
+
+Comment 274
+I've been in this space. Well spoken.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 275
+The mystery of God is the most frustrating and painful and beautiful experience a person can have. It gives no single answer. That doesn't make your anger less real. It's a yearning to understand what lies beyond the limits of a mind.
+   LABEL: Accept human limits because life is what life is
+
+Comment 276
+And there's the rub dear soul.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 277
+Understanding more was not meant to make it hurt less.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 278
+This is how I felt before Islam. Making my desires my god led to anger like yours. On what grounds do you believe God owes you the circumstances you want?
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 279
+The best thing is to just BE friend. I know this feeling well and I'm glad you put it into words. Despite it all people just have to BE even while knowing what else could be. Love friend.
+   LABEL: Stop analyzing and act or live or be still
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 280
+Can someone do a reenactment of this?
+   LABEL: React or joke or repeat a line from the video
+
+Comment 281
+Listening to this felt like reading a well-known essayist.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 282
+You do have the power to make it happen... it just takes time. Anything built is built slowly. The rest is up to you one choice at a time.
+   LABEL: Say the reward or the explanation comes later
+
+Comment 283
+Here is a digital hug because I hear you!
+   LABEL: Show care for the speaker such as a prayer or a hug
+
+Comment 284
+Smh. This kind of thinking can unsettle a mind.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 285
+Is that what it means to be human?
+   LABEL: React or joke or repeat a line from the video
+
+Comment 286
+"Focus on what you can control" - and the stuff I can't control is still making me miserable. I love this video. I hate knowing.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 287
+This is why people say ignorance is bliss. I'm glad to be educated and it can bring more pain. I'd still choose knowing.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 288
+Unless you're angry about cosmic laws I think you missed something. Much of the world is constructed and can be taken apart. One person lacks the authority to change what a nation does. A collective of people has the power to shift the setting.
+   LABEL: Point at people and at how people arranged society
+
+Comment 289
+I reached this months ago and concluded that a good God would give people authority. And he did - scripture says he gave authority to trample serpents and scorpions.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 290
+So true. Awareness and acceptance are what they are. Sounds like you made your life easier despite the anger because you see the truth and don't cling to false hope.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 291
+No god.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 292
+Heavy is the head... dust to dust in this life.
+   LABEL: Accept human limits because life is what life is
+
+Comment 293
+Understand emotions to overcome the devil within.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 294
+We are going to change all this. We CAN change the arrangement.
+   LABEL: Point at people and at how people arranged society
+
+Comment 295
+You are correct friend. Well said.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 296
+This is the best customer review of the human experience I have seen.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 297
+This is the sorrow of Christ - and you've aimed it as if God himself can't relate. Wisdom is understanding evil and going through it anyway.
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Say the blame does not belong on God
+
+Comment 298
+Everything you said is on point. I'm angry too. I stopped believing long ago that God is anything like what most people say.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 299
+"Moral significance of something I can't govern." Life fatigue? Or God fatigue?
+   LABEL: React or joke or repeat a line from the video
+
+Comment 300
+This is what makes life beautiful. Everyone is in it together. You can have this insight and not expect others to have it.
+   LABEL: Accept human limits because life is what life is
+
+Comment 301
+Understanding changes nothing and a spiritual realization does because it changes perception. That's why people meditate on what they understand.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 302
+Stop wanting it so much.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 303
+You are God - a piece of God is with you - doing nothing except feeling.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 304
+God has nothing to do with oppression. People do. What you can't think your way out of is slavery. Be careful about what gets assigned to God because people have free will.
+   LABEL: Point at people and at how people arranged society
+   LABEL: Say the blame does not belong on God
+
+Comment 305
+THIS is why I mostly gave up on God. He seems not to care about humanity. He blesses someone who clearly doesn't need it.
+   LABEL: Say that no God exists or that the commenter left religion
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 306
+The arrangement was intentional. An old teaching calls its maker a blind and ignorant god. You're very close. You've analyzed enough - time to wake some inner power.
+   LABEL: Offer a different spiritual picture such as "you are God"
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 307
+Facts over emotions.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 308
+I think the frustration you reached is the answer lol. You're a human and not God. You're voicing Solomon's feelings in Ecclesiastes almost word for word. A person doesn't own life. A person owns the ability to experience the present moment.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Surrender to God or trust God or pray
+
+Comment 309
+Blessed is the one who seeks the self. As above so below. Perhaps you are the God you've been seeking. I recommend an old story about where the gods hid human divinity and a saying from a Gnostic gospel.
+   LABEL: Offer a different spiritual picture such as "you are God"
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 310
+WELCOME TO MY EVERY DAY. This is just in me. I don't even read books!
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 311
+Facts.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 312
+I wish I could put my thoughts and feelings into words like this.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 313
+God isn't real on purpose and he hates us more than he loves himself.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 314
+TRUST GOD. Yes.
+   LABEL: Surrender to God or trust God or pray
+
+Comment 315
+Happy that this isn't toxic positivity.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 316
+The Bible says that much understanding brings much grief.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 317
+Agreed.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 318
+You're complaining about being strong. How many times did you let the world into your mind? You hold your light already.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 319
+Maybe the goal is to use whatever is in a person's control to help others still stuck in conditions that person escaped. Even Jesus didn't escape the conditions of life and he relieved people of some of them.
+   LABEL: Stop analyzing and act or live or be still
+   LABEL: Point at people and at how people arranged society
+
+Comment 320
+[A nonsense rhyme about a person born to jump and clap.]
+   LABEL: React or joke or repeat a line from the video
+
+Comment 321
+It's just depressing.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 322
+Thank you so much for this.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 323
+People are simply supposed to be. Comparison steals joy. If you want to change then change. Be whatever you are in the moment. I get it though - you've got a big heart.
+   LABEL: Accept human limits because life is what life is
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 324
+[The commenter quoted the end of Ecclesiastes about endless books and tiring study and the duty to fear God and keep his commands.]
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Surrender to God or trust God or pray
+
+Comment 325
+It's God's divine planning.
+   LABEL: Say the reward or the explanation comes later
+
+Comment 326
+Anger is a secondary emotion. Under it you feel hopeless and powerless. So are you going to keep trying to control or let go?
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 327
+I think a person sees the height of helplessness after exhausting every road of logic. That's when people pray for divine help. You're a channel that life travels through. Don't let that stop you. Have faith in your fate!
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Accept human limits because life is what life is
+
+Comment 328
+This brought me to tears this morning. All these philosophies that people swear by failed to prepare me for where I am today. I feel like my studying was for nothing. I'm angry to learn that life "is what it is". Why does it have to be this way?
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 329
+One more blasted opportunity for growth.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 330
+I heard that "hell" can be read as an acronym for humans learning love. I think that's why open-minded people fall into depression so easily. Those people see more of what is and isn't within their power and feel alone in seeing it.
+   LABEL: Offer a different spiritual picture such as "you are God"
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 331
+This made me angry too.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 332
+Peace friend. Try praying with this exact energy and a sincere heart. You'll be surprised at what happens next.
+   LABEL: Surrender to God or trust God or pray
+
+Comment 333
+Give your life to God. People are not the masters of this world or even of their own lives. Blaming God for sorrow won't make it easier. Acceptance has to come with the wisdom. People are meant to adapt to others and not control them.
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 334
+"My willingness to continue living does not mean I approve of the conditions." Whew!
+   LABEL: React or joke or repeat a line from the video
+
+Comment 335
+The one good outcome is seeing that people are insufficient and relying on Jesus for what's out of human control.
+   LABEL: Surrender to God or trust God or pray
+
+Comment 336
+I have a lot to say on this. Message me if you're interested.
+   LABEL: Invite a private message or promote an account
+
+Comment 337
+Damn - this is where I find myself.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 338
+The next step is realizing that some people act as if they hold proof that no God exists. People who commit mass harm against children behave like people who are certain nobody will judge them.
+   LABEL: Point at people and at how people arranged society
+
+Comment 339
+A book about organizing and organizing against the system itself have helped me. I learned this from Black women.
+   LABEL: Point at people and at how people arranged society
+
+Comment 340
+"Some things that matter most to me are NOT in my authority to protect."
+   LABEL: React or joke or repeat a line from the video
+
+Comment 341
+God forgive me if I'm wrong... I think God agrees with you. This experience isn't the one he wants people to have. That's why his final plan is reconciliation and a permanent escape from every burden you named. It still doesn't answer the "why".
+   LABEL: Say the reward or the explanation comes later
+   LABEL: Say the blame does not belong on God
+
+Comment 342
+You're angry with yourself. You put in time and effort to find out that what you think doesn't change what God has planned.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 343
+The deeper I go into understanding the darker it becomes. Am I supposed to shut my eyes and drift like a leaf? I reject that too. Embracing the pain and letting the anger fuel me is how I keep going.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 344
+I still remember finding your first video about people mistaking dependency for love. Proud of you. Keep going.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 345
+All you have to do is wrestle with God like a man in Genesis did until God gives a blessing.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 346
+I'm no expert and I share the frustration of seeing a problem I'm powerless to fix. All I can do is trust in Jesus. The more I've forced my way toward power in my life the less control I seem to have.
+   LABEL: Surrender to God or trust God or pray
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 347
+Yes - this describes what I tried to say about my own anger in a video weeks ago. Thank you.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 348
+Us big-brained baby species.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 349
+In these depths - consider the trees in the forest.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 350
+One day you'll learn that everything you just said is ego.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 351
+God doesn't always change the circumstances. He changes the person inside them. Pain and despair still come. Knowing his plans aren't sinister lets a person endure with a peace beyond understanding. That's where faith overrides facts and emotions.
+   LABEL: Say the reward or the explanation comes later
+   LABEL: Surrender to God or trust God or pray
+
+Comment 352
+This.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 353
+Application! You can't wait for opportunity - you must CREATE it!
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 354
+Don't get mad at a concept that was created for control. Get mad at the people who use it.
+   LABEL: Point at people and at how people arranged society
+
+Comment 355
+I feel this to my core.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 356
+I'm going to listen to this each time I'm angry at something so that I can get angry with God.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 357
+You really speak my inner monologue.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 358
+I think God is learning alongside people. God is split the way people are split. Putting things together is hard.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 359
+Facts. I'm still trying to find the "why" of the arrangement. It seems to have no purpose. I'm angry too.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 360
+I get it.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 361
+The greatest freedom comes from attaching to the all-powerful and everlasting. Then a person feels strength - like an ambassador abroad who knows the home country stands behind the ambassador. People pray and ask the one with authority. If he gives there is gratitude and if he doesn't there is still gratitude. That brings peace to the heart.
+   LABEL: Surrender to God or trust God or pray
+
+Comment 362
+God = creator of ALL things - good AND evil. IT WAS KNOWINGLY ESTABLISHED.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 363
+This person needs some Buddhism in life lol.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 364
+This is spoken word poetry!
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 365
+Because it's not real.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 366
+After a major surgery I had this same thought process and walked away from Christianity and God and religion. I had been a faithful servant. I had an awakening and didn't look back. I took charge of my life like I hadn't before because I am powerful.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 367
+Just here to say I feel the exact same way. Thank you for your vulnerability. This human experience is wild.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 368
+So do you really understand now?
+   LABEL: React or joke or repeat a line from the video
+
+Comment 369
+"Knowledge is not sovereignty" - then what is?
+   LABEL: React or joke or repeat a line from the video
+
+Comment 370
+And here I thought I was the one person out here feuding with God this angrily. My heart goes out to you. Hoping for some relief for both of us.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Show care for the speaker such as a prayer or a hug
+
+Comment 371
+Once you stop seeing God as an outside force you'll come to true knowledge. Then the anger can stop. Every holy book says that beliefs create reality.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 372
+That's why I walked away from religion and God.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 373
+I've been through this cycle. It rarely gets easier. But you used to know this! You made a video saying that working on yourself doesn't mean life owes you a spouse. Now you're mad that you put in work and didn't get what you wanted. Physician - heal yourself!
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 374
+You've broken through the veil! I now embody this state. Now I seek action - or I stand still and enjoy a lollipop.
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 375
+Knowledge is information and not the answer. It's tragic. I find comfort in building a life where I have some say - whatever my true desires are.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 376
+These Christians posting quotes are ignoring that this well-spoken person describes understanding life just fine and gaining no authority over life from that understanding. So yes - keep posting tired quotes.
+   LABEL: Comment on the other commenters
+
+Comment 377
+You left no crumbs.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 378
+The beauty of the gospel is that God lived a human life and felt the suffering you've felt. A prophet wrote that he took up our pain.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 379
+It's rage that another person will try to exploit my vulnerability and that I have to keep going for who knows how long before I find someone who can work with me.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 380
+Just stop. Stop thinking and relax. The answers are out of reach at this stage of human development. Learning more will complicate things. Live and laugh and let your mind loose. Live with reality and stop trying to own it.
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 381
+God wants people to need him and reminds us that we're human. If people act like he doesn't exist he can act like people don't exist. No wonder things are in such a state.
+   LABEL: Say the blame does not belong on God
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 382
+Yup. Been saying it.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 383
+The speaker said the quiet part out loud and I understand where the speaker is coming from.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 384
+"How cruel is wisdom when it brings no profit to the wise."
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 385
+After my own "everything is beautiful" phase - same here.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 386
+I thought understanding would make things easier. It didn't.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 387
+I'm glad you have the words for this. I'm just as exhausted.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 388
+I feel this deeply.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 389
+Damn this is deep... I get the anger.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 390
+Make a trade. A sacrifice. A gain for a loss.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 391
+Turn those months into years and see what conclusion you reach.
+   LABEL: Say the reward or the explanation comes later
+
+Comment 392
+Good. Now step away from the anger. It isn't a person's place to know or govern more than what was assigned. This place isn't a playground. It's the testing ground for souls and wills and beliefs.
+   LABEL: Stop analyzing and act or live or be still
+   LABEL: Say the reward or the explanation comes later
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 393
+God: people get character development every day... you'll be all right... you're tough right?
+   LABEL: Say the reward or the explanation comes later
+
+Comment 394
+Reading these comments made me angrier lol. Nobody here is matching the level of discussion this person is inviting. I have nothing to add because the speaker said it best. I can at least recognize the value in the rant.
+   LABEL: Comment on the other commenters
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 395
+This is what I've been saying too. It creates a sense of having been lied to. The story being sold is that suffering comes from a personal shortcoming that effort can fix - "it's your fault". Then you fix the thing that was blamed and the punishing experiences stay.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Point at people and at how people arranged society
+
+Comment 396
+At least someone is walking the same earth as me. Maybe next you could talk about "participation".
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 397
+This is why I hesitate about bringing a new person into existence. I'm not sure I would have chosen it and I can't square making that choice for someone else. Then I remember that God made me able to think this and I'm stuck wondering why.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 398
+The wise share the fate of the foolish. Gaining knowledge can be torture because people are so limited. The Bible doesn't tell people to stay ignorant. It reminds us of a humbling position.
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Accept human limits because life is what life is
+
+Comment 399
+You get it.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 400
+Do the Serenity Prayer.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 401
+That's the whole point of life friend. You don't get what you want all the time. You get what you deserve.
+   LABEL: Accept human limits because life is what life is
+
+Comment 402
+"I'm angry that my capacity to care exceeds my capacity to protect!" You do not miss.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 403
+Reading the book of Job while going through it gave me a little relief. I'm still stuck and trying to be grateful and under my breath I'm still angry. Because why? I can't ignore the cruelty.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 404
+These are the real questions. A person can know deep down that all of this could be so peaceful. Why it isn't is a very important question.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 405
+This is why people believe that everyone is living in a simulation.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 406
+I don't disagree with a word the speaker says. I can very much relate.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 407
+Bruh!
+   LABEL: React or joke or repeat a line from the video
+
+Comment 408
+That's because your life doesn't belong to you. It was created for God's glory. You'll find rest and peace in surrender.
+   LABEL: Surrender to God or trust God or pray
+
+Comment 409
+It's like an abusive family. A person can be grateful for everything the family did and nothing makes the abuse okay. Other families manage the good things without the abuse.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 410
+I hope this is okay - I'm not even religious - and this reminds me of the story of Jesus. Maybe the message is that God feels it with people. Either way your words are beautiful and I'm right here feeling them with you.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Show care for the speaker such as a prayer or a hug
+
+Comment 411
+I feel less alone with this.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 412
+I felt this.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 413
+Faith without works is dead. Now swap the word faith for knowledge.
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 414
+I've been there before. This rings deeply for me.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 415
+People were conditioned before having any say. Growing older means waking up to the very thing you describe.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 416
+"Knowledge is not sovereignty" is one of the strongest lines I've heard all year.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 417
+I usually skip "angry with God" posts! Glad I listened.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 418
+It's a feeling I've always had and couldn't explain.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 419
+That assumes people know what they want. Decisions change with age. I'm glad people lack the power to change certain things or people. I can just BE and still make a beautiful life.
+   LABEL: Accept human limits because life is what life is
+
+Comment 420
+Anger is good. Knowing is one thing and feeling is another. That fire is about to burn away illusion. Sounds like you're rising. Surrender - it's going to be okay.
+   LABEL: Say that anger at God is allowed
+   LABEL: Surrender to God or trust God or pray
+
+Comment 421
+The universe is one event stretched over eternity that is always now. All beings act within their nature and their means. The universe shows up as a ladder of haves and have-nots. "God" is what is within and outside everything.
+   LABEL: Offer a different spiritual picture such as "you are God"
+
+Comment 422
+Sounds like you want control. What kind of world would it be if every person controlled everything that person wanted? What if the worst people in history had controlled everything they wanted?
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 423
+Whoever you are - you're a realist and you make so much sense. Don't let anyone take the light you give out.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 424
+I felt that. Quite literally.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 425
+Lol.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 426
+The problem is that no god exists. People made it up!
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 427
+I had that issue with a book that's called a wealth of knowledge. Studying it makes a person angry. The one who found peace with it was the one who died for us. So maybe the book is right - it's supposed to make you angry.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 428
+I was so angry too and I came out the other side. That's what faith means friend.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Say the reward or the explanation comes later
+
+Comment 429
+I'm angry too! You're giving many of us language for things that are hard to express. Sending love to all.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 430
+This person might be the greatest philosopher of our time.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 431
+Adults still believing in fairy tales is quite interesting.
+   LABEL: Say that no God exists or that the commenter left religion
+
+Comment 432
+Logic will break your heart.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 433
+You MUST read a short book by a famous psychologist that answers the book of Job. You'll find a valuable answer there.
+   LABEL: Offer a practical step such as crying or exercise
+
+Comment 434
+I didn't think I'd hear anyone voice a thought I was convinced was mine alone.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 435
+This is like the movie scene where a character is handed all knowledge and falls apart because the truth was too much.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 436
+Preach friend. No words will ease what you're pointing at. I call something similar longing and it gets heavier with clarity. The finite being drawn toward the infinite.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 437
+"It's all grasping and striving after wind" - King Solomon.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 438
+Serenity Prayer.
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 439
+I don't think anyone has put this into better words.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 440
+Every deep thinker has this moment. The first time it hit me I sank to a new low and was angry enough to think about giving up on living. It gets easier friend. Try the philosophy that life is absurd and worth living anyway.
+   LABEL: Say "I feel this too" or thank the speaker
+   LABEL: Offer a different spiritual picture such as "you are God"
+   LABEL: Show care for the speaker such as a prayer or a hug
+
+Comment 441
+"Keep living" means so much to me now. I remember being here.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 442
+Felt! I understand all of this.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 443
+What you said reminded me of something. As a Muslim I believe each soul existed in another realm before this life and was asked by God whether it would take on this short human life as a test of trust. The skies and the mountains refused and humans accepted.
+   LABEL: Point to scripture or a holy book or a religion
+   LABEL: Say the reward or the explanation comes later
+
+Comment 444
+A founder of psychoanalysis spoke about this.
+   LABEL: React or joke or repeat a line from the video
+
+Comment 445
+Welcome. It's why I think all this is a test. For what? No idea.
+   LABEL: Say the reward or the explanation comes later
+
+Comment 446
+And that's okay.
+   LABEL: Accept human limits because life is what life is
+
+Comment 447
+This is where the conclusion is that it is what it is. Let it go or stay mad about it - and go eat an ice cream or something.
+   LABEL: Accept human limits because life is what life is
+   LABEL: Offer a practical step such as crying or exercise
+
+Comment 448
+I'm so glad somebody else gets it.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 449
+Ask this person what repetition is... or faith.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+
+Comment 450
+I don't think it's about being happy with the arrangement. I think it's about learning acceptance. Very hard I know. God is not good or bad. God's morals are not human morals. God is not human.
+   LABEL: Accept human limits because life is what life is
+
+Comment 451
+This is a hard watch because it strikes so deep - and I'm not religious at all.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 452
+Thank you for this soliloquy!
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 453
+I love your content friend. I feel like you're thinking too hard. Accept life for what it is and enjoy the moments while you can. Life is too short to wonder why life is.
+   LABEL: Stop analyzing and act or live or be still
+
+Comment 454
+This is what biting the apple is about... so shut up and enjoy.
+   LABEL: Say the speaker has a flaw such as ego or impatience
+   LABEL: Point to scripture or a holy book or a religion
+
+Comment 455
+Off topic - what's your teeth whitening routine?
+   LABEL: React or joke or repeat a line from the video
+
+Comment 456
+Two different walks of life reaching the same conclusion. It heartens me that your doubts land where mine do.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 457
+This hit me in my CORE! I can know what I want and take the steps and even be proud of the work - and still get hit with effort not equaling reward. That was close to dehumanizing.
+   LABEL: Say "I feel this too" or thank the speaker
+
+Comment 458
+Sovereignty is how I apply my mind. What can you control and what can't you? God is within. A person is born and chooses to live each day. Perfection doesn't exist in a simulation.
+   LABEL: Accept human limits because life is what life is
+   LABEL: Offer a different spiritual picture such as "you are God"
+````
 
 
 ---

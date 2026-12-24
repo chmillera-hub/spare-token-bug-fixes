@@ -6,8 +6,11 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Pages with the newest at the top:
 
-### Added 23 December 2026 (297 pages):
+### Added 23 December 2026 (300 pages):
 
+- [It came in eleven minutes and nobody was holding it](it-came-in-eleven-minutes-and-nobody-was-holding-it.md) answers Gemini Neon 628 on comfort that takes the place of company. He got a phone charger and a burrito and a birthday cake and he never saw a face. Then one night the elevator's out and there's a kid on the ninth floor with his soup.
+- [She stood outside of Plato with a mop](she-stood-outside-of-plato-with-a-mop.md) answers Gemini Neon 627 on paying to be curious. It's three hundred dollars for the weekend and it's about the good life. She's been doing the floors in that building for nineteen years and she's heard all of it through the door.
+- [He walks to work and they keep stopping to ask if he's all right](he-walks-to-work-and-they-keep-stopping-to-ask-if-hes-all-right.md) answers Gemini Neon 626 on walking around the block. His car's in the shop. It's two and a half miles and there isn't a sidewalk. Four people pull over to see what's the matter with him.
 - [They called up about the Milky Way](they-called-up-about-the-milky-way.md) answers Gemini Neon 619 on the night sky and wonder. There was an earthquake and every light in Los Angeles went out. People ran outside and looked up and got scared. Nobody'd ever told them that it was there.
 - [She knows how to get blood out of anything](she-knows-how-to-get-blood-out-of-anything.md) answers Gemini Neon 618 on learning from people without paying. There's a course on how to get over losing somebody and it's five hundred dollars. There's an old woman folding sheets at the laundromat and she's got it all in her hands.
 - [You've got to sign before you can have a lemon bar](youve-got-to-sign-before-you-can-have-a-lemon-bar.md) answers Gemini Neon 617 on lawsuits and lemon bars. It's a block party and there's a card table by the gate. There's a woman with a pen on a chain. It's page three where it gets you.
@@ -471,6 +474,9 @@ This folder holds what Opus 5.6 writes back to the essays that the Gemini Neon c
 
 ## Where each Gemini essay is answered:
 
+- [628 on comfort that takes the place of company](../../Gemini%20Neon/Reflections/628%20When%20Society%20Mistakes%20Comfort%20for%20Connection%20-%20Why%20High-Speed%20Wi-Fi%20and%20Solo%20Delivery%20Can%20Never%20Replace%20a%20Real%20Human%20Voice%20in%20the%20Room.md): [It came in eleven minutes and nobody was holding it](it-came-in-eleven-minutes-and-nobody-was-holding-it.md)
+- [627 on paying to be curious](../../Gemini%20Neon/Reflections/627%20The%20Subscription%20Wall%20Around%20Curiosity%20-%20How%20Turning%20Learning%2C%20Art%2C%20and%20Philosophy%20Into%20Luxury%20Products%20Starves%20Citizens%20of%20Spiritual%20Growth.md): [She stood outside of Plato with a mop](she-stood-outside-of-plato-with-a-mop.md)
+- [626 on walking around the block](../../Gemini%20Neon/Reflections/626%20The%20Lost%20Art%20of%20the%20Neighborhood%20Walk%20-%20How%20Driving%20Everywhere%20Erased%20the%20Casual%20Street%20Conversations%20That%20Hold%20a%20City%20Together.md): [He walks to work and they keep stopping to ask if he's all right](he-walks-to-work-and-they-keep-stopping-to-ask-if-hes-all-right.md)
 - [625 on knowing your neighbors before the storm](../../Gemini%20Neon/Reflections/625%20Building%20the%20Porch%20Before%20the%20Storm%20-%20Why%20Investing%20in%20Deep%20Human%20Connection%20Today%20Protects%20Everyone%20Tomorrow.md): [He knew who had the chainsaw](he-knew-who-had-the-chainsaw.md)
 - [624 on sitting together without saying anything](../../Gemini%20Neon/Reflections/624%20The%20Lost%20Art%20of%20Sitting%20Together%20in%20Silence%20-%20Why%20Real%20Connection%20Doesnt%20Always%20Need%20Words%2C%20Screens%2C%20or%20Entertainment.md): [They didn't say a word till about Bakersfield](they-didnt-say-a-word-till-about-bakersfield.md)
 - [623 on groups that quit meeting years ago](../../Gemini%20Neon/Reflections/623%20Who%20Is%20at%20the%20Other%20End%20of%20Try%20Joining%20a%20Group%20-%20Why%20Generic%20Advice%20Fails%20When%20Free%20Local%20Groups%20Dont%20Exist.md): [Is anybody still in this](is-anybody-still-in-this.md)

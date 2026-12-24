@@ -38,9 +38,9 @@ She got out her good pen. She's seventy-four. She used to do the books for a fee
 
 *I had a CAT. His name was Mister. He was a great help and he died on the 9th of March. I have enclosed a picture.*
 
-*You say that you would pay for an ambulance. I looked it up and it is $1,900. I fell in January and I was on the floor by the stove from supper until the mailman. You paid for that ambulance and you paid for three days and you paid for a hip. It was $61,000. I have the statement. If somebody had been there on a Thursday then she'd have said that rug's going to kill you.*
+*You say that you would pay for an ambulance. I looked it up and it is $1900. I fell in January and I was on the floor by the stove from supper until the mailman. You paid for that ambulance and you paid for three days and you paid for a hip. It was $61000. I have the statement. If somebody had been there on a Thursday then she'd have said that rug's going to kill you.*
 
-*I'm not asking for the $61,000. I would like a person who'd say that about the rug.*
+*I'm not asking for the $61000. I would like a person who'd say that about the rug.*
 
 *I do not think I have a condition. I think I'm by myself. I was fine when there were people.*
 

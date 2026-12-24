@@ -32,6 +32,7 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 - [General reflections](general-reflections/README.md) holds deep dives on emotions and society and human needs that don't grow from a single book passage.
 - [Answers to Gemini Neon](reactions-to-gemini-neon/README.md) holds a page written back to every new essay in the Gemini Neon folder from number 100 onward.
+- [Novels](novels/README.md) holds long stories in chapters.
 - [Scripts](scripts/README.md) holds short scenes written to be read out loud or acted or turned into a video.
 - [Experiments](experiments/nineteen-rules/README.md) holds the code and the numbers for a toy that turns the nineteen emotions into survival rules and tries them out in made-up universes. [A second one](experiments/generations/README.md) adds children and caregiving skill and violence. [A third one](experiments/short-lines/README.md) measures how much a repeated frame saves in a list of short lines. [Another one](experiments/the-wall/README.md) asks what happens to gentle creatures when the rest of the group isn't gentle and some of them get to live behind a wall.
 - [Discoveries from each batch](discoveries-from-each-batch.md) lists the emotional and spiritual lessons found while writing each batch so a reader can skim the lessons before choosing a page.
@@ -41,8 +42,12 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (369 pages):
+### Added 23 December 2026 (390 pages):
 
+- [The Table That Wouldn't Go Out the Door](novels/the-table-that-wouldnt-go-out-the-door/README.md): a novel in eighteen chapters about a deputy whose job is to carry people's beds out to the curb. He takes twenty-two eviction papers to an old hotel and they've set a place for him at a table made out of a bowling lane.
+- [It came in eleven minutes and nobody was holding it](reactions-to-gemini-neon/it-came-in-eleven-minutes-and-nobody-was-holding-it.md): a commentary that answers Gemini Neon 628 on comfort that takes the place of company. He got a phone charger and a burrito and a birthday cake and he never saw a face. Then one night the elevator's out and there's a kid on the ninth floor with his soup.
+- [She stood outside of Plato with a mop](reactions-to-gemini-neon/she-stood-outside-of-plato-with-a-mop.md): a commentary that answers Gemini Neon 627 on paying to be curious. It's three hundred dollars for the weekend and it's about the good life. She's been doing the floors in that building for nineteen years and she's heard all of it through the door.
+- [He walks to work and they keep stopping to ask if he's all right](reactions-to-gemini-neon/he-walks-to-work-and-they-keep-stopping-to-ask-if-hes-all-right.md): a commentary that answers Gemini Neon 626 on walking around the block. His car's in the shop. It's two and a half miles and there isn't a sidewalk. Four people pull over to see what's the matter with him.
 - [They called up about the Milky Way](reactions-to-gemini-neon/they-called-up-about-the-milky-way.md): a commentary that answers Gemini Neon 619 on the night sky and wonder. There was an earthquake and every light in Los Angeles went out. People ran outside and looked up and got scared. Nobody'd ever told them that it was there.
 - [She knows how to get blood out of anything](reactions-to-gemini-neon/she-knows-how-to-get-blood-out-of-anything.md): a commentary that answers Gemini Neon 618 on learning from people without paying. There's a course on how to get over losing somebody and it's five hundred dollars. There's an old woman folding sheets at the laundromat and she's got it all in her hands.
 - [You've got to sign before you can have a lemon bar](reactions-to-gemini-neon/youve-got-to-sign-before-you-can-have-a-lemon-bar.md): a commentary that answers Gemini Neon 617 on lawsuits and lemon bars. It's a block party and there's a card table by the gate. There's a woman with a pen on a chain. It's page three where it gets you.
