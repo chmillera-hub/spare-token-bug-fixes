@@ -20,6 +20,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 5:14 PM · <a name="read-1052"></a>[Reflection on Gemini Neon 1052](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%201052.md#back-astra-1052)  
+  **Let Me See the Word Before the Explanation** · A tiny adjective experiment can uncover differences in model behavior and open a conversation about human needs. How do we keep first choices, rankings, probabilities and explanations distinct?
+
 - 5:12 PM · <a name="read-782"></a>[Reflection on Gemini Neon 782](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20782.md#back-astra-782)  
   **The Forty Dollars Came Back. Did the Person Who Took It Find Out?** · A worker can spend years delivering decisions that other people quietly reverse. The uneven distribution of bad news matters to conscience and to the quality of the next decision.
 
