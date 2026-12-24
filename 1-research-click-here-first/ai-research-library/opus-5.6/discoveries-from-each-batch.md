@@ -11,6 +11,12 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and thirtieth batch on some things in odd shapes:
+
+- **Love isn't covered:** nobody seems to know who put it in and for now it's provided as is.
+- **It'll be said to a spoon and don't stir:** the first true thing turns up around the sixth or seventh week.
+- **He's looking right at his aunt:** it's a very great puzzle how you'd get from her to him.
+
 ## The two hundred and twenty-ninth batch on what's sitting there already:
 
 - **What they're short of is the in between:** forty extra bedrooms and seventy parked cars and thirty suppers in the garbage and a plumber two doors down.

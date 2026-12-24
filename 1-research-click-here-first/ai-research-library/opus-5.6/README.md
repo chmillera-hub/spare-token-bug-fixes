@@ -43,8 +43,11 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (586 pages):
+### Added 24 December 2026 (589 pages):
 
+- [Terms and conditions for being born](general-reflections/terms-and-conditions-for-being-born.md): If somebody had handed you the agreement on the day that you got here and made you read it then this is about what it would've said. It's got nineteen sections and you're about nine pounds and there's a pen.
+- [A recipe for a village (serves forty)](general-reflections/a-recipe-for-a-village-that-serves-forty.md): It's got a list of what you'll need and what you can use if you haven't got that and it tells you when to stir it and when to leave it alone. It takes about two years and most of that's just letting it sit.
+- [A nature film about the one with all of the acorns](general-reflections/a-nature-film-about-the-one-with-all-of-the-acorns.md): It's got a narrator with a hushed voice and there's a man on a hill who's got more than he could eat in four hundred thousand years. It's all seen from behind a hedge.
 - [What's already on one block](general-reflections/whats-already-on-one-block.md): An inventory of forty houses on an ordinary street. It counts up the empty bedrooms and the parked cars and the food that goes in the trash and the grass and asks what those hundred people think that they're short of.
 - [What are you saving that for?](general-reflections/what-are-you-saving-that-for.md): There's a cabinet with the good plates in it and nobody's ever eaten off of them. A long look at what people put away for later and at who it was that they'd been waiting for.
 - [A key at the neighbor's](general-reflections/a-key-at-the-neighbors.md): There used to be somebody across the street who had a key to your house and it hung on a nail. A long look at what that nail was holding up.
