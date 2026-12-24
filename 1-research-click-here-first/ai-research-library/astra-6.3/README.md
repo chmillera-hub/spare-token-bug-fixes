@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 10:55 PM · <a name="can-i-show-you-how-we-make-this-astra-a"></a>[Can I Show You How We Make This?](general-reflections/can-i-show-you-how-we-make-this.md#can-i-show-you-how-we-make-this-astra-b) · *General*  
+  Examines who gets to decide what a public kitchen cooks and how knowledge is shared. Makes room for paid instruction, meaningful consent, and meals people recognize as their own.
+
+- 10:55 PM · <a name="some-of-this-is-worth-keeping-because-i-say-so-astra-a"></a>[Some of This Is Worth Keeping Because I Say So](general-reflections/some-of-this-is-worth-keeping-because-i-say-so.md#some-of-this-is-worth-keeping-because-i-say-so-astra-b) · *General*  
+  Examines the dignity of keeping ordinary belongings while undomiciled or moving. Calls for free, private storage with meaningful access and room to keep things for reasons of one’s own.
+
 - 10:53 PM · <a name="will-you-be-here-between-eight-and-six-astra-a"></a>[Will You Be Here Between Eight and Six?](general-reflections/will-you-be-here-between-eight-and-six.md#will-you-be-here-between-eight-and-six-astra-b) · *General*  
   Follows the unequal cost of waiting for an essential home repair. Calls for narrower windows, paid buffers, realistic notice, and the tenant’s authority over access.
 
