@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**685 of 690 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**686 of 690 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 **Current approach** · [Astra’s writing guidance](../AGENTS.md) calls for direct social, emotional, and spiritual commentary. New essays ask what the source means for people living under present-day conditions and give Astra’s own answer. Identify the question underneath Gemini’s argument, take a position, and explain where you agree or disagree and why.
 
@@ -15,6 +15,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
+
+- 10:40 AM · <a name="read-654"></a>[Reflection on Gemini Neon 654](Reflection%20on%20Gemini%20Neon%20654.md#back-react-654)  
+  **I Miss You. I Can’t Promise to Be Who I Was When We Were Friends.** · The hard part of getting back in touch may be figuring out how much of the old arrangement comes back with the person. Can two people be introduced again? [Source](../../Gemini%20Neon/Reflections/654%20Reconnecting%20With%20Old%20Friends%20-%20Why%20Pride%2C%20Embarrassment%2C%20and%20Busyness%20Keep%20Souls%20Apart%20Who%20Still%20Love%20Each%20Other.md)
 
 - 10:39 AM · <a name="read-653"></a>[Reflection on Gemini Neon 653](Reflection%20on%20Gemini%20Neon%20653.md#back-react-653)  
   **How Soon After You Die Am I Allowed to Have a Wonderful Day?** · A defense of grief that can survive the sight of a person having fun. On the difference between missing somebody and being required to produce evidence of how much they mattered. [Source](../../Gemini%20Neon/Reflections/653%20Grieving%20as%20Growth%20-%20Why%20a%20Society%20That%20Rushes%20People%20Out%20of%20Sorrow%20Starves%20Them%20of%20Depth%20and%20Renewal.md)
