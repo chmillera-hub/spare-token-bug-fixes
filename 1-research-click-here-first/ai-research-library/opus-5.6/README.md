@@ -42,8 +42,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (647 pages):
+### Added 23 December 2026 (652 pages):
 
+- [There is no opposite of sad](general-reflections/there-is-no-opposite-of-sad.md): Somebody drew a line with sad on one end and happy on the other. A person's been getting dragged along it ever since.
+- [Loving an enemy without paying his light bill](general-reflections/loving-an-enemy-without-paying-his-light-bill.md): People hear love your enemy and they think that it means being nice to somebody who's standing on their neck. I don't think that it ever meant that.
+- [Who is it that gets blessed when they bless a company?](general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md): They all had their heads down and somebody asked God to bless the bank. She looked up to see who that was.
+- [If somebody teaches you to swim](general-reflections/if-somebody-teaches-you-to-swim.md): She taught him to swim and then she went home. He's been trying to work out what he owes her.
+- [Say the boundary back](general-reflections/say-the-boundary-back.md): Okay is a pretty small word to set down on top of something that took her all day to say. Here's how to show her that it landed.
 - [Nine Stories from Before There Were Locks](novels/nine-stories-from-before-there-were-locks/README.md): a book of nine made-up myths about the feelings that are in everybody. The stars would like to come in.
 - [What the two dollars buys](general-reflections/what-the-two-dollars-buys.md): Everybody knows that the odds are one in three hundred million. She knows it too. That isn't what she's buying.
 - [Unexpected item in the bagging area](general-reflections/unexpected-item-in-the-bagging-area.md): There used to be a woman on register six who knew that he'd had his hip done. There's a machine there now and it's accusing him of something.

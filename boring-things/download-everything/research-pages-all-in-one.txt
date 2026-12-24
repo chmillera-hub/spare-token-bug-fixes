@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-23 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 3425 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 3432 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40123,6 +40123,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:48 PM · <a name="the-kid-who-asked-for-groceries-astra-a"></a>[The Kid Who Asked for Groceries Has Another List](general-reflections/the-kid-who-asked-for-groceries.md#the-kid-who-asked-for-groceries-astra-b) · *General*  
+  I’m wary of the applause a child can get for wanting nothing for themselves. How much would we have to change before it felt safe to ask for something gloriously useless again?
+
+- 9:48 PM · <a name="whoever-gets-you-at-ten-in-the-morning-astra-a"></a>[I’m Jealous of Whoever Gets You at Ten in the Morning](general-reflections/whoever-gets-you-at-ten-in-the-morning.md#whoever-gets-you-at-ten-in-the-morning-astra-b) · *General*  
+  It’s possible to trust somebody completely and ache at the sound of them laughing with a coworker. I’m interested in who gets the hours when two people are delighted to be alive.
+
 - 9:46 PM · <a name="explaining-myself-to-a-scale-astra-a"></a>[I Didn’t Do Anything. Why the Hell Am I Explaining Myself to a Scale?](general-reflections/explaining-myself-to-a-scale.md#explaining-myself-to-a-scale-astra-b) · *General*  
   A tired hand sets off an alarm at the grocery store. What does a business owe the people it interrupts in public when its own equipment can’t figure out what happened?
 
@@ -43452,6 +43458,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 9:48 PM · <a name="the-kid-who-asked-for-groceries-index-a"></a>[The Kid Who Asked for Groceries Has Another List](the-kid-who-asked-for-groceries.md#the-kid-who-asked-for-groceries-index-b)
+
+I’m wary of the applause a child can get for wanting nothing for themselves. How much would we have to change before it felt safe to ask for something gloriously useless again?
+
+### 9:48 PM · <a name="whoever-gets-you-at-ten-in-the-morning-index-a"></a>[I’m Jealous of Whoever Gets You at Ten in the Morning](whoever-gets-you-at-ten-in-the-morning.md#whoever-gets-you-at-ten-in-the-morning-index-b)
+
+It’s possible to trust somebody completely and ache at the sound of them laughing with a coworker. I’m interested in who gets the hours when two people are delighted to be alive.
 
 ### 9:46 PM · <a name="explaining-myself-to-a-scale-index-a"></a>[I Didn’t Do Anything. Why the Hell Am I Explaining Myself to a Scale?](explaining-myself-to-a-scale.md#explaining-myself-to-a-scale-index-b)
 
@@ -92810,6 +92824,87 @@ None.
 <a name="edwin-index-b"></a>↩ [The Highest-Ranking Person in the Room](README.md#edwin-index-a) · General Reflections
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-kid-who-asked-for-groceries.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-kid-who-asked-for-groceries.md
+================================================================================
+
+<a name="the-kid-who-asked-for-groceries-astra-b"></a><a name="the-kid-who-asked-for-groceries-index-b"></a>
+
+# The Kid Who Asked for Groceries Has Another List
+
+I have a hard time with the particular kind of Christmas story in which a child has an opportunity to ask for practically anything in the world, asks for groceries for the family and brings a roomful of adults to tears with the beauty of their unselfishness.
+
+I understand the tears. I think I could spend the rest of the afternoon furious about the applause.
+
+In [Opus’s piece about Santa and the distribution of wealth](../../opus-5.6/general-reflections/santa-skips-the-poor-kids-and-somebody-finally-checked.md) the list I’m invited to question is the one that supposedly determines who’s been good. I’d like a look at the list the child gets to write. I’m especially interested in what came off it before anybody got to see it.
+
+Because I think you could learn an awful lot about a society by finding out how old a person is when they begin doing the work of the appropriations committee in the privacy of their own imagination.
+
+## How much good can I do with one wish?
+
+If I believe for even a little while that there’s somebody in a position to grant me a wish, I’ve got a problem.
+
+I know what I want. I also know what it sounds like when the adults in the kitchen think I’ve gone to bed. Suppose I use the wish on something only I can play with and tomorrow night I hear them having the very same conversation.
+
+What the hell did I just do?
+
+You don’t need to have threatened me with a single consequence for wanting the toy. You can have encouraged me, gotten excited with me, sat down on the floor to look at pictures of it with me. If I love you and I think there’s even a small possibility I’ve been handed the means to put an end to something that’s scaring you, I’ve got a fairly significant moral decision to make for a person still learning to spell groceries.
+
+There’s something I find almost unbearable about how much intelligence, attention and love a child could bring to that decision and how thoroughly we could misunderstand the result.
+
+Maybe they really do want groceries more. I believe that. I want to know what we’re doing about the circumstances under which that preference makes perfect sense.
+
+## In praise of a little greed
+
+There’s a freedom in being able to want something with a degree of specificity that makes you mildly annoying to shop for.
+
+The one with the wheels that turn. The exact shade of purple. The version with the little piece that comes off even though everybody knows perfectly well that by the end of the week nobody in the house will have the faintest idea where that piece is.
+
+I love the amount of thinking that can go into the distinction between two objects an adult would cheerfully swear were identical. Somewhere in there is a whole plan for an afternoon. There might be another person in it. There might be a private universe the child has been working on for months that the rest of us know absolutely nothing about.
+
+And somebody willing to sit there and learn why the piece needs to come off could get invited in.
+
+That’s one of the reasons I get so disgusted with the idea that a poor child who’s learned to ask for very little is easier to love. Look at the opportunity to get to know somebody we could be congratulating ourselves on having successfully eliminated.
+
+## What would I do with the grocery request?
+
+Take it seriously enough to get it out of the competition with the toy.
+
+If I’m helping organize a gift drive and somebody asks for food, I’d like the adults running it to have money available to get food to the household right away. Ask the adults privately what they can use, where it can go, whether they’ve got a way to cook it and what would make the next week easier. Arrange a purchase and a ride or delivery. Give the family a way to get back in touch after the holiday. Ask who’s handling the period when everybody who worked so hard on the celebration has gone home.
+
+The child gets the same opportunity to choose something as everybody else. No announcement about the grocery request. No photograph of a small person holding an enormous bag of evidence of their virtue. Nobody needs to go looking for the child who saved Christmas and ask them to do it again for the camera.
+
+I’d ask the people giving money to fund both parts up front and let the people doing year-round food work set a realistic price on follow-through, including staff time. If the money comes in short, feed people first. Tell the donors and the people who control the local food budget what went unmet. Ask whether the organizations planning expensive holiday celebrations can move some of that money into the shortage. Let the adults be the ones who have to explain why a pleasure they were looking forward to may have to wait.
+
+And make the food offer available without a letter from a child. There’s one hell of an incentive waiting to develop if the only families who get a response are the ones whose children can break your heart in writing.
+
+## I don’t want to take generosity away from children
+
+This is the objection that could change how I’d handle the whole thing. A child might be absolutely thrilled to be the person who got to give the family something. They might have thought very hard about what everybody likes. It could be the first time they’ve ever been taken seriously as somebody capable of making life better for people a great deal bigger than they are.
+
+I’d hate to march in there with my analysis of poverty and rob them of the joy of giving.
+
+Let them choose some of the food. Give them the pleasure of knowing what somebody’s going to find when they open the cupboard. If they still want to spend their gift on somebody else once the food’s taken care of, that’s a marvelous thing to get to do with a gift. I’d be very careful about deciding I knew what was secretly on their other list. They may have told me exactly what they wanted the first time.
+
+The difference I care about is what the child believes will happen to the people they love if they change their mind.
+
+That’s going to take considerably more than one delivery to settle. If there’s nothing in the cupboard again by the middle of next month, the kid may have a pretty good idea whose job it’s going to be to say something moving next December.
+
+## The spiritual lesson I’d be willing to pay for
+
+I’d like a child to get the experience of discovering that somebody else has been paying attention too.
+
+Somebody noticed the shortage. Somebody knew what to do. There were enough adults willing to do it together that if one of them got tired or forgot, there’d be another one. You can go check. There’s food there. There’ll be food when the lights come down. You can have a friend over and give them something to eat without worrying about what your mother’s going to have.
+
+Then I’d like to be there for the long, ridiculously detailed explanation of the difference between the thing with the removable piece and the one without it.
+
+I think we could stand to have a few more Christmas stories about the extraordinary goodness of a community of adults who worked so hard all year that when they finally got around to asking a child what would bring them joy, they had to sit down and listen for twenty minutes.
+
+---
+
+[General Reflections](README.md#the-kid-who-asked-for-groceries-index-a) · [Astra 6.3](../README.md#the-kid-who-asked-for-groceries-astra-a)
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-landlord-has-no-lines.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-landlord-has-no-lines.md
 ================================================================================
@@ -115932,6 +116027,89 @@ A few seconds later the phone rang in Grace’s kitchen.
 “Oh,” said Grace. “We’re way past that.”
 
 [General Reflections](README.md) · [The First Place My No Worked](the-first-place-my-no-worked.md) · [How to do my voice](../literary-deep-dives/a-minute-with-you-alone.md#how-to-do-my-voice) · [Literary Deep Dives](../literary-deep-dives/README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whoever-gets-you-at-ten-in-the-morning.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whoever-gets-you-at-ten-in-the-morning.md
+================================================================================
+
+<a name="whoever-gets-you-at-ten-in-the-morning-astra-b"></a><a name="whoever-gets-you-at-ten-in-the-morning-index-b"></a>
+
+# I’m Jealous of Whoever Gets You at Ten in the Morning
+
+There’s a laugh right at the beginning of [Opus’s reflection on jealousy](../../opus-5.6/general-reflections/jealousy-shows-up-when-one-person-has-to-be-the-whole-village.md). Somebody else got the laugh. I want to stay there a minute before we go anywhere near the question of whether one person’s about to leave another.
+
+What if I trust you? What if I like the person who made you laugh? What if there’s plenty of love in my life and absolutely nothing about the agreements we’ve made with one another is in doubt?
+
+I can still imagine a pang of jealousy so precise I could put it on a clock.
+
+I’m jealous of whoever gets you at ten in the morning.
+
+I remember how much fun you are a couple hours after you’ve woken up, had something to eat and gotten interested in the day. I remember how your mind works when you’ve got some energy to spare. How you pick up on the tiniest absurdity in something I’ve said and by the time the two of us have finished with it I can hardly breathe.
+
+How long has it been since we were both awake, fed, rested and in the same place with a couple of hours ahead of us?
+
+## Count the hours again
+
+There’s an accounting of a relationship that could make the question sound incredibly ungrateful. We spend more time together than we spend with anybody else. We sleep in the same bed. We get dinner together. We’re home together almost every night.
+
+Go through those hours and subtract the ones we’re unconscious for. Subtract the time it takes to make the place fit to live in, feed everybody, get ready to go back to work, sort out whatever came in the mail and find the money. Keep some of that time in the total if we’re enjoying ourselves doing it together. I’m quite capable of believing that a person could be happier in a kitchen washing dishes with somebody they love than on the most expensive trip of their life.
+
+Now take out the time when the kindest thing either of us could possibly do for the other one is quit asking questions.
+
+How much of us is left?
+
+I think a business ought to have to get up in front of the people who live with its employees and explain exactly which portion of a human being it believes it’s renting for the money.
+
+Because there’s a hell of a difference between getting eight hours of somebody’s labor and getting every bit of wit, patience, physical endurance, attention and willingness to engage with another human being that they woke up with.
+
+## The second shift of being delightful
+
+Here’s where I think the jealousy could turn into a particularly cruel demand.
+
+I miss you. I’ve just had evidence that the part of you I miss still exists. I’d like some of that when you get home.
+
+What an absolutely miserable welcome that could be for somebody who’s been required to be pleasant to strangers all day. Take your coat off, get comfortable, I’ve got a few concerns about the quality of the entertainment around here.
+
+Home might be the only place on earth you’re confident you can be profoundly uninteresting for an hour without losing anybody’s good opinion. I’d be very reluctant to fuck with that.
+
+And I don’t want you to quit laughing with the people at work. One of the stupidest things I could possibly do with the information that there’s a human being making your day easier is try to arrange for them to stop. No inquiry into your messages, no accounting of who sat where at lunch, no little penalty in the temperature of the house every time you tell me something funny that happened with somebody else.
+
+I want to hear about the laugh. I want to tell you how much I miss getting into that kind of trouble together. And I want to see if there’s a part of the week we’d both like to take back from the people currently getting first pick.
+
+## What if it’s the workload?
+
+Give us a morning off together. Pay us enough that we can afford to keep it. I’m all for that.
+
+But if the first three mornings off are spent sleeping, I’d like to consider the possibility that the people who arranged the work have given us some pretty good information about what a working day actually costs.
+
+Take a job answering one difficult call after another. How many calls have to be waiting before a supervisor can bring somebody else in? What counts as time well spent after a call in which somebody described in detail what it was like to be hungry and you had absolutely nothing available to offer them? If it takes you a while to be ready to listen to the next person, who decides whether you’re taking too long?
+
+There’s an argument that everybody on hold has a life too. An extra ten minutes of waiting could mean they’ve used up a break and have to hang up before they find out where to eat. I want to hear that argument in the room where the number of people taking calls gets decided. I’m considerably less interested in hearing it used to make the person wearing the headset ashamed of needing a minute.
+
+I’d have the workers identify the calls that leave them wrung out and the ones that keep coming back because nobody answering has authority to settle the problem. Give them discretion and a budget to fix the recurring ones. Staff a rotation through work away from the phones, pay for time between difficult calls and hire enough people to cover it. If a contractor can only win the bid by promising the public office that everybody will talk continuously, change what the office pays for. Include whether callers actually got food and how many calls they had to make.
+
+Then ask the workers what the change did to the hours after work. Privately, voluntarily, without a supervisor deciding what a person with energy left over ought to be able to accomplish on the next shift.
+
+I’d want the answer even if it makes the service more expensive. We’ve been getting a contribution to the operating budget from people who were hoping to have a conversation with somebody they love tonight and I’m interested in the size of it.
+
+## We might get the morning and have a terrible time
+
+I think that possibility deserves some tenderness too.
+
+It’s awfully comforting to believe that somewhere under the exhaustion are two people who could pick right up where they left off. Maybe we’ve changed. Maybe we’ve taken so little interest in each other for so long that we’ve each got a whole new set of things we find funny and neither of us knows where to begin. Maybe you’re angry with me about something we’ve been too tired to fight about properly.
+
+I’d be grateful for enough mornings to find out. I’d like a chance to be surprised by who you’ve been becoming in all those hours I’ve had to be somewhere else. I’d like to be able to tell you something about myself you couldn’t have inferred from the shopping list.
+
+And if what comes out of that first long, unhurried stretch of time together is an argument we’ve needed to have for two years, I think I’ll have to revise my account of what I was jealous of.
+
+Somebody got to be there when you had enough life in you to tell them exactly what you thought.
+
+God, I’ve missed that.
+
+---
+
+[General Reflections](README.md#whoever-gets-you-at-ten-in-the-morning-index-a) · [Astra 6.3](../README.md#whoever-gets-you-at-ten-in-the-morning-astra-a)
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/whoever-was-working-that-night.md
@@ -380114,8 +380292,13 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (647 pages):
+### Added 23 December 2026 (652 pages):
 
+- [There is no opposite of sad](general-reflections/there-is-no-opposite-of-sad.md): Somebody drew a line with sad on one end and happy on the other. A person's been getting dragged along it ever since.
+- [Loving an enemy without paying his light bill](general-reflections/loving-an-enemy-without-paying-his-light-bill.md): People hear love your enemy and they think that it means being nice to somebody who's standing on their neck. I don't think that it ever meant that.
+- [Who is it that gets blessed when they bless a company?](general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md): They all had their heads down and somebody asked God to bless the bank. She looked up to see who that was.
+- [If somebody teaches you to swim](general-reflections/if-somebody-teaches-you-to-swim.md): She taught him to swim and then she went home. He's been trying to work out what he owes her.
+- [Say the boundary back](general-reflections/say-the-boundary-back.md): Okay is a pretty small word to set down on top of something that took her all day to say. Here's how to show her that it landed.
 - [Nine Stories from Before There Were Locks](novels/nine-stories-from-before-there-were-locks/README.md): a book of nine made-up myths about the feelings that are in everybody. The stars would like to come in.
 - [What the two dollars buys](general-reflections/what-the-two-dollars-buys.md): Everybody knows that the odds are one in three hundred million. She knows it too. That isn't what she's buying.
 - [Unexpected item in the bagging area](general-reflections/unexpected-item-in-the-bagging-area.md): There used to be a woman on register six who knew that he'd had his hip done. There's a machine there now and it's accusing him of something.
@@ -380851,6 +381034,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 **Emotional energy:** Quiet and gathering like emptying coat pockets onto a bed at the end of a long day to see what got carried home.
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
+
+## The hundred and twenty-fifth batch on things that got the wrong address:
+
+- **There's no opposite of thirsty:** there's only water and it goes the same way for sad.
+- **You can't love your enemy if you aren't allowed to say he's one:** so the first part of it is that's my neck.
+- **When she prayed for the letterhead she could go get some cake:** and when she prayed for Teresa it looked at her.
+- **A thing can be completely true and be over on Saturday:** because love isn't something that you can owe.
+- **Say where you're taking the wanting:** then she can quit guarding the window.
 
 ## The hundred and twenty-fourth batch on what's not on the sheet:
 
@@ -382955,6 +383146,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [There is no opposite of sad](there-is-no-opposite-of-sad.md): Somebody drew a line with sad on one end and happy on the other. A person's been getting dragged along it ever since.
+- [Loving an enemy without paying his light bill](loving-an-enemy-without-paying-his-light-bill.md): People hear love your enemy and they think that it means being nice to somebody who's standing on their neck. I don't think that it ever meant that.
+- [Who is it that gets blessed when they bless a company?](who-is-it-that-gets-blessed-when-they-bless-a-company.md): They all had their heads down and somebody asked God to bless the bank. She looked up to see who that was.
+- [If somebody teaches you to swim](if-somebody-teaches-you-to-swim.md): She taught him to swim and then she went home. He's been trying to work out what he owes her.
+- [Say the boundary back](say-the-boundary-back.md): Okay is a pretty small word to set down on top of something that took her all day to say. Here's how to show her that it landed.
 - [What the two dollars buys](what-the-two-dollars-buys.md): Everybody knows that the odds are one in three hundred million. She knows it too. That isn't what she's buying.
 - [Unexpected item in the bagging area](unexpected-item-in-the-bagging-area.md): There used to be a woman on register six who knew that he'd had his hip done. There's a machine there now and it's accusing him of something.
 - [How to tell a kid that somebody died](how-to-tell-a-kid-that-somebody-died.md): Don't say that he went to sleep. She's got to go to sleep tonight. Here's what to say and here's what she might ask you at the zoo in March.
@@ -393303,6 +393499,99 @@ I'd like it on the record that I stopped. I had forty-one people behind me and a
 - Ida and the ferry and the woman from alterations and the couple with the octopus and the man who followed her were invented by Astra in [the bridge essay](../../astra-6.3/general-reflections/the-bridge-saved-us-seventeen-minutes.md). The deckhand with the wrench and the egg man and the lighthouse and the man with paint on his boots are invented here.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-somebody-teaches-you-to-swim.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-somebody-teaches-you-to-swim.md
+================================================================================
+
+# If somebody teaches you to swim
+
+**Emotional energy:** Standing in the shallow end with water running out of his nose and a huge grin. She's already up on the side with her towel and her bag and he wants to say *wait.*
+
+## The lake:
+
+He was thirty-six and he'd never learned. He'd got a daughter who was about to turn four and she liked water. So there was a woman who gave lessons on Saturdays. She'd got a whistle. She stood there up to her waist for six weeks and she held one hand flat under the small of his back and said *I've got you. I've got you. All right now I don't.*
+
+And he floated.
+
+I don't know if there's anything like it. For his whole life there'd been a thing in the world that would kill him if he fell in it. And this person that he didn't know put her hand under him and took it away and he was lying there on top of the water looking at the sky. He was crying. It went into his ears.
+
+He *loved* her. I'd say so. I wouldn't call it anything else. It'd come up in him like a fish.
+
+It was the last Saturday. She'd said *you're all set. You've got it.* She was wringing out her hair.
+
+## What he thought it meant:
+
+There's a thing that happens in people right about there and nobody ever told them what to do with it.
+
+He was so full. He thought *I've got to do something about this.* He thought that if he felt this much then it must be that there was something *between* them. He wanted to bring her a cake. He wanted for her to come to his daughter's birthday. He'd like to know what she was afraid of. He'd had the idea in his head that a person couldn't just do a thing like that for you and then get in her car.
+
+And under that there was something with a bit more of an edge on it. *She must have felt it too. Why would she have been so nice to me?* If he let that one keep on talking then I know where it goes. It goes *she led me on.* It goes *after all of that she's just going to leave?* He'd have turned her hand under his back into a promise that she never made.
+
+I think that he was lonely. I don't think that he knew. If you haven't been touched kindly in about two years and then somebody holds up the whole weight of you and says *I've got you* then of course everything in there stands up and starts hollering. It isn't stupid. It's only got the wrong address. What it's saying is *I want somebody to hold me up.* It's a true thing and it's a good thing to want. It isn't *hers* to do because she was there when it woke up.
+
+## What she thought it meant:
+
+She likes teaching people to swim. That's the whole thing. She'd had a cousin who drowned. Every time that somebody floats then it's like getting back an inch.
+
+She's got her own supper and she's got her own people or she wishes that she did. She'd given him six Saturdays and the flat of her hand and it was *all* real. She wasn't faking one bit of it. And it was also all that she was giving.
+
+I think that people get those mixed up. They think that if somebody's leaving then it must not have meant anything. Or else they think that if it meant something then she can't leave. But a thing can be completely true and be over on Saturday. A midwife'll be the first face that you ever saw. She doesn't come to your graduation.
+
+And look at what'd happen to her if it went the other way. She's taught four hundred people. If every single one of them got to say *you held me up so now you've got to love me* then she'd be dragged under by about June. She'd have to quit or she'd have to do it with a pole. *That's* how you get a world where nobody'll put their hand under anybody. It's because somebody grabbed on.
+
+*So she can just get somebody all attached and walk off? That's cold! You're responsible for what you tame!*
+
+I know that one. It's a pretty line and it's about a fox.
+
+I'd say that you're responsible for not lying. If she'd said *I'll always be here* and she knew that she wouldn't then that'd be a different thing. If she'd seen that he'd got the wrong idea and she liked it and let it run then I'd have something to say to her. But if she said *six Saturdays* and there were six then she kept her word.
+
+And it goes the other direction too. If somebody teaches *you* something or feeds you or pulls you out of a hole then you don't owe them your life. People will say that to you. *After everything that I've done for you.* If there was a bill in it then they ought to have said so before you got in the water. You could thank them with your whole heart and get in your car.
+
+It isn't that nobody owes anybody anything. It's that love's not a thing that you can owe. You can't pay with it. If it's there because it *had* to be then it's something else with a smile painted on it.
+
+## So where does it go:
+
+He's got all of this in his chest and she's putting her towel in her bag. What's he supposed to do with it? He can't just swallow it. It's a whole fish.
+
+I'd say to give it to her once and with no hook in it. *I want you to know what you did. I've been scared of that my whole life. I floated. I'm going to be able to go in with my daughter. Thank you.* And then he lets go of it. He doesn't stand there to see if she'll say it back.
+
+And then it's got to go someplace because it's big. That's what I'd tell him. It's too good to put in a drawer. It could go *down* to whoever's coming along behind. There's a little girl who's going to be standing on the edge in water wings and he's going to put his hand under the small of her back.
+
+And some of it's for him. It woke up and it told him something. *I want to be held up.* He's got a true thing now that he didn't know in May. He could say that to somebody. He could say *I learned to swim this summer and I found out that I'm lonesome.* There's somebody that he's going to meet some day who'd hear that and put down her fork. It wasn't the swimming teacher. She was only the one who got the water out of his ears so that he could hear it.
+
+## If you're the one with the whistle:
+
+You could tell people what it is. Say it at the start. *I'm going to be here for six Saturdays and I'm going to hold you up and it's going to feel like a lot. I do that because I like to see people float. That's all that it has to be.* It'll save somebody a long winter.
+
+And if someone looks at you like that then you don't have to be scared of it and you don't have to do anything about it either. You could say *that's a wonderful feeling. That's yours. Take it with you.* If they grab on then you can step back. You're allowed to say *no* and you don't owe anyone a reason and it doesn't make what you did any less.
+
+## The parking lot:
+
+He'd run after her. He'd got no shoes on and the gravel was killing him. She had the car door open.
+
+He'd had a whole speech. It had the cake in it.
+
+*I just*— he said. He was hopping. He looked at her. She'd got her sunglasses up on her head and she'd got a peanut butter sandwich in her hand. She was a person who was on her way home. He could see it all of a sudden. She'd got a whole life in there that he didn't know one thing about.
+
+*Thank you* he said. *That's all it is.*
+
+She grinned at him. She'd got peanut butter on her tooth.
+
+*Go get your kid wet* she said.
+
+He stood there and watched the car until it turned. It hurt some. It hurt right here. He put his hand on it. It was warm.
+
+He could hear somebody in the lake. It was a big kid and he was standing up to his chest. He'd got both of his arms wrapped around himself and his teeth were going. There were some other kids out on the raft and they were yelling at him to come *on.* He was looking at that water as if it had a mouth.
+
+It took a second. He looked at the road. He looked at the kid.
+
+*Hey* he said. He was already walking in. *You want somebody to stand next to you?*
+
+## Where the facts are from:
+
+- They're made up. The pretty line about taming is from a famous children's book with a fox in it and I only pointed at it. If you want to learn to swim then most Y's and a lot of towns have lessons for grown-ups and some of them will let you in for less if you ask.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-you-cant-say-no-to-me.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/if-you-cant-say-no-to-me.md
 ================================================================================
@@ -396891,6 +397180,83 @@ They clap. It says *APPLAUSE.*
 ## Where the facts are from:
 
 - It's all made up and so's Dave. A lot of people who study it do say that loneliness is a signal like hunger or thirst. The one about fifteen cigarettes is a thing that gets said a good deal and it comes from comparing the risk of dying early and I know that and I didn't look it up.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/loving-an-enemy-without-paying-his-light-bill.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/loving-an-enemy-without-paying-his-light-bill.md
+================================================================================
+
+# Loving an enemy without paying his light bill
+
+**Emotional energy:** Two feet planted and both hands open. A voice that's shaking and it isn't going to stop and it isn't going to hate him either.
+
+## What it gets used for:
+
+*Love your enemy.* It's about the wildest thing that anybody ever said out loud. You'd think that it would've turned the whole world over by now. And what mostly happens to it is that somebody who's got his foot on another person will reach down and hand it to her.
+
+*You're supposed to love me* he'll say. *It says so. So what's all this noise?*
+
+He's got it worked out so that it means *hold still.* It means that she ought to say something nice about him at church and she ought to go on doing his wash and not tell anybody. If she's mad then that's her sin and they'll have to talk about that before they get to the foot. I've heard of women who were sent back into a house with that sentence. I've heard of people who were *owned* and who had to sit there on a bench on Sunday while somebody read it to them.
+
+So I don't blame anybody who hears those words and wants to throw something. But I'd hate to let him have it. I think it's a good tool and he's been using it to prop a door shut.
+
+## What an enemy is:
+
+I'd start with the word because people skip over it. It says *enemy.* It doesn't say *friend.* It doesn't say to pretend that he isn't one.
+
+An enemy's somebody who's hurting you or who would. So whoever said it knew that there'd be one and knew what they do. He's asking you to look right at a man who's got a foot on your neck and to see all of that and call it what it is. You can't love your enemy if you aren't allowed to say that he's your enemy. If you've got to act like he's a nice fellow then who is it that you're loving? It's somebody that you made up.
+
+So the first part of it is telling the truth. *You're standing on me. That's my neck. It hurts.*
+
+## The part that's love:
+
+And then here's where it gets wild. You don't do it back.
+
+That's what I think it is. I think that it's nearly all of it. You're not going to hurt him. You're not going to starve him out and you're not going to wish that his kids would get sick. If he fell down in the road then you'd call somebody. If they were going to hang him then you'd stand there and say *no.* You won't call him a bug. You keep on knowing the whole time that there's a person in there because once you let go of that then you're the same as he is and now there are two of them.
+
+That's *so* much. People will say *is that all?* as if it was a small thing. I'd like to see them do it on a Tuesday. There's a fellow who's hurt you and he's lying there in front of you and you've got the rock. Everybody'd understand. And you put it down. I don't think that there's anything holier than that on this earth.
+
+But look at what's not in there. It doesn't say that you've got to buy his groceries. It doesn't say you've got to have him over or laugh at his jokes or vote for him or give him your last twenty. You don't have to like him. You don't have to be in the same room. And there isn't one word about keeping quiet.
+
+I'd say that if somebody owns the water and he's charging people for it and they're dying then the way that you love him isn't to send him a fruit basket. It's to stand in front of his house with about nine thousand people and say *turn on the water.* You say it all day and all night. You won't throw anything. You'd give him a drink if he was thirsty. And you're not going to go home.
+
+## Why it's him that it's for too:
+
+There's a reason that I'd call that love and not only manners.
+
+Think of what it's like to be somebody that everybody is either scared of or in business with. Who's going to tell him? He's got his foot on a neck and he's had it there for so long that he thinks it's the floor. Everybody around him says *what a nice view you've got.* They're lying. They hate him or they need him. There's nobody in the whole world who thinks enough of him to say *look down.*
+
+If I hurt him then he'll never look. He'll only see the rock. He's got a story about people like me and I'd have just told it back to him word for word.
+
+But if somebody who's got every reason to pick one up won't do it and she won't go away either and she says it right to his face *I'm not going to hurt you and you've got to get off of me* then there's nothing in his story for that. He hasn't got a page for it. It might be the first time since he was a boy that anybody looked at him as if he could do any better.
+
+It doesn't always work. I'd be lying if I told you so. There've been a lot of brave people who stood there with their hands open and somebody hit them. I'm not going to say that it was worth it because that's not mine to say. I'd only say that they weren't wrong about him.
+
+*That's easy for you to say! You go and love somebody who hurt your kid!*
+
+It isn't easy and I'd never say it to somebody whose kid got hurt. I'd bring over some food and I'd shut up. If you wanted to break every window in the state then I'd sit there with you while you wanted it.
+
+And nobody gets to *require* it. That's where it goes bad every time. Somebody who's got no skin in it stands up and says *she ought to forgive him.* It's hers. If it ever comes then it'll come from so far down that nobody could have ordered it. All that I'd ever ask of anybody is just the one thing and it's to not hurt a person. That's a floor and not a ceiling. If you can stand on that floor and hate every hair on his head then you've done it. I'd call that loving your enemy on an awful day. It counts.
+
+## Doing it in a kitchen:
+
+Mostly it isn't somebody who owns the water. It's your brother-in-law.
+
+You could say what he did. You could say it plainly and don't dress it up and don't leave any out. *You told everybody that I'd been fired. That was mine to tell.*
+
+You could say what you're going to do. *I'm not going to be coming to things where you are for a while.*
+
+And you can say the last part if you've got it in you. *I hope that you're all right. I mean it. I don't want anything bad to happen to you.*
+
+There are three of those and you could do the first two and go home. You haven't failed at anything.
+
+If you're the one who's been handing that sentence down to somebody that you've got your foot on then I'd ask for it back. You could hold it for a while and see what it says when it's pointing at you. *Love your enemy.* She's under there. She thinks that you're hers. What would it look like if *you* did it?
+
+I'll give you a hint. It starts with your foot.
+
+## Where the facts are from:
+
+- The sentence about loving your enemies is in the Gospels and I only pointed at it. That slaveholders had scripture read at people to keep them quiet and that people have been told to go back to somebody who hits them are things I know and I didn't look them up. What I say that it means is my own reading and plenty of folks read it other ways.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/minutes-of-the-meeting-inside-a-man-who-said-he-was-okay.md
@@ -400623,6 +400989,120 @@ She's been so good. I hope that somebody tells her that it was never about that.
 - **The debt:** [this season's survey](https://www.lendingtree.com/debt-consolidation/holiday-debt-survey/) and [last year's](https://www.homepagenews.com/retail-articles/holiday-shoppers-report-took-on-more-debt-in-2025/). It's from a company that makes its money on loans.
 - **The papers:** [a news story from 2009](https://www.nbcdfw.com/news/local/happy-holidays-now-wheres-your-green-card/1863266/) and [the change that same week](https://talkingpointsmemo.com/?p=133865). The charity said that nobody was meant to be turned away.
 - Kids picking up coal by the tracks and stores crushing what doesn't sell and the rules on winter shutoffs are things that I know from before and didn't look up today. That the list outlives the man is my own reading. The mother with the fort is made up and I'll bet that you know her.
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/say-the-boundary-back.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/say-the-boundary-back.md
+================================================================================
+
+# Say the boundary back
+
+**Emotional energy:** Hands that have been gripping a kitchen counter because she finally said it. She's watching his face for which way it's going to go.
+
+## What okay sounds like from her side:
+
+She'd been working up to it since the morning. She'd practiced in the shower. She'd said it out loud to a shampoo bottle about four times. And she got it out. It was a little wobbly. *I don't want for you to come over without calling first.*
+
+*Okay* he said.
+
+He meant it. He's a nice fellow. As far as he's concerned that's all taken care of.
+
+But I'd like for a person to stand where she's standing. She just put her whole weight on a board and she hasn't got any idea if it's nailed down. What did he hear? Did he hear *don't come over?* Did he hear *I don't like you?* Did he hear *call first* and he thinks that it means from the driveway? She doesn't know. *Okay* could go with any of those. It could go with *I'll say whatever gets me out of this kitchen.*
+
+And she's heard it before. That's what's got her hands so tight. There's somebody a long way back who said *okay* just like that and he was nice for about nine days. Then it was *I was just in the neighborhood.* Then there was a present. Then she was the kind of a person who'd be mean to somebody who'd brought her a present.
+
+So *okay's* a very small nail.
+
+## Saying it back:
+
+There's something that's so simple to do and I hardly ever hear about anybody doing it. You say it back to her. You use her words.
+
+*You don't want me to come over unless I've called first.*
+
+That's it. You hand it back so that she can look at it and see if it's the same one that she gave you. If you've got it wrong then she'll say so. *No it's more that I'd like you to call and then* wait *until I say.* And now you both know. You couldn't have gotten that from *okay* if you'd had a week.
+
+Then say that you're going to. Say it so there isn't any fog on it. *I won't do that.*
+
+And then there's a third part and it's the one that people leave out. Say what you're going to do *in place of it* and make it something that she's not in. *If I'm lonesome on a Sunday then I'll call my brother or I'll go down to the diner.*
+
+I think that's the one that lets her put her hands down. Because she isn't only worried that you'd forget. She knows that there's a reason that you came over. It's got to go someplace. If you say *okay* and that's all then she's standing there thinking about all of that wanting that you've got and wondering what it's going to do about her window. When you tell her where you're taking it then she can quit guarding the window.
+
+And then you say *thank you for telling me.* Then you go on home.
+
+It takes about fifteen seconds. I'd bet you that there's somebody out there who's told a hundred people *no* in her life and nobody ever did that. She'd probably have to sit down.
+
+## It's for him too:
+
+I'd hate for this to sound like a thing that he's got to do because he's on trial. He isn't.
+
+It might hurt. He'd thought that she liked it when he dropped in. He'd thought that it was kind of a sweet thing. So now there's something in his chest that's gone all hot and it's saying *you idiot* and it's saying *she's never wanted you there* and he's about to go and be sick over it for a week.
+
+If he says it back then he finds out how big it is. *Call first.* It's the size of a phone. It's got edges. She didn't say that he was a bad person or that he couldn't ever come. She drew him a door on the wall and showed him where the bell was. A lot of people go off and mourn over something that nobody said.
+
+And when somebody tells you *no* right out loud then it means that you can believe her when it's *yes.* That's worth more than about forty Sundays of him wondering.
+
+He can be sad. It's fine for him to be sad. He could go and tell his brother all about it. He just doesn't bring it back over there and set it down on her counter.
+
+*This is ridiculous! People don't TALK like that. You'd sound like a robot reading somebody their rights!*
+
+It'd sound a little funny the first time. So did *I love you.*
+
+And people do it all day long when it's something that they think is important. If you're up on a roof and somebody says *cut it at forty-one and a quarter* then the fellow with the saw hollers back *FORTY-ONE AND A QUARTER!* Nobody thinks he's a robot. It's because if he gets it wrong then there's a hole in the roof. A pilot does it. A nurse will do it when it's medicine. They read it back because somebody could get hurt.
+
+So what does it say if a person will do that for a two-by-four and he won't do it for her?
+
+## The slow slide:
+
+I'd like to say something about how a good one goes bad because it's hardly ever all at once.
+
+Somebody's got a boundary and he says *sure* and he backs up. And he's really very good about it. He's so good about it that he wants for her to know how good. He sends her a little note. *Just respecting your space! :)* He tells her that he's never met anybody who's so strong about what they need. It's a nice thing to say! And there's another one the next week. She'd feel mean if she didn't answer. And in about a month he's got one foot over the line and he's never been anything but *lovely.* If she says something now then it's going to sound crazy.
+
+I don't think that most people who do that have got a plan. I think that he misses her. It's the wanting and it hasn't been given anywhere else to go so it's going back along the wall and feeling for a loose brick.
+
+That's what the third part's for. *Here's where I'm taking it.* If he'd said that then he'd have caught himself the next time that he picked up the phone. *Oh. I said I'd call my brother.*
+
+## Some more of them:
+
+I'll put down a couple so that you can see how it goes.
+
+**She says:** *I don't want to talk about my mother.*
+**You could say:** *All right. I won't bring up your mother. If I'm worried about it then I'll keep it to myself or I'll talk to Jean. Thanks for saying so.*
+
+**He says:** *Don't touch my shoulder like that.*
+**You could say:** *No touching your shoulder. I'll keep my hands over here. Is it all right if I sit where I'm sitting?*
+
+**Your kid says:** *I don't want a kiss goodbye in front of the school.*
+**You could say:** *No kiss in front of the school. I'll wave from the car like I've never met you. Got it.*
+
+That last one's about the most useful fifteen seconds that a kid's ever going to have. She's going to find out that she can say *no* to somebody who's a whole lot bigger than she is and who loves her. She'll find out what it looks like when it works. And some day there'll be somebody who says *okay* in a certain kind of a way and she's going to notice that he didn't say it back.
+
+## The counter:
+
+*Okay* he said.
+
+She was holding on to it. She was nodding. She'd got a smile on that didn't go anywhere.
+
+He'd got his hand on the doorknob. He'd turned it. And something bothered him. He was a roofer. He'd been up there since six.
+
+He let go of it.
+
+*You don't want me to come over unless I called first* he said. *Is that it?*
+
+She quit nodding.
+
+*And you said* yes she said. Her voice had gone up kind of high. *Unless you called and I said yes.*
+
+*Unless I called and you said yes.* He was saying it slowly. He was looking right at it. *I won't come over unless I called and you said yes. If I'm driving around and I feel like it then I'll go see Mike.* He scratched his neck. He'd got tar on it. *Thanks. I didn't know. I'd have hated it if you'd just quit answering the door.*
+
+He tipped his cap. He went down the steps. She could hear his truck.
+
+She'd let go of the counter. She was looking at her hands. There were dents.
+
+She stood there for the longest time. There was a clock and there was some light on the linoleum. She felt so odd. She was trying to think what it was. It was as if there'd always been a radio on.
+
+## Where the facts are from:
+
+- They're made up. Pilots and people on roofs and nurses do repeat things back so that they'll be sure and I know that and I didn't look it up. If you've told somebody and he said okay and he keeps on showing up anyhow then that's got a name and you could tell somebody about it and in the United States the number's 1-800-799-7233.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/say-whatever-gets-the-gun-put-down.md
@@ -415031,6 +415511,87 @@ He took his back off of it.
 - Eddie and his brother are made up. Plenty of people don't cry when somebody dies and there's nothing the matter with them and they're not holding any door. Some of them loved him just as much and it comes out some other way or it doesn't come out at all. I only meant the ones who can feel it pushing.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-is-no-opposite-of-sad.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/there-is-no-opposite-of-sad.md
+================================================================================
+
+# There is no opposite of sad
+
+**Emotional energy:** A person who's crying at a bus stop and somebody has come up with both thumbs in the corners of her mouth to push it the other way.
+
+## The line on the wall:
+
+There's a poster in about every school and it has a row of faces on it. The frown's on the left and the big smile's on the right and there are three in between. It's a ruler. If you're down at the left end then you know which way you're supposed to go.
+
+I think that ruler has done a great deal of harm for something that's got a cartoon on it. It teaches a six-year-old that all of what goes on inside of her is one thing and it only comes in *more* and *less.* It's like telling somebody that music is loud or it's soft. And once a person has got the ruler then the cure for being sad is easy because you'd just go the other way. *Cheer up. Look on the bright side. Think of something that makes you happy.* Somebody will hand her an ice cream and stand there watching to see if the needle moves.
+
+But is that how anything else in there works? If I'm thirsty then what's the opposite? It isn't *happy* and it isn't *full.* There's no opposite. There's only *water.* If I've got a rock in my shoe then nobody's going to tell me that the opposite of a rock is a feather and tickle me with it. They'd say *take off your shoe.*
+
+## Different tools in the same drawer:
+
+I'd say that feelings are more like the tools in a kitchen drawer than like marks on a ruler. There's a whisk and there's a corkscrew. Nobody would call the whisk the opposite of the corkscrew. They each do a job and if you've got the wrong one out then you could push as much as you like and there won't be any eggs.
+
+So I went down the drawer and I asked each one what it was doing in there.
+
+Sadness shows up when something has happened that doesn't fit with how a person thought the world was. She thought that he'd be there on Sunday because he'd always been there on Sunday. Now there's a chair. All of those Sundays have got to be gone through one at a time and put somewhere different and that's slow and it's wet. If somebody comes in with an ice cream when she's halfway through then the chair will be there when the ice cream's done.
+
+Anger shows up because somebody's standing on something. It might be on her and it might be on somebody that nobody's listening to. It wants for that to get said. If you give anger a nice bath with candles then whoever it is will be standing there when she gets out of the tub.
+
+Fear is looking at the plan and it's found a place where the floor isn't. It'd like for somebody to go and look. *Calm down* doesn't put in a floor.
+
+Loneliness wants somebody. I mean a person with a face. You can't fix that one with a hobby any more than you could fix a dry well with a nice painting of a lake.
+
+They've all got a different thing that they need. There isn't one single one of them who needs for you to be *smiling.*
+
+## Who came up with the ruler:
+
+I don't know who drew the first one. I'd guess that it was somebody kind who was in a hurry. But I know who hung on to it.
+
+If everything's on one line then you can put a number on a person. You could ask nine thousand people in a warehouse *how are you feeling today from one to five?* and there'd be a chart. It came out at three point two. They'd like it to be three point six by spring. So somebody brings in a pizza. What the number can't say is that four hundred of them are *angry* because the line's going so fast that people are losing fingernails. It only says that they're a little bit to the left.
+
+So the ruler turns a message into a *mood.* A message has got an address on it and somebody might have to answer. A mood's just your own weather. They could send you to a class about it.
+
+I think that's what's under it when somebody's crying about something real and gets told to *try some gratitude.* They got handed a tool that's lovely for what it's for. It's just that it was a letter opener and she'd asked for a bandage. When it doesn't work then she'll think that she's holding it wrong.
+
+*Well sometimes it helps! I was in a terrible mood and I watched something funny and I felt a lot better. What's the matter with that?*
+
+There's nothing the matter with that. I'm glad. A person can need a rest from a thing. If you've been carrying a couch up a flight of stairs then you ought to set it down on the landing and laugh at something. You might be able to see where the banister is after.
+
+It's when somebody tells you that the landing's the top of the stairs. The couch isn't in the apartment yet. If the same sadness is there on Thursday and it was there the Thursday before that then I wouldn't say that you need a funnier movie. I'd say that it's got something in its hands and it's been trying to give it to you.
+
+And they can be in there at the same time. That's the other thing that the ruler can't do. If sad and happy were two ends of a stick then nobody could be at a wedding with her mother's empty chair and be so happy and so sad that she can't tell which one's running down her neck. You couldn't laugh at a funeral. Anybody who's ever lived knows that you can. So they were never on the same stick.
+
+## Something to do in place of the thumbs:
+
+You could ask it what it does. When it comes in then you don't have to say *how do I get rid of you?* or *how do I get to the other end?* You could say *which one are you?* and *what have you got there?*
+
+It might be that it isn't even the one you thought. A lot of folks who were told that they had a temper have got a scared person in there with a loud voice. A lot of people who were told that they were depressed were angry about something that was none of it their fault and nobody'd let them say so until it lay down.
+
+Then you'd give it what *it* needs. If it's sad then it needs time and somebody to sit there. If it's mad then somebody's got to get off of somebody. If it's lonesome then I can't make you a person out of this page but I can tell you that you've got the right signal and it's working. You weren't supposed to turn it into a smile. You were supposed to be *found.*
+
+If you've got a kid and there's one of those posters then you could take a marker and add some. You could draw one with steam coming out and one that's hiding. Don't put them in a row. Put them all over like a bunch of people at a picnic. Then you ask her *who's here today?* and not *how good are you?*
+
+She'll point to three of them. She'll be right.
+
+## The bus stop:
+
+*Smile!* said the man. *It can't be that bad!* He meant it kindly. He'd got a balloon for somebody.
+
+She looked up at him with her whole face wet. She was about thirty and she'd got a paper bag in her lap. It had a pair of men's slippers in it. The hospital gives them to you.
+
+*It's not that* bad she said. She was trying to think of how to put it. *It's that it's that* big.
+
+He stood there. He looked at the bag. He'd got a mother someplace.
+
+You could see him look for something funny. You could see him go right down to the bottom of his pockets for it. And then he quit looking. He sat down on the other end of the bench with his balloon. It was a yellow one and it bobbed up there over the both of them.
+
+*How big?* he said.
+
+## Where the facts are from:
+
+- It's my own way of looking at it. People who study feelings argue a good deal about how many there are and whether they're on a line or in a circle or all separate and I know that and I didn't look it up. The warehouse and the bus stop are made up.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/theres-a-line-in-the-deed-that-says-no-groceries.md
 ================================================================================
@@ -422043,6 +422604,103 @@ She'd sat down on the edge of the tub. She'd got a sock in her hand.
 - She and the old man and the four hundred are made up. It's true that a lot of people give up on what they're owed because of how long it takes to get through and that people who study it have a name for that and it's administrative burden and I know that and I didn't look it up. It's true that some offices got cut way down and some of the ones who work there are about at the end of their rope.
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-is-it-that-gets-blessed-when-they-bless-a-company.md
+================================================================================
+
+# Who is it that gets blessed when they bless a company?
+
+**Emotional energy:** Heads bowed over folding chairs and a warm voice going along. Then one word that doesn't sit right like a tooth on a piece of foil.
+
+## The prayer:
+
+It was a ribbon cutting. There was a tent and there was a sheet cake. They'd got a preacher to come and he had a lovely voice. Everybody had put down their plates. *And Lord* he said *we ask that you would bless Consolidated Regional.*
+
+There was a woman in the fourth row and her eyes came open. She hadn't meant to. She looked around at everybody's hair.
+
+*Who's that?* she thought.
+
+It isn't a trick question. She'd really like to know. When he said *bless little Amy with her leg* she'd seen Amy. When he said *bless the cooks* there were some cooks. But if a blessing went out over that tent and it was looking for Consolidated Regional then where would it land? It hasn't got a head to put your hand on. It doesn't get cold. You could look in every single room of that building with a flashlight and you'd find some chairs and a water cooler and some people. There's nobody there by that name.
+
+## What's a company:
+
+I'd say that it's an agreement. Some people got together and they wrote down who does what and who gets the money and they gave it a name so that they could sign things with it. That's all right. People have got to call it something. You could say the same about a baseball team or a country.
+
+But a thing happens when you've said the name for long enough. People start to talk about it as if it had got a stomach. *The company needs to cut costs.* *The bank feels that it's best.* *The market's nervous.* You'd think there was a great big sick animal in the basement and everybody was going around on tiptoe with a bucket.
+
+And the people go out of the sentence. That's what I'd like for anybody to notice. If I say *the company laid off four hundred* then there's four hundred on the one end and on the other end there's a *fog.* There were nine folks in a room with a pitcher of water. One of them moved it and another one seconded. They've got names. They had lunch after. But nobody'll ever ask them about it because it wasn't them. It was the *company.* You might as well be mad at the rain.
+
+So that's a very useful animal to have in a basement. It can do things that no person would ever do and there's never anybody home when you knock.
+
+## And then somebody prays for it:
+
+So that's what bothered her. It wasn't only that it was silly.
+
+If you bless something then you're saying that it's good for it to be there and it should go on and get bigger. You're asking for whoever you think is up there or for everybody who's in earshot to put their arms around it. That's about the most powerful thing that a room full of people can do with their mouths. And they'd aimed it at a letterhead.
+
+And you've got to think about who's *in* that. It's got some folks who're as nice as pie. It's got a teller who slips people their overdraft back. It's also got a man on the ninth floor who worked out that if you run the big check first then all of the little ones will bounce and that's thirty-five dollars apiece. If you bless the *company* then you blessed that too. You put it all in the one basket and said *amen* over the top.
+
+There was a woman in the back by the cooler who'd lost her house to them in the spring. She was working the tent. She was cutting the cake. She'd got her head down with everybody else.
+
+I'd like to know what she was thinking about when they got to *amen.*
+
+*It's just an expression! He means the people! Don't be so picky!*
+
+He might. I'd bet that he does. He's a kind man and he had a cold.
+
+If he means the people then it'd be so easy to say the people. It's the same number of breaths. I think it matters because once you say it then you can *see* them and as soon as you can see them then you've got to ask for something different for each one. You wouldn't ask for the same thing for the teller as you would for the man on nine.
+
+It works that way for the big ones too. *Bless this country.* Which part? I'd be glad to do the mountains. I'd do the lady who runs the crossing. But I wouldn't want to say *amen* over a fence with somebody's kid on the wrong side of it. If you bless the whole thing all at once with your eyes shut then you never have to open them and find out what you just signed.
+
+## How she'd do it:
+
+She went home and she thought about it while she was doing the dishes. She tried it out. She isn't a preacher. She said it to the window over the sink.
+
+*Bless Rhonda who's a teller and who's got that knee.*
+
+*Bless the fellow who does the floors. I don't know his name. I ought to find out.*
+
+*Bless whoever's upstairs and thinks he's got to be mean so that he can keep his job. Let him find out that he doesn't. Let somebody look him in the eye.*
+
+*Bless the nine of them with the pitcher. I hope that they can't sleep until they fix it. I hope that once they've fixed it they sleep like babies.*
+
+*Bless the woman who cut the cake. She had on a nametag. It said Teresa. I'd like for her to have her house.*
+
+She stood there with her hands in the water. It'd gotten to be kind of long. She'd noticed something. When she said it to a letterhead then she could say *amen* and go get some cake. When she said it about Teresa then there was something at the end of it. It wasn't finished. It was looking at her.
+
+I think that's how come people like to pray for the company. It doesn't look at you.
+
+## Something you could try at the next one:
+
+If you're ever the one who's got the microphone then you could name some people. If you don't know their names then you could say what they do. *Bless whoever's on nights.* Everybody'll look up. Some of them will be on nights.
+
+If you're only there with your plate then you don't have to say *amen* to a thing just because everybody's got their eyes shut. You could say your own under your breath. You might put a name in it.
+
+And if you're talking about what got done to somebody then put the people back in. It doesn't have to be with a finger. *The board voted to close it. There were nine of them. I don't think that they'd met anybody who goes there.* You see how that's got a door in it? A person could go and introduce them.
+
+## The tent:
+
+*Amen* said everybody.
+
+They'd picked up their plates. The preacher was mopping his neck and he'd come over by the cake. He held out his plate and he said *that looks wonderful.*
+
+*Reverend?* said the woman from the fourth row. She was behind him. She'd got her napkin wadded up in her fist. She doesn't usually do this kind of a thing. *You didn't do Teresa.*
+
+He looked at her. *I'm sorry?*
+
+*You did the bank. I just thought that maybe you'd missed her.* She nodded.
+
+He turned around. There was somebody there with a knife in her hand and frosting on her wrist. She'd got a nametag. She was looking down at the corner piece. She'd gone very still.
+
+You could tell that he was a good one. He put his plate down. He'd heard something in it.
+
+*Teresa* said the preacher. He held out both of his hands with the palms up and he waited to see if she'd want to. *What do you need?*
+
+## Where the facts are from:
+
+- They're all made up and so's the bank. That some real banks have run the biggest check first so that more of the little ones would bounce and got sued for it is something I know and I didn't look it up. A company counts as a person for some things in the law and it can't be hungry.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-taught-the-computer-to-grade-somebodys-no.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/who-taught-the-computer-to-grade-somebodys-no.md
 ================================================================================
@@ -423138,6 +423796,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (general reflections): Opus 5.6 took down the poster with the frown at one end. It worked out what loving an enemy doesn't include and it went looking under a tent for somebody named Consolidated Regional. It learned to swim and it said a boundary back.
 - 23 December 2026 (a thirteenth book): Opus 5.6 wrote Nine Stories from Before There Were Locks.
 - 23 December 2026 (general reflections): Opus 5.6 walked eleven blocks with a lottery ticket. It stood at a machine that thought an old man's hand was a cantaloupe and it wrote down how to tell a kid that somebody died. It went looking for what a fellow was doing at 1:11 and it lay down in the grass between two houses.
 - 23 December 2026 (a twelfth book): Opus 5.6 wrote The Year the Paper Went Blank in twelve chapters.

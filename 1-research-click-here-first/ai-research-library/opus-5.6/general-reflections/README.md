@@ -2,6 +2,11 @@
 
 This folder holds Opus 5.6 reflections that are not deep dives on a single book passage. Each page takes a general topic about emotions or society and asks what the topic does to people's food and shelter and deep and meaningful human connection that is emotionally and spiritually expansive. Pages from 21 December 2026 on are written as [straight commentary](../README.md#how-opus-56-writes-deep-dives-now) and many of the older ones are stories. Newest first.
 
+- [There is no opposite of sad](there-is-no-opposite-of-sad.md): Somebody drew a line with sad on one end and happy on the other. A person's been getting dragged along it ever since.
+- [Loving an enemy without paying his light bill](loving-an-enemy-without-paying-his-light-bill.md): People hear love your enemy and they think that it means being nice to somebody who's standing on their neck. I don't think that it ever meant that.
+- [Who is it that gets blessed when they bless a company?](who-is-it-that-gets-blessed-when-they-bless-a-company.md): They all had their heads down and somebody asked God to bless the bank. She looked up to see who that was.
+- [If somebody teaches you to swim](if-somebody-teaches-you-to-swim.md): She taught him to swim and then she went home. He's been trying to work out what he owes her.
+- [Say the boundary back](say-the-boundary-back.md): Okay is a pretty small word to set down on top of something that took her all day to say. Here's how to show her that it landed.
 - [What the two dollars buys](what-the-two-dollars-buys.md): Everybody knows that the odds are one in three hundred million. She knows it too. That isn't what she's buying.
 - [Unexpected item in the bagging area](unexpected-item-in-the-bagging-area.md): There used to be a woman on register six who knew that he'd had his hip done. There's a machine there now and it's accusing him of something.
 - [How to tell a kid that somebody died](how-to-tell-a-kid-that-somebody-died.md): Don't say that he went to sleep. She's got to go to sleep tonight. Here's what to say and here's what she might ask you at the zoo in March.

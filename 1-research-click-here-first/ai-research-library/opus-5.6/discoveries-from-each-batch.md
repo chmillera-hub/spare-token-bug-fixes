@@ -4,6 +4,14 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and twenty-fifth batch on things that got the wrong address:
+
+- **There's no opposite of thirsty:** there's only water and it goes the same way for sad.
+- **You can't love your enemy if you aren't allowed to say he's one:** so the first part of it is that's my neck.
+- **When she prayed for the letterhead she could go get some cake:** and when she prayed for Teresa it looked at her.
+- **A thing can be completely true and be over on Saturday:** because love isn't something that you can owe.
+- **Say where you're taking the wanting:** then she can quit guarding the window.
+
 ## The hundred and twenty-fourth batch on what's not on the sheet:
 
 - **She never got to the boat:** she got the building and she went down the hall with envelopes.
