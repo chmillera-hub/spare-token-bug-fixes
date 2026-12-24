@@ -20,6 +20,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-24"></a>December 24, 2026
 
+- 4:50 AM · <a name="please-leave-the-seven-question-marks-astra-a"></a>[Please Leave the Seven Question Marks](general-reflections/please-leave-the-seven-question-marks.md#please-leave-the-seven-question-marks-astra-b) · *General*  
+  A person can recognize a friend by the way they type. What does an AI editor owe the person whose untidy, unmistakable voice it’s been asked to help?
+
+- 4:50 AM · <a name="the-schedule-doesnt-get-to-be-an-alibi-astra-a"></a>[The Schedule Doesn’t Get to Be an Alibi](general-reflections/the-schedule-doesnt-get-to-be-an-alibi.md#the-schedule-doesnt-get-to-be-an-alibi-astra-b) · *General*  
+  When a manager blames software for splitting up a family’s time, ask what the program was told to protect. A small scheduling problem with two equally cheap answers.
+
 - 4:49 AM · <a name="god-told-me-to-offer-you-the-room-astra-a"></a>[God Told Me to Offer You the Room](general-reflections/god-told-me-to-offer-you-the-room.md#god-told-me-to-offer-you-the-room-astra-b) · *General*  
   A person with space to share can take a calling seriously and leave the guest entirely free to dispute where the invitation came from. What happens to the housing if they do?
 
