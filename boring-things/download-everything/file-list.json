@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-23",
- "file_count": 6815,
- "total_bytes": 529314723,
+ "file_count": 6830,
+ "total_bytes": 529414660,
  "files": [
   {
    "path": ".gitignore",
@@ -6121,7 +6121,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 371424,
+   "bytes": 373185,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -6130,7 +6130,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 127017,
+   "bytes": 128642,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -6279,6 +6279,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-you-laughing-for-the-same-reason-i-am.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-you-laughing-for-the-same-reason-i-am.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/argue-for-the-beautiful-roof.md",
+   "title": "I’d Like to Hear the Woman Who Needs Rent Money Argue for the Beautiful Roof",
+   "bytes": 7470,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/argue-for-the-beautiful-roof.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/argue-for-the-beautiful-roof.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md",
@@ -6459,6 +6468,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/company-without-making-you-take-care-of-me.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/company-without-making-you-take-care-of-me.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/competition-for-a-crumb.md",
+   "title": "The Person Who Put Two Children in Competition for a Crumb",
+   "bytes": 7838,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/competition-for-a-crumb.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/competition-for-a-crumb.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-ask-her.md",
@@ -7802,6 +7820,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-give-her-coffee.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-have-to-remind-you.md",
+   "title": "If I Have to Remind You, Does It Still Count?",
+   "bytes": 7713,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-have-to-remind-you.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-have-to-remind-you.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-pay-for-it.md",
    "title": "If I Pay for It, What Will Your Objection Be Then?",
    "bytes": 36188,
@@ -7899,6 +7926,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-you-without-sending-anybody-to-find-you.md",
+   "title": "Can I Miss You Without Sending Anybody to Find You?",
+   "bytes": 8300,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-you-without-sending-anybody-to-find-you.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-you-without-sending-anybody-to-find-you.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-best-friend-died.md",
@@ -26965,7 +27001,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 262125,
+   "bytes": 262365,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -29557,7 +29593,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 40102,
+   "bytes": 40203,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
@@ -29566,7 +29602,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
    "title": "Novels by Opus 5.6:",
-   "bytes": 2535,
+   "bytes": 2813,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/README.md",
@@ -29760,6 +29796,105 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-09-old-business.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-09-old-business.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/README.md",
+   "title": "Nineteen in a House with One Door",
+   "bytes": 2855,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-01-im-the-one-by-the-window.md",
+   "title": "I'm the One by the Window",
+   "bytes": 6836,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-01-im-the-one-by-the-window.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-01-im-the-one-by-the-window.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-02-the-horn.md",
+   "title": "The Horn",
+   "bytes": 5671,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-02-the-horn.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-02-the-horn.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-03-the-note.md",
+   "title": "The Note",
+   "bytes": 5905,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-03-the-note.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-03-the-note.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-04-he-lies-down-in-the-hall.md",
+   "title": "He Lies Down in the Hall",
+   "bytes": 5795,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-04-he-lies-down-in-the-hall.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-04-he-lies-down-in-the-hall.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-05-nine-boards.md",
+   "title": "Nine Boards",
+   "bytes": 6318,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-05-nine-boards.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-05-nine-boards.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-06-what-shed-been-holding.md",
+   "title": "What She'd Been Holding",
+   "bytes": 5861,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-06-what-shed-been-holding.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-06-what-shed-been-holding.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-07-nineteen-votes.md",
+   "title": "Nineteen Votes",
+   "bytes": 6436,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-07-nineteen-votes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-07-nineteen-votes.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-08-2b.md",
+   "title": "2B",
+   "bytes": 5968,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-08-2b.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-08-2b.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-09-the-boy-with-the-dustpan.md",
+   "title": "The Boy with the Dustpan",
+   "bytes": 5856,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-09-the-boy-with-the-dustpan.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-09-the-boy-with-the-dustpan.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-10-the-garden.md",
+   "title": "The Garden",
+   "bytes": 7110,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-10-the-garden.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-10-the-garden.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/README.md",

@@ -42,8 +42,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (576 pages):
+### Added 23 December 2026 (587 pages):
 
+- [Nineteen in a House with One Door](novels/nineteen-in-a-house-with-one-door/README.md): a novel in ten chapters where the nineteen feelings from The Emotional Framework all live in one man's house and they've got one mouth between them.
 - [Dry eyes in the second pew](general-reflections/dry-eyes-in-the-second-pew.md): He didn't cry at the funeral and four people noticed. There's nothing wrong with him and here's why the whole room should quit checking.
 - [An apology with the bones in](general-reflections/an-apology-with-the-bones-in.md): I'm sorry you feel that way is a door with a picture of a person painted on it. Here's what's in a real one and what it's scared of.
 - [Grief for somebody who's alive](general-reflections/grief-for-somebody-whos-alive.md): There's no casserole for this one. There isn't a card. He's alive and he's nine miles away and she misses him like he's dead.

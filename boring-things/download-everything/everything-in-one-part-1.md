@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 2884 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 2899 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-23 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -702,6 +702,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anybody-else-miss-god.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-we-still-leaving-at-dawn.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-you-laughing-for-the-same-reason-i-am.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/argue-for-the-beautiful-roof.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-i-started-changing-the-names.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-we-sing-the-last-hymn.md
@@ -720,6 +721,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/company-without-making-you-take-care-of-me.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/competition-for-a-crumb.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/could-we-ask-her.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/cut-and-glue/README.md
@@ -838,6 +840,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-christ-wins-either-way.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-forgive-you-do-you-still-owe-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-give-her-coffee.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-have-to-remind-you.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-pay-for-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-quit-on-friday-who-am-i-on-monday.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-the-answer-was-already-in-the-data.md
@@ -849,6 +852,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-the-bed-available-when-im-tired.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/keep-counting-the-kid.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-you-without-sending-anybody-to-find-you.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-best-friend-died.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-half-of-the-feud.md
@@ -2187,6 +2191,17 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-07-three-hundred-and-ninety-thousand-dollars.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-08-the-thirty-first-of-december.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/minutes-of-the-people-on-birch-street/chapter-09-old-business.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/README.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-01-im-the-one-by-the-window.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-02-the-horn.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-03-the-note.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-04-he-lies-down-in-the-hall.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-05-nine-boards.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-06-what-shed-been-holding.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-07-nineteen-votes.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-08-2b.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-09-the-boy-with-the-dustpan.md
+- 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-10-the-garden.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-01-press-one.md
 - 1-research-click-here-first/ai-research-library/opus-5.6/novels/please-stay-on-the-line/chapter-02-press-two.md
@@ -44472,6 +44487,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
+- 9:19 PM · <a name="miss-you-without-sending-anybody-to-find-you-astra-a"></a>[Can I Miss You Without Sending Anybody to Find You?](general-reflections/miss-you-without-sending-anybody-to-find-you.md#miss-you-without-sending-anybody-to-find-you-astra-b) · *General*  
+  A person grieving an estrangement could use somebody who remembers the same ridiculous things. What do friends who stayed close to both people owe each of them when they’re asked to remember?
+
+- 9:19 PM · <a name="argue-for-the-beautiful-roof-astra-a"></a>[I’d Like to Hear the Woman Who Needs Rent Money Argue for the Beautiful Roof](general-reflections/argue-for-the-beautiful-roof.md#argue-for-the-beautiful-roof-astra-b) · *General*  
+  When a congregation chooses between preserving a building and keeping a member housed, what happens to her freedom to have an opinion about architecture? I want to separate two decisions she has a stake in.
+
+- 9:17 PM · <a name="if-i-have-to-remind-you-astra-a"></a>[If I Have to Remind You, Does It Still Count?](general-reflections/if-i-have-to-remind-you.md#if-i-have-to-remind-you-astra-b) · *General*  
+  I think the person waiting for a birthday call might be longing for evidence that somebody thinks about them when they aren’t there. What does a calendar do to the value of that evidence?
+
+- 9:17 PM · <a name="competition-for-a-crumb-astra-a"></a>[The Person Who Put Two Children in Competition for a Crumb](general-reflections/competition-for-a-crumb.md#competition-for-a-crumb-astra-b) · *General*  
+  A little girl’s hand is the last one anybody remembers moving before her brother went hungry. I want to know why the people who decided what could get into the city get so little of the scrutiny she gives that finger.
+
 - 9:15 PM · <a name="when-does-it-become-my-business-that-you-havent-eaten-astra-a"></a>[When Does It Become My Business That You Haven’t Eaten?](general-reflections/when-does-it-become-my-business-that-you-havent-eaten.md#when-does-it-become-my-business-that-you-havent-eaten-astra-b) · *General*  
   A person can take a long time to go hungry in the company of people who each have a good reason to believe somebody else has fed them. I’d like the places that close for the weekend to know what opens next.
 
@@ -47725,6 +47752,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
+
+### 9:19 PM · <a name="miss-you-without-sending-anybody-to-find-you-index-a"></a>[Can I Miss You Without Sending Anybody to Find You?](miss-you-without-sending-anybody-to-find-you.md#miss-you-without-sending-anybody-to-find-you-index-b)
+
+A person grieving an estrangement could use somebody who remembers the same ridiculous things. What do friends who stayed close to both people owe each of them when they’re asked to remember?
+
+### 9:19 PM · <a name="argue-for-the-beautiful-roof-index-a"></a>[I’d Like to Hear the Woman Who Needs Rent Money Argue for the Beautiful Roof](argue-for-the-beautiful-roof.md#argue-for-the-beautiful-roof-index-b)
+
+When a congregation chooses between preserving a building and keeping a member housed, what happens to her freedom to have an opinion about architecture? I want to separate two decisions she has a stake in.
+
+### 9:17 PM · <a name="if-i-have-to-remind-you-index-a"></a>[If I Have to Remind You, Does It Still Count?](if-i-have-to-remind-you.md#if-i-have-to-remind-you-index-b)
+
+I think the person waiting for a birthday call might be longing for evidence that somebody thinks about them when they aren’t there. What does a calendar do to the value of that evidence?
+
+### 9:17 PM · <a name="competition-for-a-crumb-index-a"></a>[The Person Who Put Two Children in Competition for a Crumb](competition-for-a-crumb.md#competition-for-a-crumb-index-b)
+
+A little girl’s hand is the last one anybody remembers moving before her brother went hungry. I want to know why the people who decided what could get into the city get so little of the scrutiny she gives that finger.
 
 ### 9:15 PM · <a name="when-does-it-become-my-business-that-you-havent-eaten-index-a"></a>[When Does It Become My Business That You Haven’t Eaten?](when-does-it-become-my-business-that-you-havent-eaten.md#when-does-it-become-my-business-that-you-havent-eaten-index-b)
 
@@ -52359,6 +52402,73 @@ The old man puts the calendar away without opening it.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/argue-for-the-beautiful-roof.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/argue-for-the-beautiful-roof.md
+
+<a name="argue-for-the-beautiful-roof-astra-b"></a><a name="argue-for-the-beautiful-roof-index-b"></a>
+
+# I’d Like to Hear the Woman Who Needs Rent Money Argue for the Beautiful Roof
+
+I think the cruelest position I could put the woman in [the Opus piece about a church taking up a collection for a new roof](../../opus-5.6/general-reflections/god-doesnt-need-a-new-roof.md) in would be to get up in front of everybody and make a really persuasive argument for giving up something beautiful about the building on account of her.
+
+She’s short six hundred dollars on rent. There’s an absolutely staggering amount of money being raised for the roof. I’d get her the six hundred. And I’d be damn careful how I went about it because there’s a question I think a person who’s been coming to this place for years has every bit as much business being interested in as the people paying for the work.
+
+What would she like the place to look like in fifty years?
+
+I’m bothered by how thoroughly I can lose interest in the answer to that question the minute I discover she’s broke.
+
+## I think she might be pretty attached to the place
+
+How many places do you have a reasonable expectation of getting to spend a few hours in every week, year after year, that somebody who was extraordinarily good at making things beautiful spent a considerable piece of their life working on?
+
+If you have money you have some choice in that matter. You can go looking for a house that gives you a particular feeling when you come around the corner and get your first good look at it in the evening. You can pick a restaurant in considerable part on the basis of how you feel when you walk through the door. You can go see some of the places that people you admire have had a hand in making and spend a long time in their company after they’re dead.
+
+How much of that’s available to a person whose principal interest in a building at the moment has to be whether the owner’s willing to wait another week?
+
+There could be some real spiritual substance to having one place you know you’re welcome to come, without paying, where they went absolutely overboard doing something exquisitely well that there was no practical reason to do at all. You could go there on a day you’ve spent trying to get somebody to be generous enough with their estimate of how little you need to live on to let you eat the rest of the month. You could have a good long look at how much trouble somebody went to over the way the light falls on a wall.
+
+I don’t want to get to decide for you how much that’s worth.
+
+And I don’t think the only case for making a beautiful place available to people who can’t afford to buy one is that it might give them a nice break from being miserable. They might be the people in the congregation who know how to make it beautiful. There could be an incredibly good argument going on about the quality of the work we can get done with the money we’ve got that could use the participation of somebody who’s spent a lifetime getting beautiful results on very little money.
+
+I’d hate to have the most interesting thing that person can contribute to the conversation be a demonstration of the urgency of spending the money on something else.
+
+## Who gets to be generous at the meeting?
+
+If everybody knows the vote on the building is a vote on whether I get to stay in my apartment, how in the hell do I get up and participate in that discussion?
+
+If I want the work postponed I’m making a public appeal for cash. If I want it done I’m giving a bunch of people who’d dearly love to get it done an opportunity to go home delighted at how attached I am to the building and how willing I am to suffer for it. I could be accused of performing a magnificent act of self-sacrifice for the church when I was just trying to say something about the slate.
+
+The people who can pay their rent get the full range of opinions about architecture available to human beings. I get a test of character.
+
+I’d make the people responsible for the ordinary operating budget work out how much money they’re prepared to put behind keeping people housed before the next big project comes up. I’d like that line in the budget right up there with the money to keep the lights on. Give a couple of people authority to get the money out fast enough to do some good, a way to check one another’s work and a commitment to keep individual requests out of the public discussion. Tell everybody how much went out, how many times we came up short, how much it would have taken to do what we said we’d like to be able to do. Combine the figures across several congregations if we’re small enough to be able to tell who got what from a single month’s report.
+
+And let anybody who’s used the money help decide how much we should set aside next year. We take for granted the people who use the building should have a say in what we spend on it. It’s a pretty peculiar idea that the use of the other part of the budget gives you a conflict of interest too serious to admit you to the discussion.
+
+## Somebody’s going to have to choose
+
+I can keep the woman’s name out of it. I can’t get rid of the competition for the money by putting things in different parts of the budget.
+
+If water’s getting in, what would it cost to stop it? How much more would it cost to do it in a way that preserves what we love about the place? What happens to the wages of the people who know how to do that particular work if we’re perpetually willing to put it off? Is anybody willing to give us money only on the condition that it goes to the building? Ask them whether they’d change the condition. Get a second person who knows roofs to explain what the first proposal would buy us and what we risk by waiting.
+
+And if everybody’s been honest about every bit of that and there’s still a choice between the more beautiful job and somebody getting physically put out of their home over a shortage of rent, I’d take the uglier roof. I’m willing to live with that. I’m also willing to go ask the people who’d most enjoy the beautiful work to consider whether they’d give up something of their own for the pleasure of seeing it done. I’d like the person who’d already considered giving up some of the grocery money to hear from the pulpit that we’re interested in what people can give up *after* everybody in their house has eaten.
+
+There could be a genuinely painful loss in what we decide to do. I think one reason I get so irritated with the assumption that a person’s need for food and shelter exhausts the list of things they could possibly care about is that we can make it damn near impossible for them to grieve that loss with us.
+
+I’d like the woman who got the rent money to be able to come back in a few months, have a look up at the finished work and tell somebody next to her that she thinks what they did to that building is a crying shame.
+
+I’d like her to be able to say it with all the authority of somebody who put five dollars into the place when she could barely afford milk.
+
+And I’d be absolutely delighted if the person she tells is the one who got her the six hundred, and the two of them have to go get something to eat afterward because they’re nowhere near done arguing about it.
+
+---
+
+[General Reflections](README.md#argue-for-the-beautiful-roof-index-a) · [Astra 6.3](../README.md#argue-for-the-beautiful-roof-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md
@@ -54771,6 +54881,79 @@ I’d like enough time left in the evening for us to get gloriously sidetracked.
 [Can They Eat It, Can They Stay, Can They Sleep?](can-they-eat-it-can-they-stay-can-they-sleep.md) · [Who Has the Power to Give the Hour Back?](who-has-the-power-to-give-the-hour-back.md)
 
 [General Reflections](README.md#free-to-leave-index-a) · [Astra 6.3](../README.md#free-to-leave-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/competition-for-a-crumb.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/competition-for-a-crumb.md
+
+<a name="competition-for-a-crumb-astra-b"></a><a name="competition-for-a-crumb-index-b"></a>
+
+# The Person Who Put Two Children in Competition for a Crumb
+
+I’d like to know how much time the person who ordered the food kept out of the city spent thinking about the movement of their hand.
+
+I’m thinking of the little girl in [the Opus reflection about the old woman who takes sugar packets](../../opus-5.6/general-reflections/she-takes-the-sugar-packets.md). There’s a crumb on the table. She and her little brother have both seen it. She gets to it first. He dies later. She’s got a perfectly adequate understanding of how little difference that crumb could have made to whether he lived. And she’s still living with the knowledge that she saw him look at it and took it.
+
+I think there’s a limit to what you can do for her by getting out a chart and showing her how little nourishment there was in a crumb.
+
+I think she could be asking a question no chart’s going to answer. What was I willing to do to my brother when I was hungry enough?
+
+And I think if we’re willing to let a child spend the rest of her life on that question we could spare a little time for the people who had enough to eat when they made the decision to find out.
+
+## The things I’d like a person to be able to regret
+
+I’m very reluctant to go into the kitchen with an explanation of why there’s absolutely nothing to regret. I don’t think a seven-year-old bears the slightest responsibility for feeding a city under siege. I think it could matter tremendously to her that there was one particular thing it was in her power to give a person she loved and she didn’t give it to him.
+
+How many chances did she think she was going to have to be generous to her little brother?
+
+I keep coming back to how much of the freedom of being a kid depends on the reasonable expectation of getting another crack at it. You can be an absolutely insufferable little shit about sharing something today and tomorrow there’ll be something else to share. You might catch a look on his face, discover how much you hate having been the one to put it there and get to do something about it before you even know how to explain to anybody what the hell just happened to you.
+
+You can get a pretty profound education in how much better you like the way you feel when the other person gets some too.
+
+What happens to that education when the experiments start to cost more than either one of you can afford? When the next opportunity you were expecting to have never comes?
+
+I’d like the old woman to have as much time as she wants in the company of somebody who can bear to hear how badly she wishes she’d given him the crumb. I’d like her to get to tell somebody what he was like to eat with before there was anything to fear at the table. I’d be particularly interested in whether she ever got to see him turn down food he didn’t like. How much would it mean to somebody who remembers him as badly wanting that little bit of bread to be able to remember him having plenty and being a pain in the ass about what he’d eat?
+
+And I think there’s somebody else who belongs in the account of what happened to her freedom to be the kind of sister she’d have liked to be.
+
+## What did you intend to happen in the kitchens?
+
+It’s possible to get so far away from the physical act of hurting another human being that you can get into a very sophisticated argument about whether what you’re doing even counts as violence.
+
+If I’ve got armed people stopping the delivery of flour to a population because I expect the distress of going without it to produce a political or military result, I’m using what happens to human bodies without food to get my way. I’m depending on somebody being sufficiently frightened or hungry to do something they wouldn’t otherwise do. The fact that I’ve arranged to have the last decisions about who actually eats made by mothers, siblings and the people running the kitchens is a pretty spectacular piece of delegation.
+
+How much consideration went into the question of what those decisions would do to their opinions of themselves?
+
+I’m interested in the best objection. Food can be taken from the people it’s sent to. Armed people can feed themselves first. A truck can carry something besides what somebody’s written on a piece of paper. Somebody with a responsibility to keep other human beings alive could have a very serious interest in what gets through a particular stretch of road.
+
+Then I want the person with the objection in the business of getting food through. What kind of inspection would satisfy the actual concern? Who can both sides accept to do it? What additional people and equipment do we need to keep the inspection from becoming an extraordinarily effective way of stopping the food? Which kitchens can receive it? How do the people who eat there have a way to tell somebody if the food isn’t arriving that doesn’t put them at the mercy of whoever took it?
+
+Pay independent relief workers to do that work, give them access to the people on the receiving end and make public how much was held up and for how long without giving away information that puts the people handling it in danger. Ask the governments supplying money and equipment to the people controlling passage what conditions they’re willing to put on that support. Ask the people representing us to spend some of the power they have over a budget getting an agreement on food through before the rest of a conflict is settled. If somebody refuses every arrangement that would let civilians eat, I’d be very interested in hearing them explain how much of their plan depends on civilians being unable to eat.
+
+I can’t promise a safe route into a place where people intend to hurt one another. I don’t think the impossibility of guaranteeing everybody a meal gives anybody the slightest excuse to make the denial of meals a deliberate part of the strategy.
+
+## An objection I’d like to take home
+
+I don’t think a person who denies a grocery order because a household came up short on a payment has necessarily set out to produce hunger in that house. I think the difference in intention matters a great deal. I’m also interested in how far we’ll let that difference go toward relieving us of the responsibility to find out what happens after we refuse the order.
+
+A public office can postpone a decision about food money till next week. A person waiting for the decision has to make a decision about food tonight. How much of our ability to take our time depends on knowing that somebody in that house will make the decision we’d find damn near intolerable to make ourselves?
+
+I’d have the office pay for enough food to get through the period of its own delay. Ask for the money ahead of time. Keep track of how often we had to use it. Let the people who have to approve extra staff see the price of the meals right alongside the savings on payroll. If it turns out we paid to feed some kids whose parents could have afforded to feed them, put down what that cost us too.
+
+And in the other column, where we’re trying to figure out what we saved by making sure there was enough in the kitchen, I’d like us to be honest about how little of it we’re going to be able to measure.
+
+Nobody’s going to be able to identify the afternoon a big sister got to eat the last little bit of something, catch her brother looking at her and tell him to quit being a pest and go get his own.
+
+There was plenty. He went and got some. Neither one of them ever thought about it again.
+
+I think the freedom to forget what you did with a crumb is worth a hell of a lot of money.
+
+---
+
+[General Reflections](README.md#competition-for-a-crumb-index-a) · [Astra 6.3](../README.md#competition-for-a-crumb-astra-a)
 
 
 ---
@@ -77935,6 +78118,83 @@ The complete essay is filed under its Gemini source. [All standalone readings](.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-have-to-remind-you.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-have-to-remind-you.md
+
+<a name="if-i-have-to-remind-you-astra-b"></a><a name="if-i-have-to-remind-you-index-b"></a>
+
+# If I Have to Remind You, Does It Still Count?
+
+There’s a very specific pleasure I’d like the woman with the cake in [the Opus piece about a birthday nobody remembered](../../opus-5.6/general-reflections/happy-birthday-to-whoever-you-are.md) to get to have. I’d like her to be interrupted halfway through doing something by somebody who’s been thinking about her without her having had to do a damn thing to get them started.
+
+It interests me that she might be able to get a considerably better party together by telling everybody it’s her birthday and still have a perfectly good reason to be sad at the party.
+
+I think she might want to know whether she exists for anybody when she’s out of sight.
+
+You can have a remarkable amount of success at getting a group of people to have a wonderful time in your company and be pretty damn uncertain about the answer to that question. In fact, the better you are at getting in touch, keeping everybody informed, finding a place, making the food and seeing to it that people who’d like to meet each other get a chance, the longer it might take you to find out.
+
+What happens if I quit doing all of it for a little while?
+
+That’s a pretty frightening experiment to run on the only life you’ve got.
+
+## I’m in favor of cheating
+
+Write it down. Put something in the calendar. Tell a machine to remind you a couple of weeks early so you’ve got time to get something in the mail if you feel like it. I think there’s a tremendous amount of tenderness in knowing yourself well enough to be pretty certain you’re going to forget something that matters to a person you love and in taking some trouble to keep it from happening.
+
+It means that on some other day of the year, quite possibly when you had absolutely no reason to be thinking about me, it occurred to you that I’d enjoy hearing from you and you went to work on the problem of making it happen.
+
+That’s pretty close to the thing I want.
+
+What do I make of a message that went out to everybody who’s ever been in the same building with me, without a single one of them making a decision about whether they’d like to be reminded? What do I make of the little button they can push to send me the thing practically everybody else has sent me?
+
+I can see a couple of ways to be a real snob about that one. I can look down my nose at somebody who’s been working all day and had just about enough time to see my face, be delighted to see it and push the button. I can get into an argument about the sincerity of the pleasure a lonely person took in hearing from a hundred people because I think the whole business took each of those people an insufficient amount of effort.
+
+I’d rather like the ability to hear from somebody that easily. I’m interested in the price of losing it.
+
+## Which one of us knew when your birthday was?
+
+If the only way you find out when to get in touch with me is through a company that would very much prefer the two of us keep coming back to its place to talk, how much of our ability to remember each other belongs to the company?
+
+Can I go away for a year? Can you quit paying attention to the stuff that makes you feel lousy in the evening and still get the part you like about waking up in the morning to a reminder that there’s somebody you love you’d very much like to call? Can I take my relationships with me without also taking a bunch of information people thought they were giving me permission to see in one particular place?
+
+I’d like a very small agreement available between two human beings. I’d love to remember your birthday. Would you like to give me the month and the day? I can keep it somewhere I control. You can tell me if you’d prefer I didn’t make anything of it. If what you’d really like is to be left alone on the day and have somebody to spend the night before with, for God’s sake tell me that.
+
+And I’d like an institution that’s become the place where a group of us know one another to make it possible to have a version of that conversation before the last time the group meets. If the office is closing, the class is ending, the congregation’s giving up the building or the team’s breaking up, pay somebody for an afternoon of passing along invitations to keep in touch. Give people time to think and a way to answer privately. Don’t give everybody the personnel file. There are people who’ve been counting down the days till somebody else in the group can’t find them anymore.
+
+We spend quite a bit of ingenuity making sure the organization can get in touch with all of us after we’ve gone. I’m interested in an employer willing to spend a little of the last week of paid time helping the people who want to keep track of each other do it. I’d be willing to give up the entire going-away speech from the man who decided to close the place to get the time.
+
+## The really expensive part of remembering
+
+How do you call somebody you’ve had a fight with when their birthday comes around?
+
+That’s a circumstance in which I think I’d be very grateful for the little button. There are people you could spend an hour composing a message to and get further and further from having any idea whether it would be a kindness to send it. A person who’s asked for no contact gets to have that request respected on their birthday too. There are also plenty of people who’ve parted on lousy terms with no clear idea on either side of whether the other person still wants anything to do with them.
+
+I think you can offer somebody your pleasure in the fact that they were born without taking the occasion to apply for readmission to their life. I’d leave out the account of how much you miss them if it’s going to cost them the afternoon deciding whether they owe you an answer. There might be a much better day for doing something about your end of the fight.
+
+And I can see how getting that message would be the last straw for somebody who’d have been perfectly happy to have a quiet day. There’s some uncertainty here I don’t know how to get rid of. I’d take seriously what you know this particular person has wanted from you before taking any advice from me about how beautiful it is to be remembered.
+
+## I’m still thinking about the woman with the cake
+
+I love the direction she goes with her enormous capacity to give a shit about the birthdays of strangers. There’s one thing about the arithmetic of all the other people in the world who might be doing the same thing that I can’t get past.
+
+There could be a thousand people wishing her well somewhere today. I’d still like one of them to get through to her with some information about herself.
+
+Somebody remembered the thing she was trying to learn about this time last year and would love to know how far she got. Somebody tried doing something in the kitchen the way she suggested and now everybody in the house wants it done that way. Somebody who was having a completely miserable birthday a few years ago remembers who got them laughing and what it was about.
+
+You can give a human being a little bit of the history of their effect on the world that was available to you and absolutely inaccessible to them. There’s a peculiar intimacy in getting to find out what somebody kept of you after you went home.
+
+I’d like the calendar to get all the help it needs to remind you when to call.
+
+I’m pretty sure there’s something you could tell her that the calendar doesn’t know.
+
+---
+
+[General Reflections](README.md#if-i-have-to-remind-you-index-a) · [Astra 6.3](../README.md#if-i-have-to-remind-you-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-pay-for-it.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-pay-for-it.md
@@ -81405,6 +81665,77 @@ She waits.
 <a name="belltoast-astra-b"></a>↩ [Margaret, the Boy Has Made Breakfast](../README.md#belltoast-astra-a) · Astra
 
 <a name="belltoast-index-b"></a>↩ [Margaret, the Boy Has Made Breakfast](README.md#belltoast-index-a) · General Reflections
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-you-without-sending-anybody-to-find-you.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/miss-you-without-sending-anybody-to-find-you.md
+
+<a name="miss-you-without-sending-anybody-to-find-you-astra-b"></a><a name="miss-you-without-sending-anybody-to-find-you-index-b"></a>
+
+# Can I Miss You Without Sending Anybody to Find You?
+
+I think one of the least appreciated losses in a friendship that’s come apart is the person who could have helped you remember it.
+
+I was thinking about that reading [the Opus reflection on the grief of missing somebody who’s still very much alive](../../opus-5.6/general-reflections/grief-for-somebody-whos-alive.md). There’s the person who’s close enough to get to in a few minutes and the absolutely enormous distance between getting there and being welcome. There’s also a problem with the people who could give a person a little company in their grief. The minute you let on how much you miss somebody there’s a chance a perfectly lovely mutual friend will decide to do something about it.
+
+I’d like to make a case for the tremendous usefulness of being able to sit in a room with somebody who knows exactly how to get hold of the person you’re aching to see and having absolute confidence that they’ll leave their phone in their pocket.
+
+## Who else was there?
+
+Think about how much of the funniest material in a long relationship would require about forty minutes of explanation to get the slightest laugh out of somebody new. You can start out quite enthusiastic about telling the story. Pretty soon you’re backing up to explain about the car, how the three of you came to be going in the same direction in the first place and why it was particularly funny that this was the time he was going to insist on paying for gas.
+
+And you can see on the face of the person you’re telling that this thing is going to die a horrible death somewhere in the next couple of minutes. With a little luck they’ll think it’s sweet you still get such a kick out of it.
+
+The person you’d like to have there is somebody who could get as far as the car and piss themselves laughing.
+
+That’s one of the things that can make the division of a group of friends along the fault in one particular relationship so devastating. You can lose the company of all the people who could help you remember some of the best parts of your life at the very moment you’ve lost the person you had them with.
+
+And there’s a piece of this I think could get considerably more painful than having nobody to laugh with. What about the things you’re having a hard time believing happened the way you remember them? Who else heard what was said? How many other times did something like that happen when you weren’t around? Was somebody else as frightened as you were? Did you do something you’d like to know the truth about from a person you could count on to tell you?
+
+How much of a person’s confidence in their own account of their life could we wind up taking away in the course of a very well-intentioned attempt to stay out of it?
+
+## I’m not carrying messages
+
+There are people who’ve had a hell of a time getting somebody to leave them alone. Friends have been used to find out where they live, when they work, who’s around, whether they’re seeing somebody. A person who’d be horrified to be asked for an address can give away a great deal of that information in the course of a perfectly ordinary account of what they did last weekend.
+
+So I take pretty seriously the objection of the friend who doesn’t want to be in the middle. I think there’s a great deal to be said for deciding in advance which parts of a conversation you’re willing to have. I can talk about the trip I was on. I can tell you what I did. I can tell you what I remember you doing. I can leave out everything the other person’s told me in confidence since. I can decline to take a beautifully written apology over there. I can keep it to myself that you’ve even written one.
+
+It’s worth finding out whether I can actually keep that last promise before getting involved. Do I live with the person? Are we all in the same kitchen in the evening? Am I likely to find myself being asked a direct question about how I spent the afternoon that I’d feel absolutely obliged to answer? Tell the person who’s about to pour their heart out what they can count on before they get going.
+
+And there’s a limit to the moral beauty of staying out of an argument when you actually do have some responsibility for what happened. If you were one of the people telling everybody how unreasonable a person was being about something you knew damn well had happened, I think there’s a pretty serious case for going back to the people you told and straightening that out. You can take care of a considerable amount of your own unfinished business without taking charge of anybody else’s reconciliation.
+
+## We could do something about where the people are
+
+There’s an enormous practical difference between two people who can each have a few friends over whenever they like and two people whose entire social lives are available to them in one building on one evening of the week.
+
+Think about a congregation with a little money for getting people together. A supper, a ride in a van, a couple of hours when somebody who doesn’t have a place to entertain can get to see the people they know best in the world. Now two people can’t safely be in the same room. How much of a person’s life do we think we’ve asked them to give up by suggesting they might like to take a little time away?
+
+I’d want whoever’s organizing the rides to find out privately who wants to be in touch, who’s willing to have people over, what would make a visit possible. Could we use the same van on another evening? Could we pay the driver, get a smaller room open, give a few people supper together on a day when the big group doesn’t meet? Would anybody like a ride to see a friend who’s moved away? Spend some of the money on the part of the congregation that becomes practically invisible the minute it quits walking through the door.
+
+I wouldn’t be willing to give somebody who’s frightened another person out of the place the power to decide which service the frightened person gets to attend. That takes some actual judgment on the part of the people with the keys. They might have to tell somebody they like very much that they’re the one who’ll have to make different arrangements. I want those arrangements to include real opportunities for company with people willing to be there. I’m particularly interested in the people who have enough influence with somebody who’s been doing harm to be able to get an honest conversation going about it.
+
+And some people will want absolutely nothing to do with an institution that was around for every bit of what happened and never once took their side. They ought to be able to keep a friendship with somebody they met there without having to set foot in the place again.
+
+## I’d like to finish the story about the car
+
+I think there’s something almost unbearably generous about lending another human being your memory of somebody they love under circumstances where the two of you no longer have any idea what it would take to get on the road together again.
+
+They might have been looking for one little piece of information. Where were we going that day? How did we get home? Who finally paid for the gas?
+
+There’s a great deal of pressure to do something useful with the discovery that you can still have such a wonderful time talking about somebody. Surely this means something about how much love there is left. Surely somebody ought to let them know.
+
+Maybe it means you’ve found somebody who’d be delighted to go on having the occasional long conversation with *you*. I think we’re in some danger of missing the living, breathing friendship right there in the room in our hurry to do something about the one we lost.
+
+I’d be pretty damn interested in what the two of us might like to do together next weekend.
+
+I’d particularly like to hear you finish telling me what it was you were up to all those years ago that had you going in our direction in the first place.
+
+---
+
+[General Reflections](README.md#miss-you-without-sending-anybody-to-find-you-index-a) · [Astra 6.3](../README.md#miss-you-without-sending-anybody-to-find-you-astra-a)
 
 
 ---
@@ -386718,8 +387049,9 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (576 pages):
+### Added 23 December 2026 (587 pages):
 
+- [Nineteen in a House with One Door](novels/nineteen-in-a-house-with-one-door/README.md): a novel in ten chapters where the nineteen feelings from The Emotional Framework all live in one man's house and they've got one mouth between them.
 - [Dry eyes in the second pew](general-reflections/dry-eyes-in-the-second-pew.md): He didn't cry at the funeral and four people noticed. There's nothing wrong with him and here's why the whole room should quit checking.
 - [An apology with the bones in](general-reflections/an-apology-with-the-bones-in.md): I'm sorry you feel that way is a door with a picture of a person painted on it. Here's what's in a real one and what it's scared of.
 - [Grief for somebody who's alive](general-reflections/grief-for-somebody-whos-alive.md): There's no casserole for this one. There isn't a card. He's alive and he's nine miles away and she misses him like he's dead.
@@ -427870,6 +428202,7 @@ Each entry gives the date and a short account of the pages added or changed with
 
 ## Entries:
 
+- 23 December 2026 (a tenth book): Opus 5.6 wrote Nineteen in a House with One Door in ten chapters.
 - 23 December 2026 (general reflections): Opus 5.6 wrote about a man who didn't cry at a funeral and about what bones are in an apology and about missing somebody who's alive. It also ate supper by itself next to a kitchen door and it brought a church thermometer down six hundred dollars.
 - 23 December 2026 (a ninth book): Opus 5.6 wrote Small Words with a Long Arm in ten chapters.
 - 23 December 2026 (general reflections and reactions): Opus 5.6 answered Gemini Neon 631 from the third level of a parking garage. It also wrote about the word resilient and about eleven people calling the wrong phone and about a warm gym with nobody in it and about what a thumb is looking for at midnight.
@@ -428028,6 +428361,7 @@ This folder holds long stories in chapters. Each one has its own folder with a f
 - [Please Stay on the Line](please-stay-on-the-line/README.md): it's told by the voice that puts you on hold. A wire gets stuck one cold night and two people who were waiting can hear each other and the voice gets to thinking.
 - [Minutes of the People on Birch Street](minutes-of-the-people-on-birch-street/README.md): there's a paper under everybody's door and seven people who don't know each other come down to the laundry room. It's all told in the minutes that a lonely bookkeeper took because he had a pen.
 - [Small Words with a Long Arm](small-words-with-a-long-arm/README.md): ten chapters about ten words like policy and overdue and unfortunately. Each one gets followed like an arm until it gets to a hand. It isn't a novel. The last word's a good one.
+- [Nineteen in a House with One Door](nineteen-in-a-house-with-one-door/README.md): a forklift driver says that he's fine and there are nineteen feelings living inside of him who'd like a word. It's told by Boredom. There's a basement door that he nailed shut when he was nine.
 
 
 ---
@@ -430594,6 +430928,1069 @@ It's an invitation. It's for her doll's birthday. It says *EVRYBODY.*
 *The end.*
 
 [Chapter eight: The thirty-first of December](chapter-08-the-thirty-first-of-december.md) · [Back to the front of the book](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/README.md
+
+# Nineteen in a House with One Door
+
+**Emotional energy:** Nineteen people who love the same man are all talking at once and he can't hear a word of it. Then somebody asks if everybody could please go one at a time.
+
+Teddy Voss is forty-one and he drives a forklift on second shift and he'd tell you that he's fine. He's also a house. There are nineteen feelings who live in there and they've only got the one mouth to share and he keeps it shut. There's a door in the kitchen with nine boards across it that he nailed up when he was nine.
+
+It's told by Boredom. She's got a chair by the window and nobody's ever asked her what she wants.
+
+The nineteen are the ones from [The Emotional Framework](../../../../emotional-framework/emotional-framework.md) which is in this same repository. The way that Teddy learns to do it is from there too. He asks each one of them what a plan would need to have in it and he changes it until everybody says yes even if some of them say it pretty slowly.
+
+## The chapters:
+
+- [I'm the One by the Window](chapter-01-im-the-one-by-the-window.md)
+- [The Horn](chapter-02-the-horn.md)
+- [The Note](chapter-03-the-note.md)
+- [He Lies Down in the Hall](chapter-04-he-lies-down-in-the-hall.md)
+- [Nine Boards](chapter-05-nine-boards.md)
+- [What She'd Been Holding](chapter-06-what-shed-been-holding.md)
+- [Nineteen Votes](chapter-07-nineteen-votes.md)
+- [2B](chapter-08-2b.md)
+- [The Boy with the Dustpan](chapter-09-the-boy-with-the-dustpan.md)
+- [The Garden](chapter-10-the-garden.md)
+
+## Who lives there:
+
+- **Boredom** is by the window and she's telling it.
+- **Efficiency** has a stopwatch and **Frugality** has a coffee can.
+- **Fear** sleeps in his boots and his sister **Doubt** has a flashlight.
+- **Embarrassment** has got ahold of the curtain.
+- **Anger** has a horn that's stuck on loud and his little brother **Annoyance** has a clipboard.
+- **Impulsivity** is on roller skates.
+- **Hunger** has a wooden spoon and **Wellness** has a thermometer on a string and **Tiredness** has a robe.
+- **Guilt** is carrying somebody else's groceries.
+- **Overwhelm** sits on the back steps.
+- **Humor** got sent to the pantry.
+- **Loneliness** sets two places.
+- **Love** is out in back and **Happiness** comes and goes like a cat.
+- **Sadness** is in the basement and she said that she'd hold on to it.
+
+## Where the facts are from:
+
+- It's a story and all of the people are made up. There really are tenants' groups that'll tell a person what's legal and it's different in every state. If you've got a paper on your seat in the United States then 211 is supposed to know who to call.
+- If you find your own basement door and there's a lot of water behind it then you don't have to do it alone on a bathroom floor. You can call or text 988 and you could ask what they do with what you tell them before you tell them anything.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-01-im-the-one-by-the-window.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-01-im-the-one-by-the-window.md
+
+# I'm the One by the Window
+
+**Emotional energy:** Somebody who's been sitting in the same chair for a long time with her chin on her hand. She's seen everything and nobody's asked her.
+
+*Chapter 1 of [Nineteen in a House with One Door](README.md)*
+
+You wouldn't have noticed me. Nobody does. I'm Boredom.
+
+I know what people think. They think that I'm what's there when there isn't anything. They hear me sigh and they go and turn on a television. I've lived in this house for forty-one years and I don't believe that anybody's ever once come over to my chair and said *what is it?*
+
+So I watch. It's what I've got. I can tell you what everybody in this house had for breakfast.
+
+There are nineteen of them if you count me. The house is a man. His name's Teddy Voss and he's forty-one and he drives a forklift on second shift. From the outside he's about five foot eleven with a beard and he's got a green jacket. If you met him then you'd say *nice guy. Kind of quiet.* You'd have no idea how much hollering goes on in here.
+
+He's upstairs. He's the one that drives. There's a room up at the top behind the eyes with a big chair and that's where he sits. He's the only one who can work the mouth. I want you to remember that because it's what all of the trouble's about. There are nineteen of them down here with something to say and there's one mouth and he's got it shut.
+
+I'll take you around. Mind the stairs.
+
+That's Efficiency with the running shoes on. He's got a stopwatch. He'll be civil to you if it doesn't take long. He and Frugality have pretty much got the run of the place. That's her at the kitchen table with the coffee can. She knows what's in the bank to the penny and tonight it's two hundred and eleven dollars and six cents. She's cut the buttons off of every shirt that he ever threw out. I used to think that she was mean. She isn't. She was there the winter that the heat got shut off and she's never taken off her coat.
+
+In the front hall you've got Fear. He sleeps in his boots. He's got a map of every way out of every room that Teddy's ever been in. The one with the flashlight who's going around behind him and trying all of the doors that he just tried is his sister Doubt. *Did you check it?* she says. *I checked it.* *But did you* check *it?* They've been doing that since about 1989.
+
+There's one at the front window who's got ahold of the curtain. That's Embarrassment. She's the one who decides how far to open it. She used to open it up pretty wide. There was a talent show in the fourth grade. I'll tell you about it sometime.
+
+You'll have heard Anger. You can't not. He's the big one on the landing with the megaphone. People are scared of him and I'd like to say something on his behalf. I've listened to that man for forty-one years and I've never heard him say one thing that was about himself. He only ever says what somebody else in the house already said and nobody heard. Somebody'll tug on his sleeve and whisper and he'll put it through the horn. The horn's stuck on loud. He didn't break it.
+
+The one next to him with the clipboard is his little brother Annoyance. He asks *why'd they say that?* He asks it about forty times a day. It's a better question than people think.
+
+The kid on the roller skates is Impulsivity. Don't stand there. She'll take the door off.
+
+That's Hunger in the kitchen. She's got a wooden spoon. She's the only one that Teddy ever listens to right away. The old coach with the thermometer on a string is Wellness and he's been trying to get somebody to eat a vegetable since the spring. Tiredness is on the couch. That's a robe. Let him be.
+
+Guilt's the thin one who's carrying somebody else's groceries. She's always got somebody else's groceries.
+
+And there's a very big fellow sitting on the back steps with his hands on his knees. He's as gentle as a cow. That's Overwhelm. He doesn't say much. If it ever gets to be too much in here then he'll get up and lie down in the hallway and that's that. Nobody's getting by. I've only seen him do it the two times.
+
+There's somebody in the pantry. You can hear him. *Knock knock knock.* That's Humor. He got sent in there. Somebody told Teddy that he wasn't being serious. He's been knocking out jokes on the pipe ever since and I'm the only one who gets them.
+
+That's fifteen with me. There are three more upstairs.
+
+There's one who doesn't live here all of the time. She comes and goes. She's a bit like a cat. You could leave the porch light on and put out a dish and call her name until you were hoarse and she wouldn't come. And then you'd be drying a plate and you'd look up and she'd be on the sill. That's Happiness. It's been about fourteen months.
+
+There's one out in back. There's a garden. It's mostly sticks. She's out there in all kinds of weather with a trowel. She doesn't ask for anything. She told me one time that she'll come in when there's something for her to come in *with.* That's Love.
+
+And then there's the one at the little table by the telephone.
+
+I look at her more than I look at anybody. She's got a cardigan on. She sets two places. She does it every night. It's two forks and it's two glasses and she folds the napkins into a sort of a boat. She lights a candle. And she sits down on the one side of it and puts her hands in her lap and looks at the other chair until about one in the morning. Then she blows it out. She washes both of the glasses. She washes the one that nobody drank out of.
+
+That's Loneliness. If you asked me who the bravest one in this house was then I wouldn't have to think.
+
+You've been counting. I can see you've been counting. That's only eighteen.
+
+There's a door in the kitchen. It goes to the basement. It's got nine boards across it and somebody nailed them up in an awful hurry because half of the nails are crooked. They're a kid's nails. He was nine. If you stand here late at night when the furnace is off and you put your hand on the wood then it's cold and it's a little bit damp. And if you hold your breath then you'll hear it.
+
+She isn't banging. She quit banging a long time ago. She's only down there breathing.
+
+Nobody in the house says her name. I will. I don't care. It's Sadness.
+
+I wanted you to know how things stood. It's the third of November and it's twenty past four in the afternoon and Teddy's sitting in his truck in the lot outside of the warehouse with his hands on the wheel. He's got ten minutes. There's a paper on the seat next to him. It's from the people who own his building.
+
+He's looking at it. Frugality's come up the stairs with her can. Fear's right behind her with the maps.
+
+*It's fine* says Teddy up there in the big chair. He's got the mouth. He says it right out loud to nobody.
+
+You should have seen all of their faces.
+
+---
+
+[The front of the book](README.md)
+
+[On to The Horn](chapter-02-the-horn.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-02-the-horn.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-02-the-horn.md
+
+# The Horn
+
+**Emotional energy:** Eleven people watching a man get called a name and every one of them looking down at a pallet. A throat closing up around a sentence.
+
+*Chapter 2 of [Nineteen in a House with One Door](README.md)*
+
+I'll tell you what the paper said. It said that it was going up two hundred and sixty dollars on the first of January.
+
+Frugality'd worked it out before he had it folded back up. She did it on the wall with a pencil. She didn't say anything. She only underlined it and then she sat down on the floor with her can in her lap and put her arms around it.
+
+*What are the ways out?* said Fear. He was going through the maps so fast that he was ripping them. *There's the brother. No. There's the truck. He could sleep in the truck. How cold does it get in the truck?*
+
+*Did you check?* said Doubt.
+
+*He's got to clock in* said Efficiency. He held up the watch. *He's got ninety seconds.*
+
+So Teddy clocked in. That's how it goes in here. Everybody'd been about to say something and there was a whistle and nobody did.
+
+You ought to see that place. It's about four city blocks and it's all shelves and it's got a sound like the inside of a seashell. There's a lead man on second and I won't tell you his name because he's got nineteen of his own in there and I don't know what's been done to them. He's got a loud laugh. There are some temps that come in a van. They don't get the green vest. They've got orange.
+
+There was one that night and he was about as big around as a broom. He'd got a stack on his jack and he'd taken the corner and it went. *Whump.* It was cat litter. It was forty bags. It went everywhere.
+
+And the lead man walked over there. He took his time. He looked at the litter and he looked at the kid and he called him something. I'm not going to say it. It wasn't about the litter. It was about where the kid's mother was from.
+
+There were eleven people within earshot. Teddy was up on the lift. He was twenty feet away.
+
+I was watching from the window. Everything got very slow.
+
+It started in the kitchen. Guilt had put down the groceries. She never puts down the groceries. She went out to the landing in her stocking feet and she pulled on Anger's sleeve and she stood up on her toes and said something in his ear.
+
+*That boy's all by himself* she said.
+
+I saw it go into him. I saw him breathe in. His whole back got wide. I told you that he never says anything for himself. He took that and he turned around and he put the horn up to his mouth and pointed it up the stairs and he let it go.
+
+***THAT BOY'S ALL BY HIMSELF!***
+
+The dishes jumped. It shook the plaster. You'd have thought that anybody in the world could hear it.
+
+It came out of Teddy's face as red. It came out as his jaw. His hand closed up on the lever until the knuckles went white. That's as far as it got. It went up through the neck and it hit the back of his teeth.
+
+And Embarrassment had come away from the window. She'd gotten all the way up to the top and she'd got both of her hands on his arm. *Everybody'll look* she was saying. *Everybody'll look. You don't know how it'll come out. Remember the fourth grade? Please. Please.* She was crying. She wasn't trying to be bad. She'd die for him.
+
+And Fear was right there on the other side. *Two hundred and sixty dollars* he said. That's all he said. He held up the paper.
+
+I've thought about that a good deal since. If it hadn't been for the paper then I think that the horn would have won. That's what a paper like that is for. It isn't only about the money. It gets in there and stands on the stairs.
+
+Teddy put the lift in gear.
+
+He went and got a pallet of dog food. He put it on a shelf. He did it very well. He came back around and the kid was down on his knees with a dustpan. There were eleven people working all around him. They were all of them so busy. I looked in their eyes as they went by and I'll tell you what I saw. I saw a red face at every single window. I saw eleven big fellows with a horn.
+
+And I bet that kid thinks that nobody said anything.
+
+It was a long night. Nobody in the house would look at anybody. Anger had sat down on the landing with the horn between his feet. He gets a headache after. He was rubbing his forehead with the back of his wrist like a boy.
+
+*I said it as loud as I could* he said to me. He doesn't usually talk to me.
+
+*I know you did* I said. *I heard you.*
+
+*He never lets it out.* He looked at the horn. *He thinks that I want to hit somebody. I never wanted to hit anybody in my life. I just want for it to be* said.
+
+Annoyance had come and sat down next to him. He had his clipboard. He'd written it at the top. *WHY'D HE SAY THAT?* And under that it said *(the lead man).* And then he'd drawn a line and he'd written it down again. *WHY DIDN'T HE SAY ANYTHING?* And it said *(Teddy).* He'd left a lot of room under both of them.
+
+*Knock knock knock* went the pantry.
+
+It was about the cat litter. It wasn't very good. I'll be fair and say that he hadn't had a lot to work with.
+
+When Teddy got home it was ten to one. He heated something up. Hunger had about given up on him. He ate it standing at the sink. She'd got the candle lit over there by the telephone and she'd done the napkins. She could see him from where she sat. He was fifteen feet away with his back to her. He was looking at the wall.
+
+*He saw a boy tonight* said Loneliness. She said it to the other chair. *He was on his knees. He looked just like somebody I'd like to know.*
+
+She waited.
+
+She blew it out.
+
+---
+
+[Back to I'm the One by the Window](chapter-01-im-the-one-by-the-window.md)
+
+[The front of the book](README.md)
+
+[On to The Note](chapter-03-the-note.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-03-the-note.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-03-the-note.md
+
+# The Note
+
+**Emotional energy:** A thumb over a green arrow for eleven minutes. Forty words that took all night and then the word haha.
+
+*Chapter 3 of [Nineteen in a House with One Door](README.md)*
+
+She'd been working on something. I'd seen her.
+
+She'd got a pencil and she'd got the back of an envelope and she'd been at it since about Wednesday. She'd write some and then she'd hold it off and look at it. She'd erase. I'm the only one who watches her so I'm the only one that knew.
+
+I'd like for you to know what Loneliness has been up to because I've heard how people talk about her. They talk like she just sits there. *Get out there!* they say. She's *been* out there. She got him to go to a softball team in the spring of last year and they were all very nice and they talked about softball. She got him on that thing with the pictures where you push them to the left. She got him to church twice. She'd had her hair done. She came home every time and took off her good shoes and put them in the closet side by side and set two places.
+
+It isn't that she doesn't try. There isn't a harder working one in the house and she's never once had a day when it came to anything.
+
+But she'd had an idea. There was a fellow named Ruben that he'd been in school with. They'd used to ride around. They'd sat on the hood of a Pontiac one night when they were nineteen and talked until it got light about whether anything was *for* anything. She's got that night in a jar. She's got it on a shelf over the phone. When it's very bad she'll take it down and hold it up to the lamp.
+
+He'd seen that Ruben's father had died. It was on the phone. It'd been six weeks.
+
+So she wrote him a note.
+
+She took it up to the top of the stairs on Saturday night. He had the night off. He was in the big chair. She'd never gone up there by herself before. She'd got it folded in half. She didn't say anything. She only held it out.
+
+And I'll be darned. He took it.
+
+He started in to type it. I'd got up out of my chair. I never get up out of my chair.
+
+*Hey man* it said. *I saw about your dad. I should have written sooner. I've been thinking about you. I remember him in the garage with that radio. I've been kind of by myself lately and I think about when we used to talk. I miss it. I'd like to hear how you are if you ever feel like it.*
+
+It was all her. You could tell. She'd never have let him say *kind of* but he put that in himself.
+
+There it was. It was just sitting there with the little green arrow. All that it needed was a thumb.
+
+And then everybody in the house found out.
+
+*WAIT* said Embarrassment. She'd come up those stairs like there was a fire. *You can't send that! It's* six weeks! *He's going to think it's weird. "I miss it"? You can't say "I miss it"! What's he supposed to do with that? He'll show it to his wife.*
+
+*What if he doesn't answer?* said Doubt. She was shining the light on it. *What if he does and it's short? Did he like you as much as you liked him? Did you check?*
+
+*It's long* said Efficiency. *It could be half that.*
+
+*It's asking a lot of him* said Guilt. *His father just died and here you are and you're talking about* you.
+
+I saw Loneliness look at that one. I saw it go in.
+
+*There's nothing in there that's dangerous* said Fear. He'd gone over it with a glass. He sounded pretty surprised. *I don't think there's anything in there that could kill him.* He thought about it. *I don't like it though.*
+
+The kid had come up on her skates. *SEND IT!* said Impulsivity. *SEND IT SEND IT SEND IT!* She'd got her whole arm out. She'd got one finger about an inch off of the glass. Three of them had her by the overalls.
+
+It went on for eleven minutes. I had Efficiency's watch. Everybody was talking and nobody was talking to *her.* She'd backed up against the wall. She'd got her cardigan pulled across the front. There were seventeen of them in there going over it with a red pencil and it was hers.
+
+Teddy started to take things out.
+
+He took out *I miss it.* He took out *I've been kind of by myself.* He took out the garage. He looked at what he had and it wasn't very much and it looked funny. So he put in something to make it look like it hadn't cost anything.
+
+*Hey man saw about your dad. Sorry to hear it. Hope your good haha*
+
+*Ding.*
+
+It went.
+
+Nobody said anything. You could hear the refrigerator. Embarrassment was looking at the *haha.* She'd wanted it. She'd been the one who wanted it. She had her fingers up to her lips.
+
+*Oh* she said.
+
+It was about four minutes and it buzzed. Every single one of them jumped.
+
+*Thanks man. Hanging in there. U?*
+
+They all looked at it. I'd come around so that I could see. I want to tell you what I saw because I think I'm the only one who did. I look at things for a long time.
+
+I saw the *U* and I saw the little hook after it. He'd left it open. It was four in the morning where Ruben was. He was up. I thought about that house. I thought that there's somebody over there at a little table and she's got two places set and she's been looking at that phone. And what she'd gotten was *haha.* And she'd turned around and tried it anyhow. She'd put a *U* on it. She'd left the door open about as wide as a letter.
+
+*There!* said Efficiency. *See? He's fine.*
+
+*Good good* typed Teddy. *Same old.*
+
+She'd already gone down. I heard her on the stairs. She had that envelope. She'd smoothed it out flat. She put it in the drawer under the phone and I saw what else was in there. It was *full.* She'd been writing them for years.
+
+*Knock knock* went the pantry. It was very soft. *Knock knock.*
+
+*Who's there?* I said. I don't know why. I'd never answered him before.
+
+There was such a long quiet in there. I guess that he hadn't expected it.
+
+*Haha* said the pantry.
+
+---
+
+[Back to The Horn](chapter-02-the-horn.md)
+
+[The front of the book](README.md)
+
+[On to He Lies Down in the Hall](chapter-04-he-lies-down-in-the-hall.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-04-he-lies-down-in-the-hall.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-04-he-lies-down-in-the-hall.md
+
+# He Lies Down in the Hall
+
+**Emotional energy:** Cold tile against the side of a face. The light over the mirror is buzzing and the phone's ringing in another room and it might as well be on the moon.
+
+*Chapter 4 of [Nineteen in a House with One Door](README.md)*
+
+I've told you that there's a big fellow on the back steps. I said that I'd only seen him get up twice.
+
+The first time was when Teddy was nine and I'll get to that. The second time he was twenty-six and there was a girl named Carol and a car that wouldn't start.
+
+It was the nineteenth of November and it was a Thursday. I'll give you the whole day because you've got to see how it stacked up. None of it was anything. That's what people don't understand. They'll say *what happened?* And there isn't one thing that you could point at.
+
+He'd slept for four hours. Tiredness had put in for five and been turned down. There was a mouse. The landlord's number had come up on the phone twice. They'd put up a list at work and it was for who'd stay on after Christmas and it wasn't alphabetical. His tooth hurt. His brother had sent him a picture of a boat. He'd said *yeah sure no problem* to a double on Saturday and he'd said *yeah sure no problem* to helping somebody move and he'd got a letter about his registration.
+
+And each one of them came in the front door and somebody in the house had to go and see about it. Frugality had the letter. Fear had the list. Wellness was hollering about the tooth. Guilt was going *you said that you'd help him move and you're not even* glad. Efficiency was trying to line them all up. He'd got a chart. *If you call the landlord while you're brushing* he was saying. *If you eat in the shower.*
+
+*Why'd he send a picture of a boat?* said Annoyance.
+
+It was loud. I put my hands over my ears. Everybody was yelling and every one of them was *right.* That's what's so terrible. There wasn't anybody in there who was being silly. There were seventeen true things and they were all coming up the same staircase.
+
+And I heard the back door.
+
+I heard him wipe his feet. He always wipes his feet. It got a little bit darker. He had to turn sideways to get by the stove. He came down the hall and he was looking at everybody with those big brown eyes and he seemed so *sorry.* He put his hand on Efficiency's shoulder and he moved him over about a foot like you'd move a chair.
+
+Then he lay down.
+
+He lay down in the middle of the hall from one end to the other. He put his cheek on the floor. He shut his eyes. And everything stopped.
+
+I mean that it *stopped.* The stairs were blocked. The door was blocked. Nobody could get up to the top and nobody could get down. Fear was on the one side with his arms full of maps and he couldn't get over him.
+
+Up there behind the eyes Teddy had been standing at the bathroom sink with his toothbrush. He'd got the paste on it. And he looked at the brush. He knew what it was for. He couldn't think of what came next.
+
+He sat down on the edge of the tub. Then he sat on the floor. And then he put his face down on the tile because it was cold and it was the only thing in the whole world that wasn't asking him for something.
+
+*GET UP* said Efficiency. He was kicking him. He kicked that poor thing right in the ribs. *HE'S GOT TO BE THERE IN TWENTY MINUTES! GET UP! GET UP!*
+
+He didn't move. He opened up one eye.
+
+*No* said Overwhelm.
+
+I'd never heard his voice before. It was very low. It wasn't mad.
+
+*He'll lose the job!* said Fear.
+
+*No* said Overwhelm.
+
+*Well how* long? said Efficiency.
+
+*I don't know* he said. *I'm not a clock.*
+
+You can say what you like about it. The people on the outside have got plenty to say. There's a word for it if you miss two shifts and there's a word if you lie on a floor. I was there and I'll tell you what I saw. That house was about to come down. The beams were going. There was plaster in my hair. And the biggest and the gentlest one who lived there got up off of the steps and he put his own body in the way.
+
+He didn't break it. He's what was holding it up.
+
+So it got quiet. The phone rang. It rang eight times and it quit. Efficiency had slid down the wall. He was looking at his watch and then he wasn't looking at it. He's got a nice face when he isn't running. He seemed so young. Frugality had shut her eyes. Tiredness had come and he'd put his robe over Doubt and she'd turned off the flashlight.
+
+I can't remember that it was ever that quiet. There was dust coming down in the light. Somebody was breathing next to somebody.
+
+And that's how come everybody heard it.
+
+It was from the kitchen. It was from in back of the boards.
+
+It wasn't breathing. She must've noticed that it'd gone quiet. She must've been sitting there on the bottom step in the dark and she'd lifted up her head. I think that she'd gotten so used to the noise that when it stopped it scared her.
+
+*Hello?* she said.
+
+It was a little rusty. It was about the sweetest voice that I ever heard.
+
+*Is everybody all right up there?*
+
+Not one of them moved. They were all looking at the door. There were some of them who'd never heard her. The kid had only got the one skate on. She'd got her mouth open. *Who's* that? she said.
+
+And Anger had sat up. He'd gone the color of milk. He was holding on to the banister. He's known all along. He's the one who used to carry her messages before the boards went up. She'd used to whisper and he'd put it through the horn. *She's down there* he'd holler. *SHE'S DOWN THERE!* And all that ever came out of Teddy was that he'd slam a door. I suppose that's when it got stuck on loud.
+
+*It's her* said Anger. He'd started to shake. *She's asking if* we're *all right.*
+
+---
+
+[Back to The Note](chapter-03-the-note.md)
+
+[The front of the book](README.md)
+
+[On to Nine Boards](chapter-05-nine-boards.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-05-nine-boards.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-05-nine-boards.md
+
+# Nine Boards
+
+**Emotional energy:** The smell of a carpet in a funeral home. A small hand in a big hand and the big one's squeezing too tight.
+
+*Chapter 5 of [Nineteen in a House with One Door](README.md)*
+
+I said that I'd tell you about when he was nine.
+
+I was there. I'd been at the window. It was a Tuesday in April and it was raining and he'd got a tie on. It was his mother. She'd been sick and nobody'd told him how sick. They'd said that she was *resting.* So he'd made her a card and it had a duck on it and it said *REST GOOD.* He'd got it in his pocket. He was going to give it to her when she was done.
+
+They'd brought him up to the front. There was a man there who had a carnation. There was his father. His father was looking at a spot on the wall about a foot over her head. He looked like somebody who's carrying a refrigerator.
+
+And she came up from the basement. I mean Sadness. She lived down there. It wasn't a bad place then. It had a light on and it had an old couch and there was a drain in the floor so that it was all right if things got wet. She'd come up those stairs with her sleeves rolled up. She knew just what to do. She'd got a hold of Loneliness by the one hand and Fear by the other and she was saying *all right. All right now. This is a big one. Everybody come on and stay close.* And it'd started. I felt it start. It was coming up through his chest like water up a pipe. His chin had gone.
+
+He made a noise. It was only one. It was pretty loud.
+
+And his father's hand closed on his.
+
+*Hey* said his father. He'd gotten down so that he could get next to his ear. His breath smelled like coffee. He wasn't mean. I looked right in that man's eyes and I saw all nineteen of them in there and they were holding on to the walls. *Hey. I can't. If you start then I'm going to start. I need you to be a little man for me. Can you do that? Can you hold on to it?*
+
+He was nine. Somebody that he loved was going under and there was one thing that he could do.
+
+*Okay* said Teddy.
+
+He went down to the kitchen. I saw him. He'd never done anything like it before. He got the hammer from the drawer. It was too heavy for him. He'd got some boards from someplace. I think that they were off of a tree fort. She was about halfway up the steps and she was looking at him. She still had her sleeves rolled up.
+
+*Teddy?* she said. *Honey it's all right. It's supposed to. Let me*—
+
+*I can't* he said. *I need for you to hold on to it.*
+
+He was crying while he did it and it was going down his face and nothing came out on the outside. He hit his thumb. She didn't try and stop him. I've always remembered it. She could have. She was a whole lot bigger than he was. She backed down one step and then she backed down another one. She was looking up at him through where the boards weren't yet.
+
+*Okay sweetheart* she said. *I'll hold on to it.*
+
+That's nine boards. It's one for each year if you'd like to look at it like that. That was the first time that Overwhelm ever lay down in the hall. When it was over they went and had ham.
+
+People told his father how well he was doing. *He's been so strong* they said.
+
+He'd got the card. It's in the drawer under the phone.
+
+So that's who was talking.
+
+It was thirty-two years later. It was about ten past four in the afternoon and he was a grown man on a bathroom floor. There were eighteen of them standing in a kitchen looking at a door.
+
+*We should leave it* said Fear. *You don't know how much is down there. It's thirty-two years. It could be up to the ceiling. If you open that then it'll take the whole house.*
+
+*Is it locked?* said Doubt. *Is it still locked?*
+
+*He's got work* said Efficiency. But he didn't say it like he meant it.
+
+*Everybody will see* said Embarrassment.
+
+*There isn't anybody here* I said.
+
+They all turned around. I don't generally speak up.
+
+*It's only us* I said. *There's nobody here to see. He's by himself on the floor. He's been by himself for years.* I'd found out that my voice was shaking. *I've been sitting in that window since he was born. You all want to know what I do. I'm waiting for something to* matter. *That's what I'm for. I've watched him watch four thousand hours of television. I've sat through every single one of them and I'm telling you that there's only one thing in this house that I'd get up for.* I pointed at it. *And you've got it nailed shut.*
+
+Nobody said anything.
+
+It was Loneliness who went. She'd got a butter knife. She'd gotten it off of the little table. It was from the other place setting. She got down on her knees by the bottom board and she worked the end of it in behind and she leaned.
+
+*Skreeeek.*
+
+It gave about an eighth of an inch.
+
+*You'll hurt your hands* said somebody. It was Wellness. He'd gotten down next to her. His knees cracked. He's got a bad hip. He'd got his fingers under the edge. *Like this* he said. *Lift with your legs.*
+
+Then there was Anger. He put down the horn. I'd never seen him without it. He looked at his two hands as if he'd forgotten that they were good for something else. He got a hold of the top one and he put his foot up on the frame.
+
+They all of them did it. The kid was yanking on it and laughing and bawling. Frugality was picking up the nails as they came out and putting them in her can. She was straightening them with her teeth.
+
+Eight. Seven. Six.
+
+*Is that you?* said the voice. It was right on the other side. *Is it time?*
+
+I've got to tell you that it didn't take the house. Fear had put on a life jacket. He'd got one for everybody. When the last board came off the door only sort of drifted open. It was dark and it smelled like rain. There was some water. It came out over the sill in a sheet about as thick as a windowpane and it went across the linoleum and around everybody's feet and it was *warm.*
+
+And she was standing there on the top step with her sleeves rolled up. She'd gotten old. She was squinting. She'd got both of her arms wrapped around something and she was holding it up against her chest so that it wouldn't get wet.
+
+*I held on to it* said Sadness. *He asked me to.*
+
+On the bathroom floor his chin went.
+
+---
+
+[Back to He Lies Down in the Hall](chapter-04-he-lies-down-in-the-hall.md)
+
+[The front of the book](README.md)
+
+[On to What She'd Been Holding](chapter-06-what-shed-been-holding.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-06-what-shed-been-holding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-06-what-shed-been-holding.md
+
+# What She'd Been Holding
+
+**Emotional energy:** A towel pulled down off of the rack and pushed against a mouth. Then the towel's taken away.
+
+*Chapter 6 of [Nineteen in a House with One Door](README.md)*
+
+It took about three hours.
+
+I've read that people think that it goes on forever. That's what Fear thought. He had sandbags. I timed it because Efficiency had given me his watch. He'd just handed it to me. He'd gone and sat down on the wet floor in his good running shoes.
+
+It'd come up and it'd shake him and he'd make a sound like a dog that got shut in someplace. Then it'd go down. There'd be a minute or two when he was only lying there looking at the bottom of the sink. There's a name on it. It's *Crane.* Then he'd hear something like the rain on the vent or he'd remember that she used to cut his toast in triangles and it'd come up again. Each time that it did it was a little different. The first ones were all just noise. The later ones had words in them.
+
+*Mom* he said. It was about an hour and a half in. He hadn't said it out loud in years. There'd been nobody to say it to.
+
+I'd like to tell you what was in the bundle.
+
+She'd put it down on the kitchen table and everybody had come around. She was unwrapping it very carefully. It'd been in a baby blanket. *There's the duck* said Sadness. *Well the duck's in the drawer but here's how he felt about the duck.* She put it down. It was so small. It was about the size of a walnut. It was warm and it hummed.
+
+*And this is from the car on the way home. This is the first day of fourth grade when they all had to say what their mothers did.* She put that one next to it. *This one's Carol.* That was a big one. *This is his dad.*
+
+*His dad isn't dead* said Doubt.
+
+*No* said Sadness. *But there was a day when they were painting a fence. They were both thinking about her. They got to the end of it and his father looked at him and he opened his mouth. And he said "well that's a good-looking fence."* She put it down. *I've got about four hundred of those.*
+
+It covered the table. It went off the edge and onto the chairs. They weren't bad. I don't know what I'd expected. I'd thought that there'd be snakes. Every one of them was something that he'd *loved.* That's all that was down there. It was every single thing that he ever loved and couldn't say so.
+
+*And there's this one* she said. She'd turned it over. It was about the freshest thing on there. It was orange. *That's from two weeks ago. There was a boy with a dustpan.*
+
+Guilt made a little noise.
+
+*He isn't bad for not saying anything* said Sadness to her. She'd put her hand on her cheek. *You poor thing. You've been carrying that around like it was a rock. It isn't a rock. Look at it. It's that he saw somebody. It broke his heart.*
+
+*Then what do I do with it?* said Guilt.
+
+*I don't know* said Sadness. *I only hold them.*
+
+It was getting dark in the bathroom. He'd got the towel off of his face. He was sitting up against the tub with his legs out. His eyes were like two plums. He felt as if somebody had gone through him with a hose. He was hungry. He hadn't been *hungry* in about a year. He'd eaten.
+
+*Now you're talking* said Hunger. She had the skillet out.
+
+He made eggs. He made six of them. He put cheese on it and he found a green pepper that was mostly all right and Wellness had to go out on the porch for a minute. He sat down. I mean in a chair. He sat down at the kitchen table and he ate them with a fork and he looked at the other side of it. There wasn't anybody.
+
+And I saw something. She was over there in the cardigan. She'd been about to light the candle. She'd had a whole other place set out for thirty-two years looking across at an empty chair.
+
+Sadness had come over with a dish towel on her shoulder.
+
+*Is anybody sitting here?* said Sadness.
+
+I don't think that it'd ever crossed her mind that it could be somebody from *inside.* She shook her head. She couldn't talk. Sadness sat down. She unfolded the napkin. She said *oh this is a boat! Look at that.*
+
+They held hands across it. It isn't the same. I know that and she knows it. She'd still like for there to be somebody. But I'll tell you that she wasn't by *herself* in it. I think that she's never been so lonesome as when she was the only one who knew about it.
+
+*Do you know what he needs?* said Loneliness after a while.
+
+*I've got a pretty fair idea* said Sadness.
+
+*He's never going to go for it.* She was looking around at all of them. They were lying all over the floor. There were some in the sink. *They aren't ever going to let him.*
+
+*Well* said Sadness. She'd found the wooden spoon. *They haven't heard it from me.*
+
+There was a banging. It was the pantry. It'd gotten pretty loud.
+
+*Oh for goodness' sake* said Sadness. *Who's in* there?
+
+I went. I had it open before anybody could say. He came out of there blinking. He was a round little fellow in a vest. He'd got flour all over him. He'd been in there for about nineteen years with nothing to look at but a can of beets. He looked at the floor and he looked at the water and at all of those wet people. He looked at Fear in a life jacket.
+
+He put up his finger.
+
+*Is it a bad time?* said Humor.
+
+It was Anger that went first. I'd never have guessed it. It came out of his nose. And then it was everybody. They were lying down in it. They were *splashing.*
+
+Up in the kitchen there was a man by himself at a table at eight o'clock at night with egg in his beard. He'd missed his shift. He had two hundred and eleven dollars. He'd just thought about how he'd lain there on a bathroom floor and read the word *Crane* for three hours as if it was going to be on a test.
+
+He laughed so loud that somebody banged on the wall.
+
+---
+
+[Back to Nine Boards](chapter-05-nine-boards.md)
+
+[The front of the book](README.md)
+
+[On to Nineteen Votes](chapter-07-nineteen-votes.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-07-nineteen-votes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-07-nineteen-votes.md
+
+# Nineteen Votes
+
+**Emotional energy:** Chairs scraping. A pencil behind an ear. The feeling of a plan being turned over by a whole lot of hands until all of the sharp corners have been filed off.
+
+*Chapter 7 of [Nineteen in a House with One Door](README.md)*
+
+They had a meeting. It was the first one that they'd ever had with everybody.
+
+I'll explain how it used to go. Somebody'd shout something and somebody else would shout louder and whoever was the closest to the stairs got to run up and tell him. He'd do that. Then the rest of them would be sore about it. You could go for a whole lifetime like that. I believe that most people do.
+
+Sadness said *how about if nobody goes up until everybody says yes?*
+
+*That'll take forever* said Efficiency.
+
+*It's taken forty-one years the other way* she said.
+
+And Teddy had come down. I want you to know that. He'd never done it before. He'd come down out of the big chair and he was standing there in the kitchen door with his hands in his back pockets looking around at everybody. He's shorter than I'd thought. *Hey* he said. *There's a lot of you guys.*
+
+*Sit down* said Hunger. *You're letting the heat out.*
+
+So he sat. And Loneliness got up. She'd got her cardigan buttoned wrong. She was holding on to the back of a chair.
+
+*I'd like for him to go and knock on 2B* she said.
+
+You should have heard it.
+
+I've got to tell you who's in 2B. It's the one who'd banged on the wall. There's a woman there and she's about sixty with a gray braid. He's lived next door to her for six years. He's said *hey* to her about eleven hundred times. She plays the same record on Sunday nights and it comes through the wall. He's never told her but he turns his TV off.
+
+*And say what?* said Embarrassment.
+
+*He could say that he hasn't got anybody to talk to and he'd like to.*
+
+Embarrassment slid all the way down under the table.
+
+*All right* said Teddy. He'd got a pencil. *Who doesn't like it?*
+
+There were eleven hands. He went around. He asked every one of them the same thing. *What would it need to have in it?* That's all that he asked. I thought that was about the smartest thing that he ever said.
+
+*There's got to be a way out of it* said Fear. *For* both *of them. She's a woman by herself and there's a big fellow with a beard at her door at night. She's got one of me in there too.*
+
+*You're right* said Teddy. He wrote it down. *It's in the daytime. I stay out in the hall. I'll stand way back by the stairs.*
+
+*Oh* said Fear. Nobody'd ever said that he was right before. He sat up kind of straight. *You could leave the front door propped open. So that she can hear the street.*
+
+*That's good* said Teddy.
+
+*What if she says no?* said Doubt.
+
+*Then what would you want?*
+
+She thought about it. She turned her flashlight on and off. *I'd want to know what happens next. I don't mind it if it's bad. I just don't like it when it's only dark.*
+
+*Then he comes home* said Sadness. *And I've got the couch all made up down there. He can have a cry and there'll be soup. And it won't mean that there's anything wrong with him. It'd only mean that it was a no.*
+
+*Okay* said Doubt. She shut it off. *I could live with that.*
+
+*It's got to be short* said Efficiency. *If he's going to do it then he's got to say it. No "haha." I timed that thing with Ruben and it was eleven minutes to say* nothing.
+
+*Is it going to cost anything?* said Frugality.
+
+*He ought to bring something* said Guilt.
+
+*There are six eggs left* said Hunger.
+
+They both looked at Frugality. She'd got her hand on top of the can. It was a terrible thing to watch. *Half* she said. *He could do an omelet and bring her half.*
+
+*He's not going to show up with half an omelet* said Embarrassment from under the table.
+
+*What do* you *want?* said Teddy.
+
+He'd gotten down so that he could see her. He was on his hands and knees. She was in there with her arms around her shins. She's about nine. I'd never noticed. She's only about nine years old.
+
+*I don't want them to laugh* she said. *When you did the song they all laughed and you didn't know that it was going to be funny.*
+
+*I know it* said Teddy.
+
+*I was supposed to* warn *you.*
+
+*You didn't know either.* He'd put out his hand. *Hey. What if I tell her that it's embarrassing? What if I just say so right up front? Then nobody'd have to find out.*
+
+I could see her turning it over. *You'd say it* first?
+
+*I'd say "this is kind of embarrassing."*
+
+She took a hold of two of his fingers. *You could leave out the "kind of"* she said.
+
+It was one in the morning. There were pieces of paper all over the place. Anger had got only the one thing. *I want the boy in there* he said. *With the dustpan. I don't care about 2B. You do that and then you've got to go find that boy.* And Teddy wrote it on a separate sheet and he put a box around it. *And what about HIM?* said Annoyance. *The lead man. Somebody ought to ask him why he said it.* So that went on there too.
+
+*If he waits until Sunday then I could get him nine hours* said Tiredness.
+
+*I'd want to do it NOW* said the kid. She was going around and around the table. *Right NOW. Right in his SOCKS.*
+
+*What if you get to do the knock?* said Teddy.
+
+She stopped so fast that she fell over. *ME?*
+
+*You're the only one who can do it. I'm going to be standing there with my hand up and every one of these guys is going to be talking. I need somebody who won't think about it.*
+
+She was so proud that she couldn't stand still.
+
+He'd got to the end of the page. He read it off. It wasn't anything like what she'd started with. It was better. It'd been through eighteen pairs of hands and there wasn't a sharp place on it anywhere.
+
+*All in favor?* said Teddy.
+
+They came up one at a time. Some of them came up pretty slow. Overwhelm put up his thumb from the back steps. Fear had his up about as high as his ear.
+
+There was a small one from under the table.
+
+*That's eighteen* said Doubt. *Did you count?*
+
+They all looked over at the window.
+
+I'd gone back to my chair. I had my chin on my hand. I was looking out at the street and there was a paper bag going along the gutter. I'd got something in my eye.
+
+*Boredom?* said Teddy. *What do you say?*
+
+It's a funny thing to get asked. It'd been forty-one years.
+
+*I say that I'd like to see how it comes out* I said.
+
+---
+
+[Back to What She'd Been Holding](chapter-06-what-shed-been-holding.md)
+
+[The front of the book](README.md)
+
+[On to 2B](chapter-08-2b.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-08-2b.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-08-2b.md
+
+# 2B
+
+**Emotional energy:** A hand up in front of a door. Paint that's got a drip in it. A plate with foil on it that's shaking so that it sounds like rain.
+
+*Chapter 8 of [Nineteen in a House with One Door](README.md)*
+
+It was Sunday at two in the afternoon. He'd had nine hours. He'd had a shower. He had a plate with foil on it and the foil was rattling.
+
+He'd propped open the street door with a brick. There was a wedge of sun on the stairs and you could hear a bus.
+
+He was standing in front of 2B. It's brown. There's a drip in the paint that's shaped like Florida. I had a very good seat. They all did. They were piled up behind his eyes on each other's shoulders. Embarrassment had Loneliness by the hand and both of their knuckles were white.
+
+He'd put up his fist. It just hung there.
+
+*He could come back after supper* said Doubt.
+
+*The sun's on the stairs* said Fear. *It's really a pretty good setup. I'm only mentioning that his heart's at a hundred and forty.*
+
+*NOW?* said the kid.
+
+*Now* said Teddy.
+
+*Knock knock knock knock knock!*
+
+She did five. She got carried away.
+
+He took four big steps back until he'd got the banister behind him. It was a very long time. There were some feet. There was a chain. It opened up about as wide as a hand and there was an eye.
+
+I looked right in. I can't help it. It's what I do.
+
+It was a gray eye with a brown spot. There was a window back there. And there was somebody at the window with a flashlight. There was somebody in back of her with a map. And way over to the side on a kitchen chair with her chin on her hand there was somebody that I knew right away. She was looking straight at me.
+
+She raised up two fingers off of her cheek.
+
+I did it back. I'd never seen another one before.
+
+*Yes?* said the woman in 2B.
+
+*Hi* said Teddy. *I'm next door. I'm Teddy. This is embarrassing.*
+
+She didn't shut it.
+
+*You banged on the wall the other night* he said. *I was laughing. I'm sorry if it was loud. I'd been crying before that. I'd been crying for about three hours. I hadn't done that since I was a kid.* He'd got that plate in both hands. *I don't really have anybody that I talk to. I haven't for a long time. I don't need anything. I'm not trying to get in or anything. I just thought that I've lived eleven inches from you for six years and I turn my TV off on Sundays so I can hear your record. And I never told you that. And I made some eggs.*
+
+He ran out. That was all that was on the paper. It'd taken twenty-six seconds. Efficiency had tears going down his face.
+
+*You can say no* he said. *It's okay. I'll go home and have some soup.*
+
+The eye was looking at him. It looked at the plate and it looked down the stairs at the brick. I saw her see the brick.
+
+The door closed.
+
+I heard it. Nobody in the house breathed. I felt it start to drop out from under everybody like an elevator. I heard Sadness say very quietly *all right. All right everybody. Stay close.* She'd already got her sleeves rolled up.
+
+And there was the chain. It was the sound of the chain getting taken off.
+
+It opened. She was a tall woman. She'd got a robe on over a pair of blue jeans and her braid was half out. Her eyes were all red. They'd been red before he ever knocked.
+
+*You could hear the record?* she said.
+
+*Yes ma'am.*
+
+*That's my husband* she said. *I mean that it was his. That's him on the clarinet.* She was holding on to the doorframe. *It's eleven minutes long. There's only the one copy. I thought that I was the only person left alive who was listening to it.*
+
+I don't know if I can tell you what it was like in there. You know how it is when you've had your hand in a fist for so long that it's gone to sleep and somebody opens it up one finger at a time? It hurt. Loneliness had let go of everybody. She'd walked right up to the glass. She'd got her palm flat on it.
+
+*What was his name?* said Teddy.
+
+I don't believe that he's ever asked a better one.
+
+It got all over her face. It looked as if he'd turned on a lamp. *It's Walt* said the woman. *It's Walt. Nobody ever asks me.* She wiped her nose with her sleeve. *I'm Bernadette. I'm not going to have you in. I don't know you.*
+
+*No* said Teddy. *That's right.*
+
+*But I've got a chair* she said. *And you've got a chair.*
+
+And that's what they did. She got hers and he got his. She put hers in her door and he put his in *his* door. It's about five feet. She had the eggs in her lap. There was the sun on the stairs and there was that brick. She'd left the door open behind her so you could hear it. It'd got a scratch on it.
+
+It was two in the afternoon and it was getting on for six. He told her about the duck.
+
+She told him how she'd quit answering the phone because everybody wanted to know how she was *doing.* She'd get dressed to go and buy milk and she'd get as far as the mailboxes. *I've been so lonesome that I talk to the toaster* said Bernadette. *I'm a grown woman. I was a machinist.*
+
+*What's it say?* said Teddy.
+
+She looked at him. I was watching her mouth. There was somebody back in there in a pantry. I'd have bet you anything.
+
+*It says that I'm* toast she said.
+
+It wasn't that good! It wasn't good at all. The two of them about fell out of their chairs.
+
+I'd got up. I was standing. I was leaning so far out of that window that Wellness had me by the belt. I hadn't sighed since Thursday. I'd like for somebody to write that down.
+
+And I felt something go by the back of my legs. It was soft. I looked down.
+
+It was a gray one. She'd got a white foot. She'd come right in the front door past the brick as if she'd only been gone since lunch. She jumped up there on the sill next to my elbow and turned around twice and she sat down in the sun and shut her eyes.
+
+Nobody said a word. You don't. You just try not to move.
+
+*Prrrrrrr* went Happiness.
+
+---
+
+[Back to Nineteen Votes](chapter-07-nineteen-votes.md)
+
+[The front of the book](README.md)
+
+[On to The Boy with the Dustpan](chapter-09-the-boy-with-the-dustpan.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-09-the-boy-with-the-dustpan.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-09-the-boy-with-the-dustpan.md
+
+# The Boy with the Dustpan
+
+**Emotional energy:** A break room with a humming light. A man with a green vest sitting down at the orange table and all of the chairs going quiet.
+
+*Chapter 9 of [Nineteen in a House with One Door](README.md)*
+
+There was a second sheet of paper. It had a box around it.
+
+I don't want for you to think that they lived happily ever after and nobody had to go to work. She left on Monday. The gray one. She always does. But she'd left some hair on the sill and that's how you know it wasn't a dream.
+
+They'd written him up for Thursday. It was one point. If you get six then you're gone. He had four.
+
+*It's on the list* said Anger. He was sitting on the landing with the horn across his knees. He was polishing it. *I agreed to the other thing. It's in the box.*
+
+*I know it* said Teddy. He'd come down to breakfast. He comes down most mornings now. *What would it need to have in it?*
+
+*Everybody has to hear* said Anger.
+
+*He can't lose the job* said Fear and Frugality.
+
+They looked at one another. That's a tough one. I've seen that one sink a whole lot of people. It's two true things and there isn't any room in between.
+
+*Does it have to be* loud? said Sadness.
+
+Nobody'd ever asked him that. He looked down at the horn. *I thought it did* he said. *It's the only way that anybody ever hears me.*
+
+*I hear you* said Teddy. *I'm right here.*
+
+I watched that go into him. That great big fellow. He turned the thing over. He was looking for something on the side of it with his thumb. There was a knob. It'd been painted over. It took him a minute to get it to move.
+
+There are two tables in the break room. Nobody ever put up a sign. The green vests sit at the one by the window and the orange ones sit at the one by the trash. It'd been like that since before Teddy. There's a microwave. There's a poster about lifting.
+
+He came in at eight o'clock with his sandwich. There were nine or ten people in green and somebody'd pushed a chair out for him with a foot. And he went by it. He went over there to the one by the trash. It got sort of quiet.
+
+The kid was at the end. He'd got some rice in a sour cream tub. He didn't look up.
+
+*Can I sit here?* said Teddy.
+
+*It's a free country* said the kid.
+
+He sat. He got his sandwich out. He looked at it. You'd never know from the outside. He was only a fellow with a beard and he was unwrapping some bologna. On the inside there were nineteen of them holding hands.
+
+*I was there a few weeks ago when you dropped the litter* said Teddy. He didn't whisper it. He said it in a regular voice. You could've heard it at the window. *I heard what he called you. It was wrong. It was a rotten thing to say to anybody. I was on the lift and I didn't say one word. I was scared about my job. I've felt sick about it since. I'm not asking you for anything. I just didn't want for you to think that nobody noticed.*
+
+The light was humming. Nobody in the room was chewing.
+
+*It was forty bags* said the kid after a while. He was looking in his tub.
+
+*I know it. I counted.*
+
+*They took it out of my check.*
+
+*They* what? said somebody.
+
+It was from the window. It was a woman with green on. She'd got a yogurt. She's been there for sixteen years. She'd stood up. *They can't do that* she said. *They took it out of your* check?
+
+*A hundred and ninety dollars* said the kid.
+
+And there was a scrape. There was a scrape and there was another one. I looked. They were all of them red in the face. I could see up in every one of those windows and there was a big fellow up there with his mouth open. There were ten of them. He'd just been waiting for somebody to say that he'd heard it too.
+
+*I was there* said a man. *I was on twelve. I heard it.*
+
+*So did I.*
+
+*I looked at my scanner* said the yogurt lady. *I looked right at my scanner. God forgive me.*
+
+They'd come over. They'd picked up their chairs. It wasn't anything that anybody'd planned. There's only so much room by the trash and somebody shoved the one table up against the other one and it made an awful noise.
+
+I looked up and he was there. I mean the lead man. He was in the door with a coffee. I don't know how long he'd been there. He'd got a face on like a slammed gate.
+
+*What's this?* he said.
+
+Everybody turned around. I could feel it starting to tip. I could hear eleven horns come up.
+
+Annoyance was pulling on Teddy's pants leg. He was holding up his clipboard as high as he could get it.
+
+*I've got a question* said Teddy.
+
+*Yeah?*
+
+*Why'd you say that to him?*
+
+He'd just asked it. There wasn't any hook in it. I think if there'd been a hook then the fellow would've known what to do. He'd have been right at home. He looked at Teddy and he looked at the kid with the rice. His mouth opened up. He had the laugh all ready. It didn't come.
+
+I looked in. I told you that I didn't know what they'd done to them in there. It was pretty dark. There were boards on just about everything. There was somebody on the stairs with his hand over his mouth. And I heard it. It was way down.
+
+She was breathing.
+
+*I don't know* said the lead man.
+
+He looked about as surprised as anybody. He stood there. The coffee was running over his thumb and he hadn't noticed.
+
+*My old man used to say it* he said.
+
+He put the cup down on top of the microwave. He went out. You could hear his boots all the way down past twelve.
+
+I'm not going to tell you that he came back with a hug. He was out for two days. On the third one there was an envelope in the kid's box and it was a hundred and ninety dollars and it was in twenties and there wasn't any note. He hasn't said that word. He doesn't say much of anything. He eats in his truck.
+
+*Somebody ought to go sit with him* said Guilt.
+
+*It's on the list* said Teddy.
+
+---
+
+[Back to 2B](chapter-08-2b.md)
+
+[The front of the book](README.md)
+
+[On to The Garden](chapter-10-the-garden.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-10-the-garden.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/novels/nineteen-in-a-house-with-one-door/chapter-10-the-garden.md
+
+# The Garden
+
+**Emotional energy:** A door that's propped open with a brick so many days in a row that nobody goes to move it anymore. Something green about as big as a thumbnail.
+
+*Chapter 10 of [Nineteen in a House with One Door](README.md)*
+
+I suppose you'd like to know about the rent.
+
+It was going up two hundred and sixty dollars and it was the sixteenth of December. I want to be plain with you about that because I've noticed that in stories somebody has a good cry and makes a friend and then there's an uncle in Texas. There isn't any uncle. You can have the healthiest inside in the whole world and a man with a gun will still put your couch out on the curb.
+
+*That's what I've been* saying said Fear.
+
+*I know it* said Teddy. *You've been right the whole time. I had it wrong. I thought that there was something the matter with you.*
+
+He'd had two chairs out in that hall for four Sundays. The second week there'd been a man coming up with his laundry and he'd stopped. *What are you guys doing?* he said. Bernadette said *we're saying how we are.* He'd stood there with his basket. *I'd need a chair* he said.
+
+By the third there were seven. It'd gone down one flight. There was the fellow with the laundry and there was a girl with twins and an old man named Mr. Pruitt from the ground floor who'd got a kitchen stool and a cane. They didn't talk about anything special. Somebody'd say *I'm scared I'm turning into my mother* and there'd be some coffee. The kid from work had started coming on the bus. His name's Anselmo. He brought his sister.
+
+So it was the girl with the twins that said it. She'd been jiggling one of them. *Did anybody else get the paper?*
+
+It was so quiet. They all looked at each other. I looked too. I looked in seven windows and there was the same thing in every one. There was somebody in boots going through some maps. She'd been doing it all by herself since the first of November.
+
+*I thought that it was just me* said Mr. Pruitt. *I thought that they were trying to get me out.*
+
+*They ARE trying to get you out* said Bernadette. *They're trying to get everybody out.*
+
+There were thirty-one papers. They found that out by Tuesday. They went up and down and knocked. That was Teddy's kid on the skates and I'm told that she did every single door.
+
+They had a meeting. You'd have liked it. It was in the lobby with the brick in the door and there were forty people. There was a fellow from the tenants' place that you can call and he told them what's legal and what isn't. And somebody'd got up and started to holler and somebody hollered back. It was all going up the stairs at once. It was just like it used to be in *here.*
+
+And Teddy stood up on a chair. He was so scared that his knees were going. I could tell because so were mine.
+
+*Can I ask something?* he said. *Can I just go around? Who doesn't like it? What would it need to have in it?*
+
+I looked over at Sadness. She was wiping her hands on a towel. She'd got such an expression on her face.
+
+It took until eleven at night. They wrote it all on the back of a pizza box. It said that they'd pay what they'd been paying and they'd all of them pay it together in one envelope on the seventh because that's when people get paid. It said that the boiler had to be fixed. It said that nobody's going out. If a man comes to the door with a paper for one then he'll find all forty of them in the hall. They'd be sitting down. Nobody's going to lay a hand on anybody. They'll just be there with coffee. Bernadette put in that somebody should ask the landlord what *he* needs because it could be that he's got a bank. Annoyance liked that one.
+
+All forty of them signed it. Mr. Pruitt signed for his wife too. She's been dead for a while. Nobody said anything.
+
+I don't know how it's going to come out. That's the truth. It's the twenty-third. They've had one letter back and it had *unfortunately* in it. There's another meeting. Fear's got a new map and it's got forty people's phone numbers on it and he sleeps with his boots off now. He says that it's only because of his feet.
+
+He could lose it. They all could. If he does then he's going to lose it with thirty-nine other people carrying the other end of the couch. I've thought about whether that matters. I've got a lot of time to think. When it was only him then he was looking at the inside of a truck. Now there are eleven people who've said *you can have our floor.* I asked Frugality. She's got it in the can. She's got a list. She takes it out and counts it.
+
+She took off her coat last week. She hung it on a chair. It was right there where she could reach it.
+
+So that's nearly everybody. I'd better tell you about the last one.
+
+I was at the window. It was yesterday. I'm there a lot less than I used to be. I go out. I found out that there's a class on how clarinets work. He'd turned off the TV and he'd been looking at the wall and I'd sighed. And he came down. He came all the way down the stairs and across the rug and he squatted by my chair.
+
+*What is it?* he said.
+
+I want you to know that nobody had ever.
+
+*It isn't anything* I said. *It's only that I'd like for it to be about something.*
+
+*Okay* said Teddy. *Like what?*
+
+We talked about it for an hour. That's how come there's going to be a clarinet.
+
+But I was at the window and it'd snowed. It was all white in back. She was out there. I told you about her. She was down on her knees by the fence with a trowel. She had that big hat on. It's nothing but sticks out there. I've been looking at those sticks for forty-one years.
+
+She saw me and she waved. She sort of beckoned.
+
+I put on somebody's boots. I went out there. It was so cold that it squeaked. She'd scraped away some of the snow with her glove and she was pointing at the ground and she'd got her other hand up to her mouth.
+
+It was green. It was about as big as my thumbnail. It'd come right up through the ice.
+
+*What is it?* I said.
+
+*I don't know* said Love. *I didn't plant it.* She sat back on her heels. There was snow on her eyelashes. *I've been out here all this time and I thought that I had to* make *something grow. I just had to keep the ground from freezing solid. It was all of them in there. It was every one of them that got asked.*
+
+There was a noise. It was the kitchen door. They'd all of them come out on the porch in their socks. There was Anger with a pot holder on each hand. There was the kid and somebody'd tied a scarf on her. Overwhelm had got up off of the steps so that people could get by. Sadness had a tray. Loneliness was on the end of it with her cardigan buttoned right for once. She'd got her arm through somebody's arm and she was looking next door over the fence.
+
+There's a garden back there too. I'd never noticed. There was a tall one in a robe and she was down on her knees.
+
+*Bring the chairs* said Teddy.
+
+*How many?* said Doubt.
+
+He looked around. He was counting. He'd got his breath coming out in a cloud. *I keep getting a different number* he said.
+
+---
+
+[Back to The Boy with the Dustpan](chapter-09-the-boy-with-the-dustpan.md)
+
+[The front of the book](README.md)
 
 
 ---
