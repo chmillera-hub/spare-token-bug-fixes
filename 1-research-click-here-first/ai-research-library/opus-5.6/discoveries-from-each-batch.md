@@ -4,6 +4,15 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The ninety-sixth batch on forty people with flashlights:
+
+- **They built a tollbooth on the one day when everybody finally opens up:** and he'd told his wife that he didn't know he was much use to anybody.
+- **She'd see it in how you're holding the spoon:** so somebody's got to go up the stairs and it's only a floor and a half.
+- **They voted on it and they were right:** so do the other three hundred and fifty-five days.
+- **You'd have to really not mind if it's no:** because the asking's what he was paying for.
+- **It's the same knife:** they can't have it be a torture in the one building and only too bad in the other.
+- **You'd never hear anybody say that Biscuit's making a choice:** so somebody worked on that for a long time.
+
 ## The ninety-fifth batch on somebody holding a door:
 
 - **They issued him a friend:** and they counted his socks when he left and nobody mentioned Owen.

@@ -41,8 +41,14 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 23 December 2026 (351 pages):
+### Added 23 December 2026 (357 pages):
 
+- [They saved all of it for when he couldn't hear](general-reflections/they-saved-all-of-it-for-when-he-couldnt-hear.md): Forty-one people got up and said what he'd meant to them. It was the most anybody'd ever told the truth in that town. He was in the box. There's a place in Korea where you can go to your own.
+- [Somebody shows up for eight days and does the wash](general-reflections/somebody-shows-up-for-eight-days-and-does-the-wash.md): If you have a baby in Holland then a woman comes to your house every day for about a week. She'll make you a sandwich and she'll hold him while you sleep. Over here they give you a hat.
+- [It's the only place a man is allowed to cry](general-reflections/its-the-only-place-a-man-is-allowed-to-cry.md): The people of one county paid two hundred and fifty million dollars for a place where a grown man can hug a stranger and bawl. It's open about ten days a year.
+- [It's eighty dollars an hour to be held](general-reflections/its-eighty-dollars-an-hour-to-be-held.md): It's a real job and they do it with all of their clothes on. He pays with a card and she puts her arms around him and that's all it is. It's about how it got to be for sale.
+- [It's the worst thing they could think of and she's got it for free](general-reflections/its-the-worst-thing-they-could-think-of-and-shes-got-it-for-free.md): When somebody in a prison does something really bad then they take away the last thing he's got. It's other people. They know what it does. There's a lady on Elm Street who never did anything.
+- [Everybody went out with flashlights for the dog](general-reflections/everybody-went-out-with-flashlights-for-the-dog.md): There were forty people going up and down that street in the dark hollering a name. They'd never met. They went right by a man on the step of the bank.
 - [They issued him a friend and then they took it back](general-reflections/they-issued-him-a-friend-and-then-they-took-it-back.md): On your first day in the Army they give you boots and a haircut and a person. You're not supposed to go anywhere without him. On your last day you get to keep the boots.
 - [They took his license and that was everybody he knew](general-reflections/they-took-his-license-and-that-was-everybody-he-knew.md): He'd been hitting the curb. His daughter took the keys and she was right to. Nobody'd told him that the car was how he knew people.
 - [They gave her a hundred and fifty dollars to talk about yogurt](general-reflections/they-gave-her-a-hundred-and-fifty-dollars-to-talk-about-yogurt.md): I'd said that the only time anybody pays you to sit down and really talk is a jury. I was wrong. There's a room with a mirror and they've got sandwiches and they want to know how it makes you feel.
