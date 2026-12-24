@@ -11,6 +11,11 @@ This page lists what each batch of deep dives taught about emotions and food and
 - **Who's in the cage by the door:** you can tell what a place is by what happens to the gentlest person in it when she says no.
 - **They can't afford for him to nod:** the cage is a show and it's for the fellow who's holding the key.
 
+## The two hundred and sixty-fourth batch on two kinds of alone and on nothing happening:
+
+- **She's got the off switch:** she isn't enjoying that there's nobody but that there's somebody and that they'll wait.
+- **It's the most beautiful nothing that you ever saw:** he's nineteen and he moved over on the bench.
+
 ## The two hundred and sixty-third batch on a hallway and a whisper:
 
 - **She's got to know that she can go:** you can say a very big thing if you could be in the car in nine seconds.
