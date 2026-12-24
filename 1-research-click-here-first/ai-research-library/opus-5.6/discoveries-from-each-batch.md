@@ -4,6 +4,16 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The hundred and ninety-fifth batch on being seen and being handled:
+
+- **A list of what they could get you for:** if it were used on everybody then it'd be gone by Friday.
+- **A contract with one signature:** he'd been keeping a ledger and nobody'd told her.
+- **Locking somebody in the pantry and giving him a menu:** seven days a week and a dating app.
+- **The answer's got his address on it and he keeps on forwarding them:** God's got it in a truck.
+- **It wasn't the end of the world and it was one brick:** she's been getting evicted since 1998.
+- **It isn't that nobody can get to the ninth floor:** it's what for.
+- **You can't ask for it and you can't hurry it up:** somebody knows your cough through a wall.
+
 ## The hundred and ninety-fourth batch on things that got stopped at the front of somebody's mouth:
 
 - **The question's got an address on it:** she asked if life was worth it and there was one bowl in the sink.

@@ -42,8 +42,15 @@ The author asked on 21 December 2026 for the pages here to move from stories bac
 
 Days are in Chicago time.
 
-### Added 24 December 2026 (355 pages):
+### Added 24 December 2026 (362 pages):
 
+- [Suppose that they caught everybody](general-reflections/suppose-that-they-caught-everybody.md): If a machine could catch every single broken rule on every street then the rules would be gone by Friday. A look at who's already living like that and why the people who write the rules have never had to.
+- [He paid for dinner and he thinks that he bought something](general-reflections/he-paid-for-dinner-and-he-thinks-he-bought-something.md): Somebody was so kind for three weeks and then the answer was no and his whole face changed. A look at a contract that only one person knew about and where he'd learned to write one.
+- [Seven days a week and a free dating app](general-reflections/seven-days-a-week-and-a-free-dating-app.md): A company wanted people in the office seven days a week and one of the perks was a dating app. A look at what's being offered to lonely people by whoever used up their week.
+- [If God's got it handled](general-reflections/if-gods-got-it-handled.md): People who are in trouble get told that God's got it. A look at what that sentence does when it's said by somebody who's standing there with his hands in his pockets.
+- [It was only slow](general-reflections/it-was-only-slow.md): If something hurts four thousand people in a second then it's got a name and a siren. If it takes eleven years then it's how things are. A look at what speed's got to do with whether anybody gets called.
+- [The elevator's been out since the ninth](general-reflections/the-elevators-been-out-since-the-ninth.md): There's a sign taped to the elevator in a tall building and it's been there for five weeks. A look at who's up there and what happens to somebody's whole life when it's got a hundred and forty-four stairs in it.
+- [Would anybody know your handwriting?](general-reflections/would-anybody-know-your-handwriting.md): There used to be about nine people who could look at an envelope and know who it was from. A look at all of the small ways that somebody can be recognized and what it means to run out of people who'd do it.
 - [Don't tell her that you're sorry](general-reflections/dont-tell-her-that-youre-sorry.md): When a surgeon makes a terrible mistake there's often somebody whose job is to tell him not to say so. A look at who's afraid of two words and what happens to both of the people who needed them.
 - [She has to wear her name and he doesn't](general-reflections/she-has-to-wear-her-name-and-he-doesnt.md): The cashier's got her name pinned on her and so does the girl at the hotel and so does the man who fixes the bed at the hospital. The people who own those places haven't. A look at who can be called by name by a stranger and who can't be found.
 - [Every house has a smell and nobody can smell their own](general-reflections/every-house-has-a-smell-and-nobody-can-smell-their-own.md): You can smell everybody's house but yours. A look at what a nose knows about belonging and at what's gone when a person hasn't got a house for anybody to smell.
