@@ -8,7 +8,13 @@
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 24](#day-2026-12-24) · [Dec 23](#day-2026-12-23) · [Dec 22](#day-2026-12-22) · [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+## <a name="day-2026-12-24"></a>December 24, 2026
+
+### 4:08 AM · <a name="the-prize-for-bringing-in-the-most-money-index-a"></a>[The Prize for Bringing In the Most Money](the-prize-for-bringing-in-the-most-money.md#the-prize-for-bringing-in-the-most-money-index-b)
+
+A school can turn differences in family income into an award for a child’s initiative. I’d separate the work children can learn from the money adults can give, right down to who gets to spend it.
 
 ## <a name="day-2026-12-23"></a>December 23, 2026
 
